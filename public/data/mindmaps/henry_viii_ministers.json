@@ -1,0 +1,2322 @@
+{
+  "unitId": "henry_viii_ministers",
+  "schemaVersion": "v9-5ring-twigs",
+  "optionCode": "1HI0/B3",
+  "paperType": "Paper 2B",
+  "paperLabel": "Paper 2 · Booklet B (British Depth Study)",
+  "courseTitle": "Henry VIII and his Ministers, 1509–40",
+  "examDateBoundary": "1509–1540",
+  "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0/B3). Independent educational resource — not endorsed by Pearson.",
+  "contextBoundaryNote": "Pre-1509 Henry VII rule and post-1540 events (such as Catherine Howard’s 1542 execution or the reigns of Edward VI, Mary I, and Elizabeth I) lie strictly outside Edexcel Option B3 (1509–40).",
+  "root": {
+    "id": "root",
+    "tier": 0,
+    "label": "Henry VIII & Ministers, 1509–40",
+    "subLabel": "Edexcel Option B3",
+    "dateChip": "1509–40",
+    "gloss": "Thirty-one transformative years from young Renaissance Prince Henry VIII and Cardinal Wolsey’s ‘alter rex’ ministry to Thomas Cromwell’s Break with Rome, royal marriages, parliamentary bureaucracy, Dissolution of 800 monasteries, and the 1536 Pilgrimage of Grace.",
+    "children": [
+      {
+        "id": "kt1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#991b1b",
+        "label": "KT1: Wolsey 1509–29",
+        "dateChip": "1509–29",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "Wolsey",
+        "gloss": "Key topic 1: Henry VIII and Wolsey, 1509–29 — Henry VIII, Renaissance Prince: England in 1509: society & government; young Henry & his accession to the throne; Henry’s character & views on sovereignty & monarchy; His personal style of government; Strengths, weaknesses & aims as monarch | The rise of Wolsey and his policies: Causes of Wolsey’s rise to power; His personality, roles & wealth; Wolsey’s reforms: enclosures, finance & justice; The Eltham Ordinances; Causes of & reactions to the Amicable Grant | Wolsey’s foreign policy: Aims of Wolsey’s foreign policy; Successes & failures relations with France & the Holy Roman Empire, the Treaty of London 1518, the ‘Field of the Cloth of Gold’ 1520 & increasing difficulties in the 1520s | Wolsey, Catherine, the succession and annulment: Catherine of Aragon & the succession; Henry’s reasons for & attempts to gain an annulment; Opposition to the annulment Pope Clement VII; Causes of Wolsey’s fall from power the failure of the divorce proceedings in London & the influence of the Boleyns",
+        "children": [
+          {
+            "id": "kt1_1",
+            "code": "1.1",
+            "tier": 2,
+            "label": "1 Henry VIII, Renaissance Prince",
+            "dateChip": "1509–1515",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "searchTerm": "Great Chain of Being",
+            "q2Chain": "English Society in 1509 → Tudor Government in 1509 → Young Henry’s Accession",
+            "gloss": "Henry VIII, Renaissance Prince: England in 1509: society & government; young Henry & his accession to the throne; Henry’s character & views on sovereignty & monarchy; His personal style of government; Strengths, weaknesses & aims as monarch",
+            "children": [
+              {
+                "id": "kt1_1_s1",
+                "tier": 3,
+                "label": "English Society in 1509 & Tudor",
+                "dateChip": "April 1509",
+                "lessonIndex": 0,
+                "stageIndex": 0,
+                "searchTerm": "Great Chain of Being",
+                "gloss": "In 1509, English society held around 2.3 million people in a God-ordained hierarchy led by fifty noble peers and 5,000 gentry families above yeomen, husbandmen, townsfolk, and landless labourers. Tudor government centred on the Royal Household and Royal Council for daily advice, unpaid Justices of the Peace for county law enforcement, and occasional Parliaments summoned for taxes and statutes.",
+                "children": [
+                  {
+                    "id": "kt1_1_s1_c1",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "society in 1509 → Great Chain of Being",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "1509",
+                    "gloss": "Fixed Social Ranks, binding 2.3 million people from dukes down to vagrants. Held rural England together through deference and faith while wool exports enriched merchant towns.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "society in 1509: Fixed Social Ranks",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "1509",
+                        "gloss": "society in 1509: Fixed Social Ranks"
+                      },
+                      {
+                        "id": "kt1_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Great Chain of Being: Held rural England",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "England",
+                        "gloss": "Great Chain of Being: Held rural England"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "Tudor Government in 1509",
+                    "lessonIndex": 0,
+                    "stageIndex": 1,
+                    "searchTerm": "government",
+                    "gloss": "Unpaid Justices of the Peace, enforcing royal statutes in every county. Allowed the monarch to govern without a standing army or police force so long as local gentry cooperated.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "government in 1509: Unpaid Justices of the",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "searchTerm": "government",
+                        "gloss": "government in 1509: Unpaid Justices of the"
+                      },
+                      {
+                        "id": "kt1_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Royal Council: Allowed the monarch to",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "searchTerm": "Royal Council",
+                        "gloss": "Royal Council: Allowed the monarch to"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_1_s2",
+                "tier": 3,
+                "label": "Young Henry’s Accession to the Throne",
+                "dateChip": "April–June 1509",
+                "lessonIndex": 0,
+                "stageIndex": 2,
+                "searchTerm": "Great Chain of Being",
+                "gloss": "Eighteen-year-old Henry VIII won immediate popularity at his 1509 accession by cancelling 175 harsh financial bonds, arresting Henry VII’s hated tax collectors Empson and Dudley, and marrying Catherine of Aragon. Trained as a scholarly yet athletic Renaissance Prince, Henry loved jousting, hunting, Mass, and humanist debate, but hated routine state paperwork—creating a part-time personal style of government reliant on chief ministers. Henry believed passionately in divine-right sovereignty—that he answered to God alone as supreme ruler—and saw winning battlefield glory over France as the true measure of a great English king.",
+                "children": [
+                  {
+                    "id": "kt1_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "young Henry → accession to the throne",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "searchTerm": "accession",
+                    "gloss": "Arrest of Empson & Dudley, signalling a generous fresh start after Henry VII. Won instant elite goodwill by cancelling hated bonds and marrying Spanish princess Catherine of Aragon.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "young Henry: Arrest of Empson & Dudley",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "accession",
+                        "gloss": "young Henry: Arrest of Empson & Dudley"
+                      },
+                      {
+                        "id": "kt1_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "accession to the throne: Won instant elite",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "young Henry",
+                        "gloss": "accession to the throne: Won instant elite"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Renaissance Character & Personal Style",
+                    "lessonIndex": 0,
+                    "stageIndex": 3,
+                    "searchTerm": "character",
+                    "gloss": "Dislike of Paperwork, opening the door for hard-working royal ministers. Combined chivalric hunting, jousting, and Latin scholarship with sweeping delegation of tedious dispatches and warrants to ministers.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "character: Dislike of Paperwork",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "searchTerm": "character",
+                        "gloss": "character: Dislike of Paperwork"
+                      },
+                      {
+                        "id": "kt1_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Renaissance Prince: Combined chivalric",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "searchTerm": "Renaissance Prince",
+                        "gloss": "Renaissance Prince: Combined chivalric"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s2_c3",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Views on Sovereignty & Monarchy",
+                    "lessonIndex": 0,
+                    "stageIndex": 4,
+                    "searchTerm": "views",
+                    "gloss": "Claim to the French Crown, driving expensive Continental war ambitions. Demanded absolute obedience under divine right at home while driving armies across the Channel against France.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_c3_t1",
+                        "tier": 5,
+                        "label": "views on sovereignty and monarchy: Claim to",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "views",
+                        "gloss": "views on sovereignty and monarchy: Claim to"
+                      },
+                      {
+                        "id": "kt1_1_s2_c3_t2",
+                        "tier": 5,
+                        "label": "divine right: Demanded absolute obedience",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "sovereignty",
+                        "gloss": "divine right: Demanded absolute obedience"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_2",
+            "code": "1.2",
+            "tier": 2,
+            "label": "2 The rise of Wolsey and his policies",
+            "dateChip": "1509–1526",
+            "lessonIndex": 1,
+            "stageIndex": 0,
+            "searchTerm": "Alter rex",
+            "q2Chain": "Wolsey’s Rise, Roles & → Reforming Royal Finance → Star Chamber Justice &",
+            "gloss": "The rise of Wolsey and his policies: Causes of Wolsey’s rise to power; His personality, roles & wealth; Wolsey’s reforms: enclosures, finance & justice; The Eltham Ordinances; Causes of & reactions to the Amicable Grant",
+            "children": [
+              {
+                "id": "kt1_2_s1",
+                "tier": 3,
+                "label": "Wolsey’s Rise, Roles & Wealth &",
+                "dateChip": "1509–1518",
+                "lessonIndex": 1,
+                "stageIndex": 0,
+                "searchTerm": "Alter rex",
+                "gloss": "Born an Ipswich butcher’s son, brilliant Oxford scholar Thomas Wolsey won Henry’s trust as Royal Almoner and organiser of the 1513 French invasion, rising by 1515–18 to Lord Chancellor, Cardinal, and Papal Legate. Replacing outdated fixed medieval taxes, Wolsey introduced the income-assessed Tudor subsidy and the 1522 wealth survey, raising over £322,000 and £260,000 in forced loans before Parliament resisted in 1523.",
+                "children": [
+                  {
+                    "id": "kt1_2_s1_c1",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "Wolsey’s rise to power → personality",
+                    "lessonIndex": 1,
+                    "stageIndex": 0,
+                    "searchTerm": "Thomas Wolsey",
+                    "gloss": "1513 French Expedition Logistics, proving tireless administrative genius. United Lord Chancellor, Cardinal, and Papal Legate offices with colossal wealth funding Hampton Court and Cardinal College.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Wolsey’s rise to power: 1513 French",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "Thomas Wolsey",
+                        "gloss": "Wolsey’s rise to power: 1513 French"
+                      },
+                      {
+                        "id": "kt1_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "personality: United Lord Chancellor",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "personality",
+                        "gloss": "personality: United Lord Chancellor"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "Reforming Royal Finance: The Subsidy",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "finance",
+                    "gloss": "Outdated Fifteenth & Tenth Quotas, failing to fund Continental war. Raised £322,000 for Henry’s wars yet angered wealthy taxpayers forced to declare their true income.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "reforms in finance: Outdated Fifteenth &",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "finance",
+                        "gloss": "reforms in finance: Outdated Fifteenth &"
+                      },
+                      {
+                        "id": "kt1_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Tudor subsidy: Raised £322",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "reforms",
+                        "gloss": "Tudor subsidy: Raised £322"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_2_s2",
+                "tier": 3,
+                "label": "Star Chamber Justice & Enclosures to",
+                "dateChip": "1515–1529",
+                "lessonIndex": 1,
+                "stageIndex": 2,
+                "searchTerm": "Alter rex",
+                "gloss": "Wolsey expanded the Court of Star Chamber and Court of Requests to give poor litigants cheap, impartial justice against corrupt nobles, and launched the 1517 enclosure inquiry prosecuting 264 landlords—though enclosure continued and gentry resented him. Issued at Eltham Palace in January 1526 officially to cut royal household waste and rowdiness, the 79-chapter Eltham Ordinances allowed Wolsey to halve the Gentlemen of the Privy Chamber from twelve to six and replace Sir William Compton with ally Henry Norris. Demanded without Parliament in spring 1525 to invade France after Pavia, the Amicable Grant sparked widespread tax refusal and a 4,000-strong rising of Lavenham clothworkers, forcing Henry to cancel the tax and publicly blame Wolsey.",
+                "children": [
+                  {
+                    "id": "kt1_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "justice → Court of Star Chamber",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "searchTerm": "justice",
+                    "gloss": "Illegal Sheep Fencing, evicting village tenants and driving up grain prices. Championed impartial justice for the poor while earning lasting hatred from rich landowners dragged into court.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "justice: Illegal Sheep Fencing",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "justice",
+                        "gloss": "justice: Illegal Sheep Fencing"
+                      },
+                      {
+                        "id": "kt1_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Court of Star Chamber: Championed impartial",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "Court of Star Chamber",
+                        "gloss": "Court of Star Chamber: Championed impartial"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "The Eltham Ordinances",
+                    "lessonIndex": 1,
+                    "stageIndex": 3,
+                    "searchTerm": "Eltham Ordinances",
+                    "gloss": "Household Overspending & Court Rivals, threatening Wolsey’s grip on Henry. Trimmed court waste and temporarily sidelined rival courtiers, only for Wolsey to drop household reform once secure.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Eltham Ordinances: Household Overspending &",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "searchTerm": "Eltham Ordinances",
+                        "gloss": "Eltham Ordinances: Household Overspending &"
+                      },
+                      {
+                        "id": "kt1_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Privy Chamber: Trimmed court waste and",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "searchTerm": "Privy Chamber",
+                        "gloss": "Privy Chamber: Trimmed court waste and"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s2_c3",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "The Amicable Grant Crisis",
+                    "lessonIndex": 1,
+                    "stageIndex": 4,
+                    "searchTerm": "Amicable Grant",
+                    "gloss": "Unparliamentary War Demand, demanding up to one-sixth of lay goods in 10 weeks. Inflicted Wolsey’s sharpest domestic defeat, forcing Henry to abandon invading France and cracking Wolsey’s aura of invincibility.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_c3_t1",
+                        "tier": 5,
+                        "label": "reasons for and reactions to the Amicable",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "Amicable Grant",
+                        "gloss": "reasons for and reactions to the Amicable"
+                      },
+                      {
+                        "id": "kt1_2_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Lavenham rising: Inflicted Wolsey’s",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "reasons",
+                        "gloss": "Lavenham rising: Inflicted Wolsey’s"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_3",
+            "code": "1.3",
+            "tier": 2,
+            "label": "3 Wolsey’s foreign policy",
+            "dateChip": "1512–1529",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "searchTerm": "Battle of the Spurs",
+            "q2Chain": "Foreign Policy Aims & → Success: The Treaty of → The ‘Field of the Cloth",
+            "gloss": "Wolsey’s foreign policy: Aims of Wolsey’s foreign policy; Successes & failures relations with France & the Holy Roman Empire, the Treaty of London 1518, the ‘Field of the Cloth of Gold’ 1520 & increasing difficulties in the 1520s",
+            "children": [
+              {
+                "id": "kt1_3_s1",
+                "tier": 3,
+                "label": "Foreign Policy Aims & 1513 Victories &",
+                "dateChip": "1512–1515",
+                "lessonIndex": 2,
+                "stageIndex": 0,
+                "searchTerm": "Battle of the Spurs",
+                "gloss": "Because England had smaller population and revenues than France or the Habsburg lands, Wolsey aimed to win Henry prestige cheaply as Europe’s peacemaker after the costly £900,000 1513 campaign capturing Thérouanne and Tournai. Hijacking Pope Leo X’s crusade appeal, Wolsey turned October 1518 into the twenty-nation Treaty of London—a non-aggression pact of ‘universal peace’ signed individually with England, making Henry Europe’s chief arbiter and returning costly Tournai for cash.",
+                "children": [
+                  {
+                    "id": "kt1_3_s1_c1",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "aims of Wolsey’s foreign policy → Battle of",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "aims",
+                    "gloss": "Second-Rank Resources, forcing England to balance giant Continental rivals. Delivered early martial prestige in 1513 while teaching Wolsey that war emptied the treasury faster than peacemaking.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "aims of Wolsey’s foreign policy",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "aims",
+                        "gloss": "aims of Wolsey’s foreign policy"
+                      },
+                      {
+                        "id": "kt1_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Battle of the Spurs: Delivered early",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "Wolsey’s foreign policy",
+                        "gloss": "Battle of the Spurs: Delivered early"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Success: The Treaty of London",
+                    "lessonIndex": 2,
+                    "stageIndex": 1,
+                    "searchTerm": "successes",
+                    "gloss": "Hijacking a Papal Crusade Plan, moving Europe’s peace summit to London. Placed London briefly at the diplomatic centre of Christendom, even if rival monarchs broke peace within three years.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "successes: Hijacking a Papal Crusade Plan",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "searchTerm": "successes",
+                        "gloss": "successes: Hijacking a Papal Crusade Plan"
+                      },
+                      {
+                        "id": "kt1_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Treaty of London: Placed London briefly at",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "searchTerm": "Treaty of London",
+                        "gloss": "Treaty of London: Placed London briefly at"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_3_s2",
+                "tier": 3,
+                "label": "The ‘Field of the Cloth of Gold’ to",
+                "dateChip": "June 1520",
+                "lessonIndex": 2,
+                "stageIndex": 2,
+                "searchTerm": "Battle of the Spurs",
+                "gloss": "Staged near Calais in June 1520 for £15,000, the eighteen-day Field of the Cloth of Gold showcased English magnificence alongside Francis I, yet achieved no concrete treaty because Henry met Charles V both before and after. Signing the 1521 Treaty of Bruges with Charles V dragged England into £430,000 of fruitless 1522–23 raids into France, and once Charles captured Francis I alone at Pavia in February 1525, he ignored Henry’s partition plan and broke off marrying Princess Mary. Switching to France via the Treaties of the More (1525) and Westminster (1527) brought diplomatic failures: Imperial troops sacked Rome in May 1527, the 1528 Netherlands trade embargo hurt English clothiers, and France made peace behind Wolsey’s back at Cambrai in August 1529.",
+                "children": [
+                  {
+                    "id": "kt1_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Field of the Cloth of Gold → Calais summit",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "searchTerm": "Holy Roman Empire",
+                    "gloss": "Charles V’s 1519 Imperial Election, raising the bidding for English friendship. Displayed dazzling Renaissance magnificence near Calais yet produced zero lasting diplomatic treaty.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Field of the Cloth of Gold: Charles V’s",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "Holy Roman Empire",
+                        "gloss": "Field of the Cloth of Gold: Charles V’s"
+                      },
+                      {
+                        "id": "kt1_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Calais summit: Displayed dazzling",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "Field of the Cloth of Gold",
+                        "gloss": "Calais summit: Displayed dazzling"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "Habsburg Alliance & Betrayal at Pavia",
+                    "lessonIndex": 2,
+                    "stageIndex": 3,
+                    "searchTerm": "Charles V",
+                    "gloss": "Battle of Pavia, handing Charles V total victory without English help. Drained £430,000 on fruitless French raids only for victorious Charles V to drop England and cancel marrying Princess Mary.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "relations with France and the Holy Roman",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "searchTerm": "Charles V",
+                        "gloss": "relations with France and the Holy Roman"
+                      },
+                      {
+                        "id": "kt1_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "1522–23 raids: Drained £430",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "searchTerm": "relations",
+                        "gloss": "1522–23 raids: Drained £430"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s2_c3",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "Increasing Difficulties in the 1520s",
+                    "lessonIndex": 2,
+                    "stageIndex": 4,
+                    "searchTerm": "difficulties",
+                    "gloss": "Sack of Rome & Peace of Cambrai, leaving England isolated. Left Pope Clement VII a virtual Habsburg prisoner and excluded England from Cambrai just when Henry demanded an annulment.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_c3_t1",
+                        "tier": 5,
+                        "label": "increasing difficulties in the 1520s: Sack",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "searchTerm": "difficulties",
+                        "gloss": "increasing difficulties in the 1520s: Sack"
+                      },
+                      {
+                        "id": "kt1_3_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Failures: Left Pope Clement VII a virtual",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "searchTerm": "1520s",
+                        "gloss": "Failures: Left Pope Clement VII a virtual"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_4",
+            "code": "1.4",
+            "tier": 2,
+            "label": "4 Wolsey, Catherine, the succession",
+            "dateChip": "1527–1530",
+            "lessonIndex": 3,
+            "stageIndex": 0,
+            "searchTerm": "Succession",
+            "q2Chain": "Catherine of Aragon & → Leviticus, Anne Boleyn → Opposition: Catherine",
+            "gloss": "Wolsey, Catherine, the succession and annulment: Catherine of Aragon & the succession; Henry’s reasons for & attempts to gain an annulment; Opposition to the annulment Pope Clement VII; Causes of Wolsey’s fall from power the failure of the divorce proceedings in London & the influence of the Boleyns",
+            "children": [
+              {
+                "id": "kt1_4_s1",
+                "tier": 3,
+                "label": "Catherine of Aragon & the Succession &",
+                "dateChip": "1509–1527",
+                "lessonIndex": 3,
+                "stageIndex": 0,
+                "searchTerm": "Succession",
+                "gloss": "Despite six pregnancies—including infant Prince Henry who lived 52 days in 1511—only Princess Mary (born 1516) survived, and once popular, pious Catherine of Aragon passed forty in 1525, Henry feared a female succession would spark civil war. Falling passionately in love with Anne Boleyn—who refused to become an un-crowned mistress like her sister Mary—Henry cited Leviticus 20:21 to argue Pope Julius II lacked authority to permit marrying brother Arthur’s widow, demanding an annulment.",
+                "children": [
+                  {
+                    "id": "kt1_4_s1_c1",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Catherine of Aragon and the succession →",
+                    "lessonIndex": 3,
+                    "stageIndex": 0,
+                    "searchTerm": "Catherine of Aragon",
+                    "gloss": "Catherine Passing Age Forty, ending hopes of a legitimate son by her. Revived vivid Tudor fears of civil war should England pass to a contested female ruler or foreign husband.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Catherine of Aragon and the succession",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "searchTerm": "Catherine of Aragon",
+                        "gloss": "Catherine of Aragon and the succession"
+                      },
+                      {
+                        "id": "kt1_4_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Princess Mary: Revived vivid Tudor fears of",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "searchTerm": "Princess Mary",
+                        "gloss": "Princess Mary: Revived vivid Tudor fears of"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_4_s1_c2",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Leviticus, Anne Boleyn & Annulment Bid",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "searchTerm": "Anne Boleyn",
+                    "gloss": "Anne’s Refusal to Become a Mistress, turning infatuation into a quest for marriage. Convinced Henry that Pope Julius II’s 1503 dispensation broke God’s law—giving Wolsey an urgent deadline to annul the marriage.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s1_c2_t1",
+                        "tier": 5,
+                        "label": "reasons for and attempts to gain an",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "Anne Boleyn",
+                        "gloss": "reasons for and attempts to gain an"
+                      },
+                      {
+                        "id": "kt1_4_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Leviticus 20:21: Convinced Henry that Pope",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "reasons",
+                        "gloss": "Leviticus 20:21: Convinced Henry that Pope"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_4_s2",
+                "tier": 3,
+                "label": "Opposition: Catherine, Charles V &",
+                "dateChip": "1527–1528",
+                "lessonIndex": 3,
+                "stageIndex": 2,
+                "searchTerm": "Succession",
+                "gloss": "Catherine fiercely defended Princess Mary’s legitimacy—swearing her marriage to Arthur was never consummated and citing Deuteronomy 25:5—while her nephew Charles V held Rome after May 1527, forcing fearful Pope Clement VII to order Cardinal Campeggio to stall. Opening at Blackfriars in June 1529, the legatine court collapsed after Catherine knelt dramatically before Henry, appealed directly to Rome, and walked out—allowing Campeggio on 30 July to adjourn for summer recess while Clement VII recalled the case to Rome. Convinced Wolsey was secretly stalling to help the Pope, Anne Boleyn, her father Wiltshire, and the Dukes of Norfolk and Suffolk turned Henry against him: indicted for Praemunire in October 1529, stripped of Lord Chancellorship and York Place, Wolsey was arrested for treason in November 1530 and died at Leicester Abbey.",
+                "children": [
+                  {
+                    "id": "kt1_4_s2_c1",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "opposition to the annulment → Pope Clement VII",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "searchTerm": "attempts",
+                    "gloss": "Sack of Rome, placing Pope Clement VII at Charles V’s mercy. Blocked every technical loophole Wolsey tried in Rome and turned the 1529 London court into a delaying trap.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s2_c1_t1",
+                        "tier": 5,
+                        "label": "opposition to the annulment: Sack of Rome",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "searchTerm": "attempts",
+                        "gloss": "opposition to the annulment: Sack of Rome"
+                      },
+                      {
+                        "id": "kt1_4_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Pope Clement VII: Blocked every technical",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "searchTerm": "opposition",
+                        "gloss": "Pope Clement VII: Blocked every technical"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_4_s2_c2",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "Failure of the Blackfriars Court",
+                    "lessonIndex": 3,
+                    "stageIndex": 3,
+                    "searchTerm": "Blackfriars",
+                    "gloss": "Campeggio Adjourning Blackfriars, recalling the case to Rome. Shattered Wolsey’s sole reason for holding Henry’s trust once the case moved permanently beyond English control.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s2_c2_t1",
+                        "tier": 5,
+                        "label": "failure of the divorce proceedings in",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "searchTerm": "Blackfriars",
+                        "gloss": "failure of the divorce proceedings in"
+                      },
+                      {
+                        "id": "kt1_4_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Blackfriars legatine court: Shattered",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "searchTerm": "divorce proceedings",
+                        "gloss": "Blackfriars legatine court: Shattered"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_4_s2_c3",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "The Boleyns, Praemunire & Wolsey’s Fall",
+                    "lessonIndex": 3,
+                    "stageIndex": 4,
+                    "searchTerm": "Boleyns",
+                    "gloss": "Indictment Under Praemunire, stripping Wolsey of Chancery and York Place. Ended fifteen years of ministerial dominance by one churchman and opened a power vacuum soon filled by Thomas Cromwell.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s2_c3_t1",
+                        "tier": 5,
+                        "label": "fall from power: Indictment Under Praemunire",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "Boleyns",
+                        "gloss": "fall from power: Indictment Under Praemunire"
+                      },
+                      {
+                        "id": "kt1_4_s2_c3_t2",
+                        "tier": 5,
+                        "label": "influence of the Boleyns: Ended fifteen",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "Duke of Norfolk",
+                        "gloss": "influence of the Boleyns: Ended fifteen"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "right",
+        "color": "#1e3a8a",
+        "label": "KT2: Cromwell 1529–40",
+        "dateChip": "1529–40",
+        "lessonIndex": 4,
+        "stageIndex": 0,
+        "searchTerm": "Cromwell",
+        "gloss": "Key topic 2: Henry VIII and Cromwell, 1529–40 — Cromwell’s rise to power, 1529–34: Personality & early career service to Wolsey, election as MP & eventual membership of the Royal Council; Handling of the king’s annulment & influence over Henry; Role as the king’s Chief Minister | The king’s marriages: Causes of fall of Anne Boleyn Cromwell; Causes of marriage to Jane Seymour; her influence, heir & death; Causes of marriage to Anne of Cleves | Cromwell and government, 1534–40: Reform of government & royal finance; Management & use of parliament | The fall of Cromwell: Causes of Cromwell’s fall from power in 1540 Duke of Norfolk & the failure of the marriage to Anne of Cleves",
+        "children": [
+          {
+            "id": "kt2_1",
+            "code": "2.1",
+            "tier": 2,
+            "label": "1 Cromwell’s rise to power, 1529–34",
+            "dateChip": "1529–1534",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "searchTerm": "Reformation Parliament",
+            "q2Chain": "Early Career & Service → Election as MP & Royal → Handling of the King’s",
+            "gloss": "Cromwell’s rise to power, 1529–34: Personality & early career service to Wolsey, election as MP & eventual membership of the Royal Council; Handling of the king’s annulment & influence over Henry; Role as the king’s Chief Minister",
+            "children": [
+              {
+                "id": "kt2_1_s1",
+                "tier": 3,
+                "label": "Early Career & Service to Wolsey &",
+                "dateChip": "c1485–1529",
+                "lessonIndex": 4,
+                "stageIndex": 0,
+                "searchTerm": "Reformation Parliament",
+                "gloss": "Born around 1485 to a Putney blacksmith and brewer, witty, pragmatic Thomas Cromwell worked across Italy and Antwerp as soldier, banker, merchant, and lawyer before entering Cardinal Wolsey’s trusted service by 1524. Securing election as MP for Taunton in November 1529 to defend fallen Wolsey against attainder, Cromwell impressed Henry with loyalty and parliamentary skill, winning eventual membership of the Royal Council by late 1530 and fining the clergy £118,840 in 1531.",
+                "children": [
+                  {
+                    "id": "kt2_1_s1_c1",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "personality and early career → service to",
+                    "lessonIndex": 4,
+                    "stageIndex": 0,
+                    "searchTerm": "Thomas Cromwell",
+                    "gloss": "Continental Travel & Legal Skill, forging a sharp, unsentimental administrator. Equipped Cromwell with fluent languages, commercial accounting, and hands-on experience closing small monasteries.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "personality and early career: Continental",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "Thomas Cromwell",
+                        "gloss": "personality and early career: Continental"
+                      },
+                      {
+                        "id": "kt2_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "service to Wolsey: Equipped Cromwell with",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "early career",
+                        "gloss": "service to Wolsey: Equipped Cromwell with"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "Election as MP & Royal Council Seat",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "election as MP",
+                    "gloss": "Loyal Defence of Fallen Wolsey, winning Henry VIII’s respect for fidelity. Moved Cromwell from defending a disgraced patron into the inner circle of Westminster decision-making.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "election as MP: Loyal Defence of Fallen",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "election as MP",
+                        "gloss": "election as MP: Loyal Defence of Fallen"
+                      },
+                      {
+                        "id": "kt2_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "eventual membership of the Royal Council",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "Royal Council",
+                        "gloss": "eventual membership of the Royal Council"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_1_s2",
+                "tier": 3,
+                "label": "Handling of the King’s Annulment to",
+                "dateChip": "1532–May 1533",
+                "lessonIndex": 4,
+                "stageIndex": 2,
+                "searchTerm": "Reformation Parliament",
+                "gloss": "Seeing Pope Clement VII would never yield, Cromwell shifted jurisdiction from Rome to King-in-Parliament: forcing the Submission of the Clergy (May 1532), cutting papal annates, and drafting the March 1533 Act in Restraint of Appeals so Cranmer annulled Catherine’s marriage in May 1533. Drafting the 1533 Appeals Act preamble declaring ‘this realm of England is an empire’, Cromwell expanded Henry’s sovereign authority via Parliament while dressing plainly in black and attributing every bold idea to the King’s own wisdom. Without ever becoming Lord Chancellor or Archbishop, Cromwell exercised power as Chief Minister through interlocking offices—Chancellor of the Exchequer (1533), Principal Secretary and Master of the Rolls (1534), Vicegerent in Spirituals (1535), and Lord Privy Seal (1536).",
+                "children": [
+                  {
+                    "id": "kt2_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "handling of the king’s annulment →",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "searchTerm": "handling of the king’s annulment",
+                    "gloss": "Transferring Papal Powers to the Crown in Parliament, bypassing Rome entirely. Achieved in eighteen months via English statutes what Wolsey’s papal diplomacy had failed to win in three years.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "handling of the king’s annulment",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "searchTerm": "handling of the king’s annulment",
+                        "gloss": "handling of the king’s annulment"
+                      },
+                      {
+                        "id": "kt2_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Supplication: Achieved in eighteen months",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "searchTerm": "Submission of the Clergy",
+                        "gloss": "Supplication: Achieved in eighteen months"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "‘This Realm Is an Empire’ & Influence",
+                    "lessonIndex": 4,
+                    "stageIndex": 3,
+                    "searchTerm": "influence over Henry",
+                    "gloss": "Imperial Preamble, giving Henry legal proof he answered to no earthly pope. Cemented Cromwell’s intellectual influence over Henry while keeping Cromwell smart enough never to overshadow his royal master.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "influence over Henry: Imperial Preamble",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "searchTerm": "influence over Henry",
+                        "gloss": "influence over Henry: Imperial Preamble"
+                      },
+                      {
+                        "id": "kt2_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "imperial kingship: Cemented Cromwell’s",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "searchTerm": "influence over Henry",
+                        "gloss": "imperial kingship: Cemented Cromwell’s"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s2_c3",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Role as the King’s Chief Minister",
+                    "lessonIndex": 4,
+                    "stageIndex": 4,
+                    "searchTerm": "Chief Minister",
+                    "gloss": "Accumulation of Secular & Spiritual Offices, coordinating every lever of state. Turned Principal Secretary from a minor clerkship into the nerve centre of Tudor finance, Parliament, patronage, and Church reform.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s2_c3_t1",
+                        "tier": 5,
+                        "label": "role as the king’s Chief Minister",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "Chief Minister",
+                        "gloss": "role as the king’s Chief Minister"
+                      },
+                      {
+                        "id": "kt2_1_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Principal Secretary: Turned Principal",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "Principal Secretary",
+                        "gloss": "Principal Secretary: Turned Principal"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_2",
+            "code": "2.2",
+            "tier": 2,
+            "label": "2 The king’s marriages",
+            "dateChip": "1536–1537",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "searchTerm": "Miscarriage of Jan 1536",
+            "q2Chain": "Miscarriages & Catherine → Cromwell’s Role in Anne → Marriage to Jane Seymour",
+            "gloss": "The king’s marriages: Causes of fall of Anne Boleyn Cromwell; Causes of marriage to Jane Seymour; her influence, heir & death; Causes of marriage to Anne of Cleves",
+            "children": [
+              {
+                "id": "kt2_2_s1",
+                "tier": 3,
+                "label": "Miscarriages & Catherine’s Death &",
+                "dateChip": "1533–Jan 1536",
+                "lessonIndex": 5,
+                "stageIndex": 0,
+                "searchTerm": "Miscarriage of Jan 1536",
+                "gloss": "After bearing Princess Elizabeth in 1533 and suffering miscarriages—culminating in miscarrying a fifteen-week male foetus on 29 January 1536, five days after Henry’s serious jousting fall and weeks after Catherine of Aragon died—sharp-tongued Anne lost Henry’s love as he courted Jane Seymour. Clashing with Anne over using monastic wealth for royal coffers and seeking an alliance with Charles V—and fearing she would destroy him like Wolsey—Cromwell manufactured an adultery and treason coup in April–May 1536, interrogating Mark Smeaton to execute five men and behead Anne on 19 May.",
+                "children": [
+                  {
+                    "id": "kt2_2_s1_c1",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "reasons for the fall of Anne Boleyn →",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "Anne Boleyn",
+                    "gloss": "Catherine’s Death + Anne’s Miscarriage, freeing Henry to remarry. Removed the sole dynastic barrier that had stopped Henry discarding Anne—turning her sharp temper into a fatal liability.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "reasons for the fall of Anne Boleyn",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "Anne Boleyn",
+                        "gloss": "reasons for the fall of Anne Boleyn"
+                      },
+                      {
+                        "id": "kt2_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "miscarriages: Removed the sole dynastic",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "Jane Seymour",
+                        "gloss": "miscarriages: Removed the sole dynastic"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "Cromwell’s Role in Anne Boleyn’s Fall",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "searchTerm": "Cromwell",
+                    "gloss": "Disputes Over Monastic Wealth & Habsburg Alliance, making Cromwell strike first. Eliminated Anne, her brother George, and four Privy Chamber courtiers in nineteen days while clearing Henry to wed Jane Seymour.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "role of Cromwell: Disputes Over Monastic",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "Cromwell",
+                        "gloss": "role of Cromwell: Disputes Over Monastic"
+                      },
+                      {
+                        "id": "kt2_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "monastic funds clash: Eliminated Anne",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "Mark Smeaton",
+                        "gloss": "monastic funds clash: Eliminated Anne"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_2_s2",
+                "tier": 3,
+                "label": "Marriage to Jane Seymour & Seymour Rise",
+                "dateChip": "May–July 1536",
+                "lessonIndex": 5,
+                "stageIndex": 2,
+                "searchTerm": "Miscarriage of Jan 1536",
+                "gloss": "Betrothed the day after Anne’s execution and married on 30 May 1536, gentle, conservative Jane Seymour chose the motto ‘Bound to obey and serve’, reconciled Henry with Lady Mary, and saw her brother Edward Seymour promoted while the June 1536 Succession Act bastardised both Mary and Elizabeth. Born at Hampton Court on 12 October 1537 after three days of labour, healthy Prince Edward finally gave forty-six-year-old Henry VIII the undisputed legitimate male heir he had sought for twenty-eight years, vindicating the Break with Rome. Dying of postnatal fever twelve days after childbirth on 24 October 1537, Jane was buried beside Henry’s future tomb at Windsor and immortalised on Holbein’s Whitehall mural—pushing Cromwell to seek a Protestant-leaning foreign fourth marriage that ultimately destroyed him.",
+                "children": [
+                  {
+                    "id": "kt2_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "marriage to Jane Seymour → Second Succession",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "searchTerm": "Jane Seymour",
+                    "gloss": "Wedding Eleven Days After Anne’s Execution, resetting Tudor succession. Calmed factional bitterness at court, elevated Edward Seymour, and gave Henry statutory power to name his heir by will.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "marriage to Jane Seymour: Wedding Eleven",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "Jane Seymour",
+                        "gloss": "marriage to Jane Seymour: Wedding Eleven"
+                      },
+                      {
+                        "id": "kt2_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Second Succession Act: Calmed factional",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "marriage",
+                        "gloss": "Second Succession Act: Calmed factional"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Birth of the Male Heir: Prince Edward",
+                    "lessonIndex": 5,
+                    "stageIndex": 3,
+                    "searchTerm": "Prince Edward",
+                    "gloss": "Birth of Prince Edward, fulfilling Henry’s twenty-eight-year quest. Secured the undisputed legitimate male Tudor succession at last and made the Seymours untouchable.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "heir: Birth of Prince Edward",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "searchTerm": "Prince Edward",
+                        "gloss": "heir: Birth of Prince Edward"
+                      },
+                      {
+                        "id": "kt2_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Prince Edward: Secured the undisputed",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "searchTerm": "heir",
+                        "gloss": "Prince Edward: Secured the undisputed"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s2_c3",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "Jane Seymour’s Death & Foreign Search",
+                    "lessonIndex": 5,
+                    "stageIndex": 4,
+                    "searchTerm": "death",
+                    "gloss": "Postnatal Infection Death, leaving England with only one infant prince. Immortalised Jane in Henry’s memory as his sole ‘true wife’ while tempting Cromwell into a fatal foreign marriage gamble.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s2_c3_t1",
+                        "tier": 5,
+                        "label": "significance of Jane’s death: Postnatal",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "death",
+                        "gloss": "significance of Jane’s death: Postnatal"
+                      },
+                      {
+                        "id": "kt2_2_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Whitehall mural: Immortalised Jane in",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "death",
+                        "gloss": "Whitehall mural: Immortalised Jane in"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_3",
+            "code": "2.3",
+            "tier": 2,
+            "label": "3 Cromwell and government, 1534–40",
+            "dateChip": "1534–1540",
+            "lessonIndex": 6,
+            "stageIndex": 0,
+            "searchTerm": "First Fruits and Tenths",
+            "q2Chain": "Taxing the Church & → Specialised Bureaucratic → Privy Council & Unifying",
+            "gloss": "Cromwell and government, 1534–40: Reform of government & royal finance; Management & use of parliament",
+            "children": [
+              {
+                "id": "kt2_3_s1",
+                "tier": 3,
+                "label": "Taxing the Church & Valor Survey &",
+                "dateChip": "1534–1535",
+                "lessonIndex": 6,
+                "stageIndex": 0,
+                "searchTerm": "First Fruits and Tenths",
+                "gloss": "Under the 1534 Act of First Fruits and Tenths, Cromwell redirected former papal taxes to the Crown—taking a new bishop’s or rector’s first full year’s income plus 10% annually (£40,000/yr)—and compiled the monumental 1535 Valor Ecclesiasticus surveying every Church estate. Because the King’s Household Chamber could not cope with vast new monastic estates, Cromwell created permanent bureaucratic departments with salaried treasurers, auditors, and own seals—above all the 1536 Court of Augmentations under Sir Richard Rich, plus First Fruits and Wards (1540).",
+                "children": [
+                  {
+                    "id": "kt2_3_s1_c1",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "reform of royal finance → First Fruits and",
+                    "lessonIndex": 6,
+                    "stageIndex": 0,
+                    "searchTerm": "reform",
+                    "gloss": "Redirecting Papal Taxes to Westminster, doubling peacetime Crown income. Gave the Tudor Crown a permanent £40,000 annual clerical tax stream and a complete ledger of monastic wealth.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "reform of royal finance: Redirecting Papal",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
+                        "searchTerm": "reform",
+                        "gloss": "reform of royal finance: Redirecting Papal"
+                      },
+                      {
+                        "id": "kt2_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "First Fruits and Tenths: Gave the Tudor",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
+                        "searchTerm": "royal finance",
+                        "gloss": "First Fruits and Tenths: Gave the Tudor"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Specialised Bureaucratic Revenue Courts",
+                    "lessonIndex": 6,
+                    "stageIndex": 1,
+                    "searchTerm": "Court of Augmentations",
+                    "gloss": "Flood of Monastic Estates, outgrowing Henry’s private Chamber treasury. Replaced informal personal household book-keeping with permanent, audited state departments staffed by trained lawyers.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "bureaucratic financial courts: Flood of",
+                        "lessonIndex": 6,
+                        "stageIndex": 1,
+                        "searchTerm": "Court of Augmentations",
+                        "gloss": "bureaucratic financial courts: Flood of"
+                      },
+                      {
+                        "id": "kt2_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Court of Augmentations: Replaced informal",
+                        "lessonIndex": 6,
+                        "stageIndex": 1,
+                        "searchTerm": "Sir Richard Rich",
+                        "gloss": "Court of Augmentations: Replaced informal"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_3_s2",
+                "tier": 3,
+                "label": "Privy Council & Unifying the Realm to",
+                "dateChip": "1536–1540",
+                "lessonIndex": 6,
+                "stageIndex": 2,
+                "searchTerm": "First Fruits and Tenths",
+                "gloss": "Cromwell reshaped the sprawling 50-plus-member Royal Council into a compact ~20-man professional Privy Council with an official clerk and minute book (by 1540), abolished feudal border immunities via the 1536 Franchises Act and Union with Wales, and reorganised the Council of the North (1537). Whereas Wolsey called only two Parliaments in fifteen years, Cromwell sat through seven sessions of the Reformation Parliament (1529–36), drafting preambles, guiding committees, influencing by-elections, and passing 137 statutes in 7 years to establish King-in-Parliament as supreme. Cromwell modernised finance, unified Welsh/northern jurisdictions, elevated statute law, and built a Privy Council so self-sustaining Henry never needed another single Chief Minister after 1540—yet patronage, Privy Chamber access, and Henry’s personal whim remained decisive.",
+                "children": [
+                  {
+                    "id": "kt2_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "reform of government → Privy Council",
+                    "lessonIndex": 6,
+                    "stageIndex": 2,
+                    "searchTerm": "reform",
+                    "gloss": "Unwieldy 50-Man Royal Council & Semi-Independent Border Liberties. Created a tight, minuted executive board at Westminster while extending uniform royal law across Wales, Calais, and the North.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "reform of government: Unwieldy 50-Man Royal",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "searchTerm": "reform",
+                        "gloss": "reform of government: Unwieldy 50-Man Royal"
+                      },
+                      {
+                        "id": "kt2_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Privy Council: Created a tight",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "searchTerm": "government",
+                        "gloss": "Privy Council: Created a tight"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "Management & Use of Parliament",
+                    "lessonIndex": 6,
+                    "stageIndex": 3,
+                    "searchTerm": "management",
+                    "gloss": "Using Statute Law for Religious & Dynastic Change, elevating Parliament permanently. Made King-in-Parliament the supreme law-making sovereign across every area of English life—from succession to belief.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "management and use of Parliament: Using",
+                        "lessonIndex": 6,
+                        "stageIndex": 3,
+                        "searchTerm": "management",
+                        "gloss": "management and use of Parliament: Using"
+                      },
+                      {
+                        "id": "kt2_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "statute law: Made King-in-Parliament the",
+                        "lessonIndex": 6,
+                        "stageIndex": 3,
+                        "searchTerm": "use",
+                        "gloss": "statute law: Made King-in-Parliament the"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s2_c3",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "Debating the ‘Tudor Revolution’",
+                    "lessonIndex": 6,
+                    "stageIndex": 4,
+                    "searchTerm": "Privy Council",
+                    "gloss": "1540 Survival of Cromwell’s Institutions After His Execution. Proved Cromwell’s departments could run England without a single Chief Minister—even while court faction still ruled Henry.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s2_c3_t1",
+                        "tier": 5,
+                        "label": "extent of change: 1540 Survival of",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "searchTerm": "Privy Council",
+                        "gloss": "extent of change: 1540 Survival of"
+                      },
+                      {
+                        "id": "kt2_3_s2_c3_t2",
+                        "tier": 5,
+                        "label": "bureaucratic state vs personal monarchy",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "searchTerm": "Privy Council",
+                        "gloss": "bureaucratic state vs personal monarchy"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_4",
+            "code": "2.4",
+            "tier": 2,
+            "label": "4 The fall of Cromwell",
+            "dateChip": "1538–July 1540",
+            "lessonIndex": 7,
+            "stageIndex": 0,
+            "searchTerm": "Truce of Nice",
+            "q2Chain": "1538 Invasion Scare & → Religious Backlash: Six → Rochester Humiliation &",
+            "gloss": "The fall of Cromwell: Causes of Cromwell’s fall from power in 1540 Duke of Norfolk & the failure of the marriage to Anne of Cleves",
+            "children": [
+              {
+                "id": "kt2_4_s1",
+                "tier": 3,
+                "label": "1538 Invasion Scare & Cleves Treaty &",
+                "dateChip": "1538–Oct 1539",
+                "lessonIndex": 7,
+                "stageIndex": 0,
+                "searchTerm": "Truce of Nice",
+                "gloss": "Alarmed when Catholic rivals Francis I and Charles V signed the ten-year Truce of Nice (June 1538) and Pope Paul III published Henry’s excommunication (Dec 1538), Cromwell sent Hans Holbein to paint Anne of Cleves and sealed an Oct 1539 marriage treaty with her strategic Rhineland brother. Keen to reassure Catholic Europe and curb radical Protestants in London and Calais, Henry personally backed the June 1539 Act of Six Articles—reaffirming transubstantiation, clerical celibacy, and private Masses under pain of burning—handing momentum to Norfolk and Bishop Stephen Gardiner.",
+                "children": [
+                  {
+                    "id": "kt2_4_s1_c1",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "foreign danger → Duchy of Cleves alliance",
+                    "lessonIndex": 7,
+                    "stageIndex": 0,
+                    "searchTerm": "Nice",
+                    "gloss": "Treaty of Nice & Papal Excommunication, isolating England. Pushed Cromwell to bind Henry to a German princely house—gambling everything on Henry liking his unseen bride.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s1_c1_t1",
+                        "tier": 5,
+                        "label": "foreign danger: Treaty of Nice & Papal",
+                        "lessonIndex": 7,
+                        "stageIndex": 0,
+                        "searchTerm": "Nice",
+                        "gloss": "foreign danger: Treaty of Nice & Papal"
+                      },
+                      {
+                        "id": "kt2_4_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Duchy of Cleves alliance: Pushed Cromwell",
+                        "lessonIndex": 7,
+                        "stageIndex": 0,
+                        "searchTerm": "Cleves",
+                        "gloss": "Duchy of Cleves alliance: Pushed Cromwell"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_4_s1_c2",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Religious Backlash: Six Articles",
+                    "lessonIndex": 7,
+                    "stageIndex": 1,
+                    "searchTerm": "Act of Six Articles",
+                    "gloss": "Henry’s Fear of Evangelical Excess, swinging royal favour back toward conservatives. Revealed an ominous ideological rift between traditionalist Henry and evangelical-leaning Cromwell even before Anne landed.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Act of Six Articles: Henry’s Fear of",
+                        "lessonIndex": 7,
+                        "stageIndex": 1,
+                        "searchTerm": "Act of Six Articles",
+                        "gloss": "Act of Six Articles: Henry’s Fear of"
+                      },
+                      {
+                        "id": "kt2_4_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Stephen Gardiner: Revealed an ominous",
+                        "lessonIndex": 7,
+                        "stageIndex": 1,
+                        "searchTerm": "transubstantiation",
+                        "gloss": "Stephen Gardiner: Revealed an ominous"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_4_s2",
+                "tier": 3,
+                "label": "Rochester Humiliation & Cleves Fiasco",
+                "dateChip": "Jan–July 1540",
+                "lessonIndex": 7,
+                "stageIndex": 2,
+                "searchTerm": "Truce of Nice",
+                "gloss": "Bursting into Anne’s chamber at Rochester in courtly disguise on 1 January 1540, forty-eight-year-old obese Henry startled Anne—who failed to recognise him—cried ‘I like her not!’, failed to consummate the 6 January wedding, and blamed Cromwell bitterly once Franco-Imperial friendship collapsed anyway. Seizing on Henry’s revulsion toward Anne of Cleves, the Duke of Norfolk and Bishop Gardiner dangled Norfolk’s lively teenage niece Catherine Howard at Gardiner’s palace while accusing Cromwell of shielding Sacramentarian heretics in Calais and blocking the divorce—triggering Cromwell’s shock arrest on 10 June 1540. Condemned without open trial by a Parliamentary Act of Attainder for heresy and treason—kept alive briefly only to write testimony confirming Henry never consummated the Cleves union (annulled 9 July)—Cromwell was beheaded on Tower Hill on 28 July 1540, the very day Henry wed Catherine Howard, though Henry soon regretted his death.",
+                "children": [
+                  {
+                    "id": "kt2_4_s2_c1",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "significance of Henry’s marriage to Anne of",
+                    "lessonIndex": 7,
+                    "stageIndex": 2,
+                    "searchTerm": "Rochester",
+                    "gloss": "Disastrous Disguised Meeting at Rochester, wounding Henry’s male vanity. Left Henry trapped briefly in a loveless marriage—and once Charles V and Francis fell out again in spring 1540, Cromwell took the blame.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s2_c1_t1",
+                        "tier": 5,
+                        "label": "significance of Henry’s marriage to Anne of",
+                        "lessonIndex": 7,
+                        "stageIndex": 2,
+                        "searchTerm": "Rochester",
+                        "gloss": "significance of Henry’s marriage to Anne of"
+                      },
+                      {
+                        "id": "kt2_4_s2_c1_t2",
+                        "tier": 5,
+                        "label": "unconsummated union: Left Henry trapped",
+                        "lessonIndex": 7,
+                        "stageIndex": 2,
+                        "searchTerm": "marriage",
+                        "gloss": "unconsummated union: Left Henry trapped"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_4_s2_c2",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "Duke of Norfolk & Catherine Howard",
+                    "lessonIndex": 7,
+                    "stageIndex": 3,
+                    "searchTerm": "Thomas Howard, Duke of Norfolk",
+                    "gloss": "Sudden Arrest at the Privy Council Table, tearing off Cromwell’s Garter. Repeated the exact 1529 Boleyn playbook—dangling Norfolk’s lively teenage niece before Henry while framing Cromwell for heresy and treason.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s2_c2_t1",
+                        "tier": 5,
+                        "label": "influence of the Duke of Norfolk: Sudden",
+                        "lessonIndex": 7,
+                        "stageIndex": 3,
+                        "searchTerm": "Thomas Howard, Duke of Norfolk",
+                        "gloss": "influence of the Duke of Norfolk: Sudden"
+                      },
+                      {
+                        "id": "kt2_4_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Catherine Howard: Repeated the exact 1529",
+                        "lessonIndex": 7,
+                        "stageIndex": 3,
+                        "searchTerm": "Catherine Howard",
+                        "gloss": "Catherine Howard: Repeated the exact 1529"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_4_s2_c3",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Attainder, Execution & Henry’s Regret",
+                    "lessonIndex": 7,
+                    "stageIndex": 4,
+                    "searchTerm": "fall",
+                    "gloss": "Act of Attainder Without Trial, keeping Cromwell only alive long enough to annul Cleves. Closed the era of towering Tudor Chief Ministers—leaving aging Henry to lament within months that he had killed his most faithful servant.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s2_c3_t1",
+                        "tier": 5,
+                        "label": "fall from power in 1540: Act of Attainder",
+                        "lessonIndex": 7,
+                        "stageIndex": 4,
+                        "searchTerm": "fall",
+                        "gloss": "fall from power in 1540: Act of Attainder"
+                      },
+                      {
+                        "id": "kt2_4_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Act of Attainder: Closed the era of",
+                        "lessonIndex": 7,
+                        "stageIndex": 4,
+                        "searchTerm": "Act of Attainder",
+                        "gloss": "Act of Attainder: Closed the era of"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "left",
+        "color": "#92400e",
+        "label": "KT3: Reformation",
+        "dateChip": "1529–40",
+        "lessonIndex": 8,
+        "stageIndex": 0,
+        "searchTerm": "Supremacy",
+        "gloss": "Key topic 3: The Reformation and its impact, 1529–40 — The break with Rome: Henry as ‘Defender of the Faith’; Causes of Henry’s campaign against the Pope & the Catholic Church, 1529–33; Significance: Act of Succession & the Act of Supremacy 1534 for the break with Rome; Cromwell’s role in their enforcement oaths & treason laws | Opposition to, and impact of, Reformation, 1534–40: Elizabeth Barton the Nun of Kent & John Fisher; Significance: opposition from Thomas More; Impact of the Reformation on the English Church Thomas Cranmer & the influence of Thomas Cromwell | The dissolution of the monasteries: Religious houses in local communities; Causes of dissolutions the findings of Cromwell’s commissions of 1535; Impact of the dissolutions; Beneficiaries & losers | The Pilgrimage of Grace, 1536: Causes of uprising; Key events of the uprising rebellions in Lincolnshire & Yorkshire & the roles of Robert Aske & the Duke of Norfolk",
+        "children": [
+          {
+            "id": "kt3_1",
+            "code": "3.1",
+            "tier": 2,
+            "label": "1 The break with Rome",
+            "dateChip": "1521–1534",
+            "lessonIndex": 8,
+            "stageIndex": 0,
+            "searchTerm": "Defender of the Faith",
+            "q2Chain": "Henry as ‘Defender of → Campaign Against Pope & → Acts of Succession &",
+            "gloss": "The break with Rome: Henry as ‘Defender of the Faith’; Causes of Henry’s campaign against the Pope & the Catholic Church, 1529–33; Significance: Act of Succession & the Act of Supremacy 1534 for the break with Rome; Cromwell’s role in their enforcement oaths & treason laws",
+            "children": [
+              {
+                "id": "kt3_1_s1",
+                "tier": 3,
+                "label": "Henry as ‘Defender of the Faith’ &",
+                "dateChip": "1517–1521",
+                "lessonIndex": 8,
+                "stageIndex": 0,
+                "searchTerm": "Defender of the Faith",
+                "gloss": "Horrified when German monk Martin Luther attacked papal indulgences and five of the seven Catholic sacraments, Henry co-wrote the Latin treatise Assertio Septem Sacramentorum (May 1521), winning the papal title Fidei Defensor (‘Defender of the Faith’) from Pope Leo X. Driven initially to bully Pope Clement VII into granting an annulment—then boosted by anticlerical complaints, imperial kingship ideas (Collectanea Satis Copiosa), and hunger for clerical cash—Henry’s 1529–33 campaign cut probate fees, fined clergy £118,840, halted Annates (1532), and banned Rome appeals (1533).",
+                "children": [
+                  {
+                    "id": "kt3_1_s1_c1",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Henry as Defender of the Faith → Martin Luther",
+                    "lessonIndex": 8,
+                    "stageIndex": 0,
+                    "searchTerm": "Henry",
+                    "gloss": "Martin Luther Attacking Seven Sacraments, prompting Henry’s 1521 Catholic treatise. Proved Henry started out as a fiercely orthodox Catholic prince—making his later Break with Rome political, not Lutheran.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Henry as Defender of the Faith: Martin",
+                        "lessonIndex": 8,
+                        "stageIndex": 0,
+                        "searchTerm": "Henry",
+                        "gloss": "Henry as Defender of the Faith: Martin"
+                      },
+                      {
+                        "id": "kt3_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Martin Luther: Proved Henry started out as",
+                        "lessonIndex": 8,
+                        "stageIndex": 0,
+                        "searchTerm": "Martin Luther",
+                        "gloss": "Martin Luther: Proved Henry started out as"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "Campaign Against Pope & Catholic Church",
+                    "lessonIndex": 8,
+                    "stageIndex": 1,
+                    "searchTerm": "reasons",
+                    "gloss": "Blackfriars Deadlock, shifting Crown tactics from persuasion to statutory pressure. Turned MPs’ grievances over Church fees into progressive financial and legal blows until England severed Rome’s jurisdiction.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "reasons for Henry’s campaign against the",
+                        "lessonIndex": 8,
+                        "stageIndex": 1,
+                        "searchTerm": "reasons",
+                        "gloss": "reasons for Henry’s campaign against the"
+                      },
+                      {
+                        "id": "kt3_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "anticlericalism: Turned MPs’ grievances",
+                        "lessonIndex": 8,
+                        "stageIndex": 1,
+                        "searchTerm": "campaign against the Pope",
+                        "gloss": "anticlericalism: Turned MPs’ grievances"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_1_s2",
+                "tier": 3,
+                "label": "Acts of Succession & Supremacy to",
+                "dateChip": "March–Nov 1534",
+                "lessonIndex": 8,
+                "stageIndex": 2,
+                "searchTerm": "Defender of the Faith",
+                "gloss": "Completing the statutory break with Rome in 1534, March’s Act of Succession bastardised Lady Mary, vested the crown in Anne Boleyn’s children, and required an oath, while November’s unconditional Act of Supremacy recognised Henry as ‘the only Supreme Head in earth of the Church of England’. To stamp out dissent, Cromwell required every adult male and officeholder to swear the 1534 Oath of Succession (implying rejection of papal authority) and steered the November 1534 Treason Act extending high treason for the first time to malicious spoken words calling Henry a ‘heretic, schismatic, tyrant, infidel, or usurper’. By late 1534 England had enacted a constitutional schism—downgrading the Pope to mere ‘Bishop of Rome’ and transferring jurisdiction and taxes to Henry—yet Latin Mass, seven sacraments, clerical celibacy, and purgatory remained orthodox Catholic.",
+                "children": [
+                  {
+                    "id": "kt3_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "significance of the Act of Succession and the",
+                    "lessonIndex": 8,
+                    "stageIndex": 2,
+                    "searchTerm": "1534",
+                    "gloss": "Papal Threat of Excommunication, answered by statutory completion of the Break with Rome. Transferred every power of visitation, doctrine, and church taxation permanently from the ‘Bishop of Rome’ to Henry VIII.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "significance of the Act of Succession and",
+                        "lessonIndex": 8,
+                        "stageIndex": 2,
+                        "searchTerm": "1534",
+                        "gloss": "significance of the Act of Succession and"
+                      },
+                      {
+                        "id": "kt3_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "break with Rome: Transferred every power of",
+                        "lessonIndex": 8,
+                        "stageIndex": 2,
+                        "searchTerm": "break with Rome",
+                        "gloss": "break with Rome: Transferred every power of"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Enforcement: Oaths & Treason Laws",
+                    "lessonIndex": 8,
+                    "stageIndex": 3,
+                    "searchTerm": "enforcement",
+                    "gloss": "Private Conscience Resistance, countered by mandatory oaths and spoken-word treason. Enforced obedience across shires and cloisters as commissioners administered the Oath of Succession and punished spoken high treason.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Cromwell’s role in their enforcement",
+                        "lessonIndex": 8,
+                        "stageIndex": 3,
+                        "searchTerm": "enforcement",
+                        "gloss": "Cromwell’s role in their enforcement"
+                      },
+                      {
+                        "id": "kt3_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "use of oaths and treason laws: Enforced",
+                        "lessonIndex": 8,
+                        "stageIndex": 3,
+                        "searchTerm": "Cromwell",
+                        "gloss": "use of oaths and treason laws: Enforced"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s2_c3",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Schism Without Lutheranism",
+                    "lessonIndex": 8,
+                    "stageIndex": 4,
+                    "searchTerm": "nature of the 1534 settlement",
+                    "gloss": "Replacing the ‘Bishop of Rome’ While Keeping Latin Mass, baffling both sides. Created a royal Catholic Church without a Pope—sparking fierce struggle between evangelicals and traditionalists.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s2_c3_t1",
+                        "tier": 5,
+                        "label": "nature of the 1534 settlement: Replacing",
+                        "lessonIndex": 8,
+                        "stageIndex": 4,
+                        "searchTerm": "Schism Without Lutheranism",
+                        "gloss": "nature of the 1534 settlement: Replacing"
+                      },
+                      {
+                        "id": "kt3_1_s2_c3_t2",
+                        "tier": 5,
+                        "label": "schism vs Protestantism: Created a royal",
+                        "lessonIndex": 8,
+                        "stageIndex": 4,
+                        "searchTerm": "Schism Without Lutheranism",
+                        "gloss": "schism vs Protestantism: Created a royal"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_2",
+            "code": "3.2",
+            "tier": 2,
+            "label": "2 Opposition to, and impact of",
+            "dateChip": "1533–1539",
+            "lessonIndex": 9,
+            "stageIndex": 0,
+            "searchTerm": "Elizabeth Barton (Nun of Kent)",
+            "q2Chain": "Elizabeth Barton & Bisho → Significance of Sir → Carthusian Martyrs &",
+            "gloss": "Opposition to, and impact of, Reformation, 1534–40: Elizabeth Barton the Nun of Kent & John Fisher; Significance: opposition from Thomas More; Impact of the Reformation on the English Church Thomas Cranmer & the influence of Thomas Cromwell",
+            "children": [
+              {
+                "id": "kt3_2_s1",
+                "tier": 3,
+                "label": "Elizabeth Barton & Bishop John Fisher &",
+                "dateChip": "1533–June 1535",
+                "lessonIndex": 9,
+                "stageIndex": 0,
+                "searchTerm": "Elizabeth Barton (Nun of Kent)",
+                "gloss": "Former Kentish servant Elizabeth Barton (‘the Nun of Kent’) prophesied Henry would lose his throne within months if he married Anne Boleyn (executed via Attainder at Tyburn in April 1534), while seventy-five-year-old Bishop John Fisher of Rochester defended Catherine and papal authority to the block on 22 June 1535. As former Lord Chancellor, author of Utopia, and internationally famous humanist, Sir Thomas More refused the 1534 Oath in strict legal silence so he could not be convicted under the Treason Act—until Solicitor-General Richard Rich testified More denied Parliament’s power to make Henry Supreme Head, leading to More’s 6 July 1535 execution.",
+                "children": [
+                  {
+                    "id": "kt3_2_s1_c1",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "Elizabeth Barton and John Fisher → 1534",
+                    "lessonIndex": 9,
+                    "stageIndex": 0,
+                    "searchTerm": "Elizabeth Barton",
+                    "gloss": "Prophecies Against the Boleyn Marriage & Refusal of the 1534 Oath. Showed Henry would execute both a popular visionary nun at Tyburn and an internationally revered seventy-five-year-old bishop.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Elizabeth Barton and John Fisher",
+                        "lessonIndex": 9,
+                        "stageIndex": 0,
+                        "searchTerm": "Elizabeth Barton",
+                        "gloss": "Elizabeth Barton and John Fisher"
+                      },
+                      {
+                        "id": "kt3_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "1534 Attainder: Showed Henry would execute",
+                        "lessonIndex": 9,
+                        "stageIndex": 0,
+                        "searchTerm": "Nun of Kent",
+                        "gloss": "1534 Attainder: Showed Henry would execute"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "Significance of Sir Thomas More’s Stand",
+                    "lessonIndex": 9,
+                    "stageIndex": 1,
+                    "searchTerm": "significance",
+                    "gloss": "Refusing the 1534 Oath in Silence, until Richard Rich’s Tower testimony secured conviction. Shocked humanist Europe and silenced remaining elite critics inside England once even the King’s former friend lost his head.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "significance of opposition from Thomas",
+                        "lessonIndex": 9,
+                        "stageIndex": 1,
+                        "searchTerm": "significance",
+                        "gloss": "significance of opposition from Thomas"
+                      },
+                      {
+                        "id": "kt3_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Margaret Roper: Shocked humanist Europe and",
+                        "lessonIndex": 9,
+                        "stageIndex": 1,
+                        "searchTerm": "opposition",
+                        "gloss": "Margaret Roper: Shocked humanist Europe and"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_2_s2",
+                "tier": 3,
+                "label": "Carthusian Martyrs & Muted Wider",
+                "dateChip": "1534–1536",
+                "lessonIndex": 9,
+                "stageIndex": 2,
+                "searchTerm": "Elizabeth Barton (Nun of Kent)",
+                "gloss": "Alongside suppressing the Observant Franciscans, Cromwell crushed England’s strictest monastic order—hanging, drawing, and quartering six London Charterhouse Carthusians in May–June 1535 and starving nine more in Newgate—deterring bishops and nobles while unchanged Latin parish services kept most laypeople calm. Working together between 1536 and 1538, Archbishop Thomas Cranmer and Vicegerent Thomas Cromwell pushed the English Church toward evangelical reform: passing the July 1536 Act of Ten Articles (mentioning only three sacraments), cutting holy days, smashing Thomas Becket’s shrine, and issuing the 1536 and 1538 Royal Injunctions against ‘superstitious’ pilgrimages and relics. Cromwell and Cranmer’s greatest triumph placed the English Great Bible (1539, built on martyred William Tyndale’s translation) on lecterns in every parish church—yet Henry’s 1537 Bishops’ Book and 1539 Six Articles kept Catholic Mass and celibacy intact, forcing Cranmer to send his secret German wife abroad.",
+                "children": [
+                  {
+                    "id": "kt3_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Carthusians of London Charterhouse → why",
+                    "lessonIndex": 9,
+                    "stageIndex": 2,
+                    "searchTerm": "London Charterhouse",
+                    "gloss": "Brutal Execution of Strict Monastic Orders, deterring lesser clergy. Executing More, Fisher, Barton, and Charterhouse monks terrified hesitant churchmen while untouched parish habits limited wider opposition.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Carthusians of London Charterhouse: Brutal",
+                        "lessonIndex": 9,
+                        "stageIndex": 2,
+                        "searchTerm": "London Charterhouse",
+                        "gloss": "Carthusians of London Charterhouse: Brutal"
+                      },
+                      {
+                        "id": "kt3_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "why wider opposition was limited: Executing",
+                        "lessonIndex": 9,
+                        "stageIndex": 2,
+                        "searchTerm": "London Charterhouse",
+                        "gloss": "why wider opposition was limited: Executing"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Cranmer, Cromwell & Parish Reform",
+                    "lessonIndex": 9,
+                    "stageIndex": 3,
+                    "searchTerm": "Thomas Cranmer",
+                    "gloss": "1536 Ten Articles & 1536/1538 Injunctions, stripping shrines and saintly relics. Brought the Reformation visually and noisily inside every village church by snuffing out shrine candles and smashing Becket’s tomb.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "impact of the Reformation on the English",
+                        "lessonIndex": 9,
+                        "stageIndex": 3,
+                        "searchTerm": "Thomas Cranmer",
+                        "gloss": "impact of the Reformation on the English"
+                      },
+                      {
+                        "id": "kt3_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "work of Thomas Cranmer and Thomas Cromwell",
+                        "lessonIndex": 9,
+                        "stageIndex": 3,
+                        "searchTerm": "impact",
+                        "gloss": "work of Thomas Cranmer and Thomas Cromwell"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s2_c3",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "The Great Bible vs Six Articles Brake",
+                    "lessonIndex": 9,
+                    "stageIndex": 4,
+                    "searchTerm": "William Tyndale’s",
+                    "gloss": "April 1539 Great Bible Chained in Parishes vs June 1539 Six Articles. Left England in 1540 with an English Bible chained in every church—yet Catholic Mass and celibacy strictly enforced.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s2_c3_t1",
+                        "tier": 5,
+                        "label": "1539 Great Bible: April 1539 Great Bible",
+                        "lessonIndex": 9,
+                        "stageIndex": 4,
+                        "searchTerm": "William Tyndale’s",
+                        "gloss": "1539 Great Bible: April 1539 Great Bible"
+                      },
+                      {
+                        "id": "kt3_2_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Bishops’ Book: Left England in 1540 with an",
+                        "lessonIndex": 9,
+                        "stageIndex": 4,
+                        "searchTerm": "Great Bible",
+                        "gloss": "Bishops’ Book: Left England in 1540 with an"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_3",
+            "code": "3.3",
+            "tier": 2,
+            "label": "3 The dissolution of the monasteries",
+            "dateChip": "1535–1540",
+            "lessonIndex": 10,
+            "stageIndex": 0,
+            "searchTerm": "Purgatory",
+            "q2Chain": "Role of Religious Houses → Reasons & 1535 Visitatio → Two Waves: 1536 Lesser",
+            "gloss": "The dissolution of the monasteries: Religious houses in local communities; Causes of dissolutions the findings of Cromwell’s commissions of 1535; Impact of the dissolutions; Beneficiaries & losers",
+            "children": [
+              {
+                "id": "kt3_3_s1",
+                "tier": 3,
+                "label": "Role of Religious Houses Locally &",
+                "dateChip": "Pre-1536",
+                "lessonIndex": 10,
+                "stageIndex": 0,
+                "searchTerm": "Purgatory",
+                "gloss": "Across England and Wales, over 800 monasteries, nunneries, and friaries prayed daily for founders’ souls in purgatory while providing vital alms for the poor, infirmary care for the sick, free lodging for travellers (especially in the sparse North), schooling, sanctuary, and local farm jobs. Combining Crown greed for £160,000/yr monastic income to fund coastal defences, anger at Carthusian/Observant disloyalty to Supremacy, and evangelical hostility to purgatory, Cromwell sent rapid visitation commissions (Layton and Legh) in autumn 1535 whose biased Compendium Compertorum alleged widespread sexual immorality and fake relics.",
+                "children": [
+                  {
+                    "id": "kt3_3_s1_c1",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "role of religious houses in local communities",
+                    "lessonIndex": 10,
+                    "stageIndex": 0,
+                    "searchTerm": "role",
+                    "gloss": "Over 800 Houses Holding One-Quarter of Cultivated Land Across England. Wove monasteries deeply into everyday rural employment, poor relief, traveller shelter, and prayers for the dead—especially across the North.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "role of religious houses in local",
+                        "lessonIndex": 10,
+                        "stageIndex": 0,
+                        "searchTerm": "role",
+                        "gloss": "role of religious houses in local"
+                      },
+                      {
+                        "id": "kt3_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "purgatory prayer: Wove monasteries deeply",
+                        "lessonIndex": 10,
+                        "stageIndex": 0,
+                        "searchTerm": "purgatory",
+                        "gloss": "purgatory prayer: Wove monasteries deeply"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Reasons & 1535 Visitation Commissions",
+                    "lessonIndex": 10,
+                    "stageIndex": 1,
+                    "searchTerm": "reasons",
+                    "gloss": "Need for Coastal Defence Cash + 1535 Visitation Dossiers. Armed Cromwell with lurid reports of fake relics and broken vows to persuade MPs in March 1536 that small priories deserved closure.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "reasons for the dissolutions: Need for",
+                        "lessonIndex": 10,
+                        "stageIndex": 1,
+                        "searchTerm": "reasons",
+                        "gloss": "reasons for the dissolutions: Need for"
+                      },
+                      {
+                        "id": "kt3_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "findings of Cromwell’s commissions of 1535",
+                        "lessonIndex": 10,
+                        "stageIndex": 1,
+                        "searchTerm": "dissolutions",
+                        "gloss": "findings of Cromwell’s commissions of 1535"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_3_s2",
+                "tier": 3,
+                "label": "Two Waves: 1536 Lesser & 1539 Greater",
+                "dateChip": "1536–March 1540",
+                "lessonIndex": 10,
+                "stageIndex": 2,
+                "searchTerm": "Purgatory",
+                "gloss": "March 1536’s First Dissolution Act closed ~300 lesser monasteries worth under £200/yr while praising ‘great and solemn’ abbeys—yet after crushing the 1536 Pilgrimage of Grace, Cromwell pressured large houses into ‘voluntary’ surrenders, sealed by May 1539’s Second Dissolution Act and executing resisting abbots at Glastonbury, Reading, and Colchester until Waltham surrendered last in March 1540. Major beneficiaries included Henry VIII (gaining £1.3m by 1547 to fund Deal/Walmer coastal castles and 1540s wars), peers like Suffolk and Russell, lawyers, and above all wealthy county gentry like Sir William Sharington at Lacock Abbey—giving England’s ruling class a permanent vested interest in the Reformation. Severe losers included ~2,000 nuns (given tiny £2–£3 pensions, barred from becoming parish priests, and banned from marrying under the 1539 Six Articles), unpensioned friars, sacked monastic servants, tenants facing rack-renting/enclosures, destitute beggars losing charity and hospitals, and England’s medieval heritage of books and architecture.",
+                "children": [
+                  {
+                    "id": "kt3_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "1536 Dissolution of Lesser Monasteries → 1539",
+                    "lessonIndex": 10,
+                    "stageIndex": 2,
+                    "searchTerm": "Fountains",
+                    "gloss": "1536 Lesser Dissolution Act, followed after the Pilgrimage of Grace by total closure. Wiped eight centuries of English monastic life completely off the map by March 1540, stripping lead roofs and melting bells.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "1536 Dissolution of Lesser Monasteries",
+                        "lessonIndex": 10,
+                        "stageIndex": 2,
+                        "searchTerm": "Fountains",
+                        "gloss": "1536 Dissolution of Lesser Monasteries"
+                      },
+                      {
+                        "id": "kt3_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "1539 Second Dissolution Act: Wiped eight",
+                        "lessonIndex": 10,
+                        "stageIndex": 2,
+                        "searchTerm": "1539 Second Dissolution Act",
+                        "gloss": "1539 Second Dissolution Act: Wiped eight"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "Who Benefited? Crown, Nobles & Gentry",
+                    "lessonIndex": 10,
+                    "stageIndex": 3,
+                    "searchTerm": "who benefited",
+                    "gloss": "Crown Land Sales for 1540s Wars, handing monastic manors to wealthy lay buyers. Doubled Crown income short-term and gave peers, lawyers, and county gentry a permanent financial stake in never restoring papal Catholicism.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "who benefited: Crown Land Sales for 1540s",
+                        "lessonIndex": 10,
+                        "stageIndex": 3,
+                        "searchTerm": "who benefited",
+                        "gloss": "who benefited: Crown Land Sales for 1540s"
+                      },
+                      {
+                        "id": "kt3_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "beneficiaries: Doubled Crown income",
+                        "lessonIndex": 10,
+                        "stageIndex": 3,
+                        "searchTerm": "beneficiaries",
+                        "gloss": "beneficiaries: Doubled Crown income"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s2_c3",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "Who Lost Out? Nuns, Poor & Culture",
+                    "lessonIndex": 10,
+                    "stageIndex": 4,
+                    "searchTerm": "lost out",
+                    "gloss": "Loss of Monastic Charity, Pensions Gaps & Library Destruction. Left destitute nuns, evicted servants, and sick beggars without safety nets while gutting medieval libraries and stained glass.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s2_c3_t1",
+                        "tier": 5,
+                        "label": "who lost out: Loss of Monastic Charity",
+                        "lessonIndex": 10,
+                        "stageIndex": 4,
+                        "searchTerm": "lost out",
+                        "gloss": "who lost out: Loss of Monastic Charity"
+                      },
+                      {
+                        "id": "kt3_3_s2_c3_t2",
+                        "tier": 5,
+                        "label": "losers: Left destitute nuns",
+                        "lessonIndex": 10,
+                        "stageIndex": 4,
+                        "searchTerm": "nuns",
+                        "gloss": "losers: Left destitute nuns"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_4",
+            "code": "3.4",
+            "tier": 2,
+            "label": "4 The Pilgrimage of Grace, 1536",
+            "dateChip": "Oct 1536–July 1537",
+            "lessonIndex": 11,
+            "stageIndex": 0,
+            "searchTerm": "Lincolnshire Rising",
+            "q2Chain": "Reasons for the 1536 → Lincolnshire & Robert → Pontefract Articles &",
+            "gloss": "The Pilgrimage of Grace, 1536: Causes of uprising; Key events of the uprising rebellions in Lincolnshire & Yorkshire & the roles of Robert Aske & the Duke of Norfolk",
+            "children": [
+              {
+                "id": "kt3_4_s1",
+                "tier": 3,
+                "label": "Reasons for the 1536 Uprising &",
+                "dateChip": "Autumn 1536",
+                "lessonIndex": 11,
+                "stageIndex": 0,
+                "searchTerm": "Lincolnshire Rising",
+                "gloss": "Northern anger exploded in October 1536 when three royal commissions arrived simultaneously: religious fury over lesser abbey closures, the Ten Articles, and rumours parish church silver and christening taxes were next; economic pain from bad 1535–36 harvests, enclosures, entry fines (gressums), and Cromwell’s peacetime 1534 subsidy; plus political hatred of ‘low-born’ Cromwell and bastardising Lady Mary. Sparked at Louth on 1 October 1536, 10,000 Lincolnshire rebels marched to Lincoln before gentry nerves and the Duke of Suffolk’s advance dispersed them by 18 October—just as one-eyed Yorkshire lawyer Robert Aske crossed the Humber, raised 30,000 disciplined ‘Pilgrims’ under the Five Wounds of Christ banner, entered York on 16 October, and restored evicted monks.",
+                "children": [
+                  {
+                    "id": "kt3_4_s1_c1",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "reasons for the uprising → monasteries &",
+                    "lessonIndex": 11,
+                    "stageIndex": 0,
+                    "searchTerm": "1536",
+                    "gloss": "Three Simultaneous Commissions in Autumn 1536. Fused deep Catholic anger over abbey closures and rumoured church-plate seizures with peacetime tax and enclosure grievances.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s1_c1_t1",
+                        "tier": 5,
+                        "label": "reasons for the uprising: Three",
+                        "lessonIndex": 11,
+                        "stageIndex": 0,
+                        "searchTerm": "1536",
+                        "gloss": "reasons for the uprising: Three"
+                      },
+                      {
+                        "id": "kt3_4_s1_c1_t2",
+                        "tier": 5,
+                        "label": "monasteries & parish rumours: Fused deep",
+                        "lessonIndex": 11,
+                        "stageIndex": 0,
+                        "searchTerm": "reasons",
+                        "gloss": "monasteries & parish rumours: Fused deep"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_4_s1_c2",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Lincolnshire & Robert Aske in Yorkshire",
+                    "lessonIndex": 11,
+                    "stageIndex": 1,
+                    "searchTerm": "events",
+                    "gloss": "Louth Riot, spreading across the Humber under Captain Robert Aske. Collapsed quickly in Lincolnshire after Henry’s furious threats, yet hardened across Yorkshire into a disciplined 30,000-strong ‘Pilgrimage’.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s1_c2_t1",
+                        "tier": 5,
+                        "label": "key events of the rebellions: Louth Riot",
+                        "lessonIndex": 11,
+                        "stageIndex": 1,
+                        "searchTerm": "events",
+                        "gloss": "key events of the rebellions: Louth Riot"
+                      },
+                      {
+                        "id": "kt3_4_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Lincolnshire and Yorkshire: Collapsed",
+                        "lessonIndex": 11,
+                        "stageIndex": 1,
+                        "searchTerm": "rebellions",
+                        "gloss": "Lincolnshire and Yorkshire: Collapsed"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_4_s2",
+                "tier": 3,
+                "label": "Pontefract Articles & Norfolk’s Truce",
+                "dateChip": "Oct–Dec 1536",
+                "lessonIndex": 11,
+                "stageIndex": 2,
+                "searchTerm": "Lincolnshire Rising",
+                "gloss": "After veteran Lord Darcy handed over Pontefract Castle on 21 October, Aske’s 30,000–40,000 Pilgrims outnumbered the Duke of Norfolk’s 8,000 royal troops four-to-one at Doncaster—so on Henry’s secret instructions Norfolk stalled, accepted the 24 Pontefract Articles in December, promised a general pardon, a free northern Parliament at York, and a pause on dissolutions, persuading Aske to disband! Having hosted gullible Aske warmly at Whitehall over Christmas, Henry got his perfect excuse in January 1537 when suspicious Sir Francis Bigod launched a 1,000-man rising at Beverley and Scarborough: tearing up the Doncaster pardon, Norfolk imposed martial law and executed ~178 rebels—including Lord Darcy, northern abbots, and Robert Aske hanged in chains at York in July 1537. Although the largest popular rebellion in Tudor history (~40,000 rebels across Lincoln and the North), its defeat backfired on rebel aims: instead of saving monasteries or ousting Cromwell, it accelerated the total dissolution of great abbeys by 1540, reorganised a permanent Council of the North at York (1537), and proved Henry survived only because southern nobles and Norfolk stayed loyal.",
+                "children": [
+                  {
+                    "id": "kt3_4_s2_c1",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "Pontefract Castle → 24 Pontefract Articles",
+                    "lessonIndex": 11,
+                    "stageIndex": 2,
+                    "searchTerm": "Lord Darcy",
+                    "gloss": "Outnumbered 30,000 to 8,000 on the River Don, forcing Norfolk to play for time. Outnumbered at Doncaster Bridge, Norfolk promised a full pardon and free York Parliament until Aske sent his army home.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Pontefract Castle: Outnumbered 30",
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
+                        "searchTerm": "Lord Darcy",
+                        "gloss": "Pontefract Castle: Outnumbered 30"
+                      },
+                      {
+                        "id": "kt3_4_s2_c1_t2",
+                        "tier": 5,
+                        "label": "24 Pontefract Articles: Outnumbered at",
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
+                        "searchTerm": "Pontefract Castle",
+                        "gloss": "24 Pontefract Articles: Outnumbered at"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_4_s2_c2",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "Bigod’s Rising & Reasons for Failure",
+                    "lessonIndex": 11,
+                    "stageIndex": 3,
+                    "searchTerm": "reasons",
+                    "gloss": "Sir Francis Bigod’s Rising, handing Henry the legal excuse to tear up pardons. Turned trusting loyalty into fatal defeat—ending with Robert Aske hanged alive in iron chains from York Castle keep.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s2_c2_t1",
+                        "tier": 5,
+                        "label": "reasons for the failure of the Pilgrimage",
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
+                        "searchTerm": "reasons",
+                        "gloss": "reasons for the failure of the Pilgrimage"
+                      },
+                      {
+                        "id": "kt3_4_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Bigod’s rising: Turned trusting loyalty",
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
+                        "searchTerm": "failure",
+                        "gloss": "Bigod’s rising: Turned trusting loyalty"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_4_s2_c3",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Significance of the 1536 Uprising",
+                    "lessonIndex": 11,
+                    "stageIndex": 4,
+                    "searchTerm": "significance",
+                    "gloss": "Defeat of 40,000 Northern Rebels Without Southern Gentry Joining. Closed Key Topic 3 with Henry’s authority supreme from Cornwall to Carlisle—yet wholly reliant on loyal landed elites.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s2_c3_t1",
+                        "tier": 5,
+                        "label": "significance of the uprising: Defeat of 40",
+                        "lessonIndex": 11,
+                        "stageIndex": 4,
+                        "searchTerm": "significance",
+                        "gloss": "significance of the uprising: Defeat of 40"
+                      },
+                      {
+                        "id": "kt3_4_s2_c3_t2",
+                        "tier": 5,
+                        "label": "accelerated dissolutions: Closed Key Topic",
+                        "lessonIndex": 11,
+                        "stageIndex": 4,
+                        "searchTerm": "uprising",
+                        "gloss": "accelerated dissolutions: Closed Key Topic"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
