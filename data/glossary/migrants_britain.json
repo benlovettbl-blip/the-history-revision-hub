@@ -1,0 +1,742 @@
+[
+  {
+    "term": "Great Heathen Army",
+    "pronunciation": "Great Heathen Army",
+    "definition": "Large Scandinavian coalition force that landed in East Anglia in 865 to conquer land and settle permanently in England rather than merely raiding."
+  },
+  {
+    "term": "Danelaw",
+    "pronunciation": "Danelaw",
+    "definition": "Region of northern and eastern England agreed after 878 where Danish settlers, Scandinavian legal customs, and Old Norse place-names prevailed."
+  },
+  {
+    "term": "Five Boroughs",
+    "pronunciation": "Five Boroughs",
+    "definition": "Fortified Anglo-Scandinavian trading towns of Lincoln, Nottingham, Derby, Leicester, and Stamford that drove urban growth in the Danelaw."
+  },
+  {
+    "term": "Christendom",
+    "pronunciation": "Christendom",
+    "definition": "Medieval community of western Christian kingdoms looking spiritually to the Pope in Rome, linking England to European churchmen and crusades."
+  },
+  {
+    "term": "Tenants-in-chief",
+    "pronunciation": "Tenants-in-chief",
+    "definition": "Around 190 senior Norman barons, bishops, and abbots who held vast English estates directly from King William I in return for knight service."
+  },
+  {
+    "term": "Landownership",
+    "pronunciation": "Landownership",
+    "definition": "Legal control of estates and manors—shared broadly among Danelaw farmers after 878, then concentrated ninety-five per cent in Norman hands by 1086."
+  },
+  {
+    "term": "Domesday Book",
+    "pronunciation": "Domesday Book",
+    "definition": "Comprehensive 1086 royal survey recording manors, taxes, and landholders across England, sealing the Norman takeover of English soil."
+  },
+  {
+    "term": "Assimilation",
+    "pronunciation": "Assimilation",
+    "definition": "Gradual process by which migrant newcomers adopt or blend language, religion, and daily customs with the existing local population."
+  },
+  {
+    "term": "Usury",
+    "pronunciation": "Usury",
+    "definition": "Lending money at interest—forbidden to medieval Christians by Catholic Church law, creating a royal need for non-Christian or Italian credit."
+  },
+  {
+    "term": "Royal finance",
+    "pronunciation": "Royal finance",
+    "definition": "Cash loans, customs duties, and special taxes needed by medieval monarchs to pay for castles, cathedrals, court splendour, and wars."
+  },
+  {
+    "term": "Tallage",
+    "pronunciation": "Tallage",
+    "definition": "Arbitrary royal tax levied at will by medieval English kings upon Jewish communities and royal towns."
+  },
+  {
+    "term": "Wool industry",
+    "pronunciation": "Wool industry",
+    "definition": "Medieval England’s dominant export trade, shifting in the fourteenth century from shipping raw fleeces to weaving finished woollen cloth."
+  },
+  {
+    "term": "Flemish weavers",
+    "pronunciation": "Flemish weavers",
+    "definition": "Skilled textile masters and craftworkers from Flanders invited under royal protection by Edward III in the 1330s to boost English cloth-making."
+  },
+  {
+    "term": "Lombard bankers",
+    "pronunciation": "Lombard bankers",
+    "definition": "Northern Italian Christian merchant-banking families such as the Riccardi and Bardi who lent vast sums to English kings from Lombard Street."
+  },
+  {
+    "term": "Hanseatic League",
+    "pronunciation": "Hanseatic League",
+    "definition": "Powerful confederation of northern German trading cities whose merchants operated from London’s walled Thames-side Steelyard."
+  },
+  {
+    "term": "Carta Mercatoria",
+    "pronunciation": "Carta Mercatoria",
+    "definition": "King Edward I’s 1303 royal charter granting foreign merchants safe passage, wholesale rights, and mixed-jury trials in return for customs duties."
+  },
+  {
+    "term": "Blood libel",
+    "pronunciation": "Blood libel",
+    "definition": "False, anti-Semitic medieval accusation claiming Jewish communities kidnapped and murdered Christian children for religious rituals, first recorded at Norwich in 1144."
+  },
+  {
+    "term": "Statute of Jewry (1275)",
+    "pronunciation": "Statute of Jewry",
+    "definition": "Law passed by King Edward I banning Jews from lending money at interest and compelling them to wear yellow felt badges."
+  },
+  {
+    "term": "Edict of Expulsion (1290)",
+    "pronunciation": "Edict of Expulsion",
+    "definition": "Royal decree signed by King Edward I on 18 July 1290 banishing England’s entire Jewish population of around 3,000 people."
+  },
+  {
+    "term": "Black Death",
+    "pronunciation": "Black Death",
+    "definition": "Devastating 1348–50 bubonic plague pandemic that killed over a third of England’s population, creating acute demand for migrant labour."
+  },
+  {
+    "term": "Peasants’ Revolt (1381)",
+    "pronunciation": "Peasants’ Revolt",
+    "definition": "Major uprising in June 1381 during which jealous London craft workers murdered around forty to sixty Flemish weavers in the capital."
+  },
+  {
+    "term": "Alien",
+    "pronunciation": "Alien",
+    "definition": "Medieval legal status for anyone born outside the English king’s allegiance, restricting land inheritance and guild rights and subject to special taxes."
+  },
+  {
+    "term": "Letters of Denization",
+    "pronunciation": "Letters of Denization",
+    "definition": "Paid royal patent granting a named foreign-born resident lifelong rights to own English land and sue in English courts like a native subject."
+  },
+  {
+    "term": "Alien Subsidy (1440)",
+    "pronunciation": "Alien Subsidy",
+    "definition": "Parliamentary poll tax levied from 1440 on foreign-born householders and servants, generating detailed nationwide records of over 16,000 migrants."
+  },
+  {
+    "term": "Eoforwic",
+    "pronunciation": "Eoforwic",
+    "definition": "Anglo-Saxon name for the walled cathedral and trading city of York prior to its capture by the Great Heathen Army on 1 November 866."
+  },
+  {
+    "term": "Jorvik",
+    "pronunciation": "Jorvik",
+    "definition": "Old Norse name given to York under Scandinavian rule after 866, growing into England’s second largest craft and international trading city."
+  },
+  {
+    "term": "Coppergate",
+    "pronunciation": "Coppergate",
+    "definition": "Major street in Viking York (‘street of the wooden-cup makers’) whose waterlogged 1976–81 excavation revealed workshops and global trade goods."
+  },
+  {
+    "term": "King Guthfrith",
+    "pronunciation": "King Guthfrith",
+    "definition": "Scandinavian King of Jorvik (c883–895) who converted to Christianity, allied with the Archbishop of York, and was buried in York Minster."
+  },
+  {
+    "term": "Eric Bloodaxe",
+    "pronunciation": "Eric Bloodaxe",
+    "definition": "Last independent Scandinavian Viking King of Jorvik, expelled by York’s leading citizens in 954 so Yorkshire joined a united English kingdom."
+  },
+  {
+    "term": "Samarkand dirham",
+    "pronunciation": "Samarkand dirham",
+    "definition": "Arabic-inscribed silver coin from Central Asia (modern Uzbekistan) found in Viking York, proving trade links across Russian rivers and the Silk Road."
+  },
+  {
+    "term": "Hogback tombstones",
+    "pronunciation": "Hogback tombstones",
+    "definition": "Distinctive tenth-century Anglo-Scandinavian carved stone grave-markers shaped like Norse longhouses placed inside Christian churchyards."
+  },
+  {
+    "term": "Anglo-Scandinavian",
+    "pronunciation": "Anglo-Scandinavian",
+    "definition": "Blended northern English culture combining Old English and Old Norse speech, Danelaw legal customs, Christian churches, and Scandinavian art."
+  },
+  {
+    "term": "Protestant Reformation",
+    "pronunciation": "Protestant Reformation",
+    "definition": "Sixteenth-century religious movement breaking from the Catholic Pope; England’s 1559 Settlement made the country a Protestant refuge."
+  },
+  {
+    "term": "St Bartholomew’s Day Massacre (1572)",
+    "pronunciation": "St Bartholomew’s Day Massacre",
+    "definition": "Mass killing of thousands of French Protestants (Huguenots) in Paris and across France in August 1572, triggering refugee flight to England."
+  },
+  {
+    "term": "Black Tudors",
+    "pronunciation": "Black Tudors",
+    "definition": "Over 300 documented African men, women, and children living as free wage-earners, artisans, divers, and musicians in Tudor England."
+  },
+  {
+    "term": "East India Company (1600)",
+    "pronunciation": "East India Company",
+    "definition": "Chartered English global trading company granted a monopoly on Asian trade in 1600, bringing the first Indian ayahs and lascar sailors to Britain."
+  },
+  {
+    "term": "Royal African Company (1672)",
+    "pronunciation": "Royal African Company",
+    "definition": "Stuart royal monopoly company trading West African gold and transporting enslaved Africans across the Atlantic to American colonies."
+  },
+  {
+    "term": "Ayahs and lascars",
+    "pronunciation": "Ayahs and lascars",
+    "definition": "South Asian female child-nurses (‘ayahs’) and maritime sailors (‘lascars’) brought to English ports aboard returning East India Company ships."
+  },
+  {
+    "term": "Egyptians Act (1530)",
+    "pronunciation": "Egyptians Act",
+    "definition": "Harsh Tudor law passed under Henry VIII ordering the expulsion of nomadic Romani Gypsies, mistakenly referred to as ‘Egyptians’."
+  },
+  {
+    "term": "Whitehall Conference (1655)",
+    "pronunciation": "Whitehall Conference",
+    "definition": "Assembly called by Oliver Cromwell to consider Rabbi Menasseh ben Israel’s petition, leading to the informal readmission of Jews in 1656."
+  },
+  {
+    "term": "Evil May Day (1517)",
+    "pronunciation": "Evil May Day",
+    "definition": "Xenophobic riot on 1 May 1517 in which around 1,000 London apprentices looted foreign artisans’ and merchants’ homes before royal troops restored order."
+  },
+  {
+    "term": "Stranger Churches",
+    "pronunciation": "Stranger Churches",
+    "definition": "Self-governing Dutch and French Protestant refugee congregations chartered from 1550 (such as Austin Friars) that worshipped in their own tongue and funded their own poor."
+  },
+  {
+    "term": "New draperies",
+    "pronunciation": "New draperies",
+    "definition": "Lighter, cheaper, colourful worsted woollen fabrics (such as bays and says) introduced to East Anglia and Kent by Flemish and Walloon weavers."
+  },
+  {
+    "term": "Cornelius Vermuyden",
+    "pronunciation": "Cornelius Vermuyden",
+    "definition": "Dutch drainage engineer hired from 1626 by Charles I and the Earl of Bedford to reclaim tens of thousands of acres across Hatfield Chase and the East Anglian Fens."
+  },
+  {
+    "term": "Fen Tigers",
+    "pronunciation": "Fen Tigers",
+    "definition": "Nickname for traditional Fenland villagers who resisted Dutch drainage schemes because reclaiming marshes destroyed their common fishing and wildfowling livelihoods."
+  },
+  {
+    "term": "Wynkyn de Worde",
+    "pronunciation": "Wynkyn de Worde",
+    "definition": "Alsatian-born printer who moved William Caxton’s press to Fleet Street in 1500 and published over 800 affordable books and school grammars."
+  },
+  {
+    "term": "Keswick German miners",
+    "pronunciation": "Keswick German miners",
+    "definition": "Around 400 specialist copper miners and smelters recruited from Augsburg in 1564 under Elizabeth I to supply metal for English brass and cannon."
+  },
+  {
+    "term": "Bank of England (1694)",
+    "pronunciation": "Bank of England",
+    "definition": "National financial institution founded under William III in 1694 with major Huguenot and Sephardic investment, led by first Governor Sir John Houblon."
+  },
+  {
+    "term": "Strangers",
+    "pronunciation": "Strangers",
+    "definition": "Contemporary Tudor term for Dutch-, Flemish-, and French-speaking Protestant refugees who settled in towns such as Sandwich, Norwich, and Canterbury."
+  },
+  {
+    "term": "Walloons",
+    "pronunciation": "Walloons",
+    "definition": "French-speaking Protestants from the southern Low Countries (modern southern Belgium and northern France) who led Canterbury’s 1575 textile revival."
+  },
+  {
+    "term": "Letters Patent (1561)",
+    "pronunciation": "Letters Patent",
+    "definition": "Open royal charter issued by Queen Elizabeth I on 6 July 1561 licensing Sandwich to welcome twenty-five Stranger households to weave bays and says."
+  },
+  {
+    "term": "Bays and says",
+    "pronunciation": "Bays and says",
+    "definition": "Light, durable, finely woven worsted woollen cloths (‘new draperies’) introduced by Flemish and Walloon weavers in Sandwich and East Anglia."
+  },
+  {
+    "term": "Teasels",
+    "pronunciation": "Teasels",
+    "definition": "Dried prickly flower-heads grown by Flemish market gardeners around Sandwich and used by cloth-finishers to raise a soft nap on woven woollens."
+  },
+  {
+    "term": "Canterbury Cathedral crypt",
+    "pronunciation": "Canterbury Cathedral crypt",
+    "definition": "Spacious vaulted undercroft beneath Canterbury Cathedral granted to French-speaking Walloon refugees from 1575–76 for worship and schooling."
+  },
+  {
+    "term": "Bombazine",
+    "pronunciation": "Bombazine",
+    "definition": "Fine twilled dress fabric blending silk and worsted wool, woven on hundreds of Walloon looms in late-sixteenth-century Canterbury."
+  },
+  {
+    "term": "Chain migration",
+    "pronunciation": "Chain migration",
+    "definition": "Pattern in which pioneer migrants write home with news of safety and jobs, encouraging relatives and neighbours from the same town to follow."
+  },
+  {
+    "term": "Huguenots",
+    "pronunciation": "Huguenots",
+    "definition": "French Calvinist Protestants, 40,000–50,000 of whom fled Louis XIV’s persecution in the 1680s to settle in London and provincial English towns."
+  },
+  {
+    "term": "Dragonnades",
+    "pronunciation": "Dragonnades",
+    "definition": "French policy launched in 1681 billeting violent mounted soldiers (‘dragoons’) in Protestant homes to intimidate families into converting to Catholicism."
+  },
+  {
+    "term": "Revocation of the Edict of Nantes (1685)",
+    "pronunciation": "Revocation of the Edict of Nantes",
+    "definition": "King Louis XIV’s October 1685 decree (Edict of Fontainebleau) abolishing all legal religious protections for French Protestants."
+  },
+  {
+    "term": "Refugee",
+    "pronunciation": "Refugee",
+    "definition": "English word coined in the 1680s directly from French ‘réfugié’ to describe Huguenots fleeing religious persecution for sanctuary in Britain."
+  },
+  {
+    "term": "Royal Bounty",
+    "pronunciation": "Royal Bounty",
+    "definition": "Nationwide public charity collections and parliamentary grants (£40,000–£64,000+ from 1686) distributed to resettle destitute Huguenots with food and looms."
+  },
+  {
+    "term": "Spitalfields",
+    "pronunciation": "Spitalfields",
+    "definition": "Suburb just east of the City of London where 15,000–20,000 Huguenots built Britain’s premier silk-weaving district outside guild limits."
+  },
+  {
+    "term": "Royal Lustring Company (1692)",
+    "pronunciation": "Royal Lustring Company",
+    "definition": "Chartered enterprise employing thousands of Huguenot weavers to manufacture glossy high-fashion ‘lustring’ silks previously imported from Lyon."
+  },
+  {
+    "term": "La Providence (1718)",
+    "pronunciation": "La Providence",
+    "definition": "Famous French Protestant hospital and almshouse founded in London in 1718 by wealthy Huguenot benefactors to care for elderly and sick refugees."
+  },
+  {
+    "term": "Industrial Revolution",
+    "pronunciation": "Industrial Revolution",
+    "definition": "Rapid transition from hand-craft and farming to steam-powered factories, coal mining, canals, and railways between c1750 and 1900."
+  },
+  {
+    "term": "urbanisation",
+    "pronunciation": "urbanisation",
+    "definition": "Mass growth of towns and cities as rural and overseas workers moved to factory, mining, and port centres; over half of Britons lived in towns by 1851."
+  },
+  {
+    "term": "transatlantic slavery",
+    "pronunciation": "transatlantic slavery",
+    "definition": "Forced capture and shipment of millions of Africans by British and European traders to work on American and Caribbean plantations until 1807/1833."
+  },
+  {
+    "term": "Somerset Case (1772)",
+    "pronunciation": "Somerset Case",
+    "definition": "Landmark King’s Bench ruling by Lord Mansfield freeing James Somerset and barring masters from forcibly deporting enslaved people from England."
+  },
+  {
+    "term": "lascars",
+    "pronunciation": "lascars",
+    "definition": "Sailors and steamship engine-room crew recruited from India, Yemen, Somalia, and East Asia on unequal colonial maritime contracts."
+  },
+  {
+    "term": "ayahs",
+    "pronunciation": "ayahs",
+    "definition": "Skilled South Asian and East Asian nannies and nursemaids employed by British colonial families and often sheltered at Hackney’s Ayahs’ Home."
+  },
+  {
+    "term": "civil liberties",
+    "pronunciation": "civil liberties",
+    "definition": "Legal freedoms of worship, press, speech, voting, and political asylum—expanded by 1829 Catholic and 1858 Jewish emancipation."
+  },
+  {
+    "term": "Orientalism",
+    "pronunciation": "Orientalism",
+    "definition": "Term coined by historian Edward Said describing how Western media, art, and officials portrayed Asian and Middle Eastern peoples as exotic, passive, and inferior to justify imperial rule."
+  },
+  {
+    "term": "Irish navvies",
+    "pronunciation": "Irish navvies",
+    "definition": "Manual construction labourers (‘navigators’) from Ireland and Britain who dug nineteenth-century canals, docks, reservoirs, and railway lines."
+  },
+  {
+    "term": "Chartists",
+    "pronunciation": "Chartists",
+    "definition": "Mass working-class democratic movement (1838–57) demanding votes for all men and secret ballots, co-led by Feargus O’Connor and William Cuffay."
+  },
+  {
+    "term": "Stockport riots (1852)",
+    "pronunciation": "Stockport riots",
+    "definition": "Violent three-day anti-Irish and anti-Catholic clashes in Cheshire in June 1852 during which two Catholic chapels and Irish homes were ransacked."
+  },
+  {
+    "term": "Little Italy (Clerkenwell)",
+    "pronunciation": "Little Italy",
+    "definition": "Dense nineteenth-century Italian artisan and street-trading neighbourhood around Saffron Hill in London, anchored by St Peter’s Church (1863)."
+  },
+  {
+    "term": "Little Germany (Bradford)",
+    "pronunciation": "Little Germany",
+    "definition": "Commercial warehouse quarter in Bradford built from the 1850s by German Jewish and Protestant wool-textile exporters."
+  },
+  {
+    "term": "Merchant Shipping Act (1823)",
+    "pronunciation": "Merchant Shipping Act",
+    "definition": "Parliamentary law denying Indian lascars legal status as British seamen, locking in lower wages, cramped quarters, and bars on British residency."
+  },
+  {
+    "term": "An Gorta Mór",
+    "pronunciation": "An Gorta Mór",
+    "definition": "Irish name (‘The Great Hunger’) for the 1845–52 Potato Famine, during which over a million died and 300,000 landed at Liverpool in 1847 alone."
+  },
+  {
+    "term": "transshipment port",
+    "pronunciation": "transshipment port",
+    "definition": "Transit port where travellers arrive on short-sea vessels (e.g. from Ireland, Germany, or Scandinavia) to board ocean liners for America or Australia."
+  },
+  {
+    "term": "Dr William Henry Duncan",
+    "pronunciation": "Dr William Henry Duncan",
+    "definition": "Liverpool physician appointed in January 1847 as Britain’s first Medical Officer of Health after investigating cellar typhus."
+  },
+  {
+    "term": "Kitty Wilkinson",
+    "pronunciation": "Kitty Wilkinson",
+    "definition": "Londonderry-born Irish migrant in Liverpool whose cholera-epidemic boiler inspired Britain’s first public wash-house and baths in 1842."
+  },
+  {
+    "term": "T.P. O’Connor",
+    "pronunciation": "T.P. O’Connor",
+    "definition": "Journalist elected Irish Parliamentary Party MP for Liverpool Scotland in 1885—the only Irish Nationalist seat outside Ireland, held until 1929."
+  },
+  {
+    "term": "Kru sailors",
+    "pronunciation": "Kru sailors",
+    "definition": "Skilled West African mariners from Liberia and Sierra Leone hired on Elder Dempster steamers who settled in south-end Liverpool."
+  },
+  {
+    "term": "Pitt Street Chinatown",
+    "pronunciation": "Pitt Street Chinatown",
+    "definition": "District near Liverpool’s south docks settled from the 1860s by Blue Funnel Line Chinese seamen, forming Europe’s oldest Chinatown."
+  },
+  {
+    "term": "pogroms",
+    "pronunciation": "pogroms",
+    "definition": "Violent, often state-tolerated mob attacks on Jewish communities across the Tsarist Russian Empire from 1881 onward."
+  },
+  {
+    "term": "Pale of Settlement",
+    "pronunciation": "Pale of Settlement",
+    "definition": "Western border region of the Russian Empire (covering parts of Poland, Lithuania, Belarus, and Ukraine) to which Jewish residence was restricted."
+  },
+  {
+    "term": "Jewish Board of Guardians",
+    "pronunciation": "Jewish Board of Guardians",
+    "definition": "Anglo-Jewish charity (founded 1859) providing relief, sanitation help, and interest-free loans so East End newcomers stayed off parish poor rates."
+  },
+  {
+    "term": "Jews’ Free School (JFS)",
+    "pronunciation": "Jews’ Free School",
+    "definition": "Giant school on Bell Lane, Spitalfields educating 4,000 pupils and rapidly anglicising refugee children in English language and customs."
+  },
+  {
+    "term": "sweating system",
+    "pronunciation": "sweating system",
+    "definition": "Subcontracted production in small, crowded tenement workshops with long seasonal hours in tailoring, bootmaking, and cabinetry."
+  },
+  {
+    "term": "Israel Zangwill",
+    "pronunciation": "Israel Zangwill",
+    "definition": "Spitalfields-born writer and former JFS pupil whose 1892 novel Children of the Ghetto portrayed East End Jewish life for English readers."
+  },
+  {
+    "term": "British Brothers’ League",
+    "pronunciation": "British Brothers’ League",
+    "definition": "Anti-immigration group founded in East London in 1901 with MP Major Evans-Gordon, campaigning for border restrictions under ‘England for the English’."
+  },
+  {
+    "term": "Aliens Act (1905)",
+    "pronunciation": "Aliens Act",
+    "definition": "Britain’s first modern peacetime border-control law, empowering port officers to refuse ‘undesirable’ poor or ill steerage immigrants while protecting refugees."
+  },
+  {
+    "term": "Kindertransport",
+    "pronunciation": "Kindertransport",
+    "definition": "1938–39 humanitarian rescue mission bringing nearly 10,000 unaccompanied Jewish children from Nazi-controlled Central Europe to safety in Britain."
+  },
+  {
+    "term": "Polish Resettlement Act (1947)",
+    "pronunciation": "Polish Resettlement Act",
+    "definition": "Post-war Labour law granting citizenship pathways, housing camps, and jobs to ~160,000 Polish Allied troops and dependants unable to return to communist Poland."
+  },
+  {
+    "term": "British Nationality Act (1948)",
+    "pronunciation": "British Nationality Act",
+    "definition": "Statute creating ‘Citizen of the United Kingdom and Colonies’ (CUKC) status, confirming free right of entry and work in Britain for 800 million Empire/Commonwealth subjects."
+  },
+  {
+    "term": "Windrush generation",
+    "pronunciation": "Windrush generation",
+    "definition": "Caribbean British citizens arriving between 1948 (named after HMT Empire Windrush at Tilbury on 22 June 1948) and 1971 to rebuild post-war Britain."
+  },
+  {
+    "term": "Commonwealth Immigrants Acts (1962 & 1968)",
+    "pronunciation": "Commonwealth Immigrants Acts",
+    "definition": "Laws ending free Commonwealth entry by requiring Ministry of Labour work vouchers (1962) and a UK-born parent or grandparent (1968)."
+  },
+  {
+    "term": "decolonisation",
+    "pronunciation": "decolonisation",
+    "definition": "Post-1945 dismantling of the British Empire as former colonies in Asia, Africa, and the Caribbean won independence and joined the Commonwealth."
+  },
+  {
+    "term": "Race Relations Act (1965)",
+    "pronunciation": "Race Relations Act",
+    "definition": "Britain’s first anti-discrimination statute, outlawing racial discrimination in public places (pubs, hotels, transport), banning incitement to hatred, and creating the Race Relations Board."
+  },
+  {
+    "term": "Race Relations Acts (1968 & 1976)",
+    "pronunciation": "Race Relations Acts",
+    "definition": "Follow-up statutes extending bans on racial discrimination to housing and employment (1968) and outlawing indirect discrimination under the Commission for Racial Equality (1976)."
+  },
+  {
+    "term": "colour bar",
+    "pronunciation": "colour bar",
+    "definition": "Informal but widespread pre-1968 practice whereby landlords, pubs, dance halls, or employers refused housing, service, or jobs to Black and Asian people."
+  },
+  {
+    "term": "Grunwick Strike (1976–78)",
+    "pronunciation": "Grunwick Strike",
+    "definition": "Two-year trade-union recognition strike at a Willesden film plant led by Jayaben Desai and South Asian women (‘Strikers in Saris’), backed by mass union pickets."
+  },
+  {
+    "term": "Rock Against Racism",
+    "pronunciation": "Rock Against Racism",
+    "definition": "Grassroots 1976–81 music and youth campaign uniting punk and reggae artists and 100,000 marchers against the far-right National Front."
+  },
+  {
+    "term": "institutional racism",
+    "pronunciation": "institutional racism",
+    "definition": "Systemic failure of an organisation to provide equal, professional service because of colour, culture, or ethnic origin—formally identified by Sir William Macpherson in 1999."
+  },
+  {
+    "term": "Windrush Scandal (2018)",
+    "pronunciation": "Windrush Scandal",
+    "definition": "Home Office failure under the ‘Hostile Environment’ policy that wrongly detained, sacked, denied healthcare to, or deported lawful pre-1973 Commonwealth British citizens."
+  },
+  {
+    "term": "St Paul’s (Bristol)",
+    "pronunciation": "St Paul’s",
+    "definition": "Inner-city Bristol district near Grosvenor Road where post-war Jamaican and Caribbean families settled due to suburban housing colour bars."
+  },
+  {
+    "term": "Bristol Bus Boycott (1963)",
+    "pronunciation": "Bristol Bus Boycott",
+    "definition": "Four-month non-violent boycott (April–August 1963) that forced the state-owned Bristol Omnibus Company and TGWU to end their ban on non-white bus crews."
+  },
+  {
+    "term": "West Indian Development Council",
+    "pronunciation": "West Indian Development Council",
+    "definition": "Bristol grassroots action group founded by Roy Hackett, Owen Henry, Audley Evans, and Prince Brown with spokesman Paul Stephenson."
+  },
+  {
+    "term": "Paul Stephenson",
+    "pronunciation": "Paul Stephenson",
+    "definition": "RAF veteran and Bristol’s first Black youth officer who organised Guy Bailey’s test interview, led the 1963 Bus Boycott, and staged the 1964 Bay Horse pub sit-in."
+  },
+  {
+    "term": "Guy Bailey",
+    "pronunciation": "Guy Bailey",
+    "definition": "Eighteen-year-old Jamaican-born Bristol warehouseman and Boys’ Brigade officer whose cancelled April 1963 conductor interview proved the bus colour bar."
+  },
+  {
+    "term": "Raghbir Singh",
+    "pronunciation": "Raghbir Singh",
+    "definition": "Punjabi-born Sikh university graduate hired on 17 September 1963 as Bristol’s very first non-white bus conductor after the boycott won."
+  },
+  {
+    "term": "St Paul’s Carnival",
+    "pronunciation": "St Paul’s Carnival",
+    "definition": "Annual celebration of African-Caribbean culture founded in 1968 as the St Paul’s Festival by Carmen Beckford, Roy Hackett, and community partners."
+  },
+  {
+    "term": "Highfields",
+    "pronunciation": "Highfields",
+    "definition": "Inner-city Leicester neighbourhood near hosiery and shoe factories where early post-1945 Punjabi, Gujarati, and Kashmiri migrants first settled."
+  },
+  {
+    "term": "Ugandan Asians (1972)",
+    "pronunciation": "Ugandan Asians",
+    "definition": "Over 27,000 UK-passport-holding Asian refugees admitted to Britain after dictator Idi Amin gave Uganda’s Asian community 90 days to leave in August 1972."
+  },
+  {
+    "term": "Uganda Argus advert (1972)",
+    "pronunciation": "Uganda Argus advert",
+    "definition": "15 September 1972 newspaper notice placed by Leicester City Council warning Ugandan Asians not to come to Leicester—which ironically drew 10,000+ to settle there."
+  },
+  {
+    "term": "Imperial Typewriters Strike (1974)",
+    "pronunciation": "Imperial Typewriters Strike",
+    "definition": "Twelve-week strike by 500 mostly East African Asian women and men in Leicester against unequal factory bonuses and local TGWU union discrimination."
+  },
+  {
+    "term": "Belgrave Road (‘Golden Mile’)",
+    "pronunciation": "Belgrave Road",
+    "definition": "North Leicester thoroughfare saved from slum demolition and transformed after 1972 by East African Asian sari, gold-jewellery, and restaurant businesses."
+  },
+  {
+    "term": "National Front",
+    "pronunciation": "National Front",
+    "definition": "Far-right anti-immigration party (founded 1967) that won 18.5% of Leicester votes in 1976 before being defeated by multi-ethnic counter-mobilisation by 1979."
+  },
+  {
+    "term": "Diwali (Leicester)",
+    "pronunciation": "Diwali",
+    "definition": "Hindu, Sikh, and Jain Festival of Lights celebrated each autumn along Belgrave Road since 1983 as the largest Diwali street festival outside India."
+  },
+  {
+    "term": "Houses in Multiple Occupation (HMOs)",
+    "pronunciation": "Houses in Multiple Occupation",
+    "definition": "Large Victorian terraced houses subdivided into separately rented single rooms where multiple families shared scarce taps, stoves, and toilets."
+  },
+  {
+    "term": "Rent Act (1957)",
+    "pronunciation": "Rent Act",
+    "definition": "Conservative law removing wartime rent caps whenever controlled sitting tenants left, inadvertently encouraging unscrupulous landlords to harass sitting tenants out."
+  },
+  {
+    "term": "Peter Rachman",
+    "pronunciation": "Peter Rachman",
+    "definition": "Notorious Notting Hill slum landlord (1919–62) who used intimidation and shell companies across 80+ houses to drive out controlled tenants and overcharge Black newcomers."
+  },
+  {
+    "term": "Bruce Kenrick",
+    "pronunciation": "Bruce Kenrick",
+    "definition": "Church of Scotland minister who moved to Notting Hill in 1962, founded the Notting Hill Housing Trust (1963), and co-founded national charity Shelter (1966)."
+  },
+  {
+    "term": "Notting Hill Housing Trust (NHHT)",
+    "pronunciation": "Notting Hill Housing Trust",
+    "definition": "Charitable housing association founded in 1963 to purchase dilapidated W11 multi-occupied houses and convert them into affordable self-contained flats."
+  },
+  {
+    "term": "Portobello Road market",
+    "pronunciation": "Portobello Road market",
+    "definition": "Mile-long Notting Hill street market whose stalls adapted after 1948 to sell Caribbean yams, green bananas, and saltfish alongside ‘Swinging Sixties’ antiques."
+  },
+  {
+    "term": "Colville & Golborne",
+    "pronunciation": "Colville & Golborne",
+    "definition": "Overcrowded North Kensington wards north of Notting Hill Gate where post-war Caribbean, Irish, and working-class tenants lived in dense HMOs."
+  },
+  {
+    "term": "All Saints Road",
+    "pronunciation": "All Saints Road",
+    "definition": "North Kensington street (‘the Frontline’ / ‘the Village’) that developed in the 1960s into the hub of Caribbean cafes, barbershops, record stalls, and the Mangrove Restaurant."
+  },
+  {
+    "term": "shebeens",
+    "pronunciation": "shebeens",
+    "definition": "Unlicensed basement drinking, dining, and music venues (also linked to Saturday ‘blues parties’) created when pubs and West End clubs barred Black patrons."
+  },
+  {
+    "term": "pardner schemes",
+    "pronunciation": "pardner schemes",
+    "definition": "Informal mutual rotating-credit savings pools (called sou-sou in Trinidad) where trusted members paid weekly ‘hands’ to a ‘banker’ and took turns receiving an interest-free lump ‘draw’."
+  },
+  {
+    "term": "Lord Kitchener (Aldwyn Roberts)",
+    "pronunciation": "Lord Kitchener",
+    "definition": "Celebrated Trinidadian calypso singer who arrived on Empire Windrush in 1948 and chronicled Black London life in hit calypsos throughout the 1950s."
+  },
+  {
+    "term": "Russ Henderson",
+    "pronunciation": "Russ Henderson",
+    "definition": "Trinidadian jazz pianist and steel-pan pioneer whose three-piece steelband led the first outdoor street carnival procession down Portobello Road in September 1966."
+  },
+  {
+    "term": "Count Suckle (Wilbert Campbell)",
+    "pronunciation": "Count Suckle",
+    "definition": "Jamaican sound-system operator in Notting Hill blues dances who opened the famous Roaring Twenties and Cue Club venues during the Swinging Sixties."
+  },
+  {
+    "term": "El Rio & Mangrove",
+    "pronunciation": "El Rio & Mangrove",
+    "definition": "Vibrant Caribbean meeting-place cafe (127 Westbourne Park Rd, 1959) and restaurant (8 All Saints Rd, 1968) founded by Trinidadian community pillar Frank Crichlow."
+  },
+  {
+    "term": "‘sus’ law (1824 Vagrancy Act)",
+    "pronunciation": "‘sus’ law",
+    "definition": "Section 4 of the 1824 Vagrancy Act allowing police to arrest any ‘suspected person’ loitering with alleged intent to commit an offence—heavily used against Black men in London."
+  },
+  {
+    "term": "Teddy Boys",
+    "pronunciation": "Teddy Boys",
+    "definition": "1950s youth subculture wearing Edwardian-style drape jackets, sections of whom were incited by far-right groups into racist attacks in Notting Hill in August–September 1958."
+  },
+  {
+    "term": "Notting Hill Riots (1958)",
+    "pronunciation": "Notting Hill Riots",
+    "definition": "Seven nights of racist mob attacks on Black residents and homes across Bramley Road, Latimer Road, and Blenheim Crescent (29 Aug–5 Sept 1958), ending in 140+ arrests."
+  },
+  {
+    "term": "Mr Justice Cyril Salmon",
+    "pronunciation": "Mr Justice Cyril Salmon",
+    "definition": "Old Bailey judge who on 15 September 1958 sentenced nine white teenage attackers to four years’ prison each, affirming equal right to walk Britain’s streets in peace."
+  },
+  {
+    "term": "Kelso Cochrane",
+    "pronunciation": "Kelso Cochrane",
+    "definition": "Thirty-two-year-old Antiguan carpenter stabbed to death by a gang of white youths at Southam Street / Golborne Road on 17 May 1959; his unsolved murder drew 1,200 mourners."
+  },
+  {
+    "term": "White Defence League",
+    "pronunciation": "White Defence League",
+    "definition": "Violent neo-fascist anti-immigrant group led by Colin Jordan from 74 Princedale Road in Notting Hill, campaigning under ‘Keep Britain White’."
+  },
+  {
+    "term": "Oswald Mosley’s Union Movement",
+    "pronunciation": "Oswald Mosley’s Union Movement",
+    "definition": "Post-war fascist party of former BUF leader Sir Oswald Mosley, who stood in North Kensington in October 1959 on forced repatriation and lost his deposit with 8.1%."
+  },
+  {
+    "term": "Claudia Jones",
+    "pronunciation": "Claudia Jones",
+    "definition": "Trinidad-born journalist and civil-rights organiser (1915–64) who founded the West Indian Gazette (1958) and staged the indoor 1959 Caribbean Carnival."
+  },
+  {
+    "term": "West Indian Gazette",
+    "pronunciation": "West Indian Gazette",
+    "definition": "Britain’s first major commercial monthly Black newspaper, founded in March 1958 by Claudia Jones to unite Caribbean communities and campaign against racism."
+  },
+  {
+    "term": "Notting Hill Carnival",
+    "pronunciation": "Notting Hill Carnival",
+    "definition": "Annual celebration of Caribbean culture in W11, combining Claudia Jones’s 1959 indoor Caribbean Carnival with Rhaune Laslett and Russ Henderson’s 1966 Portobello street fayre."
+  },
+  {
+    "term": "British Black Panthers",
+    "pronunciation": "British Black Panthers",
+    "definition": "Black Power movement (1968–73) led from 1969 by Altheia Jones-LeCointe with Darcus Howe and Barbara Beese, running youth education and anti-police-harassment campaigns."
+  },
+  {
+    "term": "Mangrove Nine",
+    "pronunciation": "Mangrove Nine",
+    "definition": "Nine Black activists (including Crichlow, Howe, Jones-LeCointe, and Beese) tried over 55 days at the Old Bailey in 1970 after marching against 12 police raids on the Mangrove; all were acquitted of riot."
+  },
+  {
+    "term": "Altheia Jones-LeCointe & Darcus Howe",
+    "pronunciation": "Altheia Jones-LeCointe & Darcus Howe",
+    "definition": "Trinidadian British Black Panther leaders who represented themselves at the 1970 Old Bailey Mangrove Nine trial, cross-examining police witnesses to win acquittal."
+  },
+  {
+    "term": "local and national source types",
+    "pronunciation": "local and national source types",
+    "definition": "Archival categories in KT 5.2: local sources (local press, Caribbean publications, council/police/housing records, memoirs, photos) and national sources (Whitehall files, census, polls, national press, TV)."
+  }
+]

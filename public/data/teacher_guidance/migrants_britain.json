@@ -1,0 +1,510 @@
+{
+  "unit_id": "migrants_britain",
+  "unit_overview": {
+    "curriculum_focus": "Pearson Edexcel GCSE (9–1) History Paper 1 Option 13: Migrants in Britain, c800–present and Notting Hill, c1948–c1970 (1HI0/13).",
+    "disciplinary_threads": "Section A Historic Environment (16 marks: Q1 Two Features [4m], Q2a Source Utility [8m], Q2b Follow-Up Investigation [4m]) + Section B Thematic Study (36 marks: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5 OR Q6 Evaluative Judgement [16m + 4 SPaG]).",
+    "non_specialist_summary": "Option 13 pairs a twelve-hundred-year thematic sweep (Medieval, Early Modern, Industrial/Imperial, Modern) with a street-level Historic Environment study of post-war Notting Hill (c1948–c1970). Anchor teaching around five recurring thematic lenses—economic demand, religious/political refuge, Crown/parliamentary border laws, Empire and war, and migrant self-help and activism—while training students on KT 5.2 local versus national archival sources for Section A."
+  },
+  "lessons": {
+    "lesson_1": {
+      "curriculum_link": "1.1 The context for migration: causes of migration and patterns of settlement (Vikings and Normans); context of English society: landownership and the growth of towns; opportunities for migrants; the role of the monarchy. (Edexcel Paper 1 Option 13 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "Why did Vikings and Normans migrate to medieval England, and how did their patterns of settlement differ?",
+      "hinge_guidance": "Vikings settled broadly across one regional zone—the northern and eastern Danelaw—as farmers and townsfolk who blended quickly, whereas Normans formed a tiny nationwide ruling class controlling castles, cathedrals, and feudal land.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing c800–c1100 examples with earlier or later migration eras in Paper 1 Option 13 answers.",
+          "correction": "Anchor students strictly to c800–c1100 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying only on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 requires specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without independent own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how government policy, economic demand, and migrant agency interacted in: Why did Vikings and Normans migrate to medieval England, and how did their patterns of settlement differ?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Within thirty years of seizing York in 866, Scandinavian kings cooperated with the Archbishop of York to mint high-purity Christian coins. Class Discussion: Why would stamping a Christian cross and Latin letters onto silver coins help a former pagan raider govern English townsfolk?",
+        "Source B": "Similar land divisions followed across Mercia in 877 and East Anglia under Guthrum in 879–80. Class Discussion: How might a West Saxon monk writing for King Alfred view Danes ploughing English fields differently from the settlers themselves?",
+        "Source C": "Unlike French court chroniclers who praised William’s peace, Peterborough monks preserved conquered English grievances in their own language. Class Discussion: Why did castles provoke far fiercer resentment among English townsfolk than earlier Anglo-Saxon town walls?",
+        "Source D": "Commissioners recorded landholders in 1066 alongside 1086 across 13,418 settlements, proving a ninety-five per cent elite land transfer. Class Discussion: Why did English villagers nickname William’s Latin land survey ‘Domesday’, after God’s Last Judgement?",
+        "Source E": "London’s wealth from North Sea and Channel commerce made royal cooperation with its merchant elite essential. Class Discussion: How does William’s friendly tone toward London traders in Source E contrast with the Peterborough monk’s verdict in Source C?"
+      }
+    },
+    "lesson_2": {
+      "curriculum_link": "1.1 Causes of migration and patterns of settlement (Jews and other European traders and craftsmen); wool industry; opportunities for migrants; the role of the monarchy (including the need for royal finance); England as a part of Christendom. (Edexcel Paper 1 Option 13 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "Why did medieval kings invite Jewish financiers, Flemish weavers, Lombard bankers, and Hanseatic merchants to England?",
+      "hinge_guidance": "Because England belonged to Catholic Christendom, Latin-speaking Italian, French, and Flemish bishops, Cistercian monks, Oxford scholars, and Roman Cosmati mosaic craftsmen moved smoothly to enrich churches, universities, and sheep estates.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing c1070–c1500 examples with earlier or later migration eras in Paper 1 Option 13 answers.",
+          "correction": "Anchor students strictly to c1070–c1500 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying only on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 requires specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without independent own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how government policy, economic demand, and migrant agency interacted in: Why did medieval kings invite Jewish financiers, Flemish weavers, Lombard bankers, and Hanseatic merchants to England?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Export taxes on finished woollen cloth soon overtook raw wool duties as a pillar of Crown income. Class Discussion: Why might local English weavers’ guilds in London feel threatened by the royal promise made in Source A?",
+        "Source B": "After 1194, royal officials created locked chests (archae) in six cities to protect Jewish loan bonds for the Crown’s own financial benefit. Class Discussion: Why did medieval kings guard written Jewish loan records so carefully after attacks like York in 1190?",
+        "Source C": "Widowed twice and once imprisoned in the Tower until settling her husband’s estate tax, Licoricia ran loans across southern England from Winchester. Class Discussion: How does Licoricia’s career challenge stereotypes that medieval migrant business was conducted solely by men?",
+        "Source D": "Before paved roads, water transport via the Thames, Humber, Ouse, and Wash was far cheaper and safer than overland carts. Class Discussion: Why did western towns like Bristol and Liverpool grow faster as migrant hubs only after Atlantic trade opened in later centuries?",
+        "Source E": "Local London citizens resented Carta Mercatoria because it let foreigners sell wholesale without paying city guild fees. Class Discussion: Why did medieval monarchs so often side with wealthy foreign merchants against native town guilds?"
+      }
+    },
+    "lesson_3": {
+      "curriculum_link": "1.2 Experience of migrants in England: their relations with the authorities and the existing population (including the legal status of ‘alien’ and the impact of the Black Death); impact of migrants in England (including the Danelaw, culture, trade and the built environment). (Edexcel Paper 1 Option 13 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "How welcoming was medieval England to migrants, and how deeply did migrants reshape the kingdom?",
+      "hinge_guidance": "Between c800 and c1500, migrants transformed England’s language with Old Norse and French words, established jury and common-law traditions, shifted trade to finished cloth and Lombard banking, and reshaped the built environment with castles, cathedrals, and brick.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing c1190–c1500 examples with earlier or later migration eras in Paper 1 Option 13 answers.",
+          "correction": "Anchor students strictly to c1190–c1500 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying only on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 requires specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without independent own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how government policy, economic demand, and migrant agency interacted in: How welcoming was medieval England to migrants, and how deeply did migrants reshape the kingdom?",
+      "safeguarding_impartiality": "Approach the March 1190 York massacre, blood-libel accusations, the 1290 Expulsion, and the 1381 murder of Flemish weavers with solemn historical dignity. Emphasise how royal financial expediency and debt scapegoating drove persecution, and never ask pupils to roleplay medieval perpetrators.",
+      "source_context": {
+        "Source A": "Even within towns, royal charters often concentrated foreign merchants along specific streets such as Lombard Street or Thames-side wharves. Class Discussion: Why did visible clustering in town centres make urban migrants both economically influential and vulnerable during riots?",
+        "Source B": "Notably, rebel peasants in Essex and Kent targeted royal tax collectors and landlords, whereas London craft workers specifically hunted rival Flemish weavers. Class Discussion: Why did Flemish weavers in Norwich and York escape the mass killings seen in London in June 1381?",
+        "Source C": "Henry III’s rebuilding of Westminster Abbey combined French Gothic vaulting from Reims with Roman Cosmati stonework. Class Discussion: Would ordinary townsfolk visiting cathedrals and shrines have experienced migrant craftsmanship even if they never read Latin?",
+        "Source D": "Hundreds of fifteenth-century petitions preserved in The National Archives record aliens appealing directly to the Lord Chancellor for fairness. Class Discussion: Why did having English-born children create painful legal anomalies for ‘alien’-born parents in the 1440s?",
+        "Source E": "One shipmaster was hanged for leaving Jewish families to drown on a tidal sandbank, yet the Crown kept properties worth thousands of pounds. Class Discussion: What was the decisive factor behind 1290: religious anti-Semitism among subjects or Edward I’s own financial calculation?"
+      }
+    },
+    "lesson_4": {
+      "curriculum_link": "1.3 Case study: The City of York under the Vikings — causes of migration, settlement, economic growth, culture, religion, and reintegration. (Edexcel Paper 1 Option 13 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "How did Viking migration transform York from an Anglian church centre into cosmopolitan Jorvik?",
+      "hinge_guidance": "Even after York’s citizens expelled last Viking King Eric Bloodaxe in 954 to join united England, West Saxon kings let Anglo-Danish earls, Scandinavian law, Old Norse speech, and thriving North Sea trade flourish right down to 1066.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing c866–1066 examples with earlier or later migration eras in Paper 1 Option 13 answers.",
+          "correction": "Anchor students strictly to c866–1066 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying only on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 requires specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without independent own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how government policy, economic demand, and migrant agency interacted in: How did Viking migration transform York from an Anglian church centre into cosmopolitan Jorvik?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Oxygen-free waterlogged peat at Coppergate preserved over 40,000 organic wood, leather, textile, and bone objects that normally rot away. Class Discussion: Why do written monastic chronicles and excavated rubbish pits tell such contrasting stories about the same migrants?",
+        "Source B": "Because Ramsey Abbey had close ties to Archbishop Oswald of York, Byrhtferth knew northern England’s capital first-hand. Class Discussion: Why did Danish sea-merchants keep sailing peacefully to York long after Eric Bloodaxe was expelled in 954?",
+        "Source C": "When Osberht and Aella belatedly united to storm York in March 867, both kings were killed inside the breached walls. Class Discussion: Would the Great Heathen Army have succeeded in settling Yorkshire without that 866 Northumbrian civil war?",
+        "Source D": "Nearby Marygate and St Olave’s parish church still preserve the eleventh-century Scandinavian dedication right beside the Norman abbey. Class Discussion: Why did Norman kings fund grand stone abbeys and cathedrals in York immediately after crushing northern rebellions?",
+        "Source E": "Finding actual iron coin-dies inside a Coppergate workshop proved coins were struck alongside everyday metalworking. Class Discussion: Does placing St Peter and Thor’s hammer on the same coin show religious confusion—or clever political compromise?"
+      }
+    },
+    "lesson_5": {
+      "curriculum_link": "2.1 The context for migration: change and continuity in reasons for migration and patterns of settlement (including migrants from Europe and Africa); changing context of English society: changing social structures; economic growth (cloth industry and global trading companies); privateering and trade; the emergence of England as a predominantly Protestant nation. (Edexcel Paper 1 Option 13 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "Why did religious upheaval and global maritime expansion bring new migrants from Europe, Africa, and Asia to early modern England?",
+      "hinge_guidance": "European Protestant refugees settled heavily in south-eastern textile towns invited by royal charter—such as Norwich, Colchester, Sandwich, Canterbury, and Spitalfields—while African, Asian, and readmitted Jewish migrants clustered in London and western ports like Plymouth and Bristol.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing c1500–c1700 examples with earlier or later migration eras in Paper 1 Option 13 answers.",
+          "correction": "Anchor students strictly to c1500–c1700 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying only on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 requires specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without independent own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how government policy, economic demand, and migrant agency interacted in: Why did religious upheaval and global maritime expansion bring new migrants from Europe, Africa, and Asia to early modern England?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Blanke is the first Black Briton for whom both an identifiable visual portrait and written royal pay records survive. Class Discussion: Why is matching the 1511 painted roll with Henry VIII’s treasury wage warrants so valuable for historians?",
+        "Source B": "Clerk Thomas Harridance recorded the full congregation praying warmly alongside Mary Fillis at the font. Class Discussion: How does Source B challenge older assumptions that Black presence in London began only with nineteenth- or twentieth-century migration?",
+        "Source C": "Between 1672 and 1689 the Royal African Company transported roughly 90,000–100,000 enslaved Africans to Caribbean and American colonies, shifting British legal and racial attitudes. Class Discussion: How did the rise of the Royal African Company alter the status of Africans arriving in late-seventeenth-century English ports compared with John Blanke’s era?",
+        "Source D": "Cromwell had passed the 1651 Navigation Act to challenge Dutch maritime dominance, making Jewish commercial networks in Spain’s empire doubly attractive. Class Discussion: Why did Cromwell allow Jewish worship informally in 1656 rather than pushing a formal bill through a divided Parliament?",
+        "Source E": "Remarkably, Elizabeth I’s later 1562 Act exempted English-born travellers ONLY if they abandoned nomadic life to work under a settled master. Class Discussion: What does the contrast between the 1530 Egyptians Act and royal cloth charters reveal about what early modern governments valued in migrants?"
+      }
+    },
+    "lesson_6": {
+      "curriculum_link": "2.2 The experience and impact of migrants: experience of migrants in England — their relations with the authorities and the existing population; impact of migrants in England (including culture, trade, industry and agriculture). (Edexcel Paper 1 Option 13 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "How did early modern migrants experience English authorities and neighbours, and how did they transform industry and agriculture?",
+      "hinge_guidance": "Alsatian printer Wynkyn de Worde popularised English books on Fleet Street, artists Hans Holbein, Anthony van Dyck, and Wenceslaus Hollar defined royal portraiture and engraving, and Huguenot and Sephardic investors helped launch the Bank of England in 1694.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing c1500–c1700 examples with earlier or later migration eras in Paper 1 Option 13 answers.",
+          "correction": "Anchor students strictly to c1500–c1700 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying only on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 requires specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without independent own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how government policy, economic demand, and migrant agency interacted in: How did early modern migrants experience English authorities and neighbours, and how did they transform industry and agriculture?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Austin Friars became the mother church and model for Stranger congregations subsequently established in Sandwich, Norwich, Colchester, and Maidstone. Class Discussion: Why did making Stranger Churches pay for their own poor relief defuse so much potential hostility from English ratepayers?",
+        "Source B": "Queen Catherine of Aragon famously knelt before Henry VIII at Westminster Hall to win pardons for 400 young prisoners after thirteen ringleaders were executed. Class Discussion: Why did Evil May Day result in property looting and zero migrant deaths, whereas 1381 had killed dozens of Flemings?",
+        "Source C": "During the English Civil War in the 1640s, Fenlanders broke Vermuyden’s sluices and harassed French- and Dutch-speaking settlers at Sandtoft and Thorney. Class Discussion: Does Fenland resistance show religious xenophobia—or a battle over who owned common countryside resources?",
+        "Source D": "London grew from around 50,000 inhabitants in 1500 to roughly 200,000 in 1600 and over 575,000 by 1700. Class Discussion: Why did expanding suburbs outside old city walls remain so vital for migrant artisans across both medieval and early modern London?",
+        "Source E": "In 1664 Charles II’s Privy Council formally confirmed in writing that London’s Jews could continue living and worshipping unmolested so long as they kept the peace. Class Discussion: How does Pepys’s calm curiosity in 1663 contrast with thirteenth-century attitudes before the 1290 Expulsion?"
+      }
+    },
+    "lesson_7": {
+      "curriculum_link": "2.3 Case study: Sandwich and Canterbury in the sixteenth century — the experiences of Flemish and Walloon migrants and their role in the local economy. (Edexcel Paper 1 Option 13 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "How did Flemish and Walloon ‘Strangers’ revive Sandwich and Canterbury in the sixteenth century, and how did local attitudes shift?",
+      "hinge_guidance": "By 1600 Canterbury’s Walloons and Sandwich’s Flemings employed hundreds of poor English women and children as wool-spinners, funded their own poor relief, mustered armed companies against the 1588 Spanish Armada, and gradually intermarried with Kentish neighbours.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1561–c1600 examples with earlier or later migration eras in Paper 1 Option 13 answers.",
+          "correction": "Anchor students strictly to 1561–c1600 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying only on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 requires specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without independent own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how government policy, economic demand, and migrant agency interacted in: How did Flemish and Walloon ‘Strangers’ revive Sandwich and Canterbury in the sixteenth century, and how did local attitudes shift?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Because each ‘household’ could include up to twelve servants and apprentices, around 400 people arrived legally under the first licence alone. Class Discussion: Why was stipulating cloth ‘not heretofore made in England’ such a clever political formula?",
+        "Source B": "Contemporary visitors in the 1570s remarked that Flemish tenants had repaired scores of ruined timber houses across Sandwich. Class Discussion: How can surviving street architecture help historians test written claims that migrants revitalised declining towns?",
+        "Source C": "Canterbury Cathedral’s western undercroft (crypt) was fitted out for Walloon services and has hosted French Protestant worship ever since 1576. Class Discussion: Which clause in Source C mattered most for keeping long-term peace on Canterbury’s streets?",
+        "Source D": "Personal letters home triggered chain migration that multiplied Sandwich’s Stranger community sixfold within ten years. Class Discussion: Why are personal letters written home by migrants such valuable evidence alongside official town council minutes?",
+        "Source E": "Lower doors opening directly onto the water also let boats deliver wool bales and dyestuffs right into the ground floor. Class Discussion: Compare Canterbury’s riverside weavers’ lofts with Viking Coppergate in Lesson 4: what stayed similar about artisan homes across 600 years?"
+      }
+    },
+    "lesson_8": {
+      "curriculum_link": "2.3 Case study: The experience of Huguenots in seventeenth-century England — dragonnades, 1685 Revocation of the Edict of Nantes, relief, settlement, silk and luxury crafts, and assimilation. (Edexcel Paper 1 Option 13 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "Why did 40,000–50,000 French Huguenots flee to seventeenth-century England, and why was their reception so positive?",
+      "hinge_guidance": "Shared Protestant faith, fierce loyalty in Britain’s wars against Catholic Louis XIV, high-value skills, and self-help charities kept hostility minimal, leading Huguenots to anglicise names like Blanc to White and intermarry within two to three generations.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing c1670–1709 examples with earlier or later migration eras in Paper 1 Option 13 answers.",
+          "correction": "Anchor students strictly to c1670–1709 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying only on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 requires specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without independent own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how government policy, economic demand, and migrant agency interacted in: Why did 40,000–50,000 French Huguenots flee to seventeenth-century England, and why was their reception so positive?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Fear that Catholic King James II might copy Louis XIV’s absolutism made helping Huguenots a patriotic Protestant cause across England. Class Discussion: How did print media in 1686 shape public sympathy toward refugees compared with newspapers and television in later eras?",
+        "Source B": "Public pressure forced James II within months to issue the March 1686 Royal Brief authorising parish collections across England. Class Discussion: Why did Huguenots’ reputation as ‘persons of quality and artificers’ make their welcome even warmer?",
+        "Source C": "Fontaine’s candid memoir records both heartwarming initial charity in 1685 and later commercial rivalry from local Barnstaple grocers when he undercut prices. Class Discussion: Why did local shopkeepers sometimes shift from generous hosts in December 1685 to commercial critics three years later?",
+        "Source D": "Nearby 19 Princelet Street later housed a Huguenot family, then an 1869 Polish synagogue, and today a Museum of Immigration. Class Discussion: Why did East End streets like Princelet Street and Brick Lane repeatedly attract new migrant communities over the next 250 years?",
+        "Source E": "Defoe’s satirical poem sold tens of thousands of copies, defending Dutch-born King William III and Huguenot newcomers alike. Class Discussion: Why was Defoe’s argument in 1701 so relevant to the entire Edexcel thematic story from c800 to the present?"
+      }
+    },
+    "lesson_9": {
+      "curriculum_link": "3.1 The context for migration: change and continuity in reasons for migration and patterns of settlement, including migrants from Ireland, Europe and the Empire; the changing context of British society: changing social structures, the Industrial Revolution, urbanisation, transatlantic slavery, the growth of the British Empire and civil liberties. (Edexcel Paper 1 Option 13 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "Why did industrialisation, transatlantic slavery, Empire, and expanding civil liberties transform migration to Britain between c1700 and c1900?",
+      "hinge_guidance": "Patterns of settlement followed jobs and transport: Irish families clustered in Liverpool, Glasgow, Manchester, and London; lascars, Kru, and Chinese sailors lived in docklands like Cardiff and Limehouse; while Germans, Italians, and Jews settled in Bradford, Clerkenwell, and Whitechapel.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing c1700–c1900 examples with earlier or later migration eras in Paper 1 Option 13 answers.",
+          "correction": "Anchor students strictly to c1700–c1900 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying only on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 requires specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without independent own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how government policy, economic demand, and migrant agency interacted in: Why did industrialisation, transatlantic slavery, Empire, and expanding civil liberties transform migration to Britain between c1700 and c1900?",
+      "safeguarding_impartiality": "Teach Britain’s involvement in transatlantic slavery with solemn dignity and historical accuracy: foreground the agency, legal resistance, and literary leadership of Black Britons such as James Somerset, Olaudah Equiano, and Ignatius Sancho rather than framing enslaved Africans solely as passive victims.",
+      "source_context": {
+        "Source A": "Coal, cotton, iron, and Atlantic shipping shifted Britain’s economic gravity northward and westward after 1750. Class Discussion: Why did Liverpool and Cardiff grow into multi-ethnic global ports long before many inland English market towns?",
+        "Source B": "Equiano led the Sons of Africa group in London, lobbying MPs ahead of the 1807 Abolition of the Slave Trade Act. Class Discussion: Why was hearing first-hand testimony from Equiano far harder for pro-slavery MPs to dismiss than pamphlets by white campaigners alone?",
+        "Source C": "Up to 140–200 ayahs passed through the Hackney Ayahs’ Home each year during the late nineteenth and early twentieth centuries. Class Discussion: What does the treatment of ayahs and lascars reveal about unequal employment rights within the British Empire?",
+        "Source D": "Around two hundred Black Londoners packed Westminster Hall to cheer Somerset’s release in June 1772. Class Discussion: Why did enslaved people in Britain and the colonies celebrate 1772 as a breakthrough even though Parliament did not abolish colonial slavery until 1833?",
+        "Source E": "Around 300,000 Irish migrants landed at Liverpool in 1847 alone; over a million died in Ireland during An Gorta Mór. Class Discussion: How did Famine migration in 1845–51 differ from earlier seasonal Irish harvest migration?"
+      }
+    },
+    "lesson_10": {
+      "curriculum_link": "3.2 The experience and impact of migrants: the experience of migrants in Britain: their relations with the authorities and the existing population, including the role of the media; the impact of migrants in Britain, including culture, trade and industry, politics and the urban environment. (Edexcel Paper 1 Option 13 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "How did relations with the existing population, the press, and the state shape migrant life—and how did migrants reshape Victorian Britain?",
+      "hinge_guidance": "Migrants visibly transformed the urban environment: building hundreds of Catholic churches and schools in northern cities, Italian baroque St Peter’s and the Italian Hospital in Clerkenwell, neoclassical warehouses in Bradford’s Little Germany, and synagogues and Yiddish signs in Whitechapel.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing c1700–c1900 examples with earlier or later migration eras in Paper 1 Option 13 answers.",
+          "correction": "Anchor students strictly to c1700–c1900 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying only on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 requires specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without independent own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how government policy, economic demand, and migrant agency interacted in: How did relations with the existing population, the press, and the state shape migrant life—and how did migrants reshape Victorian Britain?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Born in Kingston, Jamaica in 1805, Seacole drew on Caribbean herbal medicine and surgical skill during cholera outbreaks and the Crimean War. Class Discussion: Why did 80,000 Britons flock to honour Mary Seacole in 1857 even after official London offices had turned her away in 1854?",
+        "Source B": "Authorities swore in 85,000 special constables in London on 10 April 1848, fearing a repeat of continental Europe’s revolutions. Class Discussion: What does William Cuffay’s election by London trade workers suggest about class solidarity versus press racism in 1848?",
+        "Source C": "Pardoned in Tasmania in 1856, Cuffay continued campaigning for workers’ rights in Hobart until his death in 1870. Class Discussion: Why did hostile newspapers repeatedly highlight Cuffay’s African heritage to discredit the wider Chartist demand for working-class votes?",
+        "Source D": "Engels arrived in Manchester in 1842 to manage his German family’s Ermen & Engels cotton-thread factory, guided through Little Ireland by Irish millworker Mary Burns. Class Discussion: How did Victorian ratepayers often confuse the effects of slum landlords’ neglect with the character of the migrants living inside those slums?",
+        "Source E": "Each July since the 1880s, Clerkenwell’s Our Lady of Mount Carmel procession—approved personally by Queen Victoria—has marched from St Peter’s. Class Discussion: Why were churches, synagogues, and mosques often the very first permanent buildings funded by migrant communities?"
+      }
+    },
+    "lesson_11": {
+      "curriculum_link": "3.3 Case studies: Liverpool in the nineteenth century: its role in migration and the experiences of migrants, including Irish migrants. (Edexcel Paper 1 Option 13 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "How did Liverpool’s Atlantic dock system shape the experiences of Irish, West African, Chinese, and Welsh migrants in the nineteenth century?",
+      "hinge_guidance": "By 1900 migration had forged Liverpool’s entire modern identity: pioneering British public health (Dr Duncan, Kitty Wilkinson’s wash-houses, and 1869 council flats), blending Irish, Welsh, and Scandinavian speech into ‘Scouse’, and anchoring Europe’s oldest Chinatown and Black communities.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing c1800–1900 examples with earlier or later migration eras in Paper 1 Option 13 answers.",
+          "correction": "Anchor students strictly to c1800–1900 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying only on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 requires specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without independent own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how government policy, economic demand, and migrant agency interacted in: How did Liverpool’s Atlantic dock system shape the experiences of Irish, West African, Chinese, and Welsh migrants in the nineteenth century?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Jesse Hartley’s Albert Dock (1846) used cast iron, brick, and stone without structural timber so ships could unload directly into fireproof warehouses. Class Discussion: How did casual dock portering in Liverpool differ from steady six-day-a-week factory shifts in Manchester cotton mills?",
+        "Source B": "Appointed on 1 January 1847 under the Liverpool Sanitary Act 1846, Scottish-trained Dr Duncan became Britain’s first Medical Officer of Health. Class Discussion: Why did banning dark residential cellars cause short-term homelessness until Liverpool built St Martin’s Cottages in 1869?",
+        "Source C": "Under amended Poor Removal laws in 1847, Liverpool shipped roughly 15,000 destitute Irish claimants without five years’ residency back to Ireland. Class Discussion: Was it fair for Westminster to leave port ratepayers in Liverpool to fund a national Famine emergency almost alone?",
+        "Source D": "The world’s first inter-city passenger railway opened between Liverpool and Manchester in September 1830. Class Discussion: Why did many migrants who intended to sail on to New York end up settling permanently in Liverpool instead?",
+        "Source E": "Liverpool’s south-end community around Pitt Street and Upper Parliament Street (Toxteth) remains one of Britain’s oldest Black and Chinese settlements. Class Discussion: How were the experiences of Kru and Chinese seamen in Liverpool similar to and different from those of Irish dockers?"
+      }
+    },
+    "lesson_12": {
+      "curriculum_link": "3.3 Case studies: The experience of Jewish migrants in the East End of London in the late nineteenth century. (Edexcel Paper 1 Option 13 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "What shaped the experience of Eastern European Jewish migrants in London’s East End between 1881 and 1900?",
+      "hinge_guidance": "Severe housing shortages, ‘key-money’ rent hikes, and misunderstandings over Sunday trading sparked anti-alien agitation led by Stepney Tory MP Major William Evans-Gordon and the British Brothers’ League (1901), prompting the 1902–03 Royal Commission on Alien Immigration.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing c1881–1900 examples with earlier or later migration eras in Paper 1 Option 13 answers.",
+          "correction": "Anchor students strictly to c1881–1900 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying only on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 requires specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without independent own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how government policy, economic demand, and migrant agency interacted in: What shaped the experience of Eastern European Jewish migrants in London’s East End between 1881 and 1900?",
+      "safeguarding_impartiality": "Handle anti-Jewish pogroms in the Tsarist Pale of Settlement and 1901 anti-alien scapegoating sensitively, distinguishing economic housing shortages in Stepney from political scapegoating by the British Brothers’ League.",
+      "source_context": {
+        "Source A": "Beatrice Potter trained briefly as a trouser-hand in Whitechapel to observe workshops first-hand for Charles Booth’s landmark poverty survey. Class Discussion: Why did working alongside a Yiddish-speaking master feel safer to a newly landed refugee than entering a large English factory?",
+        "Source B": "Seating over 2,000 spectators, the Pavilion staged Yiddish classics until the 1930s alongside Whitechapel Public Library (‘University of the Ghetto’). Class Discussion: How did venues like the Pavilion Theatre and Whitechapel Library help bridge Yiddish heritage and English culture?",
+        "Source C": "Funded heavily by the Rothschild family, JFS provided free boots, breakfasts, spectacles, and apprenticeships to thousands of Spitalfields children. Class Discussion: Did JFS’s strict English-only classroom rule empower refugee children, erase heritage, or do a mixture of both?",
+        "Source D": "A Latin sundial on the Fournier Street wall still reads Umbra Sumus (‘We are shadows’), carved for Huguenot silk weavers in 1743. Class Discussion: What does each handover of 59 Brick Lane show about upward social mobility across generations in Spitalfields?",
+        "Source E": "Over 4,000 people attended the January 1902 People’s Palace rally addressed by Major William Evans-Gordon MP. Class Discussion: How did the 1902–03 Royal Commission test whether British Brothers’ League claims matched real police and economic evidence?"
+      }
+    },
+    "lesson_13": {
+      "curriculum_link": "4.1 The context for migration: change and continuity in reasons for migration and patterns of settlement, including migrants from Ireland, Europe, the British Empire and the Commonwealth; refugees and asylum seekers; the changing context of British society: the World Wars, the end of the British Empire, decolonisation and the development of the Commonwealth, EU membership, legislation on immigration and nationality, including the Aliens Act (1905) and British Nationality Acts. (Edexcel Paper 1 Option 13 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "Why did two World Wars, decolonisation, EU membership, and parliamentary laws transform migration to Britain after 1900?",
+      "hinge_guidance": "Joining the EEC/EU (1973) and opening labour markets to eight Eastern European states in 2004 brought over a million Polish, Lithuanian, and Romanian workers—often to rural farming towns like Boston—before Brexit ended EU free movement in 2020 alongside ongoing arrivals of global refugees and asylum seekers.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing c1900–present examples with earlier or later migration eras in Paper 1 Option 13 answers.",
+          "correction": "Anchor students strictly to c1900–present using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying only on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 requires specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without independent own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how government policy, economic demand, and migrant agency interacted in: Why did two World Wars, decolonisation, EU membership, and parliamentary laws transform migration to Britain after 1900?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Private British citizens, Quakers, Jewish charities, and organisers like Nicholas Winton funded transport and foster homes so zero cost fell on taxpayers. Class Discussion: Why did the British government admit unaccompanied children in 1938–39 while still restricting adult refugee visas?",
+        "Source B": "By exempting first- and second-class cabin passengers, the 1905 Act deliberately targeted working-class Eastern European arrivals. Class Discussion: Why did restricting only steerage passengers on larger ships reveal that class and poverty lay at the heart of the 1905 Act?",
+        "Source C": "In all, 1,027 passengers sailed on Empire Windrush (including Polish wartime refugees embarked in Mexico alongside ~800 Caribbean passengers). Class Discussion: Why did these 1948 landing records become vital legal evidence seventy years later during the 2018 Windrush Scandal?",
+        "Source D": "The 1947 Polish Resettlement Act was Britain’s first mass state-sponsored refugee integration programme. Class Discussion: Compare how post-war Polish veterans in 2004 Polish EU workers arrived for very different political versus economic reasons.",
+        "Source E": "By the 2021 Census, around one in six residents of England and Wales had been born outside the UK. Class Discussion: How did government dispersal policies after 1999 and EU agricultural jobs after 2004 diversify towns with little previous migration history?"
+      }
+    },
+    "lesson_14": {
+      "curriculum_link": "4.2 The experience and impact of migrants: the experience of migrants in Britain: their relations with the authorities and the existing population, including anti-immigration and equal rights movements; the Race Relations Act (1965); the role of the media; the impact of migrants in Britain, including culture, politics, the urban environment, public services and the economy. (Edexcel Paper 1 Option 13 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "How did migrants confront twentieth-century racism to win equal rights laws while transforming Britain’s NHS, politics, and culture?",
+      "hinge_guidance": "Modern migrants transformed British culture and the urban environment: turning Brick Lane (‘Banglatown’), Southall, Brixton, and Rusholme into vibrant commercial hubs, making curry and Caribbean dishes national favourites, pioneering ska, Two-Tone, bhangra, and grime, and excelling in literature and Olympic sport.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing c1900–present examples with earlier or later migration eras in Paper 1 Option 13 answers.",
+          "correction": "Anchor students strictly to c1900–present using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying only on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 requires specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without independent own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how government policy, economic demand, and migrant agency interacted in: How did migrants confront twentieth-century racism to win equal rights laws while transforming Britain’s NHS, politics, and culture?",
+      "safeguarding_impartiality": "Teach the 1919 port race riots, Enoch Powell’s 1968 speech, the 1993 racist murder of Stephen Lawrence, and the 2018 Windrush Scandal factually and analytically under statutory political-impartiality duties, highlighting statutory remedies and civic solidarity.",
+      "source_context": {
+        "Source A": "The Chattri memorial on the South Downs above Brighton still honours Hindu and Sikh soldiers cremated there in 1915. Class Discussion: Why did wartime praise for Empire soldiers in 1915 fail to prevent the port race riots of 1919?",
+        "Source B": "By 1965 over 5,000 Jamaican and Barbadian women were training or serving across British NHS hospitals. Class Discussion: Why do historians describe steering Black nurses onto the SEN track as an example of indirect or institutional discrimination?",
+        "Source C": "Home Secretary Roy Jenkins steered the wider 1968 and 1976 Race Relations Acts, defining integration not as flattening uniformity, ‘but as equal opportunity, accompanied by cultural diversity, in an atmosphere of mutual tolerance’. Class Discussion: Why is Roy Jenkins’s 1966 definition of integration still quoted in debates about multicultural Britain today?",
+        "Source D": "Over five million EU citizens subsequently secured ‘EU Settled Status’ to remain living and working in Britain after 2020. Class Discussion: Why did sectors like social care, NHS hospitals, and fruit farming immediately ask for skilled-worker visas after EU free movement ended?",
+        "Source E": "Although Grunwick boss George Ward refused union recognition, the 1977 Scarman Court of Inquiry vindicated the strikers’ grievances and transformed TUC race equality policy. Class Discussion: Can a strike fail in its immediate workplace demand yet still win a historic national victory?"
+      }
+    },
+    "lesson_15": {
+      "curriculum_link": "4.3 Case studies: Bristol in the mid-twentieth century: the experiences of migrants and their impact on society. (Edexcel Paper 1 Option 13 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "How did Bristol’s Caribbean community overcome housing discrimination and defeat the 1963 Bristol Omnibus colour bar?",
+      "hinge_guidance": "Bristol’s 1963 Bus Boycott directly propelled Harold Wilson’s Race Relations Acts of 1965 and 1968, while St Paul’s migrants enriched society through the annual St Paul’s Festival/Carnival (from 1968), the Bamboo Club, sound-system music, and civic leadership.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing c1948–1970 examples with earlier or later migration eras in Paper 1 Option 13 answers.",
+          "correction": "Anchor students strictly to c1948–1970 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying only on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 requires specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without independent own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how government policy, economic demand, and migrant agency interacted in: How did Bristol’s Caribbean community overcome housing discrimination and defeat the 1963 Bristol Omnibus colour bar?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Bristol Omnibus actually had around 300 unfilled platform vacancies in spring 1963, forcing bus cancellations across the city. Class Discussion: Why was it legally possible in April 1963 for a state-owned bus company to admit openly in a newspaper that it refused Black applicants?",
+        "Source B": "In February 2013 Unite the Union (successor to the TGWU) issued an unreserved apology for the local branch’s 1955–63 stance. Class Discussion: Why did it take nearly fifty years for plaques and union apologies to honour the 1963 Bristol campaigners publicly?",
+        "Source C": "Local Labour councillors and Bristol Trades Council initially stayed silent for fear of offending white TGWU voters, making Benn’s clear stand decisive. Class Discussion: Why can moral embarrassment and national media spotlight sometimes defeat an institution even faster than financial loss alone?",
+        "Source D": "Today St Paul’s Carnival attracts over 100,000 attendees every July and stands at the heart of Bristol’s civic calendar. Class Discussion: Compare how both St Paul’s Festival (1968) and Notting Hill’s Caribbean Carnival (1959/1966) used culture as an answer to racism.",
+        "Source E": "Aged eighteen in 1963, Guy Bailey went on to become a successful businessman, housing association founder, and OBE recipient. Class Discussion: Why did WIDC deliberately choose a polite, uniformed eighteen-year-old Boys’ Brigade officer for the test interview?"
+      }
+    },
+    "lesson_16": {
+      "curriculum_link": "4.3 Case studies: The experience of Asian migrants in Leicester from 1945. (Edexcel Paper 1 Option 13 Section B: Q3 Similarity/Difference [4m], Q4 Explain Why [12m], Q5/Q6 How Far Agree [16m + 4 SPaG]).",
+      "hinge_question": "How did South Asian and Ugandan Asian migrants overcome council hostility and industrial exclusion to transform post-1945 Leicester?",
+      "hinge_guidance": "By the twenty-first century, Leicester hosted the largest Diwali celebrations outside India (35,000+ visitors), elected Asian councillors, Lord Mayors, and MP Keith Vaz (1987), housed Britain’s first Jain Centre alongside major mandirs, gurdwaras, and mosques, and became one of Britain’s first plural ‘majority-minority’ cities.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1945–present examples with earlier or later migration eras in Paper 1 Option 13 answers.",
+          "correction": "Anchor students strictly to 1945–present using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Describing only one historical period in Q3 (4m) or relying only on the two printed bullets in Q4 (12m) / Q5 (16m).",
+          "correction": "Q3 requires specific detail from BOTH named periods for 4/4; Q4 and Q5 cap at Level 2 without independent own knowledge beyond the stimulus bullets."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how government policy, economic demand, and migrant agency interacted in: How did South Asian and Ugandan Asian migrants overcome council hostility and industrial exclusion to transform post-1945 Leicester?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "The government’s Uganda Resettlement Board designated ‘red areas’ (like Leicester and Birmingham) to discourage clustering and ‘green areas’ for dispersal, yet families naturally moved to join relatives and community support. Class Discussion: Looking back forty years later in 2012, why did Leicester councillors themselves call the 1972 advert short-sighted and proved wrong by history?",
+        "Source B": "Leicester’s Diwali lights remain switched on right through Christmas, symbolising shared civic pride across communities. Class Discussion: What caused Leicester City Council to move from deterrence in 1972 to celebration in the 1980s?",
+        "Source C": "Around 390 of the 500 strikers at Imperial Typewriters were South Asian women, many recently arrived from East Africa. Class Discussion: How did lessons learned by activists in Leicester’s 1974 strike help make the 1976–78 Grunwick strike a national trade-union cause?",
+        "Source D": "Women’s double shift—working factory assembly lines while sustaining households stripped of savings—anchored family recovery. Class Discussion: How does studying Imperial Typewriters and Grunwick challenge outdated stereotypes of South Asian migrant women as passive?",
+        "Source E": "Property prices and council rates in Belgrave rebounded dramatically once renovation replaced planned demolition. Class Discussion: Compare Ugandan Asian regeneration of Belgrave Road after 1972 with Huguenot regeneration of Spitalfields after 1685."
+      }
+    },
+    "lesson_17": {
+      "curriculum_link": "5.1 Notting Hill, c1948–c1970: the local context of Notting Hill; reasons for Caribbean migration to the area; the problems of housing: houses of multiple occupation (HMOs), overcrowding and slum landlords, e.g. Peter Rachman; Bruce Kenrick and the Notting Hill Housing Trust; the development of Portobello Road market; the national and regional context: Britain after the Second World War, reconstruction and demand for labour; connection to the British Empire and Commonwealth; poverty in London. (Edexcel Paper 1 Option 13 Section A: Q1 Two Features [4m], Q2a Source Utility [8m], Q2b Follow-Up [4m]).",
+      "hinge_question": "Why did Caribbean migrants settle in post-war Notting Hill, and how did slum HMOs, Peter Rachman, Bruce Kenrick, and Portobello Road shape W11?",
+      "hinge_guidance": "Running a mile through Notting Hill, the development of Portobello Road market saw traditional fruit-and-veg stalls around Colville and Golborne stock yams, green bananas, sweet potatoes, dasheen, and saltfish for Caribbean cooks, while its southern end drew ‘Swinging Sixties’ antique hunters and boutiques.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing c1948–c1970 examples with earlier or later migration eras in Paper 1 Option 13 answers.",
+          "correction": "Anchor students strictly to c1948–c1970 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Suggesting vague sources like “books, newspapers, or the internet” on Q2(b) Follow-Up (4m).",
+          "correction": "Always name a specific KT 5.2 archival record (e.g. RBKC Sanitary HMO Registers, MEPO 2 Police Logs, 1961 Census Ward Tables, or West Indian Gazette)."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how government policy, economic demand, and migrant agency interacted in: Why did Caribbean migrants settle in post-war Notting Hill, and how did slum HMOs, Peter Rachman, Bruce Kenrick, and Portobello Road shape W11?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Hundreds of Barbadian, Trinidadian, and Jamaican London Transport guards, drivers, and British Rail porters lived within ten minutes’ walk of Ladbroke Grove. Class Discussion: What cannot a station building photograph alone tell us about the rents and room conditions awaiting workers who stepped out onto Ladbroke Grove?",
+        "Source B": "Jephcott’s findings directly strengthened Bruce Kenrick’s Notting Hill Housing Trust appeals and the 1965 Milner Holland Committee on London Housing. Class Discussion: Which local council records could a historian consult to follow up Pearl Jephcott’s findings on sanitation in Colville?",
+        "Source C": "Contemporary 1954–64 photographs by Roger Mayne of Southam Street and Portobello Road show unpainted, crumbling brickwork before gentrification. Class Discussion: Why is pairing historic site architecture with 1950s archival photographs and memoirs essential in Historic Environment enquiries?",
+        "Source D": "Furnished tenancies lacked legal protection from summary eviction until the Protection from Eviction Act 1964 and Rent Act 1965. Class Discussion: How did respectable landlords’ ‘colour bar’ indirectly hand Peter Rachman his captive market?",
+        "Source E": "Donations poured in so fast during NHHT’s first year that volunteers raised tens of thousands of pounds and bought their first five houses within months. Class Discussion: Why did charitable housing associations like NHHT succeed faster in W11 than waiting for slow borough slum clearance?"
+      }
+    },
+    "lesson_18": {
+      "curriculum_link": "5.1 Notting Hill, c1948–c1970: the influence of Caribbean cultures in the area, in particular the development of shops, markets, cafes and restaurants, shebeens, nightclubs and entertainment; Caribbean food and music; the development of All Saints Road; mutual self-help organisations, e.g. ‘pardner’ schemes; the ‘Swinging Sixties’. (Edexcel Paper 1 Option 13 Section A: Q1 Two Features [4m], Q2a Source Utility [8m], Q2b Follow-Up [4m]).",
+      "hinge_question": "How did Caribbean food shops, cafes, basement shebeens, calypso and ska music, and ‘pardner’ savings transform Notting Hill?",
+      "hinge_guidance": "Because British high-street banks and building societies routinely refused loans and mortgages to Black workers, Caribbean residents organised mutual self-help ‘pardner’ (partner/sou-sou) schemes: ten to twenty trusted earners paid fixed weekly ‘hands’ to an honest ‘banker’, taking turns to receive the lump-sum ‘draw’ for house deposits.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing c1948–c1970 examples with earlier or later migration eras in Paper 1 Option 13 answers.",
+          "correction": "Anchor students strictly to c1948–c1970 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Suggesting vague sources like “books, newspapers, or the internet” on Q2(b) Follow-Up (4m).",
+          "correction": "Always name a specific KT 5.2 archival record (e.g. RBKC Sanitary HMO Registers, MEPO 2 Police Logs, 1961 Census Ward Tables, or West Indian Gazette)."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how government policy, economic demand, and migrant agency interacted in: How did Caribbean food shops, cafes, basement shebeens, calypso and ska music, and ‘pardner’ savings transform Notting Hill?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Because pardner schemes operated through personal trust rather than registered companies, oral memoirs are historians’ primary window into them. Class Discussion: Why would searching formal Westminster government statistics miss the economic scale of pardner schemes in W11?",
+        "Source B": "When some mainstream congregations initially gave Black worshippers cool welcomes in the 1950s, residents also founded vibrant Caribbean Pentecostal and Seventh-day Adventist fellowships. Class Discussion: How did living within a compact ten-street neighbourhood help residents organise both Carnival parades and legal defence campaigns?",
+        "Source C": "The National Archives’ MEPO 2 series preserves hundreds of police reports on Notting Hill clubs, cafes, and street patrols between 1948 and 1970. Class Discussion: Why must historians cross-check MEPO police files against Caribbean residents’ memoirs and ‘West Indian Gazette’ reports?",
+        "Source D": "Kensington Council’s decision in 1969 to revoke Crichlow’s late-night catering licence after unsubstantiated police objections crippled legitimate night-shift dining. Class Discussion: How did council licensing committees as well as uniformed police shape everyday business survival on All Saints Road?",
+        "Source E": "Social worker Rhaune Laslett (of Native American and Russian heritage) organised the September 1966 Notting Hill Fayre to bring W11’s diverse communities together. Class Discussion: How did Claudia Jones’s 1959 indoor hall carnival and Rhaune Laslett & Russ Henderson’s 1966 street fayre combine to create modern Notting Hill Carnival?"
+      }
+    },
+    "lesson_19": {
+      "curriculum_link": "5.1 Notting Hill, c1948–c1970: racism and policing; the Notting Hill Riots (1958); the murder of Kelso Cochrane and the reaction of the local community; the impact of anti-immigrant groups, including Oswald Mosley’s Union Movement and his 1959 election campaign; policing in London. (Edexcel Paper 1 Option 13 Section A: Q1 Two Features [4m], Q2a Source Utility [8m], Q2b Follow-Up [4m]).",
+      "hinge_question": "Why did racist violence hit Notting Hill in 1958–59, and how did residents answer Kelso Cochrane’s murder and Mosley?",
+      "hinge_guidance": "Convinced the 1958 riots and Kelso Cochrane’s murder would let him ride anti-immigrant anger back into Parliament, fascist leader Sir Oswald Mosley stood for his Union Movement in North Kensington in the October 1959 General Election on compulsory repatriation—finishing bottom with just 2,821 votes (8.1%) and losing his election deposit.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1958–1959 examples with earlier or later migration eras in Paper 1 Option 13 answers.",
+          "correction": "Anchor students strictly to 1958–1959 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Suggesting vague sources like “books, newspapers, or the internet” on Q2(b) Follow-Up (4m).",
+          "correction": "Always name a specific KT 5.2 archival record (e.g. RBKC Sanitary HMO Registers, MEPO 2 Police Logs, 1961 Census Ward Tables, or West Indian Gazette)."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how government policy, economic demand, and migrant agency interacted in: Why did racist violence hit Notting Hill in 1958–59, and how did residents answer Kelso Cochrane’s murder and Mosley?",
+      "safeguarding_impartiality": "Approach the August–September 1958 Notting Hill Riots, racial slurs in historical court records, the unsolved May 1959 racist murder of Kelso Cochrane, and Oswald Mosley’s fascist campaign with solemn care: frame tasks strictly around historical causation, evidence evaluation, and the dignified 1,200-strong Kensal Green community response—never perpetrator roleplay.",
+      "source_context": {
+        "Source A": "The nine youths aged seventeen to twenty had toured Shepherd’s Bush and Notting Hill in a car armed with iron bars and chair legs on 24 August 1958. Class Discussion: Why did Caribbean newspapers praise Justice Salmon’s words while still criticising local Notting Hill police patrols?",
+        "Source B": "A blue heritage plaque on the Golborne Road corner pub today marks the exact spot where Kelso Cochrane was fatally stabbed. Class Discussion: Did replacing Victorian tenements with high-rise council towers solve all social problems in North Kensington?",
+        "Source C": "Closed Home Office and MEPO files unsealed decades later confirmed detectives privately knew the prime suspects had far-right sympathies. Class Discussion: Why did senior officers think denying a racial motive would ‘keep the peace’, and why did it actually deepen anger?",
+        "Source D": "Donations from the Interracial Committee and public well-wishers paid for the funeral and brought Cochrane’s mother/relatives support. Class Discussion: How did the dignified 6 June 1959 funeral march help isolate Oswald Mosley four months later in the October election?",
+        "Source E": "Notice how Princedale Road (White Defence League HQ), Ladbroke Road (Police Station), and Golborne/Southam Street all sit within walking distance. Class Discussion: Why is knowing exact W11 street names (Bramley Rd, Blenheim Crescent, Southam St, All Saints Rd) a Grade 9 advantage in Section A?"
+      }
+    },
+    "lesson_20": {
+      "curriculum_link": "5.1 & 5.2 Black activism in the Notting Hill area: Claudia Jones and the West Indian Gazette; the 1959 Caribbean Carnival and the later development of the Notting Hill Carnival; Frank Crichlow and the Mangrove Restaurant; the British Black Panthers; the ‘Mangrove Nine’. Knowledge, selection and use of sources for historical enquiries: local and national source types, evaluating strengths and limitations, and formulating follow-up investigations. (Edexcel Paper 1 Option 13 Section A: Q1 Two Features [4m], Q2a Source Utility [8m], Q2b Follow-Up [4m]).",
+      "hinge_question": "How did Claudia Jones, Carnival, the British Black Panthers, and the Mangrove Nine transform Britain—and how do historians investigate Notting Hill using archival sources?",
+      "hinge_guidance": "Historians investigate Notting Hill by cross-checking local source types (local newspapers, Caribbean community publications, council/police/housing records, resident memoirs, and photographs) against national source types (national newspapers, government records, census data, opinion polls, and television reports), evaluating strengths and limitations and selecting targeted archives for follow-up.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1958–1971 examples with earlier or later migration eras in Paper 1 Option 13 answers.",
+          "correction": "Anchor students strictly to 1958–1971 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Suggesting vague sources like “books, newspapers, or the internet” on Q2(b) Follow-Up (4m).",
+          "correction": "Always name a specific KT 5.2 archival record (e.g. RBKC Sanitary HMO Registers, MEPO 2 Police Logs, 1961 Census Ward Tables, or West Indian Gazette)."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how government policy, economic demand, and migrant agency interacted in: How did Claudia Jones, Carnival, the British Black Panthers, and the Mangrove Nine transform Britain—and how do historians investigate Notting Hill using archival sources?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Over 500 uniformed and Special Branch officers were deployed to monitor roughly 150 community demonstrators on 9 August 1970. Class Discussion: Why did prosecutors place street photographs into CRIM 1/5261 expecting them to convict the Nine, only for defence cross-examination to use them to expose heavy over-policing?",
+        "Source B": "Public-gallery observers, journalists, and civil-liberties lawyers packed Courtroom No. 2 throughout the 55-day trial. Class Discussion: How does a historian test whether the police harassment claims on Source B’s flyer were exaggerated or accurate?",
+        "Source C": "Held indoors in January 1959 because winter followed the August–September 1958 riots, Carnival moved outdoors to Notting Hill’s August Bank Holiday streets from 1966 onward. Class Discussion: What did Claudia Jones mean by her famous sentence “A people’s art is the genesis of their freedom”?",
+        "Source D": "Judge Edward Clarke refused Scotland Yard’s private request to alter or retract his courtroom statement. Class Discussion: Why did it still take another twenty-nine years from Judge Clarke (1970) to the Macpherson Report (1999) for ‘institutional racism’ to be formally accepted across British policing?",
+        "Source E": "Combining 1961 Census tables with Pearl Jephcott’s 1964 house visits and NHHT case files overcomes census undercounting. Class Discussion: Which specific source type would you pick to investigate (a) HMO bathroom shortages, (b) pardner savings, and (c) police raids on All Saints Road?"
+      }
+    }
+  }
+}
