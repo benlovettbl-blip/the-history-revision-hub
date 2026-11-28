@@ -169,6 +169,10 @@ const tlState = {
   pupils: [],
   pollTimer: null,
   showSpaghettiCurves: true,
+  selectedPonrIdx: null,
+  selectedPyramidIdx: null,
+  timerRemaining: 0,
+  timerInterval: null,
   // Pupil local working state
   pupilId: '',
   callsign: THINKING_LAB_CALLSIGNS[0],
@@ -200,6 +204,21 @@ function stopTlabPolling() {
     clearInterval(tlState.pollTimer);
     tlState.pollTimer = null;
   }
+}
+
+function stopTlabTimer() {
+  if (tlState.timerInterval) {
+    clearInterval(tlState.timerInterval);
+    tlState.timerInterval = null;
+  }
+  tlState.timerRemaining = 0;
+}
+
+function formatTimerClock(secs) {
+  const s = Math.max(0, Math.floor(Number(secs) || 0));
+  const mm = String(Math.floor(s / 60)).padStart(2, '0');
+  const ss = String(s % 60).padStart(2, '0');
+  return `${mm}:${ss}`;
 }
 
 function getTlabRoot() {
@@ -309,24 +328,34 @@ function renderOverlayVisualsForHost(ctrl, lockedPupils) {
     const xAt = (i) => 95 + i * 170;
     const yAt = (val) => 252 - val * 19.5;
 
+    const selPonr = tlState.selectedPonrIdx;
     const spaghettiPolylines = tlState.showSpaghettiCurves
       ? curves
           .map((c, idx) => {
             const ptsStr = [0, 1, 2, 3, 4].map((i) => `${xAt(i)},${yAt(c.pts[i] ?? 5)}`).join(' ');
             const hue = (idx * 67 + 195) % 360;
-            return `<polyline fill="none" stroke="hsla(${hue}, 85%, 65%, 0.45)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="${ptsStr}" />`;
+            const isHighlighted = selPonr !== null && c.ponr === selPonr;
+            const isDimmed = selPonr !== null && c.ponr !== selPonr;
+            const stroke = isHighlighted
+              ? '#38bdf8'
+              : `hsla(${hue}, 85%, 65%, ${isDimmed ? '0.12' : '0.45'})`;
+            const width = isHighlighted ? '3.4' : '2.5';
+            return `<polyline fill="none" stroke="${stroke}" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round" points="${ptsStr}" />`;
           })
           .join('')
       : '';
 
     const meanPtsStr = [0, 1, 2, 3, 4].map((i) => `${xAt(i)},${yAt(meanPts[i])}`).join(' ');
+    const spotlightCallsigns =
+      selPonr !== null ? curves.filter((c) => c.ponr === selPonr).map((c) => c.callsign) : [];
+    const spotlightEv = selPonr !== null ? events[selPonr] : null;
 
     return `
       <div style="background: rgba(15,23,42,0.92); border: 1.5px solid #334155; border-radius: 16px; padding: 16px 20px;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; flex-wrap: wrap; gap: 10px;">
           <div>
             <span style="font-size: 0.76rem; font-weight: 900; color: #fbbf24; text-transform: uppercase;">
-              📈 28-Laptop Living Tension Overlay (${curves.length} Curves Plotted · Gold = Class Consensus)
+              📈 28-Laptop Living Tension Overlay (${curves.length} Curves Plotted · Gold = Class Consensus · Click any ⭕ Pill to Spotlight)
             </span>
           </div>
           <button type="button" onclick="window.toggleTlabSpaghetti()" style="background: #1e293b; color: #7dd3fc; border: 1px solid #38bdf8; border-radius: 8px; padding: 5px 12px; font-size: 0.76rem; font-weight: 800; cursor: pointer;">
@@ -347,10 +376,13 @@ function renderOverlayVisualsForHost(ctrl, lockedPupils) {
             .slice(0, 5)
             .map((ev, i) => {
               const ponrVotes = curves.filter((c) => c.ponr === i).length;
+              const isSelected = selPonr === i;
               return `
-              <line x1="${xAt(i)}" y1="30" x2="${xAt(i)}" y2="256" stroke="rgba(255,255,255,0.12)" stroke-dasharray="4 4" />
-              <rect x="${xAt(i) - 58}" y="6" width="116" height="20" rx="10" fill="${ponrVotes > 0 ? 'rgba(239,68,68,0.28)' : 'rgba(255,255,255,0.05)'}" stroke="${ponrVotes > 0 ? '#f87171' : '#334155'}" />
-              <text x="${xAt(i)}" y="19.5" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="900" fill="${ponrVotes > 0 ? '#fca5a5' : '#94a3b8'}">⭕ No Return: ${ponrVotes}</text>
+              <line x1="${xAt(i)}" y1="30" x2="${xAt(i)}" y2="256" stroke="${isSelected ? 'rgba(56,189,248,0.55)' : 'rgba(255,255,255,0.12)'}" stroke-dasharray="4 4" />
+              <g onclick="window.tlabSelectPonr(${i})" style="cursor: pointer;">
+                <rect x="${xAt(i) - 58}" y="6" width="116" height="20" rx="10" fill="${isSelected ? '#0284c7' : ponrVotes > 0 ? 'rgba(239,68,68,0.28)' : 'rgba(255,255,255,0.05)'}" stroke="${isSelected ? '#7dd3fc' : ponrVotes > 0 ? '#f87171' : '#334155'}" stroke-width="${isSelected ? '2' : '1'}" />
+                <text x="${xAt(i)}" y="19.5" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="900" fill="${isSelected ? '#ffffff' : ponrVotes > 0 ? '#fca5a5' : '#94a3b8'}">⭕ No Return: ${ponrVotes}</text>
+              </g>
               <text x="${xAt(i)}" y="276" text-anchor="middle" font-family="Inter, sans-serif" font-size="11.5" font-weight="900" fill="#ffffff">${esc(ev.stage)}</text>
               <text x="${xAt(i)}" y="294" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#cbd5e1">${esc(ev.label.slice(0, 32))}</text>
             `;
@@ -374,6 +406,22 @@ function renderOverlayVisualsForHost(ctrl, lockedPupils) {
               : ''
           }
         </svg>
+
+        ${
+          selPonr !== null && spotlightEv
+            ? `<div style="margin-top: 10px; background: rgba(2,132,199,0.18); border: 1.5px solid #38bdf8; border-radius: 10px; padding: 9px 14px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;">
+                 <div style="font-size: 0.84rem; color: #e0f2fe;">
+                   <strong style="color: #7dd3fc;">🎙️ Debate Spotlight — ${esc(spotlightEv.stage)}:</strong>
+                   ${
+                     spotlightCallsigns.length > 0
+                       ? spotlightCallsigns.map((n) => `<span style="display:inline-block;background:#0f172a;border:1px solid #38bdf8;color:#ffffff;border-radius:999px;padding:2px 9px;font-size:0.75rem;font-weight:800;margin:2px 4px 2px 0;">${esc(n)}</span>`).join('')
+                       : '<span style="color:#94a3b8;font-style:italic;">No historians picked this stage as Point of No Return yet.</span>'
+                   }
+                 </div>
+                 <button type="button" onclick="window.tlabSelectPonr(null)" style="background: rgba(255,255,255,0.1); color: #ffffff; border: 1px solid #475569; border-radius: 7px; padding: 4px 10px; font-size: 0.74rem; font-weight: 800; cursor: pointer;">Clear</button>
+               </div>`
+            : ''
+        }
       </div>
     `;
   }
@@ -384,6 +432,7 @@ function renderOverlayVisualsForHost(ctrl, lockedPupils) {
       .map((card, idx) => {
         let peakVotes = 0;
         let weightedPts = 0;
+        const peakChampions = [];
         lockedPupils.forEach((p) => {
           const rk =
             (isRevote && Array.isArray(p.resp?.revRanks) ? p.resp.revRanks : p.resp?.ranks) || [];
@@ -391,25 +440,28 @@ function renderOverlayVisualsForHost(ctrl, lockedPupils) {
           if (pos === 0) {
             peakVotes++;
             weightedPts += 3;
+            peakChampions.push(p.callsign);
           } else if (pos === 1 || pos === 2) {
             weightedPts += 2;
           } else if (pos >= 3) {
             weightedPts += 1;
           }
         });
-        return { card, idx, peakVotes, weightedPts };
+        return { card, idx, peakVotes, weightedPts, peakChampions };
       })
       .sort((a, b) => b.peakVotes - a.peakVotes || b.weightedPts - a.weightedPts);
+
+    const selPyr = tlState.selectedPyramidIdx !== null ? stats.find((s) => s.idx === tlState.selectedPyramidIdx) : null;
 
     return `
       <div style="background: rgba(15,23,42,0.9); border: 1.5px solid #334155; border-radius: 16px; padding: 20px;">
         <div style="font-size: 0.76rem; font-weight: 900; color: #fbbf24; text-transform: uppercase; margin-bottom: 12px; text-align: center;">
-          🔺 Class Consensus Priority Pyramid — Which Driver Won #1 Peak?
+          🔺 Class Consensus Priority Pyramid — Click Any Tier to See Who Ranked It #1 Peak
         </div>
         <div style="display: flex; flex-direction: column; align-items: center; gap: 10px;">
           ${
             stats[0]
-              ? `<div style="width: min(460px, 95%); background: linear-gradient(135deg, rgba(245,158,11,0.3) 0%, rgba(15,23,42,0.95) 100%); border: 2px solid #fbbf24; border-radius: 12px; padding: 12px 16px; text-align: center;">
+              ? `<div onclick="window.tlabSelectPyramid(${stats[0].idx})" style="cursor: pointer; width: min(460px, 95%); background: linear-gradient(135deg, rgba(245,158,11,0.3) 0%, rgba(15,23,42,0.95) 100%); border: 2px solid ${tlState.selectedPyramidIdx === stats[0].idx ? '#38bdf8' : '#fbbf24'}; border-radius: 12px; padding: 12px 16px; text-align: center;">
                    <div style="font-size: 0.7rem; font-weight: 900; color: #fde047;">👑 #1 CONSENSUS PEAK (${stats[0].peakVotes} Peak Votes)</div>
                    <div style="font-size: 1.05rem; font-weight: 900; color: #ffffff; margin-top: 2px;">${esc(stats[0].card)}</div>
                  </div>`
@@ -420,7 +472,7 @@ function renderOverlayVisualsForHost(ctrl, lockedPupils) {
               .slice(1, 3)
               .map(
                 (st) => `
-              <div style="background: rgba(56,189,248,0.14); border: 1.5px solid #38bdf8; border-radius: 10px; padding: 10px 12px; text-align: center;">
+              <div onclick="window.tlabSelectPyramid(${st.idx})" style="cursor: pointer; background: rgba(56,189,248,0.14); border: 1.5px solid ${tlState.selectedPyramidIdx === st.idx ? '#fbbf24' : '#38bdf8'}; border-radius: 10px; padding: 10px 12px; text-align: center;">
                 <div style="font-size: 0.68rem; font-weight: 800; color: #7dd3fc;">MIDDLE TIER · ${st.peakVotes} Peak Votes</div>
                 <div style="font-size: 0.9rem; font-weight: 800; color: #ffffff; margin-top: 2px;">${esc(st.card)}</div>
               </div>
@@ -433,7 +485,7 @@ function renderOverlayVisualsForHost(ctrl, lockedPupils) {
               .slice(3, 6)
               .map(
                 (st) => `
-              <div style="background: rgba(255,255,255,0.05); border: 1px solid #475569; border-radius: 10px; padding: 9px 10px; text-align: center;">
+              <div onclick="window.tlabSelectPyramid(${st.idx})" style="cursor: pointer; background: rgba(255,255,255,0.05); border: 1px solid ${tlState.selectedPyramidIdx === st.idx ? '#fbbf24' : '#475569'}; border-radius: 10px; padding: 9px 10px; text-align: center;">
                 <div style="font-size: 0.66rem; font-weight: 800; color: #94a3b8;">BASE TIER · ${st.peakVotes} Peak Votes</div>
                 <div style="font-size: 0.82rem; font-weight: 700; color: #e2e8f0; margin-top: 2px;">${esc(st.card)}</div>
               </div>
@@ -442,6 +494,21 @@ function renderOverlayVisualsForHost(ctrl, lockedPupils) {
               .join('')}
           </div>
         </div>
+        ${
+          selPyr
+            ? `<div style="margin-top: 12px; background: rgba(2,132,199,0.18); border: 1.5px solid #38bdf8; border-radius: 10px; padding: 9px 14px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;">
+                 <div style="font-size: 0.84rem; color: #e0f2fe;">
+                   <strong style="color: #7dd3fc;">🎙️ #1 Peak Champions for "${esc(selPyr.card)}":</strong>
+                   ${
+                     selPyr.peakChampions.length > 0
+                       ? selPyr.peakChampions.map((n) => `<span style="display:inline-block;background:#0f172a;border:1px solid #38bdf8;color:#ffffff;border-radius:999px;padding:2px 9px;font-size:0.75rem;font-weight:800;margin:2px 4px 2px 0;">${esc(n)}</span>`).join('')
+                       : '<span style="color:#94a3b8;font-style:italic;">Nobody ranked this #1 Peak yet.</span>'
+                   }
+                 </div>
+                 <button type="button" onclick="window.tlabSelectPyramid(null)" style="background: rgba(255,255,255,0.1); color: #ffffff; border: 1px solid #475569; border-radius: 7px; padding: 4px 10px; font-size: 0.74rem; font-weight: 800; cursor: pointer;">Clear</button>
+               </div>`
+            : ''
+        }
       </div>
     `;
   }
@@ -711,8 +778,29 @@ function renderHostLabHtml() {
           `,
             )
             .join('')}
+          ${
+            phase === 'revote' || phase === 'bridge'
+              ? (() => {
+                  const revCount = lockedPupils.filter((p) => p.resp?.revised).length;
+                  return revCount > 0
+                    ? `<span style="background: rgba(16,185,129,0.2); border: 1px solid #34d399; color: #6ee7b7; border-radius: 8px; padding: 5px 10px; font-size: 0.75rem; font-weight: 900;">🔄 ${revCount} Revised</span>`
+                    : '';
+                })()
+              : ''
+          }
+          <span style="display: inline-flex; align-items: center; gap: 4px; background: rgba(15,23,42,0.9); border: 1px solid #334155; border-radius: 8px; padding: 3px 6px;">
+            ${
+              tlState.timerRemaining > 0
+                ? `<span id="tlab-timer-readout" style="font-family: monospace; font-size: 0.84rem; font-weight: 900; color: ${tlState.timerRemaining <= 10 ? '#f87171' : tlState.timerRemaining <= 30 ? '#fbbf24' : '#4ade80'}; padding: 0 5px;">⏱️ ${formatTimerClock(tlState.timerRemaining)}</span>
+                   <button type="button" onclick="window.tlabStopTimer()" style="background: rgba(255,255,255,0.1); color: #e2e8f0; border: none; border-radius: 5px; padding: 2px 6px; font-size: 0.7rem; font-weight: 800; cursor: pointer;">Reset</button>`
+                : `<span style="font-size: 0.7rem; color: #94a3b8; font-weight: 800; padding-left: 3px;">⏱️</span>
+                   <button type="button" onclick="window.tlabStartTimer(120)" style="background: rgba(255,255,255,0.08); color: #e2e8f0; border: none; border-radius: 5px; padding: 3px 6px; font-size: 0.7rem; font-weight: 800; cursor: pointer;">2m</button>
+                   <button type="button" onclick="window.tlabStartTimer(180)" style="background: rgba(255,255,255,0.08); color: #e2e8f0; border: none; border-radius: 5px; padding: 3px 6px; font-size: 0.7rem; font-weight: 800; cursor: pointer;">3m</button>
+                   <button type="button" onclick="window.tlabStartTimer(300)" style="background: rgba(255,255,255,0.08); color: #e2e8f0; border: none; border-radius: 5px; padding: 3px 6px; font-size: 0.7rem; font-weight: 800; cursor: pointer;">5m</button>`
+            }
+          </span>
           <span style="background: #030712; border: 1.5px solid #38bdf8; color: #7dd3fc; font-family: monospace; font-size: 0.85rem; font-weight: 900; padding: 5px 10px; border-radius: 8px;">
-            ${esc(ctrl.roomCode)}
+            🟢 ${pupils.length} · ${esc(ctrl.roomCode)}
           </span>
           <button type="button" onclick="window.closeLiveThinkingLab()" style="background: rgba(255,255,255,0.1); color: #ffffff; border: 1px solid rgba(255,255,255,0.2); border-radius: 8px; padding: 6px 11px; font-size: 0.78rem; font-weight: 800; cursor: pointer;">
             ✕ Exit
@@ -1004,7 +1092,7 @@ function startTlabPolling() {
         }
       }
     } catch {}
-  }, 1500);
+  }, tlState.role === 'host' ? 1200 : 1500);
 }
 
 export function renderWorkbookThinkingLabBannerHTML(unitId, lessonIndex, lesson, wbPageNum, extraClass = '') {
@@ -1094,6 +1182,39 @@ export function registerLiveThinkingLabGlobals() {
 
   window.toggleTlabSpaghetti = function () {
     tlState.showSpaghettiCurves = !tlState.showSpaghettiCurves;
+    renderTlab();
+  };
+
+  window.tlabSelectPonr = function (idx) {
+    tlState.selectedPonrIdx = tlState.selectedPonrIdx === idx ? null : idx;
+    renderTlab();
+  };
+
+  window.tlabSelectPyramid = function (idx) {
+    tlState.selectedPyramidIdx = tlState.selectedPyramidIdx === idx ? null : idx;
+    renderTlab();
+  };
+
+  window.tlabStartTimer = function (secs) {
+    stopTlabTimer();
+    tlState.timerRemaining = Math.max(10, Number(secs) || 120);
+    renderTlab();
+    tlState.timerInterval = setInterval(() => {
+      tlState.timerRemaining = Math.max(0, tlState.timerRemaining - 1);
+      const readout = document.getElementById('tlab-timer-readout');
+      if (readout) {
+        readout.textContent = tlState.timerRemaining > 0 ? `⏱️ ${formatTimerClock(tlState.timerRemaining)}` : '⏰ Time!';
+        readout.style.color = tlState.timerRemaining <= 10 ? '#f87171' : tlState.timerRemaining <= 30 ? '#fbbf24' : '#4ade80';
+      }
+      if (tlState.timerRemaining <= 0) {
+        clearInterval(tlState.timerInterval);
+        tlState.timerInterval = null;
+      }
+    }, 1000);
+  };
+
+  window.tlabStopTimer = function () {
+    stopTlabTimer();
     renderTlab();
   };
 
@@ -1267,10 +1388,13 @@ export function registerLiveThinkingLabGlobals() {
 
   window.closeLiveThinkingLab = function () {
     stopTlabPolling();
+    stopTlabTimer();
     tlState.role = null;
     tlState.roomCode = '';
     tlState.ctrl = null;
     tlState.pupils = [];
+    tlState.selectedPonrIdx = null;
+    tlState.selectedPyramidIdx = null;
     renderTlab();
   };
 }
