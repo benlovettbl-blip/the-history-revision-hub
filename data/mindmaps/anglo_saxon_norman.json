@@ -1,0 +1,2322 @@
+{
+  "unitId": "anglo_saxon_norman",
+  "schemaVersion": "v9-5ring-twigs",
+  "optionCode": "1HI0/B1",
+  "paperType": "Paper 2B",
+  "paperLabel": "Paper 2 · Booklet B (British Depth Study)",
+  "courseTitle": "Anglo-Saxon and Norman England, c1060–88",
+  "examDateBoundary": "c1060–1088",
+  "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0/B1). Independent educational resource — not endorsed by Pearson.",
+  "contextBoundaryNote": "Earlier Viking rule under Cnut (1016–35) and post-1088 events such as Rufus’s death (1100) provide context only; Edexcel Option B1 strictly examines c1060–88.",
+  "root": {
+    "id": "root",
+    "tier": 0,
+    "label": "Anglo-Saxon & Norman, c1060–88",
+    "subLabel": "Edexcel Option B1",
+    "dateChip": "c1060–88",
+    "gloss": "Twenty-eight transformative years from Edward the Confessor’s Anglo-Saxon kingdom and the 1066 triple crisis to castles, the Harrying of the North, feudalism, Lanfranc’s Church, Domesday Book, and the 1088 rebellion.",
+    "children": [
+      {
+        "id": "kt1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#92400e",
+        "label": "KT1: 1060–66 Conquest",
+        "dateChip": "c1060–66",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "Hastings",
+        "gloss": "undefined — 1. Anglo-Saxon government, economy and society: Monarchy & government; power of the English monarchy; Earldoms, local government & the legal system; Economy & social system; Towns & villages; influence of the Church | 2. The last years of Edward the Confessor and the succession crisis: Power & significance of house of Godwin; Harold Godwinson’s succession as Earl of Wessex; Harold Godwinson’s embassy to Normandy; reasons for the rising against Tostig & his exile; death of Edward the Confessor | 3. The rival claimants for the throne: Motives & claims of William of Normandy, Harald Hardrada & Edgar the Aethling; The Witan & the coronation & reign of Harold Godwinson; Causes & significance: outcome of the battles of Gate Fulford & Stamford Bridge | 4. The Norman invasion: The Battle of Hastings; Causes of William’s victory the leadership skills of Harold & William, Norman & English troops & tactics",
+        "children": [
+          {
+            "id": "kt1_1",
+            "code": "1.1",
+            "tier": 2,
+            "label": "1.1 1. Anglo-Saxon government",
+            "dateChip": "c1060",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "searchTerm": "Witan",
+            "q2Chain": "Ranks of Anglo-Saxon → Power of the English → Earldoms & Local Shire",
+            "gloss": "1. Anglo-Saxon government, economy and society: Monarchy & government; power of the English monarchy; Earldoms, local government & the legal system; Economy & social system; Towns & villages; influence of the Church",
+            "children": [
+              {
+                "id": "kt1_1_s1",
+                "tier": 3,
+                "label": "Ranks of Anglo-Saxon Society & Power of",
+                "dateChip": "c1060",
+                "lessonIndex": 0,
+                "stageIndex": 0,
+                "searchTerm": "Witan",
+                "gloss": "Around 1060, Anglo-Saxon society had clear ranks: powerful earls at the top, warrior thegns holding five hides of land, free ceorls and tied peasant farmers working the soil, and enslaved thralls at the bottom. Edward the Confessor held strong central powers over law-making, silver coins, geld land taxes, and the fyrd army, advised by leading nobles and bishops in the Witan.",
+                "children": [
+                  {
+                    "id": "kt1_1_s1_c1",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "earls → thegns",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "Anglo-Saxon society",
+                    "gloss": "Five-Hide Land Threshold, allowing rich ceorls to rise into thegns. Bound two million people through lordship oaths while fixing every social rank with a legal blood-price.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "earls: Five-Hide Land Threshold",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "Anglo-Saxon society",
+                        "gloss": "earls: Five-Hide Land Threshold"
+                      },
+                      {
+                        "id": "kt1_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "thegns: Bound two million people through",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "social system",
+                        "gloss": "thegns: Bound two million people through"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "Power of the English Monarchy",
+                    "lessonIndex": 0,
+                    "stageIndex": 1,
+                    "searchTerm": "monarchy and government",
+                    "gloss": "Sealed Royal Writs & Silver Mints, projecting central royal commands. Combined sacred kingship with nationwide silver coinage and land taxes, yet relied on great nobles to enforce royal will.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Edward the Confessor: Sealed Royal Writs &",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "searchTerm": "monarchy and government",
+                        "gloss": "Edward the Confessor: Sealed Royal Writs &"
+                      },
+                      {
+                        "id": "kt1_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Witan: Combined sacred kingship with",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "searchTerm": "Edward the Confessor",
+                        "gloss": "Witan: Combined sacred kingship with"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_1_s2",
+                "tier": 3,
+                "label": "Earldoms & Local Shire Government to",
+                "dateChip": "c1060",
+                "lessonIndex": 0,
+                "stageIndex": 2,
+                "searchTerm": "Witan",
+                "gloss": "Great earls ruled huge earldoms like Wessex, Mercia, and Northumbria, while the king’s shire reeves ran local government across shires and hundreds to collect taxes and muster troops. With no police force, the legal system used ten-man tithings and the hue and cry to catch suspects, wergild compensation to prevent blood feuds, and church trials by ordeal when juries could not decide. Farming villages and fortified burh towns made England’s economy rich through wool, grain, silver coins, and overseas trade, while bishops, monasteries, and local priests shaped daily beliefs.",
+                "children": [
+                  {
+                    "id": "kt1_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "earldoms → shire reeve",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "searchTerm": "earldoms",
+                    "gloss": "Third-Penny Court Share, rewarding earls alongside royal shire reeves. Divided England into shires and hundreds where royal sheriffs balanced the vast regional wealth of the earls.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "earldoms: Third-Penny Court Share",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "earldoms",
+                        "gloss": "earldoms: Third-Penny Court Share"
+                      },
+                      {
+                        "id": "kt1_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "shire reeve: Divided England into shires",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "local government",
+                        "gloss": "shire reeve: Divided England into shires"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Blood Feud, Wergild & Ordeals",
+                    "lessonIndex": 0,
+                    "stageIndex": 3,
+                    "searchTerm": "legal system",
+                    "gloss": "Fixed Wergild Tariffs, curbing destructive family blood feuds. Replaced endless kin vengeance with cash compensation and communal policing across fortified burhs.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "tithings: Fixed Wergild Tariffs",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "searchTerm": "legal system",
+                        "gloss": "tithings: Fixed Wergild Tariffs"
+                      },
+                      {
+                        "id": "kt1_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "hue and cry: Replaced endless kin vengeance",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "searchTerm": "tithing",
+                        "gloss": "hue and cry: Replaced endless kin vengeance"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s2_c3",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Economy, Burhs & Church Influence",
+                    "lessonIndex": 0,
+                    "stageIndex": 4,
+                    "searchTerm": "economy",
+                    "gloss": "Wool, Grain & Silver Trade, enriching England into a coveted prize. Made late Anglo-Saxon England one of Europe’s richest kingdoms—and a tempting target for foreign conquerors.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_c3_t1",
+                        "tier": 5,
+                        "label": "economy: Wool",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "economy",
+                        "gloss": "economy: Wool"
+                      },
+                      {
+                        "id": "kt1_1_s2_c3_t2",
+                        "tier": 5,
+                        "label": "towns and villages: Made late Anglo-Saxon",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "burhs",
+                        "gloss": "towns and villages: Made late Anglo-Saxon"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_2",
+            "code": "1.2",
+            "tier": 2,
+            "label": "1.2 2. The last years of Edward the",
+            "dateChip": "1053–5 Jan 1066",
+            "lessonIndex": 1,
+            "stageIndex": 0,
+            "searchTerm": "House of Godwin",
+            "q2Chain": "Power of the House of → Harold’s Embassy to → Breton Campaign & Sacred",
+            "gloss": "2. The last years of Edward the Confessor and the succession crisis: Power & significance of house of Godwin; Harold Godwinson’s succession as Earl of Wessex; Harold Godwinson’s embassy to Normandy; reasons for the rising against Tostig & his exile; death of Edward the Confessor",
+            "children": [
+              {
+                "id": "kt1_2_s1",
+                "tier": 3,
+                "label": "Power of the House of Godwin & Harold’s",
+                "dateChip": "1053–1063",
+                "lessonIndex": 1,
+                "stageIndex": 0,
+                "searchTerm": "House of Godwin",
+                "gloss": "After succeeding his father as Earl of Wessex in 1053, Harold Godwinson and his brothers Tostig, Gyrth, and Leofwine controlled lands worth more than King Edward’s own estates and defeated Welsh ruler Gruffudd ap Llywelyn. During his 1064 embassy to Normandy, storms blew Harold ashore in Ponthieu where Count Guy imprisoned him until Duke William of Normandy intervened and brought Harold to his court.",
+                "children": [
+                  {
+                    "id": "kt1_2_s1_c1",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "House of Godwin → Earl of Wessex",
+                    "lessonIndex": 1,
+                    "stageIndex": 0,
+                    "searchTerm": "House of Godwin",
+                    "gloss": "£7,500 Godwin Estates, outstripping the King’s own £6,000 land income. Gave one noble family control of nearly every English earldom except Mercia, turning Harold into sub-regulus.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "House of Godwin: £7",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "House of Godwin",
+                        "gloss": "House of Godwin: £7"
+                      },
+                      {
+                        "id": "kt1_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Earl of Wessex: Gave one noble family",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "Harold Godwinson",
+                        "gloss": "Earl of Wessex: Gave one noble family"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "Harold’s Embassy to Normandy",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "Harold Godwinson",
+                    "gloss": "Channel Storm Landing, delivering England’s premier earl into William’s hands. Placed Harold under personal obligation to Duke William after William rescued him from Count Guy’s prison.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "embassy to Normandy: Channel Storm Landing",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "Harold Godwinson",
+                        "gloss": "embassy to Normandy: Channel Storm Landing"
+                      },
+                      {
+                        "id": "kt1_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Ponthieu: Placed Harold under personal",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "embassy to Normandy",
+                        "gloss": "Ponthieu: Placed Harold under personal"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_2_s2",
+                "tier": 3,
+                "label": "Breton Campaign & Sacred Oath to Death",
+                "dateChip": "1064",
+                "lessonIndex": 1,
+                "stageIndex": 2,
+                "searchTerm": "House of Godwin",
+                "gloss": "After campaigning beside William in Brittany and receiving Norman arms, Harold swore a solemn oath on holy relics at Bayeux to support William’s claim to England, which Normans later used to call Harold a perjurer. Northumbrians rebelled against Tostig in October 1065 over heavy taxes, southern laws, Scottish raids, and murdered northern nobles; Harold refused to fight a civil war for him, forcing Tostig into angry exile. When childless Edward the Confessor died on 5 January 1066, Anglo-Saxon succession rules had no automatic first-born rule, pitting Edward’s deathbed bequest to Harold against Edgar Aethling, William, and Hardrada.",
+                "children": [
+                  {
+                    "id": "kt1_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Dinan → Bayeux relics",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "searchTerm": "Dinan",
+                    "gloss": "Oath on Two Reliquaries, handing William a papal weapon of perjury. Allowed William to brand Harold an oath-breaker before the Pope whenever Edward the Confessor died.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Dinan: Oath on Two Reliquaries",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "Dinan",
+                        "gloss": "Dinan: Oath on Two Reliquaries"
+                      },
+                      {
+                        "id": "kt1_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Bayeux relics: Allowed William to brand",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "Bayeux",
+                        "gloss": "Bayeux relics: Allowed William to brand"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Rising Against Tostig & Exile",
+                    "lessonIndex": 1,
+                    "stageIndex": 3,
+                    "searchTerm": "rising against Tostig",
+                    "gloss": "Heavy Geld & Noble Murders, uniting Northumbria against Tostig. Turned Harold’s own brother into a bitter enemy seeking foreign invasion fleets in Flanders and Norway.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "rising against Tostig: Heavy Geld & Noble",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "searchTerm": "rising against Tostig",
+                        "gloss": "rising against Tostig: Heavy Geld & Noble"
+                      },
+                      {
+                        "id": "kt1_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Morcar: Turned Harold’s own brother into a",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "searchTerm": "Morcar",
+                        "gloss": "Morcar: Turned Harold’s own brother into a"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s2_c3",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "Death of Edward & Succession Crisis",
+                    "lessonIndex": 1,
+                    "stageIndex": 4,
+                    "searchTerm": "death of Edward the Confessor",
+                    "gloss": "Childless Deathbed Bequest, colliding with rival oaths and bloodlines. Following the death of Edward the Confessor without children, teenage Edgar Aethling was passed over as dying Edward commended Queen Edith and the kingdom to Harold.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_c3_t1",
+                        "tier": 5,
+                        "label": "5 January 1066: Childless Deathbed Bequest",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "death of Edward the Confessor",
+                        "gloss": "5 January 1066: Childless Deathbed Bequest"
+                      },
+                      {
+                        "id": "kt1_2_s2_c3_t2",
+                        "tier": 5,
+                        "label": "death of Edward the Confessor: Following",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "5 January 1066",
+                        "gloss": "death of Edward the Confessor: Following"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_3",
+            "code": "1.3",
+            "tier": 2,
+            "label": "1.3 3. The rival claimants for the",
+            "dateChip": "Jan–25 Sept 1066",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "searchTerm": "Rival claimants",
+            "q2Chain": "Four Rival Claimants in → Coronation & Southern → Battle of Gate Fulford",
+            "gloss": "3. The rival claimants for the throne: Motives & claims of William of Normandy, Harald Hardrada & Edgar the Aethling; The Witan & the coronation & reign of Harold Godwinson; Causes & significance: outcome of the battles of Gate Fulford & Stamford Bridge",
+            "children": [
+              {
+                "id": "kt1_3_s1",
+                "tier": 3,
+                "label": "Four Rival Claimants in 1066 &",
+                "dateChip": "JAN 1066",
+                "lessonIndex": 2,
+                "stageIndex": 0,
+                "searchTerm": "Rival claimants",
+                "gloss": "Four rival claimants competed in 1066: Harold Godwinson had Edward’s deathbed bequest and Witan backing, teenaged Edgar Aethling had royal blood, William of Normandy had 1051/1064 promises, and Harald Hardrada cited an old Viking pact. Crowned on 6 January 1066, Harold won northern loyalty at York, married Ealdgyth, and stationed a huge fleet and fyrd along the south coast until supplies ran out on 8 September.",
+                "children": [
+                  {
+                    "id": "kt1_3_s1_c1",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "rival claimants → Edgar Aethling",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "motives",
+                    "gloss": "Four Competing Claims, pitting Witan election against blood, oaths, and Viking pacts. Ensured that whoever took the crown in Westminster would face immediate twin invasions across the North Sea and Channel.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "rival claimants: Four Competing Claims",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "motives",
+                        "gloss": "rival claimants: Four Competing Claims"
+                      },
+                      {
+                        "id": "kt1_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Edgar Aethling: Ensured that whoever took",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "rival claimants",
+                        "gloss": "Edgar Aethling: Ensured that whoever took"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Coronation & Southern Watch",
+                    "lessonIndex": 2,
+                    "stageIndex": 1,
+                    "searchTerm": "Harold Godwinson",
+                    "gloss": "8 September Supply Exhaustion, forcing Harold to send home the southern fyrd. Left the Sussex coast unguarded at the exact moment Hardrada sailed into Yorkshire and Channel winds shifted.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "coronation: 8 September Supply Exhaustion",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "searchTerm": "Harold Godwinson",
+                        "gloss": "coronation: 8 September Supply Exhaustion"
+                      },
+                      {
+                        "id": "kt1_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "reign as king: Left the Sussex coast",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "searchTerm": "coronation",
+                        "gloss": "reign as king: Left the Sussex coast"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_3_s2",
+                "tier": 3,
+                "label": "Battle of Gate Fulford to Significance",
+                "dateChip": "20 SEPT 1066",
+                "lessonIndex": 2,
+                "stageIndex": 2,
+                "searchTerm": "Rival claimants",
+                "gloss": "At Gate Fulford on 20 September 1066, young Earls Edwin and Morcar fought outside York’s walls with marshland and the River Ouse trapping their flanks, allowing Hardrada’s veteran Vikings to crush their army. Marching 185 miles north in five days, Harold surprised Hardrada and Tostig at Stamford Bridge on 25 September 1066 while their mail shirts lay back on their ships, killing both leaders in a crushing victory. Although Stamford Bridge destroyed the Viking threat, the northern battles weakened Edwin and Morcar’s levies, killed elite housecarls, left the south coast unguarded when William landed on 28 September, and bred fatal haste.",
+                "children": [
+                  {
+                    "id": "kt1_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Gate Fulford → 20 September 1066",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "searchTerm": "Edwin and Morcar",
+                    "gloss": "Open-Field Marsh Trap, routing Edwin and Morcar’s outnumbered northern levies. Forced York to surrender hostages and compelled King Harold to march 185 miles north at breakneck speed.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Gate Fulford: Open-Field Marsh Trap",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "Edwin and Morcar",
+                        "gloss": "Gate Fulford: Open-Field Marsh Trap"
+                      },
+                      {
+                        "id": "kt1_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "20 September 1066: Forced York to surrender",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "Gate Fulford",
+                        "gloss": "20 September 1066: Forced York to surrender"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "Battle of Stamford Bridge",
+                    "lessonIndex": 2,
+                    "stageIndex": 3,
+                    "searchTerm": "Stamford Bridge",
+                    "gloss": "185-Mile Five-Day March, catching Hardrada’s Vikings without their mail shirts. Ended the Scandinavian threat permanently, yet battered Harold’s finest housecarls 190 miles north of London.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Stamford Bridge: 185-Mile Five-Day March",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "searchTerm": "Stamford Bridge",
+                        "gloss": "Stamford Bridge: 185-Mile Five-Day March"
+                      },
+                      {
+                        "id": "kt1_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "25 September 1066: Ended the Scandinavian",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "searchTerm": "25 September 1066",
+                        "gloss": "25 September 1066: Ended the Scandinavian"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s2_c3",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "Significance of the Northern Battles",
+                    "lessonIndex": 2,
+                    "stageIndex": 4,
+                    "searchTerm": "significance",
+                    "gloss": "27 September Channel Wind Shift, landing William unopposed while Harold lay in York. Turned Harold’s greatest northern triumph into a fatal strategic handicap before he ever reached Sussex.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_c3_t1",
+                        "tier": 5,
+                        "label": "significance: 27 September Channel Wind",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "searchTerm": "significance",
+                        "gloss": "significance: 27 September Channel Wind"
+                      },
+                      {
+                        "id": "kt1_3_s2_c3_t2",
+                        "tier": 5,
+                        "label": "housecarls: Turned Harold’s greatest",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "searchTerm": "Pevensey Bay",
+                        "gloss": "housecarls: Turned Harold’s greatest"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_4",
+            "code": "1.4",
+            "tier": 2,
+            "label": "1.4 4. The Norman invasion",
+            "dateChip": "28 Sept–Dec 1066",
+            "lessonIndex": 3,
+            "stageIndex": 0,
+            "searchTerm": "Senlac Hill",
+            "q2Chain": "Pevensey Raids & Harold’ → Norman and English Troop → Breton Panic & William",
+            "gloss": "4. The Norman invasion: The Battle of Hastings; Causes of William’s victory the leadership skills of Harold & William, Norman & English troops & tactics",
+            "children": [
+              {
+                "id": "kt1_4_s1",
+                "tier": 3,
+                "label": "Pevensey Raids & Harold’s Rush & Norman",
+                "dateChip": "28 SEPT–13 OCT 1066",
+                "lessonIndex": 3,
+                "stageIndex": 0,
+                "searchTerm": "Senlac Hill",
+                "gloss": "After building castles at Pevensey and Hastings, William burned Harold’s own Wessex lands to lure him into battle; ignoring Gyrth’s advice to wait in London, Harold rushed south and lost the element of surprise. Around 7,000 English foot soldiers—elite axe-wielding housecarls and fyrd levies—locked a dense shield wall atop Senlac Hill, facing 7,000 Norman, Breton, and Flemish archers, foot soldiers, and heavy cavalry knights.",
+                "children": [
+                  {
+                    "id": "kt1_4_s1_c1",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Pevensey → Hastings castle",
+                    "lessonIndex": 3,
+                    "stageIndex": 0,
+                    "searchTerm": "Pevensey",
+                    "gloss": "Burning Wessex Villages, provoking Harold out of London before full levies arrived. Brought an under-strength, archer-light English army face-to-face with alert Norman scouts before Harold was ready.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Pevensey: Burning Wessex Villages",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "searchTerm": "Pevensey",
+                        "gloss": "Pevensey: Burning Wessex Villages"
+                      },
+                      {
+                        "id": "kt1_4_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Hastings castle: Brought an under-strength",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "searchTerm": "Gyrth",
+                        "gloss": "Hastings castle: Brought an under-strength"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_4_s1_c2",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Norman and English Troops on Senlac",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "searchTerm": "14 October 1066",
+                    "gloss": "Uphill Senlac Ridge, neutralising William’s early cavalry and archer volleys. Created a gruelling morning stalemate because English axes held the crest while Norman cavalry could not charge uphill cleanly.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Norman and English troops: Uphill Senlac",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "14 October 1066",
+                        "gloss": "Norman and English troops: Uphill Senlac"
+                      },
+                      {
+                        "id": "kt1_4_s1_c2_t2",
+                        "tier": 5,
+                        "label": "shield wall: Created a gruelling morning",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "Battle of Hastings",
+                        "gloss": "shield wall: Created a gruelling morning"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_4_s2",
+                "tier": 3,
+                "label": "Breton Panic & William Unmasked to The",
+                "dateChip": "14 OCT 1066 • NOON",
+                "lessonIndex": 3,
+                "stageIndex": 2,
+                "searchTerm": "Senlac Hill",
+                "gloss": "When Breton troops fled downhill and rumours spread that William was dead, William galloped out lifting his helmet to rally his men and surrounded the English fyrd soldiers who had chased them off the hill. William adapted with two deliberate feigned retreats that lured defenders off the ridge, combined high-arching arrow volleys with cavalry strikes, and broke the thinned shield wall at dusk when Harold, Gyrth, and Leofwine were all killed. When the Witan chose Edgar Aethling instead of surrendering immediately after Hastings, William conducted a destructive March on London via Dover, Canterbury, Winchester, and Wallingford until English leaders submitted at Berkhamsted.",
+                "children": [
+                  {
+                    "id": "kt1_4_s2_c1",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "Breton rout → helmet lifted",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "searchTerm": "Senlac Hill",
+                    "gloss": "Rumour of William’s Death, threatening total rout until William lifted his helmet. Revealed the fatal weakness of the English shield wall whenever ill-disciplined men chased retreating foes downhill.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Breton rout: Rumour of William’s Death",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "searchTerm": "Senlac Hill",
+                        "gloss": "Breton rout: Rumour of William’s Death"
+                      },
+                      {
+                        "id": "kt1_4_s2_c1_t2",
+                        "tier": 5,
+                        "label": "helmet lifted: Revealed the fatal weakness",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "searchTerm": "Breton",
+                        "gloss": "helmet lifted: Revealed the fatal weakness"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_4_s2_c2",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "Feigned Retreats & Harold’s Death",
+                    "lessonIndex": 3,
+                    "stageIndex": 3,
+                    "searchTerm": "leadership skills",
+                    "gloss": "Deliberate Feigned Retreats & High Arrows, thinning and shattering the shield wall. Combined cavalry mobility, archer volleys, and flexible command to break England’s leaderless army by nightfall.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s2_c2_t1",
+                        "tier": 5,
+                        "label": "leadership skills: Deliberate Feigned",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "searchTerm": "leadership skills",
+                        "gloss": "leadership skills: Deliberate Feigned"
+                      },
+                      {
+                        "id": "kt1_4_s2_c2_t2",
+                        "tier": 5,
+                        "label": "tactics: Combined cavalry mobility",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "searchTerm": "tactics",
+                        "gloss": "tactics: Combined cavalry mobility"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_4_s2_c3",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "The March on London",
+                    "lessonIndex": 3,
+                    "stageIndex": 4,
+                    "searchTerm": "Witan",
+                    "gloss": "Scorched-Earth Encirclement, starving London’s political will without a costly siege. Through the March on London via Dover, Winchester, and Wallingford, William isolated Edgar Aethling until the Witan submitted at Berkhamsted.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s2_c3_t1",
+                        "tier": 5,
+                        "label": "March on London: Scorched-Earth Encirclement",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "Witan",
+                        "gloss": "March on London: Scorched-Earth Encirclement"
+                      },
+                      {
+                        "id": "kt1_4_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Dover: Through the March on London via Dover",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "Edgar Aethling",
+                        "gloss": "Dover: Through the March on London via Dover"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "right",
+        "color": "#991b1b",
+        "label": "KT2: Securing Power",
+        "dateChip": "1066–87",
+        "lessonIndex": 4,
+        "stageIndex": 0,
+        "searchTerm": "Castles",
+        "gloss": "undefined — 1. Establishing control: Submission of the earls, 1066; Rewarding followers & establishing control on the borderlands through the use of earls; The Marcher earldoms; Causes of building of castles; their key features & importance | 2. Anglo-Saxon resistance, 1068–71: Causes & outcomes of Anglo-Saxon resistance: the revolt of Earls Edwin & Morcar 1068; Edgar the Aethling & the rebellions in the North 1069; Hereward the Wake & rebellion at Ely 1070–71  | 3. The legacy of resistance to 1087: Reasons for & features of Harrying of the North 1069–70; Its immediate & long-term impact, 1069–87; Changes in landownership from Anglo-Saxon to Norman, 1066–87 | 4. Revolt of the Earls, 1075: Causes of & features of the revolt; Defeat of the revolt & its effects",
+        "children": [
+          {
+            "id": "kt2_1",
+            "code": "2.1",
+            "tier": 2,
+            "label": "2.1 1. Establishing control",
+            "dateChip": "Dec 1066–1068",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "searchTerm": "Berkhamsted",
+            "q2Chain": "Submission of the Earls → Rewarding Followers & → Marcher Earldoms on the",
+            "gloss": "1. Establishing control: Submission of the earls, 1066; Rewarding followers & establishing control on the borderlands through the use of earls; The Marcher earldoms; Causes of building of castles; their key features & importance",
+            "children": [
+              {
+                "id": "kt2_1_s1",
+                "tier": 3,
+                "label": "Submission of the Earls & Coronation &",
+                "dateChip": "DEC 1066",
+                "lessonIndex": 4,
+                "stageIndex": 0,
+                "searchTerm": "Berkhamsted",
+                "gloss": "Isolated by William’s scorched-earth loop and lacking a mature leader or royal treasury, Edgar Aethling, Edwin, Morcar, and Archbishop Ealdred submitted at Berkhamsted before William’s turbulent Christmas Day coronation. William claimed only estates of Harold and rebels killed at Hastings to reward followers and levied heavy geld tax to pay mercenaries, while letting Edwin, Morcar, and Waltheof keep titles as gilded hostages in Normandy.",
+                "children": [
+                  {
+                    "id": "kt2_1_s1_c1",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "submission of the earls → Berkhamsted",
+                    "lessonIndex": 4,
+                    "stageIndex": 0,
+                    "searchTerm": "submission of the earls",
+                    "gloss": "Royal Treasury Loss & Scorched Ring, splitting London’s defenders. Gave William sacred royal legitimacy at Westminster while binding surviving English earls to him as sworn subjects.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "submission of the earls: Royal Treasury",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "submission of the earls",
+                        "gloss": "submission of the earls: Royal Treasury"
+                      },
+                      {
+                        "id": "kt2_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Berkhamsted: Gave William sacred royal",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "Berkhamsted",
+                        "gloss": "Berkhamsted: Gave William sacred royal"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "Rewarding Followers & Normandy Tour",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "rewarding followers",
+                    "gloss": "Confiscated Godwin Lands & Heavy Geld, paying troops while conciliating loyal earls. Paid off foreign mercenaries and paraded key English leaders in Normandy so no figurehead remained free to rebel.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "rewarding followers: Confiscated Godwin",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "rewarding followers",
+                        "gloss": "rewarding followers: Confiscated Godwin"
+                      },
+                      {
+                        "id": "kt2_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "geld tax: Paid off foreign mercenaries and",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "geld tax",
+                        "gloss": "geld tax: Paid off foreign mercenaries and"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_1_s2",
+                "tier": 3,
+                "label": "Marcher Earldoms on the Borderlands to",
+                "dateChip": "1067–1071",
+                "lessonIndex": 4,
+                "stageIndex": 2,
+                "searchTerm": "Berkhamsted",
+                "gloss": "To stop Welsh princes allying with English rebels like Eadric the Wild, William created three compact Marcher earldoms—Chester, Shrewsbury, and Hereford—giving trusted Norman friends sweeping powers to build castles and levy troops. Built in just weeks using forced local labour, motte-and-bailey castles featured a steep earth mound (motte) topped by a wooden watchtower keep, an enclosed courtyard (bailey) for horses and barracks, timber palisades, and deep ditches. Unlike public Anglo-Saxon burhs that sheltered whole towns, Norman castles were private fortresses that demolished English homes, sheltered mobile cavalry garrisons to strike rebels fast, and projected psychological dominance.",
+                "children": [
+                  {
+                    "id": "kt2_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "establishing control → borderlands",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "searchTerm": "establishing control",
+                    "gloss": "Welsh Border Raids & Eadric the Wild, demanding autonomous frontier earls. Turned the turbulent Welsh frontier into an armed Norman buffer zone manned by William’s three most trusted companions.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "establishing control: Welsh Border Raids &",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "searchTerm": "establishing control",
+                        "gloss": "establishing control: Welsh Border Raids &"
+                      },
+                      {
+                        "id": "kt2_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "borderlands: Turned the turbulent Welsh",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "searchTerm": "borderlands",
+                        "gloss": "borderlands: Turned the turbulent Welsh"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Key Features of Motte-and-Bailey Castles",
+                    "lessonIndex": 4,
+                    "stageIndex": 3,
+                    "searchTerm": "building of castles",
+                    "gloss": "Earth Mound & Timber Tower Design, allowing castles to rise in weeks. Enabled a tiny minority of fewer than 10,000 Normans to dominate two million hostile English subjects.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "building of castles: Earth Mound & Timber",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "searchTerm": "building of castles",
+                        "gloss": "building of castles: Earth Mound & Timber"
+                      },
+                      {
+                        "id": "kt2_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "key features: Enabled a tiny minority of",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "searchTerm": "motte-and-bailey",
+                        "gloss": "key features: Enabled a tiny minority of"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s2_c3",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Military & Psychological Importance",
+                    "lessonIndex": 4,
+                    "stageIndex": 4,
+                    "searchTerm": "importance",
+                    "gloss": "Demolished Town Houses & Mounted Sorties, turning castles into bases of control. Replaced communal Anglo-Saxon defences with towering symbols of permanent Norman lordship—provoking fury yet crushing revolts.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s2_c3_t1",
+                        "tier": 5,
+                        "label": "importance: Demolished Town Houses &",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "importance",
+                        "gloss": "importance: Demolished Town Houses &"
+                      },
+                      {
+                        "id": "kt2_1_s2_c3_t2",
+                        "tier": 5,
+                        "label": "burhs: Replaced communal Anglo-Saxon",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "burhs",
+                        "gloss": "burhs: Replaced communal Anglo-Saxon"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_2",
+            "code": "2.2",
+            "tier": 2,
+            "label": "2.2 2. Anglo-Saxon resistance, 1068–71",
+            "dateChip": "1068–1071",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "searchTerm": "Rougemont Castle",
+            "q2Chain": "Gytha & the Siege of → Revolt of Earls Edwin → Edgar Aethling & Norther",
+            "gloss": "2. Anglo-Saxon resistance, 1068–71: Causes & outcomes of Anglo-Saxon resistance: the revolt of Earls Edwin & Morcar 1068; Edgar the Aethling & the rebellions in the North 1069; Hereward the Wake & rebellion at Ely 1070–71 ",
+            "children": [
+              {
+                "id": "kt2_2_s1",
+                "tier": 3,
+                "label": "Gytha & the Siege of Exeter & Revolt of",
+                "dateChip": "EARLY 1068",
+                "lessonIndex": 5,
+                "stageIndex": 0,
+                "searchTerm": "Rougemont Castle",
+                "gloss": "When Harold’s mother Gytha rallied walled Exeter against heavy taxes and fealty in early 1068, William besieged the city for eighteen days using English fyrd troops, pardoned the citizens once Gytha escaped, and built Rougemont Castle. Angry over lost lands, harsh taxes, and William breaking a promise to let Edwin marry his daughter, Edwin and Morcar rebelled in 1068, yet surrendered immediately when William built Warwick Castle and marched rapidly toward York.",
+                "children": [
+                  {
+                    "id": "kt2_2_s1_c1",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "Anglo-Saxon resistance → Gytha",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "Anglo-Saxon resistance",
+                    "gloss": "Heavy Geld Demand & Godwin Grief, uniting Exeter behind Harold’s mother. Showed William combined terrifying intimidation with pragmatic mercy—and planted a royal castle before trouble spread.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Anglo-Saxon resistance: Heavy Geld Demand &",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "Anglo-Saxon resistance",
+                        "gloss": "Anglo-Saxon resistance: Heavy Geld Demand &"
+                      },
+                      {
+                        "id": "kt2_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Gytha: Showed William combined terrifying",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "1068",
+                        "gloss": "Gytha: Showed William combined terrifying"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "Revolt of Earls Edwin and Morcar",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "searchTerm": "Edwin and Morcar",
+                    "gloss": "Shrinking Earldoms & Broken Marriage Promise, driving Edwin and Morcar from court. Proved rapid royal castle-building along the march north could collapse half-hearted noble revolts without a single pitched battle.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "revolt of Earls Edwin and Morcar: Shrinking",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "Edwin and Morcar",
+                        "gloss": "revolt of Earls Edwin and Morcar: Shrinking"
+                      },
+                      {
+                        "id": "kt2_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Warwick: Proved rapid royal castle-building",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "1068",
+                        "gloss": "Warwick: Proved rapid royal castle-building"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_2_s2",
+                "tier": 3,
+                "label": "Edgar Aethling & Northern Rebellions to",
+                "dateChip": "JAN–SEPT 1069",
+                "lessonIndex": 5,
+                "stageIndex": 2,
+                "searchTerm": "Rougemont Castle",
+                "gloss": "After rebels slaughtered brutal Norman Earl Robert Cumin in Durham in January 1069, Edgar Aethling joined 240 Danish ships sent by King Sweyn in September to storm York’s castles alongside risings in Devon, Dorset, and Shropshire. Returning from exile to find his Lincolnshire lands seized and Norman Abbot Turold appointed over Peterborough, Hereward the Wake held the marshy Isle of Ely (1070–71) with Morcar until Danes sailed away with loot and monks showed William a secret path. Anglo-Saxon resistance failed because risings in Exeter, Mercia, York, and Ely never struck under one united leader, Danish fleets preferred silver bribes to conquest, and William combined rapid marches, castles, diplomacy, and terror.",
+                "children": [
+                  {
+                    "id": "kt2_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Edgar Aethling → rebellions in the North",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "searchTerm": "rebellions in the North",
+                    "gloss": "Robert Cumin’s Plunder at Durham & Danish Fleet Arrival, igniting the entire North. United legitimate Wessex royal blood with 240 Danish warships—creating the deadliest military crisis of William’s reign.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Edgar Aethling: Robert Cumin’s Plunder at",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "rebellions in the North",
+                        "gloss": "Edgar Aethling: Robert Cumin’s Plunder at"
+                      },
+                      {
+                        "id": "kt2_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "rebellions in the North: United legitimate",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "1069",
+                        "gloss": "rebellions in the North: United legitimate"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Hereward the Wake & Rebellion at Ely",
+                    "lessonIndex": 5,
+                    "stageIndex": 3,
+                    "searchTerm": "Hereward the Wake",
+                    "gloss": "Expropriated Lincolnshire Lands & Turold’s Appointment, sparking Fenland guerrilla resistance. Marked the final armed Anglo-Saxon stand after Danish allies took Peterborough’s silver and sailed home.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Hereward the Wake: Expropriated",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "searchTerm": "Hereward the Wake",
+                        "gloss": "Hereward the Wake: Expropriated"
+                      },
+                      {
+                        "id": "kt2_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "rebellion at Ely: Marked the final armed",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "searchTerm": "rebellion at Ely",
+                        "gloss": "rebellion at Ely: Marked the final armed"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s2_c3",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "Why Anglo-Saxon Resistance Failed",
+                    "lessonIndex": 5,
+                    "stageIndex": 4,
+                    "searchTerm": "Edgar Aethling",
+                    "gloss": "Uncoordinated Uprisings & Danish Opportunism, letting William defeat rebels piecemeal. Ended large-scale Anglo-Saxon noble rebellion by 1071 and convinced William to replace English lords wholesale.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s2_c3_t1",
+                        "tier": 5,
+                        "label": "fragmented leadership: Uncoordinated",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "Edgar Aethling",
+                        "gloss": "fragmented leadership: Uncoordinated"
+                      },
+                      {
+                        "id": "kt2_2_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Danish bribes: Ended large-scale",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "Edgar Aethling",
+                        "gloss": "Danish bribes: Ended large-scale"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_3",
+            "code": "2.3",
+            "tier": 2,
+            "label": "2.3 3. The legacy of resistance to",
+            "dateChip": "1069–1087",
+            "lessonIndex": 6,
+            "stageIndex": 0,
+            "searchTerm": "Harrying of the North",
+            "q2Chain": "Reasons & Features of → Immediate & Long-Term → Changes in Landownership",
+            "gloss": "3. The legacy of resistance to 1087: Reasons for & features of Harrying of the North 1069–70; Its immediate & long-term impact, 1069–87; Changes in landownership from Anglo-Saxon to Norman, 1066–87",
+            "children": [
+              {
+                "id": "kt2_3_s1",
+                "tier": 3,
+                "label": "Reasons & Features of the Harrying &",
+                "dateChip": "WINTER 1069–70",
+                "lessonIndex": 6,
+                "stageIndex": 0,
+                "searchTerm": "Harrying of the North",
+                "gloss": "Outraged by the York massacre and determined to deny Danish fleets or Edgar Aethling any northern supply base, William sent mobile troops from Humber to Tees in winter 1069–70 to burn crops, seed, tools, and livestock. Immediately, freezing famine killed tens of thousands—Orderic Vitalis estimated 100,000—and drove desperate survivors into slavery or refugee flight; sixteen years later in 1086, roughly 60% of Yorkshire manors remained uncultivated waste (wasta).",
+                "children": [
+                  {
+                    "id": "kt2_3_s1_c1",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "Harrying of the North → 1069–70",
+                    "lessonIndex": 6,
+                    "stageIndex": 0,
+                    "searchTerm": "Harrying of the North",
+                    "gloss": "3,000 Normans Slain at York & Danish Base Threat, prompting deliberate winter destruction. Destroyed every barn, plough, herd, and seed store across Yorkshire so neither rebels nor Danes could live off the land.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Harrying of the North: 3",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
+                        "searchTerm": "Harrying of the North",
+                        "gloss": "Harrying of the North: 3"
+                      },
+                      {
+                        "id": "kt2_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "1069–70: Destroyed every barn",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
+                        "searchTerm": "1069–70",
+                        "gloss": "1069–70: Destroyed every barn"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Immediate & Long-Term Impact",
+                    "lessonIndex": 6,
+                    "stageIndex": 1,
+                    "searchTerm": "immediate and long-term impact",
+                    "gloss": "Destroyed Seed-Corn & Plough Teams, causing mass starvation and decades of waste. Starved over 100,000 victims, left sixty per cent of Yorkshire waste in 1086, and ended Northumbria’s rebellions as Normans colonised the north.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "immediate and long-term impact: Destroyed",
+                        "lessonIndex": 6,
+                        "stageIndex": 1,
+                        "searchTerm": "immediate and long-term impact",
+                        "gloss": "immediate and long-term impact: Destroyed"
+                      },
+                      {
+                        "id": "kt2_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "100,000: Starved over 100",
+                        "lessonIndex": 6,
+                        "stageIndex": 1,
+                        "searchTerm": "Harrying",
+                        "gloss": "100,000: Starved over 100"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_3_s2",
+                "tier": 3,
+                "label": "Changes in Landownership to Normans to",
+                "dateChip": "1066–1087",
+                "lessonIndex": 6,
+                "stageIndex": 2,
+                "searchTerm": "Harrying of the North",
+                "gloss": "Between 1066 and 1087, over 4,000 Anglo-Saxon thegns lost their estates through forfeiture, harsh redemption fees, and sheriff land grabs; by 1086, King William, the Church, and ~190 mostly Norman tenants-in-chief controlled over 95% of England. Under William, all land belonged ultimately to the King: heirs could no longer inherit automatically without paying royal relief, childless estates reverted to the Crown, and disloyal lords risked instant forfeiture. Alongside military strength and castles, William maintained royal power through royal journeys, public crown-wearings three times a year at Winchester, Westminster, and Gloucester, uniform silver pennies, sealed writs, and collective oaths.",
+                "children": [
+                  {
+                    "id": "kt2_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "changes in landownership → Anglo-Saxon to",
+                    "lessonIndex": 6,
+                    "stageIndex": 2,
+                    "searchTerm": "changes in landownership",
+                    "gloss": "Rebellion Forfeitures & Sheriff Land Grabs, transferring 95% of land to outsiders. Concentrated half of England’s entire landed wealth into the hands of the King and just ten trusted Norman magnates.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "changes in landownership: Rebellion",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "searchTerm": "changes in landownership",
+                        "gloss": "changes in landownership: Rebellion"
+                      },
+                      {
+                        "id": "kt2_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Anglo-Saxon to Norman: Concentrated half of",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "searchTerm": "Anglo-Saxon to Norman",
+                        "gloss": "Anglo-Saxon to Norman: Concentrated half of"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "How Land Tenure Tightened Control",
+                    "lessonIndex": 6,
+                    "stageIndex": 3,
+                    "searchTerm": "the King owned every acre",
+                    "gloss": "King Owning Every Acre, making every baronial estate conditional on knight service. Eliminated independent Anglo-Saxon bookland so every landowner owed their fortune—and heirs’ inheritance—directly to the King.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "land grabs: King Owning Every Acre",
+                        "lessonIndex": 6,
+                        "stageIndex": 3,
+                        "searchTerm": "the King owned every acre",
+                        "gloss": "land grabs: King Owning Every Acre"
+                      },
+                      {
+                        "id": "kt2_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "feudal relief: Eliminated independent",
+                        "lessonIndex": 6,
+                        "stageIndex": 3,
+                        "searchTerm": "relief",
+                        "gloss": "feudal relief: Eliminated independent"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s2_c3",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "How William Maintained Royal Power",
+                    "lessonIndex": 6,
+                    "stageIndex": 4,
+                    "searchTerm": "maintained royal power",
+                    "gloss": "Military Might Married to Sacred Saxon Rituals, projecting legitimacy everywhere. Fused visible terror and castles with traditional English royal ceremonies, coins, writs, and Church anointing.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s2_c3_t1",
+                        "tier": 5,
+                        "label": "maintained royal power: Military Might",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "searchTerm": "maintained royal power",
+                        "gloss": "maintained royal power: Military Might"
+                      },
+                      {
+                        "id": "kt2_3_s2_c3_t2",
+                        "tier": 5,
+                        "label": "crown-wearings: Fused visible terror and",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "searchTerm": "crown-wearings",
+                        "gloss": "crown-wearings: Fused visible terror and"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_4",
+            "code": "2.4",
+            "tier": 2,
+            "label": "2.4 4. Revolt of the Earls, 1075",
+            "dateChip": "1075–1076",
+            "lessonIndex": 7,
+            "stageIndex": 0,
+            "searchTerm": "Revolt of the Earls",
+            "q2Chain": "Conspirators & Causes → Waltheof’s Confession & → Defeat of the Revolt &",
+            "gloss": "4. Revolt of the Earls, 1075: Causes of & features of the revolt; Defeat of the revolt & its effects",
+            "children": [
+              {
+                "id": "kt2_4_s1",
+                "tier": 3,
+                "label": "Conspirators & Causes of 1075 &",
+                "dateChip": "SPRING 1075",
+                "lessonIndex": 7,
+                "stageIndex": 0,
+                "searchTerm": "Revolt of the Earls",
+                "gloss": "At an unauthorised wedding feast at Exning in 1075, Earls Ralph de Gael of East Anglia and Roger de Breteuil of Hereford resented William shrinking the lands and powers their fathers had held, drawing in last Saxon Earl Waltheof. After anxious Waltheof confessed the plot to Archbishop Lanfranc, Lanfranc excommunicated Roger and coordinated Anglo-Norman garrisons and loyal English fyrd under Bishop Wulfstan and Bishop Odo to block the Severn and besiege Norwich.",
+                "children": [
+                  {
+                    "id": "kt2_4_s1_c1",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Revolt of the Earls → 1075",
+                    "lessonIndex": 7,
+                    "stageIndex": 0,
+                    "searchTerm": "Revolt of the Earls",
+                    "gloss": "Shrinking Second-Generation Earldoms & Forbidden Marriage, uniting three earls. United Ralph de Gael, Roger de Breteuil, and Earl Waltheof at Exning to depose William and summon 200 Danish ships.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Revolt of the Earls: Shrinking",
+                        "lessonIndex": 7,
+                        "stageIndex": 0,
+                        "searchTerm": "Revolt of the Earls",
+                        "gloss": "Revolt of the Earls: Shrinking"
+                      },
+                      {
+                        "id": "kt2_4_s1_c1_t2",
+                        "tier": 5,
+                        "label": "1075: United Ralph de Gael",
+                        "lessonIndex": 7,
+                        "stageIndex": 0,
+                        "searchTerm": "1075",
+                        "gloss": "1075: United Ralph de Gael"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_4_s1_c2",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Waltheof’s Confession & Lanfranc’s Action",
+                    "lessonIndex": 7,
+                    "stageIndex": 1,
+                    "searchTerm": "1075",
+                    "gloss": "Waltheof’s Confession to Lanfranc, alerting royal garrisons before rebels linked up. Pinned Roger west of the River Severn and trapped Ralph’s forces in East Anglia without William even needing to cross the Channel.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Lanfranc: Waltheof’s Confession to Lanfranc",
+                        "lessonIndex": 7,
+                        "stageIndex": 1,
+                        "searchTerm": "1075",
+                        "gloss": "Lanfranc: Waltheof’s Confession to Lanfranc"
+                      },
+                      {
+                        "id": "kt2_4_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Wulfstan: Pinned Roger west of the River",
+                        "lessonIndex": 7,
+                        "stageIndex": 1,
+                        "searchTerm": "Waltheof",
+                        "gloss": "Wulfstan: Pinned Roger west of the River"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_4_s2",
+                "tier": 3,
+                "label": "Defeat of the Revolt & Execution of",
+                "dateChip": "AUTUMN 1075–MAY 1076",
+                "lessonIndex": 7,
+                "stageIndex": 2,
+                "searchTerm": "Revolt of the Earls",
+                "gloss": "Countess Emma held Norwich Castle for three months before winning safe passage to Brittany as Prince Cnut’s 200 Danish ships arrived too late and looted York; William jailed Norman Roger for life yet beheaded Saxon Earl Waltheof at Winchester in May 1076. The 1075 defeat proved Anglo-Saxon resistance was over—since English bishops and fyrd fought against the rebels—eliminated the last Saxon earl, ended actual Danish landings, and shifted William’s troubles onto continental rivals in Brittany and France. Between 1076 and 1087 England saw zero internal revolts because 500 castles, northern devastation, 95% Norman landownership, Lanfranc’s regency, and Waltheof’s execution convinced both Saxons and Norman barons that rebellion could not succeed.",
+                "children": [
+                  {
+                    "id": "kt2_4_s2_c1",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "defeat of the revolt → execution of Waltheof",
+                    "lessonIndex": 7,
+                    "stageIndex": 2,
+                    "searchTerm": "Emma",
+                    "gloss": "Three-Month Siege of Norwich & Harsh Treason Law, sealing contrasting fates. Showed the double standard of Norman justice: life prison for Norman Roger, safe passage for Emma, and death for Saxon Waltheof.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s2_c1_t1",
+                        "tier": 5,
+                        "label": "defeat of the revolt: Three-Month Siege of",
+                        "lessonIndex": 7,
+                        "stageIndex": 2,
+                        "searchTerm": "Emma",
+                        "gloss": "defeat of the revolt: Three-Month Siege of"
+                      },
+                      {
+                        "id": "kt2_4_s2_c1_t2",
+                        "tier": 5,
+                        "label": "execution of Waltheof: Showed the double",
+                        "lessonIndex": 7,
+                        "stageIndex": 2,
+                        "searchTerm": "defeat of the revolt",
+                        "gloss": "execution of Waltheof: Showed the double"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_4_s2_c2",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "Effects on Anglo-Norman Power",
+                    "lessonIndex": 7,
+                    "stageIndex": 3,
+                    "searchTerm": "Norman",
+                    "gloss": "English Refusal to Back Rebels, proving the Conquest inside England was secure. Confirmed Anglo-Saxon rebellion was finished inside England while shifting future conflict across the Channel to Brittany and Normandy.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s2_c2_t1",
+                        "tier": 5,
+                        "label": "effects: English Refusal to Back Rebels",
+                        "lessonIndex": 7,
+                        "stageIndex": 3,
+                        "searchTerm": "Norman",
+                        "gloss": "effects: English Refusal to Back Rebels"
+                      },
+                      {
+                        "id": "kt2_4_s2_c2_t2",
+                        "tier": 5,
+                        "label": "English fyrd: Confirmed Anglo-Saxon",
+                        "lessonIndex": 7,
+                        "stageIndex": 3,
+                        "searchTerm": "Crowland Abbey",
+                        "gloss": "English fyrd: Confirmed Anglo-Saxon"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_4_s2_c3",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Key Topic 2 Synthesis: Securing the Kingdom",
+                    "lessonIndex": 7,
+                    "stageIndex": 4,
+                    "searchTerm": "Lanfranc’s regency",
+                    "gloss": "Eleven Years Without English Revolt, crowning William’s consolidation. Enabled William to spend three-quarters of his final decade across the Channel in Normandy while England stayed peaceful and taxed.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s2_c3_t1",
+                        "tier": 5,
+                        "label": "castles: Eleven Years Without English Revolt",
+                        "lessonIndex": 7,
+                        "stageIndex": 4,
+                        "searchTerm": "Lanfranc’s regency",
+                        "gloss": "castles: Eleven Years Without English Revolt"
+                      },
+                      {
+                        "id": "kt2_4_s2_c3_t2",
+                        "tier": 5,
+                        "label": "land transfer: Enabled William to spend",
+                        "lessonIndex": 7,
+                        "stageIndex": 4,
+                        "searchTerm": "1076 and 1087",
+                        "gloss": "land transfer: Enabled William to spend"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "left",
+        "color": "#1e3a8a",
+        "label": "KT3: Norman England",
+        "dateChip": "1066–88",
+        "lessonIndex": 8,
+        "stageIndex": 0,
+        "searchTerm": "Domesday Book",
+        "gloss": "undefined — 1. The feudal system and the Church: Feudal hierarchy; role & importance of tenants-in-chief & knights; nature of feudalism landholding, homage, knight service, labour service; forfeiture; The Church in England: its role in society & relationship to government Stigand & Lanfranc; The Normanisation & reform of the Church in the reign of William I; Scale of change to Anglo-Saxon society & economy | 2. Norman government: Changes to government after the Conquest; Centralised power & the limited use of earls under William I; regents during William’s absences; Office of sheriff & the demesne; Introduction & significance of the ‘forest’; The Domesday survey & Domesday Book & their significance for Norman government & finance | 3. The Norman aristocracy: Culture & language of the Norman aristocracy; Career & significance of Bishop Odo | 4. William I and the succession: Character & personality of William I & his relations with Robert Robert’s revolt in Normandy 1077–80; William’s death & the disputed succession; William Rufus & the defeat of Robert & Odo",
+        "children": [
+          {
+            "id": "kt3_1",
+            "code": "3.1",
+            "tier": 2,
+            "label": "3.1 1. The feudal system and the",
+            "dateChip": "1066–1087",
+            "lessonIndex": 8,
+            "stageIndex": 0,
+            "searchTerm": "Feudal hierarchy",
+            "q2Chain": "Feudal Hierarchy & Homag → Knight Service & Peasant → Centralisation of Power",
+            "gloss": "1. The feudal system and the Church: Feudal hierarchy; role & importance of tenants-in-chief & knights; nature of feudalism landholding, homage, knight service, labour service; forfeiture; The Church in England: its role in society & relationship to government Stigand & Lanfranc; The Normanisation & reform of the Church in the reign of William I; Scale of change to Anglo-Saxon society & economy",
+            "children": [
+              {
+                "id": "kt3_1_s1",
+                "tier": 3,
+                "label": "Feudal Hierarchy & Homage & Knight",
+                "dateChip": "1066–1087",
+                "lessonIndex": 8,
+                "stageIndex": 0,
+                "searchTerm": "Feudal hierarchy",
+                "gloss": "Under the feudal system, King William owned all land and granted fiefs to ~190 baronial and church tenants-in-chief who knelt in homage and swore fealty, sub-letting manors to knights while forfeiture punished disloyalty. Tenants-in-chief supplied roughly 5,000 knights owing forty days of unpaid knight service and castle guard a year, funded by unfree villeins and bordars performing two to three days of weekly labour service on their lord’s manor.",
+                "children": [
+                  {
+                    "id": "kt3_1_s1_c1",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "feudal system → feudal hierarchy",
+                    "lessonIndex": 8,
+                    "stageIndex": 0,
+                    "searchTerm": "feudal system",
+                    "gloss": "Conditional Fiefs & Sworn Homage, tying every rank directly to military and royal duty. Replaced looser Anglo-Saxon lordship with a strict chain of conditional landholding backed by instant forfeiture.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "feudal system: Conditional Fiefs & Sworn",
+                        "lessonIndex": 8,
+                        "stageIndex": 0,
+                        "searchTerm": "feudal system",
+                        "gloss": "feudal system: Conditional Fiefs & Sworn"
+                      },
+                      {
+                        "id": "kt3_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "feudal hierarchy: Replaced looser",
+                        "lessonIndex": 8,
+                        "stageIndex": 0,
+                        "searchTerm": "feudal hierarchy",
+                        "gloss": "feudal hierarchy: Replaced looser"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "Knight Service & Peasant Labour Service",
+                    "lessonIndex": 8,
+                    "stageIndex": 1,
+                    "searchTerm": "knights",
+                    "gloss": "Expensive Warhorses & Hauberks, funded by tied peasant week-work. Gave William 5,000 elite mounted warriors unpaid for forty days while squeezing free ceorls into tied villeins.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "knights: Expensive Warhorses & Hauberks",
+                        "lessonIndex": 8,
+                        "stageIndex": 1,
+                        "searchTerm": "knights",
+                        "gloss": "knights: Expensive Warhorses & Hauberks"
+                      },
+                      {
+                        "id": "kt3_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "knight service: Gave William 5",
+                        "lessonIndex": 8,
+                        "stageIndex": 1,
+                        "searchTerm": "knight service",
+                        "gloss": "knight service: Gave William 5"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_1_s2",
+                "tier": 3,
+                "label": "Centralisation of Power & Royal Demesne",
+                "dateChip": "1066–1087",
+                "lessonIndex": 8,
+                "stageIndex": 2,
+                "searchTerm": "Feudal hierarchy",
+                "gloss": "William centralised power by keeping 20% of England as royal demesne across almost every shire, shrinking old earldoms, scattering barons’ estates, and relying on trusted regents like Bishop Odo, FitzOsbern, and Lanfranc during absences in Normandy. Replacing English shire reeves by c1071 with powerful Norman barons who often commanded the royal castle too, the office of sheriff eclipsed earls, enforced feudal and Forest law, and kept surplus profits from ‘farming’ shire revenues. Norman government kept Anglo-Saxon shires, hundreds, tithings, geld tax, writs, and silver mints, while centralising land under feudalism, shifting writs to Latin, and adding the murdrum fine and trial by combat.",
+                "children": [
+                  {
+                    "id": "kt3_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "changes to government → centralisation of",
+                    "lessonIndex": 8,
+                    "stageIndex": 2,
+                    "searchTerm": "changes to government",
+                    "gloss": "Shrinking Great Earldoms & Vast Royal Demesne, concentrating wealth in the Crown. Stopped any regional baron rivalling the Crown while regents like Lanfranc governed smoothly during royal absences in France.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "changes to government: Shrinking Great",
+                        "lessonIndex": 8,
+                        "stageIndex": 2,
+                        "searchTerm": "changes to government",
+                        "gloss": "changes to government: Shrinking Great"
+                      },
+                      {
+                        "id": "kt3_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "centralisation of power: Stopped any",
+                        "lessonIndex": 8,
+                        "stageIndex": 2,
+                        "searchTerm": "centralisation of power",
+                        "gloss": "centralisation of power: Stopped any"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Transformed Office of Sheriff",
+                    "lessonIndex": 8,
+                    "stageIndex": 3,
+                    "searchTerm": "1066",
+                    "gloss": "Vacant Earldoms & Fixed Tax Farming, turning sheriffs into mighty shire bosses. Made the Norman sheriff unrivalled in each county by farming demesne revenues, though squeezing locals bred fierce hatred.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "office of sheriff: Vacant Earldoms & Fixed",
+                        "lessonIndex": 8,
+                        "stageIndex": 3,
+                        "searchTerm": "1066",
+                        "gloss": "office of sheriff: Vacant Earldoms & Fixed"
+                      },
+                      {
+                        "id": "kt3_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "sheriff: Made the Norman sheriff unrivalled",
+                        "lessonIndex": 8,
+                        "stageIndex": 3,
+                        "searchTerm": "office of sheriff",
+                        "gloss": "sheriff: Made the Norman sheriff unrivalled"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s2_c3",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Continuity vs Change in Government",
+                    "lessonIndex": 8,
+                    "stageIndex": 4,
+                    "searchTerm": "geld tax",
+                    "gloss": "Fuse of Saxon Tax/Writ Machinery With Norman Feudal & Legal Additions. Kept profitable Anglo-Saxon geld tax, mints, and courts while adding Latin writs, trial by combat, and the murdrum fine.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s2_c3_t1",
+                        "tier": 5,
+                        "label": "PAXS penny: Fuse of Saxon Tax/Writ",
+                        "lessonIndex": 8,
+                        "stageIndex": 4,
+                        "searchTerm": "geld tax",
+                        "gloss": "PAXS penny: Fuse of Saxon Tax/Writ"
+                      },
+                      {
+                        "id": "kt3_1_s2_c3_t2",
+                        "tier": 5,
+                        "label": "murdrum fine: Kept profitable Anglo-Saxon",
+                        "lessonIndex": 8,
+                        "stageIndex": 4,
+                        "searchTerm": "PAXS",
+                        "gloss": "murdrum fine: Kept profitable Anglo-Saxon"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_2",
+            "code": "3.2",
+            "tier": 2,
+            "label": "3.2 2. Norman government",
+            "dateChip": "1070–1087",
+            "lessonIndex": 9,
+            "stageIndex": 0,
+            "searchTerm": "Pluralism",
+            "q2Chain": "Lanfranc’s Reforms & → Building of Churches & → Church-State Relations",
+            "gloss": "2. Norman government: Changes to government after the Conquest; Centralised power & the limited use of earls under William I; regents during William’s absences; Office of sheriff & the demesne; Introduction & significance of the ‘forest’; The Domesday survey & Domesday Book & their significance for Norman government & finance",
+            "children": [
+              {
+                "id": "kt3_2_s1",
+                "tier": 3,
+                "label": "Lanfranc’s Reforms & Organisation &",
+                "dateChip": "1070–1080",
+                "lessonIndex": 9,
+                "stageIndex": 0,
+                "searchTerm": "Pluralism",
+                "gloss": "Appointed Archbishop of Canterbury in 1070 after pluralist Stigand was deposed, Italian monk-scholar Lanfranc established primacy over York, held reform synods banning simony, pluralism, and clerical marriage, appointed archdeacons, and created separate Church courts. Moving rural Anglo-Saxon bishoprics into strategic walled towns like Lincoln, Salisbury, Chichester, and Norwich, Normans tore down Saxon churches to raise giant Romanesque stone cathedrals alongside new Cluniac monasteries.",
+                "children": [
+                  {
+                    "id": "kt3_2_s1_c1",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "Church in England → Lanfranc’s reforms",
+                    "lessonIndex": 9,
+                    "stageIndex": 0,
+                    "searchTerm": "pluralism",
+                    "gloss": "1070 Papal Legates & Stigand’s Deposition, launching top-to-bottom Norman Church reform. Replaced native bishops with continental reformers, subordinated York to Canterbury, and created separate spiritual courts.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Church in England: 1070 Papal Legates &",
+                        "lessonIndex": 9,
+                        "stageIndex": 0,
+                        "searchTerm": "pluralism",
+                        "gloss": "Church in England: 1070 Papal Legates &"
+                      },
+                      {
+                        "id": "kt3_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Lanfranc’s reforms: Replaced native bishops",
+                        "lessonIndex": 9,
+                        "stageIndex": 0,
+                        "searchTerm": "Lanfranc",
+                        "gloss": "Lanfranc’s reforms: Replaced native bishops"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "Building of Churches & Cathedrals",
+                    "lessonIndex": 9,
+                    "stageIndex": 1,
+                    "searchTerm": "Normans",
+                    "gloss": "Relocating Rural Sees to Walled Burhs, pairing stone cathedrals with royal castles. Stamped awe-inspiring Norman stone permanence onto every major English city while reviving strict Benedictine monastic life.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "building of churches and cathedrals",
+                        "lessonIndex": 9,
+                        "stageIndex": 1,
+                        "searchTerm": "Normans",
+                        "gloss": "building of churches and cathedrals"
+                      },
+                      {
+                        "id": "kt3_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Romanesque: Stamped awe-inspiring Norman",
+                        "lessonIndex": 9,
+                        "stageIndex": 1,
+                        "searchTerm": "building of churches and cathedrals",
+                        "gloss": "Romanesque: Stamped awe-inspiring Norman"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_2_s2",
+                "tier": 3,
+                "label": "Church-State Relations Under William I",
+                "dateChip": "1073–1087",
+                "lessonIndex": 9,
+                "stageIndex": 2,
+                "searchTerm": "Pluralism",
+                "gloss": "Although devout and paying traditional Peter’s Pence, William strictly controlled Church-state relations: he appointed bishops and abbots himself, barred papal letters or excommunications without royal consent, and politely refused Pope Gregory VII’s 1080 demand for fealty. The Norman aristocracy displayed power through stone halls, deer hunting, shaved-back hairstyles, primogeniture, penance churches, and chivalric knighthood, while French became the spoken court language and Latin replaced Old English in official writing. William’s maternal half-brother Bishop Odo fought at Hastings, commissioned the Bayeux Tapestry, became Earl of Kent and second-richest landholder after the King, yet was arrested in 1082 as ‘Earl of Kent’ for tyranny and recruiting knights for Rome.",
+                "children": [
+                  {
+                    "id": "kt3_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Church-state relations → Pope Gregory VII",
+                    "lessonIndex": 9,
+                    "stageIndex": 2,
+                    "searchTerm": "Church-state relations",
+                    "gloss": "1073 Election of Reformer Pope Gregory VII, demanding William swear papal fealty. Kept William firmly master of the English Church—choosing bishops and vetting papal letters—without triggering a papal rupture.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Church-state relations: 1073 Election of",
+                        "lessonIndex": 9,
+                        "stageIndex": 2,
+                        "searchTerm": "Church-state relations",
+                        "gloss": "Church-state relations: 1073 Election of"
+                      },
+                      {
+                        "id": "kt3_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Pope Gregory VII: Kept William firmly",
+                        "lessonIndex": 9,
+                        "stageIndex": 2,
+                        "searchTerm": "Pope Gregory VII",
+                        "gloss": "Pope Gregory VII: Kept William firmly"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Norman Aristocracy, Culture & Language",
+                    "lessonIndex": 9,
+                    "stageIndex": 3,
+                    "searchTerm": "Norman aristocracy",
+                    "gloss": "Replacement of Saxon Elites, establishing Anglo-Norman French and chivalric display. Created a sharp three-language class divide—French at court, Latin in church and law, and Old English among commoners.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Norman aristocracy: Replacement of Saxon",
+                        "lessonIndex": 9,
+                        "stageIndex": 3,
+                        "searchTerm": "Norman aristocracy",
+                        "gloss": "Norman aristocracy: Replacement of Saxon"
+                      },
+                      {
+                        "id": "kt3_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "culture and language: Created a sharp",
+                        "lessonIndex": 9,
+                        "stageIndex": 3,
+                        "searchTerm": "culture and language",
+                        "gloss": "culture and language: Created a sharp"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s2_c3",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "Rise & Fall of Bishop Odo of Bayeux",
+                    "lessonIndex": 9,
+                    "stageIndex": 4,
+                    "searchTerm": "Bishop Odo of Bayeux",
+                    "gloss": "Land Seizures & 1082 Knights Recruitment for Rome, provoking Odo’s arrest. Proved that not even the King’s richest half-brother stood above royal authority when he lured feudal knights away.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s2_c3_t1",
+                        "tier": 5,
+                        "label": "Bishop Odo of Bayeux: Land Seizures & 1082",
+                        "lessonIndex": 9,
+                        "stageIndex": 4,
+                        "searchTerm": "Bishop Odo of Bayeux",
+                        "gloss": "Bishop Odo of Bayeux: Land Seizures & 1082"
+                      },
+                      {
+                        "id": "kt3_2_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Earl of Kent: Proved that not even the",
+                        "lessonIndex": 9,
+                        "stageIndex": 4,
+                        "searchTerm": "Earl of Kent",
+                        "gloss": "Earl of Kent: Proved that not even the"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_3",
+            "code": "3.3",
+            "tier": 2,
+            "label": "3.3 3. The Norman aristocracy",
+            "dateChip": "1079–Aug 1086",
+            "lessonIndex": 10,
+            "stageIndex": 0,
+            "searchTerm": "Royal Forest",
+            "q2Chain": "The Royal Forest & Fores → Significance of the → Why & How Domesday Was",
+            "gloss": "3. The Norman aristocracy: Culture & language of the Norman aristocracy; Career & significance of Bishop Odo",
+            "children": [
+              {
+                "id": "kt3_3_s1",
+                "tier": 3,
+                "label": "The Royal Forest & Forest Laws &",
+                "dateChip": "c1079–1087",
+                "lessonIndex": 10,
+                "stageIndex": 0,
+                "searchTerm": "Royal Forest",
+                "gloss": "Obsessed with hunting, William created vast legal zones like Hampshire’s New Forest (~1079) governed by special Forest laws protecting ‘venison’ (deer/boar) and ‘vert’ (greenery), evicting villages and banning hunting dogs or bows. The Forest laws had threefold significance: politically they showed William’s absolute power over barons and peasants alike, financially Forest fines and sold hunting permits enriched the Crown, and socially blinding poachers caused bitter resentment.",
+                "children": [
+                  {
+                    "id": "kt3_3_s1_c1",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "Forest → Forest laws",
+                    "lessonIndex": 10,
+                    "stageIndex": 0,
+                    "searchTerm": "Forest",
+                    "gloss": "William’s Passion for Hunting, placing huge tracts outside ordinary common law. Extended direct royal jurisdiction across roughly eighteen per cent of royal demesne and private estates alike.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Forest: William’s Passion for Hunting",
+                        "lessonIndex": 10,
+                        "stageIndex": 0,
+                        "searchTerm": "Forest",
+                        "gloss": "Forest: William’s Passion for Hunting"
+                      },
+                      {
+                        "id": "kt3_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Forest laws: Extended direct royal",
+                        "lessonIndex": 10,
+                        "stageIndex": 0,
+                        "searchTerm": "New Forest",
+                        "gloss": "Forest laws: Extended direct royal"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "Significance of the Forest Laws",
+                    "lessonIndex": 10,
+                    "stageIndex": 1,
+                    "searchTerm": "significance",
+                    "gloss": "Mutilation for Killing Deer & Heavy Forest Fines, enriching the Crown while uniting critics. Boosted royal cash income and projected absolute royal sovereignty—yet earned William universal moral condemnation.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "significance: Mutilation for Killing Deer &",
+                        "lessonIndex": 10,
+                        "stageIndex": 1,
+                        "searchTerm": "significance",
+                        "gloss": "significance: Mutilation for Killing Deer &"
+                      },
+                      {
+                        "id": "kt3_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "blinding: Boosted royal cash income and",
+                        "lessonIndex": 10,
+                        "stageIndex": 1,
+                        "searchTerm": "blinding",
+                        "gloss": "blinding: Boosted royal cash income and"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_3_s2",
+                "tier": 3,
+                "label": "Why & How Domesday Was Compiled to",
+                "dateChip": "DEC 1085–AUG 1086",
+                "lessonIndex": 10,
+                "stageIndex": 2,
+                "searchTerm": "Royal Forest",
+                "gloss": "After King Knut IV of Denmark and Count Robert of Flanders threatened invasion in 1085—forcing William to billet thousands of mercenaries across England—William met his council at Gloucester at Christmas 1085 and sent commissioners across seven circuits using mixed Anglo-French juries. Financially, Domesday revealed hidden wealth, ended outdated geld exemptions, and fixed fair relief and rent levels; legally, English people nicknamed it ‘Domesday’ (Judgement Day) because its rulings on disputed Norman land grabs could never be appealed. On 1 August 1086 at Salisbury (Old Sarum), as draft Domesday returns arrived, William summoned not only tenants-in-chief but every significant sub-tenant knight across England to swear direct fealty to him above their immediate lord.",
+                "children": [
+                  {
+                    "id": "kt3_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Domesday Book → 1086",
+                    "lessonIndex": 10,
+                    "stageIndex": 2,
+                    "searchTerm": "Knut IV",
+                    "gloss": "Knut IV’s 1085 Invasion Threat & Billeted Mercenaries, demanding an exact wealth audit. Produced Europe’s most detailed national survey inside eight months by cross-checking baronial returns before mixed English and French juries.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Domesday Book: Knut IV’s 1085 Invasion",
+                        "lessonIndex": 10,
+                        "stageIndex": 2,
+                        "searchTerm": "Knut IV",
+                        "gloss": "Domesday Book: Knut IV’s 1085 Invasion"
+                      },
+                      {
+                        "id": "kt3_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "1086: Produced Europe’s most detailed",
+                        "lessonIndex": 10,
+                        "stageIndex": 2,
+                        "searchTerm": "Gloucester",
+                        "gloss": "1086: Produced Europe’s most detailed"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "Financial & Legal Significance",
+                    "lessonIndex": 10,
+                    "stageIndex": 3,
+                    "searchTerm": "financial, legal and military significance",
+                    "gloss": "Final Unappealable Record, locking tax and legal titles. Allowed William to raise geld assessments accurately, cancel wrongful tax exemptions, and settle twenty years of chaotic land disputes.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "financial, legal and military significance",
+                        "lessonIndex": 10,
+                        "stageIndex": 3,
+                        "searchTerm": "financial, legal and military significance",
+                        "gloss": "financial, legal and military significance"
+                      },
+                      {
+                        "id": "kt3_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "geld: Allowed William to raise geld",
+                        "lessonIndex": 10,
+                        "stageIndex": 3,
+                        "searchTerm": "finance",
+                        "gloss": "geld: Allowed William to raise geld"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s2_c3",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "Military Significance & Oath of Salisbury",
+                    "lessonIndex": 10,
+                    "stageIndex": 4,
+                    "searchTerm": "1 August 1086",
+                    "gloss": "Survey Presentation at Old Sarum, binding every knight directly to the King. Crowned twenty years of conquest by uniting tax mastery with unbreakable personal loyalty from every landholding warrior in England.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s2_c3_t1",
+                        "tier": 5,
+                        "label": "Oath of Salisbury: Survey Presentation at",
+                        "lessonIndex": 10,
+                        "stageIndex": 4,
+                        "searchTerm": "1 August 1086",
+                        "gloss": "Oath of Salisbury: Survey Presentation at"
+                      },
+                      {
+                        "id": "kt3_3_s2_c3_t2",
+                        "tier": 5,
+                        "label": "1 August 1086: Crowned twenty years of",
+                        "lessonIndex": 10,
+                        "stageIndex": 4,
+                        "searchTerm": "Oath of Salisbury",
+                        "gloss": "1 August 1086: Crowned twenty years of"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_4",
+            "code": "3.4",
+            "tier": 2,
+            "label": "3.4 4. William I and the succession",
+            "dateChip": "1077–Summer 1088",
+            "lessonIndex": 11,
+            "stageIndex": 0,
+            "searchTerm": "Robert Curthose",
+            "q2Chain": "William I’s Character & → Robert Curthose & Revolt → William’s Death & Disput",
+            "gloss": "4. William I and the succession: Character & personality of William I & his relations with Robert Robert’s revolt in Normandy 1077–80; William’s death & the disputed succession; William Rufus & the defeat of Robert & Odo",
+            "children": [
+              {
+                "id": "kt3_4_s1",
+                "tier": 3,
+                "label": "William I’s Character & Personality &",
+                "dateChip": "1028–1087",
+                "lessonIndex": 11,
+                "stageIndex": 0,
+                "searchTerm": "Robert Curthose",
+                "gloss": "Hardened by surviving childhood assassinations as illegitimate Duke of Normandy, William’s character and personality combined iron willpower, faithful devotion to Queen Matilda, and genuine Church piety with terrifying sternness, Forest cruelty, and love of gold. Mocked by his father as ‘Curthose’ (Short-Boots) and denied real land or money despite being named heir to Normandy, Robert erupted after brothers William Rufus and Henry dumped foul water on him at L’Aigle in 1077, unhorsing his own father at Gerberoy (1079) before Matilda mediated peace in 1080.",
+                "children": [
+                  {
+                    "id": "kt3_4_s1_c1",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "character and personality → Matilda",
+                    "lessonIndex": 11,
+                    "stageIndex": 0,
+                    "searchTerm": "character and personality",
+                    "gloss": "Violent Boyhood Minority in Normandy, forging an iron-willed yet pious ruler. Inspired firm peace and Church reform across England, yet bred dread through stark harshness and greed for gold.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s1_c1_t1",
+                        "tier": 5,
+                        "label": "character and personality: Violent Boyhood",
+                        "lessonIndex": 11,
+                        "stageIndex": 0,
+                        "searchTerm": "character and personality",
+                        "gloss": "character and personality: Violent Boyhood"
+                      },
+                      {
+                        "id": "kt3_4_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Matilda: Inspired firm peace and Church",
+                        "lessonIndex": 11,
+                        "stageIndex": 0,
+                        "searchTerm": "Queen Matilda",
+                        "gloss": "Matilda: Inspired firm peace and Church"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_4_s1_c2",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Robert Curthose & Revolt in Normandy",
+                    "lessonIndex": 11,
+                    "stageIndex": 1,
+                    "searchTerm": "relationship with his son Robert",
+                    "gloss": "Denied Real Power & Brothers’ Water Prank, driving Robert into armed revolt. Wounded William’s pride publicly at Gerberoy in 1079 and poisoned father-son trust right down to 1087.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s1_c2_t1",
+                        "tier": 5,
+                        "label": "relationship with his son Robert: Denied",
+                        "lessonIndex": 11,
+                        "stageIndex": 1,
+                        "searchTerm": "relationship with his son Robert",
+                        "gloss": "relationship with his son Robert: Denied"
+                      },
+                      {
+                        "id": "kt3_4_s1_c2_t2",
+                        "tier": 5,
+                        "label": "revolt in Normandy: Wounded William’s pride",
+                        "lessonIndex": 11,
+                        "stageIndex": 1,
+                        "searchTerm": "Robert Curthose",
+                        "gloss": "revolt in Normandy: Wounded William’s pride"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_4_s2",
+                "tier": 3,
+                "label": "William’s Death & Disputed Succession",
+                "dateChip": "SEPT 1087",
+                "lessonIndex": 11,
+                "stageIndex": 2,
+                "searchTerm": "Robert Curthose",
+                "gloss": "Fatally injured on his saddle pommel burning Mantes, William died at Rouen on 9 September 1087 leaving ancestral Normandy to estranged eldest son Robert Curthose, conquered England (via letter to Lanfranc) to loyal second son William Rufus, and £5,000 silver to Henry—creating an instant disputed succession. Restored to Kent on his release, Bishop Odo rallied six of England’s ten biggest barons—including Robert of Mortain, Roger de Montgomery, and Geoffrey of Coutances—in Easter 1088 because cross-Channel lords feared serving two warring brothers and preferred pliable Robert Curthose. Backed by Lanfranc and nearly all English bishops, William Rufus won over Roger de Montgomery through diplomacy, rallied the English fyrd by promising lower taxes, fair laws, and milder Forest rules, starved Pevensey and diseased Rochester into surrender while Robert failed to sail, and exiled Odo forever.",
+                "children": [
+                  {
+                    "id": "kt3_4_s2_c1",
+                    "tier": 4,
+                    "tag": "Why",
+                    "label": "William’s death → September 1087",
+                    "lessonIndex": 11,
+                    "stageIndex": 2,
+                    "searchTerm": "William’s death",
+                    "gloss": "Saddle-Pommel Injury at Mantes & Split Inheritance, dividing Normandy from England. Split the cross-Channel empire in two—forcing barons who owned lands on both sides of the sea to serve rival brothers.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s2_c1_t1",
+                        "tier": 5,
+                        "label": "William’s death: Saddle-Pommel Injury at",
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
+                        "searchTerm": "William’s death",
+                        "gloss": "William’s death: Saddle-Pommel Injury at"
+                      },
+                      {
+                        "id": "kt3_4_s2_c1_t2",
+                        "tier": 5,
+                        "label": "September 1087: Split the cross-Channel",
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
+                        "searchTerm": "September 1087",
+                        "gloss": "September 1087: Split the cross-Channel"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_4_s2_c2",
+                    "tier": 4,
+                    "tag": "Agree",
+                    "label": "Bishop Odo’s 1088 Rebellion",
+                    "lessonIndex": 11,
+                    "stageIndex": 3,
+                    "searchTerm": "William Rufus",
+                    "gloss": "Divided Feudal Loyalty Across the Channel, uniting Odo and great barons behind easy-going Robert. Pitted England’s richest Norman magnates against newly crowned William Rufus inside six months of the Conqueror’s funeral.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s2_c2_t1",
+                        "tier": 5,
+                        "label": "1088: Divided Feudal Loyalty Across the",
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
+                        "searchTerm": "William Rufus",
+                        "gloss": "1088: Divided Feudal Loyalty Across the"
+                      },
+                      {
+                        "id": "kt3_4_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Bishop Odo: Pitted England’s richest Norman",
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
+                        "searchTerm": "Bishop Odo",
+                        "gloss": "Bishop Odo: Pitted England’s richest Norman"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_4_s2_c3",
+                    "tier": 4,
+                    "tag": "Counter",
+                    "label": "William Rufus & Defeat of Robert and Odo",
+                    "lessonIndex": 11,
+                    "stageIndex": 4,
+                    "searchTerm": "William Rufus",
+                    "gloss": "Rufus’s Appeal to the English Nation & Robert’s Failure to Sail, isolating Odo. Sealed the permanent partnership of Crown, Church, and English people against rebel barons—securing Anglo-Norman kingship.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s2_c3_t1",
+                        "tier": 5,
+                        "label": "William Rufus: Rufus’s Appeal to the",
+                        "lessonIndex": 11,
+                        "stageIndex": 4,
+                        "searchTerm": "William Rufus",
+                        "gloss": "William Rufus: Rufus’s Appeal to the"
+                      },
+                      {
+                        "id": "kt3_4_s2_c3_t2",
+                        "tier": 5,
+                        "label": "defeat of Robert and Odo: Sealed the",
+                        "lessonIndex": 11,
+                        "stageIndex": 4,
+                        "searchTerm": "defeat of Robert and Odo",
+                        "gloss": "defeat of Robert and Odo: Sealed the"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

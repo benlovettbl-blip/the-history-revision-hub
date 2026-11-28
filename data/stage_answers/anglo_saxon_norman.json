@@ -1,0 +1,2969 @@
+{
+  "unit_id": "anglo_saxon_norman",
+  "lessons": {
+    "lesson_1": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Anglo-Saxon society",
+            "bullet": "Anglo-Saxon society → Five-Hide Land Threshold, allowing rich ceorls to rise into thegns"
+          },
+          {
+            "hint": "social system",
+            "bullet": "social system → Around 1060, Anglo-Saxon society held roughly two million people within a clear, flexible social system"
+          },
+          {
+            "hint": "earls",
+            "bullet": "earls → Below the king stood a handful of mighty earls who governed vast regions, followed by four to five"
+          },
+          {
+            "hint": "thegns",
+            "bullet": "thegns → Bound two million people through lordship oaths while fixing every social rank with a legal blood-price"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Power of the English Monarchy → What gave the English monarchy such strong central power in 1060?"
+          },
+          {
+            "hint": "Paper 2 KT 1.1 anchor",
+            "bullet": "Anchor specific names and dates from c1060 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, ____________ acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, royal or noble power"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted control toward"
+          }
+        ],
+        "watch_out": "Stay within c1060 and tie Anglo-Saxon society directly to the question without drifting into other Key Topics",
+        "prose_hash": "0b6fecd629",
+        "prose_fp": "7413066d",
+        "question_hash": "3f8bf504e4"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "monarchy and government",
+            "bullet": "monarchy and government → Sealed Royal Writs & Silver Mints, projecting central royal commands"
+          },
+          {
+            "hint": "Edward the Confessor",
+            "bullet": "Edward the Confessor → By 1060, England possessed unusually strong monarchy and government"
+          },
+          {
+            "hint": "power of the English",
+            "bullet": "power of the English → Pious King Edward the Confessor was no battlefield warrior, yet the power of the English monarchy"
+          },
+          {
+            "hint": "geld",
+            "bullet": "geld → Combined sacred kingship with nationwide silver coinage and land taxes, yet relied on great nobles to"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Earldoms & Local Shire Government → How did earldoms and shire reeves run local government across England?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Ranks of Anglo-Saxon Society → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay within 1042–1060 and tie monarchy and government directly to the question without drifting into other Key Topics",
+        "prose_hash": "04e1f97aa4",
+        "prose_fp": "d407f9a1",
+        "question_hash": "21994a571f"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "earldoms",
+            "bullet": "earldoms → Third-Penny Court Share, rewarding earls alongside royal shire reeves"
+          },
+          {
+            "hint": "local government",
+            "bullet": "local government → Because no king could police every corner of the realm alone, England was divided into great earldoms"
+          },
+          {
+            "hint": "shire reeve",
+            "bullet": "shire reeve → Earls commanded elite household warriors called housecarls, judged major disputes, and kept the"
+          },
+          {
+            "hint": "hundreds",
+            "bullet": "hundreds → Divided England into shires and hundreds where royal sheriffs balanced the vast regional wealth of"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Blood Feud, Wergild & Ordeals → How did tithings, wergild, and ordeals enforce the legal system?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Power of the English Monarchy → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ____________ confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, ____________ secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ reshaped England by"
+          }
+        ],
+        "watch_out": "Stay within c1060 and tie earldoms directly to the question without drifting into other Key Topics",
+        "prose_hash": "bb446728c9",
+        "prose_fp": "79338a9b",
+        "question_hash": "ebecbde40b"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "legal system",
+            "bullet": "legal system → Fixed Wergild Tariffs, curbing destructive family blood feuds"
+          },
+          {
+            "hint": "tithing",
+            "bullet": "tithing → Without a paid police force, the Anglo-Saxon legal system relied on collective community duty"
+          },
+          {
+            "hint": "hue and cry",
+            "bullet": "hue and cry → Every free male aged twelve or over joined a tithing of ten neighbours who promised to bring any"
+          },
+          {
+            "hint": "blood feud",
+            "bullet": "blood feud → Replaced endless kin vengeance with cash compensation and communal policing across fortified burhs"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Economy, Burhs & Church Influence → How did trade in towns and villages and the Church shape England?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Earldoms & Local Shire Government → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, officials and lords enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary communities, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay within c1060 and tie legal system directly to the question without drifting into other Key Topics",
+        "prose_hash": "1d03c62cdd",
+        "prose_fp": "281f1753",
+        "question_hash": "367a245ada"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "economy",
+            "bullet": "economy → Wool, Grain & Silver Trade, enriching England into a coveted prize"
+          },
+          {
+            "hint": "burhs",
+            "bullet": "burhs → Behind royal strength lay a prosperous economy linking rural fields to bustling markets"
+          },
+          {
+            "hint": "produced and traded",
+            "bullet": "produced and traded → Across six thousand villages, plough teams grew wheat, barley, and rye while sheep pastures supplied"
+          },
+          {
+            "hint": "towns and villages",
+            "bullet": "towns and villages → Made late Anglo-Saxon England one of Europe’s richest kingdoms—and a tempting target for foreign"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 1.2",
+            "bullet": "KT 1.2 → Why did Godwin dominance and Tostig’s downfall plunge England into crisis by 5 January 1066?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Blood Feud, Wergild & Ordeals → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay within c1060 and tie economy directly to the question without drifting into other Key Topics",
+        "prose_hash": "e3079c7f27",
+        "prose_fp": "71c78c20",
+        "question_hash": "85bde461d1"
+      }
+    ],
+    "lesson_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "House of Godwin",
+            "bullet": "House of Godwin → £7,500 Godwin Estates, outstripping the King’s own £6,000 land income"
+          },
+          {
+            "hint": "Harold Godwinson",
+            "bullet": "Harold Godwinson → Elevated originally by King Cnut, the House of Godwin dominated late Anglo-Saxon politics"
+          },
+          {
+            "hint": "Earl of Wessex",
+            "bullet": "Earl of Wessex → Old Earl Godwin forced King Edward to restore his family from exile in 1052 and died next spring"
+          },
+          {
+            "hint": "power of the Godwins",
+            "bullet": "power of the Godwins → Gave one noble family control of nearly every English earldom except Mercia, turning Harold into"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Harold’s Embassy to Normandy → How did Harold Godwinson fall into William of Normandy’s hands in 1064?"
+          },
+          {
+            "hint": "Paper 2 KT 1.2 anchor",
+            "bullet": "Anchor specific names and dates from 1053–1063 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ____________ confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, ____________ secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ reshaped England by"
+          }
+        ],
+        "watch_out": "Stay within 1053–1063 and tie House of Godwin directly to the question without drifting into other Key Topics",
+        "prose_hash": "5f3e4dbe84",
+        "prose_fp": "594eb1a5",
+        "question_hash": "e0c1f671a3"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Harold Godwinson",
+            "bullet": "Harold Godwinson → Channel Storm Landing, delivering England’s premier earl into William’s hands"
+          },
+          {
+            "hint": "embassy to Normandy",
+            "bullet": "embassy to Normandy → In 1064, Harold Godwinson set sail from Bosham on his fateful embassy to Normandy"
+          },
+          {
+            "hint": "William of Normandy",
+            "bullet": "William of Normandy → Historians still debate why he went"
+          },
+          {
+            "hint": "Ponthieu",
+            "bullet": "Ponthieu → Placed Harold under personal obligation to Duke William after William rescued him from Count Guy’s prison"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Breton Campaign & Sacred Oath → Why did Harold’s 1064 oath in Normandy strengthen William’s claim?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Power of the House of Godwin → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, officials and lords enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary communities, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay within 1064 and tie Harold Godwinson directly to the question without drifting into other Key Topics",
+        "prose_hash": "145a55d738",
+        "prose_fp": "52029ceb",
+        "question_hash": "85c14ca97b"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Dinan",
+            "bullet": "Dinan → Oath on Two Reliquaries, handing William a papal weapon of perjury"
+          },
+          {
+            "hint": "Bayeux",
+            "bullet": "Bayeux → During 1064 in Normandy, Harold rode beside Duke William on campaign against Duke Conan II of Brittany"
+          },
+          {
+            "hint": "Bayeux relics",
+            "bullet": "Bayeux relics → He rescued Norman soldiers from quicksand near Mont-Saint-Michel and witnessed the siege of Dinan"
+          },
+          {
+            "hint": "oath of fealty",
+            "bullet": "oath of fealty → Allowed William to brand Harold an oath-breaker before the Pope whenever Edward the Confessor died"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Rising Against Tostig & Exile → Why did the 1065 rising against Tostig end in his exile?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Harold’s Embassy to Normandy → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay within 1064 and tie Dinan directly to the question without drifting into other Key Topics",
+        "prose_hash": "1fcc58dce1",
+        "prose_fp": "fe770e4a",
+        "question_hash": "99946bd06e"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "rising against Tostig",
+            "bullet": "rising against Tostig → Heavy Geld & Noble Murders, uniting Northumbria against Tostig"
+          },
+          {
+            "hint": "Morcar",
+            "bullet": "Morcar → In October 1065, Godwin unity shattered during the rising against Tostig in Northumbria"
+          },
+          {
+            "hint": "exile",
+            "bullet": "exile → As a southern Wessex Saxon ruling Anglo-Danish lords, Tostig spent months away at court and ignored"
+          },
+          {
+            "hint": "1065",
+            "bullet": "1065 → Turned Harold’s own brother into a bitter enemy seeking foreign invasion fleets in Flanders and Norway"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Death of Edward & Succession Crisis → Why did the death of Edward on 5 January 1066 cause a crisis?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Breton Campaign & Sacred Oath → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, ____________ acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, royal or noble power"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted control toward"
+          }
+        ],
+        "watch_out": "Stay within OCT–NOV 1065 and tie rising against Tostig directly to the question without drifting into other Key Topics",
+        "prose_hash": "88d479ffb1",
+        "prose_fp": "cafddfde",
+        "question_hash": "42428347c0"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "death of Edward the",
+            "bullet": "death of Edward the → Childless Deathbed Bequest, colliding with rival oaths and bloodlines"
+          },
+          {
+            "hint": "5 January 1066",
+            "bullet": "5 January 1066 → Days after his rebuilt stone Westminster Abbey was consecrated at Christmas, a coma-weakened king"
+          },
+          {
+            "hint": "succession crisis",
+            "bullet": "succession crisis → Following the death of Edward the Confessor on 5 January 1066, England faced an immediate succession"
+          },
+          {
+            "hint": "Edgar Aethling",
+            "bullet": "Edgar Aethling → Following the death of Edward the Confessor without children, teenage Edgar Aethling was passed over"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 1.3",
+            "bullet": "KT 1.3 → How did Harold survive two rival invasions in September 1066 yet leave southern England exposed?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Rising Against Tostig & Exile → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay within 5 JAN 1066 and tie death of Edward the directly to the question without drifting into other Key Topics",
+        "prose_hash": "bb8d88d7db",
+        "prose_fp": "fe2651e9",
+        "question_hash": "7c98ad4cf8"
+      }
+    ],
+    "lesson_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "motives",
+            "bullet": "motives → Four Competing Claims, pitting Witan election against blood, oaths, and Viking pacts"
+          },
+          {
+            "hint": "rival claimants",
+            "bullet": "rival claimants → Driven by sharp dynastic motives, four rival claimants contested England’s crown in January 1066"
+          },
+          {
+            "hint": "Harold Godwinson",
+            "bullet": "Harold Godwinson → Inside Westminster, Harold Godwinson held Edward’s deathbed nomination, vast Wessex wealth, and"
+          },
+          {
+            "hint": "Edgar Aethling",
+            "bullet": "Edgar Aethling → Ensured that whoever took the crown in Westminster would face immediate twin invasions across the"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Coronation & Southern Watch → How did Harold secure his reign as king before September 1066?"
+          },
+          {
+            "hint": "Paper 2 KT 1.3 anchor",
+            "bullet": "Anchor specific names and dates from JAN 1066 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay within JAN 1066 and tie motives directly to the question without drifting into other Key Topics",
+        "prose_hash": "68217344fe",
+        "prose_fp": "42195b2f",
+        "question_hash": "4846b6e985"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Harold Godwinson",
+            "bullet": "Harold Godwinson → 8 September Supply Exhaustion, forcing Harold to send home the southern fyrd"
+          },
+          {
+            "hint": "coronation",
+            "bullet": "coronation → Because the Witan was already gathered in London, Harold Godwinson ’s coronation took place on 6"
+          },
+          {
+            "hint": "reign as king",
+            "bullet": "reign as king → Norman writers claimed disgraced Stigand crowned him, whereas English accounts named respected"
+          },
+          {
+            "hint": "Isle of Wight",
+            "bullet": "Isle of Wight → Left the Sussex coast unguarded at the exact moment Hardrada sailed into Yorkshire and Channel winds"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Battle of Gate Fulford → Why did Edwin and Morcar lose the Battle of Gate Fulford?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Four Rival Claimants in 1066 → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, ____________ acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, royal or noble power"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted control toward"
+          }
+        ],
+        "watch_out": "Stay within 6 JAN–8 SEPT 1066 and tie Harold Godwinson directly to the question without drifting into other Key Topics",
+        "prose_hash": "bec02538e5",
+        "prose_fp": "da2a5bfb",
+        "question_hash": "2ed108c288"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Edwin and Morcar",
+            "bullet": "Edwin and Morcar → Open-Field Marsh Trap, routing Edwin and Morcar’s outnumbered northern levies"
+          },
+          {
+            "hint": "Gate Fulford",
+            "bullet": "Gate Fulford → Days after Harold stood down his southern fleet, Harald Hardrada sailed 300 warships and roughly"
+          },
+          {
+            "hint": "20 September 1066",
+            "bullet": "20 September 1066 → Rowing up the Humber and River Ouse to Riccall, they marched toward York"
+          },
+          {
+            "hint": "outcome",
+            "bullet": "outcome → Forced York to surrender hostages and compelled King Harold to march 185 miles north at breakneck speed"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Battle of Stamford Bridge → How did Harold crush Hardrada and Tostig at Stamford Bridge?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Coronation & Southern Watch → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay within 20 SEPT 1066 and tie Edwin and Morcar directly to the question without drifting into other Key Topics",
+        "prose_hash": "c480a2fcef",
+        "prose_fp": "10dea679",
+        "question_hash": "c7602fc9bf"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Stamford Bridge",
+            "bullet": "Stamford Bridge → 185-Mile Five-Day March, catching Hardrada’s Vikings without their mail shirts"
+          },
+          {
+            "hint": "25 September 1066",
+            "bullet": "25 September 1066 → Hearing news of Hardrada’s landing, King Harold gathered his housecarls and marched 185 miles north"
+          },
+          {
+            "hint": "River Derwent",
+            "bullet": "River Derwent → He gathered shire levies along the Roman road"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Ended the Scandinavian threat permanently, yet battered Harold’s finest housecarls 190 miles north of"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Significance of the Northern Battles → Why were Gate Fulford and Stamford Bridge fatal for Harold later?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Battle of Gate Fulford → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ____________ confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, ____________ secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ reshaped England by"
+          }
+        ],
+        "watch_out": "Stay within 25 SEPT 1066 and tie Stamford Bridge directly to the question without drifting into other Key Topics",
+        "prose_hash": "26e514440d",
+        "prose_fp": "f169eec6",
+        "question_hash": "a1d0c143b2"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "significance",
+            "bullet": "significance → 27 September Channel Wind Shift, landing William unopposed while Harold lay in York"
+          },
+          {
+            "hint": "Pevensey Bay",
+            "bullet": "Pevensey Bay → Despite annihilating the Norwegian threat, the strategic significance of Gate Fulford and Stamford"
+          },
+          {
+            "hint": "housecarls",
+            "bullet": "housecarls → First, shattered northern levies under Earls Edwin and Morcar never marched south in time to fight"
+          },
+          {
+            "hint": "Pevensey",
+            "bullet": "Pevensey → Turned Harold’s greatest northern triumph into a fatal strategic handicap before he ever reached Sussex"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 1.4",
+            "bullet": "KT 1.4 → Why did Duke William win the Battle of Hastings on 14 October 1066 and force England’s surrender?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Battle of Stamford Bridge → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, officials and lords enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary communities, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay within 27–28 SEPT 1066 and tie significance directly to the question without drifting into other Key Topics",
+        "prose_hash": "5185b6bead",
+        "prose_fp": "ea4648f2",
+        "question_hash": "6976a2d11e"
+      }
+    ],
+    "lesson_4": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Pevensey",
+            "bullet": "Pevensey → Burning Wessex Villages, provoking Harold out of London before full levies arrived"
+          },
+          {
+            "hint": "Gyrth",
+            "bullet": "Gyrth → Landing at Pevensey on 28 September, Duke William avoided marching inland where his supply line could"
+          },
+          {
+            "hint": "Caldbec Hill",
+            "bullet": "Caldbec Hill → Instead, his pioneers fortified Pevensey’s Roman walls, erected a timber castle at Hastings, and"
+          },
+          {
+            "hint": "Hastings castle",
+            "bullet": "Hastings castle → Brought an under-strength, archer-light English army face-to-face with alert Norman scouts before"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Norman and English Troops on Senlac → How did Norman and English troops compare at the Battle of Hastings?"
+          },
+          {
+            "hint": "Paper 2 KT 1.4 anchor",
+            "bullet": "Anchor specific names and dates from 28 SEPT–13 OCT 1066 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay within 28 SEPT–13 OCT 1066 and tie Pevensey directly to the question without drifting into other Key Topics",
+        "prose_hash": "7acc7d64e0",
+        "prose_fp": "a4e1ab10",
+        "question_hash": "a01c52daa3"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "14 October 1066",
+            "bullet": "14 October 1066 → Uphill Senlac Ridge, neutralising William’s early cavalry and archer volleys"
+          },
+          {
+            "hint": "Battle of Hastings",
+            "bullet": "Battle of Hastings → Morning on 14 October 1066 opened the Battle of Hastings between two evenly sized armies of roughly"
+          },
+          {
+            "hint": "Norman and English troops",
+            "bullet": "Norman and English troops → These Norman and English troops fought in contrasting styles"
+          },
+          {
+            "hint": "shield wall",
+            "bullet": "shield wall → Created a gruelling morning stalemate because English axes held the crest while Norman cavalry could"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Breton Panic & William Unmasked → How did William rescue his army when panic hit Senlac Hill?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Pevensey Raids & Harold’s Rush → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ____________ confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, ____________ secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ reshaped England by"
+          }
+        ],
+        "watch_out": "Stay within 14 OCT 1066 • 9 AM and tie 14 October 1066 directly to the question without drifting into other Key Topics",
+        "prose_hash": "06cd288f97",
+        "prose_fp": "fb83ace3",
+        "question_hash": "8b0203ad5f"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Senlac Hill",
+            "bullet": "Senlac Hill → Rumour of William’s Death, threatening total rout until William lifted his helmet"
+          },
+          {
+            "hint": "Breton",
+            "bullet": "Breton → For hours, Harold’s uphill shield wall on Senlac Hill held unbroken"
+          },
+          {
+            "hint": "nasal helmet",
+            "bullet": "nasal helmet → Norman arrows flew harmlessly overhead or thudded into overlapping limewood shields, while two-handed"
+          },
+          {
+            "hint": "Breton rout",
+            "bullet": "Breton rout → Revealed the fatal weakness of the English shield wall whenever ill-disciplined men chased retreating"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Feigned Retreats & Harold’s Death → How did tactics and leadership skills give William victory by dusk?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Norman and English Troops on Senlac → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, officials and lords enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary communities, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay within 14 OCT 1066 • NOON and tie Senlac Hill directly to the question without drifting into other Key Topics",
+        "prose_hash": "99d4a44433",
+        "prose_fp": "e78fe540",
+        "question_hash": "1282ed735d"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "leadership skills",
+            "bullet": "leadership skills → Deliberate Feigned Retreats & High Arrows, thinning and shattering the shield wall"
+          },
+          {
+            "hint": "tactics",
+            "bullet": "tactics → Afternoon combat showcased contrasting leadership skills and tactics as causes of William’s victory"
+          },
+          {
+            "hint": "victory",
+            "bullet": "victory → Turning panic into a trap, William ordered two deliberate feigned retreats"
+          },
+          {
+            "hint": "feigned retreats",
+            "bullet": "feigned retreats → Combined cavalry mobility, archer volleys, and flexible command to break England’s leaderless army by"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "The March on London → How did the March on London force the Witan to submit?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Breton Panic & William Unmasked → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay within 14 OCT 1066 • DUSK and tie leadership skills directly to the question without drifting into other Key Topics",
+        "prose_hash": "e2494ff072",
+        "prose_fp": "8ccdab61",
+        "question_hash": "ae34a08a9a"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Witan",
+            "bullet": "Witan → Scorched-Earth Encirclement, starving London’s political will without a costly siege"
+          },
+          {
+            "hint": "Edgar Aethling",
+            "bullet": "Edgar Aethling → Victory at Hastings did not automatically make William king"
+          },
+          {
+            "hint": "March on London",
+            "bullet": "March on London → Inside walled London, the Witan and Earls Edwin and Morcar proclaimed teenage Edgar Aethling ruler"
+          },
+          {
+            "hint": "Berkhamsted",
+            "bullet": "Berkhamsted → Through the March on London via Dover, Winchester, and Wallingford, William isolated Edgar Aethling"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 2.1",
+            "bullet": "KT 2.1 → How did William secure initial control through oaths, Marcher earldoms, and castles between 1066 and 1068?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Feigned Retreats & Harold’s Death → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, ____________ acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, royal or noble power"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted control toward"
+          }
+        ],
+        "watch_out": "Stay within OCT–DEC 1066 and tie Witan directly to the question without drifting into other Key Topics",
+        "prose_hash": "0de1993a0f",
+        "prose_fp": "8d16e604",
+        "question_hash": "c1b2dc6df6"
+      }
+    ],
+    "lesson_5": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "submission of the earls",
+            "bullet": "submission of the earls → Royal Treasury Loss & Scorched Ring, splitting London’s defenders"
+          },
+          {
+            "hint": "Berkhamsted",
+            "bullet": "Berkhamsted → By December 1066, resistance inside London crumbled, prompting the submission of the earls at Berkhamsted"
+          },
+          {
+            "hint": "25 December 1066",
+            "bullet": "25 December 1066 → Winchester’s royal treasury was already in Norman hands while William’s horsemen burned surrounding"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Gave William sacred royal legitimacy at Westminster while binding surviving English earls to him as"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Rewarding Followers & Normandy Tour → How did William balance rewarding followers with keeping English loyalty?"
+          },
+          {
+            "hint": "Paper 2 KT 2.1 anchor",
+            "bullet": "Anchor specific names and dates from DEC 1066 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, officials and lords enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary communities, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay within DEC 1066 and tie submission of the earls directly to the question without drifting into other Key Topics",
+        "prose_hash": "dd7e40240e",
+        "prose_fp": "aef036c3",
+        "question_hash": "3706bbbe2b"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "rewarding followers",
+            "bullet": "rewarding followers → Confiscated Godwin Lands & Heavy Geld, paying troops while conciliating loyal earls"
+          },
+          {
+            "hint": "geld tax",
+            "bullet": "geld tax → Immediately after his coronation, William faced the delicate task of rewarding followers without"
+          },
+          {
+            "hint": "hostages",
+            "bullet": "hostages → He declared that anyone who fought beside Harold on Senlac Hill had committed treason against"
+          },
+          {
+            "hint": "March 1067 hostages",
+            "bullet": "March 1067 hostages → Paid off foreign mercenaries and paraded key English leaders in Normandy so no figurehead remained"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Marcher Earldoms on the Borderlands → Why did William create Marcher earldoms along the Welsh borderlands?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Submission of the Earls & Coronation → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay within 1066–1067 and tie rewarding followers directly to the question without drifting into other Key Topics",
+        "prose_hash": "817f5efe66",
+        "prose_fp": "7afaae0a",
+        "question_hash": "7c33ce014b"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "establishing control",
+            "bullet": "establishing control → Welsh Border Raids & Eadric the Wild, demanding autonomous frontier earls"
+          },
+          {
+            "hint": "borderlands",
+            "bullet": "borderlands → Securing western England meant establishing control along the mountainous Welsh borderlands"
+          },
+          {
+            "hint": "Marcher earldoms",
+            "bullet": "Marcher earldoms → Welsh princes had backed Mercian rebels for decades and supported Shropshire thegn Eadric the Wild in"
+          },
+          {
+            "hint": "William FitzOsbern",
+            "bullet": "William FitzOsbern → Turned the turbulent Welsh frontier into an armed Norman buffer zone manned by William’s three most"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Key Features of Motte-and-Bailey Castles → What were the key features of Norman motte-and-bailey castles?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Rewarding Followers & Normandy Tour → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, ____________ acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, royal or noble power"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted control toward"
+          }
+        ],
+        "watch_out": "Stay within 1067–1071 and tie establishing control directly to the question without drifting into other Key Topics",
+        "prose_hash": "c2cb72ca3b",
+        "prose_fp": "e173aedd",
+        "question_hash": "66c603fd41"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "building of castles",
+            "bullet": "building of castles → Earth Mound & Timber Tower Design, allowing castles to rise in weeks"
+          },
+          {
+            "hint": "motte-and-bailey",
+            "bullet": "motte-and-bailey → Nothing stamped conquest onto England’s landscape more visibly than the rapid building of castles"
+          },
+          {
+            "hint": "key features",
+            "bullet": "key features → Because fewer than ten thousand Normans ruled two million English subjects, pioneers used forced"
+          },
+          {
+            "hint": "motte",
+            "bullet": "motte → Enabled a tiny minority of fewer than 10,000 Normans to dominate two million hostile English subjects"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Military & Psychological Importance → Why were castles of such importance compared with Saxon burhs?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Marcher Earldoms on the Borderlands → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay within 1066–1087 and tie building of castles directly to the question without drifting into other Key Topics",
+        "prose_hash": "f5b8a0d952",
+        "prose_fp": "3834a751",
+        "question_hash": "22888fb11b"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "importance",
+            "bullet": "importance → Demolished Town Houses & Mounted Sorties, turning castles into bases of control"
+          },
+          {
+            "hint": "burhs",
+            "bullet": "burhs → Assessing the importance of castles requires contrasting them sharply with Anglo-Saxon burhs"
+          },
+          {
+            "hint": "mounted garrisons",
+            "bullet": "mounted garrisons → Burhs enclosed entire towns behind wide communal ramparts to shelter English families and markets"
+          },
+          {
+            "hint": "psychological symbol",
+            "bullet": "psychological symbol → Replaced communal Anglo-Saxon defences with towering symbols of permanent Norman lordship—provoking"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 2.2",
+            "bullet": "KT 2.2 → Why did fierce Anglo-Saxon rebellions erupt across 1068–71 yet fail to overthrow King William?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Key Features of Motte-and-Bailey Castles → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ____________ confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, ____________ secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ reshaped England by"
+          }
+        ],
+        "watch_out": "Stay within 1066–1087 and tie importance directly to the question without drifting into other Key Topics",
+        "prose_hash": "15459a3f62",
+        "prose_fp": "f1d1e7bd",
+        "question_hash": "f852847f19"
+      }
+    ],
+    "lesson_6": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Anglo-Saxon resistance",
+            "bullet": "Anglo-Saxon resistance → Heavy Geld Demand & Godwin Grief, uniting Exeter behind Harold’s mother"
+          },
+          {
+            "hint": "1068",
+            "bullet": "1068 → Returning from Normandy, William confronted widening Anglo-Saxon resistance in early 1068, fuelled by"
+          },
+          {
+            "hint": "Exeter",
+            "bullet": "Exeter → In Devon, walled Exeter rallied around King Harold’s grieving mother, Countess Gytha, refusing to"
+          },
+          {
+            "hint": "Gytha",
+            "bullet": "Gytha → Showed William combined terrifying intimidation with pragmatic mercy—and planted a royal castle"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Revolt of Earls Edwin and Morcar → Why did the 1068 revolt of Earls Edwin and Morcar collapse fast?"
+          },
+          {
+            "hint": "Paper 2 KT 2.2 anchor",
+            "bullet": "Anchor specific names and dates from EARLY 1068 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, ____________ acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, royal or noble power"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted control toward"
+          }
+        ],
+        "watch_out": "Stay within EARLY 1068 and tie Anglo-Saxon resistance directly to the question without drifting into other Key Topics",
+        "prose_hash": "01144197b6",
+        "prose_fp": "64f8359b",
+        "question_hash": "ca4bfa40ca"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Edwin and Morcar",
+            "bullet": "Edwin and Morcar → Shrinking Earldoms & Broken Marriage Promise, driving Edwin and Morcar from court"
+          },
+          {
+            "hint": "1068",
+            "bullet": "1068 → Scarcely had Exeter quietened when the revolt of Earls Edwin and Morcar broke out in summer 1068"
+          },
+          {
+            "hint": "Warwick Castle",
+            "bullet": "Warwick Castle → Kept as virtual prisoners throughout 1067, both brothers returned home to find their earldoms"
+          },
+          {
+            "hint": "revolt of Earls Edwin",
+            "bullet": "revolt of Earls Edwin → Proved rapid royal castle-building along the march north could collapse half-hearted noble revolts"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Edgar Aethling & Northern Rebellions → Why were the 1069 rebellions in the North so dangerous for William?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Gytha & the Siege of Exeter → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay within SUMMER 1068 and tie Edwin and Morcar directly to the question without drifting into other Key Topics",
+        "prose_hash": "f2e3873dba",
+        "prose_fp": "6a739e2f",
+        "question_hash": "96b4cee1f3"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "rebellions in the North",
+            "bullet": "rebellions in the North → Robert Cumin’s Plunder at Durham & Danish Fleet Arrival, igniting the entire North"
+          },
+          {
+            "hint": "1069",
+            "bullet": "1069 → Far fiercer rebellions in the North exploded across 1069"
+          },
+          {
+            "hint": "Robert Cumin",
+            "bullet": "Robert Cumin → Seeking an outsider to tame northern Northumbria, William appointed baron Robert Cumin, whose"
+          },
+          {
+            "hint": "Sweyn Estrithson",
+            "bullet": "Sweyn Estrithson → United legitimate Wessex royal blood with 240 Danish warships—creating the deadliest military crisis"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Hereward the Wake & Rebellion at Ely → How did William defeat Hereward the Wake’s rebellion at Ely?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Revolt of Earls Edwin and Morcar → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ____________ confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, ____________ secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ reshaped England by"
+          }
+        ],
+        "watch_out": "Stay within JAN–SEPT 1069 and tie rebellions in the North directly to the question without drifting into other Key Topics",
+        "prose_hash": "cc093084e3",
+        "prose_fp": "88a67f67",
+        "question_hash": "881f60691a"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Hereward the Wake",
+            "bullet": "Hereward the Wake → Expropriated Lincolnshire Lands & Turold’s Appointment, sparking Fenland guerrilla resistance"
+          },
+          {
+            "hint": "rebellion at Ely",
+            "bullet": "rebellion at Ely → Having paid Denmark’s fleet to leave Yorkshire, William faced Hereward the Wake and the rebellion at"
+          },
+          {
+            "hint": "1070–71",
+            "bullet": "1070–71 → Returning from exile, Hereward found his Lincolnshire estates given to a Norman lord and stern"
+          },
+          {
+            "hint": "Isle of Ely",
+            "bullet": "Isle of Ely → Marked the final armed Anglo-Saxon stand after Danish allies took Peterborough’s silver and sailed home"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Why Anglo-Saxon Resistance Failed → Why did Anglo-Saxon resistance fail between 1068 and 1071?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Edgar Aethling & Northern Rebellions → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, officials and lords enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary communities, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay within 1070–1071 and tie Hereward the Wake directly to the question without drifting into other Key Topics",
+        "prose_hash": "46ac9cce21",
+        "prose_fp": "ddde963b",
+        "question_hash": "01c1d4782f"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Edgar Aethling",
+            "bullet": "Edgar Aethling → Uncoordinated Uprisings & Danish Opportunism, letting William defeat rebels piecemeal"
+          },
+          {
+            "hint": "fragmented leadership",
+            "bullet": "fragmented leadership → Looking across 1068–71 reveals why regional defiance never toppled William"
+          },
+          {
+            "hint": "Danish bribes",
+            "bullet": "Danish bribes → English rebels lacked one united leader or shared plan as Gytha defended Devon, Edwin and Morcar"
+          },
+          {
+            "hint": "castles",
+            "bullet": "castles → Ended large-scale Anglo-Saxon noble rebellion by 1071 and convinced William to replace English lords"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 2.3",
+            "bullet": "KT 2.3 → How did the Harrying of the North and the revolution in landownership secure William’s power by 1087?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Hereward the Wake & Rebellion at Ely → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay within 1068–1071 and tie Edgar Aethling directly to the question without drifting into other Key Topics",
+        "prose_hash": "94613d1f04",
+        "prose_fp": "e8a0fb27",
+        "question_hash": "23206a774b"
+      }
+    ],
+    "lesson_7": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Harrying of the North",
+            "bullet": "Harrying of the North → 3,000 Normans Slain at York & Danish Base Threat, prompting deliberate winter destruction"
+          },
+          {
+            "hint": "1069–70",
+            "bullet": "1069–70 → Having paid Denmark’s fleet to winter quietly on the Humber, William unleashed the Harrying of the"
+          },
+          {
+            "hint": "Humber to Tees",
+            "bullet": "Humber to Tees → Outraged by the York massacre, he watched northern guerrillas melt into hills whenever royal armies"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Destroyed every barn, plough, herd, and seed store across Yorkshire so neither rebels nor Danes could"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Immediate & Long-Term Impact → What was the immediate and long-term impact of the Harrying?"
+          },
+          {
+            "hint": "Paper 2 KT 2.3 anchor",
+            "bullet": "Anchor specific names and dates from WINTER 1069–70 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ____________ confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, ____________ secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ reshaped England by"
+          }
+        ],
+        "watch_out": "Stay within WINTER 1069–70 and tie Harrying of the North directly to the question without drifting into other Key Topics",
+        "prose_hash": "bbf867b2fb",
+        "prose_fp": "0cf3d0dc",
+        "question_hash": "6637f1869a"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "immediate and long-term impact",
+            "bullet": "immediate and long-term impact → Destroyed Seed-Corn & Plough Teams, causing mass starvation and decades of waste"
+          },
+          {
+            "hint": "Harrying",
+            "bullet": "Harrying → Both the immediate and long-term impact of the Harrying devastated northern society"
+          },
+          {
+            "hint": "100,000 victims",
+            "bullet": "100,000 victims → Across winter 1069–70, homeless families froze by roadsides, ate horses and weeds, or sold themselves"
+          },
+          {
+            "hint": "sixty per cent",
+            "bullet": "sixty per cent → Starved over 100,000 victims, left sixty per cent of Yorkshire waste in 1086, and ended Northumbria’s"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Changes in Landownership to Normans → How completely did landownership change from Saxon to Norman?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Reasons & Features of the Harrying → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, officials and lords enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary communities, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay within 1070–1086 and tie immediate and long-term impact directly to the question without drifting into other Key Topics",
+        "prose_hash": "f8c421fa51",
+        "prose_fp": "010d78f4",
+        "question_hash": "fa37168c7c"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "changes in landownership",
+            "bullet": "changes in landownership → Rebellion Forfeitures & Sheriff Land Grabs, transferring 95% of land to outsiders"
+          },
+          {
+            "hint": "Anglo-Saxon to Norman",
+            "bullet": "Anglo-Saxon to Norman → Between 1066 and 1087, England underwent sweeping changes in landownership from Anglo-Saxon to Norman"
+          },
+          {
+            "hint": "190 tenants-in-chief",
+            "bullet": "190 tenants-in-chief → After every rebellion, William confiscated rebel estates by forfeiture and grouped small Saxon"
+          },
+          {
+            "hint": "Robert of Mortain",
+            "bullet": "Robert of Mortain → Concentrated half of England’s entire landed wealth into the hands of the King and just ten trusted"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "How Land Tenure Tightened Control → How did new Norman land rules strengthen William’s grip on barons?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Immediate & Long-Term Impact → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay within 1066–1087 and tie changes in landownership directly to the question without drifting into other Key Topics",
+        "prose_hash": "e8623cb188",
+        "prose_fp": "049c26ad",
+        "question_hash": "c4cc1184ac"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "the King owned every",
+            "bullet": "the King owned every → King Owning Every Acre, making every baronial estate conditional on knight service"
+          },
+          {
+            "hint": "relief",
+            "bullet": "relief → Beyond replacing English owners with Frenchmen, William altered land law to tighten royal control"
+          },
+          {
+            "hint": "forfeiture",
+            "bullet": "forfeiture → Under Edward, nobles held permanent charter bookland and free ceorls chose their own lords"
+          },
+          {
+            "hint": "land grabs",
+            "bullet": "land grabs → Eliminated independent Anglo-Saxon bookland so every landowner owed their fortune—and heirs’"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "How William Maintained Royal Power → How did William maintain royal power beyond military force?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Changes in Landownership to Normans → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, ____________ acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, royal or noble power"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted control toward"
+          }
+        ],
+        "watch_out": "Stay within 1066–1087 and tie the King owned every directly to the question without drifting into other Key Topics",
+        "prose_hash": "3ebb39602b",
+        "prose_fp": "6dbbe7fd",
+        "question_hash": "c5bc96996b"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "maintained royal power",
+            "bullet": "maintained royal power → Military Might Married to Sacred Saxon Rituals, projecting legitimacy everywhere"
+          },
+          {
+            "hint": "crown-wearings",
+            "bullet": "crown-wearings → Terror alone could not hold England for twenty-one years, so William maintained royal power through"
+          },
+          {
+            "hint": "writs",
+            "bullet": "writs → Travelling constantly across the shires with his household, he let great lords feel royal oversight"
+          },
+          {
+            "hint": "coinage",
+            "bullet": "coinage → Fused visible terror and castles with traditional English royal ceremonies, coins, writs, and Church"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 2.4",
+            "bullet": "KT 2.4 → Why did two Norman earls and one Saxon earl rebel in 1075, and what did their defeat prove?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to How Land Tenure Tightened Control → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay within 1066–1087 and tie maintained royal power directly to the question without drifting into other Key Topics",
+        "prose_hash": "173c720dee",
+        "prose_fp": "9530259d",
+        "question_hash": "97e994f888"
+      }
+    ],
+    "lesson_8": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Revolt of the Earls",
+            "bullet": "Revolt of the Earls → Shrinking Second-Generation Earldoms & Forbidden Marriage, uniting three earls"
+          },
+          {
+            "hint": "1075",
+            "bullet": "1075 → Unlike earlier English uprisings, the Revolt of the Earls in 1075 came from inside William’s ruling"
+          },
+          {
+            "hint": "Ralph de Gael",
+            "bullet": "Ralph de Gael → Anglo-Breton Ralph de Gael of East Anglia and Norman Roger de Breteuil of Hereford inherited smaller"
+          },
+          {
+            "hint": "Roger de Breteuil",
+            "bullet": "Roger de Breteuil → United Ralph de Gael, Roger de Breteuil, and Earl Waltheof at Exning to depose William and summon 200"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Waltheof’s Confession & Lanfranc’s Action → How did Lanfranc and loyal English forces crush the 1075 revolt?"
+          },
+          {
+            "hint": "Paper 2 KT 2.4 anchor",
+            "bullet": "Anchor specific names and dates from SPRING 1075 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay within SPRING 1075 and tie Revolt of the Earls directly to the question without drifting into other Key Topics",
+        "prose_hash": "2a2193ede2",
+        "prose_fp": "923fbc8a",
+        "question_hash": "4126f5b5a5"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "1075",
+            "bullet": "1075 → Waltheof’s Confession to Lanfranc, alerting royal garrisons before rebels linked up"
+          },
+          {
+            "hint": "Waltheof",
+            "bullet": "Waltheof → Almost immediately in summer 1075, uneasy Waltheof lost his nerve and confessed the plot to Regent"
+          },
+          {
+            "hint": "Archbishop Lanfranc",
+            "bullet": "Archbishop Lanfranc → Lanfranc urged Waltheof to seek William’s mercy in Normandy and wrote warning Roger de Breteuil to"
+          },
+          {
+            "hint": "Bishop Wulfstan",
+            "bullet": "Bishop Wulfstan → Pinned Roger west of the River Severn and trapped Ralph’s forces in East Anglia without William even"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Defeat of the Revolt & Execution of Waltheof → How did William punish the three rebels including Earl Waltheof?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Conspirators & Causes of 1075 → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, ____________ acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, royal or noble power"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted control toward"
+          }
+        ],
+        "watch_out": "Stay within SUMMER 1075 and tie 1075 directly to the question without drifting into other Key Topics",
+        "prose_hash": "d1a41dbf59",
+        "prose_fp": "ea540d71",
+        "question_hash": "4e5ce2253d"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Emma",
+            "bullet": "Emma → Three-Month Siege of Norwich & Harsh Treason Law, sealing contrasting fates"
+          },
+          {
+            "hint": "defeat of the revolt",
+            "bullet": "defeat of the revolt → Courageous Countess Emma defended Norwich Castle for three months while Ralph sailed away to fetch"
+          },
+          {
+            "hint": "Roger de Breteuil",
+            "bullet": "Roger de Breteuil → She won honourable safe passage to Brittany for her garrison before surrendering"
+          },
+          {
+            "hint": "execution of Waltheof",
+            "bullet": "execution of Waltheof → Showed the double standard of Norman justice: life prison for Norman Roger, safe passage for Emma"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Effects on Anglo-Norman Power → What did the defeat of the 1075 revolt prove about Norman England?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Waltheof’s Confession & Lanfranc’s Action → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay within AUTUMN 1075–MAY 1076 and tie Emma directly to the question without drifting into other Key Topics",
+        "prose_hash": "95bcd00d7d",
+        "prose_fp": "d9fc90ea",
+        "question_hash": "a93aae74b9"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Norman",
+            "bullet": "Norman → English Refusal to Back Rebels, proving the Conquest inside England was secure"
+          },
+          {
+            "hint": "Crowland Abbey",
+            "bullet": "Crowland Abbey → Politically, the 1075 defeat strengthened Norman England across four lasting effects"
+          },
+          {
+            "hint": "Dol",
+            "bullet": "Dol → Support from Bishop Wulfstan, Abbot Aethelwig, and English fyrd levies proved English communities"
+          },
+          {
+            "hint": "effects",
+            "bullet": "effects → Confirmed Anglo-Saxon rebellion was finished inside England while shifting future conflict across the"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Key Topic 2 Synthesis: Securing the Kingdom → Why did England face zero internal rebellions between 1076 and 1087?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Defeat of the Revolt & Execution of Waltheof → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ____________ confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, ____________ secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ reshaped England by"
+          }
+        ],
+        "watch_out": "Stay within 1076–1087 and tie Norman directly to the question without drifting into other Key Topics",
+        "prose_hash": "0fa15b1fa4",
+        "prose_fp": "c04e3f4f",
+        "question_hash": "e2538ac988"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Lanfranc’s regency",
+            "bullet": "Lanfranc’s regency → Eleven Years Without English Revolt, crowning William’s consolidation"
+          },
+          {
+            "hint": "1076 and 1087",
+            "bullet": "1076 and 1087 → Stepping back across Key Topic 2 shows how firmly William’s grip hardened between 1066 and 1076"
+          },
+          {
+            "hint": "castles",
+            "bullet": "castles → Earlier popular English uprisings in 1068–71 had required frantic winter marches from Exeter to York"
+          },
+          {
+            "hint": "land transfer",
+            "bullet": "land transfer → Enabled William to spend three-quarters of his final decade across the Channel in Normandy while"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 3.1",
+            "bullet": "KT 3.1 → How deeply did feudalism and centralisation transform English landholding and government?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Effects on Anglo-Norman Power → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, officials and lords enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary communities, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay within 1066–1087 and tie Lanfranc’s regency directly to the question without drifting into other Key Topics",
+        "prose_hash": "a18416e1b0",
+        "prose_fp": "c3b2ec5e",
+        "question_hash": "921406fe61"
+      }
+    ],
+    "lesson_9": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "feudal system",
+            "bullet": "feudal system → Conditional Fiefs & Sworn Homage, tying every rank directly to military and royal duty"
+          },
+          {
+            "hint": "feudal hierarchy",
+            "bullet": "feudal hierarchy → To secure an army without draining royal cash, William reshaped society through the feudal system and"
+          },
+          {
+            "hint": "tenants-in-chief",
+            "bullet": "tenants-in-chief → At the summit of the feudal hierarchy stood the King, highlighting the importance of roughly 190 lay"
+          },
+          {
+            "hint": "homage",
+            "bullet": "homage → Replaced looser Anglo-Saxon lordship with a strict chain of conditional landholding backed by instant"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Knight Service & Peasant Labour Service → What linked forty-day knight duty to peasant week-work?"
+          },
+          {
+            "hint": "Paper 2 KT 3.1 anchor",
+            "bullet": "Anchor specific names and dates from 1066–1087 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay within 1066–1087 and tie feudal system directly to the question without drifting into other Key Topics",
+        "prose_hash": "e278134f6c",
+        "prose_fp": "a289bb9b",
+        "question_hash": "4167779f2f"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "knights",
+            "bullet": "knights → Expensive Warhorses & Hauberks, funded by tied peasant week-work"
+          },
+          {
+            "hint": "knight service",
+            "bullet": "knight service → Across England, tenants-in-chief owed quotas totalling roughly 5,000 knights, including warriors"
+          },
+          {
+            "hint": "forty days",
+            "bullet": "forty days → Under knight service, each knight bought expensive warhorses, chainmail hauberk, helm, and lance at"
+          },
+          {
+            "hint": "economy",
+            "bullet": "economy → Gave William 5,000 elite mounted warriors unpaid for forty days while squeezing free ceorls into tied"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Centralisation of Power & Royal Demesne → Why did the demesne and regents centralise King William’s power?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Feudal Hierarchy & Homage → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ____________ confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, ____________ secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ reshaped England by"
+          }
+        ],
+        "watch_out": "Stay within 1066–1087 and tie knights directly to the question without drifting into other Key Topics",
+        "prose_hash": "eb12e4b2ae",
+        "prose_fp": "49acff1b",
+        "question_hash": "b3cd72f346"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "changes to government",
+            "bullet": "changes to government → Shrinking Great Earldoms & Vast Royal Demesne, concentrating wealth in the Crown"
+          },
+          {
+            "hint": "centralisation of power",
+            "bullet": "centralisation of power → After the Conquest, Norman changes to government brought far greater centralisation of power under"
+          },
+          {
+            "hint": "demesne",
+            "bullet": "demesne → Dismantling giant earldoms like Wessex and Mercia, William sharply reduced the number and power of earls"
+          },
+          {
+            "hint": "absences",
+            "bullet": "absences → Stopped any regional baron rivalling the Crown while regents like Lanfranc governed smoothly during"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Transformed Office of Sheriff → How did the office of sheriff grow stronger after 1066?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Knight Service & Peasant Labour Service → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, officials and lords enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary communities, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay within 1066–1087 and tie changes to government directly to the question without drifting into other Key Topics",
+        "prose_hash": "976e842207",
+        "prose_fp": "af05eb47",
+        "question_hash": "0231fd5e2a"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "1066",
+            "bullet": "1066 → Vacant Earldoms & Fixed Tax Farming, turning sheriffs into mighty shire bosses"
+          },
+          {
+            "hint": "office of sheriff",
+            "bullet": "office of sheriff → Nowhere did continuity after 1066 mask sharper change than inside the office of sheriff"
+          },
+          {
+            "hint": "Urse d’Abetot",
+            "bullet": "Urse d’Abetot → William initially kept English shire reeves, yet by 1071 replaced almost all of them with tough"
+          },
+          {
+            "hint": "sheriff",
+            "bullet": "sheriff → Made the Norman sheriff unrivalled in each county by farming demesne revenues, though squeezing"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Continuity vs Change in Government → What Anglo-Saxon institutions did Norman government keep or adapt?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Centralisation of Power & Royal Demesne → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay within 1066–1087 and tie 1066 directly to the question without drifting into other Key Topics",
+        "prose_hash": "51115fc29e",
+        "prose_fp": "cc8fc631",
+        "question_hash": "cdac50d85a"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "geld tax",
+            "bullet": "geld tax → Fuse of Saxon Tax/Writ Machinery With Norman Feudal & Legal Additions"
+          },
+          {
+            "hint": "PAXS",
+            "bullet": "PAXS → Assessing Norman government overall reveals a shrewd Anglo-Norman hybrid"
+          },
+          {
+            "hint": "Latin",
+            "bullet": "Latin → Villages still answered to hundred courts, ten-man tithings, and the hue and cry"
+          },
+          {
+            "hint": "trial by combat",
+            "bullet": "trial by combat → Kept profitable Anglo-Saxon geld tax, mints, and courts while adding Latin writs, trial by combat"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 3.2",
+            "bullet": "KT 3.2 → How did Lanfranc Normanise the English Church while aristocratic culture reshaped elite life?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Transformed Office of Sheriff → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, ____________ acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, royal or noble power"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted control toward"
+          }
+        ],
+        "watch_out": "Stay within 1066–1087 and tie geld tax directly to the question without drifting into other Key Topics",
+        "prose_hash": "bc2bf3defb",
+        "prose_fp": "d68cd55c",
+        "question_hash": "f045111a49"
+      }
+    ],
+    "lesson_10": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "pluralism",
+            "bullet": "pluralism → 1070 Papal Legates & Stigand’s Deposition, launching top-to-bottom Norman Church reform"
+          },
+          {
+            "hint": "Lanfranc",
+            "bullet": "Lanfranc → Early in William’s reign native prelates stayed in office, yet in 1070 papal legates deposed Stigand"
+          },
+          {
+            "hint": "Church in England",
+            "bullet": "Church in England → Across the Church in England, Lanfranc’s reforms drove rapid Normanisation of senior clergy"
+          },
+          {
+            "hint": "Lanfranc’s reforms",
+            "bullet": "Lanfranc’s reforms → Replaced native bishops with continental reformers, subordinated York to Canterbury, and created"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Building of Churches & Cathedrals → Why did Normans rebuild cathedrals and move bishoprics to cities?"
+          },
+          {
+            "hint": "Paper 2 KT 3.2 anchor",
+            "bullet": "Anchor specific names and dates from 1070–1080 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, officials and lords enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary communities, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay within 1070–1080 and tie pluralism directly to the question without drifting into other Key Topics",
+        "prose_hash": "d7e58ba993",
+        "prose_fp": "0ed48090",
+        "question_hash": "3dd2912364"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Normans",
+            "bullet": "Normans → Relocating Rural Sees to Walled Burhs, pairing stone cathedrals with royal castles"
+          },
+          {
+            "hint": "building of churches and",
+            "bullet": "building of churches and → Visually and politically, the Normans matched castle-building with the sweeping building of churches"
+          },
+          {
+            "hint": "Lincoln",
+            "bullet": "Lincoln → Under the 1075 Council of London, Lanfranc moved rural Anglo-Saxon bishoprics into fortified cities"
+          },
+          {
+            "hint": "Romanesque",
+            "bullet": "Romanesque → Stamped awe-inspiring Norman stone permanence onto every major English city while reviving strict"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Church-State Relations Under William I → How did William control Church-state relations against papal claims?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Lanfranc’s Reforms & Organisation → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay within 1070–1088 and tie Normans directly to the question without drifting into other Key Topics",
+        "prose_hash": "c7ff19765a",
+        "prose_fp": "ae7abb83",
+        "question_hash": "0ae027482c"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Church-state relations",
+            "bullet": "Church-state relations → 1073 Election of Reformer Pope Gregory VII, demanding William swear papal fealty"
+          },
+          {
+            "hint": "Pope Gregory VII",
+            "bullet": "Pope Gregory VII → Because bishops and abbots held a quarter of England’s land as tenants-in-chief supplying knights"
+          },
+          {
+            "hint": "Peter’s Pence",
+            "bullet": "Peter’s Pence → Working with Lanfranc against simony, the devout King still enforced strict royal customs"
+          },
+          {
+            "hint": "royal control",
+            "bullet": "royal control → Kept William firmly master of the English Church—choosing bishops and vetting papal letters—without"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Norman Aristocracy, Culture & Language → How did Norman aristocracy reshape elite culture and language?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Building of Churches & Cathedrals → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, ____________ acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, royal or noble power"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted control toward"
+          }
+        ],
+        "watch_out": "Stay within 1073–1087 and tie Church-state relations directly to the question without drifting into other Key Topics",
+        "prose_hash": "e7f9be4716",
+        "prose_fp": "a93af106",
+        "question_hash": "34e984aebe"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Norman aristocracy",
+            "bullet": "Norman aristocracy → Replacement of Saxon Elites, establishing Anglo-Norman French and chivalric display"
+          },
+          {
+            "hint": "culture and language",
+            "bullet": "culture and language → Ruling England as a proud warrior caste, the Norman aristocracy reshaped elite culture and language"
+          },
+          {
+            "hint": "chivalry",
+            "bullet": "chivalry → Barons flaunted stone keeps, shaved-nape hair, falconry, and deer hunting while passing undivided"
+          },
+          {
+            "hint": "French and Latin",
+            "bullet": "French and Latin → Created a sharp three-language class divide—French at court, Latin in church and law, and Old English"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Rise & Fall of Bishop Odo of Bayeux → Why did Bishop Odo of Bayeux rise so high yet end in prison?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Church-State Relations Under William I → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay within 1066–1088 and tie Norman aristocracy directly to the question without drifting into other Key Topics",
+        "prose_hash": "0a7978badf",
+        "prose_fp": "e292fc3b",
+        "question_hash": "ea16de7119"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Bishop Odo of Bayeux",
+            "bullet": "Bishop Odo of Bayeux → Land Seizures & 1082 Knights Recruitment for Rome, provoking Odo’s arrest"
+          },
+          {
+            "hint": "Earl of Kent",
+            "bullet": "Earl of Kent → No career captured aristocratic splendour and excess like William’s half-brother, Bishop Odo of Bayeux"
+          },
+          {
+            "hint": "Penenden Heath",
+            "bullet": "Penenden Heath → Having supplied 100 ships and fought at Hastings, Odo became Earl of Kent with manors across"
+          },
+          {
+            "hint": "1082",
+            "bullet": "1082 → Proved that not even the King’s richest half-brother stood above royal authority when he lured feudal"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 3.3",
+            "bullet": "KT 3.3 → Why did William enforce harsh Forest laws and compile Domesday Book in 1086?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Norman Aristocracy, Culture & Language → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ____________ confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, ____________ secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ reshaped England by"
+          }
+        ],
+        "watch_out": "Stay within 1066–1088 and tie Bishop Odo of Bayeux directly to the question without drifting into other Key Topics",
+        "prose_hash": "abf44bf3ae",
+        "prose_fp": "3a8b517e",
+        "question_hash": "7fb9d9a52d"
+      }
+    ],
+    "lesson_11": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Forest",
+            "bullet": "Forest → William’s Passion for Hunting, placing huge tracts outside ordinary common law"
+          },
+          {
+            "hint": "New Forest",
+            "bullet": "New Forest → Before 1066 kings hunted on their own lands while nobles hunted freely on theirs"
+          },
+          {
+            "hint": "Forest laws",
+            "bullet": "Forest laws → Devoted to chasing deer and wild boar, William placed roughly eighteen per cent of royal demesne plus"
+          },
+          {
+            "hint": "venison",
+            "bullet": "venison → Extended direct royal jurisdiction across roughly eighteen per cent of royal demesne and private"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Significance of the Forest Laws → Why were the Forest laws of such significance for barons and peasants?"
+          },
+          {
+            "hint": "Paper 2 KT 3.3 anchor",
+            "bullet": "Anchor specific names and dates from c1079–1087 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, ____________ acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, royal or noble power"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted control toward"
+          }
+        ],
+        "watch_out": "Stay within c1079–1087 and tie Forest directly to the question without drifting into other Key Topics",
+        "prose_hash": "67099328d1",
+        "prose_fp": "2c308728",
+        "question_hash": "21b75ae921"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "significance",
+            "bullet": "significance → Mutilation for Killing Deer & Heavy Forest Fines, enriching the Crown while uniting critics"
+          },
+          {
+            "hint": "blinding",
+            "bullet": "blinding → Evaluating the significance of the Forest laws shows why chroniclers loathed them"
+          },
+          {
+            "hint": "royal revenue",
+            "bullet": "royal revenue → Depriving peasant families of firewood, pasture, and small game caused bitter hardship"
+          },
+          {
+            "hint": "resentment",
+            "bullet": "resentment → Boosted royal cash income and projected absolute royal sovereignty—yet earned William universal moral"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Why & How Domesday Was Compiled → Why did William order Domesday Book and how was it compiled?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to The Royal Forest & Forest Laws → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay within 1079–1087 and tie significance directly to the question without drifting into other Key Topics",
+        "prose_hash": "e2504f17cd",
+        "prose_fp": "65d3a539",
+        "question_hash": "9ef77d7f3a"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Knut IV",
+            "bullet": "Knut IV → Knut IV’s 1085 Invasion Threat & Billeted Mercenaries, demanding an exact wealth audit"
+          },
+          {
+            "hint": "Gloucester",
+            "bullet": "Gloucester → In 1085 King Knut IV of Denmark threatened invasion, forcing William to billet thousands of French"
+          },
+          {
+            "hint": "Domesday Book",
+            "bullet": "Domesday Book → Needing an exact wealth audit, William met his council at Gloucester at Christmas 1085 and ordered"
+          },
+          {
+            "hint": "1086",
+            "bullet": "1086 → Produced Europe’s most detailed national survey inside eight months by cross-checking baronial"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Financial & Legal Significance → What was the financial and legal significance of Domesday Book?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Significance of the Forest Laws → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ____________ confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, ____________ secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ reshaped England by"
+          }
+        ],
+        "watch_out": "Stay within DEC 1085–AUG 1086 and tie Knut IV directly to the question without drifting into other Key Topics",
+        "prose_hash": "694a17d206",
+        "prose_fp": "e32fdb40",
+        "question_hash": "00254ff6e0"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "financial, legal and military",
+            "bullet": "financial, legal and military → Final Unappealable Record, locking tax and legal titles"
+          },
+          {
+            "hint": "finance",
+            "bullet": "finance → Unpacking the financial, legal and military significance of Domesday Book shows how deeply it"
+          },
+          {
+            "hint": "geld taxes",
+            "bullet": "geld taxes → Asking whether each manor could yield more exposed estates whose values had risen since 1066"
+          },
+          {
+            "hint": "Domesday",
+            "bullet": "Domesday → Allowed William to raise geld assessments accurately, cancel wrongful tax exemptions, and settle"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Military Significance & Oath of Salisbury → How did the Oath of Salisbury complete Domesday’s military goal?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Why & How Domesday Was Compiled → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, officials and lords enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary communities, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay within AUG 1086 and tie financial, legal and military directly to the question without drifting into other Key Topics",
+        "prose_hash": "795441190a",
+        "prose_fp": "ef84731f",
+        "question_hash": "088dac43e8"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "1 August 1086",
+            "bullet": "1 August 1086 → Survey Presentation at Old Sarum, binding every knight directly to the King"
+          },
+          {
+            "hint": "Oath of Salisbury",
+            "bullet": "Oath of Salisbury → Finally, Domesday carried vital military weight after the 1085 invasion scare, even once mutineers"
+          },
+          {
+            "hint": "sub-tenants",
+            "bullet": "sub-tenants → Royal clerks now held a complete map of who controlled every manor across England"
+          },
+          {
+            "hint": "military quotas",
+            "bullet": "military quotas → Crowned twenty years of conquest by uniting tax mastery with unbreakable personal loyalty from every"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 3.4",
+            "bullet": "KT 3.4 → Why did William I quarrel with Robert Curthose, and how did William Rufus defeat Odo’s 1088 rebellion?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Financial & Legal Significance → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay within 1 AUG 1086 and tie 1 August 1086 directly to the question without drifting into other Key Topics",
+        "prose_hash": "e0049d4bbb",
+        "prose_fp": "7479ae48",
+        "question_hash": "6e6fbf1d2b"
+      }
+    ],
+    "lesson_12": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "character and personality",
+            "bullet": "character and personality → Violent Boyhood Minority in Normandy, forging an iron-willed yet pious ruler"
+          },
+          {
+            "hint": "Queen Matilda",
+            "bullet": "Queen Matilda → Understanding the final crises of the reign begins with William I’s complex character and personality"
+          },
+          {
+            "hint": "Matilda",
+            "bullet": "Matilda → Born illegitimate around 1028, he survived murdered childhood guardians before securing Normandy at"
+          },
+          {
+            "hint": "piety",
+            "bullet": "piety → Inspired firm peace and Church reform across England, yet bred dread through stark harshness and"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Robert Curthose & Revolt in Normandy → Why did Robert Curthose launch his revolt in Normandy in 1077–80?"
+          },
+          {
+            "hint": "Paper 2 KT 3.4 anchor",
+            "bullet": "Anchor specific names and dates from 1028–1087 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ____________ confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, ____________ secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ reshaped England by"
+          }
+        ],
+        "watch_out": "Stay within 1028–1087 and tie character and personality directly to the question without drifting into other Key Topics",
+        "prose_hash": "a864b1403b",
+        "prose_fp": "92300514",
+        "question_hash": "2ef4e6ceed"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "relationship with his son",
+            "bullet": "relationship with his son → Denied Real Power & Brothers’ Water Prank, driving Robert into armed revolt"
+          },
+          {
+            "hint": "Robert Curthose",
+            "bullet": "Robert Curthose → William’s refusal to share authority poisoned his relationship with his son Robert"
+          },
+          {
+            "hint": "William Rufus",
+            "bullet": "William Rufus → Although barons had sworn oaths naming eldest son Robert Curthose heir to Normandy, William gave him"
+          },
+          {
+            "hint": "revolt in Normandy",
+            "bullet": "revolt in Normandy → Wounded William’s pride publicly at Gerberoy in 1079 and poisoned father-son trust right down to 1087"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "William’s Death & Disputed Succession → Why did William’s death in September 1087 divide his barons?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to William I’s Character & Personality → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, officials and lords enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary communities, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay within 1077–1080 and tie relationship with his son directly to the question without drifting into other Key Topics",
+        "prose_hash": "dd67a45a86",
+        "prose_fp": "4bfbb71c",
+        "question_hash": "9958ea4252"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "William’s death",
+            "bullet": "William’s death → Saddle-Pommel Injury at Mantes & Split Inheritance, dividing Normandy from England"
+          },
+          {
+            "hint": "September 1087",
+            "bullet": "September 1087 → In July 1087, while burning Mantes against Philip I, sixty-year-old William suffered fatal internal"
+          },
+          {
+            "hint": "Bishop Odo",
+            "bullet": "Bishop Odo → Carried to Rouen before William’s death on 9 September 1087, the dying King confessed Yorkshire"
+          },
+          {
+            "hint": "disputed succession",
+            "bullet": "disputed succession → Split the cross-Channel empire in two—forcing barons who owned lands on both sides of the sea to"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Bishop Odo’s 1088 Rebellion → Why did Bishop Odo and leading barons rebel against Rufus in 1088?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Robert Curthose & Revolt in Normandy → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay within SEPT 1087 and tie William’s death directly to the question without drifting into other Key Topics",
+        "prose_hash": "c59ffe772c",
+        "prose_fp": "ae67da3d",
+        "question_hash": "597e04c971"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "William Rufus",
+            "bullet": "William Rufus → Divided Feudal Loyalty Across the Channel, uniting Odo and great barons behind easy-going Robert"
+          },
+          {
+            "hint": "Bishop Odo",
+            "bullet": "Bishop Odo → Riding straight to England, energetic William Rufus secured Winchester’s treasury and was crowned by"
+          },
+          {
+            "hint": "1088",
+            "bullet": "1088 → Splitting England from Normandy, however, created an acute feudal dilemma for barons holding estates"
+          },
+          {
+            "hint": "Pevensey",
+            "bullet": "Pevensey → Pitted England’s richest Norman magnates against newly crowned William Rufus inside six months of the"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "William Rufus & Defeat of Robert and Odo → How did William Rufus secure the defeat of Robert and Odo in 1088?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to William’s Death & Disputed Succession → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, ____________ acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, royal or noble power"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted control toward"
+          }
+        ],
+        "watch_out": "Stay within SPRING–SUMMER 1088 and tie William Rufus directly to the question without drifting into other Key Topics",
+        "prose_hash": "0d50c70543",
+        "prose_fp": "18b2bf68",
+        "question_hash": "b3f8c3e35e"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "William Rufus",
+            "bullet": "William Rufus → Rufus’s Appeal to the English Nation & Robert’s Failure to Sail, isolating Odo"
+          },
+          {
+            "hint": "defeat of Robert and",
+            "bullet": "defeat of Robert and → Facing England’s mightiest barons, William Rufus acted with decisive speed to achieve the defeat of"
+          },
+          {
+            "hint": "1088",
+            "bullet": "1088 → Backed by Lanfranc, Wulfstan, and England’s bishops, Rufus privately won over Roger de Montgomery"
+          },
+          {
+            "hint": "Rochester Castle",
+            "bullet": "Rochester Castle → Sealed the permanent partnership of Crown, Church, and English people against rebel barons—securing"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Course Synthesis",
+            "bullet": "Completes the transition from Anglo-Saxon kingdom in c1060 to consolidated Norman rule in 1088"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Bishop Odo’s 1088 Rebellion → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay within SUMMER 1088 and tie William Rufus directly to the question without drifting into other Key Topics",
+        "prose_hash": "0f79595702",
+        "prose_fp": "876fa7bb",
+        "question_hash": "418d13de0c"
+      }
+    ]
+  }
+}

@@ -1,0 +1,310 @@
+{
+  "unit_id": "anglo_saxon_norman",
+  "unit_overview": {
+    "curriculum_focus": "Pearson Edexcel GCSE (9–1) History Paper 2 Booklet B Option B1: Anglo-Saxon and Norman England, c1060–88 (1HI0/B1).",
+    "disciplinary_threads": "Key Features (Q4a: 4 marks, 2×2m), Causal Explanation (Q4b: 12 marks + independent own knowledge), and Substantiated Evaluative Judgement (Q4c: 16 marks, choice of i or ii, zero SPaG).",
+    "non_specialist_summary": "This British Depth Study traces twenty-eight pivotal years in which Europe’s wealthiest vernacular kingdom—governed through shires, hundreds, writs, mints, and the Witan—experienced the dramatic three-way crisis of 1066 and wholesale transformation under William the Conqueror. Emphasise the balance between shrewd institutional continuity (geld tax, shires, writs, silver pennies) and revolutionary Norman change (500 castles, 95% land transfer, conditional feudalism, Lanfranc’s Romanesque Church, blinding Forest laws, and the 1086 Domesday Book), culminating in English fyrd soldiers rallying behind William Rufus against rebel Norman barons in 1088."
+  },
+  "lessons": {
+    "lesson_1": {
+      "curriculum_link": "1.1 Anglo-Saxon society: monarchy and government; earldoms, local government and the legal system; economy, towns, villages and the influence of the Church; social hierarchy. (Edexcel Paper 2 Option B1: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "How was Anglo-Saxon England governed, structured, and enriched around c1060?",
+      "hinge_guidance": "Farming villages and fortified burh towns made England’s economy rich through wool, grain, silver coins, and overseas trade, while bishops, monasteries, and local priests shaped daily beliefs.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing c1060 chronology with earlier or later Key Topics in Paper 2 Option B1 answers.",
+          "correction": "Anchor students strictly to c1060 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at Level 2 (6/12 or 8/16); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether royal leadership, military/feudal structures, or local English responses mattered most in: How was Anglo-Saxon England governed, structured, and enriched around c1060?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Every few years royal officials recalled old coins and re-minted roughly nine million silver pennies using dies cut strictly in London. Class Discussion: Why did recalling and re-striking every silver penny every few years strengthen both royal prestige and royal tax income?",
+        "Source B": "At his accession, Edward the Confessor swore to uphold the respected ‘Law of Cnut’ across both English and Anglo-Danish shires. Class Discussion: Why did insisting on four witnesses inside fortified burhs cut down cattle theft across rural shires?",
+        "Source C": "Unlike continental chronicles written solely in Latin, Anglo-Saxon monks kept year-by-year annals in Old English across houses such as Abingdon, Worcester, and Peterborough. Class Discussion: How might a monk writing inside a wealthy abbey judge earls differently from a warrior thegn?",
+        "Source D": "Domesday figures suggest roughly ten per cent of England’s population in 1066 were enslaved thralls, especially across western shires and large estates. Class Discussion: Why is it vital for historians to read sources like Ælfric’s Colloquy alongside royal writs and coins?",
+        "Source E": "After carrying glowing iron three paces, the accused’s hand was bound for three days; a clean healing wound proved innocence, while festering infection proved guilt. Class Discussion: Did Anglo-Saxons view trial by ordeal as superstition, or did fear of God push guilty suspects to confess beforehand?"
+      }
+    },
+    "lesson_2": {
+      "curriculum_link": "1.2 The last years of Edward the Confessor and the succession crisis: House of Godwin; Harold’s embassy to Normandy; rising against Tostig and exile; death of Edward on 5 January 1066. (Edexcel Paper 2 Option B1: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "Why did Godwin dominance and Tostig’s downfall plunge England into crisis by 5 January 1066?",
+      "hinge_guidance": "When childless Edward the Confessor died on 5 January 1066, Anglo-Saxon succession rules had no automatic first-born rule, pitting Edward’s deathbed bequest to Harold against Edgar Aethling, William, and Hardrada.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1053–5 Jan 1066 chronology with earlier or later Key Topics in Paper 2 Option B1 answers.",
+          "correction": "Anchor students strictly to 1053–5 Jan 1066 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at Level 2 (6/12 or 8/16); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether royal leadership, military/feudal structures, or local English responses mattered most in: Why did Godwin dominance and Tostig’s downfall plunge England into crisis by 5 January 1066?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Commissioned by William’s half-brother Bishop Odo for Bayeux Cathedral, the tapestry justified the Conquest to Norman and English viewers alike. Class Discussion: Why did Bishop Odo’s designers show Harold touching TWO reliquaries at the same time?",
+        "Source B": "Westminster Abbey had been consecrated on 28 December 1065—still signified on the tapestry by the workman mounting the rooftop weathervane. Class Discussion: What does the Hand of God reaching down from the clouds above Westminster Abbey suggest about Edward’s holiness?",
+        "Source C": "In Anglo-Saxon custom, novissima verba (a dying person’s final witnessed bequest) overrode earlier promises. Class Discussion: Why might Queen Edith’s biographer have used careful wording if finishing the text after Hastings in 1066–67?",
+        "Source D": "Northern England guarded its lower geld assessments and Danelaw legal customs fiercely against interference from southern earls. Class Discussion: Could Harold have kept Northumbria loyal in 1065 if he had marched north to restore Tostig by sword?",
+        "Source E": "William of Poitiers sent copies of similar arguments to Pope Alexander II in 1066 to secure the papal banner. Class Discussion: Compare Source C and Source E: why could both English and Norman followers genuinely believe God backed their leader?"
+      }
+    },
+    "lesson_3": {
+      "curriculum_link": "1.3 The rival claimants for the throne: Edgar Aethling, Harald Hardrada, William of Normandy and Harold Godwinson; coronation and reign; Gate Fulford (20 Sept) and Stamford Bridge (25 Sept 1066) and their significance. (Edexcel Paper 2 Option B1: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "How did Harold survive two rival invasions in September 1066 yet leave southern England exposed?",
+      "hinge_guidance": "Although Stamford Bridge destroyed the Viking threat, the northern battles weakened Edwin and Morcar’s levies, killed elite housecarls, left the south coast unguarded when William landed on 28 September, and bred fatal haste.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing Jan–25 Sept 1066 chronology with earlier or later Key Topics in Paper 2 Option B1 answers.",
+          "correction": "Anchor students strictly to Jan–25 Sept 1066 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at Level 2 (6/12 or 8/16); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether royal leadership, military/feudal structures, or local English responses mattered most in: How did Harold survive two rival invasions in September 1066 yet leave southern England exposed?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Even without mail shirts, Hardrada’s veteran warriors inflicted heavy casualties on Harold’s front-rank housecarls before collapsing. Class Discussion: Why did a battle lasting \"until late in the day\" hurt Harold even though he won completely?",
+        "Source B": "William gathered around 700 ships and pre-cut timber castle kits at Dives-sur-Mer and Saint-Valery-sur-Somme during summer 1066. Class Discussion: Why was transporting 2,000 warhorses across the Channel far harder than Hardrada’s Viking crossing?",
+        "Source C": "Comparing twelfth- and thirteenth-century sagas against contemporary 1066 chronicles teaches rigorous source provenance. Class Discussion: Why did Icelandic saga writers in c1230 portray Hardrada’s last stand so heroically?",
+        "Source D": "Had Edwin and Morcar held York’s walls for five days until Harold arrived, their army would have remained intact. Class Discussion: Why did Edwin and Morcar choose open battle at Fulford instead of retreating behind York’s walls?",
+        "Source E": "No other eleventh-century European ruler had to defeat two major amphibious invasions at opposite ends of a kingdom inside three weeks. Class Discussion: Looking at Reference Map Source E, should Harold have waited in London in early October for fresh shire levies?"
+      }
+    },
+    "lesson_4": {
+      "curriculum_link": "1.4 The Battle of Hastings: the March on London and the Battle of Hastings (14 October 1066); reasons for William’s victory, including leadership skills, Norman and English troops and tactics. (Edexcel Paper 2 Option B1: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "Why did Duke William win the Battle of Hastings on 14 October 1066 and force England’s surrender?",
+      "hinge_guidance": "When the Witan chose Edgar Aethling instead of surrendering immediately after Hastings, William conducted a destructive March on London via Dover, Canterbury, Winchester, and Wallingford until English leaders submitted at Berkhamsted.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 28 Sept–Dec 1066 chronology with earlier or later Key Topics in Paper 2 Option B1 answers.",
+          "correction": "Anchor students strictly to 28 Sept–Dec 1066 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at Level 2 (6/12 or 8/16); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether royal leadership, military/feudal structures, or local English responses mattered most in: Why did Duke William win the Battle of Hastings on 14 October 1066 and force England’s surrender?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Nineteenth-century restoration stitches lengthened the arrow shaft, adding to scholarly debate alongside the Carmen de Hastingae Proelio. Class Discussion: Why might Norman moralists have loved the story of an arrow striking the eye of an alleged oath-breaker?",
+        "Source B": "Although Poitiers flatters William’s genius, Bretons and Normans regularly practised feigned cavalry retreats in eleventh-century French warfare. Class Discussion: Why could mounted knights execute a feigned retreat far more safely than foot soldiers?",
+        "Source C": "Notice how the English chronicler calls William \"Count William\" rather than lawful heir, yet bows to God’s mysterious providence. Class Discussion: How does Source C support Gyrth’s warning that Harold rushed into Sussex too hastily?",
+        "Source D": "In 1070 papal legates issued penitential rules requiring every Norman warrior who killed or wounded an Englishman at Hastings to perform formal penance. Class Discussion: Why did William insist the abbey’s high altar sit on the exact slope where Harold died despite lack of water on the ridge?",
+        "Source E": "Having lost Tostig at Stamford Bridge and Harold, Gyrth, and Leofwine at Hastings, Gytha retreated to Exeter where she led defiance in 1068. Class Discussion: How did refusing Gytha a proper burial harden Godwin resistance in south-west England?"
+      }
+    },
+    "lesson_5": {
+      "curriculum_link": "2.1 Establishing control: the submission of the earls, 1066; rewarding followers and establishing control on the borderlands through the Marcher earldoms; reasons for the building of castles, key features and importance. (Edexcel Paper 2 Option B1: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "How did William secure initial control through oaths, Marcher earldoms, and castles between 1066 and 1068?",
+      "hinge_guidance": "Unlike public Anglo-Saxon burhs that sheltered whole towns, Norman castles were private fortresses that demolished English homes, sheltered mobile cavalry garrisons to strike rebels fast, and projected psychological dominance.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing Dec 1066–1068 chronology with earlier or later Key Topics in Paper 2 Option B1 answers.",
+          "correction": "Anchor students strictly to Dec 1066–1068 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at Level 2 (6/12 or 8/16); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether royal leadership, military/feudal structures, or local English responses mattered most in: How did William secure initial control through oaths, Marcher earldoms, and castles between 1066 and 1068?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Born near Shrewsbury in 1075 to an English mother and French clerk, Orderic combined deep sympathy for the English with sharp military insight. Class Discussion: How does Orderic’s dual English-Norman background make him an unusually perceptive witness?",
+        "Source B": "Elsewhere in England barons needed royal permission to fortify, whereas Marcher earls actively encouraged vassals to stud the frontier with castles. Class Discussion: Why could giving Marcher earls private armies and castles eventually pose a danger to the Crown itself?",
+        "Source C": "While William toured Normandy in 1067, Odo in Kent and FitzOsbern in Wessex/Herefordshire ignored English complaints against plundering soldiers. Class Discussion: Why did the harshness of Odo and FitzOsbern in 1067 help trigger rebellions when William returned?",
+        "Source D": "Old Sarum hosted William’s famous Oath of Salisbury in August 1086. Class Discussion: Notice the cathedral foundations inside the outer bank at Old Sarum—why did Normans pair castles and cathedrals side by side?",
+        "Source E": "Hugh d’Avranches (‘Hugh the Wolf’), William FitzOsbern, and Roger de Montgomery held unique palatine-style frontier authority. Class Discussion: Why did William trust Hugh d’Avranches, FitzOsbern, and Montgomery with compact shires when he broke up big earldoms elsewhere?"
+      }
+    },
+    "lesson_6": {
+      "curriculum_link": "2.2 Anglo-Saxon resistance, 1068–71: revolt of Earls Edwin and Morcar (1068); Edgar Aethling and rebellions in the North (1069); Hereward the Wake and rebellion at Ely (1070–71). (Edexcel Paper 2 Option B1: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "Why did fierce Anglo-Saxon rebellions erupt across 1068–71 yet fail to overthrow King William?",
+      "hinge_guidance": "Anglo-Saxon resistance failed because risings in Exeter, Mercia, York, and Ely never struck under one united leader, Danish fleets preferred silver bribes to conquest, and William combined rapid marches, castles, diplomacy, and terror.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1068–1071 chronology with earlier or later Key Topics in Paper 2 Option B1 answers.",
+          "correction": "Anchor students strictly to 1068–1071 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at Level 2 (6/12 or 8/16); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether royal leadership, military/feudal structures, or local English responses mattered most in: Why did fierce Anglo-Saxon rebellions erupt across 1068–71 yet fail to overthrow King William?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Exeter was a wealthy south-western port with strong links to Gytha’s grandsons raiding from Ireland. Class Discussion: Why did William treat Exeter’s citizens leniently once they surrendered despite blinding a hostage outside the gate?",
+        "Source B": "Just as Northumbria had overthrown southern outsider Tostig in 1065, it violently rejected brutal Flemish-Norman outsider Robert Cumin in 1069. Class Discussion: Compare Durham in 1069 with York in 1065: why was northern Northumbria so hard for any southern ruler to govern?",
+        "Source C": "Before nineteenth-century drainage, Ely was a genuine island surrounded by treacherous peat bog, reeds, and eels. Class Discussion: Why did Ely’s monks switch sides in 1071 and show William’s soldiers secret dry paths onto the island?",
+        "Source D": "Hereward became a folk hero of dispossessed English thegns across eastern England within two generations. Class Discussion: Why could guerrilla marshland defence delay King William yet never overthrow him nationwide?",
+        "Source E": "By paying off the Danes on the Humber while holding shire castles elsewhere, William broke the 1069 encirclement. Class Discussion: Looking at Reference Map Source E, why were English coastal and river estuaries (Exeter, Humber, Wash/Ely) so central to every rebellion?"
+      }
+    },
+    "lesson_7": {
+      "curriculum_link": "2.3 The legacy of resistance to 1087: the Harrying of the North, 1069–70 (reasons, features, immediate and long-term impact); changes in landownership from Anglo-Saxon to Norman, 1066–87; maintaining royal power. (Edexcel Paper 2 Option B1: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "How did the Harrying of the North and the revolution in landownership secure William’s power by 1087?",
+      "hinge_guidance": "Alongside military strength and castles, William maintained royal power through royal journeys, public crown-wearings three times a year at Winchester, Westminster, and Gloucester, uniform silver pennies, sealed writs, and collective oaths.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1069–1087 chronology with earlier or later Key Topics in Paper 2 Option B1 answers.",
+          "correction": "Anchor students strictly to 1069–1087 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at Level 2 (6/12 or 8/16); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether royal leadership, military/feudal structures, or local English responses mattered most in: How did the Harrying of the North and the revolution in landownership secure William’s power by 1087?",
+      "safeguarding_impartiality": "Approach the winter 1069–70 Harrying of the North with solemn historical dignity: foreground human suffering recorded by Orderic Vitalis and Evesham monks, and evaluate historical causes and consequences analytically without celebratory military framing or perpetrator roleplay.",
+      "source_context": {
+        "Source A": "Even harsh eleventh-century warfare distinguished raiding soldiers from deliberately starving an entire Christian province in winter. Class Discussion: Why do modern historians treat Orderic’s number of \"100,000\" cautiously while accepting Domesday evidence of massive depopulation?",
+        "Source B": "English Abbot Aethelwig of Evesham was one of the few senior English churchmen trusted by William during the early 1070s. Class Discussion: How does Source B corroborate Domesday Book’s later record of depopulated northern villages?",
+        "Source C": "Across Yorkshire as a whole, Domesday land values fell by roughly two-thirds between 1066 and 1086. Class Discussion: Could some Yorkshire holdings recorded as wasta in 1086 also reflect landlords hiding livestock from tax commissioners?",
+        "Source D": "Choirs chanted Laudes Regiae hymns proclaiming \"To William, crowned by God, life and victory!\" Class Discussion: Why did William deliberately hold crown-wearings in three separate cities across southern and western England?",
+        "Source E": "Sheriffs kept whatever profit they collected above the fixed annual royal ‘farm’ sum, tempting ruthless extortion. Class Discussion: Why did King William tolerate ruthless sheriffs like Picot so long as royal revenues arrived on time?"
+      }
+    },
+    "lesson_8": {
+      "curriculum_link": "2.4 Revolt of the Earls, 1075: reasons for and features of the revolt; the defeat of the revolt and its effects, including the execution of Waltheof. (Edexcel Paper 2 Option B1: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "Why did two Norman earls and one Saxon earl rebel in 1075, and what did their defeat prove?",
+      "hinge_guidance": "Between 1076 and 1087 England saw zero internal revolts because 500 castles, northern devastation, 95% Norman landownership, Lanfranc’s regency, and Waltheof’s execution convinced both Saxons and Norman barons that rebellion could not succeed.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1075–1076 chronology with earlier or later Key Topics in Paper 2 Option B1 answers.",
+          "correction": "Anchor students strictly to 1075–1076 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at Level 2 (6/12 or 8/16); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether royal leadership, military/feudal structures, or local English responses mattered most in: Why did two Norman earls and one Saxon earl rebel in 1075, and what did their defeat prove?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Ordinary English shires dreaded another round of Danish plunder and royal scorched-earth retaliation. Class Discussion: Why had English attitudes shifted from backing Edgar Aethling in 1069 to opposing rebel earls in 1075?",
+        "Source B": "Lanfranc’s letters survive in contemporary Canterbury collections, providing rare verbatim administrative evidence. Class Discussion: Why did Lanfranc single out \"Bretons\" in his letter when praising the cleansing of the kingdom?",
+        "Source C": "Excommunication barred a Christian lord from church sacraments and undermined his knights’ oaths of obedience. Class Discussion: Why was excommunicating Roger de Breteuil a powerful military weapon as well as a spiritual one?",
+        "Source D": "Lanfranc himself declared Waltheof died a penitent Christian innocent of active fighting, though Abbot Ingulf promoted miracles at Crowland. Class Discussion: Why did William spare Norman rebel Roger de Breteuil’s life yet execute Saxon Earl Waltheof who had confessed?",
+        "Source E": "Countess Emma rejoined Ralph in Brittany and later accompanied him on the First Crusade in 1096. Class Discussion: Compare Countess Gytha at Exeter (1068) and Countess Emma at Norwich (1075): how did noblewomen shape resistance across both eras?"
+      }
+    },
+    "lesson_9": {
+      "curriculum_link": "3.1 The feudal system and the Church; 3.2 Norman government: feudal hierarchy, tenants-in-chief, knights, landholding, homage, knight service, labour service, forfeiture; centralisation, regents, sheriff and demesne. (Edexcel Paper 2 Option B1: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "How deeply did feudalism and centralisation transform English landholding and government?",
+      "hinge_guidance": "Norman government kept Anglo-Saxon shires, hundreds, tithings, geld tax, writs, and silver mints, while centralising land under feudalism, shifting writs to Latin, and adding the murdrum fine and trial by combat.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1066–1087 chronology with earlier or later Key Topics in Paper 2 Option B1 answers.",
+          "correction": "Anchor students strictly to 1066–1087 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at Level 2 (6/12 or 8/16); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether royal leadership, military/feudal structures, or local English responses mattered most in: How deeply did feudalism and centralisation transform English landholding and government?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Fixing exact knight quotas (servitium debitum) across both lay baronies and great monasteries gave William ~5,000 knights on call. Class Discussion: How did forcing English monasteries like Evesham and Ely to supply knights bind the Church into military defence?",
+        "Source B": "Communities tried to prove a dead body was English (‘presentment of Englishry’) to escape the crippling 46-mark fine. Class Discussion: Why was a 46-mark fine far more effective against secret roadside ambushes than sending cavalry patrols afterward?",
+        "Source C": "Every penny carried the mint town and moneyer’s name on the reverse so any underweight coin could be traced and punished immediately. Class Discussion: Why did William stamp the Latin letters P-A-X-S (‘Peace’) onto millions of English coins in the 1080s?",
+        "Source D": "Remember from KT 2.4 that this very same Sheriff Urse fought beside Bishop Wulfstan to block Roger de Breteuil on the Severn in 1075. Class Discussion: Why did William rarely sack greedy sheriffs like Urse or Picot unless they stole from the King himself—like Odo in 1082?",
+        "Source E": "For free peasant families, losing legal freedom to move or sell land was a profound social demotion. Class Discussion: Did life change more dramatically after 1066 for an Anglo-Saxon thegn, a free ceorl, or an enslaved thrall?"
+      }
+    },
+    "lesson_10": {
+      "curriculum_link": "3.1 & 3.3 The Church in England and Norman aristocracy: Lanfranc’s reforms, building of churches and cathedrals, Church organisation and courts, Church-state relations; aristocratic culture and language (French and Latin), Bishop Odo of Bayeux. (Edexcel Paper 2 Option B1: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "How did Lanfranc Normanise the English Church while aristocratic culture reshaped elite life?",
+      "hinge_guidance": "William’s maternal half-brother Bishop Odo fought at Hastings, commissioned the Bayeux Tapestry, became Earl of Kent and second-richest landholder after the King, yet was arrested in 1082 as ‘Earl of Kent’ for tyranny and recruiting knights for Rome.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1070–1087 chronology with earlier or later Key Topics in Paper 2 Option B1 answers.",
+          "correction": "Anchor students strictly to 1070–1087 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at Level 2 (6/12 or 8/16); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether royal leadership, military/feudal structures, or local English responses mattered most in: How did Lanfranc Normanise the English Church while aristocratic culture reshaped elite life?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Deposed at Winchester in Easter 1070, Stigand died under custody in 1072 while Lanfranc rebuilt Canterbury. Class Discussion: Was Lanfranc’s 1070 purge driven purely by religious zeal, or also by political distrust of English bishops after 1069?",
+        "Source B": "Between 1070 and 1120 thousands of wooden village churches were also rebuilt in local stone during the ‘Great Rebuilding’. Class Discussion: How would an illiterate Anglo-Saxon villager react on walking inside a towering white-stone Romanesque nave?",
+        "Source C": "A century later under Henry II and Thomas Becket, separate Church courts sparked famous conflict over ‘criminous clerks’. Class Discussion: Why did both Lanfranc and Norman sheriffs welcome separating Church courts from hundred courts?",
+        "Source D": "Commissioned by Odo himself, Scene 43 deliberately models the banquet table on Christian Last Supper iconography! Class Discussion: Look closely at Scene 43: why did Odo’s artists place Odo—not even William—right in the middle of the blessing scene?",
+        "Source E": "William’s crisp two-sentence distinction remains one of the clearest royal state letters of the eleventh century. Class Discussion: Why did Pope Gregory VII accept this blunt refusal from William when he excommunicated the German Emperor Henry IV?"
+      }
+    },
+    "lesson_11": {
+      "curriculum_link": "3.2 & 3.3 Norman England: the Forest and the Forest laws and their significance; the office of sheriff; Domesday Book, 1086 (reasons for creation, how compiled, financial, legal and military significance). (Edexcel Paper 2 Option B1: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "Why did William enforce harsh Forest laws and compile Domesday Book in 1086?",
+      "hinge_guidance": "On 1 August 1086 at Salisbury (Old Sarum), as draft Domesday returns arrived, William summoned not only tenants-in-chief but every significant sub-tenant knight across England to swear direct fealty to him above their immediate lord.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1079–Aug 1086 chronology with earlier or later Key Topics in Paper 2 Option B1 answers.",
+          "correction": "Anchor students strictly to 1079–Aug 1086 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at Level 2 (6/12 or 8/16); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether royal leadership, military/feudal structures, or local English responses mattered most in: Why did William enforce harsh Forest laws and compile Domesday Book in 1086?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "\"As if he were their father\" bitterly contrasted William’s tenderness toward wild stags with his harshness toward human subjects. Class Discussion: Why was blinding a poacher shocking even by eleventh-century Anglo-Saxon legal standards?",
+        "Source B": "Local circuit drafts (like Little Domesday for East Anglia) recorded exact counts of cows, sheep, pigs, and even beehives! Class Discussion: Why were livestock counts kept in Little Domesday yet trimmed out when the master scribe compressed Great Domesday?",
+        "Source C": "Written on roughly 900 sheepskins in abbreviated Latin with red ink headings, both volumes survive in The National Archives at Kew. Class Discussion: Why were London and Winchester left out of Domesday Book alongside Durham and Northumberland?",
+        "Source D": "Confronting Norman landlords and English villagers together inside the hundred court made hiding hides or ploughs nearly impossible. Class Discussion: Notice the final question—\"if more can be had than is now had\": how does that prove Domesday’s financial motive?",
+        "Source E": "Gloucester (Dec 1085), Salisbury (Aug 1086), and Winchester (Treasury) formed the southern administrative triangle of Domesday. Class Discussion: Looking at Reference Map Source E, how close together lay Winchester’s royal treasury, Salisbury, and William’s New Forest?"
+      }
+    },
+    "lesson_12": {
+      "curriculum_link": "3.4 William I and his sons: William I’s character and personality; relationship with his son Robert and revolt in Normandy, 1077–80; William’s death, September 1087, and disputed succession; William Rufus and defeat of Robert and Odo, 1088. (Edexcel Paper 2 Option B1: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "Why did William I quarrel with Robert Curthose, and how did William Rufus defeat Odo’s 1088 rebellion?",
+      "hinge_guidance": "Backed by Lanfranc and nearly all English bishops, William Rufus won over Roger de Montgomery through diplomacy, rallied the English fyrd by promising lower taxes, fair laws, and milder Forest rules, starved Pevensey and diseased Rochester into surrender while Robert failed to sail, and exiled Odo forever.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1077–Summer 1088 chronology with earlier or later Key Topics in Paper 2 Option B1 answers.",
+          "correction": "Anchor students strictly to 1077–Summer 1088 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at Level 2 (6/12 or 8/16); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether royal leadership, military/feudal structures, or local English responses mattered most in: Why did William I quarrel with Robert Curthose, and how did William Rufus defeat Odo’s 1088 rebellion?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "The author expressly tells readers he records \"both the good and the evil\" so people may follow the good and shun sin. Class Discussion: Does Source A suggest ordinary English people valued William’s \"good peace\" enough to outweigh his heavy taxes?",
+        "Source B": "Once safe on the throne after 1088, Rufus famously forgot most of his promises to lower taxes or relax Forest laws! Class Discussion: Why was holding Winchester’s royal treasury in 1087–88 worth more than Robert’s seniority as eldest son?",
+        "Source C": "William distinguished inherited ancestral Normandy (bound to Robert by oath) from conquered England (which God could grant to loyal Rufus). Class Discussion: Who bore greater blame for the 1077–80 family war: impatient Robert or over-controlling William?",
+        "Source D": "Twelve years after defeating Odo in 1088, Rufus died in the New Forest—allowing youngest brother Henry I to reunite England and Normandy in 1106. Class Discussion: Why was Rufus able to break his tax and Forest promises safely once Bishop Odo had been banished?",
+        "Source E": "Notice Rufus’s Norman barons pleaded for mercy toward Odo (protecting their cousins inside the castle), whereas English soldiers wanted Odo hanged! Class Discussion: Compare Berkhamsted (1066) with Rochester (1088): how completely had the politics of England turned upside down inside one generation?"
+      }
+    }
+  }
+}

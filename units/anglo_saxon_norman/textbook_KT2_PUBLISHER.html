@@ -1,0 +1,1950 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <title>Securing the Kingdom (1066–1087) · Classroom Textbook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&amp;family=Inter:wght@400;500;600;700;800;900&amp;family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&amp;display=swap" rel="stylesheet">
+  <style>
+    @page { size: A4 portrait; margin: 0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    :root {
+      --acc: #991b1b;
+      --acc-dark: #7f1d1d;
+      --acc-soft: #fee2e2;
+      --acc-tint: #fef2f2;
+      --sec: #0284c7;
+      --navy: #0f172a;
+      --ink: #1e293b;
+    }
+    html, body { background: #cbd5e1; font-family: 'Inter', 'Segoe UI', Arial, sans-serif; color: var(--navy); }
+    .page {
+      width: 210mm;
+      height: 297mm;
+      max-height: 297mm;
+      background: #ffffff;
+      margin: 0 auto 8mm auto;
+      padding: 9.5mm 12.5mm 8.5mm 12.5mm;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      page-break-after: always;
+      break-after: page;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+    .page:last-of-type {
+      page-break-after: avoid !important;
+      break-after: avoid !important;
+    }
+    @media print {
+      html, body { background: #ffffff; }
+      .page { margin: 0; box-shadow: none; }
+    }
+
+    .ftr {
+      height: 19px;
+      flex: 0 0 19px;
+      border-top: 1.5px solid var(--navy);
+      padding-top: 3px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 7.4pt;
+      color: #475569;
+      font-weight: 600;
+    }
+    .ftr > span:first-child { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .ftr .pg { font-weight: 800; color: var(--navy); white-space: nowrap; flex-shrink: 0; margin-left: 10px; }
+
+    /* ================= PAGE 1: COVER ================= */
+    .cover-body-wrap { flex: 1; display: flex; flex-direction: column; justify-content: space-between; padding-bottom: 12px; min-height: 0; }
+    .cover-top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 7.2pt;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: var(--acc-dark);
+      border-bottom: 2px solid var(--navy);
+      padding-bottom: 4px;
+      margin-bottom: 9px;
+      text-transform: uppercase;
+    }
+    .cover-hero-grid {
+      display: grid;
+      grid-template-columns: 1.02fr 0.98fr;
+      gap: 11px;
+      height: 92mm;
+      margin-bottom: 11px;
+    }
+    .cover-wide-title {
+      background: var(--navy);
+      color: #ffffff;
+      border-radius: 8px;
+      padding: 11px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 4px solid var(--acc);
+      margin-bottom: 8px;
+    }
+    .cover-wide-art {
+      background: var(--navy);
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1.5px solid var(--navy);
+      margin-bottom: 10px;
+    }
+    .cover-wide-img-wrap {
+      width: 100%;
+      height: 68mm;
+      background: #0b1120;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .cover-wide-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center center;
+      display: block;
+    }
+    .cover-title-card {
+      background: var(--navy);
+      color: #ffffff;
+      border-radius: 8px;
+      padding: 15px 17px 13px 17px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-bottom: 4px solid var(--acc);
+    }
+    .cover-kicker {
+      font-size: 7.4pt;
+      font-weight: 800;
+      letter-spacing: 0.11em;
+      color: #fbbf24;
+      text-transform: uppercase;
+      margin-bottom: 5px;
+    }
+    .cover-h1 {
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 22pt;
+      font-weight: 900;
+      line-height: 1.08;
+      color: #ffffff;
+    }
+    .cover-period {
+      font-size: 15pt;
+      font-weight: 900;
+      color: #38bdf8;
+      margin-top: 4px;
+    }
+    .cover-sub {
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 9.6pt;
+      line-height: 1.36;
+      color: #e2e8f0;
+      margin-top: 7px;
+    }
+    .cover-meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 8px;
+    }
+    .meta-chip {
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.22);
+      color: #f8fafc;
+      font-size: 6.9pt;
+      font-weight: 700;
+      padding: 3px 7px;
+      border-radius: 4px;
+    }
+    .cover-art-card {
+      background: var(--navy);
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      border: 1.5px solid var(--navy);
+    }
+    .cover-art-frame {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .cover-art-frame img {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    .cover-art-cap {
+      background: var(--navy);
+      color: #e2e8f0;
+      font-size: 6.9pt;
+      line-height: 1.32;
+      padding: 5.5px 9px;
+      border-top: 2px solid var(--acc);
+    }
+
+    .cover-synopsis-card {
+      background: #fdfbf7;
+      border: 1.5px solid #e2d9cc;
+      border-left: 4.5px solid var(--acc);
+      border-radius: 6px;
+      padding: 10px 14px;
+      margin-bottom: 10px;
+    }
+    .syn-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 4px;
+    }
+    .syn-kicker {
+      font-size: 7.6pt;
+      font-weight: 900;
+      letter-spacing: 0.1em;
+      color: var(--acc-dark);
+      text-transform: uppercase;
+    }
+    .syn-tag { font-size: 7.1pt; font-weight: 700; color: #64748b; }
+    .syn-body {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-style: italic;
+      font-size: 10.6pt;
+      line-height: 1.5;
+      color: var(--ink);
+      text-align: justify;
+    }
+
+    .cover-dir-wrap {
+      border: 1.5px solid var(--navy);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    .dir-banner {
+      background: var(--navy);
+      color: #ffffff;
+      padding: 6px 11px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 7.6pt;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+    }
+    .dir-sub-note { font-size: 7.0pt; font-weight: 600; letter-spacing: 0; color: #cbd5e1; }
+
+    .dir-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #ffffff;
+    }
+    .dir-table th {
+      background: #f1f5f9;
+      color: #334155;
+      font-size: 7.1pt;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      padding: 5.5px 10px;
+      text-align: left;
+      border-bottom: 1.5px solid #cbd5e1;
+    }
+    .dir-table td {
+      padding: 11px 10px;
+      border-bottom: 1px solid #e2e8f0;
+      vertical-align: middle;
+    }
+    .dir-table.dir-table-dense td { padding: 7px 9px; }
+    .dir-table tr:last-child td { border-bottom: none; }
+    .dir-table tr:nth-child(even) td { background: #f8fafc; }
+    .code-pill {
+      display: inline-block;
+      background: var(--acc);
+      color: #ffffff;
+      font-size: 7.2pt;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      padding: 2.5px 7px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+    .dir-title {
+      font-size: 9.5pt;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.24;
+    }
+    .dir-table-dense .dir-title { font-size: 8.9pt; }
+    .dir-eq {
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 8.5pt;
+      color: #475569;
+      margin-top: 2px;
+      line-height: 1.28;
+    }
+    .dir-table-dense .dir-eq { font-size: 8.0pt; }
+    .dir-date {
+      font-size: 7.8pt;
+      font-weight: 800;
+      color: var(--acc-dark);
+      white-space: nowrap;
+    }
+    .dir-pg {
+      font-size: 8.6pt;
+      font-weight: 900;
+      color: var(--navy);
+      white-space: nowrap;
+    }
+
+    /* Compact 2-Column TOC for 11-Lesson KS2 */
+    .dir-compact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: #ffffff;
+    }
+    .dir-compact-item {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 10px;
+      border-bottom: 1px solid #e2e8f0;
+      border-right: 1px solid #e2e8f0;
+    }
+    .dir-compact-item:nth-child(2n) { border-right: none; }
+    .dir-compact-tt {
+      flex: 1;
+      font-size: 8.4pt;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+    .dir-compact-pg {
+      font-size: 8.0pt;
+      font-weight: 900;
+      color: var(--acc-dark);
+      white-space: nowrap;
+    }
+
+    /* ================= SUBPAGE HEADERS ================= */
+    .subpage-hdr {
+      display: flex;
+      align-items: stretch;
+      gap: 9px;
+      margin-bottom: 6px;
+    }
+    .subpage-num {
+      width: 60px;
+      background: var(--acc);
+      color: #ffffff;
+      border-radius: 6px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 3px 2px;
+      flex-shrink: 0;
+    }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
+    .subpage-tt {
+      flex: 1;
+      border-bottom: 3px solid var(--acc);
+      padding-bottom: 3px;
+    }
+    .subpage-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: var(--acc-dark);
+      text-transform: uppercase;
+    }
+    .subpage-tt h2 {
+      font-size: 13.8pt;
+      font-weight: 900;
+      color: var(--navy);
+      line-height: 1.18;
+      margin-top: 1px;
+    }
+    .subpage-pill {
+      align-self: center;
+      background: var(--navy);
+      color: #ffffff;
+      font-size: 8.0pt;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* ================= PAGE 2: CHRONOLOGY SPINE ================= */
+    .spine-main, .ref-main, .quiz-main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+    }
+    .spine-lead {
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 8.9pt;
+      color: #475569;
+      margin-bottom: 7px;
+    }
+    .ms-list {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      min-height: 0;
+      padding: 2px 0;
+    }
+    .ms-line {
+      position: absolute;
+      left: 108px;
+      top: 12px;
+      bottom: 12px;
+      width: 2.5px;
+      background: var(--acc);
+      z-index: 1;
+    }
+    .ms-row {
+      display: flex;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+    .ms-date-col {
+      width: 96px;
+      text-align: right;
+      padding-right: 8px;
+      flex-shrink: 0;
+    }
+    .ms-date-pill {
+      display: inline-block;
+      background: var(--acc-soft);
+      color: var(--acc-dark);
+      font-size: 7.0pt;
+      font-weight: 800;
+      padding: 2px 6px;
+      border-radius: 4px;
+      border: 1px solid var(--acc);
+    }
+    .ms-dot-col {
+      width: 26px;
+      display: flex;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .ms-dot {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--acc);
+      color: #ffffff;
+      font-size: 7.0pt;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid #ffffff;
+      box-shadow: 0 0 0 1.5px var(--acc);
+    }
+    .ms-card {
+      flex: 1;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid var(--acc);
+      border-radius: 5px;
+      padding: 6px 10px;
+      margin-left: 6px;
+    }
+    .ms-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 2px;
+    }
+    .ms-title { font-size: 9.3pt; font-weight: 800; color: var(--navy); }
+    .ms-stage-tag {
+      font-size: 6.9pt;
+      font-weight: 800;
+      color: var(--sec);
+      background: #e0f2fe;
+      padding: 1px 6px;
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+    .ms-desc {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 9.0pt;
+      line-height: 1.35;
+      color: #334155;
+    }
+
+    /* ================= LESSON PAGES ================= */
+    .lesson-top { flex: 0 0 auto; margin-bottom: 8px; }
+    .hdr { display: flex; align-items: stretch; gap: 9px; }
+    .hdr-num {
+      width: 54px;
+      border-radius: 6px;
+      background: var(--acc);
+      color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 3px 0;
+      flex-shrink: 0;
+    }
+    .hdr-num small { font-size: 6.1pt; letter-spacing: 0.1em; font-weight: 800; opacity: 0.92; }
+    .hdr-num span { font-size: 18pt; font-weight: 900; line-height: 1.1; }
+    .hdr-tt {
+      flex: 1;
+      min-width: 0;
+      border-bottom: 3px solid var(--acc);
+      padding-bottom: 3px;
+    }
+    .hdr-kt {
+      font-size: 6.9pt;
+      font-weight: 800;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--acc-dark);
+    }
+    .hdr-h2 {
+      font-size: 13.8pt;
+      line-height: 1.16;
+      font-weight: 900;
+      color: var(--navy);
+      margin-top: 1px;
+    }
+    .hdr-dt {
+      align-self: center;
+      font-size: 8.0pt;
+      font-weight: 800;
+      background: var(--acc);
+      color: #ffffff;
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .flow {
+      display: grid;
+      gap: 4px;
+      margin-top: 6px;
+    }
+    .flow-st {
+      background: #f1f5f9;
+      border-top: 2.8px solid var(--acc);
+      border-radius: 3px;
+      padding: 4px 6px 4.5px 6px;
+      min-width: 0;
+    }
+    .flow-st:nth-child(even) { background: #e8eef6; }
+    .flow-kicker {
+      font-size: 6.1pt;
+      font-weight: 900;
+      letter-spacing: 0.03em;
+      color: var(--acc-dark);
+      text-transform: uppercase;
+      line-height: 1.18;
+    }
+    .flow-lbl {
+      font-size: 7.0pt;
+      font-weight: 700;
+      line-height: 1.22;
+      color: var(--navy);
+      margin-top: 1.5px;
+    }
+
+    .eq-bar {
+      margin-top: 5px;
+      background: var(--acc-tint);
+      border: 1px solid var(--acc-soft);
+      border-left: 3.5px solid var(--acc);
+      border-radius: 4px;
+      padding: 3.5px 8px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .eq-pill {
+      background: var(--acc);
+      color: #ffffff;
+      font-size: 6.3pt;
+      font-weight: 900;
+      letter-spacing: 0.07em;
+      padding: 1.5px 6px;
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+    .eq-txt {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-style: italic;
+      font-weight: 700;
+      font-size: 9.0pt;
+      color: var(--navy);
+      line-height: 1.25;
+    }
+
+    .prose-wrap {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+    }
+    .prose-columns {
+      column-count: 2;
+      column-gap: 18px;
+      column-rule: 1px solid #e2e8f0;
+      column-fill: balance;
+    }
+    /* KS2 Single Wide-Margin Column Standard */
+    .prose-single-wide {
+      width: 100%;
+      max-width: 164mm;
+      margin: 2px auto 0 auto;
+    }
+    .block-section {
+      break-inside: auto;
+      margin-bottom: 8px;
+    }
+    .block-hdr {
+      break-after: avoid;
+      break-inside: avoid;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      border-bottom: 1.2px solid #cbd5e1;
+      padding-bottom: 2px;
+      margin-bottom: 3.5px;
+    }
+    .stage-pill {
+      background: var(--navy);
+      color: #ffffff;
+      font-size: 6.8pt;
+      font-weight: 900;
+      letter-spacing: 0.05em;
+      padding: 1.5px 6px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .block-title {
+      font-size: 8.6pt;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.18;
+      flex: 1;
+    }
+    .page-lesson-ks2 .block-title { font-size: 10.0pt; }
+    .block-date {
+      font-size: 6.8pt;
+      font-weight: 800;
+      color: var(--acc-dark);
+      background: var(--acc-soft);
+      padding: 1px 5px;
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+    .spread-stage-q {
+      break-after: avoid;
+      break-inside: avoid;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-style: italic;
+      font-size: 9.2pt;
+      color: var(--acc-dark);
+      margin-bottom: 4.5px;
+      line-height: 1.28;
+    }
+    .spread-stage-q-bottom {
+      break-before: avoid;
+      page-break-before: avoid;
+      break-after: auto;
+      break-inside: avoid;
+    }
+    .page-lesson:not(.page-spread):not(.page-lesson-ks2) .spread-stage-q {
+      font-size: 8.15pt;
+      line-height: 1.22;
+      margin-bottom: 3px;
+    }
+    .page-lesson-ks2 .spread-stage-q {
+      font-size: 9.4pt;
+      line-height: 1.28;
+      margin-bottom: 4px;
+    }
+    .block-prose .prose-p {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 11.2pt;
+      line-height: 1.52;
+      color: var(--ink);
+      margin-bottom: 5px;
+      text-align: justify;
+      hyphens: auto;
+    }
+    .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
+    .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
+    .block-prose strong { font-weight: 700; color: #0b1324; }
+
+    /* ================= REFERENCE DOSSIER & VOCAB PAGES ================= */
+    .ref-sec-label {
+      background: var(--navy);
+      color: #ffffff;
+      font-size: 7.4pt;
+      font-weight: 900;
+      letter-spacing: 0.09em;
+      padding: 4px 10px;
+      border-radius: 4px;
+      margin-bottom: 7px;
+      margin-top: 4px;
+    }
+    .ref-figs-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .ref-fig-card {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid var(--acc);
+      border-radius: 5px;
+      padding: 8px 10px;
+    }
+    .ref-fig-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 6px;
+      margin-bottom: 3px;
+    }
+    .ref-fig-name { font-size: 9.2pt; font-weight: 800; color: var(--navy); }
+    .ref-fig-role {
+      font-size: 6.9pt;
+      font-weight: 800;
+      color: var(--acc-dark);
+      background: var(--acc-soft);
+      padding: 1px 5px;
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+    .ref-fig-desc {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 8.8pt;
+      line-height: 1.38;
+      color: #334155;
+    }
+    .ref-terms-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px;
+      flex: 1;
+      align-content: start;
+    }
+    .ref-term-row {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-top: 2.5px solid var(--sec);
+      border-radius: 4px;
+      padding: 7px 9px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .ref-term-k { font-size: 8.8pt; font-weight: 800; color: var(--navy); }
+    .ref-term-v { font-family: 'Lora', Georgia, serif; font-size: 8.5pt; line-height: 1.35; color: #334155; }
+
+    .vocab-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .vocab-card {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid var(--acc);
+      border-radius: 5px;
+      padding: 7.5px 10px;
+    }
+    .vocab-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 2px;
+    }
+    .vocab-word { font-size: 9.6pt; font-weight: 800; color: var(--navy); }
+    .vocab-loc {
+      font-size: 7.0pt;
+      font-weight: 800;
+      color: var(--acc-dark);
+      background: var(--acc-soft);
+      padding: 1px 6px;
+      border-radius: 3px;
+    }
+    .vocab-def {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 9.0pt;
+      line-height: 1.36;
+      color: var(--ink);
+    }
+
+    /* ================= QUIZ PAGES ================= */
+    .quiz-inst {
+      background: var(--acc-tint);
+      border: 1px solid var(--acc-soft);
+      border-left: 3.5px solid var(--acc);
+      border-radius: 5px;
+      padding: 6px 10px;
+      font-size: 8.0pt;
+      line-height: 1.38;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .quiz-grid {
+      flex: 0 0 auto;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 9px;
+    }
+    .quiz-grid.quiz-grid-2col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .quiz-card {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid var(--acc);
+      border-radius: 5px;
+      padding: 9px 12px;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+    .quiz-card-hdr {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3.5px;
+      margin-bottom: 5px;
+    }
+    .quiz-card-tt {
+      font-size: 9.0pt;
+      font-weight: 800;
+      color: var(--navy);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .quiz-e-pill {
+      background: var(--acc);
+      color: #ffffff;
+      font-size: 7.0pt;
+      font-weight: 900;
+      padding: 1.5px 6px;
+      border-radius: 3px;
+      flex-shrink: 0;
+    }
+    .quiz-card-loc {
+      font-size: 7.4pt;
+      font-weight: 800;
+      color: var(--acc-dark);
+      white-space: nowrap;
+    }
+    .quiz-ol {
+      padding-left: 19px;
+      font-family: 'Lora', Georgia, serif;
+      font-size: 10.2pt;
+      line-height: 1.46;
+      color: var(--ink);
+    }
+    .quiz-ol li { margin-bottom: 3px; }
+    .quiz-ol li:last-child { margin-bottom: 0; }
+  </style>
+</head>
+<body>
+
+  <section class="page textbook-page page-cover" id="page-1" data-page="1">
+    <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
+      <div class="cover-top-bar">
+        <span>THE HISTORY REVISION HUB · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
+        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+      </div>
+
+      
+      <div class="cover-wide-title">
+        <div>
+          <div class="cover-kicker">PEARSON EDEXCEL GCSE (9–1) · PAPER 2 OPTION B1 · KEY TOPIC 2</div>
+          <h1 class="cover-h1" style="font-size:21pt;">Securing the Kingdom <span style="color:#38bdf8; font-family:'Inter',sans-serif; font-size:15pt;">1066–1087</span></h1>
+          <p class="cover-sub" style="margin-top:3px;">Berkhamsted, Marcher Earldoms, Castles, Rebellions, Harrying of the North &amp; 1075</p>
+        </div>
+        <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
+          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">20 Recall Questions</span>
+        </div>
+      </div>
+      <div class="cover-wide-art">
+        <div class="cover-wide-img-wrap" style="background: rgb(28, 25, 23); height: 80mm;">
+          <img src="data:image/jpeg;base64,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" alt="Securing the Kingdom">
+        </div>
+        <div class="cover-art-cap">Ely rising above the Cambridgeshire Fens, where Hereward the Wake and Earl Morcar led the final Anglo-Saxon rebellion in 1070–71 (CC BY-SA 2.0).</div>
+      </div>
+
+      <div class="cover-synopsis-card" style="">
+        <div class="syn-head">
+          <span class="syn-kicker">THE BIG STORY · 1066–1087</span>
+          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+        </div>
+        <p class="syn-body" style="font-size: 11.3pt;">Follow how King William turned victory at Hastings into permanent control: from Berkhamsted, Marcher earldoms, and 500 motte-and-bailey castles to crushing rebellions at Exeter, York, and Ely, the winter Harrying of the North, 95% land transfer, and the 1075 Revolt of the Earls.</p>
+      </div>
+
+      
+      <div class="cover-dir-wrap">
+        <div class="dir-banner">
+          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+        </div>
+        <table class="dir-table ">
+          <thead>
+            <tr>
+              <th style="width:86px;">ENQUIRY</th>
+              <th>ENQUIRY TITLE &amp; KEY HISTORICAL QUESTION</th>
+              <th style="width:98px;">PERIOD</th>
+              <th style="width:66px; text-align:right;">PAGES</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+          <tr>
+            <td class="dir-code" style="padding: 18.4px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
+            <td class="dir-main" style="padding: 18.4px 10px;">
+              <div class="dir-title">Submission of the Earls, Marcher Earldoms &amp; Castles</div>
+              <div class="dir-eq">How did William secure initial control through oaths, Marcher earldoms, and castles between 1066 and 1068?</div>
+            </td>
+            <td class="dir-date" style="padding: 18.4px 10px;">1066–68</td>
+            <td class="dir-pg" style="text-align: right; padding: 18.4px 10px;">pp. 4–5</td>
+          </tr>
+
+          <tr>
+            <td class="dir-code" style="padding: 18.4px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
+            <td class="dir-main" style="padding: 18.4px 10px;">
+              <div class="dir-title">Anglo-Saxon Resistance — Exeter, Edwin &amp; Morcar, York &amp; Ely</div>
+              <div class="dir-eq">Why did fierce Anglo-Saxon rebellions erupt across 1068–71 yet fail to overthrow King William?</div>
+            </td>
+            <td class="dir-date" style="padding: 18.4px 10px;">1068–71</td>
+            <td class="dir-pg" style="text-align: right; padding: 18.4px 10px;">pp. 6–7</td>
+          </tr>
+
+          <tr>
+            <td class="dir-code" style="padding: 18.4px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
+            <td class="dir-main" style="padding: 18.4px 10px;">
+              <div class="dir-title">The Harrying of the North (1069–70) &amp; Changes in Landownership</div>
+              <div class="dir-eq">How did the Harrying of the North and the revolution in landownership secure William’s power by 1087?</div>
+            </td>
+            <td class="dir-date" style="padding: 18.4px 10px;">1069–70</td>
+            <td class="dir-pg" style="text-align: right; padding: 18.4px 10px;">pp. 8–9</td>
+          </tr>
+
+          <tr>
+            <td class="dir-code" style="padding: 18.4px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
+            <td class="dir-main" style="padding: 18.4px 10px;">
+              <div class="dir-title">The Revolt of the Earls (1075), Waltheof’s Execution &amp; Royal Power</div>
+              <div class="dir-eq">Why did two Norman earls and one Saxon earl rebel in 1075, and what did their defeat prove?</div>
+            </td>
+            <td class="dir-date" style="padding: 18.4px 10px;">1075</td>
+            <td class="dir-pg" style="text-align: right; padding: 18.4px 10px;">pp. 10–11</td>
+          </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Independent Publication for Pearson Edexcel GCSE (Not Endorsed by Pearson)</span>
+      <span class="pg">Page 1 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-ref" id="page-2" data-page="2">
+    <div class="ref-main">
+      <div class="subpage-hdr">
+        <div class="subpage-num">
+          <small>DOSSIER</small>
+          <span>REF</span>
+        </div>
+        <div class="subpage-tt">
+          <div class="subpage-kicker">SPECIFICATION DOSSIER · KEY INDIVIDUALS &amp; CORE TERMINOLOGY (KT2)</div>
+          <h2>Key Historical Figures &amp; Core Concepts (1066–1087)</h2>
+        </div>
+        <div class="subpage-pill">1066–1087</div>
+      </div>
+
+      <div class="ref-sec-label">KEY HISTORICAL INDIVIDUALS &amp; ACTORS</div>
+      <div class="ref-figs-grid">
+        
+      <div class="ref-fig-card" style="padding: 12px 10px;">
+        <div class="ref-fig-top">
+          <span class="ref-fig-name">Countess Gytha Thorkelsdóttir</span>
+          <span class="ref-fig-role">Anglo-Danish Noblewoma</span>
+        </div>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Demonstrates powerful female political and economic agency at the summit of Anglo-Danish society and spearheaded the first major regional rebellion of 1068.</p>
+      </div>
+
+      <div class="ref-fig-card" style="padding: 12px 10px;">
+        <div class="ref-fig-top">
+          <span class="ref-fig-name">Earls Edwin of Mercia &amp; Morcar of Northumbria</span>
+          <span class="ref-fig-role">Anglo-Saxon Brother-Ea</span>
+        </div>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Their defeats at Fulford (1066), immediate surrender at Warwick (1068), and ultimate downfall in 1071 epitomised the divided aims that crippled native Anglo-Saxon resistance.</p>
+      </div>
+
+      <div class="ref-fig-card" style="padding: 12px 10px;">
+        <div class="ref-fig-top">
+          <span class="ref-fig-name">Edgar the Aethling</span>
+          <span class="ref-fig-role">Anglo-Saxon Prince</span>
+        </div>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Provided the sole legitimate dynastic figurehead capable of uniting northern rebels, Scottish support, and Danish fleets against William in 1069.</p>
+      </div>
+
+      <div class="ref-fig-card" style="padding: 12px 10px;">
+        <div class="ref-fig-top">
+          <span class="ref-fig-name">Hereward the Wake</span>
+          <span class="ref-fig-role">Ely Resistance Leader</span>
+        </div>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Spearheaded the final armed Anglo-Saxon resistance in England, proving Fenland terrain could stall Norman cavalry until Danish withdrawal and monastic betrayal sealed defeat.</p>
+      </div>
+
+      <div class="ref-fig-card" style="padding: 12px 10px;">
+        <div class="ref-fig-top">
+          <span class="ref-fig-name">Earl Waltheof of Northumbria</span>
+          <span class="ref-fig-role">Son of Earl Siward &amp; L</span>
+        </div>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">The only senior nobleman executed during William I’s reign; his death marked the complete extinction of the native Anglo-Saxon earls.</p>
+      </div>
+
+      <div class="ref-fig-card" style="padding: 12px 10px;">
+        <div class="ref-fig-top">
+          <span class="ref-fig-name">Bishop Wulfstan of Worcester</span>
+          <span class="ref-fig-role">Anglo-Saxon Reformer &amp;</span>
+        </div>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Embodies Anglo-Norman accommodation: his active military loyalty in 1075 and 1088 proved English churchmen and shires backed royal peace against baronial rebels.</p>
+      </div>
+      </div>
+
+      <div class="ref-sec-label" style="margin-top:10px;">ESSENTIAL DISCIPLINARY CONCEPTS &amp; TERMINOLOGY</div>
+      <div class="ref-terms-grid">
+        
+      <div class="ref-term-row" style="padding: 12px 10px;">
+        <span class="ref-term-k">Berkhamsted</span>
+        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Hertfordshire town where Edgar Aethling, Earls Edwin and Morcar, and Archbishop Ealdred formally submitted to William in December 1066.</span>
+      </div>
+
+      <div class="ref-term-row" style="padding: 12px 10px;">
+        <span class="ref-term-k">Forfeiture</span>
+        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Legal confiscation of lands and titles by the Crown from anyone judged guilty of treason or rebellion.</span>
+      </div>
+
+      <div class="ref-term-row" style="padding: 12px 10px;">
+        <span class="ref-term-k">Rougemont Castle</span>
+        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Royal red-stone castle built inside Exeter’s highest wall angle immediately after Countess Gytha’s eighteen-day siege in 1068.</span>
+      </div>
+
+      <div class="ref-term-row" style="padding: 12px 10px;">
+        <span class="ref-term-k">Robert Cumin</span>
+        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Flemish-Norman noble appointed Earl of northern Northumbria whose looting soldiers provoked his killing in Durham in January 1069.</span>
+      </div>
+
+      <div class="ref-term-row" style="padding: 12px 10px;">
+        <span class="ref-term-k">Harrying of the North</span>
+        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">William’s systematic winter 1069–70 scorched-earth campaign between the Humber and Tees that burned crops, seed, tools, and herds.</span>
+      </div>
+
+      <div class="ref-term-row" style="padding: 12px 10px;">
+        <span class="ref-term-k">Wasta</span>
+        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Latin term meaning ‘waste’ recorded across roughly 60% of Yorkshire Domesday entries in 1086 for uncultivated, tax-less land.</span>
+      </div>
+
+      <div class="ref-term-row" style="padding: 12px 10px;">
+        <span class="ref-term-k">Revolt of the Earls</span>
+        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">The 1075 baronial conspiracy hatched at Exning by Earls Ralph de Gael, Roger de Breteuil, and Waltheof to overthrow William.</span>
+      </div>
+
+      <div class="ref-term-row" style="padding: 12px 10px;">
+        <span class="ref-term-k">Ralph de Gael</span>
+        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Anglo-Breton Earl of East Anglia whose unauthorised 1075 marriage to Roger’s sister Emma sparked the Exning conspiracy.</span>
+      </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Securing the Kingdom · Key Figures &amp; Terminology Dossier</span>
+      <span class="pg">Page 2 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-spine" id="page-3" data-page="3">
+    <div class="spine-main">
+      <div class="subpage-hdr">
+        <div class="subpage-num">
+          <small>TIMELINE</small>
+          <span>8</span>
+        </div>
+        <div class="subpage-tt">
+          <div class="subpage-kicker">ANGLO-SAXON &amp; NORMAN ENGLAND · KT2 (1066–1087)</div>
+          <h2>Eight Defining Turning Points of KT2 (1066–1087)</h2>
+        </div>
+        <div class="subpage-pill">1066–1087</div>
+      </div>
+      <p class="spine-lead">Berkhamsted, Marcher Earldoms, Castles, Rebellions, Harrying of the North &amp; 1075</p>
+
+      <div class="ms-list">
+        <div class="ms-line"></div>
+        
+      <div class="ms-row">
+        <div class="ms-date-col">
+          <span class="ms-date-pill">Dec 1066</span>
+        </div>
+        <div class="ms-dot-col">
+          <span class="ms-dot">1</span>
+        </div>
+        <div class="ms-card" style="padding: 4px 9px;">
+          <div class="ms-card-top">
+            <span class="ms-title">Scorched March on London, Berkhamsted &amp; Coronation</span>
+            <span class="ms-stage-tag">Enquiry 1</span>
+          </div>
+          <p class="ms-desc" style="font-size: 7.2pt;">After seizing Winchester’s treasury and burning a ring via Wallingford, English leaders submit at Berkhamsted and Ealdred crowns William (25 Dec).</p>
+        </div>
+      </div>
+
+      <div class="ms-row">
+        <div class="ms-date-col">
+          <span class="ms-date-pill">1067–1068</span>
+        </div>
+        <div class="ms-dot-col">
+          <span class="ms-dot">2</span>
+        </div>
+        <div class="ms-card" style="padding: 4px 9px;">
+          <div class="ms-card-top">
+            <span class="ms-title">Hostage Tour, Welsh Marcher Earldoms &amp; ~500 Castles</span>
+            <span class="ms-stage-tag">Enquiry 1</span>
+          </div>
+          <p class="ms-desc" style="font-size: 7.2pt;">William carries English earls to Normandy, creates compact Marcher earldoms at Chester, Shrewsbury, and Hereford, and builds motte-and-bailey castles.</p>
+        </div>
+      </div>
+
+      <div class="ms-row">
+        <div class="ms-date-col">
+          <span class="ms-date-pill">1068–1069</span>
+        </div>
+        <div class="ms-dot-col">
+          <span class="ms-dot">3</span>
+        </div>
+        <div class="ms-card" style="padding: 4px 9px;">
+          <div class="ms-card-top">
+            <span class="ms-title">Exeter Siege, Edwin &amp; Morcar’s Revolt &amp; York Massacre</span>
+            <span class="ms-stage-tag">Enquiry 2</span>
+          </div>
+          <p class="ms-desc" style="font-size: 7.2pt;">William besieges Gytha at Exeter and builds Warwick Castle (1068), before Edgar Aethling and 240 Danish ships wipe out 3,000 Normans in York (Sept 1069).</p>
+        </div>
+      </div>
+
+      <div class="ms-row">
+        <div class="ms-date-col">
+          <span class="ms-date-pill">1069–1071</span>
+        </div>
+        <div class="ms-dot-col">
+          <span class="ms-dot">4</span>
+        </div>
+        <div class="ms-card" style="padding: 4px 9px;">
+          <div class="ms-card-top">
+            <span class="ms-title">Harrying of the North &amp; Hereward’s Last Stand at Ely</span>
+            <span class="ms-stage-tag">Enquiry 2</span>
+          </div>
+          <p class="ms-desc" style="font-size: 7.2pt;">Winter scorched earth leaves 60% of Yorkshire waste in 1086; after paying off Danes, William crosses Fenland marshes to defeat Hereward and Morcar (1071).</p>
+        </div>
+      </div>
+
+      <div class="ms-row">
+        <div class="ms-date-col">
+          <span class="ms-date-pill">1066–1086</span>
+        </div>
+        <div class="ms-dot-col">
+          <span class="ms-dot">5</span>
+        </div>
+        <div class="ms-card" style="padding: 4px 9px;">
+          <div class="ms-card-top">
+            <span class="ms-title">Revolution in Landownership &amp; Conditional Feudal Hierarchy</span>
+            <span class="ms-stage-tag">Enquiry 3</span>
+          </div>
+          <p class="ms-desc" style="font-size: 7.2pt;">Over 4,000 Saxon thegns lose bookland to ~190 conditional tenants-in-chief supplying ~5,000 knights for 40 days yearly above tied manorial villeins.</p>
+        </div>
+      </div>
+
+      <div class="ms-row">
+        <div class="ms-date-col">
+          <span class="ms-date-pill">1070–1080</span>
+        </div>
+        <div class="ms-dot-col">
+          <span class="ms-dot">6</span>
+        </div>
+        <div class="ms-card" style="padding: 4px 9px;">
+          <div class="ms-card-top">
+            <span class="ms-title">Lanfranc’s Church Reforms &amp; Romanesque Rebuilding</span>
+            <span class="ms-stage-tag">Enquiry 3</span>
+          </div>
+          <p class="ms-desc" style="font-size: 7.2pt;">Replacing Stigand (1070), Lanfranc holds reform synods, creates separate Church courts, moves sees to cities, and raises Romanesque stone cathedrals.</p>
+        </div>
+      </div>
+
+      <div class="ms-row">
+        <div class="ms-date-col">
+          <span class="ms-date-pill">1075–1076</span>
+        </div>
+        <div class="ms-dot-col">
+          <span class="ms-dot">7</span>
+        </div>
+        <div class="ms-card" style="padding: 4px 9px;">
+          <div class="ms-card-top">
+            <span class="ms-title">Revolt of the Earls &amp; Execution of Earl Waltheof</span>
+            <span class="ms-stage-tag">Enquiry 4</span>
+          </div>
+          <p class="ms-desc" style="font-size: 7.2pt;">Regent Lanfranc and loyal English fyrd under Bishop Wulfstan crush Ralph de Gael and Roger de Breteuil; Saxon Waltheof is beheaded at Winchester (May 1076).</p>
+        </div>
+      </div>
+
+      <div class="ms-row">
+        <div class="ms-date-col">
+          <span class="ms-date-pill">c1079–1082</span>
+        </div>
+        <div class="ms-dot-col">
+          <span class="ms-dot">8</span>
+        </div>
+        <div class="ms-card" style="padding: 4px 9px;">
+          <div class="ms-card-top">
+            <span class="ms-title">Hampshire’s New Forest Laws &amp; Arrest of Bishop Odo</span>
+            <span class="ms-stage-tag">Enquiry 4</span>
+          </div>
+          <p class="ms-desc" style="font-size: 7.2pt;">Harsh Forest laws protect venison and vert with blinding penalties; in 1082 William arrests half-brother Odo as Earl of Kent for luring knights toward Rome.</p>
+        </div>
+      </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Securing the Kingdom · Master Chronological Spine</span>
+      <span class="pg">Page 3 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-lesson page-spread" id="page-4" data-page="4">
+    <div class="lesson-top">
+      <div class="hdr">
+        <div class="hdr-num">
+          <small>ENQUIRY</small>
+          <span>01</span>
+        </div>
+        <div class="hdr-tt">
+          <div class="hdr-kt">ANGLO-SAXON &amp; NORMAN ENGLAND · KT2 (1066–1087)</div>
+          <h2 class="hdr-h2">Submission of the Earls, Marcher Earldoms &amp; Castles</h2>
+        </div>
+        <div class="hdr-dt">1066–68</div>
+      </div>
+
+      <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
+        
+        <div class="flow-st">
+          <div class="flow-kicker">DEC 1066</div>
+          <div class="flow-lbl">Submission of the Earls &amp; Coronation</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1066–1067</div>
+          <div class="flow-lbl">Rewarding Followers &amp; Normandy Tour</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1067–1071</div>
+          <div class="flow-lbl">Marcher Earldoms on the Borderlands</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1066–1087</div>
+          <div class="flow-lbl">Key Features of Motte-and-Bailey Castles</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1066–1087</div>
+          <div class="flow-lbl">Military &amp; Psychological Importance</div>
+        </div>
+      </div>
+
+      
+      <div class="eq-bar">
+        <span class="eq-pill">KEY ENQUIRY</span>
+        <span class="eq-txt">“How did William secure initial control through oaths, Marcher earldoms, and castles between 1066 and 1068?”</span>
+      </div>
+    </div>
+
+    <div class="prose-wrap">
+      <div class="prose-columns">
+        
+          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 1</span>
+              <span class="block-title">Submission of the Earls &amp; Coronation</span>
+              <span class="block-date">DEC 1066</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">By December 1066, resistance inside London crumbled, prompting the <strong>submission of the earls</strong> at <strong>Berkhamsted</strong>. Winchester’s royal treasury was already in Norman hands while William’s horsemen burned surrounding shires. Archbishop Ealdred, Edgar Aethling, Earls Edwin and Morcar, and London’s leading burgesses rode out to swear loyalty and give hostages.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">On Christmas Day, <strong>25 December 1066</strong>, Ealdred anointed William inside Westminster Abbey. William swore to rule justly like England’s best Anglo-Saxon kings if the English remained loyal. Outside, nervous Norman guards mistook dual-language cheers of acclaim for treason and torched nearby houses, starting Anglo-Norman rule in terror.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did the submission of the earls happen in December 1066?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 2</span>
+              <span class="block-title">Rewarding Followers &amp; Normandy Tour</span>
+              <span class="block-date">1066–1067</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Immediately after his coronation, William faced the delicate task of <strong>rewarding followers</strong> without provoking nationwide revolt. He declared that anyone who fought beside Harold on Senlac Hill had committed treason against England’s lawful king. William confiscated vast Godwin estates for Norman barons and levied a heavy <strong>geld tax</strong> to pay mercenaries and send gifts to Rome.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Simultaneously, William conciliated leaders who had submitted at Berkhamsted. Earls Edwin, Morcar, and Waltheof kept their titles, while London kept its trading rights by Old English writ. Absent thegns redeemed their lands for cash, yet in March 1067 William took Edgar, Edwin, Morcar, Waltheof, and Stigand to Normandy as <strong>hostages</strong>.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did William balance rewarding followers with keeping English loyalty?</div>
+          </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Enquiry 01: Submission of the Earls, Marcher Earldoms &amp; Castles</span>
+      <span class="pg">Page 4 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-lesson page-spread" id="page-5" data-page="5">
+    <div class="lesson-top">
+      <div class="hdr">
+        <div class="hdr-num" style="background: var(--navy);">
+          <small>ENQUIRY</small>
+          <span>01</span>
+        </div>
+        <div class="hdr-tt" style="border-bottom-color: var(--navy);">
+          <div class="hdr-kt">ANGLO-SAXON &amp; NORMAN ENGLAND · KT2 (1066–1087)</div>
+          <h2 class="hdr-h2">Submission of the Earls, Marcher Earldoms &amp; Castles — Escalation &amp; Consequences</h2>
+        </div>
+        <div class="hdr-dt" style="background: var(--navy);">1067–1087</div>
+      </div>
+    </div>
+
+    <div class="prose-wrap">
+      <div class="prose-columns">
+        
+          <div class="block-section spread-block" style="margin-bottom: 12.8px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 3</span>
+              <span class="block-title">Marcher Earldoms on the Borderlands</span>
+              <span class="block-date">1067–1071</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.85pt; line-height: 1.6; margin-bottom: 6.7px;">Securing western England meant <strong>establishing control</strong> along the mountainous Welsh <strong>borderlands</strong>. Welsh princes had backed Mercian rebels for decades and supported Shropshire thegn Eadric the Wild in 1067. Breaking up western Mercia, William created three compact frontier territories called the <strong>Marcher earldoms</strong> around river crossings at Hereford, Shrewsbury, and Chester.</p>
+<p class="prose-p" style="font-size: 12.85pt; line-height: 1.6; margin-bottom: 0px;">Only William’s closest companions received these posts: <strong>William FitzOsbern</strong> at Hereford, <strong>Roger de Montgomery</strong> at Shrewsbury, and <strong>Hugh d’Avranches</strong> at Chester. Unlike ordinary English earls, Marcher earls enjoyed sweeping frontier powers and held every hide as sole lord. They paid no geld tax so revenues funded border troops, ran their own courts, and built castles without royal licence.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did William create Marcher earldoms along the Welsh borderlands?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 12.8px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 4</span>
+              <span class="block-title">Key Features of Motte-and-Bailey Castles</span>
+              <span class="block-date">1066–1087</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.85pt; line-height: 1.6; margin-bottom: 6.7px;">Nothing stamped conquest onto England’s landscape more visibly than the rapid <strong>building of castles</strong>, numbering roughly five hundred across William’s reign. Because fewer than ten thousand Normans ruled two million English subjects, pioneers used forced local labour to raise <strong>motte-and-bailey</strong> castles inside months. Royal engineers sited them at river crossings, mountain passes, and cleared town quarters.</p>
+<p class="prose-p" style="font-size: 12.85pt; line-height: 1.6; margin-bottom: 0px;">Their <strong>key features</strong> combined simplicity with formidable defence. Conscripted villagers dug a deep outer ditch and piled soil into a steep five-to-ten-metre mound called the <strong>motte</strong>. A timber palisade and elevated watchtower <strong>keep</strong> crowned the summit behind a removable wooden bridge. Below lay a fenced <strong>bailey</strong> housing stables, smithies, barracks, and food stores for mounted knights.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> What were the key features of Norman motte-and-bailey castles?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 5</span>
+              <span class="block-title">Military &amp; Psychological Importance</span>
+              <span class="block-date">1066–1087</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.85pt; line-height: 1.6; margin-bottom: 6.7px;">Assessing the <strong>importance</strong> of castles requires contrasting them sharply with Anglo-Saxon <strong>burhs</strong>. Burhs enclosed entire towns behind wide communal ramparts to shelter English families and markets from Viking raids. By contrast, Norman castles were small private fortresses built to dominate the local population itself. Royal clearances flattened 166 English houses in Lincoln and 113 homes in Norwich.</p>
+<p class="prose-p" style="font-size: 12.85pt; line-height: 1.6; margin-bottom: 0px;">Militarily, castles served as both shield and spear for Norman garrisons. Thirty mounted knights inside the bailey could gallop twenty miles to crush unrest or retreat safely up the damp earth motte. Psychologically, every wooden tower looming above an English shire town reminded conquered families each morning who now ruled the land.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why were castles of such importance compared with Saxon burhs?</div>
+          </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Enquiry 01: Submission of the Earls, Marcher Earldoms &amp; Castles</span>
+      <span class="pg">Page 5 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-lesson page-spread" id="page-6" data-page="6">
+    <div class="lesson-top">
+      <div class="hdr">
+        <div class="hdr-num">
+          <small>ENQUIRY</small>
+          <span>02</span>
+        </div>
+        <div class="hdr-tt">
+          <div class="hdr-kt">ANGLO-SAXON &amp; NORMAN ENGLAND · KT2 (1066–1087)</div>
+          <h2 class="hdr-h2">Anglo-Saxon Resistance — Exeter, Edwin &amp; Morcar, York &amp; Ely</h2>
+        </div>
+        <div class="hdr-dt">1068–71</div>
+      </div>
+
+      <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
+        
+        <div class="flow-st">
+          <div class="flow-kicker">EARLY 1068</div>
+          <div class="flow-lbl">Gytha &amp; the Siege of Exeter</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">SUMMER 1068</div>
+          <div class="flow-lbl">Revolt of Earls Edwin and Morcar</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">JAN–SEPT 1069</div>
+          <div class="flow-lbl">Edgar Aethling &amp; Northern Rebellions</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1070–1071</div>
+          <div class="flow-lbl">Hereward the Wake &amp; Rebellion at Ely</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1068–1071</div>
+          <div class="flow-lbl">Why Anglo-Saxon Resistance Failed</div>
+        </div>
+      </div>
+
+      
+      <div class="eq-bar">
+        <span class="eq-pill">KEY ENQUIRY</span>
+        <span class="eq-txt">“Why did fierce Anglo-Saxon rebellions erupt across 1068–71 yet fail to overthrow King William?”</span>
+      </div>
+    </div>
+
+    <div class="prose-wrap">
+      <div class="prose-columns">
+        
+          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 1</span>
+              <span class="block-title">Gytha &amp; the Siege of Exeter</span>
+              <span class="block-date">EARLY 1068</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Returning from Normandy, William confronted widening <strong>Anglo-Saxon resistance</strong> in early <strong>1068</strong>, fuelled by heavy geld taxes and regents’ abuses. In Devon, walled <strong>Exeter</strong> rallied around King Harold’s grieving mother, Countess <strong>Gytha</strong>, refusing to swear fealty or admit William. Significantly, William summoned the English fyrd alongside his knights, testing whether conquered Englishmen would march at his command.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Marching west through winter mud, William blinded one hostage outside Exeter’s gate and undermined the Roman walls across an eighteen-day siege. Gytha escaped downriver to Flanders with Godwin treasure while Exeter surrendered on lenient terms. William waived harsh plunder and froze taxes, yet demolished forty-eight houses to build red-stone <strong>Rougemont Castle</strong>.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did William overcome Gytha’s resistance at Exeter in 1068?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 2</span>
+              <span class="block-title">Revolt of Earls Edwin and Morcar</span>
+              <span class="block-date">SUMMER 1068</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Scarcely had Exeter quietened when the revolt of Earls <strong>Edwin and Morcar</strong> broke out in summer <strong>1068</strong>. Kept as virtual prisoners throughout 1067, both brothers returned home to find their earldoms shrinking fast. Marcher earls took western Mercia, Gospatric bought northern Northumbria, and William broke his promise to let Edwin marry his daughter.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Slipping away from court, the brothers rallied Welsh prince Bleddyn, Eadric the Wild, Gospatric, and young Edgar Aethling. William marched rapidly northward and built <strong>Warwick Castle</strong> straight across Edwin’s Mercian heartland. Edwin and Morcar immediately lost nerve and begged pardon, while Edgar fled to Scotland and William planted castles at Nottingham, York, and Lincoln.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did the 1068 revolt of Earls Edwin and Morcar collapse fast?</div>
+          </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Enquiry 02: Anglo-Saxon Resistance — Exeter, Edwin &amp; Morcar, York &amp; Ely</span>
+      <span class="pg">Page 6 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-lesson page-spread" id="page-7" data-page="7">
+    <div class="lesson-top">
+      <div class="hdr">
+        <div class="hdr-num" style="background: var(--navy);">
+          <small>ENQUIRY</small>
+          <span>02</span>
+        </div>
+        <div class="hdr-tt" style="border-bottom-color: var(--navy);">
+          <div class="hdr-kt">ANGLO-SAXON &amp; NORMAN ENGLAND · KT2 (1066–1087)</div>
+          <h2 class="hdr-h2">Anglo-Saxon Resistance — Exeter, Edwin &amp; Morcar, York &amp; Ely — Escalation &amp; Consequences</h2>
+        </div>
+        <div class="hdr-dt" style="background: var(--navy);">1069–1071</div>
+      </div>
+    </div>
+
+    <div class="prose-wrap">
+      <div class="prose-columns">
+        
+          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 3</span>
+              <span class="block-title">Edgar Aethling &amp; Northern Rebellions</span>
+              <span class="block-date">JAN–SEPT 1069</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Far fiercer <strong>rebellions in the North</strong> exploded across <strong>1069</strong>. Seeking an outsider to tame northern Northumbria, William appointed baron <strong>Robert Cumin</strong>, whose soldiers looted Durham in January 1069. Outraged townsfolk trapped Cumin’s men at dawn and burned Cumin inside the bishop’s house, sparking an attack on York.</p>
+<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">William raced north in February to scatter York’s besiegers and build a second castle, yet September brought worse danger. King <strong>Sweyn Estrithson</strong> of Denmark sent 240 warships up the Humber to join <strong>Edgar Aethling</strong>, Waltheof, and Gospatric. Together they wiped out 3,000 Normans in York while revolts flared across Dorset, Devon, and Shropshire.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why were the 1069 rebellions in the North so dangerous for William?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 4</span>
+              <span class="block-title">Hereward the Wake &amp; Rebellion at Ely</span>
+              <span class="block-date">1070–1071</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Having paid Denmark’s fleet to leave Yorkshire, William faced <strong>Hereward the Wake</strong> and the <strong>rebellion at Ely</strong> across <strong>1070–71</strong>. Returning from exile, Hereward found his Lincolnshire estates given to a Norman lord and stern warrior-monk Turold made Abbot of Peterborough. Hereward allied briefly with King Sweyn’s newly arrived Danish fleet.</p>
+<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Hereward and the Danes raided Peterborough Abbey, yet Sweyn soon made peace with William and sailed home with the silver. Retreating onto the marshy <strong>Isle of Ely</strong>, Hereward was joined by <strong>Earl Morcar</strong>. After wooden causeways sank into peat, Ely’s monks showed William secret marsh paths, ending with Morcar jailed for life.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did William defeat Hereward the Wake’s rebellion at Ely?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 5</span>
+              <span class="block-title">Why Anglo-Saxon Resistance Failed</span>
+              <span class="block-date">1068–1071</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Looking across 1068–71 reveals why regional defiance never toppled William. English rebels lacked one united leader or shared plan as Gytha defended Devon, Edwin and Morcar hesitated, and Eadric fought border feuds. Meanwhile, Danish fleets cared far more for silver payments and abbey treasure than crowning <strong>Edgar Aethling</strong>.</p>
+<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Equally decisive was William’s ruthless adaptability across every season. He marched in midwinter, used loyal southern English fyrd levies, planted castles at crossroads, and paid off Danes to isolate Englishmen. When Earl Edwin was killed fleeing north in 1071, the last hope of an Anglo-Saxon restoration died in the Fens.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did Anglo-Saxon resistance fail between 1068 and 1071?</div>
+          </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Enquiry 02: Anglo-Saxon Resistance — Exeter, Edwin &amp; Morcar, York &amp; Ely</span>
+      <span class="pg">Page 7 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-lesson page-spread" id="page-8" data-page="8">
+    <div class="lesson-top">
+      <div class="hdr">
+        <div class="hdr-num">
+          <small>ENQUIRY</small>
+          <span>03</span>
+        </div>
+        <div class="hdr-tt">
+          <div class="hdr-kt">ANGLO-SAXON &amp; NORMAN ENGLAND · KT2 (1066–1087)</div>
+          <h2 class="hdr-h2">The Harrying of the North (1069–70) &amp; Changes in Landownership</h2>
+        </div>
+        <div class="hdr-dt">1069–70</div>
+      </div>
+
+      <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
+        
+        <div class="flow-st">
+          <div class="flow-kicker">WINTER 1069–70</div>
+          <div class="flow-lbl">Reasons &amp; Features of the Harrying</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1070–1086</div>
+          <div class="flow-lbl">Immediate &amp; Long-Term Impact</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1066–1087</div>
+          <div class="flow-lbl">Changes in Landownership to Normans</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1066–1087</div>
+          <div class="flow-lbl">How Land Tenure Tightened Control</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1066–1087</div>
+          <div class="flow-lbl">How William Maintained Royal Power</div>
+        </div>
+      </div>
+
+      
+      <div class="eq-bar">
+        <span class="eq-pill">KEY ENQUIRY</span>
+        <span class="eq-txt">“How did the Harrying of the North and the revolution in landownership secure William’s power by 1087?”</span>
+      </div>
+    </div>
+
+    <div class="prose-wrap">
+      <div class="prose-columns">
+        
+          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 1</span>
+              <span class="block-title">Reasons &amp; Features of the Harrying</span>
+              <span class="block-date">WINTER 1069–70</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Having paid Denmark’s fleet to winter quietly on the Humber, William unleashed the <strong>Harrying of the North</strong> across winter <strong>1069–70</strong>. Outraged by the York massacre, he watched northern guerrillas melt into hills whenever royal armies approached. William resolved to strip Edgar Aethling and future Danish fleets of any northern food base.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Royal hunting bands fanned out from the Humber to the Tees before crossing freezing Pennines into Cheshire and Staffordshire. Soldiers burned villages and winter grain barns, slaughtered cattle and plough-oxen, smashed farm tools, and destroyed vital spring seed-corn. Amid ruined York on Christmas Day 1069, William wore his royal crown in grim triumph.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why and how did William carry out the Harrying of the North?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 2</span>
+              <span class="block-title">Immediate &amp; Long-Term Impact</span>
+              <span class="block-date">1070–1086</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Both the <strong>immediate and long-term impact</strong> of the <strong>Harrying</strong> devastated northern society. Across winter 1069–70, homeless families froze by roadsides, ate horses and weeds, or sold themselves into slavery for bread. Chronicler Orderic Vitalis estimated over <strong>100,000 victims</strong> starved while destitute refugees walked south to Evesham Abbey.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Long-term scars endured for generations across Yorkshire. Sixteen years later in 1086, Domesday Book still recorded roughly <strong>sixty per cent</strong> of Yorkshire holdings as uncultivated <em>wasta</em> paying zero tax. With 80,000 fewer people than in 1066, Northumbria never rebelled again as Norman barons and French monasteries colonised the north.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> What was the immediate and long-term impact of the Harrying?</div>
+          </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Enquiry 03: The Harrying of the North (1069–70) &amp; Changes in Landownership</span>
+      <span class="pg">Page 8 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-lesson page-spread" id="page-9" data-page="9">
+    <div class="lesson-top">
+      <div class="hdr">
+        <div class="hdr-num" style="background: var(--navy);">
+          <small>ENQUIRY</small>
+          <span>03</span>
+        </div>
+        <div class="hdr-tt" style="border-bottom-color: var(--navy);">
+          <div class="hdr-kt">ANGLO-SAXON &amp; NORMAN ENGLAND · KT2 (1066–1087)</div>
+          <h2 class="hdr-h2">The Harrying of the North (1069–70) &amp; Changes in Landownership — Escalation &amp; Consequences</h2>
+        </div>
+        <div class="hdr-dt" style="background: var(--navy);">1066–1087</div>
+      </div>
+    </div>
+
+    <div class="prose-wrap">
+      <div class="prose-columns">
+        
+          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 3</span>
+              <span class="block-title">Changes in Landownership to Normans</span>
+              <span class="block-date">1066–1087</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Between 1066 and 1087, England underwent sweeping <strong>changes in landownership</strong> from <strong>Anglo-Saxon to Norman</strong> hands. After every rebellion, William confiscated rebel estates by forfeiture and grouped small Saxon holdings into compact baronial honours or castleries. Surviving English landowners were pushed down into sub-tenants paying heavy rents on soil they once owned.</p>
+<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Whereas over 4,000 English thegns held land in 1066, Domesday Book in 1086 recorded roughly <strong>190 tenants-in-chief</strong> holding directly from William. Fewer than five English tenants-in-chief remained, owning under five per cent of England’s land value. William kept twenty per cent, the Church held twenty-five per cent, and ten kinsmen led by <strong>Robert of Mortain</strong> held another quarter.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How completely did landownership change from Saxon to Norman?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 4</span>
+              <span class="block-title">How Land Tenure Tightened Control</span>
+              <span class="block-date">1066–1087</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Beyond replacing English owners with Frenchmen, William altered land law to tighten royal control over Normans and Saxons alike. Under Edward, nobles held permanent charter bookland and free ceorls chose their own lords. Under William, one overriding rule applied everywhere: <strong>the King owned every acre</strong> in England.</p>
+<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Every baron or knight held estates strictly as a conditional tenant performing sworn military service. When a tenant-in-chief died, his heir knelt before William and paid a cash <strong>relief</strong> fixed by the King to inherit. Childless estates reverted straight to the Crown, and any rebellion brought instant <strong>forfeiture</strong>.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did new Norman land rules strengthen William’s grip on barons?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 5</span>
+              <span class="block-title">How William Maintained Royal Power</span>
+              <span class="block-date">1066–1087</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Terror alone could not hold England for twenty-one years, so William <strong>maintained royal power</strong> through sacred, lawful kingship. Travelling constantly across the shires with his household, he let great lords feel royal oversight directly. Three times each year William staged grand public <strong>crown-wearings</strong> at Winchester, Westminster, and Gloucester.</p>
+<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Keeping Anglo-Saxon bureaucracy intact, his chancery issued sealed <strong>writs</strong> in Latin after 1070. Meanwhile, royal mints re-stamped every silver penny with William’s crowned portrait every three years. Pairing unbeaten force and patronage with Edward’s laws and Church anointing made rebellion look both hopeless and sinful.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did William maintain royal power beyond military force?</div>
+          </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Enquiry 03: The Harrying of the North (1069–70) &amp; Changes in Landownership</span>
+      <span class="pg">Page 9 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-lesson page-spread" id="page-10" data-page="10">
+    <div class="lesson-top">
+      <div class="hdr">
+        <div class="hdr-num">
+          <small>ENQUIRY</small>
+          <span>04</span>
+        </div>
+        <div class="hdr-tt">
+          <div class="hdr-kt">ANGLO-SAXON &amp; NORMAN ENGLAND · KT2 (1066–1087)</div>
+          <h2 class="hdr-h2">The Revolt of the Earls (1075), Waltheof’s Execution &amp; Royal Power</h2>
+        </div>
+        <div class="hdr-dt">1075</div>
+      </div>
+
+      <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
+        
+        <div class="flow-st">
+          <div class="flow-kicker">SPRING 1075</div>
+          <div class="flow-lbl">Conspirators &amp; Causes of 1075</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">SUMMER 1075</div>
+          <div class="flow-lbl">Waltheof’s Confession &amp; Lanfranc’s Action</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">AUTUMN 1075–MAY 1076</div>
+          <div class="flow-lbl">Defeat of the Revolt &amp; Execution of Waltheof</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1076–1087</div>
+          <div class="flow-lbl">Effects on Anglo-Norman Power</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1066–1087</div>
+          <div class="flow-lbl">Key Topic 2 Synthesis: Securing the Kingdom</div>
+        </div>
+      </div>
+
+      
+      <div class="eq-bar">
+        <span class="eq-pill">KEY ENQUIRY</span>
+        <span class="eq-txt">“Why did two Norman earls and one Saxon earl rebel in 1075, and what did their defeat prove?”</span>
+      </div>
+    </div>
+
+    <div class="prose-wrap">
+      <div class="prose-columns">
+        
+          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 1</span>
+              <span class="block-title">Conspirators &amp; Causes of 1075</span>
+              <span class="block-date">SPRING 1075</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Unlike earlier English uprisings, the <strong>Revolt of the Earls</strong> in <strong>1075</strong> came from inside William’s ruling circle while the King was in Normandy. Anglo-Breton <strong>Ralph de Gael</strong> of East Anglia and Norman <strong>Roger de Breteuil</strong> of Hereford inherited smaller estates than their fathers. Roger also resented royal sheriffs intruding into his Marcher courts.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Defying William’s ban, Roger married his sister Emma to Ralph at a feast at <strong>Exning</strong> in Cambridgeshire. Over wine, they recruited England’s last major Anglo-Saxon noble, <strong>Earl Waltheof</strong> of Northumbria. Together they plotted to depose William, split England in three, and summon 200 Danish ships under Prince Cnut.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did three earls plot the Revolt of the Earls in 1075?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 2</span>
+              <span class="block-title">Waltheof’s Confession &amp; Lanfranc’s Action</span>
+              <span class="block-date">SUMMER 1075</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Almost immediately in summer <strong>1075</strong>, uneasy <strong>Waltheof</strong> lost his nerve and confessed the plot to Regent <strong>Archbishop Lanfranc</strong>. Lanfranc urged Waltheof to seek William’s mercy in Normandy and wrote warning Roger de Breteuil to step back. When Roger refused, Lanfranc excommunicated him and put royal castellans on instant alert.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Crucially, ordinary Englishmen and surviving English prelates fought for the Crown rather than joining the earls. In Worcestershire, English <strong>Bishop Wulfstan</strong> and Sheriff Urse mustered the local fyrd to block the <strong>River Severn</strong>, trapping Roger inside Herefordshire. Eastward, <strong>Bishop Odo</strong> routed Ralph near Cambridge and besieged bride Emma inside <strong>Norwich Castle</strong>.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did Lanfranc and loyal English forces crush the 1075 revolt?</div>
+          </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Enquiry 04: The Revolt of the Earls (1075), Waltheof’s Execution &amp; Royal Power</span>
+      <span class="pg">Page 10 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-lesson page-spread" id="page-11" data-page="11">
+    <div class="lesson-top">
+      <div class="hdr">
+        <div class="hdr-num" style="background: var(--navy);">
+          <small>ENQUIRY</small>
+          <span>04</span>
+        </div>
+        <div class="hdr-tt" style="border-bottom-color: var(--navy);">
+          <div class="hdr-kt">ANGLO-SAXON &amp; NORMAN ENGLAND · KT2 (1066–1087)</div>
+          <h2 class="hdr-h2">The Revolt of the Earls (1075), Waltheof’s Execution &amp; Royal Power — Escalation &amp; Consequences</h2>
+        </div>
+        <div class="hdr-dt" style="background: var(--navy);">1075–1087</div>
+      </div>
+    </div>
+
+    <div class="prose-wrap">
+      <div class="prose-columns">
+        
+          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 3</span>
+              <span class="block-title">Defeat of the Revolt &amp; Execution of Waltheof</span>
+              <span class="block-date">AUTUMN 1075–MAY 1076</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Courageous Countess <strong>Emma</strong> defended Norwich Castle for three months while Ralph sailed away to fetch Danish aid. She won honourable safe passage to Brittany for her garrison before surrendering. Only after the <strong>defeat of the revolt</strong> did Prince Cnut’s 200 Danish ships arrive, looting York Minster before sailing to Flanders.</p>
+<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">At Christmas 1075, William handed out starkly unequal punishments. Captured Bretons were blinded, Ralph lost all English lands, and Norman <strong>Roger de Breteuil</strong> faced life imprisonment because Normans shunned executing barons. Under harsh Anglo-Saxon treason law, however, England’s last Saxon earl suffered the <strong>execution of Waltheof</strong> outside Winchester on <strong>31 May 1076</strong>.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did William punish the three rebels including Earl Waltheof?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 4</span>
+              <span class="block-title">Effects on Anglo-Norman Power</span>
+              <span class="block-date">1076–1087</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Politically, the 1075 defeat strengthened <strong>Norman</strong> England across four lasting effects. Support from Bishop Wulfstan, Abbot Aethelwig, and English fyrd levies proved English communities preferred royal peace under Lanfranc to baronial civil war. Meanwhile, beheading Waltheof removed the last Anglo-Saxon earl, even as locals honoured his tomb at <strong>Crowland Abbey</strong>.</p>
+<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Leaving Hereford and East Anglia vacant shrank great earldoms further and boosted royal sheriffs across the shires. Cnut’s abortive 1075 raid also proved the last Viking fleet ever to land in England. Yet when Ralph escaped to Brittany and King Philip I relieved <strong>Dol</strong> in 1076, conflict shifted across the Channel.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> What did the defeat of the 1075 revolt prove about Norman England?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 5</span>
+              <span class="block-title">Key Topic 2 Synthesis: Securing the Kingdom</span>
+              <span class="block-date">1066–1087</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Stepping back across Key Topic 2 shows how firmly William’s grip hardened between 1066 and 1076. Earlier popular English uprisings in 1068–71 had required frantic winter marches from Exeter to York and Ely. By 1075, castles, sheriffs, and <strong>Lanfranc’s regency</strong> defeated two rebel earls before William even boarded ship.</p>
+<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Consequently, England experienced zero internal rebellions between <strong>1076 and 1087</strong>. Secure royal government let William spend three-quarters of his final decade defending Normandy while English taxes flowed into Winchester. Only across the Channel, among French rivals and his own eldest son, would the ageing Conqueror face fresh defiance.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did England face zero internal rebellions between 1076 and 1087?</div>
+          </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Enquiry 04: The Revolt of the Earls (1075), Waltheof’s Execution &amp; Royal Power</span>
+      <span class="pg">Page 11 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-quiz" id="page-12" data-page="12">
+    <div class="quiz-main">
+      <div class="subpage-hdr">
+        <div class="subpage-num">
+          <small>QUIZ BANK</small>
+          <span>20</span>
+        </div>
+        <div class="subpage-tt">
+          <div class="subpage-kicker">ANGLO-SAXON &amp; NORMAN ENGLAND · KT2 (1066–1087) · ACTIVE RECALL</div>
+          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+        </div>
+        <div class="subpage-pill">Partner / Solo</div>
+      </div>
+
+      <div class="quiz-inst">
+        <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
+      </div>
+
+      <div class="quiz-grid " style="gap: 10.7px;">
+        
+        <div class="quiz-card" style="padding: 11.5px 12px;">
+          <div class="quiz-card-hdr">
+            <span class="quiz-card-tt" style="font-size: 9.7pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Submission of the Earls, Marcher Earldoms &amp; Castles</span>
+            <span class="quiz-card-loc">pp. 4–5</span>
+          </div>
+          <ol class="quiz-ol" start="1" style="font-size: 11.45pt; line-height: 1.5;">
+            <li style="margin-bottom: 5.2px;">Where did Edgar Aethling, Edwin, Morcar, and Archbishop Ealdred submit to William in December 1066?</li><li style="margin-bottom: 5.2px;">Which English archbishop crowned William I in Westminster Abbey on 25 December 1066?</li><li style="margin-bottom: 5.2px;">What happened outside Westminster Abbey during William’s Christmas Day 1066 coronation?</li><li style="margin-bottom: 5.2px;">What promise did William swear in his coronation oath on 25 December 1066?</li><li style="margin-bottom: 0px;">On what legal pretext did William confiscate all estates belonging to the Godwin family and Hastings fighters?</li>
+          </ol>
+        </div>
+
+        <div class="quiz-card" style="padding: 11.5px 12px;">
+          <div class="quiz-card-hdr">
+            <span class="quiz-card-tt" style="font-size: 9.7pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Anglo-Saxon Resistance — Exeter, Edwin &amp; Morcar, York &amp; Ely</span>
+            <span class="quiz-card-loc">pp. 6–7</span>
+          </div>
+          <ol class="quiz-ol" start="6" style="font-size: 11.45pt; line-height: 1.5;">
+            <li style="margin-bottom: 5.2px;">Which member of the House of Godwin rallied resistance inside walled Exeter in early 1068?</li><li style="margin-bottom: 5.2px;">How long did King William’s winter siege of Exeter last in early 1068?</li><li style="margin-bottom: 5.2px;">What notable troop force did William summon to march alongside his knights to Exeter in 1068?</li><li style="margin-bottom: 5.2px;">Which royal castle did William order built inside Exeter’s walls immediately after its surrender?</li><li style="margin-bottom: 0px;">What personal promise did Earl Edwin accuse King William of breaking before the 1068 revolt?</li>
+          </ol>
+        </div>
+
+        <div class="quiz-card" style="padding: 11.5px 12px;">
+          <div class="quiz-card-hdr">
+            <span class="quiz-card-tt" style="font-size: 9.7pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: The Harrying of the North (1069–70) &amp; Changes in Landownership</span>
+            <span class="quiz-card-loc">pp. 8–9</span>
+          </div>
+          <ol class="quiz-ol" start="11" style="font-size: 11.45pt; line-height: 1.5;">
+            <li style="margin-bottom: 5.2px;">What key strategic aim—beyond revenge for York—drove William to burn northern farms and seed-corn?</li><li style="margin-bottom: 5.2px;">Why did carrying out the Harrying during midwinter (December 1069–March 1070) maximise its lethality?</li><li style="margin-bottom: 5.2px;">What symbolic ceremony did William stage inside ruined York on Christmas Day 1069?</li><li style="margin-bottom: 5.2px;">How many people did Anglo-Norman chronicler Orderic Vitalis estimate died of famine after the Harrying?</li><li style="margin-bottom: 0px;">What desperate measure did some starving Yorkshire survivors take simply to obtain bread in 1070?</li>
+          </ol>
+        </div>
+
+        <div class="quiz-card" style="padding: 11.5px 12px;">
+          <div class="quiz-card-hdr">
+            <span class="quiz-card-tt" style="font-size: 9.7pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: The Revolt of the Earls (1075), Waltheof’s Execution &amp; Royal Power</span>
+            <span class="quiz-card-loc">pp. 10–11</span>
+          </div>
+          <ol class="quiz-ol" start="16" style="font-size: 11.45pt; line-height: 1.5;">
+            <li style="margin-bottom: 5.2px;">Where did the 1075 conspirators hatch their plot during an unauthorised wedding feast?</li><li style="margin-bottom: 5.2px;">Why did Earls Ralph de Gael and Roger de Breteuil resent King William in 1075?</li><li style="margin-bottom: 5.2px;">Whose son was rebel Earl Roger de Breteuil of Hereford?</li><li style="margin-bottom: 5.2px;">Why was recruiting Earl Waltheof of Northumbria so attractive to Ralph and Roger?</li><li style="margin-bottom: 0px;">Where was King William when the Revolt of the Earls broke out in spring 1075?</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Securing the Kingdom · Knowledge Retrieval Quiz</span>
+      <span class="pg">Page 12 / 12</span>
+    </footer>
+  </section>
+
+</body></html>
