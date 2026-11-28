@@ -2209,6 +2209,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     ksLabel = 'OCR ANCIENT HISTORY (J198)';
   } else if (
     unitId.startsWith('gcse_') ||
+    unitId === 'american_west' ||
     unitId === 'cme_new' ||
     unitId === 'weimar_nazi_germany' ||
     unitId === 'edexcel_medicine' ||

@@ -550,6 +550,15 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
                 : ''
             }
             ${
+              unitId === 'american_west'
+                ? `
+              <button type="button" onclick="window.openAwFrontierAtlasModal && window.openAwFrontierAtlasModal({ lessonIndex: 0 })" style="background: #78350f; color: #fef3c7; border: 1px solid #f59e0b; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="Open Interactive 3-Era American West Frontier Atlas (M)">
+                <i class="fa-solid fa-map-location-dot" style="color: #fbbf24;"></i>
+                <span>Frontier Era Atlas</span>
+              </button>`
+                : ''
+            }
+            ${
               hasExamHub
                 ? `
               <button type="button" onclick="window.switchView && window.switchView('mock-exams', '${unitId}')" style="background: #1e293b; color: #c7d2fe; border: 1px solid #6366f1; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="Open Paper Structure, Exam Questions, Grade 9 Answers, Spec Mind Map & Mock Papers">
