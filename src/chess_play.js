@@ -1344,8 +1344,8 @@ function getStatusBannerInfo(vc, whiteLabel, blackLabel, botProfile) {
       border: '#7dd3fc',
       color: '#0369a1',
       text: vc.onlineRoomCode
-        ? `📡 Room ${vc.onlineRoomCode} Ready — Waiting for classmate's laptop to join...`
-        : '🌐 Live 2-Laptop Duel · Create a Room Code or enter a friend’s code!',
+        ? `📡 Room ${vc.onlineRoomCode} · Waiting for opponent`
+        : '🌐 Live Duel · Create or enter a Room Code',
     };
   }
 
@@ -1354,7 +1354,7 @@ function getStatusBannerInfo(vc, whiteLabel, blackLabel, botProfile) {
       bg: '#fefce8',
       border: '#fde047',
       color: '#854d0e',
-      text: `⏪ Move Replay (Ply ${vc.replayPlyIndex}/${vc.moveLog.length}) · Click ⏭ for Live Board`,
+      text: `⏪ Replay (${vc.replayPlyIndex}/${vc.moveLog.length}) · Tap ⏭ for Live`,
     };
   }
 
@@ -1431,7 +1431,7 @@ function getStatusBannerInfo(vc, whiteLabel, blackLabel, botProfile) {
       bg: '#fef2f2',
       border: '#fca5a5',
       color: '#991b1b',
-      text: `🚨 CHECK! ${turnLabel} — protect your King!`,
+      text: `🚨 CHECK! ${turnLabel}`,
     };
   }
   if (vc.mode === 'online' && vc.turn !== vc.onlineSide) {
@@ -1439,7 +1439,7 @@ function getStatusBannerInfo(vc, whiteLabel, blackLabel, botProfile) {
       bg: '#f8fafc',
       border: '#cbd5e1',
       color: '#475569',
-      text: `⏳ ${turnLabel} · Waiting for opponent's move...`,
+      text: `⏳ ${turnLabel} · Waiting...`,
     };
   }
   return {
@@ -1926,7 +1926,7 @@ function renderVirtualChessInner(chessState) {
         <div style="display: flex; flex-direction: column; gap: 6px; width: 100%;">
           
           <!-- Fixed-Height Status Banner (Strict 0px Vertical Shift) -->
-          <div style="background: ${banner.bg}; border: 1.5px solid ${banner.border}; color: ${banner.color}; border-radius: 8px; padding: 0 10px; height: 36px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; font-size: 0.82rem; font-weight: 800; text-align: center; overflow: hidden;">
+          <div style="background: ${banner.bg}; border: 1.5px solid ${banner.border}; color: ${banner.color}; border-radius: 8px; padding: 0 8px; height: 36px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; font-size: 0.78rem; font-weight: 800; text-align: center; overflow: hidden;">
             <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%;">${banner.text}</span>
           </div>
 
@@ -2020,16 +2020,16 @@ function renderVirtualChessInner(chessState) {
               <span style="font-size: 0.66rem; color: #64748b;">🖱️ Right-drag board for arrows</span>
             </div>
             <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; background: #e2e8f0; padding: 3px; border-radius: 9px;">
-              <button type="button" onclick="window.setVirtualChessMode('ai')" style="background: ${vc.mode === 'ai' ? '#ffffff' : 'transparent'}; color: ${vc.mode === 'ai' ? '#0f172a' : '#475569'}; border: none; border-radius: 7px; padding: 7px 4px; font-size: 0.74rem; font-weight: 800; cursor: pointer; box-shadow: ${vc.mode === 'ai' ? '0 1px 3px rgba(0,0,0,0.1)' : 'none'};">
+              <button type="button" onclick="window.setVirtualChessMode('ai')" style="background: ${vc.mode === 'ai' ? '#ffffff' : 'transparent'}; color: ${vc.mode === 'ai' ? '#0f172a' : '#475569'}; border: none; border-radius: 7px; padding: 7px 3px; font-size: 0.72rem; font-weight: 800; white-space: nowrap; cursor: pointer; box-shadow: ${vc.mode === 'ai' ? '0 1px 3px rgba(0,0,0,0.1)' : 'none'};">
                 🤖 Bots (6)
               </button>
-              <button type="button" onclick="window.setVirtualChessMode('online')" style="background: ${vc.mode === 'online' ? '#ffffff' : 'transparent'}; color: ${vc.mode === 'online' ? '#0284c7' : '#475569'}; border: none; border-radius: 7px; padding: 7px 4px; font-size: 0.74rem; font-weight: 800; cursor: pointer; box-shadow: ${vc.mode === 'online' ? '0 1px 3px rgba(0,0,0,0.1)' : 'none'};">
-                🌐 Live Duel
+              <button type="button" onclick="window.setVirtualChessMode('online')" style="background: ${vc.mode === 'online' ? '#ffffff' : 'transparent'}; color: ${vc.mode === 'online' ? '#0284c7' : '#475569'}; border: none; border-radius: 7px; padding: 7px 3px; font-size: 0.72rem; font-weight: 800; white-space: nowrap; cursor: pointer; box-shadow: ${vc.mode === 'online' ? '0 1px 3px rgba(0,0,0,0.1)' : 'none'};">
+                🌐 Live
               </button>
-              <button type="button" onclick="window.setVirtualChessMode('daily')" style="background: ${vc.mode === 'daily' ? '#ffffff' : 'transparent'}; color: ${vc.mode === 'daily' ? '#b45309' : '#475569'}; border: none; border-radius: 7px; padding: 7px 4px; font-size: 0.74rem; font-weight: 800; cursor: pointer; box-shadow: ${vc.mode === 'daily' ? '0 1px 3px rgba(0,0,0,0.1)' : 'none'};">
+              <button type="button" onclick="window.setVirtualChessMode('daily')" style="background: ${vc.mode === 'daily' ? '#ffffff' : 'transparent'}; color: ${vc.mode === 'daily' ? '#b45309' : '#475569'}; border: none; border-radius: 7px; padding: 7px 3px; font-size: 0.72rem; font-weight: 800; white-space: nowrap; cursor: pointer; box-shadow: ${vc.mode === 'daily' ? '0 1px 3px rgba(0,0,0,0.1)' : 'none'};">
                 🧩 Daily${!dailyProg.solvedToday ? ' •' : ' ✓'}
               </button>
-              <button type="button" onclick="window.setVirtualChessMode('pass')" style="background: ${vc.mode === 'pass' ? '#ffffff' : 'transparent'}; color: ${vc.mode === 'pass' ? '#0f172a' : '#475569'}; border: none; border-radius: 7px; padding: 7px 4px; font-size: 0.74rem; font-weight: 800; cursor: pointer; box-shadow: ${vc.mode === 'pass' ? '0 1px 3px rgba(0,0,0,0.1)' : 'none'};">
+              <button type="button" onclick="window.setVirtualChessMode('pass')" style="background: ${vc.mode === 'pass' ? '#ffffff' : 'transparent'}; color: ${vc.mode === 'pass' ? '#0f172a' : '#475569'}; border: none; border-radius: 7px; padding: 7px 3px; font-size: 0.72rem; font-weight: 800; white-space: nowrap; cursor: pointer; box-shadow: ${vc.mode === 'pass' ? '0 1px 3px rgba(0,0,0,0.1)' : 'none'};">
                 👥 2P Desk
               </button>
             </div>
