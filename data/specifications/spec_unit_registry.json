@@ -77,8 +77,7 @@
       "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
       "code": "B3",
       "specFile": "paper2_b3_henry_viii_ministers.json",
-      "skipLesson0": false,
-      "futureOption": true
+      "skipLesson0": false
     },
     "spain_new_world": {
       "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",

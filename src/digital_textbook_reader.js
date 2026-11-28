@@ -798,6 +798,55 @@ export const TEXTBOOK_CATALOG = {
     },
   },
 
+  henry_viii_ministers: {
+    unitTitle: 'Henry VIII and his Ministers, 1509–40',
+    shortTitle: 'Henry VIII & his Ministers',
+    unitCode: 'Option B3 (Paper 2)',
+    badgeColor: '#991b1b',
+    lessonPageType: 'gcse_kt_4',
+    keyTopics: {
+      KT1: makeGcseFourEnquiryKtEdition(
+        'henry_viii_ministers',
+        'KT1',
+        'KT1: Henry VIII & Wolsey (1509–29)',
+        'Key Topic 1: Henry VIII and Wolsey (1509–29)',
+        '1509–29',
+        [
+          'Henry VIII, Renaissance Prince (1509)',
+          'Wolsey’s Rise, Reforms & Amicable Grant',
+          'Wolsey’s Foreign Policy (1518–29)',
+          'Catherine of Aragon, Annulment & Wolsey’s Fall',
+        ],
+      ),
+      KT2: makeGcseFourEnquiryKtEdition(
+        'henry_viii_ministers',
+        'KT2',
+        'KT2: Henry VIII & Cromwell (1529–40)',
+        'Key Topic 2: Henry VIII and Cromwell (1529–40)',
+        '1529–40',
+        [
+          'Cromwell’s Rise & Chief Minister Role',
+          'Anne Boleyn, Jane Seymour & Anne of Cleves',
+          'Cromwell’s Government, Finance & Parliament',
+          'The Fall of Thomas Cromwell (1540)',
+        ],
+      ),
+      KT3: makeGcseFourEnquiryKtEdition(
+        'henry_viii_ministers',
+        'KT3',
+        'KT3: The Reformation & Impact (1529–40)',
+        'Key Topic 3: The Reformation and its Impact (1529–40)',
+        '1529–40',
+        [
+          'The Break with Rome & Act of Supremacy (1534)',
+          'Opposition: Barton, Fisher, More & Cranmer',
+          'The Dissolution of the Monasteries (1535–40)',
+          'The Pilgrimage of Grace (1536)',
+        ],
+      ),
+    },
+  },
+
   anglo_saxon_norman: {
     unitTitle: 'Anglo-Saxon and Norman England, c1060–88',
     shortTitle: 'Anglo-Saxon & Norman England',

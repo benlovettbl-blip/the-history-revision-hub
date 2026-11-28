@@ -60,6 +60,7 @@ const ALL_SECONDARY_UNITS = [
   // GCSE Units
   'american_west',
   'anglo_saxon_norman',
+  'henry_viii_ministers',
   'cme_new',
   'eee',
   'gcse_cold_war',
@@ -248,6 +249,20 @@ const UNIT_META = {
   },
 
   // --- PEARSON EDEXCEL GCSE (9–1) ---
+  henry_viii_ministers: {
+    stage: 'GCSE',
+    cohortBadge: 'Pearson Edexcel GCSE (9–1) • Paper 2 British Depth Study Option B3 (1HI0/B3)',
+    accent: '#991b1b',
+    accentDark: '#450a0a',
+    accentSoft: '#fef2f2',
+    accentBorder: '#fca5a5',
+    curriculumFocus:
+      'Pearson Edexcel GCSE (9–1) History Paper 2 Option B3: Henry VIII and his Ministers, 1509–40 (KT1 Henry VIII & Wolsey 1509–29; KT2 Henry VIII & Cromwell 1529–40; KT3 The Reformation & its Impact 1529–40).',
+    disciplinaryThreads:
+      'Paper 2 British Depth Study Tariffs: Q4(a) Describe two features (4m), Q4(b) Explain why (12m), and Q4(c)(i)/(ii) How far do you agree? (16m, 0 SPaG).',
+    summaryFallback:
+      'Structures all twelve canonical enquiries across KT1–KT3 spanning Tudor England in 1509, Cardinal Wolsey’s domestic and foreign policies, the Amicable Grant, Catherine of Aragon and the Great Matter, Thomas Cromwell’s rise, royal marriages, government and financial reforms, the Break with Rome, opposition from Barton, Fisher and More, the Dissolution of the Monasteries, and the 1536 Pilgrimage of Grace.',
+  },
   anglo_saxon_norman: {
     stage: 'GCSE',
     cohortBadge: 'Pearson Edexcel GCSE (9–1) • Paper 2 British Depth Study Option B1 (1HI0/B1)',

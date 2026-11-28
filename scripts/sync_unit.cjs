@@ -356,6 +356,7 @@ async function runSync(preferDataJs = false) {
   const GCSE_UNITS = [
     'american_west',
     'anglo_saxon_norman',
+    'henry_viii_ministers',
     'cme_new',
     'crime_punishment',
     'edexcel_medicine',
@@ -473,6 +474,17 @@ async function runSync(preferDataJs = false) {
           cwd: ROOT_DIR,
         });
         execSync(`node scripts/render_gcse_cold_war_workbook_markschemes.cjs`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
+      }
+      if (unitId === 'henry_viii_ministers') {
+        console.log(`\n📚 Compiling 16-page Golden double-page workbooks, 48p Master & Mark Schemes for [henry_viii_ministers]...`);
+        execSync(`node scripts/render_henry_viii_ministers_workbooks.cjs`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
+        execSync(`node scripts/render_henry_viii_ministers_workbook_markschemes.cjs`, {
           stdio: 'inherit',
           cwd: ROOT_DIR,
         });

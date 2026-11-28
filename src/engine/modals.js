@@ -3512,6 +3512,11 @@ window.openEmergencyCoverModal = async function (initialUnitId, initialUnitData)
       title: 'Paper 2: Anglo-Saxon and Norman England (c1060–88)',
       group: 'GCSE History',
     },
+    {
+      id: 'henry_viii_ministers',
+      title: 'Paper 2: Henry VIII and his Ministers (1509–40)',
+      group: 'GCSE History',
+    },
     { id: 'eee', title: 'Paper 2: Early Elizabethan England (1558–1588)', group: 'GCSE History' },
     {
       id: 'american_west',

@@ -18,6 +18,7 @@ import { CME_NEW_STANDOFFS } from './arena_standoffs/cme_new.js';
 import { GCSE_COLD_WAR_STANDOFFS } from './arena_standoffs/gcse_cold_war.js';
 import { AMERICAN_WEST_STANDOFFS } from './arena_standoffs/american_west.js';
 import { ANGLO_SAXON_NORMAN_STANDOFFS } from './arena_standoffs/anglo_saxon_norman.js';
+import { HENRY_VIII_MINISTERS_STANDOFFS } from './arena_standoffs/henry_viii_ministers.js';
 import { THE_SHOAH_STANDOFFS } from './arena_standoffs/the_shoah.js';
 import { COLD_WAR_STANDOFFS } from './arena_standoffs/cold_war.js';
 import { WEIMAR_NAZI_GERMANY_STANDOFFS } from './arena_standoffs/weimar_nazi_germany.js';
@@ -57,6 +58,7 @@ export const ARENA_STANDOFF_REGISTRY = {
   gcse_cold_war: GCSE_COLD_WAR_STANDOFFS,
   american_west: AMERICAN_WEST_STANDOFFS,
   anglo_saxon_norman: ANGLO_SAXON_NORMAN_STANDOFFS,
+  henry_viii_ministers: HENRY_VIII_MINISTERS_STANDOFFS,
   the_shoah: THE_SHOAH_STANDOFFS,
   cold_war: COLD_WAR_STANDOFFS,
   weimar_nazi_germany: WEIMAR_NAZI_GERMANY_STANDOFFS,

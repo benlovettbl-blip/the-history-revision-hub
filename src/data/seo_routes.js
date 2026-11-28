@@ -69,6 +69,19 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.9',
   },
   {
+    unitId: 'henry_viii_ministers',
+    slug: 'gcse-henry-viii-and-his-ministers-1509-1540',
+    aliases: ['edexcel-henry-viii-ministers', 'henry-viii-and-his-ministers-1509-40'],
+    keyStage: 'GCSE (9–1)',
+    examBoard: 'Pearson Edexcel GCSE History (Paper 2 • Option B3)',
+    heading: 'Henry VIII and his Ministers, 1509–40',
+    seoTitle:
+      'Henry VIII & his Ministers (1509–40) | Edexcel GCSE History Paper 2 | The History Revision Hub',
+    metaDescription:
+      'Complete Pearson Edexcel GCSE (9–1) History Paper 2 Option B3 revision and classroom lessons for Henry VIII and his Ministers, 1509–40: Cardinal Wolsey, Amicable Grant, Treaty of London, Catherine of Aragon, Break with Rome, Thomas Cromwell, Dissolution of the Monasteries, and Pilgrimage of Grace.',
+    priority: '0.9',
+  },
+  {
     unitId: 'anglo_saxon_norman',
     slug: 'gcse-anglo-saxon-norman-england-1060-1088',
     aliases: ['edexcel-anglo-saxon-norman', 'anglo-saxon-and-norman-england-c1060-88'],

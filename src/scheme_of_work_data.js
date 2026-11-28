@@ -3116,6 +3116,246 @@ export const SCHEMES_OF_WORK_DATA = {
       }
     ]
   },
+  "henry_viii_ministers": {
+    "unitId": "henry_viii_ministers",
+    "yearGroup": "GCSE (9–1)",
+    "keyStage": "GCSE",
+    "title": "Edexcel Paper 2 (Option B3): Henry VIII and his Ministers, 1509–40",
+    "subtitle": "Wolsey, Foreign Policy, the Great Matter, Break with Rome, Cromwell, Monasteries & Pilgrimage of Grace (1HI0/B3)",
+    "overarchingEnquiry": "How did Cardinal Wolsey and Thomas Cromwell reshape Tudor kingship, government, and religion between 1509 and 1540?",
+    "textbookPdf": "/pdfs/henry_viii_ministers_textbook.pdf",
+    "workbookPdf": "/pdfs/henry_viii_ministers_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: Tudor England in 1509 — Society, Government & the Young Henry VIII",
+        "enquiryQuestion": "What kind of kingdom did the eighteen-year-old Henry VIII inherit in April 1509, and how did he choose to rule it?",
+        "disciplinaryFocus": "Paper 2 Option B3 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Woodcut Celebrating the Joint Coronation of Henry VIII & Catherine (1509); Source B: Signed Wage Petition of Black Royal Trumpeter John Blanke (November 1509); Source C: Hans Holbein’s Portrait of Humanist Scholar Erasmus of Rotterdam (1523)",
+        "keyFigure": "Henry VIII, Wolsey & Cromwell",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT1: Henry VIII and Wolsey (1509–29)",
+        "vocabulary": [
+          "Great Chain of Being",
+          "Accession",
+          "Renaissance Prince",
+          "Sovereignty",
+          "Divine right",
+          "Royal Council",
+          "Privy Chamber"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: Cardinal Wolsey’s Rise to Power, Domestic Reforms & the Amicable Grant, 1509–26",
+        "enquiryQuestion": "How did an Ipswich butcher’s son become ‘alter rex’, and how successful were Wolsey’s domestic reforms?",
+        "disciplinaryFocus": "Paper 2 Option B3 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Cardinal Wolsey’s Terracotta Coat of Arms at Hampton Court Palace; Source B: Poet John Skelton’s Satire Why Come Ye Nat to Courte? (1522); Source C: Voices of Lavenham Clothworkers Facing the Duke of Norfolk (May 1525)",
+        "keyFigure": "Henry VIII, Wolsey & Cromwell",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT1: Henry VIII and Wolsey (1509–29)",
+        "vocabulary": [
+          "Alter rex",
+          "Lord Chancellor",
+          "Papal Legate",
+          "Tudor subsidy",
+          "Court of Star Chamber",
+          "Enclosures",
+          "Eltham Ordinances"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "KT 1.3: Wolsey’s Foreign Policy — Treaty of London, Cloth of Gold & 1520s Difficulties",
+        "enquiryQuestion": "Why did Wolsey’s dazzling diplomacy of 1518–20 unravel into costly failure during the 1520s?",
+        "disciplinaryFocus": "Paper 2 Option B3 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Reference Map — England Between France & the Holy Roman Empire (1509–29); Source B: Sixteenth-Century Painting of the Battle of Pavia (24 February 1525); Source C: Venetian Ambassador Sebastian Giustinian on the Treaty of London (Oct 1518)",
+        "keyFigure": "Henry VIII, Wolsey & Cromwell",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT1: Henry VIII and Wolsey (1509–29)",
+        "vocabulary": [
+          "Battle of the Spurs",
+          "Treaty of London",
+          "Field of the Cloth of Gold",
+          "Holy Roman Empire",
+          "Battle of Pavia",
+          "Treaty of the More",
+          "Sack of Rome"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "KT 1.4: Catherine of Aragon, the Succession, the Annulment & Wolsey’s Fall, 1527–29",
+        "enquiryQuestion": "Why did Henry VIII seek an annulment by 1527, why did it stall, and why did failure destroy Cardinal Wolsey?",
+        "disciplinaryFocus": "Paper 2 Option B3 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Queen Catherine of Aragon’s Speech Kneeling Before Henry at Blackfriars (21 June 1529); Source B: Moated Tudor Residence of the Boleyns at Hever Castle, Kent; Source C: Ordinary London Women Cheer Queen Catherine & Jeer Anne Boleyn (1529–30)",
+        "keyFigure": "Henry VIII, Wolsey & Cromwell",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT1: Henry VIII and Wolsey (1509–29)",
+        "vocabulary": [
+          "Succession",
+          "Annulment",
+          "King’s Great Matter",
+          "Leviticus 20:21",
+          "Dispensation",
+          "Legatine Court at Blackfriars",
+          "Praemunire"
+        ]
+      },
+      {
+        "num": 5,
+        "title": "KT 2.1: Thomas Cromwell’s Rise to Power, Handling the Annulment & Chief Minister, 1529–34",
+        "enquiryQuestion": "How did a Putney blacksmith’s son solve Henry VIII’s annulment deadlock and become Chief Minister?",
+        "disciplinaryFocus": "Paper 2 Option B3 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Preamble to Cromwell’s Act in Restraint of Appeals (March 1533); Source B: Reference Map — Westminster, Dunstable, Canterbury & the Break with Rome; Source C: Portrait of Charles Brandon, 1st Duke of Suffolk (c1530)",
+        "keyFigure": "Henry VIII, Wolsey & Cromwell",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT2: Henry VIII and Cromwell (1529–40)",
+        "vocabulary": [
+          "Reformation Parliament",
+          "Supplication Against the Ordinaries",
+          "Submission of the Clergy",
+          "Act in Restraint of Appeals",
+          "Empire (Imperial Kingship)",
+          "Principal Secretary",
+          "Master of the Rolls"
+        ]
+      },
+      {
+        "num": 6,
+        "title": "KT 2.2: The Fall of Anne Boleyn, Marriage to Jane Seymour & Birth of Prince Edward, 1536–37",
+        "enquiryQuestion": "Why did Queen Anne Boleyn fall so suddenly in May 1536, and why did Jane Seymour’s brief queenship matter so deeply?",
+        "disciplinaryFocus": "Paper 2 Option B3 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Tower Constable Sir William Kingston Reports Imprisoned Anne Boleyn’s Words (May 1536); Source B: National Portrait Gallery Panel of Queen Anne Boleyn Wearing the ‘B’ Pearl; Source C: Queen Jane Seymour’s Official Letter Announcing Prince Edward’s Birth (12 Oct 1537)",
+        "keyFigure": "Henry VIII, Wolsey & Cromwell",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT2: Henry VIII and Cromwell (1529–40)",
+        "vocabulary": [
+          "Miscarriage of Jan 1536",
+          "Mark Smeaton",
+          "Privy Chamber purge (1536)",
+          "Jane Seymour",
+          "Second Act of Succession",
+          "Prince Edward",
+          "Edward Seymour"
+        ]
+      },
+      {
+        "num": 7,
+        "title": "KT 2.3: Cromwell and Government — Royal Finance, the Privy Council & Parliament, 1534–40",
+        "enquiryQuestion": "How far did Thomas Cromwell revolutionise Tudor royal finance, the Privy Council, and Parliament between 1534 and 1540?",
+        "disciplinaryFocus": "Paper 2 Option B3 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Thomas Cromwell’s Private ‘Remembrances’ Notebook (Spring 1536); Source B: Hammered Tudor Silver Groat of King Henry VIII Minted at York; Source C: Opening Clauses of the Laws in Wales Act (1536)",
+        "keyFigure": "Henry VIII, Wolsey & Cromwell",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT2: Henry VIII and Cromwell (1529–40)",
+        "vocabulary": [
+          "First Fruits and Tenths",
+          "Valor Ecclesiasticus",
+          "Court of Augmentations",
+          "Court of Wards",
+          "Privy Council",
+          "Act Resuming Liberties to the Crown",
+          "Council of the North"
+        ]
+      },
+      {
+        "num": 8,
+        "title": "KT 2.4: The Cleves Marriage, the Duke of Norfolk & the Fall of Thomas Cromwell, 1538–40",
+        "enquiryQuestion": "Why did the Anne of Cleves marriage fail so disastrously, and how did the Duke of Norfolk destroy Thomas Cromwell in 1540?",
+        "disciplinaryFocus": "Paper 2 Option B3 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Wenceslaus Hollar’s View of the Tower of London & Tower Hill; Source B: Imprisoned Thomas Cromwell’s Desperate Plea to Henry VIII (June 1540); Source C: Anne of Cleves’s Letter to Her Brother Duke William Accepting Annulment (July 1540)",
+        "keyFigure": "Henry VIII, Wolsey & Cromwell",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT2: Henry VIII and Cromwell (1529–40)",
+        "vocabulary": [
+          "Truce of Nice",
+          "Act of Six Articles",
+          "Transubstantiation",
+          "Anne of Cleves",
+          "Duke of Norfolk",
+          "Stephen Gardiner",
+          "Catherine Howard"
+        ]
+      },
+      {
+        "num": 9,
+        "title": "KT 3.1: Defender of the Faith, the Break with Rome, Oaths & Treason Laws, 1521–34",
+        "enquiryQuestion": "Why did Pope Leo X’s ‘Defender of the Faith’ break permanently with Rome by 1534, and how did Cromwell enforce obedience?",
+        "disciplinaryFocus": "Paper 2 Option B3 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Raphael’s Portrait of Medici Pope Leo X with Two Cardinals (1518); Source B: Verbatim Text of the Act of Supremacy (November 1534); Source C: Lucas Cranach’s Portrait of German Reformer Martin Luther (1529)",
+        "keyFigure": "Henry VIII, Wolsey & Cromwell",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT3: The Reformation and its Impact (1529–40)",
+        "vocabulary": [
+          "Defender of the Faith",
+          "Anticlericalism",
+          "Collectanea Satis Copiosa",
+          "Annates",
+          "Act of Succession (1534)",
+          "Act of Supremacy (1534)",
+          "Oath of Succession"
+        ]
+      },
+      {
+        "num": 10,
+        "title": "KT 3.2: Opposition & Doctrinal Impact — Barton, Fisher, More & Cranmer, 1533–39",
+        "enquiryQuestion": "Why did high-profile Catholics die opposing Supremacy, and how far did Cranmer and Cromwell reform the English Church?",
+        "disciplinaryFocus": "Paper 2 Option B3 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Prophecy of Elizabeth Barton, the Nun of Kent, Quoted in Her Attainder (1534); Source B: Hans Holbein’s Portrait Miniature of Humanist Scholar Margaret Roper (c1535–36); Source C: Sir Thomas More’s Final Charcoal Letter from the Tower to Margaret Roper (5 July 1535)",
+        "keyFigure": "Henry VIII, Wolsey & Cromwell",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT3: The Reformation and its Impact (1529–40)",
+        "vocabulary": [
+          "Elizabeth Barton (Nun of Kent)",
+          "Bishop John Fisher",
+          "Sir Thomas More",
+          "Carthusian monks",
+          "Thomas Cranmer",
+          "Act of Ten Articles",
+          "Royal Injunctions (1536 & 1538)"
+        ]
+      },
+      {
+        "num": 11,
+        "title": "KT 3.3: The Dissolution of the Monasteries — Role, Commissions, Beneficiaries & Losers, 1535–40",
+        "enquiryQuestion": "Why did Henry and Cromwell dissolve over 800 monasteries in five years, and who gained or lost when the abbeys fell?",
+        "disciplinaryFocus": "Paper 2 Option B3 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Royal Visitor Dr Richard Layton’s Scandal-Hunting Letter to Cromwell (Jan 1536); Source B: County Gentry Commissioners Plead for Respectable Nunneries Like Lacock (Summer 1536); Source C: Ruined Cistercian Choir Walls of Roche Abbey, South Yorkshire",
+        "keyFigure": "Henry VIII, Wolsey & Cromwell",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT3: The Reformation and its Impact (1529–40)",
+        "vocabulary": [
+          "Purgatory",
+          "Alms and hospitality",
+          "Sanctuary",
+          "Visitations of 1535",
+          "Compendium Compertorum",
+          "First Dissolution Act (1536)",
+          "Second Dissolution Act (1539)"
+        ]
+      },
+      {
+        "num": 12,
+        "title": "KT 3.4: The Pilgrimage of Grace, 1536–37 — Lincolnshire, Yorkshire, Robert Aske & Norfolk",
+        "enquiryQuestion": "Why did 40,000 northerners rise in autumn 1536, how close did they come to victory, and how did Henry and Norfolk crush them?",
+        "disciplinaryFocus": "Paper 2 Option B3 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Reference Map — Dissolved Monasteries & the 1536 Lincolnshire & Yorkshire Uprisings; Source B: The Pilgrims’ Oath Drafted by Robert Aske at York (October 1536); Source C: Extracts from the Twenty-Four Pontefract Articles (2–4 December 1536)",
+        "keyFigure": "Henry VIII, Wolsey & Cromwell",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT3: The Reformation and its Impact (1529–40)",
+        "vocabulary": [
+          "Lincolnshire Rising",
+          "Pilgrimage of Grace",
+          "Robert Aske",
+          "Five Wounds of Christ",
+          "Gressums (Entry fines)",
+          "Pontefract Articles",
+          "Doncaster Truce"
+        ]
+      }
+    ]
+  },
   "anglo_saxon_norman": {
     "unitId": "anglo_saxon_norman",
     "yearGroup": "GCSE (9–1)",

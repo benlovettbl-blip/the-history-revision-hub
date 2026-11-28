@@ -30,6 +30,8 @@ export function getCanonicalGcsePaperCode(unitId) {
       return 'Option P4 (1HI0/P4)';
     case 'anglo_saxon_norman':
       return 'Option B1 (1HI0/B1)';
+    case 'henry_viii_ministers':
+      return 'Option B3 (1HI0/B3)';
     case 'eee':
       return 'Option B4 (1HI0/B4)';
     case 'crime_punishment':

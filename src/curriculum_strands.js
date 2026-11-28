@@ -89,6 +89,7 @@ export const CANONICAL_ALL_THROUGH_UNITS = [
   { unitId: 'edexcel_medicine', phase: 'GCSE', cohort: 'Paper 1 (Y10–11)', displayTitle: 'Medicine in Britain & Western Front (c1250–Present)' },
   { unitId: 'eee', phase: 'GCSE', cohort: 'Paper 2B (Y10–11)', displayTitle: 'Early Elizabethan England (1558–1588)' },
   { unitId: 'anglo_saxon_norman', phase: 'GCSE', cohort: 'Paper 2B (Y10–11)', displayTitle: 'Anglo-Saxon & Norman England (c1060–88)' },
+  { unitId: 'henry_viii_ministers', phase: 'GCSE', cohort: 'Paper 2B (Y10–11)', displayTitle: 'Henry VIII & his Ministers (1509–40)' },
   { unitId: 'american_west', phase: 'GCSE', cohort: 'Paper 2P (Y10–11)', displayTitle: 'The American West (c1835–c1895)' },
   { unitId: 'gcse_cold_war', phase: 'GCSE', cohort: 'Paper 2P (Y10–11)', displayTitle: 'Superpower Relations & Cold War (1941–1991)' },
   { unitId: 'cme_new', phase: 'GCSE', cohort: 'Paper 2P (Y10–11)', displayTitle: 'Conflict in the Middle East (1945–1995)' },
@@ -1033,6 +1034,37 @@ export const UNIT_THEMATIC_STRANDS = {
       color: '#15803d',
       trajectory: 'Rosa Parks, Greensboro sit-ins, Freedom Riders & Selma → Student, draft-resistance, Kent State & veteran peace movements (KT1, KT2, KT4)',
       lessonsCovered: [1, 2, 4],
+    },
+  ],
+
+  henry_viii_ministers: [
+    {
+      id: 'sovereignty_state_power',
+      title: 'Tudor Sovereignty, Privy Council, Finance & Parliamentary Statute',
+      color: '#1e3a8a',
+      trajectory: 'Henry VIII’s 1509 accession & Wolsey’s Star Chamber/Eltham Ordinances → Cromwell’s Privy Council, Court of Augmentations & statute management → 1540 Act of Attainder (L1, L2, L5, L7, L8)',
+      lessonsCovered: [1, 2, 5, 7, 8],
+    },
+    {
+      id: 'trade_technology_empire',
+      title: 'European Diplomacy, Royal Finance & Monastic Wealth',
+      color: '#0369a1',
+      trajectory: 'Treaty of London (1518) & Field of the Cloth of Gold (1520) → 1525 Amicable Grant & Pavia setback → Valor Ecclesiasticus (1535) & Dissolution windfall (L2, L3, L7, L11)',
+      lessonsCovered: [2, 3, 7, 11],
+    },
+    {
+      id: 'ideology_faith_causation',
+      title: 'The Great Matter, Break with Rome & English Reformation',
+      color: '#b91c1c',
+      trajectory: 'Defender of the Faith & Catherine’s annulment battle → Act of Succession & Act of Supremacy (1534) → Cranmer’s English Bible, Injunctions & Dissolution of the Monasteries (L4, L6, L9, L10, L11)',
+      lessonsCovered: [4, 6, 9, 10, 11],
+    },
+    {
+      id: 'resistance_agency_rights',
+      title: 'Dissent, Conscience & Popular Resistance (1525–40)',
+      color: '#15803d',
+      trajectory: 'Suffolk resistance to the 1525 Amicable Grant → Catherine of Aragon, Elizabeth Barton, John Fisher & Thomas More → Robert Aske & the 1536 Pilgrimage of Grace (L2, L4, L10, L12)',
+      lessonsCovered: [2, 4, 10, 12],
     },
   ],
 

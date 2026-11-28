@@ -150,6 +150,7 @@ export function renderDashboard() {
     crime_punishment: { paper: '1', paperNumber: 1, stage: 'gcse', paperBadge: 'Paper 1', stageLabel: 'Edexcel Paper 1' },
     edexcel_medicine: { paper: '1', paperNumber: 1, stage: 'gcse', paperBadge: 'Paper 1', stageLabel: 'Edexcel Paper 1' },
     anglo_saxon_norman: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2', stageLabel: 'Edexcel Paper 2' },
+    henry_viii_ministers: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2', stageLabel: 'Edexcel Paper 2' },
     eee: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2', stageLabel: 'Edexcel Paper 2' },
     american_west: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2', stageLabel: 'Edexcel Paper 2' },
     gcse_cold_war: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2', stageLabel: 'Edexcel Paper 2' },
@@ -188,6 +189,7 @@ export function renderDashboard() {
     cold_war: 'The Cold War (1945–1991)',
     american_west: 'The American West (c1835–c1895)',
     anglo_saxon_norman: 'Anglo-Saxon and Norman England (c1060–88)',
+    henry_viii_ministers: 'Henry VIII and his Ministers (1509–40)',
     gcse_cold_war: 'Superpower Relations & the Cold War (1941–1991)',
     second_world_war: 'The Second World War',
     post_war_britain: 'Rights, Protest & Post-War Britain',
@@ -2504,7 +2506,7 @@ function getHubTimingStrategyRows(unitId) {
         actionLabel: '8-Mark Importance Choice 2 (14m)',
       },
     ];
-  } else if (unitId === 'anglo_saxon_norman') {
+  } else if (unitId === 'anglo_saxon_norman' || unitId === 'henry_viii_ministers') {
     rows = [
       {
         tariff: '4 Marks (2 × 2m)',
@@ -2806,6 +2808,11 @@ const PEARSON_PORTAL_UNITS = {
     paperName: 'Paper 2 (Booklet B): Anglo-Saxon and Norman England, c1060–88',
     searchHint: 'Select Paper 2 Booklet B1 (1HI0/B1) for Question Papers, Mark Schemes, and Examiner Reports.',
   },
+  henry_viii_ministers: {
+    paperCode: '1HI0/B3',
+    paperName: 'Paper 2 (Booklet B): Henry VIII and his Ministers, 1509–40',
+    searchHint: 'Select Paper 2 Booklet B3 (1HI0/B3) for Question Papers, Mark Schemes, and Examiner Reports.',
+  },
   american_west: {
     paperCode: '1HI0/P3',
     paperName: 'Paper 2 (Booklet P): The American West, c1835–c1895',
@@ -2971,6 +2978,13 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
   } else if (unitId === 'anglo_saxon_norman') {
     specTitle = 'Paper 2: Anglo-Saxon and Norman England, c1060–88';
     specPaperRef = '1HI0/B1';
+    defaultTime = '55 Minutes';
+    defaultMarks = '32 Marks';
+    pacingSummary =
+      'Single Booklet Duration: 55 mins &bull; Q4(a) Two Features (6m) &bull; Q4(b) Explain Why (19m) &bull; Q4(c) Essay (30m · 0 SPaG)';
+  } else if (unitId === 'henry_viii_ministers') {
+    specTitle = 'Paper 2: Henry VIII and his Ministers, 1509–40';
+    specPaperRef = '1HI0/B3';
     defaultTime = '55 Minutes';
     defaultMarks = '32 Marks';
     pacingSummary =
@@ -3243,6 +3257,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
       unitId === 'weimar_nazi_germany' ||
       unitId === 'eee' ||
       unitId === 'anglo_saxon_norman' ||
+      unitId === 'henry_viii_ministers' ||
       unitId === 'usa' ||
       unitId === 'american_west' ||
       unitId === 'gcse_cold_war' ||
@@ -3486,7 +3501,7 @@ export async function renderReadingView(options = {}) {
   const unitId = state.selectedUnitId || window.currentUnitId || 'great_war_part2';
   const unitData = state.activeUnitData || {};
 
-  if (['crime_punishment', 'edexcel_medicine', 'anglo_saxon_norman', 'eee', 'american_west', 'gcse_cold_war', 'cme_new', 'weimar_nazi_germany', 'usa'].includes(unitId)) {
+  if (['crime_punishment', 'edexcel_medicine', 'anglo_saxon_norman', 'henry_viii_ministers', 'eee', 'american_west', 'gcse_cold_war', 'cme_new', 'weimar_nazi_germany', 'usa'].includes(unitId)) {
     if (container) {
       container.innerHTML = `
         <div style="max-width: 780px; margin: 40px auto; padding: 28px; background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 12px; text-align: center; font-family: 'Inter', sans-serif; box-shadow: 0 4px 16px rgba(15,23,42,0.06);">

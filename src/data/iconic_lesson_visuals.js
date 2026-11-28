@@ -1254,6 +1254,56 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Jubilant Berliners helping one another climb atop the graffiti-covered Berlin Wall following the opening of the East German border (10 November 1989)",
     },
   },
+  henry_viii_ministers: {
+    0: {
+      cardImage: '/images/henry_viii_ministers/l01_banner_henry_vii_chapel_westminster.jpg',
+      heroCameo: '/images/henry_viii_ministers/l01_b2_westminster_tournament_roll_1511.jpg',
+    },
+    1: {
+      cardImage: '/images/henry_viii_ministers/l02_banner_hampton_court_tudor_gatehouse.jpg',
+      heroCameo: '/images/henry_viii_ministers/l02_b1_christ_church_tom_quad_oxford.jpg',
+    },
+    2: {
+      cardImage: '/images/henry_viii_ministers/l03_banner_embarkation_dover_1520.jpg',
+      heroCameo: '/images/henry_viii_ministers/l03_b1_battle_of_spurs_1513.jpg',
+    },
+    3: {
+      cardImage: '/images/henry_viii_ministers/l04_banner_castel_sant_angelo_rome.jpg',
+      heroCameo: '/images/henry_viii_ministers/l04_b1_arthur_prince_of_wales_portrait.jpg',
+    },
+    4: {
+      cardImage: '/images/henry_viii_ministers/l05_banner_whitehall_westminster_hollar.jpg',
+      heroCameo: '/images/henry_viii_ministers/l05_b1_ipswich_wolsey_gate_tudor.jpg',
+    },
+    5: {
+      cardImage: '/images/henry_viii_ministers/l06_banner_tower_of_london_white_tower.jpg',
+      heroCameo: '/images/henry_viii_ministers/l06_b1_anne_boleyn_gateway_hampton_court.jpg',
+    },
+    6: {
+      cardImage: '/images/henry_viii_ministers/l07_banner_westminster_hall_roof.jpg',
+      heroCameo: '/images/henry_viii_ministers/l07_b1_valor_ecclesiasticus_manuscript.jpg',
+    },
+    7: {
+      cardImage: '/images/henry_viii_ministers/l08_banner_hampton_court_great_hall.jpg',
+      heroCameo: '/images/henry_viii_ministers/ki_anne_of_cleves_holbein_1539.jpg',
+    },
+    8: {
+      cardImage: '/images/henry_viii_ministers/l09_banner_old_st_pauls_cathedral_hollar.jpg',
+      heroCameo: '/images/henry_viii_ministers/l09_b1_assertio_septem_sacramentorum_1521.jpg',
+    },
+    9: {
+      cardImage: '/images/henry_viii_ministers/l10_banner_canterbury_cathedral_nave.jpg',
+      heroCameo: '/images/henry_viii_ministers/ki_john_fisher_holbein.jpg',
+    },
+    10: {
+      cardImage: '/images/henry_viii_ministers/l11_banner_rievaulx_abbey_ruins.jpg',
+      heroCameo: '/images/henry_viii_ministers/l11_b1_glastonbury_abbey_ruins.jpg',
+    },
+    11: {
+      cardImage: '/images/henry_viii_ministers/l12_banner_york_micklegate_bar_walls.jpg',
+      heroCameo: '/images/henry_viii_ministers/l12_b1_st_james_church_louth_lincolnshire.jpg',
+    },
+  },
   anglo_saxon_norman: {
     0: {
       cardImage: '/images/anglo_saxon_norman/l01_banner_west_stow_village.jpg',

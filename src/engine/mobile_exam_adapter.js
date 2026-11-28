@@ -73,6 +73,14 @@ export const GCSE_EXAM_COURSES = [
     optionCode: 'Option B1 (1HI0/B1)',
   },
   {
+    id: 'henry_viii_ministers',
+    pillLabel: 'Henry VIII',
+    shortTitle: 'Henry VIII & his Ministers',
+    fullTitle: 'Henry VIII and his Ministers, 1509–40',
+    paperLabel: 'Paper 2 · British Depth Study',
+    optionCode: 'Option B3 (1HI0/B3)',
+  },
+  {
     id: 'eee',
     pillLabel: 'Elizabeth',
     shortTitle: 'Early Elizabethan England',
@@ -199,6 +207,11 @@ const CANONICAL_KT_TITLES = {
     KT1: 'Anglo-Saxon England & the Norman Conquest, 1060–66',
     KT2: 'William in Power: Securing the Kingdom, 1066–87',
     KT3: 'Norman England, 1066–88',
+  },
+  henry_viii_ministers: {
+    KT1: 'Henry VIII and Wolsey, 1509–29',
+    KT2: 'Henry VIII and Cromwell, 1529–40',
+    KT3: 'The Reformation and its Impact, 1529–40',
   },
   eee: {
     KT1: 'Queen, Government & Religion, 1558–69',

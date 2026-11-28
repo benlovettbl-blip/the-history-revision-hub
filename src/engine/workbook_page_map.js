@@ -98,6 +98,104 @@ export const WORKBOOK_PAGE_MAP = {
       "lessonIndex": 11
     }
   },
+  "henry_viii_ministers": {
+    "lesson_1": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Key Topic 1 Booklet (16p)",
+      "unitId": "henry_viii_ministers",
+      "lessonIndex": 0
+    },
+    "lesson_2": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Key Topic 1 Booklet (16p)",
+      "unitId": "henry_viii_ministers",
+      "lessonIndex": 1
+    },
+    "lesson_3": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Key Topic 1 Booklet (16p)",
+      "unitId": "henry_viii_ministers",
+      "lessonIndex": 2
+    },
+    "lesson_4": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Key Topic 1 Booklet (16p)",
+      "unitId": "henry_viii_ministers",
+      "lessonIndex": 3
+    },
+    "lesson_5": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Key Topic 2 Booklet (16p)",
+      "unitId": "henry_viii_ministers",
+      "lessonIndex": 4
+    },
+    "lesson_6": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Key Topic 2 Booklet (16p)",
+      "unitId": "henry_viii_ministers",
+      "lessonIndex": 5
+    },
+    "lesson_7": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Key Topic 2 Booklet (16p)",
+      "unitId": "henry_viii_ministers",
+      "lessonIndex": 6
+    },
+    "lesson_8": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Key Topic 2 Booklet (16p)",
+      "unitId": "henry_viii_ministers",
+      "lessonIndex": 7
+    },
+    "lesson_9": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Key Topic 3 Booklet (16p)",
+      "unitId": "henry_viii_ministers",
+      "lessonIndex": 8
+    },
+    "lesson_10": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Key Topic 3 Booklet (16p)",
+      "unitId": "henry_viii_ministers",
+      "lessonIndex": 9
+    },
+    "lesson_11": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Key Topic 3 Booklet (16p)",
+      "unitId": "henry_viii_ministers",
+      "lessonIndex": 10
+    },
+    "lesson_12": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Key Topic 3 Booklet (16p)",
+      "unitId": "henry_viii_ministers",
+      "lessonIndex": 11
+    }
+  },
   "anglo_saxon_norman": {
     "lesson_1": {
       "page": 2,

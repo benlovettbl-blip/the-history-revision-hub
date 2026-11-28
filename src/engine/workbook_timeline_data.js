@@ -1892,6 +1892,380 @@ export const WORKBOOK_TIMELINE_DATA = {
       "fullMissionText": "Turn to Centrefold • Pages 8–9. Complete the synoptic causal synthesis linking Science, Engineering, and Government Reform across 1800–1900."
     }
   ],
+  "henry_viii_ministers": [
+      {
+          "lessonIndex": 0,
+          "lessonId": "lesson_1",
+          "milestoneBadge": "KT 1.1 (1509–40)",
+          "date": "1509–40",
+          "title": "Tudor England in 1509 — Society, Government & the Young Henry VIII",
+          "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+          "desc": "What kind of kingdom did the eighteen-year-old Henry VIII inherit in April 1509, and how did he choose to rule it?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Tudor England in 1509 — Society, Government & the Young Henry VIII on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 English Society in 1509",
+              "📌 Young Henry’s Accession to the Throne",
+              "📌 Views on Sovereignty & Monarchy"
+          ],
+          "conceptTitle": "Tudor England in 1509 — Society,",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "English Society in 1509"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Young Henry’s Accession to the Throne"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Views on Sovereignty & Monarchy"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Tudor England in 1509 — Society, Government & the Young Henry VIII."
+      },
+      {
+          "lessonIndex": 1,
+          "lessonId": "lesson_2",
+          "milestoneBadge": "KT 1.2 (1509–40)",
+          "date": "1509–40",
+          "title": "Cardinal Wolsey’s Rise to Power, Domestic Reforms & the Amicable Grant, 1509–26",
+          "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+          "desc": "How did an Ipswich butcher’s son become ‘alter rex’, and how successful were Wolsey’s domestic reforms?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Cardinal Wolsey’s Rise to Power, Domestic Reforms & the Amicable Grant, 1509–26 on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Wolsey’s Rise, Roles & Wealth",
+              "📌 Star Chamber Justice & Enclosures",
+              "📌 The Amicable Grant Crisis (1525)"
+          ],
+          "conceptTitle": "Cardinal Wolsey’s Rise to Power,",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Wolsey’s Rise, Roles & Wealth"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Star Chamber Justice & Enclosures"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "The Amicable Grant Crisis (1525)"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Cardinal Wolsey’s Rise to Power, Domestic Reforms & the Amicable Grant, 1509–26."
+      },
+      {
+          "lessonIndex": 2,
+          "lessonId": "lesson_3",
+          "milestoneBadge": "KT 1.3 (1509–40)",
+          "date": "1509–40",
+          "title": "Wolsey’s Foreign Policy — Treaty of London, Cloth of Gold & 1520s Difficulties",
+          "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+          "desc": "Why did Wolsey’s dazzling diplomacy of 1518–20 unravel into costly failure during the 1520s?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Wolsey’s Foreign Policy — Treaty of London, Cloth of Gold & 1520s Difficulties on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Foreign Policy Aims & 1513 Victories",
+              "📌 The ‘Field of the Cloth of Gold’ (1520)",
+              "📌 Increasing Difficulties in the 1520s"
+          ],
+          "conceptTitle": "Wolsey’s Foreign Policy — Treaty",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Foreign Policy Aims & 1513 Victories"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "The ‘Field of the Cloth of Gold’ (1520)"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Increasing Difficulties in the 1520s"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Wolsey’s Foreign Policy — Treaty of London, Cloth of Gold & 1520s Difficulties."
+      },
+      {
+          "lessonIndex": 3,
+          "lessonId": "lesson_4",
+          "milestoneBadge": "KT 1.4 (1509–40)",
+          "date": "1509–40",
+          "title": "Catherine of Aragon, the Succession, the Annulment & Wolsey’s Fall, 1527–29",
+          "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+          "desc": "Why did Henry VIII seek an annulment by 1527, why did it stall, and why did failure destroy Cardinal Wolsey?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Catherine of Aragon, the Succession, the Annulment & Wolsey’s Fall, 1527–29 on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Catherine of Aragon & the Succession",
+              "📌 Opposition: Catherine, Charles V & Clement VII",
+              "📌 The Boleyns, Praemunire & Wolsey’s Fall"
+          ],
+          "conceptTitle": "Catherine of Aragon, the Success",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Catherine of Aragon & the Succession"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Opposition: Catherine, Charles V & Clement VII"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "The Boleyns, Praemunire & Wolsey’s Fall"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Catherine of Aragon, the Succession, the Annulment & Wolsey’s Fall, 1527–29."
+      },
+      {
+          "lessonIndex": 4,
+          "lessonId": "lesson_5",
+          "milestoneBadge": "KT 2.1 (1509–40)",
+          "date": "1509–40",
+          "title": "Thomas Cromwell’s Rise to Power, Handling the Annulment & Chief Minister, 1529–34",
+          "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+          "desc": "How did a Putney blacksmith’s son solve Henry VIII’s annulment deadlock and become Chief Minister?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Thomas Cromwell’s Rise to Power, Handling the Annulment & Chief Minister, 1529–34 on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Early Career & Service to Wolsey",
+              "📌 Handling of the King’s Annulment",
+              "📌 Role as the King’s Chief Minister"
+          ],
+          "conceptTitle": "Thomas Cromwell’s Rise to Power,",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Early Career & Service to Wolsey"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Handling of the King’s Annulment"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Role as the King’s Chief Minister"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Thomas Cromwell’s Rise to Power, Handling the Annulment & Chief Minister, 1529–34."
+      },
+      {
+          "lessonIndex": 5,
+          "lessonId": "lesson_6",
+          "milestoneBadge": "KT 2.2 (1509–40)",
+          "date": "1509–40",
+          "title": "The Fall of Anne Boleyn, Marriage to Jane Seymour & Birth of Prince Edward, 1536–37",
+          "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+          "desc": "Why did Queen Anne Boleyn fall so suddenly in May 1536, and why did Jane Seymour’s brief queenship matter so deeply?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The Fall of Anne Boleyn, Marriage to Jane Seymour & Birth of Prince Edward, 1536–37 on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Miscarriages & Catherine’s Death",
+              "📌 Marriage to Jane Seymour & Seymour Rise",
+              "📌 Jane Seymour’s Death & Foreign Search"
+          ],
+          "conceptTitle": "The Fall of Anne Boleyn, Marriag",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Miscarriages & Catherine’s Death"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Marriage to Jane Seymour & Seymour Rise"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Jane Seymour’s Death & Foreign Search"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The Fall of Anne Boleyn, Marriage to Jane Seymour & Birth of Prince Edward, 1536–37."
+      },
+      {
+          "lessonIndex": 6,
+          "lessonId": "lesson_7",
+          "milestoneBadge": "KT 2.3 (1509–40)",
+          "date": "1509–40",
+          "title": "Cromwell and Government — Royal Finance, the Privy Council & Parliament, 1534–40",
+          "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+          "desc": "How far did Thomas Cromwell revolutionise Tudor royal finance, the Privy Council, and Parliament between 1534 and 1540?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Cromwell and Government — Royal Finance, the Privy Council & Parliament, 1534–40 on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Taxing the Church & Valor Survey",
+              "📌 Privy Council & Unifying the Realm",
+              "📌 Debating the ‘Tudor Revolution’"
+          ],
+          "conceptTitle": "Cromwell and Government — Royal ",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Taxing the Church & Valor Survey"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Privy Council & Unifying the Realm"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Debating the ‘Tudor Revolution’"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Cromwell and Government — Royal Finance, the Privy Council & Parliament, 1534–40."
+      },
+      {
+          "lessonIndex": 7,
+          "lessonId": "lesson_8",
+          "milestoneBadge": "KT 2.4 (1509–40)",
+          "date": "1509–40",
+          "title": "The Cleves Marriage, the Duke of Norfolk & the Fall of Thomas Cromwell, 1538–40",
+          "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+          "desc": "Why did the Anne of Cleves marriage fail so disastrously, and how did the Duke of Norfolk destroy Thomas Cromwell in 1540?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The Cleves Marriage, the Duke of Norfolk & the Fall of Thomas Cromwell, 1538–40 on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 1538 Invasion Scare & Cleves Treaty",
+              "📌 Rochester Humiliation & Cleves Fiasco",
+              "📌 Attainder, Execution & Henry’s Regret"
+          ],
+          "conceptTitle": "The Cleves Marriage, the Duke of",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "1538 Invasion Scare & Cleves Treaty"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Rochester Humiliation & Cleves Fiasco"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Attainder, Execution & Henry’s Regret"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The Cleves Marriage, the Duke of Norfolk & the Fall of Thomas Cromwell, 1538–40."
+      },
+      {
+          "lessonIndex": 8,
+          "lessonId": "lesson_9",
+          "milestoneBadge": "KT 3.1 (1509–40)",
+          "date": "1509–40",
+          "title": "Defender of the Faith, the Break with Rome, Oaths & Treason Laws, 1521–34",
+          "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+          "desc": "Why did Pope Leo X’s ‘Defender of the Faith’ break permanently with Rome by 1534, and how did Cromwell enforce obedience?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Defender of the Faith, the Break with Rome, Oaths & Treason Laws, 1521–34 on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Henry as ‘Defender of the Faith’",
+              "📌 Acts of Succession & Supremacy (1534)",
+              "📌 Schism Without Lutheranism"
+          ],
+          "conceptTitle": "Defender of the Faith, the Break",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Henry as ‘Defender of the Faith’"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Acts of Succession & Supremacy (1534)"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Schism Without Lutheranism"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Defender of the Faith, the Break with Rome, Oaths & Treason Laws, 1521–34."
+      },
+      {
+          "lessonIndex": 9,
+          "lessonId": "lesson_10",
+          "milestoneBadge": "KT 3.2 (1509–40)",
+          "date": "1509–40",
+          "title": "Opposition & Doctrinal Impact — Barton, Fisher, More & Cranmer, 1533–39",
+          "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+          "desc": "Why did high-profile Catholics die opposing Supremacy, and how far did Cranmer and Cromwell reform the English Church?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Opposition & Doctrinal Impact — Barton, Fisher, More & Cranmer, 1533–39 on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Elizabeth Barton & Bishop John Fisher",
+              "📌 Carthusian Martyrs & Muted Wider Dissent",
+              "📌 The Great Bible vs Six Articles Brake"
+          ],
+          "conceptTitle": "Opposition & Doctrinal Impact — ",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Elizabeth Barton & Bishop John Fisher"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Carthusian Martyrs & Muted Wider Dissent"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "The Great Bible vs Six Articles Brake"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Opposition & Doctrinal Impact — Barton, Fisher, More & Cranmer, 1533–39."
+      },
+      {
+          "lessonIndex": 10,
+          "lessonId": "lesson_11",
+          "milestoneBadge": "KT 3.3 (1509–40)",
+          "date": "1509–40",
+          "title": "The Dissolution of the Monasteries — Role, Commissions, Beneficiaries & Losers, 1535–40",
+          "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+          "desc": "Why did Henry and Cromwell dissolve over 800 monasteries in five years, and who gained or lost when the abbeys fell?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The Dissolution of the Monasteries — Role, Commissions, Beneficiaries & Losers, 1535–40 on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Role of Religious Houses Locally",
+              "📌 Two Waves: 1536 Lesser & 1539 Greater",
+              "📌 Who Lost Out? Nuns, Poor & Culture"
+          ],
+          "conceptTitle": "The Dissolution of the Monasteri",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Role of Religious Houses Locally"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Two Waves: 1536 Lesser & 1539 Greater"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Who Lost Out? Nuns, Poor & Culture"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The Dissolution of the Monasteries — Role, Commissions, Beneficiaries & Losers, 1535–40."
+      },
+      {
+          "lessonIndex": 11,
+          "lessonId": "lesson_12",
+          "milestoneBadge": "KT 3.4 (1509–40)",
+          "date": "1509–40",
+          "title": "The Pilgrimage of Grace, 1536–37 — Lincolnshire, Yorkshire, Robert Aske & Norfolk",
+          "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+          "desc": "Why did 40,000 northerners rise in autumn 1536, how close did they come to victory, and how did Henry and Norfolk crush them?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The Pilgrimage of Grace, 1536–37 — Lincolnshire, Yorkshire, Robert Aske & Norfolk on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Reasons for the 1536 Uprising",
+              "📌 Pontefract Articles & Norfolk’s Truce",
+              "📌 Significance of the 1536 Uprising"
+          ],
+          "conceptTitle": "The Pilgrimage of Grace, 1536–37",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Reasons for the 1536 Uprising"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Pontefract Articles & Norfolk’s Truce"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Significance of the 1536 Uprising"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The Pilgrimage of Grace, 1536–37 — Lincolnshire, Yorkshire, Robert Aske & Norfolk."
+      }
+  ],
   "anglo_saxon_norman": [
       {
           "lessonIndex": 0,

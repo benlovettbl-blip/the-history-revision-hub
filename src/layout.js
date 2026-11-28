@@ -426,6 +426,7 @@ export function bindEvents() {
       'crime_punishment',
       'edexcel_medicine',
       'anglo_saxon_norman',
+      'henry_viii_ministers',
       'eee',
       'american_west',
       'gcse_cold_war',

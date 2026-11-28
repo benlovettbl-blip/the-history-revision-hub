@@ -80,13 +80,14 @@ export function getStructureStrip(questionObj, marks, unitId = '') {
     }
   }
 
-  // 1a. Paper 2 Booklet B1 Two Features Question (4 Marks: 2 × 2m in Anglo-Saxon & Norman England Q4a)
+  // 1a. Paper 2 Booklet B1/B3 Two Features Question (4 Marks: 2 × 2m in Anglo-Saxon & Norman / Henry VIII Q4a)
   if (
-    unitId === 'anglo_saxon_norman' &&
+    (unitId === 'anglo_saxon_norman' || unitId === 'henry_viii_ministers') &&
     (marks === 4 || qNum.includes('4(A)') || /describe two features/i.test(qText) || qType.includes('feature'))
   ) {
-    return `<strong>4-Mark Two Features Structure Strip (Edexcel Paper 2 Option B1 Q4a):</strong>
-<div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 2 Booklet B Option B1 (1HI0/B1) specification format: 4 marks (2 × 2m) for two distinct supported features.</div>
+    const optCode = unitId === 'henry_viii_ministers' ? 'Option B3 (1HI0/B3)' : 'Option B1 (1HI0/B1)';
+    return `<strong>4-Mark Two Features Structure Strip (Edexcel Paper 2 ${optCode} Q4a):</strong>
+<div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 2 Booklet B ${optCode} specification format: 4 marks (2 × 2m) for two distinct supported features.</div>
 <ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
   <li><strong>Feature 1 [2 Marks]:</strong> Identify one valid historical feature clearly [1m] + add specific supporting contextual detail (names, dates, laws, or institutions) [1m].</li>
   <li><strong>Feature 2 [2 Marks]:</strong> Identify a second distinct historical feature [1m] + add specific supporting contextual detail [1m].</li>
@@ -348,8 +349,8 @@ export function getPacingMinutes(marks, unitId = '', qType = '', qText = '') {
     return Math.max(3, Math.round(marks * 1.5));
   }
 
-  // Early Elizabethan England & Anglo-Saxon and Norman England (Paper 2 Booklet B)
-  if (normUnit === 'eee' || normUnit === 'anglo_saxon_norman') {
+  // Early Elizabethan England, Anglo-Saxon & Norman England, and Henry VIII & his Ministers (Paper 2 Booklet B)
+  if (normUnit === 'eee' || normUnit === 'anglo_saxon_norman' || normUnit === 'henry_viii_ministers') {
     if (marks === 2) return 3; // 2m Feature (3m: 30s recall + 2.5m write)
     if (marks === 4) return 6; // 4m Two Features Q4(a) (6m: 1m recall + 5m write)
     if (marks === 12) return 18; // 12m Causation Q4(b) (18m: 3m plan + 15m write)

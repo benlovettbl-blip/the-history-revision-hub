@@ -207,6 +207,18 @@ export const unitSynopses = {
       'The Spanish Armada (1588)',
     ],
   },
+  henry_viii_ministers: {
+    period: '1509 – 1540',
+    synopsis:
+      'Trace three turbulent decades in which a young Renaissance prince and two extraordinary common-born chief ministers—Cardinal Thomas Wolsey and Thomas Cromwell—rebuilt the English state and severed ties with Rome. Investigate Wolsey’s domestic reforms, the Amicable Grant, and the Field of the Cloth of Gold; examine Catherine of Aragon’s defence, the Break with Rome, and the executions of Elizabeth Barton, John Fisher, and Thomas More; and assess how Cromwell’s financial revolution, the Dissolution of the Monasteries, the 1536 Pilgrimage of Grace, and the Cleves crisis transformed Tudor England.',
+    tags: [
+      'Henry VIII, Wolsey & Amicable Grant',
+      'Great Matter & Fall of Wolsey (1529)',
+      'Break with Rome & Act of Supremacy (1534)',
+      'Cromwell, Government & Royal Marriages',
+      'Dissolution of Monasteries & Pilgrimage of Grace',
+    ],
+  },
   anglo_saxon_norman: {
     period: 'c1060 – 1088',
     synopsis:

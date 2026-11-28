@@ -233,6 +233,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
     currentUnitId === 'usa' ||
     currentUnitId === 'american_west' ||
     currentUnitId === 'anglo_saxon_norman' ||
+    currentUnitId === 'henry_viii_ministers' ||
     currentUnitId === 'gcse_cold_war'
   ) {
     let periods = [];
@@ -504,6 +505,42 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           bgPos: 'center 30%',
           enquiry:
             'Why did domestic opposition force the USA to withdraw, and what was the consequence of the fall of Saigon?',
+        },
+      ];
+    } else if (
+      currentUnitId === 'henry_viii_ministers' ||
+      (currentUnitData && currentUnitData.title && currentUnitData.title.includes('Henry VIII and his Ministers'))
+    ) {
+      periods = [
+        {
+          id: 'KT1',
+          title: 'Key Topic 1: Henry VIII and Wolsey, 1509–29',
+          prefix: 'KT 1',
+          gradient: 'linear-gradient(135deg, #7f1d1d, #b91c1c)',
+          border: '#dc2626',
+          image: '/images/henry_viii_ministers/unit_cover_field_of_cloth_of_gold_1520.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did Cardinal Wolsey rise to dominate Tudor government and foreign policy, and why did the Great Matter destroy him by 1529?',
+        },
+        {
+          id: 'KT2',
+          title: 'Key Topic 2: Henry VIII and Cromwell, 1529–40',
+          prefix: 'KT 2',
+          gradient: 'linear-gradient(135deg, #1e3a8a, #2563eb)',
+          border: '#2563eb',
+          image: '/images/henry_viii_ministers/l05_banner_whitehall_westminster_hollar.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did Thomas Cromwell reshape royal finance, Parliament, and the king’s marriages before falling in 1540?',
+        },
+        {
+          id: 'KT3',
+          title: 'Key Topic 3: The Reformation and its Impact, 1529–40',
+          prefix: 'KT 3',
+          gradient: 'linear-gradient(135deg, #0f766e, #0d9488)',
+          border: '#0d9488',
+          image: '/images/henry_viii_ministers/l06_banner_tower_of_london_white_tower.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did the Break with Rome, the Dissolution of the Monasteries, and the 1536 Pilgrimage of Grace transform England?',
         },
       ];
     } else if (

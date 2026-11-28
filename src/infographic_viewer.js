@@ -1825,7 +1825,8 @@ function extractTopicExamQuestions(lesson, unitId, item) {
           q3.model || q3.model_tiers?.tier_8m?.text || q3.model_tiers?.tier_4m?.text || null,
       });
     }
-  } else if (unitId === 'anglo_saxon_norman') {
+  } else if (unitId === 'anglo_saxon_norman' || unitId === 'henry_viii_ministers') {
+    const optLabel = unitId === 'henry_viii_ministers' ? 'Option B3' : 'Option B1';
     // 1. Q4(a) Two Features [4m]
     const q1 = rawQuestions.find(
       (q) => q.type === '4-mark' || q.type === 'two_features_4m' || (q.tariff && q.tariff.toLowerCase().includes('4 mark'))
@@ -1834,7 +1835,7 @@ function extractTopicExamQuestions(lesson, unitId, item) {
       results.push({
         id: 'q1',
         pillLabel: 'Q4(a): Two Features [4m]',
-        badge: 'Edexcel Paper 2 • Option B1 Q4(a)',
+        badge: `Edexcel Paper 2 • ${optLabel} Q4(a)`,
         tariff: '4 Marks (2 × 2m) • 6 Mins',
         prompt: q1.question,
         stimulus: q1.prompt || null,

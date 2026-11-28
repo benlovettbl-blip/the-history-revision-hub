@@ -30,6 +30,7 @@ const ARCADE_COURSE_DIRECTORY = [
   { id: 'crime_punishment', title: 'Crime & Punishment in Britain (c1000–Present)', group: 'GCSE' },
   { id: 'edexcel_medicine', title: 'Medicine Through Time (c.1250–Present)', group: 'GCSE' },
   { id: 'anglo_saxon_norman', title: 'Anglo-Saxon & Norman England (c1060–88)', group: 'GCSE' },
+  { id: 'henry_viii_ministers', title: 'Henry VIII & his Ministers (1509–40)', group: 'GCSE' },
   { id: 'eee', title: 'Early Elizabethan England (1558–1588)', group: 'GCSE' },
   { id: 'american_west', title: 'The American West (c1835–c1895)', group: 'GCSE' },
   { id: 'gcse_cold_war', title: 'Superpower Relations & the Cold War (1941–1991)', group: 'GCSE' },

@@ -35,6 +35,7 @@ const STAGE_ANSWERS_DIR = path.join(ROOT_DIR, 'public', 'data', 'stage_answers')
 const CANONICAL_UNITS = [
   'american_west',
   'anglo_saxon_norman',
+  'henry_viii_ministers',
   'australia',
   'cme_new',
   'cold_war',
