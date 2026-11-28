@@ -342,15 +342,19 @@ export async function ensureFullDatabaseLoaded() {
 
   fullDbPromise = (async () => {
     try {
-      const res = await fetch('/database.json');
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const fullDb = await res.json();
-      if (!state.db) state.db = {};
-      for (const [k, val] of Object.entries(fullDb)) {
-        // Preserve already-hydrated live unit objects so activeUnitData references never orphan
-        if (!state.db[k] || state.db[k]._isIndexStub) {
-          state.db[k] = val;
+      if (!state.db || Object.keys(state.db).length === 0) {
+        const idxRes = await fetch('/data/database_index.json', { cache: 'no-cache' });
+        if (idxRes.ok) {
+          state.db = await idxRes.json();
+          if (typeof window !== 'undefined') window.db = state.db;
         }
+      }
+      const unitIds = Object.keys(state.db || {}).filter(
+        (k) => state.db[k] && state.db[k]._isIndexStub,
+      );
+      const BATCH_SIZE = 8;
+      for (let i = 0; i < unitIds.length; i += BATCH_SIZE) {
+        await Promise.all(unitIds.slice(i, i + BATCH_SIZE).map((id) => ensureUnitLoaded(id)));
       }
       isFullDbHydrated = true;
       if (typeof window !== 'undefined') {
@@ -362,7 +366,7 @@ export async function ensureFullDatabaseLoaded() {
       }
       return state.db;
     } catch (err) {
-      console.error('Failed to hydrate full database.json:', err);
+      console.error('Failed to hydrate unit datasets:', err);
       if (!state.db) state.db = {};
       if (typeof window !== 'undefined') window.db = state.db;
       return state.db;

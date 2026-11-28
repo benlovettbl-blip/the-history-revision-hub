@@ -1683,13 +1683,12 @@ if (typeof window !== 'undefined') {
 
 async function renderSowEnquiryGuidance(container, unitId, lessonIndex) {
   let db = (typeof window !== 'undefined' && window.db) || {};
-  if ((!db || Object.keys(db).length === 0) && typeof fetch !== 'undefined') {
+  if ((!db[unitId] || db[unitId]._isIndexStub) && typeof window !== 'undefined' && typeof window.ensureUnitLoaded === 'function') {
     try {
-      const res = await fetch('/database.json');
-      db = await res.json();
-      if (typeof window !== 'undefined') window.db = db;
+      await window.ensureUnitLoaded(unitId);
+      db = window.db || db;
     } catch (e) {
-      console.warn('Failed to load database.json:', e);
+      console.warn('Failed to load unit dataset:', e);
     }
   }
   const unit = (db && db[unitId]) || {};

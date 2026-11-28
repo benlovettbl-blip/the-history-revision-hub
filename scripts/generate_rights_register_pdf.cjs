@@ -1307,6 +1307,15 @@ async function renderRegister() {
       right: '0mm',
     },
   });
+  // Compress object streams via pdf-lib so the Master Register stays well under Cloudflare Pages' 25 MiB single-file limit
+  try {
+    const { PDFDocument } = require('pdf-lib');
+    const doc = await PDFDocument.load(fs.readFileSync(masterPdfPath));
+    const compressed = await doc.save({ useObjectStreams: true });
+    fs.writeFileSync(masterPdfPath, compressed);
+  } catch (e) {
+    console.warn('⚠️ Optional pdf-lib compression skipped:', e.message);
+  }
   console.log(`🎉 Successfully rendered Master PDF: ${masterPdfPath}`);
   await page.close();
 

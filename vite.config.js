@@ -875,11 +875,51 @@ function directPdfServePlugin() {
   };
 }
 
+function cloudflarePagesAssetGuardPlugin() {
+  return {
+    name: 'cloudflare-pages-asset-guard',
+    closeBundle() {
+      const distDir = path.resolve(process.cwd(), 'dist');
+      // Remove legacy 30+ MB database.json monolith from dist/ (app uses fast-boot /data/database_index.json + /data/<unit>.json)
+      const legacyDb = path.join(distDir, 'database.json');
+      if (fs.existsSync(legacyDb)) {
+        fs.unlinkSync(legacyDb);
+        console.log('[cloudflare-pages-guard] Removed legacy dist/database.json monolith (Cloudflare 25 MiB asset limit).');
+      }
+
+      // Enforce Cloudflare Pages 25 MiB single-file limit across all dist/ assets
+      const LIMIT_BYTES = 25 * 1024 * 1024;
+      const oversized = [];
+      const walk = (dir) => {
+        for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+          const full = path.join(dir, entry.name);
+          if (entry.isDirectory()) walk(full);
+          else {
+            const sz = fs.statSync(full).size;
+            if (sz >= LIMIT_BYTES) {
+              oversized.push({ file: path.relative(distDir, full), mb: (sz / (1024 * 1024)).toFixed(2) });
+            }
+          }
+        }
+      };
+      if (fs.existsSync(distDir)) walk(distDir);
+      if (oversized.length > 0) {
+        throw new Error(
+          `[cloudflare-pages-guard] ${oversized.length} file(s) in dist/ exceed Cloudflare Pages 25 MiB limit: ` +
+            oversized.map((o) => `${o.file} (${o.mb} MiB)`).join(', '),
+        );
+      }
+      console.log('[cloudflare-pages-guard] Verified 0 files in dist/ exceed Cloudflare Pages 25 MiB limit.');
+    },
+  };
+}
+
 export default defineConfig({
   root: '.',
   plugins: [
     serviceWorkerVersionPlugin(),
     seoCoursePagesPlugin(),
+    cloudflarePagesAssetGuardPlugin(),
     localChessSyncPlugin(),
     directPdfServePlugin(),
   ],
