@@ -860,6 +860,7 @@ export function renderLesson(lesson) {
     (typeof lesson.banner === 'object' && lesson.banner ? lesson.banner.position : null);
 
   if (!bannerPosition) bannerPosition = isKs2 ? 'center 20%' : 'center center';
+  bannerPosition = String(bannerPosition).replace(/\bcentre\b/gi, 'center');
   const isFamilyHero =
     lesson.id &&
     (lesson.id.startsWith('hero_') ||
