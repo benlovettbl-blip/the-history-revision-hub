@@ -14,6 +14,7 @@
 
 import { getScopedChessEndpoint } from './engine/staff_auth.js';
 import { isStaffModeActive } from './data/unit_resources_catalog.js';
+import { MASTER_HISTORICAL_CALLSIGNS, getCallsignsForUnit } from './data/historical_callsigns.js';
 
 const BASE_SYNC_URL =
   typeof window !== 'undefined' &&
@@ -21,30 +22,7 @@ const BASE_SYNC_URL =
     ? 'https://historyrevisionhub.co.uk/api/chess_sync'
     : '/api/chess_sync';
 
-export const THINKING_LAB_CALLSIGNS = [
-  'The Archival Detective',
-  'The Maritime Cartographer',
-  'The Courtroom Chronicler',
-  'The Abolitionist Envoy',
-  'The Mughal Envoy',
-  'The Maroon Strategist',
-  'The Boston Printer',
-  'The Parliamentary Clerk',
-  'The Royal Castellan',
-  'The Bayeux Chronicler',
-  'The Domesday Scribe',
-  'The Exchequer Clerk',
-  'The Silk Road Envoy',
-  'The House of Wisdom',
-  'The Treaty Negotiator',
-  'The Pamphlet Publisher',
-  'The Hansard Reporter',
-  'The Port Ledger Clerk',
-  'The Blue Mountain Scout',
-  'The Petition Organiser',
-  'The Admiralty Surveyor',
-  'The Chancery Scribe',
-];
+export const THINKING_LAB_CALLSIGNS = MASTER_HISTORICAL_CALLSIGNS;
 
 const ARCHETYPE_BADGES = {
   causal_pie: { icon: '🥧', name: 'Causal Pie Lab', codePrefix: 'BENGAL' },
@@ -1172,6 +1150,7 @@ export function registerLiveThinkingLabGlobals() {
     }
     tlState.roomCode = code;
     tlState.ctrl = res.ctrl;
+    if (res.pupil?.callsign) tlState.callsign = res.pupil.callsign;
     tlState.draft = createDefaultDraftForArchetype(res.ctrl.archetype);
     const poll = await tlabPoll(code);
     tlState.pupils = poll?.pupils || [res.pupil];

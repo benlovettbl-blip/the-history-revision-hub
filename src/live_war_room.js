@@ -6,6 +6,7 @@
 
 import { getScopedChessEndpoint } from './engine/staff_auth.js';
 import { isStaffModeActive } from './data/unit_resources_catalog.js';
+import { getCallsignsForUnit } from './data/historical_callsigns.js';
 
 const BASE_SYNC_URL =
   typeof window !== 'undefined' &&
@@ -13,32 +14,7 @@ const BASE_SYNC_URL =
     ? 'https://historyrevisionhub.co.uk/api/chess_sync'
     : '/api/chess_sync';
 
-export const MEDIEVAL_CALLSIGNS = [
-  'The Royal Castellan',
-  'The Witan Elder',
-  'The Saxon Housecarl',
-  'The Bayeux Chronicler',
-  'The Domesday Scribe',
-  'The Shield-Wall Captain',
-  'The Papal Envoy',
-  'The Norman Archer',
-  'The Fyrd Watchman',
-  'The Exchequer Clerk',
-  'The Shire Reeve',
-  'The Tower Mason',
-  'The Abbey Illuminator',
-  'The Senlac Standard-Bearer',
-  'The Stamford Scout',
-  'The Feudal Baron',
-  'The Manor Reeve',
-  'The Portchester Garrison',
-  'The Pevensey Pilot',
-  'The Westminster Monk',
-  'The Reliquary Keeper',
-  'The Royal Marshal',
-  'The Border Warden',
-  'The Longboat Navigator',
-];
+export const MEDIEVAL_CALLSIGNS = getCallsignsForUnit('medieval_england');
 
 export const WARROOM_TEAM_PRESETS = {
   realms: [
@@ -1333,6 +1309,7 @@ export function registerLiveWarRoomGlobals() {
       }
       wrState.roomCode = code;
       wrState.ctrl = res.ctrl;
+      if (res.pupil?.callsign) wrState.selectedCallsign = res.pupil.callsign;
       const pollRes = await apiPoll(code);
       if (pollRes?.ok) {
         wrState.ctrl = pollRes.ctrl;

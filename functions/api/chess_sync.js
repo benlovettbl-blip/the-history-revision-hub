@@ -17,38 +17,39 @@ const DEFAULT_STAFF_DIGESTS = [
   'cea62bd46e50344eeec9cca02019041921107f17ed1d4f269c5d50cd247d93c8',
 ];
 
-const ALLOWED_JOIN_CALLSIGNS = new Set([
-  'Florence Nightingale',
-  'John Snow',
-  'Robert Koch',
-  'Louis Pasteur',
-  'Edward Jenner',
-  'Mary Seacole',
-  'James Simpson',
-  'Aneurin Bevan',
-  'Francis Walsingham',
-  'Sir Walter Raleigh',
-  'Lord Burghley',
-  'Robert Dudley',
-  'The Enigma Codebreaker',
-  'The Berlin Airlift',
-  'The Iron Curtain',
-  'The Marshall Planner',
-  'The Prague Spring',
-  'Dietrich Bonhoeffer',
-  'Rosa Parks',
-  'The Little Rock Nine',
-  'The Freedom Rider',
-  'Admiral Nelson',
-  'The Duke of Wellington',
-  'William Marshal',
-  'Eleanor of Aquitaine',
-  'The Domesday Commissioner',
-  'The Silk Road Envoy',
-  'The House of Wisdom',
-  'The Bletchley Park Analyst',
-  'The Western Front Sapper',
-]);
+const MASTER_CALLSIGN_POOL = [
+  'The RAMC Field Medic', 'The Golden Stresemann', 'The Shuttle Diplomat', 'Andreas Vesalius',
+  'The Tudor Spymaster', 'Alexander Fleming', 'Sir Francis Drake', 'The White Rose',
+  'The Thomas Splint', 'William Harvey', 'Joseph Lister', 'The Armada Fireship',
+  'The Bar Lev Defender', 'Florence Nightingale', 'John Snow', 'Robert Koch',
+  'Louis Pasteur', 'Edward Jenner', 'Mary Seacole', 'James Simpson', 'Aneurin Bevan',
+  'Francis Walsingham', 'Sir Walter Raleigh', 'Lord Burghley', 'Robert Dudley',
+  'The Enigma Codebreaker', 'The Berlin Airlift', 'The Iron Curtain', 'The Marshall Planner',
+  'The Prague Spring', 'Dietrich Bonhoeffer', 'Rosa Parks', 'The Little Rock Nine',
+  'The Freedom Rider', 'Admiral Nelson', 'The Duke of Wellington', 'William Marshal',
+  'Eleanor of Aquitaine', 'The Domesday Commissioner', 'The Silk Road Envoy',
+  'The House of Wisdom', 'The Bletchley Park Analyst', 'The Western Front Sapper',
+  'The Archival Detective', 'The Maritime Cartographer', 'The Courtroom Chronicler',
+  'The Abolitionist Envoy', 'The Mughal Envoy', 'The Maroon Strategist', 'The Boston Printer',
+  'The Parliamentary Clerk', 'The Treaty Negotiator', 'The Pamphlet Publisher',
+  'The Hansard Reporter', 'The Port Ledger Clerk', 'The Blue Mountain Scout',
+  'The Petition Organiser', 'The Admiralty Surveyor', 'The Chancery Scribe',
+  'Olaudah Equiano', 'Queen Nanny', 'Toussaint Louverture', 'Granville Sharp',
+  'The Royal Castellan', 'The Witan Elder', 'The Saxon Housecarl', 'The Bayeux Chronicler',
+  'The Domesday Scribe', 'The Shield-Wall Captain', 'The Papal Envoy', 'The Norman Archer',
+  'The Fyrd Watchman', 'The Exchequer Clerk', 'The Shire Reeve', 'The Tower Mason',
+  'The Abbey Illuminator', 'The Senlac Standard-Bearer', 'The Stamford Scout',
+  'The Feudal Baron', 'The Manor Reeve', 'The Portchester Garrison', 'The Pevensey Pilot',
+  'The Westminster Monk', 'The Reliquary Keeper', 'The Royal Marshal', 'The Border Warden',
+  'The Longboat Navigator', 'Rosalind Franklin', 'Edwin Chadwick', 'Howard Florey',
+  'Ernst Chain', 'The Broad Street Mapper', 'The Scutari Matron',
+  'The Tilbury Standard-Bearer', 'The Checkpoint Charlie Scout', 'The Helsinki Accord Envoy',
+  'The Camp David Mediator', 'The Sinai Peacekeeper', 'The Pony Express Rider',
+  'The Oregon Trail Scout', 'The Transcontinental Surveyor', 'The Weimar Envoy',
+  'The Suffragette Printer',
+];
+
+const ALLOWED_JOIN_CALLSIGNS = new Set(MASTER_CALLSIGN_POOL);
 
 const ALLOWED_HOUSES = new Set(['victory', 'warrior', 'dreadnought', 'invincible']);
 const ALLOWED_BOT_IDS = new Set([
@@ -101,32 +102,7 @@ const ALLOWED_TLAB_ARCHETYPES = new Set([
   'weighing_pyramid',
   'myth_reality_capstone',
 ]);
-const ALLOWED_TLAB_CALLSIGNS = new Set([
-  'The Archival Detective',
-  'The Maritime Cartographer',
-  'The Courtroom Chronicler',
-  'The Abolitionist Envoy',
-  'The Mughal Envoy',
-  'The Maroon Strategist',
-  'The Boston Printer',
-  'The Parliamentary Clerk',
-  'The Royal Castellan',
-  'The Witan Elder',
-  'The Saxon Housecarl',
-  'The Bayeux Chronicler',
-  'The Domesday Scribe',
-  'The Exchequer Clerk',
-  'The Silk Road Envoy',
-  'The House of Wisdom',
-  'The Treaty Negotiator',
-  'The Pamphlet Publisher',
-  'The Hansard Reporter',
-  'The Port Ledger Clerk',
-  'The Blue Mountain Scout',
-  'The Petition Organiser',
-  'The Admiralty Surveyor',
-  'The Chancery Scribe',
-]);
+const ALLOWED_TLAB_CALLSIGNS = ALLOWED_JOIN_CALLSIGNS;
 const ALLOWED_WARROOM_FACTIONS = new Set([
   'wessex',
   'normandy',
@@ -137,32 +113,20 @@ const ALLOWED_WARROOM_FACTIONS = new Set([
   'dreadnought',
   'invincible',
 ]);
-const ALLOWED_WARROOM_CALLSIGNS = new Set([
-  'The Royal Castellan',
-  'The Witan Elder',
-  'The Saxon Housecarl',
-  'The Bayeux Chronicler',
-  'The Domesday Scribe',
-  'The Shield-Wall Captain',
-  'The Papal Envoy',
-  'The Norman Archer',
-  'The Fyrd Watchman',
-  'The Exchequer Clerk',
-  'The Shire Reeve',
-  'The Tower Mason',
-  'The Abbey Illuminator',
-  'The Senlac Standard-Bearer',
-  'The Stamford Scout',
-  'The Feudal Baron',
-  'The Manor Reeve',
-  'The Portchester Garrison',
-  'The Pevensey Pilot',
-  'The Westminster Monk',
-  'The Reliquary Keeper',
-  'The Royal Marshal',
-  'The Border Warden',
-  'The Longboat Navigator',
-]);
+const ALLOWED_WARROOM_CALLSIGNS = ALLOWED_JOIN_CALLSIGNS;
+
+function pickUniqueRoomCallsign(preferred, existingPupils, myId) {
+  const taken = new Set(
+    (existingPupils || [])
+      .filter((p) => p && p.id !== myId && p.callsign)
+      .map((p) => p.callsign),
+  );
+  if (preferred && ALLOWED_JOIN_CALLSIGNS.has(preferred) && !taken.has(preferred)) {
+    return preferred;
+  }
+  const free = MASTER_CALLSIGN_POOL.find((c) => !taken.has(c));
+  return free || preferred || MASTER_CALLSIGN_POOL[0];
+}
 
 const DAILY_CLOUD_XP_CAP = 150;
 
@@ -706,11 +670,12 @@ export async function handleChessSyncRequest(request, env) {
           ? memExisting
           : kvExisting;
 
-      const callsign =
-        ALLOWED_TLAB_CALLSIGNS.has(parsedPayload.callsign) ||
-        ALLOWED_WARROOM_CALLSIGNS.has(parsedPayload.callsign)
-          ? parsedPayload.callsign
-          : existing?.callsign || 'The Archival Detective';
+      const preferredCallsign = ALLOWED_TLAB_CALLSIGNS.has(parsedPayload.callsign)
+        ? parsedPayload.callsign
+        : existing?.callsign || 'The Archival Detective';
+      const callsign = existing?.callsign
+        ? existing.callsign
+        : pickUniqueRoomCallsign(preferredCallsign, await collectTlabPupils(tlCode), rawId);
 
       // Strictly numeric / index sanitization for response payload (Zero Free-Text Ever!)
       const sanitizeNumericResponse = (rawResp, prevResp) => {
@@ -901,9 +866,26 @@ export async function handleChessSyncRequest(request, env) {
         memExisting && (!kvExisting || (memExisting.ts || 0) >= (kvExisting.ts || 0))
           ? memExisting
           : kvExisting;
-      const callsign = ALLOWED_WARROOM_CALLSIGNS.has(parsedPayload.callsign)
+      const preferredWrCallsign = ALLOWED_WARROOM_CALLSIGNS.has(parsedPayload.callsign)
         ? parsedPayload.callsign
         : existing?.callsign || 'The Royal Castellan';
+      let callsign = existing?.callsign || preferredWrCallsign;
+      if (!existing?.callsign) {
+        const wrPrefix = scopedKey(`warroom_p_${wrCode}_`, roomParam);
+        const curWrPupils = [];
+        for (const [mKey, mVal] of memoryFallbackMap.entries()) {
+          if (mKey.startsWith(wrPrefix) && mVal && mVal.id) curWrPupils.push(mVal);
+        }
+        if (kv && typeof kv.list === 'function') {
+          try {
+            const listed = await kv.list({ prefix: wrPrefix, limit: 65 });
+            for (const entry of listed.keys || []) {
+              if (entry.metadata?.id) curWrPupils.push(entry.metadata);
+            }
+          } catch {}
+        }
+        callsign = pickUniqueRoomCallsign(preferredWrCallsign, curWrPupils, rawId);
+      }
       const defaultFaction = ctrl.teamMode === 'houses' ? 'warrior' : 'wessex';
       const faction = ALLOWED_WARROOM_FACTIONS.has(parsedPayload.faction)
         ? parsedPayload.faction
