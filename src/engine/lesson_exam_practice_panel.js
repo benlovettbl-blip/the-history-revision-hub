@@ -556,6 +556,7 @@ export function initLessonExamPractice(unitId, lesson) {
     const targetMins = parseInt(q.targetMins, 10) || getRecommendedExamMins(q.marks);
     const paperCode = q.paperCode || getCanonicalGcsePaperCode(unitId);
 
+    const isOcrUnit = String(unitId || '').startsWith('ocr_');
     const isSpagPaper = ['edexcel_medicine', 'weimar_nazi_germany', 'usa'].includes(unitId);
     const hasSpag =
       isSpagPaper &&
@@ -564,9 +565,13 @@ export function initLessonExamPractice(unitId, lesson) {
         parseInt(q.marks, 10) === 20);
     const marksBadgeText =
       q.marksDisplay ||
-      (hasSpag
-        ? '16 Marks + 4 SPaG'
-        : `${parseInt(q.marks, 10) === 20 ? 16 : q.marks || 4} Marks`);
+      (isOcrUnit
+        ? q.type === 'ocr_period_essay_20'
+          ? '20 Marks + 5 SPaG'
+          : `${q.marks || 5} Marks`
+        : hasSpag
+          ? '16 Marks + 4 SPaG'
+          : `${parseInt(q.marks, 10) === 20 ? 16 : q.marks || 4} Marks`);
 
     const rawExtract = String(q.sourceExtract || '').trim();
     const hasSourceExtract = Boolean(rawExtract);
@@ -574,19 +579,40 @@ export function initLessonExamPractice(unitId, lesson) {
 
     let stimulusHtml = '';
     if (q.stimulus && q.stimulus.length > 0) {
-      stimulusHtml = `
-        <div style="background: #f8fafc; border: 2px solid #cbd5e1; border-left: 6px solid #1e3a8a; border-radius: 10px; padding: 14px 20px; margin: 14px 0;">
-          <div style="font-weight: 700; font-size: 1.02rem; color: #1e3a8a; margin-bottom: 6px;">
-            You may use the following in your answer:
+      const hasObjectPassages = q.stimulus.some((s) => s && typeof s === 'object');
+      if (hasObjectPassages) {
+        stimulusHtml = q.stimulus
+          .map((s) => {
+            if (typeof s === 'string') {
+              return `<div style="background:#fffbeb; border:2px solid #fcd34d; border-left:6px solid #d97706; border-radius:10px; padding:14px 20px; margin:14px 0; font-family:Georgia,serif; font-size:1.08rem; line-height:1.55; color:#0f172a;">${s}</div>`;
+            }
+            return `
+              <div style="background: #fffbeb; border: 2px solid #fcd34d; border-left: 6px solid #d97706; border-radius: 10px; padding: 14px 20px; margin: 14px 0;">
+                <div style="font-weight: 800; font-size: 1.04rem; color: #92400e; margin-bottom: 6px;">
+                  ${s.title || 'Passage'}
+                </div>
+                <div style="font-family: Georgia, serif; font-size: 1.08rem; line-height: 1.55; color: #0f172a;">
+                  ${s.content || ''}
+                </div>
+              </div>
+            `;
+          })
+          .join('');
+      } else {
+        stimulusHtml = `
+          <div style="background: #f8fafc; border: 2px solid #cbd5e1; border-left: 6px solid #1e3a8a; border-radius: 10px; padding: 14px 20px; margin: 14px 0;">
+            <div style="font-weight: 700; font-size: 1.02rem; color: #1e3a8a; margin-bottom: 6px;">
+              You may use the following in your answer:
+            </div>
+            <ul style="margin: 0 0 8px 24px; padding: 0; font-size: 1.12rem; line-height: 1.5; color: #0f172a;">
+              ${q.stimulus.map((s) => `<li><strong>${s}</strong></li>`).join('')}
+            </ul>
+            <div style="font-weight: 600; font-size: 0.96rem; color: #475569; font-style: italic;">
+              You must also use information of your own.
+            </div>
           </div>
-          <ul style="margin: 0 0 8px 24px; padding: 0; font-size: 1.12rem; line-height: 1.5; color: #0f172a;">
-            ${q.stimulus.map((s) => `<li><strong>${s}</strong></li>`).join('')}
-          </ul>
-          <div style="font-weight: 600; font-size: 0.96rem; color: #475569; font-style: italic;">
-            You must also use information of your own.
-          </div>
-        </div>
-      `;
+        `;
+      }
     }
 
     let sourceHtml = '';

@@ -1787,6 +1787,12 @@ export async function renderLessonsView() {
   window.currentUnitData = data;
   window.currentUnitId = unitId;
 
+  if (String(unitId).startsWith('ocr_')) {
+    import('./engine/mock_exam_bank_data.js')
+      .then(({ ensureOcrMockBank }) => ensureOcrMockBank())
+      .catch(() => {});
+  }
+
   const lessonsList = data.lessons || data.subtopics;
   if (!data || !lessonsList || lessonsList.length === 0) {
     container.innerHTML = `

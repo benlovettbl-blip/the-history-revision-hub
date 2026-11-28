@@ -374,7 +374,79 @@ export function getPacingMinutes(marks, unitId = '', qType = '', qText = '') {
   return Math.max(3, Math.round(marks * 1.5));
 }
 
+// Human-readable labels for OCR J198 and Edexcel question types
+const EXAM_TYPE_LABELS = {
+  ocr_discrete_4: 'Q1 Short Recall (4m)',
+  ocr_discrete_5: 'Short Recall (5m)',
+  ocr_outline_6: 'Q2 Outline (6m)',
+  ocr_passage_10: 'Q3 Unseen Passage (10m)',
+  ocr_passage_15: 'Q4 Unseen Passage (15m)',
+  ocr_period_essay_20: 'Q5* Essay (20m + 5 SPaG)',
+  ocr_source_learn_5: 'What Can We Learn? (5m)',
+  ocr_source_accuracy_5: 'How Accurate? (5m)',
+  ocr_depth_explain_10: 'Explain (10m)',
+  ocr_depth_essay_20: 'Set-Source Essay (20m)',
+};
+
+function formatExamTypeLabel(type) {
+  if (!type) return 'Exam Question';
+  if (EXAM_TYPE_LABELS[type]) return EXAM_TYPE_LABELS[type];
+  return type.charAt(0).toUpperCase() + type.slice(1).replace(/_/g, ' ');
+}
+
+// Lazy-loaded OCR J198 unseen extra mock bank (own chunk; only fetched for ocr_* units)
+let ocrExtraBankModule = null;
+let ocrExtraBankPromise = null;
+
+function buildOcrExtraExamItems(unitData) {
+  const unitId = (unitData && unitData.id) || window.currentUnitId || '';
+  if (!ocrExtraBankModule || !unitId || !Array.isArray(unitData.lessons)) return [];
+  const items = [];
+  unitData.lessons.forEach((l) => {
+    const extras = ocrExtraBankModule.getOcrMockQuestions(unitId, l.id) || [];
+    extras.forEach((mq) => {
+      items.push({
+        id: mq.id,
+        q_number: mq.qCode,
+        question: mq.questionText,
+        type: mq.type,
+        marks: mq.marks,
+        stimulus: mq.stimulus && mq.stimulus.length ? mq.stimulus : undefined,
+        model_answer: mq.modelAnswer,
+        model_tiers: mq.model_tiers,
+        examiner_tip: 'Hub Exam-Style Unseen Practice (original question, not an OCR past paper).',
+        blockTitle: l.title || '',
+        ktPrefix: String(l.title || '').split(':')[0],
+        isExtraMock: true,
+      });
+    });
+  });
+  return items;
+}
+
 export function renderExamPracticeZone(container, unitData, initialQuestion = null) {
+  const requestedUnitId = String((unitData && unitData.id) || window.currentUnitId || '');
+  if (unitData && requestedUnitId.startsWith('ocr_') && !ocrExtraBankModule) {
+    if (!ocrExtraBankPromise) {
+      ocrExtraBankPromise = import('./engine/mock_exam_bank_ocr.js')
+        .then((m) => {
+          ocrExtraBankModule = m;
+        })
+        .catch((err) => {
+          console.warn('OCR extra mock bank failed to load', err);
+          ocrExtraBankModule = { getOcrMockQuestions: () => [] };
+        });
+    }
+    container.innerHTML =
+      '<div style="text-align:center; padding: 40px; color:#64748b;">Loading OCR practice questions…</div>';
+    ocrExtraBankPromise.then(() => {
+      if (!container.isConnected) return;
+      if (window.currentUnitId && requestedUnitId && window.currentUnitId !== requestedUnitId) return;
+      renderExamPracticeZone(container, unitData, initialQuestion);
+    });
+    return;
+  }
+
   // 1. Flatten the exam_practice from lessons into a master list of questions
   let examBank = [];
 
@@ -445,6 +517,11 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
     });
   }
 
+  // OCR J198: append the lazy-loaded Hub unseen extra mock questions (originals, not past papers)
+  if (ocrExtraBankModule && String((unitData && unitData.id) || window.currentUnitId || '').startsWith('ocr_')) {
+    examBank.push(...buildOcrExtraExamItems(unitData));
+  }
+
   let hasAnyAssessments =
     (unitData.assessments && unitData.assessments.length > 0) ||
     (unitData.lessons &&
@@ -464,6 +541,7 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
   const uniqueTypes = [...new Set(examBank.map((q) => q.type).filter(Boolean))];
 
   const isKS3 = unitData.title && unitData.title.includes('KS3');
+  const isOcrUnit = requestedUnitId.startsWith('ocr_');
 
   if (isKS3) {
     // For KS3 units, we just list the assessments
@@ -661,6 +739,36 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
         color: white;
         border-color: #3b82f6;
       }
+      .ocr-quote-green {
+        background: #dcfce7;
+        color: #14532d;
+        padding: 1px 4px;
+        border-radius: 3px;
+        font-weight: 600;
+      }
+      .epz-tier-tabs {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+        margin-bottom: 14px;
+        white-space: normal;
+      }
+      .epz-tier-btn {
+        padding: 6px 13px;
+        border-radius: 8px;
+        border: 1.5px solid #86efac;
+        background: #ffffff;
+        color: #166534;
+        font-weight: 700;
+        font-size: 0.85rem;
+        cursor: pointer;
+        transition: all 0.15s ease;
+      }
+      .epz-tier-btn.active {
+        background: #15803d;
+        color: #ffffff;
+        border-color: #15803d;
+      }
     </style>
     
     <div class="epz-wrapper">
@@ -673,6 +781,20 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
       </div>
 
       <div id="epz-controls" ${examBank.length === 0 ? 'style="display:none;"' : ''}>
+        ${isOcrUnit ? `
+        <!-- OCR J198 Practice Bank Banner -->
+        <div style="background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%); border: 1.5px solid #bfdbfe; border-radius: 12px; padding: 10px 16px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+          <div style="display: flex; align-items: center; gap: 10px;">
+            <div style="width: 32px; height: 32px; border-radius: 50%; background: #2563eb; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.95rem; flex-shrink: 0;">
+              <i class="fa-solid fa-landmark"></i>
+            </div>
+            <div>
+              <div style="font-weight: 800; color: #1e3a8a; font-size: 0.9rem;">OCR GCSE Ancient History (J198) Practice Bank</div>
+              <div style="font-size: 0.78rem; color: #1d4ed8;">Includes canonical lesson questions plus original Hub Exam-Style unseen passages, prescribed sources, and 3-band model answers.</div>
+            </div>
+          </div>
+        </div>
+        ` : `
         <!-- Past Paper Trends & Overdue Radar Banner -->
         <div style="background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%); border: 1.5px solid #bfdbfe; border-radius: 12px; padding: 10px 16px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
           <div style="display: flex; align-items: center; gap: 10px;">
@@ -690,13 +812,14 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
             </button>
           </div>
         </div>
+        `}
 
         <div style="display: flex; flex-direction: column; gap: 12px; background: #f8fafc; padding: 14px 18px; border-radius: 12px; border: 1px solid #e2e8f0;">
           <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
             <label style="font-weight: 700; color: #1e293b; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.5px; white-space: nowrap;">Question Type:</label>
             <div id="epz-type-pills" style="display: flex; gap: 8px; flex-wrap: wrap;">
               <button class="epz-pill active" data-type="all" style="padding: 6px 13px; font-size: 0.86rem;">📚 All Question Types</button>
-              ${uniqueTypes.map((t) => `<button class="epz-pill" data-type="${t}" style="padding: 6px 13px; font-size: 0.86rem;">${t.charAt(0).toUpperCase() + t.slice(1)}</button>`).join('')}
+              ${uniqueTypes.map((t) => `<button class="epz-pill" data-type="${t}" style="padding: 6px 13px; font-size: 0.86rem;">${formatExamTypeLabel(t)}</button>`).join('')}
             </div>
           </div>
 
@@ -723,9 +846,9 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
             <div id="epz-timer-presets" style="display: flex; gap: 6px; font-size: 0.75rem; flex-wrap: wrap; justify-content: flex-end;">
               <button type="button" id="epz-btn-reset-q" style="background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; border-radius: 12px; padding: 2px 8px; cursor: pointer; font-weight: 600;" title="Reset timer to question marks">Question Tariff</button>
               <button type="button" id="epz-btn-add-5m" style="background: #f0fdf4; color: #166534; border: 1px solid #bbf7d0; border-radius: 12px; padding: 2px 8px; cursor: pointer; font-weight: 700;" title="Add 5 minutes extra time or planning time">+5m Extra</button>
-              <button type="button" id="epz-btn-set-80m" style="background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; border-radius: 12px; padding: 2px 8px; cursor: pointer; font-weight: 700;" title="Full 80m Paper 1 Clock with 25m Section A Chime">80m Exam</button>
-              <button type="button" id="epz-btn-set-25m" style="background: #fef3c7; color: #b45309; border: 1px solid #fde68a; border-radius: 12px; padding: 2px 8px; cursor: pointer; font-weight: 600;" title="25m Section A (Western Front)">25m Sec A</button>
-              <button type="button" id="epz-btn-set-55m" style="background: #f3e8ff; color: #7e22ce; border: 1px solid #e9d5ff; border-radius: 12px; padding: 2px 8px; cursor: pointer; font-weight: 600;" title="55m Section B (Thematic Study)">55m Sec B</button>
+              <button type="button" id="epz-btn-set-80m" style="background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; border-radius: 12px; padding: 2px 8px; cursor: pointer; font-weight: 700;" title="${isOcrUnit ? 'Full 105m OCR J198 Paper (1h 45m)' : 'Full 80m Paper 1 Clock with 25m Section A Chime'}">${isOcrUnit ? '105m Paper' : '80m Exam'}</button>
+              <button type="button" id="epz-btn-set-25m" style="background: #fef3c7; color: #b45309; border: 1px solid #fde68a; border-radius: 12px; padding: 2px 8px; cursor: pointer; font-weight: 600;" title="${isOcrUnit ? '60m Period Study (Section A)' : '25m Section A (Western Front)'}">${isOcrUnit ? '60m Period' : '25m Sec A'}</button>
+              <button type="button" id="epz-btn-set-55m" style="background: #f3e8ff; color: #7e22ce; border: 1px solid #e9d5ff; border-radius: 12px; padding: 2px 8px; cursor: pointer; font-weight: 600;" title="${isOcrUnit ? '45m Depth Study' : '55m Section B (Thematic Study)'}">${isOcrUnit ? '45m Depth' : '55m Sec B'}</button>
             </div>
             <div id="epz-pacing-notice" style="display: none; font-size: 0.8rem; font-weight: 700; color: #b45309; background: #fef3c7; border: 1px solid #fde68a; padding: 4px 10px; border-radius: 6px; max-width: 320px; text-align: right;"></div>
           </div>
@@ -981,13 +1104,13 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
     });
   }
   if (btnSet80m) {
-    btnSet80m.addEventListener('click', () => setTimerDuration(4800)); // 80 mins
+    btnSet80m.addEventListener('click', () => setTimerDuration(isOcrUnit ? 6300 : 4800)); // 105m OCR / 80m Edexcel
   }
   if (btnSet25m) {
-    btnSet25m.addEventListener('click', () => setTimerDuration(1500)); // 25 mins
+    btnSet25m.addEventListener('click', () => setTimerDuration(isOcrUnit ? 3600 : 1500)); // 60m Period / 25m Sec A
   }
   if (btnSet55m) {
-    btnSet55m.addEventListener('click', () => setTimerDuration(3300)); // 55 mins
+    btnSet55m.addEventListener('click', () => setTimerDuration(isOcrUnit ? 2700 : 3300)); // 45m Depth / 55m Sec B
   }
 
   const populateSpecificQuestions = () => {
@@ -1168,7 +1291,10 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
     questionTariffSeconds = pacingMins * 60;
     setTimerDuration(questionTariffSeconds);
 
-    qMeta.innerHTML = `<i class="fa-solid fa-book-open"></i> ${currentQuestion.blockTitle} &bull; ${currentQuestion.type || marks + '-mark'} Question`;
+    const extraTag = currentQuestion.isExtraMock
+      ? ' &bull; <span style="background:#dbeafe; color:#1e40af; padding:2px 7px; border-radius:4px; font-size:0.78rem;">HUB UNSEEN PRACTICE</span>'
+      : '';
+    qMeta.innerHTML = `<i class="fa-solid fa-book-open"></i> ${currentQuestion.blockTitle} &bull; ${formatExamTypeLabel(currentQuestion.type || marks + '-mark')}${extraTag}`;
     qText.textContent = displayQText;
 
     const isInterpQuestion =
@@ -1201,17 +1327,36 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
         })
         .join('')}</div>`;
       qStimulus.style.display = 'block';
+    } else if (Array.isArray(currentQuestion.sources) && currentQuestion.sources.length > 0) {
+      qStimulus.innerHTML = currentQuestion.sources
+        .map((src) => {
+          const heading = src.title || (src.letter ? `Source ${src.letter}` : 'Source');
+          const prov = src.provenance
+            ? `<div style="font-size: 0.85rem; color: #64748b; margin-bottom: 6px;">${src.provenance}</div>`
+            : '';
+          const body = src.content || src.text || '';
+          return `<div style="font-style: normal; background: #fffbeb; border: 1.5px solid #fcd34d; border-radius: 10px; padding: 14px 16px; margin-bottom: 10px;">
+            <div style="font-weight: 800; color: #92400e; margin-bottom: 4px;">${heading}</div>
+            ${prov}
+            <div style="font-family: Georgia, serif; font-size: 1rem; line-height: 1.6; color: #1e293b;">${body}</div>
+          </div>`;
+        })
+        .join('');
+      qStimulus.style.display = 'block';
     } else if (currentQuestion.stimulus) {
       if (Array.isArray(currentQuestion.stimulus)) {
         qStimulus.innerHTML = currentQuestion.stimulus
           .map((stim) => {
             if (typeof stim === 'string') return stim;
             if (typeof stim === 'object') {
-              return `<strong>${stim.title}</strong><br>${stim.content}`;
+              return `<div style="font-style: normal; background: #fffbeb; border: 1.5px solid #fcd34d; border-radius: 10px; padding: 14px 16px;">
+                <div style="font-weight: 800; color: #92400e; margin-bottom: 4px;">${stim.title || 'Passage'}</div>
+                <div style="font-family: Georgia, serif; font-size: 1rem; line-height: 1.6; color: #1e293b;">${stim.content || ''}</div>
+              </div>`;
             }
             return '';
           })
-          .join('<br><br>');
+          .join('<br>');
       } else {
         qStimulus.innerHTML = currentQuestion.stimulus;
       }
@@ -1260,7 +1405,38 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
       hintPanel.innerHTML = getStructureStrip(currentQuestion, marks, unitData ? unitData.id : '');
     }
 
-    if (currentQuestion.model_answer) {
+    if (currentQuestion.model_tiers && Object.keys(currentQuestion.model_tiers).length > 0) {
+      wagollBtn.style.display = 'block';
+      const tierKeys = Object.keys(currentQuestion.model_tiers);
+      const defaultKey = tierKeys[tierKeys.length - 1];
+      const renderTier = (activeKey) => {
+        const t = currentQuestion.model_tiers[activeKey];
+        if (!t) return;
+        const bodyHtml = String(t.text || '')
+          .replace(/\\n|\n/g, '<br>')
+          .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+        const verdictHtml = t.verdict
+          ? `<div style="margin-top: 14px; padding: 10px 14px; background: rgba(255,255,255,0.75); border-left: 4px solid #15803d; border-radius: 6px; font-size: 0.94rem; color: #14532d; white-space: normal;"><strong>Examiner Commentary:</strong> ${t.verdict}</div>`
+          : '';
+        wagollPanel.innerHTML = `
+          <div class="epz-tier-tabs">
+            ${tierKeys
+              .map((k) => {
+                const tk = currentQuestion.model_tiers[k];
+                return `<button type="button" class="epz-tier-btn${k === activeKey ? ' active' : ''}" data-tier-key="${k}">${tk.title || k}</button>`;
+              })
+              .join('')}
+          </div>
+          <div style="font-size: 0.86rem; font-weight: 700; color: #166534; margin-bottom: 8px; white-space: normal;">${t.score ? `${t.score} &bull; ` : ''}${t.level || ''}</div>
+          <div style="white-space: normal; line-height: 1.75;">${bodyHtml}</div>
+          ${verdictHtml}
+        `;
+        wagollPanel.querySelectorAll('.epz-tier-btn').forEach((btn) => {
+          btn.addEventListener('click', () => renderTier(btn.getAttribute('data-tier-key')));
+        });
+      };
+      renderTier(defaultKey);
+    } else if (currentQuestion.model_answer) {
       wagollBtn.style.display = 'block';
       let ans = currentQuestion.model_answer;
       if (Array.isArray(ans)) ans = ans.join('<br><br>');

@@ -14,8 +14,35 @@ export const UNIT_LESSON_MOCK_QUESTIONS = {
   ...MOCK_BANK_AMERICAN_WEST,
 };
 
+// OCR J198 (Ancient History) unseen bank is lazy-loaded so it never sits in the main bundle.
+let ocrBankLoaded = false;
+let ocrBankPromise = null;
+
+export function isOcrMockBankLoaded() {
+  return ocrBankLoaded;
+}
+
+export function ensureOcrMockBank() {
+  if (!ocrBankPromise) {
+    ocrBankPromise = import('./mock_exam_bank_ocr.js')
+      .then((m) => {
+        Object.assign(UNIT_LESSON_MOCK_QUESTIONS, m.MOCK_BANK_OCR);
+        ocrBankLoaded = true;
+        return UNIT_LESSON_MOCK_QUESTIONS;
+      })
+      .catch((err) => {
+        ocrBankPromise = null;
+        console.warn('OCR mock bank failed to load', err);
+        return UNIT_LESSON_MOCK_QUESTIONS;
+      });
+  }
+  return ocrBankPromise;
+}
+
 export function getLessonMockQuestions(unitId, lessonId) {
   if (!unitId || !lessonId) return [];
+  // Kick off the lazy OCR load in the background; later lesson views pick it up.
+  if (!ocrBankLoaded && String(unitId).startsWith('ocr_')) ensureOcrMockBank();
   const unitMap = UNIT_LESSON_MOCK_QUESTIONS[unitId];
   if (!unitMap) return [];
   return unitMap[lessonId] || [];
