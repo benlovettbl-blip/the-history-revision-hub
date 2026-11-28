@@ -19,6 +19,7 @@ const LIVE_HUB_ORIGIN = 'https://historyrevisionhub.co.uk';
 export const CANONICAL_COURSES = [
   // GCSE (Edexcel 9–1 — Papers 1–3)
   { id: 'edexcel_medicine', title: 'Medicine Through Time (c.1250–Present)', group: 'gcse', badge: 'GCSE Paper 1' },
+  { id: 'anglo_saxon_norman', title: 'Anglo-Saxon & Norman England (c1060–88)', group: 'gcse', badge: 'GCSE Paper 2' },
   { id: 'eee', title: 'Early Elizabethan England (1558–1588)', group: 'gcse', badge: 'GCSE Paper 2' },
   { id: 'american_west', title: 'The American West (c1835–c1895)', group: 'gcse', badge: 'GCSE Paper 2' },
   { id: 'gcse_cold_war', title: 'Superpower Relations & the Cold War (1941–1991)', group: 'gcse', badge: 'GCSE Paper 2' },

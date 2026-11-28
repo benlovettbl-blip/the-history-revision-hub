@@ -140,6 +140,7 @@ function getCleanUnitTitle(unitId, unitData) {
     cold_war: 'The Cold War & Global Flashpoints',
     post_war_britain: 'Post-War Britain (1945–Present)',
     edexcel_medicine: 'Medicine Through Time (c.1250–present)',
+    anglo_saxon_norman: 'Anglo-Saxon & Norman England (c1060–88)',
     eee: 'Early Elizabethan England (1558–1588)',
     american_west: 'The American West (c1835–c1895)',
     gcse_cold_war: 'Superpower Relations & the Cold War (1941–1991)',
@@ -172,7 +173,7 @@ function getYearStageBadge(unitId) {
     ].includes(unitId)
   )
     return 'Key Stage 3';
-  if (['edexcel_medicine', 'eee', 'american_west', 'gcse_cold_war', 'weimar_nazi_germany', 'cme_new', 'usa'].includes(unitId))
+  if (['edexcel_medicine', 'anglo_saxon_norman', 'eee', 'american_west', 'gcse_cold_war', 'weimar_nazi_germany', 'cme_new', 'usa'].includes(unitId))
     return 'GCSE';
   return 'Curriculum';
 }

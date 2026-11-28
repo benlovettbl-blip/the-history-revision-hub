@@ -699,6 +699,55 @@ export const TEXTBOOK_CATALOG = {
     },
   },
 
+  anglo_saxon_norman: {
+    unitTitle: 'Anglo-Saxon and Norman England, c1060–88',
+    shortTitle: 'Anglo-Saxon & Norman England',
+    unitCode: 'Option B1 (Paper 2)',
+    badgeColor: '#991b1b',
+    lessonPageType: 'gcse_kt_4',
+    keyTopics: {
+      KT1: makeGcseFourEnquiryKtEdition(
+        'anglo_saxon_norman',
+        'KT1',
+        'KT1: Anglo-Saxon England & Conquest (1060–66)',
+        'Key Topic 1: Anglo-Saxon England and the Norman Conquest (1060–66)',
+        '1060–66',
+        [
+          'Anglo-Saxon Society, Economy & Earldoms',
+          'House of Godwin & the 1066 Succession Crisis',
+          'Fulford Gate & Stamford Bridge (1066)',
+          'The Battle of Hastings (14 October 1066)',
+        ],
+      ),
+      KT2: makeGcseFourEnquiryKtEdition(
+        'anglo_saxon_norman',
+        'KT2',
+        'KT2: Securing the Kingdom (1066–87)',
+        'Key Topic 2: William in Power: Securing the Kingdom (1066–87)',
+        '1066–87',
+        [
+          'Submission of the Earls, Marchers & Castles',
+          'Rebellions of 1068–71 (Exeter, York & Ely)',
+          'Harrying of the North & Landholding Revolution',
+          'The Revolt of the Earls (1075)',
+        ],
+      ),
+      KT3: makeGcseFourEnquiryKtEdition(
+        'anglo_saxon_norman',
+        'KT3',
+        'KT3: Norman England (1066–88)',
+        'Key Topic 3: Norman England (1066–88)',
+        '1066–88',
+        [
+          'The Feudal System & Norman Aristocracy',
+          'Archbishop Lanfranc & Normanisation of the Church',
+          'Norman Government, Forest Laws & Domesday Book',
+          'William I, Bishop Odo & the 1088 Succession Crisis',
+        ],
+      ),
+    },
+  },
+
   american_west: {
     unitTitle: 'The American West, c1835–c1895',
     shortTitle: 'The American West',

@@ -355,6 +355,7 @@ async function runSync(preferDataJs = false) {
   // Step 2b: Audit GCSE Plain-English Language & Anti-Hindsight Guardrails
   const GCSE_UNITS = [
     'american_west',
+    'anglo_saxon_norman',
     'cme_new',
     'edexcel_medicine',
     'eee',
@@ -471,6 +472,17 @@ async function runSync(preferDataJs = false) {
           cwd: ROOT_DIR,
         });
         execSync(`node scripts/render_gcse_cold_war_workbook_markschemes.cjs`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
+      }
+      if (unitId === 'anglo_saxon_norman') {
+        console.log(`\n📚 Compiling 16-page Golden double-page workbooks, 48p Master & Mark Schemes for [anglo_saxon_norman]...`);
+        execSync(`node scripts/render_anglo_saxon_norman_workbooks.cjs`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
+        execSync(`node scripts/render_anglo_saxon_norman_workbook_markschemes.cjs`, {
           stdio: 'inherit',
           cwd: ROOT_DIR,
         });

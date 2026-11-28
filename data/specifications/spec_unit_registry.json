@@ -65,8 +65,7 @@
       "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
       "code": "B1",
       "specFile": "paper2_b1_anglo_saxon_norman.json",
-      "skipLesson0": false,
-      "futureOption": true
+      "skipLesson0": false
     },
     "richard_and_john": {
       "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",

@@ -57,8 +57,9 @@ const ALL_SECONDARY_UNITS = [
   'the_shoah',
   'cold_war',
   'post_war_britain',
-  // 7 GCSE Units
+  // GCSE Units
   'american_west',
+  'anglo_saxon_norman',
   'cme_new',
   'eee',
   'gcse_cold_war',
@@ -246,6 +247,20 @@ const UNIT_META = {
   },
 
   // --- PEARSON EDEXCEL GCSE (9–1) ---
+  anglo_saxon_norman: {
+    stage: 'GCSE',
+    cohortBadge: 'Pearson Edexcel GCSE (9–1) • Paper 2 British Depth Study Option B1 (1HI0/B1)',
+    accent: '#991b1b',
+    accentDark: '#450a0a',
+    accentSoft: '#fef2f2',
+    accentBorder: '#fca5a5',
+    curriculumFocus:
+      'Pearson Edexcel GCSE (9–1) History Paper 2 Option B1: Anglo-Saxon and Norman England, c1060–88 (KT1 Anglo-Saxon England & Norman Conquest 1060–66; KT2 William in Power 1066–87; KT3 Norman England 1066–88).',
+    disciplinaryThreads:
+      'Paper 2 British Depth Study Tariffs: Q4(a) Describe two features (4m), Q4(b) Explain why (12m), and Q4(c)(i)/(ii) How far do you agree? (16m, 0 SPaG).',
+    summaryFallback:
+      'Structures all twelve canonical enquiries across KT1–KT3 spanning Anglo-Saxon society and governance, the House of Godwin and 1066 succession crisis, Fulford Gate, Stamford Bridge, Hastings, Marcher earldoms, castles, the rebellions of 1068–75, the Harrying of the North, the feudal system, Archbishop Lanfranc’s Church reforms, Norman royal government, Forest Laws, the 1086 Domesday Book, and the 1088 succession crisis.',
+  },
   american_west: {
     stage: 'GCSE',
     cohortBadge: 'Pearson Edexcel GCSE (9–1) • Paper 2 Period Study Option P3 (1HI0/P3)',

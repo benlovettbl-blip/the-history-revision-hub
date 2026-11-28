@@ -28,6 +28,8 @@ export function getCanonicalGcsePaperCode(unitId) {
     case 'gcse_cold_war':
     case 'cold_war':
       return 'Option P4 (1HI0/P4)';
+    case 'anglo_saxon_norman':
+      return 'Option B1 (1HI0/B1)';
     case 'eee':
       return 'Option B4 (1HI0/B4)';
     case 'edexcel_medicine':

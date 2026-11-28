@@ -277,6 +277,7 @@ function detectIsGcseUnit(unitId, unitData, catalogEntry) {
     [
       'weimar_nazi_germany',
       'american_west',
+      'anglo_saxon_norman',
       'gcse_cold_war',
       'eee',
       'usa',

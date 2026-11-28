@@ -68,6 +68,12 @@ const UNIT_SPEC_MAP = {
     titlePrefix: 'Hub GCSE Topic Checklist • Aligned to Edexcel Option P4',
     defaultCols: 3,
   },
+  anglo_saxon_norman: {
+    file: 'paper2_b1_anglo_saxon_norman.json',
+    code: '1HI0/B1',
+    titlePrefix: 'Hub GCSE Topic Checklist • Aligned to Edexcel Option B1',
+    defaultCols: 3,
+  },
   american_west: {
     file: 'paper2_p3_american_west.json',
     code: '1HI0/P3',

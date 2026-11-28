@@ -54,6 +54,19 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.9',
   },
   {
+    unitId: 'anglo_saxon_norman',
+    slug: 'gcse-anglo-saxon-norman-england-1060-1088',
+    aliases: ['edexcel-anglo-saxon-norman', 'anglo-saxon-and-norman-england-c1060-88'],
+    keyStage: 'GCSE (9–1)',
+    examBoard: 'Pearson Edexcel GCSE History (Paper 2 • Option B1)',
+    heading: 'Anglo-Saxon and Norman England, c1060–88',
+    seoTitle:
+      'Anglo-Saxon & Norman England (c1060–88) | Edexcel GCSE History Paper 2 | The History Revision Hub',
+    metaDescription:
+      'Complete Pearson Edexcel GCSE (9–1) History Paper 2 Option B1 revision and classroom lessons for Anglo-Saxon and Norman England, c1060–88: Anglo-Saxon society, 1066 succession crisis, Hastings, rebellions, Harrying of the North, castles, feudal system, Lanfranc, Domesday Book, and the 1088 succession.',
+    priority: '0.9',
+  },
+  {
     unitId: 'american_west',
     slug: 'gcse-american-west-1835-1895',
     aliases: ['edexcel-american-west', 'the-american-west-c1835-c1895'],

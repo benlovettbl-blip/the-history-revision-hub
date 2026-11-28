@@ -195,6 +195,18 @@ export const unitSynopses = {
       'The Spanish Armada (1588)',
     ],
   },
+  anglo_saxon_norman: {
+    period: 'c1060 – 1088',
+    synopsis:
+      'From the wealthy, tightly governed shires of Edward the Confessor’s England to the castle-studded feudal realm of William the Conqueror, trace the most dramatic political and social upheaval in British history. Investigate the House of Godwin, the four claimants of 1066, Fulford Gate, Stamford Bridge, and Hastings; examine how motte-and-bailey castles, the Harrying of the North, and sweeping land forfeiture crushed English and Norman rebellions; and assess how feudalism, Archbishop Lanfranc’s Church reforms, Norman royal government, Forest Laws, the 1086 Domesday Book, and the 1088 succession crisis transformed England.',
+    tags: [
+      'Anglo-Saxon Society, Witan & Earldoms',
+      '1066 Succession, Stamford Bridge & Hastings',
+      'Rebellions, Harrying of the North & Castles',
+      'Feudal System, Lanfranc & Norman Church',
+      'Domesday Book (1086) & 1088 Succession',
+    ],
+  },
   american_west: {
     period: 'c1835 – c1895',
     synopsis:

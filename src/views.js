@@ -148,6 +148,7 @@ export function renderDashboard() {
   // GCSE Grouping (In official Edexcel Paper Order: Paper 1, Paper 2, Paper 3)
   const gcseMeta = {
     edexcel_medicine: { paper: '1', paperNumber: 1, stage: 'gcse', paperBadge: 'Paper 1', stageLabel: 'Edexcel Paper 1' },
+    anglo_saxon_norman: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2', stageLabel: 'Edexcel Paper 2' },
     eee: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2', stageLabel: 'Edexcel Paper 2' },
     american_west: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2', stageLabel: 'Edexcel Paper 2' },
     gcse_cold_war: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2', stageLabel: 'Edexcel Paper 2' },
@@ -185,6 +186,7 @@ export function renderDashboard() {
     the_shoah: 'The Shoah (1933–1948)',
     cold_war: 'The Cold War (1945–1991)',
     american_west: 'The American West (c1835–c1895)',
+    anglo_saxon_norman: 'Anglo-Saxon and Norman England (c1060–88)',
     gcse_cold_war: 'Superpower Relations & the Cold War (1941–1991)',
     second_world_war: 'The Second World War',
     post_war_britain: 'Rights, Protest & Post-War Britain',
@@ -2498,6 +2500,38 @@ function getHubTimingStrategyRows(unitId) {
         actionLabel: '8-Mark Importance Choice 2 (14m)',
       },
     ];
+  } else if (unitId === 'anglo_saxon_norman') {
+    rows = [
+      {
+        tariff: '4 Marks (2 × 2m)',
+        type: 'Describe two features of... (Q4a)',
+        totalTime: '6 mins',
+        planSplit: '<strong>1 min</strong> identify 2 distinct features + supporting details',
+        writeSplit:
+          '<strong>5 mins</strong> 2 crisp features with specific 1060–88 factual support',
+        actionMins: 6,
+        actionLabel: '4-Mark Two Features (6m)',
+      },
+      {
+        tariff: '12 Marks',
+        type: 'Explain why... (Causation / Analytical Account - Q4b)',
+        totalTime: '19 mins',
+        planSplit: '<strong>3 mins</strong> select 3 distinct causes (2 stimulus + 1 own point)',
+        writeSplit: '<strong>16 mins</strong> 3 PEEL paragraphs with sustained causal links',
+        actionMins: 19,
+        actionLabel: '12-Mark Causation (19m)',
+      },
+      {
+        tariff: '16 Marks (0 SPaG)',
+        type: 'Statement Evaluation Essay ("How far do you agree?" - Q4c(i) or Q4c(ii))',
+        totalTime: '30 mins',
+        planSplit: '<strong>5 mins</strong> define criteria + balance arguments + reach judgement',
+        writeSplit:
+          '<strong>25 mins</strong> Intro + Agree argument + Counter argument + Justified Judgement',
+        actionMins: 30,
+        actionLabel: '16-Mark Essay (30m)',
+      },
+    ];
   } else if (unitId === 'eee') {
     rows = [
       {
@@ -2694,6 +2728,11 @@ const PEARSON_PORTAL_UNITS = {
     paperName: 'Paper 2 (Booklet P): Conflict in the Middle East, 1945–95',
     searchHint: 'Select Paper 2 Booklet P5 (1HI0/P5) for Question Papers, Mark Schemes, and Examiner Reports.',
   },
+  anglo_saxon_norman: {
+    paperCode: '1HI0/B1',
+    paperName: 'Paper 2 (Booklet B): Anglo-Saxon and Norman England, c1060–88',
+    searchHint: 'Select Paper 2 Booklet B1 (1HI0/B1) for Question Papers, Mark Schemes, and Examiner Reports.',
+  },
   american_west: {
     paperCode: '1HI0/P3',
     paperName: 'Paper 2 (Booklet P): The American West, c1835–c1895',
@@ -2856,6 +2895,13 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
     defaultMarks = '52 Marks + 4 SPaG';
     pacingSummary =
       'Section A: 30 mins (Q1 6m, Q2 24m) &bull; Section B: 60 mins (Q3a 14m, Q3b 6m, Q3c 6m, Q3d 34m)';
+  } else if (unitId === 'anglo_saxon_norman') {
+    specTitle = 'Paper 2: Anglo-Saxon and Norman England, c1060–88';
+    specPaperRef = '1HI0/B1';
+    defaultTime = '55 Minutes';
+    defaultMarks = '32 Marks';
+    pacingSummary =
+      'Single Booklet Duration: 55 mins &bull; Q4(a) Two Features (6m) &bull; Q4(b) Explain Why (19m) &bull; Q4(c) Essay (30m · 0 SPaG)';
   } else if (unitId === 'eee') {
     specTitle = 'Paper 2: Early Elizabethan England, 1558–1588';
     specPaperRef = '1HI0/B4';
@@ -3117,6 +3163,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
       mock.mark_scheme_url ||
       unitId === 'weimar_nazi_germany' ||
       unitId === 'eee' ||
+      unitId === 'anglo_saxon_norman' ||
       unitId === 'usa' ||
       unitId === 'american_west' ||
       unitId === 'gcse_cold_war' ||
@@ -3359,7 +3406,7 @@ export async function renderReadingView(options = {}) {
   const unitId = state.selectedUnitId || window.currentUnitId || 'great_war_part2';
   const unitData = state.activeUnitData || {};
 
-  if (['edexcel_medicine', 'eee', 'american_west', 'gcse_cold_war', 'cme_new', 'weimar_nazi_germany', 'usa'].includes(unitId)) {
+  if (['edexcel_medicine', 'anglo_saxon_norman', 'eee', 'american_west', 'gcse_cold_war', 'cme_new', 'weimar_nazi_germany', 'usa'].includes(unitId)) {
     if (container) {
       container.innerHTML = `
         <div style="max-width: 780px; margin: 40px auto; padding: 28px; background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 12px; text-align: center; font-family: 'Inter', sans-serif; box-shadow: 0 4px 16px rgba(15,23,42,0.06);">

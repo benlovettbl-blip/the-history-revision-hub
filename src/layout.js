@@ -424,6 +424,7 @@ export function bindEvents() {
     ]);
     const gcseUnits = getOrderedUnits([
       'edexcel_medicine',
+      'anglo_saxon_norman',
       'eee',
       'american_west',
       'gcse_cold_war',

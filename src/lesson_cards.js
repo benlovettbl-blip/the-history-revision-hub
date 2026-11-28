@@ -231,6 +231,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
     currentUnitId === 'eee' ||
     currentUnitId === 'usa' ||
     currentUnitId === 'american_west' ||
+    currentUnitId === 'anglo_saxon_norman' ||
     currentUnitId === 'gcse_cold_war'
   ) {
     let periods = [];
@@ -449,6 +450,42 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           bgPos: 'center 30%',
           enquiry:
             'Why did domestic opposition force the USA to withdraw, and what was the consequence of the fall of Saigon?',
+        },
+      ];
+    } else if (
+      currentUnitId === 'anglo_saxon_norman' ||
+      (currentUnitData && currentUnitData.title && currentUnitData.title.includes('Anglo-Saxon and Norman'))
+    ) {
+      periods = [
+        {
+          id: 'KT1',
+          title: 'Key Topic 1: Anglo-Saxon England and the Norman Conquest, 1060–66',
+          prefix: 'KT 1',
+          gradient: 'linear-gradient(135deg, #7f1d1d, #b91c1c)',
+          border: '#dc2626',
+          image: '/images/anglo_saxon_norman/l04_banner_bayeux_scene50_charge.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How was Anglo-Saxon England governed, and why did William of Normandy win the Battle of Hastings in 1066?',
+        },
+        {
+          id: 'KT2',
+          title: 'Key Topic 2: William in Power: Securing the Kingdom, 1066–87',
+          prefix: 'KT 2',
+          gradient: 'linear-gradient(135deg, #1e3a8a, #2563eb)',
+          border: '#2563eb',
+          image: '/images/anglo_saxon_norman/l05_banner_bayeux_hastings_motte.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did castles, the Harrying of the North, and land forfeiture crush Anglo-Saxon and Norman resistance?',
+        },
+        {
+          id: 'KT3',
+          title: 'Key Topic 3: Norman England, 1066–88',
+          prefix: 'KT 3',
+          gradient: 'linear-gradient(135deg, #0f766e, #0d9488)',
+          border: '#0d9488',
+          image: '/images/anglo_saxon_norman/l11_b1_domesday_book_kew.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did the feudal system, Church reform, Norman government, Domesday Book, and the 1088 succession reshape England?',
         },
       ];
     } else if (

@@ -87,6 +87,7 @@ const CANONICAL_ALL_THROUGH_UNITS = [
   // Key Stage 4 / GCSE (7 Edexcel Courses)
   { unitId: 'edexcel_medicine', phase: 'GCSE', cohort: 'Paper 1 (Y10–11)', displayTitle: 'Medicine in Britain & Western Front (c1250–Present)' },
   { unitId: 'eee', phase: 'GCSE', cohort: 'Paper 2B (Y10–11)', displayTitle: 'Early Elizabethan England (1558–1588)' },
+  { unitId: 'anglo_saxon_norman', phase: 'GCSE', cohort: 'Paper 2B (Y10–11)', displayTitle: 'Anglo-Saxon & Norman England (c1060–88)' },
   { unitId: 'american_west', phase: 'GCSE', cohort: 'Paper 2P (Y10–11)', displayTitle: 'The American West (c1835–c1895)' },
   { unitId: 'gcse_cold_war', phase: 'GCSE', cohort: 'Paper 2P (Y10–11)', displayTitle: 'Superpower Relations & Cold War (1941–1991)' },
   { unitId: 'cme_new', phase: 'GCSE', cohort: 'Paper 2P (Y10–11)', displayTitle: 'Conflict in the Middle East (1945–1995)' },
@@ -1031,6 +1032,37 @@ const UNIT_THEMATIC_STRANDS = {
       color: '#15803d',
       trajectory: 'Rosa Parks, Greensboro sit-ins, Freedom Riders & Selma → Student, draft-resistance, Kent State & veteran peace movements (KT1, KT2, KT4)',
       lessonsCovered: [1, 2, 4],
+    },
+  ],
+
+  anglo_saxon_norman: [
+    {
+      id: 'sovereignty_state_power',
+      title: 'Royal Authority, Earldoms, Feudal Tenure & Domesday Governance',
+      color: '#1e3a8a',
+      trajectory: 'Edward’s Witan, shire reeves & geld → William’s land forfeiture, Marcher earldoms & feudal hierarchy → Forest Laws, royal writs & 1086 Domesday Book (L1, L5, L7, L9, L11, L12)',
+      lessonsCovered: [1, 5, 7, 9, 11, 12],
+    },
+    {
+      id: 'trade_technology_empire',
+      title: 'Anglo-Saxon Burhs, Castles & Military Transformation',
+      color: '#0369a1',
+      trajectory: 'Fortified burh trade & silver pennies → 1066 shield walls vs Norman cavalry & archers at Hastings → 500 motte-and-bailey castles & stone keeps controlling England (L1, L3, L4, L5, L9)',
+      lessonsCovered: [1, 3, 4, 5, 9],
+    },
+    {
+      id: 'ideology_faith_causation',
+      title: 'Papal Banner, Church Reform & Norman Cultural Dominance',
+      color: '#b91c1c',
+      trajectory: 'Harold’s sacred oath & papal backing for William → Archbishop Lanfranc’s synods, celibacy, church courts & Romanesque cathedrals → Norman-French aristocratic culture (L1, L2, L9, L10)',
+      lessonsCovered: [1, 2, 9, 10],
+    },
+    {
+      id: 'resistance_agency_rights',
+      title: 'English Rebellions, Harrying of the North & Baronial Revolt',
+      color: '#15803d',
+      trajectory: 'Exeter (1068), Edwin & Morcar, York & Hereward at Ely (1070–71) → Harrying of the North devastation → Revolt of the Earls (1075) & Bishop Odo’s 1088 rebellion (L6, L7, L8, L12)',
+      lessonsCovered: [6, 7, 8, 12],
     },
   ],
 

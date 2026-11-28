@@ -1254,6 +1254,56 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Jubilant Berliners helping one another climb atop the graffiti-covered Berlin Wall following the opening of the East German border (10 November 1989)",
     },
   },
+  anglo_saxon_norman: {
+    0: {
+      cardImage: '/images/anglo_saxon_norman/l01_banner_west_stow_village.jpg',
+      heroCameo: '/images/anglo_saxon_norman/l01_b1_saxon_ploughmen_ms.jpg',
+    },
+    1: {
+      cardImage: '/images/anglo_saxon_norman/l02_banner_bayeux_harold_coronation.jpg',
+      heroCameo: '/images/anglo_saxon_norman/l02_b1_west_stow_hall.jpg',
+    },
+    2: {
+      cardImage: '/images/anglo_saxon_norman/l03_banner_bayeux_norman_fleet.jpg',
+      heroCameo: '/images/anglo_saxon_norman/l03_banner_bayeux_norman_fleet.jpg',
+    },
+    3: {
+      cardImage: '/images/anglo_saxon_norman/l04_banner_bayeux_scene50_charge.jpg',
+      heroCameo: '/images/anglo_saxon_norman/l04_b1_pevensey_castle_keep.jpg',
+    },
+    4: {
+      cardImage: '/images/anglo_saxon_norman/l05_banner_bayeux_hastings_motte.jpg',
+      heroCameo: '/images/anglo_saxon_norman/l05_b1_berkhamsted_castle_plan.jpg',
+    },
+    5: {
+      cardImage: '/images/anglo_saxon_norman/l06_banner_ely_cathedral_fens.jpg',
+      heroCameo: '/images/anglo_saxon_norman/l06_b1_rougemont_gatehouse_exeter.jpg',
+    },
+    6: {
+      cardImage: '/images/anglo_saxon_norman/l07_b1_domesday_sneculfcros_yorkshire.jpg',
+      heroCameo: '/images/anglo_saxon_norman/l07_b1_domesday_sneculfcros_yorkshire.jpg',
+    },
+    7: {
+      cardImage: '/images/anglo_saxon_norman/l08_banner_norwich_castle_keep.jpg',
+      heroCameo: '/images/anglo_saxon_norman/l08_banner_norwich_castle_keep.jpg',
+    },
+    8: {
+      cardImage: '/images/anglo_saxon_norman/l09_banner_white_tower_thames.jpg',
+      heroCameo: '/images/anglo_saxon_norman/l09_banner_white_tower_thames.jpg',
+    },
+    9: {
+      cardImage: '/images/anglo_saxon_norman/l10_banner_durham_cathedral_nave.jpg',
+      heroCameo: '/images/anglo_saxon_norman/l10_b1_canterbury_cathedral_towers.jpg',
+    },
+    10: {
+      cardImage: '/images/anglo_saxon_norman/l11_banner_great_domesday_book.jpg',
+      heroCameo: '/images/anglo_saxon_norman/l11_b1_new_forest_ancient_oak.jpg',
+    },
+    11: {
+      cardImage: '/images/anglo_saxon_norman/l12_banner_abbaye_aux_hommes_caen.jpg',
+      heroCameo: '/images/anglo_saxon_norman/l12_banner_abbaye_aux_hommes_caen.jpg',
+    },
+  },
   american_west: {
     lesson_1: {
       cardImage: '/images/american_west/l01_banner_lakota_camp.jpg',

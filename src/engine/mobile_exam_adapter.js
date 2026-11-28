@@ -57,6 +57,14 @@ export const GCSE_EXAM_COURSES = [
     optionCode: 'Option P4 (1HI0/P4)',
   },
   {
+    id: 'anglo_saxon_norman',
+    pillLabel: 'Norman England',
+    shortTitle: 'Anglo-Saxon & Norman England',
+    fullTitle: 'Anglo-Saxon and Norman England, c1060–88',
+    paperLabel: 'Paper 2 · British Depth Study',
+    optionCode: 'Option B1 (1HI0/B1)',
+  },
+  {
     id: 'eee',
     pillLabel: 'Elizabeth',
     shortTitle: 'Early Elizabethan England',
@@ -168,6 +176,11 @@ const CANONICAL_KT_TITLES = {
     KT1: 'Origins of the Cold War, 1941–58',
     KT2: 'Cold War Crises, 1958–70',
     KT3: 'The End of the Cold War, 1970–91',
+  },
+  anglo_saxon_norman: {
+    KT1: 'Anglo-Saxon England & the Norman Conquest, 1060–66',
+    KT2: 'William in Power: Securing the Kingdom, 1066–87',
+    KT3: 'Norman England, 1066–88',
   },
   eee: {
     KT1: 'Queen, Government & Religion, 1558–69',

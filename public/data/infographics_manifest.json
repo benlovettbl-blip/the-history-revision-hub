@@ -5799,5 +5799,247 @@
         "Stage 6 (c1835 – c1895): 60-Year Synoptic Arc — Frontier Line Erased"
       ]
     }
+  ],
+  "anglo_saxon_norman": [
+    {
+      "unit": "anglo_saxon_norman",
+      "lessonId": "lesson_1",
+      "slug": "asn_l01_visual_story_sheet",
+      "title": "How was Anglo-Saxon England governed, structured, and enriched around c1060?",
+      "topic": "KT 1.1: Anglo-Saxon Society, Economy & the Earldoms, c1060",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/anglo_saxon_norman/l01_b1_saxon_ploughmen_ms.jpg",
+      "interactiveUrl": "/units/anglo_saxon_norman/visual_sheets/lesson_01_visual_story.html",
+      "keyPoints": [
+        "Stage 1: Ranks of Anglo-Saxon Society",
+        "Stage 2: Power of the English Monarchy",
+        "Stage 3: Earldoms & Local Shire Government",
+        "Stage 4: Blood Feud, Wergild & Ordeals",
+        "Stage 5: Economy, Burhs & Church Influence",
+        "Stage 6: KT 1.1 Exam Link"
+      ]
+    },
+    {
+      "unit": "anglo_saxon_norman",
+      "lessonId": "lesson_2",
+      "slug": "asn_l02_visual_story_sheet",
+      "title": "Why did Godwin dominance and Tostig’s downfall plunge England into crisis by 5 January 1066?",
+      "topic": "KT 1.2: The House of Godwin, Tostig’s Exile & the 1066 Succession Crisis",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/anglo_saxon_norman/l02_b1_west_stow_hall.jpg",
+      "interactiveUrl": "/units/anglo_saxon_norman/visual_sheets/lesson_02_visual_story.html",
+      "keyPoints": [
+        "Stage 1: Power of the House of Godwin",
+        "Stage 2: Harold’s Embassy to Normandy",
+        "Stage 3: Breton Campaign & Sacred Oath",
+        "Stage 4: Rising Against Tostig & Exile",
+        "Stage 5: Death of Edward & Succession Crisis",
+        "Stage 6: KT 1.2 Exam Link"
+      ]
+    },
+    {
+      "unit": "anglo_saxon_norman",
+      "lessonId": "lesson_3",
+      "slug": "asn_l03_visual_story_sheet",
+      "title": "How did Harold survive two rival invasions in September 1066 yet leave southern England exposed?",
+      "topic": "KT 1.3: Rival Claimants, Gate Fulford & Stamford Bridge, 1066",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/anglo_saxon_norman/unit_cover_bayeux_hastings_wide.jpg",
+      "interactiveUrl": "/units/anglo_saxon_norman/visual_sheets/lesson_03_visual_story.html",
+      "keyPoints": [
+        "Stage 1: Four Rival Claimants in 1066",
+        "Stage 2: Coronation & Southern Watch",
+        "Stage 3: Battle of Gate Fulford",
+        "Stage 4: Battle of Stamford Bridge",
+        "Stage 5: Significance of the Northern Battl",
+        "Stage 6: KT 1.3 Exam Link"
+      ]
+    },
+    {
+      "unit": "anglo_saxon_norman",
+      "lessonId": "lesson_4",
+      "slug": "asn_l04_visual_story_sheet",
+      "title": "Why did Duke William win the Battle of Hastings on 14 October 1066 and force England’s surrender?",
+      "topic": "KT 1.4: The Battle of Hastings — Troops, Tactics & the March on London, 1066",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/anglo_saxon_norman/l04_b1_pevensey_castle_keep.jpg",
+      "interactiveUrl": "/units/anglo_saxon_norman/visual_sheets/lesson_04_visual_story.html",
+      "keyPoints": [
+        "Stage 1: Pevensey Raids & Harold’s Rush",
+        "Stage 2: Norman and English Troops on Senlac",
+        "Stage 3: Breton Panic & William Unmasked",
+        "Stage 4: Feigned Retreats & Harold’s Death",
+        "Stage 5: The March on London",
+        "Stage 6: KT 1.4 Exam Link"
+      ]
+    },
+    {
+      "unit": "anglo_saxon_norman",
+      "lessonId": "lesson_5",
+      "slug": "asn_l05_visual_story_sheet",
+      "title": "How did William secure initial control through oaths, Marcher earldoms, and castles between 1066 and 1068?",
+      "topic": "KT 2.1: Submission of the Earls, Marcher Earldoms & Castles, 1066–68",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/anglo_saxon_norman/l05_b1_berkhamsted_castle_plan.jpg",
+      "interactiveUrl": "/units/anglo_saxon_norman/visual_sheets/lesson_05_visual_story.html",
+      "keyPoints": [
+        "Stage 1: Submission of the Earls & Coronati",
+        "Stage 2: Rewarding Followers & Normandy Tour",
+        "Stage 3: Marcher Earldoms on the Borderlands",
+        "Stage 4: Key Features of Motte-and-Bailey C",
+        "Stage 5: Military & Psychological Importance",
+        "Stage 6: KT 2.1 Exam Link"
+      ]
+    },
+    {
+      "unit": "anglo_saxon_norman",
+      "lessonId": "lesson_6",
+      "slug": "asn_l06_visual_story_sheet",
+      "title": "Why did fierce Anglo-Saxon rebellions erupt across 1068–71 yet fail to overthrow King William?",
+      "topic": "KT 2.2: Anglo-Saxon Resistance — Exeter, Edwin & Morcar, York & Ely, 1068–71",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/anglo_saxon_norman/l06_b1_rougemont_gatehouse_exeter.jpg",
+      "interactiveUrl": "/units/anglo_saxon_norman/visual_sheets/lesson_06_visual_story.html",
+      "keyPoints": [
+        "Stage 1: Gytha & the Siege of Exeter",
+        "Stage 2: Revolt of Earls Edwin and Morcar",
+        "Stage 3: Edgar Aethling & Northern Rebellio",
+        "Stage 4: Hereward the Wake & Rebellion at E",
+        "Stage 5: Why Anglo-Saxon Resistance Failed",
+        "Stage 6: KT 2.2 Exam Link"
+      ]
+    },
+    {
+      "unit": "anglo_saxon_norman",
+      "lessonId": "lesson_7",
+      "slug": "asn_l07_visual_story_sheet",
+      "title": "How did the Harrying of the North and the revolution in landownership secure William’s power by 1087?",
+      "topic": "KT 2.3: The Harrying of the North (1069–70) & Changes in Landownership",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/anglo_saxon_norman/unit_cover_bayeux_hastings_wide.jpg",
+      "interactiveUrl": "/units/anglo_saxon_norman/visual_sheets/lesson_07_visual_story.html",
+      "keyPoints": [
+        "Stage 1: Reasons & Features of the Harrying",
+        "Stage 2: Immediate & Long-Term Impact",
+        "Stage 3: Changes in Landownership to Normans",
+        "Stage 4: How Land Tenure Tightened Control",
+        "Stage 5: How William Maintained Royal Power",
+        "Stage 6: KT 2.3 Exam Link"
+      ]
+    },
+    {
+      "unit": "anglo_saxon_norman",
+      "lessonId": "lesson_8",
+      "slug": "asn_l08_visual_story_sheet",
+      "title": "Why did two Norman earls and one Saxon earl rebel in 1075, and what did their defeat prove?",
+      "topic": "KT 2.4: The Revolt of the Earls (1075), Waltheof’s Execution & Royal Power",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/anglo_saxon_norman/unit_cover_bayeux_hastings_wide.jpg",
+      "interactiveUrl": "/units/anglo_saxon_norman/visual_sheets/lesson_08_visual_story.html",
+      "keyPoints": [
+        "Stage 1: Conspirators & Causes of 1075",
+        "Stage 2: Waltheof’s Confession & Lanfranc’s",
+        "Stage 3: Defeat of the Revolt & Execution o",
+        "Stage 4: Effects on Anglo-Norman Power",
+        "Stage 5: Key Topic 2 Synthesis: Securing th",
+        "Stage 6: KT 2.4 Exam Link"
+      ]
+    },
+    {
+      "unit": "anglo_saxon_norman",
+      "lessonId": "lesson_9",
+      "slug": "asn_l09_visual_story_sheet",
+      "title": "How deeply did feudalism and centralisation transform English landholding and government?",
+      "topic": "KT 3.1: The Feudal System, Tenants-in-Chief & Norman Government",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/anglo_saxon_norman/unit_cover_bayeux_hastings_wide.jpg",
+      "interactiveUrl": "/units/anglo_saxon_norman/visual_sheets/lesson_09_visual_story.html",
+      "keyPoints": [
+        "Stage 1: Feudal Hierarchy & Homage",
+        "Stage 2: Knight Service & Peasant Labour Se",
+        "Stage 3: Centralisation of Power & Royal De",
+        "Stage 4: Transformed Office of Sheriff",
+        "Stage 5: Continuity vs Change in Government",
+        "Stage 6: KT 3.1 Exam Link"
+      ]
+    },
+    {
+      "unit": "anglo_saxon_norman",
+      "lessonId": "lesson_10",
+      "slug": "asn_l10_visual_story_sheet",
+      "title": "How did Lanfranc Normanise the English Church while aristocratic culture reshaped elite life?",
+      "topic": "KT 3.2: Lanfranc’s Reforms of the Church & Norman Aristocratic Culture",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/anglo_saxon_norman/l10_b1_canterbury_cathedral_towers.jpg",
+      "interactiveUrl": "/units/anglo_saxon_norman/visual_sheets/lesson_10_visual_story.html",
+      "keyPoints": [
+        "Stage 1: Lanfranc’s Reforms & Organisation",
+        "Stage 2: Building of Churches & Cathedrals",
+        "Stage 3: Church-State Relations Under Willi",
+        "Stage 4: Norman Aristocracy, Culture & Lang",
+        "Stage 5: Rise & Fall of Bishop Odo of Bayeux",
+        "Stage 6: KT 3.2 Exam Link"
+      ]
+    },
+    {
+      "unit": "anglo_saxon_norman",
+      "lessonId": "lesson_11",
+      "slug": "asn_l11_visual_story_sheet",
+      "title": "Why did William enforce harsh Forest laws and compile Domesday Book in 1086?",
+      "topic": "KT 3.3: The Forest Laws, the Sheriff & Domesday Book, 1086",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/anglo_saxon_norman/l11_b1_new_forest_ancient_oak.jpg",
+      "interactiveUrl": "/units/anglo_saxon_norman/visual_sheets/lesson_11_visual_story.html",
+      "keyPoints": [
+        "Stage 1: The Royal Forest & Forest Laws",
+        "Stage 2: Significance of the Forest Laws",
+        "Stage 3: Why & How Domesday Was Compiled",
+        "Stage 4: Financial & Legal Significance",
+        "Stage 5: Military Significance & Oath of Sa",
+        "Stage 6: KT 3.3 Exam Link"
+      ]
+    },
+    {
+      "unit": "anglo_saxon_norman",
+      "lessonId": "lesson_12",
+      "slug": "asn_l12_visual_story_sheet",
+      "title": "Why did William I quarrel with Robert Curthose, and how did William Rufus defeat Odo’s 1088 rebellion?",
+      "topic": "KT 3.4: William I’s Personality, Robert Curthose & the 1087–88 Succession",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/anglo_saxon_norman/unit_cover_bayeux_hastings_wide.jpg",
+      "interactiveUrl": "/units/anglo_saxon_norman/visual_sheets/lesson_12_visual_story.html",
+      "keyPoints": [
+        "Stage 1: William I’s Character & Personality",
+        "Stage 2: Robert Curthose & Revolt in Norman",
+        "Stage 3: William’s Death & Disputed Success",
+        "Stage 4: Bishop Odo’s 1088 Rebellion",
+        "Stage 5: William Rufus & Defeat of Robert a",
+        "Stage 6: KT 3.4 Exam Link"
+      ]
+    }
   ]
 }

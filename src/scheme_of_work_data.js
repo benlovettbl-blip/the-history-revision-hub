@@ -3116,6 +3116,246 @@ export const SCHEMES_OF_WORK_DATA = {
       }
     ]
   },
+  "anglo_saxon_norman": {
+    "unitId": "anglo_saxon_norman",
+    "yearGroup": "GCSE (9–1)",
+    "keyStage": "GCSE",
+    "title": "Edexcel Paper 2 (Option B1): Anglo-Saxon and Norman England, c1060–88",
+    "subtitle": "Anglo-Saxon Governance, 1066 Conquest, Rebellions, Feudalism, Church Reform & Domesday (1HI0/B1)",
+    "overarchingEnquiry": "How did the Norman Conquest destroy Anglo-Saxon elite power and reshape England between c1060 and 1088?",
+    "textbookPdf": "/pdfs/anglo_saxon_norman_textbook.pdf",
+    "workbookPdf": "/pdfs/anglo_saxon_norman_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: Anglo-Saxon Society, Economy & the Earldoms, c1060",
+        "enquiryQuestion": "How was Anglo-Saxon England governed, structured, and enriched around c1060?",
+        "disciplinaryFocus": "Paper 2 Option B1 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Silver Penny of King Edward the Confessor (c1050–53); Source B: Secular Law Code of King Cnut Upheld Under Edward (c1020–60); Source C: Opening Folio of the Anglo-Saxon Chronicle (Peterborough E-Text)",
+        "keyFigure": "William I & Anglo-Saxon / Norman Actors",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT1: Anglo-Saxon England & Conquest (1060–66)",
+        "vocabulary": [
+          "Witan",
+          "Thegns",
+          "Ceorls",
+          "Shire reeve",
+          "Tithings",
+          "Hue and cry",
+          "Wergild"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: The House of Godwin, Tostig’s Exile & the 1066 Succession Crisis",
+        "enquiryQuestion": "Why did Godwin dominance and Tostig’s downfall plunge England into crisis by 5 January 1066?",
+        "disciplinaryFocus": "Paper 2 Option B1 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Bayeux Tapestry Scene 23 — Harold’s Oath on the Relics (c1070s); Source B: Bayeux Tapestry Scene 26 — Funeral of Edward the Confessor (Jan 1066); Source C: Vita Ædwardi Regis on Edward’s Deathbed Bequest (c1065–67)",
+        "keyFigure": "William I & Anglo-Saxon / Norman Actors",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT1: Anglo-Saxon England & Conquest (1060–66)",
+        "vocabulary": [
+          "House of Godwin",
+          "Sub-regulus",
+          "Embassy",
+          "Relics",
+          "Perjury",
+          "Exile",
+          "Aethling"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "KT 1.3: Rival Claimants, Gate Fulford & Stamford Bridge, 1066",
+        "enquiryQuestion": "How did Harold survive two rival invasions in September 1066 yet leave southern England exposed?",
+        "disciplinaryFocus": "Paper 2 Option B1 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Anglo-Saxon Chronicle (C-Text) on Stamford Bridge (25 Sept 1066); Source B: Bayeux Tapestry Scene 35 — Building Duke William’s Fleet (1066); Source C: Evaluating Later Saga Memory — Snorri Sturluson’s Heimskringla (c1230)",
+        "keyFigure": "William I & Anglo-Saxon / Norman Actors",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT1: Anglo-Saxon England & Conquest (1060–66)",
+        "vocabulary": [
+          "Rival claimants",
+          "Papal banner",
+          "Select fyrd",
+          "Housecarls",
+          "Gate Fulford",
+          "Stamford Bridge",
+          "Shield wall"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "KT 1.4: The Battle of Hastings — Troops, Tactics & the March on London, 1066",
+        "enquiryQuestion": "Why did Duke William win the Battle of Hastings on 14 October 1066 and force England’s surrender?",
+        "disciplinaryFocus": "Paper 2 Option B1 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Bayeux Tapestry Scene 57 — The Death of King Harold (c1070s); Source B: William of Poitiers on the Feigned Retreats at Hastings (c1071–77); Source C: Anglo-Saxon Chronicle (D-Text) on English Defeat at Hastings",
+        "keyFigure": "William I & Anglo-Saxon / Norman Actors",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT1: Anglo-Saxon England & Conquest (1060–66)",
+        "vocabulary": [
+          "Senlac Hill",
+          "Danish battle-axe",
+          "Couched lance",
+          "Feigned retreat",
+          "Combined arms",
+          "March on London",
+          "Dysentery"
+        ]
+      },
+      {
+        "num": 5,
+        "title": "KT 2.1: Submission of the Earls, Marcher Earldoms & Castles, 1066–68",
+        "enquiryQuestion": "How did William secure initial control through oaths, Marcher earldoms, and castles between 1066 and 1068?",
+        "disciplinaryFocus": "Paper 2 Option B1 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Orderic Vitalis on Why England Lacked Castles (c1120s); Source B: Norman Curtain Walls and Keep Ruins at Ludlow on the Welsh March; Source C: Anglo-Saxon Chronicle (D-Text) on Berkhamsted & Oppressive Regents (1066–67)",
+        "keyFigure": "William I & Anglo-Saxon / Norman Actors",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT2: William in Power (1066–87)",
+        "vocabulary": [
+          "Berkhamsted",
+          "Forfeiture",
+          "Marcher earldoms",
+          "Motte",
+          "Bailey",
+          "Palisade",
+          "Castellan"
+        ]
+      },
+      {
+        "num": 6,
+        "title": "KT 2.2: Anglo-Saxon Resistance — Exeter, Edwin & Morcar, York & Ely, 1068–71",
+        "enquiryQuestion": "Why did fierce Anglo-Saxon rebellions erupt across 1068–71 yet fail to overthrow King William?",
+        "disciplinaryFocus": "Paper 2 Option B1 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Orderic Vitalis on Exeter’s Defiance & Countess Gytha (1068); Source B: Simeon of Durham on the Slaughter of Earl Robert Cumin (Jan 1069); Source C: Norman West Tower of Ely Rising Above Fenland Meadows",
+        "keyFigure": "William I & Anglo-Saxon / Norman Actors",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT2: William in Power (1066–87)",
+        "vocabulary": [
+          "Rougemont Castle",
+          "Robert Cumin",
+          "Sweyn Estrithson",
+          "Hereward the Wake",
+          "Isle of Ely",
+          "Guerrilla warfare",
+          "Abbot Turold"
+        ]
+      },
+      {
+        "num": 7,
+        "title": "KT 2.3: The Harrying of the North (1069–70) & Changes in Landownership",
+        "enquiryQuestion": "How did the Harrying of the North and the revolution in landownership secure William’s power by 1087?",
+        "disciplinaryFocus": "Paper 2 Option B1 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Orderic Vitalis Condemning the Harrying of the North (c1120s); Source B: Abbot Aethelwig & Starving Northern Refugees at Evesham (1070); Source C: Yorkshire Domesday Entry for Preston in Amounderness (1086)",
+        "keyFigure": "William I & Anglo-Saxon / Norman Actors",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT2: William in Power (1066–87)",
+        "vocabulary": [
+          "Harrying of the North",
+          "Wasta",
+          "Tenants-in-chief",
+          "Bookland",
+          "Castlery",
+          "Feudal relief",
+          "Crown-wearings"
+        ]
+      },
+      {
+        "num": 8,
+        "title": "KT 2.4: The Revolt of the Earls (1075), Waltheof’s Execution & Royal Power",
+        "enquiryQuestion": "Why did two Norman earls and one Saxon earl rebel in 1075, and what did their defeat prove?",
+        "disciplinaryFocus": "Paper 2 Option B1 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Anglo-Saxon Chronicle (E-Text) on the Exning Wedding Plot (1075); Source B: Archbishop Lanfranc’s Letter to King William During the Siege of Norwich (1075); Source C: Archbishop Lanfranc’s Warning Letter to Earl Roger de Breteuil (1075)",
+        "keyFigure": "William I & Anglo-Saxon / Norman Actors",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT2: William in Power (1066–87)",
+        "vocabulary": [
+          "Revolt of the Earls",
+          "Ralph de Gael",
+          "Roger de Breteuil",
+          "Earl Waltheof",
+          "Excommunication",
+          "Bishop Wulfstan",
+          "Prince Cnut"
+        ]
+      },
+      {
+        "num": 9,
+        "title": "KT 3.1: The Feudal System, Tenants-in-Chief & Norman Government",
+        "enquiryQuestion": "How deeply did feudalism and centralisation transform English landholding and government?",
+        "disciplinaryFocus": "Paper 2 Option B1 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Royal Writ of William I Summoning Abbot Aethelwig’s Knights (c1072); Source B: Dialogus de Scaccario / Leges Henrici on the Murdrum Fine; Source C: Silver PAXS Penny of William I Struck by Lincoln Moneyer Wihtric (c1083–86)",
+        "keyFigure": "William I & Anglo-Saxon / Norman Actors",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT3: Norman England (1066–88)",
+        "vocabulary": [
+          "Feudal hierarchy",
+          "Homage",
+          "Knight service",
+          "Labour service",
+          "Subinfeudation",
+          "Royal demesne",
+          "Murdrum fine"
+        ]
+      },
+      {
+        "num": 10,
+        "title": "KT 3.2: Lanfranc’s Reforms of the Church & Norman Aristocratic Culture",
+        "enquiryQuestion": "How did Lanfranc Normanise the English Church while aristocratic culture reshaped elite life?",
+        "disciplinaryFocus": "Paper 2 Option B1 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Bayeux Tapestry Scene 31 — Deposed Pluralist Archbishop Stigand; Source B: Romanesque West Front of St Mary’s Norman Priory Church, Portchester; Source C: William I’s Royal Ordinance Creating Separate Church Courts (c1072–76)",
+        "keyFigure": "William I & Anglo-Saxon / Norman Actors",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT3: Norman England (1066–88)",
+        "vocabulary": [
+          "Pluralism",
+          "Simony",
+          "Celibacy",
+          "Synods",
+          "Romanesque",
+          "Chivalry",
+          "Peter’s Pence"
+        ]
+      },
+      {
+        "num": 11,
+        "title": "KT 3.3: The Forest Laws, the Sheriff & Domesday Book, 1086",
+        "enquiryQuestion": "Why did William enforce harsh Forest laws and compile Domesday Book in 1086?",
+        "disciplinaryFocus": "Paper 2 Option B1 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Anglo-Saxon Chronicle Poem on William’s Forest Laws (1087); Source B: Anglo-Saxon Chronicle on the Gloucester Survey (Christmas 1085); Source C: Bound Parchment Volumes of Great and Little Domesday Book",
+        "keyFigure": "William I & Anglo-Saxon / Norman Actors",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT3: Norman England (1066–88)",
+        "vocabulary": [
+          "Royal Forest",
+          "Venison and vert",
+          "New Forest",
+          "Domesday Book",
+          "Seven circuits",
+          "Clamores",
+          "Little Domesday"
+        ]
+      },
+      {
+        "num": 12,
+        "title": "KT 3.4: William I’s Personality, Robert Curthose & the 1087–88 Succession",
+        "enquiryQuestion": "Why did William I quarrel with Robert Curthose, and how did William Rufus defeat Odo’s 1088 rebellion?",
+        "disciplinaryFocus": "Paper 2 Option B1 (Q4a 4m Two Features, Q4b 12m Explain Why, Q4c 16m Essay)",
+        "sources": "Source A: Anglo-Saxon Chronicle (E-Text) Obituary of King William I (1087); Source B: Silver Penny of King William II (‘William Rufus’, c1089); Source C: Orderic Vitalis on the Quarrel Between William and Robert Curthose (c1120s)",
+        "keyFigure": "William I & Anglo-Saxon / Norman Actors",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT3: Norman England (1066–88)",
+        "vocabulary": [
+          "Robert Curthose",
+          "Gerberoy",
+          "William Rufus",
+          "Mantes",
+          "Patrimony",
+          "Nithing",
+          "Rochester Castle"
+        ]
+      }
+    ]
+  },
   "american_west": {
     "unitId": "american_west",
     "yearGroup": "GCSE (9–1)",

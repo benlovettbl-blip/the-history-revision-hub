@@ -149,6 +149,44 @@ const PAPER_BLUEPRINTS = {
       },
     ],
   },
+  anglo_saxon_norman: {
+    code: '1HI0/B1',
+    paperTitle: 'Paper 2 (Booklet B): Anglo-Saxon and Norman England, c1060–88',
+    duration: '55 Mins',
+    marks: '32 Marks (0 SPaG · 20% of GCSE)',
+    sittingAlert:
+      'Combined Sitting (1h 50m total): You sit Booklet B (Anglo-Saxon & Norman England, 55m) back-to-back with Booklet P (Period Study, 55m). Stop strictly at 55 mins!',
+    pairedUnitId: 'american_west',
+    pairedLabel: 'Flip to American West (Booklet P) ↗',
+    choiceAlert:
+      'Q4(c) Essay Choice: Answer EITHER Q4(c)(i) OR Q4(c)(ii) — NEVER both! (16 marks, 0 SPaG on Paper 2).',
+    slots: [
+      {
+        id: 'asn_q4a',
+        qNum: 'Q4(a)',
+        marksLabel: '4m (2 × 2m) · 6 mins',
+        stem: 'Describe two features of…',
+        formula: '2 crisp features: name valid feature [1m] + specific 1060–88 detail [1m] (×2).',
+        families: ['features'],
+      },
+      {
+        id: 'asn_q4b',
+        qNum: 'Q4(b)',
+        marksLabel: '12m · 18 mins',
+        stem: 'Explain why…',
+        formula: '3 PEEL paragraphs explaining WHY (must include own knowledge beyond the 2 stimulus bullets).',
+        families: ['causation'],
+      },
+      {
+        id: 'asn_q4c',
+        qNum: 'Q4(c)(i)/(ii)',
+        marksLabel: '16m (0 SPaG) · 30 mins',
+        stem: '‘Statement.’ How far do you agree?',
+        formula: 'Choose 1 of 2 essays only! Weigh FOR vs AGAINST across 3 paragraphs + sustained judgement.',
+        families: ['verdict'],
+      },
+    ],
+  },
   eee: {
     code: '1HI0/B4',
     paperTitle: 'Paper 2 (Booklet B): Early Elizabethan England, 1558–88',

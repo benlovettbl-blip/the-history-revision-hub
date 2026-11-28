@@ -1892,6 +1892,380 @@ export const WORKBOOK_TIMELINE_DATA = {
       "fullMissionText": "Turn to Centrefold • Pages 8–9. Complete the synoptic causal synthesis linking Science, Engineering, and Government Reform across 1800–1900."
     }
   ],
+  "anglo_saxon_norman": [
+      {
+          "lessonIndex": 0,
+          "lessonId": "lesson_1",
+          "milestoneBadge": "KT 1.1 (c1060–88)",
+          "date": "c1060–88",
+          "title": "Anglo-Saxon Society, Economy & the Earldoms, c1060",
+          "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+          "desc": "How was Anglo-Saxon England governed, structured, and enriched around c1060?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Anglo-Saxon Society, Economy & the Earldoms, c1060 on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Ranks of Anglo-Saxon Society",
+              "📌 Earldoms & Local Shire Government",
+              "📌 Economy, Burhs & Church Influence"
+          ],
+          "conceptTitle": "Anglo-Saxon Society, Economy & t",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Ranks of Anglo-Saxon Society"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Earldoms & Local Shire Government"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Economy, Burhs & Church Influence"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Anglo-Saxon Society, Economy & the Earldoms, c1060."
+      },
+      {
+          "lessonIndex": 1,
+          "lessonId": "lesson_2",
+          "milestoneBadge": "KT 1.2 (c1060–88)",
+          "date": "c1060–88",
+          "title": "The House of Godwin, Tostig’s Exile & the 1066 Succession Crisis",
+          "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+          "desc": "Why did Godwin dominance and Tostig’s downfall plunge England into crisis by 5 January 1066?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The House of Godwin, Tostig’s Exile & the 1066 Succession Crisis on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Power of the House of Godwin",
+              "📌 Breton Campaign & Sacred Oath",
+              "📌 Death of Edward & Succession Crisis"
+          ],
+          "conceptTitle": "The House of Godwin, Tostig’s Ex",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Power of the House of Godwin"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Breton Campaign & Sacred Oath"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Death of Edward & Succession Crisis"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The House of Godwin, Tostig’s Exile & the 1066 Succession Crisis."
+      },
+      {
+          "lessonIndex": 2,
+          "lessonId": "lesson_3",
+          "milestoneBadge": "KT 1.3 (c1060–88)",
+          "date": "c1060–88",
+          "title": "Rival Claimants, Gate Fulford & Stamford Bridge, 1066",
+          "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+          "desc": "How did Harold survive two rival invasions in September 1066 yet leave southern England exposed?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Rival Claimants, Gate Fulford & Stamford Bridge, 1066 on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Four Rival Claimants in 1066",
+              "📌 Battle of Gate Fulford",
+              "📌 Significance of the Northern Battles"
+          ],
+          "conceptTitle": "Rival Claimants, Gate Fulford & ",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Four Rival Claimants in 1066"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Battle of Gate Fulford"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Significance of the Northern Battles"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Rival Claimants, Gate Fulford & Stamford Bridge, 1066."
+      },
+      {
+          "lessonIndex": 3,
+          "lessonId": "lesson_4",
+          "milestoneBadge": "KT 1.4 (c1060–88)",
+          "date": "c1060–88",
+          "title": "The Battle of Hastings — Troops, Tactics & the March on London, 1066",
+          "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+          "desc": "Why did Duke William win the Battle of Hastings on 14 October 1066 and force England’s surrender?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The Battle of Hastings — Troops, Tactics & the March on London, 1066 on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Pevensey Raids & Harold’s Rush",
+              "📌 Breton Panic & William Unmasked",
+              "📌 The March on London"
+          ],
+          "conceptTitle": "The Battle of Hastings — Troops,",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Pevensey Raids & Harold’s Rush"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Breton Panic & William Unmasked"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "The March on London"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The Battle of Hastings — Troops, Tactics & the March on London, 1066."
+      },
+      {
+          "lessonIndex": 4,
+          "lessonId": "lesson_5",
+          "milestoneBadge": "KT 2.1 (c1060–88)",
+          "date": "c1060–88",
+          "title": "Submission of the Earls, Marcher Earldoms & Castles, 1066–68",
+          "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+          "desc": "How did William secure initial control through oaths, Marcher earldoms, and castles between 1066 and 1068?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Submission of the Earls, Marcher Earldoms & Castles, 1066–68 on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Submission of the Earls & Coronation",
+              "📌 Marcher Earldoms on the Borderlands",
+              "📌 Military & Psychological Importance"
+          ],
+          "conceptTitle": "Submission of the Earls, Marcher",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Submission of the Earls & Coronation"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Marcher Earldoms on the Borderlands"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Military & Psychological Importance"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Submission of the Earls, Marcher Earldoms & Castles, 1066–68."
+      },
+      {
+          "lessonIndex": 5,
+          "lessonId": "lesson_6",
+          "milestoneBadge": "KT 2.2 (c1060–88)",
+          "date": "c1060–88",
+          "title": "Anglo-Saxon Resistance — Exeter, Edwin & Morcar, York & Ely, 1068–71",
+          "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+          "desc": "Why did fierce Anglo-Saxon rebellions erupt across 1068–71 yet fail to overthrow King William?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Anglo-Saxon Resistance — Exeter, Edwin & Morcar, York & Ely, 1068–71 on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Gytha & the Siege of Exeter",
+              "📌 Edgar Aethling & Northern Rebellions",
+              "📌 Why Anglo-Saxon Resistance Failed"
+          ],
+          "conceptTitle": "Anglo-Saxon Resistance — Exeter,",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Gytha & the Siege of Exeter"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Edgar Aethling & Northern Rebellions"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Why Anglo-Saxon Resistance Failed"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Anglo-Saxon Resistance — Exeter, Edwin & Morcar, York & Ely, 1068–71."
+      },
+      {
+          "lessonIndex": 6,
+          "lessonId": "lesson_7",
+          "milestoneBadge": "KT 2.3 (c1060–88)",
+          "date": "c1060–88",
+          "title": "The Harrying of the North (1069–70) & Changes in Landownership",
+          "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+          "desc": "How did the Harrying of the North and the revolution in landownership secure William’s power by 1087?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The Harrying of the North (1069–70) & Changes in Landownership on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Reasons & Features of the Harrying",
+              "📌 Changes in Landownership to Normans",
+              "📌 How William Maintained Royal Power"
+          ],
+          "conceptTitle": "The Harrying of the North (1069–",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Reasons & Features of the Harrying"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Changes in Landownership to Normans"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "How William Maintained Royal Power"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The Harrying of the North (1069–70) & Changes in Landownership."
+      },
+      {
+          "lessonIndex": 7,
+          "lessonId": "lesson_8",
+          "milestoneBadge": "KT 2.4 (c1060–88)",
+          "date": "c1060–88",
+          "title": "The Revolt of the Earls (1075), Waltheof’s Execution & Royal Power",
+          "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+          "desc": "Why did two Norman earls and one Saxon earl rebel in 1075, and what did their defeat prove?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The Revolt of the Earls (1075), Waltheof’s Execution & Royal Power on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Conspirators & Causes of 1075",
+              "📌 Defeat of the Revolt & Execution of Waltheof",
+              "📌 Key Topic 2 Synthesis: Securing the Kingdom"
+          ],
+          "conceptTitle": "The Revolt of the Earls (1075), ",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Conspirators & Causes of 1075"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Defeat of the Revolt & Execution of Waltheof"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Key Topic 2 Synthesis: Securing the Kingdom"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The Revolt of the Earls (1075), Waltheof’s Execution & Royal Power."
+      },
+      {
+          "lessonIndex": 8,
+          "lessonId": "lesson_9",
+          "milestoneBadge": "KT 3.1 (c1060–88)",
+          "date": "c1060–88",
+          "title": "The Feudal System, Tenants-in-Chief & Norman Government",
+          "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+          "desc": "How deeply did feudalism and centralisation transform English landholding and government?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The Feudal System, Tenants-in-Chief & Norman Government on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Feudal Hierarchy & Homage",
+              "📌 Centralisation of Power & Royal Demesne",
+              "📌 Continuity vs Change in Government"
+          ],
+          "conceptTitle": "The Feudal System, Tenants-in-Ch",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Feudal Hierarchy & Homage"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Centralisation of Power & Royal Demesne"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Continuity vs Change in Government"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The Feudal System, Tenants-in-Chief & Norman Government."
+      },
+      {
+          "lessonIndex": 9,
+          "lessonId": "lesson_10",
+          "milestoneBadge": "KT 3.2 (c1060–88)",
+          "date": "c1060–88",
+          "title": "Lanfranc’s Reforms of the Church & Norman Aristocratic Culture",
+          "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+          "desc": "How did Lanfranc Normanise the English Church while aristocratic culture reshaped elite life?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Lanfranc’s Reforms of the Church & Norman Aristocratic Culture on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Lanfranc’s Reforms & Organisation",
+              "📌 Church-State Relations Under William I",
+              "📌 Rise & Fall of Bishop Odo of Bayeux"
+          ],
+          "conceptTitle": "Lanfranc’s Reforms of the Church",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Lanfranc’s Reforms & Organisation"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Church-State Relations Under William I"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Rise & Fall of Bishop Odo of Bayeux"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Lanfranc’s Reforms of the Church & Norman Aristocratic Culture."
+      },
+      {
+          "lessonIndex": 10,
+          "lessonId": "lesson_11",
+          "milestoneBadge": "KT 3.3 (c1060–88)",
+          "date": "c1060–88",
+          "title": "The Forest Laws, the Sheriff & Domesday Book, 1086",
+          "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+          "desc": "Why did William enforce harsh Forest laws and compile Domesday Book in 1086?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The Forest Laws, the Sheriff & Domesday Book, 1086 on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 The Royal Forest & Forest Laws",
+              "📌 Why & How Domesday Was Compiled",
+              "📌 Military Significance & Oath of Salisbury"
+          ],
+          "conceptTitle": "The Forest Laws, the Sheriff & D",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "The Royal Forest & Forest Laws"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Why & How Domesday Was Compiled"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Military Significance & Oath of Salisbury"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The Forest Laws, the Sheriff & Domesday Book, 1086."
+      },
+      {
+          "lessonIndex": 11,
+          "lessonId": "lesson_12",
+          "milestoneBadge": "KT 3.4 (c1060–88)",
+          "date": "c1060–88",
+          "title": "William I’s Personality, Robert Curthose & the 1087–88 Succession",
+          "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+          "desc": "Why did William I quarrel with Robert Curthose, and how did William Rufus defeat Odo’s 1088 rebellion?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for William I’s Personality, Robert Curthose & the 1087–88 Succession on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 William I’s Character & Personality",
+              "📌 William’s Death & Disputed Succession",
+              "📌 William Rufus & Defeat of Robert and Odo"
+          ],
+          "conceptTitle": "William I’s Personality, Robert ",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "William I’s Character & Personality"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "William’s Death & Disputed Succession"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "William Rufus & Defeat of Robert and Odo"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for William I’s Personality, Robert Curthose & the 1087–88 Succession."
+      }
+  ],
   "american_west": [
     {
         "lessonIndex": 0,

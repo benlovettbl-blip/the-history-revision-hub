@@ -66,6 +66,7 @@ export const KS3_CANONICAL_UNITS = [
 export const GCSE_CANONICAL_UNITS = [
   'cme_new',
   'american_west',
+  'anglo_saxon_norman',
   'gcse_cold_war',
   'edexcel_medicine',
   'eee',
@@ -6079,7 +6080,7 @@ export function assignQuestionNumbers(lesson, targetUnitId) {
       : null);
 
   let globalQNum = 1;
-  const isGCSE = ['cme_new', 'american_west', 'gcse_cold_war', 'edexcel_medicine', 'eee', 'weimar_nazi_germany', 'usa'].includes(
+  const isGCSE = ['cme_new', 'american_west', 'anglo_saxon_norman', 'gcse_cold_war', 'edexcel_medicine', 'eee', 'weimar_nazi_germany', 'usa'].includes(
     unit,
   );
   const isGreatWar = unit === 'great_war' || unit === 'great_war_part2';

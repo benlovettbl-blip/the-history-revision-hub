@@ -20,6 +20,7 @@ const GCSE_UNIT_IDS = new Set([
   'cme_new',
   'gcse_middle_east_1945_1995',
   'eee',
+  'anglo_saxon_norman',
   'american_west',
   'gcse_cold_war',
   'edexcel_medicine',

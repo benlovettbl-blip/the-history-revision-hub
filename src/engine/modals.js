@@ -3502,6 +3502,11 @@ window.openEmergencyCoverModal = async function (initialUnitId, initialUnitData)
       title: 'Paper 2: Conflict in the Middle East (1945–1995)',
       group: 'GCSE History',
     },
+    {
+      id: 'anglo_saxon_norman',
+      title: 'Paper 2: Anglo-Saxon and Norman England (c1060–88)',
+      group: 'GCSE History',
+    },
     { id: 'eee', title: 'Paper 2: Early Elizabethan England (1558–1588)', group: 'GCSE History' },
     {
       id: 'american_west',

@@ -1825,6 +1825,66 @@ function extractTopicExamQuestions(lesson, unitId, item) {
           q3.model || q3.model_tiers?.tier_8m?.text || q3.model_tiers?.tier_4m?.text || null,
       });
     }
+  } else if (unitId === 'anglo_saxon_norman') {
+    // 1. Q4(a) Two Features [4m]
+    const q1 = rawQuestions.find(
+      (q) => q.type === '4-mark' || q.type === 'two_features_4m' || (q.tariff && q.tariff.toLowerCase().includes('4 mark'))
+    );
+    if (q1) {
+      results.push({
+        id: 'q1',
+        pillLabel: 'Q4(a): Two Features [4m]',
+        badge: 'Edexcel Paper 2 • Option B1 Q4(a)',
+        tariff: '4 Marks (2 × 2m) • 6 Mins',
+        prompt: q1.question,
+        stimulus: q1.prompt || null,
+        formulaTitle: 'Two Supported Features Formula',
+        formula:
+          'State Feature 1 [1m] + specific 1060–88 factual detail [1m]; then state Feature 2 [1m] + specific factual detail [1m].',
+        tip: q1.examiner_tip || 'Keep both features distinct and back each with an exact Anglo-Saxon or Norman term, date, or place.',
+        model: q1.model || q1.model_tiers?.tier_4m?.text || null,
+      });
+    }
+
+    // 2. Q4(b) Explain Why [12m]
+    const q2 = rawQuestions.find(
+      (q) => q.type === 'explain_why_12' || q.type === '12-mark' || (q.tariff && q.tariff.includes('12 mark'))
+    );
+    if (q2) {
+      results.push({
+        id: 'q2',
+        pillLabel: 'Q4(b): Explain Why [12m]',
+        badge: 'Edexcel Paper 2 • Option B1 Q4(b)',
+        tariff: '12 Marks • 19 Mins',
+        prompt: q2.question,
+        stimulus: q2.prompt || null,
+        formulaTitle: 'Three PEEL Causes Formula',
+        formula:
+          '3 sustained PEEL paragraphs explaining WHY (2 stimulus bullets + 1 own-knowledge factor). Link each cause directly to the question.',
+        tip: q2.examiner_tip || 'Going beyond the two stimulus bullets with a third own-knowledge cause is mandatory for Level 4.',
+        model: q2.model || q2.model_tiers?.tier_12m?.text || null,
+      });
+    }
+
+    // 3. Q4(c) Statement Evaluation Essay [16m, 0 SPaG]
+    const q3 = rawQuestions.find(
+      (q) => q.type === 'essay_16' || q.type === 'judgement_essay_16m' || (q.tariff && q.tariff.includes('16 mark'))
+    );
+    if (q3) {
+      results.push({
+        id: 'q3',
+        pillLabel: 'Q4(c): Essay [16m]',
+        badge: 'Edexcel Paper 2 • Option B1 Q4(c) (0 SPaG)',
+        tariff: '16 Marks (0 SPaG) • 30 Mins',
+        prompt: q3.question,
+        stimulus: q3.prompt || null,
+        formulaTitle: 'Balanced Judgement Essay Formula',
+        formula:
+          'Weigh arguments FOR and AGAINST the statement across 3 PEEL paragraphs (including own knowledge), ending with a clear criteria-based verdict.',
+        tip: q3.examiner_tip || 'Answer ONLY Q4(c)(i) OR Q4(c)(ii) — never both. Paper 2 carries 0 SPaG marks.',
+        model: q3.model || q3.model_tiers?.tier_16m?.text || null,
+      });
+    }
   } else if (unitId === 'usa') {
     // 1. Q1 Inference [4m]
     const q1 = rawQuestions.find(
