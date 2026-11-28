@@ -1,0 +1,954 @@
+{
+  "unitId": "henry_viii_ministers",
+  "optionCode": "1HI0/B3",
+  "paperLabel": "Paper 2 · Booklet B (British Depth Study)",
+  "courseTitle": "Henry VIII and his Ministers, 1509–40",
+  "examDateBoundary": "1509–1540",
+  "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0/B3). Independent educational resource — not endorsed by Pearson.",
+  "nonExaminedContextNote": "Events before April 1509 (Henry VII’s reign) or after July 1540 (Catherine Howard’s 1542 execution, Edward VI, Mary I, Elizabeth I) provide background context only.",
+  "rescueTop10": [
+    {
+      "year": "1509–14",
+      "event": "Tudor Society, Government & Young Renaissance Prince Henry VIII",
+      "significance": "Hierarchical rural England relied on the Royal Council, Privy Chamber, Parliament, and unpaid JPs; athletic, divine-right Henry cancelled 175 bonds, wed Catherine of Aragon, and delegated routine paperwork."
+    },
+    {
+      "year": "1515–26",
+      "event": "Cardinal Wolsey’s Rise, Star Chamber, Subsidies & Amicable Grant",
+      "significance": "As Lord Chancellor and Papal Legate, Wolsey raised £322k in Tudor subsidies, expanded Star Chamber tenfold, probed 1517 enclosures, and halved the Privy Chamber in 1526—yet 4,000 Lavenham clothworkers defeated his 1525 Amicable Grant."
+    },
+    {
+      "year": "1518–29",
+      "event": "Treaty of London (1518), Cloth of Gold (1520), Pavia & Cambrai",
+      "significance": "Wolsey peaked as peacemaker in October 1518 and staged the £15k Field of the Cloth of Gold in 1520, before Charles V’s 1525 Pavia victory, 1527 Sack of Rome, and 1529 Treaty of Cambrai isolated England."
+    },
+    {
+      "year": "1527–30",
+      "event": "The King’s Great Matter, Blackfriars (1529) & Fall of Wolsey",
+      "significance": "Seeking a male heir and Anne Boleyn via Leviticus 20:21, Henry hit Catherine’s unconsummated Arthur defence and Habsburg-controlled Clement VII; July 1529’s Blackfriars collapse and Boleyn/Norfolk pressure destroyed Wolsey under Praemunire."
+    },
+    {
+      "year": "1529–34",
+      "event": "Cromwell’s Rise, Act in Restraint of Appeals & Break with Rome",
+      "significance": "Elected MP for Taunton (1529), Cromwell forced the 1532 Submission of the Clergy, passed March 1533’s Appeals Act (‘this realm of England is an empire’) so Cranmer annulled Catherine’s marriage, and sealed November 1534’s Act of Supremacy."
+    },
+    {
+      "year": "1534–35",
+      "event": "Oaths, Spoken-Word Treason & Executions of Barton, Fisher & More",
+      "significance": "Cromwell policed consciences via the 1534 Oath of Succession and November 1534 Treason Act, executing visionary Elizabeth Barton (1534), Cardinal John Fisher, London Carthusians, and former Chancellor Sir Thomas More (July 1535)."
+    },
+    {
+      "year": "1536–37",
+      "event": "Fall of Anne Boleyn (May 1536), Jane Seymour & Birth of Prince Edward",
+      "significance": "After Catherine died and Anne miscarried in January 1536, Cromwell framed Anne and five courtiers for execution on 19 May; Queen Jane Seymour reconciled Lady Mary and delivered legitimate male heir Prince Edward (12 Oct 1537) before dying on 24 October."
+    },
+    {
+      "year": "1534–40",
+      "event": "Cromwell’s Financial Courts, 20-Man Privy Council & Statute Law",
+      "significance": "Compiling the 1535 Valor Ecclesiasticus, Cromwell created salaried courts like Augmentations (1536), streamlined a 20-man Privy Council, unified Wales and feudal liberties, and passed 137 statutes in the Reformation Parliament."
+    },
+    {
+      "year": "1535–40",
+      "event": "Dissolution of 800+ Monasteries, Royal Injunctions & Great Bible",
+      "significance": "Backed by Layton and Legh’s 1535 Compendium Compertorum, 1536 and 1539 Acts swept away all monasteries (£1.3m to Crown/gentry buyers; nuns and poor lost out) while Cranmer and Cromwell chained the 1539 English Great Bible in parishes despite the Six Articles."
+    },
+    {
+      "year": "1536–40",
+      "event": "Pilgrimage of Grace (1536–37), Cleves Fiasco & Fall of Cromwell (1540)",
+      "significance": "Norfolk disarmed Robert Aske’s 30,000 northern Pilgrims at Doncaster before hanging 178 after Bigod’s 1537 rising; in 1540 Henry’s Rochester revulsion from Anne of Cleves let Norfolk and Catherine Howard destroy Cromwell via Attainder on 28 July."
+    }
+  ],
+  "keyTopics": [
+    {
+      "id": "kt1",
+      "number": 1,
+      "title": "Key topic 1: Henry VIII and Wolsey, 1509–29",
+      "dateFence": "1509–1529 (death 1530)",
+      "outsideFenceWarning": "Keep strictly inside Henry VIII and Wolsey (1509–29/30): Cromwell’s 1533–34 Break with Rome statutes, Anne Boleyn’s 1536 fall, and the Dissolutions belong to KT2 and KT3.",
+      "subTopics": [
+        {
+          "id": "kt1_1",
+          "code": "1.1",
+          "title": "Henry VIII, Renaissance Prince",
+          "dateFence": "1509–1515",
+          "outsideFenceTrap": "Keep strictly inside Henry VIII and Wolsey (1509–29/30): Cromwell’s 1533–34 Break with Rome statutes, Anne Boleyn’s 1536 fall, and the Dissolutions belong to KT2 and KT3.",
+          "linkedLessonIndices": [
+            0
+          ],
+          "anchors": [
+            {
+              "id": "kt1_1_a1",
+              "title": "English Society in 1509 & Tudor Government in 1509",
+              "dateTag": "April 1509",
+              "lessonIndex": 0,
+              "recallPrompt": "How was English society structured across towns and villages in 1509?",
+              "facts": [
+                "In 1509, English society held around 2.3 million people in a God-ordained hierarchy led by fifty noble peers and 5,000 gentry families above yeomen, husbandmen, townsfolk, and landless labourers.",
+                "Tudor government centred on the Royal Household and Royal Council for daily advice, unpaid Justices of the Peace for county law enforcement, and occasional Parliaments summoned for taxes and statutes.",
+                "Specification focus: England in 1509: society & government; young Henry & his accession to the throne; Henry’s character & views on sovereignty & monarchy; His personal style of government."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "Identify two clear features of english society in 1509 supported by specific Tudor names, statutes, and dates."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Connect english society in 1509 directly to tudor government in 1509 using independent own knowledge beyond the two stimulus bullets."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Weigh english society in 1509 against wider political, religious, and dynastic factors across 1509–1515."
+                  }
+                ]
+              },
+              "questionSearchTerm": "great chain of being"
+            },
+            {
+              "id": "kt1_1_a2",
+              "title": "Young Henry’s Accession to the Throne, Renaissance Character & Personal Style & Views on Sovereignty & Monarchy",
+              "dateTag": "1509–1514",
+              "lessonIndex": 0,
+              "recallPrompt": "How did Henry’s character shape his personal style of government?",
+              "facts": [
+                "Eighteen-year-old Henry VIII won immediate popularity at his 1509 accession by cancelling 175 harsh financial bonds, arresting Henry VII’s hated tax collectors Empson and Dudley, and marrying Catherine of Aragon.",
+                "Trained as a scholarly yet athletic Renaissance Prince, Henry loved jousting, hunting, Mass, and humanist debate, but hated routine state paperwork—creating a part-time personal style of government reliant on chief ministers.",
+                "Henry believed passionately in divine-right sovereignty—that he answered to God alone as supreme ruler—and saw winning battlefield glory over France as the true measure of a great English king. (Strengths, weaknesses & aims as monarch)."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "State two distinct features of renaissance character & personal style and add one concrete supporting fact to each."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Explain how young henry’s accession to the throne and renaissance character & personal style combined to produce views on sovereignty & monarchy."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Build a sustained criteria-based judgement on What kind of kingdom did the eighteen-year-old Henry VIII inherit in April 1509, and how did he choose to rule it?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "renaissance prince"
+            }
+          ]
+        },
+        {
+          "id": "kt1_2",
+          "code": "1.2",
+          "title": "The rise of Wolsey and his policies",
+          "dateFence": "1509–1526",
+          "outsideFenceTrap": "Keep strictly inside Henry VIII and Wolsey (1509–29/30): Cromwell’s 1533–34 Break with Rome statutes, Anne Boleyn’s 1536 fall, and the Dissolutions belong to KT2 and KT3.",
+          "linkedLessonIndices": [
+            1
+          ],
+          "anchors": [
+            {
+              "id": "kt1_2_a1",
+              "title": "Wolsey’s Rise, Roles & Wealth & Reforming Royal Finance: The Subsidy",
+              "dateTag": "1509–1518",
+              "lessonIndex": 1,
+              "recallPrompt": "Why did Thomas Wolsey rise to dominate Church and state by 1518?",
+              "facts": [
+                "Born an Ipswich butcher’s son, brilliant Oxford scholar Thomas Wolsey won Henry’s trust as Royal Almoner and organiser of the 1513 French invasion, rising by 1515–18 to Lord Chancellor, Cardinal, and Papal Legate.",
+                "Replacing outdated fixed medieval taxes, Wolsey introduced the income-assessed Tudor subsidy and the 1522 wealth survey, raising over £322,000 and £260,000 in forced loans before Parliament resisted in 1523.",
+                "Specification focus: Causes of Wolsey’s rise to power; His personality, roles & wealth; Wolsey’s reforms: enclosures, finance & justice; The Eltham Ordinances."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "Identify two clear features of wolsey’s rise, roles & wealth supported by specific Tudor names, statutes, and dates."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Connect wolsey’s rise, roles & wealth directly to reforming royal finance: the subsidy using independent own knowledge beyond the two stimulus bullets."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Weigh wolsey’s rise, roles & wealth against wider political, religious, and dynastic factors across 1509–1526."
+                  }
+                ]
+              },
+              "questionSearchTerm": "alter rex"
+            },
+            {
+              "id": "kt1_2_a2",
+              "title": "Star Chamber Justice & Enclosures, The Eltham Ordinances (1526) & The Amicable Grant Crisis (1525)",
+              "dateTag": "January 1526",
+              "lessonIndex": 1,
+              "recallPrompt": "Why did Wolsey issue the Eltham Ordinances in January 1526?",
+              "facts": [
+                "Wolsey expanded the Court of Star Chamber and Court of Requests to give poor litigants cheap, impartial justice against corrupt nobles, and launched the 1517 enclosure inquiry prosecuting 264 landlords—though enclosure continued and gentry resented him.",
+                "Issued at Eltham Palace in January 1526 officially to cut royal household waste and rowdiness, the 79-chapter Eltham Ordinances allowed Wolsey to halve the Gentlemen of the Privy Chamber from twelve to six and replace Sir William Compton with ally Henry Norris.",
+                "Demanded without Parliament in spring 1525 to invade France after Pavia, the Amicable Grant sparked widespread tax refusal and a 4,000-strong rising of Lavenham clothworkers, forcing Henry to cancel the tax and publicly blame Wolsey. (Causes of & reactions to the Amicable Grant)."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "State two distinct features of the eltham ordinances (1526) and add one concrete supporting fact to each."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Explain how star chamber justice & enclosures and the eltham ordinances (1526) combined to produce the amicable grant crisis (1525)."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Build a sustained criteria-based judgement on How did an Ipswich butcher’s son become ‘alter rex’, and how successful were Wolsey’s domestic reforms?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "papal legate"
+            }
+          ]
+        },
+        {
+          "id": "kt1_3",
+          "code": "1.3",
+          "title": "Wolsey’s foreign policy",
+          "dateFence": "1512–1529",
+          "outsideFenceTrap": "Keep strictly inside Henry VIII and Wolsey (1509–29/30): Cromwell’s 1533–34 Break with Rome statutes, Anne Boleyn’s 1536 fall, and the Dissolutions belong to KT2 and KT3.",
+          "linkedLessonIndices": [
+            2
+          ],
+          "anchors": [
+            {
+              "id": "kt1_3_a1",
+              "title": "Foreign Policy Aims & 1513 Victories & Success: The Treaty of London (1518)",
+              "dateTag": "1512–1515",
+              "lessonIndex": 2,
+              "recallPrompt": "What were Wolsey’s foreign policy aims after Henry’s 1513 French war?",
+              "facts": [
+                "Because England had smaller population and revenues than France or the Habsburg lands, Wolsey aimed to win Henry prestige cheaply as Europe’s peacemaker after the costly £900,000 1513 campaign capturing Thérouanne and Tournai.",
+                "Hijacking Pope Leo X’s crusade appeal, Wolsey turned October 1518 into the twenty-nation Treaty of London—a non-aggression pact of ‘universal peace’ signed individually with England, making Henry Europe’s chief arbiter and returning costly Tournai for cash.",
+                "Specification focus: Aims of Wolsey’s foreign policy."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "Identify two clear features of foreign policy aims & 1513 victories supported by specific Tudor names, statutes, and dates."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Connect foreign policy aims & 1513 victories directly to success: the treaty of london (1518) using independent own knowledge beyond the two stimulus bullets."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Weigh foreign policy aims & 1513 victories against wider political, religious, and dynastic factors across 1512–1529."
+                  }
+                ]
+              },
+              "questionSearchTerm": "battle of the spurs"
+            },
+            {
+              "id": "kt1_3_a2",
+              "title": "The ‘Field of the Cloth of Gold’ (1520), Habsburg Alliance & Betrayal at Pavia & Increasing Difficulties in the 1520s",
+              "dateTag": "1521–1525",
+              "lessonIndex": 2,
+              "recallPrompt": "Why did allying with Charles V backfire on England by 1525?",
+              "facts": [
+                "Staged near Calais in June 1520 for £15,000, the eighteen-day Field of the Cloth of Gold showcased English magnificence alongside Francis I, yet achieved no concrete treaty because Henry met Charles V both before and after.",
+                "Signing the 1521 Treaty of Bruges with Charles V dragged England into £430,000 of fruitless 1522–23 raids into France, and once Charles captured Francis I alone at Pavia in February 1525, he ignored Henry’s partition plan and broke off marrying Princess Mary.",
+                "Switching to France via the Treaties of the More (1525) and Westminster (1527) brought diplomatic failures: Imperial troops sacked Rome in May 1527, the 1528 Netherlands trade embargo hurt English clothiers, and France made peace behind Wolsey’s back at Cambrai in August 1529. (Successes & failures relations with France & the Holy Roman Empire, the Treaty of London 1518, the ‘Field of the Cloth of Gold’ 1520 & increasing difficulties in the 1520s)."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "State two distinct features of habsburg alliance & betrayal at pavia and add one concrete supporting fact to each."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Explain how the ‘field of the cloth of gold’ (1520) and habsburg alliance & betrayal at pavia combined to produce increasing difficulties in the 1520s."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Build a sustained criteria-based judgement on Why did Wolsey’s dazzling diplomacy of 1518–20 unravel into costly failure during the 1520s?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "field of the cloth of gold"
+            }
+          ]
+        },
+        {
+          "id": "kt1_4",
+          "code": "1.4",
+          "title": "Wolsey, Catherine, the succession and annulment",
+          "dateFence": "1527–1530",
+          "outsideFenceTrap": "Keep strictly inside Henry VIII and Wolsey (1509–29/30): Cromwell’s 1533–34 Break with Rome statutes, Anne Boleyn’s 1536 fall, and the Dissolutions belong to KT2 and KT3.",
+          "linkedLessonIndices": [
+            3
+          ],
+          "anchors": [
+            {
+              "id": "kt1_4_a1",
+              "title": "Catherine of Aragon & the Succession & Leviticus, Anne Boleyn & Annulment Bid",
+              "dateTag": "1509–1527",
+              "lessonIndex": 3,
+              "recallPrompt": "Why did Catherine of Aragon’s pregnancies create a succession crisis?",
+              "facts": [
+                "Despite six pregnancies—including infant Prince Henry who lived 52 days in 1511—only Princess Mary (born 1516) survived, and once popular, pious Catherine of Aragon passed forty in 1525, Henry feared a female succession would spark civil war.",
+                "Falling passionately in love with Anne Boleyn—who refused to become an un-crowned mistress like her sister Mary—Henry cited Leviticus 20:21 to argue Pope Julius II lacked authority to permit marrying brother Arthur’s widow, demanding an annulment.",
+                "Specification focus: Catherine of Aragon & the succession; Henry’s reasons for & attempts to gain an annulment; Opposition to the annulment Pope Clement VII."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "Identify two clear features of catherine of aragon & the succession supported by specific Tudor names, statutes, and dates."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Connect catherine of aragon & the succession directly to leviticus, anne boleyn & annulment bid using independent own knowledge beyond the two stimulus bullets."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Weigh catherine of aragon & the succession against wider political, religious, and dynastic factors across 1527–1530."
+                  }
+                ]
+              },
+              "questionSearchTerm": "succession"
+            },
+            {
+              "id": "kt1_4_a2",
+              "title": "Opposition: Catherine, Charles V & Clement VII, Failure of the Blackfriars Court (1529) & The Boleyns, Praemunire & Wolsey’s Fall",
+              "dateTag": "June–July 1529",
+              "lessonIndex": 3,
+              "recallPrompt": "Why did the Blackfriars divorce proceedings collapse in July 1529?",
+              "facts": [
+                "Catherine fiercely defended Princess Mary’s legitimacy—swearing her marriage to Arthur was never consummated and citing Deuteronomy 25:5—while her nephew Charles V held Rome after May 1527, forcing fearful Pope Clement VII to order Cardinal Campeggio to stall.",
+                "Opening at Blackfriars in June 1529, the legatine court collapsed after Catherine knelt dramatically before Henry, appealed directly to Rome, and walked out—allowing Campeggio on 30 July to adjourn for summer recess while Clement VII recalled the case to Rome.",
+                "Convinced Wolsey was secretly stalling to help the Pope, Anne Boleyn, her father Wiltshire, and the Dukes of Norfolk and Suffolk turned Henry against him: indicted for Praemunire in October 1529, stripped of Lord Chancellorship and York Place, Wolsey was arrested for treason in November 1530 and died at Leicester Abbey. (Causes of Wolsey’s fall from power the failure of the divorce proceedings in London & the influence of the Boleyns)."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "State two distinct features of failure of the blackfriars court (1529) and add one concrete supporting fact to each."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Explain how opposition: catherine, charles v & clement vii and failure of the blackfriars court (1529) combined to produce the boleyns, praemunire & wolsey’s fall."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Build a sustained criteria-based judgement on Why did Henry VIII seek an annulment by 1527, why did it stall, and why did failure destroy Cardinal Wolsey?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "king’s great matter"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt2",
+      "number": 2,
+      "title": "Key topic 2: Henry VIII and Cromwell, 1529–40",
+      "dateFence": "1529–July 1540",
+      "outsideFenceWarning": "Focus on Cromwell’s rise (1529–34), Anne Boleyn’s fall, Jane Seymour & Prince Edward, Anne of Cleves, finance/Privy Council/Parliament reforms, and Cromwell’s July 1540 fall (never drift past 1540 into Catherine Howard’s 1542 execution).",
+      "subTopics": [
+        {
+          "id": "kt2_1",
+          "code": "2.1",
+          "title": "Cromwell’s rise to power, 1529–34",
+          "dateFence": "1529–1534",
+          "outsideFenceTrap": "Focus on Cromwell’s rise (1529–34), Anne Boleyn’s fall, Jane Seymour & Prince Edward, Anne of Cleves, finance/Privy Council/Parliament reforms, and Cromwell’s July 1540 fall (never drift past 1540 into Catherine Howard’s 1542 execution).",
+          "linkedLessonIndices": [
+            4
+          ],
+          "anchors": [
+            {
+              "id": "kt2_1_a1",
+              "title": "Early Career & Service to Wolsey & Election as MP & Royal Council Seat",
+              "dateTag": "c1485–1529",
+              "lessonIndex": 4,
+              "recallPrompt": "How did Cromwell’s early career and service to Wolsey train him for power?",
+              "facts": [
+                "Born around 1485 to a Putney blacksmith and brewer, witty, pragmatic Thomas Cromwell worked across Italy and Antwerp as soldier, banker, merchant, and lawyer before entering Cardinal Wolsey’s trusted service by 1524.",
+                "Securing election as MP for Taunton in November 1529 to defend fallen Wolsey against attainder, Cromwell impressed Henry with loyalty and parliamentary skill, winning eventual membership of the Royal Council by late 1530 and fining the clergy £118,840 in 1531.",
+                "Specification focus: Personality & early career service to Wolsey, election as MP & eventual membership of the Royal Council."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "Identify two clear features of early career & service to wolsey supported by specific Tudor names, statutes, and dates."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Connect early career & service to wolsey directly to election as mp & royal council seat using independent own knowledge beyond the two stimulus bullets."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Weigh early career & service to wolsey against wider political, religious, and dynastic factors across 1529–1534."
+                  }
+                ]
+              },
+              "questionSearchTerm": "reformation parliament"
+            },
+            {
+              "id": "kt2_1_a2",
+              "title": "Handling of the King’s Annulment, ‘This Realm Is an Empire’ & Influence & Role as the King’s Chief Minister",
+              "dateTag": "1533–1534",
+              "lessonIndex": 4,
+              "recallPrompt": "How did Cromwell build lasting political influence over Henry?",
+              "facts": [
+                "Seeing Pope Clement VII would never yield, Cromwell shifted jurisdiction from Rome to King-in-Parliament: forcing the Submission of the Clergy (May 1532), cutting papal annates, and drafting the March 1533 Act in Restraint of Appeals so Cranmer annulled Catherine’s marriage in May 1533.",
+                "Drafting the 1533 Appeals Act preamble declaring ‘this realm of England is an empire’, Cromwell expanded Henry’s sovereign authority via Parliament while dressing plainly in black and attributing every bold idea to the King’s own wisdom.",
+                "Without ever becoming Lord Chancellor or Archbishop, Cromwell exercised power as Chief Minister through interlocking offices—Chancellor of the Exchequer (1533), Principal Secretary and Master of the Rolls (1534), Vicegerent in Spirituals (1535), and Lord Privy Seal (1536). (Handling of the king’s annulment & influence over Henry; Role as the king’s Chief Minister)."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "State two distinct features of ‘this realm is an empire’ & influence and add one concrete supporting fact to each."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Explain how handling of the king’s annulment and ‘this realm is an empire’ & influence combined to produce role as the king’s chief minister."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Build a sustained criteria-based judgement on How did a Putney blacksmith’s son solve Henry VIII’s annulment deadlock and become Chief Minister?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "submission of the clergy"
+            }
+          ]
+        },
+        {
+          "id": "kt2_2",
+          "code": "2.2",
+          "title": "The king’s marriages",
+          "dateFence": "1536–1537",
+          "outsideFenceTrap": "Focus on Cromwell’s rise (1529–34), Anne Boleyn’s fall, Jane Seymour & Prince Edward, Anne of Cleves, finance/Privy Council/Parliament reforms, and Cromwell’s July 1540 fall (never drift past 1540 into Catherine Howard’s 1542 execution).",
+          "linkedLessonIndices": [
+            5
+          ],
+          "anchors": [
+            {
+              "id": "kt2_2_a1",
+              "title": "Miscarriages & Catherine’s Death & Cromwell’s Role in Anne Boleyn’s Fall",
+              "dateTag": "1533–Jan 1536",
+              "lessonIndex": 5,
+              "recallPrompt": "Why had Henry turned against Anne Boleyn by January 1536?",
+              "facts": [
+                "After bearing Princess Elizabeth in 1533 and suffering miscarriages—culminating in miscarrying a fifteen-week male foetus on 29 January 1536, five days after Henry’s serious jousting fall and weeks after Catherine of Aragon died—sharp-tongued Anne lost Henry’s love as he courted Jane Seymour.",
+                "Clashing with Anne over using monastic wealth for royal coffers and seeking an alliance with Charles V—and fearing she would destroy him like Wolsey—Cromwell manufactured an adultery and treason coup in April–May 1536, interrogating Mark Smeaton to execute five men and behead Anne on 19 May.",
+                "Specification focus: Causes of fall of Anne Boleyn Cromwell; Causes of marriage to Jane Seymour; her influence, heir & death."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "Identify two clear features of miscarriages & catherine’s death supported by specific Tudor names, statutes, and dates."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Connect miscarriages & catherine’s death directly to cromwell’s role in anne boleyn’s fall using independent own knowledge beyond the two stimulus bullets."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Weigh miscarriages & catherine’s death against wider political, religious, and dynastic factors across 1536–1537."
+                  }
+                ]
+              },
+              "questionSearchTerm": "miscarriage of jan 1536"
+            },
+            {
+              "id": "kt2_2_a2",
+              "title": "Marriage to Jane Seymour & Seymour Rise, Birth of the Male Heir: Prince Edward & Jane Seymour’s Death & Foreign Search",
+              "dateTag": "12 October 1537",
+              "lessonIndex": 5,
+              "recallPrompt": "Why was the birth of Prince Edward in October 1537 so significant?",
+              "facts": [
+                "Betrothed the day after Anne’s execution and married on 30 May 1536, gentle, conservative Jane Seymour chose the motto ‘Bound to obey and serve’, reconciled Henry with Lady Mary, and saw her brother Edward Seymour promoted while the June 1536 Succession Act bastardised both Mary and Elizabeth.",
+                "Born at Hampton Court on 12 October 1537 after three days of labour, healthy Prince Edward finally gave forty-six-year-old Henry VIII the undisputed legitimate male heir he had sought for twenty-eight years, vindicating the Break with Rome.",
+                "Dying of postnatal fever twelve days after childbirth on 24 October 1537, Jane was buried beside Henry’s future tomb at Windsor and immortalised on Holbein’s Whitehall mural—pushing Cromwell to seek a Protestant-leaning foreign fourth marriage that ultimately destroyed him. (Causes of marriage to Anne of Cleves)."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "State two distinct features of birth of the male heir: prince edward and add one concrete supporting fact to each."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Explain how marriage to jane seymour & seymour rise and birth of the male heir: prince edward combined to produce jane seymour’s death & foreign search."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Build a sustained criteria-based judgement on Why did Queen Anne Boleyn fall so suddenly in May 1536, and why did Jane Seymour’s brief queenship matter so deeply?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "privy chamber purge (1536)"
+            }
+          ]
+        },
+        {
+          "id": "kt2_3",
+          "code": "2.3",
+          "title": "Cromwell and government, 1534–40",
+          "dateFence": "1534–1540",
+          "outsideFenceTrap": "Focus on Cromwell’s rise (1529–34), Anne Boleyn’s fall, Jane Seymour & Prince Edward, Anne of Cleves, finance/Privy Council/Parliament reforms, and Cromwell’s July 1540 fall (never drift past 1540 into Catherine Howard’s 1542 execution).",
+          "linkedLessonIndices": [
+            6
+          ],
+          "anchors": [
+            {
+              "id": "kt2_3_a1",
+              "title": "Taxing the Church & Valor Survey & Specialised Bureaucratic Revenue Courts",
+              "dateTag": "1534–1535",
+              "lessonIndex": 6,
+              "recallPrompt": "How did First Fruits and the 1535 Valor survey boost royal finance?",
+              "facts": [
+                "Under the 1534 Act of First Fruits and Tenths, Cromwell redirected former papal taxes to the Crown—taking a new bishop’s or rector’s first full year’s income plus 10% annually (£40,000/yr)—and compiled the monumental 1535 Valor Ecclesiasticus surveying every Church estate.",
+                "Because the King’s Household Chamber could not cope with vast new monastic estates, Cromwell created permanent bureaucratic departments with salaried treasurers, auditors, and own seals—above all the 1536 Court of Augmentations under Sir Richard Rich, plus First Fruits and Wards (1540).",
+                "Specification focus: Reform of government & royal finance."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "Identify two clear features of taxing the church & valor survey supported by specific Tudor names, statutes, and dates."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Connect taxing the church & valor survey directly to specialised bureaucratic revenue courts using independent own knowledge beyond the two stimulus bullets."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Weigh taxing the church & valor survey against wider political, religious, and dynastic factors across 1534–1540."
+                  }
+                ]
+              },
+              "questionSearchTerm": "first fruits and tenths"
+            },
+            {
+              "id": "kt2_3_a2",
+              "title": "Privy Council & Unifying the Realm, Management & Use of Parliament & Debating the ‘Tudor Revolution’",
+              "dateTag": "1529–1540",
+              "lessonIndex": 6,
+              "recallPrompt": "How did Cromwell manage and transform the role of Parliament?",
+              "facts": [
+                "Cromwell reshaped the sprawling 50-plus-member Royal Council into a compact ~20-man professional Privy Council with an official clerk and minute book (by 1540), abolished feudal border immunities via the 1536 Franchises Act and Union with Wales, and reorganised the Council of the North (1537).",
+                "Whereas Wolsey called only two Parliaments in fifteen years, Cromwell sat through seven sessions of the Reformation Parliament (1529–36), drafting preambles, guiding committees, influencing by-elections, and passing 137 statutes in 7 years to establish King-in-Parliament as supreme.",
+                "Cromwell modernised finance, unified Welsh/northern jurisdictions, elevated statute law, and built a Privy Council so self-sustaining Henry never needed another single Chief Minister after 1540—yet patronage, Privy Chamber access, and Henry’s personal whim remained decisive. (Management & use of parliament)."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "State two distinct features of management & use of parliament and add one concrete supporting fact to each."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Explain how privy council & unifying the realm and management & use of parliament combined to produce debating the ‘tudor revolution’."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Build a sustained criteria-based judgement on How far did Thomas Cromwell revolutionise Tudor royal finance, the Privy Council, and Parliament between 1534 and 1540?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "court of augmentations"
+            }
+          ]
+        },
+        {
+          "id": "kt2_4",
+          "code": "2.4",
+          "title": "The fall of Cromwell",
+          "dateFence": "1538–July 1540",
+          "outsideFenceTrap": "Focus on Cromwell’s rise (1529–34), Anne Boleyn’s fall, Jane Seymour & Prince Edward, Anne of Cleves, finance/Privy Council/Parliament reforms, and Cromwell’s July 1540 fall (never drift past 1540 into Catherine Howard’s 1542 execution).",
+          "linkedLessonIndices": [
+            7
+          ],
+          "anchors": [
+            {
+              "id": "kt2_4_a1",
+              "title": "1538 Invasion Scare & Cleves Treaty & Religious Backlash: Six Articles (1539)",
+              "dateTag": "1538–Oct 1539",
+              "lessonIndex": 7,
+              "recallPrompt": "Why did Cromwell arrange Henry’s marriage to Anne of Cleves in 1539?",
+              "facts": [
+                "Alarmed when Catholic rivals Francis I and Charles V signed the ten-year Truce of Nice (June 1538) and Pope Paul III published Henry’s excommunication (Dec 1538), Cromwell sent Hans Holbein to paint Anne of Cleves and sealed an Oct 1539 marriage treaty with her strategic Rhineland brother.",
+                "Keen to reassure Catholic Europe and curb radical Protestants in London and Calais, Henry personally backed the June 1539 Act of Six Articles—reaffirming transubstantiation, clerical celibacy, and private Masses under pain of burning—handing momentum to Norfolk and Bishop Stephen Gardiner.",
+                "Specification focus: Causes of Cromwell’s fall from power in 1540 Duke of Norfolk & the failure of the marriage to Anne of Cleves."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "Identify two clear features of 1538 invasion scare & cleves treaty supported by specific Tudor names, statutes, and dates."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Connect 1538 invasion scare & cleves treaty directly to religious backlash: six articles (1539) using independent own knowledge beyond the two stimulus bullets."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Weigh 1538 invasion scare & cleves treaty against wider political, religious, and dynastic factors across 1538–July 1540."
+                  }
+                ]
+              },
+              "questionSearchTerm": "truce of nice"
+            },
+            {
+              "id": "kt2_4_a2",
+              "title": "Rochester Humiliation & Cleves Fiasco, Duke of Norfolk & Catherine Howard & Attainder, Execution & Henry’s Regret",
+              "dateTag": "Spring–10 June 1540",
+              "lessonIndex": 7,
+              "recallPrompt": "How did the Duke of Norfolk engineer Cromwell’s arrest in June 1540?",
+              "facts": [
+                "Bursting into Anne’s chamber at Rochester in courtly disguise on 1 January 1540, forty-eight-year-old obese Henry startled Anne—who failed to recognise him—cried ‘I like her not!’, failed to consummate the 6 January wedding, and blamed Cromwell bitterly once Franco-Imperial friendship collapsed anyway.",
+                "Seizing on Henry’s revulsion toward Anne of Cleves, the Duke of Norfolk and Bishop Gardiner dangled Norfolk’s lively teenage niece Catherine Howard at Gardiner’s palace while accusing Cromwell of shielding Sacramentarian heretics in Calais and blocking the divorce—triggering Cromwell’s shock arrest on 10 June 1540.",
+                "Condemned without open trial by a Parliamentary Act of Attainder for heresy and treason—kept alive briefly only to write testimony confirming Henry never consummated the Cleves union (annulled 9 July)—Cromwell was beheaded on Tower Hill on 28 July 1540, the very day Henry wed Catherine Howard, though Henry soon regretted his death. ()."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "State two distinct features of duke of norfolk & catherine howard and add one concrete supporting fact to each."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Explain how rochester humiliation & cleves fiasco and duke of norfolk & catherine howard combined to produce attainder, execution & henry’s regret."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Build a sustained criteria-based judgement on Why did the Anne of Cleves marriage fail so disastrously, and how did the Duke of Norfolk destroy Thomas Cromwell in 1540?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "transubstantiation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt3",
+      "number": 3,
+      "title": "Key topic 3: The Reformation and its impact, 1529–40",
+      "dateFence": "1529–1540 (1521 context)",
+      "outsideFenceWarning": "Focus on religious change and resistance: Break with Rome, Oaths & 1534 Treason Act, Barton/Fisher/More, Cranmer’s Injunctions & 1539 Great Bible, 1535–40 Dissolutions, and the 1536–37 Pilgrimage of Grace.",
+      "subTopics": [
+        {
+          "id": "kt3_1",
+          "code": "3.1",
+          "title": "The break with Rome",
+          "dateFence": "1521–1534",
+          "outsideFenceTrap": "Focus on religious change and resistance: Break with Rome, Oaths & 1534 Treason Act, Barton/Fisher/More, Cranmer’s Injunctions & 1539 Great Bible, 1535–40 Dissolutions, and the 1536–37 Pilgrimage of Grace.",
+          "linkedLessonIndices": [
+            8
+          ],
+          "anchors": [
+            {
+              "id": "kt3_1_a1",
+              "title": "Henry as ‘Defender of the Faith’ & Campaign Against Pope & Catholic Church",
+              "dateTag": "1517–1521",
+              "lessonIndex": 8,
+              "recallPrompt": "How did Henry VIII earn the title ‘Defender of the Faith’ in 1521?",
+              "facts": [
+                "Horrified when German monk Martin Luther attacked papal indulgences and five of the seven Catholic sacraments, Henry co-wrote the Latin treatise Assertio Septem Sacramentorum (May 1521), winning the papal title Fidei Defensor (‘Defender of the Faith’) from Pope Leo X.",
+                "Driven initially to bully Pope Clement VII into granting an annulment—then boosted by anticlerical complaints, imperial kingship ideas (Collectanea Satis Copiosa), and hunger for clerical cash—Henry’s 1529–33 campaign cut probate fees, fined clergy £118,840, halted Annates (1532), and banned Rome appeals (1533).",
+                "Specification focus: Henry as ‘Defender of the Faith’; Causes of Henry’s campaign against the Pope & the Catholic Church, 1529–33."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "Identify two clear features of henry as ‘defender of the faith’ supported by specific Tudor names, statutes, and dates."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Connect henry as ‘defender of the faith’ directly to campaign against pope & catholic church using independent own knowledge beyond the two stimulus bullets."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Weigh henry as ‘defender of the faith’ against wider political, religious, and dynastic factors across 1521–1534."
+                  }
+                ]
+              },
+              "questionSearchTerm": "defender of the faith"
+            },
+            {
+              "id": "kt3_1_a2",
+              "title": "Acts of Succession & Supremacy (1534), Enforcement: Oaths & Treason Laws & Schism Without Lutheranism",
+              "dateTag": "Spring–Nov 1534",
+              "lessonIndex": 8,
+              "recallPrompt": "How did Cromwell use oaths and treason laws for enforcement in 1534?",
+              "facts": [
+                "Completing the statutory break with Rome in 1534, March’s Act of Succession bastardised Lady Mary, vested the crown in Anne Boleyn’s children, and required an oath, while November’s unconditional Act of Supremacy recognised Henry as ‘the only Supreme Head in earth of the Church of England’.",
+                "To stamp out dissent, Cromwell required every adult male and officeholder to swear the 1534 Oath of Succession (implying rejection of papal authority) and steered the November 1534 Treason Act extending high treason for the first time to malicious spoken words calling Henry a ‘heretic, schismatic, tyrant, infidel, or usurper’.",
+                "By late 1534 England had enacted a constitutional schism—downgrading the Pope to mere ‘Bishop of Rome’ and transferring jurisdiction and taxes to Henry—yet Latin Mass, seven sacraments, clerical celibacy, and purgatory remained orthodox Catholic. (Significance: Act of Succession & the Act of Supremacy 1534 for the break with Rome; Cromwell’s role in their enforcement oaths & treason laws)."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "State two distinct features of enforcement: oaths & treason laws and add one concrete supporting fact to each."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Explain how acts of succession & supremacy (1534) and enforcement: oaths & treason laws combined to produce schism without lutheranism."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Build a sustained criteria-based judgement on Why did Pope Leo X’s ‘Defender of the Faith’ break permanently with Rome by 1534, and how did Cromwell enforce obedience?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "collectanea satis copiosa"
+            }
+          ]
+        },
+        {
+          "id": "kt3_2",
+          "code": "3.2",
+          "title": "Opposition to, and impact of, Reformation, 1534–40",
+          "dateFence": "1533–1539",
+          "outsideFenceTrap": "Focus on religious change and resistance: Break with Rome, Oaths & 1534 Treason Act, Barton/Fisher/More, Cranmer’s Injunctions & 1539 Great Bible, 1535–40 Dissolutions, and the 1536–37 Pilgrimage of Grace.",
+          "linkedLessonIndices": [
+            9
+          ],
+          "anchors": [
+            {
+              "id": "kt3_2_a1",
+              "title": "Elizabeth Barton & Bishop John Fisher & Significance of Sir Thomas More’s Stand",
+              "dateTag": "1533–June 1535",
+              "lessonIndex": 9,
+              "recallPrompt": "Why did Elizabeth Barton and Bishop John Fisher oppose Henry?",
+              "facts": [
+                "Former Kentish servant Elizabeth Barton (‘the Nun of Kent’) prophesied Henry would lose his throne within months if he married Anne Boleyn (executed via Attainder at Tyburn in April 1534), while seventy-five-year-old Bishop John Fisher of Rochester defended Catherine and papal authority to the block on 22 June 1535.",
+                "As former Lord Chancellor, author of Utopia, and internationally famous humanist, Sir Thomas More refused the 1534 Oath in strict legal silence so he could not be convicted under the Treason Act—until Solicitor-General Richard Rich testified More denied Parliament’s power to make Henry Supreme Head, leading to More’s 6 July 1535 execution.",
+                "Specification focus: Elizabeth Barton the Nun of Kent & John Fisher; Significance: opposition from Thomas More."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "Identify two clear features of elizabeth barton & bishop john fisher supported by specific Tudor names, statutes, and dates."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Connect elizabeth barton & bishop john fisher directly to significance of sir thomas more’s stand using independent own knowledge beyond the two stimulus bullets."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Weigh elizabeth barton & bishop john fisher against wider political, religious, and dynastic factors across 1533–1539."
+                  }
+                ]
+              },
+              "questionSearchTerm": "elizabeth barton (nun of kent)"
+            },
+            {
+              "id": "kt3_2_a2",
+              "title": "Carthusian Martyrs & Muted Wider Dissent, Cranmer, Cromwell & Parish Reform & The Great Bible vs Six Articles Brake",
+              "dateTag": "1536–1538",
+              "lessonIndex": 9,
+              "recallPrompt": "How did Cranmer and Cromwell change worship in the English Church?",
+              "facts": [
+                "Alongside suppressing the Observant Franciscans, Cromwell crushed England’s strictest monastic order—hanging, drawing, and quartering six London Charterhouse Carthusians in May–June 1535 and starving nine more in Newgate—deterring bishops and nobles while unchanged Latin parish services kept most laypeople calm.",
+                "Working together between 1536 and 1538, Archbishop Thomas Cranmer and Vicegerent Thomas Cromwell pushed the English Church toward evangelical reform: passing the July 1536 Act of Ten Articles (mentioning only three sacraments), cutting holy days, smashing Thomas Becket’s shrine, and issuing the 1536 and 1538 Royal Injunctions against ‘superstitious’ pilgrimages and relics.",
+                "Cromwell and Cranmer’s greatest triumph placed the English Great Bible (1539, built on martyred William Tyndale’s translation) on lecterns in every parish church—yet Henry’s 1537 Bishops’ Book and 1539 Six Articles kept Catholic Mass and celibacy intact, forcing Cranmer to send his secret German wife abroad. (Impact of the Reformation on the English Church Thomas Cranmer & the influence of Thomas Cromwell)."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "State two distinct features of cranmer, cromwell & parish reform and add one concrete supporting fact to each."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Explain how carthusian martyrs & muted wider dissent and cranmer, cromwell & parish reform combined to produce the great bible vs six articles brake."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Build a sustained criteria-based judgement on Why did high-profile Catholics die opposing Supremacy, and how far did Cranmer and Cromwell reform the English Church?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "sir thomas more"
+            }
+          ]
+        },
+        {
+          "id": "kt3_3",
+          "code": "3.3",
+          "title": "The dissolution of the monasteries",
+          "dateFence": "1535–1540",
+          "outsideFenceTrap": "Focus on religious change and resistance: Break with Rome, Oaths & 1534 Treason Act, Barton/Fisher/More, Cranmer’s Injunctions & 1539 Great Bible, 1535–40 Dissolutions, and the 1536–37 Pilgrimage of Grace.",
+          "linkedLessonIndices": [
+            10
+          ],
+          "anchors": [
+            {
+              "id": "kt3_3_a1",
+              "title": "Role of Religious Houses Locally & Reasons & 1535 Visitation Commissions",
+              "dateTag": "Pre-1536",
+              "lessonIndex": 10,
+              "recallPrompt": "What roles did religious houses play in local communities in 1535?",
+              "facts": [
+                "Across England and Wales, over 800 monasteries, nunneries, and friaries prayed daily for founders’ souls in purgatory while providing vital alms for the poor, infirmary care for the sick, free lodging for travellers (especially in the sparse North), schooling, sanctuary, and local farm jobs.",
+                "Combining Crown greed for £160,000/yr monastic income to fund coastal defences, anger at Carthusian/Observant disloyalty to Supremacy, and evangelical hostility to purgatory, Cromwell sent rapid visitation commissions (Layton and Legh) in autumn 1535 whose biased Compendium Compertorum alleged widespread sexual immorality and fake relics.",
+                "Specification focus: Religious houses in local communities; Causes of dissolutions the findings of Cromwell’s commissions of 1535."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "Identify two clear features of role of religious houses locally supported by specific Tudor names, statutes, and dates."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Connect role of religious houses locally directly to reasons & 1535 visitation commissions using independent own knowledge beyond the two stimulus bullets."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Weigh role of religious houses locally against wider political, religious, and dynastic factors across 1535–1540."
+                  }
+                ]
+              },
+              "questionSearchTerm": "purgatory"
+            },
+            {
+              "id": "kt3_3_a2",
+              "title": "Two Waves: 1536 Lesser & 1539 Greater, Who Benefited? Crown, Nobles & Gentry & Who Lost Out? Nuns, Poor & Culture",
+              "dateTag": "1536–1540s",
+              "lessonIndex": 10,
+              "recallPrompt": "Who benefited financially and politically from the dissolutions?",
+              "facts": [
+                "March 1536’s First Dissolution Act closed ~300 lesser monasteries worth under £200/yr while praising ‘great and solemn’ abbeys—yet after crushing the 1536 Pilgrimage of Grace, Cromwell pressured large houses into ‘voluntary’ surrenders, sealed by May 1539’s Second Dissolution Act and executing resisting abbots at Glastonbury, Reading, and Colchester until Waltham surrendered last in March 1540.",
+                "Major beneficiaries included Henry VIII (gaining £1.3m by 1547 to fund Deal/Walmer coastal castles and 1540s wars), peers like Suffolk and Russell, lawyers, and above all wealthy county gentry like Sir William Sharington at Lacock Abbey—giving England’s ruling class a permanent vested interest in the Reformation.",
+                "Severe losers included ~2,000 nuns (given tiny £2–£3 pensions, barred from becoming parish priests, and banned from marrying under the 1539 Six Articles), unpensioned friars, sacked monastic servants, tenants facing rack-renting/enclosures, destitute beggars losing charity and hospitals, and England’s medieval heritage of books and architecture. (Impact of the dissolutions; Beneficiaries & losers)."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "State two distinct features of who benefited? crown, nobles & gentry and add one concrete supporting fact to each."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Explain how two waves: 1536 lesser & 1539 greater and who benefited? crown, nobles & gentry combined to produce who lost out? nuns, poor & culture."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Build a sustained criteria-based judgement on Why did Henry and Cromwell dissolve over 800 monasteries in five years, and who gained or lost when the abbeys fell?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "sanctuary"
+            }
+          ]
+        },
+        {
+          "id": "kt3_4",
+          "code": "3.4",
+          "title": "The Pilgrimage of Grace, 1536",
+          "dateFence": "Oct 1536–July 1537",
+          "outsideFenceTrap": "Focus on religious change and resistance: Break with Rome, Oaths & 1534 Treason Act, Barton/Fisher/More, Cranmer’s Injunctions & 1539 Great Bible, 1535–40 Dissolutions, and the 1536–37 Pilgrimage of Grace.",
+          "linkedLessonIndices": [
+            11
+          ],
+          "anchors": [
+            {
+              "id": "kt3_4_a1",
+              "title": "Reasons for the 1536 Uprising & Lincolnshire & Robert Aske in Yorkshire",
+              "dateTag": "Autumn 1536",
+              "lessonIndex": 11,
+              "recallPrompt": "What religious, economic, and political causes sparked the 1536 rising?",
+              "facts": [
+                "Northern anger exploded in October 1536 when three royal commissions arrived simultaneously: religious fury over lesser abbey closures, the Ten Articles, and rumours parish church silver and christening taxes were next; economic pain from bad 1535–36 harvests, enclosures, entry fines (gressums), and Cromwell’s peacetime 1534 subsidy; plus political hatred of ‘low-born’ Cromwell and bastardising Lady Mary.",
+                "Sparked at Louth on 1 October 1536, 10,000 Lincolnshire rebels marched to Lincoln before gentry nerves and the Duke of Suffolk’s advance dispersed them by 18 October—just as one-eyed Yorkshire lawyer Robert Aske crossed the Humber, raised 30,000 disciplined ‘Pilgrims’ under the Five Wounds of Christ banner, entered York on 16 October, and restored evicted monks.",
+                "Specification focus: Causes of uprising."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "Identify two clear features of reasons for the 1536 uprising supported by specific Tudor names, statutes, and dates."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Connect reasons for the 1536 uprising directly to lincolnshire & robert aske in yorkshire using independent own knowledge beyond the two stimulus bullets."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Weigh reasons for the 1536 uprising against wider political, religious, and dynastic factors across Oct 1536–July 1537."
+                  }
+                ]
+              },
+              "questionSearchTerm": "lincolnshire rising"
+            },
+            {
+              "id": "kt3_4_a2",
+              "title": "Pontefract Articles & Norfolk’s Truce, Bigod’s Rising & Reasons for Failure & Significance of the 1536 Uprising",
+              "dateTag": "Jan–July 1537",
+              "lessonIndex": 11,
+              "recallPrompt": "Why did the Pilgrimage of Grace fail disastrously by summer 1537?",
+              "facts": [
+                "After veteran Lord Darcy handed over Pontefract Castle on 21 October, Aske’s 30,000–40,000 Pilgrims outnumbered the Duke of Norfolk’s 8,000 royal troops four-to-one at Doncaster—so on Henry’s secret instructions Norfolk stalled, accepted the 24 Pontefract Articles in December, promised a general pardon, a free northern Parliament at York, and a pause on dissolutions, persuading Aske to disband!",
+                "Having hosted gullible Aske warmly at Whitehall over Christmas, Henry got his perfect excuse in January 1537 when suspicious Sir Francis Bigod launched a 1,000-man rising at Beverley and Scarborough: tearing up the Doncaster pardon, Norfolk imposed martial law and executed ~178 rebels—including Lord Darcy, northern abbots, and Robert Aske hanged in chains at York in July 1537.",
+                "Although the largest popular rebellion in Tudor history (~40,000 rebels across Lincoln and the North), its defeat backfired on rebel aims: instead of saving monasteries or ousting Cromwell, it accelerated the total dissolution of great abbeys by 1540, reorganised a permanent Council of the North at York (1537), and proved Henry survived only because southern nobles and Norfolk stayed loyal. (Key events of the uprising rebellions in Lincolnshire & Yorkshire & the roles of Robert Aske & the Duke of Norfolk)."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "State two distinct features of bigod’s rising & reasons for failure and add one concrete supporting fact to each."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Explain how pontefract articles & norfolk’s truce and bigod’s rising & reasons for failure combined to produce significance of the 1536 uprising."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Build a sustained criteria-based judgement on Why did 40,000 northerners rise in autumn 1536, how close did they come to victory, and how did Henry and Norfolk crush them?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "robert aske"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

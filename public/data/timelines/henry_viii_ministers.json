@@ -1,0 +1,1071 @@
+{
+  "unitId": "henry_viii_ministers",
+  "schemaVersion": "v1-curated-living-timeline",
+  "courseTitle": "Henry VIII and his Ministers, 1509–40",
+  "eyebrow": "EDEXCEL GCSE OPTION B3 (PAPER 2B) • CHRONOLOGICAL & 4-STRAND THEMATIC TIMELINE • 24 MILESTONES",
+  "beatLabels": {
+    "catalyst": "1. Trigger / Cause",
+    "turningPoint": "2. Key Action / Turning Point",
+    "impact": "3. Consequence & Significance (Q4b/Q4c)",
+    "bridgeBadge": "🔗 Chronological Bridge"
+  },
+  "streamFilters": [
+    {
+      "id": "kingship_marriages",
+      "label": "Kingship, Marriages & Succession"
+    },
+    {
+      "id": "ministers_government",
+      "label": "Wolsey, Cromwell & Government"
+    },
+    {
+      "id": "foreign_diplomacy",
+      "label": "France, Habsburgs, Rome & Cleves"
+    },
+    {
+      "id": "reformation_resistance",
+      "label": "Supremacy, Abbeys & 1536 Rising"
+    }
+  ],
+  "eras": [
+    {
+      "id": "kt1",
+      "code": "KT 1",
+      "badge": "KEY TOPIC 1",
+      "pillLabel": "KT 1: Wolsey (1509–29)",
+      "title": "Key Topic 1: Henry VIII and Wolsey, 1509–29",
+      "color": "#991b1b",
+      "accent": "#dc2626",
+      "softBg": "#fef2f2",
+      "softBorder": "#fecaca"
+    },
+    {
+      "id": "kt2",
+      "code": "KT 2",
+      "badge": "KEY TOPIC 2",
+      "pillLabel": "KT 2: Cromwell (1529–40)",
+      "title": "Key Topic 2: Henry VIII and Cromwell, 1529–40",
+      "color": "#1e3a8a",
+      "accent": "#2563eb",
+      "softBg": "#eff6ff",
+      "softBorder": "#bfdbfe"
+    },
+    {
+      "id": "kt3",
+      "code": "KT 3",
+      "badge": "KEY TOPIC 3",
+      "pillLabel": "KT 3: Reformation (1529–40)",
+      "title": "Key Topic 3: The Reformation and its Impact, 1529–40",
+      "color": "#92400e",
+      "accent": "#d97706",
+      "softBg": "#fffbeb",
+      "softBorder": "#fde68a"
+    }
+  ],
+  "milestones": [
+    {
+      "num": 1,
+      "id": "henry_viii_ministers_ms_1",
+      "era": "kt1",
+      "stream": "kingship_marriages",
+      "date": "April–June 1509",
+      "shortDate": "1509",
+      "shortTitle": "Henry VIII’s 1509 Accession",
+      "title": "Young Henry VIII’s Accession, Empson & Dudley & Coronation",
+      "specTag": "KT 1.1 • Society & Accession",
+      "enquiryQuestion": "Why did nobles and scholars celebrate young Henry’s accession in 1509?",
+      "lessonIndex": 0,
+      "stageNum": 3,
+      "imageUrl": "/images/henry_viii_ministers/l01_b1_young_henry_viii_1509.jpg",
+      "imageCaption": "Portrait of the eighteen-year-old King Henry VIII painted around his accession in 1509, attributed to court artist Meynnart Wewyck (Berger Collection, Public Domain).",
+      "mapUrl": "/images/henry_viii_ministers/atlas/h8_atlas_era_1_wolsey_europe_1509_29.svg",
+      "mapCaption": "Reference Map: England, Suffolk (1525 Amicable Grant), Cloth of Gold (1520), Pavia (1525) & Rome (1527).",
+      "catalyst": "After frugal Henry VII’s suspicious final years of financial bonds, eighteen-year-old Henry VIII inherited £300,000 and a peaceful kingdom hungry for chivalric generosity.",
+      "turningPoint": "Within days of April 1509, Henry cancelled 175 harsh bonds, locked hated tax enforcers Empson and Dudley in the Tower, and wed Catherine of Aragon in June.",
+      "impact": "Nobles and humanist scholars hailed a golden age, while Spain’s marriage alliance gave young Henry diplomatic backing to pursue glory in France.",
+      "bridgeToNext": "Disliking routine state paperwork, the athletic Renaissance King soon empowered tireless ministers.",
+      "keyAgents": [
+        "Henry VIII",
+        "Catherine of Aragon",
+        "Empson and Dudley"
+      ],
+      "keyTerms": [
+        {
+          "term": "Great Chain of Being",
+          "definition": "The Tudor belief that God ordered society in a fixed hierarchy from the monarch and nobility down to yeomen and labourers."
+        },
+        {
+          "term": "Accession",
+          "definition": "The moment a new monarch inherits and rises to the throne following the death of the previous ruler."
+        },
+        {
+          "term": "Renaissance Prince",
+          "definition": "A sixteenth-century ideal ruler combining classical scholarship, music, and patronage of art with athletic and martial skill."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "id": "henry_viii_ministers_ms_2",
+      "era": "kt1",
+      "stream": "kingship_marriages",
+      "date": "1509–1514",
+      "shortDate": "1509–14",
+      "shortTitle": "Renaissance Style & Rule",
+      "title": "Divine-Right Sovereignty, Privy Chamber & Part-Time Kingship",
+      "specTag": "KT 1.1 • Sovereignty & Style",
+      "enquiryQuestion": "What were Henry’s core views on sovereignty and monarchy?",
+      "lessonIndex": 0,
+      "stageNum": 5,
+      "imageUrl": "/images/henry_viii_ministers/l01_b5_henry_viii_gold_sovereign.jpg",
+      "imageCaption": "Hammered Tudor gold half-sovereign of Henry VIII depicting the enthroned king bearing the closed imperial crown, orb, and sceptre (Portable Antiquities Scheme, CC BY 2.0).",
+      "mapUrl": "/images/henry_viii_ministers/atlas/h8_atlas_era_1_wolsey_europe_1509_29.svg",
+      "mapCaption": "Reference Map: England, Suffolk (1525 Amicable Grant), Cloth of Gold (1520), Pavia (1525) & Rome (1527).",
+      "catalyst": "Educated in Latin, theology, and music yet obsessed with jousting, hunting, and imitating Henry V, Henry found daily treasury and council paperwork tedious.",
+      "turningPoint": "Guarding ultimate divine-right sovereignty beneath his closed imperial crown, Henry combined sudden decisive interventions with sweeping delegation of routine business.",
+      "impact": "Without a standing army or police force, government relied on the Royal Council, Privy Chamber access, unpaid county JPs—and energetic Chief Ministers.",
+      "bridgeToNext": "Organising supplies for 30,000 soldiers invading France in 1513 propelled Thomas Wolsey to the top.",
+      "keyAgents": [
+        "Henry VIII",
+        "Royal Council",
+        "Justices of the Peace"
+      ],
+      "keyTerms": [
+        {
+          "term": "Sovereignty",
+          "definition": "Supreme, independent authority to govern a realm without answering to any higher earthly power."
+        },
+        {
+          "term": "Divine right",
+          "definition": "The doctrine that a monarch is appointed directly by God and is accountable to God alone."
+        },
+        {
+          "term": "Privy Chamber",
+          "definition": "The private suite of royal apartments staffed by trusted Gentlemen companions who enjoyed close daily access to the king."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "id": "henry_viii_ministers_ms_3",
+      "era": "kt1",
+      "stream": "ministers_government",
+      "date": "1515–1526",
+      "shortDate": "1515–26",
+      "shortTitle": "Star Chamber & Subsidies",
+      "title": "Wolsey’s Rise, Tudor Subsidy, Star Chamber & Eltham Ordinances",
+      "specTag": "KT 1.2 • Domestic Reforms",
+      "enquiryQuestion": "How effective were Wolsey’s reforms in justice and enclosures?",
+      "lessonIndex": 1,
+      "stageNum": 3,
+      "imageUrl": "/images/henry_viii_ministers/l02_b3_court_of_star_chamber_westminster.jpg",
+      "imageCaption": "Interior of the historic Court of Star Chamber at the Palace of Westminster, expanded under Lord Chancellor Wolsey to hear twelve times more cases per year (Yale Center for British Art, CC0).",
+      "mapUrl": "/images/henry_viii_ministers/atlas/h8_atlas_era_1_wolsey_europe_1509_29.svg",
+      "mapCaption": "Reference Map: England, Suffolk (1525 Amicable Grant), Cloth of Gold (1520), Pavia (1525) & Rome (1527).",
+      "catalyst": "Elevated by 1515–18 to Lord Chancellor, Cardinal, and Papal Legate, Ipswich butcher’s son Thomas Wolsey needed war cash and impartial courts to govern as alter rex.",
+      "turningPoint": "Wolsey replaced frozen medieval taxes with the income-assessed Tudor subsidy (£322,000), expanded Star Chamber tenfold to 120 cases/yr, probed 1517 enclosures, and halved the Privy Chamber in 1526.",
+      "impact": "Poorer litigants gained cheap justice against corrupt peers, yet 264 prosecuted enclosing landlords and sidelined nobles nursed bitter grudges against the Cardinal.",
+      "bridgeToNext": "In spring 1525, urgent war demands after Pavia pushed Wolsey into a disastrous unparliamentary tax.",
+      "keyAgents": [
+        "Cardinal Wolsey",
+        "Henry Norris",
+        "Enclosing Landlords"
+      ],
+      "keyTerms": [
+        {
+          "term": "Alter rex",
+          "definition": "Latin phrase meaning ‘second king’, used by contemporaries to describe Cardinal Wolsey’s near-royal authority under Henry VIII."
+        },
+        {
+          "term": "Tudor subsidy",
+          "definition": "Wolsey’s reformed parliamentary tax assessed by royal commissioners directly on each person’s real income or goods."
+        },
+        {
+          "term": "Court of Star Chamber",
+          "definition": "Royal equity court at Westminster expanded by Wolsey to deliver cheap, impartial justice and punish corrupt nobles."
+        },
+        {
+          "term": "Eltham Ordinances",
+          "definition": "Seventy-nine royal household rules issued by Wolsey in January 1526 to cut palace waste and halve rival Gentlemen of the Privy Chamber."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "id": "henry_viii_ministers_ms_4",
+      "era": "kt1",
+      "stream": "ministers_government",
+      "date": "March–May 1525",
+      "shortDate": "Spring 1525",
+      "shortTitle": "Amicable Grant Resistance",
+      "title": "Nationwide Tax Refusal & 4,000 Lavenham Clothworkers",
+      "specTag": "KT 1.2 • Amicable Grant (1525)",
+      "enquiryQuestion": "Why did the Amicable Grant of 1525 provoke open resistance and fail?",
+      "lessonIndex": 1,
+      "stageNum": 5,
+      "imageUrl": "/images/henry_viii_ministers/l02_b5_lavenham_little_hall_suffolk.jpg",
+      "imageCaption": "Fifteenth-century timber-framed clothier’s hall (Little Hall) in Lavenham Market Place, Suffolk, epicentre of the May 1525 resistance against the Amicable Grant (CC BY-SA 2.0).",
+      "mapUrl": "/images/henry_viii_ministers/atlas/h8_atlas_era_1_wolsey_europe_1509_29.svg",
+      "mapCaption": "Reference Map: England, Suffolk (1525 Amicable Grant), Cloth of Gold (1520), Pavia (1525) & Rome (1527).",
+      "catalyst": "Determined to invade France immediately after Charles V’s victory at Pavia without waiting for Parliament, Wolsey demanded up to one-sixth of lay wealth within ten weeks.",
+      "turningPoint": "Already owed £260,000 in unpaid 1522 loans, taxpayers refused nationwide and 4,000 laid-off Suffolk weavers gathered peacefully at Lavenham citing ‘Captain Poverty’.",
+      "impact": "Sent to restore order, Norfolk and Suffolk pleaded for the workers; humiliated Henry cancelled the Grant, scrapped invading France, and blamed Wolsey publicly.",
+      "bridgeToNext": "Domestic financial exhaustion left Wolsey dangerously exposed across European diplomacy in the 1520s.",
+      "keyAgents": [
+        "John Grene",
+        "Cardinal Wolsey",
+        "Duke of Norfolk"
+      ],
+      "keyTerms": [
+        {
+          "term": "Tudor subsidy",
+          "definition": "Wolsey’s reformed parliamentary tax assessed by royal commissioners directly on each person’s real income or goods."
+        },
+        {
+          "term": "Amicable Grant",
+          "definition": "Unparliamentary 1525 war tax demanding up to one-sixth of lay wealth that provoked 4,000 Suffolk clothworkers to protest and had to be cancelled."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "id": "henry_viii_ministers_ms_5",
+      "era": "kt1",
+      "stream": "foreign_diplomacy",
+      "date": "1518–June 1520",
+      "shortDate": "1518–20",
+      "shortTitle": "Treaty of London & Calais",
+      "title": "Treaty of London (1518) & Field of the Cloth of Gold (1520)",
+      "specTag": "KT 1.3 • Diplomatic Peak",
+      "enquiryQuestion": "What did the 1520 Field of the Cloth of Gold achieve in practice?",
+      "lessonIndex": 2,
+      "stageNum": 3,
+      "imageUrl": "/images/henry_viii_ministers/unit_cover_field_of_cloth_of_gold_1520.jpg",
+      "imageCaption": "Royal Collection painting of The Field of the Cloth of Gold (June 1520), showing Henry VIII’s procession, golden pavilions, and red-wine fountains near Guînes and Ardres (Public Domain).",
+      "mapUrl": "/images/henry_viii_ministers/atlas/h8_atlas_era_1_wolsey_europe_1509_29.svg",
+      "mapCaption": "Reference Map: England, Suffolk (1525 Amicable Grant), Cloth of Gold (1520), Pavia (1525) & Rome (1527).",
+      "catalyst": "Having burned £900,000 on Henry’s 1512–14 French war, Wolsey recognised second-rank England won greater prestige cheaply as Christian peacemaker.",
+      "turningPoint": "Wolsey united twenty Christian rulers in October 1518’s Treaty of London and staged the dazzling £15,000, eighteen-day Field of the Cloth of Gold with Francis I near Calais in June 1520.",
+      "impact": "London stood briefly at Europe’s diplomatic centre and sold costly Tournai back to France, though Henry’s side-meetings with Charles V soon revived Habsburg–Valois war.",
+      "bridgeToNext": "Backing Charles V in 1521 cost £430,000 before Pavia shattered Europe’s balance of power.",
+      "keyAgents": [
+        "Cardinal Wolsey",
+        "Francis I",
+        "Henry VIII"
+      ],
+      "keyTerms": [
+        {
+          "term": "Treaty of London",
+          "definition": "October 1518 ‘Universal Peace’ engineered by Wolsey in which twenty Christian states signed bilateral non-aggression pacts in London."
+        },
+        {
+          "term": "Field of the Cloth of Gold",
+          "definition": "Lavish eighteen-day Anglo-French summit near Calais in June 1520 displaying Renaissance magnificence between Henry VIII and Francis I."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "id": "henry_viii_ministers_ms_6",
+      "era": "kt1",
+      "stream": "foreign_diplomacy",
+      "date": "1525–Aug 1529",
+      "shortDate": "1525–29",
+      "shortTitle": "Pavia, Rome & Cambrai Snub",
+      "title": "Pavia Betrayal (1525), Sack of Rome (1527) & Cambrai Isolation",
+      "specTag": "KT 1.3 • 1520s Difficulties",
+      "enquiryQuestion": "Why did Wolsey face increasing difficulties in the late 1520s?",
+      "lessonIndex": 2,
+      "stageNum": 5,
+      "imageUrl": "/images/henry_viii_ministers/l03_banner_embarkation_dover_1520.jpg",
+      "imageCaption": "Royal Collection painting of The Embarkation of Henry VIII at Dover (May 1520), showing gilded Tudor warships sailing for Calais and the Field of the Cloth of Gold (Public Domain).",
+      "mapUrl": "/images/henry_viii_ministers/atlas/h8_atlas_era_1_wolsey_europe_1509_29.svg",
+      "mapCaption": "Reference Map: England, Suffolk (1525 Amicable Grant), Cloth of Gold (1520), Pavia (1525) & Rome (1527).",
+      "catalyst": "Capturing Francis I alone at Pavia in February 1525, Emperor Charles V snubbed Henry’s French partition plan and cancelled marrying Princess Mary.",
+      "turningPoint": "Wolsey pivoted to France via the Treaty of the More (1525), only for Charles V’s troops to sack Rome in May 1527 and France to sign peace behind England’s back at Cambrai in August 1529.",
+      "impact": "With Antwerp trade halting Wolsey’s 1528 embargo and Pope Clement VII trapped under Habsburg control, England ended 1529 isolated and powerless.",
+      "bridgeToNext": "Habsburg dominance in Italy proved fatal to Wolsey once Henry demanded a papal annulment.",
+      "keyAgents": [
+        "Emperor Charles V",
+        "Pope Clement VII",
+        "Cardinal Wolsey"
+      ],
+      "keyTerms": [
+        {
+          "term": "Battle of Pavia",
+          "definition": "February 1525 battle in northern Italy where Charles V’s army crushed France and captured Francis I without needing English help."
+        },
+        {
+          "term": "Sack of Rome",
+          "definition": "May 1527 assault by mutinous Imperial troops of Charles V that devastated Rome and left Pope Clement VII under Habsburg control."
+        },
+        {
+          "term": "Treaty of Cambrai",
+          "definition": "August 1529 peace settlement signed directly between France and Charles V that excluded England and sealed Wolsey’s diplomatic failure."
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "id": "henry_viii_ministers_ms_7",
+      "era": "kt1",
+      "stream": "kingship_marriages",
+      "date": "1527–July 1529",
+      "shortDate": "June–July 1529",
+      "shortTitle": "Blackfriars Court Collapses",
+      "title": "Catherine’s Plea & Collapse of the Blackfriars Divorce Court",
+      "specTag": "KT 1.4 • Annulment & Blackfriars",
+      "enquiryQuestion": "Why did the Blackfriars divorce proceedings collapse in July 1529?",
+      "lessonIndex": 3,
+      "stageNum": 4,
+      "imageUrl": "/images/henry_viii_ministers/l04_banner_castel_sant_angelo_rome.jpg",
+      "imageCaption": "Papal fortress of Castel Sant’Angelo beside the Tiber in Rome, where Pope Clement VII took refuge during Charles V’s May 1527 Sack of Rome (CC BY-SA 4.0).",
+      "mapUrl": "/images/henry_viii_ministers/atlas/h8_atlas_era_1_wolsey_europe_1509_29.svg",
+      "mapCaption": "Reference Map: England, Suffolk (1525 Amicable Grant), Cloth of Gold (1520), Pavia (1525) & Rome (1527).",
+      "catalyst": "With Catherine past forty and only Princess Mary surviving, Henry fell for Anne Boleyn and cited Leviticus 20:21 to annul his marriage.",
+      "turningPoint": "Opening at Blackfriars in June 1529, Queen Catherine knelt dramatically before Henry, swore Arthur’s union was unconsummated, appealed to Rome, and Cardinal Campeggio adjourned court on 30 July.",
+      "impact": "Allied with Charles V under the Treaty of Barcelona, Pope Clement VII recalled the case permanently to Rome—proving Wolsey’s papal powers useless.",
+      "bridgeToNext": "Encouraged by Anne Boleyn and Norfolk, furious Henry stripped Wolsey of office within weeks.",
+      "keyAgents": [
+        "Catherine of Aragon",
+        "Cardinal Campeggio",
+        "Pope Clement VII"
+      ],
+      "keyTerms": [
+        {
+          "term": "Annulment",
+          "definition": "A formal Church ruling declaring that a marriage had never been legally or spiritually valid from the very start."
+        },
+        {
+          "term": "Leviticus 20:21",
+          "definition": "Old Testament verse cited by Henry VIII warning that a man who marries his brother’s wife shall remain childless."
+        },
+        {
+          "term": "Legatine Court at Blackfriars",
+          "definition": "Papal court held in London in June–July 1529 under Cardinals Wolsey and Campeggio that adjourned without granting an annulment."
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "id": "henry_viii_ministers_ms_8",
+      "era": "kt1",
+      "stream": "ministers_government",
+      "date": "Oct 1529–Nov 1530",
+      "shortDate": "1529–30",
+      "shortTitle": "Praemunire & Wolsey’s Fall",
+      "title": "Boleyn Faction, Praemunire Indictment & Death at Leicester Abbey",
+      "specTag": "KT 1.4 • Fall of Wolsey",
+      "enquiryQuestion": "How did the Boleyns and noble rivals bring down Wolsey in 1529–30?",
+      "lessonIndex": 3,
+      "stageNum": 5,
+      "imageUrl": "/images/henry_viii_ministers/ki_cardinal_wolsey_portrait.jpg",
+      "imageCaption": "Sixteenth-century portrait of Cardinal Thomas Wolsey (National Trust, Blickling Hall, Public Domain), stripped of Lord Chancellorship in October 1529 and dying on his way south at Leicester Abbey in November 1530.",
+      "mapUrl": "/images/henry_viii_ministers/atlas/h8_atlas_era_1_wolsey_europe_1509_29.svg",
+      "mapCaption": "Reference Map: England, Suffolk (1525 Amicable Grant), Cloth of Gold (1520), Pavia (1525) & Rome (1527).",
+      "catalyst": "Convinced by Anne Boleyn, Norfolk, and Suffolk that Papal Legate Wolsey had deliberately dragged his feet to help Rome, Henry withdrew royal protection.",
+      "turningPoint": "Charged with Praemunire in October 1529, Wolsey surrendered the Great Seal and York Place; arrested in Yorkshire for treason in November 1530, he died on his way south at Leicester Abbey.",
+      "impact": "Fifteen years of government under one churchman ended in drift until Wolsey’s former legal fixer Thomas Cromwell offered a statutory solution.",
+      "bridgeToNext": "Elected MP for Taunton in November 1529, Cromwell shifted the divorce from Rome to Westminster.",
+      "keyAgents": [
+        "Cardinal Wolsey",
+        "Anne Boleyn",
+        "Duke of Norfolk"
+      ],
+      "keyTerms": [
+        {
+          "term": "Praemunire",
+          "definition": "Fourteenth-century treasonous offence of upholding foreign papal authority inside England above the jurisdiction of the King."
+        },
+        {
+          "term": "Boleyn faction",
+          "definition": "Court alliance around Anne Boleyn, her father Viscount Rochford/Wiltshire, and the Dukes of Norfolk and Suffolk that pushed for Wolsey’s removal."
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "id": "henry_viii_ministers_ms_9",
+      "era": "kt2",
+      "stream": "ministers_government",
+      "date": "Nov 1529–May 1532",
+      "shortDate": "1529–32",
+      "shortTitle": "Cromwell Rises via Commons",
+      "title": "Taunton MP, Royal Council & Submission of the Clergy (1532)",
+      "specTag": "KT 2.1 • Rise of Cromwell",
+      "enquiryQuestion": "How did Cromwell gain election as MP and membership of the Royal Council?",
+      "lessonIndex": 4,
+      "stageNum": 2,
+      "imageUrl": "/images/henry_viii_ministers/l05_b2_archbishop_warham_holbein.jpg",
+      "imageCaption": "Hans Holbein’s 1527 portrait drawing of elderly Archbishop William Warham of Canterbury, who presided over Convocation when the clergy paid £118,840 in 1531 (Public Domain).",
+      "mapUrl": "/images/henry_viii_ministers/atlas/h8_atlas_era_2_break_with_rome_1529_36.svg",
+      "mapCaption": "Reference Map: Westminster, Blackfriars, Tower of London, Canterbury, Calais & Cleves (1529–40).",
+      "catalyst": "Trained as soldier, Antwerp merchant, lawyer, and Wolsey’s fixer, Putney blacksmith’s son Thomas Cromwell won respect defending Wolsey as MP in November 1529.",
+      "turningPoint": "Joining the Royal Council by late 1530, Cromwell fined clergy £118,840 (1531) and steered the Commons’ Supplication to force May 1532’s Submission of the Clergy—prompting Sir Thomas More to resign.",
+      "impact": "Transferring clerical law-making to the Crown broke bishops’ independence and positioned lay lawyer Cromwell as Henry’s sharpest strategist.",
+      "bridgeToNext": "When Anne Boleyn fell pregnant by December 1532, Cromwell had nine months to legalise the baby.",
+      "keyAgents": [
+        "Thomas Cromwell",
+        "Archbishop Warham",
+        "Sir Thomas More"
+      ],
+      "keyTerms": [
+        {
+          "term": "Reformation Parliament",
+          "definition": "The long seven-session Parliament sitting from November 1529 to April 1536 through which Cromwell enacted the Break with Rome."
+        },
+        {
+          "term": "Supplication Against the Ordinaries",
+          "definition": "March 1532 House of Commons petition steered by Cromwell attacking abuses and independent law-making in bishops’ Church courts."
+        },
+        {
+          "term": "Submission of the Clergy",
+          "definition": "15 May 1532 surrender by English bishops agreeing never to pass new Church laws without Henry VIII’s royal licence."
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "id": "henry_viii_ministers_ms_10",
+      "era": "kt2",
+      "stream": "ministers_government",
+      "date": "March 1533–1535",
+      "shortDate": "1533–35",
+      "shortTitle": "Appeals Act & Chief Minister",
+      "title": "‘This Realm Is an Empire’, Dunstable Annulment & Chief Minister",
+      "specTag": "KT 2.1 • Annulment & Chief Minister",
+      "enquiryQuestion": "How did Cromwell build lasting political influence over Henry?",
+      "lessonIndex": 4,
+      "stageNum": 4,
+      "imageUrl": "/images/henry_viii_ministers/l05_b4_great_seal_henry_viii.jpg",
+      "imageCaption": "Great Seal of King Henry VIII (Public Domain), symbolising supreme royal jurisdiction proclaimed in Cromwell’s 1533 declaration that ‘this realm of England is an empire’.",
+      "mapUrl": "/images/henry_viii_ministers/atlas/h8_atlas_era_2_break_with_rome_1529_36.svg",
+      "mapCaption": "Reference Map: Westminster, Blackfriars, Tower of London, Canterbury, Calais & Cleves (1529–40).",
+      "catalyst": "Following Henry and pregnant Anne’s secret January 1533 wedding, Catherine’s marriage had to be annulled inside England without Rome interfering.",
+      "turningPoint": "Cromwell’s March 1533 Act in Restraint of Appeals declared England an independent ‘empire’, letting Archbishop Cranmer annul Catherine’s union at Dunstable on 23 May and crown Anne.",
+      "impact": "Rewarded as Principal Secretary (1534) and Vicegerent in Spirituals (1535), plain-dressed Cromwell coordinated state and Church as Chief Minister.",
+      "bridgeToNext": "Three years later, Princess Elizabeth’s birth and miscarriages turned Henry and Cromwell against Anne.",
+      "keyAgents": [
+        "Thomas Cromwell",
+        "Thomas Cranmer",
+        "Anne Boleyn"
+      ],
+      "keyTerms": [
+        {
+          "term": "Act in Restraint of Appeals",
+          "definition": "Landmark March 1533 statute drafted by Cromwell declaring England an ‘empire’ and outlawing legal appeals to the Pope in Rome."
+        },
+        {
+          "term": "Empire (Imperial Kingship)",
+          "definition": "Constitutional claim in 1533 that England was an independent sovereign realm whose king answered to no earthly superior over Church or state."
+        },
+        {
+          "term": "Principal Secretary",
+          "definition": "Royal office acquired by Cromwell in April 1534 and transformed from a personal clerkship into the central hub of Tudor administration."
+        },
+        {
+          "term": "Vicegerent in Spirituals",
+          "definition": "Supreme deputy post created for layman Cromwell in January 1535 empowering him to govern and inspect the English Church directly under Henry."
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "id": "henry_viii_ministers_ms_11",
+      "era": "kt2",
+      "stream": "kingship_marriages",
+      "date": "Jan–19 May 1536",
+      "shortDate": "May 1536",
+      "shortTitle": "Cromwell Topples Anne Boleyn",
+      "title": "January Miscarriage, Smeaton Coup & Execution of Anne Boleyn",
+      "specTag": "KT 2.2 • Fall of Anne Boleyn",
+      "enquiryQuestion": "What was Cromwell’s role in destroying Anne in May 1536?",
+      "lessonIndex": 5,
+      "stageNum": 2,
+      "imageUrl": "/images/henry_viii_ministers/l06_banner_tower_of_london_white_tower.jpg",
+      "imageCaption": "Norman stone walls of the White Tower at the Tower of London, where Queen Anne Boleyn was imprisoned on 2 May 1536 and beheaded on Tower Green seventeen days later (CC0).",
+      "mapUrl": "/images/henry_viii_ministers/atlas/h8_atlas_era_2_break_with_rome_1529_36.svg",
+      "mapCaption": "Reference Map: Westminster, Blackfriars, Tower of London, Canterbury, Calais & Cleves (1529–40).",
+      "catalyst": "Catherine’s death (7 Jan 1536) freed Henry to remarry just before Anne miscarried a male foetus (29 Jan), while Anne clashed with Cromwell over abbey funds and foreign policy.",
+      "turningPoint": "Fearing Anne would destroy him like Wolsey, Cromwell interrogated musician Mark Smeaton on 30 April, arrested four Privy Chamber courtiers plus George Boleyn, and had Anne beheaded on 19 May 1536.",
+      "impact": "In nineteen days Cromwell eliminated the Boleyn faction, purged Privy Chamber rivals, and cleared Henry to wed Jane Seymour eleven days later.",
+      "bridgeToNext": "Obedient Queen Jane calmed court faction and reconciled Lady Mary before delivering a son.",
+      "keyAgents": [
+        "Anne Boleyn",
+        "Thomas Cromwell",
+        "Mark Smeaton"
+      ],
+      "keyTerms": [
+        {
+          "term": "Miscarriage of Jan 1536",
+          "definition": "Anne Boleyn’s loss of a fifteen-week male foetus on 29 January 1536—shortly after Catherine’s death—convincing Henry she could not bear a son."
+        },
+        {
+          "term": "Mark Smeaton",
+          "definition": "Flemish court musician interrogated at Thomas Cromwell’s house in April 1536 whose confession of adultery triggered Anne Boleyn’s arrest."
+        },
+        {
+          "term": "Privy Chamber purge (1536)",
+          "definition": "Execution on 17 May 1536 of courtiers Henry Norris, William Brereton, Francis Weston, and George Boleyn alongside musician Mark Smeaton."
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "henry_viii_ministers_ms_12",
+      "era": "kt2",
+      "stream": "kingship_marriages",
+      "date": "Oct 1537",
+      "shortDate": "Oct 1537",
+      "shortTitle": "Prince Edward & Jane’s Death",
+      "title": "Birth of Male Heir Prince Edward & Death of Queen Jane Seymour",
+      "specTag": "KT 2.2 • Jane Seymour & Heir",
+      "enquiryQuestion": "Why was the birth of Prince Edward in October 1537 so significant?",
+      "lessonIndex": 5,
+      "stageNum": 4,
+      "imageUrl": "/images/henry_viii_ministers/l06_b3_prince_edward_holbein_1538.jpg",
+      "imageCaption": "Hans Holbein the Younger, Edward, Prince of Wales, as a Child (c1538, National Gallery of Art, Washington, Public Domain), celebrating the long-awaited Tudor male heir.",
+      "mapUrl": "/images/henry_viii_ministers/atlas/h8_atlas_era_2_break_with_rome_1529_36.svg",
+      "mapCaption": "Reference Map: Westminster, Blackfriars, Tower of London, Canterbury, Calais & Cleves (1529–40).",
+      "catalyst": "Married on 30 May 1536 under the Second Succession Act bastardising Mary and Elizabeth, conservative Jane Seymour carried the dynasty’s hopes.",
+      "turningPoint": "On 12 October 1537 at Hampton Court Jane delivered healthy Prince Edward—only to die twelve days later on 24 October from postnatal infection.",
+      "impact": "Because both earlier wives were dead, Edward’s legitimacy was unchallengeable and elevated Uncle Edward Seymour, yet Jane’s death pushed Cromwell into a risky fourth-bride search.",
+      "bridgeToNext": "Meanwhile across 1534–40, Cromwell overhauled royal finance, the Privy Council, and Parliament.",
+      "keyAgents": [
+        "Jane Seymour",
+        "Prince Edward",
+        "Edward Seymour"
+      ],
+      "keyTerms": [
+        {
+          "term": "Jane Seymour",
+          "definition": "Henry VIII’s quiet, conservative third wife (married 30 May 1536) who gave birth to Prince Edward in October 1537 before dying twelve days later."
+        },
+        {
+          "term": "Prince Edward",
+          "definition": "Legitimate male heir born to Henry VIII and Queen Jane Seymour at Hampton Court on 12 October 1537."
+        },
+        {
+          "term": "Edward Seymour",
+          "definition": "Ambitious elder brother of Queen Jane Seymour elevated to Viscount Beauchamp (1536) and Earl of Hertford (1537) upon Prince Edward’s birth."
+        },
+        {
+          "term": "Whitehall Mural",
+          "definition": "Monumental 1537 palace wall painting by Hans Holbein depicting Henry VIII, Henry VII, Elizabeth of York, and Jane Seymour to proclaim Tudor permanence."
+        }
+      ]
+    },
+    {
+      "num": 13,
+      "id": "henry_viii_ministers_ms_13",
+      "era": "kt2",
+      "stream": "ministers_government",
+      "date": "1534–1540",
+      "shortDate": "1534–40",
+      "shortTitle": "Valor & Revenue Courts",
+      "title": "Valor Ecclesiasticus (1535), Augmentations & Privy Council",
+      "specTag": "KT 2.3 • Finance & Government",
+      "enquiryQuestion": "Why did Cromwell create specialised revenue courts like Augmentations?",
+      "lessonIndex": 6,
+      "stageNum": 2,
+      "imageUrl": "/images/henry_viii_ministers/l07_b2_sir_richard_rich_holbein.jpg",
+      "imageCaption": "Hans Holbein’s portrait drawing of Sir Richard Rich (Royal Collection, Public Domain), appointed first Chancellor of Cromwell’s new Court of Augmentations in April 1536.",
+      "mapUrl": "/images/henry_viii_ministers/atlas/h8_atlas_era_2_break_with_rome_1529_36.svg",
+      "mapCaption": "Reference Map: Westminster, Blackfriars, Tower of London, Canterbury, Calais & Cleves (1529–40).",
+      "catalyst": "First Fruits and Tenths (£40,000/yr) and dissolved monastic estates more than doubled Crown revenue past £250,000, overwhelming informal household accounting.",
+      "turningPoint": "After compiling the 1535 Valor Ecclesiasticus, Cromwell created salaried bureaucratic courts—Augmentations (1536) and Wards (1540)—shrunk a 20-man Privy Council, and unified Wales and feudal liberties.",
+      "impact": "Self-running state departments and York’s permanent Council of the North outlived Cromwell so smoothly Henry never needed another Chief Minister after 1540.",
+      "bridgeToNext": "Alongside bureaucratic departments, Cromwell elevated King-in-Parliament statute law to supreme power.",
+      "keyAgents": [
+        "Thomas Cromwell",
+        "Sir Richard Rich",
+        "Privy Council"
+      ],
+      "keyTerms": [
+        {
+          "term": "First Fruits and Tenths",
+          "definition": "November 1534 statute redirecting former papal taxes to the Crown: a new cleric’s entire first year’s income plus 10% annually."
+        },
+        {
+          "term": "Valor Ecclesiasticus",
+          "definition": "Comprehensive 1535 nationwide survey organised by Cromwell valuing the annual landed income and wealth of every Church institution."
+        },
+        {
+          "term": "Court of Augmentations",
+          "definition": "Bureaucratic revenue department created in April 1536 under Sir Richard Rich to administer and sell dissolved monastic estates."
+        },
+        {
+          "term": "Privy Council",
+          "definition": "Compact ~20-member executive board of professional administrators with a formal clerk and minute book that replaced the sprawling Royal Council."
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "id": "henry_viii_ministers_ms_14",
+      "era": "kt2",
+      "stream": "ministers_government",
+      "date": "1529–1539",
+      "shortDate": "1529–39",
+      "shortTitle": "King-in-Parliament Supreme",
+      "title": "Managing the Reformation Parliament & Sovereign Statute Law",
+      "specTag": "KT 2.3 • Use of Parliament",
+      "enquiryQuestion": "How did Cromwell manage and transform the role of Parliament?",
+      "lessonIndex": 6,
+      "stageNum": 4,
+      "imageUrl": "/images/henry_viii_ministers/l07_b3_parliament_of_henry_viii_1523.jpg",
+      "imageCaption": "Contemporary illumination from the Wriothesley Garter Book showing Henry VIII presiding in full Majesty over Lords and Commons in Parliament (Royal Collection, Public Domain).",
+      "mapUrl": "/images/henry_viii_ministers/atlas/h8_atlas_era_2_break_with_rome_1529_36.svg",
+      "mapCaption": "Reference Map: Westminster, Blackfriars, Tower of London, Canterbury, Calais & Cleves (1529–40).",
+      "catalyst": "Whereas Wolsey called only two Parliaments in fifteen years, enacting permanent religious and dynastic change required binding national consent.",
+      "turningPoint": "Sitting through seven sessions of the Reformation Parliament (1529–36), Cromwell drafted preambles, guided committees, and passed 137 statutes while removing ~30 abbots from the Lords.",
+      "impact": "King-in-Parliament became England’s undisputed sovereign law-maker across Church, succession, treason, and taxation—even forcing compromises on 1539 Proclamations.",
+      "bridgeToNext": "Yet when Franco-Imperial peace threatened invasion in 1538, Cromwell’s Cleves marriage gamble misfired.",
+      "keyAgents": [
+        "Thomas Cromwell",
+        "House of Commons",
+        "House of Lords"
+      ],
+      "keyTerms": [
+        {
+          "term": "Act Resuming Liberties to the Crown",
+          "definition": "1536 statute abolishing ancient feudal ‘franchises’ and palatine immunities (such as Durham) so royal justice operated uniformly nationwide."
+        },
+        {
+          "term": "Statute law (King-in-Parliament)",
+          "definition": "Supreme law enacted jointly by the Monarch, House of Lords, and House of Commons, elevated by Cromwell above Church canon law."
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "id": "henry_viii_ministers_ms_15",
+      "era": "kt2",
+      "stream": "foreign_diplomacy",
+      "date": "Oct 1539–Jan 1540",
+      "shortDate": "Jan 1540",
+      "shortTitle": "Rochester & Cleves Fiasco",
+      "title": "1538 Invasion Scare, Six Articles & Humiliation at Rochester",
+      "specTag": "KT 2.4 • Anne of Cleves (1540)",
+      "enquiryQuestion": "Why was Henry’s marriage to Anne of Cleves so damaging to Cromwell?",
+      "lessonIndex": 7,
+      "stageNum": 3,
+      "imageUrl": "/images/henry_viii_ministers/l08_b3_anne_of_cleves_house_lewes.jpg",
+      "imageCaption": "Timber-framed Tudor Anne of Cleves House at Lewes in Sussex (Public Domain), one of the rich English properties granted to Anne after she sensibly agreed to an annulment in July 1540.",
+      "mapUrl": "/images/henry_viii_ministers/atlas/h8_atlas_era_2_break_with_rome_1529_36.svg",
+      "mapCaption": "Reference Map: Westminster, Blackfriars, Tower of London, Canterbury, Calais & Cleves (1529–40).",
+      "catalyst": "Alarmed by the 1538 Franco-Imperial Truce of Nice and papal excommunication, Cromwell used Holbein’s portrait to wed Henry to German princess Anne of Cleves.",
+      "turningPoint": "Already at odds over Henry’s Catholic June 1539 Six Articles, forty-eight-year-old Henry burst disguised into Anne’s Rochester chamber on 1 January 1540, recoiled (‘I like her not!’), and left the wedding unconsummated.",
+      "impact": "Once Francis I and Charles V quarrelled again in spring 1540, the hated Cleves alliance became redundant and cracked Henry’s faith in Cromwell.",
+      "bridgeToNext": "Dangling teenage niece Catherine Howard before Henry, the Duke of Norfolk sprang a lethal trap.",
+      "keyAgents": [
+        "Anne of Cleves",
+        "Henry VIII",
+        "Hans Holbein"
+      ],
+      "keyTerms": [
+        {
+          "term": "Truce of Nice",
+          "definition": "June 1538 ten-year peace signed between Catholic rivals Francis I and Charles V that sparked acute fears of a joint crusade against England."
+        },
+        {
+          "term": "Act of Six Articles",
+          "definition": "Conservative June 1539 statute backed by Henry VIII reaffirming Catholic doctrines including transubstantiation and clerical celibacy."
+        },
+        {
+          "term": "Anne of Cleves",
+          "definition": "German sister of the Duke of Cleves whose unconsummated January–July 1540 fourth marriage humiliated Henry at Rochester and doomed Cromwell."
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "id": "henry_viii_ministers_ms_16",
+      "era": "kt2",
+      "stream": "ministers_government",
+      "date": "10 June–28 July 1540",
+      "shortDate": "July 1540",
+      "shortTitle": "Norfolk’s Coup & Execution",
+      "title": "Council Arrest, Act of Attainder & Execution of Cromwell",
+      "specTag": "KT 2.4 • Fall of Cromwell (1540)",
+      "enquiryQuestion": "Why was Cromwell condemned by Attainder and mourned too late by Henry?",
+      "lessonIndex": 7,
+      "stageNum": 5,
+      "imageUrl": "/images/henry_viii_ministers/l08_banner_hampton_court_great_hall.jpg",
+      "imageCaption": "Carved Tudor hammerbeam roof of the Great Hall at Hampton Court Palace, stage of fierce factional struggle between Thomas Cromwell and the Duke of Norfolk in 1539–40 (CC BY 4.0).",
+      "mapUrl": "/images/henry_viii_ministers/atlas/h8_atlas_era_2_break_with_rome_1529_36.svg",
+      "mapCaption": "Reference Map: Westminster, Blackfriars, Tower of London, Canterbury, Calais & Cleves (1529–40).",
+      "catalyst": "Promoting niece Catherine Howard while accusing Cromwell of shielding Calais Sacramentarian heretics, Norfolk and Bishop Gardiner convinced Henry his minister was a traitor.",
+      "turningPoint": "Arrested at the Council table on 10 June 1540 and condemned unheard by Act of Attainder—kept alive only to help annul Cleves on 9 July—Cromwell was beheaded on Tower Hill on 28 July.",
+      "impact": "Henry wed Catherine Howard the very day Cromwell died, yet within months scolded his councillors for making him kill his ‘most faithful servant’ on light pretexts.",
+      "bridgeToNext": "Key Topic 3 examines the religious revolution, opposition, dissolutions, and 1536 rising behind these struggles.",
+      "keyAgents": [
+        "Duke of Norfolk",
+        "Stephen Gardiner",
+        "Catherine Howard"
+      ],
+      "keyTerms": [
+        {
+          "term": "Duke of Norfolk",
+          "definition": "Thomas Howard, 3rd Duke of Norfolk: conservative Catholic premier peer who helped topple Wolsey (1529) and engineered Cromwell’s fall (1540)."
+        },
+        {
+          "term": "Stephen Gardiner",
+          "definition": "Sharp conservative Bishop of Winchester and chief theological ally of the Duke of Norfolk against Thomas Cromwell and Thomas Cranmer."
+        },
+        {
+          "term": "Catherine Howard",
+          "definition": "Teenage niece of the Duke of Norfolk promoted at court in spring 1540 whom Henry VIII married privately on the day Cromwell was executed."
+        },
+        {
+          "term": "Act of Attainder",
+          "definition": "Parliamentary statute declaring an accused person guilty of treason or heresy and condemning them to death and forfeiture without a courtroom trial."
+        }
+      ]
+    },
+    {
+      "num": 17,
+      "id": "henry_viii_ministers_ms_17",
+      "era": "kt3",
+      "stream": "reformation_resistance",
+      "date": "1521–Nov 1534",
+      "shortDate": "Nov 1534",
+      "shortTitle": "Act of Supremacy Passed",
+      "title": "From 1521 Defender of the Faith to 1534 Supreme Head",
+      "specTag": "KT 3.1 • Break with Rome (1534)",
+      "enquiryQuestion": "Why were the 1534 Acts of Succession and Supremacy so significant?",
+      "lessonIndex": 8,
+      "stageNum": 3,
+      "imageUrl": "/images/henry_viii_ministers/l09_b4_coverdale_bible_1535_title_page.jpg",
+      "imageCaption": "Hans Holbein’s 1535 Coverdale Bible title page visually proclaiming the 1534 Act of Supremacy: Henry VIII enthroned beneath God handing scripture down to bishops and peers (British Library, Public Domain).",
+      "mapUrl": "/images/henry_viii_ministers/atlas/h8_atlas_era_3_monasteries_pilgrimage_1536_40.svg",
+      "mapCaption": "Reference Map: Dissolved Monasteries & the 1536 Lincolnshire and Yorkshire Uprisings (1535–40).",
+      "catalyst": "Praised in 1521 as Pope Leo X’s ‘Defender of the Faith’ against Luther, Henry harnessed anticlericalism and the 1530 Collectanea once Rome blocked his annulment.",
+      "turningPoint": "Following March 1534’s Act of Succession vesting the crown in Anne’s heirs, November 1534’s unconditional Act of Supremacy recognised Henry as ‘only Supreme Head in earth of the Church of England’.",
+      "impact": "Papal jurisdiction and taxes vanished overnight as the Pope became mere ‘Bishop of Rome’, though Sunday parish Latin Mass remained orthodox Catholic.",
+      "bridgeToNext": "To silence private Catholic doubts, Cromwell deployed compulsory oaths and spoken-word treason.",
+      "keyAgents": [
+        "Henry VIII",
+        "Pope Leo X",
+        "Thomas Cromwell"
+      ],
+      "keyTerms": [
+        {
+          "term": "Defender of the Faith",
+          "definition": "Papal title (Fidei Defensor) awarded to Henry VIII by Pope Leo X in October 1521 for his Latin book defending the seven Catholic sacraments against Luther."
+        },
+        {
+          "term": "Collectanea Satis Copiosa",
+          "definition": "1530 historical dossier compiled by Cranmer and Foxe arguing English kings had anciently exercised imperial authority over the English Church."
+        },
+        {
+          "term": "Act of Succession (1534)",
+          "definition": "March 1534 statute declaring Catherine’s marriage void, bastardising Mary, vesting the succession in Anne Boleyn’s children, and requiring a sworn oath."
+        },
+        {
+          "term": "Act of Supremacy (1534)",
+          "definition": "November 1534 statute unconditionally recognising Henry VIII and his successors as ‘the only Supreme Head in earth of the Church of England’."
+        }
+      ]
+    },
+    {
+      "num": 18,
+      "id": "henry_viii_ministers_ms_18",
+      "era": "kt3",
+      "stream": "reformation_resistance",
+      "date": "Spring–Nov 1534",
+      "shortDate": "1534",
+      "shortTitle": "Oaths & Spoken Treason Law",
+      "title": "Oath of Succession & November 1534 Treason by Words Act",
+      "specTag": "KT 3.1 • Oaths & Treason Laws",
+      "enquiryQuestion": "How did Cromwell use oaths and treason laws for enforcement in 1534?",
+      "lessonIndex": 8,
+      "stageNum": 4,
+      "imageUrl": "/images/henry_viii_ministers/l09_banner_old_st_pauls_cathedral_hollar.jpg",
+      "imageCaption": "Wenceslaus Hollar’s pre-1666 prospect of Old St Paul’s Cathedral in London, where Cardinal Wolsey burned Martin Luther’s books in 1521 and preachers later proclaimed Royal Supremacy (Metropolitan Museum of Art, CC0).",
+      "mapUrl": "/images/henry_viii_ministers/atlas/h8_atlas_era_3_monasteries_pilgrimage_1536_40.svg",
+      "mapCaption": "Reference Map: Dissolved Monasteries & the 1536 Lincolnshire and Yorkshire Uprisings (1535–40).",
+      "catalyst": "Statutes passed at Westminster faced quiet defiance from loyal Catholics sympathetic to Queen Catherine and papal unity.",
+      "turningPoint": "Cromwell required adult males and clergy to swear the 1534 Oath of Succession aloud and passed November’s Treason Act making malicious spoken words calling Henry a ‘heretic, schismatic, or tyrant’ punishable by death.",
+      "impact": "Priests scratched the Pope’s name from prayer books while local JPs and tavern informers policed 883 suspected treason cases across the 1530s.",
+      "bridgeToNext": "Refusing that anti-papal oath sent England’s most famous scholar and bishop to the scaffold.",
+      "keyAgents": [
+        "Thomas Cromwell",
+        "Justices of the Peace",
+        "Parish Clergy"
+      ],
+      "keyTerms": [
+        {
+          "term": "Oath of Succession",
+          "definition": "Compulsory 1534 oath sworn by officials, clergy, and adult males accepting the Boleyn succession and implicitly repudiating papal authority."
+        },
+        {
+          "term": "Treason Act (1534)",
+          "definition": "November 1534 statute making it capital high treason maliciously to wish the King/Queen harm in spoken words or call Henry a heretic, schismatic, or tyrant."
+        }
+      ]
+    },
+    {
+      "num": 19,
+      "id": "henry_viii_ministers_ms_19",
+      "era": "kt3",
+      "stream": "reformation_resistance",
+      "date": "Apr 1534–July 1535",
+      "shortDate": "1534–35",
+      "shortTitle": "Barton, Fisher & More Die",
+      "title": "Executions of Elizabeth Barton, John Fisher, Thomas More & Carthusians",
+      "specTag": "KT 3.2 • Catholic Martyrs",
+      "enquiryQuestion": "Why was Sir Thomas More’s quiet opposition so significant in 1535?",
+      "lessonIndex": 9,
+      "stageNum": 2,
+      "imageUrl": "/images/henry_viii_ministers/l10_b2_thomas_more_family_lockey_holbein.jpg",
+      "imageCaption": "Rowland Lockey after Hans Holbein, Sir Thomas More and His Family (National Trust, Nostell Priory, Public Domain), featuring More’s scholarly daughter Margaret Roper seated in the foreground.",
+      "mapUrl": "/images/henry_viii_ministers/atlas/h8_atlas_era_3_monasteries_pilgrimage_1536_40.svg",
+      "mapCaption": "Reference Map: Dissolved Monasteries & the 1536 Lincolnshire and Yorkshire Uprisings (1535–40).",
+      "catalyst": "Visionary ‘Nun of Kent’ Elizabeth Barton prophesied Henry’s fall over marrying Anne, while Bishop John Fisher, London Carthusians, and former Chancellor Sir Thomas More refused the 1534 Oath.",
+      "turningPoint": "Cromwell hanged Barton via Attainder (April 1534), butchered six Charterhouse monks, beheaded newly named Cardinal Fisher (22 June 1535), and convicted silent More via Richard Rich’s testimony (6 July 1535).",
+      "impact": "Executing world-famous humanist More horrified Europe yet cowed remaining English bishops and nobles into outward conformity.",
+      "bridgeToNext": "From 1536 to 1539, Archbishop Cranmer and Vicegerent Cromwell pushed reform inside parish churches.",
+      "keyAgents": [
+        "Elizabeth Barton",
+        "John Fisher",
+        "Sir Thomas More"
+      ],
+      "keyTerms": [
+        {
+          "term": "Elizabeth Barton (Nun of Kent)",
+          "definition": "Visionary former Kentish servant executed by Attainder at Tyburn in April 1534 after prophesying Henry would lose his throne if he married Anne Boleyn."
+        },
+        {
+          "term": "Bishop John Fisher",
+          "definition": "Devout Bishop of Rochester—the sole English bishop to refuse the 1534 Oath—beheaded on Tower Hill in June 1535 after the Pope named him Cardinal."
+        },
+        {
+          "term": "Sir Thomas More",
+          "definition": "Humanist scholar and former Lord Chancellor executed in July 1535 after refusing in silence to endorse Henry VIII’s Royal Supremacy."
+        },
+        {
+          "term": "Carthusian monks",
+          "definition": "Strict, widely admired monastic order at the London Charterhouse, eighteen of whom were executed or starved to death in 1535–37 for refusing Supremacy."
+        }
+      ]
+    },
+    {
+      "num": 20,
+      "id": "henry_viii_ministers_ms_20",
+      "era": "kt3",
+      "stream": "reformation_resistance",
+      "date": "1536–1539",
+      "shortDate": "1536–39",
+      "shortTitle": "Injunctions & Great Bible",
+      "title": "Ten Articles, Royal Injunctions & the 1539 English Great Bible",
+      "specTag": "KT 3.2 • Impact on Church",
+      "enquiryQuestion": "How far had England’s Church changed between the Great Bible and Six Articles?",
+      "lessonIndex": 9,
+      "stageNum": 5,
+      "imageUrl": "/images/henry_viii_ministers/l10_b5_great_bible_frontispiece_1539.jpg",
+      "imageCaption": "Hand-coloured frontispiece of the Great Bible (April 1539, National Library of Wales, Public Domain), showing Henry VIII handing the Word of God to Archbishop Cranmer and Lord Privy Seal Cromwell.",
+      "mapUrl": "/images/henry_viii_ministers/atlas/h8_atlas_era_3_monasteries_pilgrimage_1536_40.svg",
+      "mapCaption": "Reference Map: Dissolved Monasteries & the 1536 Lincolnshire and Yorkshire Uprisings (1535–40).",
+      "catalyst": "Evangelical allies Archbishop Thomas Cranmer and Vicegerent Cromwell used Royal Supremacy to attack Catholic shrines, relics, and Latin-only Scripture.",
+      "turningPoint": "After 1536’s Ten Articles and 1536/1538 Royal Injunctions snuffed out statue candles, started parish registers, and smashed Becket’s shrine, every parish chained up the April 1539 English Great Bible.",
+      "impact": "English Scripture transformed lay literacy permanently, even though Henry’s June 1539 Six Articles reaffirmed Catholic transubstantiation and forced Cranmer’s wife abroad.",
+      "bridgeToNext": "Even more visible across England’s landscape was the rapid destruction of over 800 monasteries.",
+      "keyAgents": [
+        "Thomas Cranmer",
+        "Thomas Cromwell",
+        "William Tyndale"
+      ],
+      "keyTerms": [
+        {
+          "term": "Thomas Cranmer",
+          "definition": "Reform-minded Cambridge scholar appointed Archbishop of Canterbury in 1533 who partnered with Cromwell to promote evangelical liturgy and the English Bible."
+        },
+        {
+          "term": "Act of Ten Articles",
+          "definition": "July 1536 doctrinal statement influenced by Cranmer that defended only three sacraments as essential for salvation and questioned purgatory."
+        },
+        {
+          "term": "Royal Injunctions (1536 & 1538)",
+          "definition": "Binding parish orders issued by Vicegerent Cromwell attacking relics, pilgrimages, and shrine candles while mandating parish registers and English Bibles."
+        },
+        {
+          "term": "Great Bible (1539)",
+          "definition": "Official English translation (built largely on Tyndale and Coverdale) ordered chained on a lectern inside every parish church from 1539."
+        }
+      ]
+    },
+    {
+      "num": 21,
+      "id": "henry_viii_ministers_ms_21",
+      "era": "kt3",
+      "stream": "reformation_resistance",
+      "date": "1535–March 1536",
+      "shortDate": "1535–36",
+      "shortTitle": "1535 Visits & Lesser Abbeys",
+      "title": "Layton & Legh’s 1535 Commissions & First Dissolution Act (<£200)",
+      "specTag": "KT 3.3 • 1535 Commissions & 1536 Act",
+      "enquiryQuestion": "How did financial motives and the 1535 commissions drive dissolution?",
+      "lessonIndex": 10,
+      "stageNum": 2,
+      "imageUrl": "/images/henry_viii_ministers/l11_banner_rievaulx_abbey_ruins.jpg",
+      "imageCaption": "Soaring stone choir arches of Rievaulx Abbey in North Yorkshire, one of the great Cistercian monasteries surrendered and stripped of its lead roof in December 1538 (CC BY-SA 3.0).",
+      "mapUrl": "/images/henry_viii_ministers/atlas/h8_atlas_era_3_monasteries_pilgrimage_1536_40.svg",
+      "mapCaption": "Reference Map: Dissolved Monasteries & the 1536 Lincolnshire and Yorkshire Uprisings (1535–40).",
+      "catalyst": "Although 800+ monasteries provided vital purgatory prayers, alms, infirmaries, and northern hospitality, the 1535 Valor exposed £160,000/yr in tempting monastic land income.",
+      "turningPoint": "Cromwell’s fast-riding autumn 1535 visitors Layton and Legh compiled the biased Compendium Compertorum alleging immorality and fake relics, persuading MPs in March 1536 to close ~300 houses under £200.",
+      "impact": "Stripping lead roofs and turning out rural priories shocked devout northern communities into open rebellion by October 1536.",
+      "bridgeToNext": "Once northern rebels fell in 1537, Cromwell moved from closing small priories to ending every abbey.",
+      "keyAgents": [
+        "Thomas Cromwell",
+        "Richard Layton",
+        "Thomas Legh"
+      ],
+      "keyTerms": [
+        {
+          "term": "Purgatory",
+          "definition": "Catholic belief that after death most Christian souls endured purifying fire before heaven—shortened by monastic Masses and prayers."
+        },
+        {
+          "term": "Visitations of 1535",
+          "definition": "Rapid inspections of monasteries conducted in autumn 1535 by Cromwell’s commissioners (Layton and Legh) to gather scandal for dissolution."
+        },
+        {
+          "term": "Compendium Compertorum",
+          "definition": "Biased 1535–36 dossier (‘Summary of Findings’) compiled by Cromwell’s visitors alleging widespread monastic immorality and fake relics."
+        },
+        {
+          "term": "First Dissolution Act (1536)",
+          "definition": "March 1536 statute closing ~300 lesser religious houses worth under £200 a year and transferring their property to the Crown."
+        }
+      ]
+    },
+    {
+      "num": 22,
+      "id": "henry_viii_ministers_ms_22",
+      "era": "kt3",
+      "stream": "reformation_resistance",
+      "date": "1538–March 1540",
+      "shortDate": "1538–40",
+      "shortTitle": "Great Abbeys Sold & Losers",
+      "title": "Second Dissolution Act (1539), Gentry Buyers & Displaced Nuns",
+      "specTag": "KT 3.3 • Beneficiaries & Losers",
+      "enquiryQuestion": "Who benefited financially and politically from the dissolutions?",
+      "lessonIndex": 10,
+      "stageNum": 4,
+      "imageUrl": "/images/henry_viii_ministers/l11_b4_lacock_abbey_cloisters.jpg",
+      "imageCaption": "Medieval nunnery cloisters at Lacock Abbey in Wiltshire (CC BY-SA 2.0), bought from the Crown in 1540 for £783 by courtier Sir William Sharington and converted into a Tudor country house.",
+      "mapUrl": "/images/henry_viii_ministers/atlas/h8_atlas_era_3_monasteries_pilgrimage_1536_40.svg",
+      "mapCaption": "Reference Map: Dissolved Monasteries & the 1536 Lincolnshire and Yorkshire Uprisings (1535–40).",
+      "catalyst": "Following northern rebel abbot forfeitures in 1537, royal commissioners pressured great abbeys into ‘voluntary’ surrenders, hanging resisting abbots like Glastonbury’s Richard Whiting in November 1539.",
+      "turningPoint": "Legalised by the 1539 Second Dissolution Act until Waltham surrendered last in March 1540, the Crown raised £1.3m and sold estates heavily to nobles and county gentry like Sharington at Lacock.",
+      "impact": "Lay buyers gained a permanent stake against restoring Rome and abbots vanished from the Lords, while ~2,000 unmarried nuns on £2 pensions, friars, and destitute beggars lost out severely.",
+      "bridgeToNext": "Nowhere was fury over these religious and economic upheavals fiercer than in autumn 1536.",
+      "keyAgents": [
+        "Sir William Sharington",
+        "Abbess Joan Temmes",
+        "Displaced Nuns"
+      ],
+      "keyTerms": [
+        {
+          "term": "Alms and hospitality",
+          "definition": "Charitable food/money handouts for the destitute poor and free shelter for travellers provided daily by medieval monasteries."
+        },
+        {
+          "term": "Second Dissolution Act (1539)",
+          "definition": "May 1539 statute legalising the ‘voluntary’ surrender and total suppression of England’s remaining great abbeys."
+        },
+        {
+          "term": "Vagabondage",
+          "definition": "Homeless wandering and begging by destitute unemployed people, worsened when abbey jobs, alms, and infirmaries disappeared."
+        }
+      ]
+    },
+    {
+      "num": 23,
+      "id": "henry_viii_ministers_ms_23",
+      "era": "kt3",
+      "stream": "reformation_resistance",
+      "date": "Oct–Dec 1536",
+      "shortDate": "Oct–Dec 1536",
+      "shortTitle": "Pilgrimage of Grace & Aske",
+      "title": "Louth Spark, Robert Aske’s 30,000 Pilgrims & Doncaster Truce",
+      "specTag": "KT 3.4 • Lincs, Yorks & Doncaster",
+      "enquiryQuestion": "How did the Duke of Norfolk stall Aske’s army at Doncaster?",
+      "lessonIndex": 11,
+      "stageNum": 3,
+      "imageUrl": "/images/henry_viii_ministers/l12_b3_pontefract_castle_keirincx.jpg",
+      "imageCaption": "Alexander Keirincx, Pontefract Castle (c1640, Public Domain), the ‘Key to the North’ yielded to Robert Aske by Lord Darcy in October 1536 and venue of December’s Twenty-Four Pontefract Articles.",
+      "mapUrl": "/images/henry_viii_ministers/atlas/h8_atlas_era_3_monasteries_pilgrimage_1536_40.svg",
+      "mapCaption": "Reference Map: Dissolved Monasteries & the 1536 Lincolnshire and Yorkshire Uprisings (1535–40).",
+      "catalyst": "Abbey closures, parish-plate rumours at Louth (1 Oct), wet harvests, enclosures, gressums, and the 1534 subsidy ignited 10,000 in Lincolnshire and 30,000+ across Yorkshire.",
+      "turningPoint": "Under lawyer Robert Aske and the Five Wounds banner, disciplined Pilgrims took York and Pontefract, outnumbered Norfolk’s 8,000 men four-to-one, passed 24 Pontefract Articles, and accepted Norfolk’s 6 December Doncaster promises.",
+      "impact": "Trusting Henry’s promise of a full pardon and free York Parliament, Aske tore off his badge and sent his invincible 30,000-strong host home for winter.",
+      "bridgeToNext": "Within weeks, Sir Francis Bigod’s January 1537 rising handed Henry his excuse for vengeance.",
+      "keyAgents": [
+        "Robert Aske",
+        "Lord Darcy",
+        "Duke of Norfolk"
+      ],
+      "keyTerms": [
+        {
+          "term": "Lincolnshire Rising",
+          "definition": "Short-lived twelve-day rebellion of ~10,000 commons and gentry sparked at Louth on 1 October 1536 before dispersing under royal threats."
+        },
+        {
+          "term": "Pilgrimage of Grace",
+          "definition": "Massive, disciplined October–December 1536 uprising of 30,000+ northern Catholics led by lawyer Robert Aske to save monasteries and remove Cromwell."
+        },
+        {
+          "term": "Robert Aske",
+          "definition": "Charismatic one-eyed Yorkshire lawyer elected Chief Captain of the Pilgrimage of Grace who trusted Henry’s December promises and was hanged in chains at York in July 1537."
+        },
+        {
+          "term": "Pontefract Articles",
+          "definition": "Twenty-four rebel demands agreed at Pontefract Castle in December 1536 calling for papal spiritual authority, restored abbeys, Mary’s legitimacy, and Cromwell’s dismissal."
+        },
+        {
+          "term": "Doncaster Truce",
+          "definition": "6 December 1536 agreement where outnumbered Duke of Norfolk disarmed Aske’s 30,000 Pilgrims by promising a general pardon and a free York Parliament."
+        }
+      ]
+    },
+    {
+      "num": 24,
+      "id": "henry_viii_ministers_ms_24",
+      "era": "kt3",
+      "stream": "reformation_resistance",
+      "date": "Jan–July 1537",
+      "shortDate": "Jan–Jul 1537",
+      "shortTitle": "Bigod’s Rising & 178 Hanged",
+      "title": "Bigod’s Excuse, Norfolk’s Martial Law & Aske Hanged at York",
+      "specTag": "KT 3.4 • Failure & Significance",
+      "enquiryQuestion": "Why did the Pilgrimage of Grace fail disastrously by summer 1537?",
+      "lessonIndex": 11,
+      "stageNum": 4,
+      "imageUrl": "/images/henry_viii_ministers/l12_b4_jervaulx_abbey_ruins_yorkshire.jpg",
+      "imageCaption": "Ruins of Cistercian Jervaulx Abbey in North Yorkshire (CC BY-SA 3.0), forfeited to the Crown in 1537 after Abbot Adam Sedbar was hanged at Tyburn following the Pilgrimage of Grace.",
+      "mapUrl": "/images/henry_viii_ministers/atlas/h8_atlas_era_3_monasteries_pilgrimage_1536_40.svg",
+      "mapCaption": "Reference Map: Dissolved Monasteries & the 1536 Lincolnshire and Yorkshire Uprisings (1535–40).",
+      "catalyst": "Suspicious that Norfolk’s December truce was a royal trap, Sir Francis Bigod raised 1,000 men at Beverley and Scarborough in January 1537 despite Aske opposing him.",
+      "turningPoint": "Tearing up the Doncaster pardon, Henry sent Norfolk north under martial law to execute ~178 rebels—including Lord Darcy, northern abbots, and Robert Aske hanged alive in chains at York in July 1537.",
+      "impact": "Tudor England’s largest rebellion ended by accelerating total monastery closures by 1540 and establishing a permanent royal Council of the North at York.",
+      "bridgeToNext": "",
+      "keyAgents": [
+        "Sir Francis Bigod",
+        "Duke of Norfolk",
+        "Robert Aske"
+      ],
+      "keyTerms": [
+        {
+          "term": "Doncaster Truce",
+          "definition": "6 December 1536 agreement where outnumbered Duke of Norfolk disarmed Aske’s 30,000 Pilgrims by promising a general pardon and a free York Parliament."
+        },
+        {
+          "term": "Sir Francis Bigod",
+          "definition": "Yorkshire knight whose premature 1,000-man rising at Beverley and Scarborough in January 1537 gave Henry VIII the excuse to cancel pardons and execute 178 rebels."
+        }
+      ]
+    }
+  ]
+}

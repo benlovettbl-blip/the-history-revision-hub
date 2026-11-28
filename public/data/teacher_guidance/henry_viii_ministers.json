@@ -1,0 +1,310 @@
+{
+  "unit_id": "henry_viii_ministers",
+  "unit_overview": {
+    "curriculum_focus": "Pearson Edexcel GCSE (9–1) History Paper 2 Booklet B Option B3: Henry VIII and his Ministers, 1509–40 (1HI0/B3).",
+    "disciplinary_threads": "Key Features (Q4a: 4 marks, 2×2m), Causal Explanation (Q4b: 12 marks + independent own knowledge), and Substantiated Evaluative Judgement (Q4c: 16 marks, choice of i or ii, zero SPaG).",
+    "non_specialist_summary": "This British Depth Study examines thirty-one pivotal years (1509–40) shaped by the interplay between Henry VIII’s Renaissance vanity, dynastic obsession, and religious conservatism and his two self-made Chief Ministers: Cardinal Thomas Wolsey (1514–29) and Thomas Cromwell (1532–40). Anchor pupils firmly inside the 1509–40 boundary (referring strictly to Princess/Lady Mary, Princess Elizabeth, and infant Prince Edward rather than later Tudor monarchs), and connect KT2 political/marital turning points directly to KT3 religious statutes, monastic dissolutions, and the 1536 Pilgrimage of Grace."
+  },
+  "lessons": {
+    "lesson_1": {
+      "curriculum_link": "1.1 Henry VIII, Renaissance Prince: England in 1509 — society and government; the young Henry and his accession to the throne; Henry’s character and views on sovereignty and monarchy; his personal style of government. (Edexcel Paper 2 Option B3: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "What kind of kingdom did the eighteen-year-old Henry VIII inherit in April 1509, and how did he choose to rule it?",
+      "hinge_guidance": "Henry believed passionately in divine-right sovereignty—that he answered to God alone as supreme ruler—and saw winning battlefield glory over France as the true measure of a great English king.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1509–1515 chronology with post-1540 Tudor reigns (Edward VI, Mary I, or Elizabeth I) in Paper 2 Option B3 answers.",
+          "correction": "Anchor students strictly within 1509–40 (1509–1515) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at Level 2 (6/12 or 8/16); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether Henry VIII’s royal personality, ministerial strategy, or wider political/religious pressures mattered most in: What kind of kingdom did the eighteen-year-old Henry VIII inherit in April 1509, and how did he choose to rule it?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Henry VIII married Catherine of Aragon privately at Greenwich on 11 June 1509 before their grand Westminster Abbey coronation on 24 June. Class Discussion: Why did marrying Catherine of Aragon immediately in June 1509 strengthen young Henry’s position both at home and in Europe?",
+        "Source B": "Henry VIII personally signed the warrant doubling John Blanke’s daily wage from 8d to 16d and later gifted him a violet wedding gown in 1512. Class Discussion: How does John Blanke’s signed 1509 petition challenge stereotypes that Tudor England was completely isolated from the wider world?",
+        "Source C": "In May 1509, Lord Mountjoy wrote excitedly to Erasmus that under young Henry ‘heaven laughs, earth rejoices; all is milk and honey and nectar’. Class Discussion: Did humanist scholars misread Henry’s true character in 1509 by expecting a peaceful scholar-king rather than a warrior?",
+        "Source D": "Henry staged May Day archery contests and tournaments deliberately in front of foreign envoys so rivals reported England’s vigour across Europe. Class Discussion: Why was physical athleticism in the tiltyard political power rather than mere sport in a sixteenth-century monarchy?",
+        "Source E": "Every English county appointed roughly thirty to fifty unpaid gentry JPs annually to enforce statutes on wages, vagrancy, and enclosures. Class Discussion: Why could no Tudor monarch simply sack all local gentry JPs and replace them with salaried officials?"
+      }
+    },
+    "lesson_2": {
+      "curriculum_link": "1.2 The rise of Wolsey and his policies: reasons for Wolsey’s rise to power (personality, roles, wealth); domestic reforms (enclosures, finance and justice); the Eltham Ordinances (1526); reasons for and reactions to the Amicable Grant (1525). (Edexcel Paper 2 Option B3: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "How did an Ipswich butcher’s son become ‘alter rex’, and how successful were Wolsey’s domestic reforms?",
+      "hinge_guidance": "Demanded without Parliament in spring 1525 to invade France after Pavia, the Amicable Grant sparked widespread tax refusal and a 4,000-strong rising of Lavenham clothworkers, forcing Henry to cancel the tax and publicly blame Wolsey.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1509–1526 chronology with post-1540 Tudor reigns (Edward VI, Mary I, or Elizabeth I) in Paper 2 Option B3 answers.",
+          "correction": "Anchor students strictly within 1509–40 (1509–1526) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at Level 2 (6/12 or 8/16); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether Henry VIII’s royal personality, ministerial strategy, or wider political/religious pressures mattered most in: How did an Ipswich butcher’s son become ‘alter rex’, and how successful were Wolsey’s domestic reforms?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "After 1525, Wolsey prudently gifted Hampton Court Palace to Henry VIII in an unsuccessful bid to soothe growing royal envy. Class Discussion: Was Wolsey’s palatial wealth mere personal vanity, or did Henry VIII expect his Chief Minister to dazzle foreign ambassadors?",
+        "Source B": "Skelton wrote under the patronage of the Howard family (Dukes of Norfolk), Wolsey’s fiercest aristocratic rivals on the Council. Class Discussion: How does knowing Skelton’s Howard family links affect how we judge his attack on Star Chamber?",
+        "Source C": "Moved by their plight, the Dukes of Norfolk and Suffolk pleaded for mercy on the clothworkers’ behalf, and Henry pardoned the ring-leaders in Star Chamber. Class Discussion: Why did calling ‘Poverty’ their captain make it politically impossible for Henry VIII to crush the Suffolk crowd by force?",
+        "Source D": "Under the 1517 commission, Wolsey ordered landlords who had enclosed arable land since 1488 without licence to pull down their hedges within forty days. Class Discussion: Why did helping widows like Joan Warde ultimately weaken Wolsey politically when he later needed gentry support in 1529?",
+        "Source E": "Foreign war was the single biggest driver of domestic taxation throughout Henry VIII’s early reign. Class Discussion: Could Wolsey’s domestic reforms have succeeded brilliantly if Henry had not demanded constant war in France?"
+      }
+    },
+    "lesson_3": {
+      "curriculum_link": "1.3 Wolsey’s foreign policy: aims of Wolsey’s foreign policy; successes and failures, including relations with France and the Holy Roman Empire, the Treaty of London (1518), the ‘Field of the Cloth of Gold’ (1520) and increasing difficulties in the 1520s. (Edexcel Paper 2 Option B3: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "Why did Wolsey’s dazzling diplomacy of 1518–20 unravel into costly failure during the 1520s?",
+      "hinge_guidance": "Switching to France via the Treaties of the More (1525) and Westminster (1527) brought diplomatic failures: Imperial troops sacked Rome in May 1527, the 1528 Netherlands trade embargo hurt English clothiers, and France made peace behind Wolsey’s back at Cambrai in August 1529.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1512–1529 chronology with post-1540 Tudor reigns (Edward VI, Mary I, or Elizabeth I) in Paper 2 Option B3 answers.",
+          "correction": "Anchor students strictly within 1509–40 (1512–1529) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at Level 2 (6/12 or 8/16); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether Henry VIII’s royal personality, ministerial strategy, or wider political/religious pressures mattered most in: Why did Wolsey’s dazzling diplomacy of 1518–20 unravel into costly failure during the 1520s?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Charles V commanded roughly ten times England’s population plus New World silver and Antwerp banking credit. Class Discussion: Why did Charles V’s control over Antwerp in the Habsburg Netherlands limit how far England could ever fight him?",
+        "Source B": "Before Pavia, Wolsey could play Francis I and Charles V off against each other; after Pavia and Landriano, Habsburg power dominated Italy. Class Discussion: Would Wolsey’s diplomatic balancing act have kept succeeding if Francis I had won or drawn at Pavia?",
+        "Source C": "Giustinian noted elsewhere that whereas Wolsey first said ‘His Majesty will do so’, by 1518 he openly said ‘We shall do so’. Class Discussion: Why did Peace in 1518 bring Henry VIII just as much European honour as capturing Tournai in 1513—at far lower cost?",
+        "Source D": "Suffolk marched within fifty miles of Paris in autumn 1523 before fierce frost and lack of Imperial backup forced a retreat to Calais. Class Discussion: Why did Henry VIII furious at Suffolk’s retreat blame commanders and taxpayers rather than questioning his own war aims?",
+        "Source E": "Over seventy per cent of England’s exported cloth passed down the Thames to Antwerp in Habsburg-ruled Brabant. Class Discussion: How did economic dependence on Antwerp tie England’s hands right when Henry needed to pressure Charles V over Catherine’s annulment?"
+      }
+    },
+    "lesson_4": {
+      "curriculum_link": "1.4 Wolsey, Catherine, the succession and annulment: Catherine of Aragon and the succession; Henry’s reasons for and attempts to gain an annulment; opposition to the annulment, including the role of Pope Clement VII; reasons for Wolsey’s fall from power, including the failure of the divorce proceedings in London, 1529, and the influence of the Boleyns. (Edexcel Paper 2 Option B3: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "Why did Henry VIII seek an annulment by 1527, why did it stall, and why did failure destroy Cardinal Wolsey?",
+      "hinge_guidance": "Convinced Wolsey was secretly stalling to help the Pope, Anne Boleyn, her father Wiltshire, and the Dukes of Norfolk and Suffolk turned Henry against him: indicted for Praemunire in October 1529, stripped of Lord Chancellorship and York Place, Wolsey was arrested for treason in November 1530 and died at Leicester Abbey.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1527–1530 chronology with post-1540 Tudor reigns (Edward VI, Mary I, or Elizabeth I) in Paper 2 Option B3 answers.",
+          "correction": "Anchor students strictly within 1509–40 (1527–1530) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at Level 2 (6/12 or 8/16); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether Henry VIII’s royal personality, ministerial strategy, or wider political/religious pressures mattered most in: Why did Henry VIII seek an annulment by 1527, why did it stall, and why did failure destroy Cardinal Wolsey?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Unable to call devout Catherine a liar to her face, Henry praised her virtues once she walked out yet insisted his conscience remained troubled. Class Discussion: Why did Catherine refuse Wolsey’s quiet plea to enter a comfortable nunnery even though it would have spared her years of isolation?",
+        "Source B": "When Wolsey rode to Grafton in September 1529 for his final meeting with Henry, Anne Boleyn dined privately with the King to ensure Wolsey never regained influence. Class Discussion: Could the Boleyn and Norfolk faction have toppled Wolsey in 1529 if Blackfriars had succeeded instead of failing?",
+        "Source C": "Even while checking Chapuys’s pro-Catherine bias, English chronicler Edward Hall independently recorded widespread female sympathy for Catherine. Class Discussion: Why should historians treat Chapuys’s dispatches carefully for bias while cross-referencing them against English chronicles?",
+        "Source D": "Catherine kept sending coded letters via Spanish servants and ambassador Chapuys urging Charles V to hold Pope Clement VII firm. Class Discussion: Was Catherine’s stubbornness driven mainly by personal pride, Catholic faith, or protecting Princess Mary’s right to the throne?",
+        "Source E": "Dying naturally at Leicester Abbey on 29 November 1530 spared Wolsey almost certain trial and execution in London. Class Discussion: How far did Wolsey’s warning to Master Kingston accurately predict what would happen across the 1530s under Cromwell?"
+      }
+    },
+    "lesson_5": {
+      "curriculum_link": "2.1 Cromwell’s rise to power, 1529–34: personality and early career, including service to Wolsey, election as MP and eventual membership of the Royal Council; handling of the king’s annulment and influence over Henry; role as the king’s Chief Minister. (Edexcel Paper 2 Option B3: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "How did a Putney blacksmith’s son solve Henry VIII’s annulment deadlock and become Chief Minister?",
+      "hinge_guidance": "Without ever becoming Lord Chancellor or Archbishop, Cromwell exercised power as Chief Minister through interlocking offices—Chancellor of the Exchequer (1533), Principal Secretary and Master of the Rolls (1534), Vicegerent in Spirituals (1535), and Lord Privy Seal (1536).",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1529–1534 chronology with post-1540 Tudor reigns (Edward VI, Mary I, or Elizabeth I) in Paper 2 Option B3 answers.",
+          "correction": "Anchor students strictly within 1509–40 (1529–1534) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at Level 2 (6/12 or 8/16); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether Henry VIII’s royal personality, ministerial strategy, or wider political/religious pressures mattered most in: How did a Putney blacksmith’s son solve Henry VIII’s annulment deadlock and become Chief Minister?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Draft copies survive in the British Library showing Cromwell and Henry polishing every phrase of this preamble together. Class Discussion: Why did Cromwell claim he was merely ‘restoring’ ancient English imperial rights rather than inventing a brand-new revolution?",
+        "Source B": "Five days after annulling Catherine’s marriage on 23 May 1533, Cranmer declared Henry’s secret marriage to Anne Boleyn valid. Class Discussion: What does moving the court from Blackfriars (1529) to Dunstable (1533) tell us about Cromwell’s practical stage-management?",
+        "Source C": "Norfolk told associates privately that while Cromwell was useful for pushing bills through Parliament, a blacksmith’s son remained a mere tool for noblemen. Class Discussion: Why did Henry VIII repeatedly choose self-made outsiders like Wolsey and Cromwell as Chief Ministers instead of dukes like Norfolk or Suffolk?",
+        "Source D": "Four months after her chilly June 1533 coronation, Anne gave birth on 7 September 1533 at Greenwich—not to the promised prince, but to Princess Elizabeth. Class Discussion: How did the birth of a girl (Princess Elizabeth) in September 1533 immediately raise the stakes for both Anne Boleyn and Cromwell?",
+        "Source E": "Despite deep ideological rivalry, Cromwell and Chapuys frequently dined and strolled in Cromwell’s garden exchanging diplomatic sparring. Class Discussion: In what ways did Cromwell’s approachable, witty personal style contrast sharply with Cardinal Wolsey’s pomp?"
+      }
+    },
+    "lesson_6": {
+      "curriculum_link": "2.2 Cromwell and the king’s marriages: reasons for the fall of Anne Boleyn, including the role of Cromwell; Jane Seymour — marriage, heir and death; the influence of the Seymours. (Edexcel Paper 2 Option B3: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "Why did Queen Anne Boleyn fall so suddenly in May 1536, and why did Jane Seymour’s brief queenship matter so deeply?",
+      "hinge_guidance": "Dying of postnatal fever twelve days after childbirth on 24 October 1537, Jane was buried beside Henry’s future tomb at Windsor and immortalised on Holbein’s Whitehall mural—pushing Cromwell to seek a Protestant-leaning foreign fourth marriage that ultimately destroyed him.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1536–1537 chronology with post-1540 Tudor reigns (Edward VI, Mary I, or Elizabeth I) in Paper 2 Option B3 answers.",
+          "correction": "Anchor students strictly within 1509–40 (1536–1537) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at Level 2 (6/12 or 8/16); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether Henry VIII’s royal personality, ministerial strategy, or wider political/religious pressures mattered most in: Why did Queen Anne Boleyn fall so suddenly in May 1536, and why did Jane Seymour’s brief queenship matter so deeply?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "On the scaffold next morning (19 May 1536), Anne praised Henry as a gentle sovereign solely to protect her three-year-old daughter Elizabeth. Class Discussion: Why did condemned Tudor prisoners almost always praise the King on the scaffold even when framed on false charges?",
+        "Source B": "Within days of 19 May 1536, palace joiners at Hampton Court replaced ‘HA’ carvings with ‘HJ’ for Henry and Jane. Class Discussion: Why did Archbishop Cranmer annul Henry’s marriage to Anne two days before her execution even though she was already condemned for adultery?",
+        "Source C": "Clerks prepared blank birth announcements beforehand with ‘Prince’ and had no need to add an ‘s’. Class Discussion: How did Prince Edward’s unquestioned legitimacy strengthen Henry VIII against Catholic critics across Europe?",
+        "Source D": "Ambassador Chapuys secretly advised terrified Mary to sign without reading the parchment so she could survive and receive papal absolution. Class Discussion: What does Henry’s treatment of his own eldest daughter in June 1536 reveal about his character by mid-reign?",
+        "Source E": "When Henry VIII himself died almost ten years later, he insisted on being buried beside Jane Seymour at Windsor rather than any other wife. Class Discussion: Would Jane Seymour have remained Henry’s beloved favourite had she lived another ten years without bearing a second son?"
+      }
+    },
+    "lesson_7": {
+      "curriculum_link": "2.3 Cromwell and government, 1534–40: reform of government and royal finance; the management and use of Parliament. (Edexcel Paper 2 Option B3: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "How far did Thomas Cromwell revolutionise Tudor royal finance, the Privy Council, and Parliament between 1534 and 1540?",
+      "hinge_guidance": "Cromwell modernised finance, unified Welsh/northern jurisdictions, elevated statute law, and built a Privy Council so self-sustaining Henry never needed another single Chief Minister after 1540—yet patronage, Privy Chamber access, and Henry’s personal whim remained decisive.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1534–1540 chronology with post-1540 Tudor reigns (Edward VI, Mary I, or Elizabeth I) in Paper 2 Option B3 answers.",
+          "correction": "Anchor students strictly within 1509–40 (1534–1540) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at Level 2 (6/12 or 8/16); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether Henry VIII’s royal personality, ministerial strategy, or wider political/religious pressures mattered most in: How far did Thomas Cromwell revolutionise Tudor royal finance, the Privy Council, and Parliament between 1534 and 1540?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Dozens of Cromwell’s pocket ‘Remembrances’ survive in the National Archives and British Library, documenting his daily 5 a.m. workload. Class Discussion: Does Source A support the ‘bureaucratic revolution’ view or the ‘personal monarchy’ view more strongly?",
+        "Source B": "Before 1536, royal sheriffs could not even enter the Palatinate of Durham without the Bishop of Durham’s consent. Class Discussion: Why did northern nobles resent losing ancient feudal liberties so fiercely later in October 1536?",
+        "Source C": "Because the Tudor dynasty boasted Welsh ancestry through Owen Tudor, Welsh gentry largely cooperated with shire government. Class Discussion: How did making English the mandatory language of law courts affect ordinary monolingual Welsh-speaking villagers?",
+        "Source D": "Bishop Rowland Lee worked closely with Cromwell between 1534 and 1540 to stamp out border lawlessness across the Welsh Marches. Class Discussion: Did Cromwell centralise Wales and the North out of abstract tidiness, or out of fear of foreign Catholic invasion through lawless borders?",
+        "Source E": "Between 1536 and 1547 the Court of Augmentations handled roughly £1.3 million in monastic rents and land sales. Class Discussion: Why did selling off monastic estates for quick war cash in the 1540s weaken the long-term financial benefit of Cromwell’s Court of Augmentations?"
+      }
+    },
+    "lesson_8": {
+      "curriculum_link": "2.4 The fall of Cromwell: significance of Henry’s marriage to Anne of Cleves; reasons for Cromwell’s fall from power in 1540, including the influence of the Duke of Norfolk. (Edexcel Paper 2 Option B3: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "Why did the Anne of Cleves marriage fail so disastrously, and how did the Duke of Norfolk destroy Thomas Cromwell in 1540?",
+      "hinge_guidance": "Condemned without open trial by a Parliamentary Act of Attainder for heresy and treason—kept alive briefly only to write testimony confirming Henry never consummated the Cleves union (annulled 9 July)—Cromwell was beheaded on Tower Hill on 28 July 1540, the very day Henry wed Catherine Howard, though Henry soon regretted his death.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1538–July 1540 chronology with post-1540 Tudor reigns (Edward VI, Mary I, or Elizabeth I) in Paper 2 Option B3 answers.",
+          "correction": "Anchor students strictly within 1509–40 (1538–July 1540) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at Level 2 (6/12 or 8/16); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether Henry VIII’s royal personality, ministerial strategy, or wider political/religious pressures mattered most in: Why did the Anne of Cleves marriage fail so disastrously, and how did the Duke of Norfolk destroy Thomas Cromwell in 1540?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "True to that implicit bargain, Henry allowed Cromwell’s son Gregory to keep his new Barony of Cromwell and family estates. Class Discussion: Why did Henry execute three Protestant preachers by burning and three Catholic priests by hanging two days after Cromwell died?",
+        "Source B": "Chronicles report Henry ordered Cromwell’s moving letter read aloud to him three times, yet still signed the death warrant once Cleves was annulled. Class Discussion: Compare Wolsey’s final words in 1530 with Cromwell’s letter in 1540: which minister understood Henry VIII better?",
+        "Source C": "Alone among Henry’s wives, independent Anne outlived Henry VIII and every other Tudor queen, living comfortably in England until 1557. Class Discussion: Why was Anne of Cleves free to accept an annulment honourably in 1540 whereas Catherine of Aragon could never accept one in 1529?",
+        "Source D": "Calais elected two MPs to Westminster and was governed by Henry’s uncle Arthur Plantagenet, Lord Lisle, whose conservative household clashed fiercely with Cromwell’s evangelical protégés. Class Discussion: Was Cromwell’s Cleves alliance actually sound strategic diplomacy ruined solely by Henry’s foolish disguise at Rochester?",
+        "Source E": "Neither Norfolk nor Gardiner ever inherited Cromwell’s single-handed Chief Minister powers; instead, rival factions balanced each other inside the Privy Council. Class Discussion: Compare Wolsey’s fall (1529) and Cromwell’s fall (1540): how similar were the causes of both Chief Ministers’ destruction?"
+      }
+    },
+    "lesson_9": {
+      "curriculum_link": "3.1 The break with Rome: Henry as ‘Defender of the Faith’; reasons for Henry’s campaign against the Pope and the Catholic Church, 1529–33; the significance of the Act of Succession and the Act of Supremacy (1534); Cromwell’s role in their enforcement, including the use of oaths and treason laws. (Edexcel Paper 2 Option B3: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "Why did Pope Leo X’s ‘Defender of the Faith’ break permanently with Rome by 1534, and how did Cromwell enforce obedience?",
+      "hinge_guidance": "By late 1534 England had enacted a constitutional schism—downgrading the Pope to mere ‘Bishop of Rome’ and transferring jurisdiction and taxes to Henry—yet Latin Mass, seven sacraments, clerical celibacy, and purgatory remained orthodox Catholic.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1521–1534 chronology with post-1540 Tudor reigns (Edward VI, Mary I, or Elizabeth I) in Paper 2 Option B3 answers.",
+          "correction": "Anchor students strictly within 1509–40 (1521–1534) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at Level 2 (6/12 or 8/16); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether Henry VIII’s royal personality, ministerial strategy, or wider political/religious pressures mattered most in: Why did Pope Leo X’s ‘Defender of the Faith’ break permanently with Rome by 1534, and how did Cromwell enforce obedience?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Both Leo X and Clement VII came from Florence’s ruling Medici family, tying papal politics closely to Italian wars. Class Discussion: Why did Henry VIII refuse to give back the title ‘Defender of the Faith’ even after breaking with Rome in 1534?",
+        "Source B": "Despite claiming Supremacy came from God, using a Parliamentary Act still meant later monarchs needed Parliament to repeal or restore it. Class Discussion: Why did Sir Thomas More argue later at his trial that Parliament had no more legal power to make a layman Head of the Church than to pass a law saying God was not God?",
+        "Source C": "When Henry asked Luther’s Wittenberg theologians in the 1530s to endorse his annulment from Catherine, Luther actually sided with Catherine—declaring the 1509 marriage valid! Class Discussion: Why did breaking with Rome nevertheless give English admirers of Luther like Cranmer and Cromwell a huge opening after 1534?",
+        "Source D": "Between 1532 and 1540 Cromwell investigated roughly 883 suspected treason cases across England, resulting in around 308 executions (many linked to the 1536 rebellion). Class Discussion: Why did Sir Thomas More stay completely silent on the Supremacy in the Tower rather than speaking openly against it?",
+        "Source E": "When defendants were humble villagers speaking carelessly over ale rather than stubborn ringleaders, Cromwell often dismissed them after a frightening spell in gaol or the pillory. Class Discussion: Did investigating tavern gossip prove Tudor tyranny—or the regime’s deep insecurity that ordinary people still loved Catherine?"
+      }
+    },
+    "lesson_10": {
+      "curriculum_link": "3.2 Opposition to, and impact of, the Reformation, 1534–40: Elizabeth Barton (the Nun of Kent) and John Fisher; the significance of opposition from Thomas More; impact of the Reformation on the English Church, including the work of Thomas Cranmer and Thomas Cromwell. (Edexcel Paper 2 Option B3: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "Why did high-profile Catholics die opposing Supremacy, and how far did Cranmer and Cromwell reform the English Church?",
+      "hinge_guidance": "Cromwell and Cranmer’s greatest triumph placed the English Great Bible (1539, built on martyred William Tyndale’s translation) on lecterns in every parish church—yet Henry’s 1537 Bishops’ Book and 1539 Six Articles kept Catholic Mass and celibacy intact, forcing Cranmer to send his secret German wife abroad.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1533–1539 chronology with post-1540 Tudor reigns (Edward VI, Mary I, or Elizabeth I) in Paper 2 Option B3 answers.",
+          "correction": "Anchor students strictly within 1509–40 (1533–1539) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at Level 2 (6/12 or 8/16); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether Henry VIII’s royal personality, ministerial strategy, or wider political/religious pressures mattered most in: Why did high-profile Catholics die opposing Supremacy, and how far did Cranmer and Cromwell reform the English Church?",
+      "safeguarding_impartiality": "Present 1530s state executions (Carthusian monks, Barton, Fisher, More, and the 178 northern rebels of 1537) with sober historical dignity and religious impartiality across Catholic and Protestant traditions.",
+      "source_context": {
+        "Source A": "Before hanging Barton at Tyburn on 20 April 1534, Cromwell destroyed every copy of the printed book of her visions so thoroughly not one survives today. Class Discussion: Why did Cromwell condemn Elizabeth Barton via an Act of Attainder rather than putting her on open courtroom trial?",
+        "Source B": "Interrogated before the Royal Council after recovering her father’s head, Margaret calmly defended keeping his letters and books until councillors released her. Class Discussion: What do the contrasting lives of Elizabeth Barton and Margaret Roper reveal about women’s religious and intellectual courage in the 1530s?",
+        "Source C": "Upon hearing of More’s execution, Emperor Charles V reportedly told the English ambassador he would rather have lost the best city in his dominions than such a wise councillor. Class Discussion: Why couldn’t Henry VIII simply leave silent, sixty-seven-year-old Fisher and fifty-seven-year-old More locked quietly inside the Tower?",
+        "Source D": "Miles Coverdale and John Rogers edited Tyndale’s translation without printing Tyndale’s hated name on the title page so conservative Henry approved it. Class Discussion: Why did letting ordinary villagers hear the Bible read aloud in English eventually undermine Henry’s wish to stop them arguing about religion?",
+        "Source E": "These exact 1538 Injunctions also launched England’s parish registers recording every baptism, marriage, and burial—creating continuous local family records down to the present day! Class Discussion: Notice the final words of Source E (‘save only the light before the Sacrament of the Altar’): what does keeping that one light prove about Henry’s beliefs?"
+      }
+    },
+    "lesson_11": {
+      "curriculum_link": "3.3 The dissolution of the monasteries: the role of religious houses in local communities; reasons for the dissolutions, including the findings of Cromwell’s commissions of 1535; impact of the dissolutions, including who benefited and who lost out. (Edexcel Paper 2 Option B3: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "Why did Henry and Cromwell dissolve over 800 monasteries in five years, and who gained or lost when the abbeys fell?",
+      "hinge_guidance": "Severe losers included ~2,000 nuns (given tiny £2–£3 pensions, barred from becoming parish priests, and banned from marrying under the 1539 Six Articles), unpensioned friars, sacked monastic servants, tenants facing rack-renting/enclosures, destitute beggars losing charity and hospitals, and England’s medieval heritage of books and architecture.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing 1535–1540 chronology with post-1540 Tudor reigns (Edward VI, Mary I, or Elizabeth I) in Paper 2 Option B3 answers.",
+          "correction": "Anchor students strictly within 1509–40 (1535–1540) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at Level 2 (6/12 or 8/16); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether Henry VIII’s royal personality, ministerial strategy, or wider political/religious pressures mattered most in: Why did Henry and Cromwell dissolve over 800 monasteries in five years, and who gained or lost when the abbeys fell?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Strikingly, when local county gentry commissioners inspected many of those exact lesser houses later in spring 1536, they praised several nunneries and priories—such as Lacock and Polesworth—for spotless morals and good schooling! Class Discussion: Why did gentry MPs in 1536 vote to dissolve lesser monasteries if many personally knew local nuns lived respectably?",
+        "Source B": "Abbess Joan Temmes received a relatively generous £40 pension at Lacock’s 1539 surrender, yet her seventeen sisters received tiny allowances and never lived in a female scholarly community again. Class Discussion: Why did the Dissolution of the Monasteries narrow educational and leadership opportunities for English women for centuries?",
+        "Source C": "Even devout local villagers often joined the scramble to buy cheap timber, iron hinges, and stone before outsiders took everything. Class Discussion: Does villagers buying cheap abbey timber prove they hated monks—or simply that once the King doomed an abbey, neighbours grabbed bargains?",
+        "Source D": "Sherbrook lamented later in life how sharply poverty and higher rents had grown across Yorkshire since the monks departed. Class Discussion: How did giving thousands of gentry and yeomen a share of abbey bargains tie local communities permanently to the Reformation?",
+        "Source E": "Pressed by London’s civic leaders, Henry eventually handed back St Bartholomew’s late in his reign, though most rural infirmaries vanished permanently. Class Discussion: Remember Anne Boleyn’s 1536 argument with Cromwell over using abbey wealth for charity and schools: how far did Source E prove Anne right?"
+      }
+    },
+    "lesson_12": {
+      "curriculum_link": "3.4 The Pilgrimage of Grace, 1536: reasons for the uprising; key events of the rebellions, including Lincolnshire and Yorkshire; reasons for the failure of the Pilgrimage of Grace and the significance of the uprising, including the roles of Robert Aske and the Duke of Norfolk. (Edexcel Paper 2 Option B3: 4m Features, 12m Explain Why, 16m How Far Agree).",
+      "hinge_question": "Why did 40,000 northerners rise in autumn 1536, how close did they come to victory, and how did Henry and Norfolk crush them?",
+      "hinge_guidance": "Although the largest popular rebellion in Tudor history (~40,000 rebels across Lincoln and the North), its defeat backfired on rebel aims: instead of saving monasteries or ousting Cromwell, it accelerated the total dissolution of great abbeys by 1540, reorganised a permanent Council of the North at York (1537), and proved Henry survived only because southern nobles and Norfolk stayed loyal.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing Oct 1536–July 1537 chronology with post-1540 Tudor reigns (Edward VI, Mary I, or Elizabeth I) in Paper 2 Option B3 answers.",
+          "correction": "Anchor students strictly within 1509–40 (Oct 1536–July 1537) using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        },
+        {
+          "misconception": "Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.",
+          "correction": "Edexcel caps responses without independent own knowledge beyond the stimulus at Level 2 (6/12 or 8/16); always plan a third distinct factor."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate whether Henry VIII’s royal personality, ministerial strategy, or wider political/religious pressures mattered most in: Why did 40,000 northerners rise in autumn 1536, how close did they come to victory, and how did Henry and Norfolk crush them?",
+      "safeguarding_impartiality": "Present 1530s state executions (Carthusian monks, Barton, Fisher, More, and the 178 northern rebels of 1537) with sober historical dignity and religious impartiality across Catholic and Protestant traditions.",
+      "source_context": {
+        "Source A": "Notice also on Source A that every county south of the Trent and Wash stayed loyal to the Crown—confining rebellion strictly to Lincolnshire and the North. Class Discussion: Why did wealthy southern shires like Kent, Essex, and Wiltshire refuse to join the 1536 Pilgrimage of Grace?",
+        "Source B": "Pilgrims stitched cloth badges showing the Five Wounds of Christ (hands, feet, and pierced heart around a chalice) onto their sleeves. Class Discussion: Why was blaming ‘evil councillors’ rather than the King himself standard practice in almost every medieval and Tudor rebellion?",
+        "Source C": "Other Pontefract articles also demanded fixing tenant entry fines (gressums), repealing the 1534 Treason by Words Act, and holding the next Parliament at York or Nottingham. Class Discussion: Looking at Article 13 (pulling down enclosures), what hidden tension existed inside the Pilgrim camp between peasant commons and gentry leaders?",
+        "Source D": "When Norfolk faced 30,000 armed Yorkshiremen weeks later, Henry reluctantly hid this fury behind polite smiles until Aske’s army went home. Class Discussion: Knowing Henry wrote Source D in October, should Robert Aske have realised in December that Henry would never forgive being dictated to?",
+        "Source E": "Furious that Westmorland women defied martial law by burying executed rebels, Henry wrote ordering Norfolk to punish any priest or woman caught doing so. Class Discussion: Why did denying Christian churchyard burial to executed rebels strike such terror into devout sixteenth-century families?"
+      }
+    }
+  }
+}
