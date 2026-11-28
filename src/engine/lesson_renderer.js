@@ -22,6 +22,7 @@ import {
 import { isStaffModeActive } from '../data/unit_resources_catalog.js';
 import { renderConsolidateStationHTML, initConsolidateStation } from './lesson_consolidate_station.js';
 import { renderMedievalWarRoomLessonCardHTML } from '../live_war_room.js';
+import { renderWorkbookThinkingLabBannerHTML } from '../live_thinking_lab.js';
 import {
   renderLessonExamPracticeHTML,
   initLessonExamPractice,
@@ -832,6 +833,10 @@ export function renderLesson(lesson) {
         : unitId === 'american_west' || (typeof window !== 'undefined' && window.currentUnitId === 'american_west')
           ? `<button type="button" class="btn btn-frontier-atlas-launcher no-print" onclick="window.openAwFrontierAtlasModal && window.openAwFrontierAtlasModal({ lessonIndex: ${currentIndex} })" style="padding: 6px 12px; font-size: 0.86rem; background: #fffbeb; color: #92400e; border: 1.5px solid #fcd34d; font-weight: 800; border-radius: 6px; box-shadow: 0 1px 3px rgba(146, 64, 14, 0.12); display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;" title="Open 3-Era Chronological American West Atlas &amp; Dual-Naming Guide (Shortcut: M)"><i class="fa-solid fa-compass" style="color: #b45309;"></i> <span>Frontier Era Atlas</span></button>`
           : ''
+      }
+              ${lesson.workbook_recto
+        ? `<button type="button" class="btn btn-thinking-lab-launcher no-print" onclick="${isStaffModeActive() ? `window.openLiveThinkingLabHost && window.openLiveThinkingLabHost('${unitId}', ${currentIndex}, ${currentIndex < 4 ? 3 + currentIndex * 2 : 5 + currentIndex * 2})` : 'window.openLiveThinkingLabPupil && window.openLiveThinkingLabPupil()'}" style="padding: 6px 12px; font-size: 0.86rem; background: #fef3c7; color: #92400e; border: 1.5px solid #f59e0b; font-weight: 800; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;" title="Launch or Join Live Collaborative Workbook Thinking Lab"><i class="fa-solid fa-tower-broadcast" style="color: #d97706;"></i> <span>${isStaffModeActive() ? 'Live Thinking Lab' : 'Join Thinking Lab'}</span></button>`
+        : ''
       }
               <button type="button" class="btn btn-lesson-arcade-launcher" onclick="window.launchUnitArcade && window.launchUnitArcade('${unitId}', ${currentIndex}, 'lobby')" style="padding: 6px 12px; font-size: 0.86rem; background: #0f172a; color: #38bdf8; border: 1.5px solid #334155; font-weight: 700; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; cursor: pointer;" title="Launch the 7-Game Revision Arcade for this lesson"><i class="fa-solid fa-gamepad" style="color: #38bdf8;"></i> <span>Arcade</span></button>
               ${(unitId === 'medieval_england' || (typeof window !== 'undefined' && window.currentUnitId === 'medieval_england')) && (currentIndex === 0 || currentIndex === 1)
@@ -6363,7 +6368,7 @@ export function renderLesson(lesson) {
           : isKs2
             ? 3 + currentIndex * 2
             : isKs3
-              ? (currentIndex < 3 ? 3 + currentIndex * 2 : 5 + currentIndex * 2)
+              ? (currentIndex < 4 ? 3 + currentIndex * 2 : 5 + currentIndex * 2)
               : null;
 
         htmlTasks += `
@@ -6390,6 +6395,7 @@ export function renderLesson(lesson) {
               </div>
             </div>
             <div class="wb-strips-stack">
+              ${lesson.workbook_recto ? renderWorkbookThinkingLabBannerHTML(unitId, currentIndex, lesson, wbPageNum) : ''}
         `;
 
         const renderSingleKs3TaskBody = (task, tIdx) => {
@@ -7546,6 +7552,7 @@ export function renderLesson(lesson) {
               </div>
             </div>
             <div class="wb-strips-stack">
+              ${lesson.workbook_recto ? renderWorkbookThinkingLabBannerHTML(unitId, currentIndex, lesson, currentIndex < 4 ? 3 + currentIndex * 2 : 5 + currentIndex * 2) : ''}
         `;
       const isPaper3Weimar =
         (typeof unitId !== 'undefined' &&
@@ -10741,6 +10748,12 @@ export function renderLesson(lesson) {
     (currentIndex === 0 || currentIndex === 1)
   ) {
     html += renderMedievalWarRoomLessonCardHTML(currentIndex);
+  }
+
+  // --- LIVE COLLABORATIVE WORKBOOK THINKING LAB (1-to-1 with Next-Gen Workbook Recto) ---
+  if (lesson.workbook_recto) {
+    const tlabPageNum = currentIndex < 4 ? 3 + currentIndex * 2 : 5 + currentIndex * 2;
+    html += `<div style="margin: 18px 0;">${renderWorkbookThinkingLabBannerHTML(unitId, currentIndex, lesson, tlabPageNum, 'hh-tlab-stage-card')}</div>`;
   }
 
   // --- EMBEDDED CHECK & CONSOLIDATE STATION (Quick Check 5 Qs / Deep Challenge 20 Qs / Vocab Flip Cards) ---

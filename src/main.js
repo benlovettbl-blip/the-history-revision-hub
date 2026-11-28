@@ -38,6 +38,7 @@ import {
 import { initShareUtilsGlobals } from './engine/share_utils.js';
 import { openUnifiedTeacherGuidance } from './engine/teacher_guidance_modal.js';
 import { registerLiveWarRoomGlobals } from './live_war_room.js';
+import { registerLiveThinkingLabGlobals } from './live_thinking_lab.js';
 import './ocr_prescribed_sources_vault.js';
 import { initIosAudioUnlock } from './engine/ios_audio_unlock.js';
 import { initMobileAppShell } from './mobile_app_shell.js';
@@ -46,6 +47,7 @@ import './mobile_revision_tools.css';
 import './mobile_media_touch.css';
 initShareUtilsGlobals();
 registerLiveWarRoomGlobals();
+registerLiveThinkingLabGlobals();
 if (typeof window !== 'undefined') {
   window.openUnifiedTeacherGuidance = openUnifiedTeacherGuidance;
   // Auto-recover stale Safari/PWA tabs if a deploy rotates lazy Vite chunk hashes (never reload while offline!)
@@ -808,6 +810,10 @@ const bootHistoryHubApp = async () => {
   const warroomParam = urlParams.get('warroom');
   if (warroomParam && typeof window.openLiveWarRoomJoin === 'function') {
     setTimeout(() => window.openLiveWarRoomJoin(warroomParam), 250);
+  }
+  const tlabParam = urlParams.get('tlab');
+  if (tlabParam && typeof window.openLiveThinkingLabPupil === 'function') {
+    setTimeout(() => window.openLiveThinkingLabPupil(tlabParam), 250);
   }
 
   if (view === 'lessons' && initialLesson !== null && !eqParam) {

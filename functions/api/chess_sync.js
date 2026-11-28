@@ -91,6 +91,42 @@ const ALLOWED_WARROOM_PHASES = new Set([
   'revote',
   'podium',
 ]);
+const ALLOWED_TLAB_PHASES = new Set(['think', 'overlay', 'revote', 'bridge']);
+const ALLOWED_TLAB_ARCHETYPES = new Set([
+  'causal_pie',
+  'map_and_source',
+  'historiography_spectrum',
+  'living_graph',
+  'paradox_milestone_essay',
+  'weighing_pyramid',
+  'myth_reality_capstone',
+]);
+const ALLOWED_TLAB_CALLSIGNS = new Set([
+  'The Archival Detective',
+  'The Maritime Cartographer',
+  'The Courtroom Chronicler',
+  'The Abolitionist Envoy',
+  'The Mughal Envoy',
+  'The Maroon Strategist',
+  'The Boston Printer',
+  'The Parliamentary Clerk',
+  'The Royal Castellan',
+  'The Witan Elder',
+  'The Saxon Housecarl',
+  'The Bayeux Chronicler',
+  'The Domesday Scribe',
+  'The Exchequer Clerk',
+  'The Silk Road Envoy',
+  'The House of Wisdom',
+  'The Treaty Negotiator',
+  'The Pamphlet Publisher',
+  'The Hansard Reporter',
+  'The Port Ledger Clerk',
+  'The Blue Mountain Scout',
+  'The Petition Organiser',
+  'The Admiralty Surveyor',
+  'The Chancery Scribe',
+]);
 const ALLOWED_WARROOM_FACTIONS = new Set([
   'wessex',
   'normandy',
@@ -332,6 +368,52 @@ export async function handleChessSyncRequest(request, env) {
     await writeStoreAndMemory(kv, activeDuelsKey, { rooms: filtered.slice(0, 12) }, 3600);
   }
 
+  async function collectTlabPupils(tlCode) {
+    const pPrefix = scopedKey(`tlab_p_${tlCode}_`, roomParam);
+    const rosterKey = scopedKey(`tlab_roster_${tlCode}`, roomParam);
+    const pupilMap = new Map();
+
+    for (const [mKey, mVal] of memoryFallbackMap.entries()) {
+      if (mKey.startsWith(pPrefix) && mVal && mVal.id) {
+        pupilMap.set(mVal.id, mVal);
+      }
+    }
+
+    const [listed, rosterObj] = await Promise.all([
+      kv && typeof kv.list === 'function'
+        ? kv.list({ prefix: pPrefix, limit: 65 }).catch(() => ({ keys: [] }))
+        : Promise.resolve({ keys: [] }),
+      readStoreOrMemory(kv, rosterKey, { ids: [] }),
+    ]);
+
+    for (const entry of listed?.keys || []) {
+      const meta = entry.metadata;
+      if (meta && meta.id) {
+        const prev = pupilMap.get(meta.id);
+        if (!prev || (meta.ts || 0) >= (prev.ts || 0)) {
+          pupilMap.set(meta.id, meta);
+        }
+      }
+    }
+
+    const rosterIds = Array.isArray(rosterObj?.ids) ? rosterObj.ids.slice(0, 50) : [];
+    if (kv && rosterIds.length > 0) {
+      const directReads = await Promise.all(
+        rosterIds.map((pid) => readStoreOrMemory(kv, scopedKey(`tlab_p_${tlCode}_${pid}`, roomParam), null)),
+      );
+      for (const pObj of directReads) {
+        if (pObj && pObj.id) {
+          const prev = pupilMap.get(pObj.id);
+          if (!prev || (pObj.ts || 0) >= (prev.ts || 0)) {
+            pupilMap.set(pObj.id, pObj);
+          }
+        }
+      }
+    }
+
+    return [...pupilMap.values()].sort((a, b) => (a.joinedAt || 0) - (b.joinedAt || 0));
+  }
+
   if (request.method === 'GET') {
     // Fast-path polling for a Live 2-Device Online Duel Room
     if (actionParam === 'duel_poll') {
@@ -410,6 +492,35 @@ export async function handleChessSyncRequest(request, env) {
       });
     }
 
+    // Fast-path polling for Live Workbook Thinking Lab (7 Disciplinary Archetypes)
+    if (actionParam === 'tlab_poll') {
+      const tlCode = normalizeDuelCode(urlObj.searchParams.get('roomCode'));
+      if (!tlCode) {
+        return new Response(JSON.stringify({ ok: false, error: 'Invalid Lab Code' }), {
+          status: 400,
+          headers: secHeaders,
+        });
+      }
+      const ctrlKey = scopedKey(`tlab_ctrl_${tlCode}`, roomParam);
+      let ctrl = await readStoreOrMemory(kv, ctrlKey, null);
+      if (!ctrl) {
+        await new Promise((r) => setTimeout(r, 350));
+        ctrl = await readStoreOrMemory(kv, ctrlKey, null);
+      }
+      if (!ctrl) {
+        return new Response(JSON.stringify({ ok: false, error: 'Thinking Lab not found or expired' }), {
+          status: 404,
+          headers: secHeaders,
+        });
+      }
+      const { hostToken: _s, ...publicCtrl } = ctrl;
+      const pupils = await collectTlabPupils(tlCode);
+      return new Response(JSON.stringify({ ok: true, kind: 'tlab', ctrl: publicCtrl, pupils }), {
+        status: 200,
+        headers: secHeaders,
+      });
+    }
+
     const [data, xpInbox, joinInbox, feedBox, botBox, activeDuels] = await Promise.all([
       readStoreOrMemory(kv, blobKey, null),
       readStoreOrMemory(kv, xpBlobKey, { claims: [], dailyTotals: {} }),
@@ -478,6 +589,203 @@ export async function handleChessSyncRequest(request, env) {
     }
 
     const effectiveAction = String(actionParam || parsedPayload?.action || '').trim();
+
+    // =========================================================================
+    // A00. LIVE WORKBOOK THINKING LAB (7 Disciplinary Recto Archetypes, Zero Free-Text)
+    // =========================================================================
+    if (effectiveAction === 'tlab_create') {
+      const tlCode = normalizeDuelCode(parsedPayload.roomCode);
+      if (!tlCode) {
+        return new Response(JSON.stringify({ ok: false, error: 'Invalid Lab Code' }), {
+          status: 400,
+          headers: secHeaders,
+        });
+      }
+      const archetype = ALLOWED_TLAB_ARCHETYPES.has(parsedPayload.archetype)
+        ? parsedPayload.archetype
+        : 'causal_pie';
+      const hostToken =
+        sanitizeLabel(parsedPayload.hostToken, 40) ||
+        `tlh_${Date.now()}_${Math.random().toString(36).slice(2, 10)}`;
+      const now = Date.now();
+      const ctrl = {
+        roomCode: tlCode,
+        hostToken,
+        unitId: sanitizeLabel(parsedPayload.unitId || 'first_british_empire', 40),
+        unitTitle: sanitizeLabel(parsedPayload.unitTitle || 'The First British Empire', 80),
+        lessonIndex: Math.max(0, Math.min(30, Number(parsedPayload.lessonIndex) || 0)),
+        wbPageNum: Math.max(1, Math.min(60, Number(parsedPayload.wbPageNum) || 3)),
+        archetype,
+        recto:
+          parsedPayload.recto && typeof parsedPayload.recto === 'object'
+            ? JSON.parse(JSON.stringify(parsedPayload.recto).slice(0, 9000))
+            : {},
+        phase: 'think',
+        createdAt: now,
+        updatedAt: now,
+      };
+      const ctrlKey = scopedKey(`tlab_ctrl_${tlCode}`, roomParam);
+      await writeStoreAndMemory(kv, ctrlKey, ctrl, 21600);
+      const { hostToken: _s, ...publicCtrl } = ctrl;
+      return new Response(JSON.stringify({ ok: true, ctrl: publicCtrl, hostToken }), {
+        status: 200,
+        headers: secHeaders,
+      });
+    }
+
+    if (effectiveAction === 'tlab_host') {
+      const tlCode = normalizeDuelCode(parsedPayload.roomCode);
+      const ctrlKey = scopedKey(`tlab_ctrl_${tlCode}`, roomParam);
+      const ctrl = tlCode ? await readStoreOrMemory(kv, ctrlKey, null) : null;
+      if (!ctrl) {
+        return new Response(JSON.stringify({ ok: false, error: 'Thinking Lab not found' }), {
+          status: 404,
+          headers: secHeaders,
+        });
+      }
+      if (!parsedPayload.hostToken || parsedPayload.hostToken !== ctrl.hostToken) {
+        return new Response(JSON.stringify({ ok: false, error: 'Unauthorized host token' }), {
+          status: 403,
+          headers: secHeaders,
+        });
+      }
+      if (parsedPayload.phase && ALLOWED_TLAB_PHASES.has(parsedPayload.phase)) {
+        ctrl.phase = parsedPayload.phase;
+      }
+      if (parsedPayload.archetype && ALLOWED_TLAB_ARCHETYPES.has(parsedPayload.archetype)) {
+        ctrl.archetype = parsedPayload.archetype;
+      }
+      if (typeof parsedPayload.lessonIndex === 'number') {
+        ctrl.lessonIndex = Math.max(0, Math.min(30, Math.floor(parsedPayload.lessonIndex)));
+      }
+      if (typeof parsedPayload.wbPageNum === 'number') {
+        ctrl.wbPageNum = Math.max(1, Math.min(60, Math.floor(parsedPayload.wbPageNum)));
+      }
+      if (parsedPayload.recto && typeof parsedPayload.recto === 'object') {
+        ctrl.recto = JSON.parse(JSON.stringify(parsedPayload.recto).slice(0, 9000));
+      }
+      ctrl.updatedAt = Date.now();
+      await writeStoreAndMemory(kv, ctrlKey, ctrl, 21600);
+      const pupils = await collectTlabPupils(tlCode);
+      const { hostToken: _s, ...publicCtrl } = ctrl;
+      return new Response(JSON.stringify({ ok: true, ctrl: publicCtrl, pupils }), {
+        status: 200,
+        headers: secHeaders,
+      });
+    }
+
+    if (effectiveAction === 'tlab_pupil') {
+      const tlCode = normalizeDuelCode(parsedPayload.roomCode);
+      const rawId = String(parsedPayload.pupilId || '')
+        .replace(/[^a-zA-Z0-9_-]/g, '')
+        .slice(0, 28);
+      if (!tlCode || !rawId) {
+        return new Response(JSON.stringify({ ok: false, error: 'Invalid Lab Code or Pupil ID' }), {
+          status: 400,
+          headers: secHeaders,
+        });
+      }
+      const ctrlKey = scopedKey(`tlab_ctrl_${tlCode}`, roomParam);
+      let ctrl = await readStoreOrMemory(kv, ctrlKey, null);
+      if (!ctrl) {
+        await new Promise((r) => setTimeout(r, 450));
+        ctrl = await readStoreOrMemory(kv, ctrlKey, null);
+      }
+      if (!ctrl) {
+        return new Response(
+          JSON.stringify({ ok: false, error: `Lab ${tlCode} not found — check the whiteboard code!` }),
+          { status: 404, headers: secHeaders },
+        );
+      }
+
+      const pKey = scopedKey(`tlab_p_${tlCode}_${rawId}`, roomParam);
+      const memExisting = memoryFallbackMap.get(pKey) || null;
+      const kvExisting = await readStoreOrMemory(kv, pKey, null);
+      const existing =
+        memExisting && (!kvExisting || (memExisting.ts || 0) >= (kvExisting.ts || 0))
+          ? memExisting
+          : kvExisting;
+
+      const callsign =
+        ALLOWED_TLAB_CALLSIGNS.has(parsedPayload.callsign) ||
+        ALLOWED_WARROOM_CALLSIGNS.has(parsedPayload.callsign)
+          ? parsedPayload.callsign
+          : existing?.callsign || 'The Archival Detective';
+
+      // Strictly numeric / index sanitization for response payload (Zero Free-Text Ever!)
+      const sanitizeNumericResponse = (rawResp, prevResp) => {
+        const out = { ...(prevResp || {}) };
+        if (!rawResp || typeof rawResp !== 'object') return out;
+        const clamp = (n, lo, hi) => Math.max(lo, Math.min(hi, Math.round(Number(n) || 0)));
+        if (Array.isArray(rawResp.slices)) {
+          out.slices = rawResp.slices.slice(0, 6).map((v) => clamp(v, 0, 100));
+        }
+        if (Array.isArray(rawResp.revSlices)) {
+          out.revSlices = rawResp.revSlices.slice(0, 6).map((v) => clamp(v, 0, 100));
+        }
+        if (Array.isArray(rawResp.points)) {
+          out.points = rawResp.points.slice(0, 6).map((v) => clamp(v, 0, 10));
+        }
+        if (Array.isArray(rawResp.revPoints)) {
+          out.revPoints = rawResp.revPoints.slice(0, 6).map((v) => clamp(v, 0, 10));
+        }
+        if (typeof rawResp.ponrIdx === 'number') out.ponrIdx = clamp(rawResp.ponrIdx, 0, 5);
+        if (typeof rawResp.revPonrIdx === 'number') out.revPonrIdx = clamp(rawResp.revPonrIdx, 0, 5);
+        if (typeof rawResp.score1 === 'number') out.score1 = clamp(rawResp.score1, 0, 10);
+        if (typeof rawResp.score2 === 'number') out.score2 = clamp(rawResp.score2, 0, 10);
+        if (typeof rawResp.phrase1Idx === 'number') out.phrase1Idx = clamp(rawResp.phrase1Idx, 0, 5);
+        if (typeof rawResp.phrase2Idx === 'number') out.phrase2Idx = clamp(rawResp.phrase2Idx, 0, 5);
+        if (Array.isArray(rawResp.ranks)) {
+          out.ranks = rawResp.ranks.slice(0, 6).map((v) => clamp(v, 0, 5));
+        }
+        if (Array.isArray(rawResp.revRanks)) {
+          out.revRanks = rawResp.revRanks.slice(0, 6).map((v) => clamp(v, 0, 5));
+        }
+        if (Array.isArray(rawResp.legMatches)) {
+          out.legMatches = rawResp.legMatches.slice(0, 3).map((v) => clamp(v, 0, 2));
+        }
+        if (Array.isArray(rawResp.clauseIndices)) {
+          out.clauseIndices = rawResp.clauseIndices.slice(0, 3).map((v) => clamp(v, 0, 6));
+        }
+        if (Array.isArray(rawResp.proofChoices)) {
+          out.proofChoices = rawResp.proofChoices.slice(0, 3).map((v) => clamp(v, 0, 3));
+        }
+        if (typeof rawResp.topFactorIdx === 'number') out.topFactorIdx = clamp(rawResp.topFactorIdx, 0, 5);
+        out.locked = Boolean(rawResp.locked ?? out.locked);
+        out.revised = Boolean(rawResp.revised ?? out.revised);
+        return out;
+      };
+
+      const pupilState = {
+        id: rawId,
+        callsign,
+        resp: sanitizeNumericResponse(parsedPayload.resp, existing?.resp),
+        joinedAt: existing?.joinedAt || Date.now(),
+        ts: Date.now(),
+      };
+
+      memoryFallbackMap.set(pKey, pupilState);
+      if (kv) {
+        try {
+          await kv.put(pKey, JSON.stringify(pupilState), {
+            expirationTtl: 21600,
+            metadata: pupilState,
+          });
+        } catch {}
+      }
+      const rosterKey = scopedKey(`tlab_roster_${tlCode}`, roomParam);
+      const curRoster = await readStoreOrMemory(kv, rosterKey, { ids: [] });
+      const prevIds = Array.isArray(curRoster?.ids) ? curRoster.ids : [];
+      if (!prevIds.includes(rawId)) {
+        await writeStoreAndMemory(kv, rosterKey, { ids: [...prevIds, rawId].slice(-60) }, 21600);
+      }
+
+      const { hostToken: _s, ...publicCtrl } = ctrl;
+      return new Response(JSON.stringify({ ok: true, pupil: pupilState, ctrl: publicCtrl }), {
+        status: 200,
+        headers: secHeaders,
+      });
+    }
 
     // =========================================================================
     // A0. LIVE CLASSROOM WAR ROOM (Zero-Login, Zero-Free-Text, Atomic Per-Pupil KV)
@@ -555,7 +863,7 @@ export async function handleChessSyncRequest(request, env) {
       }
       ctrl.updatedAt = Date.now();
       await writeStoreAndMemory(kv, ctrlKey, ctrl, 21600);
-      const { hostToken: _s, ...publicCtrl } = ctrl;
+      const { hostToken: _secret, ...publicCtrl } = ctrl;
       return new Response(JSON.stringify({ ok: true, ctrl: publicCtrl }), {
         status: 200,
         headers: secHeaders,

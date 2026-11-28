@@ -1303,6 +1303,21 @@ export function registerLiveWarRoomGlobals() {
     renderWarRoomOverlay();
 
     try {
+      // Unified Classroom Join Router: transparently route Thinking Lab codes too!
+      if (typeof window.openLiveThinkingLabPupil === 'function') {
+        const tlCheck = await fetch(
+          `${getScopedChessEndpoint(BASE_SYNC_URL)}${getScopedChessEndpoint(BASE_SYNC_URL).includes('?') ? '&' : '?'}action=tlab_poll&roomCode=${encodeURIComponent(code)}`,
+          { cache: 'no-store' },
+        )
+          .then((r) => r.json())
+          .catch(() => null);
+        if (tlCheck?.ok && tlCheck.kind === 'tlab') {
+          window.closeLiveWarRoom();
+          await window.openLiveThinkingLabPupil(code, true);
+          return;
+        }
+      }
+
       const res = await apiPost({
         action: 'warroom_pupil',
         roomCode: code,
