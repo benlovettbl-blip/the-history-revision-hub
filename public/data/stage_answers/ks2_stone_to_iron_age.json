@@ -88,24 +88,26 @@
           }
         ],
         "watch_out": "Mesolithic families at Star Carr built wooden platforms, yet they still moved camp seasonally rather than farming all year.",
-        "prose_hash": "1141292469",
-        "prose_fp": "7f5cbf1f",
+        "prose_hash": "8cca2816eb",
+        "prose_fp": "1237750a",
         "question_hash": "7c737d5ee1"
       },
       {
         "stage": 3,
+        "prose_hash": "a5a220b55a",
+        "question_hash": "5e381ed40d",
         "passage": [
           {
-            "hint": "Ancient land bridge",
-            "bullet": "Low, marshy Doggerland once joined Britain to Europe → families walked across dry land"
+            "hint": "Sunken land bridge",
+            "bullet": "Doggerland was a green land bridge of rivers and marshes → hunters walked straight from Europe to Britain"
           },
           {
-            "hint": "Rising ocean water",
-            "bullet": "Warming northern ice sheets poured water into seas → rising waves and storms drowned Doggerland"
+            "hint": "Melting ice floods",
+            "bullet": "Melting northern ice sheets raised sea levels around 6500 BC → drowned Doggerland under the North Sea"
           },
           {
-            "hint": "Sea floor clues",
-            "bullet": "North Sea trawlers still snag flint tools and mammoth teeth → proves sunken land held camps"
+            "hint": "Britain becomes an island",
+            "bullet": "Rising waves cut Britain off from Europe → fishing boats still pull up mammoth teeth and flint tools today"
           }
         ],
         "context": [
@@ -120,22 +122,20 @@
         ],
         "stems": [
           {
-            "badge": "LAND BRIDGE",
-            "stem": "For thousands of years before 6500 BC, Doggerland joined Britain to ____________, letting families camp by marshes to catch ____________."
+            "badge": "WALKING TO BRITAIN",
+            "stem": "Before 6500 BC, hunters could walk from Europe across ____________ and camp beside ____________."
           },
           {
-            "badge": "MELTING ICE",
-            "stem": "Huge amounts of water from melting northern ____________ poured into the sea until storms drowned the low marshes forever."
+            "badge": "RISING SEAS",
+            "stem": "Around 6500 BC, melting ____________ flooded Doggerland beneath the ____________."
           },
           {
-            "badge": "SUNKEN EVIDENCE",
-            "stem": "Today, fishing boats in the ____________ still pull up ancient ____________ and mammoth teeth from the seabed."
+            "badge": "BIG CHANGE",
+            "stem": "Because Britain became an island, later newcomers had to ____________."
           }
         ],
-        "watch_out": "Britain was not always an island—until melting ice flooded Doggerland around 6500 BC, people walked straight across from Europe.",
-        "prose_hash": "69e12ae0f7",
-        "prose_fp": "1bf3fa69",
-        "question_hash": "5e381ed40d"
+        "watch_out": "Britain was not always an island. Until around 6500 BC, people and animals walked here across dry land called Doggerland.",
+        "prose_fp": "2cd7ead9"
       }
     ],
     "lesson_2": [
@@ -180,57 +180,12 @@
           }
         ],
         "watch_out": "Neolithic still means New Stone Age—these early farmers cleared forests with polished stone axes, not bronze or iron tools.",
-        "prose_hash": "1254c4956a",
-        "prose_fp": "390a6130",
+        "prose_hash": "a1579938a8",
+        "prose_fp": "7eae23a7",
         "question_hash": "d531d73ced"
       },
       {
         "stage": 2,
-        "passage": [
-          {
-            "hint": "Building without timber",
-            "bullet": "Stacked flat Orkney flagstones → formed eight snug homes linked together by roofed stone passages"
-          },
-          {
-            "hint": "Warmth and sleeping",
-            "bullet": "Central cooking hearths and stone box beds → kept villagers cosy under heather and sheepskins"
-          },
-          {
-            "hint": "Clever home features",
-            "bullet": "Carved stone dressers displayed treasures while indoor drains → carried waste away cleanly"
-          }
-        ],
-        "context": [
-          {
-            "hint": "Windy island landscape",
-            "bullet": "Few trees grew on Orkney → builders used coastal stone slabs instead of timber walls"
-          },
-          {
-            "hint": "Sand dune blanket",
-            "bullet": "Deep sand buried Skara Brae for millennia → preserved furniture that rotted in mainland wooden villages"
-          }
-        ],
-        "stems": [
-          {
-            "badge": "FLAGSTONE WALLS",
-            "stem": "Because windy ____________ had very few trees, villagers around 3100 BC stacked flat ____________ into eight linked homes."
-          },
-          {
-            "badge": "COSY FURNITURE",
-            "stem": "Beneath the sand dunes, diggers found ____________ once stuffed with heather, plus a central ____________ for cooking."
-          },
-          {
-            "badge": "INDOOR COMFORTS",
-            "stem": "Each snug house even featured a ____________ for showing treasures and indoor stone ____________."
-          }
-        ],
-        "watch_out": "Skara Brae families were not rough cave dwellers—their linked homes had stone dressers, central hearths, cosy beds, and indoor drains.",
-        "prose_hash": "cccfde4523",
-        "prose_fp": "29636277",
-        "question_hash": "c9126f2511"
-      },
-      {
-        "stage": 3,
         "passage": [
           {
             "hint": "Honouring the dead",
@@ -270,9 +225,54 @@
           }
         ],
         "watch_out": "West Kennet Long Barrow was not a tomb for one lone king—villagers placed nearly fifty community ancestors inside over generations.",
-        "prose_hash": "5262f63978",
-        "prose_fp": "c80ba728",
+        "prose_hash": "a68cef971d",
+        "prose_fp": "993288a4",
         "question_hash": "60d4dd8074"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Building without timber",
+            "bullet": "Stacked flat Orkney flagstones → formed eight snug homes linked together by roofed stone passages"
+          },
+          {
+            "hint": "Warmth and sleeping",
+            "bullet": "Central cooking hearths and stone box beds → kept villagers cosy under heather and sheepskins"
+          },
+          {
+            "hint": "Clever home features",
+            "bullet": "Carved stone dressers displayed treasures while indoor drains → carried waste away cleanly"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Windy island landscape",
+            "bullet": "Few trees grew on Orkney → builders used coastal stone slabs instead of timber walls"
+          },
+          {
+            "hint": "Sand dune blanket",
+            "bullet": "Deep sand buried Skara Brae for millennia → preserved furniture that rotted in mainland wooden villages"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FLAGSTONE WALLS",
+            "stem": "Because windy ____________ had very few trees, villagers around 3100 BC stacked flat ____________ into eight linked homes."
+          },
+          {
+            "badge": "COSY FURNITURE",
+            "stem": "Beneath the sand dunes, diggers found ____________ once stuffed with heather, plus a central ____________ for cooking."
+          },
+          {
+            "badge": "INDOOR COMFORTS",
+            "stem": "Each snug house even featured a ____________ for showing treasures and indoor stone ____________."
+          }
+        ],
+        "watch_out": "Skara Brae families were not rough cave dwellers—their linked homes had stone dressers, central hearths, cosy beds, and indoor drains.",
+        "prose_hash": "dbee33ae21",
+        "prose_fp": "0665c92e",
+        "question_hash": "c9126f2511"
       }
     ],
     "lesson_3": [
@@ -316,9 +316,9 @@
             "stem": "Moving those heavy stones across hills and rivers took woven ____________, wooden ____________, and huge teamwork."
           }
         ],
-        "watch_out": "Stonehenge was not built all at once—it began around 3000 BC as a chalk ditch and cremation ground before big stones arrived.",
-        "prose_hash": "e3dc2c9a1b",
-        "prose_fp": "6b43e768",
+        "watch_out": "Stonehenge was not built all at once. It began around 3000 BC as a chalk ditch and burial ring before giant stones arrived.",
+        "prose_hash": "225bf0a76d",
+        "prose_fp": "121ac1a3",
         "question_hash": "163ad3d435"
       },
       {
@@ -362,8 +362,8 @@
           }
         ],
         "watch_out": "Top lintel stones were not simply balanced loose on uprights—masons carved snug mortise-and-tenon peg joints just like woodwork.",
-        "prose_hash": "83d1915f2d",
-        "prose_fp": "425094ae",
+        "prose_hash": "2ffa0d9de7",
+        "prose_fp": "9d884221",
         "question_hash": "e404556dfe"
       },
       {
@@ -378,7 +378,7 @@
             "bullet": "Midwinter solstice sunset glows through the tallest trilithon → promises longer, warmer days will return"
           },
           {
-            "hint": "Purpose of alignments",
+            "hint": "Lining up with the sun",
             "bullet": "Exact sun alignments turned the stone circle into a giant solar calendar and ancestor temple"
           }
         ],
@@ -418,135 +418,135 @@
         "passage": [
           {
             "hint": "Arrivals from Europe",
-            "bullet": "Beaker newcomers sailed over with comb-stamped clay cups and metalworking know-how → ended Britain's Stone Age"
+            "bullet": "Beaker newcomers brought comb-stamped clay pots and metalworking skills around 2400 BC → ended Britain’s Stone Age"
           },
           {
-            "hint": "Two British ores",
-            "bullet": "Miners dug green copper inside Great Orme tunnels while Cornish workers gathered heavy tin ore"
+            "hint": "Rich Wiltshire grave",
+            "bullet": "Over a hundred items beside the Amesbury Archer → included five beakers, copper knives, arrowheads, and gold hair rings"
           },
           {
-            "hint": "Releasing liquid metal",
-            "bullet": "Smiths crushed ore rock and smelted it over roaring fires → melted pure metal free"
+            "hint": "Tooth science clues",
+            "bullet": "Chemical tests on the Archer’s tooth enamel → proved he grew up near the snowy Alps"
           }
         ],
         "context": [
           {
-            "hint": "Chipped flint limit",
-            "bullet": "Stone Age makers could only chip solid flint → smelting let smiths pour new shapes"
+            "hint": "European travellers",
+            "bullet": "An Alpine metalworker buried three miles from Stonehenge → proves people and skills travelled across Europe"
           },
           {
-            "hint": "Long trade journeys",
-            "bullet": "Copper lay in North Wales and tin in Cornwall → sparked long-distance British trade routes"
+            "hint": "Start of metal tools",
+            "bullet": "Before tough bronze axes spread, early Beaker smiths worked softer copper knives and hammered gold"
           }
         ],
         "stems": [
           {
-            "badge": "NEW ARRIVALS",
-            "stem": "Sailing from Europe around 2400 BC, the ____________ people brought bell-shaped pots and Britain's first metal skills."
+            "badge": "BEAKER ARRIVALS",
+            "stem": "Sailing from Europe around 2400 BC, the ____________ brought comb-stamped pots and Britain’s first ____________ skills."
           },
           {
-            "badge": "MINING ORES",
-            "stem": "Underground miners at ____________ in Wales dug green ____________, while workers in ____________ gathered heavy tin."
+            "badge": "RICH GRAVE GOODS",
+            "stem": "Buried near Stonehenge around 2300 BC, the ____________ lay beside five clay ____________ and ____________ knives."
           },
           {
-            "badge": "FIERCE HEAT",
-            "stem": "Crushing the rock and ____________ it over hot fires melted the liquid metal free."
+            "badge": "ALPINE CLUES",
+            "stem": "Chemical tests on his ____________ proved this wealthy metalworker had grown up near the snowy ____________."
           }
         ],
-        "watch_out": "Bronze was never dug straight out of the ground ready-made—miners had to find separate copper and tin ores in Wales and Cornwall.",
-        "prose_hash": "3223fd044f",
-        "prose_fp": "bc2dba93",
-        "question_hash": "a8964ae3a3"
+        "watch_out": "The Amesbury Archer was not born in Wiltshire—tooth enamel chemistry proved he grew up in central Europe near the Alps.",
+        "prose_hash": "5933d21480",
+        "prose_fp": "5b531d44",
+        "question_hash": "4b7b56f393"
       },
       {
         "stage": 2,
+        "prose_hash": "3d9be37874",
+        "question_hash": "010eba3964",
         "passage": [
           {
+            "hint": "Two British ores",
+            "bullet": "Miners dug green copper at Great Orme in North Wales and gathered heavy tin ore in Cornwall"
+          },
+          {
             "hint": "Stronger metal recipe",
-            "bullet": "Pure copper bent easily → mixing nine parts copper with one part tin made tough bronze"
+            "bullet": "Smiths smelted crushed rock over fires → mixed nine parts copper with one part tin for tough bronze"
           },
           {
             "hint": "Recycling broken blades",
-            "bullet": "Snapped flint stayed ruined forever → broken bronze axes melted down inside stone two-piece moulds"
-          },
-          {
-            "hint": "Farming and wealth",
-            "bullet": "Sharp bronze axes felled thick woodland faster for crops → families guarding metal routes grew rich"
+            "bullet": "Pouring bronze into hollow stone two-piece moulds → cast recyclable axes clearing woodland fast"
           }
         ],
         "context": [
           {
-            "hint": "Polished stone effort",
-            "bullet": "Grinding one Neolithic stone axe took days → stone moulds cast identical bronze blades rapidly"
+            "hint": "Long trade journeys",
+            "bullet": "Copper lay in North Wales and tin in Cornwall → forced communities into long-distance British trade"
           },
           {
-            "hint": "Expanding fields",
-            "bullet": "Faster forest clearance opened bigger sunny fields → fed growing Bronze Age villages across Britain"
+            "hint": "Better than flint",
+            "bullet": "Snapped Stone Age flint stayed ruined forever, whereas broken bronze blades melted down to recast"
           }
         ],
         "stems": [
           {
-            "badge": "BRONZE RECIPE",
-            "stem": "Because pure copper bent against hard oak, smiths mixed ____________ parts copper with one part ____________."
+            "badge": "BRITISH ORES",
+            "stem": "Miners dug green copper rock at ____________ in North Wales while workers in ____________ gathered heavy tin ore."
           },
           {
-            "badge": "REUSABLE METAL",
-            "stem": "Unlike snapped flint, a broken bronze blade could be melted down and recast inside hollow stone ____________."
+            "badge": "SMELTING BRONZE",
+            "stem": "After ____________ rock over hot fires, smiths mixed ____________ parts copper with one part ____________."
           },
           {
-            "badge": "WOODLAND AND WEALTH",
-            "stem": "Tough bronze axes cleared thick ____________ much faster for crops, while families guarding ____________ grew rich."
+            "badge": "REUSABLE AXES",
+            "stem": "Poured into hollow stone ____________, tough bronze axes could be recast and cleared ____________ far faster than flint."
           }
         ],
-        "watch_out": "Pure copper alone was too soft for heavy woodcutting—smiths had to alloy copper with Cornish tin to cast hard-wearing bronze.",
-        "prose_hash": "329c5dae8f",
-        "prose_fp": "cdef5fbc",
-        "question_hash": "aa5ed0a971"
+        "watch_out": "Pure copper alone bent against oak wood—smiths had to smelt and blend copper with Cornish tin inside two-piece moulds.",
+        "prose_fp": "4389af92"
       },
       {
         "stage": 3,
         "passage": [
           {
-            "hint": "Power and status",
-            "bullet": "Dazzling sheet-gold treasures like the Mold Gold Cape → showed off powerful Bronze Age leaders"
+            "hint": "Trade route wealth",
+            "bullet": "Families guarding copper and tin routes grew rich → showed off status with gleaming gold treasures"
           },
           {
-            "hint": "Rich Wiltshire grave",
-            "bullet": "Over a hundred grave goods beside the Amesbury Archer → included beakers, copper knives, and gold"
+            "hint": "Hammered Welsh gold",
+            "bullet": "Master smiths beat thin gold sheets into crescent-moon lunulae collars and the Welsh Mold Gold Cape"
           },
           {
-            "hint": "Scientific origin test",
-            "bullet": "Chemical tests on the Archer's tooth enamel → proved he grew up near the snowy Alps"
+            "hint": "Single chieftain tomb",
+            "bullet": "Bush Barrow near Stonehenge held one wealthy leader → wore a gold chest plate beside bronze daggers"
           }
         ],
         "context": [
           {
             "hint": "Changing burial customs",
-            "bullet": "Unlike shared Neolithic ancestor tombs → rich single graves celebrated powerful individual Bronze Age rulers"
+            "bullet": "Unlike shared Neolithic tombs like West Kennet → single round barrows celebrated powerful individual leaders"
           },
           {
-            "hint": "European travellers",
-            "bullet": "An Alpine metalworker buried near Stonehenge → proves people and skills travelled right across Europe"
+            "hint": "Special ceremony cape",
+            "bullet": "Sheet-gold capes and collars glittered in sunlight → marked high rank rather than heavy farm work"
           }
         ],
         "stems": [
           {
-            "badge": "DAZZLING GOLD",
-            "stem": "Master smiths hammered thin gold into treasures like the Welsh ____________ and crescent-moon ____________ collars for leaders."
+            "badge": "TRADE POWER",
+            "stem": "Families guarding ____________ and tin trade routes grew wealthy enough to commission dazzling ____________ treasures."
           },
           {
-            "badge": "BURIAL GOODS",
-            "stem": "Buried around 2300 BC with over a hundred items, the Amesbury grave held five clay ____________ and ____________ knives."
+            "badge": "HAMMERED GOLD",
+            "stem": "Master smiths beat thin gold sheets into crescent-moon ____________ collars and the ceremonial ____________ in Wales."
           },
           {
-            "badge": "TOOTH CHEMISTRY",
-            "stem": "Chemical tests on his ____________ proved this wealthy newcomer had grown up near the snowy ____________."
+            "badge": "BUSH BARROW",
+            "stem": "Unlike shared Stone Age tombs, the single mound at ____________ honoured one leader wearing a ____________ chest plate."
           }
         ],
-        "watch_out": "The Amesbury Archer was not born in Wiltshire—tooth enamel chemistry proved he grew up in central Europe near the Alps.",
-        "prose_hash": "9f51598b8e",
-        "prose_fp": "588fc0d4",
-        "question_hash": "95858340f7"
+        "watch_out": "Bush Barrow was not a shared community tomb—single round barrows celebrated powerful individual Bronze Age chieftains.",
+        "prose_hash": "654fbab5d3",
+        "prose_fp": "044ebf12",
+        "question_hash": "4ae056e850"
       }
     ],
     "lesson_5": [
@@ -591,8 +591,8 @@
           }
         ],
         "watch_out": "No volcano erupted in Cambridgeshire—thick waterlogged river mud, not volcanic ash, preserved Must Farm after a sudden house fire.",
-        "prose_hash": "50610f42bf",
-        "prose_fp": "3882e0c3",
+        "prose_hash": "764315e567",
+        "prose_fp": "8f0f6827",
         "question_hash": "82cb81b5b4"
       },
       {
@@ -636,8 +636,8 @@
           }
         ],
         "watch_out": "Bronze Age clothing was not rough animal fur—Must Farm's wet mud preserved finely spun, woven plant-fibre textiles.",
-        "prose_hash": "cd49c7b11e",
-        "prose_fp": "d6df52ce",
+        "prose_hash": "81bab27519",
+        "prose_fp": "002f3ee1",
         "question_hash": "03ca9645a6"
       },
       {
@@ -652,7 +652,7 @@
             "bullet": "Crews paddled the Dover sewn-plank boat to France → carried Cornish tin and British bronze"
           },
           {
-            "hint": "Exotic imports",
+            "hint": "Faraway traded goods",
             "bullet": "Mediterranean glass beads found at Must Farm → proved British rivers linked into distant trade webs"
           }
         ],
@@ -817,7 +817,7 @@
             "stem": "When ____________ sent four invading ____________ in AD 43, written records ended British prehistory."
           }
         ],
-        "watch_out": "Iron Age Britons were not backward savages—before Claudius invaded in AD 43, tribes minted gold coins, forged fine torcs, and traded overseas.",
+        "watch_out": "Iron Age Britons were not backward savages. Before Rome invaded in AD 43, tribes minted gold coins, forged torcs, and traded overseas.",
         "prose_hash": "09eae621c0",
         "prose_fp": "3f7a0bde",
         "question_hash": "9cd738286c"

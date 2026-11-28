@@ -141,6 +141,7 @@ function getCleanUnitTitle(unitId, unitData) {
     post_war_britain: 'Post-War Britain (1945–Present)',
     edexcel_medicine: 'Medicine Through Time (c.1250–present)',
     eee: 'Early Elizabethan England (1558–1588)',
+    american_west: 'The American West (c1835–c1895)',
     gcse_cold_war: 'Superpower Relations & the Cold War (1941–1991)',
     weimar_nazi_germany: 'Weimar & Nazi Germany (1918–1939)',
     cme_new: 'Conflict in the Middle East (1945–1995)',
@@ -171,7 +172,7 @@ function getYearStageBadge(unitId) {
     ].includes(unitId)
   )
     return 'Key Stage 3';
-  if (['edexcel_medicine', 'eee', 'gcse_cold_war', 'weimar_nazi_germany', 'cme_new', 'usa'].includes(unitId))
+  if (['edexcel_medicine', 'eee', 'american_west', 'gcse_cold_war', 'weimar_nazi_germany', 'cme_new', 'usa'].includes(unitId))
     return 'GCSE';
   return 'Curriculum';
 }

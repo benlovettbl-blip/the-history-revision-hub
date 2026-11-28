@@ -588,7 +588,7 @@
                 "lessonIndex": 1,
                 "stageIndex": 1,
                 "searchTerm": "Nuremberg Laws",
-                "gloss": "The September 1935 Nuremberg Laws revoked Jewish citizenship while over 400 decrees and Aryanization enforced \"social death\".",
+                "gloss": "The September 1935 Nuremberg Laws revoked Jewish citizenship while over 400 decrees and Aryanisation enforced \"social death\".",
                 "children": [
                   {
                     "id": "kt1_l2_s2_c1",
@@ -624,10 +624,10 @@
                     "id": "kt1_l2_s2_c2",
                     "tier": 4,
                     "tag": "Event",
-                    "label": "400+ Decrees & Aryanization",
+                    "label": "400+ Decrees & Aryanisation",
                     "lessonIndex": 1,
                     "stageIndex": 2,
-                    "searchTerm": "Aryanization",
+                    "searchTerm": "Aryanisation",
                     "gloss": "Forced rock-bottom business sales; Barred from schools, parks, cinemas.",
                     "children": [
                       {
@@ -636,7 +636,7 @@
                         "label": "Forced rock-bottom business sales",
                         "lessonIndex": 1,
                         "stageIndex": 2,
-                        "searchTerm": "Aryanization",
+                        "searchTerm": "Aryanisation",
                         "gloss": "Forced rock-bottom business sales"
                       },
                       {
@@ -645,7 +645,7 @@
                         "label": "Barred from schools, parks, cinemas",
                         "lessonIndex": 1,
                         "stageIndex": 2,
-                        "searchTerm": "Aryanization",
+                        "searchTerm": "Aryanisation",
                         "gloss": "Barred from schools, parks, cinemas"
                       }
                     ]
@@ -1622,7 +1622,7 @@
                     "label": "→ Paved Way for Death Camps",
                     "lessonIndex": 3,
                     "stageIndex": 4,
-                    "searchTerm": "industrialized method",
+                    "searchTerm": "industrialised method",
                     "gloss": "Distanced killers from victims’ faces; Scaled up to stationary chambers.",
                     "children": [
                       {
@@ -1631,7 +1631,7 @@
                         "label": "Distanced killers from victims’ faces",
                         "lessonIndex": 3,
                         "stageIndex": 4,
-                        "searchTerm": "industrialized method",
+                        "searchTerm": "industrialised method",
                         "gloss": "Distanced killers from victims’ faces"
                       },
                       {
@@ -1640,7 +1640,7 @@
                         "label": "Scaled up to stationary chambers",
                         "lessonIndex": 3,
                         "stageIndex": 4,
-                        "searchTerm": "industrialized method",
+                        "searchTerm": "industrialised method",
                         "gloss": "Scaled up to stationary chambers"
                       }
                     ]

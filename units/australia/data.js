@@ -1,5 +1,5 @@
 export default {
-  "synopsis": "Sixty-five thousand years of the world's oldest continuous living culture collided in 1788 with eleven British convict ships casting anchor in Sydney Cove. Step beyond the colonial myth of terra nullius to discover the profound cosmology, complex diplomatic systems, and sophisticated fire-stick land management of First Nations peoples. Confront the brutal realities of convict transportation, the iron-fisted governance of penal colonies, and the fierce resistance of warriors like Pemulwuy during the Frontier Wars. From the blood-soaked Black War in Van Diemen's Land and the miners' democratic insurrection at the Eureka Stockade to the birth of a federated Commonwealth in 1901—explore the enduring story of invasion, resistance, and unbroken Indigenous survival.",
+  "synopsis": "Sixty-five thousand years of the world's oldest continuous living culture collided in 1788 with eleven British convict ships casting anchor in Sydney Cove. Step beyond the colonial myth of terra nullius to discover the profound cosmology, complex diplomatic systems, and sophisticated fire-stick land management of First Nations peoples. Confront the brutal realities of convict transportation, the iron-fisted governance of penal colonies, and the fierce resistance of warriors like Pemulwuy during the Frontier Wars. From the blood-soaked Black War in Van Diemen's Land and the miners' democratic uprising at the Eureka Stockade to the birth of a federated Commonwealth in 1901—explore the enduring story of invasion, resistance, and unbroken Indigenous survival.",
   "synopsis_tags": [
     "First Nations Custodianship & Songlines",
     "First Fleet & Penal Colony (1788)",
@@ -79,7 +79,7 @@ export default {
     },
     {
       "term": "Sovereignty",
-      "definition": "The supreme self-governing authority and unbroken ancestral law exercised by First Nations nations over their territories prior to and despite British colonisation."
+      "definition": "The supreme self-governing authority and unbroken ancestral law exercised by First Nations peoples over their territories prior to and despite British colonisation."
     },
     {
       "term": "Songlines (The Dreaming)",
@@ -265,7 +265,7 @@ export default {
           },
           {
             "id": "q13",
-            "q": "Which Eora diplomat was captured by British marines and later traveled to London to meet King George III in 1793?",
+            "q": "Which Eora diplomat was captured by British marines and later travelled to London to meet King George III in 1793?",
             "a": "Woollarawarre Bennelong."
           },
           {
@@ -394,7 +394,7 @@ export default {
             "trigger": "Captain James Cook departed Plymouth on the Endeavour, carrying public instructions to observe the transit of Venus in Tahiti alongside secret Admiralty orders to find and claim the Great Southern Land.",
             "connective": "Transformed a prestigious scientific expedition into a covert imperial mission to secure strategic Pacific territory before rival French explorers could claim it.",
             "question": "What secret orders did James Cook carry aboard HMS Endeavour in 1768?",
-            "prose_hash": "708fb3bbde",
+            "prose_hash": "3459f10d3c",
             "para_ref": "[1.1]"
           },
           {
@@ -406,19 +406,19 @@ export default {
             "trigger": "High priest and master star navigator Tupaia joined the Endeavour in Raiatea, drawing an astonishing mental chart of over 130 Pacific islands and guiding Cook across thousands of miles of ocean without European instruments.",
             "connective": "Disproved European myths of \"discovering\" unknown seas by demonstrating that Indigenous Pacific peoples had navigated and mapped Oceania for centuries.",
             "question": "How did Tupaia’s star navigation and chart guide Cook’s Pacific voyage?",
-            "prose_hash": "22cbf6aa65",
+            "prose_hash": "83706104ac",
             "para_ref": "[1.2]"
           },
           {
             "step": 3,
             "date": "April 1770",
-            "title": "First Encounter: The Gweagal Defense",
+            "title": "First Encounter: The Gweagal Defence",
             "actor": "Gweagal Warriors & Landing Party",
             "tag": "🛡️ BOTANY BAY ENCOUNTER",
             "trigger": "When Cook’s pinnace attempted to land at Kamay (Botany Bay), two Gweagal warriors brandished spears and shouted 'Walla walla ma' (go away) to defend their sacred land, prompting the British to open fire with muskets.",
             "connective": "Established a dangerous precedent where British forces interpreted Indigenous spiritual defence and boundary protection as unprovoked aggression, justifying military force.",
             "question": "What happened when Gweagal warriors met Cook’s boats at Botany Bay?",
-            "prose_hash": "88172fbe1a",
+            "prose_hash": "338b9124a6",
             "para_ref": "[1.3]"
           },
           {
@@ -430,7 +430,7 @@ export default {
             "trigger": "Standing on Possession Island in the Torres Strait, Cook hoisted the Union Jack and claimed the entire eastern coast of Australia—renaming it New South Wales—in the name of King George III.",
             "connective": "Formally claimed two million square kilometres of sovereign Indigenous land without seeking permission, entering into treaties, or offering compensation.",
             "question": "How did Cook break his Admiralty orders on Possession Island in 1770?",
-            "prose_hash": "5dcf5e2d28",
+            "prose_hash": "63e6309a20",
             "para_ref": "[1.4]"
           },
           {
@@ -442,7 +442,7 @@ export default {
             "trigger": "British jurists declared Australia terra nullius ('nobody's land') by claiming Indigenous peoples did not cultivate soil or live in permanent towns under European property law.",
             "connective": "Stripped First Nations peoples of legal recognition and sovereignty, denying them land rights and setting the legal foundation for two centuries of dispossession.",
             "question": "How did the claim of terra nullius strip First Nations of land rights?",
-            "prose_hash": "d0bc61b685",
+            "prose_hash": "ae679d6253",
             "para_ref": "[1.5]"
           }
         ]
@@ -479,7 +479,7 @@ export default {
           "question": "What secret orders did James Cook carry aboard HMS Endeavour in 1768?",
           "questionHeading": "What secret orders did James Cook carry aboard HMS Endeavour in 1768?",
           "focusClue": "What secret orders did James Cook carry aboard HMS Endeavour in 1768?",
-          "prose_hash": "708fb3bbde"
+          "prose_hash": "3459f10d3c"
         },
         {
           "step": 2,
@@ -512,7 +512,7 @@ export default {
           "question": "How did Tupaia’s star navigation and chart guide Cook’s Pacific voyage?",
           "questionHeading": "How did Tupaia’s star navigation and chart guide Cook’s Pacific voyage?",
           "focusClue": "How did Tupaia’s star navigation and chart guide Cook’s Pacific voyage?",
-          "prose_hash": "22cbf6aa65"
+          "prose_hash": "83706104ac"
         },
         {
           "step": 3,
@@ -540,12 +540,12 @@ export default {
           ],
           "focus_clue": "What happened when Gweagal warriors met Cook’s boats at Botany Bay?",
           "model_sentence": "When <strong>two Gweagal warriors</strong> defended their shore following <strong>defensive spear protocol</strong>, Cook ordered <strong>British musket fire</strong> to force a landing on sovereign First Nations territory.",
-          "title": "First Encounter: The Gweagal Defense",
+          "title": "First Encounter: The Gweagal Defence",
           "dates": "April 1770",
           "question": "What happened when Gweagal warriors met Cook’s boats at Botany Bay?",
           "questionHeading": "What happened when Gweagal warriors met Cook’s boats at Botany Bay?",
           "focusClue": "What happened when Gweagal warriors met Cook’s boats at Botany Bay?",
-          "prose_hash": "88172fbe1a"
+          "prose_hash": "338b9124a6"
         },
         {
           "step": 4,
@@ -578,7 +578,7 @@ export default {
           "question": "How did Cook break his Admiralty orders on Possession Island in 1770?",
           "questionHeading": "How did Cook break his Admiralty orders on Possession Island in 1770?",
           "focusClue": "How did Cook break his Admiralty orders on Possession Island in 1770?",
-          "prose_hash": "5dcf5e2d28"
+          "prose_hash": "63e6309a20"
         },
         {
           "step": 5,
@@ -597,7 +597,7 @@ export default {
             },
             {
               "term": "No Treaties Signed",
-              "clue": "Britain classified Australia as terra nullius ('nobody's land'), recognizing zero Indigenous sovereign rights."
+              "clue": "Britain classified Australia as terra nullius ('nobody's land'), recognising zero Indigenous sovereign rights."
             },
             {
               "term": "Two Centuries Dispossession",
@@ -611,7 +611,7 @@ export default {
           "question": "How did the claim of terra nullius strip First Nations of land rights?",
           "questionHeading": "How did the claim of terra nullius strip First Nations of land rights?",
           "focusClue": "How did the claim of terra nullius strip First Nations of land rights?",
-          "prose_hash": "d0bc61b685"
+          "prose_hash": "ae679d6253"
         }
       ],
       "did_you_know": "When Captain Cook reached Tahiti in 1769, Polynesian master navigator Tupaia drew an astonishing map from memory showing the exact relative positions of 130 Pacific islands across 3,000 miles of ocean! Tupaia could navigate across pitch-black open seas without compasses, sextants, or chronometers simply by observing star azimuths, cloud reflections, ocean swells, and migrating birds.",
@@ -620,7 +620,7 @@ export default {
         "is_baseline": true,
         "items": [
           {
-            "question": "What economic doctrine led European empires to restrict colonial trade and hoard gold and silver bullion?",
+            "question": "What economic doctrine led European empires to restrict colonial trade and hoard gold and silver treasure?",
             "answer": "Mercantilism",
             "explanation": "Mercantilism held that colonies existed to supply cheap raw materials and captive markets for the mother country."
           },
@@ -647,7 +647,7 @@ export default {
           {
             "question": "Which freed African author published a bestselling autobiography in London in 1789 exposing slavery’s horrors?",
             "answer": "Olaudah Equiano",
-            "explanation": "Olaudah Equiano’s 1789 narrative galvanized public support across Britain for abolishing the slave trade."
+            "explanation": "Olaudah Equiano’s 1789 narrative galvanised public support across Britain for abolishing the slave trade."
           },
           {
             "question": "Which Asante spiritual and military leader commanded the Windward Maroons in guerrilla warfare in Jamaica?",
@@ -836,7 +836,7 @@ export default {
         {
           "act": 1,
           "title": "The Secret Admiralty Orders (1768–1769)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Locked inside a wooden sea-chest in Lieutenant James Cook’s cabin aboard HMS <em>Endeavour</em> in August 1768 lay a packet sealed with red Admiralty wax. Publicly, the Royal Society funded the voyage so wealthy botanist Joseph Banks and astronomers could sail to Tahiti and time the rare transit of Venus across the Sun.</p><p class=\"prose-p\">Astronomy, however, paid the fare for empire. Once the telescopes were packed away, Cook’s secret Admiralty orders commanded him south into uncharted Pacific waters to find the legendary Great Southern Land, <em>Terra Australis</em>, and claim it for King George III ahead of rival European empires like France.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In August 1768, Royal Navy officer Lieutenant James Cook sailed from Plymouth aboard HMS <em>Endeavour</em>. Publicly, London’s scientific Royal Society funded the voyage to the South Pacific island of Tahiti. There, wealthy botanist Joseph Banks and astronomers planned to measure the rare transit of Venus across the Sun.</p>\n<p class=\"prose-p\">Locked inside Cook’s sea-chest, however, lay secret Admiralty orders sealed in red wax. Once the sky measurements finished, Cook had to sail south into uncharted waters to find <em>Terra Australis</em>—the rumoured Great Southern Land. His orders instructed him to claim those southern territories for King George III ahead of rival European empires like France.</p>",
           "image": "/images/ks3_aus/aus_l1_b0_captain_james_cook_dance_1776.jpg",
           "image_alt": "1776 oil portrait by Nathaniel Dance-Holland of Captain James Cook RN in dark blue and white gold-laced Royal Navy uniform, seated beside his Southern Ocean chart.",
           "caption": "The 1776 portrait of Captain James Cook RN pointing to his Southern Ocean chart (oil by Nathaniel Dance-Holland, National Maritime Museum, Greenwich, BHC2628): Dispatched publicly by the Royal Society to Tahiti in 1768, Cook also carried locked secret Admiralty orders to claim Terra Australis.",
@@ -859,7 +859,9 @@ export default {
             "id": "aus_l1_src_a",
             "src": "",
             "image": "",
-            "question": "Why did the British Admiralty include a requirement for native consent in their secret orders, yet Cook claimed the entire eastern coast without it?"
+            "question": "Why did the British Admiralty include a requirement for native consent in their secret orders, yet Cook claimed the entire eastern coast without it?",
+            "studio_audio": "/audio/sources/australia/lesson_1_sA.mp3",
+            "studio_voice_label": "Secret Instructions from the Bri…"
           },
           "sources": [
             {
@@ -886,12 +888,12 @@ export default {
               "studio_voice_label": "Secret Instructions from the Bri…"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Locked inside a wooden sea-chest in Lieutenant James Cook’s cabin aboard HMS <em>Endeavour</em> in August 1768 lay a packet sealed with red Admiralty wax. Publicly, the Royal Society funded the voyage so wealthy botanist Joseph Banks and astronomers could sail to Tahiti and time the rare transit of Venus across the Sun.</p><p class=\"prose-p\">Astronomy, however, paid the fare for empire. Once the telescopes were packed away, Cook’s secret Admiralty orders commanded him south into uncharted Pacific waters to find the legendary Great Southern Land, <em>Terra Australis</em>, and claim it for King George III ahead of rival European empires like France.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In August 1768, Royal Navy officer Lieutenant James Cook sailed from Plymouth aboard HMS <em>Endeavour</em>. Publicly, London’s scientific Royal Society funded the voyage to the South Pacific island of Tahiti. There, wealthy botanist Joseph Banks and astronomers planned to measure the rare transit of Venus across the Sun.</p>\n<p class=\"prose-p\">Locked inside Cook’s sea-chest, however, lay secret Admiralty orders sealed in red wax. Once the sky measurements finished, Cook had to sail south into uncharted waters to find <em>Terra Australis</em>—the rumoured Great Southern Land. His orders instructed him to claim those southern territories for King George III ahead of rival European empires like France.</p>"
         },
         {
           "act": 2,
           "title": "Tupaia and Polynesian Star Navigation (1769–1770)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Leaning over a sheet of English paper at Tahiti in 1769, the exiled Ra’iatean Arioi high priest Tupaia began plotting islands British admirals did not know existed. Because eighteenth-century European charts left most of the South Pacific blank, Cook enlisted Tupaia’s indispensable Indigenous guidance as master navigator across three thousand miles of open sea.</p><p class=\"prose-p\">Practising ancestral Polynesian non-instrument navigation without brass compasses or sextants, Tupaia read rising star paths, ocean swells, cloud reflections, and migrating birds. He drafted a sweeping Pacific chart mapping over 130 islands from memory and later served as a vital cultural translator with Māori communities across New Zealand.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> At Tahiti in 1769, Cook welcomed aboard Tupaia, an exiled Arioi high priest and master navigator from nearby Ra’iatea. Eighteenth-century European sea charts left most of the South Pacific completely blank. Cook relied on Tupaia to guide the <em>Endeavour</em> across three thousand miles of open ocean.</p>\n<p class=\"prose-p\">Using ancestral Polynesian non-instrument navigation without European compasses, Tupaia read stars, swells, birds, and clouds on the horizon. From memory, he drew a sweeping Pacific chart plotting over 130 islands unknown to British admirals. Sharing Polynesian language roots, Tupaia also served as a vital cultural diplomat and translator with Indigenous Māori communities in New Zealand.</p>",
           "source": {
             "letter": "B",
             "title": "Source B (Visual Record): Tupaia's Chart of the Pacific Ocean (c. 1769)",
@@ -936,7 +938,7 @@ export default {
               "question": "Why did European imperial histories celebrate Cook as a \"lone discoverer\" while erasing the indispensable guidance of Polynesian navigator Tupaia?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Leaning over a sheet of English paper at Tahiti in 1769, the exiled Ra’iatean Arioi high priest Tupaia began plotting islands British admirals did not know existed. Because eighteenth-century European charts left most of the South Pacific blank, Cook enlisted Tupaia’s indispensable Indigenous guidance as master navigator across three thousand miles of open sea.</p><p class=\"prose-p\">Practising ancestral Polynesian non-instrument navigation without brass compasses or sextants, Tupaia read rising star paths, ocean swells, cloud reflections, and migrating birds. He drafted a sweeping Pacific chart mapping over 130 islands from memory and later served as a vital cultural translator with Māori communities across New Zealand.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> At Tahiti in 1769, Cook welcomed aboard Tupaia, an exiled Arioi high priest and master navigator from nearby Ra’iatea. Eighteenth-century European sea charts left most of the South Pacific completely blank. Cook relied on Tupaia to guide the <em>Endeavour</em> across three thousand miles of open ocean.</p>\n<p class=\"prose-p\">Using ancestral Polynesian non-instrument navigation without European compasses, Tupaia read stars, swells, birds, and clouds on the horizon. From memory, he drew a sweeping Pacific chart plotting over 130 islands unknown to British admirals. Sharing Polynesian language roots, Tupaia also served as a vital cultural diplomat and translator with Indigenous Māori communities in New Zealand.</p>",
           "image": "/images/ks3_aus/aus_l1_b1_tupaia_maori_banks_exchange_1769.jpg",
           "image_alt": "c. 1769 watercolour painted by Polynesian navigator and high priest Tupaia aboard HMS Endeavour showing a Māori man in a woven flax cloak bartering a red crayfish with Joseph Banks for white tapa cloth.",
           "caption": "The c. 1769 watercolour painted aboard HMS Endeavour by Raʻiātean master navigator Tupaia himself, depicting a Māori man and Joseph Banks exchanging a crayfish for barkcloth in New Zealand (British Library Add MS 15508): Tupaia's Polynesian star navigation and translation proved vital across Oceania."
@@ -944,7 +946,7 @@ export default {
         {
           "act": 3,
           "title": "The Gweagal Encounter at Botany Bay (April 1770)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> When HMS <em>Endeavour</em> anchored inside Kamay—soon renamed Botany Bay—in April 1770, two Gweagal warriors of the Dharawal nation stepped onto the rocky foreshore with bark shields and multi-pronged spears. Following ancient defensive protocol requiring strangers to seek permission before entering sacred Country, they shouted warnings forbidding British boats to land.</p><p class=\"prose-p\">Reading lawful boundary defence as hostility, Cook answered with British musket fire, wounding one warrior in the leg with small shot. Only after the two defenders retreated behind the coastal dunes did Cook’s armed party wade ashore and seize Gweagal spears left inside bark huts.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> In April 1770, HMS <em>Endeavour</em> dropped anchor on Australia’s east coast inside Kamay, which Cook renamed Botany Bay. Two Gweagal warriors of the First Nations Dharawal nation stepped onto the rocky shore carrying bark shields and spears. Following ancient defensive protocol requiring strangers to ask permission, they shouted warnings forbidding British boats to land.</p>\n<p class=\"prose-p\">Mistaking lawful boundary protection for an attack, Cook answered with musket fire, wounding one warrior in the leg. Only after the two defenders retreated behind the coastal dunes did Cook’s armed landing party wade ashore. Sailors then took Gweagal fishing spears from nearby bark huts without permission.</p>",
           "source": {
             "letter": "C",
             "title": "Source C (Visual Record): Sydney Parkinson, Eyewitness Sketches of Gweagal Warriors and Material Culture at Botany Bay (April 1770)",
@@ -956,7 +958,7 @@ export default {
             "format": "visual",
             "caption": "Sydney Parkinson, Pencil sketches of Gweagal men, tied bark canoes (nawi), gunyahs (bark dwellings), and carved hardwood shields at Botany Bay, April 1770 (British Library Add MS 9345).",
             "context": "Sydney Parkinson made the earliest known European drawings of Australian First Nations people during Cook's landing at Botany Bay, recording two Gweagal warriors with spears and shields.",
-            "model_answer": "Parkinson's sketches provide undeniable visual proof that Gweagal society possessed complex maritime technology, settled shelters, and territorial defense, disproving the legal justification of terra nullius.",
+            "model_answer": "Parkinson's sketches provide undeniable visual proof that Gweagal society possessed complex maritime technology, settled shelters, and territorial defence, disproving the legal justification of terra nullius.",
             "source_context": "Sydney Parkinson made the earliest known European drawings of Australian First Nations people during Cook's landing at Botany Bay, recording two Gweagal warriors with spears and shields.",
             "teacher_notes": {
               "source_context": "Sydney Parkinson made the earliest known European drawings of Australian First Nations people during Cook's landing at Botany Bay, recording two Gweagal warriors with spears and shields. **Hinge Question:** How does Parkinson's visual evidence of canoes, homes, and defensive shields directly contradict the British legal claim that Australia was \"terra nullius\" (nobody's land)?",
@@ -978,7 +980,7 @@ export default {
               "format": "visual",
               "caption": "Sydney Parkinson, Pencil sketches of Gweagal men, tied bark canoes (nawi), gunyahs (bark dwellings), and carved hardwood shields at Botany Bay, April 1770 (British Library Add MS 9345).",
               "context": "Sydney Parkinson made the earliest known European drawings of Australian First Nations people during Cook's landing at Botany Bay, recording two Gweagal warriors with spears and shields.",
-              "model_answer": "Parkinson's sketches provide undeniable visual proof that Gweagal society possessed complex maritime technology, settled shelters, and territorial defense, disproving the legal justification of terra nullius.",
+              "model_answer": "Parkinson's sketches provide undeniable visual proof that Gweagal society possessed complex maritime technology, settled shelters, and territorial defence, disproving the legal justification of terra nullius.",
               "source_context": "Sydney Parkinson made the earliest known European drawings of Australian First Nations people during Cook's landing at Botany Bay, recording two Gweagal warriors with spears and shields.",
               "teacher_notes": {
                 "source_context": "Sydney Parkinson made the earliest known European drawings of Australian First Nations people during Cook's landing at Botany Bay, recording two Gweagal warriors with spears and shields. **Hinge Question:** How does Parkinson's visual evidence of canoes, homes, and defensive shields directly contradict the British legal claim that Australia was \"terra nullius\" (nobody's land)?",
@@ -989,7 +991,7 @@ export default {
               "question": "How does Parkinson's visual evidence of canoes, homes, and defensive shields directly contradict the British legal claim that Australia was \"terra nullius\" (nobody's land)?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> When HMS <em>Endeavour</em> anchored inside Kamay—soon renamed Botany Bay—in April 1770, two Gweagal warriors of the Dharawal nation stepped onto the rocky foreshore with bark shields and multi-pronged spears. Following ancient defensive protocol requiring strangers to seek permission before entering sacred Country, they shouted warnings forbidding British boats to land.</p><p class=\"prose-p\">Reading lawful boundary defence as hostility, Cook answered with British musket fire, wounding one warrior in the leg with small shot. Only after the two defenders retreated behind the coastal dunes did Cook’s armed party wade ashore and seize Gweagal spears left inside bark huts.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> In April 1770, HMS <em>Endeavour</em> dropped anchor on Australia’s east coast inside Kamay, which Cook renamed Botany Bay. Two Gweagal warriors of the First Nations Dharawal nation stepped onto the rocky shore carrying bark shields and spears. Following ancient defensive protocol requiring strangers to ask permission, they shouted warnings forbidding British boats to land.</p>\n<p class=\"prose-p\">Mistaking lawful boundary protection for an attack, Cook answered with musket fire, wounding one warrior in the leg. Only after the two defenders retreated behind the coastal dunes did Cook’s armed landing party wade ashore. Sailors then took Gweagal fishing spears from nearby bark huts without permission.</p>",
           "image": "/images/ks3_aus/aus_l1_b2_gweagal_bark_shield_botany_bay_1770.jpg",
           "image_alt": "Pierced oval red-mangrove bark shield associated with the April 1770 Gweagal encounter with Captain Cook's landing party at Kamay (Botany Bay), displayed in the British Museum.",
           "caption": "The pierced Gweagal red-mangrove bark shield linked to Captain Cook's April 1770 armed landing at Kamay (Botany Bay), held in the British Museum (Oc1978,Q.839): Two Gweagal warriors confronted Cook's boats to defend sacred Dharawal Country before retreating under British musket fire."
@@ -997,7 +999,7 @@ export default {
         {
           "act": 4,
           "title": "Possession Island & The Royal Claim (August 1770)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> For four months after Botany Bay, Cook picked his way north past coastal campfires and sharp Queensland coral reefs until reaching a rocky Torres Strait islet off Cape York in August 1770. Stepping onto the granite outcrop he named Possession Island, Cook hoisted the Union Jack and fired three volleys of musketry.</p><p class=\"prose-p\">With that brief ceremony on an offshore rock, Cook claimed the entire eastern coastline of Australia—renaming it New South Wales—for King George III. Yet he broke his own Admiralty instructions, which permitted claiming inhabited lands only with the explicit consent of the natives, whom he never consulted.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> For four months after Botany Bay, Cook sailed north past coastal campfires and communities that proved the continent was inhabited. In August 1770, he landed on a rocky Torres Strait island off Cape York that he named Possession Island. Raising the Union Jack, Cook’s men fired three volleys of musketry over the water.</p>\n<p class=\"prose-p\">In that brief flag ceremony, Cook claimed the entire eastern coast of Australia—naming it New South Wales—for King George III. Yet his secret Admiralty orders permitted claiming inhabited lands only with the consent of the natives. Cook never asked a single First Nations elder for agreement.</p>",
           "image": "/images/upgraded/ks3-empire-gw/aus_l1_blk3_banksia_serrata_parkinson_1773.jpg",
           "image_alt": "18th-century botanical engraving with watercolour of Banksia serrata from Banks' Florilegium after Sydney Parkinson's April 1770 Botany Bay drawing aboard HMS Endeavour.",
           "caption": "The 1773 Banks' Florilegium botanical plate of Banksia serrata (after Sydney Parkinson's 1770 sketch aboard HMS Endeavour): After gathering specimens at Botany Bay and surveying 2,000 miles of reef-lined coast, Cook landed on Possession Island in August 1770 to claim New South Wales without native consent.",
@@ -1045,22 +1047,20 @@ export default {
               "question": "Why did Cook feel legally justified in claiming over 2,000 miles of inhabited coastline based solely on hoisting a flag on an offshore islet?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> For four months after Botany Bay, Cook picked his way north past coastal campfires and sharp Queensland coral reefs until reaching a rocky Torres Strait islet off Cape York in August 1770. Stepping onto the granite outcrop he named Possession Island, Cook hoisted the Union Jack and fired three volleys of musketry.</p><p class=\"prose-p\">With that brief ceremony on an offshore rock, Cook claimed the entire eastern coastline of Australia—renaming it New South Wales—for King George III. Yet he broke his own Admiralty instructions, which permitted claiming inhabited lands only with the explicit consent of the natives, whom he never consulted.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> For four months after Botany Bay, Cook sailed north past coastal campfires and communities that proved the continent was inhabited. In August 1770, he landed on a rocky Torres Strait island off Cape York that he named Possession Island. Raising the Union Jack, Cook’s men fired three volleys of musketry over the water.</p>\n<p class=\"prose-p\">In that brief flag ceremony, Cook claimed the entire eastern coast of Australia—naming it New South Wales—for King George III. Yet his secret Admiralty orders permitted claiming inhabited lands only with the consent of the natives. Cook never asked a single First Nations elder for agreement.</p>"
         },
         {
           "act": 5,
           "title": "The Legal Fiction of Terra Nullius (1770–1788)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Back in London, English law measured civilisation by stone walls, hedges, and iron ploughs rather than seasonal care of Country. Relying on Cook’s flawed journal entries describing First Nations peoples as primitive nomads who neither tilled soil nor built permanent towns, British jurists declared the continent <em>terra nullius</em>—land belonging to nobody.</p><p class=\"prose-p\">Under eighteenth-century European property law, without fences and permanent towns, sixty-five millennia of Indigenous custodianship vanished at the stroke of a quill. Unlike in North America, the Crown left no treaties signed with clan elders, stripping Aboriginal nations of legal sovereignty and launching two centuries of uncompensated dispossession.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Back in London, eighteenth-century European property law judged land ownership by iron ploughs, stone walls, fences and permanent towns. Relying on Cook’s misleading journal notes calling First Nations peoples primitive nomads, British lawyers declared Australia <em>terra nullius</em>. That Latin legal phrase meant \"land belonging to nobody\".</p>\n<p class=\"prose-p\">By claiming Indigenous clans did not farm or own their homelands, London erased 65,000 years of lawful care on paper. Unlike in North America, the British Crown left no treaties signed with Indigenous clan elders. One false Latin label stripped First Nations peoples of legal land rights for the next two centuries.</p>",
           "source": {
             "letter": "E",
-            "title": "Source E (Visual & Written Record): Sir William Blackstone on the Legal Classification of Overseas Colonies (1765)",
+            "title": "Source E (Written Document): Sir William Blackstone on the Legal Classification of Overseas Colonies (1765)",
             "type": "written",
-            "src": "/images/sir_william_blackstone_1774.jpg",
-            "image": "/images/sir_william_blackstone_1774.jpg",
             "author": "Sir William Blackstone (Jurist and Judge)",
             "date": "1765",
             "format": "written",
-            "caption": "Thomas Gainsborough, Portrait of Sir William Blackstone (1774) with extract from Commentaries on the Laws of England (Book II, Chapter 1, 1765), establishing the legal fiction of terra nullius.",
+            "caption": "Extract from Sir William Blackstone, Commentaries on the Laws of England (Book II, Chapter 1, 1765), establishing the legal distinction between conquered lands and uninhabited territories.",
             "content": "\"Plantations or colonies in distant countries are either such where the lands are claimed by right of occupancy only, by finding them desert and uncultivated, and peopling them from the mother-country; or where, when already cultivated, they have been either gained by conquest, or ceded to us by treaties. And both these rights are founded upon the law of nature, or at least upon that of nations.\"",
             "context": "Blackstone's Commentaries formed the cornerstone of English imperial law. Because Aboriginal Australians did not build European-style fences or cultivate European crops, British authorities classified Australia as \"desert and uncultivated\" (terra nullius).",
             "model_answer": "Blackstone's legal treatise created the ideological framework that allowed the British Crown to treat inhabited Aboriginal lands as legally empty, denying First Nations customary ownership without firing a shot.",
@@ -1070,19 +1070,21 @@ export default {
               "hinge_question": "Why did English legal theory define land ownership strictly through farming and fencing rather than custodial stewardship?"
             },
             "id": "aus_l1_src_e",
-            "question": "Why did English legal theory define land ownership strictly through farming and fencing rather than custodial stewardship?"
+            "src": "",
+            "image": "",
+            "question": "Why did English legal theory define land ownership strictly through farming and fencing rather than custodial stewardship?",
+            "studio_audio": "/audio/sources/australia/lesson_1_sE.mp3",
+            "studio_voice_label": "Sir William Blackstone on the Le…"
           },
           "sources": [
             {
               "letter": "E",
-              "title": "Source E (Visual & Written Record): Sir William Blackstone on the Legal Classification of Overseas Colonies (1765)",
+              "title": "Source E (Written Document): Sir William Blackstone on the Legal Classification of Overseas Colonies (1765)",
               "type": "written",
-              "src": "/images/sir_william_blackstone_1774.jpg",
-              "image": "/images/sir_william_blackstone_1774.jpg",
               "author": "Sir William Blackstone (Jurist and Judge)",
               "date": "1765",
               "format": "written",
-              "caption": "Thomas Gainsborough, Portrait of Sir William Blackstone (1774) with extract from Commentaries on the Laws of England (Book II, Chapter 1, 1765), establishing the legal fiction of terra nullius.",
+              "caption": "Extract from Sir William Blackstone, Commentaries on the Laws of England (Book II, Chapter 1, 1765), establishing the legal distinction between conquered lands and uninhabited territories.",
               "content": "\"Plantations or colonies in distant countries are either such where the lands are claimed by right of occupancy only, by finding them desert and uncultivated, and peopling them from the mother-country; or where, when already cultivated, they have been either gained by conquest, or ceded to us by treaties. And both these rights are founded upon the law of nature, or at least upon that of nations.\"",
               "context": "Blackstone's Commentaries formed the cornerstone of English imperial law. Because Aboriginal Australians did not build European-style fences or cultivate European crops, British authorities classified Australia as \"desert and uncultivated\" (terra nullius).",
               "model_answer": "Blackstone's legal treatise created the ideological framework that allowed the British Crown to treat inhabited Aboriginal lands as legally empty, denying First Nations customary ownership without firing a shot.",
@@ -1092,12 +1094,14 @@ export default {
                 "hinge_question": "Why did English legal theory define land ownership strictly through farming and fencing rather than custodial stewardship?"
               },
               "id": "aus_l1_src_e",
+              "src": "",
+              "image": "",
               "question": "Why did English legal theory define land ownership strictly through farming and fencing rather than custodial stewardship?",
               "studio_audio": "/audio/sources/australia/lesson_1_sE.mp3",
               "studio_voice_label": "Sir William Blackstone on the Le…"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Back in London, English law measured civilisation by stone walls, hedges, and iron ploughs rather than seasonal care of Country. Relying on Cook’s flawed journal entries describing First Nations peoples as primitive nomads who neither tilled soil nor built permanent towns, British jurists declared the continent <em>terra nullius</em>—land belonging to nobody.</p><p class=\"prose-p\">Under eighteenth-century European property law, without fences and permanent towns, sixty-five millennia of Indigenous custodianship vanished at the stroke of a quill. Unlike in North America, the Crown left no treaties signed with clan elders, stripping Aboriginal nations of legal sovereignty and launching two centuries of uncompensated dispossession.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Back in London, eighteenth-century European property law judged land ownership by iron ploughs, stone walls, fences and permanent towns. Relying on Cook’s misleading journal notes calling First Nations peoples primitive nomads, British lawyers declared Australia <em>terra nullius</em>. That Latin legal phrase meant \"land belonging to nobody\".</p>\n<p class=\"prose-p\">By claiming Indigenous clans did not farm or own their homelands, London erased 65,000 years of lawful care on paper. Unlike in North America, the British Crown left no treaties signed with Indigenous clan elders. One false Latin label stripped First Nations peoples of legal land rights for the next two centuries.</p>",
           "concept_widget": {
             "type": "spectrum_slider",
             "eyebrow": "Year 8 Conceptual Clash",
@@ -1229,7 +1233,7 @@ export default {
           "options": [
             "A Polynesian master navigator who guided the ship using star azimuths and drew a map of 130 islands",
             "A British naval botanist who collected rare plant specimens at Botany Bay",
-            "A Dharawal warrior who led the defense against British landing boats",
+            "A Dharawal warrior who led the defence against British landing boats",
             "A French explorer who surrendered his Pacific charts to Captain Cook"
           ],
           "answer": "A Polynesian master navigator who guided the ship using star azimuths and drew a map of 130 islands",
@@ -1256,7 +1260,7 @@ export default {
             "That Australia was 'land belonging to nobody', meaning First Nations sovereignty was ignored",
             "That all convicts had the right to own free land upon arrival",
             "That the British Crown had to negotiate sovereign treaties before purchasing land",
-            "That Indigenous Australians were recognized as full citizens of the British Empire"
+            "That Indigenous Australians were recognised as full citizens of the British Empire"
           ],
           "answer": "That Australia was 'land belonging to nobody', meaning First Nations sovereignty was ignored",
           "a": "That Australia was 'land belonging to nobody', meaning First Nations sovereignty was ignored",
@@ -1419,8 +1423,8 @@ export default {
           "explanation": "Cook violated his explicit Admiralty instructions, which had commanded him to take possession 'with the consent of the natives'."
         },
         {
-          "question": "What agricultural technique did First Nations peoples practice to manage grassland ecology instead of European plowing?",
-          "q": "What agricultural technique did First Nations peoples practice to manage grassland ecology instead of European plowing?",
+          "question": "What agricultural technique did First Nations peoples practice to manage grassland ecology instead of European ploughing?",
+          "q": "What agricultural technique did First Nations peoples practice to manage grassland ecology instead of European ploughing?",
           "options": [
             "Fire-stick farming",
             "Deep-trench irrigation",
@@ -1429,7 +1433,7 @@ export default {
           ],
           "answer": "Fire-stick farming",
           "a": "Fire-stick farming",
-          "explanation": "First Nations people practiced subtle environmental fire-stick farming rather than European agriculture."
+          "explanation": "First Nations people practised subtle environmental fire-stick farming rather than European agriculture."
         },
         {
           "question": "How many Indigenous people did the British legal doctrine of terra nullius strip of their sovereign existence and rights?",
@@ -1445,8 +1449,8 @@ export default {
           "explanation": "Terra nullius stripped over 500,000 Indigenous people of their legal existence, leaving them without sovereign rights."
         },
         {
-          "question": "What European concept of property ownership did British jurists demand before recognizing sovereign land rights?",
-          "q": "What European concept of property ownership did British jurists demand before recognizing sovereign land rights?",
+          "question": "What European concept of property ownership did British jurists demand before recognising sovereign land rights?",
+          "q": "What European concept of property ownership did British jurists demand before recognising sovereign land rights?",
           "options": [
             "Enclosed fields with fences",
             "Nomadic hunter-gatherer paths",
@@ -1455,7 +1459,7 @@ export default {
           ],
           "answer": "Enclosed fields with fences",
           "a": "Enclosed fields with fences",
-          "explanation": "Under European theory, sovereignty was recognized only if people cultivated soil with iron plows and enclosed fields with fences."
+          "explanation": "Under European theory, sovereignty was recognised only if people cultivated soil with iron ploughs and enclosed fields with fences."
         }
       ],
       "flashcards": [
@@ -1488,7 +1492,7 @@ export default {
           "Point 2: The role of navigation and surveying (Cook’s charts, Tupaia’s guidance, reporting fertile land at Botany Bay).",
           "Point 3: The legal justification of terra nullius (European definitions of agriculture, ignoring First Nations custodianship)."
         ],
-        "model_answer": "A primary reason why Britain claimed eastern Australia was imperial rivalry and strategic naval ambition. Following the Seven Years’ War, the British Admiralty was determined to pre-empt French expansion in the Pacific. Cook’s secret orders explicitly directed him to locate the Great Southern Land and claim sovereign territory. Furthermore, Joseph Banks’s glowing reports of fertile soil at Botany Bay persuaded government ministers that the territory could provide timber, flax, and naval bases. Crucially, the British Crown justified claiming this vast territory without a treaty by invoking terra nullius. Because First Nations peoples managed country through fire-stick burning and seasonal movement rather than European-style permanent settlements, British jurists dismissed Indigenous sovereignty. Consequently, Britain claimed two million square kilometres of land as an imperial possession, laying the legal foundation for colonization."
+        "model_answer": "A primary reason why Britain claimed eastern Australia was imperial rivalry and strategic naval ambition. Following the Seven Years’ War, the British Admiralty was determined to pre-empt French expansion in the Pacific. Cook’s secret orders explicitly directed him to locate the Great Southern Land and claim sovereign territory. Furthermore, Joseph Banks’s glowing reports of fertile soil at Botany Bay persuaded government ministers that the territory could provide timber, flax, and naval bases. Crucially, the British Crown justified claiming this vast territory without a treaty by invoking terra nullius. Because First Nations peoples managed country through fire-stick burning and seasonal movement rather than European-style permanent settlements, British jurists dismissed Indigenous sovereignty. Consequently, Britain claimed two million square kilometres of land as an imperial possession, laying the legal foundation for colonisation."
       },
       "prologue": "In April 1770, Captain James Cook sailed HMS Endeavour into Botany Bay, guided by the Polynesian navigator Tupaia. Observing Aboriginal people on shore, Cook ignored Indigenous ownership, declared the continent 'Terra Nullius', and claimed it for King George III. What is the true historical significance of Cook's voyage for the story of colonisation?",
       "video": [
@@ -1501,7 +1505,7 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:20–04:40 | Lesson Phase: Indigenous Perspectives | Tone Alert: Interviews with First Nations descendants reflecting on 1770 at Botany Bay.",
           "viewing_task": "[01:10] Quick Check: How did Gweagal warriors react when Captain James Cook attempted to land at Kamay (Botany Bay) in April 1770?\n[03:40] Hinge Question: Why did Cook claim the entire eastern coastline of Australia for King George III despite secret Admiralty orders requiring the 'consent of the natives'?",
-          "model_answer": "Quick Check: Two Gweagal men challenged the landing party with spears and shields; Cook's marines fired muskets, wounding one warrior.\nHinge Question: Cook interpreted the Indigenous refusal to engage in trade or acknowledge European authority as proof that they had no legal concept of land ownership, rationalizing his unilateral possession claim at Possession Island."
+          "model_answer": "Quick Check: Two Gweagal men challenged the landing party with spears and shields; Cook's marines fired muskets, wounding one warrior.\nHinge Question: Cook interpreted the Indigenous refusal to engage in trade or acknowledge European authority as proof that they had no legal concept of land ownership, rationalising his unilateral possession claim at Possession Island."
         },
         {
           "id": "nVPxrUxUJNg",
@@ -1582,7 +1586,7 @@ export default {
           "format": "visual",
           "caption": "Sydney Parkinson, Pencil sketches of Gweagal men, tied bark canoes (nawi), gunyahs (bark dwellings), and carved hardwood shields at Botany Bay, April 1770 (British Library Add MS 9345).",
           "context": "Sydney Parkinson made the earliest known European drawings of Australian First Nations people during Cook's landing at Botany Bay, recording two Gweagal warriors with spears and shields.",
-          "model_answer": "Parkinson's sketches provide undeniable visual proof that Gweagal society possessed complex maritime technology, settled shelters, and territorial defense, disproving the legal justification of terra nullius.",
+          "model_answer": "Parkinson's sketches provide undeniable visual proof that Gweagal society possessed complex maritime technology, settled shelters, and territorial defence, disproving the legal justification of terra nullius.",
           "source_context": "Sydney Parkinson made the earliest known European drawings of Australian First Nations people during Cook's landing at Botany Bay, recording two Gweagal warriors with spears and shields.",
           "teacher_notes": {
             "source_context": "Sydney Parkinson made the earliest known European drawings of Australian First Nations people during Cook's landing at Botany Bay, recording two Gweagal warriors with spears and shields. **Hinge Question:** How does Parkinson's visual evidence of canoes, homes, and defensive shields directly contradict the British legal claim that Australia was \"terra nullius\" (nobody's land)?",
@@ -1651,14 +1655,14 @@ export default {
           "hints": [
             "Point 1 (Imperial Rivalry): Explain how competition with France and naval strategy drove the British Crown to seek Pacific territory [1.1, 1.4].",
             "Point 2 (Cartography & Surveying): Explain how maritime navigation, Indigenous guidance from Tupaia, and coastal charts identified Botany Bay [1.2, 1.3].",
-            "Point 3 (Legal Doctrine): Explain why British jurists dismissed Indigenous custodianship and classified the continent as terra nullius [1.5].",
+            "Point 3 (Legal Doctrine): Explain why British jurists dismissed Indigenous custodianship and classified the continent as terra nullius.",
             "Link: Show how imperial ambition combined with European legal theories to justify claiming eastern Australia without a treaty."
           ],
           "scaffolding": {
             "structure_strip": [
               "1. IMPERIAL RIVALRY: Explain how competition with France and naval strategy drove the British Crown to seek Pacific territory [1.1, 1.4].",
               "2. CARTOGRAPHY & SURVEYING: Explain how maritime navigation, Indigenous guidance from Tupaia, and coastal charts identified Botany Bay [1.2, 1.3].",
-              "3. LEGAL DOCTRINE: Explain why British jurists dismissed Indigenous custodianship and classified the continent as terra nullius [1.5].",
+              "3. LEGAL DOCTRINE: Explain why British jurists dismissed Indigenous custodianship and classified the continent as terra nullius.",
               "Conclusion: Reach a decisive judgement on which factor was most decisive in driving the imperial claim."
             ],
             "sentence_starters": [
@@ -1719,7 +1723,7 @@ export default {
               }
             ]
           },
-          "model_answer": "<span class=\"hl-bronze\">A primary reason Britain claimed eastern Australia in 1770 was strategic imperial rivalry with France.</span> <span class=\"hl-silver\">Following Captain Cook’s voyage, the British Admiralty sought naval bases in the Pacific to protect valuable Asian trade routes and supply vital timber and flax for naval masts and sails.</span><br><br><span class=\"hl-bronze\">Furthermore, the British declared Australia 'terra nullius' (nobody's land) because Indigenous Australians did not build European-style stone towns or cultivate fenced agricultural fields.</span> <span class=\"hl-gold\">By ignoring 65,000 years of Indigenous land management, British authorities justified seizing the continent without treaties, purchasing land, or recognizing Aboriginal ownership.</span>",
+          "model_answer": "<span class=\"hl-bronze\">A primary reason Britain claimed eastern Australia in 1770 was strategic imperial rivalry with France.</span> <span class=\"hl-silver\">Following Captain Cook’s voyage, the British Admiralty sought naval bases in the Pacific to protect valuable Asian trade routes and supply vital timber and flax for naval masts and sails.</span><br><br><span class=\"hl-bronze\">Furthermore, the British declared Australia 'terra nullius' (nobody's land) because Indigenous Australians did not build European-style stone towns or cultivate fenced agricultural fields.</span> <span class=\"hl-gold\">By ignoring 65,000 years of Indigenous land management, British authorities justified seizing the continent without treaties, purchasing land, or recognising Aboriginal ownership.</span>",
           "topic": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)"
         }
       ],
@@ -2002,7 +2006,7 @@ export default {
           ],
           "answer": "Fences and permanent towns",
           "a": "Fences and permanent towns",
-          "explanation": "European property theory recognized ownership only where land was enclosed with fences, tilled with ploughs, and settled with permanent towns."
+          "explanation": "European property theory recognised ownership only where land was enclosed with fences, tilled with ploughs, and settled with permanent towns."
         }
       ],
       "visual_story_sheet": {
@@ -2177,31 +2181,31 @@ export default {
             "trigger": "After losing the Thirteen American Colonies in 1783, Britain could no longer transport convicts across the Atlantic, packing thousands of prisoners into filthy, rotting prison hulks along the River Thames.",
             "connective": "Created an unbearable overcrowding and disease crisis in London, forcing the British government to seek a remote penal colony on the other side of the globe.",
             "question": "Why did losing America in 1783 lead Britain to send convicts to Botany Bay?",
-            "prose_hash": "2d980a7dba",
+            "prose_hash": "5739c43c75",
             "para_ref": "[2.1]"
           },
           {
             "step": 2,
-            "date": "May 1787 – Jan 1788",
+            "date": "1787–1788",
             "title": "Outfitting the First Fleet & The 15,000-Mile Voyage",
             "actor": "Captain Arthur Phillip & 1,400 Men and Women",
             "tag": "🚢 THE FIRST FLEET",
             "trigger": "Captain Arthur Phillip assembled 11 sailing ships at Portsmouth carrying roughly 750 convicts, 250 Royal Marines, and two years of salted rations, sailing 15,000 miles via Tenerife, Rio, and Cape Town.",
             "connective": "Executed one of history’s greatest maritime logistical feats, arriving at Botany Bay in January 1788 with remarkably low mortality (under 50 deaths during the eight-month crossing).",
             "question": "How did Arthur Phillip keep convict deaths low on the First Fleet voyage?",
-            "prose_hash": "5d20351296",
+            "prose_hash": "03e42b66f6",
             "para_ref": "[2.2]"
           },
           {
             "step": 3,
-            "date": "26 January 1788",
+            "date": "Jan 1788",
             "title": "Landing at Sydney Cove & Rejecting Botany Bay",
             "actor": "Governor Phillip & First Settlers",
             "tag": "⚓ SYDNEY COVE",
             "trigger": "Finding Botany Bay exposed to heavy ocean surf and lacking fresh water, Phillip relocated the fleet eight miles north to Port Jackson, raising the Union Jack at Sydney Cove beside a clear freshwater stream.",
             "connective": "Founded the permanent settlement of Sydney, clearing ancient eucalyptus woodland to build crude wattle-and-daub huts, tents, and blacksmith forges.",
             "question": "Why did Phillip move the 1788 settlement from Botany Bay to Sydney Cove?",
-            "prose_hash": "da43ded7de",
+            "prose_hash": "744bb15617",
             "para_ref": "[2.3]"
           },
           {
@@ -2213,7 +2217,7 @@ export default {
             "trigger": "Poor sandy soil, blistering heat, broken farming tools, and the shipwreck of the supply ship HMS Guardian reduced the colony to near-starvation, cutting weekly flour rations to just two pounds per person.",
             "connective": "Pushed the penal settlement to the absolute brink of total collapse, forcing Phillip to send 200 convicts to Norfolk Island to harvest wild seabirds and pine timber.",
             "question": "Why did the new penal colony nearly starve during its first two years?",
-            "prose_hash": "440b9a74b3",
+            "prose_hash": "6c8f1063d9",
             "para_ref": "[2.4]"
           },
           {
@@ -2225,7 +2229,7 @@ export default {
             "trigger": "Convicts worked from dawn to dusk clearing forests and cutting sandstone under threat of 50 to 500 lashes from the cat-o'-nine-tails, but those who served their terms could earn land grants as free 'emancipists'.",
             "connective": "Demonstrated the dual nature of transportation as both brutal physical terror and a pathway to social reinvention, transforming convicts into Australia’s first free colonial farmers.",
             "question": "How did Phillip combine harsh punishments with land grants for convicts?",
-            "prose_hash": "99238d3a09",
+            "prose_hash": "fc9b9ddcbe",
             "para_ref": "[2.5]"
           }
         ]
@@ -2263,7 +2267,7 @@ export default {
           "question": "Why did losing America in 1783 lead Britain to send convicts to Botany Bay?",
           "questionHeading": "Why did losing America in 1783 lead Britain to send convicts to Botany Bay?",
           "focusClue": "Why did losing America in 1783 lead Britain to send convicts to Botany Bay?",
-          "prose_hash": "2d980a7dba"
+          "prose_hash": "5739c43c75"
         },
         {
           "step": 2,
@@ -2297,7 +2301,7 @@ export default {
           "question": "How did Arthur Phillip keep convict deaths low on the First Fleet voyage?",
           "questionHeading": "How did Arthur Phillip keep convict deaths low on the First Fleet voyage?",
           "focusClue": "How did Arthur Phillip keep convict deaths low on the First Fleet voyage?",
-          "prose_hash": "5d20351296"
+          "prose_hash": "03e42b66f6"
         },
         {
           "step": 3,
@@ -2331,7 +2335,7 @@ export default {
           "question": "Why did Phillip move the 1788 settlement from Botany Bay to Sydney Cove?",
           "questionHeading": "Why did Phillip move the 1788 settlement from Botany Bay to Sydney Cove?",
           "focusClue": "Why did Phillip move the 1788 settlement from Botany Bay to Sydney Cove?",
-          "prose_hash": "da43ded7de"
+          "prose_hash": "744bb15617"
         },
         {
           "step": 4,
@@ -2351,7 +2355,7 @@ export default {
             },
             {
               "term": "Broken Farming Hoes",
-              "clue": "Flimsy British iron tools that snapped on hard Australian eucalyptus roots, with no horses or cattle to plow."
+              "clue": "Flimsy British iron tools that snapped on hard Australian eucalyptus roots, with no horses or cattle to plough."
             },
             {
               "term": "Shipwreck of HMS Guardian",
@@ -2365,7 +2369,7 @@ export default {
           "question": "Why did the new penal colony nearly starve during its first two years?",
           "questionHeading": "Why did the new penal colony nearly starve during its first two years?",
           "focusClue": "Why did the new penal colony nearly starve during its first two years?",
-          "prose_hash": "440b9a74b3"
+          "prose_hash": "6c8f1063d9"
         },
         {
           "step": 5,
@@ -2381,7 +2385,7 @@ export default {
           "words": [
             {
               "term": "Dawn-to-Dusk Labour",
-              "clue": "Convicts worked grueling 12-hour shifts clearing bush, quarrying sandstone, and erecting government buildings."
+              "clue": "Convicts worked gruelling 12-hour shifts clearing bush, quarrying sandstone, and erecting government buildings."
             },
             {
               "term": "Cat-o'-Nine-Tails Lash",
@@ -2399,7 +2403,7 @@ export default {
           "question": "How did Phillip combine harsh punishments with land grants for convicts?",
           "questionHeading": "How did Phillip combine harsh punishments with land grants for convicts?",
           "focusClue": "How did Phillip combine harsh punishments with land grants for convicts?",
-          "prose_hash": "99238d3a09"
+          "prose_hash": "fc9b9ddcbe"
         }
       ],
       "did_you_know": "The majority of the 750 convicts aboard the First Fleet were not violent murderers, but impoverished teenagers and young adults sentenced under Britain’s savage 'Bloody Code'. Fourteen-year-old John Hudson was sentenced to seven years’ transportation for stealing a pair of linen trousers and 37 pence, while Mary Wade, an 11-year-old London girl, was convicted of highway robbery for stealing an 8-penny cotton frock and spent 10 months in Newgate prison before being exiled to Australia!",
@@ -2491,9 +2495,9 @@ export default {
         "source_context": {
           "Source A": "Following the American Revolution (1775–1783), Britain lost its primary destination for transported convicts, forcing thousands into squalid, disease-ridden prison hulks along the Thames and southern ports. **Hinge Question:** Why did the British government choose an expensive 15,000-mile voyage to Australia rather than constructing permanent prisons in Britain?",
           "Source B": "Bowes Smyth served as surgeon to over 100 female convicts aboard the Lady Penrhyn. **Hinge Question:** How does Bowes Smyth's meticulous medical record reflect Governor Phillip's emphasis on convict survival and health during the voyage?",
-          "Source C": "After finding Botany Bay exposed and waterless, Governor Phillip relocated to Sydney Cove on 26 January 1788. Fowkes, a convict tradesman, surveyed the layout. **Hinge Question:** Why did Governor Phillip prioritize clearing land for military barracks and storehouses rather than building convict shelters?",
+          "Source C": "After finding Botany Bay exposed and waterless, Governor Phillip relocated to Sydney Cove on 26 January 1788. Fowkes, a convict tradesman, surveyed the layout. **Hinge Question:** Why did Governor Phillip prioritise clearing land for military barracks and storehouses rather than building convict shelters?",
           "Source D": "Between 1788 and 1790, the colony faced catastrophic crop failures and isolation. When HMS Sirius was wrecked at Norfolk Island in March 1790, the settlers faced imminent starvation until the Second Fleet arrived. **Hinge Question:** Why did the British government launch the First Fleet with barely two years of supplies for an untried continent?",
-          "Source E": "Early New South Wales operated under two contrasting penal mechanisms: savage corporal punishment to enforce obedience, and generous freehold land grants to emancipists who demonstrated agricultural self-sufficiency. **Hinge Question:** How did the opportunity to become an independent landowner transform convict behavior in early colonial Australia?"
+          "Source E": "Early New South Wales operated under two contrasting penal mechanisms: savage corporal punishment to enforce obedience, and generous freehold land grants to emancipists who demonstrated agricultural self-sufficiency. **Hinge Question:** How did the opportunity to become an independent landowner transform convict behaviour in early colonial Australia?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -2616,7 +2620,7 @@ export default {
         {
           "act": 1,
           "title": "The American Crisis & The Thames Prison Hulks (1783–1786)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Along the foggy reaches of the River Thames in 1785, men and boys convicted of stealing a coat or a silver spoon shivered in irons inside dismasted warships. For decades Britain had shipped felons to North American plantations, until the loss of American colonies in 1783 slammed that Atlantic outlet shut overnight.</p><p class=\"prose-p\">Because Britain’s harsh Bloody Code punished over two hundred minor property offences harshly, county jails burst and Parliament crammed prisoners into rotting Thames hulks converted into floating prisons. As deadly typhus and overcrowding swept the holds, Prime Minister William Pitt ordered a distant new penal colony founded at Botany Bay.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> For decades, British courts punished convicted offenders by shipping them across the Atlantic to work on North American plantations. That outlet slammed shut in 1783 with the loss of American colonies after the War of Independence. Meanwhile, Britain’s harsh Bloody Code punished over two hundred minor thefts, packing county jails to bursting.</p>\n<p class=\"prose-p\">Desperate officials crammed thousands of prisoners into old dismasted warships—rotting Thames hulks converted into floating prisons along London’s river. Deadly typhus fever and filthy overcrowding soon swept through the damp wooden holds. To clear the Thames crisis, Prime Minister William Pitt ordered a remote new convict colony at Botany Bay.</p>",
           "source": {
             "letter": "A",
             "title": "Source A (Visual Record): Louis Garneray, British Prison Hulks Moored in Portsmouth Harbour (c. 1780s)",
@@ -2661,7 +2665,7 @@ export default {
               "question": "Why did the British government choose an expensive 15,000-mile voyage to Australia rather than constructing permanent prisons in Britain?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Along the foggy reaches of the River Thames in 1785, men and boys convicted of stealing a coat or a silver spoon shivered in irons inside dismasted warships. For decades Britain had shipped felons to North American plantations, until the loss of American colonies in 1783 slammed that Atlantic outlet shut overnight.</p><p class=\"prose-p\">Because Britain’s harsh Bloody Code punished over two hundred minor property offences harshly, county jails burst and Parliament crammed prisoners into rotting Thames hulks converted into floating prisons. As deadly typhus and overcrowding swept the holds, Prime Minister William Pitt ordered a distant new penal colony founded at Botany Bay.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> For decades, British courts punished convicted offenders by shipping them across the Atlantic to work on North American plantations. That outlet slammed shut in 1783 with the loss of American colonies after the War of Independence. Meanwhile, Britain’s harsh Bloody Code punished over two hundred minor thefts, packing county jails to bursting.</p>\n<p class=\"prose-p\">Desperate officials crammed thousands of prisoners into old dismasted warships—rotting Thames hulks converted into floating prisons along London’s river. Deadly typhus fever and filthy overcrowding soon swept through the damp wooden holds. To clear the Thames crisis, Prime Minister William Pitt ordered a remote new convict colony at Botany Bay.</p>",
           "concept_widget": {
             "type": "profile_deck",
             "eyebrow": "Year 8 Causal Mechanism",
@@ -2767,7 +2771,7 @@ export default {
         {
           "act": 2,
           "title": "Outfitting the First Fleet (May 1787 – Jan 1788)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Before weighing anchor off Portsmouth in May 1787, newly appointed Governor Captain Arthur Phillip inspected his 11 sailing ships and refused to let contractors treat prisoners as disposable cargo. His First Fleet carried roughly 750 convicts and 250 marines across 15,000 miles of ocean to the far side of the world.</p><p class=\"prose-p\">Ordering daily deck scrubbing, fresh air ventilation, and lime-juice rations, Phillip resupplied with clean drinking water and fruit at Rio de Janeiro and Cape Town. Across an eight-month voyage through stormy southern seas, fewer than fifty convicts died—a remarkable feat of eighteenth-century naval care.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Appointed founding Governor of New South Wales, Royal Navy officer Captain Arthur Phillip assembled his First Fleet at Portsmouth in May 1787. His convoy of 11 sailing ships carried roughly 750 convicts and 250 marines with two years of supplies. Ahead lay a 15,000-mile voyage to the far side of the globe.</p>\n<p class=\"prose-p\">Refusing to treat prisoners as disposable cargo, Phillip enforced strict shipboard hygiene, daily deck ventilation, and clean rations. Along the eight-month crossing, the fleet stopped for fresh drinking water, fruit, and meat at Rio de Janeiro and Cape Town. Fewer than fifty convicts died at sea—an extraordinary survival rate for eighteenth-century ocean travel.</p>",
           "image": "/images/ks3_aus/aus_l2_b1_first_fleet_portsmouth_bradley_1787.jpg",
           "image_alt": "13 May 1787 watercolour by Lieutenant William Bradley inscribed Sirius, Supply & Convoy: Needle point E.N.E. 3 miles, showing the 11 ships of the First Fleet sailing past the Isle of Wight from Portsmouth.",
           "caption": "The 13 May 1787 watercolour by Lieutenant William Bradley showing HMS Sirius, HMS Supply, and the First Fleet convoy departing Portsmouth past the Needles on their 15,000-mile voyage to New South Wales (State Library of New South Wales Safe 1/14).",
@@ -2815,12 +2819,12 @@ export default {
               "question": "How does Bowes Smyth's meticulous medical record reflect Governor Phillip's emphasis on convict survival and health during the voyage?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Before weighing anchor off Portsmouth in May 1787, newly appointed Governor Captain Arthur Phillip inspected his 11 sailing ships and refused to let contractors treat prisoners as disposable cargo. His First Fleet carried roughly 750 convicts and 250 marines across 15,000 miles of ocean to the far side of the world.</p><p class=\"prose-p\">Ordering daily deck scrubbing, fresh air ventilation, and lime-juice rations, Phillip resupplied with clean drinking water and fruit at Rio de Janeiro and Cape Town. Across an eight-month voyage through stormy southern seas, fewer than fifty convicts died—a remarkable feat of eighteenth-century naval care.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Appointed founding Governor of New South Wales, Royal Navy officer Captain Arthur Phillip assembled his First Fleet at Portsmouth in May 1787. His convoy of 11 sailing ships carried roughly 750 convicts and 250 marines with two years of supplies. Ahead lay a 15,000-mile voyage to the far side of the globe.</p>\n<p class=\"prose-p\">Refusing to treat prisoners as disposable cargo, Phillip enforced strict shipboard hygiene, daily deck ventilation, and clean rations. Along the eight-month crossing, the fleet stopped for fresh drinking water, fruit, and meat at Rio de Janeiro and Cape Town. Fewer than fifty convicts died at sea—an extraordinary survival rate for eighteenth-century ocean travel.</p>"
         },
         {
           "act": 3,
           "title": "Founding Sydney Cove (January 1788)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Eighteen years of glowing Whitehall reports evaporated within forty-eight hours of the First Fleet dropping anchor in January 1788. Far from the green meadow Joseph Banks had praised, exposed Botany Bay offered shallow surf, sandy soil, swampy marshes, and no river capable of keeping a thousand settlers alive through dry summer heat.</p><p class=\"prose-p\">Rowing eight miles north in open boats, Phillip entered Port Jackson and marvelled at deep-water anchorages in a sheltered natural harbour alongside a reliable fresh water stream. On 26 January 1788, marines felled eucalyptus trees on Gadigal land at Warrane—renamed Sydney Cove—and hoisted the Union Jack.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Dropping anchor at Botany Bay in January 1788, Phillip saw immediately that glowing London reports were dangerously wrong. Exposed to heavy ocean surf and shallow water, Botany Bay had sandy soil, swampy marshes and no river for drinking water. Keeping a thousand newcomers alive there through summer heat looked impossible.</p>\n<p class=\"prose-p\">Rowing eight miles north in open boats, Phillip scouted the vast inlet of Port Jackson. Inside, Sydney Cove offered deep-water anchorages in a sheltered natural harbour alongside a reliable fresh water stream. On 26 January 1788, marines cleared trees on Gadigal land at Warrane—renamed Sydney Cove—and raised the Union Jack.</p>",
           "source": {
             "letter": "C",
             "title": "Source C (Visual Record): Francis Fowkes, Convict Sketch and Plan of Sydney Cove (16 April 1788)",
@@ -2832,15 +2836,15 @@ export default {
             "format": "visual",
             "caption": "Francis Fowkes, \"Sketch & Description of the Settlement at Sydney Cove Port Jackson\" (16 April 1788): Drawn by a convict just three months after landing, showing camps, stores, and clearing parties (State Library of NSW).",
             "context": "After finding Botany Bay exposed and waterless, Governor Phillip relocated to Sydney Cove on 26 January 1788. Fowkes, a convict tradesman, surveyed the layout.",
-            "model_answer": "Fowkes' plan shows how the British immediately organized the landscape around military defense and food security, enclosing convict labor around the Tank Stream to prevent escapes.",
+            "model_answer": "Fowkes' plan shows how the British immediately organised the landscape around military defence and food security, enclosing convict labour around the Tank Stream to prevent escapes.",
             "source_context": "After finding Botany Bay exposed and waterless, Governor Phillip relocated to Sydney Cove on 26 January 1788. Fowkes, a convict tradesman, surveyed the layout.",
             "teacher_notes": {
-              "source_context": "After finding Botany Bay exposed and waterless, Governor Phillip relocated to Sydney Cove on 26 January 1788. Fowkes, a convict tradesman, surveyed the layout. **Hinge Question:** Why did Governor Phillip prioritize clearing land for military barracks and storehouses rather than building convict shelters?",
-              "hinge_question": "Why did Governor Phillip prioritize clearing land for military barracks and storehouses rather than building convict shelters?"
+              "source_context": "After finding Botany Bay exposed and waterless, Governor Phillip relocated to Sydney Cove on 26 January 1788. Fowkes, a convict tradesman, surveyed the layout. **Hinge Question:** Why did Governor Phillip prioritise clearing land for military barracks and storehouses rather than building convict shelters?",
+              "hinge_question": "Why did Governor Phillip prioritise clearing land for military barracks and storehouses rather than building convict shelters?"
             },
             "id": "aus_l2_src_c",
             "image_alt": "Hand-coloured engraved plan drawn on 16 April 1788 by First Fleet convict Francis Fowkes mapping the tents, storehouses, marine barracks, gardens, and anchored ships at Sydney Cove, Port Jackson.",
-            "question": "Why did Governor Phillip prioritize clearing land for military barracks and storehouses rather than building convict shelters?"
+            "question": "Why did Governor Phillip prioritise clearing land for military barracks and storehouses rather than building convict shelters?"
           },
           "sources": [
             {
@@ -2854,18 +2858,18 @@ export default {
               "format": "visual",
               "caption": "Francis Fowkes, \"Sketch & Description of the Settlement at Sydney Cove Port Jackson\" (16 April 1788): Drawn by a convict just three months after landing, showing camps, stores, and clearing parties (State Library of NSW).",
               "context": "After finding Botany Bay exposed and waterless, Governor Phillip relocated to Sydney Cove on 26 January 1788. Fowkes, a convict tradesman, surveyed the layout.",
-              "model_answer": "Fowkes' plan shows how the British immediately organized the landscape around military defense and food security, enclosing convict labor around the Tank Stream to prevent escapes.",
+              "model_answer": "Fowkes' plan shows how the British immediately organised the landscape around military defence and food security, enclosing convict labour around the Tank Stream to prevent escapes.",
               "source_context": "After finding Botany Bay exposed and waterless, Governor Phillip relocated to Sydney Cove on 26 January 1788. Fowkes, a convict tradesman, surveyed the layout.",
               "teacher_notes": {
-                "source_context": "After finding Botany Bay exposed and waterless, Governor Phillip relocated to Sydney Cove on 26 January 1788. Fowkes, a convict tradesman, surveyed the layout. **Hinge Question:** Why did Governor Phillip prioritize clearing land for military barracks and storehouses rather than building convict shelters?",
-                "hinge_question": "Why did Governor Phillip prioritize clearing land for military barracks and storehouses rather than building convict shelters?"
+                "source_context": "After finding Botany Bay exposed and waterless, Governor Phillip relocated to Sydney Cove on 26 January 1788. Fowkes, a convict tradesman, surveyed the layout. **Hinge Question:** Why did Governor Phillip prioritise clearing land for military barracks and storehouses rather than building convict shelters?",
+                "hinge_question": "Why did Governor Phillip prioritise clearing land for military barracks and storehouses rather than building convict shelters?"
               },
               "id": "aus_l2_src_c",
               "image_alt": "Hand-coloured engraved plan drawn on 16 April 1788 by First Fleet convict Francis Fowkes mapping the tents, storehouses, marine barracks, gardens, and anchored ships at Sydney Cove, Port Jackson.",
-              "question": "Why did Governor Phillip prioritize clearing land for military barracks and storehouses rather than building convict shelters?"
+              "question": "Why did Governor Phillip prioritise clearing land for military barracks and storehouses rather than building convict shelters?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Eighteen years of glowing Whitehall reports evaporated within forty-eight hours of the First Fleet dropping anchor in January 1788. Far from the green meadow Joseph Banks had praised, exposed Botany Bay offered shallow surf, sandy soil, swampy marshes, and no river capable of keeping a thousand settlers alive through dry summer heat.</p><p class=\"prose-p\">Rowing eight miles north in open boats, Phillip entered Port Jackson and marvelled at deep-water anchorages in a sheltered natural harbour alongside a reliable fresh water stream. On 26 January 1788, marines felled eucalyptus trees on Gadigal land at Warrane—renamed Sydney Cove—and hoisted the Union Jack.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Dropping anchor at Botany Bay in January 1788, Phillip saw immediately that glowing London reports were dangerously wrong. Exposed to heavy ocean surf and shallow water, Botany Bay had sandy soil, swampy marshes and no river for drinking water. Keeping a thousand newcomers alive there through summer heat looked impossible.</p>\n<p class=\"prose-p\">Rowing eight miles north in open boats, Phillip scouted the vast inlet of Port Jackson. Inside, Sydney Cove offered deep-water anchorages in a sheltered natural harbour alongside a reliable fresh water stream. On 26 January 1788, marines cleared trees on Gadigal land at Warrane—renamed Sydney Cove—and raised the Union Jack.</p>",
           "image": "/images/australia/maps/aus_map_l2_cook_first_fleet_sydney_cove_1770_1792.svg",
           "image_alt": "KS3 Year 8 historical GIS two-panel map showing Captain Cook’s 1770 East Coast claim and the 15,000-mile First Fleet voyage from Portsmouth via Tenerife, Rio de Janeiro, and Cape Town to Botany Bay and Sydney Cove, paired with a zoomed Sydney Basin GIS panel of Eora Country, Kamay, Warrane, Parramatta, and the Hawkesbury River",
           "caption": "Reference Map: Captain Cook’s 1770 East Coast Claim, the 15,000-Mile First Fleet Voyage (1787–1788), and the Founding of Sydney Cove on Gadigal Country alongside Parramatta and the Hawkesbury Frontier (1770–1792).",
@@ -3029,7 +3033,7 @@ export default {
         {
           "act": 4,
           "title": "The Starvation Years (1788–1790)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Cheap iron axes sent from London bent and snapped like tin the first week convicts swung them against gnarled Australian red-gum roots. Most prisoners were London pickpockets and weavers with zero farming skills, while broken farming hoes and sandy unproductive soil around Sydney Cove ruined damp English seed grain before a single harvest ripened.</p><p class=\"prose-p\">Then came disaster in December 1789: the relief supply ship HMS <em>Guardian</em> struck an Antarctic iceberg, wrecking vital flour stores. While Eora families fished richly nearby, hungry colonists boiled leather; Phillip slashed rations for everyone, including himself, and shipped convicts to fertile Norfolk Island to survive.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Between 1788 and 1790, the isolated penal settlement tottered on the brink of starvation. Most urban convicts lacked farming skills, while cheap iron hoes and axes snapped against dense Australian hardwood tree roots. Worse still, damp English seed grain rotted inside the sandy unproductive soil around Sydney Cove.</p>\n<p class=\"prose-p\">Disaster deepened in December 1789 when the relief supply ship HMS <em>Guardian</em> struck an Antarctic iceberg, ruining vital flour stores. While nearby Eora families fished plentifully from the harbour, Phillip enforced slashed rations equally for convicts, soldiers, and himself. To ease hunger, he shipped two hundred prisoners to fertile Norfolk Island to survive.</p>",
           "source": {
             "letter": "D",
             "title": "Source D (Written Document): Captain Watkin Tench on the Desperation of the Starvation Years (1789–1790)",
@@ -3049,7 +3053,9 @@ export default {
             "id": "aus_l2_src_d",
             "src": "",
             "image": "",
-            "question": "Why did the British government launch the First Fleet with barely two years of supplies for an untried continent?"
+            "question": "Why did the British government launch the First Fleet with barely two years of supplies for an untried continent?",
+            "studio_audio": "/audio/sources/australia/lesson_2_sD.mp3",
+            "studio_voice_label": "Captain Watkin Tench on the Desp…"
           },
           "sources": [
             {
@@ -3078,13 +3084,13 @@ export default {
           ],
           "image": "/images/ks3_aus/aus_l2_b3_sydney_cove_port_jackson_bradley_1788.jpg",
           "caption": "The 1788 watercolour view of Sydney Cove, Port Jackson by First Fleet officer William Bradley (Mitchell Library, State Library of New South Wales): Isolated 15,000 miles from Britain, the infant penal settlement nearly starved between 1788 and 1790 when sandy soil and broken hoes ruined early crops.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Cheap iron axes sent from London bent and snapped like tin the first week convicts swung them against gnarled Australian red-gum roots. Most prisoners were London pickpockets and weavers with zero farming skills, while broken farming hoes and sandy unproductive soil around Sydney Cove ruined damp English seed grain before a single harvest ripened.</p><p class=\"prose-p\">Then came disaster in December 1789: the relief supply ship HMS <em>Guardian</em> struck an Antarctic iceberg, wrecking vital flour stores. While Eora families fished richly nearby, hungry colonists boiled leather; Phillip slashed rations for everyone, including himself, and shipped convicts to fertile Norfolk Island to survive.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Between 1788 and 1790, the isolated penal settlement tottered on the brink of starvation. Most urban convicts lacked farming skills, while cheap iron hoes and axes snapped against dense Australian hardwood tree roots. Worse still, damp English seed grain rotted inside the sandy unproductive soil around Sydney Cove.</p>\n<p class=\"prose-p\">Disaster deepened in December 1789 when the relief supply ship HMS <em>Guardian</em> struck an Antarctic iceberg, ruining vital flour stores. While nearby Eora families fished plentifully from the harbour, Phillip enforced slashed rations equally for convicts, soldiers, and himself. To ease hunger, he shipped two hundred prisoners to fertile Norfolk Island to survive.</p>",
           "image_alt": "1788 watercolour by Lieutenant William Bradley showing HMS Sirius and Supply anchored in Sydney Cove, Port Jackson, before cleared eucalyptus bush, tents, timber huts, and the British flag."
         },
         {
           "act": 5,
           "title": "Convict Labour, The Lash & Emancipists (1788–1792)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Sydney Cove had no stone prison walls; discipline hung from a wooden triangle where drummers laid the cat-o’-nine-tails lash across bare backs for theft or insolence. From dawn to dusk, convicts quarried stone and cleared bush, though redcoat officers soon corrupted a colony meant to reform thieves by paying wages in rum.</p><p class=\"prose-p\">Before sailing home, however, Phillip balanced terror with incentive, awarding 30-acre land grants to hardworking emancipists once their sentences expired. At Rose Hill in 1791, pardoned Cornish convict James Ruse harvested thriving wheat and corn, nudging the hungry settlement toward vital grain self-sufficiency.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Sydney Cove had no stone prison walls, so harsh physical punishments enforced order in the open air. Convicts quarried stone and cleared bush all day to build early roads and storehouses. Guards flogged offenders with the multi-tailed cat-o’-nine-tails lash for theft, drunkenness, or answering back.</p>\n<p class=\"prose-p\">Yet Phillip also offered hope to freed prisoners—known as emancipists—who completed their sentences. Industrious emancipists received 30-acre land grants, tools, and seed to become independent colonial farmers. At Rose Hill in 1791, pardoned Cornish convict James Ruse harvested thriving wheat and corn, nudging the hungry camp toward grain self-sufficiency.</p>",
           "image": "/images/ks3_aus/aus_l2_b4_convict_gang_sydney_earle.jpg",
           "image_alt": "1830 hand-coloured lithograph by Augustus Earle titled A Government Jail Gang, Sydney, N.S.W., showing convicts in leg-irons and broad-arrow Prisoners' Barracks trousers inspected by a redcoat officer and gaoler.",
           "caption": "The 1830 lithograph A Government Jail Gang, Sydney, N.S.W. by colonial artist Augustus Earle (National Library of Australia): Convict labour gangs cleared bush and quarried Sydney sandstone under harsh discipline, though Governor Phillip also granted 30-acre farms to industrious emancipists like James Ruse.",
@@ -3101,13 +3107,15 @@ export default {
             "model_answer": "The judicial records illustrate that while the lash maintained totalitarian discipline, Phillip's policy of granting land to emancipists like James Ruse laid the foundation for a permanent free settler society.",
             "source_context": "Early New South Wales operated under two contrasting penal mechanisms: savage corporal punishment to enforce obedience, and generous freehold land grants to emancipists who demonstrated agricultural self-sufficiency.",
             "teacher_notes": {
-              "source_context": "Early New South Wales operated under two contrasting penal mechanisms: savage corporal punishment to enforce obedience, and generous freehold land grants to emancipists who demonstrated agricultural self-sufficiency. **Hinge Question:** How did the opportunity to become an independent landowner transform convict behavior in early colonial Australia?",
-              "hinge_question": "How did the opportunity to become an independent landowner transform convict behavior in early colonial Australia?"
+              "source_context": "Early New South Wales operated under two contrasting penal mechanisms: savage corporal punishment to enforce obedience, and generous freehold land grants to emancipists who demonstrated agricultural self-sufficiency. **Hinge Question:** How did the opportunity to become an independent landowner transform convict behaviour in early colonial Australia?",
+              "hinge_question": "How did the opportunity to become an independent landowner transform convict behaviour in early colonial Australia?"
             },
             "id": "aus_l2_src_e",
             "src": "",
             "image": "",
-            "question": "How did the opportunity to become an independent landowner transform convict behavior in early colonial Australia?"
+            "question": "How did the opportunity to become an independent landowner transform convict behaviour in early colonial Australia?",
+            "studio_audio": "/audio/sources/australia/lesson_2_sE.mp3",
+            "studio_voice_label": "Colonial Bench of Magistrates Re…"
           },
           "sources": [
             {
@@ -3123,18 +3131,18 @@ export default {
               "model_answer": "The judicial records illustrate that while the lash maintained totalitarian discipline, Phillip's policy of granting land to emancipists like James Ruse laid the foundation for a permanent free settler society.",
               "source_context": "Early New South Wales operated under two contrasting penal mechanisms: savage corporal punishment to enforce obedience, and generous freehold land grants to emancipists who demonstrated agricultural self-sufficiency.",
               "teacher_notes": {
-                "source_context": "Early New South Wales operated under two contrasting penal mechanisms: savage corporal punishment to enforce obedience, and generous freehold land grants to emancipists who demonstrated agricultural self-sufficiency. **Hinge Question:** How did the opportunity to become an independent landowner transform convict behavior in early colonial Australia?",
-                "hinge_question": "How did the opportunity to become an independent landowner transform convict behavior in early colonial Australia?"
+                "source_context": "Early New South Wales operated under two contrasting penal mechanisms: savage corporal punishment to enforce obedience, and generous freehold land grants to emancipists who demonstrated agricultural self-sufficiency. **Hinge Question:** How did the opportunity to become an independent landowner transform convict behaviour in early colonial Australia?",
+                "hinge_question": "How did the opportunity to become an independent landowner transform convict behaviour in early colonial Australia?"
               },
               "id": "aus_l2_src_e",
               "src": "",
               "image": "",
-              "question": "How did the opportunity to become an independent landowner transform convict behavior in early colonial Australia?",
+              "question": "How did the opportunity to become an independent landowner transform convict behaviour in early colonial Australia?",
               "studio_audio": "/audio/sources/australia/lesson_2_sE.mp3",
               "studio_voice_label": "Colonial Bench of Magistrates Re…"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Sydney Cove had no stone prison walls; discipline hung from a wooden triangle where drummers laid the cat-o’-nine-tails lash across bare backs for theft or insolence. From dawn to dusk, convicts quarried stone and cleared bush, though redcoat officers soon corrupted a colony meant to reform thieves by paying wages in rum.</p><p class=\"prose-p\">Before sailing home, however, Phillip balanced terror with incentive, awarding 30-acre land grants to hardworking emancipists once their sentences expired. At Rose Hill in 1791, pardoned Cornish convict James Ruse harvested thriving wheat and corn, nudging the hungry settlement toward vital grain self-sufficiency.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Sydney Cove had no stone prison walls, so harsh physical punishments enforced order in the open air. Convicts quarried stone and cleared bush all day to build early roads and storehouses. Guards flogged offenders with the multi-tailed cat-o’-nine-tails lash for theft, drunkenness, or answering back.</p>\n<p class=\"prose-p\">Yet Phillip also offered hope to freed prisoners—known as emancipists—who completed their sentences. Industrious emancipists received 30-acre land grants, tools, and seed to become independent colonial farmers. At Rose Hill in 1791, pardoned Cornish convict James Ruse harvested thriving wheat and corn, nudging the hungry camp toward grain self-sufficiency.</p>"
         }
       ],
       "quick_quiz": [
@@ -3352,7 +3360,7 @@ export default {
           "options": [
             "Native spinach",
             "Wild barley",
-            "Kelp kelp",
+            "Bull kelp",
             "Sea cabbage"
           ],
           "answer": "Native spinach",
@@ -3464,7 +3472,7 @@ export default {
           "pathway": "Documentary Depth",
           "teacher_guidance": "Recommended Watch Window: 10:00–35:00 | Lesson Phase: Flipped Learning / Extension | Tone Alert: Investigates the arrival of the First Fleet from the shores of Sydney Harbour.",
           "viewing_task": "[12:00] Recall: What initial reactions did the Eora people have to the strange pale arrivals clearing the trees of Sydney Cove?\n[22:00] Explain: How did the rapid exhaustion of British food rations lead to near-starvation during the colony's first three years?\n[32:30] Challenge: How did Governor Phillip's early attempts at peaceful assimilation collapse into frontier military reprisals?",
-          "model_answer": "Recall: Initial curiosity and warning shouts ('Warra warra wai' - go away), followed by astonishment at the felling of ancient trees and building of permanent huts.\nExplain: English wheat crops failed in the unfamiliar soil, seeds rotted, cattle escaped into the bush, and supply ships were wrecked, leaving the colony on starvation rations of salt pork.\nChallenge: When convicts began stealing Indigenous fishing nets and spearing game, Aboriginal warriors retaliated; Phillip responded by dispatching military punitive expeditions with bags to bring back severed heads."
+          "model_answer": "Recall: Initial curiosity and warning shouts ('Warra warra wai' - go away), followed by astonishment at the felling of ancient trees and building of permanent huts.\nExplain: English wheat crops failed in the unfamiliar soil, seeds rotted, cattle escaped into the bush, and supply ships were wrecked, leaving the colony on starvation rations of salt pork.\nChallenge: When convicts began stealing Indigenous fishing nets and spearing game, Aboriginal warriors retaliated; Phillip responded by dispatching military revenge raids with bags to bring back severed heads."
         }
       ],
       "sources": [
@@ -3521,15 +3529,15 @@ export default {
           "format": "visual",
           "caption": "Francis Fowkes, \"Sketch & Description of the Settlement at Sydney Cove Port Jackson\" (16 April 1788): Drawn by a convict just three months after landing, showing camps, stores, and clearing parties (State Library of NSW).",
           "context": "After finding Botany Bay exposed and waterless, Governor Phillip relocated to Sydney Cove on 26 January 1788. Fowkes, a convict tradesman, surveyed the layout.",
-          "model_answer": "Fowkes' plan shows how the British immediately organized the landscape around military defense and food security, enclosing convict labor around the Tank Stream to prevent escapes.",
+          "model_answer": "Fowkes' plan shows how the British immediately organised the landscape around military defence and food security, enclosing convict labour around the Tank Stream to prevent escapes.",
           "source_context": "After finding Botany Bay exposed and waterless, Governor Phillip relocated to Sydney Cove on 26 January 1788. Fowkes, a convict tradesman, surveyed the layout.",
           "teacher_notes": {
-            "source_context": "After finding Botany Bay exposed and waterless, Governor Phillip relocated to Sydney Cove on 26 January 1788. Fowkes, a convict tradesman, surveyed the layout. **Hinge Question:** Why did Governor Phillip prioritize clearing land for military barracks and storehouses rather than building convict shelters?",
-            "hinge_question": "Why did Governor Phillip prioritize clearing land for military barracks and storehouses rather than building convict shelters?"
+            "source_context": "After finding Botany Bay exposed and waterless, Governor Phillip relocated to Sydney Cove on 26 January 1788. Fowkes, a convict tradesman, surveyed the layout. **Hinge Question:** Why did Governor Phillip prioritise clearing land for military barracks and storehouses rather than building convict shelters?",
+            "hinge_question": "Why did Governor Phillip prioritise clearing land for military barracks and storehouses rather than building convict shelters?"
           },
           "id": "aus_l2_src_c",
           "image_alt": "Hand-coloured engraved plan drawn on 16 April 1788 by First Fleet convict Francis Fowkes mapping the tents, storehouses, marine barracks, gardens, and anchored ships at Sydney Cove, Port Jackson.",
-          "question": "Why did Governor Phillip prioritize clearing land for military barracks and storehouses rather than building convict shelters?"
+          "question": "Why did Governor Phillip prioritise clearing land for military barracks and storehouses rather than building convict shelters?"
         },
         {
           "letter": "D",
@@ -3567,13 +3575,13 @@ export default {
           "model_answer": "The judicial records illustrate that while the lash maintained totalitarian discipline, Phillip's policy of granting land to emancipists like James Ruse laid the foundation for a permanent free settler society.",
           "source_context": "Early New South Wales operated under two contrasting penal mechanisms: savage corporal punishment to enforce obedience, and generous freehold land grants to emancipists who demonstrated agricultural self-sufficiency.",
           "teacher_notes": {
-            "source_context": "Early New South Wales operated under two contrasting penal mechanisms: savage corporal punishment to enforce obedience, and generous freehold land grants to emancipists who demonstrated agricultural self-sufficiency. **Hinge Question:** How did the opportunity to become an independent landowner transform convict behavior in early colonial Australia?",
-            "hinge_question": "How did the opportunity to become an independent landowner transform convict behavior in early colonial Australia?"
+            "source_context": "Early New South Wales operated under two contrasting penal mechanisms: savage corporal punishment to enforce obedience, and generous freehold land grants to emancipists who demonstrated agricultural self-sufficiency. **Hinge Question:** How did the opportunity to become an independent landowner transform convict behaviour in early colonial Australia?",
+            "hinge_question": "How did the opportunity to become an independent landowner transform convict behaviour in early colonial Australia?"
           },
           "id": "aus_l2_src_e",
           "src": "",
           "image": "",
-          "question": "How did the opportunity to become an independent landowner transform convict behavior in early colonial Australia?",
+          "question": "How did the opportunity to become an independent landowner transform convict behaviour in early colonial Australia?",
           "studio_audio": "/audio/sources/australia/lesson_2_sE.mp3",
           "studio_voice_label": "Colonial Bench of Magistrates Re…"
         }
@@ -3588,16 +3596,16 @@ export default {
           "feature_1": {
             "prompt": "Feature 1: Identify one physical condition or sanitation hazard on the prison hulks.",
             "starter": "One key feature was... For instance, prisoners endured...",
-            "model": "One key feature was severe overcrowding and squalid, disease-ridden conditions below deck [2.1]. For instance, decommissioned warship hulks on the Thames held hundreds of convicts packed together in darkness, where typhus (\"gaol fever\") and dysentery killed nearly 30% of inmates."
+            "model": "One key feature was severe overcrowding and squalid, disease-ridden conditions below deck. For instance, decommissioned warship hulks on the Thames held hundreds of convicts packed together in darkness, where typhus (\"gaol fever\") and dysentery killed nearly 30% of inmates."
           },
           "feature_2": {
             "prompt": "Feature 2: Identify a second feature regarding hard labour, rations, or discipline.",
             "starter": "A second key feature was... Specifically, convicts were forced to...",
-            "model": "A second key feature was grueling physical hard labour in leg irons [2.2]. Specifically, convicts were rowed ashore every day in heavy chains to dredge gravel from the Thames or construct military dockyards under threat of the cat-o'-nine-tails lash."
+            "model": "A second key feature was gruelling physical hard labour in leg irons. Specifically, convicts were rowed ashore every day in heavy chains to dredge gravel from the Thames or construct military dockyards under threat of the cat-o'-nine-tails lash."
           },
           "topic": "Short Historical Focus • Two Key Features (2 Sentences • 5 mins)",
-          "model_answer": "One key feature was severe overcrowding and squalid, disease-ridden conditions below deck [2.1]. For instance, decommissioned warship hulks on the Thames held hundreds of convicts packed together in darkness, where typhus (\"gaol fever\") and dysentery killed nearly 30% of inmates. A second key feature was grueling physical hard labour in leg irons [2.2]. Specifically, convicts were rowed ashore every day in heavy chains to dredge gravel from the Thames or construct military dockyards under threat of the cat-o'-nine-tails lash.",
-          "model": "One key feature was severe overcrowding and squalid, disease-ridden conditions below deck [2.1]. For instance, decommissioned warship hulks on the Thames held hundreds of convicts packed together in darkness, where typhus (\"gaol fever\") and dysentery killed nearly 30% of inmates. A second key feature was grueling physical hard labour in leg irons [2.2]. Specifically, convicts were rowed ashore every day in heavy chains to dredge gravel from the Thames or construct military dockyards under threat of the cat-o'-nine-tails lash."
+          "model_answer": "One key feature was severe overcrowding and squalid, disease-ridden conditions below deck. For instance, decommissioned warship hulks on the Thames held hundreds of convicts packed together in darkness, where typhus (\"gaol fever\") and dysentery killed nearly 30% of inmates. A second key feature was gruelling physical hard labour in leg irons. Specifically, convicts were rowed ashore every day in heavy chains to dredge gravel from the Thames or construct military dockyards under threat of the cat-o'-nine-tails lash.",
+          "model": "One key feature was severe overcrowding and squalid, disease-ridden conditions below deck. For instance, decommissioned warship hulks on the Thames held hundreds of convicts packed together in darkness, where typhus (\"gaol fever\") and dysentery killed nearly 30% of inmates. A second key feature was gruelling physical hard labour in leg irons. Specifically, convicts were rowed ashore every day in heavy chains to dredge gravel from the Thames or construct military dockyards under threat of the cat-o'-nine-tails lash."
         },
         {
           "id": "aus_l2_source_utility_sydney_cove",
@@ -3612,8 +3620,8 @@ export default {
           ],
           "scaffolding": {
             "structure_strip": [
-              "Source A Evaluation: Analyze content, inferences, and utility regarding crop failures and food rationing [2.3].",
-              "Source B Evaluation: Analyze content, inferences, and utility regarding convict discipline and resistance [2.4].",
+              "Source A Evaluation: Analyse content, inferences, and utility regarding crop failures and food rationing.",
+              "Source B Evaluation: Analyse content, inferences, and utility regarding convict discipline and resistance.",
               "Conclusion: Provide an evaluative judgment weighing the combined utility of both sources."
             ],
             "sentence_starters": [
@@ -4125,7 +4133,7 @@ export default {
             "trigger": "Before British arrival, over 500,000 First Nations people lived across Australia in 250 distinct language nations, managing the land through fire-stick burning and governed by complex spiritual Songlines.",
             "connective": "Disproved colonial assumptions of nomadic wandering by revealing sophisticated environmental stewardship, territorial boundaries, and deep spiritual law that had thrived for over 65,000 years.",
             "question": "How did First Nations peoples care for country for over 65,000 years?",
-            "prose_hash": "b746579555",
+            "prose_hash": "c57412e169",
             "para_ref": "[3.1]"
           },
           {
@@ -4137,7 +4145,7 @@ export default {
             "trigger": "In April 1789, a catastrophic outbreak of smallpox (known as gal-galla) tore through the Sydney basin, killing between 50% and 70% of the local Eora population within weeks.",
             "connective": "Decimated Indigenous elders, spiritual leaders, and family networks, fatally weakening tribal military resistance just as British settlers began expanding inland.",
             "question": "How did the 1789 smallpox outbreak devastate Sydney’s Eora clans?",
-            "prose_hash": "a213908345",
+            "prose_hash": "ae9d2fbd30",
             "para_ref": "[3.2]"
           },
           {
@@ -4146,10 +4154,10 @@ export default {
             "title": "Bennelong: Diplomat, Captive & Intermediary",
             "actor": "Woollarawarre Bennelong & Governor Phillip",
             "tag": "🤝 BENNELONG’S DIPLOMACY",
-            "trigger": "Governor Phillip ordered the capture of Bennelong to serve as an interpreter; Bennelong escaped, later facilitated dialogue, was wounded alongside Phillip, and traveled to London to meet King George III in 1793.",
+            "trigger": "Governor Phillip ordered the capture of Bennelong to serve as an interpreter; Bennelong escaped, later facilitated dialogue, was wounded alongside Phillip, and travelled to London to meet King George III in 1793.",
             "connective": "Highlighted the tragic dilemma of cultural intermediaries, caught between an unyielding imperial power and an Indigenous society being torn apart by dispossession.",
             "question": "Why did Bennelong end up trapped between British and Indigenous worlds?",
-            "prose_hash": "b1e05f7553",
+            "prose_hash": "8caca025c1",
             "para_ref": "[3.3]"
           },
           {
@@ -4159,9 +4167,9 @@ export default {
             "actor": "Pemulwuy (Bidjigal Clan)",
             "tag": "⚡ PEMULWUY’S UPRISING",
             "trigger": "Following the fatal spearing of Governor Phillip's gamekeeper John McIntyre, Bidjigal warrior Pemulwuy launched a 12-year guerrilla campaign, leading 100 warriors in a direct daytime assault at the Battle of Parramatta (1797).",
-            "connective": "Transformed Indigenous resistance into organized military warfare, burning colonial wheat fields and proving that First Nations warriors would fight relentlessly to defend their ancestral country.",
+            "connective": "Transformed Indigenous resistance into organised military warfare, burning colonial wheat fields and proving that First Nations warriors would fight relentlessly to defend their ancestral country.",
             "question": "How did Pemulwuy lead Bidjigal warriors against British farms by 1797?",
-            "prose_hash": "28b8e29762",
+            "prose_hash": "88e1ba4545",
             "para_ref": "[3.4]"
           },
           {
@@ -4173,7 +4181,7 @@ export default {
             "trigger": "As settlers cleared prime Dharug and Eora hunting grounds along the fertile Hawkesbury River, Governor King outlawed Aboriginal gatherings, deploying redcoat soldiers with orders to shoot on sight until Pemulwuy was killed in 1802.",
             "connective": "Shattered the early myth of peaceful coexistence, cementing a pattern of violent frontier expansion and military suppression that spread across the entire Australian continent.",
             "question": "How did fighting along the Hawkesbury River end in 1802?",
-            "prose_hash": "e24700119e",
+            "prose_hash": "59681603b7",
             "para_ref": "[3.5]"
           }
         ]
@@ -4204,14 +4212,14 @@ export default {
               "clue": "Spiritual navigation tracks and customary legal codes connecting clans to ancestral Dreaming territories."
             }
           ],
-          "model_sentence": "Across <strong>250 language nations</strong>, First Nations peoples practiced <strong>fire-stick farming</strong> and preserved <strong>songlines & custodianship</strong> without destructive exploitation.",
-          "modelSentence": "Across <strong>250 language nations</strong>, First Nations peoples practiced <strong>fire-stick farming</strong> and preserved <strong>songlines & custodianship</strong> without destructive exploitation.",
+          "model_sentence": "Across <strong>250 language nations</strong>, First Nations peoples practised <strong>fire-stick farming</strong> and preserved <strong>songlines & custodianship</strong> without destructive exploitation.",
+          "modelSentence": "Across <strong>250 language nations</strong>, First Nations peoples practised <strong>fire-stick farming</strong> and preserved <strong>songlines & custodianship</strong> without destructive exploitation.",
           "title": "First Nations Custodianship: 65,000 Years of Sovereignty",
           "dates": "Pre-1788",
           "question": "How did First Nations peoples care for country for over 65,000 years?",
           "questionHeading": "How did First Nations peoples care for country for over 65,000 years?",
           "focusClue": "How did First Nations peoples care for country for over 65,000 years?",
-          "prose_hash": "b746579555"
+          "prose_hash": "c57412e169"
         },
         {
           "step": 2,
@@ -4245,7 +4253,7 @@ export default {
           "question": "How did the 1789 smallpox outbreak devastate Sydney’s Eora clans?",
           "questionHeading": "How did the 1789 smallpox outbreak devastate Sydney’s Eora clans?",
           "focusClue": "How did the 1789 smallpox outbreak devastate Sydney’s Eora clans?",
-          "prose_hash": "a213908345"
+          "prose_hash": "ae9d2fbd30"
         },
         {
           "step": 3,
@@ -4279,7 +4287,7 @@ export default {
           "question": "Why did Bennelong end up trapped between British and Indigenous worlds?",
           "questionHeading": "Why did Bennelong end up trapped between British and Indigenous worlds?",
           "focusClue": "Why did Bennelong end up trapped between British and Indigenous worlds?",
-          "prose_hash": "b1e05f7553"
+          "prose_hash": "8caca025c1"
         },
         {
           "step": 4,
@@ -4313,7 +4321,7 @@ export default {
           "question": "How did Pemulwuy lead Bidjigal warriors against British farms by 1797?",
           "questionHeading": "How did Pemulwuy lead Bidjigal warriors against British farms by 1797?",
           "focusClue": "How did Pemulwuy lead Bidjigal warriors against British farms by 1797?",
-          "prose_hash": "28b8e29762"
+          "prose_hash": "88e1ba4545"
         },
         {
           "step": 5,
@@ -4333,7 +4341,7 @@ export default {
             },
             {
               "term": "Shoot on Sight Orders",
-              "clue": "Governor King issued an official proclamation outlawing Pemulwuy and authorizing soldiers to shoot armed Aborigines."
+              "clue": "Governor King issued an official proclamation outlawing Pemulwuy and authorising soldiers to shoot armed Aborigines."
             },
             {
               "term": "Death of Pemulwuy (1802)",
@@ -4347,7 +4355,7 @@ export default {
           "question": "How did fighting along the Hawkesbury River end in 1802?",
           "questionHeading": "How did fighting along the Hawkesbury River end in 1802?",
           "focusClue": "How did fighting along the Hawkesbury River end in 1802?",
-          "prose_hash": "e24700119e"
+          "prose_hash": "59681603b7"
         }
       ],
       "did_you_know": "Bidjigal warrior Pemulwuy became so feared by British redcoats that settlers believed he possessed supernatural powers and could not be killed by lead musket balls! During the 1797 Battle of Parramatta, Pemulwuy was shot seven times in the head and body, chained to a hospital bed, and yet escaped into the bush with his iron leg-irons still attached, leading another five years of guerrilla raids!",
@@ -4441,7 +4449,7 @@ export default {
           "Source B": "In April 1789, a catastrophic smallpox epidemic struck the Eora. The disease killed between 50% and 70% of the Indigenous population around Sydney within months, crippling clan leadership and armed resistance. **Hinge Question:** Was the 1789 smallpox outbreak an accidental transmission from First Fleet medical vials, or a catastrophic consequence of European arrival?",
           "Source C": "Governor Phillip kidnapped Bennelong in 1789 to establish communication. Bennelong mastered English, negotiated between cultures, and visited London in 1792, but struggled upon returning to find acceptance in either society. **Hinge Question:** Did Bennelong's adoption of European clothing and diplomacy represent cultural collaboration or a strategic survival effort for his people?",
           "Source D": "While Bennelong sought diplomatic mediation, Bidjigal warrior Pemulwuy led a ferocious 12-year guerrilla war against British settlement across the Hawkesbury and Parramatta basins from 1790 to 1802. **Hinge Question:** Why did Pemulwuy's followers believe he had supernatural spiritual immunity against British musket fire, and how did that belief sustain his guerrilla war?",
-          "Source E": "By 1801, Pemulwuy's coordinated attacks on crops, livestock, and settler outposts threatened the colony's food supply. Governor King formally legalized shooting him on sight. Pemulwuy was killed in June 1802, and his severed head was sent to Sir Joseph Banks in London. **Hinge Question:** Why did Governor King treat Pemulwuy as an enemy military commander rather than an ordinary colonial criminal?"
+          "Source E": "By 1801, Pemulwuy's coordinated attacks on crops, livestock, and settler outposts threatened the colony's food supply. Governor King formally legalised shooting him on sight. Pemulwuy was killed in June 1802, and his severed head was sent to Sir Joseph Banks in London. **Hinge Question:** Why did Governor King treat Pemulwuy as an enemy military commander rather than an ordinary colonial criminal?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -4565,7 +4573,7 @@ export default {
         {
           "act": 1,
           "title": "First Nations Custodianship (Pre-1788)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> When British officers admired the open, park-like eucalyptus pastures around Sydney Harbour, they mistook careful human design for untouched nature. For over 65,000 years, First Nations peoples sustained the world’s oldest continuous living culture across more than 250 distinct language nations, from coastal Eora fishing clans to arid desert peoples.</p><p class=\"prose-p\">Through seasonal fire-stick farming, elders set cool mosaic grass burns that prevented catastrophic bushfires and coaxed tender green shoots for grazing kangaroos and wallabies. Beneath every creek and ridge ran sacred Songlines, weaving Dreaming creation stories, navigational tracks, and strict customary law into lifelong custodianship of Country.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> When British officers admired the open, park-like grasslands around Sydney Harbour, they mistook careful human management for wild nature. For over 65,000 years, First Nations peoples sustained the world’s oldest continuous living culture across Australia. More than 250 distinct language nations cared for defined homelands, from coastal Eora fishing clans to desert peoples.</p>\n<p class=\"prose-p\">Through seasonal fire-stick farming, elders lit cool mosaic grass burns that prevented destructive bushfires and encouraged fresh green shoots for grazing kangaroos. Across every river and ridge ran sacred Songlines. Those ancient spiritual tracks wove Dreaming creation stories, customary law, and memory maps into lifelong care for Country.</p>",
           "image": "/images/ks3_aus/aus_l3_b0_eora_rock_engraving_sydney.jpg",
           "image_alt": "Pre-colonial Eora Aboriginal petroglyph carved deeply into Hawkesbury sandstone on the Bondi headland in Sydney, depicting a large marine shark totem.",
           "caption": "The ancient Eora sandstone rock engraving on the Sydney coast (Bondi, Gadigal/Birrabirragal Country): Across more than 65,000 years before 1788, over 250 First Nations cared for ancestral Country and marine ecosystems through Songlines, customary law, and seasonal fire-stick farming.",
@@ -4588,7 +4596,9 @@ export default {
             "id": "aus_l3_src_a",
             "src": "",
             "image": "",
-            "question": "How does Tench's observation of family-owned coves and restrained hunting directly refute the British claim that First Nations peoples had no concept of property?"
+            "question": "How does Tench's observation of family-owned coves and restrained hunting directly refute the British claim that First Nations peoples had no concept of property?",
+            "studio_audio": "/audio/sources/australia/lesson_3_sA.mp3",
+            "studio_voice_label": "Watkin Tench on Eora Custodiansh…"
           },
           "sources": [
             {
@@ -4615,12 +4625,12 @@ export default {
               "studio_voice_label": "Watkin Tench on Eora Custodiansh…"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> When British officers admired the open, park-like eucalyptus pastures around Sydney Harbour, they mistook careful human design for untouched nature. For over 65,000 years, First Nations peoples sustained the world’s oldest continuous living culture across more than 250 distinct language nations, from coastal Eora fishing clans to arid desert peoples.</p><p class=\"prose-p\">Through seasonal fire-stick farming, elders set cool mosaic grass burns that prevented catastrophic bushfires and coaxed tender green shoots for grazing kangaroos and wallabies. Beneath every creek and ridge ran sacred Songlines, weaving Dreaming creation stories, navigational tracks, and strict customary law into lifelong custodianship of Country.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> When British officers admired the open, park-like grasslands around Sydney Harbour, they mistook careful human management for wild nature. For over 65,000 years, First Nations peoples sustained the world’s oldest continuous living culture across Australia. More than 250 distinct language nations cared for defined homelands, from coastal Eora fishing clans to desert peoples.</p>\n<p class=\"prose-p\">Through seasonal fire-stick farming, elders lit cool mosaic grass burns that prevented destructive bushfires and encouraged fresh green shoots for grazing kangaroos. Across every river and ridge ran sacred Songlines. Those ancient spiritual tracks wove Dreaming creation stories, customary law, and memory maps into lifelong care for Country.</p>"
         },
         {
           "act": 2,
           "title": "The 1789 Smallpox Catastrophe",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In April 1789, British boat crews rowing into quiet rocky coves around Port Jackson found bark canoes drifting empty and whole families lying still beside cold campfires. A sudden epidemic of smallpox—called <em>gal-galla</em> by Sydney’s Indigenous clans—swept communities that possessed zero prior biological immunity to the virus.</p><p class=\"prose-p\">Within months, the outbreak inflicted 50–70% Eora mortality across the harbour basin. Because sacred histories and kinship rules lived in spoken memory rather than books, this sudden loss of elders and law fractured ancient clan governance just as grieving survivors fled inland from expanding British camps.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In April 1789, British boat crews rowing into quiet coves around Sydney Harbour found bark canoes drifting empty. A catastrophic outbreak of smallpox—called <em>gal-galla</em> by Sydney’s Eora clans—swept through communities that had no prior biological immunity. Within months, the epidemic caused 50–70% Eora mortality around the harbour basin.</p>\n<p class=\"prose-p\">Because clan histories, sacred songs, and kinship rules lived in spoken oral law rather than printed books, elders held vital community knowledge. Their sudden deaths meant a devastating loss of elders and law across grieving clans. Weakened coastal families fled infected harbour camps just as British settlers pushed inland.</p>",
           "source": {
             "letter": "B",
             "title": "Source B (Written Document): Surgeon John White's Journal on the 1789 Smallpox Epidemic (April 1789)",
@@ -4640,7 +4650,9 @@ export default {
             "id": "aus_l3_src_b",
             "src": "",
             "image": "",
-            "question": "Was the 1789 smallpox outbreak an accidental transmission from First Fleet medical vials, or a catastrophic consequence of European arrival?"
+            "question": "Was the 1789 smallpox outbreak an accidental transmission from First Fleet medical vials, or a catastrophic consequence of European arrival?",
+            "studio_audio": "/audio/sources/australia/lesson_3_sB.mp3",
+            "studio_voice_label": "Surgeon John White's Journal on…"
           },
           "sources": [
             {
@@ -4667,7 +4679,7 @@ export default {
               "studio_voice_label": "Surgeon John White's Journal on…"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In April 1789, British boat crews rowing into quiet rocky coves around Port Jackson found bark canoes drifting empty and whole families lying still beside cold campfires. A sudden epidemic of smallpox—called <em>gal-galla</em> by Sydney’s Indigenous clans—swept communities that possessed zero prior biological immunity to the virus.</p><p class=\"prose-p\">Within months, the outbreak inflicted 50–70% Eora mortality across the harbour basin. Because sacred histories and kinship rules lived in spoken memory rather than books, this sudden loss of elders and law fractured ancient clan governance just as grieving survivors fled inland from expanding British camps.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In April 1789, British boat crews rowing into quiet coves around Sydney Harbour found bark canoes drifting empty. A catastrophic outbreak of smallpox—called <em>gal-galla</em> by Sydney’s Eora clans—swept through communities that had no prior biological immunity. Within months, the epidemic caused 50–70% Eora mortality around the harbour basin.</p>\n<p class=\"prose-p\">Because clan histories, sacred songs, and kinship rules lived in spoken oral law rather than printed books, elders held vital community knowledge. Their sudden deaths meant a devastating loss of elders and law across grieving clans. Weakened coastal families fled infected harbour camps just as British settlers pushed inland.</p>",
           "image": "/images/ks3_aus/aus_l3_b1_port_jackson_eora_camp_collins_1798.jpg",
           "image_alt": "1798 copperplate engraving after William Alexander from David Collins's Account of the English Colony in New South Wales showing an Eora clan beside a rock-shelter campfire and bark canoe on Port Jackson.",
           "caption": "The 1798 Port Jackson engraving of Eora clan life beside a shoreline campfire and bark canoe (published in David Collins, An Account of the English Colony in New South Wales): In April 1789, the devastating gal-galla smallpox outbreak killed 50% to 70% of Sydney's Eora population within weeks."
@@ -4675,7 +4687,7 @@ export default {
         {
           "act": 3,
           "title": "Bennelong: The Tragic Intermediary",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Lured onto a Manly beach with gifts of fish in November 1789, the Wangal warrior Woollarawarre Bennelong was kidnapped by marines on Governor Phillip’s orders and marched in shackles to Government House. Learning English rapidly, Bennelong chose skilled diplomacy, acting as a vital intermediary between grieving Indigenous Eora clans and the Governor.</p><p class=\"prose-p\">He sailed with Phillip in 1792 for a famous 1793 London voyage where tradition records he met King George III. Yet when Bennelong returned to Sydney in 1795, hardened new British officials shunned him while frontier bloodshed estranged traditional kin, leaving him painfully trapped between two worlds.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> In November 1789, Governor Phillip ordered marines to kidnap Wangal warrior Woollarawarre Bennelong from Manly beach. Held under guard at Sydney’s Government House, Bennelong quickly mastered English before escaping back to his clan. Even so, he later chose diplomacy to mediate between grieving Indigenous Eora clans and Phillip.</p>\n<p class=\"prose-p\">In late 1792, Bennelong sailed to England with Phillip, arriving in London in 1793 where accounts reported he met King George III. When he returned to Sydney in 1795, however, harsh new British officials shunned him while frontier violence strained clan ties. Rejected by colonists and isolated from home life, Bennelong died painfully trapped between two worlds.</p>",
           "source": {
             "letter": "C",
             "title": "Source C (Visual Record): Portrait of Woollarawarre Bennelong in European Dress (c. 1798)",
@@ -4720,7 +4732,7 @@ export default {
               "question": "Did Bennelong's adoption of European clothing and diplomacy represent cultural collaboration or a strategic survival effort for his people?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Lured onto a Manly beach with gifts of fish in November 1789, the Wangal warrior Woollarawarre Bennelong was kidnapped by marines on Governor Phillip’s orders and marched in shackles to Government House. Learning English rapidly, Bennelong chose skilled diplomacy, acting as a vital intermediary between grieving Indigenous Eora clans and the Governor.</p><p class=\"prose-p\">He sailed with Phillip in 1792 for a famous 1793 London voyage where tradition records he met King George III. Yet when Bennelong returned to Sydney in 1795, hardened new British officials shunned him while frontier bloodshed estranged traditional kin, leaving him painfully trapped between two worlds.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> In November 1789, Governor Phillip ordered marines to kidnap Wangal warrior Woollarawarre Bennelong from Manly beach. Held under guard at Sydney’s Government House, Bennelong quickly mastered English before escaping back to his clan. Even so, he later chose diplomacy to mediate between grieving Indigenous Eora clans and Phillip.</p>\n<p class=\"prose-p\">In late 1792, Bennelong sailed to England with Phillip, arriving in London in 1793 where accounts reported he met King George III. When he returned to Sydney in 1795, however, harsh new British officials shunned him while frontier violence strained clan ties. Rejected by colonists and isolated from home life, Bennelong died painfully trapped between two worlds.</p>",
           "concept_widget": {
             "type": "spectrum_slider",
             "eyebrow": "Year 8 Responses to Invasion",
@@ -4821,7 +4833,7 @@ export default {
         {
           "act": 4,
           "title": "Pemulwuy: The Rainbow Warrior (1790–1797)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> With an iron leg-fetter still clamped around his ankle, the wounded Bidjigal elder Pemulwuy limped out of a guarded colonial infirmary in 1797 and vanished back into the eucalyptus bush. Since 1790, he had united Bidjigal, Eora, and Dharug clans across the Sydney Basin in disciplined guerrilla warfare against invading farms.</p><p class=\"prose-p\">Understanding that Sydney survived on grain, his warriors struck the colony’s stomach—spearing livestock, raiding grain stores, and burning settler farms. After facing British redcoats in daylight during the 1797 Battle of Parramatta, Pemulwuy survived seven buckshot wounds and escaped hospital, becoming a legendary resistance symbol.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Other Eora leaders answered invasion with armed resistance rather than negotiation. From 1790, Bidjigal warrior and elder Pemulwuy united Bidjigal, Eora, and Dharug clans across the Sydney Basin in twelve years of guerrilla warfare. Knowing the British colony depended on harvests, his fighters speared livestock, raided grain stores, and kept burning settler farms.</p>\n<p class=\"prose-p\">In March 1797, Pemulwuy led around a hundred warriors into a bold daylight raid against British redcoats at the Battle of Parramatta. Cut down by seven buckshot wounds, he was chained inside a guarded prison infirmary. Weeks later, Pemulwuy escaped hospital with an iron leg-fetter still on his ankle, becoming a symbol of unconquered resistance.</p>",
           "source": {
             "letter": "D",
             "title": "Source D (Visual Record): Contemporary Engraving of Bidjigal Warrior in Bark Canoe (c. 1798)",
@@ -4833,7 +4845,7 @@ export default {
             "format": "visual",
             "caption": "Contemporary engraving of an Indigenous Bidjigal/Eora man spearfishing from a tied bark canoe (nawi) on Port Jackson, published in Judge-Advocate David Collins's An Account of the English Colony in New South Wales (London, 1798).",
             "context": "While Bennelong sought diplomatic mediation, Bidjigal warrior Pemulwuy led a ferocious 12-year guerrilla war against British settlement across the Hawkesbury and Parramatta basins from 1790 to 1802.",
-            "model_answer": "Collins' engraving demonstrates the extraordinary physical skill and mobility of warriors like Pemulwuy, who utilized the waterways and rugged bush terrain to wage a devastating campaign of resistance against British outposts.",
+            "model_answer": "Collins' engraving demonstrates the extraordinary physical skill and mobility of warriors like Pemulwuy, who utilised the waterways and rugged bush terrain to wage a devastating campaign of resistance against British outposts.",
             "source_context": "While Bennelong sought diplomatic mediation, Bidjigal warrior Pemulwuy led a ferocious 12-year guerrilla war against British settlement across the Hawkesbury and Parramatta basins from 1790 to 1802.",
             "teacher_notes": {
               "source_context": "While Bennelong sought diplomatic mediation, Bidjigal warrior Pemulwuy led a ferocious 12-year guerrilla war against British settlement across the Hawkesbury and Parramatta basins from 1790 to 1802. **Hinge Question:** Why did Pemulwuy's followers believe he had supernatural spiritual immunity against British musket fire, and how did that belief sustain his guerrilla war?",
@@ -4858,7 +4870,7 @@ export default {
               "format": "visual",
               "caption": "Contemporary engraving of an Indigenous Bidjigal/Eora man spearfishing from a tied bark canoe (nawi) on Port Jackson, published in Judge-Advocate David Collins's An Account of the English Colony in New South Wales (London, 1798).",
               "context": "While Bennelong sought diplomatic mediation, Bidjigal warrior Pemulwuy led a ferocious 12-year guerrilla war against British settlement across the Hawkesbury and Parramatta basins from 1790 to 1802.",
-              "model_answer": "Collins' engraving demonstrates the extraordinary physical skill and mobility of warriors like Pemulwuy, who utilized the waterways and rugged bush terrain to wage a devastating campaign of resistance against British outposts.",
+              "model_answer": "Collins' engraving demonstrates the extraordinary physical skill and mobility of warriors like Pemulwuy, who utilised the waterways and rugged bush terrain to wage a devastating campaign of resistance against British outposts.",
               "source_context": "While Bennelong sought diplomatic mediation, Bidjigal warrior Pemulwuy led a ferocious 12-year guerrilla war against British settlement across the Hawkesbury and Parramatta basins from 1790 to 1802.",
               "teacher_notes": {
                 "source_context": "While Bennelong sought diplomatic mediation, Bidjigal warrior Pemulwuy led a ferocious 12-year guerrilla war against British settlement across the Hawkesbury and Parramatta basins from 1790 to 1802. **Hinge Question:** Why did Pemulwuy's followers believe he had supernatural spiritual immunity against British musket fire, and how did that belief sustain his guerrilla war?",
@@ -4869,12 +4881,12 @@ export default {
               "question": "Why did Pemulwuy's followers believe he had supernatural spiritual immunity against British musket fire, and how did that belief sustain his guerrilla war?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> With an iron leg-fetter still clamped around his ankle, the wounded Bidjigal elder Pemulwuy limped out of a guarded colonial infirmary in 1797 and vanished back into the eucalyptus bush. Since 1790, he had united Bidjigal, Eora, and Dharug clans across the Sydney Basin in disciplined guerrilla warfare against invading farms.</p><p class=\"prose-p\">Understanding that Sydney survived on grain, his warriors struck the colony’s stomach—spearing livestock, raiding grain stores, and burning settler farms. After facing British redcoats in daylight during the 1797 Battle of Parramatta, Pemulwuy survived seven buckshot wounds and escaped hospital, becoming a legendary resistance symbol.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Other Eora leaders answered invasion with armed resistance rather than negotiation. From 1790, Bidjigal warrior and elder Pemulwuy united Bidjigal, Eora, and Dharug clans across the Sydney Basin in twelve years of guerrilla warfare. Knowing the British colony depended on harvests, his fighters speared livestock, raided grain stores, and kept burning settler farms.</p>\n<p class=\"prose-p\">In March 1797, Pemulwuy led around a hundred warriors into a bold daylight raid against British redcoats at the Battle of Parramatta. Cut down by seven buckshot wounds, he was chained inside a guarded prison infirmary. Weeks later, Pemulwuy escaped hospital with an iron leg-fetter still on his ankle, becoming a symbol of unconquered resistance.</p>"
         },
         {
           "act": 5,
           "title": "The Hawkesbury River Frontier War (1795–1802)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Along the rich alluvial banks of the Hawkesbury River after 1795, split-rail settler fences cut Dharug families off from the deep yam beds and fishing reaches that had fed them for millennia. Driven by hunger and dispossession, Dharug and Bidjigal warriors raided isolated riverside homesteads and carried off ripened maize.</p><p class=\"prose-p\">Determined to hold Sydney’s breadbasket, Governor Philip Gidley King outlawed Indigenous warriors and issued ruthless shoot on sight orders allowing settlers and redcoats to kill Aboriginal people without trial. In June 1802, Pemulwuy was shot dead in an ambush and his severed head shipped to London, ending Sydney’s first organised frontier war.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> After 1795, expanding settler fences along the fertile Hawkesbury River cut Dharug families off from riverside yam beds and fishing grounds. Faced with hunger on their own ancestral land, Dharug and Bidjigal warriors raided isolated riverside farms for ripened corn. Smoke from burning barns rose along Sydney’s main food river.</p>\n<p class=\"prose-p\">Determined to hold that grain belt, Governor Philip Gidley King outlawed Indigenous warriors and issued ruthless \"shoot on sight\" orders without trial. In June 1802, British marksmen killed Pemulwuy in an ambush and shipped his severed head to London. Sydney’s first organised frontier war ended in grief, yet the struggle for Country spread across the continent.</p>",
           "source": {
             "letter": "E",
             "title": "Source E (Written Document): Governor Philip Gidley King's Government Proclamation Outlawing Pemulwuy (1 May 1801)",
@@ -4884,17 +4896,19 @@ export default {
             "format": "written",
             "caption": "Official colonial government order issued by Governor Philip Gidley King on 1 May 1801, declaring Pemulwuy an outlaw and ordering settlers to shoot him on sight across the Parramatta and Hawkesbury districts (Historical Records of NSW).",
             "content": "\"Whereas Pemulwuy, a native of the Bidjigal tribe, has been the active promoter of the mischief and outrages lately committed on the settlers at George's River and Parramatta... Notice is hereby given that if the said Pemulwuy is brought in dead or alive, a reward will be paid... And settlers are hereby authorized to shoot the said native whenever he or his followers appear on their grounds.\"",
-            "context": "By 1801, Pemulwuy's coordinated attacks on crops, livestock, and settler outposts threatened the colony's food supply. Governor King formally legalized shooting him on sight. Pemulwuy was killed in June 1802, and his severed head was sent to Sir Joseph Banks in London.",
+            "context": "By 1801, Pemulwuy's coordinated attacks on crops, livestock, and settler outposts threatened the colony's food supply. Governor King formally legalised shooting him on sight. Pemulwuy was killed in June 1802, and his severed head was sent to Sir Joseph Banks in London.",
             "model_answer": "Governor King's proclamation officially acknowledges that the colony was engaged in open frontier warfare, abandoning ordinary judicial processes to eliminate a skilled military leader who defended his ancestral lands.",
-            "source_context": "By 1801, Pemulwuy's coordinated attacks on crops, livestock, and settler outposts threatened the colony's food supply. Governor King formally legalized shooting him on sight. Pemulwuy was killed in June 1802, and his severed head was sent to Sir Joseph Banks in London.",
+            "source_context": "By 1801, Pemulwuy's coordinated attacks on crops, livestock, and settler outposts threatened the colony's food supply. Governor King formally legalised shooting him on sight. Pemulwuy was killed in June 1802, and his severed head was sent to Sir Joseph Banks in London.",
             "teacher_notes": {
-              "source_context": "By 1801, Pemulwuy's coordinated attacks on crops, livestock, and settler outposts threatened the colony's food supply. Governor King formally legalized shooting him on sight. Pemulwuy was killed in June 1802, and his severed head was sent to Sir Joseph Banks in London. **Hinge Question:** Why did Governor King treat Pemulwuy as an enemy military commander rather than an ordinary colonial criminal?",
+              "source_context": "By 1801, Pemulwuy's coordinated attacks on crops, livestock, and settler outposts threatened the colony's food supply. Governor King formally legalised shooting him on sight. Pemulwuy was killed in June 1802, and his severed head was sent to Sir Joseph Banks in London. **Hinge Question:** Why did Governor King treat Pemulwuy as an enemy military commander rather than an ordinary colonial criminal?",
               "hinge_question": "Why did Governor King treat Pemulwuy as an enemy military commander rather than an ordinary colonial criminal?"
             },
             "id": "aus_l3_src_e",
             "src": "",
             "image": "",
-            "question": "Why did Governor King treat Pemulwuy as an enemy military commander rather than an ordinary colonial criminal?"
+            "question": "Why did Governor King treat Pemulwuy as an enemy military commander rather than an ordinary colonial criminal?",
+            "studio_audio": "/audio/sources/australia/lesson_3_sE.mp3",
+            "studio_voice_label": "Governor Philip Gidley King's Go…"
           },
           "sources": [
             {
@@ -4906,11 +4920,11 @@ export default {
               "format": "written",
               "caption": "Official colonial government order issued by Governor Philip Gidley King on 1 May 1801, declaring Pemulwuy an outlaw and ordering settlers to shoot him on sight across the Parramatta and Hawkesbury districts (Historical Records of NSW).",
               "content": "\"Whereas Pemulwuy, a native of the Bidjigal tribe, has been the active promoter of the mischief and outrages lately committed on the settlers at George's River and Parramatta... Notice is hereby given that if the said Pemulwuy is brought in dead or alive, a reward will be paid... And settlers are hereby authorized to shoot the said native whenever he or his followers appear on their grounds.\"",
-              "context": "By 1801, Pemulwuy's coordinated attacks on crops, livestock, and settler outposts threatened the colony's food supply. Governor King formally legalized shooting him on sight. Pemulwuy was killed in June 1802, and his severed head was sent to Sir Joseph Banks in London.",
+              "context": "By 1801, Pemulwuy's coordinated attacks on crops, livestock, and settler outposts threatened the colony's food supply. Governor King formally legalised shooting him on sight. Pemulwuy was killed in June 1802, and his severed head was sent to Sir Joseph Banks in London.",
               "model_answer": "Governor King's proclamation officially acknowledges that the colony was engaged in open frontier warfare, abandoning ordinary judicial processes to eliminate a skilled military leader who defended his ancestral lands.",
-              "source_context": "By 1801, Pemulwuy's coordinated attacks on crops, livestock, and settler outposts threatened the colony's food supply. Governor King formally legalized shooting him on sight. Pemulwuy was killed in June 1802, and his severed head was sent to Sir Joseph Banks in London.",
+              "source_context": "By 1801, Pemulwuy's coordinated attacks on crops, livestock, and settler outposts threatened the colony's food supply. Governor King formally legalised shooting him on sight. Pemulwuy was killed in June 1802, and his severed head was sent to Sir Joseph Banks in London.",
               "teacher_notes": {
-                "source_context": "By 1801, Pemulwuy's coordinated attacks on crops, livestock, and settler outposts threatened the colony's food supply. Governor King formally legalized shooting him on sight. Pemulwuy was killed in June 1802, and his severed head was sent to Sir Joseph Banks in London. **Hinge Question:** Why did Governor King treat Pemulwuy as an enemy military commander rather than an ordinary colonial criminal?",
+                "source_context": "By 1801, Pemulwuy's coordinated attacks on crops, livestock, and settler outposts threatened the colony's food supply. Governor King formally legalised shooting him on sight. Pemulwuy was killed in June 1802, and his severed head was sent to Sir Joseph Banks in London. **Hinge Question:** Why did Governor King treat Pemulwuy as an enemy military commander rather than an ordinary colonial criminal?",
                 "hinge_question": "Why did Governor King treat Pemulwuy as an enemy military commander rather than an ordinary colonial criminal?"
               },
               "id": "aus_l3_src_e",
@@ -4921,7 +4935,7 @@ export default {
               "studio_voice_label": "Governor Philip Gidley King's Go…"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Along the rich alluvial banks of the Hawkesbury River after 1795, split-rail settler fences cut Dharug families off from the deep yam beds and fishing reaches that had fed them for millennia. Driven by hunger and dispossession, Dharug and Bidjigal warriors raided isolated riverside homesteads and carried off ripened maize.</p><p class=\"prose-p\">Determined to hold Sydney’s breadbasket, Governor Philip Gidley King outlawed Indigenous warriors and issued ruthless shoot on sight orders allowing settlers and redcoats to kill Aboriginal people without trial. In June 1802, Pemulwuy was shot dead in an ambush and his severed head shipped to London, ending Sydney’s first organised frontier war.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> After 1795, expanding settler fences along the fertile Hawkesbury River cut Dharug families off from riverside yam beds and fishing grounds. Faced with hunger on their own ancestral land, Dharug and Bidjigal warriors raided isolated riverside farms for ripened corn. Smoke from burning barns rose along Sydney’s main food river.</p>\n<p class=\"prose-p\">Determined to hold that grain belt, Governor Philip Gidley King outlawed Indigenous warriors and issued ruthless \"shoot on sight\" orders without trial. In June 1802, British marksmen killed Pemulwuy in an ambush and shipped his severed head to London. Sydney’s first organised frontier war ended in grief, yet the struggle for Country spread across the continent.</p>",
           "image": "/images/ks3_aus/aus_l3_b4_hawkesbury_river_farm_frontier_1798.jpg",
           "image_alt": "25 May 1798 copperplate engraving by William Lowry titled Baker's Farm, High land on the banks of the River, showing cleared settler huts and fenced plots overlooking the Hawkesbury River.",
           "caption": "The May 1798 engraving Baker's Farm, High land on the banks of the River along the Hawkesbury frontier (published in David Collins, An Account of the English Colony in New South Wales): Settler farms seizing Dharug yam beds sparked fierce Hawkesbury River frontier warfare until Pemulwuy's assassination in 1802."
@@ -4952,19 +4966,19 @@ export default {
           ],
           "answer": "It killed between 50% and 70% of the local Indigenous population within weeks",
           "a": "It killed between 50% and 70% of the local Indigenous population within weeks",
-          "explanation": "Lacking biological immunity, the Eora suffered catastrophic mortality of up to 70%, devastating clan structures and defense."
+          "explanation": "Lacking biological immunity, the Eora suffered catastrophic mortality of up to 70%, devastating clan structures and defence."
         },
         {
           "question": "Who was Woollarawarre Bennelong?",
           "q": "Who was Woollarawarre Bennelong?",
           "options": [
-            "A Wangal leader who acted as an intermediary with Governor Phillip and traveled to London in 1792",
+            "A Wangal leader who acted as an intermediary with Governor Phillip and travelled to London in 1792",
             "The leader of the 1854 Eureka Stockade gold rebellion in Ballarat",
             "A British soldier who was executed for the Myall Creek Massacre",
             "The Polynesian star navigator who guided Captain Cook to Botany Bay"
           ],
-          "answer": "A Wangal leader who acted as an intermediary with Governor Phillip and traveled to London in 1792",
-          "a": "A Wangal leader who acted as an intermediary with Governor Phillip and traveled to London in 1792",
+          "answer": "A Wangal leader who acted as an intermediary with Governor Phillip and travelled to London in 1792",
+          "a": "A Wangal leader who acted as an intermediary with Governor Phillip and travelled to London in 1792",
           "explanation": "Bennelong was a prominent diplomat who learned English, negotiated with Phillip, and visited King George III."
         },
         {
@@ -4991,7 +5005,7 @@ export default {
           ],
           "answer": "Authorising soldiers and settlers to shoot Aboriginal people on sight and placing a bounty on Pemulwuy",
           "a": "Authorising soldiers and settlers to shoot Aboriginal people on sight and placing a bounty on Pemulwuy",
-          "explanation": "Governor King’s 1801 proclamation declared Aboriginal people outlaws and authorized shoot-on-sight orders, reflecting escalating frontier war."
+          "explanation": "Governor King’s 1801 proclamation declared Aboriginal people outlaws and authorised shoot-on-sight orders, reflecting escalating frontier war."
         },
         {
           "question": "For how many thousands of years had First Nations peoples inhabited Australia before European arrival?",
@@ -5111,8 +5125,8 @@ export default {
           "explanation": "A brick house was built for Bennelong at Tubowgalle, now known as Bennelong Point."
         },
         {
-          "question": "Which Bidjigal warrior led a 12-year guerrilla resistance campaign against British colonization across the Sydney Basin?",
-          "q": "Which Bidjigal warrior led a 12-year guerrilla resistance campaign against British colonization across the Sydney Basin?",
+          "question": "Which Bidjigal warrior led a 12-year guerrilla resistance campaign against British colonisation across the Sydney Basin?",
+          "q": "Which Bidjigal warrior led a 12-year guerrilla resistance campaign against British colonisation across the Sydney Basin?",
           "options": [
             "Pemulwuy",
             "Bennelong",
@@ -5219,7 +5233,7 @@ export default {
           "Phase 2: The breakdown of relations and rise of resistance (kidnapping of intermediaries, Pemulwuy spearing McIntyre in 1790).",
           "Phase 3: Escalation to military warfare (Battle of Parramatta 1797, Hawkesbury River conflicts, Governor King's 1801 shoot-on-sight orders)."
         ],
-        "model_answer": "The initial arrival of the First Fleet in January 1788 was met with immediate territorial tension, as British convicts and marines cleared hunting grounds and depleted local fish supplies. While Governor Phillip had official orders to maintain 'amity and kindness', relations rapidly deteriorated. A decisive turning point occurred in April 1789 when a catastrophic smallpox epidemic broke out, killing up to 70% of the Sydney Eora population and weakening tribal resistance. Following this, the British attempted to enforce control by kidnapping Indigenous men like Bennelong to serve as intermediaries. However, violent clashes intensified as settlers expanded into Bidjigal and Dharug lands. In December 1790, Bidjigal warrior Pemulwuy speared Governor Phillip’s gamekeeper John McIntyre, launching twelve years of organized guerrilla warfare. Pemulwuy united different clans, ambushing supply carts and burning colonial wheat crops. Conflict reached a peak in March 1797 at the Battle of Parramatta, where Pemulwuy led 100 warriors in a direct daytime assault on redcoat soldiers. Although wounded, Pemulwuy escaped, and fighting spread to the fertile Hawkesbury River. In response, Governor King issued an 1801 proclamation authorising soldiers to shoot Aboriginal people on sight. This culminated in June 1802 with Pemulwuy being ambushed and shot, concluding a brutal phase of frontier warfare that permanently dispossessed the Sydney clans."
+        "model_answer": "The initial arrival of the First Fleet in January 1788 was met with immediate territorial tension, as British convicts and marines cleared hunting grounds and depleted local fish supplies. While Governor Phillip had official orders to maintain 'amity and kindness', relations rapidly deteriorated. A decisive turning point occurred in April 1789 when a catastrophic smallpox epidemic broke out, killing up to 70% of the Sydney Eora population and weakening tribal resistance. Following this, the British attempted to enforce control by kidnapping Indigenous men like Bennelong to serve as intermediaries. However, violent clashes intensified as settlers expanded into Bidjigal and Dharug lands. In December 1790, Bidjigal warrior Pemulwuy speared Governor Phillip’s gamekeeper John McIntyre, launching twelve years of organised guerrilla warfare. Pemulwuy united different clans, ambushing supply carts and burning colonial wheat crops. Conflict reached a peak in March 1797 at the Battle of Parramatta, where Pemulwuy led 100 warriors in a direct daytime assault on redcoat soldiers. Although wounded, Pemulwuy escaped, and fighting spread to the fertile Hawkesbury River. In response, Governor King issued an 1801 proclamation authorising soldiers to shoot Aboriginal people on sight. This culminated in June 1802 with Pemulwuy being ambushed and shot, concluding a brutal phase of frontier warfare that permanently dispossessed the Sydney clans."
       },
       "prologue": "Within months of British arrival, a devastating smallpox epidemic decimated Sydney's Aboriginal clans. While Governor Phillip kidnapped the diplomat Bennelong to learn their language, the warrior Pemulwuy led a fierce twelve-year guerrilla campaign, spearing redcoats and burning settler farms. Was the early colonisation of Australia a story of friendship, or violent frontier war?",
       "video": [
@@ -5243,7 +5257,7 @@ export default {
           "pathway": "Core Enquiry",
           "teacher_guidance": "Recommended Watch Window: 00:20–05:30 | Lesson Phase: Diplomatic Breakdown | Tone Alert: Biographical analysis of Bennelong's diplomatic role and cultural isolation.",
           "viewing_task": "[01:15] Recall: Why did Governor Arthur Phillip order Bennelong kidnapped in November 1789?\n[03:00] Explain: What occurred when Phillip was speared in the shoulder at Manly Beach in 1790, and why did he refuse to retaliate?\n[04:45] Challenge: Why is Bennelong remembered as a tragic diplomatic figure who struggled to negotiate coexistence between two radically unequal worlds?",
-          "model_answer": "Recall: To force him to learn English and serve as a cultural go-between and intelligence source regarding Indigenous intentions.\nExplain: A warrior named Willemering speared Phillip; Phillip recognized it was a traditional ritual payback punishment for earlier British kidnappings and ordered his men not to fire.\nChallenge: Despite adopting European manners and meeting King George III, Bennelong was rejected by colonial elites who mocked him and cast out by his own people who distrusted his foreign ties."
+          "model_answer": "Recall: To force him to learn English and serve as a cultural go-between and intelligence source regarding Indigenous intentions.\nExplain: A warrior named Willemering speared Phillip; Phillip recognised it was a traditional ritual payback punishment for earlier British kidnappings and ordered his men not to fire.\nChallenge: Despite adopting European manners and meeting King George III, Bennelong was rejected by colonial elites who mocked him and cast out by his own people who distrusted his foreign ties."
         }
       ],
       "sources": [
@@ -5325,7 +5339,7 @@ export default {
           "format": "visual",
           "caption": "Contemporary engraving of an Indigenous Bidjigal/Eora man spearfishing from a tied bark canoe (nawi) on Port Jackson, published in Judge-Advocate David Collins's An Account of the English Colony in New South Wales (London, 1798).",
           "context": "While Bennelong sought diplomatic mediation, Bidjigal warrior Pemulwuy led a ferocious 12-year guerrilla war against British settlement across the Hawkesbury and Parramatta basins from 1790 to 1802.",
-          "model_answer": "Collins' engraving demonstrates the extraordinary physical skill and mobility of warriors like Pemulwuy, who utilized the waterways and rugged bush terrain to wage a devastating campaign of resistance against British outposts.",
+          "model_answer": "Collins' engraving demonstrates the extraordinary physical skill and mobility of warriors like Pemulwuy, who utilised the waterways and rugged bush terrain to wage a devastating campaign of resistance against British outposts.",
           "source_context": "While Bennelong sought diplomatic mediation, Bidjigal warrior Pemulwuy led a ferocious 12-year guerrilla war against British settlement across the Hawkesbury and Parramatta basins from 1790 to 1802.",
           "teacher_notes": {
             "source_context": "While Bennelong sought diplomatic mediation, Bidjigal warrior Pemulwuy led a ferocious 12-year guerrilla war against British settlement across the Hawkesbury and Parramatta basins from 1790 to 1802. **Hinge Question:** Why did Pemulwuy's followers believe he had supernatural spiritual immunity against British musket fire, and how did that belief sustain his guerrilla war?",
@@ -5344,11 +5358,11 @@ export default {
           "format": "written",
           "caption": "Official colonial government order issued by Governor Philip Gidley King on 1 May 1801, declaring Pemulwuy an outlaw and ordering settlers to shoot him on sight across the Parramatta and Hawkesbury districts (Historical Records of NSW).",
           "content": "\"Whereas Pemulwuy, a native of the Bidjigal tribe, has been the active promoter of the mischief and outrages lately committed on the settlers at George's River and Parramatta... Notice is hereby given that if the said Pemulwuy is brought in dead or alive, a reward will be paid... And settlers are hereby authorized to shoot the said native whenever he or his followers appear on their grounds.\"",
-          "context": "By 1801, Pemulwuy's coordinated attacks on crops, livestock, and settler outposts threatened the colony's food supply. Governor King formally legalized shooting him on sight. Pemulwuy was killed in June 1802, and his severed head was sent to Sir Joseph Banks in London.",
+          "context": "By 1801, Pemulwuy's coordinated attacks on crops, livestock, and settler outposts threatened the colony's food supply. Governor King formally legalised shooting him on sight. Pemulwuy was killed in June 1802, and his severed head was sent to Sir Joseph Banks in London.",
           "model_answer": "Governor King's proclamation officially acknowledges that the colony was engaged in open frontier warfare, abandoning ordinary judicial processes to eliminate a skilled military leader who defended his ancestral lands.",
-          "source_context": "By 1801, Pemulwuy's coordinated attacks on crops, livestock, and settler outposts threatened the colony's food supply. Governor King formally legalized shooting him on sight. Pemulwuy was killed in June 1802, and his severed head was sent to Sir Joseph Banks in London.",
+          "source_context": "By 1801, Pemulwuy's coordinated attacks on crops, livestock, and settler outposts threatened the colony's food supply. Governor King formally legalised shooting him on sight. Pemulwuy was killed in June 1802, and his severed head was sent to Sir Joseph Banks in London.",
           "teacher_notes": {
-            "source_context": "By 1801, Pemulwuy's coordinated attacks on crops, livestock, and settler outposts threatened the colony's food supply. Governor King formally legalized shooting him on sight. Pemulwuy was killed in June 1802, and his severed head was sent to Sir Joseph Banks in London. **Hinge Question:** Why did Governor King treat Pemulwuy as an enemy military commander rather than an ordinary colonial criminal?",
+            "source_context": "By 1801, Pemulwuy's coordinated attacks on crops, livestock, and settler outposts threatened the colony's food supply. Governor King formally legalised shooting him on sight. Pemulwuy was killed in June 1802, and his severed head was sent to Sir Joseph Banks in London. **Hinge Question:** Why did Governor King treat Pemulwuy as an enemy military commander rather than an ordinary colonial criminal?",
             "hinge_question": "Why did Governor King treat Pemulwuy as an enemy military commander rather than an ordinary colonial criminal?"
           },
           "id": "aus_l3_src_e",
@@ -5368,14 +5382,14 @@ export default {
           "question": "Write a narrative account analysing the key events of Indigenous resistance and frontier conflict in New South Wales between 1788 and 1802. [8 marks]",
           "hints": [
             "Beginning (1788–1790): Initial contact, the catastrophic smallpox epidemic wiping out over 50% of the coastal population, and Bennelong’s mediation [3.1, 3.2].",
-            "Middle (1792–1797): Pemulwuy’s guerrilla resistance in the Hawkesbury and Parramatta basins, including burning settler crops and the Battle of Parramatta [3.3].",
-            "End (1797–1802): Escalating colonial military expeditions, Pemulwuy’s death in 1802, and his symbolic status as a national resistance hero [3.4]."
+            "Middle (1792–1797): Pemulwuy’s guerrilla resistance in the Hawkesbury and Parramatta basins, including burning settler crops and the Battle of Parramatta.",
+            "End (1797–1802): Escalating colonial military expeditions, Pemulwuy’s death in 1802, and his symbolic status as a national resistance hero."
           ],
           "scaffolding": {
             "structure_strip": [
               "Paragraph 1 (Initial Contact & Smallpox Outbreak - 1788–1790): Dispossession of coastal fishing grounds and the devastating 1789 smallpox epidemic [3.1, 3.2].",
-              "Paragraph 2 (Pemulwuy’s Armed Guerrilla Campaign - 1792–1797): Bidjigal warrior Pemulwuy leading coordinated raids and the 1797 Battle of Parramatta [3.3].",
-              "Paragraph 3 (Retaliation & Aftermath - 1797–1802): Governor King placing a bounty on Pemulwuy, his death in 1802, and the expansion of the frontier [3.4]."
+              "Paragraph 2 (Pemulwuy’s Armed Guerrilla Campaign - 1792–1797): Bidjigal warrior Pemulwuy leading coordinated raids and the 1797 Battle of Parramatta.",
+              "Paragraph 3 (Retaliation & Aftermath - 1797–1802): Governor King placing a bounty on Pemulwuy, his death in 1802, and the expansion of the frontier."
             ],
             "sentence_starters": [
               "The frontier conflict began shortly after 1788 when British settlement dispossessed First Nations peoples of...",
@@ -5430,7 +5444,7 @@ export default {
               }
             ]
           },
-          "model_answer": "Initially, relations between the Eora people and British settlers deteriorated in 1788 as colonists cleared land, felled trees, and cut off Aboriginal hunting grounds and fishing coves around Sydney.<br><br>Following this, widespread frontier violence erupted as Indigenous clans fiercely defended their homelands. From 1790, Bidjigal warrior Pemulwuy led a brilliant 12-year guerrilla campaign, ambushing settlers, burning crops, and raiding colonial outposts along the Hawkesbury River.<br><br>Finally, British troops mounted punitive military expeditions, using muskets to overwhelm Indigenous spears. After Pemulwuy was killed in 1802, British expansion continued inland, displacing Aboriginal nations through violent frontier conflict.",
+          "model_answer": "Initially, relations between the Eora people and British settlers deteriorated in 1788 as colonists cleared land, felled trees, and cut off Aboriginal hunting grounds and fishing coves around Sydney.<br><br>Following this, widespread frontier violence erupted as Indigenous clans fiercely defended their homelands. From 1790, Bidjigal warrior Pemulwuy led a brilliant 12-year guerrilla campaign, ambushing settlers, burning crops, and raiding colonial outposts along the Hawkesbury River.<br><br>Finally, British troops mounted revenge military expeditions, using muskets to overwhelm Indigenous spears. After Pemulwuy was killed in 1802, British expansion continued inland, displacing Aboriginal nations through violent frontier conflict.",
           "topic": "Chronological Historical Narrative • Analytical Account (3 Paragraphs • 10 mins)"
         },
         {
@@ -5931,7 +5945,7 @@ export default {
             "trigger": "British authorities established secondary penal settlements in Van Diemen's Land (Tasmania); at Risdon Cove in 1804, soldiers opened fire with cannons on a Palawa kangaroo hunting party, sparking thirty years of conflict.",
             "connective": "Initiated the devastating invasion of Tasmania, where convicts and settlers competed ruthlessly with Indigenous clans for the island’s hunting grounds and fertile Midlands.",
             "question": "Why did British settlement in Van Diemen’s Land spark war with Palawa clans?",
-            "prose_hash": "963331a626",
+            "prose_hash": "8d15314ee8",
             "para_ref": "[4.1]"
           },
           {
@@ -5943,7 +5957,7 @@ export default {
             "trigger": "Governor Arthur declared martial law in 1828, authorising soldiers to shoot or capture Aboriginal Tasmanians, culminating in the 1830 'Black Line' where 2,200 armed men swept across the island to drive the Palawa into the Tasman Peninsula.",
             "connective": "Represented the most comprehensive military campaign conducted by the British Army against an Indigenous population, costing £30,000 and devastating the remaining Palawa clans.",
             "question": "Why did Governor Arthur’s 1830 Black Line fail to capture Palawa warriors?",
-            "prose_hash": "a384a4f439",
+            "prose_hash": "69615883a3",
             "para_ref": "[4.2]"
           },
           {
@@ -5955,31 +5969,31 @@ export default {
             "trigger": "Believing it would save her people from extermination, Palawa leader Truganini helped missionary George Augustus Robinson negotiate a truce; instead, the surviving 200 Aboriginal Tasmanians were exiled to a windswept penal camp at Wybalenna on Flinders Island.",
             "connective": "Resulted in catastrophic cultural and physical trauma, where cold, disease, and forced Christianisation decimated the survivors, making Truganini an enduring symbol of survival and tragedy.",
             "question": "What happened to the 200 Palawa people exiled to Wybalenna camp?",
-            "prose_hash": "c5eb8a5fbc",
+            "prose_hash": "8398954b3f",
             "para_ref": "[4.3]"
           },
           {
             "step": 4,
-            "date": "1820–1838",
+            "date": "1835–1838",
             "title": "Squatters, Merino Sheep & The Pastoral Land Grab",
             "actor": "Squatter Pastoralists & First Nations Clans",
             "tag": "🐑 SQUATTER INVASION",
             "trigger": "Wealthy British settlers called 'squatters' illegally seized millions of acres of inland grazing country to run massive flocks of Merino sheep for the booming Yorkshire woollen mills, destroying native yam fields and waterholes.",
             "connective": "Transformed the Australian interior into a commercial pastoral powerhouse while pushing the frontier wars hundreds of miles into the mainland bush, triggering violent reprisals.",
             "question": "How did the Merino wool boom drive squatters onto Indigenous lands?",
-            "prose_hash": "3944d39eb9",
+            "prose_hash": "8f46c61528",
             "para_ref": "[4.4]"
           },
           {
             "step": 5,
-            "date": "June–Dec 1838",
+            "date": "1838",
             "title": "The Myall Creek Massacre & The Historic 1838 Trial",
             "actor": "Eleven Stockmen & Judge James Dowling",
             "tag": "⚖️ MYALL CREEK TRIAL",
             "trigger": "A gang of eleven white stockmen tied up and murdered 28 unarmed Wirrayaraay women, children, and elders at Myall Creek; in an unprecedented verdict, seven perpetrators were convicted of murder and publicly hanged.",
             "connective": "Marked the only time in colonial Australian history that white perpetrators were legally executed for murdering Aboriginal people, prompting intense fury from wealthy squatters and driving future frontier massacres underground.",
             "question": "Why was the 1838 Myall Creek murder verdict a landmark in colonial law?",
-            "prose_hash": "11e464580c",
+            "prose_hash": "09e1dfed7a",
             "para_ref": "[4.5]"
           }
         ]
@@ -6017,7 +6031,7 @@ export default {
           "question": "Why did British settlement in Van Diemen’s Land spark war with Palawa clans?",
           "questionHeading": "Why did British settlement in Van Diemen’s Land spark war with Palawa clans?",
           "focusClue": "Why did British settlement in Van Diemen’s Land spark war with Palawa clans?",
-          "prose_hash": "963331a626"
+          "prose_hash": "8d15314ee8"
         },
         {
           "step": 2,
@@ -6037,7 +6051,7 @@ export default {
             },
             {
               "term": "2,200 Armed Men",
-              "clue": "Over 2,200 soldiers, convicts, and settlers mobilized in 1830 in the most expensive military campaign in Tasmanian history."
+              "clue": "Over 2,200 soldiers, convicts, and settlers mobilised in 1830 in the most expensive military campaign in Tasmanian history."
             },
             {
               "term": "The Black Line Sweeps",
@@ -6051,7 +6065,7 @@ export default {
           "question": "Why did Governor Arthur’s 1830 Black Line fail to capture Palawa warriors?",
           "questionHeading": "Why did Governor Arthur’s 1830 Black Line fail to capture Palawa warriors?",
           "focusClue": "Why did Governor Arthur’s 1830 Black Line fail to capture Palawa warriors?",
-          "prose_hash": "a384a4f439"
+          "prose_hash": "69615883a3"
         },
         {
           "step": 3,
@@ -6085,12 +6099,12 @@ export default {
           "question": "What happened to the 200 Palawa people exiled to Wybalenna camp?",
           "questionHeading": "What happened to the 200 Palawa people exiled to Wybalenna camp?",
           "focusClue": "What happened to the 200 Palawa people exiled to Wybalenna camp?",
-          "prose_hash": "c5eb8a5fbc"
+          "prose_hash": "8398954b3f"
         },
         {
           "step": 4,
           "para_ref": "[4.4]",
-          "date": "1820–1838",
+          "date": "1835–1838",
           "heading": "How did the Merino wool boom drive squatters onto Indigenous lands?",
           "bullets": [
             "Merino Sheep Flocks",
@@ -6115,11 +6129,11 @@ export default {
           "model_sentence": "Explosive growth of <strong>Merino sheep flocks</strong> driven by <strong>Yorkshire wool demand</strong> resulted in squatters <strong>seizing native waterholes</strong> across the interior.",
           "modelSentence": "Explosive growth of <strong>Merino sheep flocks</strong> driven by <strong>Yorkshire wool demand</strong> resulted in squatters <strong>seizing native waterholes</strong> across the interior.",
           "title": "Squatters, Merino Sheep & The Pastoral Land Grab",
-          "dates": "1820–1838",
+          "dates": "1835–1838",
           "question": "How did the Merino wool boom drive squatters onto Indigenous lands?",
           "questionHeading": "How did the Merino wool boom drive squatters onto Indigenous lands?",
           "focusClue": "How did the Merino wool boom drive squatters onto Indigenous lands?",
-          "prose_hash": "3944d39eb9"
+          "prose_hash": "8f46c61528"
         },
         {
           "step": 5,
@@ -6153,7 +6167,7 @@ export default {
           "question": "Why was the 1838 Myall Creek murder verdict a landmark in colonial law?",
           "questionHeading": "Why was the 1838 Myall Creek murder verdict a landmark in colonial law?",
           "focusClue": "Why was the 1838 Myall Creek murder verdict a landmark in colonial law?",
-          "prose_hash": "11e464580c"
+          "prose_hash": "09e1dfed7a"
         }
       ],
       "did_you_know": "When the 1830 'Black Line' swept across Tasmania—comprising 2,200 armed soldiers, police, and settlers marching shoulder-to-shoulder across 120 miles of rugged mountains and forests at a cost of £30,000—the entire military operation succeeded in capturing only two Aboriginal people: an elderly man who fell asleep behind a log and a young boy! The Palawa warriors effortlessly slipped through the British lines under cover of darkness.",
@@ -6244,7 +6258,7 @@ export default {
         ],
         "source_context": {
           "Source A": "The first major armed clash in Tasmania occurred at Risdon Cove in 1804 when British troops fired on a peaceful kangaroo hunting party, setting the precedent for violent conflict. **Hinge Question:** Why did the British military respond to an Indigenous kangaroo hunt with lethal artillery fire?",
-          "Source B": "Governor Arthur ordered painted boards nailed to trees during the Black War to show that white settlers and Indigenous people would be treated equally under British law. **Hinge Question:** Why did Governor Arthur depict \"equal justice\" on pictorial boards at the very moment he was declaring martial law and mobilizing 2,200 armed men in the Black Line to drive Indigenous Tasmanians from their lands?",
+          "Source B": "Governor Arthur ordered painted boards nailed to trees during the Black War to show that white settlers and Indigenous people would be treated equally under British law. **Hinge Question:** Why did Governor Arthur depict \"equal justice\" on pictorial boards at the very moment he was declaring martial law and mobilising 2,200 armed men in the Black Line to drive Indigenous Tasmanians from their lands?",
           "Source C": "Robinson persuaded approximately 200 surviving Indigenous Tasmanians to leave the mainland for sanctuary at Wybalenna on Flinders Island. Within a decade, most died from respiratory diseases and heartbreak. **Hinge Question:** Did Robinson's mission save the Tasmanian Aboriginal people from extinction, or facilitate their destruction through exile?",
           "Source D": "The British Parliament investigated colonial frontier violence following reports from humanitarians and missionaries, producing a devastating condemnation of pastoral expansion. **Hinge Question:** Why did the British Parliament express \"deepest sorrow and national humiliation\" in London, yet fail to stop pastoral squatters from seizing Indigenous land in Australia?",
           "Source E": "On 10 June 1838, a gang of 11 white stockmen bound and murdered 28 defenseless Wirrayaraay people. Hobbs bravely reported the crime, leading to an unprecedented trial where seven perpetrators were convicted and hanged. **Hinge Question:** Why was the conviction of the Myall Creek perpetrators a unique anomaly in 19th-century colonial Australian history?"
@@ -6312,7 +6326,7 @@ export default {
           },
           {
             "misconception": "Pupils think pastoral expansion on the mainland had nothing to do with Britain's domestic Industrial Revolution.",
-            "correction": "Booming mechanized woollen mills in Yorkshire created insatiable demand for Australian Merino fleece, driving colonial squatters across the Blue Mountains onto Wirrayaraay and other inland Nations' hunting grounds and yam fields."
+            "correction": "Booming mechanised woollen mills in Yorkshire created insatiable demand for Australian Merino fleece, driving colonial squatters across the Blue Mountains onto Wirrayaraay and other inland Nations' hunting grounds and yam fields."
           },
           {
             "misconception": "Pupils sometimes repeat the outdated colonial claim that Tasmanian Aboriginal people 'died out' completely after exile to Flinders Island.",
@@ -6333,7 +6347,7 @@ export default {
         },
         {
           "term": "Squatter",
-          "definition": "A wealthy pastoralist who occupied vast tracts of Crown and Indigenous land without legal authorization to graze sheep.",
+          "definition": "A wealthy pastoralist who occupied vast tracts of Crown and Indigenous land without legal authorisation to graze sheep.",
           "phonetic": "SKWOT-er",
           "syllables": "Squat-ter",
           "tier": "3"
@@ -6371,7 +6385,7 @@ export default {
         {
           "act": 1,
           "title": "The Invasion of Van Diemen’s Land (1803–1824)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> On 3 May 1804, three hundred Palawa men, women, and children driving kangaroos down a hillside toward Risdon Cove were met without warning by muskets and naval cannon fire. Britain had occupied Van Diemen’s Land—modern Tasmania—in 1803 as a secondary penal colony on an island home to 6,000 Palawa people.</p><p class=\"prose-p\">Anxious to block rival French warships in Bass Strait, governors soon parcelled out the island’s central plains. Over two decades, British sheep farmers seized fertile Palawa hunting grounds across the Tasmanian Midlands, while convict stockmen kidnapped Aboriginal women, driving dispossessed clans into sustained retaliatory warfare.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In 1803, Britain founded a second convict colony on Tasmania—then called Van Diemen’s Land—homeland of 6,000 Palawa people. On 3 May 1804 at Risdon Cove, 300 peaceful Palawa men, women, and children drove kangaroos down a hillside during a seasonal hunt. Panicked British soldiers opened fire without warning using muskets and naval cannons.</p>\n<p class=\"prose-p\">Over the next twenty years, governors handed out the island’s central grasslands to British settlers. Incoming sheep farmers overran sacred Palawa kangaroo hunting grounds across the fertile Tasmanian Midlands. Meanwhile, sealers and convict stockmen kidnapped Aboriginal women, driving dispossessed Palawa clans into fierce guerrilla war to defend their families.</p>",
           "source": {
             "letter": "A",
             "title": "Source A (Written Document): Deposition of Convict Edward White on the Risdon Cove Massacre (3 May 1804)",
@@ -6391,7 +6405,9 @@ export default {
             "id": "aus_l4_src_a",
             "src": "",
             "image": "",
-            "question": "Why did the British military respond to an Indigenous kangaroo hunt with lethal artillery fire?"
+            "question": "Why did the British military respond to an Indigenous kangaroo hunt with lethal artillery fire?",
+            "studio_audio": "/audio/sources/australia/lesson_4_sA.mp3",
+            "studio_voice_label": "Deposition of Convict Edward Whi…"
           },
           "sources": [
             {
@@ -6418,7 +6434,7 @@ export default {
               "studio_voice_label": "Deposition of Convict Edward Whi…"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> On 3 May 1804, three hundred Palawa men, women, and children driving kangaroos down a hillside toward Risdon Cove were met without warning by muskets and naval cannon fire. Britain had occupied Van Diemen’s Land—modern Tasmania—in 1803 as a secondary penal colony on an island home to 6,000 Palawa people.</p><p class=\"prose-p\">Anxious to block rival French warships in Bass Strait, governors soon parcelled out the island’s central plains. Over two decades, British sheep farmers seized fertile Palawa hunting grounds across the Tasmanian Midlands, while convict stockmen kidnapped Aboriginal women, driving dispossessed clans into sustained retaliatory warfare.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In 1803, Britain founded a second convict colony on Tasmania—then called Van Diemen’s Land—homeland of 6,000 Palawa people. On 3 May 1804 at Risdon Cove, 300 peaceful Palawa men, women, and children drove kangaroos down a hillside during a seasonal hunt. Panicked British soldiers opened fire without warning using muskets and naval cannons.</p>\n<p class=\"prose-p\">Over the next twenty years, governors handed out the island’s central grasslands to British settlers. Incoming sheep farmers overran sacred Palawa kangaroo hunting grounds across the fertile Tasmanian Midlands. Meanwhile, sealers and convict stockmen kidnapped Aboriginal women, driving dispossessed Palawa clans into fierce guerrilla war to defend their families.</p>",
           "image": "/images/australia/maps/aus_map_l4_frontier_wars_tasmania_gold_rush_1803_1854.svg",
           "image_alt": "KS3 Year 8 historical GIS atlas map of Eastern and South-Eastern Australia (1803–1854) with a zoomed Van Diemen’s Land (Tasmania) and Flinders Island inset showing Crossing the Blue Mountains and Bathurst, the Black War and 1830 Black Line, Wybalenna exile on Flinders Island, the 1838 Myall Creek Massacre, and Ballarat’s 1854 Eureka Stockade during the Victorian Gold Rush",
           "caption": "Reference Map: The Australian Frontier Wars, the Black War in Van Diemen’s Land (Tasmania) & Flinders Island Exile, Merino Squatters at Bathurst, Myall Creek (1838), and the Victorian Gold Rush at Ballarat’s Eureka Stockade (1803–1854).",
@@ -6580,7 +6596,7 @@ export default {
         {
           "act": 2,
           "title": "The Black War & Governor Arthur’s Martial Law (1826–1830)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Nailed to gum trees across Van Diemen’s Land in 1828, painted boards announced that Governor George Arthur had placed settled districts under martial law, licensing troops to shoot Palawa people on sight. In October 1830, Arthur mobilised 2,200 armed men—soldiers, settlers, and convicts—into a sweeping human cordon called the Black Line.</p><p class=\"prose-p\">Trudging south through foul weather for seven weeks, the cordon aimed to corral surviving clans onto the Tasman Peninsula. Instead, rugged Tasmanian forests and thick scrub broke the line; Palawa warriors slipped silently through the gaps, leaving Arthur’s £30,000 operation with just two captives.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> As Tasmanian frontier fighting intensified in 1828, Governor George Arthur placed settled districts under martial law. Painted boards nailed to gum trees authorised British troops to shoot Palawa people on sight. In October 1830, Arthur mobilised 2,200 armed men—soldiers, settlers, and convicts—into a human cordon called the Black Line.</p>\n<p class=\"prose-p\">Marching south through pouring rain for seven weeks, the cordon aimed to trap surviving clans on the Tasman Peninsula. Instead, rugged Tasmanian forests, steep gullies, and thick scrub broke the marching ranks apart. Knowing the bush intimately, Palawa warriors slipped silently through the gaps, leaving Arthur’s £30,000 sweep with just two captives.</p>",
           "source": {
             "letter": "B",
             "title": "Source B (Visual Record): Governor George Arthur's Pictorial Proclamation Board (c. 1829)",
@@ -6592,15 +6608,15 @@ export default {
             "format": "visual",
             "caption": "Governor George Arthur's Proclamation Board (c. 1829): Pictorial broadsheet issued during the Black War in Van Diemen's Land, designed to communicate through pictures that British law offered equal justice and punishment to both races (Tasmanian Museum and Art Gallery).",
             "context": "Governor Arthur ordered painted boards nailed to trees during the Black War to show that white settlers and Indigenous people would be treated equally under British law.",
-            "model_answer": "Arthur's proclamation board presents an idealized fiction of equal legal protection that completely contradicted the brutal reality of martial law, settler vigilantism, and the military Black Line.",
+            "model_answer": "Arthur's proclamation board presents an idealised fiction of equal legal protection that completely contradicted the brutal reality of martial law, settler vigilantism, and the military Black Line.",
             "source_context": "Governor Arthur ordered painted boards nailed to trees during the Black War to show that white settlers and Indigenous people would be treated equally under British law.",
             "teacher_notes": {
-              "source_context": "Governor Arthur ordered painted boards nailed to trees during the Black War to show that white settlers and Indigenous people would be treated equally under British law. **Hinge Question:** Why did Governor Arthur depict \"equal justice\" on pictorial boards at the very moment he was declaring martial law and mobilizing 2,200 armed men in the Black Line to drive Indigenous Tasmanians from their lands?",
-              "hinge_question": "Why did Governor Arthur depict \"equal justice\" on pictorial boards at the very moment he was declaring martial law and mobilizing 2,200 armed men in the Black Line to drive Indigenous Tasmanians from their lands?"
+              "source_context": "Governor Arthur ordered painted boards nailed to trees during the Black War to show that white settlers and Indigenous people would be treated equally under British law. **Hinge Question:** Why did Governor Arthur depict \"equal justice\" on pictorial boards at the very moment he was declaring martial law and mobilising 2,200 armed men in the Black Line to drive Indigenous Tasmanians from their lands?",
+              "hinge_question": "Why did Governor Arthur depict \"equal justice\" on pictorial boards at the very moment he was declaring martial law and mobilising 2,200 armed men in the Black Line to drive Indigenous Tasmanians from their lands?"
             },
             "id": "aus_l4_src_b",
             "image_alt": "Four-register pictorial proclamation board issued c. 1829–1830 during Governor George Arthur's martial law in Van Diemen's Land (reproduced in 1866 under the misattributed heading Governor Davey's Proclamation, 1816), depicting colonial claims of equal hanging punishment for race killings.",
-            "question": "Why did Governor Arthur depict \"equal justice\" on pictorial boards at the very moment he was declaring martial law and mobilizing 2,200 armed men in the Black Line to drive Indigenous Tasmanians from their lands?"
+            "question": "Why did Governor Arthur depict \"equal justice\" on pictorial boards at the very moment he was declaring martial law and mobilising 2,200 armed men in the Black Line to drive Indigenous Tasmanians from their lands?"
           },
           "sources": [
             {
@@ -6614,18 +6630,18 @@ export default {
               "format": "visual",
               "caption": "Governor George Arthur's Proclamation Board (c. 1829): Pictorial broadsheet issued during the Black War in Van Diemen's Land, designed to communicate through pictures that British law offered equal justice and punishment to both races (Tasmanian Museum and Art Gallery).",
               "context": "Governor Arthur ordered painted boards nailed to trees during the Black War to show that white settlers and Indigenous people would be treated equally under British law.",
-              "model_answer": "Arthur's proclamation board presents an idealized fiction of equal legal protection that completely contradicted the brutal reality of martial law, settler vigilantism, and the military Black Line.",
+              "model_answer": "Arthur's proclamation board presents an idealised fiction of equal legal protection that completely contradicted the brutal reality of martial law, settler vigilantism, and the military Black Line.",
               "source_context": "Governor Arthur ordered painted boards nailed to trees during the Black War to show that white settlers and Indigenous people would be treated equally under British law.",
               "teacher_notes": {
-                "source_context": "Governor Arthur ordered painted boards nailed to trees during the Black War to show that white settlers and Indigenous people would be treated equally under British law. **Hinge Question:** Why did Governor Arthur depict \"equal justice\" on pictorial boards at the very moment he was declaring martial law and mobilizing 2,200 armed men in the Black Line to drive Indigenous Tasmanians from their lands?",
-                "hinge_question": "Why did Governor Arthur depict \"equal justice\" on pictorial boards at the very moment he was declaring martial law and mobilizing 2,200 armed men in the Black Line to drive Indigenous Tasmanians from their lands?"
+                "source_context": "Governor Arthur ordered painted boards nailed to trees during the Black War to show that white settlers and Indigenous people would be treated equally under British law. **Hinge Question:** Why did Governor Arthur depict \"equal justice\" on pictorial boards at the very moment he was declaring martial law and mobilising 2,200 armed men in the Black Line to drive Indigenous Tasmanians from their lands?",
+                "hinge_question": "Why did Governor Arthur depict \"equal justice\" on pictorial boards at the very moment he was declaring martial law and mobilising 2,200 armed men in the Black Line to drive Indigenous Tasmanians from their lands?"
               },
               "id": "aus_l4_src_b",
               "image_alt": "Four-register pictorial proclamation board issued c. 1829–1830 during Governor George Arthur's martial law in Van Diemen's Land (reproduced in 1866 under the misattributed heading Governor Davey's Proclamation, 1816), depicting colonial claims of equal hanging punishment for race killings.",
-              "question": "Why did Governor Arthur depict \"equal justice\" on pictorial boards at the very moment he was declaring martial law and mobilizing 2,200 armed men in the Black Line to drive Indigenous Tasmanians from their lands?"
+              "question": "Why did Governor Arthur depict \"equal justice\" on pictorial boards at the very moment he was declaring martial law and mobilising 2,200 armed men in the Black Line to drive Indigenous Tasmanians from their lands?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Nailed to gum trees across Van Diemen’s Land in 1828, painted boards announced that Governor George Arthur had placed settled districts under martial law, licensing troops to shoot Palawa people on sight. In October 1830, Arthur mobilised 2,200 armed men—soldiers, settlers, and convicts—into a sweeping human cordon called the Black Line.</p><p class=\"prose-p\">Trudging south through foul weather for seven weeks, the cordon aimed to corral surviving clans onto the Tasman Peninsula. Instead, rugged Tasmanian forests and thick scrub broke the line; Palawa warriors slipped silently through the gaps, leaving Arthur’s £30,000 operation with just two captives.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> As Tasmanian frontier fighting intensified in 1828, Governor George Arthur placed settled districts under martial law. Painted boards nailed to gum trees authorised British troops to shoot Palawa people on sight. In October 1830, Arthur mobilised 2,200 armed men—soldiers, settlers, and convicts—into a human cordon called the Black Line.</p>\n<p class=\"prose-p\">Marching south through pouring rain for seven weeks, the cordon aimed to trap surviving clans on the Tasman Peninsula. Instead, rugged Tasmanian forests, steep gullies, and thick scrub broke the marching ranks apart. Knowing the bush intimately, Palawa warriors slipped silently through the gaps, leaving Arthur’s £30,000 sweep with just two captives.</p>",
           "image": "/images/ks3_aus/aus_l4_b1_tasmania_black_war_conciliation_duterrau.jpg",
           "image_alt": "1840 oil painting The Conciliation by Benjamin Duterrau showing Palawa men and women holding spears and wearing shell necklaces gathered around envoy George Augustus Robinson in Van Diemen's Land.",
           "caption": "The 1840 oil painting The Conciliation by Hobart artist Benjamin Duterrau (Tasmanian Museum and Art Gallery): After Governor Arthur's 1828 martial law and the 2,200-man Black Line of 1830 failed to capture Palawa fighters during Tasmania's Black War, colonial officials turned to diplomatic persuasion."
@@ -6633,7 +6649,7 @@ export default {
         {
           "act": 3,
           "title": "Truganini and the Exile to Wybalenna (1830–1835)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Having watched sealers and settlers murder her mother, uncle, and fiancé, the Nuenonne envoy Truganini helped British missionary George Augustus Robinson negotiate peace across the Tasmanian bush between 1830 and 1835. Expecting temporary sanctuary and safe return to ancestral Country, surviving clans laid down their spears to save their children.</p><p class=\"prose-p\">Authorities broke that promise, forcing around 200 Palawa into permanent Flinders Island exile at damp, windswept Wybalenna. Mission rules banned traditional ceremony and language while gales, salted rations, and respiratory camp sickness killed over 150 exiles within a decade—yet Truganini and Palawa descendants endured.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Between 1830 and 1835, British missionary George Augustus Robinson trekked through the Tasmanian bush seeking a truce. Travelling beside him as diplomat was Truganini, a Nuenonne Palawa woman whose mother, uncle, and fiancé had been murdered by colonists. Expecting temporary safety and eventual return to Country, around 200 surviving Palawa people agreed to relocate.</p>\n<p class=\"prose-p\">Colonial officials broke that promise, locking the families into permanent Flinders Island exile at cold, windswept Wybalenna camp. Strict mission rules banned traditional ceremony and language to erase Palawa culture. Freezing gales, salted rations, and chest disease killed over 150 exiles within a decade—though Truganini and the Palawa community endured.</p>",
           "image": "/images/truganini_portrait_1835.jpg",
           "image_alt": "1866 Hobart studio photograph by Charles Woolley of Nuennonne (Palawa) diplomat and survivor Truganini wearing a traditional maireener shell necklace and woven garment.",
           "caption": "The 1866 Hobart studio portrait of Nuennonne envoy Truganini wearing a traditional shell necklace (photographed by Charles Woolley, National Library of Australia): Betrayed after negotiating an end to fighting, Truganini and 200 Palawa survivors were exiled to windswept Wybalenna on Flinders Island.",
@@ -6656,7 +6672,9 @@ export default {
             "id": "aus_l4_src_c",
             "src": "",
             "image": "",
-            "question": "Did Robinson's mission save the Tasmanian Aboriginal people from extinction, or facilitate their destruction through exile?"
+            "question": "Did Robinson's mission save the Tasmanian Aboriginal people from extinction, or facilitate their destruction through exile?",
+            "studio_audio": "/audio/sources/australia/lesson_4_sC.mp3",
+            "studio_voice_label": "George Augustus Robinson"
           },
           "sources": [
             {
@@ -6683,12 +6701,12 @@ export default {
               "studio_voice_label": "George Augustus Robinson"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Having watched sealers and settlers murder her mother, uncle, and fiancé, the Nuenonne envoy Truganini helped British missionary George Augustus Robinson negotiate peace across the Tasmanian bush between 1830 and 1835. Expecting temporary sanctuary and safe return to ancestral Country, surviving clans laid down their spears to save their children.</p><p class=\"prose-p\">Authorities broke that promise, forcing around 200 Palawa into permanent Flinders Island exile at damp, windswept Wybalenna. Mission rules banned traditional ceremony and language while gales, salted rations, and respiratory camp sickness killed over 150 exiles within a decade—yet Truganini and Palawa descendants endured.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Between 1830 and 1835, British missionary George Augustus Robinson trekked through the Tasmanian bush seeking a truce. Travelling beside him as diplomat was Truganini, a Nuenonne Palawa woman whose mother, uncle, and fiancé had been murdered by colonists. Expecting temporary safety and eventual return to Country, around 200 surviving Palawa people agreed to relocate.</p>\n<p class=\"prose-p\">Colonial officials broke that promise, locking the families into permanent Flinders Island exile at cold, windswept Wybalenna camp. Strict mission rules banned traditional ceremony and language to erase Palawa culture. Freezing gales, salted rations, and chest disease killed over 150 exiles within a decade—though Truganini and the Palawa community endured.</p>"
         },
         {
           "act": 4,
-          "title": "Squatters and the Great Merino Land Grab (1820–1838)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Booming Yorkshire textile mills in Bradford and Leeds reshaped the Australian interior from twelve thousand miles away. Fuelled by soaring Yorkshire wool demand, wealthy colonial squatters drove millions of fine-fleeced Merino sheep beyond the Blue Mountains onto vast Indigenous plains without Crown leases or treaties, making grazing hugely profitable.</p><p class=\"prose-p\">Hard-hoofed flocks trampled staple yam daisies and fouled native waterholes within a single season while armed shepherds fenced off sacred creeks. Faced with ecological starvation across inland New South Wales and Victoria, starving Aboriginal clans speared grazing sheep, igniting bitter mainland frontier wars.</p>",
+          "title": "Squatters and the Great Merino Land Grab (1835–1838)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Across the sea on the Australian mainland, factory mills twelve thousand miles away reshaped inland Country during the 1830s. Driven by soaring wool demand from Yorkshire cloth mills in northern England, wealthy British settlers called squatters seized vast plains without permits. Squatters drove millions of fine-fleeced Merino sheep beyond the Blue Mountains onto Indigenous homelands.</p>\n<p class=\"prose-p\">Sharp sheep hooves trampled staple yam daisies—a vital native root crop—and fouled clean waterholes in a single season. Armed shepherds also fenced off sacred rivers and hunting grounds across inland New South Wales and Victoria. Faced with starvation, Aboriginal clans speared grazing sheep, igniting mainland frontier wars.</p>",
           "source": {
             "letter": "D",
             "title": "Source D (Written Document): Report of the British Parliamentary Select Committee on Aborigines (1837)",
@@ -6708,7 +6726,9 @@ export default {
             "id": "aus_l4_src_d",
             "src": "",
             "image": "",
-            "question": "Why did the British Parliament express \"deepest sorrow and national humiliation\" in London, yet fail to stop pastoral squatters from seizing Indigenous land in Australia?"
+            "question": "Why did the British Parliament express \"deepest sorrow and national humiliation\" in London, yet fail to stop pastoral squatters from seizing Indigenous land in Australia?",
+            "studio_audio": "/audio/sources/australia/lesson_4_sD.mp3",
+            "studio_voice_label": "Report of the British Parliament…"
           },
           "image": "/images/upgraded/ks3-empire-gw/aus_l4_blk3_macarthur_estate_parramatta_lycett.jpg",
           "image_alt": "c. 1824 hand-coloured aquatint by Joseph Lycett titled Residence of John Macarthur Esq. near Parramatta, N.S.W., showing cleared pastoral hills and fenced paddocks.",
@@ -6738,12 +6758,12 @@ export default {
               "studio_voice_label": "Report of the British Parliament…"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Booming Yorkshire textile mills in Bradford and Leeds reshaped the Australian interior from twelve thousand miles away. Fuelled by soaring Yorkshire wool demand, wealthy colonial squatters drove millions of fine-fleeced Merino sheep beyond the Blue Mountains onto vast Indigenous plains without Crown leases or treaties, making grazing hugely profitable.</p><p class=\"prose-p\">Hard-hoofed flocks trampled staple yam daisies and fouled native waterholes within a single season while armed shepherds fenced off sacred creeks. Faced with ecological starvation across inland New South Wales and Victoria, starving Aboriginal clans speared grazing sheep, igniting bitter mainland frontier wars.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Across the sea on the Australian mainland, factory mills twelve thousand miles away reshaped inland Country during the 1830s. Driven by soaring wool demand from Yorkshire cloth mills in northern England, wealthy British settlers called squatters seized vast plains without permits. Squatters drove millions of fine-fleeced Merino sheep beyond the Blue Mountains onto Indigenous homelands.</p>\n<p class=\"prose-p\">Sharp sheep hooves trampled staple yam daisies—a vital native root crop—and fouled clean waterholes in a single season. Armed shepherds also fenced off sacred rivers and hunting grounds across inland New South Wales and Victoria. Faced with starvation, Aboriginal clans speared grazing sheep, igniting mainland frontier wars.</p>"
         },
         {
           "act": 5,
           "title": "The Myall Creek Reckoning (1838)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> On 10 June 1838 at Myall Creek station, eleven armed stockmen slaughtered peaceful elders, women, and children along a tether rope, leaving 28 Wirrayaraay murdered before burning their bodies to hide evidence. When the station overseer reported the charred remains, Governor George Gipps pursued two Sydney trials against the killers.</p><p class=\"prose-p\">After a first jury acquitted them, the second trial ended with 7 white stockmen hanged for murdering Aboriginal people—an unprecedented colonial verdict. Furious squatter outrage and secrecy followed, driving frontier violence underground as settlers used poison and rural silence to evade prosecution.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> On 10 June 1838 at Myall Creek station in New South Wales, eleven armed white stockmen rode into a peaceful camp. Tying up unarmed elders, women, and children, the gang murdered 28 Wirrayaraay people before burning their bodies to hide the crime. When the station manager reported the remains, Governor George Gipps ordered the killers arrested.</p>\n<p class=\"prose-p\">After a first Sydney jury cleared the men, Gipps ordered a second trial in which 7 white stockmen were hanged for murder. Never before had a colonial court executed white settlers for killing Aboriginal people. Yet furious squatter outrage drove future frontier violence underground, as settlers turned to poison and secrecy to escape the law.</p>",
           "source": {
             "letter": "E",
             "title": "Source E (Visual Record): Deposition of William Hobbs on the Myall Creek Massacre (9 July 1838)",
@@ -6754,11 +6774,11 @@ export default {
             "date": "9 July 1838",
             "format": "visual",
             "caption": "Handwritten letter from station superintendent William Hobbs to Police Magistrate Edward Denny Day (9 July 1838), reporting the unprovoked murder of 28 unarmed Wirrayaraay women, children, and elders at Myall Creek Station (State Archives of NSW).",
-            "context": "On 10 June 1838, a gang of 11 white stockmen bound and murdered 28 defenseless Wirrayaraay people. Hobbs bravely reported the crime, leading to an unprecedented trial where seven perpetrators were convicted and hanged.",
+            "context": "On 10 June 1838, a gang of 11 white stockmen bound and murdered 28 defenceless Wirrayaraay people. Hobbs bravely reported the crime, leading to an unprecedented trial where seven perpetrators were convicted and hanged.",
             "model_answer": "Hobbs' deposition provides indispensable legal evidence of the Myall Creek Massacre, which stood as an extraordinary exception where colonial courts held white stockmen accountable for mass murder.",
-            "source_context": "On 10 June 1838, a gang of 11 white stockmen bound and murdered 28 defenseless Wirrayaraay people. Hobbs bravely reported the crime, leading to an unprecedented trial where seven perpetrators were convicted and hanged.",
+            "source_context": "On 10 June 1838, a gang of 11 white stockmen bound and murdered 28 defenceless Wirrayaraay people. Hobbs bravely reported the crime, leading to an unprecedented trial where seven perpetrators were convicted and hanged.",
             "teacher_notes": {
-              "source_context": "On 10 June 1838, a gang of 11 white stockmen bound and murdered 28 defenseless Wirrayaraay people. Hobbs bravely reported the crime, leading to an unprecedented trial where seven perpetrators were convicted and hanged. **Hinge Question:** Why was the conviction of the Myall Creek perpetrators a unique anomaly in 19th-century colonial Australian history?",
+              "source_context": "On 10 June 1838, a gang of 11 white stockmen bound and murdered 28 defenceless Wirrayaraay people. Hobbs bravely reported the crime, leading to an unprecedented trial where seven perpetrators were convicted and hanged. **Hinge Question:** Why was the conviction of the Myall Creek perpetrators a unique anomaly in 19th-century colonial Australian history?",
               "hinge_question": "Why was the conviction of the Myall Creek perpetrators a unique anomaly in 19th-century colonial Australian history?"
             },
             "id": "aus_l4_src_e",
@@ -6776,11 +6796,11 @@ export default {
               "date": "9 July 1838",
               "format": "visual",
               "caption": "Handwritten letter from station superintendent William Hobbs to Police Magistrate Edward Denny Day (9 July 1838), reporting the unprovoked murder of 28 unarmed Wirrayaraay women, children, and elders at Myall Creek Station (State Archives of NSW).",
-              "context": "On 10 June 1838, a gang of 11 white stockmen bound and murdered 28 defenseless Wirrayaraay people. Hobbs bravely reported the crime, leading to an unprecedented trial where seven perpetrators were convicted and hanged.",
+              "context": "On 10 June 1838, a gang of 11 white stockmen bound and murdered 28 defenceless Wirrayaraay people. Hobbs bravely reported the crime, leading to an unprecedented trial where seven perpetrators were convicted and hanged.",
               "model_answer": "Hobbs' deposition provides indispensable legal evidence of the Myall Creek Massacre, which stood as an extraordinary exception where colonial courts held white stockmen accountable for mass murder.",
-              "source_context": "On 10 June 1838, a gang of 11 white stockmen bound and murdered 28 defenseless Wirrayaraay people. Hobbs bravely reported the crime, leading to an unprecedented trial where seven perpetrators were convicted and hanged.",
+              "source_context": "On 10 June 1838, a gang of 11 white stockmen bound and murdered 28 defenceless Wirrayaraay people. Hobbs bravely reported the crime, leading to an unprecedented trial where seven perpetrators were convicted and hanged.",
               "teacher_notes": {
-                "source_context": "On 10 June 1838, a gang of 11 white stockmen bound and murdered 28 defenseless Wirrayaraay people. Hobbs bravely reported the crime, leading to an unprecedented trial where seven perpetrators were convicted and hanged. **Hinge Question:** Why was the conviction of the Myall Creek perpetrators a unique anomaly in 19th-century colonial Australian history?",
+                "source_context": "On 10 June 1838, a gang of 11 white stockmen bound and murdered 28 defenceless Wirrayaraay people. Hobbs bravely reported the crime, leading to an unprecedented trial where seven perpetrators were convicted and hanged. **Hinge Question:** Why was the conviction of the Myall Creek perpetrators a unique anomaly in 19th-century colonial Australian history?",
                 "hinge_question": "Why was the conviction of the Myall Creek perpetrators a unique anomaly in 19th-century colonial Australian history?"
               },
               "id": "aus_l4_src_e",
@@ -6788,7 +6808,7 @@ export default {
               "question": "Why was the conviction of the Myall Creek perpetrators a unique anomaly in 19th-century colonial Australian history?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> On 10 June 1838 at Myall Creek station, eleven armed stockmen slaughtered peaceful elders, women, and children along a tether rope, leaving 28 Wirrayaraay murdered before burning their bodies to hide evidence. When the station overseer reported the charred remains, Governor George Gipps pursued two Sydney trials against the killers.</p><p class=\"prose-p\">After a first jury acquitted them, the second trial ended with 7 white stockmen hanged for murdering Aboriginal people—an unprecedented colonial verdict. Furious squatter outrage and secrecy followed, driving frontier violence underground as settlers used poison and rural silence to evade prosecution.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> On 10 June 1838 at Myall Creek station in New South Wales, eleven armed white stockmen rode into a peaceful camp. Tying up unarmed elders, women, and children, the gang murdered 28 Wirrayaraay people before burning their bodies to hide the crime. When the station manager reported the remains, Governor George Gipps ordered the killers arrested.</p>\n<p class=\"prose-p\">After a first Sydney jury cleared the men, Gipps ordered a second trial in which 7 white stockmen were hanged for murder. Never before had a colonial court executed white settlers for killing Aboriginal people. Yet furious squatter outrage drove future frontier violence underground, as settlers turned to poison and secrecy to escape the law.</p>",
           "image": "/images/ks3_aus/aus_l4_b4_myall_creek_massacre_1838_engraving.jpg",
           "image_alt": "1841 steel engraving signed Phiz from The Chronicles of Crime showing armed mounted stockmen with swords and pistols driving tethered Wirrayaraay women, children, and elders during the June 1838 Myall Creek Massacre.",
           "caption": "The 1841 engraving by Hablot Knight Browne (\"Phiz\") in The Chronicles of Crime depicting mounted white stockmen roping unarmed Wirrayaraay families during the June 1838 Myall Creek Massacre: Governor Gipps prosecuted the killers and hanged seven men, sparking furious squatter outrage and frontier secrecy."
@@ -6819,7 +6839,7 @@ export default {
           ],
           "answer": "A 120-mile human cordon of 2,200 armed men sweeping across Tasmania to capture the Palawa",
           "a": "A 120-mile human cordon of 2,200 armed men sweeping across Tasmania to capture the Palawa",
-          "explanation": "Governor Arthur mobilized 2,200 men into an unbroken line to herd remaining Indigenous Tasmanians onto the Tasman Peninsula."
+          "explanation": "Governor Arthur mobilised 2,200 men into an unbroken line to herd remaining Indigenous Tasmanians onto the Tasman Peninsula."
         },
         {
           "question": "Where were surviving Aboriginal Tasmanians exiled in the 1830s under George Augustus Robinson’s scheme?",
@@ -6840,7 +6860,7 @@ export default {
           "options": [
             "They ignored government regulations and illegally occupied vast empires of land",
             "Because they built low mud huts that forced them to squat on the ground",
-            "Because they refused to ride horses and traveled everywhere on foot",
+            "Because they refused to ride horses and travelled everywhere on foot",
             "Because they were former convicts who were not permitted to stand upright in courts"
           ],
           "answer": "They ignored government regulations and illegally occupied vast empires of land",
@@ -7014,7 +7034,7 @@ export default {
           ],
           "answer": "Yam daisies",
           "a": "Yam daisies",
-          "explanation": "Millions of sheep ate the yam daisies that formed the staple diet of First Nations nations."
+          "explanation": "Millions of sheep ate the yam daisies that formed the staple diet of First Nations peoples."
         },
         {
           "question": "At which cattle station in northern New South Wales were 28 unarmed Wirrayaraay people murdered on 10 June 1838?",
@@ -7086,7 +7106,7 @@ export default {
           "Interpretation 2 (Keith Windschuttle): Challenges the 'black armband' view, arguing frontier conflict consisted of minor criminal skirmishes and claiming massacre records are unproven.",
           "Comparative Analysis: Evaluate why historians differ based on sources used (police depositions vs pastoral records) and reach an evidence-grounded verdict."
         ],
-        "model_answer": "Interpretations 1 and 2 present fundamentally contrasting perspectives on the nature and scale of the Australian Frontier Wars. Historian Henry Reynolds argues that colonization was characterized by protracted, violent warfare in which over 20,000 Indigenous people and 2,500 settlers were killed. Reynolds demonstrates that First Nations warriors engaged in coordinated guerrilla campaigns—such as Pemulwuy's resistance in Sydney and the Black War in Tasmania—to defend sovereign land. This interpretation is supported by extensive archival evidence, including Governor Arthur’s 1828 declaration of martial law, military shoot-on-sight orders, and court depositions from the 1838 Myall Creek massacre. In stark contrast, revisionist historian Keith Windschuttle contends that the concept of a widespread 'frontier war' is a political myth fabricated by modern academics. Windschuttle asserts that conflict was limited to isolated criminal clashes over stolen livestock and claims that documented massacre casualties have been drastically exaggerated. The fundamental reason these interpretations differ is their treatment of colonial evidence: Reynolds interrogates oral histories, missionary letters, and settler diaries that recorded widespread violence, whereas Windschuttle relies strictly on official government ledgers that deliberately downplayed frontier bloodshed. Ultimately, Reynolds’s view is far more historically convincing, as military cordons like the 1830 Black Line prove that British authorities treated frontier conflict not as minor crime, but as full-scale warfare."
+        "model_answer": "Interpretations 1 and 2 present fundamentally contrasting perspectives on the nature and scale of the Australian Frontier Wars. Historian Henry Reynolds argues that colonisation was characterised by protracted, violent warfare in which over 20,000 Indigenous people and 2,500 settlers were killed. Reynolds demonstrates that First Nations warriors engaged in coordinated guerrilla campaigns—such as Pemulwuy's resistance in Sydney and the Black War in Tasmania—to defend sovereign land. This interpretation is supported by extensive archival evidence, including Governor Arthur’s 1828 declaration of martial law, military shoot-on-sight orders, and court depositions from the 1838 Myall Creek massacre. In stark contrast, revisionist historian Keith Windschuttle contends that the concept of a widespread 'frontier war' is a political myth fabricated by modern academics. Windschuttle asserts that conflict was limited to isolated criminal clashes over stolen livestock and claims that documented massacre casualties have been drastically exaggerated. The fundamental reason these interpretations differ is their treatment of colonial evidence: Reynolds interrogates oral histories, missionary letters, and settler diaries that recorded widespread violence, whereas Windschuttle relies strictly on official government ledgers that deliberately downplayed frontier bloodshed. Ultimately, Reynolds’s view is far more historically convincing, as military cordons like the 1830 Black Line prove that British authorities treated frontier conflict not as minor crime, but as full-scale warfare."
       },
       "prologue": "As wealthy sheep graziers pushed inland, millions of fine-wool sheep seized Aboriginal grasslands, fencing off sacred waterholes and hunting grounds. In Van Diemen's Land (Tasmania), the conflict escalated into the brutal 'Black War', resulting in catastrophic dispossession. How did pastoral expansion and violent frontier clashes reshape the continent between 1803 and 1840?",
       "video": [
@@ -7120,7 +7140,7 @@ export default {
           "duration": "52 mins 49 secs",
           "pathway": "Documentary Depth",
           "teacher_guidance": "Recommended Watch Window: 02:00–12:30 | Lesson Phase: The Black War in Van Diemen's Land | Tone Alert: Definitive archival documentary detailing Governor Arthur's martial law, the Black Line, and Truganini's survival.",
-          "viewing_task": "[06:45] The Black Line (1830): What was Governor Arthur's objective in mobilizing 2,200 armed colonists in a human cordon across Tasmania?",
+          "viewing_task": "[06:45] The Black Line (1830): What was Governor Arthur's objective in mobilising 2,200 armed colonists in a human cordon across Tasmania?",
           "model_answer": "Governor Arthur intended to drive all remaining Aboriginal Tasmanians out of settled districts and corral them onto the Tasman Peninsula, an operation that failed militarily but demonstrated the colonial government's total commitment to clearing the land."
         }
       ],
@@ -7159,15 +7179,15 @@ export default {
           "format": "visual",
           "caption": "Governor George Arthur's Proclamation Board (c. 1829): Pictorial broadsheet issued during the Black War in Van Diemen's Land, designed to communicate through pictures that British law offered equal justice and punishment to both races (Tasmanian Museum and Art Gallery).",
           "context": "Governor Arthur ordered painted boards nailed to trees during the Black War to show that white settlers and Indigenous people would be treated equally under British law.",
-          "model_answer": "Arthur's proclamation board presents an idealized fiction of equal legal protection that completely contradicted the brutal reality of martial law, settler vigilantism, and the military Black Line.",
+          "model_answer": "Arthur's proclamation board presents an idealised fiction of equal legal protection that completely contradicted the brutal reality of martial law, settler vigilantism, and the military Black Line.",
           "source_context": "Governor Arthur ordered painted boards nailed to trees during the Black War to show that white settlers and Indigenous people would be treated equally under British law.",
           "teacher_notes": {
-            "source_context": "Governor Arthur ordered painted boards nailed to trees during the Black War to show that white settlers and Indigenous people would be treated equally under British law. **Hinge Question:** Why did Governor Arthur depict \"equal justice\" on pictorial boards at the very moment he was declaring martial law and mobilizing 2,200 armed men in the Black Line to drive Indigenous Tasmanians from their lands?",
-            "hinge_question": "Why did Governor Arthur depict \"equal justice\" on pictorial boards at the very moment he was declaring martial law and mobilizing 2,200 armed men in the Black Line to drive Indigenous Tasmanians from their lands?"
+            "source_context": "Governor Arthur ordered painted boards nailed to trees during the Black War to show that white settlers and Indigenous people would be treated equally under British law. **Hinge Question:** Why did Governor Arthur depict \"equal justice\" on pictorial boards at the very moment he was declaring martial law and mobilising 2,200 armed men in the Black Line to drive Indigenous Tasmanians from their lands?",
+            "hinge_question": "Why did Governor Arthur depict \"equal justice\" on pictorial boards at the very moment he was declaring martial law and mobilising 2,200 armed men in the Black Line to drive Indigenous Tasmanians from their lands?"
           },
           "id": "aus_l4_src_b",
           "image_alt": "Four-register pictorial proclamation board issued c. 1829–1830 during Governor George Arthur's martial law in Van Diemen's Land (reproduced in 1866 under the misattributed heading Governor Davey's Proclamation, 1816), depicting colonial claims of equal hanging punishment for race killings.",
-          "question": "Why did Governor Arthur depict \"equal justice\" on pictorial boards at the very moment he was declaring martial law and mobilizing 2,200 armed men in the Black Line to drive Indigenous Tasmanians from their lands?"
+          "question": "Why did Governor Arthur depict \"equal justice\" on pictorial boards at the very moment he was declaring martial law and mobilising 2,200 armed men in the Black Line to drive Indigenous Tasmanians from their lands?"
         },
         {
           "letter": "C",
@@ -7225,11 +7245,11 @@ export default {
           "date": "9 July 1838",
           "format": "visual",
           "caption": "Handwritten letter from station superintendent William Hobbs to Police Magistrate Edward Denny Day (9 July 1838), reporting the unprovoked murder of 28 unarmed Wirrayaraay women, children, and elders at Myall Creek Station (State Archives of NSW).",
-          "context": "On 10 June 1838, a gang of 11 white stockmen bound and murdered 28 defenseless Wirrayaraay people. Hobbs bravely reported the crime, leading to an unprecedented trial where seven perpetrators were convicted and hanged.",
+          "context": "On 10 June 1838, a gang of 11 white stockmen bound and murdered 28 defenceless Wirrayaraay people. Hobbs bravely reported the crime, leading to an unprecedented trial where seven perpetrators were convicted and hanged.",
           "model_answer": "Hobbs' deposition provides indispensable legal evidence of the Myall Creek Massacre, which stood as an extraordinary exception where colonial courts held white stockmen accountable for mass murder.",
-          "source_context": "On 10 June 1838, a gang of 11 white stockmen bound and murdered 28 defenseless Wirrayaraay people. Hobbs bravely reported the crime, leading to an unprecedented trial where seven perpetrators were convicted and hanged.",
+          "source_context": "On 10 June 1838, a gang of 11 white stockmen bound and murdered 28 defenceless Wirrayaraay people. Hobbs bravely reported the crime, leading to an unprecedented trial where seven perpetrators were convicted and hanged.",
           "teacher_notes": {
-            "source_context": "On 10 June 1838, a gang of 11 white stockmen bound and murdered 28 defenseless Wirrayaraay people. Hobbs bravely reported the crime, leading to an unprecedented trial where seven perpetrators were convicted and hanged. **Hinge Question:** Why was the conviction of the Myall Creek perpetrators a unique anomaly in 19th-century colonial Australian history?",
+            "source_context": "On 10 June 1838, a gang of 11 white stockmen bound and murdered 28 defenceless Wirrayaraay people. Hobbs bravely reported the crime, leading to an unprecedented trial where seven perpetrators were convicted and hanged. **Hinge Question:** Why was the conviction of the Myall Creek perpetrators a unique anomaly in 19th-century colonial Australian history?",
             "hinge_question": "Why was the conviction of the Myall Creek perpetrators a unique anomaly in 19th-century colonial Australian history?"
           },
           "id": "aus_l4_src_e",
@@ -7241,7 +7261,7 @@ export default {
         {
           "id": "aus_l4_q1_interp_diff",
           "type": "extended_writing",
-          "badge": "HISTORIOGRAPHICAL ANALYSIS • PART B",
+          "badge": "HISTORICAL INTERPRETATIONS • PART B",
           "tariff": "Question 3(b): Contrasting Interpretations [4 marks • 5 mins]",
           "title": "Question 3(b): Contrasting Interpretations [4 marks • 5 mins]",
           "topic": "Comparing Historical Interpretations • Difference in Views (1 Paragraph • 5 mins)",
@@ -7289,7 +7309,7 @@ export default {
         {
           "id": "aus_l4_q2_interp_why",
           "type": "extended_writing",
-          "badge": "HISTORIOGRAPHICAL ANALYSIS • PART C",
+          "badge": "HISTORICAL INTERPRETATIONS • PART C",
           "tariff": "Question 3(c): Why Interpretations Differ [4 marks • 5 mins]",
           "title": "Question 3(c): Why Interpretations Differ [4 marks • 5 mins]",
           "topic": "Comparing Historical Interpretations • Explaining Why Views Differ (1 Paragraph • 5 mins)",
@@ -7516,7 +7536,7 @@ export default {
           ],
           "answer": "Yorkshire wool demand",
           "a": "Yorkshire wool demand",
-          "explanation": "Industrial textile mills in Yorkshire created surging demand for fine Australian wool between 1820 and 1838."
+          "explanation": "Industrial textile mills in Yorkshire created surging demand for fine Australian wool by the late 1830s."
         },
         {
           "stage": 4,
@@ -7676,7 +7696,7 @@ export default {
           },
           {
             "heading": "Squatters & Merino Wool Boom",
-            "date": "1820–1838",
+            "date": "1835–1838",
             "img": "/images/john_macarthur.jpg",
             "mode": "contain",
             "stat": "Millions of Sheep Destroyed Native Yam Fields",
@@ -7689,7 +7709,7 @@ export default {
           },
           {
             "heading": "The Myall Creek Verdict",
-            "date": "June–Dec 1838",
+            "date": "1838",
             "img": "/images/sir_william_blackstone_1774.jpg",
             "mode": "contain",
             "stat": "28 Wirrayaraay Murdered • 7 Stockmen Hanged",
@@ -7742,7 +7762,7 @@ export default {
     },
     {
       "id": "lesson_5",
-      "title": "The Gold Rush, Eureka Stockade & The Legacy of Colonisation (1851–1901)",
+      "title": "The Gold Rush, Eureka Stockade & The Legacy of Colonisation (1851–Present)",
       "enquiry": "How did the 1851 Gold Rush and the Eureka Stockade transform Australian society and democracy?",
       "subtitle": "Ballarat Diggers, The Southern Cross & The Enduring Struggle for First Nations Rights",
       "skill": "Historical Significance",
@@ -7777,7 +7797,7 @@ export default {
         }
       ],
       "causal_domino_spine": {
-        "title": "The Gold Rush, Eureka Stockade & Historical Legacy (1851–1901)",
+        "title": "The Gold Rush, Eureka Stockade & Historical Legacy (1851–Present)",
         "subtitle": "Key Turning Points & Causal Dominoes (5-Stage Framework)",
         "stages": [
           {
@@ -7789,7 +7809,7 @@ export default {
             "trigger": "Following Edward Hargraves's discovery of payable gold in 1851, hundreds of thousands of immigrants rushed to Ballarat and Bendigo, tripling Australia’s population from 400,000 to over 1.2 million within a decade.",
             "connective": "Permanently broke the convict penal identity of Australia, turning Melbourne into one of the wealthiest cities in the British Empire and creating an assertive, diverse working class.",
             "question": "How did the 1851 gold rush transform Australia’s population and wealth?",
-            "prose_hash": "4e4e8bff1b",
+            "prose_hash": "aff4094aac",
             "para_ref": "[5.1]"
           },
           {
@@ -7801,19 +7821,19 @@ export default {
             "trigger": "The colonial government imposed a punishing monthly 30-shilling miner's licence fee, sending corrupt police on brutal armed 'digger hunts' through the tent cities to arrest any miner who could not produce paper receipts.",
             "connective": "United thousands of diggers in outrage against taxation without representation, sparking mass protest rallies and the formation of the Ballarat Reform League.",
             "question": "Why did the 30-shilling monthly licence fee anger Ballarat gold diggers?",
-            "prose_hash": "9cefe99c5d",
+            "prose_hash": "2334e81ca5",
             "para_ref": "[5.2]"
           },
           {
             "step": 3,
-            "date": "3 December 1854",
+            "date": "Dec 1854",
             "title": "The Eureka Stockade: Blood on the Southern Cross",
             "actor": "Peter Lalor & 120 Rebel Diggers",
             "tag": "⚔️ EUREKA STOCKADE",
             "trigger": "Diggers gathered on Bakery Hill, swearing an oath beneath the blue Southern Cross flag to defend their rights; at dawn on 3 December, 300 soldiers and police stormed their wooden stockade, killing 22 miners and 6 soldiers in a 15-minute battle.",
             "connective": "Sparked immense public sympathy in Melbourne, forcing the government to abolish the licence, grant diggers voting rights, and establishing Eureka as the legendary birthplace of Australian democracy.",
             "question": "How did the 1854 Eureka Stockade clash lead to democratic voting reforms?",
-            "prose_hash": "e0074b6a82",
+            "prose_hash": "145ecd9844",
             "para_ref": "[5.3]"
           },
           {
@@ -7823,9 +7843,9 @@ export default {
             "actor": "40,000 Chinese Miners & Colonial Legislators",
             "tag": "📜 WHITE AUSTRALIA",
             "trigger": "Over 40,000 Chinese miners arrived on the goldfields, encountering violent anti-Chinese race riots at Buckland River (1857) and Lambing Flat (1861) that prompted colonial parliaments to pass discriminatory entry taxes.",
-            "connective": "Laid the racialized political foundation for national Federation in 1901, where the very first act of the new Commonwealth Parliament was the racist Immigration Restriction Act (the White Australia Policy).",
+            "connective": "Laid the racialised political foundation for national Federation in 1901, where the very first act of the new Commonwealth Parliament was the racist Immigration Restriction Act (the White Australia Policy).",
             "question": "How did goldfield racism lead to the 1901 White Australia Policy?",
-            "prose_hash": "8cf7925a50",
+            "prose_hash": "103896bdb4",
             "para_ref": "[5.4]"
           },
           {
@@ -7837,7 +7857,7 @@ export default {
             "trigger": "On 26 January 1938, First Nations activists held the historic 'Day of Mourning', demanding full citizenship and highlighting the Stolen Generations; in 1992, Eddie Mabo won the landmark High Court ruling that legally destroyed terra nullius.",
             "connective": "Transformed the historical memory of Australia from a triumphalist pioneer myth into a recognition of enduring Indigenous survival, land rights, and the ongoing journey towards truth-telling and treaty.",
             "question": "How did the 1992 Mabo ruling overturn the myth of terra nullius?",
-            "prose_hash": "a2a2577c70",
+            "prose_hash": "913068322f",
             "para_ref": "[5.5]"
           }
         ]
@@ -7865,17 +7885,17 @@ export default {
             },
             {
               "term": "Melbourne Victorian Wealth",
-              "clue": "Gold profits built grand Victorian banks, wide boulevards, universities, and theaters, creating 'Marvellous Melbourne'."
+              "clue": "Gold profits built grand Victorian banks, wide boulevards, universities, and theatres, creating 'Marvellous Melbourne'."
             }
           ],
-          "model_sentence": "Following the <strong>Hargraves 1851 discovery</strong>, the Australian <strong>population triples to 1.2m</strong> and fueled immense <strong>Melbourne Victorian wealth</strong>.",
-          "modelSentence": "Following the <strong>Hargraves 1851 discovery</strong>, the Australian <strong>population triples to 1.2m</strong> and fueled immense <strong>Melbourne Victorian wealth</strong>.",
+          "model_sentence": "Following the <strong>Hargraves 1851 discovery</strong>, the Australian <strong>population triples to 1.2m</strong> and fuelled immense <strong>Melbourne Victorian wealth</strong>.",
+          "modelSentence": "Following the <strong>Hargraves 1851 discovery</strong>, the Australian <strong>population triples to 1.2m</strong> and fuelled immense <strong>Melbourne Victorian wealth</strong>.",
           "title": "Gold Fever: Ballarat, Bendigo & The Demographic Boom",
           "dates": "1851–1853",
           "question": "How did the 1851 gold rush transform Australia’s population and wealth?",
           "questionHeading": "How did the 1851 gold rush transform Australia’s population and wealth?",
           "focusClue": "How did the 1851 gold rush transform Australia’s population and wealth?",
-          "prose_hash": "4e4e8bff1b"
+          "prose_hash": "aff4094aac"
         },
         {
           "step": 2,
@@ -7909,7 +7929,7 @@ export default {
           "question": "Why did the 30-shilling monthly licence fee anger Ballarat gold diggers?",
           "questionHeading": "Why did the 30-shilling monthly licence fee anger Ballarat gold diggers?",
           "focusClue": "Why did the 30-shilling monthly licence fee anger Ballarat gold diggers?",
-          "prose_hash": "9cefe99c5d"
+          "prose_hash": "2334e81ca5"
         },
         {
           "step": 3,
@@ -7936,14 +7956,14 @@ export default {
               "clue": "Public outrage forced democratic reform: licences were abolished, and Victoria introduced universal male suffrage and the secret ballot."
             }
           ],
-          "model_sentence": "Unfurling the <strong>Southern Cross flag</strong>, miners fought a bloody <strong>15-minute dawn assault</strong> that catalyzed <strong>secret ballot & universal suffrage</strong> across Australia.",
-          "modelSentence": "Unfurling the <strong>Southern Cross flag</strong>, miners fought a bloody <strong>15-minute dawn assault</strong> that catalyzed <strong>secret ballot & universal suffrage</strong> across Australia.",
+          "model_sentence": "Unfurling the <strong>Southern Cross flag</strong>, miners fought a bloody <strong>15-minute dawn assault</strong> that sparked <strong>secret ballot & universal suffrage</strong> across Australia.",
+          "modelSentence": "Unfurling the <strong>Southern Cross flag</strong>, miners fought a bloody <strong>15-minute dawn assault</strong> that sparked <strong>secret ballot & universal suffrage</strong> across Australia.",
           "title": "The Eureka Stockade: Blood on the Southern Cross",
           "dates": "Dec 1854",
           "question": "How did the 1854 Eureka Stockade clash lead to democratic voting reforms?",
           "questionHeading": "How did the 1854 Eureka Stockade clash lead to democratic voting reforms?",
           "focusClue": "How did the 1854 Eureka Stockade clash lead to democratic voting reforms?",
-          "prose_hash": "e0074b6a82"
+          "prose_hash": "145ecd9844"
         },
         {
           "step": 4,
@@ -7977,7 +7997,7 @@ export default {
           "question": "How did goldfield racism lead to the 1901 White Australia Policy?",
           "questionHeading": "How did goldfield racism lead to the 1901 White Australia Policy?",
           "focusClue": "How did goldfield racism lead to the 1901 White Australia Policy?",
-          "prose_hash": "8cf7925a50"
+          "prose_hash": "103896bdb4"
         },
         {
           "step": 5,
@@ -7993,7 +8013,7 @@ export default {
           "words": [
             {
               "term": "1938 Day of Mourning",
-              "clue": "First Nations leaders organized a protest conference on the 150th anniversary of colonization, demanding citizenship and equality."
+              "clue": "First Nations leaders organised a protest conference on the 150th anniversary of colonisation, demanding citizenship and equality."
             },
             {
               "term": "Stolen Generations Truth",
@@ -8001,7 +8021,7 @@ export default {
             },
             {
               "term": "1992 Mabo Overturns Terra Nullius",
-              "clue": "The High Court of Australia ruled in favor of Eddie Mabo, legally acknowledging that Indigenous native title survived British colonization."
+              "clue": "The High Court of Australia ruled in favour of Eddie Mabo, legally acknowledging that Indigenous native title survived British colonisation."
             }
           ],
           "model_sentence": "Beginning with the <strong>1938 Day of Mourning</strong> and confronting <strong>Stolen Generations truth</strong>, the historic <strong>1992 Mabo overturns terra nullius</strong> established native title.",
@@ -8011,7 +8031,7 @@ export default {
           "question": "How did the 1992 Mabo ruling overturn the myth of terra nullius?",
           "questionHeading": "How did the 1992 Mabo ruling overturn the myth of terra nullius?",
           "focusClue": "How did the 1992 Mabo ruling overturn the myth of terra nullius?",
-          "prose_hash": "a2a2577c70"
+          "prose_hash": "913068322f"
         }
       ],
       "did_you_know": "The Southern Cross flag flown by the Eureka rebels was designed by Canadian digger Henry Ross and sewn from silk petticoats by women on the Ballarat goldfield! Today, the original flag—peppered with bullet holes and torn by soldiers who trampled it in the mud after the stockade fell—is preserved as Australia’s most sacred democratic relic in the Ballarat Fine Art Gallery.",
@@ -8041,7 +8061,7 @@ export default {
             "stage": 4,
             "question": "Soaring demand for raw fleece from textile mills in which English region drove Australia’s mainland pastoral land grab?",
             "answer": "Yorkshire wool demand",
-            "explanation": "Industrial textile mills in Yorkshire created surging demand for fine Australian wool between 1820 and 1838."
+            "explanation": "Industrial textile mills in Yorkshire created surging demand for fine Australian wool by the late 1830s."
           },
           {
             "stage": 5,
@@ -8101,7 +8121,7 @@ export default {
           }
         ],
         "source_context": {
-          "Source A": "Hargraves had returned from the California Gold Rush and recognized identical geological formations near Bathurst. His announcement triggered an unprecedented global migration that tripled Australia's population within a decade. **Hinge Question:** Why did colonial governors initially fear the discovery of gold would destroy law, order, and social hierarchy?",
+          "Source A": "Hargraves had returned from the California Gold Rush and recognised identical geological formations near Bathurst. His announcement triggered an unprecedented global migration that tripled Australia's population within a decade. **Hinge Question:** Why did colonial governors initially fear the discovery of gold would destroy law, order, and social hierarchy?",
           "Source B": "Miners were compelled to pay exorbitant fees and carry this physical paper licence at all times, subject to twice-weekly armed police 'digger hunts'. This exact licence was issued to Italian-born digger leader Raffaello Carboni just weeks before the Eureka uprising. **Hinge Question:** Why was the requirement to produce a physical licence on demand so deeply resented by free miners?",
           "Source C": "On 1 December 1854, over 500 miners knelt beneath the blue-and-white Southern Cross flag and swore: \"We swear by the Southern Cross to stand truly by each other, and fight to defend our rights and liberties.\" Two days later, British troops stormed the stockade, killing 22 diggers. **Hinge Question:** Why did the Eureka rebellion become the foundational myth of Australian democracy despite being a military defeat?",
           "Source D": "The first major piece of legislation passed by the new Australian Federal Parliament in 1901 was the Immigration Restriction Act. Customs officers intentionally chose obscure European languages (like Gaelic or Lithuanian) to fail Chinese, Japanese, and Pacific Islander applicants. **Hinge Question:** Why did the Australian government implement a deceitful \"dictation test\" rather than passing an explicit ban based on race or skin colour?",
@@ -8229,7 +8249,7 @@ export default {
         {
           "act": 1,
           "title": "Gold Fever: Ballarat & Bendigo (1851–1853)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Swishing a tin dish of gravel in a creek near Bathurst in February 1851, prospector Edward Hargraves held up specks of alluvial gold and ended eastern Australia’s convict era almost overnight. Within months, far richer strikes at Ballarat and Bendigo halted eastern transportation—London saw little point shipping thieves free to a goldfield.</p><p class=\"prose-p\">Over 500,000 free prospectors poured in from Europe, America, and China, tripling Australia’s population from four hundred thousand to 1.2 million within a decade. Surging gold exports funded railways, banks, and grand stone architecture that turned boomtown Melbourne into an imperial metropolis.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In February 1851, prospector Edward Hargraves washed gravel in a creek near Bathurst and found specks of payable gold. Within months, far richer gold strikes at Ballarat and Bendigo in Victoria ended convict shipments to eastern Australia. London saw little point giving prisoners free sea passage to a booming goldfield.</p>\n<p class=\"prose-p\">Over 500,000 free fortune-seekers arrived from Europe, America, and China, tripling Australia’s population from 400,000 to 1.2 million within ten years. Free migrants now outnumbered former convicts and reshaped colonial society. Vast gold exports paid for railways, banks, and grand stone avenues that turned Melbourne into one of the Empire’s richest cities.</p>",
           "image": "/images/aus_gold_rush.jpg",
           "image_alt": "c. 1855 oil painting Australian Gold Diggings by Edwin Stocqueler showing prospectors panning and rocking timber cradles along a creek beside canvas stores while displaced Aboriginal people look on.",
           "caption": "The c. 1855 oil painting Australian Gold Diggings by Edwin Stocqueler (National Library of Australia): Following 1851 discoveries near Bathurst, Ballarat, and Bendigo, gold rush migration tripled Australia's colonial population to 1.2 million within a decade and transformed Melbourne.",
@@ -8242,17 +8262,19 @@ export default {
             "format": "written",
             "caption": "Official correspondence from prospector Edward Hargraves to Colonial Secretary Edward Deas Thomson, officially confirming the discovery of payable gold at Summerhill Creek near Bathurst (State Archives of NSW).",
             "content": "\"Sir, having discovered payable gold over an extensive tract of country in the Bathurst district, I have the honour to state that I am ready to point out the localities to any officer the Government may appoint, upon the assurance that a suitable reward will be awarded to me for this immense addition to the wealth and prosperity of the colony.\"",
-            "context": "Hargraves had returned from the California Gold Rush and recognized identical geological formations near Bathurst. His announcement triggered an unprecedented global migration that tripled Australia's population within a decade.",
+            "context": "Hargraves had returned from the California Gold Rush and recognised identical geological formations near Bathurst. His announcement triggered an unprecedented global migration that tripled Australia's population within a decade.",
             "model_answer": "Hargraves' letter initiated the Australian Gold Rush, transforming the continent from an isolated pastoral and penal colony into one of the wealthiest and most ethnically diverse destinations in the world.",
-            "source_context": "Hargraves had returned from the California Gold Rush and recognized identical geological formations near Bathurst. His announcement triggered an unprecedented global migration that tripled Australia's population within a decade.",
+            "source_context": "Hargraves had returned from the California Gold Rush and recognised identical geological formations near Bathurst. His announcement triggered an unprecedented global migration that tripled Australia's population within a decade.",
             "teacher_notes": {
-              "source_context": "Hargraves had returned from the California Gold Rush and recognized identical geological formations near Bathurst. His announcement triggered an unprecedented global migration that tripled Australia's population within a decade. **Hinge Question:** Why did colonial governors initially fear the discovery of gold would destroy law, order, and social hierarchy?",
+              "source_context": "Hargraves had returned from the California Gold Rush and recognised identical geological formations near Bathurst. His announcement triggered an unprecedented global migration that tripled Australia's population within a decade. **Hinge Question:** Why did colonial governors initially fear the discovery of gold would destroy law, order, and social hierarchy?",
               "hinge_question": "Why did colonial governors initially fear the discovery of gold would destroy law, order, and social hierarchy?"
             },
             "id": "aus_l5_src_a",
             "src": "",
             "image": "",
-            "question": "Why did colonial governors initially fear the discovery of gold would destroy law, order, and social hierarchy?"
+            "question": "Why did colonial governors initially fear the discovery of gold would destroy law, order, and social hierarchy?",
+            "studio_audio": "/audio/sources/australia/lesson_5_sA.mp3",
+            "studio_voice_label": "Edward Hargraves"
           },
           "sources": [
             {
@@ -8264,11 +8286,11 @@ export default {
               "format": "written",
               "caption": "Official correspondence from prospector Edward Hargraves to Colonial Secretary Edward Deas Thomson, officially confirming the discovery of payable gold at Summerhill Creek near Bathurst (State Archives of NSW).",
               "content": "\"Sir, having discovered payable gold over an extensive tract of country in the Bathurst district, I have the honour to state that I am ready to point out the localities to any officer the Government may appoint, upon the assurance that a suitable reward will be awarded to me for this immense addition to the wealth and prosperity of the colony.\"",
-              "context": "Hargraves had returned from the California Gold Rush and recognized identical geological formations near Bathurst. His announcement triggered an unprecedented global migration that tripled Australia's population within a decade.",
+              "context": "Hargraves had returned from the California Gold Rush and recognised identical geological formations near Bathurst. His announcement triggered an unprecedented global migration that tripled Australia's population within a decade.",
               "model_answer": "Hargraves' letter initiated the Australian Gold Rush, transforming the continent from an isolated pastoral and penal colony into one of the wealthiest and most ethnically diverse destinations in the world.",
-              "source_context": "Hargraves had returned from the California Gold Rush and recognized identical geological formations near Bathurst. His announcement triggered an unprecedented global migration that tripled Australia's population within a decade.",
+              "source_context": "Hargraves had returned from the California Gold Rush and recognised identical geological formations near Bathurst. His announcement triggered an unprecedented global migration that tripled Australia's population within a decade.",
               "teacher_notes": {
-                "source_context": "Hargraves had returned from the California Gold Rush and recognized identical geological formations near Bathurst. His announcement triggered an unprecedented global migration that tripled Australia's population within a decade. **Hinge Question:** Why did colonial governors initially fear the discovery of gold would destroy law, order, and social hierarchy?",
+                "source_context": "Hargraves had returned from the California Gold Rush and recognised identical geological formations near Bathurst. His announcement triggered an unprecedented global migration that tripled Australia's population within a decade. **Hinge Question:** Why did colonial governors initially fear the discovery of gold would destroy law, order, and social hierarchy?",
                 "hinge_question": "Why did colonial governors initially fear the discovery of gold would destroy law, order, and social hierarchy?"
               },
               "id": "aus_l5_src_a",
@@ -8279,12 +8301,12 @@ export default {
               "studio_voice_label": "Edward Hargraves"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Swishing a tin dish of gravel in a creek near Bathurst in February 1851, prospector Edward Hargraves held up specks of alluvial gold and ended eastern Australia’s convict era almost overnight. Within months, far richer strikes at Ballarat and Bendigo halted eastern transportation—London saw little point shipping thieves free to a goldfield.</p><p class=\"prose-p\">Over 500,000 free prospectors poured in from Europe, America, and China, tripling Australia’s population from four hundred thousand to 1.2 million within a decade. Surging gold exports funded railways, banks, and grand stone architecture that turned boomtown Melbourne into an imperial metropolis.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In February 1851, prospector Edward Hargraves washed gravel in a creek near Bathurst and found specks of payable gold. Within months, far richer gold strikes at Ballarat and Bendigo in Victoria ended convict shipments to eastern Australia. London saw little point giving prisoners free sea passage to a booming goldfield.</p>\n<p class=\"prose-p\">Over 500,000 free fortune-seekers arrived from Europe, America, and China, tripling Australia’s population from 400,000 to 1.2 million within ten years. Free migrants now outnumbered former convicts and reshaped colonial society. Vast gold exports paid for railways, banks, and grand stone avenues that turned Melbourne into one of the Empire’s richest cities.</p>"
         },
         {
           "act": 2,
           "title": "The Gold Commission & Licence Hunts (1853–1854)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Mud-caked miners hauling buckets from empty shafts around Ballarat owed the colony’s Gold Commission thirty shillings every month—a steep 30-shilling monthly licence fee that bankrupted unlucky diggers. In 1854, Governor Charles Hotham ordered twice-weekly armed licence hunts—hated digger hunts—where corrupt troopers chained miners lacking paperwork directly to trees.</p><p class=\"prose-p\">Troopers pocketed half the fines collected, turning policing into bounty hunting. Because diggers paid heavy colonial taxes yet held zero voting rights, ten thousand protesters rallied at Bakery Hill, burning paper licences and forming the Ballarat Reform League against taxation without representation.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Around Ballarat’s muddy tent camps, colonial officials charged every gold miner a steep 30-shilling monthly licence fee. Miners owed that flat tax even when they hauled buckets from empty shafts without finding a speck of gold. In 1854, corrupt mounted police staged twice-weekly armed raids—hated \"digger hunts\"—and chained unlicensed men to trees.</p>\n<p class=\"prose-p\">Police troopers kept half the fine money they collected, turning law enforcement into greedy bounty hunting. Because miners paid heavy colonial taxes yet held zero voting rights, anger boiled over against \"taxation without representation\". Ten thousand diggers rallied at Bakery Hill in Ballarat, burning paper licences and forming the Ballarat Reform League.</p>",
           "source": {
             "letter": "B",
             "title": "Source B (Visual Record): Colony of Victoria Gold Mining Licence Issued to Raffaello Carboni (17 October 1854)",
@@ -8329,7 +8351,7 @@ export default {
               "question": "Why was the requirement to produce a physical licence on demand so deeply resented by free miners?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Mud-caked miners hauling buckets from empty shafts around Ballarat owed the colony’s Gold Commission thirty shillings every month—a steep 30-shilling monthly licence fee that bankrupted unlucky diggers. In 1854, Governor Charles Hotham ordered twice-weekly armed licence hunts—hated digger hunts—where corrupt troopers chained miners lacking paperwork directly to trees.</p><p class=\"prose-p\">Troopers pocketed half the fines collected, turning policing into bounty hunting. Because diggers paid heavy colonial taxes yet held zero voting rights, ten thousand protesters rallied at Bakery Hill, burning paper licences and forming the Ballarat Reform League against taxation without representation.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Around Ballarat’s muddy tent camps, colonial officials charged every gold miner a steep 30-shilling monthly licence fee. Miners owed that flat tax even when they hauled buckets from empty shafts without finding a speck of gold. In 1854, corrupt mounted police staged twice-weekly armed raids—hated \"digger hunts\"—and chained unlicensed men to trees.</p>\n<p class=\"prose-p\">Police troopers kept half the fine money they collected, turning law enforcement into greedy bounty hunting. Because miners paid heavy colonial taxes yet held zero voting rights, anger boiled over against \"taxation without representation\". Ten thousand diggers rallied at Bakery Hill in Ballarat, burning paper licences and forming the Ballarat Reform League.</p>",
           "image": "/images/ks3_aus/aus_l5_b1_licence_inspected_st_gill_1852.jpg",
           "image_alt": "1852 lithograph License Inspected, Forrest Creek by Samuel Thomas Gill showing an armed Gold Commission officer holding a carbine while inspecting a miner's paper licence beside a digging shaft as a trooper marches an unlicensed digger away behind them.",
           "caption": "The 1852 lithograph License Inspected, Forrest Creek by goldfields eyewitness artist S. T. Gill (British Museum 1969,0614.32): Armed Victorian police conducted hated \"digger hunts\" to enforce the 30-shilling monthly mining licence fee, sparking mass protests against taxation without representation."
@@ -8337,7 +8359,7 @@ export default {
         {
           "act": 3,
           "title": "The Eureka Stockade (3 December 1854)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Raising his right arm beneath a blue-and-white silk Southern Cross flag at Eureka in November 1854, Irish engineer Peter Lalor led diggers in swearing to defend their rights behind a rough timber stockade. Before dawn on Sunday 3 December 1854, nearly three hundred British redcoats and troopers stormed the palisade.</p><p class=\"prose-p\">A fierce 15-minute dawn assault crushed the stockade and killed twenty-two miners, yet the rebels lost the battle only to win the war. After Melbourne juries acquitted every prisoner, public sympathy forced authorities to abolish mining licences and introduce democratic reforms, including Victoria’s pioneering secret ballot and universal suffrage for men.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> In late November 1854 at Eureka near Ballarat, Irish-born engineer Peter Lalor led miners behind a rough wooden fence. Raising their right hands beneath a blue-and-white Southern Cross flag, diggers swore to defend their rights and liberties. Before dawn on 3 December 1854, nearly 300 redcoats and police stormed the Eureka Stockade.</p>\n<p class=\"prose-p\">That bloody 15-minute dawn assault crushed the wooden barricade and killed twenty-two miners alongside six soldiers. Yet Melbourne juries refused to convict the arrested rebel leaders and acquitted every prisoner. Public sympathy forced authorities to abolish mining licences and introduce democratic reforms, winning Victoria’s secret ballot and universal suffrage for men.</p>",
           "source": {
             "letter": "C",
             "title": "Source C (Visual Record): Charles Doudiet, Swearing Allegiance to the Southern Cross at Eureka (1854)",
@@ -8382,7 +8404,7 @@ export default {
               "question": "Why did the Eureka rebellion become the foundational myth of Australian democracy despite being a military defeat?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Raising his right arm beneath a blue-and-white silk Southern Cross flag at Eureka in November 1854, Irish engineer Peter Lalor led diggers in swearing to defend their rights behind a rough timber stockade. Before dawn on Sunday 3 December 1854, nearly three hundred British redcoats and troopers stormed the palisade.</p><p class=\"prose-p\">A fierce 15-minute dawn assault crushed the stockade and killed twenty-two miners, yet the rebels lost the battle only to win the war. After Melbourne juries acquitted every prisoner, public sympathy forced authorities to abolish mining licences and introduce democratic reforms, including Victoria’s pioneering secret ballot and universal suffrage for men.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> In late November 1854 at Eureka near Ballarat, Irish-born engineer Peter Lalor led miners behind a rough wooden fence. Raising their right hands beneath a blue-and-white Southern Cross flag, diggers swore to defend their rights and liberties. Before dawn on 3 December 1854, nearly 300 redcoats and police stormed the Eureka Stockade.</p>\n<p class=\"prose-p\">That bloody 15-minute dawn assault crushed the wooden barricade and killed twenty-two miners alongside six soldiers. Yet Melbourne juries refused to convict the arrested rebel leaders and acquitted every prisoner. Public sympathy forced authorities to abolish mining licences and introduce democratic reforms, winning Victoria’s secret ballot and universal suffrage for men.</p>",
           "image": "/images/ks3_aus/aus_l5_b2_eureka_flag_southern_cross_1854.jpg",
           "image_alt": "Conserved original 1854 wool-and-cotton Eureka Flag (Flag of the Southern Cross) with five white eight-pointed stars on a white cross over Prussian blue, displayed at the Art Gallery of Ballarat.",
           "caption": "The original conserved 1854 wool-and-cotton Eureka Flag (Flag of the Southern Cross) flown above Ballarat's Eureka Stockade on 3 December 1854 (Art Gallery of Ballarat): Though British redcoats crushed the stockade in fifteen minutes, public outrage won miners the vote and secret ballot."
@@ -8390,7 +8412,7 @@ export default {
         {
           "act": 4,
           "title": "Chinese Miners & The White Australia Policy (1855–1901)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Carrying bamboo shoulder-poles from coastal ports to inland creeks, over 40,000 Chinese diggers worked cooperatively re-washing abandoned claims that impatient European prospectors had given up for dead. Rather than admiring their thrift, white miners—including veterans of Eureka’s liberty rallies—scapegoated Chinese workers for wasting water and undercutting wages.</p><p class=\"prose-p\">Resentment erupted in the violent 1861 Lambing Flat riots, where white mobs burned Chinese tents, sheared off queues, and spurred colonial entry taxes. When six colonies federated in 1901, the new Parliament enshrined the White Australia Policy via the Immigration Restriction Act, using a rigged language dictation test to bar non-European migrants.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Colonial democracy had sharp racial limits when over 40,000 Chinese miners arrived to work on Australia’s goldfields. Working patiently in cooperative teams, Chinese diggers re-washed abandoned claims that European miners had given up. Jealous white miners blamed them for scarce water and low earnings, sparking violent race riots.</p>\n<p class=\"prose-p\">At Lambing Flat in New South Wales in 1861, white mobs attacked Chinese camps, burned tents, and prompted colonial anti-Chinese entry taxes. When six British colonies united at Federation in 1901, the new Parliament enshrined the White Australia Policy through the Immigration Restriction Act. Officials used a rigged European language dictation test to bar non-Europeans from entering Australia.</p>",
           "image": "/images/chinese_gold_miners_victoria_1850s.jpg",
           "image_alt": "1861 albumen silver photograph by geologist Richard Daintree showing Chinese gold miners working sluices and open-cut alluvial diggings at Guildford near Castlemaine, Victoria.",
           "caption": "The 1861 photograph Chinese Encampment, Guildford by Richard Daintree (State Library Victoria): Over 40,000 Chinese miners worked cooperatively on Victorian and NSW goldfields, facing violent racial attacks such as the 1861 Lambing Flat riots that paved the way for the 1901 White Australia Policy.",
@@ -8413,7 +8435,9 @@ export default {
             "id": "aus_l5_src_d",
             "src": "",
             "image": "",
-            "question": "Why did the Australian government implement a deceitful \"dictation test\" rather than passing an explicit ban based on race or skin colour?"
+            "question": "Why did the Australian government implement a deceitful \"dictation test\" rather than passing an explicit ban based on race or skin colour?",
+            "studio_audio": "/audio/sources/australia/lesson_5_sD.mp3",
+            "studio_voice_label": "Commonwealth of Australia Immigr…"
           },
           "sources": [
             {
@@ -8440,15 +8464,15 @@ export default {
               "studio_voice_label": "Commonwealth of Australia Immigr…"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Carrying bamboo shoulder-poles from coastal ports to inland creeks, over 40,000 Chinese diggers worked cooperatively re-washing abandoned claims that impatient European prospectors had given up for dead. Rather than admiring their thrift, white miners—including veterans of Eureka’s liberty rallies—scapegoated Chinese workers for wasting water and undercutting wages.</p><p class=\"prose-p\">Resentment erupted in the violent 1861 Lambing Flat riots, where white mobs burned Chinese tents, sheared off queues, and spurred colonial entry taxes. When six colonies federated in 1901, the new Parliament enshrined the White Australia Policy via the Immigration Restriction Act, using a rigged language dictation test to bar non-European migrants.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Colonial democracy had sharp racial limits when over 40,000 Chinese miners arrived to work on Australia’s goldfields. Working patiently in cooperative teams, Chinese diggers re-washed abandoned claims that European miners had given up. Jealous white miners blamed them for scarce water and low earnings, sparking violent race riots.</p>\n<p class=\"prose-p\">At Lambing Flat in New South Wales in 1861, white mobs attacked Chinese camps, burned tents, and prompted colonial anti-Chinese entry taxes. When six British colonies united at Federation in 1901, the new Parliament enshrined the White Australia Policy through the Immigration Restriction Act. Officials used a rigged European language dictation test to bar non-Europeans from entering Australia.</p>"
         },
         {
           "act": 5,
           "title": "First Nations Survival & The Mabo Legacy (1901–Present)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Dressed in dark suits inside Sydney’s Australian Hall on 26 January 1938, First Nations activists answered sesquicentenary parades by staging a solemn Day of Mourning against 150 years of dispossession. Since 1901 Federation, officials had denied Indigenous citizenship and forcibly removed children from families, creating the trauma of the Stolen Generations.</p><p class=\"prose-p\">Decades of relentless campaigning culminated in Torres Strait Islander Eddie Mabo’s ten-year court fight for his ancestral Meriam gardens. Through its historic 1992 Mabo decision, Australia’s High Court legally recognised pre-existing Indigenous Native Title, finally demolishing the two-hundred-year colonial fiction of <em>terra nullius</em>.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> After 1901 Federation, laws denied First Nations peoples full citizenship rights in their own homelands. State boards also forcibly removed Indigenous children from their families, creating the lifelong trauma of the Stolen Generations. On 26 January 1938 in Sydney, activists staged a Day of Mourning protesting 150 years of dispossession.</p>\n<p class=\"prose-p\">Later, Torres Strait Islander Eddie Mabo fought a ten-year court battle for his ancestral Meriam island gardens. Through its historic 1992 Mabo decision, Australia’s High Court recognised Indigenous Native Title in law. Over two centuries after Cook’s flag on Possession Island, Australian courts finally overturned the colonial myth of <em>terra nullius</em>.</p>",
           "source": {
             "letter": "E",
-            "title": "Source E (Visual Record): Aborigines Progressive Association, Day of Mourning & Protest Manifesto (26 January 1938)",
+            "title": "Source E (Visual Record): Aborigines Progressive Association, Day of Mourning & Protest at the Australian Hall (26 January 1938)",
             "type": "visual",
             "src": "/images/upgraded/ks3-empire-gw/aus_l5_srce_day_of_mourning_hall_1938.jpg",
             "image": "/images/upgraded/ks3-empire-gw/aus_l5_srce_day_of_mourning_hall_1938.jpg",
@@ -8470,7 +8494,7 @@ export default {
           "sources": [
             {
               "letter": "E",
-              "title": "Source E (Visual Record): Aborigines Progressive Association, Day of Mourning & Protest Manifesto (26 January 1938)",
+              "title": "Source E (Visual Record): Aborigines Progressive Association, Day of Mourning & Protest at the Australian Hall (26 January 1938)",
               "type": "visual",
               "src": "/images/upgraded/ks3-empire-gw/aus_l5_srce_day_of_mourning_hall_1938.jpg",
               "image": "/images/upgraded/ks3-empire-gw/aus_l5_srce_day_of_mourning_hall_1938.jpg",
@@ -8490,7 +8514,7 @@ export default {
               "question": "Why did Indigenous leaders choose the 150th anniversary of the First Fleet to launch their political campaign for constitutional equality?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Dressed in dark suits inside Sydney’s Australian Hall on 26 January 1938, First Nations activists answered sesquicentenary parades by staging a solemn Day of Mourning against 150 years of dispossession. Since 1901 Federation, officials had denied Indigenous citizenship and forcibly removed children from families, creating the trauma of the Stolen Generations.</p><p class=\"prose-p\">Decades of relentless campaigning culminated in Torres Strait Islander Eddie Mabo’s ten-year court fight for his ancestral Meriam gardens. Through its historic 1992 Mabo decision, Australia’s High Court legally recognised pre-existing Indigenous Native Title, finally demolishing the two-hundred-year colonial fiction of <em>terra nullius</em>.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> After 1901 Federation, laws denied First Nations peoples full citizenship rights in their own homelands. State boards also forcibly removed Indigenous children from their families, creating the lifelong trauma of the Stolen Generations. On 26 January 1938 in Sydney, activists staged a Day of Mourning protesting 150 years of dispossession.</p>\n<p class=\"prose-p\">Later, Torres Strait Islander Eddie Mabo fought a ten-year court battle for his ancestral Meriam island gardens. Through its historic 1992 Mabo decision, Australia’s High Court recognised Indigenous Native Title in law. Over two centuries after Cook’s flag on Possession Island, Australian courts finally overturned the colonial myth of <em>terra nullius</em>.</p>",
           "concept_widget": {
             "type": "profile_deck",
             "eyebrow": "Year 8 Long-Term Legacy",
@@ -8651,14 +8675,14 @@ export default {
           "question": "What did the landmark 1992 Mabo Decision achieve in Australian law?",
           "q": "What did the landmark 1992 Mabo Decision achieve in Australian law?",
           "options": [
-            "It overturned the doctrine of terra nullius and recognized Indigenous Native Title",
+            "It overturned the doctrine of terra nullius and recognised Indigenous Native Title",
             "It declared Australia an independent republic and abolished the British monarchy",
             "It restored the gold licence fee across all mining regions",
             "It made 26 January a mandatory national day of celebration"
           ],
-          "answer": "It overturned the doctrine of terra nullius and recognized Indigenous Native Title",
-          "a": "It overturned the doctrine of terra nullius and recognized Indigenous Native Title",
-          "explanation": "The High Court ruled in 1992 that terra nullius had been wrong, recognizing that First Nations land rights had survived British arrival."
+          "answer": "It overturned the doctrine of terra nullius and recognised Indigenous Native Title",
+          "a": "It overturned the doctrine of terra nullius and recognised Indigenous Native Title",
+          "explanation": "The High Court ruled in 1992 that terra nullius had been wrong, recognising that First Nations land rights had survived British arrival."
         },
         {
           "question": "Which prospector returned from California and discovered five specks of payable gold near Bathurst in February 1851?",
@@ -8726,8 +8750,8 @@ export default {
           "explanation": "Governor Sir Charles Hotham deployed armed Gold Commissioners and mounted police to hunt down miners without licences."
         },
         {
-          "question": "Which reform organization was formed by 10,000 diggers at Bakery Hill in November 1854 to demand voting rights?",
-          "q": "Which reform organization was formed by 10,000 diggers at Bakery Hill in November 1854 to demand voting rights?",
+          "question": "Which reform organisation was formed by 10,000 diggers at Bakery Hill in November 1854 to demand voting rights?",
+          "q": "Which reform organisation was formed by 10,000 diggers at Bakery Hill in November 1854 to demand voting rights?",
           "options": [
             "The Ballarat Reform League",
             "The Chartist Movement",
@@ -8788,7 +8812,7 @@ export default {
           ],
           "answer": "Over 40,000",
           "a": "Over 40,000",
-          "explanation": "Over 40,000 Chinese miners arrived in Victoria, working cooperatively in well-organized teams."
+          "explanation": "Over 40,000 Chinese miners arrived in Victoria, working cooperatively in well-organised teams."
         },
         {
           "question": "At which goldfield in New South Wales did 1,000 white miners riot in June 1861 under a banner reading 'No Chinese'?",
@@ -8875,7 +8899,7 @@ export default {
         },
         {
           "q": "What did the 1992 Mabo Decision decide?",
-          "a": "It overturned terra nullius and recognized First Nations Native Title."
+          "a": "It overturned terra nullius and recognised First Nations Native Title."
         }
       ],
       "extended_writing": {
@@ -8886,7 +8910,7 @@ export default {
           "Factor 2 (Alternative/Counter): The Pastoral Boom and Frontier Dispossession (1820–1840) — Merino wool created Australia’s primary export economy, but drove the catastrophic dispossession of First Nations peoples.",
           "Comparative Verdict: Weigh which development had a more enduring and profound structural impact on the shaping of modern Australia."
         ],
-        "model_answer": "A compelling argument supporting this statement is that the 1851 Gold Rush and the 1854 Eureka Stockade transformed Australian society, economy, and governance more rapidly than any other event. In the decade following 1851, the discovery of gold tripled Australia’s population from 400,000 to over 1.2 million, injecting immense wealth and permanently dismantling the stigma of a convict penal colony. Furthermore, the Eureka Stockade of December 1854, in which diggers took up arms under the Southern Cross against authoritarian licence fees, directly accelerated political reform. The subsequent abolition of the licence and the introduction of manhood suffrage and the secret ballot established the institutional foundations of Australian democracy. On the other hand, an alternative perspective is that the pastoral wool boom and the frontier wars between 1820 and 1840 were even more structurally transformative. The expansion of squatter pastoralism across millions of acres established Merino wool as Australia’s dominant economic engine for over a century. More critically, this pastoral land grab drove the systematic, violent dispossession of First Nations peoples from ancestral waterways and hunting grounds, culminating in atrocities like the Black War in Tasmania and the 1838 Myall Creek massacre. In conclusion, while the gold rush and Eureka radically democratized colonial political life for free settlers, the pastoral expansion and frontier dispossession had a more permanent, tragic historical significance, because they established the racialized land ownership and social inequality that continues to define Australian history today."
+        "model_answer": "A compelling argument supporting this statement is that the 1851 Gold Rush and the 1854 Eureka Stockade transformed Australian society, economy, and governance more rapidly than any other event. In the decade following 1851, the discovery of gold tripled Australia’s population from 400,000 to over 1.2 million, injecting immense wealth and permanently dismantling the stigma of a convict penal colony. Furthermore, the Eureka Stockade of December 1854, in which diggers took up arms under the Southern Cross against authoritarian licence fees, directly accelerated political reform. The subsequent abolition of the licence and the introduction of manhood suffrage and the secret ballot established the institutional foundations of Australian democracy. On the other hand, an alternative perspective is that the pastoral wool boom and the frontier wars between 1820 and 1840 were even more structurally transformative. The expansion of squatter pastoralism across millions of acres established Merino wool as Australia’s dominant economic engine for over a century. More critically, this pastoral land grab drove the systematic, violent dispossession of First Nations peoples from ancestral waterways and hunting grounds, culminating in atrocities like the Black War in Tasmania and the 1838 Myall Creek massacre. In conclusion, while the gold rush and Eureka radically democratised colonial political life for free settlers, the pastoral expansion and frontier dispossession had a more permanent, tragic historical significance, because they established the racialised land ownership and social inequality that continues to define Australian history today."
       },
       "prologue": "In 1851, the discovery of gold transformed Australia from an obscure convict outpost into a magnet for fortune-seekers from Britain, America, and China. At Ballarat in 1854, oppressed diggers built the Eureka Stockade and fought armed troops beneath the Southern Cross flag. How did gold and rebellion forge modern Australian democracy?",
       "video": [
@@ -8919,7 +8943,7 @@ export default {
           "title": "First Australians: Freedom For Our Lifetime (Episode 3) | SBS Documentary",
           "duration": "61 mins 20 secs",
           "pathway": "Documentary Depth",
-          "teacher_guidance": "Recommended Watch Window: 05:00–16:00 | Lesson Phase: State Control & Protection Acts | Tone Alert: Insightful documentary analyzing Victorian Aboriginal reserves (Coranderrk), state paternalism, and the precursors to the Stolen Generations.",
+          "teacher_guidance": "Recommended Watch Window: 05:00–16:00 | Lesson Phase: State Control & Protection Acts | Tone Alert: Insightful documentary analysing Victorian Aboriginal reserves (Coranderrk), state paternalism, and the precursors to the Stolen Generations.",
           "viewing_task": "[10:15] Protection Acts: How did colonial 'Aborigines Protection Acts' give government boards total control over Indigenous families, wages, and children?",
           "model_answer": "The acts granted state protectors legal guardianship over Aboriginal children, strictly controlled where First Nations people could live and work, withheld their earned wages in government trusts, and laid the bureaucratic groundwork for forced child removals."
         }
@@ -8934,11 +8958,11 @@ export default {
           "format": "written",
           "caption": "Official correspondence from prospector Edward Hargraves to Colonial Secretary Edward Deas Thomson, officially confirming the discovery of payable gold at Summerhill Creek near Bathurst (State Archives of NSW).",
           "content": "\"Sir, having discovered payable gold over an extensive tract of country in the Bathurst district, I have the honour to state that I am ready to point out the localities to any officer the Government may appoint, upon the assurance that a suitable reward will be awarded to me for this immense addition to the wealth and prosperity of the colony.\"",
-          "context": "Hargraves had returned from the California Gold Rush and recognized identical geological formations near Bathurst. His announcement triggered an unprecedented global migration that tripled Australia's population within a decade.",
+          "context": "Hargraves had returned from the California Gold Rush and recognised identical geological formations near Bathurst. His announcement triggered an unprecedented global migration that tripled Australia's population within a decade.",
           "model_answer": "Hargraves' letter initiated the Australian Gold Rush, transforming the continent from an isolated pastoral and penal colony into one of the wealthiest and most ethnically diverse destinations in the world.",
-          "source_context": "Hargraves had returned from the California Gold Rush and recognized identical geological formations near Bathurst. His announcement triggered an unprecedented global migration that tripled Australia's population within a decade.",
+          "source_context": "Hargraves had returned from the California Gold Rush and recognised identical geological formations near Bathurst. His announcement triggered an unprecedented global migration that tripled Australia's population within a decade.",
           "teacher_notes": {
-            "source_context": "Hargraves had returned from the California Gold Rush and recognized identical geological formations near Bathurst. His announcement triggered an unprecedented global migration that tripled Australia's population within a decade. **Hinge Question:** Why did colonial governors initially fear the discovery of gold would destroy law, order, and social hierarchy?",
+            "source_context": "Hargraves had returned from the California Gold Rush and recognised identical geological formations near Bathurst. His announcement triggered an unprecedented global migration that tripled Australia's population within a decade. **Hinge Question:** Why did colonial governors initially fear the discovery of gold would destroy law, order, and social hierarchy?",
             "hinge_question": "Why did colonial governors initially fear the discovery of gold would destroy law, order, and social hierarchy?"
           },
           "id": "aus_l5_src_a",
@@ -9047,16 +9071,16 @@ export default {
             "Pastoral wool expansion, the Frontier Wars, and First Nations dispossession"
           ],
           "hints": [
-            "Point: Explain how the 1851 gold rushes and the 1854 Eureka Stockade catalyzed democratic reform and population explosion [5.1, 5.2].",
-            "Evidence: Cite the 30-shilling monthly licence fee, Peter Lalor leading 500 miners, and the subsequent abolition of licences in favor of manhood suffrage [5.2, 5.3].",
-            "Explanation: Contrast this with the pastoral wool boom and systematic frontier dispossession that defined 19th-century colonial expansion [5.4].",
+            "Point: Explain how the 1851 gold rushes and the 1854 Eureka Stockade sparked democratic reform and population explosion [5.1, 5.2].",
+            "Evidence: Cite the 30-shilling monthly licence fee, Peter Lalor leading 500 miners, and the subsequent abolition of licences in favour of manhood suffrage [5.2, 5.3].",
+            "Explanation: Contrast this with the pastoral wool boom and systematic frontier dispossession that defined 19th-century colonial expansion.",
             "Link: Conclude by assessing whether democratic political rights or structural land theft was the defining turning point."
           ],
           "scaffolding": {
             "structure_strip": [
               "PEEL 1 (Gold Rush & Democratic Revolution): Eureka Stockade (1854), the Southern Cross flag, secret ballot, and ending autocratic colonial rule [5.1, 5.2].",
-              "PEEL 2 (Economic & Demographic Transformation): Massive immigration trebling Australia’s population and creating Melbourne as a global financial metropolis [5.3].",
-              "PEEL 3 (The Darker Turning Point - Dispossession): Pastoral squatters claiming millions of acres and accelerating the Frontier Wars [5.4].",
+              "PEEL 2 (Economic & Demographic Transformation): Massive immigration trebling Australia’s population and creating Melbourne as a global financial metropolis.",
+              "PEEL 3 (The Darker Turning Point - Dispossession): Pastoral squatters claiming millions of acres and accelerating the Frontier Wars.",
               "Conclusion: Reach a balanced judgment weighing political democracy against permanent First Nations dispossession."
             ],
             "sentence_starters": [
@@ -9394,8 +9418,8 @@ export default {
         },
         {
           "stage": 5,
-          "question": "What Indigenous land right did Australian law recognize for the first time in the 1992 Mabo ruling?",
-          "q": "What Indigenous land right did Australian law recognize for the first time in the 1992 Mabo ruling?",
+          "question": "What Indigenous land right did Australian law recognise for the first time in the 1992 Mabo ruling?",
+          "q": "What Indigenous land right did Australian law recognise for the first time in the 1992 Mabo ruling?",
           "options": [
             "Effective Occupation",
             "Doctrine of Lapse",
@@ -9404,7 +9428,7 @@ export default {
           ],
           "answer": "Native Title",
           "a": "Native Title",
-          "explanation": "By overturning terra nullius in 1992, the High Court legally recognized First Nations Native Title."
+          "explanation": "By overturning terra nullius in 1992, the High Court legally recognised First Nations Native Title."
         }
       ],
       "visual_story_sheet": {
@@ -9666,7 +9690,7 @@ export default {
       "significance": "Spearheaded the profitable Australian wool boom that drove wealthy colonial \"squatters\" across the Blue Mountains to fence creeks, trample Indigenous yam-daisy fields, and trigger violent frontier massacres such as Myall Creek (1838).",
       "achievements": [
         "Established commercial Merino wool exports from New South Wales to British industrial mills.",
-        "Catalysed the vast inland pastoral land grab across New South Wales and Victoria that dispossessed inland First Nations nations."
+        "Sparked the vast inland pastoral land grab across New South Wales and Victoria that dispossessed inland First Nations peoples."
       ]
     },
     {

@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/icon-192.svg" />
   <title>KS2 • Enquiry 5: How can War Memorials and Commonwealth records trace one local soldier’s story? | The History Revision Hub</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -421,16 +422,17 @@
     fitSheetToViewport();
 
     const AUDIO_STEPS = [
-      { src: '/audio/visual_sheets/ks2_local_history_detective/l05_s1.mp3', cardId: 'card-0', bridgeId: null, bridgeHoldMs: 0 },
-      { src: '/audio/visual_sheets/ks2_local_history_detective/l05_s2.mp3', cardId: 'card-1', bridgeId: 'bridge-1', bridgeHoldMs: 1900 },
-      { src: '/audio/visual_sheets/ks2_local_history_detective/l05_s3.mp3', cardId: 'card-2', bridgeId: 'bridge-2', bridgeHoldMs: 2200 },
-      { src: '/audio/visual_sheets/ks2_local_history_detective/l05_s4.mp3', cardId: 'card-3', bridgeId: 'bridge-3', bridgeHoldMs: 1900 },
-      { src: '/audio/visual_sheets/ks2_local_history_detective/l05_takeaway.mp3', cardId: 'takeaway-box', bridgeId: null, bridgeHoldMs: 0 },
+      { src: '/audio/visual_sheets/ks2_local_history_detective/l05_s1.mp3', text: "How can War Memorials and Commonwealth records trace one local soldier’s story? Because graves lay overseas, every town and village carved local surnames—often brothers side by side—onto stone crosses honoured with poppies.", cardId: 'card-0', bridgeId: null, bridgeHoldMs: 0 },
+      { src: '/audio/visual_sheets/ks2_local_history_detective/l05_s2.mp3', text: "Overseas cemeteries broke with class division forever. Founded in 1917 by Fabian Ware, War Graves cemeteries gave generals and teenage privates identical white Portland stone headstones.", cardId: 'card-1', bridgeId: 'bridge-1', bridgeHoldMs: 1900 },
+      { src: '/audio/visual_sheets/ks2_local_history_detective/l05_s3.mp3', text: "Four archives reconnect a carved surname to a real childhood home. Matching free CWGC registers, bronze Memorial Plaques, medals, and the 1911 Census traces one soldier back to a local street.", cardId: 'card-2', bridgeId: 'bridge-2', bridgeHoldMs: 2200 },
+      { src: '/audio/visual_sheets/ks2_local_history_detective/l05_s4.mp3', text: "Local memorials link giant world events to real families next door. Respectful detective work turns carved stone initials back into real sons, daughters, and neighbours.", cardId: 'card-3', bridgeId: 'bridge-3', bridgeHoldMs: 1900 },
+      { src: '/audio/visual_sheets/ks2_local_history_detective/l05_takeaway.mp3', text: "Here is the big story in one sentence. Local War Memorials, Sir Fabian Ware’s equal 1917 Portland stone headstones, bronze plaques, and the 1911 Census let pupils trace one carved name back to a real street.", cardId: 'takeaway-box', bridgeId: null, bridgeHoldMs: 0 },
     ];
 
     const player = new Audio();
     player.preload = 'none';
     let mode = 'idle';
+    let usingSynth = false;
     let currentStepIdx = 0;
     let bridgeTimer = null;
 
@@ -489,29 +491,58 @@
       }
     }
 
+    function speakFallbackStep(idx) {
+      const step = AUDIO_STEPS[idx];
+      if (!step || !('speechSynthesis' in window) || !step.text) {
+        stopAllAudio();
+        return;
+      }
+      usingSynth = true;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(step.text);
+      utter.lang = 'en-GB';
+      utter.rate = 0.97;
+      utter.onend = () => {
+        if (mode === 'playing' && currentStepIdx === idx) {
+          playStepAt(idx + 1, false);
+        }
+      };
+      utter.onerror = () => stopAllAudio();
+      window.speechSynthesis.speak(utter);
+    }
+
     function playStepAt(idx, jumpedDirectly) {
       if (idx < 0 || idx >= AUDIO_STEPS.length) {
         stopAllAudio();
         return;
       }
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      player.pause();
       currentStepIdx = idx;
       mode = 'playing';
+      usingSynth = false;
       updateHeaderButtons();
       applyStepHighlight(idx, Boolean(jumpedDirectly));
 
+      const step = AUDIO_STEPS[idx];
+      if (!step.src) {
+        speakFallbackStep(idx);
+        return;
+      }
       player.onended = () => {
         if (mode === 'playing') {
           playStepAt(idx + 1, false);
         }
       };
-      player.onerror = () => stopAllAudio();
-      player.src = AUDIO_STEPS[idx].src;
-      player.play().catch(() => stopAllAudio());
+      player.onerror = () => speakFallbackStep(idx);
+      player.src = step.src;
+      player.play().catch(() => speakFallbackStep(idx));
     }
 
     function jumpToStage(targetIdx) {
       if (mode === 'playing' && currentStepIdx === targetIdx) {
-        player.pause();
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.pause();
+        else player.pause();
         mode = 'paused';
         updateHeaderButtons();
         return;
@@ -519,7 +550,8 @@
       if (mode === 'paused' && currentStepIdx === targetIdx) {
         mode = 'playing';
         updateHeaderButtons();
-        player.play().catch(() => stopAllAudio());
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.resume();
+        else player.play().catch(() => speakFallbackStep(targetIdx));
         return;
       }
       playStepAt(targetIdx, true);
@@ -527,22 +559,26 @@
 
     function toggleFullStoryAudio() {
       if (mode === 'playing') {
-        player.pause();
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.pause();
+        else player.pause();
         mode = 'paused';
         updateHeaderButtons();
       } else if (mode === 'paused') {
         mode = 'playing';
         updateHeaderButtons();
-        player.play().catch(() => stopAllAudio());
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.resume();
+        else player.play().catch(() => speakFallbackStep(currentStepIdx));
       } else {
         playStepAt(0, false);
       }
     }
 
     function stopAllAudio() {
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
       player.pause();
       player.currentTime = 0;
       player.onended = null;
+      usingSynth = false;
       mode = 'idle';
       currentStepIdx = 0;
       clearVisualHighlights();

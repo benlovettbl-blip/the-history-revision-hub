@@ -4,18 +4,25 @@
  * SEND / Access-Arrangement "Laptop Mode"
  * - 100% client-side, zero-backend, 100% GDPR-safe (localStorage only).
  * - Invisible by default so pen-and-paper pupils see zero extra clutter.
- * - Sticky per-device toggle reveals collapsible inline typing boxes beneath
- *   every narrative Check Question and exam task, plus an "Export My Work"
- *   drawer at the bottom of the lesson (This Lesson / Today / Whole Unit).
+ * - Global top-bar toggle (#btn-laptop-mode in #header-accessibility-bar) reveals
+ *   auto-open, auto-growing inline typing boxes beneath every narrative Check Question
+ *   and exam task, plus an "Export My Work" drawer (This Lesson / Today / Whole Unit)
+ *   and a live top-bar "Export (N)" jump pill.
  * - Exports: Print to Stick in Book, Copy Cleanly, Download Word (.doc),
- *   plus Portable JSON Backup & Restore for switching laptops mid-year.
+ *   plus Portable JSON Backup & Restore (with quiet 5-lesson backup nudge).
  */
 
 const MODE_STORAGE_KEY = 'hh_laptop_mode_enabled';
 const WORK_STORAGE_KEY = 'hh_laptop_work_v1';
 const META_STORAGE_KEY = 'hh_laptop_pupil_meta_v1';
+const LAST_BACKUP_KEY = 'hh_laptop_last_backup_at_v1';
+const BACKUP_NUDGE_DISMISSED_KEY = 'hh_laptop_backup_nudge_dismissed_v1';
+
+const BACKUP_NUDGE_LESSON_THRESHOLD = 5;
+const BACKUP_NUDGE_DAYS = 14;
 
 let activeContext = null;
+let headerWired = false;
 
 function escHtml(str) {
   if (str == null) return '';
@@ -58,11 +65,20 @@ function getLocalDateKey(isoOrDate = new Date()) {
 }
 
 function slugifyFile(str) {
-  return String(str || 'work')
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, '_')
-    .replace(/^_+|_+$/g, '')
-    .slice(0, 48) || 'work';
+  return (
+    String(str || 'work')
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, '_')
+      .replace(/^_+|_+$/g, '')
+      .slice(0, 48) || 'work'
+  );
+}
+
+function autoResizeTextarea(ta) {
+  if (!ta) return;
+  ta.style.height = 'auto';
+  const minH = ta.dataset.minHeight ? Number(ta.dataset.minHeight) : 84;
+  ta.style.height = `${Math.max(minH, ta.scrollHeight + 2)}px`;
 }
 
 export function isLaptopModeEnabled() {
@@ -73,24 +89,92 @@ export function isLaptopModeEnabled() {
   }
 }
 
+function syncHeaderControls() {
+  if (typeof document === 'undefined') return;
+  const enabled = isLaptopModeEnabled();
+  document.body.classList.toggle('hh-laptop-mode-active', enabled);
+
+  const btn = document.getElementById('btn-laptop-mode');
+  if (btn) {
+    btn.classList.toggle('active', enabled);
+    btn.classList.toggle('is-active', enabled);
+    btn.setAttribute('aria-pressed', enabled ? 'true' : 'false');
+    const lbl = document.getElementById('laptop-mode-label');
+    if (lbl) lbl.textContent = 'Laptop';
+  }
+
+  let jumpBtn = document.getElementById('btn-laptop-export-jump');
+  const drawerExists = Boolean(document.getElementById('hh-laptop-export-drawer'));
+  if (!jumpBtn && enabled && drawerExists) {
+    jumpBtn = document.createElement('button');
+    jumpBtn.type = 'button';
+    jumpBtn.id = 'btn-laptop-export-jump';
+    jumpBtn.className = 'hh-laptop-floating-export no-print';
+    jumpBtn.title = 'Jump straight to Export My Work (Print, Copy, Word .doc & Backup)';
+    jumpBtn.setAttribute('aria-label', 'Jump to Export My Work');
+    jumpBtn.innerHTML = `<i class="fa-solid fa-file-export"></i> <span id="laptop-export-jump-label">Export (0)</span>`;
+    jumpBtn.addEventListener('click', () => {
+      const drawer = document.getElementById('hh-laptop-export-drawer');
+      if (!drawer) return;
+      drawer.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      drawer.classList.remove('hh-laptop-pulse');
+      void drawer.offsetWidth;
+      drawer.classList.add('hh-laptop-pulse');
+    });
+    document.body.appendChild(jumpBtn);
+  }
+  if (jumpBtn) {
+    jumpBtn.style.display = enabled && drawerExists ? 'inline-flex' : 'none';
+    const jumpLbl = document.getElementById('laptop-export-jump-label');
+    if (jumpLbl && enabled && drawerExists) {
+      const lessonCount = getRecordsForScope('lesson').length;
+      jumpLbl.textContent = `Export Work (${lessonCount})`;
+    }
+  }
+}
+
 export function setLaptopModeEnabled(enabled) {
   const next = Boolean(enabled);
   try {
     localStorage.setItem(MODE_STORAGE_KEY, next ? 'true' : 'false');
   } catch (_) {}
-  if (typeof document !== 'undefined') {
-    document.body.classList.toggle('hh-laptop-mode-active', next);
-    document.querySelectorAll('.hh-laptop-toggle-btn').forEach((btn) => {
-      btn.classList.toggle('is-active', next);
-      btn.setAttribute('aria-pressed', next ? 'true' : 'false');
-      const lbl = btn.querySelector('.hh-laptop-toggle-label');
-      if (lbl) lbl.textContent = next ? 'Laptop Mode: ON' : 'Laptop Mode';
-    });
-  }
+  syncHeaderControls();
   if (next) {
+    document.querySelectorAll('textarea.hh-laptop-textarea').forEach((ta) => autoResizeTextarea(ta));
     updateExportDrawerSummary();
   }
   return next;
+}
+
+export function initGlobalLaptopModeHeader() {
+  if (typeof document === 'undefined') return;
+  ensureLaptopModeStyles();
+
+  const btn = document.getElementById('btn-laptop-mode');
+  const jumpBtn = document.getElementById('btn-laptop-export-jump');
+
+  if (!headerWired) {
+    if (btn) {
+      btn.addEventListener('click', () => {
+        setLaptopModeEnabled(!isLaptopModeEnabled());
+      });
+    }
+    if (jumpBtn) {
+      jumpBtn.addEventListener('click', () => {
+        const drawer = document.getElementById('hh-laptop-export-drawer');
+        if (!drawer) return;
+        drawer.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        drawer.classList.remove('hh-laptop-pulse');
+        void drawer.offsetWidth;
+        drawer.classList.add('hh-laptop-pulse');
+      });
+    }
+    if (btn || jumpBtn) {
+      headerWired = true;
+    }
+  }
+
+  syncHeaderControls();
 }
 
 export function getLaptopWorkStore() {
@@ -201,6 +285,31 @@ function getRecordsForScope(scope = 'lesson') {
   });
 }
 
+function getDistinctSavedLessonCount() {
+  const store = getLaptopWorkStore();
+  const keys = new Set();
+  Object.values(store).forEach((r) => {
+    if (r && typeof r.answerText === 'string' && r.answerText.trim()) {
+      keys.add(`${r.unitId || 'u'}::${r.lessonId || 'l'}`);
+    }
+  });
+  return keys.size;
+}
+
+function shouldShowBackupNudge() {
+  const lessonCount = getDistinctSavedLessonCount();
+  if (lessonCount < BACKUP_NUDGE_LESSON_THRESHOLD) return { show: false, lessonCount };
+  try {
+    const dismissedAt = Date.parse(localStorage.getItem(BACKUP_NUDGE_DISMISSED_KEY) || '') || 0;
+    const lastBackupAt = Date.parse(localStorage.getItem(LAST_BACKUP_KEY) || '') || 0;
+    const cutoff = Date.now() - BACKUP_NUDGE_DAYS * 24 * 60 * 60 * 1000;
+    if (lastBackupAt > cutoff || dismissedAt > cutoff) {
+      return { show: false, lessonCount };
+    }
+  } catch (_) {}
+  return { show: true, lessonCount };
+}
+
 function groupRecordsByLesson(records) {
   const groups = new Map();
   records.forEach((r) => {
@@ -253,7 +362,8 @@ function buildPlainTextExport(scope, records) {
       lines.push('----------------------------------------------------------------');
     }
     g.items.forEach((item, idx) => {
-      const tag = item.questionLabel || (item.questionType === 'exam' ? 'Exam Task' : `Question ${idx + 1}`);
+      const tag =
+        item.questionLabel || (item.questionType === 'exam' ? 'Exam Task' : `Question ${idx + 1}`);
       lines.push(`${tag}: ${item.questionText}`);
       lines.push(item.answerText.trim());
       lines.push('');
@@ -312,7 +422,7 @@ function buildPrintableOrWordHtml(scope, records, { forWord = false } = {}) {
   <style>
     @page { size: A4; margin: 14mm; }
     body {
-      font-family: ${forWord ? "Calibri, Arial, sans-serif" : "'Inter', 'Segoe UI', Arial, sans-serif"};
+      font-family: ${forWord ? 'Calibri, Arial, sans-serif' : "'Inter', 'Segoe UI', Arial, sans-serif"};
       color: #000000;
       background: #ffffff;
       font-size: 11pt;
@@ -458,7 +568,10 @@ function handlePrintExport(scope) {
       win.print();
     } catch (_) {}
   }, 260);
-  showDrawerStatus(`Opened ink-light print sheet (${records.length} answers).`, 'success');
+  showDrawerStatus(
+    `Opened ink-light print sheet (${records.length} answer${records.length === 1 ? '' : 's'}).`,
+    'success',
+  );
 }
 
 async function handleCopyExport(scope) {
@@ -482,7 +595,7 @@ async function handleCopyExport(scope) {
       ta.remove();
     }
     showDrawerStatus(
-      `Copied ${records.length} answers cleanly — ready to paste into Teams, Google Classroom, or OneNote.`,
+      `Copied ${records.length} answer${records.length === 1 ? '' : 's'} cleanly — ready to paste into Teams, Google Classroom, or OneNote.`,
       'success',
     );
   } catch (_) {
@@ -513,7 +626,10 @@ function handleWordExport(scope) {
   a.click();
   a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1500);
-  showDrawerStatus(`Downloaded ${fileBase}.doc (${records.length} answers).`, 'success');
+  showDrawerStatus(
+    `Downloaded ${fileBase}.doc (${records.length} answer${records.length === 1 ? '' : 's'}).`,
+    'success',
+  );
 }
 
 export function exportBackupJson() {
@@ -539,6 +655,11 @@ export function exportBackupJson() {
   a.click();
   a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1500);
+
+  try {
+    localStorage.setItem(LAST_BACKUP_KEY, new Date().toISOString());
+  } catch (_) {}
+  updateBackupNudgeUI();
   showDrawerStatus(`Saved portable backup (${count} answers) to ${filename}.`, 'success');
 }
 
@@ -575,7 +696,6 @@ export function importBackupJsonText(jsonText) {
       }
     }
 
-    // Refresh currently visible typing boxes in place
     refreshVisibleInputsFromStore();
     updateExportDrawerSummary();
     showDrawerStatus(
@@ -598,6 +718,7 @@ function refreshVisibleInputsFromStore() {
       ta.value = rec.answerText;
       const box = ta.closest('details.hh-laptop-box');
       if (box && rec.answerText.trim()) box.open = true;
+      if (ta.classList.contains('hh-laptop-textarea')) autoResizeTextarea(ta);
       updateBoxMetaUI(ta, rec.answerText, rec.updatedAt);
     }
   });
@@ -613,9 +734,10 @@ function updateBoxMetaUI(textarea, text, updatedAt) {
 
   if (wordEl) wordEl.textContent = `${words} word${words === 1 ? '' : 's'}`;
   if (statusEl) {
-    statusEl.innerHTML = words > 0
-      ? `<i class="fa-solid fa-check"></i> Saved${updatedAt ? ` ${formatTimeHHMM(updatedAt)}` : ''}`
-      : 'Auto-saves on this device';
+    statusEl.innerHTML =
+      words > 0
+        ? `<i class="fa-solid fa-check"></i> Saved${updatedAt ? ` ${formatTimeHHMM(updatedAt)}` : ''}`
+        : 'Auto-saves on this device';
   }
   if (badgeEl) {
     badgeEl.textContent = words > 0 ? `${words}w saved` : 'Type answer';
@@ -628,26 +750,43 @@ function getActiveScope() {
   return activeBtn?.getAttribute('data-scope') || 'lesson';
 }
 
+function updateBackupNudgeUI() {
+  const nudgeEl = document.getElementById('hh-laptop-backup-nudge');
+  if (!nudgeEl) return;
+  const { show, lessonCount } = shouldShowBackupNudge();
+  if (!show) {
+    nudgeEl.style.display = 'none';
+    return;
+  }
+  const countSpan = nudgeEl.querySelector('.hh-laptop-nudge-count');
+  if (countSpan) countSpan.textContent = String(lessonCount);
+  nudgeEl.style.display = 'flex';
+}
+
 function updateExportDrawerSummary() {
   const summaryEl = document.getElementById('hh-laptop-scope-summary');
-  if (!summaryEl) return;
-  const scope = getActiveScope();
-  const records = getRecordsForScope(scope);
-  const totalWords = records.reduce((sum, r) => sum + countWords(r.answerText), 0);
+  if (summaryEl) {
+    const scope = getActiveScope();
+    const records = getRecordsForScope(scope);
+    const totalWords = records.reduce((sum, r) => sum + countWords(r.answerText), 0);
 
-  if (records.length === 0) {
-    const emptyMsg =
-      scope === 'today'
-        ? 'No answers saved today yet.'
-        : scope === 'unit'
-          ? 'No answers saved in this unit yet.'
-          : 'No answers typed in this lesson yet — open any typing box above to start.';
-    summaryEl.innerHTML = `<span style="color:#64748b;">${emptyMsg}</span>`;
-  } else {
-    const lessonCount = groupRecordsByLesson(records).length;
-    const lessonText = scope === 'lesson' ? '' : ` across ${lessonCount} lesson${lessonCount === 1 ? '' : 's'}`;
-    summaryEl.innerHTML = `<strong style="color:#0f172a;">${records.length} answer${records.length === 1 ? '' : 's'}</strong>${lessonText} &bull; <strong style="color:#1d4ed8;">${totalWords} words</strong> ready to export`;
+    if (records.length === 0) {
+      const emptyMsg =
+        scope === 'today'
+          ? 'No answers saved today yet.'
+          : scope === 'unit'
+            ? 'No answers saved in this unit yet.'
+            : 'No answers typed in this lesson yet — start typing in any box above.';
+      summaryEl.innerHTML = `<span style="color:#64748b;">${emptyMsg}</span>`;
+    } else {
+      const lessonCount = groupRecordsByLesson(records).length;
+      const lessonText =
+        scope === 'lesson' ? '' : ` across ${lessonCount} lesson${lessonCount === 1 ? '' : 's'}`;
+      summaryEl.innerHTML = `<strong style="color:#0f172a;">${records.length} answer${records.length === 1 ? '' : 's'}</strong>${lessonText} &bull; <strong style="color:#1d4ed8;">${totalWords} words</strong> ready to export`;
+    }
   }
+  syncHeaderControls();
+  updateBackupNudgeUI();
 }
 
 function ensureLaptopModeStyles() {
@@ -666,36 +805,60 @@ function ensureLaptopModeStyles() {
       display: flex !important;
     }
 
-    /* Toggle pill button */
-    .hh-laptop-toggle-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 6px 11px;
-      border-radius: 8px;
-      border: 1.5px solid #cbd5e1;
-      background: #ffffff;
-      color: #334155;
-      font-family: 'Inter', system-ui, sans-serif;
-      font-size: 0.8rem;
-      font-weight: 700;
-      cursor: pointer;
-      transition: all 0.16s ease;
-      white-space: nowrap;
-    }
-    .hh-laptop-toggle-btn:hover {
-      border-color: #6366f1;
-      color: #3730a3;
-      background: #eef2ff;
-    }
-    .hh-laptop-toggle-btn.is-active {
-      background: #312e81;
-      border-color: #312e81;
-      color: #ffffff;
-      box-shadow: 0 2px 8px rgba(49, 46, 129, 0.25);
+    /* Hide Laptop Mode header buttons on small phones (< 933px) */
+    @media (max-width: 932px) {
+      #btn-laptop-mode,
+      #btn-laptop-export-jump {
+        display: none !important;
+      }
     }
 
-    /* Inline collapsible typing box */
+    /* Global top-bar active state (compact width so left header never clips) */
+    #btn-laptop-mode.is-active {
+      background: #312e81 !important;
+      border-color: #4338ca !important;
+      color: #ffffff !important;
+      box-shadow: 0 2px 8px rgba(49, 46, 129, 0.28);
+    }
+    #btn-laptop-mode.is-active::after {
+      content: '';
+      display: inline-block;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #4ade80;
+      margin-left: 2px;
+      flex-shrink: 0;
+    }
+
+    /* Floating bottom-right Export jump pill (zero header bloat; always reachable on scroll) */
+    .hh-laptop-floating-export {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 950;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 10px 15px;
+      border-radius: 999px;
+      border: 1.5px solid #4338ca;
+      background: #312e81;
+      color: #ffffff;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.84rem;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 8px 22px rgba(49, 46, 129, 0.34);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+    }
+    .hh-laptop-floating-export:hover {
+      background: #4338ca;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 26px rgba(49, 46, 129, 0.42);
+    }
+
+    /* Inline collapsible typing box (auto-open when Laptop Mode is ON) */
     details.hh-laptop-box {
       margin: 10px 0 12px 0;
       border: 1.5px solid #c7d2fe;
@@ -745,7 +908,8 @@ function ensureLaptopModeStyles() {
     .hh-laptop-textarea {
       width: 100%;
       box-sizing: border-box;
-      min-height: 82px;
+      min-height: 84px;
+      overflow-y: hidden;
       resize: vertical;
       border: 1.5px solid #cbd5e1;
       border-radius: 8px;
@@ -761,6 +925,14 @@ function ensureLaptopModeStyles() {
       outline: none;
       border-color: #4f46e5;
       box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.14);
+    }
+    /* SEN / Dyslexia Mode synergy */
+    body.dyslexia-mode .hh-laptop-textarea,
+    body.sen-mode .hh-laptop-textarea {
+      font-family: 'Lexend', 'Inter', sans-serif;
+      background: #fdfaf3;
+      letter-spacing: 0.02em;
+      line-height: 1.68;
     }
     .hh-laptop-box-footer {
       display: flex;
@@ -800,6 +972,14 @@ function ensureLaptopModeStyles() {
       overflow: hidden;
       font-family: 'Inter', system-ui, sans-serif;
     }
+    @keyframes hhLaptopPulse {
+      0% { box-shadow: 0 0 0 0 rgba(79, 70, 229, 0.45); }
+      70% { box-shadow: 0 0 0 12px rgba(79, 70, 229, 0); }
+      100% { box-shadow: 0 8px 24px rgba(49, 46, 129, 0.1); }
+    }
+    .hh-laptop-export-drawer.hh-laptop-pulse {
+      animation: hhLaptopPulse 0.9s ease-out;
+    }
     .hh-laptop-export-header {
       background: linear-gradient(135deg, #1e1b4b 0%, #312e81 60%, #4338ca 100%);
       color: #ffffff;
@@ -812,6 +992,21 @@ function ensureLaptopModeStyles() {
     }
     .hh-laptop-export-body {
       padding: 16px 18px;
+    }
+    .hh-laptop-backup-nudge {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+      padding: 9px 12px;
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      border-left: 4px solid #d97706;
+      border-radius: 8px;
+      font-size: 0.8rem;
+      color: #78350f;
     }
     .hh-laptop-scope-bar {
       display: flex;
@@ -969,7 +1164,8 @@ function ensureLaptopModeStyles() {
     }
 
     @media print {
-      .hh-laptop-toggle-btn,
+      #btn-laptop-mode,
+      #btn-laptop-export-jump,
       .hh-laptop-export-drawer {
         display: none !important;
       }
@@ -993,6 +1189,10 @@ function wireTextareaAutoSave(textarea, meta) {
     updateBoxMetaUI(textarea, textarea.value, null);
   }
 
+  if (textarea.classList.contains('hh-laptop-textarea')) {
+    requestAnimationFrame(() => autoResizeTextarea(textarea));
+  }
+
   let debounceTimer = null;
   const persistNow = () => {
     const saved = saveLaptopWorkRecord({
@@ -1004,8 +1204,16 @@ function wireTextareaAutoSave(textarea, meta) {
   };
 
   textarea.addEventListener('input', () => {
+    if (textarea.classList.contains('hh-laptop-textarea')) {
+      autoResizeTextarea(textarea);
+    }
     clearTimeout(debounceTimer);
     debounceTimer = setTimeout(persistNow, 150);
+  });
+  textarea.addEventListener('focus', () => {
+    if (textarea.classList.contains('hh-laptop-textarea')) {
+      autoResizeTextarea(textarea);
+    }
   });
   textarea.addEventListener('blur', () => {
     clearTimeout(debounceTimer);
@@ -1017,13 +1225,14 @@ function createCollapsibleTypingBox(meta, placeholder) {
   const details = document.createElement('details');
   details.className = 'hh-laptop-box hh-laptop-only';
   details.open = true;
+  const minH = meta.questionType === 'exam' ? 128 : 84;
   details.innerHTML = `
     <summary>
       <span><i class="fa-solid fa-laptop" style="color:#4f46e5;margin-right:6px;"></i> Type Your Answer (${escHtml(meta.questionLabel)})</span>
       <span class="hh-laptop-summary-badge">Type answer</span>
     </summary>
     <div class="hh-laptop-box-body">
-      <textarea class="hh-laptop-textarea" rows="${meta.questionType === 'exam' ? 5 : 3}" placeholder="${escHtml(placeholder)}"></textarea>
+      <textarea class="hh-laptop-textarea" data-min-height="${minH}" rows="${meta.questionType === 'exam' ? 5 : 3}" placeholder="${escHtml(placeholder)}"></textarea>
       <div class="hh-laptop-box-footer">
         <span class="hh-laptop-save-status">Auto-saves on this device</span>
         <span class="hh-laptop-word-count">0 words</span>
@@ -1031,47 +1240,14 @@ function createCollapsibleTypingBox(meta, placeholder) {
     </div>
   `;
   const ta = details.querySelector('textarea');
+  details.addEventListener('toggle', () => {
+    if (details.open) autoResizeTextarea(ta);
+  });
   wireTextareaAutoSave(ta, meta);
   return details;
 }
 
-function injectToggleButton(container) {
-  container.querySelectorAll('.hh-laptop-toggle-btn').forEach((b) => b.remove());
-  const enabled = isLaptopModeEnabled();
-
-  const btn = document.createElement('button');
-  btn.type = 'button';
-  btn.className = `hh-laptop-toggle-btn no-print${enabled ? ' is-active' : ''}`;
-  btn.setAttribute('aria-pressed', enabled ? 'true' : 'false');
-  btn.title = 'Show inline typing boxes & export tools for laptop users (saved privately on this device)';
-  btn.innerHTML = `<i class="fa-solid fa-laptop"></i> <span class="hh-laptop-toggle-label">${enabled ? 'Laptop Mode: ON' : 'Laptop Mode'}</span>`;
-  btn.addEventListener('click', () => {
-    setLaptopModeEnabled(!isLaptopModeEnabled());
-  });
-
-  // 1. OCR Ancient History sticky dock
-  const ocrDockInner = container.querySelector('.ocr-sticky-dock > div');
-  if (ocrDockInner) {
-    ocrDockInner.appendChild(btn);
-    return;
-  }
-
-  // 2. Standard Lesson top action bar (next to Share / Full-Width View)
-  const fullWidthBtn = container.querySelector('.btn-fullwidth-toggle');
-  if (fullWidthBtn && fullWidthBtn.parentElement) {
-    fullWidthBtn.parentElement.insertBefore(btn, fullWidthBtn);
-    return;
-  }
-
-  // 3. Fallback floating top-right inside lesson container
-  const bar = document.createElement('div');
-  bar.style.cssText = 'display:flex;justify-content:flex-end;margin-bottom:8px;';
-  bar.appendChild(btn);
-  container.prepend(bar);
-}
-
 function injectTypingBoxes(container, ctx) {
-  // Remove previous prototype injections on re-render
   container.querySelectorAll('.hh-laptop-box, .hh-laptop-exam-sync-bar').forEach((el) => el.remove());
 
   const stages = Array.isArray(ctx.lesson?.workbook_stages) ? ctx.lesson.workbook_stages : [];
@@ -1171,8 +1347,7 @@ function injectTypingBoxes(container, ctx) {
     if (!workspace) return;
     const tariff = strip.querySelector('.wb-tariff-pill')?.textContent?.trim() || '';
     const stem =
-      strip.querySelector('.wb-stem-preview')?.textContent?.trim() ||
-      `Exam Task ${idx + 1}`;
+      strip.querySelector('.wb-stem-preview')?.textContent?.trim() || `Exam Task ${idx + 1}`;
     const label = tariff ? `Exam Task ${idx + 1} (${tariff})` : `Exam Task ${idx + 1}`;
 
     const box = createCollapsibleTypingBox(
@@ -1212,6 +1387,19 @@ function injectExportDrawer(container) {
     </div>
 
     <div class="hh-laptop-export-body">
+      <div id="hh-laptop-backup-nudge" class="hh-laptop-backup-nudge">
+        <span>
+          <i class="fa-solid fa-cloud-arrow-down" style="color:#d97706;margin-right:5px;"></i>
+          You have <strong class="hh-laptop-nudge-count">5</strong> lessons saved on this laptop — save a quick <strong>.json</strong> backup to OneDrive or Google Drive in case your device is swapped.
+        </span>
+        <div style="display:flex;align-items:center;gap:6px;">
+          <button type="button" class="hh-laptop-mini-btn" id="hh-laptop-nudge-save" style="border-color:#d97706;color:#92400e;">
+            <i class="fa-solid fa-download"></i> Save Backup Now
+          </button>
+          <button type="button" class="hh-laptop-mini-btn" id="hh-laptop-nudge-dismiss" title="Remind me later">Later</button>
+        </div>
+      </div>
+
       <div style="font-size:0.78rem;font-weight:800;text-transform:uppercase;letter-spacing:0.04em;color:#475569;margin-bottom:6px;">
         1. Choose What to Export
       </div>
@@ -1296,6 +1484,15 @@ function injectExportDrawer(container) {
   drawer.querySelector('#hh-laptop-btn-copy').addEventListener('click', () => handleCopyExport(getActiveScope()));
   drawer.querySelector('#hh-laptop-btn-word').addEventListener('click', () => handleWordExport(getActiveScope()));
 
+  // Wire backup nudge actions
+  drawer.querySelector('#hh-laptop-nudge-save').addEventListener('click', () => exportBackupJson());
+  drawer.querySelector('#hh-laptop-nudge-dismiss').addEventListener('click', () => {
+    try {
+      localStorage.setItem(BACKUP_NUDGE_DISMISSED_KEY, new Date().toISOString());
+    } catch (_) {}
+    updateBackupNudgeUI();
+  });
+
   // Wire portable JSON backup & restore
   drawer.querySelector('#hh-laptop-btn-backup').addEventListener('click', () => exportBackupJson());
   const fileInput = drawer.querySelector('#hh-laptop-restore-input');
@@ -1311,7 +1508,6 @@ function injectExportDrawer(container) {
     reader.readAsText(file);
   });
 
-  // Place cleanly at the bottom of the lesson shell
   const ocrShell = container.querySelector('#ocr-lesson-root');
   if (ocrShell) {
     ocrShell.appendChild(drawer);
@@ -1324,7 +1520,7 @@ function injectExportDrawer(container) {
 
 export function initLaptopModeForLesson({ container, unitData, unitId, lesson, lessonIndex }) {
   if (typeof document === 'undefined' || !container || !lesson) return;
-  ensureLaptopModeStyles();
+  initGlobalLaptopModeHeader();
 
   const cleanUnitTitle = String(unitData?.title || unitId || 'History Unit')
     .replace(/^(?:Paper \d+:?|KS3:?|KS2:?|GCSE[^:]*:?)\s*/i, '')
@@ -1339,12 +1535,9 @@ export function initLaptopModeForLesson({ container, unitData, unitId, lesson, l
     lesson,
   };
 
-  // Sync body state with saved per-device preference (default OFF)
-  document.body.classList.toggle('hh-laptop-mode-active', isLaptopModeEnabled());
-
-  injectToggleButton(container);
   injectTypingBoxes(container, activeContext);
   injectExportDrawer(container);
+  syncHeaderControls();
 }
 
 if (typeof window !== 'undefined') {
@@ -1356,5 +1549,12 @@ if (typeof window !== 'undefined') {
     exportBackupJson,
     importBackupJsonText,
     initForLesson: initLaptopModeForLesson,
+    initHeader: initGlobalLaptopModeHeader,
   };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initGlobalLaptopModeHeader);
+  } else {
+    initGlobalLaptopModeHeader();
+  }
 }

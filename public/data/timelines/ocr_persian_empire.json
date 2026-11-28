@@ -1,0 +1,961 @@
+{
+  "unitId": "ocr_persian_empire",
+  "schemaVersion": "v1-curated-living-timeline",
+  "courseTitle": "The Persian Empire, 559–465 BC",
+  "eyebrow": "OCR GCSE ANCIENT HISTORY (J198/01 SEC A) • PERIOD STUDY CHRONOLOGY • 24 MILESTONES",
+  "beatLabels": {
+    "catalyst": "1. Trigger / Imperial Context",
+    "turningPoint": "2. Decisive Action & Ancient Evidence",
+    "impact": "3. Consequence & Significance (Q3/Q4/Q5*)",
+    "bridgeBadge": "🔗 Chronological Domino Bridge"
+  },
+  "streamFilters": [],
+  "eras": [
+    {
+      "id": "kt1",
+      "code": "KT 1",
+      "badge": "KEY TOPIC 1",
+      "pillLabel": "KT 1: Cyrus (559–530 BC)",
+      "title": "Key Topic 1: Rise Under Cyrus the Great, 559–530 BC",
+      "color": "#9a3412",
+      "accent": "#ea580c",
+      "softBg": "#fff7ed",
+      "softBorder": "#fed7aa"
+    },
+    {
+      "id": "kt2",
+      "code": "KT 2",
+      "badge": "KEY TOPIC 2",
+      "pillLabel": "KT 2: Cambyses (530–522 BC)",
+      "title": "Key Topic 2: Cambyses II, Bardiya and Darius, 530–522 BC",
+      "color": "#92400e",
+      "accent": "#d97706",
+      "softBg": "#fffbeb",
+      "softBorder": "#fde68a"
+    },
+    {
+      "id": "kt3",
+      "code": "KT 3",
+      "badge": "KEY TOPIC 3",
+      "pillLabel": "KT 3: Darius I (522–486 BC)",
+      "title": "Key Topic 3: Reign of Darius the Great, 522–486 BC",
+      "color": "#1e3a8a",
+      "accent": "#2563eb",
+      "softBg": "#eff6ff",
+      "softBorder": "#bfdbfe"
+    },
+    {
+      "id": "kt4",
+      "code": "KT 4",
+      "badge": "KEY TOPIC 4",
+      "pillLabel": "KT 4: Xerxes I (486–465 BC)",
+      "title": "Key Topic 4: Xerxes I and the Greeks, 486–465 BC",
+      "color": "#581c87",
+      "accent": "#7c3aed",
+      "softBg": "#faf5ff",
+      "softBorder": "#ddd6fe"
+    }
+  ],
+  "milestones": [
+    {
+      "num": 1,
+      "id": "ocr_persian_empire_ms_1",
+      "era": "kt1",
+      "date": "559–550 BC",
+      "shortDate": "550 BC",
+      "shortTitle": "Cyrus Overthrows Astyages",
+      "title": "Cyrus of Anshan Overthrows King Astyages of Media",
+      "specTag": "KT 1.1 • Background & Accession of Cyrus",
+      "enquiryQuestion": "How did vassal Anshan topple the Median Empire?",
+      "lessonIndex": 0,
+      "stageNum": 2,
+      "imageUrl": "/images/ocr_ancient/persia_nabonidus_chronicle_bm.jpg",
+      "imageCaption": "The Nabonidus Chronicle clay cuneiform tablet (BM 35382) recording Astyages’ army mutinying in 550 BC.",
+      "catalyst": "Succeeding as tributary King of **Anshan** in **559 BC**, **Cyrus II** rallied Persian tribes against Median overlord **King Astyages**.",
+      "turningPoint": "According to the **Nabonidus Chronicle**, Astyages’ Median army mutinied in **550 BC** (linked to **Harpagus** in Herodotus), handing **Ecbatana** to Cyrus.",
+      "impact": "Cyrus spared Astyages and promoted Median nobles like Harpagus, fusing Persians and Medes into a new imperial power.",
+      "bridgeToNext": "Alarmed by Media’s sudden fall on his eastern border, wealthy King Croesus of Lydia consulted Delphi and marched east.",
+      "keyAgents": [
+        "Cyrus II",
+        "Astyages",
+        "Harpagus"
+      ],
+      "keyTerms": [
+        {
+          "term": "Anshan",
+          "definition": "Ancient Elamite and Persian royal city in the highlands of Persis (southern Iran) where Cyrus II ruled upon his accession in 559 BC."
+        },
+        {
+          "term": "Vassal",
+          "definition": "A subordinate ruler or kingdom that owes loyalty, tribute, and military service to a more powerful imperial overlord."
+        },
+        {
+          "term": "Astyages",
+          "definition": "Last king of the Median Empire (r. 585–550 BC), overthrown from his capital Ecbatana when his army mutinied during Cyrus’ revolt."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "id": "ocr_persian_empire_ms_2",
+      "era": "kt1",
+      "date": "c. 547–546 BC",
+      "shortDate": "c. 546 BC",
+      "shortTitle": "Conquest of Lydia & Sardis",
+      "title": "Croesus’ Oracle, Thymbra Camels & the Fall of Sardis",
+      "specTag": "KT 1.1 • The Conquest of Lydia",
+      "enquiryQuestion": "Why did Croesus lose Sardis in winter?",
+      "lessonIndex": 0,
+      "stageNum": 4,
+      "imageUrl": "/images/ocr_ancient/persia_croeseid_gold_stater.jpg",
+      "imageCaption": "Gold Croeseid stater of King Croesus minted at Sardis.",
+      "catalyst": "Misreading Delphi’s **\"destroy a great empire\"** prophecy, **Croesus** crossed the **Halys**, fought at **Pteria**, and foolishly disbanded his mercenaries for winter.",
+      "turningPoint": "Marching into Lydia mid-winter, Cyrus used **baggage camels** to spook Lydian cavalry at **Thymbra** and stormed **Sardis** in fourteen days.",
+      "impact": "Persia gained Sardis’ gold mints while **Mazares** and **Harpagus** conquered the **Ionian Greek** cities along the Aegean coast.",
+      "bridgeToNext": "With western Asia Minor secure, Cyrus turned south-east toward King Nabonidus’ divided Neo-Babylonian Empire.",
+      "keyAgents": [
+        "Cyrus II",
+        "King Croesus",
+        "Harpagus"
+      ],
+      "keyTerms": [
+        {
+          "term": "Harpagus",
+          "definition": "Senior Median general who defected to Cyrus against Astyages, suggested the camel stratagem against Lydian horses, and conquered Ionian Greece."
+        },
+        {
+          "term": "Croesus",
+          "definition": "Fabulously wealthy king of Lydia (r. c. 560–546 BC) who crossed the Halys River after misreading the Delphic Oracle and lost his kingdom to Cyrus."
+        },
+        {
+          "term": "Halys River",
+          "definition": "The winding frontier river in central Asia Minor separating the Lydian kingdom in the west from Median and Persian territory in the east."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "id": "ocr_persian_empire_ms_3",
+      "era": "kt1",
+      "date": "Autumn 539 BC",
+      "shortDate": "Oct 539 BC",
+      "shortTitle": "Battle of Opis & Fall of Babylon",
+      "title": "Victory at Opis and Peaceful Entry Into Babylon",
+      "specTag": "KT 1.2 • The Conquest of Babylon",
+      "enquiryQuestion": "How did Babylon fall in October 539 BC?",
+      "lessonIndex": 1,
+      "stageNum": 2,
+      "imageUrl": "/images/ocr_ancient/persia_ishtar_gate_babylon.jpg",
+      "imageCaption": "Reconstructed blue glazed-brick Ishtar Gate of Babylon (Pergamon Museum).",
+      "catalyst": "Babylon’s **King Nabonidus** alienated **Marduk’s** priests at **Esagila** by elevating moon-god **Sin** and staying ten years at **Tayma**, halting the **Akitu** festival.",
+      "turningPoint": "Cyrus crushed Nabonidus’ army at the **Battle of Opis** on the Tigris; **Sippar** yielded and **Ugbaru** entered **Babylon** without street battle on 12 October **539 BC**.",
+      "impact": "Securing Mesopotamia’s richest agricultural and commercial heartland intact spared Cyrus a ruinous siege against triple walls.",
+      "bridgeToNext": "Entering Babylon in person seventeen days later, Cyrus launched antiquity’s shrewdest religious legitimacy campaign.",
+      "keyAgents": [
+        "Cyrus II",
+        "Nabonidus",
+        "Ugbaru"
+      ],
+      "keyTerms": [
+        {
+          "term": "Nabonidus",
+          "definition": "Last king of the Neo-Babylonian Empire (r. 556–539 BC), whose devotion to the moon-god Sin and ten-year absence at Tayma angered Marduk’s priests."
+        },
+        {
+          "term": "Marduk",
+          "definition": "Supreme patron god of Babylon worshipped at the great Esagila temple; the Cyrus Cylinder claimed Marduk personally chose Cyrus to rule."
+        },
+        {
+          "term": "Akitu Festival",
+          "definition": "Sacred Babylonian New Year festival requiring the king’s physical presence in Babylon to clasp Marduk’s statue and renew legitimate kingship."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "id": "ocr_persian_empire_ms_4",
+      "era": "kt1",
+      "date": "539–538 BC",
+      "shortDate": "539–538 BC",
+      "shortTitle": "Cyrus Cylinder & Jewish Return",
+      "title": "The Cyrus Cylinder and Liberation of the Jews",
+      "specTag": "KT 1.2 • Attitude to Conquered Peoples",
+      "enquiryQuestion": "Was Cyrus a liberator, propagandist, or both?",
+      "lessonIndex": 1,
+      "stageNum": 5,
+      "imageUrl": "/images/ocr_ancient/persia_cyrus_cylinder_bm.jpg",
+      "imageCaption": "The Cyrus Cylinder (BM 90920) inscribed in Babylonian Akkadian cuneiform.",
+      "catalyst": "Needing priestly loyalty across Mesopotamia and the Levant, Cyrus stepped directly into traditional Babylonian royal ritual.",
+      "turningPoint": "On the Akkadian **Cyrus Cylinder**, Cyrus proclaimed **Marduk** chose him to restore temples, and in **538 BC** (**Ezra 1**, **Isaiah 45**) freed **Jewish exiles** to rebuild **Jerusalem’s Temple**.",
+      "impact": "Pragmatic religious toleration turned defeated elites into cooperative taxpayers and planted a loyal Judaea near rival **Egypt**.",
+      "bridgeToNext": "Back in highland Persis, Cyrus expressed this multicultural empire in carved stone and irrigated gardens.",
+      "keyAgents": [
+        "Cyrus II",
+        "Sheshbazzar"
+      ],
+      "keyTerms": [
+        {
+          "term": "Battle of Opis",
+          "definition": "Decisive clash on the River Tigris north of Babylon in autumn 539 BC where Cyrus crushed Nabonidus’ field army, opening the road to Babylon."
+        },
+        {
+          "term": "Ugbaru",
+          "definition": "Governor of Gutium (called Gobryas in Greek texts) whose vanguard troops entered Babylon without a siege battle in October 539 BC."
+        },
+        {
+          "term": "Cyrus Cylinder",
+          "definition": "Barrel-shaped baked-clay Akkadian cuneiform foundation inscription buried in Babylon’s walls in 539 BC presenting Cyrus as Marduk’s pious restorer."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "id": "ocr_persian_empire_ms_5",
+      "era": "kt1",
+      "date": "c. 546–530 BC",
+      "shortDate": "c. 540 BC",
+      "shortTitle": "Building Royal Pasargadae",
+      "title": "Multicultural Palaces and Gardens of Pasargadae",
+      "specTag": "KT 1.3 • The Construction of Pasargadae",
+      "enquiryQuestion": "How did Pasargadae express Cyrus’ imperial vision?",
+      "lessonIndex": 2,
+      "stageNum": 2,
+      "imageUrl": "/images/ocr_ancient/persia_pasargadae_winged_figure.jpg",
+      "imageCaption": "Gate R four-winged guardian relief at Pasargadae.",
+      "catalyst": "Wanting a homeland ceremonial capital in **Persis**, Cyrus summoned **Lydian**, **Ionian**, **Babylonian**, and **Elamite** craftsmen to **Pasargadae**.",
+      "turningPoint": "Sardis masons laid smooth **ashlar** stone halls (**Palace S & P**) overlooking a four-quarter irrigated **pairidaeza** garden entered past **Gate R’s** four-winged guardian.",
+      "impact": "Blending Egyptian crowns, Assyrian wings, and Ionian stonework advertised peaceful world harmony rather than Assyrian terror.",
+      "bridgeToNext": "In 530 BC, after naming eldest son Cambyses II heir, the ageing founder rode north-east to guard the steppe frontier.",
+      "keyAgents": [
+        "Cyrus II"
+      ],
+      "keyTerms": [
+        {
+          "term": "Pasargadae",
+          "definition": "Cyrus the Great’s ceremonial highland capital in Persis (founded c. 546 BC), blending Lydian, Ionian, Mesopotamian, Elamite, and Iranian design."
+        },
+        {
+          "term": "Pairidaeza",
+          "definition": "Old Iranian term (\"walled enclosure\", origin of English \"paradise\") for Pasargadae’s irrigated four-quarter royal gardens symbolising cosmic order."
+        },
+        {
+          "term": "Winged Genius (Gate R)",
+          "definition": "Carved limestone doorway guardian at Pasargadae wearing an Egyptian hemhem crown, four Assyrian wings, and an Elamite fringed royal robe."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "id": "ocr_persian_empire_ms_6",
+      "era": "kt1",
+      "date": "530 BC",
+      "shortDate": "530 BC",
+      "shortTitle": "Death & Tomb of Cyrus",
+      "title": "Queen Tomyris’ Steppe Battle and the Tomb at Pasargadae",
+      "specTag": "KT 1.3 • The Circumstances of Cyrus’ Death",
+      "enquiryQuestion": "How did Cyrus die and how secure was his empire?",
+      "lessonIndex": 2,
+      "stageNum": 4,
+      "imageUrl": "/images/ocr_ancient/persia_cover_cyrus_tomb.jpg",
+      "imageCaption": "The six-stepped white limestone Tomb of Cyrus at Pasargadae.",
+      "catalyst": "Campaigning on the Central Asian steppe in **530 BC**, Cyrus clashed with nomadic horse-warriors beyond the north-eastern frontier.",
+      "turningPoint": "**Herodotus (1.214)** claims **Queen Tomyris** of the **Massagetae** killed Cyrus and dipped his head in blood, whereas **Ctesias** blamed the Derbices and **Arrian** records his golden coffin at **Pasargadae**.",
+      "impact": "Remembered warmly as a **\"father\"**, Cyrus left **Cambyses II** an unchallenged empire that suffered zero revolts at his death.",
+      "bridgeToNext": "Inheriting Media, Lydia, and Babylon, Cambyses II immediately began four years of planning against Saite Egypt.",
+      "keyAgents": [
+        "Cyrus II",
+        "Queen Tomyris",
+        "Cambyses II"
+      ],
+      "keyTerms": [
+        {
+          "term": "Ashlar Masonry",
+          "definition": "Finely dressed, smooth-cut rectangular stone blocks joined dry with iron-and-lead dovetail clamps—a Lydian and Ionian Greek craft brought to Pasargadae."
+        },
+        {
+          "term": "Massagetae",
+          "definition": "Fierce nomadic steppe confederation east of the Caspian/Aral region ruled by Queen Tomyris, against whom Cyrus campaigned in 530 BC."
+        },
+        {
+          "term": "Queen Tomyris",
+          "definition": "Ruler of the Massagetae who, in Herodotus’ account, defeated Cyrus in 530 BC to avenge her son Spargapises and plunged Cyrus’ head into blood."
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "id": "ocr_persian_empire_ms_7",
+      "era": "kt2",
+      "date": "530–525 BC",
+      "shortDate": "Spring 525 BC",
+      "shortTitle": "Sinai Camels, Pelusium & Memphis",
+      "title": "Cambyses II’s Amphibious Conquest of Egypt",
+      "specTag": "KT 2.1 • Cambyses’ Conquest of Egypt",
+      "enquiryQuestion": "How did Cambyses cross the Sinai and conquer Egypt?",
+      "lessonIndex": 3,
+      "stageNum": 4,
+      "imageUrl": "/images/ocr_ancient/persia_memphis_alabaster_sphinx.jpg",
+      "imageCaption": "Colossal carved alabaster sphinx at Memphis, ancient capital of Lower Egypt.",
+      "catalyst": "Saite **Egypt** stood as Persia’s last superpower rival; Greek defector **Phanes of Halicarnassus** advised **Cambyses II** to ally with the **King of the Arabs**.",
+      "turningPoint": "Watered across the **Sinai** by Arabian camel-skins and backed by **Phoenician**, **Cypriot**, and **Samian** ships, Cambyses routed **Psammetichus III** at **Pelusium** and took **Memphis** (**525 BC**).",
+      "impact": "**Libya** and **Cyrene** sent tribute, uniting all four great Near Eastern river and land kingdoms under one Achaemenid crown.",
+      "bridgeToNext": "Inside conquered Egypt, Cambyses balanced pharaonic temple rituals with tough financial cuts that bred priestly anger.",
+      "keyAgents": [
+        "Cambyses II",
+        "Phanes",
+        "Psammetichus III"
+      ],
+      "keyTerms": [
+        {
+          "term": "Amasis II",
+          "definition": "Long-reigning 26th-Dynasty Pharaoh of Egypt (r. 570–526 BC) who allied with Lydia and Samos before dying on the eve of Cambyses’ 525 BC invasion."
+        },
+        {
+          "term": "Psammetichus III",
+          "definition": "Son of Amasis II and last native Saite pharaoh before Persian rule; defeated by Cambyses at Pelusium and captured at Memphis in 525 BC."
+        },
+        {
+          "term": "Phanes of Halicarnassus",
+          "definition": "Experienced Greek mercenary commander in Pharaoh Amasis’ service who defected to Cambyses, revealing Egyptian defences and desert crossing advice."
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "id": "ocr_persian_empire_ms_8",
+      "era": "kt2",
+      "date": "525–522 BC",
+      "shortDate": "524 BC",
+      "shortTitle": "Apis Stele & Udjahorresnet",
+      "title": "Pharaoh \"Mesuti-Re\" vs Herodotus’ Madness Slander",
+      "specTag": "KT 2.2 • Cambyses and Egyptian Culture",
+      "enquiryQuestion": "Did Cambyses stab the Apis bull or honour it?",
+      "lessonIndex": 4,
+      "stageNum": 3,
+      "imageUrl": "/images/ocr_ancient/persia_apis_stele_cambyses_louvre.jpg",
+      "imageCaption": "Year 6 Serapeum Apis Epitaph Stele of Cambyses II from Saqqara (Louvre).",
+      "catalyst": "After setbacks toward **Siwa Oasis** and **Kush**, **Herodotus (3.27–29)** accused a \"mad\" Cambyses of stabbing Memphis’ sacred **Apis bull**.",
+      "turningPoint": "Yet the **524 BC Saqqara Apis Stele** and granite sarcophagus prove Cambyses buried Apis in royal state, while **Udjahorresnet** hailed him as **Mesuti-Re** purifying **Sais**.",
+      "impact": "A **Demotic papyrus** shows Cambyses slashed state handouts to most Egyptian temples—explaining why resentful priests blackened his memory.",
+      "bridgeToNext": "While Cambyses lingered three years on the Nile, shock news arrived in spring 522 BC from the Persian heartland.",
+      "keyAgents": [
+        "Cambyses II",
+        "Udjahorresnet"
+      ],
+      "keyTerms": [
+        {
+          "term": "Mesuti-Re",
+          "definition": "Traditional Egyptian Horus throne-name (\"Offspring of Ra\") composed by Udjahorresnet for Cambyses II as legitimate King of Upper and Lower Egypt."
+        },
+        {
+          "term": "Sais",
+          "definition": "Royal delta city of the 26th Dynasty and home of the great Temple of the goddess Neith, which Cambyses cleared of squatting troops and restored."
+        },
+        {
+          "term": "Siwa Oasis",
+          "definition": "Remote Western Desert sanctuary of the Oracle of Amun towards which Herodotus claims Cambyses sent 50,000 soldiers who vanished in a sandstorm."
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "id": "ocr_persian_empire_ms_9",
+      "era": "kt2",
+      "date": "March–July 522 BC",
+      "shortDate": "Summer 522 BC",
+      "shortTitle": "Bardiya Revolt & Cambyses’ Death",
+      "title": "Proclamation of Bardiya/Smerdis and Death of Cambyses",
+      "specTag": "KT 2.3 • Circumstances of Cambyses’ Death",
+      "enquiryQuestion": "Why did March–July 522 BC plunge Persia into crisis?",
+      "lessonIndex": 5,
+      "stageNum": 2,
+      "imageUrl": "/images/ocr_ancient/persia_darius_cylinder_seal_bm.jpg",
+      "imageCaption": "Chalcedony royal cylinder seal of Darius I hunting lions beneath Ahuramazda (British Museum).",
+      "catalyst": "In **March 522 BC**, heralds proclaimed Cyrus’ younger son **Bardiya** (**Smerdis**) king, winning provincial support with a **three-year tax and conscription holiday**.",
+      "turningPoint": "Marching through Syria, childless **Cambyses II** died in summer **522 BC**—from thigh gangrene mirroring the Apis wound (**Herodotus**) or \"dying his own death\" (**Bisitun**).",
+      "impact": "With Cambyses’ former lance-bearer **Darius** close by and Persian nobles angry at tax cuts, a palace conspiracy formed.",
+      "bridgeToNext": "In September 522 BC, Darius and six fellow Persian aristocrats rode to Media to strike the sitting monarch down.",
+      "keyAgents": [
+        "Cambyses II",
+        "Bardiya / Smerdis",
+        "Darius I"
+      ],
+      "keyTerms": [
+        {
+          "term": "Bardiya (Smerdis)",
+          "definition": "Younger son of Cyrus the Great (called Bardiya in Old Persian and Smerdis in Herodotus) whose throne was seized in March 522 BC and overthrown in September."
+        },
+        {
+          "term": "Gaumata the Magian",
+          "definition": "Median priest (Magus) whom Darius I claimed on the Bisitun Inscription had impersonated the secretly murdered Bardiya to seize the empire in 522 BC."
+        },
+        {
+          "term": "Bisitun Inscription",
+          "definition": "Monumental trilingual cliff relief and proclamation carved high above the Royal Road in Media (c. 520 BC) justifying Darius I’s coup and suppression of revolts."
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "id": "ocr_persian_empire_ms_10",
+      "era": "kt2",
+      "date": "Sept–Autumn 522 BC",
+      "shortDate": "Sept 522 BC",
+      "shortTitle": "Seven Nobles and Nine Revolts",
+      "title": "Seven Conspirators at Sikayauvati and Nine Provincial Revolts",
+      "specTag": "KT 2.3 • Overthrow of Smerdis/Bardiya/Gaumata",
+      "enquiryQuestion": "Did Darius kill a Magian impostor or Cyrus’ son?",
+      "lessonIndex": 5,
+      "stageNum": 4,
+      "imageUrl": "/images/ocr_ancient/persia_bisitun_relief_darius.jpg",
+      "imageCaption": "Darius I’s Bisitun Rock Relief trampling Gaumata before nine roped rebel kings.",
+      "catalyst": "Claiming Cambyses had secretly killed Bardiya years earlier, **Darius** and **six nobles** (**Otanes**, **Gobryas**) insisted an earless Median Magian named **Gaumata** held the throne.",
+      "turningPoint": "Storming **Sikayauvati** on **29 September 522 BC**, they stabbed him to death; Darius married **Atossa**, **Artystone**, and **Parmys** and rewarded the **Seven Persian Conspirators**.",
+      "impact": "Far from peaceful acceptance, **nine provinces**—including **Persis** and **Babylon**—immediately exploded into rebellion against Darius before he proclaimed victory at **Bisitun** (c. 520–519 BC).",
+      "bridgeToNext": "To save his new crown, Darius had to fight nineteen civil-war battles across a single furious year.",
+      "keyAgents": [
+        "Darius I",
+        "Otanes",
+        "Atossa"
+      ],
+      "keyTerms": [
+        {
+          "term": "Seven Persian Conspirators",
+          "definition": "Darius and six leading Persian aristocrats (including Otanes, Gobryas, and Intaphernes) who stormed Sikayauvati fortress to kill Smerdis/Gaumata in September 522 BC."
+        },
+        {
+          "term": "Otanes",
+          "definition": "Senior Persian nobleman who, in Herodotus 3.68–69, asked his daughter Phaidyme in the royal harem to feel whether the sleeping king had ears."
+        },
+        {
+          "term": "Ahuramazda",
+          "definition": "Supreme wise creator-god of Persian royal religion (\"Wise Lord\"), invoked sixty-plus times at Bisitun as having personally handed kingship to Darius I."
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "id": "ocr_persian_empire_ms_11",
+      "era": "kt3",
+      "date": "522–521 BC",
+      "shortDate": "522–521 BC",
+      "shortTitle": "19 Battles & Retaking Babylon",
+      "title": "Pacification of Nine Rebels and Restoration of Babylon",
+      "specTag": "KT 3.1 • Pacification & Babylon",
+      "enquiryQuestion": "How did Darius survive nine rebellions in one year?",
+      "lessonIndex": 6,
+      "stageNum": 1,
+      "imageUrl": "/images/ocr_ancient/persia_susa_guards_louvre.jpg",
+      "imageCaption": "Glazed-brick frieze of Achaemenid royal guards with spears and bows from Susa (Louvre).",
+      "catalyst": "Divided across Elam, Media, Persis (**Vahyazdata**), and **Babylon**, nine \"liar-kings\" fought separately rather than uniting against Darius.",
+      "turningPoint": "Crossing the Tigris on skin-floats, Darius crushed **Nidintu-Bel** (**522 BC**) and sent **Intaphernes** to crush **Arakha** (**521 BC**), winning **19 battles** in twelve months.",
+      "impact": "Total victory secured Darius’ disputed throne and silenced heartland resistance for the remainder of his thirty-six-year reign.",
+      "bridgeToNext": "With civil war won, Darius launched monumental palaces, canals, and a permanent imperial tax administration.",
+      "keyAgents": [
+        "Darius I",
+        "Nidintu-Bel",
+        "Zopyrus"
+      ],
+      "keyTerms": [
+        {
+          "term": "Nidintu-Bel",
+          "definition": "Babylonian rebel leader who claimed to be \"Nebuchadnezzar III\" in October 522 BC before Darius defeated and executed him in Babylon."
+        },
+        {
+          "term": "Susa",
+          "definition": "Ancient Elamite lowland city rebuilt by Darius I as his main administrative winter capital, decorated with glazed-brick friezes."
+        },
+        {
+          "term": "Persepolis",
+          "definition": "Ceremonial stone terrace palace (\"Parsa\") founded by Darius I in Persis around 518 BC, famous for its Apadana tribute staircases."
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "ocr_persian_empire_ms_12",
+      "era": "kt3",
+      "date": "c. 520–500 BC",
+      "shortDate": "c. 515 BC",
+      "shortTitle": "Susa, Persepolis & Red Sea Canal",
+      "title": "Imperial Capitals, Ahuramazda and the Egyptian Canal",
+      "specTag": "KT 3.1 • Building Projects & Religion",
+      "enquiryQuestion": "How did architecture and Ahuramazda project Darius’ rule?",
+      "lessonIndex": 6,
+      "stageNum": 3,
+      "imageUrl": "/images/ocr_ancient/persia_persepolis_apadana_tribute.jpg",
+      "imageCaption": "Apadana Staircase relief at Persepolis showing an Arabian delegation leading a dromedary camel.",
+      "catalyst": "Darius championed **Ahuramazda** and **Truth** against **\"the Lie\"** (**Naqsh-e Rustam** tomb) while still funding **Hibis** in Egypt and **Jerusalem’s Temple** (**Ezra 6**).",
+      "turningPoint": "He rebuilt **Susa** (**DSf** glazed lions), founded ration-paid **Persepolis** with peaceful **Apadana** gift reliefs, and finished the **Egyptian canal** to the Red Sea.",
+      "impact": "Architecture turned diverse conquered artisans and materials into visible proof of harmonious world empire.",
+      "bridgeToNext": "Paying for palaces and garrisons required reorganising tribute, coinage, and highways across twenty provinces.",
+      "keyAgents": [
+        "Darius I"
+      ],
+      "keyTerms": [
+        {
+          "term": "Egyptian Canal",
+          "definition": "Waterway completed by Darius I linking the River Nile to the Red Sea so cargo ships could sail from Egypt to Persia."
+        },
+        {
+          "term": "Satrapy",
+          "definition": "Provincial tax district governed by a royal governor (satrap); Darius reorganised the empire into twenty fixed satrapies."
+        },
+        {
+          "term": "Daric",
+          "definition": "Standardised pure gold royal coin introduced by Darius I, stamped with the Great King running with a bow and spear."
+        }
+      ]
+    },
+    {
+      "num": 13,
+      "id": "ocr_persian_empire_ms_13",
+      "era": "kt3",
+      "date": "c. 518–500 BC",
+      "shortDate": "c. 515 BC",
+      "shortTitle": "Satrapies, Darics & Royal Road",
+      "title": "The \"Shopkeeper\" King’s Imperial Administration",
+      "specTag": "KT 3.1 • Organisation & Administration",
+      "enquiryQuestion": "Why did Darius’ twenty satrapies endure for two centuries?",
+      "lessonIndex": 6,
+      "stageNum": 5,
+      "imageUrl": "/images/ocr_ancient/persia_gold_daric_coin.jpg",
+      "imageCaption": "98%-pure gold Daric coin of Darius I showing the crowned Royal Archer.",
+      "catalyst": "Replacing Cyrus’ irregular gifts, Darius divided the empire into **twenty satrapies** paying fixed silver and gold tariffs (**Herodotus 3.89** \"shopkeeper\").",
+      "turningPoint": "He minted **98%-pure gold Darics**, policed governors via **\"King’s Eyes and Ears\"**, and kept **111 relay stations** along the **1,677-mile Royal Road** (seven days Susa–Sardis).",
+      "impact": "Predictable revenue (~14,560 talents yearly) and rapid Aramaic communication made Persia antiquity’s best-governed superpower.",
+      "bridgeToNext": "Backed by brimming treasuries, Darius pushed Persian borders outward into the Aegean, India, and Europe.",
+      "keyAgents": [
+        "Darius I"
+      ],
+      "keyTerms": [
+        {
+          "term": "Nidintu-Bel",
+          "definition": "Babylonian rebel leader who claimed to be \"Nebuchadnezzar III\" in October 522 BC before Darius defeated and executed him in Babylon."
+        },
+        {
+          "term": "Susa",
+          "definition": "Ancient Elamite lowland city rebuilt by Darius I as his main administrative winter capital, decorated with glazed-brick friezes."
+        },
+        {
+          "term": "Persepolis",
+          "definition": "Ceremonial stone terrace palace (\"Parsa\") founded by Darius I in Persis around 518 BC, famous for its Apadana tribute staircases."
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "id": "ocr_persian_empire_ms_14",
+      "era": "kt3",
+      "date": "c. 518–513 BC",
+      "shortDate": "c. 513 BC",
+      "shortTitle": "Samos, India & Scythian War",
+      "title": "Aegean Islands, Indus Gold Dust and Bridging the Danube",
+      "specTag": "KT 3.2 • Expansion Into Aegean, India & Scythia",
+      "enquiryQuestion": "What did Darius gain from India to the Danube?",
+      "lessonIndex": 7,
+      "stageNum": 2,
+      "imageUrl": "/images/ocr_ancient/persia_scythian_gold_warriors.jpg",
+      "imageCaption": "Golden Scythian comb from Solokha showing armoured Scythian horsemen (Hermitage).",
+      "catalyst": "**Otanes** conquered **Samos** in the Aegean (~517 BC), while **Skylax’s** Indus voyage preceded annexing **India** (*Hindush*, paying **360 talents of gold dust**).",
+      "turningPoint": "Around **513 BC**, Darius bridged the **Bosporus** and **Danube** against nomadic **Scythians**, whose scorched-earth retreat nearly trapped him until **Histiaeus** saved the bridge.",
+      "impact": "Although Scythia escaped, **Megabazus** conquered **Thrace** and won **earth and water** from **Macedon**—bringing Persia to Greece’s doorstep.",
+      "bridgeToNext": "Meanwhile, political upheaval in Athens planted bitter diplomatic hostility with Sardis.",
+      "keyAgents": [
+        "Darius I",
+        "Skylax",
+        "Histiaeus"
+      ],
+      "keyTerms": [
+        {
+          "term": "Hippias",
+          "definition": "Exiled former tyrant of Athens (driven out in 510 BC) who fled to Persian-held Asia Minor seeking Persian help to regain power."
+        },
+        {
+          "term": "Aristagoras",
+          "definition": "Acting tyrant of Miletus whose failed 499 BC siege of Naxos prompted him to launch the Ionian Revolt against Darius I."
+        },
+        {
+          "term": "Miletus",
+          "definition": "Leading Ionian Greek port city in Asia Minor that spearheaded the Ionian Revolt (499–494 BC) before being sacked after Lade."
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "id": "ocr_persian_empire_ms_15",
+      "era": "kt3",
+      "date": "507–498 BC",
+      "shortDate": "499–498 BC",
+      "shortTitle": "Earth & Water to Burning Sardis",
+      "title": "Athenian Oath-Breaking, Aristagoras and the Burning of Sardis",
+      "specTag": "KT 3.2 • Athens Relations & Ionian Revolt",
+      "enquiryQuestion": "Why did twenty Athenian ships help burn Sardis?",
+      "lessonIndex": 7,
+      "stageNum": 4,
+      "imageUrl": "/images/ocr_ancient/persia_miletus_ruins_ionia.jpg",
+      "imageCaption": "Ancient Greek theatre ruins at Miletus on the Aegean coast of Ionia.",
+      "catalyst": "Athens disowned the **earth and water** its envoys gave **Artaphernes** in **507 BC** and refused to restore exiled **Hippias**, while Ionians resented puppet tyrants.",
+      "turningPoint": "After failing at **Naxos** (**499 BC**), **Aristagoras of Miletus** launched the **Ionian Revolt**; **20 Athenian** and **5 Eretrian** ships helped burn lower **Sardis** and **Cybele’s** temple (**498 BC**).",
+      "impact": "Outraged by broken oaths and sacrilege at Sardis, Darius vowed daily to **\"remember the Athenians\"**.",
+      "bridgeToNext": "Once Athens pulled its ships home after Ephesus, Persia’s imperial navy closed in on Miletus.",
+      "keyAgents": [
+        "Aristagoras",
+        "Artaphernes",
+        "Hippias"
+      ],
+      "keyTerms": [
+        {
+          "term": "Samos",
+          "definition": "Wealthy Greek island off Asia Minor conquered by Darius’ general Otanes around 517 BC—Persia’s first major Aegean island."
+        },
+        {
+          "term": "Scythians",
+          "definition": "Nomadic horse-archers north of the Black Sea and Danube who frustrated Darius’ c. 513 BC invasion using scorched-earth retreat."
+        },
+        {
+          "term": "Earth and Water",
+          "definition": "Traditional tokens demanded by Persian kings symbolising total submission of a state’s land and sea to the Great King."
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "id": "ocr_persian_empire_ms_16",
+      "era": "kt3",
+      "date": "494–492 BC",
+      "shortDate": "494–492 BC",
+      "shortTitle": "Lade, Miletus & Mardonius",
+      "title": "Sack of Miletus, Fair Taxes and Mardonius’ Democracies",
+      "specTag": "KT 3.2–3.3 • Lade & Mardonius’ Expedition",
+      "enquiryQuestion": "How did Persia pair terror at Miletus with smart reform?",
+      "lessonIndex": 8,
+      "stageNum": 1,
+      "imageUrl": "/images/ocr_ancient/persia_greek_hoplite_vs_persian_kylix.jpg",
+      "imageCaption": "Attic red-figure kylix showing a Greek hoplite striking a Persian archer (Edinburgh).",
+      "catalyst": "Samian and Lesbian desertions handed Persia victory at the **Battle of Lade** (**494 BC**), followed by the brutal sack of **Miletus** and burning of Didyma.",
+      "turningPoint": "Yet **Artaphernes** (**493 BC**) fixed fair taxes and courts, and **Mardonius** (**492 BC**) replaced Ionian tyrants with **democracies** and subdued **Thasos** and **Macedon**.",
+      "impact": "Although a north gale off **Mount Athos** wrecked ~300 of Mardonius’ ships, Persia’s Ionian and northern bases stood calmer than ever.",
+      "bridgeToNext": "Skipping stormy Mount Athos in 490 BC, Darius sent an island-hopping punitive fleet straight toward Eretria and Athens.",
+      "keyAgents": [
+        "Artaphernes",
+        "Mardonius"
+      ],
+      "keyTerms": [
+        {
+          "term": "Eretria",
+          "definition": "City on Euboea that had sent five ships to Sardis; besieged for six days, betrayed from within, burned, and enslaved by Datis in 490 BC."
+        },
+        {
+          "term": "Marathon",
+          "definition": "Coastal plain twenty-six miles north-east of Athens where 10,000 Athenians and 1,000 Plataeans defeated Datis’ landing force in 490 BC."
+        },
+        {
+          "term": "Miltiades",
+          "definition": "Athenian general at Marathon whose thinned centre and strengthened wings achieved a famous double envelopment of the Persian line."
+        }
+      ]
+    },
+    {
+      "num": 17,
+      "id": "ocr_persian_empire_ms_17",
+      "era": "kt3",
+      "date": "Sept 490 BC",
+      "shortDate": "Sept 490 BC",
+      "shortTitle": "Eretria & Battle of Marathon",
+      "title": "Sack of Eretria and Miltiades’ Double Envelopment at Marathon",
+      "specTag": "KT 3.3 • 490 BC Expedition & Aftermath",
+      "enquiryQuestion": "How did Athens win Marathon—and how did Susa react?",
+      "lessonIndex": 8,
+      "stageNum": 4,
+      "imageUrl": "/images/ocr_ancient/persia_marathon_soros_tumulus.jpg",
+      "imageCaption": "The Soros earthen burial mound of the 192 fallen Athenians on the plain of Marathon.",
+      "catalyst": "**Datis** and **Artaphernes** burned **Naxos**, honoured **Delos**, burned **Eretria**, and landed with **Hippias** at **Marathon** while Carneia law delayed **Sparta**.",
+      "turningPoint": "Charging at a run with a thin centre and heavy wings, **Miltiades’ 10,000 Athenians and 1,000 Plataeans** enveloped the Persians (**6,400** vs **192** dead) and saved Athens.",
+      "impact": "Athens gained lasting democratic confidence, whereas furious **Darius** shook Asia for **three years** preparing a huge invasion—interrupted by **Egypt’s 486 BC revolt**.",
+      "bridgeToNext": "When Darius died in November 486 BC, both Egypt and Greece passed to his thirty-two-year-old son Xerxes.",
+      "keyAgents": [
+        "Miltiades",
+        "Datis",
+        "Hippias"
+      ],
+      "keyTerms": [
+        {
+          "term": "Mardonius",
+          "definition": "Darius I’s young son-in-law (son of conspirator Gobryas) who established democracies in Ionia and re-subdued Thrace and Macedon in 492 BC."
+        },
+        {
+          "term": "Mount Athos",
+          "definition": "Stormy rocky peninsula in northern Greece where roughly 300 ships of Mardonius’ fleet were wrecked by a gale in 492 BC."
+        },
+        {
+          "term": "Datis",
+          "definition": "Experienced Median commander who co-led Darius’ 490 BC amphibious expedition across the Aegean alongside Artaphernes the Younger."
+        }
+      ]
+    },
+    {
+      "num": 18,
+      "id": "ocr_persian_empire_ms_18",
+      "era": "kt4",
+      "date": "486–484 BC",
+      "shortDate": "486–484 BC",
+      "shortTitle": "Xerxes’ Accession & Revolts",
+      "title": "Born in the Purple and Crushing Egypt and Babylonia",
+      "specTag": "KT 4.1 • Accession & Suppression of Revolts",
+      "enquiryQuestion": "How did Xerxes secure his throne and core provinces?",
+      "lessonIndex": 9,
+      "stageNum": 2,
+      "imageUrl": "/images/ocr_ancient/persia_xerxes_relief_persepolis.jpg",
+      "imageCaption": "Doorway relief of King Xerxes I beneath a royal parasol at Persepolis.",
+      "catalyst": "Born to reigning Darius and Cyrus’ daughter **Atossa** (backed by **Demaratus** and **XPf**), **Xerxes I** succeeded peacefully ahead of **Artobazanes** in **486 BC**.",
+      "turningPoint": "Putting core provinces first, Xerxes crushed **Egypt** by **485 BC** (under brother **Achaemenes**), sent **Megabyzus** to crush **Babylonia** (**484 BC**), and issued the **Daiva Inscription**.",
+      "impact": "Swiftly restoring Egyptian grain, 200 Egyptian ships, and Babylonian silver proved Xerxes was a decisive ruler before marching west.",
+      "bridgeToNext": "With the imperial heartland quiet, Xerxes spent four years marshalling his decimal army and engineering the road to Greece.",
+      "keyAgents": [
+        "Xerxes I",
+        "Atossa",
+        "Megabyzus"
+      ],
+      "keyTerms": [
+        {
+          "term": "Daiva Inscription",
+          "definition": "Persepolis stone text (XPh) in which Xerxes boasts of crushing rebellion, destroying false daiva shrines, and worshipping Ahuramazda."
+        },
+        {
+          "term": "Immortals",
+          "definition": "Elite Persian royal division kept strictly at 10,000 men because any fallen or sick soldier was immediately replaced."
+        },
+        {
+          "term": "Spara",
+          "definition": "Tall rectangular Persian shield woven of wicker and leather, planted as a protective wall in front of massed archers."
+        }
+      ]
+    },
+    {
+      "num": 19,
+      "id": "ocr_persian_empire_ms_19",
+      "era": "kt4",
+      "date": "484–480 BC",
+      "shortDate": "Spring 480 BC",
+      "shortTitle": "Immortals, Athos Canal & Bridges",
+      "title": "Persian War Machine, Mount Athos Canal and Hellespont Bridges",
+      "specTag": "KT 4.1–4.2 • Military & Invasion Preparation",
+      "enquiryQuestion": "How did Persian engineering prepare the 480 BC invasion?",
+      "lessonIndex": 10,
+      "stageNum": 1,
+      "imageUrl": "/images/ocr_ancient/persia_corinthian_bronze_helmet.jpg",
+      "imageCaption": "Classical Greek hammered-bronze Corinthian hoplite helmet (British Museum).",
+      "catalyst": "Built around Hydarnes’ **10,000 Immortals**, *spara* archers, cavalry, and Phoenician-Egyptian fleets, Xerxes’ host needed safe passage into Europe.",
+      "turningPoint": "Engineers cut the **1.2-mile Mount Athos canal**, stocked Thracian grain depots, and lashed **674 warships** into **twin Hellespont bridges** crossed over seven days.",
+      "impact": "Northern states including **Thessaly** medised, leaving ~31 **Hellenic League** states to block the twin bottlenecks of **Thermopylae** and **Artemisium**.",
+      "bridgeToNext": "In August 480 BC, Xerxes’ vast army came face-to-face with Spartan King Leonidas in a fifty-foot coastal pass.",
+      "keyAgents": [
+        "Xerxes I",
+        "Hydarnes",
+        "Mardonius"
+      ],
+      "keyTerms": [
+        {
+          "term": "Mount Athos Canal",
+          "definition": "1.2-mile ship canal dug across the Athos peninsula over three years so Xerxes’ 1,207 triremes avoided the 492 BC storm rocks."
+        },
+        {
+          "term": "Hellespont",
+          "definition": "Narrow sea strait (modern Dardanelles) between Asia and Europe bridged by Xerxes using two anchored pontoon bridges of 674 ships."
+        },
+        {
+          "term": "Medising",
+          "definition": "Greek term for Greek states (such as Thessaly and Thebes) submitting to Persia by giving earth and water or fighting alongside Xerxes."
+        }
+      ]
+    },
+    {
+      "num": 20,
+      "id": "ocr_persian_empire_ms_20",
+      "era": "kt4",
+      "date": "August 480 BC",
+      "shortDate": "Aug 480 BC",
+      "shortTitle": "The Battle of Thermopylae",
+      "title": "Two Days Holding the Pass and Ephialtes’ Mountain Path",
+      "specTag": "KT 4.2 • The Battle of Thermopylae",
+      "enquiryQuestion": "How did Xerxes break Leonidas at Thermopylae?",
+      "lessonIndex": 10,
+      "stageNum": 4,
+      "imageUrl": "/images/ocr_ancient/persia_thermopylae_arrowheads.jpg",
+      "imageCaption": "Excavated Persian bronze arrowheads and Greek spearheads from Kolonos Hill, Thermopylae.",
+      "catalyst": "Protected at sea off **Artemisium**, **Leonidas’** bronze-armoured Greeks used the fifty-foot pass, longer spears, and feigned retreats to repulse the **Immortals** for two days.",
+      "turningPoint": "After **Ephialtes** betrayed the **Anopaea path**, Leonidas sent most allies south and died under arrow fire on Day 3 with **300 Spartans** and **700 Thespians**.",
+      "impact": "Costing Persia ~20,000 men, Thermopylae forced the Greek fleet back from Artemisium, medised **Boeotia**, and opened central Greece.",
+      "bridgeToNext": "Marching south into Attica in September 480 BC, Xerxes closed in on Darius’ prime target: Athens.",
+      "keyAgents": [
+        "King Leonidas",
+        "Ephialtes",
+        "Hydarnes"
+      ],
+      "keyTerms": [
+        {
+          "term": "Thermopylae",
+          "definition": "Narrow coastal mountain pass (\"Hot Gates\") in central Greece held for three days in August 480 BC by King Leonidas against Xerxes."
+        },
+        {
+          "term": "Leonidas",
+          "definition": "Spartan king who commanded ~7,000 allied Greeks at Thermopylae and died on Day 3 with 300 Spartans and 700 Thespians."
+        },
+        {
+          "term": "Ephialtes",
+          "definition": "Local Malian Greek who betrayed the hidden Anopaea mountain path to Xerxes for reward, allowing Hydarnes’ Immortals to outflank Leonidas."
+        }
+      ]
+    },
+    {
+      "num": 21,
+      "id": "ocr_persian_empire_ms_21",
+      "era": "kt4",
+      "date": "Sept 480 BC",
+      "shortDate": "Sept 480 BC",
+      "shortTitle": "Wooden Walls & Sack of Athens",
+      "title": "Evacuation of Attica and Burning the Athenian Acropolis",
+      "specTag": "KT 4.2 • The Sack of Athens",
+      "enquiryQuestion": "Why did burning Athens not end the war?",
+      "lessonIndex": 10,
+      "stageNum": 5,
+      "imageUrl": "/images/ocr_ancient/persia_athens_acropolis_rock.jpg",
+      "imageCaption": "The sheer limestone rock of the Athenian Acropolis stormed in September 480 BC.",
+      "catalyst": "Persuaded by **Themistocles** that Delphi’s **\"wooden wall\"** meant **200 triremes**, Athenians evacuated families to **Troezen** and **Salamis**.",
+      "turningPoint": "Scaling a sheer cliff near Aglaurus’ shrine, Persians slew the Acropolis holdouts, **burned the temples** to avenge **Sardis**, and sent a victory rider to **Susa**.",
+      "impact": "Although Xerxes fulfilled Darius’ punitive vow on land, Athens’ unbroken citizen fleet waited just across the narrow **Straits of Salamis**.",
+      "bridgeToNext": "Eager for one final sea victory before winter, Xerxes ignored Queen Artemisia’s warning and took Themistocles’ night bait.",
+      "keyAgents": [
+        "Xerxes I",
+        "Themistocles"
+      ],
+      "keyTerms": [
+        {
+          "term": "Mount Athos Canal",
+          "definition": "1.2-mile ship canal dug across the Athos peninsula over three years so Xerxes’ 1,207 triremes avoided the 492 BC storm rocks."
+        },
+        {
+          "term": "Hellespont",
+          "definition": "Narrow sea strait (modern Dardanelles) between Asia and Europe bridged by Xerxes using two anchored pontoon bridges of 674 ships."
+        },
+        {
+          "term": "Medising",
+          "definition": "Greek term for Greek states (such as Thessaly and Thebes) submitting to Persia by giving earth and water or fighting alongside Xerxes."
+        }
+      ]
+    },
+    {
+      "num": 22,
+      "id": "ocr_persian_empire_ms_22",
+      "era": "kt4",
+      "date": "Late Sept 480 BC",
+      "shortDate": "Sept 480 BC",
+      "shortTitle": "The Battle of Salamis",
+      "title": "Sicinnus’ Ruse and Greek Trireme Victory in the Narrow Straits",
+      "specTag": "KT 4.3 • The Battle of Salamis",
+      "enquiryQuestion": "Why did Persia’s larger fleet lose at Salamis?",
+      "lessonIndex": 11,
+      "stageNum": 2,
+      "imageUrl": "/images/ocr_ancient/persia_lenormant_trireme_relief.jpg",
+      "imageCaption": "The Lenormant Marble Relief showing three oar-banks of an Athenian trireme (Acropolis Museum).",
+      "catalyst": "Ignoring **Queen Artemisia**, Xerxes believed **Sicinnus’** night message that Greeks were fleeing and kept tired crews rowing all night to seal the channels.",
+      "turningPoint": "Jammed inside narrow water under Xerxes’ gaze on **Mount Aegaleos**, crowded Persian ships sheared oars and were shattered by ~378 heavier Greek bronze rams (**Aeschylus**, 472 BC).",
+      "impact": "Losing naval mastery forced Xerxes back to **Sardis** leaving **Mardonius**, whom **Pausanias** killed at **Plataea** alongside **Mycale** in **479 BC**.",
+      "bridgeToNext": "Far from collapsing back home, however, Xerxes poured imperial wealth into crowning his father’s monuments at Persepolis.",
+      "keyAgents": [
+        "Themistocles",
+        "Queen Artemisia",
+        "Aeschylus"
+      ],
+      "keyTerms": [
+        {
+          "term": "Aeschylus",
+          "definition": "Athenian veteran playwright whose 472 BC tragedy The Persians gives our earliest eyewitness account of the Battle of Salamis."
+        },
+        {
+          "term": "Gate of All Nations",
+          "definition": "Monumental Persepolis gateway built by Xerxes I guarded by colossal winged human-headed bulls (lamassu)."
+        },
+        {
+          "term": "Battle of Eurymedon",
+          "definition": "Double sea-and-land victory won on the same day in southern Asia Minor (c. 469/466 BC) by Athenian general Cimon over Persian forces."
+        }
+      ]
+    },
+    {
+      "num": 23,
+      "id": "ocr_persian_empire_ms_23",
+      "era": "kt4",
+      "date": "479–465 BC",
+      "shortDate": "479–465 BC",
+      "shortTitle": "Completing Royal Persepolis",
+      "title": "Gate of All Nations and Hall of a Hundred Columns",
+      "specTag": "KT 4.3 • Completion of Darius’ Building Projects",
+      "enquiryQuestion": "What does Persepolis prove about Xerxes after 479 BC?",
+      "lessonIndex": 11,
+      "stageNum": 4,
+      "imageUrl": "/images/ocr_ancient/persia_xerxes_gate_all_nations.jpg",
+      "imageCaption": "Colossal winged bull guardians of Xerxes I’s Gate of All Nations at Persepolis.",
+      "catalyst": "Nineteen of Persia’s twenty satrapies remained peaceful and tribute-paying after the mainland Greek campaign ended in 479 BC.",
+      "turningPoint": "At **Persepolis**, Xerxes completed Darius’ **Apadana**, raised the winged-bull **Gate of All Nations** (**XPa**), built his **Hadish** palace, and began the **Hall of a Hundred Columns**.",
+      "impact": "Monumental stone palaces prove Greece was a frontier setback rather than a mortal blow to Achaemenid imperial wealth.",
+      "bridgeToNext": "Along the Aegean coast, however, Athens’ new Delian League prepared one more major clash in southern Asia Minor.",
+      "keyAgents": [
+        "Xerxes I"
+      ],
+      "keyTerms": [
+        {
+          "term": "Salamis",
+          "definition": "Island and narrow sea strait off Attica where ~370–380 allied Greek triremes shattered Xerxes’ larger fleet in September 480 BC."
+        },
+        {
+          "term": "Themistocles",
+          "definition": "Athenian naval leader who built Athens’ 200-trireme fleet and tricked Xerxes via Sicinnus into entering the narrow Straits of Salamis."
+        },
+        {
+          "term": "Artemisia",
+          "definition": "Carian queen of Halicarnassus who commanded five ships for Xerxes and wisely warned him NOT to risk battle at Salamis."
+        }
+      ]
+    },
+    {
+      "num": 24,
+      "id": "ocr_persian_empire_ms_24",
+      "era": "kt4",
+      "date": "c. 469–465 BC",
+      "shortDate": "c. 466–465 BC",
+      "shortTitle": "Eurymedon & \"Famous Peace\"",
+      "title": "Cimon’s Double Victory, Peace Debate and Death of Xerxes",
+      "specTag": "KT 4.3 • Eurymedon & Plutarch’s \"Famous Peace\"",
+      "enquiryQuestion": "How did the Period Study end between Eurymedon and 465 BC?",
+      "lessonIndex": 11,
+      "stageNum": 5,
+      "imageUrl": "/images/ocr_ancient/persia_persepolis_hundred_columns.jpg",
+      "imageCaption": "Persepolis’ Hall of a Hundred Columns against Mount Rahmat.",
+      "catalyst": "Around **469/466 BC**, Xerxes assembled a fresh Phoenician fleet and army at the **River Eurymedon** in Pamphylia to counter the Delian League.",
+      "turningPoint": "Miltiades’ son **Cimon** captured **200 Persian ships** and routed the land camp on the **same day**—linked by **Plutarch** to **\"that famous peace\"**, though **Callisthenes** doubted a formal treaty.",
+      "impact": "Even after guard chief **Artabanus** assassinated Xerxes in **August 465 BC**, **Artaxerxes I** inherited an intact superpower from Egypt to India lasting until 330 BC.",
+      "bridgeToNext": "",
+      "keyAgents": [
+        "Cimon",
+        "Xerxes I",
+        "Artaxerxes I"
+      ],
+      "keyTerms": [
+        {
+          "term": "Aeschylus",
+          "definition": "Athenian veteran playwright whose 472 BC tragedy The Persians gives our earliest eyewitness account of the Battle of Salamis."
+        },
+        {
+          "term": "Gate of All Nations",
+          "definition": "Monumental Persepolis gateway built by Xerxes I guarded by colossal winged human-headed bulls (lamassu)."
+        },
+        {
+          "term": "Battle of Eurymedon",
+          "definition": "Double sea-and-land victory won on the same day in southern Asia Minor (c. 469/466 BC) by Athenian general Cimon over Persian forces."
+        }
+      ]
+    }
+  ]
+}

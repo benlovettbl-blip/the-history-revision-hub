@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/icon-192.svg" />
   <title>Key Topic 1.1 • Medieval: Why Did the Medieval Church Control Beliefs About Disease? | The History Revision Hub</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -279,7 +280,7 @@
           </div>
           <div class="stat-strip">
             <span class="stat-dot"></span>
-            <span>Sickness Viewed as God’s Test or Judgment</span>
+            <span>Sickness Viewed as God’s Test or Judgement</span>
           </div>
           <div class="card-body">
             <p class="story-text">The Catholic Church taught that illness came from <strong>original sin</strong> and <strong>divine punishment</strong>. Before trying herbs, townspeople turned to <strong>prayer, fasting, and confession</strong>.</p>
@@ -468,18 +469,19 @@
     fitSheetToViewport();
 
     const AUDIO_STEPS = [
-      { src: '/audio/visual_sheets/edexcel_medicine/l01_s1.mp3', cardId: 'card-0', bridgeId: null, bridgeHoldMs: 0 },
-      { src: '/audio/visual_sheets/edexcel_medicine/l01_s2.mp3', cardId: 'card-1', bridgeId: 'bridge-1', bridgeHoldMs: 1900 },
-      { src: '/audio/visual_sheets/edexcel_medicine/l01_s3.mp3', cardId: 'card-2', bridgeId: 'bridge-2', bridgeHoldMs: 1900 },
-      { src: '/audio/visual_sheets/edexcel_medicine/l01_s4.mp3', cardId: 'card-3', bridgeId: 'bridge-3', bridgeHoldMs: 2300 },
-      { src: '/audio/visual_sheets/edexcel_medicine/l01_s5.mp3', cardId: 'card-4', bridgeId: 'bridge-4', bridgeHoldMs: 2100 },
-      { src: '/audio/visual_sheets/edexcel_medicine/l01_s6.mp3', cardId: 'card-5', bridgeId: 'bridge-5', bridgeHoldMs: 2100 },
-      { src: '/audio/visual_sheets/edexcel_medicine/l01_takeaway.mp3', cardId: 'takeaway-box', bridgeId: null, bridgeHoldMs: 0 },
+      { src: '/audio/visual_sheets/edexcel_medicine/l01_s1.mp3', text: "Why did the medieval Church control beliefs about disease? The Catholic Church taught that illness came from original sin and divine punishment . Before trying herbs, townspeople turned to prayer, fasting, and confession .", cardId: 'card-0', bridgeId: null, bridgeHoldMs: 0 },
+      { src: '/audio/visual_sheets/edexcel_medicine/l01_s2.mp3', text: "Physical disfigurement was treated as spiritual guilt. Priests saw leprosy as outward proof of moral sin . Sufferers were banished to isolated leper homes outside town walls and rang warning bells on roads.", cardId: 'card-1', bridgeId: 'bridge-1', bridgeHoldMs: 1900 },
+      { src: '/audio/visual_sheets/edexcel_medicine/l01_s3.mp3', text: "Doctors also looked to the stars to explain epidemics. Physicians used Zodiac Man charts linking stars to organs before bleeding patients. Scholars blamed the Black Death on the 1345 alignment of Mars, Saturn, and Jupiter.", cardId: 'card-2', bridgeId: 'bridge-2', bridgeHoldMs: 1900 },
+      { src: '/audio/visual_sheets/edexcel_medicine/l01_s4.mp3', text: "Supernatural causes demanded supernatural cures. Sick pilgrims travelled to Canterbury Cathedral to touch holy saint relics for miracles, while wealthy families paid priests for special prayers and masses.", cardId: 'card-3', bridgeId: 'bridge-3', bridgeHoldMs: 2300 },
+      { src: '/audio/visual_sheets/edexcel_medicine/l01_s5.mp3', text: "Control over books let the Church police medical ideas. Monks copied ancient medical books by hand inside Church monasteries and backed Galen’s single Creator . Friar Roger Bacon was jailed around 1277 for urging live experiments.", cardId: 'card-4', bridgeId: 'bridge-4', bridgeHoldMs: 2100 },
+      { src: '/audio/visual_sheets/edexcel_medicine/l01_s6.mp3', text: "As a result, new scientific inquiry stalled completely. Because the Church controlled universities, libraries, and worship , questioning Galen risked heresy. Medical science stayed frozen for centuries without new cures.", cardId: 'card-5', bridgeId: 'bridge-5', bridgeHoldMs: 2100 },
+      { src: '/audio/visual_sheets/edexcel_medicine/l01_takeaway.mp3', text: "Here is the big story in one sentence. Because the medieval Catholic Church controlled books, universities, and daily faith, supernatural beliefs and Galenic dogma blocked experimental medicine for over 250 years.", cardId: 'takeaway-box', bridgeId: null, bridgeHoldMs: 0 },
     ];
 
     const player = new Audio();
     player.preload = 'none';
     let mode = 'idle';
+    let usingSynth = false;
     let currentStepIdx = 0;
     let bridgeTimer = null;
 
@@ -538,29 +540,58 @@
       }
     }
 
+    function speakFallbackStep(idx) {
+      const step = AUDIO_STEPS[idx];
+      if (!step || !('speechSynthesis' in window) || !step.text) {
+        stopAllAudio();
+        return;
+      }
+      usingSynth = true;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(step.text);
+      utter.lang = 'en-GB';
+      utter.rate = 0.97;
+      utter.onend = () => {
+        if (mode === 'playing' && currentStepIdx === idx) {
+          playStepAt(idx + 1, false);
+        }
+      };
+      utter.onerror = () => stopAllAudio();
+      window.speechSynthesis.speak(utter);
+    }
+
     function playStepAt(idx, jumpedDirectly) {
       if (idx < 0 || idx >= AUDIO_STEPS.length) {
         stopAllAudio();
         return;
       }
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      player.pause();
       currentStepIdx = idx;
       mode = 'playing';
+      usingSynth = false;
       updateHeaderButtons();
       applyStepHighlight(idx, Boolean(jumpedDirectly));
 
+      const step = AUDIO_STEPS[idx];
+      if (!step.src) {
+        speakFallbackStep(idx);
+        return;
+      }
       player.onended = () => {
         if (mode === 'playing') {
           playStepAt(idx + 1, false);
         }
       };
-      player.onerror = () => stopAllAudio();
-      player.src = AUDIO_STEPS[idx].src;
-      player.play().catch(() => stopAllAudio());
+      player.onerror = () => speakFallbackStep(idx);
+      player.src = step.src;
+      player.play().catch(() => speakFallbackStep(idx));
     }
 
     function jumpToStage(targetIdx) {
       if (mode === 'playing' && currentStepIdx === targetIdx) {
-        player.pause();
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.pause();
+        else player.pause();
         mode = 'paused';
         updateHeaderButtons();
         return;
@@ -568,7 +599,8 @@
       if (mode === 'paused' && currentStepIdx === targetIdx) {
         mode = 'playing';
         updateHeaderButtons();
-        player.play().catch(() => stopAllAudio());
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.resume();
+        else player.play().catch(() => speakFallbackStep(targetIdx));
         return;
       }
       playStepAt(targetIdx, true);
@@ -576,22 +608,26 @@
 
     function toggleFullStoryAudio() {
       if (mode === 'playing') {
-        player.pause();
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.pause();
+        else player.pause();
         mode = 'paused';
         updateHeaderButtons();
       } else if (mode === 'paused') {
         mode = 'playing';
         updateHeaderButtons();
-        player.play().catch(() => stopAllAudio());
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.resume();
+        else player.play().catch(() => speakFallbackStep(currentStepIdx));
       } else {
         playStepAt(0, false);
       }
     }
 
     function stopAllAudio() {
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
       player.pause();
       player.currentTime = 0;
       player.onended = null;
+      usingSynth = false;
       mode = 'idle';
       currentStepIdx = 0;
       clearVisualHighlights();

@@ -1,7 +1,7 @@
 {
   "unitId": "first_british_empire",
   "schemaVersion": "v1-curated-living-timeline",
-  "courseTitle": "The First British Empire (1600–1783)",
+  "courseTitle": "The First British Empire (1600–1838)",
   "eyebrow": "KEY STAGE 3 HISTORY • YEAR 8 ENQUIRY CHRONOLOGY • 15 MILESTONES",
   "beatLabels": {
     "catalyst": "1. Context & Trigger",
@@ -36,9 +36,9 @@
     {
       "id": "part_3",
       "code": "Part 3",
-      "badge": "PART 3 • 1775–1807",
-      "pillLabel": "Part 3: Revolution & Abolition",
-      "title": "Part 3: American Independence, Black Loyalists & Slave Trade Abolition (1775–1807)",
+      "badge": "PART 3 • 1775–1838",
+      "pillLabel": "Part 3: Haiti & Emancipation",
+      "title": "Part 3: American Independence, Haitian Revolution & Emancipation (1775–1838)",
       "color": "#0f766e",
       "accent": "#0d9488",
       "softBg": "#f0fdfa",
@@ -62,7 +62,7 @@
       "imageCaption": "East India House on Leadenhall Street, London: Headquarters of the joint-stock monopoly chartered by Queen Elizabeth I on 31 December 1600.",
       "mapUrl": "/images/first_british_empire/maps/fbe_map_l1_eic_mughal_india_bengal_1600_1765.svg",
       "mapCaption": "Reference Map: East India Company coastal factories across Mughal India and the conquest of Bengal (1600–1765).",
-      "catalyst": "Eager to break into lucrative Asian spice and textile markets, **218 London merchants** pooled **£68,000** to fit out armed ocean-going galleons carrying silver bullion.",
+      "catalyst": "Eager to break into lucrative Asian spice and textile markets, **218 London merchants** pooled **£68,000** to fit out armed ocean-going galleons carrying silver treasure.",
       "turningPoint": "On **New Year’s Eve 1600**, Queen Elizabeth I granted an exclusive royal **monopoly charter** creating **The East India Company (EIC)** under commander James Lancaster.",
       "impact": "Early voyages returning with pepper and cotton earned profits above **300%**, fusing private City finance with royal state backing.",
       "bridgeToNext": "To trade permanently on the Indian mainland, English merchants had to seek permission from the mighty Mughal Emperor.",
@@ -88,7 +88,7 @@
       "shortDate": "1615–1619",
       "shortTitle": "Mughal Factories at Surat",
       "title": "Sir Thomas Roe & Fortified Mughal Coastal Factories",
-      "specTag": "Enquiry 1 • Armed Trading Enclaves",
+      "specTag": "Enquiry 1 • Armed Trading Posts",
       "enquiryQuestion": "How did a London trading company seize military control of Mughal Bengal?",
       "lessonIndex": 0,
       "stageNum": 2,
@@ -132,7 +132,7 @@
       "catalyst": "Seeking wealthy Caribbean colonies under his **Western Design**, Oliver Cromwell sent an English expeditionary fleet against Spanish-ruled **Jamaica** in **1655**.",
       "turningPoint": "Amid the chaos of England’s invasion, enslaved Africans broke free and escaped into Jamaica’s forested **Blue Mountains** to establish autonomous **Maroon** towns.",
       "impact": "While British planters turned coastal plains into brutal **sugar monoculture** estates, free Maroon strongholds defied colonial recapture from the mountain interior.",
-      "bridgeToNext": "To feed labour-hungry Caribbean sugar estates, the Stuart Crown organized a royal slave-trading monopoly in West Africa.",
+      "bridgeToNext": "To feed labour-hungry Caribbean sugar estates, the Stuart Crown organised a royal slave-trading monopoly in West Africa.",
       "keyAgents": [
         "Oliver Cromwell",
         "Queen Nanny of the Maroons"
@@ -241,7 +241,7 @@
       "imageCaption": "Old Cudjoe Making Peace (1739 engraving): Maroon commander Captain Cudjoe negotiates the 1739 Articles of Pacification with British officers.",
       "catalyst": "British colonial troops marched repeatedly into Jamaica’s rugged interior to destroy free **Windward and Leeward Maroon** towns during the First Maroon War.",
       "turningPoint": "Asante leader **Queen Nanny** defeated British soldiers using **living-branch camouflage** and **abeng** cow-horn signals, forcing Governor Trelawny to sign the **1739 Peace Treaty**.",
-      "impact": "Britain recognized Maroon **freedom** and **1,500 sovereign acres**, though the treaty forced a painful compromise requiring Maroons to return future plantation runaways.",
+      "impact": "Britain recognised Maroon **freedom** and **1,500 sovereign acres**, though the treaty forced a painful compromise requiring Maroons to return future plantation runaways.",
       "bridgeToNext": "Seventeen years later, imperial war shifted eastward as the East India Company clashed with the Nawab of Bengal.",
       "keyAgents": [
         "Queen Nanny of the Maroons",
@@ -274,7 +274,7 @@
       "imageCaption": "Tactical survey plan of the Battle of Plassey (23 June 1757), showing Robert Clive’s troops facing Nawab Siraj ud-Daulah’s army along the Bhagirathi River.",
       "mapUrl": "/images/first_british_empire/maps/fbe_map_l1_eic_mughal_india_bengal_1600_1765.svg",
       "mapCaption": "Reference Map: Fort William (Calcutta) and Robert Clive’s campaign culminating at the Battle of Plassey (June 1757).",
-      "catalyst": "When Company officials mounted unauthorized cannons on Calcutta’s **Fort William** in **1756**, young **Nawab Siraj ud-Daulah** stormed the fort, followed by deaths in the **Black Hole** dungeon.",
+      "catalyst": "When Company officials mounted unauthorised cannons on Calcutta’s **Fort William** in **1756**, young **Nawab Siraj ud-Daulah** stormed the fort, followed by deaths in the **Black Hole** dungeon.",
       "turningPoint": "**Robert Clive** secretly bribed Bengal army commander **Mir Jafar** with promises of the throne and kept British gunpowder dry under tarpaulins to win the **Battle of Plassey** on **23 June 1757**.",
       "impact": "Installing Mir Jafar as a **puppet ruler** turned a London merchant company into the military kingmaker of rich Mughal Bengal.",
       "bridgeToNext": "Winning global battles against France in India and North America left Britain triumphant in 1763—but buried under £133 million of war debt.",
@@ -345,7 +345,7 @@
       "mapUrl": "/images/first_british_empire/maps/fbe_map_l4_thirteen_colonies_revolution_1763_1783.svg",
       "mapCaption": "Reference Map: Port cities across the Thirteen Colonies where Sons of Liberty boycotts defeated the 1765 Stamp Act.",
       "catalyst": "In **March 1765**, Parliament passed the **Stamp Act**, requiring revenue stamps on colonial newspapers, legal documents, pamphlets, and playing cards.",
-      "turningPoint": "Declaring **‘no taxation without representation’**, the **Sons of Liberty** intimidated stamp agents and organized sweeping **boycotts** of British imports.",
+      "turningPoint": "Declaring **‘no taxation without representation’**, the **Sons of Liberty** intimidated stamp agents and organised sweeping **boycotts** of British imports.",
       "impact": "Slumping trade forced Parliament to **repeal** the Stamp Act in **1766**, while uniting the Thirteen Colonies around a shared protest network.",
       "bridgeToNext": "That same summer of 1765, halfway across the world, the East India Company seized formal tax rule over twenty million people in Bengal.",
       "keyAgents": [
@@ -430,7 +430,7 @@
       "keyTerms": [
         {
           "term": "Coercive Acts",
-          "definition": "A series of punitive laws passed by British Parliament in 1774 to punish Massachusetts for the Boston Tea Party."
+          "definition": "A series of harsh laws passed by British Parliament in 1774 to punish Massachusetts for the Boston Tea Party."
         },
         {
           "term": "Propaganda",
@@ -524,10 +524,10 @@
       "imageCaption": "Inspection pass from The Book of Negroes (1783), certifying an emancipated Black Loyalist to board British evacuation ships in New York Harbour.",
       "mapUrl": "/images/first_british_empire/maps/fbe_map_l4_thirteen_colonies_revolution_1763_1783.svg",
       "mapCaption": "Reference Map: 1783 evacuation of 3,000 Black Loyalists from New York Harbour to Birchtown and Shelburne in Nova Scotia.",
-      "catalyst": "Signed on **3 September 1783**, the **Treaty of Paris** formally recognized the United States of America and ended the First British Empire in the Thirteen Colonies.",
+      "catalyst": "Signed on **3 September 1783**, the **Treaty of Paris** formally recognised the United States of America and ended the First British Empire in the Thirteen Colonies.",
       "turningPoint": "Refusing George Washington’s demand to return formerly enslaved soldiers, British commander **Sir Guy Carleton** registered **3,000 Black Loyalists** in the **Book of Negroes** and evacuated them to **Nova Scotia**.",
       "impact": "Black Loyalists forged free communities in Canada and later **Freetown, Sierra Leone**, while Britain pivoted its imperial ambitions eastward toward India.",
-      "bridgeToNext": "Shocked by the 1781 Zong atrocity and American hypocrisy, British and African campaigners now mobilized to outlaw the slave trade itself.",
+      "bridgeToNext": "Shocked by the 1781 Zong atrocity and American hypocrisy, British and African campaigners now mobilised to outlaw the slave trade itself.",
       "keyAgents": [
         "Lord Dunmore’s Ethiopian Regiment & The Black Loyalists",
         "Sir Guy Carleton"
@@ -556,7 +556,7 @@
       "lessonIndex": 1,
       "stageNum": 5,
       "imageUrl": "/images/ks3_fbe/fbe_l2_s3_olaudah_equiano_frontispiece_1789.jpg",
-      "imageCaption": "Frontispiece portrait from The Interesting Narrative of the Life of Olaudah Equiano (1789), whose testimony galvanized British abolitionism.",
+      "imageCaption": "Frontispiece portrait from The Interesting Narrative of the Life of Olaudah Equiano (1789), whose testimony galvanised British abolitionism.",
       "mapUrl": "/images/first_british_empire/maps/fbe_map_l2_triangular_trade_middle_passage_1619_1807.svg",
       "mapCaption": "Reference Map: Transatlantic slave-trading routes outlawed for British vessels under Parliament’s 1807 Abolition Act.",
       "catalyst": "Public outrage erupted after Captain Luke Collingwood threw **133 sick captives** off the slave ship **Zong in November 1781** so the owners could claim cargo insurance.",
@@ -575,6 +575,143 @@
         {
           "term": "Forensic",
           "definition": "Using detailed, factual, and scientific evidence to investigate crimes, abuses, or historical atrocities."
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "id": "first_british_empire_ms_16",
+      "era": "part_3",
+      "date": "1791–1804",
+      "shortDate": "1791–1804",
+      "shortTitle": "Haitian Revolution & Free Haiti",
+      "title": "Toussaint Louverture & The Birth of Independent Haiti",
+      "specTag": "Enquiry 6 • Revolutionary Agency",
+      "enquiryQuestion": "Was the 1807 Abolition Act won in Westminster, in British homes, or on the battlefields of Haiti?",
+      "lessonIndex": 5,
+      "stageNum": 4,
+      "imageUrl": "/images/ks3_fbe/fbe_l6_b3_toussaint_louverture_equestrian.jpg",
+      "imageCaption": "François Bonneville’s engraving of General Toussaint Louverture commanding revolutionary forces in Saint-Domingue.",
+      "mapUrl": "/images/ks3_fbe/fbe_l6_s3_map_saint_domingue_loc.jpg",
+      "mapCaption": "Jacques-Nicolas Bellin’s 1764 survey map of French Saint-Domingue (Library of Congress).",
+      "catalyst": "On **22 August 1791**, half a million enslaved Africans rose across French **Saint-Domingue**, burning over a thousand northern sugar estates.",
+      "turningPoint": "**Toussaint Louverture** defeated invading British armies (~**40,000 casualties** by 1798), and **Jean-Jacques Dessalines** crushed Napoleon’s expedition to proclaim free **Haiti** on **1 January 1804**.",
+      "impact": "Terrified British MPs realised importing fresh captives into Jamaica risked igniting another unstoppable revolution.",
+      "bridgeToNext": "Caribbean shockwaves combined with Equiano’s memoir and 300,000 household sugar boycotts to break Westminster’s deadlock in 1807.",
+      "keyAgents": [
+        "Toussaint Louverture"
+      ],
+      "keyTerms": [
+        {
+          "term": "Haitian Revolution",
+          "definition": "The 1791–1804 uprising that defeated three European empires to found the first Black republic."
+        },
+        {
+          "term": "Saint-Domingue",
+          "definition": "France’s richest Caribbean sugar and coffee colony, proclaimed independent Haiti in 1804."
+        }
+      ]
+    },
+    {
+      "num": 17,
+      "id": "first_british_empire_ms_17",
+      "era": "part_3",
+      "date": "25 March 1807",
+      "shortDate": "Mar 1807",
+      "shortTitle": "1807 Slave Trade Abolition Act",
+      "title": "Parliament Outlaws the Transatlantic Slave Trade on British Ships",
+      "specTag": "Enquiry 6 • Legislative Turning Point",
+      "enquiryQuestion": "Was the 1807 Abolition Act won in Westminster, in British homes, or on the battlefields of Haiti?",
+      "lessonIndex": 5,
+      "stageNum": 5,
+      "imageUrl": "/images/ks3_fbe/fbe_l6_b2_gillray_sugar_boycott_1792.jpg",
+      "imageCaption": "James Gillray’s 1792 print \"Anti-Saccharrites\" illustrating the nationwide 300,000-household sugar boycott.",
+      "mapUrl": "/images/first_british_empire/maps/fbe_map_l2_triangular_trade_middle_passage_1619_1807.svg",
+      "mapCaption": "Atlantic Triangular Trade routes outlawed for British vessels after March 1807.",
+      "catalyst": "**Thomas Clarkson’s** dockside evidence, **Olaudah Equiano’s** 1789 memoir, **300,000** sugar-boycotting homes, and **519** petitions converged with fear of another Haiti.",
+      "turningPoint": "Following **James Stephen’s** 1806 Foreign Slave Trade Bill, **William Wilberforce’s** campaign passed the **Slave Trade Abolition Act** on **25 March 1807**.",
+      "impact": "Carrying captives on British ships became illegal, yet **700,000** enslaved people on Caribbean plantations remained legally unfree.",
+      "bridgeToNext": "Because 1807 freed nobody on the estates, enslaved Caribbean workers escalated strikes and uprisings across Demerara and Jamaica.",
+      "keyAgents": [
+        "Olaudah Equiano",
+        "Thomas Clarkson & William Wilberforce"
+      ],
+      "keyTerms": [
+        {
+          "term": "Abolition Act 1807",
+          "definition": "Parliamentary statute outlawing British slave ships while leaving plantation slavery intact."
+        },
+        {
+          "term": "Sugar Boycott",
+          "definition": "The 1791–1792 refusal by 300,000 British families to buy slave-grown West Indian sugar."
+        }
+      ]
+    },
+    {
+      "num": 18,
+      "id": "first_british_empire_ms_18",
+      "era": "part_3",
+      "date": "December 1831 – May 1832",
+      "shortDate": "Dec 1831",
+      "shortTitle": "Sam Sharpe & The Baptist War",
+      "title": "Deacon Samuel Sharpe Leads 60,000 Jamaicans in the Baptist War",
+      "specTag": "Enquiry 7 • Enslaved Resistance",
+      "enquiryQuestion": "Was emancipation in 1833–1838 a generous gift from Parliament, or forced from below at a £20 million price?",
+      "lessonIndex": 6,
+      "stageNum": 2,
+      "imageUrl": "/images/ks3_fbe/fbe_l7_b2_duperly_roehampton_baptist_war_1832.jpg",
+      "imageCaption": "Adolphe Duperly’s 1833 lithograph of the burning of Roehampton Estate during the Jamaican Baptist War.",
+      "mapUrl": "/images/ks3_fbe/fbe_l7_s1_demerara_rebellion_1823.jpg",
+      "mapCaption": "Joshua Bryant’s 1823 survey map of East Coast Demerara estates where 10,000 enslaved workers had struck eight years earlier.",
+      "catalyst": "After the **1823 Demerara** crackdown proved planters would never reform slavery, Montego Bay Baptist deacon **Samuel Sharpe** organised a post-Christmas general strike for wages.",
+      "turningPoint": "**60,000** enslaved Jamaicans rose across **200 plantations**; colonial militias killed over 200 and hanged **344** prisoners including Sharpe in May 1832.",
+      "impact": "Combined with the **1832 Great Reform Act** and **1.3 million** British petition signatures, Sharpe’s uprising convinced MPs slavery could no longer be held by force.",
+      "bridgeToNext": "In August 1833 Parliament passed the Slavery Abolition Act—but attached £20 million for slaveholders and unpaid Apprenticeship.",
+      "keyAgents": [
+        "Deacon Samuel Sharpe"
+      ],
+      "keyTerms": [
+        {
+          "term": "Baptist War",
+          "definition": "The 1831–1832 Jamaican Christmas uprising of 60,000 enslaved workers led by Samuel Sharpe."
+        },
+        {
+          "term": "General Strike",
+          "definition": "A coordinated refusal to work across an industry or colony until workers’ demands are met."
+        }
+      ]
+    },
+    {
+      "num": 19,
+      "id": "first_british_empire_ms_19",
+      "era": "part_3",
+      "date": "1833 – 1 August 1838",
+      "shortDate": "Aug 1838",
+      "shortTitle": "£20m Payout & Full Emancipation",
+      "title": "The 1833 Abolition Act, £20m Slaveholder Bailout & 1838 Freedom",
+      "specTag": "Enquiry 7 • Emancipation & Legacy",
+      "enquiryQuestion": "Was emancipation in 1833–1838 a generous gift from Parliament, or forced from below at a £20 million price?",
+      "lessonIndex": 6,
+      "stageNum": 5,
+      "imageUrl": "/images/ks3_fbe/fbe_l7_b5_emancipation_medal_jubilee_1834.jpg",
+      "imageCaption": "Emancipation Jubilee Medallion showing broken shackles raised beneath Caribbean palms.",
+      "mapUrl": "/images/first_british_empire/maps/fbe_map_l2_triangular_trade_middle_passage_1619_1807.svg",
+      "mapCaption": "Across the British Caribbean, 800,000 citizens celebrated full legal freedom at midnight on 1 August 1838.",
+      "catalyst": "**Thomas Fowell Buxton’s** 1833 Act paid **£20 million** to **46,000 slaveholders** while binding freed people over age six to unpaid **Apprenticeship** and prison treadmills.",
+      "turningPoint": "Exposed by teenager **James Williams** in 1837 and Caribbean strikes, Apprenticeship collapsed two years early at midnight on **1 August 1838**.",
+      "impact": "**800,000** men, women, and children won full legal freedom and buried shackles in mahogany coffins, though without land or financial redress.",
+      "bridgeToNext": "With Atlantic chattel slavery dismantled, Victorian imperial expansion pivoted aggressively toward India, China, and Africa.",
+      "keyAgents": [
+        "Deacon Samuel Sharpe"
+      ],
+      "keyTerms": [
+        {
+          "term": "Apprenticeship",
+          "definition": "The 1834–1838 forced unpaid labour system imposed on freed people over age six."
+        },
+        {
+          "term": "Compensation",
+          "definition": "The £20 million borrowed by Britain in 1833 to pay 46,000 slave-owners for lost property."
         }
       ]
     }

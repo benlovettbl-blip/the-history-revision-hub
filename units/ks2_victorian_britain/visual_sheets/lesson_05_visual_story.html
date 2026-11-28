@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/icon-192.svg" />
   <title>KS2 • Enquiry 5: Why did the 1851 Crystal Palace and new inventions amaze the world? | The History Revision Hub</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -422,16 +423,17 @@
     fitSheetToViewport();
 
     const AUDIO_STEPS = [
-      { src: '/audio/visual_sheets/ks2_victorian_britain/l05_s1.mp3', cardId: 'card-0', bridgeId: null, bridgeHoldMs: 0 },
-      { src: '/audio/visual_sheets/ks2_victorian_britain/l05_s2.mp3', cardId: 'card-1', bridgeId: 'bridge-1', bridgeHoldMs: 1900 },
-      { src: '/audio/visual_sheets/ks2_victorian_britain/l05_s3.mp3', cardId: 'card-2', bridgeId: 'bridge-2', bridgeHoldMs: 2200 },
-      { src: '/audio/visual_sheets/ks2_victorian_britain/l05_s4.mp3', cardId: 'card-3', bridgeId: 'bridge-3', bridgeHoldMs: 1900 },
-      { src: '/audio/visual_sheets/ks2_victorian_britain/l05_takeaway.mp3', cardId: 'takeaway-box', bridgeId: null, bridgeHoldMs: 0 },
+      { src: '/audio/visual_sheets/ks2_victorian_britain/l05_s1.mp3', text: "Why did the 1851 Crystal Palace and new inventions amaze the world? Opened on 1 May 1851 by Victoria and Albert, Paxton’s Crystal Palace showcased 100,000 inventions and funded the Science Museum.", cardId: 'card-0', bridgeId: null, bridgeHoldMs: 0 },
+      { src: '/audio/visual_sheets/ks2_victorian_britain/l05_s2.mp3', text: "Electric wires and glowing filaments transformed dark gaslit towns. Electric telegraphs and Bell’s 1876 telephone shrank distance, while Joseph Swan’s 1878 lightbulb lit Cragside.", cardId: 'card-1', bridgeId: 'bridge-1', bridgeHoldMs: 1900 },
+      { src: '/audio/visual_sheets/ks2_victorian_britain/l05_s3.mp3', text: "Pioneering women expanded computing science and frontline care. Ada Lovelace wrote the first computer algorithm (1843) for Babbage, and Mary Seacole nursed wounded soldiers in 1855.", cardId: 'card-2', bridgeId: 'bridge-2', bridgeHoldMs: 2200 },
+      { src: '/audio/visual_sheets/ks2_victorian_britain/l05_s4.mp3', text: "From lightbulbs to algorithms, Victorians wired the modern age. The Workshop of the World gave modern homes electric light, telephones, photography, and computing logic!", cardId: 'card-3', bridgeId: 'bridge-3', bridgeHoldMs: 1900 },
+      { src: '/audio/visual_sheets/ks2_victorian_britain/l05_takeaway.mp3', text: "Here is the big story in one sentence. Between 1851 and 1901, Hyde Park’s Crystal Palace, electric telegraphs, Bell’s telephone, Joseph Swan’s lightbulb, Mary Seacole, and Ada Lovelace’s 1843 algorithm reshaped the world.", cardId: 'takeaway-box', bridgeId: null, bridgeHoldMs: 0 },
     ];
 
     const player = new Audio();
     player.preload = 'none';
     let mode = 'idle';
+    let usingSynth = false;
     let currentStepIdx = 0;
     let bridgeTimer = null;
 
@@ -490,29 +492,58 @@
       }
     }
 
+    function speakFallbackStep(idx) {
+      const step = AUDIO_STEPS[idx];
+      if (!step || !('speechSynthesis' in window) || !step.text) {
+        stopAllAudio();
+        return;
+      }
+      usingSynth = true;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(step.text);
+      utter.lang = 'en-GB';
+      utter.rate = 0.97;
+      utter.onend = () => {
+        if (mode === 'playing' && currentStepIdx === idx) {
+          playStepAt(idx + 1, false);
+        }
+      };
+      utter.onerror = () => stopAllAudio();
+      window.speechSynthesis.speak(utter);
+    }
+
     function playStepAt(idx, jumpedDirectly) {
       if (idx < 0 || idx >= AUDIO_STEPS.length) {
         stopAllAudio();
         return;
       }
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      player.pause();
       currentStepIdx = idx;
       mode = 'playing';
+      usingSynth = false;
       updateHeaderButtons();
       applyStepHighlight(idx, Boolean(jumpedDirectly));
 
+      const step = AUDIO_STEPS[idx];
+      if (!step.src) {
+        speakFallbackStep(idx);
+        return;
+      }
       player.onended = () => {
         if (mode === 'playing') {
           playStepAt(idx + 1, false);
         }
       };
-      player.onerror = () => stopAllAudio();
-      player.src = AUDIO_STEPS[idx].src;
-      player.play().catch(() => stopAllAudio());
+      player.onerror = () => speakFallbackStep(idx);
+      player.src = step.src;
+      player.play().catch(() => speakFallbackStep(idx));
     }
 
     function jumpToStage(targetIdx) {
       if (mode === 'playing' && currentStepIdx === targetIdx) {
-        player.pause();
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.pause();
+        else player.pause();
         mode = 'paused';
         updateHeaderButtons();
         return;
@@ -520,7 +551,8 @@
       if (mode === 'paused' && currentStepIdx === targetIdx) {
         mode = 'playing';
         updateHeaderButtons();
-        player.play().catch(() => stopAllAudio());
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.resume();
+        else player.play().catch(() => speakFallbackStep(targetIdx));
         return;
       }
       playStepAt(targetIdx, true);
@@ -528,22 +560,26 @@
 
     function toggleFullStoryAudio() {
       if (mode === 'playing') {
-        player.pause();
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.pause();
+        else player.pause();
         mode = 'paused';
         updateHeaderButtons();
       } else if (mode === 'paused') {
         mode = 'playing';
         updateHeaderButtons();
-        player.play().catch(() => stopAllAudio());
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.resume();
+        else player.play().catch(() => speakFallbackStep(currentStepIdx));
       } else {
         playStepAt(0, false);
       }
     }
 
     function stopAllAudio() {
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
       player.pause();
       player.currentTime = 0;
       player.onended = null;
+      usingSynth = false;
       mode = 'idle';
       currentStepIdx = 0;
       clearVisualHighlights();

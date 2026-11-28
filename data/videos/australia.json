@@ -1,0 +1,18 @@
+{
+  "unit_id": "australia",
+  "unit_videos": [],
+  "lesson_videos": {
+    "lesson_3": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=oPK3xYYXcs0",
+        "title": "09: Encounters",
+        "channel": "National Museum of Australia",
+        "duration": "19 mins 56 secs",
+        "pathway": "Documentary",
+        "moment": "Lesson Recap",
+        "teacher_guidance": "National Museum of Australia documentary examining early cross-cultural encounters around Sydney Cove, the devastating impact of frontier disease, and First Nations resistance."
+      }
+    ]
+  }
+}

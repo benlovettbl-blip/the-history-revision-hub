@@ -26,6 +26,15 @@ const {
 } = require('./render_standard_cover.cjs');
 const { HUB_BASE } = require('../cme_workbook_master_data.cjs');
 
+function esc(s) {
+  return String(s ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
 function renderClassicFooter(pageNum, booklet, totalPages = 16) {
   const isEven = pageNum % 2 === 0;
   if (isEven) {
@@ -45,19 +54,24 @@ function renderClassicFooter(pageNum, booklet, totalPages = 16) {
 function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages = 16) {
   const lessonUrl = `${HUB_BASE}/?view=lessons&unit=cme_new&lesson=${cfg.lessonSlug}`;
   const rx = cfg.extended;
+  const isThematic = cfg.spineMode === 'thematic';
 
   const stagesHtml = cfg.stages
-    .map(
-      (st) => `
+    .map((st) => {
+      const pillText = isThematic ? st.theme || st.date || st.dates || '' : st.date || st.dates || '';
+      const badgeHtml = pillText
+        ? isThematic
+          ? `<span style="font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 800; color: #000000; background: #ffffff; border: 1.2px solid #000000; padding: 0.3px 4.5px; border-radius: 2px; text-transform: uppercase; white-space: nowrap; flex-shrink: 0;">${esc(pillText)}</span>`
+          : `<span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">${esc(pillText)}</span>`
+        : '';
+      return `
         <div class="spine-stage-block" style="display: flex; flex-direction: column; flex: 1; min-height: 0; border: 1.3px solid #000000; border-radius: 2.5px; overflow: hidden; background: #ffffff;">
           <div class="stage-banner" style="background: #f4f4f5; color: #000000; padding: 2.5px 7px; display: flex; align-items: baseline; gap: 5.5px; border-bottom: 1.2px solid #000000; flex-shrink: 0;">
             <span style="background: #000000; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 900; padding: 0.5px 5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">
               Stage ${st.step}
             </span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">
-              ${st.date}
-            </span>
-            <span style="font-weight: 900; font-size: 7.3pt; flex-shrink: 0;">&bull;</span>
+            ${badgeHtml}
+            ${pillText ? '<span style="font-weight: 900; font-size: 7.3pt; flex-shrink: 0;">&bull;</span>' : ''}
             <span style="font-family: 'Georgia', serif; font-size: 7.9pt; font-weight: 700; color: #000000; line-height: 1.16; white-space: normal; flex: 1; min-width: 0;">
               ${st.questionHeading}
             </span>
@@ -68,8 +82,8 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages 
             <div class="ruled-line"></div>
             <div class="ruled-line"></div>
           </div>
-        </div>`,
-    )
+        </div>`;
+    })
     .join('\n');
 
   const vocabItemsHtml = (cfg.vocabBank || [])
@@ -139,7 +153,7 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages 
         <div style="flex: 1; min-width: 0;">
           <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 2px; flex-wrap: wrap;">
             <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; letter-spacing: 0.4px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">
-              ${cfg.code} &bull; Enquiry Notes
+              ${cfg.code} &bull; ${isThematic ? `${cfg.stages.length}-STAGE ENQUIRY ROADMAP` : 'Enquiry Notes'}
             </span>
             <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; color: #000000; border: 1.2px solid #000000; padding: 0.5px 5.5px; border-radius: 2px; background: #f4f4f5;">
               Textbook ${cfg.textbookPages}

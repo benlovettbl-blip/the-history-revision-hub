@@ -64,7 +64,7 @@ const SHELTER_CASES = [
     options: [
       {
         id: 'kinder',
-        label: '🚂 Welcome her through the Kindertransport rescue programme (£50 guarantee sponsor & British foster family — organized by upstanders like Nicholas Winton, Doreen Warriner & Trevor Chadwick)!',
+        label: '🚂 Welcome her through the Kindertransport rescue programme (£50 guarantee sponsor & British foster family — organised by upstanders like Nicholas Winton, Doreen Warriner & Trevor Chadwick)!',
         feedback: '💛 HISTORICALLY EXACT! Nearly 10,000 unaccompanied children were rescued on the Kindertransport (including 669 from Czechoslovakia on eight Prague trains) before war closed the borders!',
       },
       {

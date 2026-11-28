@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/icon-192.svg" />
   <title>Year 8 • Enquiry 1: What Powered the Industrial Revolution, and How Did a Fareham Ironmaster Change the World? | The History Revision Hub</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -386,7 +387,7 @@
             <h2 class="step-heading">Portsmouth Dockyard Trials</h2>
           </div>
           <div class="card-visual">
-            <img class="archival-landscape" src="/images/battle_of_trafalgar_turner.jpg" style="object-position: center 55%;" alt="Portsmouth Dockyard Trials" />
+            <img class="archival-landscape" src="/images/battle_of_trafalgar_turner.jpg" style="object-position: centre 55%;" alt="Portsmouth Dockyard Trials" />
           </div>
           <div class="stat-strip">
             <span class="stat-dot"></span>
@@ -468,18 +469,19 @@
     fitSheetToViewport();
 
     const AUDIO_STEPS = [
-      { src: '/audio/visual_sheets/industrialisation_and_empire/l01_s1.mp3', cardId: 'card-0', bridgeId: null, bridgeHoldMs: 0 },
-      { src: '/audio/visual_sheets/industrialisation_and_empire/l01_s2.mp3', cardId: 'card-1', bridgeId: 'bridge-1', bridgeHoldMs: 1900 },
-      { src: '/audio/visual_sheets/industrialisation_and_empire/l01_s3.mp3', cardId: 'card-2', bridgeId: 'bridge-2', bridgeHoldMs: 1900 },
-      { src: '/audio/visual_sheets/industrialisation_and_empire/l01_s4.mp3', cardId: 'card-3', bridgeId: 'bridge-3', bridgeHoldMs: 2300 },
-      { src: '/audio/visual_sheets/industrialisation_and_empire/l01_s5.mp3', cardId: 'card-4', bridgeId: 'bridge-4', bridgeHoldMs: 2100 },
-      { src: '/audio/visual_sheets/industrialisation_and_empire/l01_s6.mp3', cardId: 'card-5', bridgeId: 'bridge-5', bridgeHoldMs: 2100 },
-      { src: '/audio/visual_sheets/industrialisation_and_empire/l01_takeaway.mp3', cardId: 'takeaway-box', bridgeId: null, bridgeHoldMs: 0 },
+      { src: '/audio/visual_sheets/industrialisation_and_empire/l01_s1.mp3', text: "What powered the Industrial Revolution, and how did a Fareham ironmaster change the world? Smelting iron stripped Britain’s oak forests bare. Early coal furnaces made brittle pig iron , forcing the Royal Navy to buy costly Swedish iron .", cardId: 'card-0', bridgeId: null, bridgeHoldMs: 0 },
+      { src: '/audio/visual_sheets/industrialisation_and_empire/l01_s2.mp3', text: "A Scottish engineer then solved Britain’s power shortage. In 1769 , James Watt cut coal waste with a separate condenser. With Matthew Boulton, his rotary steam engine freed factories from rivers.", cardId: 'card-1', bridgeId: 'bridge-1', bridgeHoldMs: 1900 },
+      { src: '/audio/visual_sheets/industrialisation_and_empire/l01_s3.mp3', text: "Next, a Hampshire ironmaster tackled the brittle metal crisis. At Funtley near Fareham, Henry Cort kept coal smoke away from melted metal. Stirring the molten puddle turned brittle metal into tough wrought iron .", cardId: 'card-2', bridgeId: 'bridge-2', bridgeHoldMs: 1900 },
+      { src: '/audio/visual_sheets/industrialisation_and_empire/l01_s4.mp3', text: "Cort soon added a second breakthrough to shape hot metal. In 1783 , Cort replaced slow hammers with steam-powered grooved rollers . Heavy rollers squeezed out waste and shaped iron bars fifteen times faster .", cardId: 'card-3', bridgeId: 'bridge-3', bridgeHoldMs: 2300 },
+      { src: '/audio/visual_sheets/industrialisation_and_empire/l01_s5.mp3', text: "The Royal Navy soon tested Cort’s local Hampshire iron. In 1787 , Portsmouth Dockyard blacksmiths hammered and twisted Cort’s Funtley bars. They forged unbreakable anchors and bolts , ending reliance on Sweden.", cardId: 'card-4', bridgeId: 'bridge-4', bridgeHoldMs: 2100 },
+      { src: '/audio/visual_sheets/industrialisation_and_empire/l01_s6.mp3', text: "Together, these two inventions transformed world history. Watt’s steam engines and Cort’s wrought iron unlocked mass industry. Cheap British metal built the bridges, railways, and steamships of a global empire.", cardId: 'card-5', bridgeId: 'bridge-5', bridgeHoldMs: 2100 },
+      { src: '/audio/visual_sheets/industrialisation_and_empire/l01_takeaway.mp3', text: "Here is the big story in one sentence. Watt’s 1769 rotary steam engine freed factories from rivers, while Henry Cort’s Funtley puddling furnace and rollers gave Britain cheap, tough wrought iron.", cardId: 'takeaway-box', bridgeId: null, bridgeHoldMs: 0 },
     ];
 
     const player = new Audio();
     player.preload = 'none';
     let mode = 'idle';
+    let usingSynth = false;
     let currentStepIdx = 0;
     let bridgeTimer = null;
 
@@ -538,29 +540,58 @@
       }
     }
 
+    function speakFallbackStep(idx) {
+      const step = AUDIO_STEPS[idx];
+      if (!step || !('speechSynthesis' in window) || !step.text) {
+        stopAllAudio();
+        return;
+      }
+      usingSynth = true;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(step.text);
+      utter.lang = 'en-GB';
+      utter.rate = 0.97;
+      utter.onend = () => {
+        if (mode === 'playing' && currentStepIdx === idx) {
+          playStepAt(idx + 1, false);
+        }
+      };
+      utter.onerror = () => stopAllAudio();
+      window.speechSynthesis.speak(utter);
+    }
+
     function playStepAt(idx, jumpedDirectly) {
       if (idx < 0 || idx >= AUDIO_STEPS.length) {
         stopAllAudio();
         return;
       }
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      player.pause();
       currentStepIdx = idx;
       mode = 'playing';
+      usingSynth = false;
       updateHeaderButtons();
       applyStepHighlight(idx, Boolean(jumpedDirectly));
 
+      const step = AUDIO_STEPS[idx];
+      if (!step.src) {
+        speakFallbackStep(idx);
+        return;
+      }
       player.onended = () => {
         if (mode === 'playing') {
           playStepAt(idx + 1, false);
         }
       };
-      player.onerror = () => stopAllAudio();
-      player.src = AUDIO_STEPS[idx].src;
-      player.play().catch(() => stopAllAudio());
+      player.onerror = () => speakFallbackStep(idx);
+      player.src = step.src;
+      player.play().catch(() => speakFallbackStep(idx));
     }
 
     function jumpToStage(targetIdx) {
       if (mode === 'playing' && currentStepIdx === targetIdx) {
-        player.pause();
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.pause();
+        else player.pause();
         mode = 'paused';
         updateHeaderButtons();
         return;
@@ -568,7 +599,8 @@
       if (mode === 'paused' && currentStepIdx === targetIdx) {
         mode = 'playing';
         updateHeaderButtons();
-        player.play().catch(() => stopAllAudio());
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.resume();
+        else player.play().catch(() => speakFallbackStep(targetIdx));
         return;
       }
       playStepAt(targetIdx, true);
@@ -576,22 +608,26 @@
 
     function toggleFullStoryAudio() {
       if (mode === 'playing') {
-        player.pause();
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.pause();
+        else player.pause();
         mode = 'paused';
         updateHeaderButtons();
       } else if (mode === 'paused') {
         mode = 'playing';
         updateHeaderButtons();
-        player.play().catch(() => stopAllAudio());
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.resume();
+        else player.play().catch(() => speakFallbackStep(currentStepIdx));
       } else {
         playStepAt(0, false);
       }
     }
 
     function stopAllAudio() {
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
       player.pause();
       player.currentTime = 0;
       player.onended = null;
+      usingSynth = false;
       mode = 'idle';
       currentStepIdx = 0;
       clearVisualHighlights();

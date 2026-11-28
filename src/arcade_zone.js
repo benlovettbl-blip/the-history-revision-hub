@@ -24,14 +24,20 @@ import { mountArchiveDetective } from './arcade/games/archive_detective.js';
 import { mountFactOrFallacy } from './arcade/games/fact_or_fallacy.js';
 import { isStaffModeActive } from './data/unit_resources_catalog.js';
 import { isKs2ActiveContext } from './utils/ks2_mode.js';
+import { stopAllEscapeCinemaVoices } from './interactive_labs/escape_room_brand.js';
 
 const ARCADE_COURSE_DIRECTORY = [
   { id: 'edexcel_medicine', title: 'Medicine Through Time (c.1250–Present)', group: 'GCSE' },
   { id: 'eee', title: 'Early Elizabethan England (1558–1588)', group: 'GCSE' },
+  { id: 'american_west', title: 'The American West (c1835–c1895)', group: 'GCSE' },
   { id: 'gcse_cold_war', title: 'Superpower Relations & the Cold War (1941–1991)', group: 'GCSE' },
   { id: 'cme_new', title: 'Conflict in the Middle East (1945–1995)', group: 'GCSE' },
   { id: 'weimar_nazi_germany', title: 'Weimar & Nazi Germany (1918–1939)', group: 'GCSE' },
   { id: 'usa', title: 'USA: Conflict at Home & Abroad (1954–1975)', group: 'GCSE' },
+  { id: 'ocr_persian_empire', title: 'OCR Paper 1: The Persian Empire (559–465 BC)', group: 'GCSE' },
+  { id: 'ocr_alexander', title: 'OCR Paper 1: Alexander the Great (356–323 BC)', group: 'GCSE' },
+  { id: 'ocr_foundations_of_rome', title: 'OCR Paper 2: Foundations of Rome (753–440 BC)', group: 'GCSE' },
+  { id: 'ocr_cleopatra', title: 'OCR Paper 2: Cleopatra — Rome & Egypt (69–30 BC)', group: 'GCSE' },
   { id: 'water_and_sanitation', title: 'Water & Sanitation (1250–Present)', group: 'KS3' },
   { id: 'medieval_england', title: 'Medieval England (1066–1485)', group: 'KS3' },
   { id: 'monarchy_religion_power', title: 'Crown, Church & Parliament (1517–1689)', group: 'KS3' },
@@ -119,6 +125,38 @@ function resolveHydratedUnitData(targetUnitId) {
   return null;
 }
 
+function wrapMountResultCleanup(rawResult, stageEl) {
+  let cancelled = false;
+  let resolvedFn = typeof rawResult === 'function' ? rawResult : null;
+
+  if (rawResult && typeof rawResult.then === 'function') {
+    rawResult
+      .then((fn) => {
+        if (typeof fn === 'function') {
+          if (cancelled || (stageEl && !stageEl.isConnected)) {
+            try {
+              fn();
+            } catch (_) {}
+          } else {
+            resolvedFn = fn;
+          }
+        }
+      })
+      .catch(() => {});
+  }
+
+  return () => {
+    cancelled = true;
+    if (typeof resolvedFn === 'function') {
+      const fn = resolvedFn;
+      resolvedFn = null;
+      try {
+        fn();
+      } catch (_) {}
+    }
+  };
+}
+
 function lazyShowcaseMount(loader) {
   return (stageEl, pools, ctx) => {
     let cancelled = false;
@@ -126,13 +164,27 @@ function lazyShowcaseMount(loader) {
     if (stageEl) {
       stageEl.innerHTML = `<div style="padding:36px;text-align:center;color:#94a3b8;font-weight:700;">Loading interactive adventure...</div>`;
     }
-    loader().then((mountFn) => {
-      if (cancelled || !stageEl?.isConnected) return;
-      innerCleanup = mountFn(stageEl, pools, ctx);
-    });
+    loader()
+      .then((mountFn) => {
+        if (cancelled || !stageEl?.isConnected) return;
+        const raw = mountFn(stageEl, pools, ctx);
+        const wrapped = wrapMountResultCleanup(raw, stageEl);
+        if (cancelled || !stageEl?.isConnected) {
+          wrapped();
+        } else {
+          innerCleanup = wrapped;
+        }
+      })
+      .catch(() => {});
     return () => {
       cancelled = true;
-      if (typeof innerCleanup === 'function') innerCleanup();
+      if (typeof innerCleanup === 'function') {
+        const fn = innerCleanup;
+        innerCleanup = null;
+        try {
+          fn();
+        } catch (_) {}
+      }
     };
   };
 }
@@ -385,6 +437,27 @@ function getArcadeGameMeta(g, isKs2 = false) {
 
 let activeGameCleanup = null;
 let arcadeRenderToken = 0;
+let observedArcadeShellEl = null;
+let observedArcadeStageEl = null;
+let arcadeDisconnectObserver = null;
+let arcadeRouteListenersBound = false;
+let isInternalArcadeMutating = false;
+
+function cleanupActiveGame() {
+  if (typeof activeGameCleanup === 'function') {
+    const fn = activeGameCleanup;
+    activeGameCleanup = null;
+    try {
+      fn();
+    } catch (e) {}
+  }
+  stopAllEscapeCinemaVoices();
+  if (typeof window !== 'undefined' && window.speechSynthesis) {
+    try {
+      window.speechSynthesis.cancel();
+    } catch (e) {}
+  }
+}
 
 export function cleanupArcadeZone() {
   if (typeof document !== 'undefined' && document.body) {
@@ -393,11 +466,52 @@ export function cleanupArcadeZone() {
   if (typeof window !== 'undefined') {
     window.__hhExitArcadeGameToLobby = null;
   }
-  if (typeof activeGameCleanup === 'function') {
-    try {
-      activeGameCleanup();
-    } catch (e) {}
-    activeGameCleanup = null;
+  observedArcadeShellEl = null;
+  observedArcadeStageEl = null;
+  cleanupActiveGame();
+  if (arcadeDisconnectObserver) {
+    arcadeDisconnectObserver.disconnect();
+    arcadeDisconnectObserver = null;
+  }
+}
+
+function bindArcadeDisconnectGuards(container, shellEl, stageEl) {
+  observedArcadeShellEl = shellEl || null;
+  observedArcadeStageEl = stageEl || null;
+
+  if (typeof MutationObserver !== 'undefined' && typeof document !== 'undefined') {
+    if (!arcadeDisconnectObserver) {
+      arcadeDisconnectObserver = new MutationObserver(() => {
+        if (isInternalArcadeMutating) return;
+        const shellGone = observedArcadeShellEl && !observedArcadeShellEl.isConnected;
+        const stageGone = observedArcadeStageEl && !observedArcadeStageEl.isConnected;
+        if (shellGone || stageGone) {
+          cleanupArcadeZone();
+        }
+      });
+      if (container) {
+        arcadeDisconnectObserver.observe(container, { childList: true });
+      }
+      if (document.body && container !== document.body) {
+        arcadeDisconnectObserver.observe(document.body, { childList: true });
+      }
+    }
+  }
+
+  if (typeof window !== 'undefined' && !arcadeRouteListenersBound) {
+    arcadeRouteListenersBound = true;
+    const checkRouteDisconnect = () => {
+      if (isInternalArcadeMutating) return;
+      const shellGone = observedArcadeShellEl && !observedArcadeShellEl.isConnected;
+      const stageGone = observedArcadeStageEl && !observedArcadeStageEl.isConnected;
+      const params = new URLSearchParams(window.location.search);
+      const leftArcadeRoute = params.get('view') && params.get('view') !== 'arcade';
+      if (shellGone || stageGone || (leftArcadeRoute && activeGameCleanup && !document.querySelector('.arcade-shell'))) {
+        cleanupArcadeZone();
+      }
+    };
+    window.addEventListener('popstate', checkRouteDisconnect);
+    window.addEventListener('hashchange', checkRouteDisconnect);
   }
 }
 
@@ -526,7 +640,8 @@ export async function renderArcadeView(options = {}) {
   }
 
   function renderShell() {
-    cleanupArcadeZone();
+    isInternalArcadeMutating = true;
+    cleanupActiveGame();
 
     const isPlayingGame = currentGameId !== 'lobby';
     if (isPlayingGame) {
@@ -745,7 +860,10 @@ export async function renderArcadeView(options = {}) {
       });
     });
 
+    const shellEl = container.querySelector('.arcade-shell');
     const viewport = container.querySelector('#arcade-main-viewport');
+    let mountedStageEl = null;
+
     if (currentGameId === 'lobby') {
       renderLobbyGrid(viewport, pools, featuredShowcase);
     } else {
@@ -753,7 +871,8 @@ export async function renderArcadeView(options = {}) {
       if (gameDef && viewport) {
         viewport.innerHTML = `<div class="arcade-stage-panel" id="arcade-active-stage"></div>`;
         const stageEl = viewport.querySelector('#arcade-active-stage');
-        activeGameCleanup = gameDef.mount(stageEl, pools, {
+        mountedStageEl = stageEl;
+        const rawCleanup = gameDef.mount(stageEl, pools, {
           unitId,
           scope: currentScope,
           onRoundComplete: () => {
@@ -761,8 +880,12 @@ export async function renderArcadeView(options = {}) {
             window.hhAwardXp?.({ amount: 25, source: 'arcade', unitId });
           },
         });
+        activeGameCleanup = wrapMountResultCleanup(rawCleanup, stageEl);
       }
     }
+
+    isInternalArcadeMutating = false;
+    bindArcadeDisconnectGuards(container, shellEl, mountedStageEl);
   }
 
   function renderLobbyGrid(viewport, pools, featuredShowcase) {

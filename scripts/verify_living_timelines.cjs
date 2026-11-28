@@ -23,6 +23,7 @@ const ALL_CURATED_TIMELINE_UNITS = [
   'eee',
   'weimar_nazi_germany',
   'usa',
+  'ocr_persian_empire',
   // 12 KS3 units
   'medieval_england',
   'monarchy_religion_power',

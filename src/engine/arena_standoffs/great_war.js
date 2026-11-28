@@ -51,7 +51,7 @@ export const GREAT_WAR_STANDOFFS = {
     },
     roleB: {
       name: "Admiral Jackie Fisher & Winston Churchill (Royal Navy)",
-      title: "The Two-Power Standard & Defense of an Island Nation",
+      title: "The Two-Power Standard & Defence of an Island Nation",
       objective: "Argue that for Britain, naval supremacy is an existential requirement for island survival and food imports, whereas for Germany, a high-seas fleet is a luxury and a provocation.",
       starter: "&ldquo;For Britain, the fleet is an absolute necessity of survival, but for Germany, it is an aggressive luxury designed to...&rdquo;",
       keyTerms: ["HMS Dreadnought", "Two-Power Standard", "Island Survival", "Food Imports"]
@@ -81,7 +81,7 @@ export const GREAT_WAR_STANDOFFS = {
     roleA: {
       name: "Chancellor Bethmann-Hollweg & Austro-German Alliance",
       title: "The 'Blank Cheque' & Deterring Slavic Terrorism",
-      objective: "Argue that Austria-Hungary had a sovereign right to crush Serbian state-sponsored terrorism after the assassination of Archduke Franz Ferdinand, and Russia had no right to mobilize.",
+      objective: "Argue that Austria-Hungary had a sovereign right to crush Serbian state-sponsored terrorism after the assassination of Archduke Franz Ferdinand, and Russia had no right to mobilise.",
       starter: "&ldquo;Austria-Hungary had an absolute right to punish state-sponsored assassination on its borders, and Russian mobilisation caused the catastrophe because...&rdquo;",
       keyTerms: ["Assassination at Sarajevo", "Blank Cheque", "Punishing Serbia", "Russian Mobilisation"]
     },
@@ -107,7 +107,7 @@ export const GREAT_WAR_STANDOFFS = {
     roleB: {
       name: "Christopher Clark & Interdependence Historians",
       title: "Interpretation 2: 'The Sleepwalkers' — Shared European Tragedy",
-      objective: "Argue that all European powers sleepwalked into war together through miscalculation, fear, inflexible military mobilization timetables, and unstable alliance obligations without any single power intending a world war.",
+      objective: "Argue that all European powers sleepwalked into war together through miscalculation, fear, inflexible military mobilisation timetables, and unstable alliance obligations without any single power intending a world war.",
       starter: "&ldquo;No single nation intended a catastrophic global war; the powers were sleepwalkers trapped by rigid railway timetables, fear, and alliance commitments because...&rdquo;",
       keyTerms: ["The Sleepwalkers (Clark)", "Shared Responsibility", "Mobilisation Timetables", "Alliance Trap"]
     }

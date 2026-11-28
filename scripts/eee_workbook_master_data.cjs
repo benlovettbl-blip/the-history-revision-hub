@@ -87,7 +87,7 @@ const EEE_BOOKLETS = {
             questionHeading: 'Why did the Crown rely on Parliament and unpaid local gentry?',
           },
           {
-            date: '1558–1560',
+            date: '1559–1560',
             questionHeading: 'Why did losing Calais and the Auld Alliance create encirclement?',
           },
         ],
@@ -199,23 +199,23 @@ const EEE_BOOKLETS = {
         ],
         stages: [
           {
-            date: '1559–1563',
+            date: 'Puritan Objections',
             questionHeading: 'Why did Puritan demands over crucifixes challenge royal authority?',
           },
           {
-            date: '1566',
+            date: 'Vestments Crisis',
             questionHeading: 'How did Archbishop Parker defeat Puritan defiance over vestments?',
           },
           {
-            date: '1559–1568',
+            date: 'Catholic Recusants',
             questionHeading: 'Why did most English Catholics conform outwardly in the early 1560s?',
           },
           {
-            date: '1562–1568',
+            date: 'France & Netherlands',
             questionHeading: 'Why did Alba’s Spanish army in the Netherlands alarm the Privy Council?',
           },
           {
-            date: '1568–1569',
+            date: 'Spanish Bullion Clash',
             questionHeading: 'How did seizing the Genoese Loan strain relations with Catholic Spain?',
           },
         ],
@@ -1021,23 +1021,23 @@ const EEE_BOOKLETS = {
         ],
         stages: [
           {
-            date: '1558–1580s',
+            date: 'Attitudes & Literacy',
             questionHeading: 'How did Tudor hierarchy and gender shape basic literacy and schooling?',
           },
           {
-            date: '1558–1580s',
+            date: 'Grammar Schools',
             questionHeading: 'How did endowed grammar schools educate gentry and merchant sons?',
           },
           {
-            date: '1558–1580s',
+            date: 'Universities & Tutors',
             questionHeading: 'How did noble home tutors differ from Oxford, Cambridge, and Law Inns?',
           },
           {
-            date: '1558–1580s',
+            date: 'Sports by Class',
             questionHeading: 'How did blood sports and pastimes reflect class divides in England?',
           },
           {
-            date: '1576–1588',
+            date: 'Rise of the Theatre',
             questionHeading: 'Why did purpose-built London playhouses thrive despite Puritan anger?',
           },
         ],
@@ -1085,23 +1085,23 @@ const EEE_BOOKLETS = {
         ],
         stages: [
           {
-            date: '1558–1580s',
+            date: 'Population & Inflation',
             questionHeading: 'How did rapid population growth and bad harvests fuel food inflation?',
           },
           {
-            date: '1558–1580s',
+            date: 'Enclosure & Wool',
             questionHeading: 'Why did enclosure and profitable sheep farming cause rural eviction?',
           },
           {
-            date: '1560s–1570s',
+            date: 'Deserving vs Idle Poor',
             questionHeading: 'Why did authorities distinguish ‘impotent poor’ from ‘sturdy beggars’?',
           },
           {
-            date: '1572',
+            date: '1572 Vagabonds Act',
             questionHeading: 'How did the 1572 Vagabonds Act combine whipping with compulsory rates?',
           },
           {
-            date: '1576',
+            date: '1576 Poor Relief Act',
             questionHeading: 'How did the 1576 Poor Relief Act pioneer raw wool work and Bridewells?',
           },
         ],
@@ -1157,7 +1157,7 @@ const EEE_BOOKLETS = {
             questionHeading: 'How did race-built galleons, lateen sails, and culverins improve ships?',
           },
           {
-            date: '1550s–1570s',
+            date: '1560s–1570s',
             questionHeading: 'Why did Antwerp’s collapse spur new trade companies and Arctic voyages?',
           },
           {

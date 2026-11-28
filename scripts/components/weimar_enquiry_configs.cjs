@@ -1298,13 +1298,23 @@ const WEIMAR_ENQUIRY_CONFIGS = {
       "stages": [
         {
           "dates": "1933",
-          "title": "Aryan Supremacy & The April Anti-Jewish Boycott",
+          "title": "Aryan Supremacy, April Boycott & 1933 Sterilisation Law",
           "bullets": [
             "Aryan 'Herrenvolk' ideology",
             "April 1933 shop boycott",
-            "Jewish civil servants purged"
+            "1933 forced sterilisation law"
           ],
-          "focusClue": "How did the regime initiate public state-sponsored antisemitic discrimination?"
+          "focusClue": "How did Nazi boycotts, job purges, and sterilisation begin in 1933?"
+        },
+        {
+          "dates": "1933–1935",
+          "title": "Persecution of Minorities: Slavs, Roma, Homosexuals & Disabled People",
+          "bullets": [
+            "Roma & Sinti persecution",
+            "Pink triangle homosexual arrests",
+            "Racial hygiene targeting disabled"
+          ],
+          "focusClue": "How did Nazi racial beliefs drive the treatment of minority groups?"
         },
         {
           "dates": "Sep 1935",
@@ -1315,16 +1325,6 @@ const WEIMAR_ENQUIRY_CONFIGS = {
             "German Blood Protection Law"
           ],
           "focusClue": "Why did the Nuremberg Laws turn antisemitism into legal statute?"
-        },
-        {
-          "dates": "1933–1938",
-          "title": "Persecution of Roma, Homosexuals & The Disabled",
-          "bullets": [
-            "Roma Gypsy persecution",
-            "Pink triangle homosexual arrests",
-            "Euthanasia T4 program origins"
-          ],
-          "focusClue": "How did racial hygiene theories target groups outside the racial community?"
         },
         {
           "dates": "9–10 Nov 1938",

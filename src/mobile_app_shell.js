@@ -20,10 +20,15 @@ export const CANONICAL_COURSES = [
   // GCSE (Edexcel 9–1 — Papers 1–3)
   { id: 'edexcel_medicine', title: 'Medicine Through Time (c.1250–Present)', group: 'gcse', badge: 'GCSE Paper 1' },
   { id: 'eee', title: 'Early Elizabethan England (1558–1588)', group: 'gcse', badge: 'GCSE Paper 2' },
+  { id: 'american_west', title: 'The American West (c1835–c1895)', group: 'gcse', badge: 'GCSE Paper 2' },
   { id: 'gcse_cold_war', title: 'Superpower Relations & the Cold War (1941–1991)', group: 'gcse', badge: 'GCSE Paper 2' },
   { id: 'cme_new', title: 'Conflict in the Middle East (1945–1995)', group: 'gcse', badge: 'GCSE Paper 2' },
   { id: 'weimar_nazi_germany', title: 'Weimar & Nazi Germany (1918–1939)', group: 'gcse', badge: 'GCSE Paper 3' },
   { id: 'usa', title: 'USA: Conflict at Home & Abroad (1954–1975)', group: 'gcse', badge: 'GCSE Paper 3' },
+  { id: 'ocr_persian_empire', title: 'The Persian Empire (559–465 BC)', group: 'gcse', badge: 'OCR J198 P1' },
+  { id: 'ocr_alexander', title: 'Alexander the Great (356–323 BC)', group: 'gcse', badge: 'OCR J198 P1' },
+  { id: 'ocr_foundations_of_rome', title: 'Foundations of Rome (753–440 BC)', group: 'gcse', badge: 'OCR J198 P2' },
+  { id: 'ocr_cleopatra', title: 'Cleopatra: Rome & Egypt (69–30 BC)', group: 'gcse', badge: 'OCR J198 P2' },
 
   // Key Stage 3 (12 Units)
   { id: 'water_and_sanitation', title: 'Water & Sanitation (1250–Present)', group: 'ks3', badge: 'KS3 Thematic' },

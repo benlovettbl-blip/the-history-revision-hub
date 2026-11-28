@@ -124,6 +124,53 @@ function findHotspotAcrossEpisode(ep, hid) {
   return null;
 }
 
+function resolveNonOverlappingPinCoords(hotspots = [], hasDialogue = false) {
+  const minX = 14;
+  const maxX = 86;
+  const minY = 15;
+  const maxY = hasDialogue ? 60 : 83;
+  const pts = hotspots.map((h) => {
+    let x = Math.max(minX, Math.min(maxX, Number(h.x) || 50));
+    let y = Math.max(minY, Math.min(maxY, hasDialogue ? Math.min(Number(h.y) || 50, 58) : Number(h.y) || 50));
+    // Clear top-left location stamp & top-right mini compass
+    if (x < 48 && y < 22) y = 22;
+    if (x > 82 && y < 24) y = 24;
+    return { x, y };
+  });
+
+  for (let pass = 0; pass < 22; pass++) {
+    for (let i = 0; i < pts.length; i++) {
+      for (let j = i + 1; j < pts.length; j++) {
+        const dx = pts[j].x - pts[i].x;
+        const dy = pts[j].y - pts[i].y;
+        const minDx = 26;
+        const minDy = 9.5;
+        if (Math.abs(dx) < minDx && Math.abs(dy) < minDy) {
+          const pushY = (minDy - Math.abs(dy)) * 0.55 + 0.4;
+          const signY = dy >= 0 ? 1 : -1;
+          pts[i].y -= signY * pushY;
+          pts[j].y += signY * pushY;
+          if (Math.abs(dx) < 12) {
+            const signX = dx === 0 ? (i % 2 === 0 ? -1 : 1) : dx > 0 ? 1 : -1;
+            pts[i].x -= signX * 2.4;
+            pts[j].x += signX * 2.4;
+          }
+        }
+      }
+    }
+    for (let k = 0; k < pts.length; k++) {
+      pts[k].x = Math.max(minX, Math.min(maxX, pts[k].x));
+      pts[k].y = Math.max(minY, Math.min(maxY, pts[k].y));
+      if (pts[k].x < 48 && pts[k].y < 22) pts[k].y = 22;
+      if (pts[k].x > 82 && pts[k].y < 24) pts[k].y = 24;
+    }
+  }
+  return pts.map((p) => ({
+    x: Number(p.x.toFixed(1)),
+    y: Number(p.y.toFixed(1)),
+  }));
+}
+
 export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
   const saved = loadSavedState();
   saved.visited = saved.visited || {};
@@ -537,6 +584,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
       toggleFullscreen();
     } else if ((e.key === 'm' || e.key === 'M') && !showCoverScreen) {
       wakeAudio();
+      courtyardVoice.stop();
       courtyardFoley.pageTurn();
       activeModal = activeModal === 'locator' ? null : 'locator';
       render();
@@ -608,6 +656,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
       return;
     }
     wakeAudio();
+    courtyardVoice.stop();
     courtyardFoley.pageTurn();
     const prevLens = activeLens;
     activeLens = nextLens;
@@ -1774,10 +1823,10 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
           </div>
 
           ${renderWorkbookCodeCardHTML({
-            slotLabel: 'CONFLICT IN THE MIDDLE EAST WORKBOOK • BACK COVER VERDICT LEDGER',
+            slotLabel: 'OFFICIAL HISTORICAL VERDICT PHRASE • CONFLICT IN THE MIDDLE EAST (1914–1995)',
             phrase: 'TWO PEOPLES CLAIMED ONE LAND FROM MANDATE TO OSLO',
             instruction:
-              'Write this exact unlocked 1914–1995 verdict phrase into the Escape Room Verdict Ledger on the Back Cover of your Conflict in the Middle East Pupil Workbook!',
+              'Record this unlocked Historical Verdict Phrase in your planner, exercise book, or digital class assignment (Teams / Google Classroom) to verify completion!',
           })}
         </div>
       </div>
@@ -1799,7 +1848,13 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
     const heldObj = equippedItemId ? saved.satchel[epIdx]?.[equippedItemId] : null;
     const defaultActionText = heldObj
       ? `✨ Holding ${heldObj.label} — click the matching pinned person or document on the scene to USE it (or click item again to put away)`
-      : '🔎 Click any pinned person or archival document badge on the scene to investigate...';
+      : isTaskSolved
+        ? `✓ Room Task Solved! Click “🏵️ Seal Chapter ${ep.chapterNum} Stamp →” in the bottom-right corner to unlock Chapter ${Math.min(12, ep.chapterNum + 1)}.`
+        : '🔎 Click the 3 numbered Step chips above (or pinned scene badges across both family tabs) to solve this room and unlock the Chapter Stamp!';
+
+    const resolvedPinCoords = showCoverScreen
+      ? []
+      : resolveNonOverlappingPinCoords(sc.hotspots || [], Boolean(activeDialogue));
 
     const countVisitedInLens = (lensKey) => {
       const list = ep.scenes[lensKey]?.hotspots || [];
@@ -1921,7 +1976,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
                   `
                     : `
                     <div class="cme-ct-step-chips-row">
-                      <span class="cme-ct-goal-tag">🎯 Steps:</span>
+                      <span class="cme-ct-goal-tag">🎯 Complete 3 Steps to Unlock Stamp:</span>
                       ${buildChapterStepChips(epIdx, saved, equippedItemId)
                         .map((st, sIdx, arr) => {
                           const icon = st.done ? '✓' : st.isCurrent ? '👉' : '○';
@@ -1998,7 +2053,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
                               : `${verbIcon} ${effectiveVerb} ${h.label}${isVis ? ' ✓' : ''}`;
                         const shortPinText =
                           h.label.length > 26 ? `${h.label.slice(0, 24).trim()}…` : h.label;
-                        const safePinY = activeDialogue ? Math.min(h.y, 48 + (hIdx % 3) * 9) : h.y;
+                        const pinPos = resolvedPinCoords[hIdx] || { x: h.x, y: h.y };
                         return `
                           <button
                             type="button"
@@ -2006,12 +2061,12 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
                             data-hid="${escapeHtml(h.id)}"
                             data-verb="${escapeHtml(effectiveVerb)}"
                             data-hreadout="${escapeHtml(verbLabel)}"
-                            data-hx="${h.x}"
-                            data-hy="${safePinY}"
+                            data-hx="${pinPos.x}"
+                            data-hy="${pinPos.y}"
                             data-hw="${h.w}"
                             data-hh="${h.h}"
                             aria-label="${escapeHtml(verbLabel)}"
-                            style="left:${h.x}%;top:${safePinY}%;width:${h.w}%;height:${h.h}%;"
+                            style="left:${pinPos.x}%;top:${pinPos.y}%;width:${h.w}%;height:${h.h}%;"
                           >
                             <span class="cme-ct-pin-pill">${verbIcon} <span>${escapeHtml(shortPinText)}</span>${isVis ? ' ✓' : ''}</span>
                           </button>
@@ -2457,6 +2512,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
 
     stageEl.querySelector('#ct-cover-chapters-btn')?.addEventListener('click', () => {
       wakeAudio();
+      courtyardVoice.stop();
       activeModal = 'chapters';
       render();
     });
@@ -2503,10 +2559,12 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
     stageEl.querySelectorAll('.cme-ct-hitbox').forEach((hb) => {
       const showHoverTag = (e) => {
         if (readoutEl) readoutEl.textContent = hb.dataset.hreadout;
-        if (cursorTagEl) {
+        if (cursorTagEl && isHoldingItem) {
           cursorTagEl.textContent = hb.dataset.hreadout;
           positionCursorTag(e, hb);
           cursorTagEl.classList.add('is-visible');
+        } else if (cursorTagEl) {
+          cursorTagEl.classList.remove('is-visible');
         }
         courtyardLivingFx.setHoverTarget({
           x: parseFloat(hb.dataset.hx),
@@ -2542,6 +2600,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
 
     stageEl.querySelector('#ct-compass-radar-btn')?.addEventListener('click', () => {
       wakeAudio();
+      courtyardVoice.stop();
       courtyardFoley.pageTurn();
       activeModal = 'locator';
       render();
@@ -2549,6 +2608,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
 
     stageEl.querySelector('#ct-topbar-map-btn')?.addEventListener('click', () => {
       wakeAudio();
+      courtyardVoice.stop();
       courtyardFoley.pageTurn();
       activeModal = 'locator';
       render();
@@ -2803,6 +2863,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
 
     stageEl.querySelector('#ct-open-chapters-btn')?.addEventListener('click', () => {
       wakeAudio();
+      courtyardVoice.stop();
       activeModal = 'chapters';
       render();
     });
@@ -2815,6 +2876,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
 
     stageEl.querySelector('#ct-open-tree-btn')?.addEventListener('click', () => {
       wakeAudio();
+      courtyardVoice.stop();
       activeModal = 'tree';
       render();
     });
@@ -3223,6 +3285,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
         render();
         return;
       }
+      courtyardVoice.stop();
       activeModal = 'climax';
       render();
     };
@@ -3282,6 +3345,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
     });
 
     stageEl.querySelector('#ct-open-epilogue-btn')?.addEventListener('click', () => {
+      courtyardVoice.stop();
       activeModal = 'epilogue';
       courtyardFoley.warmChord();
       render();
@@ -3311,7 +3375,16 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
   syncBackgroundMusic();
   render();
 
-  return () => {
+  let destroyed = false;
+  let disconnectObserver = null;
+
+  function teardown() {
+    if (destroyed) return;
+    destroyed = true;
+    if (disconnectObserver) {
+      disconnectObserver.disconnect();
+      disconnectObserver = null;
+    }
     clearTimeout(hintTimer);
     clearTimeout(resetArmTimer);
     clearTimeout(lensTransitionTimer);
@@ -3319,6 +3392,11 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
     courtyardLivingFx.stop();
     courtyardVoice.onStateChange = null;
     courtyardVoice.stop();
+    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+      try {
+        window.speechSynthesis.cancel();
+      } catch (_) {}
+    }
     if (typeof document !== 'undefined') {
       document.body.classList.remove('has-cme-courtyard-active', 'cc-fullscreen-body-lock');
       document.body.style.overflow = '';
@@ -3333,5 +3411,16 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
       if (window.jumpCmeCourtyardEpisode) delete window.jumpCmeCourtyardEpisode;
     }
     courtyardMusic.destroy();
-  };
+  }
+
+  if (typeof MutationObserver !== 'undefined' && typeof document !== 'undefined' && document.body) {
+    disconnectObserver = new MutationObserver(() => {
+      if (!stageEl?.isConnected || !stageEl.querySelector('.cme-ct-root')) {
+        teardown();
+      }
+    });
+    disconnectObserver.observe(document.body, { childList: true, subtree: true });
+  }
+
+  return teardown;
 }

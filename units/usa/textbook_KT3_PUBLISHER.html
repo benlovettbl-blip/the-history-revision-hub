@@ -59,7 +59,7 @@
     .ftr .pg { font-weight: 800; color: var(--navy); white-space: nowrap; flex-shrink: 0; margin-left: 10px; }
 
     /* ================= PAGE 1: COVER ================= */
-    .cover-body-wrap { min-height: 0; }
+    .cover-body-wrap { flex: 1; display: flex; flex-direction: column; justify-content: space-between; padding-bottom: 12px; min-height: 0; }
     .cover-top-bar {
       display: flex;
       justify-content: space-between;
@@ -675,6 +675,12 @@
       margin-bottom: 4.5px;
       line-height: 1.28;
     }
+    .spread-stage-q-bottom {
+      break-before: avoid;
+      page-break-before: avoid;
+      break-after: auto;
+      break-inside: avoid;
+    }
     .page-lesson:not(.page-spread):not(.page-lesson-ks2) .spread-stage-q {
       font-size: 8.15pt;
       line-height: 1.22;
@@ -695,7 +701,7 @@
       hyphens: auto;
     }
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
-    .block-prose .prose-p:last-child { margin-bottom: 0; }
+    .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
     .block-prose strong { font-weight: 700; color: #0b1324; }
 
     /* ================= REFERENCE DOSSIER & VOCAB PAGES ================= */
@@ -878,20 +884,20 @@
 <body>
 
   <section class="page textbook-page page-cover" id="page-1" data-page="1">
-    <div class="cover-body-wrap">
+    <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>THE HISTORY REVISION HUB · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
         <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
       </div>
 
       
-      <div class="cover-hero-grid" style="height: 106mm;">
+      <div class="cover-hero-grid" style="height: 109mm;">
         <div class="cover-title-card">
           <div>
             <div class="cover-kicker">PEARSON EDEXCEL GCSE (9–1) · PAPER 3 MODERN DEPTH · KEY TOPIC 3</div>
             <h1 class="cover-h1">US Involvement in Vietnam</h1>
             <div class="cover-period">1954–1973</div>
-            <p class="cover-sub">Domino Theory, Diem’s Regime, Gulf of Tonkin, Search &amp; Destroy, Guerrilla War, Tet Offensive &amp; Vietnamization</p>
+            <p class="cover-sub">Domino Theory, Diem’s Regime, Gulf of Tonkin, Search &amp; Destroy, Guerrilla War, Tet Offensive &amp; Vietnamisation</p>
           </div>
           <div class="cover-meta-pills">
             <span class="meta-chip">4 Canonical Enquiries</span>
@@ -908,12 +914,12 @@
         </div>
       </div>
 
-      <div class="cover-synopsis-card">
+      <div class="cover-synopsis-card" style="">
         <div class="syn-head">
-          <span class="syn-kicker">HISTORICAL OVERVIEW · 1954–1973</span>
+          <span class="syn-kicker">THE BIG STORY · 1954–1973</span>
           <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
         </div>
-        <p class="syn-body" style="font-size: 11.4pt;">Trace how Cold War "Domino Theory" pulled the United States step-by-step from funding French colonial war into deploying over 536,000 American troops to South Vietnam. Examine Diem’s corrupt Saigon regime, the Strategic Hamlet Programme, the 1964 Gulf of Tonkin Resolution, why Operation Rolling Thunder, Agent Orange, and "Search and Destroy" failed against Vietcong guerrilla tactics, the shock of the 1968 Tet Offensive, and Nixon’s Vietnamization.</p>
+        <p class="syn-body" style="font-size: 11.6pt;">Trace how Cold War "Domino Theory" pulled the United States step-by-step from funding French colonial war into deploying over 536,000 American troops to South Vietnam. Examine Diem’s corrupt Saigon regime, the Strategic Hamlet Programme, the 1964 Gulf of Tonkin Resolution, why Operation Rolling Thunder, Agent Orange, and "Search and Destroy" failed against Vietcong guerrilla tactics, the shock of the 1968 Tet Offensive, and Nixon’s Vietnamisation.</p>
       </div>
 
       
@@ -934,43 +940,43 @@
           <tbody>
             
           <tr>
-            <td class="dir-code" style="padding: 20px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
-            <td class="dir-main" style="padding: 20px 10px;">
+            <td class="dir-code" style="padding: 23.4px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
+            <td class="dir-main" style="padding: 23.4px 10px;">
               <div class="dir-title">Early US Involvement in Vietnam &amp; Diem</div>
               <div class="dir-eq">Why did the USA back Ngo Dinh Diem’s unpopular regime in South Vietnam?</div>
             </td>
-            <td class="dir-date" style="padding: 20px 10px;">1954–1963</td>
-            <td class="dir-pg" style="text-align: right; padding: 20px 10px;">pp. 4–5</td>
+            <td class="dir-date" style="padding: 23.4px 10px;">1954–1963</td>
+            <td class="dir-pg" style="text-align: right; padding: 23.4px 10px;">pp. 4–5</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 20px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
-            <td class="dir-main" style="padding: 20px 10px;">
+            <td class="dir-code" style="padding: 23.4px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
+            <td class="dir-main" style="padding: 23.4px 10px;">
               <div class="dir-title">Escalation Under Johnson &amp; Gulf of Tonkin</div>
               <div class="dir-eq">How did the 1964 Gulf of Tonkin incident lead to US ground war in Vietnam?</div>
             </td>
-            <td class="dir-date" style="padding: 20px 10px;">1963–1965</td>
-            <td class="dir-pg" style="text-align: right; padding: 20px 10px;">pp. 6–7</td>
+            <td class="dir-date" style="padding: 23.4px 10px;">1963–1965</td>
+            <td class="dir-pg" style="text-align: right; padding: 23.4px 10px;">pp. 6–7</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 20px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
-            <td class="dir-main" style="padding: 20px 10px;">
+            <td class="dir-code" style="padding: 23.4px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
+            <td class="dir-main" style="padding: 23.4px 10px;">
               <div class="dir-title">Vietcong Guerrilla Tactics vs US Warfare</div>
               <div class="dir-eq">Why did high-tech American military tactics fail to defeat the Vietcong?</div>
             </td>
-            <td class="dir-date" style="padding: 20px 10px;">1965–1968</td>
-            <td class="dir-pg" style="text-align: right; padding: 20px 10px;">pp. 8–9</td>
+            <td class="dir-date" style="padding: 23.4px 10px;">1965–1968</td>
+            <td class="dir-pg" style="text-align: right; padding: 23.4px 10px;">pp. 8–9</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 20px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
-            <td class="dir-main" style="padding: 20px 10px;">
+            <td class="dir-code" style="padding: 23.4px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
+            <td class="dir-main" style="padding: 23.4px 10px;">
               <div class="dir-title">Tet Offensive, Nixon &amp; Vietnamisation</div>
               <div class="dir-eq">Why did Nixon introduce ‘Vietnamisation’, and why did invading Cambodia backfire?</div>
             </td>
-            <td class="dir-date" style="padding: 20px 10px;">1968–1971</td>
-            <td class="dir-pg" style="text-align: right; padding: 20px 10px;">pp. 10–11</td>
+            <td class="dir-date" style="padding: 23.4px 10px;">1968–1971</td>
+            <td class="dir-pg" style="text-align: right; padding: 23.4px 10px;">pp. 10–11</td>
           </tr>
           </tbody>
         </table>
@@ -1037,7 +1043,7 @@
           <span class="ref-fig-name">Richard M. Nixon (1913–1994)</span>
           <span class="ref-fig-role">US President (1969–1974)</span>
         </div>
-        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Pursued "Peace with Honour" through Vietnamization, détente with Beijing/Moscow, Cambodian incursions, and Linebacker bombings.</p>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Pursued "Peace with Honour" through Vietnamisation, détente with Beijing/Moscow, Cambodian incursions, and Linebacker bombings.</p>
       </div>
 
       <div class="ref-fig-card" style="padding: 12px 10px;">
@@ -1088,7 +1094,7 @@
       </div>
 
       <div class="ref-term-row" style="padding: 12px 10px;">
-        <span class="ref-term-k">Vietnamization &amp; ARVN (1969)</span>
+        <span class="ref-term-k">Vietnamisation &amp; ARVN (1969)</span>
         <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Handing combat duties to the South Vietnamese Army (ARVN) so US draftees could withdraw while US airpower continued.</span>
       </div>
       </div>
@@ -1113,7 +1119,7 @@
         </div>
         <div class="subpage-pill">1954–1973</div>
       </div>
-      <p class="spine-lead">From Dien Bien Phu and Geneva to Gulf of Tonkin, Rolling Thunder, Tet, and Vietnamization.</p>
+      <p class="spine-lead">From Dien Bien Phu and Geneva to Gulf of Tonkin, Rolling Thunder, Tet, and Vietnamisation.</p>
 
       <div class="ms-list">
         <div class="ms-line"></div>
@@ -1271,7 +1277,7 @@
         </div>
         <div class="ms-card" style="padding: 4px 9px;">
           <div class="ms-card-top">
-            <span class="ms-title">Nixon Doctrine, Vietnamization &amp; Invasion of Cambodia (1970)</span>
+            <span class="ms-title">Nixon Doctrine, Vietnamisation &amp; Invasion of Cambodia (1970)</span>
             <span class="ms-stage-tag">Enquiry 4</span>
           </div>
           <p class="ms-desc" style="font-size: 7.2pt;">Nixon withdraws US ground troops while building up the ARVN and secretly bombing/invading Cambodia and Laos ("Madman Theory").</p>
@@ -1294,7 +1300,7 @@
           <span>01</span>
         </div>
         <div class="hdr-tt">
-          <div class="hdr-kt">THE USA, 1954–1975 · KT3: US INVOLVEMENT IN THE VIETNAM WAR (1954–1975) · PART I (STAGES 1–2)</div>
+          <div class="hdr-kt">THE USA, 1954–1975 · KT3: US INVOLVEMENT IN THE VIETNAM WAR (1954–1975)</div>
           <h2 class="hdr-h2">Early US Involvement in Vietnam &amp; Diem</h2>
         </div>
         <div class="hdr-dt">1954–1963</div>
@@ -1303,27 +1309,27 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · May–July 1954</div>
+          <div class="flow-kicker">May–July 1954</div>
           <div class="flow-lbl">Dien Bien Phu &amp; The Geneva Partition</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · 1955–1956</div>
+          <div class="flow-kicker">1955–1956</div>
           <div class="flow-lbl">Diem Takes Power &amp; Rejects Elections</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · Dec 1960</div>
+          <div class="flow-kicker">Dec 1960</div>
           <div class="flow-lbl">Formation of the Vietcong (NLF)</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · 1962–1963</div>
+          <div class="flow-kicker">1962–1963</div>
           <div class="flow-lbl">Failure of the Strategic Hamlet Program &amp; The Buddhist Crisis</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · 1–2 Nov 1963</div>
+          <div class="flow-kicker">1–2 Nov 1963</div>
           <div class="flow-lbl">Overthrow &amp; Assassination of Diem</div>
         </div>
       </div>
@@ -1338,18 +1344,18 @@
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.6px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
               <span class="block-title">Dien Bien Phu &amp; The Geneva Partition</span>
               <span class="block-date">May–July 1954</span>
             </div>
-            <div class="spread-stage-q">“Why did the 1954 Dien Bien Phu defeat divide Vietnam at the 17th Parallel?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">In May 1954, Vietnamese communist forces decisively defeated the French colonial army at the <strong>Battle of Dien Bien Phu</strong>, ending nearly a century of French rule in Indochina. The subsequent <strong>Geneva Accords (1954)</strong> established a temporary ceasefire, dividing Vietnam along the <strong>17th Parallel partition</strong> into a communist North led by Ho Chi Minh and a pro-Western South pending 1956 reunification elections.
-
-Fearing a communist election victory across Vietnam, President Dwight D. Eisenhower expanded US involvement under <strong>the domino theory</strong>—the belief that if South Vietnam fell to communism, neighbouring Southeast Asian states would topple one after another. Refusing to sign the Geneva declaration, Washington poured financial aid and military advisers into building an anti-communist bastion in South Vietnam.</p>
+              <p class="prose-p" style="font-size: 13.9pt; line-height: 1.75; margin-bottom: 12px;">In May 1954, Vietnamese nationalist-communist forces crushed the French colonial army at <strong>Dien Bien Phu</strong>, ending French rule in Indochina. That summer, the <strong>Geneva Accords</strong> of 1954 arranged a ceasefire and temporarily divided Vietnam along the <strong>17th Parallel</strong>. Communist leader Ho Chi Minh governed North Vietnam, while an anti-communist regime held the South until nationwide elections set for 1956.</p>
+<p class="prose-p" style="font-size: 13.9pt; line-height: 1.75; margin-bottom: 0px;">Refusing to sign the Geneva political declaration, President Dwight D. <strong>Eisenhower</strong> expanded US involvement because Washington feared a communist victory in the 1956 reunification elections. Eisenhower warned of <strong>the domino theory</strong>, arguing that if South Vietnam fell, neighbouring Southeast Asian states would topple to communism. Washington therefore sent money and military advisers to keep Saigon non-communist.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did the 1954 Dien Bien Phu defeat divide Vietnam at the 17th Parallel?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1358,18 +1364,18 @@ Fearing a communist election victory across Vietnam, President Dwight D. Eisenho
               <span class="block-title">Diem Takes Power &amp; Rejects Elections</span>
               <span class="block-date">1955–1956</span>
             </div>
-            <div class="spread-stage-q">“Why did Ngo Dinh Diem cancel the 1956 reunification elections with US backing?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">Backed by American financial aid and CIA covert assistance, staunch anti-communist Catholic politician <strong>Ngo Dinh Diem</strong> took control of South Vietnam in 1954. In October 1955, Diem consolidated power through a notoriously <strong>rigged 1955 referendum</strong>, claiming an absurd 98.2 percent of the vote and reporting 605,000 votes in Saigon despite having only 450,000 registered voters, ousting Emperor Bao Dai.
-
-Declaring the Republic of Vietnam, Diem boldly refused to participate in the scheduled <strong>1956 reunification elections</strong>, correctly realising that Ho Chi Minh enjoyed overwhelming peasant popularity as a national hero. The Eisenhower administration fully endorsed Diem's defiance, funnelling hundreds of millions of dollars in military and economic subsidies into Saigon to prevent nationwide communist reunification.</p>
+              <p class="prose-p" style="font-size: 13.9pt; line-height: 1.75; margin-bottom: 12px;">Backed by President <strong>Dwight D. Eisenhower</strong> and the CIA, staunch anti-communist Catholic politician <strong>Ngo Dinh Diem</strong> became prime minister in Saigon in 1954. In October 1955, Diem ousted former <strong>Emperor Bao Dai</strong> through a blatantly rigged referendum. Diem claimed 98.2 percent of the vote, including 605,000 ballots in Saigon where only 450,000 voters lived.</p>
+<p class="prose-p" style="font-size: 13.9pt; line-height: 1.75; margin-bottom: 0px;">Proclaiming himself president of South Vietnam, Diem cancelled the <strong>1956 reunification elections</strong> because Ho Chi Minh would easily win. Even so, Eisenhower poured hundreds of millions of dollars into Saigon. Washington backed Diem despite glaring weaknesses of the Diem government, including corrupt <strong>nepotism</strong>, landlord bias, and harsh anti-Buddhist discrimination.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did Ngo Dinh Diem cancel the 1956 reunification elections with US backing?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 01 (Part I): Early US Involvement in Vietnam &amp; Diem · Stages 1–2</span>
+      <span>The History Revision Hub · Enquiry 01: Early US Involvement in Vietnam &amp; Diem</span>
       <span class="pg">Page 4 / 12</span>
     </footer>
   </section>
@@ -1382,42 +1388,42 @@ Declaring the Republic of Vietnam, Diem boldly refused to participate in the sch
           <span>01</span>
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
-          <div class="hdr-kt">THE USA, 1954–1975 · KT3: US INVOLVEMENT IN THE VIETNAM WAR (1954–1975) · PART II (STAGES 3–5)</div>
+          <div class="hdr-kt">THE USA, 1954–1975 · KT3: US INVOLVEMENT IN THE VIETNAM WAR (1954–1975)</div>
           <h2 class="hdr-h2">Early US Involvement in Vietnam &amp; Diem — Escalation &amp; Consequences</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Stages 3–5</div>
+        <div class="hdr-dt" style="background: var(--navy);">1960–1963</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 10.4px;">
+          <div class="block-section spread-block" style="margin-bottom: 12px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
               <span class="block-title">Formation of the Vietcong (NLF)</span>
               <span class="block-date">December 1960</span>
             </div>
-            <div class="spread-stage-q">“How did Diem’s rural repression spark the founding of the Vietcong in 1960?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.52; margin-bottom: 0px;">Diem's authoritarian regime rapidly alienated rural peasants through brutal political and religious persecution. Under <strong>Diem's rural repression</strong>, government forces abolished traditional village councils, imprisoned over forty thousand political dissidents in concentration camps, and brutally executed suspected communist sympathizers, while wealthy Catholic landlords re-seized valuable agricultural land from impoverished Buddhist tenant farmers across the fertile Mekong Delta region.
-
-In December 1960, southern insurgents organised the <strong>National Liberation Front (Vietcong)</strong> to wage an armed guerrilla campaign to overthrow Diem's corrupt regime. Supported by North Vietnam via the clandestine <strong>Ho Chi Minh Trail</strong>, Vietcong guerrillas launched targeted assassinations of government village officials, winning widespread peasant loyalty and establishing effective control over vast areas of the southern countryside.</p>
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">Diem's authoritarian rule rapidly turned South Vietnam's peasant majority against the Saigon government. Handing senior posts to Catholic relatives, his officials discriminated against <strong>Buddhists</strong>, scrapped elected village councils, and jailed forty thousand critics. Wealthy landlords also reclaimed fertile rice fields that Viet Minh fighters had previously shared out among poor Mekong Delta farming families.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">In December 1960, southern opponents united in the <strong>National Liberation Front (NLF)</strong> — dubbed the <strong>Vietcong</strong> by Saigon and Washington — to topple Diem. Supplied from North Vietnam down <strong>the Ho Chi Minh Trail</strong>, Vietcong guerrilla cells assassinated unpopular officials and won growing peasant loyalty across the countryside.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did Diem’s rural repression spark the founding of the Vietcong in 1960?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 10.4px;">
+          <div class="block-section spread-block" style="margin-bottom: 12px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
               <span class="block-title">Failure of the Strategic Hamlet Program &amp; The Buddhist Crisis</span>
               <span class="block-date">1962–1963</span>
             </div>
-            <div class="spread-stage-q">“Why did Strategic Hamlets and the 1963 Buddhist Crisis ruin Diem’s support?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.52; margin-bottom: 0px;">In 1962, backed by American military advisers, Diem launched the <strong>Strategic Hamlet Program</strong> to isolate rural peasants from Vietcong influence. Government forces forcibly relocated over four million villagers into fortified, barbed-wire settlements guarded by armed militias. The programme proved a catastrophic failure, outraging peasants by uprooting them from their ancestral lands and driving thousands directly into Vietcong ranks.
-
-Diem's Catholic bias triggered the dramatic <strong>Buddhist Crisis (1963)</strong> when troops opened fire on Buddhists protesting a ban on religious flags in Hue. In June 1963, Buddhist monk <strong>Thich Quang Duc self-immolation</strong> in central Saigon horrified the international community. Madame Nhu's callous dismissal of the sacrifice as a "barbecue" convinced Washington that Diem was an irredeemable political liability.</p>
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">Under President <strong>John F. Kennedy</strong>, American military advisers in South Vietnam climbed from nine hundred to over sixteen thousand. In 1962, Washington and Diem launched the <strong>Strategic Hamlet Program</strong> to isolate rural villagers from Vietcong guerrillas. Troops forcibly relocated peasants from their ancestral lands and villages into wired compounds, pushing outraged farmers towards the Vietcong.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">Anger boiled over during the <strong>Buddhist Crisis</strong> of 1963 after Diem's troops shot demonstrators protesting a ban on Buddhist flags. On 11 June 1963, elderly monk <strong>Thích Quảng Đức</strong> burned himself to death at a busy Saigon crossroads before foreign reporters. When Diem's sister-in-law <strong>Madame Nhu</strong> mocked the self-immolation as a "barbecue", Washington lost patience with Diem.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why did Strategic Hamlets and the 1963 Buddhist Crisis ruin Diem’s support?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1426,18 +1432,18 @@ Diem's Catholic bias triggered the dramatic <strong>Buddhist Crisis (1963)</stro
               <span class="block-title">The Overthrow &amp; Assassination of Diem</span>
               <span class="block-date">1–2 November 1963</span>
             </div>
-            <div class="spread-stage-q">“How did the November 1963 coup and Diem’s murder destabilise Saigon?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.52; margin-bottom: 0px;">By late 1963, President John F. Kennedy realised that Diem's oppressive governance was actively sabotaging the anti-communist war effort. Discontented South Vietnamese military officers plotted a coup, seeking American approval before moving against the palace. Through ambassador Henry Cabot Lodge Jr., the Kennedy administration provided covert assurances that Washington would not interfere with a military takeover.
-
-On 1 November 1963, the <strong>Saigon military coup (1963)</strong> commenced as rebel units seized key government installations. Coordinating secretly between <strong>ARVN generals and CIA</strong> operatives, rebel forces captured Diem and his brother Nhu the following morning, resulting in the brutal <strong>assassination of Ngo Dinh Diem</strong> inside an armoured vehicle, plunging South Vietnam into years of catastrophic political instability.</p>
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">Convinced Diem's repression was ruining the anti-communist war effort, President <strong>John F. Kennedy</strong> let US Ambassador <strong>Henry Cabot Lodge Jr.</strong> open quiet contacts with discontented South Vietnamese officers. Through secret cables, Washington signalled that American military funding would continue if the overthrow of Diem went ahead.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">On 1 November 1963, <strong>ARVN generals</strong> and CIA operatives stayed in close touch as rebel soldiers seized Saigon radio stations and besieged the palace. Next morning, troops captured and shot <strong>Ngo Dinh Diem</strong> and his brother Nhu dead inside an armoured carrier. Rather than bringing order, Diem's murder plunged South Vietnam into years of catastrophic political instability. Three weeks later, Kennedy himself was assassinated.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did the November 1963 coup and Diem’s murder destabilise Saigon?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 01 (Part II): Early US Involvement in Vietnam &amp; Diem · Stages 3–5</span>
+      <span>The History Revision Hub · Enquiry 01: Early US Involvement in Vietnam &amp; Diem</span>
       <span class="pg">Page 5 / 12</span>
     </footer>
   </section>
@@ -1450,7 +1456,7 @@ On 1 November 1963, the <strong>Saigon military coup (1963)</strong> commenced a
           <span>02</span>
         </div>
         <div class="hdr-tt">
-          <div class="hdr-kt">THE USA, 1954–1975 · KT3: US INVOLVEMENT IN THE VIETNAM WAR (1954–1975) · PART I (STAGES 1–2)</div>
+          <div class="hdr-kt">THE USA, 1954–1975 · KT3: US INVOLVEMENT IN THE VIETNAM WAR (1954–1975)</div>
           <h2 class="hdr-h2">Escalation Under Johnson &amp; Gulf of Tonkin</h2>
         </div>
         <div class="hdr-dt">1963–1965</div>
@@ -1459,27 +1465,27 @@ On 1 November 1963, the <strong>Saigon military coup (1963)</strong> commenced a
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · 1963–1964</div>
+          <div class="flow-kicker">1963–1964</div>
           <div class="flow-lbl">ARVN Deterioration &amp; Vietcong Expansion</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · 2–4 Aug 1964</div>
+          <div class="flow-kicker">2–4 Aug 1964</div>
           <div class="flow-lbl">Gulf of Tonkin Incident</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · 7 Aug 1964</div>
+          <div class="flow-kicker">7 Aug 1964</div>
           <div class="flow-lbl">Gulf of Tonkin Resolution Passes Congress</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · Feb–Mar 1965</div>
+          <div class="flow-kicker">Feb–Mar 1965</div>
           <div class="flow-lbl">Operation Rolling Thunder Bombing Offensive</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · 8 Mar 1965</div>
+          <div class="flow-kicker">8 Mar 1965</div>
           <div class="flow-lbl">First US Ground Combat Troops Land at Da Nang</div>
         </div>
       </div>
@@ -1494,18 +1500,18 @@ On 1 November 1963, the <strong>Saigon military coup (1963)</strong> commenced a
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
               <span class="block-title">ARVN Deterioration &amp; Vietcong Expansion</span>
               <span class="block-date">1963–1964</span>
             </div>
-            <div class="spread-stage-q">“How did Saigon coups and ARVN desertions aid Vietcong gains by late 1964?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">Following Diem's assassination, South Vietnam was crippled by severe <strong>Saigon military instability</strong>, experiencing a chaotic succession of coups that saw ten different military governments seize power within eighteen months. Paralysed by internal palace conspiracies, South Vietnamese officers focused on political survival rather than military strategy, allowing command cohesion across the armed forces to deteriorate rapidly.
-
-The Army of the Republic of Vietnam suffered from <strong>chronic ARVN desertions</strong>, losing tens of thousands of demoralised conscripts annually. Capitalising on this vacuum, <strong>the increasing threat of the Vietcong</strong> and rapid <strong>Vietcong rural expansion</strong> enabled communist guerrillas to control an estimated forty percent of South Vietnam's rural villages and encircle key provincial capitals by late 1964.</p>
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">After Diem's murder in November 1963, rival generals in Saigon toppled one another repeatedly, installing ten different military governments inside eighteen months. Ambitious officers schemed for cabinet posts in the capital instead of fighting insurgents in the provinces. Newly sworn-in President <strong>Lyndon B. Johnson</strong> now confronted the imminent collapse of the South Vietnamese government and army under communist pressure.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">South Vietnam's regular army suffered chronic <strong>ARVN desertions</strong>, losing tens of thousands of poorly paid conscripts every year. Amid this leadership vacuum, the increasing threat of the <strong>Vietcong</strong> spread rapidly across the Mekong Delta and central lowlands. By late 1964, communist guerrillas taxed and controlled roughly forty percent of South Vietnam's rural villages.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did Saigon coups and ARVN desertions aid Vietcong gains by late 1964?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1514,18 +1520,18 @@ The Army of the Republic of Vietnam suffered from <strong>chronic ARVN desertion
               <span class="block-title">The Gulf of Tonkin Incident</span>
               <span class="block-date">2–4 August 1964</span>
             </div>
-            <div class="spread-stage-q">“How did Johnson use the disputed August 1964 Gulf of Tonkin incident?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">In early August 1964, naval tensions escalated sharply in Southeast Asian waters. The American destroyer USS Maddox was conducting a covert electronic intelligence patrol, known as the <strong>USS Maddox patrol</strong>, off the coast of North Vietnam. On 2 August, three North Vietnamese torpedo boats engaged the destroyer, prompting return fire in the opening skirmish of the <strong>Gulf of Tonkin incident</strong>.
-
-Two nights later, amidst freak storms and radar confusion, the Maddox and the USS Turner Joy reported a <strong>disputed second torpedo attack</strong>. Sonar operators later admitted tracking phantom sonar blips caused by stormy sea conditions rather than enemy vessels. Nevertheless, President Lyndon B. Johnson immediately ordered retaliatory airstrikes against North Vietnamese naval bases, using the disputed encounter to escalate American military commitment.</p>
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Naval clashes off North Vietnam in August 1964 gave Johnson the crisis he needed to show resolve before the presidential election. On 2 August, the US destroyer <strong>USS Maddox</strong> was gathering electronic intelligence in the <strong>Gulf of Tonkin</strong> near Northern islands. Three Northern torpedo boats attacked the <em>Maddox</em>, which drove them back with deck guns and carrier jets.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Two nights later, pitch darkness and stormy sea conditions confused radar and sonar crews aboard the <em>Maddox</em> and <strong>USS Turner Joy</strong> into reporting a second torpedo attack. Commanders soon doubted any second strike had occurred during the <strong>Gulf of Tonkin incident</strong> of August 1964. Even so, Johnson ordered immediate retaliatory air raids against Northern coastal bases.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did Johnson use the disputed August 1964 Gulf of Tonkin incident?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 02 (Part I): Escalation Under Johnson &amp; Gulf of Tonkin · Stages 1–2</span>
+      <span>The History Revision Hub · Enquiry 02: Escalation Under Johnson &amp; Gulf of Tonkin</span>
       <span class="pg">Page 6 / 12</span>
     </footer>
   </section>
@@ -1538,42 +1544,42 @@ Two nights later, amidst freak storms and radar confusion, the Maddox and the US
           <span>02</span>
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
-          <div class="hdr-kt">THE USA, 1954–1975 · KT3: US INVOLVEMENT IN THE VIETNAM WAR (1954–1975) · PART II (STAGES 3–5)</div>
+          <div class="hdr-kt">THE USA, 1954–1975 · KT3: US INVOLVEMENT IN THE VIETNAM WAR (1954–1975)</div>
           <h2 class="hdr-h2">Escalation Under Johnson &amp; Gulf of Tonkin — Escalation &amp; Consequences</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Stages 3–5</div>
+        <div class="hdr-dt" style="background: var(--navy);">1964–1965</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 10.6px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
               <span class="block-title">The Gulf of Tonkin Resolution Passes Congress</span>
               <span class="block-date">7 August 1964</span>
             </div>
-            <div class="spread-stage-q">“Why was the 1964 Gulf of Tonkin Resolution called a presidential blank check?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.6pt; line-height: 1.53; margin-bottom: 0px;">Exploiting patriotic outrage over the Tonkin encounter, President Johnson approached Capitol Hill to secure sweeping military authority. On 7 August 1964, the United States Congress overwhelmingly passed the historic <strong>Gulf of Tonkin Resolution</strong>, with only two dissenting votes in the Senate. The resolution functioned as an open-ended congressional authorisation that granted Johnson virtually unlimited freedom of military action.
-
-Lawmakers effectively handed the White House a legislative <strong>Congress 'blank check'</strong>, empowering the president to take all necessary measures to repel armed attacks against US forces and prevent further aggression. Crucially, the measure radically expanded <strong>presidential war powers</strong>, enabling Johnson to commit hundreds of thousands of combat troops and wage a protracted war in Southeast Asia without formal congressional declarations.</p>
+              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 6.4px;">Framing the disputed sea clash as unprovoked communist aggression, Johnson went on national television and asked Congress for sweeping military authority. On 7 August 1964, lawmakers passed the <strong>Gulf of Tonkin Resolution</strong> by 416–0 in the House and 88 to two in the Senate. Only Democratic Senators Wayne Morse and Ernest Gruening voted against the measure.</p>
+<p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 0px;">Critics soon called the resolution a legislative <strong>"blank check"</strong> because it authorised the president to take "all necessary measures" to repel attacks in Southeast Asia. Crucially, it let him commit combat troops and wage war without formal declarations from Congress. That single vote handed Johnson vast personal power over the escalation of the war in Vietnam.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why was the 1964 Gulf of Tonkin Resolution called a presidential blank cheque?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 10.6px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
               <span class="block-title">Operation Rolling Thunder Bombing Offensive</span>
               <span class="block-date">February–March 1965</span>
             </div>
-            <div class="spread-stage-q">“Why did Operation Rolling Thunder fail to halt North Vietnamese supplies?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.6pt; line-height: 1.53; margin-bottom: 0px;">In February 1965, the military situation reached a critical flashpoint when communist guerrillas launched a daring <strong>Vietcong raid on Pleiku</strong>, targeting an American military helicopter base. The brazen mortar assault left <strong>eight US soldiers killed</strong> and over one hundred wounded, providing the Johnson administration with the immediate pretext to shift from advisory support to massive aerial offensive operations.
-
-On 2 March 1965, Johnson ordered <strong>Operation Rolling Thunder launched</strong>, a continuous aerial bombardment campaign against North Vietnam that lasted three years. Designed to shatter Hanoi's industrial economy, destroy supply depots, and interdict weapons flowing south along the Ho Chi Minh Trail, the campaign dropped over 864,000 tons of bombs but utterly failed to break Vietnamese communist resistance.</p>
+              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 6.4px;">Once safely re-elected in November 1964, Johnson approved Pentagon plans for a sustained air offensive against North Vietnam. On 7 February 1965, Vietcong sappers mortared the US military helicopter base at <strong>Pleiku</strong> in the Central Highlands, killing eight Americans and wounding over one hundred soldiers. White House advisers seized on the raid to begin continuous bombing.</p>
+<p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 0px;">Launched on 2 March 1965, <strong>Operation Rolling Thunder</strong> pounded North Vietnamese bridges, rail yards, fuel depots, and radar stations day after day. Originally expected to break Hanoi's resolve within eight weeks, the air campaign lasted three full years and dropped over 864,000 tons of bombs. Even so, workers and trucks kept steady supplies moving south.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why did Operation Rolling Thunder fail to halt North Vietnamese supplies?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1582,18 +1588,18 @@ On 2 March 1965, Johnson ordered <strong>Operation Rolling Thunder launched</str
               <span class="block-title">First US Ground Combat Troops Land at Da Nang</span>
               <span class="block-date">8 March 1965</span>
             </div>
-            <div class="spread-stage-q">“How did landing 3,500 Marines at Da Nang in 1965 escalate the war?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.6pt; line-height: 1.53; margin-bottom: 0px;">The escalating aerial bombing campaign required extensive ground protection for vulnerable American airfields. On 8 March 1965, the historic <strong>Da Nang beach landing</strong> took place as <strong>3,500 US Marines arrive</strong> in amphibious landing craft with full combat gear. Greeted on the shore by smiling South Vietnamese schoolgirls with flower garlands, American forces crossed the Rubicon into direct ground combat.
-
-Within weeks, the military mission transformed from defensive perimeter security to aggressive offensive search-and-destroy combat operations. Championed by <strong>General Westmoreland escalation</strong>, the American military commitment expanded exponentially, surging from 184,000 troops by the close of 1965 to over 536,000 soldiers by 1968, irrevocably transforming the conflict into a massive conventional American war in Southeast Asia.</p>
+              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 6.4px;">Senior US commanders warned that unreliable Southern guards could not stop Vietcong raids on the airfields launching Rolling Thunder bombers. On 8 March 1965, <strong>3,500 US Marines</strong> waded ashore onto the beaches to guard <strong>Da Nang air base</strong> in full combat kit. Sent initially to defend the perimeter, they became America's first official ground combat troops in Vietnam.</p>
+<p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 0px;">Smiling local schoolgirls draped flower garlands round the Marines' necks on the sand, yet defensive guard duty lasted barely weeks. At <strong>General William Westmoreland</strong>'s urging, Johnson soon authorised offensive ground sweeps across the southern provinces. Troop strength surged past 184,000 in 1965 to over 536,000 soldiers by 1968, locking America into a bloody jungle war.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did landing 3,500 Marines at Da Nang in 1965 escalate the war?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 02 (Part II): Escalation Under Johnson &amp; Gulf of Tonkin · Stages 3–5</span>
+      <span>The History Revision Hub · Enquiry 02: Escalation Under Johnson &amp; Gulf of Tonkin</span>
       <span class="pg">Page 7 / 12</span>
     </footer>
   </section>
@@ -1606,7 +1612,7 @@ Within weeks, the military mission transformed from defensive perimeter security
           <span>03</span>
         </div>
         <div class="hdr-tt">
-          <div class="hdr-kt">THE USA, 1954–1975 · KT3: US INVOLVEMENT IN THE VIETNAM WAR (1954–1975) · PART I (STAGES 1–2)</div>
+          <div class="hdr-kt">THE USA, 1954–1975 · KT3: US INVOLVEMENT IN THE VIETNAM WAR (1954–1975)</div>
           <h2 class="hdr-h2">Vietcong Guerrilla Tactics vs US Warfare</h2>
         </div>
         <div class="hdr-dt">1965–1968</div>
@@ -1615,27 +1621,27 @@ Within weeks, the military mission transformed from defensive perimeter security
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · 1965–1968</div>
+          <div class="flow-kicker">Guerrilla Ambushes</div>
           <div class="flow-lbl">Vietcong Asymmetric Guerrilla Tactics</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · 1960–1975</div>
+          <div class="flow-kicker">Cu Chi Tunnels</div>
           <div class="flow-lbl">Underground Tunnels of Cu Chi &amp; Booby Traps</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · 1959–1975</div>
+          <div class="flow-kicker">Ho Chi Minh Trail</div>
           <div class="flow-lbl">Ho Chi Minh Trail Supply Lifeline</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · 1962–1971</div>
+          <div class="flow-kicker">Agent Orange &amp; Napalm</div>
           <div class="flow-lbl">Chemical Defoliation &amp; Napalm Warfare</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · 1965–1968</div>
+          <div class="flow-kicker">Search &amp; Destroy</div>
           <div class="flow-lbl">Search &amp; Destroy Operations ('Zippo Raids')</div>
         </div>
       </div>
@@ -1650,38 +1656,38 @@ Within weeks, the military mission transformed from defensive perimeter security
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
               <span class="block-title">Vietcong Asymmetric Guerrilla Tactics</span>
-              <span class="block-date">1965–1968</span>
+              <span class="block-date">Guerrilla Ambushes</span>
             </div>
-            <div class="spread-stage-q">“How did Giap’s close-quarters ambush tactics blunt superior US firepower?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">Confronting the overwhelming technological and firepower superiority of the United States military, North Vietnamese commander <strong>General Vo Nguyen Giap strategy</strong> relied on patient asymmetric guerrilla warfare. Giap avoided large-scale pitched battles where American artillery and air power were decisive, instructing communist insurgents to fight exclusively on terrain and terms that favoured concealed, hit-and-run ambushes against vulnerable enemy patrols.
-
-Insurgents neutralised American tactical advantages by <strong>'hanging on US belt buckles'</strong>, engaging American troops at ultra-close quarters where artillery barrages and napalm strikes would endanger US soldiers. After striking suddenly, guerrillas broke contact swiftly, expertly <strong>vanishing into peasant villages</strong> or dense jungle foliage, leaving frustrated American patrols searching fruitlessly for an invisible enemy across hostile territory.</p>
+              <p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 12.5px;">Outmatched by American jets, helicopters, and heavy artillery, North Vietnamese commander <strong>General Vo Nguyen Giap</strong> and Southern insurgents waged patient <strong>guerrilla warfare</strong>. Avoiding set-piece battles where US firepower would crush them, <strong>Vietcong</strong> guerrilla tactics relied on plain peasant clothes without uniforms. Daytime rice farmers became night fighters who ambushed patrols and melted back into nearby villages.</p>
+<p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 0px;">Insurgents neutralised US air strikes and <strong>napalm</strong> by <strong>"hanging on US belt buckles"</strong>. By keeping firefights within metres of US infantrymen, guerrillas stopped American pilots dropping bombs near their own soldiers. Following Ho Chi Minh's strict code to respect peasants and help with harvests, guerrillas turned the southern jungle into an exhausting war without front lines.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did Giap’s close-quarters ambush tactics blunt superior US firepower?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
               <span class="block-title">Underground Tunnels of Cu Chi &amp; Booby Traps</span>
-              <span class="block-date">1960–1975</span>
+              <span class="block-date">Cu Chi Tunnels</span>
             </div>
-            <div class="spread-stage-q">“How did Cu Chi tunnels and booby traps erode American troop morale?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">To survive relentless US aerial bombing and artillery strikes, communist guerrillas constructed elaborate subterranean fortifications, developing the extraordinary <strong>Cu Chi 250km tunnel networks</strong> outside Saigon. These multi-tiered subterranean labyrinths housed hospitals, command centres, kitchens, and <strong>subterranean supply rooms</strong>, complete with blast doors and ventilation shafts disguised as termite mounds, allowing fighters to launch surprise attacks and disappear underground safely.
-
-Guerrillas inflicted severe physical and psychological trauma on American infantry through lethal <strong>punji sticks and booby traps</strong>. Concealed sharpened bamboo spikes coated in excrement, tripwires connected to unexploded artillery shells, and hidden pitfall traps caused over ten percent of American casualties, instilling constant paranoia among young conscripts who dreaded every single step through the jungle.</p>
+              <p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 12.5px;">To survive heavy B-52 air raids and artillery barrages, Vietcong units dug vast underground <strong>tunnel systems</strong> across southern provinces. Outside Saigon at <strong>Cu Chi</strong>, narrow hand-dug passages stretched for 250 kilometres across several levels. Hidden beneath tiny camouflaged trapdoors and ventilated through hollow anthills, these tunnels contained sleeping quarters, smoky kitchens, weapon workshops, command rooms, and field clinics.</p>
+<p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 0px;">Along jungle tracks and paddy banks, guerrillas planted tripwire grenades, mines, and <strong>punji traps</strong>. These concealed pits held sharpened bamboo stakes smeared with human waste to cause severe infection. Hidden mines and booby traps inflicted over ten percent of American casualties, leaving exhausted nineteen-year-old conscripts terrified of every single footstep on patrol.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did Cu Chi tunnels and booby traps erode American troop morale?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 03 (Part I): Vietcong Guerrilla Tactics vs US Warfare · Stages 1–2</span>
+      <span>The History Revision Hub · Enquiry 03: Vietcong Guerrilla Tactics vs US Warfare</span>
       <span class="pg">Page 8 / 12</span>
     </footer>
   </section>
@@ -1694,62 +1700,62 @@ Guerrillas inflicted severe physical and psychological trauma on American infant
           <span>03</span>
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
-          <div class="hdr-kt">THE USA, 1954–1975 · KT3: US INVOLVEMENT IN THE VIETNAM WAR (1954–1975) · PART II (STAGES 3–5)</div>
+          <div class="hdr-kt">THE USA, 1954–1975 · KT3: US INVOLVEMENT IN THE VIETNAM WAR (1954–1975)</div>
           <h2 class="hdr-h2">Vietcong Guerrilla Tactics vs US Warfare — Escalation &amp; Consequences</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Stages 3–5</div>
+        <div class="hdr-dt" style="background: var(--navy);">Ho Chi Minh Trail</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 10.4px;">
+          <div class="block-section spread-block" style="margin-bottom: 11px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
               <span class="block-title">The Ho Chi Minh Trail Supply Lifeline</span>
-              <span class="block-date">1959–1975</span>
+              <span class="block-date">Ho Chi Minh Trail</span>
             </div>
-            <div class="spread-stage-q">“Why couldn’t US bombing sever supplies along the Ho Chi Minh Trail?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.52; margin-bottom: 0px;">The vital logistical lifeline sustaining the southern insurgency was the intricate <strong>Ho Chi Minh Trail network</strong>. Stretching for hundreds of miles, this concealed labyrinth of jungle paths, dirt roads, bridges, and mountain passes originated in North Vietnam and traversed sovereign <strong>Laos and Cambodia border routes</strong> before entering South Vietnam, shielding the supply line from conventional American ground assault.
-
-Despite relentless American bombing that dropped millions of tons of high explosives, over thirty thousand youth volunteers and engineers kept the trail operational, repairing cratered roads within hours. The route served as an essential <strong>Soviet and Chinese arms pipeline</strong>, transporting hundreds of tons of sophisticated weaponry, heavy ammunition, and North Vietnamese regular soldiers south every month.</p>
+              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 5.9px;">Southern guerrillas stayed supplied down the <strong>Ho Chi Minh Trail</strong>, a sprawling network of jungle tracks, river fords, and mountain roads running south from North Vietnam. While US infantry rode <strong>UH-1 Huey</strong> helicopters inside South Vietnam, the main supply trail wound through neutral <strong>Laos and Cambodia</strong>. International borders meant American ground divisions could not legally occupy those routes.</p>
+<p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 0px;">American warplanes bombed the trail day and night, dropping millions of tons of high explosives and defoliants. Yet over thirty thousand volunteers and engineers — including teenage <strong>Youth Shock Brigades</strong> — laboured after dark with shovels, reinforced bicycles, and Russian trucks. Filling bomb craters and rebuilding bridges overnight, they kept hundreds of tons of weapons flowing south each week.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why couldn’t US bombing sever supplies along the Ho Chi Minh Trail?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 10.4px;">
+          <div class="block-section spread-block" style="margin-bottom: 11px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
               <span class="block-title">Chemical Defoliation &amp; Napalm Warfare</span>
-              <span class="block-date">1962–1971</span>
+              <span class="block-date">Agent Orange &amp; Napalm</span>
             </div>
-            <div class="spread-stage-q">“Why did Agent Orange and napalm alienate rural Vietnamese civilians?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.52; margin-bottom: 0px;">To strip away the dense jungle canopy shielding guerrilla movements and destroy peasant food supplies, the US military launched <strong>Operation Ranch Hand</strong> in 1962. Specially modified cargo aircraft sprayed twenty million gallons of toxic herbicides across southern provinces, blanketing forests with the carcinogenic dioxin defoliant <strong>Agent Orange chemical defoliant</strong>, devastating four million acres of pristine Vietnamese woodland and poisoning regional water systems.
-
-Alongside chemical defoliants, American forces extensively deployed <strong>napalm burning jelly</strong>, a petroleum-based chemical agent that clung to skin and burned at temperatures exceeding one thousand degrees Celsius. While chemically devastating, these indiscriminate weapons inflicted horrific burns on innocent civilian villagers, alienating the rural population and producing powerful international condemnation of American military tactics.</p>
+              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 5.9px;">Unable to spot elusive guerrillas beneath thick triple-canopy forest, the USA turned to chemical weapons under <strong>Operation Ranch Hand</strong>, launched in 1962. Low-flying cargo aircraft sprayed twenty million gallons of toxic herbicides, chiefly dioxin-laced <strong>Agent Orange</strong>. Spraying stripped bare millions of acres of dense forest cover and ruined peasant rice and cassava crops.</p>
+<p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 0px;">Fighter-bombers also dropped canisters of <strong>napalm</strong>, a jellied petrol incendiary that clung to skin and burned above 1,000 degrees Celsius. Chemical toxins poisoned village wells and caused severe cancers and birth defects for generations. Rather than breaking guerrilla morale, poisoned fields and burned children horrified world opinion and drove grieving rural Vietnamese civilians into Vietcong ranks.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why did Agent Orange and napalm alienate rural Vietnamese civilians?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
               <span class="block-title">Search &amp; Destroy Operations ('Zippo Raids')</span>
-              <span class="block-date">1965–1968</span>
+              <span class="block-date">Search &amp; Destroy</span>
             </div>
-            <div class="spread-stage-q">“Why did Search and Destroy raids and body counts backfire in villages?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.52; margin-bottom: 0px;">Under General William Westmoreland, the United States Army adopted search-and-destroy warfare, utilising unprecedented <strong>helicopter air mobility</strong> to insert combat platoons deep into suspected enemy territory. When patrols located suspected Vietcong strongholds, soldiers conducted aggressive sweeps, frequently carrying out <strong>'Zippo' village burns</strong> where thatched peasant huts and rice caches were set ablaze with cigarette lighters to deny sustenance to guerrillas.
-
-Lacking territory to defend or occupy, commanders relied on enemy fatalities as their chief metric of military progress. However, this fatal <strong>body-count measurement failure</strong> incentivised battlefield fabrication and reckless civilian slaughter, failing to shatter the communist resolve while driving hundreds of thousands of angry, displaced rural peasants directly into the arms of the Vietcong.</p>
+              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 5.9px;">On the ground, US commander <strong>General William Westmoreland</strong> pursued a war of attrition built around helicopter <strong>Search and Destroy</strong> sweeps. Huey helicopters landed rifle platoons beside suspected Vietcong hamlets to hunt insurgents and seize hidden weapons. Frustrated soldiers frequently set thatched homes and village rice stores ablaze with cigarette lighters on notorious <strong>"Zippo missions"</strong>, herding displaced families into camps.</p>
+<p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 0px;">Because remote jungle hills were abandoned right after battle, Pentagon chiefs measured progress by the daily enemy <strong>body count</strong> rather than held ground. Judging units by kill totals incentivised battlefield fabrication and reckless civilian slaughter among pressured platoons. Every burned hamlet produced a daily statistic while pushing angry rural survivors into the arms of the Vietcong.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did Search and Destroy raids and body counts backfire in villages?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 03 (Part II): Vietcong Guerrilla Tactics vs US Warfare · Stages 3–5</span>
+      <span>The History Revision Hub · Enquiry 03: Vietcong Guerrilla Tactics vs US Warfare</span>
       <span class="pg">Page 9 / 12</span>
     </footer>
   </section>
@@ -1762,7 +1768,7 @@ Lacking territory to defend or occupy, commanders relied on enemy fatalities as 
           <span>04</span>
         </div>
         <div class="hdr-tt">
-          <div class="hdr-kt">THE USA, 1954–1975 · KT3: US INVOLVEMENT IN THE VIETNAM WAR (1954–1975) · PART I (STAGES 1–2)</div>
+          <div class="hdr-kt">THE USA, 1954–1975 · KT3: US INVOLVEMENT IN THE VIETNAM WAR (1954–1975)</div>
           <h2 class="hdr-h2">Tet Offensive, Nixon &amp; Vietnamisation</h2>
         </div>
         <div class="hdr-dt">1968–1971</div>
@@ -1771,27 +1777,27 @@ Lacking territory to defend or occupy, commanders relied on enemy fatalities as 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · 31 Jan 1968</div>
+          <div class="flow-kicker">31 Jan 1968</div>
           <div class="flow-lbl">Tet Offensive Surprise Attacks</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · Feb–Mar 1968</div>
+          <div class="flow-kicker">Feb–Mar 1968</div>
           <div class="flow-lbl">Walter Cronkite Verdict &amp; The Credibility Gap</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · 31 Mar 1968</div>
-          <div class="flow-lbl">Nixon Doctrine &amp; Vietnamisation</div>
+          <div class="flow-kicker">1968–1971</div>
+          <div class="flow-lbl">Johnson's Exit &amp; The Nixon Doctrine</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · 1969</div>
-          <div class="flow-lbl">Nixon Announces 'Vietnamization' &amp; Secret Incursions</div>
+          <div class="flow-kicker">1969–1972</div>
+          <div class="flow-lbl">Nixon Announces 'Vietnamisation' &amp; Secret Incursions</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · 1969–1972</div>
+          <div class="flow-kicker">1969–1972</div>
           <div class="flow-lbl">Phased Troop Withdrawals &amp; Morale Collapse</div>
         </div>
       </div>
@@ -1806,18 +1812,18 @@ Lacking territory to defend or occupy, commanders relied on enemy fatalities as 
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
               <span class="block-title">The Tet Offensive Surprise Attacks</span>
               <span class="block-date">31 January 1968</span>
             </div>
-            <div class="spread-stage-q">“Why did the January 1968 Tet Offensive shock the American public?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">On 30 January 1968, during the sacred Lunar New Year truce, communist forces launched the massive <strong>Tet Offensive</strong>, shattering American official claims that victory was near. Breaking the holiday ceasefire, over eighty thousand Vietcong and North Vietnamese troops unleashed a coordinated <strong>assault on 100 cities</strong> and military installations across South Vietnam, completely catching American commanders and intelligence agencies off guard.
-
-In the capital, a nineteen-man commando squad blew a hole in the perimeter wall and mounted a dramatic <strong>US Embassy Saigon siege</strong>, fighting inside the diplomatic compound for six bloody hours. Although all attackers were killed, televised images of combat on sovereign American diplomatic soil shocked viewers across the United States, obliterating public trust in government military optimism.</p>
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">On 30 January 1968, during the <strong>Tet</strong> Lunar New Year holiday truce, eighty thousand Vietcong and North Vietnamese troops launched the surprise <strong>Tet Offensive</strong>. Striking over one hundred South Vietnamese cities and military bases at once, they caught US intelligence completely off guard. In Saigon, nineteen Vietcong commandos blasted into the <strong>US Embassy</strong> courtyard and fought for six bloody hours.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Fierce street fighting raged for nearly four weeks in the ancient imperial city of <strong>Hue</strong> before US Marines and South Vietnamese forces retook all captured towns. Although Southern Vietcong ranks suffered devastating losses, the scale of the offensive stunned Washington and shattered claims that victory was near.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did the January 1968 Tet Offensive shock the American public?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1826,18 +1832,18 @@ In the capital, a nineteen-man commando squad blew a hole in the perimeter wall 
               <span class="block-title">Walter Cronkite Verdict &amp; The Credibility Gap</span>
               <span class="block-date">February–March 1968</span>
             </div>
-            <div class="spread-stage-q">“How did Walter Cronkite’s broadcast widen the domestic Credibility Gap?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">Militarily, the Tet Offensive ended in a catastrophic operational defeat for the communists, who lost over fifty thousand experienced fighters without inciting a popular urban uprising. However, politically, it delivered a decisive psychological victory by exposing a catastrophic <strong>domestic Credibility Gap</strong> between upbeat White House propaganda and the terrifying reality broadcast into American living rooms every evening.
-
-The decisive turning point came in late February when CBS News anchor <strong>Walter Cronkite broadcast</strong> a special report from Vietnam, delivering an influential <strong>unwinnable stalemate verdict</strong> and urging negotiated withdrawal. Watching the broadcast, President Johnson famously lamented that if he had lost Cronkite, he had lost middle America, acknowledging the permanent collapse of public consensus for the war.</p>
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Militarily, the Tet Offensive cost communist forces nearly <strong>fifty thousand dead</strong> and failed to spark a popular urban uprising. Across America, however, nightly television scenes of desperate city combat widened the domestic <strong>Credibility Gap</strong>. Millions of families saw a glaring gulf between General Westmoreland's cheerful victory claims and grim battlefield reality.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Public trust in the administration collapsed on 27 February 1968 when respected CBS evening news anchor <strong>Walter Cronkite</strong> reported from Vietnam. Declaring the conflict trapped in a bloody stalemate, Cronkite urged negotiated peace talks. Watching from the White House, President Johnson lamented that losing Cronkite meant losing Middle America itself.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did Walter Cronkite’s broadcast widen the domestic Credibility Gap?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 04 (Part I): Tet Offensive, Nixon &amp; Vietnamisation · Stages 1–2</span>
+      <span>The History Revision Hub · Enquiry 04: Tet Offensive, Nixon &amp; Vietnamisation</span>
       <span class="pg">Page 10 / 12</span>
     </footer>
   </section>
@@ -1850,42 +1856,42 @@ The decisive turning point came in late February when CBS News anchor <strong>Wa
           <span>04</span>
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
-          <div class="hdr-kt">THE USA, 1954–1975 · KT3: US INVOLVEMENT IN THE VIETNAM WAR (1954–1975) · PART II (STAGES 3–5)</div>
+          <div class="hdr-kt">THE USA, 1954–1975 · KT3: US INVOLVEMENT IN THE VIETNAM WAR (1954–1975)</div>
           <h2 class="hdr-h2">Tet Offensive, Nixon &amp; Vietnamisation — Escalation &amp; Consequences</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Stages 3–5</div>
+        <div class="hdr-dt" style="background: var(--navy);">1968–1972</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 10.4px;">
+          <div class="block-section spread-block" style="margin-bottom: 12px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">The Nixon Doctrine &amp; Vietnamisation</span>
-              <span class="block-date">31 March 1968</span>
+              <span class="block-title">Johnson's Exit &amp; The Nixon Doctrine</span>
+              <span class="block-date">1968–1971</span>
             </div>
-            <div class="spread-stage-q">“Why did Johnson’s withdrawal lead Nixon to launch troop pullouts in 1969?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.52; margin-bottom: 0px;">Broken by the political fallout of Tet, Johnson stunned the world on 31 March 1968 with a dramatic <strong>LBJ non-candidacy speech</strong>, announcing that he would neither seek nor accept his party's nomination for re-election and halting bombing above the 20th parallel. Elected in November 1968 on promises of "peace with honour", President Richard Nixon introduced a fundamental foreign policy shift known as the <strong>Nixon Doctrine</strong>.
-
-The doctrine declared that while the US would maintain its nuclear umbrella, Asian allies had to provide their own ground combat troops for defence. To quell intense anti-war demonstrations at home, Nixon initiated <strong>phased troop withdrawals</strong>, reducing American combat forces in Vietnam from a peak of 543,000 soldiers in early 1969 to fewer than 156,000 by late 1971.</p>
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">Stunned by anti-war challenger Eugene McCarthy's strong vote in the New Hampshire primary, a weary <strong>President Lyndon B. Johnson</strong> addressed the nation on 31 March 1968. Ordering a partial bombing halt above the 20th parallel to invite peace talks, he shocked viewers worldwide. In his closing lines, Johnson announced he would neither seek nor accept re-election as president.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">Republican <strong>Richard Nixon</strong> won the November 1968 election promising <strong>"Peace with Honour"</strong>. Speaking on Guam in July 1969, he set out the <strong>Nixon Doctrine</strong>, warning Asian allies they must supply their own ground troops backed by US weapons and air power. Phased withdrawal of US troops cut American forces from 543,000 in early 1969 to fewer than 156,000 soldiers by late 1971.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did Johnson’s withdrawal lead Nixon to launch troop pullouts in 1969?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 10.4px;">
+          <div class="block-section spread-block" style="margin-bottom: 12px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Nixon Announces 'Vietnamization' &amp; Secret Incursions</span>
-              <span class="block-date">1969</span>
+              <span class="block-title">Nixon Announces 'Vietnamisation' &amp; Secret Incursions</span>
+              <span class="block-date">1969–1972</span>
             </div>
-            <div class="spread-stage-q">“How did Nixon combine Vietnamization with secret Cambodian bombings?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.52; margin-bottom: 0px;">Nixon's overarching strategy was <strong>Vietnamisation</strong> (<em>Vietnamization</em> policy), transferring primary ground combat responsibility to the South Vietnamese army while supplying American air power, weapons, and training. However, Vietnamisation failed as ARVN corruption endured, and in March 1969 Nixon secretly widened the conflict by launching <strong>Operation Menu secret bombings</strong> against communist sanctuaries in neutral Cambodia, followed by ground attacks on Cambodia (1970) and Laos (1971).
-
-Nixon complemented aerial escalation with his calculated <strong>'Madman Theory'</strong>, instructing National Security Advisor Henry Kissinger to convince communist diplomats that the American president was volatile and prepared to unleash overwhelming force—culminating in massive 1972 bombing of North Vietnam—if Hanoi refused to negotiate. Despite devastating tonnage, bombing failed to sever the Ho Chi Minh Trail.</p>
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">Central to Nixon's exit strategy was <strong>Vietnamisation</strong> — termed "Vietnamization" in Washington — which trained South Vietnam's ARVN past one million men to replace departing Americans. Yet deep flaws within Saigon's officer corps undermined the handover. Corruption, ghost soldiers on payrolls, and heavy desertions crippled ARVN units during joint attacks on <strong>Cambodia</strong> in 1970 and a panicked retreat from <strong>Laos</strong> in 1971.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">At the same time, Nixon and National Security Advisor <strong>Henry Kissinger</strong> secretly bombed communist sanctuaries inside neutral Cambodia from March 1969. When North Vietnam launched its conventional <strong>Easter Offensive</strong> in spring 1972, Nixon ordered heavy bombing of North Vietnam around <strong>Hanoi</strong> and Haiphong to save Saigon from collapse.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did Nixon combine Vietnamisation with secret Cambodian bombings?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1894,18 +1900,18 @@ Nixon complemented aerial escalation with his calculated <strong>'Madman Theory'
               <span class="block-title">Phased Troop Withdrawals &amp; Morale Collapse</span>
               <span class="block-date">1969–1972</span>
             </div>
-            <div class="spread-stage-q">“How did troop withdrawals fuel drug use, refusals, and fragging?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.52; margin-bottom: 0px;">As American troop numbers dwindled, discipline and combat effectiveness within remaining US units disintegrated into a catastrophic <strong>US conscript morale collapse</strong>. Realising that America was rapidly abandoning the war, young working-class conscripts refused to risk their lives for a lost cause, leading to widespread drug abuse, racial tensions, and hundreds of documented <strong>combat refusals</strong> in dangerous combat zones.
-
-Morale reached a lethal low through terrifying <strong>fragging incidents</strong>, where mutinous soldiers rolled fragmentation grenades into officers' sleeping quarters to eliminate overzealous commanders who ordered dangerous combat patrols. Over eight hundred cases were investigated by the military, proving that the American conscript army had ceased to function as an effective, disciplined fighting force in Vietnam.</p>
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">After committing <strong>30,000 troops</strong> to the April 1970 ground invasion of Cambodia, steady withdrawals left remaining nineteen-year-old draftees demoralised in the field. Few conscripts wished to be the last American soldier killed in a war Washington was clearly leaving behind. Cheap heroin spread through base camps, racial tensions flared, and squads staged hundreds of <strong>combat refusals</strong> on patrol.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">At its worst, bitter conscripts turned to <strong>fragging</strong> — rolling live fragmentation grenades into the sleeping tents of aggressive officers who ordered risky attacks. Military police investigated over eight hundred cases between 1969 and 1972, killing dozens of officers. Long before the final troop plane left Saigon, America's conscript army had unravelled inside its own wire.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did troop withdrawals fuel drug use, refusals, and fragging?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 04 (Part II): Tet Offensive, Nixon &amp; Vietnamisation · Stages 3–5</span>
+      <span>The History Revision Hub · Enquiry 04: Tet Offensive, Nixon &amp; Vietnamisation</span>
       <span class="pg">Page 11 / 12</span>
     </footer>
   </section>
@@ -1966,7 +1972,7 @@ Morale reached a lethal low through terrifying <strong>fragging incidents</stron
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
           <ol class="quiz-ol" start="16" style="font-size: 10.55pt; line-height: 1.44;">
-            <li style="margin-bottom: 4.1px;">What was the main agreement reached in the Paris Peace Accords regarding US military forces?</li><li style="margin-bottom: 4.1px;">What was a major consequence of the withdrawal of US combat troops following the 1973 Paris Peace Accords?</li><li style="margin-bottom: 4.1px;">What major conventional offensive did North Vietnam launch in spring 1972 to test the progress of Vietnamisation?</li><li style="margin-bottom: 4.1px;">What was the official code name of the December 1972 Christmas Bombing campaign?</li><li style="margin-bottom: 0px;">Who was the chief negotiator for North Vietnam who negotiated the peace accords with Henry Kissinger?</li>
+            <li style="margin-bottom: 4.1px;">What major conventional offensive did North Vietnam launch in spring 1972 to test the progress of Vietnamisation?</li><li style="margin-bottom: 4.1px;">What was the name of the foreign policy doctrine declaring that US allies must provide their own ground troops?</li><li style="margin-bottom: 4.1px;">What slogan did Richard Nixon use to describe his goal of achieving a negotiated exit from the war?</li><li style="margin-bottom: 4.1px;">What shock political announcement did President Lyndon B. Johnson make in his televised speech on 31 March 1968?</li><li style="margin-bottom: 0px;">Which country neighbouring Vietnam was invaded by ARVN forces with US air support in 1971?</li>
           </ol>
         </div>
       </div>

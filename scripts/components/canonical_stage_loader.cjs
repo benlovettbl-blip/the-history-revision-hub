@@ -53,6 +53,7 @@ function applyCanonicalStageOverrides(unitId, lessonConfigs, options = {}) {
     }
     if (!cLesson || !Array.isArray(cfg.stages)) return;
 
+    cfg.spineMode = cLesson.spine_mode || 'chronological';
     const wbStages = Array.isArray(cLesson.workbook_stages) ? cLesson.workbook_stages : [];
     const spineStages =
       cLesson.causal_domino_spine && Array.isArray(cLesson.causal_domino_spine.stages)
@@ -83,10 +84,22 @@ function applyCanonicalStageOverrides(unitId, lessonConfigs, options = {}) {
         if ('prompt' in st) st.prompt = canonicalQ;
       }
 
-      const canonicalDate = (cs.date || ws.date || ws.dates || '').trim();
-      if (canonicalDate && canonicalDate !== 'Key Event') {
-        if ('dates' in st) st.dates = canonicalDate;
-        if ('date' in st || !('dates' in st)) st.date = canonicalDate;
+      const canonicalTheme = (cs.theme || ws.theme || '').trim();
+      if (canonicalTheme) {
+        st.theme = canonicalTheme;
+      }
+
+      const rawCanonicalDate = (cs.date || ws.date || ws.dates || '').trim();
+      if (cLesson.spine_mode === 'thematic') {
+        const resolvedThematicDate =
+          rawCanonicalDate && rawCanonicalDate !== 'Key Event'
+            ? rawCanonicalDate
+            : canonicalTheme || '';
+        if ('dates' in st) st.dates = resolvedThematicDate;
+        if ('date' in st || !('dates' in st)) st.date = resolvedThematicDate;
+      } else if (rawCanonicalDate && rawCanonicalDate !== 'Key Event') {
+        if ('dates' in st) st.dates = rawCanonicalDate;
+        if ('date' in st || !('dates' in st)) st.date = rawCanonicalDate;
       }
 
       const canonicalPara = (ws.para_ref || ws.paraRef || cs.para_ref || cs.paraRef || '').trim();

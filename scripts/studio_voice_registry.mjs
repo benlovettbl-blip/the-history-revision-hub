@@ -192,6 +192,10 @@ export const UNIT_VOICE_ASSIGNMENTS = {
   cold_war: 'male_historian',
   gcse_cold_war: 'male_historian',
   usa: 'female_historian',
+  ocr_persian_empire: 'male_historian',
+  ocr_alexander: 'female_historian',
+  ocr_foundations_of_rome: 'male_historian',
+  ocr_cleopatra: 'female_historian',
 
   // KS3 & KS2 Units
   medieval_england: 'female_historian',

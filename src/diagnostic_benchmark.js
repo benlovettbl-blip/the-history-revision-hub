@@ -899,7 +899,7 @@ function showInModalSubmitConfirm(unanswered) {
       <div style="font-size: 2.2rem; color: #f59e0b; margin-bottom: 8px;">⚠️</div>
       <h3 style="margin: 0 0 8px 0; color: #0f172a; font-family: 'Montserrat', sans-serif;">Submit Benchmark Early?</h3>
       <p style="margin: 0 0 20px 0; color: #64748b; font-size: 0.92rem; line-height: 1.45;">
-        You have <strong>${unanswered}</strong> unanswered question(s). Unanswered questions will be scored as incorrect and prioritized in Leitner Box 1.
+        You have <strong>${unanswered}</strong> unanswered question(s). Unanswered questions will be scored as incorrect and prioritised in Leitner Box 1.
       </p>
       <div style="display: flex; gap: 12px; justify-content: center;">
         <button onclick="document.getElementById('diag-confirm-prompt')?.remove()" style="background: white; border: 1px solid #cbd5e1; color: #334155; padding: 10px 18px; border-radius: 8px; font-weight: 700; font-size: 0.9rem; cursor: pointer;">

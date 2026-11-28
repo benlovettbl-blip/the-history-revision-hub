@@ -1310,6 +1310,35 @@ async function renderRegister() {
   console.log(`🎉 Successfully rendered Master PDF: ${masterPdfPath}`);
   await page.close();
 
+  const unitArg = process.argv.find((a) => a.startsWith('--unit='));
+  if (unitArg) {
+    const targetUnits = unitArg.split('=')[1].split(',').map((s) => s.trim()).filter(Boolean);
+    for (const targetUnit of targetUnits) {
+      if (db.units && db.units[targetUnit]) {
+        console.log(`🖨️ Rendering Standalone ${targetUnit} Unit Source Bibliography...`);
+        const uPdfDir = path.join(outPdfDir, targetUnit);
+        if (!fs.existsSync(uPdfDir)) fs.mkdirSync(uPdfDir, { recursive: true });
+        const uPdfPath = path.join(uPdfDir, `${targetUnit}_source_bibliography.pdf`);
+        const uHtml = buildHtml(targetUnit);
+        const uPage = await browser.newPage();
+        await uPage.setContent(uHtml, { waitUntil: 'domcontentloaded' });
+        await uPage.evaluateHandle('document.fonts.ready');
+        await new Promise((r) => setTimeout(r, 800));
+        await uPage.pdf({
+          path: uPdfPath,
+          format: 'A4',
+          printBackground: true,
+          margin: { top: '0mm', bottom: '0mm', left: '0mm', right: '0mm' },
+        });
+        console.log(`🎉 Successfully rendered ${targetUnit} Unit PDF: ${uPdfPath}`);
+        await uPage.close();
+      }
+    }
+    await browser.close();
+    console.log('🏁 Scoped Rights Register PDF rendering completed successfully!');
+    return;
+  }
+
   // Now render standalone KS2 Unit Source Bibliography
   console.log('🖨️ Rendering Standalone KS2 Unit Source Bibliography...');
   const ks2Html = buildHtml('ks2_ww2');
@@ -1795,14 +1824,23 @@ async function renderRegister() {
     await kcpPage.close();
   }
 
-  // Render standalone KS2 Phase 3B Unit Source Bibliographies
-  for (const extraKs2Id of ['ks2_kingdom_of_benin', 'ks2_victorian_britain', 'ks2_local_history_detective']) {
-    if (db.units && db.units[extraKs2Id]) {
-      console.log(`🖨️ Rendering Standalone ${extraKs2Id} Unit Source Bibliography...`);
-      const uPdfDir = path.join(outPdfDir, extraKs2Id);
+  // Render standalone KS2 Phase 3B, GCSE American West & OCR J198 Ancient History Unit Source Bibliographies
+  for (const extraUnitId of [
+    'ks2_kingdom_of_benin',
+    'ks2_victorian_britain',
+    'ks2_local_history_detective',
+    'american_west',
+    'ocr_persian_empire',
+    'ocr_alexander',
+    'ocr_foundations_of_rome',
+    'ocr_cleopatra',
+  ]) {
+    if (db.units && db.units[extraUnitId]) {
+      console.log(`🖨️ Rendering Standalone ${extraUnitId} Unit Source Bibliography...`);
+      const uPdfDir = path.join(outPdfDir, extraUnitId);
       if (!fs.existsSync(uPdfDir)) fs.mkdirSync(uPdfDir, { recursive: true });
-      const uPdfPath = path.join(uPdfDir, `${extraKs2Id}_source_bibliography.pdf`);
-      const uHtml = buildHtml(extraKs2Id);
+      const uPdfPath = path.join(uPdfDir, `${extraUnitId}_source_bibliography.pdf`);
+      const uHtml = buildHtml(extraUnitId);
       const uPage = await browser.newPage();
       await uPage.setContent(uHtml, { waitUntil: 'domcontentloaded' });
       await uPage.evaluateHandle('document.fonts.ready');
@@ -1813,30 +1851,7 @@ async function renderRegister() {
         printBackground: true,
         margin: { top: '0mm', bottom: '0mm', left: '0mm', right: '0mm' },
       });
-      console.log(`🎉 Successfully rendered ${extraKs2Id} Unit PDF: ${uPdfPath}`);
-      await uPage.close();
-    }
-  }
-
-  // Render standalone KS2 Phase 3B Unit Source Bibliographies
-  for (const extraKs2Id of ['ks2_kingdom_of_benin', 'ks2_victorian_britain', 'ks2_local_history_detective']) {
-    if (db.units && db.units[extraKs2Id]) {
-      console.log(`🖨️ Rendering Standalone ${extraKs2Id} Unit Source Bibliography...`);
-      const uPdfDir = path.join(outPdfDir, extraKs2Id);
-      if (!fs.existsSync(uPdfDir)) fs.mkdirSync(uPdfDir, { recursive: true });
-      const uPdfPath = path.join(uPdfDir, `${extraKs2Id}_source_bibliography.pdf`);
-      const uHtml = buildHtml(extraKs2Id);
-      const uPage = await browser.newPage();
-      await uPage.setContent(uHtml, { waitUntil: 'domcontentloaded' });
-      await uPage.evaluateHandle('document.fonts.ready');
-      await new Promise((r) => setTimeout(r, 800));
-      await uPage.pdf({
-        path: uPdfPath,
-        format: 'A4',
-        printBackground: true,
-        margin: { top: '0mm', bottom: '0mm', left: '0mm', right: '0mm' },
-      });
-      console.log(`🎉 Successfully rendered ${extraKs2Id} Unit PDF: ${uPdfPath}`);
+      console.log(`🎉 Successfully rendered ${extraUnitId} Unit PDF: ${uPdfPath}`);
       await uPage.close();
     }
   }

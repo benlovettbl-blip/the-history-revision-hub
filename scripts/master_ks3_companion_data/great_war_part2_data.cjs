@@ -105,10 +105,10 @@ Everyone around me was swept along by the same strange fever. In the market town
     },
     {
       number: 2,
-      lessonTitle: '2. Trench Warfare & The Haig Controversy (1915–1916)',
-      shortTitle: 'Trenches & Haig',
-      enquiryFocus: 'Did British generals make the horror of trench warfare worse, or was Haig trapped in an industrial learning curve?',
-      focus: "Trench system stalemate, artillery bombardments, Sir Douglas Haig, 1916 Battle of the Somme & combined arms",
+      lessonTitle: '2. Trench Warfare, the Somme & Combined Arms (1914–1918)',
+      shortTitle: 'Trenches & Combined Arms',
+      enquiryFocus: 'Why was the Somme so costly—and does General Haig deserve the blame?',
+      focus: "Trench system stalemate, artillery bombardments, 1916 Battle of the Somme, Mark I tanks & 1918 combined arms",
       termVault: ['No Man’s Land', 'Trench Foot', 'Heavy Artillery', 'Sir Douglas Haig', 'The Somme (1916)', 'Combined Arms'],
       reading: {
         bookTitle: "Storm of Steel",
@@ -167,10 +167,10 @@ When the bombardment finally lifted, we scrambled up the shattered steps into th
         {
           num: 11,
           tier: 3,
-          q: 'Why is Field Marshal Sir Douglas Haig remembered both as the "Butcher of the Somme" and the architect of victory?',
-          starter: 'Because...',
-          a: 'Critics condemn his costly attrition tactics, while defenders argue he adapted modern technology to win in 1918',
-          exp: 'Haig presided over 57,000 casualties on 1 July 1916, but later mastered combined-arms warfare in the decisive 1918 Hundred Days Offensive.',
+          q: 'How did British artillery and air tactics evolve between 1916 and 1918 to break German defences?',
+          starter: 'Specifically...',
+          a: 'Surveyors used flash-spotting and sound-ranging while spotter aircraft guided accurate artillery fire',
+          exp: 'Alongside Mark I tanks first used at Flers-Courcelette in 1916, artillery science enabled combined-arms breakthroughs in 1918.',
         },
         {
           num: 12,
@@ -365,7 +365,7 @@ Together, they drafted an ultimatum that treated Germany as a moral outlaw, comp
           { term: 'Article 231', def: 'The War Guilt clause forcing Germany to accept sole moral blame for the war.' },
           { term: 'Reparations', def: 'Compulsory financial payments demanded from Germany to cover Allied damages.' }
         ],
-        oralDiscussionPrompt: "Think: What dark prophecy does Keynes make in his final sentence? Discuss whether the Treaty of Versailles was too harsh, or if the Allies failed because they refused to enforce it later.",
+        oralDiscussionPrompt: "Think: What dark prophecy does Keynes make in his final sentence? Discuss why German crowds protested outside the Reichstag in summer 1919 and why Marshal Foch and the US Senate doubted the treaty would keep lasting peace.",
         readingQrUrl: "https://historyrevisionhub.co.uk/?view=reading&unit=great_war_part2&lesson=5"
       },
       questions: [

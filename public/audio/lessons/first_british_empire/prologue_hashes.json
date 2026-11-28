@@ -35,6 +35,20 @@
       "voiceKey": "female_historian",
       "badge": "Studio Cold-Open · Historian",
       "updatedAt": "2026-11-23T23:12:19.404Z"
+    },
+    "lesson_6_prologue": {
+      "hash": "8f107d4095e3ee65",
+      "bytes": 122156,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-11-27T17:45:45.412Z"
+    },
+    "lesson_7_prologue": {
+      "hash": "0886e4b59a49d9ac",
+      "bytes": 125804,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-11-27T17:45:45.875Z"
     }
   }
 }

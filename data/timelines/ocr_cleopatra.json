@@ -1,0 +1,879 @@
+{
+  "unitId": "ocr_cleopatra",
+  "schemaVersion": "v1-curated-living-timeline",
+  "courseTitle": "Cleopatra: Rome and Egypt, 69–30 BC",
+  "eyebrow": "OCR GCSE ANCIENT HISTORY (J198/02 SEC C) • ROMAN DEPTH STUDY • 24 MILESTONES",
+  "beatLabels": {
+    "catalyst": "1. Dynastic / Roman Trigger",
+    "turningPoint": "2. Decisive Action & Prescribed Evidence",
+    "impact": "3. Consequence & Significance (Q14/Q15*)",
+    "bridgeBadge": "🔗 Chronological Domino Bridge"
+  },
+  "streamFilters": [],
+  "eras": [
+    {
+      "id": "kt1",
+      "code": "KT 1",
+      "badge": "KEY TOPIC 1",
+      "pillLabel": "KT 1: Upbringing & Caesar",
+      "title": "Key Topic 1: Ptolemaic Egypt, Upbringing & Julius Caesar, 69–47 BC",
+      "color": "#92400e",
+      "accent": "#d97706",
+      "softBg": "#fffbeb",
+      "softBorder": "#fde68a"
+    },
+    {
+      "id": "kt2",
+      "code": "KT 2",
+      "badge": "KEY TOPIC 2",
+      "pillLabel": "KT 2: Isis & Rome Visit",
+      "title": "Key Topic 2: Queen of Egypt, Isis Persona & Reception in Rome, 47–44 BC",
+      "color": "#991b1b",
+      "accent": "#dc2626",
+      "softBg": "#fef2f2",
+      "softBorder": "#fecaca"
+    },
+    {
+      "id": "kt3",
+      "code": "KT 3",
+      "badge": "KEY TOPIC 3",
+      "pillLabel": "KT 3: Antony & Donations",
+      "title": "Key Topic 3: Cleopatra, Mark Antony & Donations of Alexandria, 44–32 BC",
+      "color": "#5b21b6",
+      "accent": "#7c3aed",
+      "softBg": "#f5f3ff",
+      "softBorder": "#ddd6fe"
+    },
+    {
+      "id": "kt4",
+      "code": "KT 4",
+      "badge": "KEY TOPIC 4",
+      "pillLabel": "KT 4: Actium & Alexandria",
+      "title": "Key Topic 4: War with Octavian, Actium & Deaths in Alexandria, 32–30 BC",
+      "color": "#0369a1",
+      "accent": "#0284c7",
+      "softBg": "#f0f9ff",
+      "softBorder": "#bae6fd"
+    }
+  ],
+  "milestones": [
+    {
+      "num": 1,
+      "id": "ocr_cleopatra_ms_1",
+      "era": "kt1",
+      "date": "69–59 BC",
+      "shortDate": "69–59 BC",
+      "shortTitle": "Birth, Education & 6,000 Talents",
+      "title": "Cleopatra’s Birth, Polyglot Education & Auletes’ 6,000-Talent Bribe",
+      "specTag": "KT 1.1 • Family, Education & Roman Clientage",
+      "enquiryQuestion": "How did Alexandria and Roman client debt shape young Cleopatra?",
+      "lessonIndex": 0,
+      "stageNum": 2,
+      "imageUrl": "/images/ocr_ancient/cleo_ptolemy_xii_coin.jpg",
+      "imageCaption": "Silver tetradrachm of King Ptolemy XII Auletes wearing the royal Macedonian diadem.",
+      "catalyst": "Born in **69 BC** into **Ptolemy I’s** Macedonian dynasty, **Cleopatra VII** trained near Alexandria’s **Mouseion** while Rome eyed Nile wheat wealth.",
+      "turningPoint": "**Plutarch (Antony 27)** records her speaking **nine languages** including native **Egyptian**, while in **59 BC** **Ptolemy XII Auletes** borrowed **6,000 talents** to buy **Julius Caesar’s** recognition.",
+      "impact": "Cleopatra gained unmatched linguistic statecraft, yet inherited a kingdom mortgaged to Roman moneylenders as a dependent **client state**.",
+      "bridgeToNext": "When Rome seized Ptolemaic Cyprus in 58 BC without Auletes resisting, Alexandria erupted in fury.",
+      "keyAgents": [
+        "Cleopatra VII",
+        "Ptolemy XII Auletes",
+        "Julius Caesar"
+      ],
+      "keyTerms": [
+        {
+          "term": "Mouseion",
+          "definition": "Royal scholarly academy beside Alexandria’s Great Library where Ptolemaic royals studied."
+        },
+        {
+          "term": "Client State",
+          "definition": "Nominally independent foreign kingdom protected by Rome as 'friend and ally' in return for obedience and resources."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "id": "ocr_cleopatra_ms_2",
+      "era": "kt1",
+      "date": "58–55 BC",
+      "shortDate": "58–55 BC",
+      "shortTitle": "Auletes’ Exile & Gabinians",
+      "title": "Berenice IV’s Coup and Aulus Gabinius’ 10,000-Talent Restoration",
+      "specTag": "KT 1.1 • Rome’s Involvement in the 50s BC",
+      "enquiryQuestion": "How did Roman legionaries come to garrison Alexandria in 55 BC?",
+      "lessonIndex": 0,
+      "stageNum": 5,
+      "imageUrl": "/images/ocr_ancient/cleo_edfu_temple.jpg",
+      "imageCaption": "Monumental sandstone pylon of the Temple of Horus at Edfu completed under Ptolemy XII Auletes.",
+      "catalyst": "Outraged by heavy taxes and Rome’s **58 BC** annexation of **Cyprus**, Alexandrians expelled **Ptolemy XII** and crowned eldest daughter **Berenice IV**.",
+      "turningPoint": "In **55 BC**, Auletes promised Syrian proconsul **Aulus Gabinius** **10,000 talents** to invade Egypt, execute Berenice IV, and leave **Gabinian** troops behind.",
+      "impact": "Watching Berenice’s destruction taught teenaged Cleopatra that no Egyptian monarch could survive without powerful Roman backing.",
+      "bridgeToNext": "Four years later, Auletes’ death left eighteen-year-old Cleopatra sharing a fragile throne with a ten-year-old brother.",
+      "keyAgents": [
+        "Ptolemy XII Auletes",
+        "Aulus Gabinius",
+        "Berenice IV"
+      ],
+      "keyTerms": [
+        {
+          "term": "Aulus Gabinius",
+          "definition": "Roman governor of Syria who restored Ptolemy XII by force in 55 BC for a promised 10,000-talent bribe."
+        },
+        {
+          "term": "Gabinians",
+          "definition": "Roman soldiers left stationed in Alexandria in 55 BC to guard Auletes’ throne and debt repayments."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "id": "ocr_cleopatra_ms_3",
+      "era": "kt1",
+      "date": "51–49 BC",
+      "shortDate": "51–49 BC",
+      "shortTitle": "Accession, Famine & Exile",
+      "title": "Accession as Thea Philopator, Bibulus’ Sons & Expulsion by Pothinus",
+      "specTag": "KT 1.2 • First Years as Queen & Civil War",
+      "enquiryQuestion": "Why did Ptolemy XIII’s regents drive Cleopatra from Alexandria?",
+      "lessonIndex": 1,
+      "stageNum": 2,
+      "imageUrl": "/images/ocr_ancient/cleo_vatican_marble_head.jpg",
+      "imageCaption": "Hellenistic marble portrait head of young Cleopatra VII wearing the broad royal diadem.",
+      "catalyst": "After **Ptolemy XII’s** spring **51 BC** death, eighteen-year-old **Cleopatra** sidelined ten-year-old **Ptolemy XIII**, minting solo **Thea Philopator** coins and visiting Thebes.",
+      "turningPoint": "When mutinous **Gabinians** killed Syrian governor **Bibulus’** two sons amid **50 BC’s** failed Nile flood, Cleopatra sent the killers to Bibulus—letting regents **Pothinus**, **Achillas**, and **Theodotus** expel her.",
+      "impact": "Refusing defeat, Cleopatra raised Arab and Levantine mercenaries near **Ascalon** and marched back to confront Ptolemy XIII at **Pelusium**.",
+      "bridgeToNext": "Outside Pelusium in September 48 BC, Rome’s defeated general Pompey the Great sailed straight into the sibling standoff.",
+      "keyAgents": [
+        "Cleopatra VII",
+        "Ptolemy XIII",
+        "Pothinus"
+      ],
+      "keyTerms": [
+        {
+          "term": "Thea Philopator",
+          "definition": "Cleopatra’s Greek royal title meaning 'Father-Loving Goddess', asserting direct legitimacy from Ptolemy XII."
+        },
+        {
+          "term": "Pothinus",
+          "definition": "Eunuch royal treasurer who led Ptolemy XIII’s regency council alongside general Achillas and tutor Theodotus."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "id": "ocr_cleopatra_ms_4",
+      "era": "kt1",
+      "date": "Sept–Oct 48 BC",
+      "shortDate": "Oct 48 BC",
+      "shortTitle": "Pompey’s Murder & Debt Clash",
+      "title": "Murder of Pompey off Pelusium and Julius Caesar’s Fury in Alexandria",
+      "specTag": "KT 1.2 • Civil War & Plutarch Caesar 48",
+      "enquiryQuestion": "Why did murdering Pompey ruin Pothinus’ standing with Caesar?",
+      "lessonIndex": 1,
+      "stageNum": 4,
+      "imageUrl": "/images/ocr_ancient/cleo_nile_mosaic.jpg",
+      "imageCaption": "Hellenistic Nile Mosaic of Palestrina showing Ptolemaic river warships and Delta soldiers.",
+      "catalyst": "Fleeing defeat at Pharsalus, **Pompey the Great** sought shelter in Egypt; **Theodotus**, **Pothinus**, and **Achillas** stabbed him in a landing boat hoping to please **Julius Caesar**.",
+      "turningPoint": "In **Plutarch (Caesar 48)**, disgusted Caesar wept over Pompey’s signet ring, occupied Alexandria’s palace, demanded **17.5 million drachmas** of debt, and endured Pothinus’ mouldy grain.",
+      "impact": "Alienated by Pompey’s treacherous killers and Pothinus’ insults, Caesar secretly summoned exiled **Cleopatra** to hear her claim.",
+      "bridgeToNext": "Slipping past Pothinus’ harbour guards at dusk required twenty-one-year-old Cleopatra’s boldest gamble.",
+      "keyAgents": [
+        "Julius Caesar",
+        "Pompey the Great",
+        "Theodotus"
+      ],
+      "keyTerms": [
+        {
+          "term": "Pelusium",
+          "definition": "Strategic eastern Nile Delta frontier fortress where Cleopatra’s army faced Ptolemy XIII and Pompey was killed."
+        },
+        {
+          "term": "Pompey the Great",
+          "definition": "Former Roman patron of Ptolemy XII murdered off Pelusium in September 48 BC on Pothinus and Theodotus’ orders."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "id": "ocr_cleopatra_ms_5",
+      "era": "kt1",
+      "date": "Oct 48–Early 47 BC",
+      "shortDate": "48–47 BC",
+      "shortTitle": "Bed-Sack & Alexandrian War",
+      "title": "Apollodorus’ Linen Bed-Sack, Harbour Fire & Victory on the Nile",
+      "specTag": "KT 1.3 • Initial Meeting & Alexandrian War",
+      "enquiryQuestion": "How did Cleopatra win Caesar’s backing and survive the siege?",
+      "lessonIndex": 2,
+      "stageNum": 3,
+      "imageUrl": "/images/ocr_ancient/cleo_caesar_tusculum.jpg",
+      "imageCaption": "Tusculum lifetime marble portrait head of Gaius Julius Caesar.",
+      "catalyst": "Carried indoors inside **Apollodorus of Sicily’s** linen **bed-sack** (**Plutarch Caesar 49**), Cleopatra captivated **Caesar**, who read out Auletes’ will and restored **Cyprus**.",
+      "turningPoint": "Besieged four months by **Achillas** and rival queen **Arsinoe IV**, Caesar executed Pothinus, burned harbour ships near the **Great Library**, swam at **Pharos**, and won the **Battle of the Nile**.",
+      "impact": "**Ptolemy XIII** drowned in the Nile and Arsinoe IV was captured, leaving Cleopatra reigning beside nominal boy brother **Ptolemy XIV** (**Cassius Dio 42.44**).",
+      "bridgeToNext": "With three Roman legions guarding Alexandria, Caesar lingered in spring 47 BC to cruise up the Nile with Egypt’s queen.",
+      "keyAgents": [
+        "Cleopatra VII",
+        "Julius Caesar",
+        "Apollodorus of Sicily",
+        "Arsinoe IV"
+      ],
+      "keyTerms": [
+        {
+          "term": "Apollodorus of Sicily",
+          "definition": "Cleopatra’s loyal friend who rowed her to the palace and carried her inside a tied linen bed-sack."
+        },
+        {
+          "term": "Alexandrian War",
+          "definition": "Four-month urban and harbour siege (48–47 BC) ended by Caesar and Mithridates’ victory on the Nile."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "id": "ocr_cleopatra_ms_6",
+      "era": "kt1",
+      "date": "Spring–Summer 47 BC",
+      "shortDate": "Summer 47 BC",
+      "shortTitle": "Nile Barge & Birth of Caesarion",
+      "title": "Royal State Barge Progress and the Birth of Ptolemy XV Caesarion",
+      "specTag": "KT 1.3 • Impact on Rome/Egypt & Caesarion",
+      "enquiryQuestion": "Why did Caesarion’s birth transform Egyptian and Roman politics?",
+      "lessonIndex": 2,
+      "stageNum": 5,
+      "imageUrl": "/images/ocr_ancient/cleo_pharos_coin.jpg",
+      "imageCaption": "Alexandrian bronze coin showing the Pharos Lighthouse guarding Alexandria’s harbour.",
+      "catalyst": "Refusing to hand rich Egypt to a rival Roman senator, Caesar left **three Roman legions** and sailed up the Nile with Cleopatra on her state barge (**Suetonius 52**).",
+      "turningPoint": "In summer **47 BC**, Cleopatra bore **Ptolemy Caesar**—nicknamed **Caesarion**—whom **Mark Antony** later told the Senate Caesar acknowledged, whereas **Gaius Oppius** published a denial.",
+      "impact": "Cleopatra gained a male Ptolemaic heir of her own body (never 'heir to the Roman throne'!), while Romans gossiped over Caesar’s eastern stay.",
+      "bridgeToNext": "Around Caesarion’s birth, Cleopatra fused Greek royal diadems with sacred motherhood as the living goddess Isis.",
+      "keyAgents": [
+        "Cleopatra VII",
+        "Ptolemy XV Caesarion",
+        "Gaius Oppius"
+      ],
+      "keyTerms": [
+        {
+          "term": "Thalamegos",
+          "definition": "Grand two-storey Ptolemaic royal state barge on which Cleopatra and Caesar processed up the Nile."
+        },
+        {
+          "term": "Ptolemy XV Caesarion",
+          "definition": "Son born to Cleopatra in summer 47 BC ('Little Caesar'), later elevated as Egypt’s male co-pharaoh."
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "id": "ocr_cleopatra_ms_7",
+      "era": "kt2",
+      "date": "c. 47–44 BC",
+      "shortDate": "c. 47–44 BC",
+      "shortTitle": "Ascalon & Cyprus Isis Coinage",
+      "title": "Hellenistic Diadem Realism vs Cyprus Isis-Aphrodite Nursing Coinage",
+      "specTag": "KT 2.1 • Graeco-Egyptian Persona & Isis",
+      "enquiryQuestion": "How did Cleopatra’s coins address Greek and Cypriot audiences?",
+      "lessonIndex": 3,
+      "stageNum": 4,
+      "imageUrl": "/images/ocr_ancient/cleo_cyprus_coin_obv.jpg",
+      "imageCaption": "Prescribed Cyprus bronze coin obverse showing Cleopatra as Isis-Aphrodite nursing infant Caesarion.",
+      "catalyst": "Ruling both Greek citizens and native Egyptians—plus newly recovered **Cyprus**—Cleopatra crafted a dual **Graeco-Egyptian public persona**.",
+      "turningPoint": "Her **Ascalon silver coin** stressed a Macedonian **diadem**, melon bun, and Auletes’ **hooked nose**, while her **Cyprus bronze coin** showed **Isis-Aphrodite** nursing **Caesarion** backed by **twin cornucopiae**.",
+      "impact": "Styling herself **Nea Isis** ('New Isis') linked single mother Cleopatra and Caesarion directly to divine Isis guarding infant Horus.",
+      "bridgeToNext": "Up the Nile in Upper Egypt, monumental sandstone temple walls translated that exact same dynasty into timeless pharaonic art.",
+      "keyAgents": [
+        "Cleopatra VII",
+        "Ptolemy XV Caesarion"
+      ],
+      "keyTerms": [
+        {
+          "term": "Nea Isis",
+          "definition": "Greek cult title 'New Isis' adopted by Cleopatra to unite Greek and Egyptian subjects around divine motherhood."
+        },
+        {
+          "term": "Cornucopia",
+          "definition": "Greek horn of plenty doubled on Cyprus coin reverses alongside 'Of Queen Cleopatra' to promise abundance."
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "id": "ocr_cleopatra_ms_8",
+      "era": "kt2",
+      "date": "c. 44–35 BC",
+      "shortDate": "c. 44–35 BC",
+      "shortTitle": "Dendera Temple Wall Reliefs",
+      "title": "Pharaoh Caesarion and Isis-Cleopatra on the Hathor Wall at Dendera",
+      "specTag": "KT 2.1 • Archaeological Sources & Dendera",
+      "enquiryQuestion": "Why did Cleopatra carve Caesarion larger and ahead at Dendera?",
+      "lessonIndex": 3,
+      "stageNum": 5,
+      "imageUrl": "/images/ocr_ancient/cleo_dendera_stone.jpg",
+      "imageCaption": "Prescribed sandstone relief on the south wall of the Temple of Hathor at Dendera.",
+      "catalyst": "Traditional Upper Egyptian priestly theology required a reigning male pharaoh at the front of temple rituals to uphold cosmic order.",
+      "turningPoint": "On **Dendera’s** south wall, **Ptolemy XV Caesarion** stands larger in front wearing the **Double Crown** offering incense while **Cleopatra** raises Isis-Hathor’s **sistrum** behind him.",
+      "impact": "Honouring native priesthoods in Egyptian language and stone kept Upper Egypt completely free of rebellion across all twenty-one years of her rule.",
+      "bridgeToNext": "Alongside temple building, Cleopatra actively managed Nile famines and sought to rebuild Egypt’s lost eastern empire.",
+      "keyAgents": [
+        "Cleopatra VII",
+        "Ptolemy XV Caesarion"
+      ],
+      "keyTerms": [
+        {
+          "term": "Dendera",
+          "definition": "Upper Egyptian Temple of Hathor carrying the prescribed exterior reliefs of Caesarion and Cleopatra VII."
+        },
+        {
+          "term": "Sistrum",
+          "definition": "Sacred bronze rattle of Isis-Hathor held aloft by Cleopatra behind Caesarion at Dendera."
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "id": "ocr_cleopatra_ms_9",
+      "era": "kt2",
+      "date": "47–41 BC",
+      "shortDate": "47–41 BC",
+      "shortTitle": "Egyptian Language & Granaries",
+      "title": "Speaking Egyptian, Elevating Caesarion & 43–41 BC Famine Relief",
+      "specTag": "KT 2.2 • Relationship with Egyptian Subjects",
+      "enquiryQuestion": "How did Cleopatra keep Alexandria and the Nile countryside loyal?",
+      "lessonIndex": 4,
+      "stageNum": 3,
+      "imageUrl": "/images/ocr_ancient/cleo_dendera_relief.jpg",
+      "imageCaption": "Lepsius epigraphic survey of the Dendera relief and royal hieroglyphic cartouches.",
+      "catalyst": "Earlier Greek-only Ptolemies suffered southern revolts, and consecutive failed **Nile floods in 43–41 BC** threatened plague and bread riots.",
+      "turningPoint": "Speaking native **Egyptian** (**Plutarch Antony 27**), Cleopatra elevated three-year-old **Caesarion** after **Ptolemy XIV** died (**44 BC**) and opened **royal granaries** to feed Alexandria.",
+      "impact": "Capable crisis relief and elimination of sibling figureheads gave Cleopatra rock-solid domestic stability inside Egypt.",
+      "bridgeToNext": "To match domestic peace with naval timber and port revenues, Cleopatra looked outward across the eastern Mediterranean—and first to Rome.",
+      "keyAgents": [
+        "Cleopatra VII",
+        "Ptolemy XIV",
+        "Ptolemy XV Caesarion"
+      ],
+      "keyTerms": [
+        {
+          "term": "Chora",
+          "definition": "Native Egyptian Nile countryside outside Alexandria that stayed peaceful throughout Cleopatra’s reign."
+        },
+        {
+          "term": "Royal Granaries",
+          "definition": "State wheat storehouses opened by Cleopatra to feed citizens during the 43–41 BC Nile famines."
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "id": "ocr_cleopatra_ms_10",
+      "era": "kt2",
+      "date": "47 & 37 BC",
+      "shortDate": "47 & 37 BC",
+      "shortTitle": "Cyprus, Cilicia & Jericho Grants",
+      "title": "Reclaiming Ptolemaic Cyprus, Cilician Ship-Timber & Jericho Balsam",
+      "specTag": "KT 2.2 • Expansion of Egyptian Territory",
+      "enquiryQuestion": "How did territorial expansion solve Egypt’s resource shortages?",
+      "lessonIndex": 4,
+      "stageNum": 5,
+      "imageUrl": "/images/ocr_ancient/cleo_portrait_coin_ascalon.jpg",
+      "imageCaption": "Prescribed silver tetradrachm of Cleopatra VII minted at Ascalon showing her diadem and hooked nose.",
+      "catalyst": "Treeless Egypt lacked tall shipbuilding forests despite rich grain harvests and sought to recover ancestral Ptolemaic possessions.",
+      "turningPoint": "Building on Caesar’s **47 BC** return of **Cyprus**, Cleopatra gained **Phoenicia**, **Coele-Syria**, **Rough Cilicia’s** timber, and **Jericho’s balsam** groves from Antony in **37 BC** (**Plutarch 36**).",
+      "impact": "Cilician cedar built Egypt’s **200 warships**, while leasing Jericho back to **King Herod** brought **200 silver talents** annually.",
+      "bridgeToNext": "Before Antony’s era began, however, Cleopatra first sailed in 46 BC to secure formal Senate recognition in Julius Caesar’s Rome.",
+      "keyAgents": [
+        "Cleopatra VII",
+        "Mark Antony",
+        "King Herod"
+      ],
+      "keyTerms": [
+        {
+          "term": "Rough Cilicia",
+          "definition": "Forested southern Asia Minor coast granted in 37 BC supplying cedar and pine timber for Egyptian warships."
+        },
+        {
+          "term": "Jericho Balsam",
+          "definition": "Prized Judaean perfume and medicine groves granted to Cleopatra and leased to Herod for 200 talents yearly."
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "id": "ocr_cleopatra_ms_11",
+      "era": "kt2",
+      "date": "46–45 BC",
+      "shortDate": "46–45 BC",
+      "shortTitle": "Horti Caesaris & Venus Statue",
+      "title": "Cleopatra in Rome: Senate Treaty, Arsinoe’s Chains & Venus Genetrix",
+      "specTag": "KT 2.3 • Cleopatra’s Visit to Rome",
+      "enquiryQuestion": "Why did Caesar’s honours for Cleopatra scandalise Republican Rome?",
+      "lessonIndex": 5,
+      "stageNum": 2,
+      "imageUrl": "/images/ocr_ancient/cleo_venus_genetrix.jpg",
+      "imageCaption": "The Forum of Julius Caesar in Rome, site of the Temple of Venus Genetrix.",
+      "catalyst": "Sailing to **Rome** in **46 BC** with **Ptolemy XIV** and **Caesarion**, Cleopatra sought formal Senate recognition while **Arsinoe IV** marched in Caesar’s **Quadruple Triumph**.",
+      "turningPoint": "**Cassius Dio (43.27)** and **Suetonius (52)** record Caesar enrolling them as **friends and allies**, housing her in **Horti Caesaris**, and placing her golden statue inside the **Temple of Venus Genetrix**.",
+      "impact": "Cleopatra secured her official Senate treaty, yet living across the Tiber while Caesar had a Roman wife Calpurnia fuelled monarchic suspicions.",
+      "bridgeToNext": "Inside Horti Caesaris, bruised senatorial egos and Caesar’s life dictatorship pushed Republican anger to boiling point.",
+      "keyAgents": [
+        "Cleopatra VII",
+        "Julius Caesar",
+        "Arsinoe IV"
+      ],
+      "keyTerms": [
+        {
+          "term": "Horti Caesaris",
+          "definition": "Julius Caesar’s suburban gardens across the Tiber where Cleopatra held royal court in 46–44 BC."
+        },
+        {
+          "term": "Temple of Venus Genetrix",
+          "definition": "Julian family temple in Caesar’s Forum where he placed a gilded statue of Cleopatra."
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "ocr_cleopatra_ms_12",
+      "era": "kt2",
+      "date": "March–June 44 BC",
+      "shortDate": "Mar–Jun 44 BC",
+      "shortTitle": "Ides of March & Cicero’s Letter",
+      "title": "Assassination of Caesar, Flight from Rome & Cicero Ad Atticum 15.15",
+      "specTag": "KT 2.3 • Reception in Rome & Caesar’s Murder",
+      "enquiryQuestion": "What did Cicero’s eyewitness letter reveal after Caesar’s murder?",
+      "lessonIndex": 5,
+      "stageNum": 4,
+      "imageUrl": "/images/ocr_ancient/cleo_eid_mar_coin.jpg",
+      "imageCaption": "Gold aureus of assassin Marcus Brutus stamped with two daggers, liberty cap, and EID·MAR.",
+      "catalyst": "After Caesar became **Dictator Perpetuo**, sixty senators led by **Brutus** and **Cassius** stabbed him on the **Ides of March** (**15 March 44 BC**), and his will adopted **Octavian**.",
+      "turningPoint": "Cleopatra sailed home in **April 44 BC**, while in **June 44 BC** eyewitness **Cicero (Ad Atticum 15.15)** snapped **\"I detest the Queen\"** over **Ammonius’** book promises and her **\"arrogance\"**.",
+      "impact": "Cleopatra lost her Roman protector and left lasting senatorial hostility in Italy, yet returned to Alexandria with official treaty recognition intact.",
+      "bridgeToNext": "As Rome’s Caesarians clashed with Caesar’s assassins, Mark Antony fought his way to mastery of the Roman East.",
+      "keyAgents": [
+        "Marcus Tullius Cicero",
+        "Marcus Brutus",
+        "Octavian"
+      ],
+      "keyTerms": [
+        {
+          "term": "Ides of March",
+          "definition": "15 March 44 BC, when Brutus and Cassius assassinated Julius Caesar at the Theatre of Pompey."
+        },
+        {
+          "term": "Ammonius",
+          "definition": "Cleopatra’s royal agent in Rome blamed by Cicero in Ad Atticum 15.15 over promised scholarly gifts."
+        }
+      ]
+    },
+    {
+      "num": 13,
+      "id": "ocr_cleopatra_ms_13",
+      "era": "kt3",
+      "date": "44–41 BC",
+      "shortDate": "43–41 BC",
+      "shortTitle": "Philippi, Ephesus & Dellius",
+      "title": "Second Triumvirate, Victory at Philippi & Summons From Ephesus",
+      "specTag": "KT 3.1 • Mark Antony’s Position After 44 BC",
+      "enquiryQuestion": "Why did triumphant Mark Antony need Cleopatra in 41 BC?",
+      "lessonIndex": 6,
+      "stageNum": 2,
+      "imageUrl": "/images/ocr_ancient/cleo_mark_antony_vatican.jpg",
+      "imageCaption": "Vatican marble portrait bust of Roman Triumvir Mark Antony.",
+      "catalyst": "After Mutina, **Mark Antony**, **Octavian**, and **Lepidus** formed the **Second Triumvirate** (**43 BC**) and crushed Brutus and Cassius at **Philippi** (**42 BC**).",
+      "turningPoint": "Taking the East to invade **Parthia** and hailed at **Ephesus** as **Dionysus** (**Plutarch Antony 24–25**), cash-short Antony sent **Quintus Dellius** to summon Cleopatra over **Serapion’s** aid to Cassius.",
+      "impact": "Dellius immediately recognised twenty-eight-year-old Cleopatra’s persuasive wit and urged her to sail to Cilicia in royal splendour.",
+      "bridgeToNext": "Rather than arriving like a scolded subject, Cleopatra staged antiquity’s most dazzling diplomatic entrance up the River Cydnus.",
+      "keyAgents": [
+        "Mark Antony",
+        "Octavian",
+        "Quintus Dellius"
+      ],
+      "keyTerms": [
+        {
+          "term": "Second Triumvirate",
+          "definition": "Official five-year three-man dictatorship formed in November 43 BC by Antony, Octavian, and Lepidus."
+        },
+        {
+          "term": "Quintus Dellius",
+          "definition": "Antony’s envoy who summoned Cleopatra to Tarsus in 41 BC and later defected before Actium."
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "id": "ocr_cleopatra_ms_14",
+      "era": "kt3",
+      "date": "41–40 BC",
+      "shortDate": "41–40 BC",
+      "shortTitle": "Tarsus Barge & Arsinoe’s Death",
+      "title": "Aphrodite Barge at Tarsus, Arsinoe IV’s Execution & Winter in Alexandria",
+      "specTag": "KT 3.1 • Meeting at Tarsus (Plutarch 26–29)",
+      "enquiryQuestion": "What bargain lay behind Tarsus’ purple sails and banquets?",
+      "lessonIndex": 6,
+      "stageNum": 4,
+      "imageUrl": "/images/ocr_ancient/cleo_tarsus_gate.jpg",
+      "imageCaption": "Ancient stone arch known as 'Cleopatra’s Gate' at Tarsus in Cilicia.",
+      "catalyst": "Knowing Ephesus had hailed Antony as **Dionysus** (Osiris), **Cleopatra** sailed up the **Cydnus** on a gilded, **purple-sailed** barge dressed as **Aphrodite-Isis** (**Plutarch 26**).",
+      "turningPoint": "Making Antony dine aboard her ship first, she secured the execution of rival **Arsinoe IV** at Ephesus in exchange for **Parthian** funding, then wintered in Alexandria’s **Inimitable Livers** (**Philotas’** 8 boars).",
+      "impact": "Cleopatra eliminated her last sibling rival and bound Rome’s strongest general to Egypt before 40 BC crises called Antony back west.",
+      "bridgeToNext": "Once Fulvia died after Perusia in 40 BC, Antony sealed peace with Octavian by marrying Octavian’s virtuous sister Octavia.",
+      "keyAgents": [
+        "Cleopatra VII",
+        "Mark Antony",
+        "Arsinoe IV",
+        "Philotas"
+      ],
+      "keyTerms": [
+        {
+          "term": "Tarsus",
+          "definition": "Cilician capital on the River Cydnus where Cleopatra and Mark Antony forged their alliance in summer 41 BC."
+        },
+        {
+          "term": "Inimitable Livers",
+          "definition": "Lavish Alexandrian feasting society formed by Cleopatra and Antony during winter 41–40 BC."
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "id": "ocr_cleopatra_ms_15",
+      "era": "kt3",
+      "date": "40–37 BC",
+      "shortDate": "40–37 BC",
+      "shortTitle": "Octavia, Tarentum & Antioch",
+      "title": "Pact of Brundisium, Marriage to Octavia & 37 BC Reunion at Antioch",
+      "specTag": "KT 3.2 • Development of Relationship (40–37 BC)",
+      "enquiryQuestion": "Why did Antony reunite with Cleopatra after three years with Octavia?",
+      "lessonIndex": 7,
+      "stageNum": 2,
+      "imageUrl": "/images/ocr_ancient/cleo_antony_cleo_antioch_coin.jpg",
+      "imageCaption": "Antioch silver tetradrachm of Mark Antony struck alongside Cleopatra VII.",
+      "catalyst": "At **Brundisium** (**40 BC**), Antony married **Octavia Minor** and spent over three years away from Egypt in Italy and Athens (**Plutarch 30–33**) until the **37 BC Treaty of Tarentum**.",
+      "turningPoint": "When Octavian kept Antony’s **120 ships** but withheld **20,000 promised soldiers**, Antony summoned Cleopatra to **Antioch** (**37 BC**), acknowledging twins **Helios** and **Selene** and granting Levantine lands.",
+      "impact": "Egypt regained coastal ports, timber, and balsam, while Antony’s marriage to Octavia meant any eastern affair now risked offending Octavian personally.",
+      "bridgeToNext": "In 36 BC, Antony marched 100,000 men into Parthia—and suffered the worst disaster of his military career.",
+      "keyAgents": [
+        "Mark Antony",
+        "Octavia Minor",
+        "Cleopatra VII"
+      ],
+      "keyTerms": [
+        {
+          "term": "Pact of Brundisium",
+          "definition": "40 BC agreement dividing West and East at the Ionian Sea and marrying Mark Antony to Octavia."
+        },
+        {
+          "term": "Treaty of Tarentum",
+          "definition": "37 BC renewal where Antony gave Octavian 120 warships but never received 20,000 promised legionaries."
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "id": "ocr_cleopatra_ms_16",
+      "era": "kt3",
+      "date": "36–35 BC",
+      "shortDate": "36–35 BC",
+      "shortTitle": "Parthia, Leucocome & Athens Snub",
+      "title": "Parthian Retreat, Rescue at Leucocome & Rejecting Octavia at Athens",
+      "specTag": "KT 3.2 • Leucocome & Athens (Plutarch 51, 53)",
+      "enquiryQuestion": "How did Parthia and Athens lock Antony permanently to Egypt?",
+      "lessonIndex": 7,
+      "stageNum": 4,
+      "imageUrl": "/images/ocr_ancient/cleo_dendera_turin_cc0.jpg",
+      "imageCaption": "Temple of Hathor south wall at Dendera celebrating Ptolemaic resilience during the 30s BC.",
+      "catalyst": "While Agrippa won the West for Octavian, Antony lost his siege train and **over 20,000 soldiers** in **Parthia** (**36 BC**, **Velleius 2.82**).",
+      "turningPoint": "Rescued with cash and winter clothes by Cleopatra at **Leucocome** (**Plutarch 51**), Antony took **Octavia’s** supplies and 2,000 troops at **Athens** in **35 BC** (**Plutarch 53**) but ordered Octavia back to Rome.",
+      "impact": "Snubbing selfless Octavia handed Octavian his moral pretext in Italy while binding Antony financially to Alexandria.",
+      "bridgeToNext": "After avenging Artavasdes in Armenia in 34 BC, Antony staged two ceremonies in Alexandria that stunned Rome.",
+      "keyAgents": [
+        "Mark Antony",
+        "Cleopatra VII",
+        "Octavia Minor"
+      ],
+      "keyTerms": [
+        {
+          "term": "Leucocome",
+          "definition": "Phoenician 'White Village' where Cleopatra brought emergency cash and uniforms to Antony’s survivors in 36–35 BC."
+        },
+        {
+          "term": "Velleius Paterculus",
+          "definition": "Tiberian Roman officer-historian (2.82–87) who attacked Antony’s Parthian losses and eastern 'vices'."
+        }
+      ]
+    },
+    {
+      "num": 17,
+      "id": "ocr_cleopatra_ms_17",
+      "era": "kt3",
+      "date": "Autumn 34 BC",
+      "shortDate": "Autumn 34 BC",
+      "shortTitle": "The Donations of Alexandria",
+      "title": "Armenian Parade and Crowning 'Queen of Kings' & Caesarion",
+      "specTag": "KT 3.3 • The Donations of Alexandria",
+      "enquiryQuestion": "Why did the 34 BC Donations strike directly at Octavian?",
+      "lessonIndex": 8,
+      "stageNum": 2,
+      "imageUrl": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
+      "imageCaption": "Berlin marble portrait bust of Queen Cleopatra VII wearing the royal diadem.",
+      "catalyst": "Capturing Armenian King **Artavasdes** in **34 BC**, Antony celebrated a triumphal parade in **Alexandria** rather than on Rome’s Capitol.",
+      "turningPoint": "At the **Donations of Alexandria** (**Plutarch 54**), Antony crowned **New Isis** Cleopatra **'Queen of Kings'**, awarded eastern realms to her children, and declared **Caesarion** Julius Caesar’s legitimate son!",
+      "impact": "Legitimising Caesar’s biological son directly challenged Octavian’s adoptive claim, igniting an all-out Senate propaganda war.",
+      "bridgeToNext": "By 32 BC, joint silver coinage, Octavia’s eviction, and a stolen Vestal will pushed Rome over the brink into war.",
+      "keyAgents": [
+        "Mark Antony",
+        "Cleopatra VII",
+        "Ptolemy XV Caesarion"
+      ],
+      "keyTerms": [
+        {
+          "term": "Donations of Alexandria",
+          "definition": "Autumn 34 BC gymnasium ceremony crowning Cleopatra 'Queen of Kings' and Caesarion 'King of Kings'."
+        },
+        {
+          "term": "Artavasdes",
+          "definition": "King of Armenia captured by Antony in 34 BC and paraded in chains before Cleopatra’s throne."
+        }
+      ]
+    },
+    {
+      "num": 18,
+      "id": "ocr_cleopatra_ms_18",
+      "era": "kt3",
+      "date": "32 BC",
+      "shortDate": "32 BC",
+      "shortTitle": "Denarius, Divorce & Vestal Will",
+      "title": "Regina Regum Silver Denarius, Divorce of Octavia & Seized Vestal Will",
+      "specTag": "KT 3.3 • Breakdown With Octavian (Plutarch 57–59)",
+      "enquiryQuestion": "How did Octavian win the 32 BC propaganda battle in Italy?",
+      "lessonIndex": 8,
+      "stageNum": 4,
+      "imageUrl": "/images/ocr_ancient/cleo_armenia_denarius_rev.jpg",
+      "imageCaption": "Prescribed 32 BC silver denarius reverse naming Cleopatra REGINA REGUM with warship prow.",
+      "catalyst": "Antony stamped **CLEOPATRAE REGINAE REGUM** on **32 BC** silver denarii, **divorced and evicted Octavia**, and kept Cleopatra at Ephesus—driving **Plancus** and **Titius** to defect.",
+      "turningPoint": "Tipped off by Plancus, **Octavian** illegally seized Antony’s will from the **Vestal Virgins** (**Plutarch 58**), reading aloud Antony’s wish to be buried beside Cleopatra in **Alexandria**.",
+      "impact": "Even though Plutarch 59 notes **Calvisius’** wild slanders were doubted, the burial clause let Octavian rally Italy behind war against **Cleopatra**.",
+      "bridgeToNext": "Crossing into Greece with 500 ships and 19 legions, Antony and Cleopatra soon collided with Admiral Marcus Agrippa.",
+      "keyAgents": [
+        "Octavian",
+        "Mark Antony",
+        "Munatius Plancus",
+        "Octavia Minor"
+      ],
+      "keyTerms": [
+        {
+          "term": "Regina Regum",
+          "definition": "Latin title 'Queen of Kings' stamped for Cleopatra onto Antony’s 32 BC Roman silver denarius."
+        },
+        {
+          "term": "Vestal Virgins",
+          "definition": "Sacred Roman priestesses from whom Octavian illegally seized Mark Antony’s will in summer 32 BC."
+        }
+      ]
+    },
+    {
+      "num": 19,
+      "id": "ocr_cleopatra_ms_19",
+      "era": "kt4",
+      "date": "Late 32–Spring 31 BC",
+      "shortDate": "Spring 31 BC",
+      "shortTitle": "Agrippa Storms Methone & Corinth",
+      "title": "War on Cleopatra and Marcus Agrippa’s Ionian Blockade",
+      "specTag": "KT 4.1 • Preparations for Actium",
+      "enquiryQuestion": "How did Marcus Agrippa trap Antony’s 500-ship fleet in Greece?",
+      "lessonIndex": 9,
+      "stageNum": 4,
+      "imageUrl": "/images/ocr_ancient/cleo_agrippa_bust.jpg",
+      "imageCaption": "Louvre Gabii marble portrait bust of Admiral Marcus Vipsanius Agrippa.",
+      "catalyst": "Backed by the **Oath of Italy** and declaring war on **Cleopatra** (**Plutarch 60**), Octavian sent **250 nimble Liburnians** against Antony’s undercrewed **500 heavy galleys** (200 Egyptian).",
+      "turningPoint": "Striking south by surprise in spring **31 BC**, **Marcus Agrippa** stormed **Methone** and captured **Leucas**, **Patrae**, and **Corinth** (**Velleius 2.84**), cutting Egyptian grain convoys.",
+      "impact": "Bottled up inside the swampy **Ambracian Gulf** at **Actium**, Antony’s huge force began starving before the main battle was even fought.",
+      "bridgeToNext": "Across blazing summer 31 BC, malaria and high-level defections tore through Antony and Cleopatra’s trapped camp.",
+      "keyAgents": [
+        "Marcus Agrippa",
+        "Octavian",
+        "Mark Antony"
+      ],
+      "keyTerms": [
+        {
+          "term": "Methone",
+          "definition": "Southern Greek harbour fortress captured by Agrippa in spring 31 BC to sever grain convoys from Egypt."
+        },
+        {
+          "term": "Liburnians",
+          "definition": "Fast, veteran-crewed light warships deployed by Agrippa and Octavian against Antony’s heavy galleys."
+        }
+      ]
+    },
+    {
+      "num": 20,
+      "id": "ocr_cleopatra_ms_20",
+      "era": "kt4",
+      "date": "Summer 31 BC",
+      "shortDate": "Aug 31 BC",
+      "shortTitle": "Malaria, Defections & Sails",
+      "title": "Camp Defections, Canidius’ Reversal & Ordering Sails Aboard",
+      "specTag": "KT 4.1–4.2 • Pre-Battle Crisis & Sails Clue",
+      "enquiryQuestion": "Why did Antony reject Canidius’ land retreat and load ocean sails?",
+      "lessonIndex": 9,
+      "stageNum": 5,
+      "imageUrl": "/images/ocr_ancient/cleo_armenia_denarius_obv.jpg",
+      "imageCaption": "Prescribed 32 BC silver denarius obverse showing Mark Antony with Armenian tiara.",
+      "catalyst": "Malaria and hunger killed thousands at Actium as **Domitius Ahenobarbus**, **Quintus Dellius**, and Galatian kings **Amyntas** and **Deiotarus** defected with Antony’s war plans.",
+      "turningPoint": "Overruling **Canidius’** plea to march nineteen legions into Macedonia (**Plutarch 63–64**), Antony burned spare hulls and ordered **full ocean sails** loaded onto his 170 galleys and Cleopatra’s **60 ships**.",
+      "impact": "Loading heavy sails onto oar-driven warships proved both leaders prepared a naval breakout to save Egypt’s gold treasury.",
+      "bridgeToNext": "On calm morning 2 September 31 BC, both fleets rowed outside the Ambracian Gulf for the decisive clash.",
+      "keyAgents": [
+        "Cleopatra VII",
+        "Canidius Crassus",
+        "Domitius Ahenobarbus"
+      ],
+      "keyTerms": [
+        {
+          "term": "Domitius Ahenobarbus",
+          "definition": "Senior ex-consul who opposed Cleopatra’s presence in camp and defected in a small boat before dying."
+        },
+        {
+          "term": "Canidius Crassus",
+          "definition": "Antony’s land commander who begged him in August 31 BC to fight ashore in Macedonia rather than at sea."
+        }
+      ]
+    },
+    {
+      "num": 21,
+      "id": "ocr_cleopatra_ms_21",
+      "era": "kt4",
+      "date": "2 September 31 BC",
+      "shortDate": "2 Sept 31 BC",
+      "shortTitle": "Battle of Actium & Purple Sails",
+      "title": "Agrippa’s Envelopment, Cleopatra’s 60 Purple Sails & Surrender",
+      "specTag": "KT 4.2 • Key Events & Outcome of Actium",
+      "enquiryQuestion": "How did Agrippa win Actium while Cleopatra’s war chest escaped?",
+      "lessonIndex": 10,
+      "stageNum": 3,
+      "imageUrl": "/images/ocr_ancient/cleo_praeneste_bireme.jpg",
+      "imageCaption": "Praeneste marble relief of a heavy turreted war galley with crocodile hull emblem.",
+      "catalyst": "At midday **Octavian** backed water on the right while **Agrippa** extended his left wing seaward, drawing **Publicola** outward and opening a gap in Antony’s centre (**Plutarch 65–66**).",
+      "turningPoint": "**Cleopatra’s 60 ships** hoisted **purple sails** through the gap on a favourable wind with the treasury, and **Antony** boarded her flagship—leaving **300 ships** (<=5,000 dead) and **19 legions** to surrender.",
+      "impact": "Cleopatra saved her fleet squadron and gold, yet abandoning nineteen undefeated Roman legions destroyed Antony’s military credibility forever.",
+      "bridgeToNext": "Back in Rome, Augustan poets immediately transformed that afternoon naval breakout into Rome’s founding imperial myth.",
+      "keyAgents": [
+        "Marcus Agrippa",
+        "Octavian",
+        "Cleopatra VII",
+        "Mark Antony"
+      ],
+      "keyTerms": [
+        {
+          "term": "Publicola",
+          "definition": "Commander on Antony’s right wing whose outward move against Agrippa opened the centre gap at Actium."
+        },
+        {
+          "term": "Breakout Hypothesis",
+          "definition": "View backed by Plutarch 64’s loaded sails that Cleopatra’s departure with the war chest was planned beforehand."
+        }
+      ]
+    },
+    {
+      "num": 22,
+      "id": "ocr_cleopatra_ms_22",
+      "era": "kt4",
+      "date": "29–19 BC",
+      "shortDate": "Source Views",
+      "shortTitle": "Virgil’s Shield vs Velleius",
+      "title": "Competing Views of Actium: Shield of Aeneas, Velleius & Plutarch",
+      "specTag": "KT 4.2 • Different Views in the Sources",
+      "enquiryQuestion": "How did Virgil’s Shield of Aeneas rewrite Actium for Augustus?",
+      "lessonIndex": 10,
+      "stageNum": 5,
+      "imageUrl": "/images/ocr_ancient/cleo_augustus_prima_porta.jpg",
+      "imageCaption": "Augustus of Prima Porta marble statue celebrating imperial Roman peace through victory.",
+      "catalyst": "Needing to heal civil-war wounds, victorious **Augustus** and **Maecenas** sponsored literature casting Actium as Italy’s salvation.",
+      "turningPoint": "**Virgil (Aeneid 8.675–731)** carved **Actian Apollo** and Augustus routing **barking Anubis** and Antony’s unnamed **'Egyptian wife'**, whereas **Velleius (2.85)** praised Antony’s brave Roman troops and **Plutarch (68)** cited **Nicarchus**.",
+      "impact": "Virgil’s epic erased the ~300 Roman senators fighting for Antony, cementing Orientalist stereotypes of Cleopatra for two millennia.",
+      "bridgeToNext": "Eleven months after Actium, Octavian’s armies closed from East and West upon isolated Alexandria.",
+      "keyAgents": [
+        "Virgil",
+        "Velleius Paterculus",
+        "Plutarch"
+      ],
+      "keyTerms": [
+        {
+          "term": "Shield of Aeneas",
+          "definition": "Divine shield in Virgil Aeneid 8 placing Augustus and Actian Apollo’s rout of Egypt at Rome’s centre."
+        },
+        {
+          "term": "Anubis",
+          "definition": "Jackal-headed Egyptian god mocked as 'barking Anubis' in Virgil Aeneid 8.698."
+        }
+      ]
+    },
+    {
+      "num": 23,
+      "id": "ocr_cleopatra_ms_23",
+      "era": "kt4",
+      "date": "1 August 30 BC",
+      "shortDate": "1 Aug 30 BC",
+      "shortTitle": "Fall of Alexandria & Antony Dies",
+      "title": "Fleet Defection, Eros’ Sword & Mark Antony’s Suicide in the Mausoleum",
+      "specTag": "KT 4.3 • Fall of Alexandria & Antony’s Suicide",
+      "enquiryQuestion": "How did fleet desertion and a false rumour trigger Antony’s death?",
+      "lessonIndex": 11,
+      "stageNum": 2,
+      "imageUrl": "/images/ocr_ancient/cleo_aegypto_capta_coin.jpg",
+      "imageCaption": "Colonia Nemausus bronze coin showing Agrippa and Octavian opposite a chained Nile crocodile.",
+      "catalyst": "After client kings like **Herod** defected and Octavian rejected Antony’s Athens plea, Antony’s remaining fleet raised oars to join Octavian on **1 August 30 BC** (**Plutarch 76**).",
+      "turningPoint": "Hearing Cleopatra’s false death message after locking her **mausoleum**, Antony stabbed his belly after freedman **Eros** killed himself, and was hoisted on **ropes** by **Cleopatra**, **Charmion**, and **Iras** (**Plutarch 77**).",
+      "impact": "Dying in Cleopatra’s arms answered charges of cowardice (**Velleius 2.87**) and spared Octavian executing a fellow Roman Triumvir.",
+      "bridgeToNext": "Captured inside her mausoleum via Proculeius’ ladder, thirty-nine-year-old Cleopatra prepared one final royal act.",
+      "keyAgents": [
+        "Mark Antony",
+        "Cleopatra VII",
+        "Gaius Proculeius"
+      ],
+      "keyTerms": [
+        {
+          "term": "Companions in Death",
+          "definition": "Pact formed in Alexandria in 31–30 BC replacing the old 'Inimitable Livers' feasting club."
+        },
+        {
+          "term": "Mausoleum",
+          "definition": "Cleopatra’s bolted two-storey stone tomb beside Isis’ temple into which dying Antony was hoisted."
+        }
+      ]
+    },
+    {
+      "num": 24,
+      "id": "ocr_cleopatra_ms_24",
+      "era": "kt4",
+      "date": "August 30 BC",
+      "shortDate": "Aug 30 BC",
+      "shortTitle": "Cleopatra’s Death & Horace 1.37",
+      "title": "Dolabella’s Warning, Cleopatra’s Royal Suicide & AEGYPTO CAPTA",
+      "specTag": "KT 4.3 • Cleopatra’s Suicide & Significance",
+      "enquiryQuestion": "How did Cleopatra’s death cheat Octavian’s triumph yet cement his rule?",
+      "lessonIndex": 11,
+      "stageNum": 5,
+      "imageUrl": "/images/ocr_ancient/cleo_aegypto_capta_denarius.jpg",
+      "imageCaption": "Octavian’s 28 BC silver denarius stamped AEGYPTO CAPTA alongside a Nile crocodile.",
+      "catalyst": "Captured via **Proculeius’** ladder and consulted by **Physician Olympus** (**Plutarch 82**), Cleopatra learned secretly from **Dolabella** that Octavian would ship her to Rome in three days.",
+      "turningPoint": "Refusing triumphal chains, she died crowned in royal robes—by **asp in figs** or **hairpin poison** ('no one knows the truth', **Plutarch 85–86**)—while **Horace (Odes 1.37)** saluted **'no humble woman'**.",
+      "impact": "Octavian executed **Caesarion** (**Areius**: 'too many Caesars'), seized Egypt’s gold intact (**AEGYPTO CAPTA**), avoided crowd pity, and became Emperor **Augustus**.",
+      "keyAgents": [
+        "Cleopatra VII",
+        "Octavian",
+        "Cornelius Dolabella",
+        "Horace"
+      ],
+      "keyTerms": [
+        {
+          "term": "Cornelius Dolabella",
+          "definition": "Young Roman noble who secretly warned Cleopatra of Octavian’s plan to ship her to Rome for his triumph."
+        },
+        {
+          "term": "Aegypto Capta",
+          "definition": "Latin coin slogan 'Egypt Captured' stamped with a Nile crocodile on Octavian’s 28 BC silver denarii."
+        }
+      ]
+    }
+  ]
+}

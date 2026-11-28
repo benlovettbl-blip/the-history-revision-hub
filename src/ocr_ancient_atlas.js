@@ -77,11 +77,15 @@ export const OCR_ATLAS_CONFIGS = {
       {
         era: 'KT2',
         color: '#d97706',
-        label: 'Cambyses II’s Invasion of Egypt (525 BC)',
+        label: 'Cambyses II’s Invasion of Egypt & 522 BC Crisis (Gaza → Pelusium → Sais & Memphis → Siwa → Bisitun)',
         coords: [
           [32.19, 48.25], // Susa
+          [31.50, 34.47], // Gaza
           [31.04, 32.55], // Pelusium
-          [29.85, 31.25], // Memphis
+          [30.96, 30.77], // Sais
+          [29.85, 31.25], // Memphis & Saqqara
+          [29.20, 25.52], // Siwa Oasis
+          [34.39, 47.43], // Bisitun / Sikayauvati
         ],
       },
       {
@@ -185,13 +189,40 @@ export const OCR_ATLAS_CONFIGS = {
         summary: 'North-eastern nomadic frontier where Herodotus 1.214 places Cyrus’ fatal battle against Queen Tomyris of the Massagetae.',
       },
       {
-        name: 'Pelusium & Memphis (Egypt)',
-        modern: 'Nile Delta & Cairo, Egypt',
-        date: '525 BC',
+        name: 'Pelusium & Sinai Crossing',
+        modern: 'Eastern Nile Delta, Egypt',
+        date: 'Spring 525 BC',
+        era: 'KT2',
+        lat: 31.04,
+        lng: 32.55,
+        summary: 'After crossing the waterless Sinai using Arabian camel-skins (advised by Phanes), Cambyses routed Psammetichus III here.',
+      },
+      {
+        name: 'Sais (Temple of Neith)',
+        modern: 'Sa el-Hagar, Western Nile Delta',
+        date: '525–522 BC',
+        era: 'KT2',
+        lat: 30.96,
+        lng: 30.77,
+        summary: 'Saite royal city where Admiral Udjahorresnet composed Cambyses’ title "Mesuti-Re" and persuaded him to purify Neith’s temple.',
+      },
+      {
+        name: 'Memphis & Serapeum of Saqqara',
+        modern: 'South of Cairo, Egypt',
+        date: '525–524 BC',
         era: 'KT2',
         lat: 29.85,
         lng: 31.25,
-        summary: 'Conquered by Cambyses II; Udjahorresnet’s statue counters Herodotus’ tales of Cambyses’ madness.',
+        summary: 'Besieged capital of Egypt; nearby Saqqara’s Year 6 Apis Epitaph Stele proves Cambyses buried the Apis bull in pharaonic state.',
+      },
+      {
+        name: 'Siwa Oasis (Oracle of Amun)',
+        modern: 'Western Desert, Egypt',
+        date: 'c. 524 BC',
+        era: 'KT2',
+        lat: 29.20,
+        lng: 25.52,
+        summary: 'Desert sanctuary towards which Herodotus 3.26 claims Cambyses dispatched 50,000 troops who vanished in a sandstorm.',
       },
       {
         name: 'Bisitun Rock',
@@ -239,13 +270,67 @@ export const OCR_ATLAS_CONFIGS = {
         summary: 'Pontoon bridges built by Xerxes I to march his vast multi-ethnic army from Asia into Europe.',
       },
       {
-        name: 'Thermopylae & Salamis',
-        modern: 'Central Greece & Saronic Gulf',
-        date: '480 BC',
+        name: 'Egyptian Red Sea Canal',
+        modern: 'Wadi Tumilat / Suez Isthmus, Egypt',
+        date: 'c. 500–497 BC',
+        era: 'KT3',
+        lat: 30.55,
+        lng: 32.25,
+        summary: 'Completed by Darius I linking the eastern Nile to the Red Sea so cargo ships sailed directly from Egypt to Persia.',
+      },
+      {
+        name: 'Indus Valley (Hindush)',
+        modern: 'Pakistan / NW India',
+        date: 'c. 518 BC',
+        era: 'KT3',
+        lat: 28.90,
+        lng: 70.50,
+        summary: 'Explored by Skylax of Caryanda and annexed by Darius I—paying 360 talents of gold dust annually as Persia’s richest satrapy.',
+      },
+      {
+        name: 'Danube Bridge & Scythian Steppe',
+        modern: 'Lower Danube, Romania / Ukraine',
+        date: 'c. 513 BC',
+        era: 'KT3',
+        lat: 45.22,
+        lng: 28.75,
+        summary: 'Guarded by Histiaeus of Miletus while nomadic Scythian scorched-earth tactics forced Darius back after securing Thrace and Macedon.',
+      },
+      {
+        name: 'Naxos, Delos & Eretria',
+        modern: 'Cyclades & Euboea, Greece',
+        date: '499 & 490 BC',
+        era: 'KT3',
+        lat: 38.39,
+        lng: 23.79,
+        summary: 'Failed 499 BC Naxos siege sparked the Ionian Revolt; in 490 BC Datis burned Naxos, honoured Delos, and burned Eretria for Sardis.',
+      },
+      {
+        name: 'Mount Athos Canal',
+        modern: 'Chalkidiki Peninsula, Northern Greece',
+        date: '492 & 483–480 BC',
+        era: 'KT4',
+        lat: 40.37,
+        lng: 23.92,
+        summary: 'Site of Mardonius’ 300-ship storm wreck in 492 BC; Xerxes cut a 1.2-mile two-trireme canal across its neck for 480 BC.',
+      },
+      {
+        name: 'Thermopylae & Artemisium',
+        modern: 'Malis & Northern Euboea, Greece',
+        date: 'August 480 BC',
+        era: 'KT4',
+        lat: 38.80,
+        lng: 22.54,
+        summary: 'Twin land-sea bottleneck held two days by Leonidas until Ephialtes betrayed the Anopaea mountain path on Day 3.',
+      },
+      {
+        name: 'Athens & Straits of Salamis',
+        modern: 'Attica & Saronic Gulf, Greece',
+        date: 'September 480 BC',
         era: 'KT4',
         lat: 37.95,
         lng: 23.56,
-        summary: 'Xerxes forced Thermopylae and burned Athens, but Themistocles’ Greek triremes shattered the Persian fleet at Salamis.',
+        summary: 'Xerxes burned the evacuated Acropolis to avenge Sardis, then lost his jammed fleet in the narrow Straits of Salamis.',
       },
       {
         name: 'Plataea',
@@ -254,7 +339,16 @@ export const OCR_ATLAS_CONFIGS = {
         era: 'KT4',
         lat: 38.22,
         lng: 23.27,
-        summary: 'Decisive Greek hoplite victory killing Persian general Mardonius and ending Xerxes’ mainland invasion.',
+        summary: 'Decisive Greek hoplite victory under Pausanias killing Mardonius on the same reported day as Mycale.',
+      },
+      {
+        name: 'River Eurymedon',
+        modern: 'Köprüçay, Pamphylia, Southern Turkey',
+        date: 'c. 469/466 BC',
+        era: 'KT4',
+        lat: 36.83,
+        lng: 31.17,
+        summary: 'Athenian general Cimon captured 200 Persian ships and routed the land camp on one day—linked to Plutarch’s debated "famous peace".',
       },
     ],
   },
@@ -444,53 +538,162 @@ export const OCR_ATLAS_CONFIGS = {
 
   ocr_foundations_of_rome: {
     title: 'Interactive Foundations of Rome Atlas (753–440 BC)',
-    subtitle: 'Explore the Tiber crossing, Etruscan neighbours, and early Republican battlegrounds of Latium',
-    center: [42.0, 12.5],
+    subtitle: 'Explore Rome’s Seven Hills, Tiber crossing, Etruscan neighbours, and early Republican battlegrounds of Latium',
+    center: [41.95, 12.45],
     zoom: 8,
     eras: [
       { id: 'all', label: 'All Sites (753–440 BC)', color: '#b91c1c' },
-      { id: 'KT1', label: 'KT1–2: Kings & Etruscans', color: '#ea580c' },
-      { id: 'KT3', label: 'KT3–4: Early Republic', color: '#2563eb' },
+      { id: 'KT1', label: 'KT1: Legendary Kings (753–616 BC)', color: '#ea580c' },
+      { id: 'KT2', label: 'KT2: Etruscan Kings (616–509 BC)', color: '#b91c1c' },
+      { id: 'KT3', label: 'KT3: Early Republic (509–494 BC)', color: '#2563eb' },
+      { id: 'KT4', label: 'KT4: Struggle of Orders (494–440 BC)', color: '#059669' },
     ],
-    routes: [],
+    routes: [
+      {
+        era: 'KT1',
+        color: '#ea580c',
+        label: 'Early Roman Expansion along Latium & Tiber (Alba Longa → Palatine Rome → Fidenae/Veii → Ostia)',
+        coords: [
+          [41.75, 12.65], // Alba Longa
+          [41.89, 12.48], // Palatine Rome
+          [41.98, 12.51], // Fidenae
+          [42.02, 12.40], // Veii
+          [41.89, 12.48], // Rome
+          [41.76, 12.29], // Ostia
+        ],
+      },
+      {
+        era: 'KT2',
+        color: '#b91c1c',
+        label: 'Etruscan Corridor into Latium (Vulci & Tarquinii → Caere/Pyrgi → Capitoline Rome → Gabii & Suessa Pometia)',
+        coords: [
+          [42.42, 11.63], // Vulci (Mastarna)
+          [42.25, 11.76], // Tarquinii
+          [42.00, 12.10], // Caere / Pyrgi
+          [41.89, 12.48], // Rome
+          [41.89, 12.72], // Gabii
+          [41.60, 12.88], // Suessa Pometia / Pomptine Plain
+        ],
+      },
+      {
+        era: 'KT3',
+        color: '#2563eb',
+        label: 'Wars to Defend the Infant Republic (Clusium → Janiculum & Silva Arsia → Rome → Lake Regillus)',
+        coords: [
+          [43.01, 11.95], // Clusium (Lars Porsena)
+          [41.89, 12.46], // Janiculum & Silva Arsia
+          [41.89, 12.48], // Rome
+          [41.83, 12.70], // Lake Regillus
+          [41.52, 12.78], // Satricum
+        ],
+      },
+      {
+        era: 'KT4',
+        color: '#059669',
+        label: 'Plebeian Secessions & Frontier Campaigns (Forum Romanum ↔ Mons Sacer & Aventine → Algidus Pass / Volscian Frontier)',
+        coords: [
+          [41.89, 12.48], // Forum Romanum
+          [41.94, 12.53], // Mons Sacer
+          [41.88, 12.48], // Aventine Hill
+          [41.74, 12.80], // Mount Algidus (Aequi/Volsci frontier)
+        ],
+      },
+    ],
     sites: [
-      { name: 'Rome (Palatine, Capitoline & Forum)', modern: 'Central Rome, Italy', date: '753–440 BC', era: 'KT1', lat: 41.89, lng: 12.48, summary: 'Iron Age Palatine huts, Cloaca Maxima drainage, Servian Walls, Temple of Jupiter Capitolinus, and Twelve Tables.' },
-      { name: 'Alba Longa', modern: 'Castel Gandolfo, Latium', date: '7th Century BC', era: 'KT1', lat: 41.75, lng: 12.65, summary: 'Mother-city of Romulus destroyed by King Tullus Hostilius after the Horatii-Curiatii duel.' },
-      { name: 'Clusium (Lars Porsenna)', modern: 'Chiusi, Tuscany', date: '508 BC', era: 'KT3', lat: 43.01, lng: 11.95, summary: 'Etruscan stronghold of King Lars Porsenna who besieged early Republican Rome.' },
-      { name: 'Lake Regillus', modern: 'Near Frascati, Latium', date: 'c. 496 BC', era: 'KT3', lat: 41.83, lng: 12.70, summary: 'Decisive Republican victory over the Latin League and exiled Tarquins.' },
-      { name: 'Mons Sacer (Sacred Mount)', modern: 'NE of Rome (Anio River)', date: '494 & 449 BC', era: 'KT3', lat: 41.94, lng: 12.53, summary: 'Hill where plebeians staged the First Secession (winning Tribunes of the Plebs) and Second Secession.' },
+      { name: 'Palatine Hill (Romulean Huts)', modern: 'Central Rome, Italy', date: '8th Century BC', era: 'KT1', lat: 41.889, lng: 12.487, summary: 'Site of Romulus’ legendary furrow and excavated 8th-century BC Iron Age wattle-and-daub hut post-holes.' },
+      { name: 'Alba Longa', modern: 'Castel Gandolfo / Lake Albano', date: 'c. 673–642 BC', era: 'KT1', lat: 41.75, lng: 12.65, summary: 'Latin mother-city founded in myth by Ascanius; destroyed by Tullus Hostilius after the Horatii–Curiatii duel.' },
+      { name: 'Quirinal Hill & Sabine Settlements', modern: 'Northern Central Rome', date: '8th Century BC', era: 'KT1', lat: 41.901, lng: 12.486, summary: 'Tradition linked the Quirinal to Titus Tatius’ Sabines uniting with Romulus’ Palatine community.' },
+      { name: 'Temple of Vesta & Regia (Forum)', modern: 'Forum Romanum, Rome', date: 'c. 715–673 BC', era: 'KT1', lat: 41.891, lng: 12.486, summary: 'Sacred hearth of Numa Pompilius’ Vestal Virgins, Pontiffs, and Lapis Niger archaic royal inscription.' },
+      { name: 'Ostia & Tiber Mouth Salt-Pans', modern: 'Ostia Antica, Lazio', date: 'c. 640–616 BC', era: 'KT1', lat: 41.76, lng: 12.29, summary: 'Strategic river-mouth port and coastal salt-pans linked by Livy to Ancus Marcius’ expansion.' },
+      { name: 'Tarquinii & Vulci (François Tomb)', modern: 'Tarquinia & Vulci, Etruria', date: '616–535 BC', era: 'KT2', lat: 42.25, lng: 11.76, summary: 'Etruscan home of Lucumo (Tarquinius Priscus); Vulci’s François Tomb depicts Mastarna (Servius Tullius) and Caelius Vibenna.' },
+      { name: 'Cloaca Maxima & Circus Maximus', modern: 'Velabrum & Palatine Valley, Rome', date: '6th Century BC', era: 'KT2', lat: 41.888, lng: 12.481, summary: 'Monumental drainage channel turning marshland into a paved civic Forum alongside Rome’s chariot-racing valley.' },
+      { name: 'Servian Walls & Aventine Temple of Diana', modern: 'Esquiline & Aventine Hills, Rome', date: 'c. 578–535 BC', era: 'KT2', lat: 41.901, lng: 12.502, summary: 'Tufa defensive circuit and pan-Latin Aventine sanctuary ascribed to reformer king Servius Tullius.' },
+      { name: 'Temple of Jupiter Optimus Maximus', modern: 'Capitoline Hill, Rome', date: 'c. 534–509 BC', era: 'KT2', lat: 41.893, lng: 12.482, summary: 'Colossal Etrusco-Italic temple built using war spoils and forced plebeian labour under Tarquinius Superbus.' },
+      { name: 'Gabii & Pyrgi Sanctuary', modern: 'East of Rome & Santa Severa Coast', date: 'c. 520–500 BC', era: 'KT2', lat: 42.015, lng: 11.96, summary: 'Gabii fell to Sextus Tarquinius’ ruse; coastal Pyrgi yielded gold Etruscan-Phoenician tablets naming ruler Thefarie Velianas.' },
+      { name: 'Collatia & Ardea', modern: 'Latium (East & South of Rome)', date: '509 BC', era: 'KT3', lat: 41.61, lng: 12.55, summary: 'Sextus Tarquinius’ assault on Lucretia at Collatia while the army besieged Ardea sparked Brutus’ 509 BC Republican revolution.' },
+      { name: 'Silva Arsia & Janiculum Hill', modern: 'West Bank of the Tiber, Rome', date: '509–508 BC', era: 'KT3', lat: 41.891, lng: 12.461, summary: 'Consul Brutus and Arruns Tarquinius killed each other at Silva Arsia before Lars Porsena occupied the Janiculum.' },
+      { name: 'Clusium', modern: 'Chiusi, Tuscany', date: '508 BC', era: 'KT3', lat: 43.01, lng: 11.95, summary: 'Powerful Etruscan city of King Lars Porsena, whose siege of Rome inspired the legends of Horatius Cocles, Scaevola, and Cloelia.' },
+      { name: 'Lake Regillus', modern: 'Near Frascati, Latium', date: 'c. 499 / 496 BC', era: 'KT3', lat: 41.83, lng: 12.70, summary: 'Dictator Aulus Postumius defeated the Latin League and exiled Tarquins, prompting the Forum Temple of Castor and Pollux.' },
+      { name: 'Satricum (Lapis Satricanus)', modern: 'Borgo Le Ferriere, Latina', date: 'c. 500 BC', era: 'KT3', lat: 41.52, lng: 12.78, summary: 'Yielded the Lapis Satricanus stone naming the armed suodales of Poplios Valesios (Publius Valerius Publicola).' },
+      { name: 'Mons Sacer (Sacred Mount)', modern: 'Confluence of Anio & Tiber, NE Rome', date: '494 & 449 BC', era: 'KT4', lat: 41.94, lng: 12.53, summary: 'Lucius Sicinius led plebeian soldiers here in 494 BC to win sacrosanct Tribunes of the Plebs, and again in 449 BC against the Decemvirs.' },
+      { name: 'Comitium & Rostra (Twelve Tables)', modern: 'NW Roman Forum, Rome', date: '471 & 451–449 BC', era: 'KT4', lat: 41.892, lng: 12.484, summary: 'Arena of Volero Publilius’ 471 BC Tribal Assembly reform, the bronze Twelve Tables display, and the 449 BC Valerio-Horatian Laws.' },
+      { name: 'Mount Algidus (Aequi & Volsci Frontier)', modern: 'Alban Hills, Lazio', date: '494–440 BC', era: 'KT4', lat: 41.74, lng: 12.80, summary: 'Recurring frontier battleground where patrician consuls depended on plebeian hoplite conscripts, giving soldiers political leverage.' },
     ],
   },
 
   ocr_cleopatra: {
     title: 'Interactive Cleopatra: Rome & Egypt Atlas (69–30 BC)',
-    subtitle: 'Follow the Mediterranean power triangle linking Alexandria, Rome, Tarsus, Antioch, and Actium',
-    center: [36.0, 24.5],
+    subtitle: 'Follow the Mediterranean power struggle linking Alexandria, Dendera, Rome, Tarsus, Antioch, and Actium',
+    center: [35.5, 25.5],
     zoom: 5,
     eras: [
       { id: 'all', label: 'All Sites (69–30 BC)', color: '#7c3aed' },
-      { id: 'KT1', label: 'KT1–2: Alexandria & Caesar', color: '#d97706' },
-      { id: 'KT3', label: 'KT3–4: Antony & Actium', color: '#dc2626' },
+      { id: 'KT1', label: 'KT1: Alexandria & Caesar (69–47 BC)', color: '#d97706' },
+      { id: 'KT2', label: 'KT2: Isis Queen & Rome (47–44 BC)', color: '#dc2626' },
+      { id: 'KT3', label: 'KT3: Antony & Donations (44–32 BC)', color: '#7c3aed' },
+      { id: 'KT4', label: 'KT4: Actium & Suicide (32–30 BC)', color: '#0284c7' },
     ],
     routes: [
       {
+        era: 'KT1',
+        color: '#d97706',
+        label: 'Ptolemaic Exile & Alexandrian War (Alexandria → Pelusium → Alexandria → Upper Nile Cruise)',
+        coords: [
+          [31.20, 29.92], // Alexandria
+          [31.04, 32.55], // Pelusium
+          [31.20, 29.92], // Alexandria
+          [26.14, 32.67], // Dendera / Upper Nile
+        ],
+      },
+      {
+        era: 'KT2',
+        color: '#dc2626',
+        label: 'Cleopatra’s Royal Journey to Julius Caesar’s Rome (Alexandria → Cyprus → Rome → Alexandria)',
+        coords: [
+          [31.20, 29.92], // Alexandria
+          [34.77, 32.42], // Cyprus
+          [41.89, 12.48], // Rome
+          [31.20, 29.92], // Alexandria
+        ],
+      },
+      {
         era: 'KT3',
         color: '#7c3aed',
-        label: 'Alexandria → Tarsus → Actium → Alexandria',
+        label: 'Cleopatra & Mark Antony’s Eastern Empire (Alexandria → Tarsus → Antioch → Armenia Frontier → Alexandria)',
         coords: [
           [31.20, 29.92], // Alexandria
           [36.92, 34.89], // Tarsus
+          [36.20, 36.16], // Antioch
+          [39.93, 44.58], // Artaxata (Armenia)
+          [31.20, 29.92], // Alexandria (Donations 34 BC)
+        ],
+      },
+      {
+        era: 'KT4',
+        color: '#0284c7',
+        label: 'The Actium Campaign & Fall of Egypt (Ephesus & Samos → Athens → Actium → Alexandria)',
+        coords: [
+          [37.94, 27.34], // Ephesus
+          [37.97, 23.73], // Athens
           [38.95, 20.77], // Actium
           [31.20, 29.92], // Alexandria
         ],
       },
     ],
     sites: [
-      { name: 'Alexandria', modern: 'Northern Egypt', date: '69–30 BC', era: 'KT1', lat: 31.20, lng: 29.92, summary: 'Ptolemaic capital, Pharos Lighthouse, Alexandrian War with Julius Caesar, 34 BC Donations, and Cleopatra’s 30 BC death.' },
-      { name: 'Rome', modern: 'Italy', date: '46–44 BC', era: 'KT1', lat: 41.89, lng: 12.48, summary: 'Cleopatra stayed at Caesar’s Tiber villa before his Ides of March assassination; later base of Octavian’s propaganda war.' },
-      { name: 'Tarsus (River Cydnus)', modern: 'Mersin Province, Turkey', date: '41 BC', era: 'KT3', lat: 36.92, lng: 34.89, summary: 'Cleopatra sailed up the Cydnus in her gilded purple-sailed barge dressed as Aphrodite to meet Mark Antony (Plutarch Antony 25–27).' },
-      { name: 'Antioch & Cyprus', modern: 'Syria / Eastern Med', date: '37–34 BC', era: 'KT3', lat: 36.20, lng: 36.16, summary: 'Mark Antony restored Ptolemaic territories including Cyprus and cedar-rich Cilician/Phoenician coasts to Egypt.' },
-      { name: 'Battle of Actium', modern: 'Ambracian Gulf, Western Greece', date: '2 Sept 31 BC', era: 'KT3', lat: 38.95, lng: 20.77, summary: 'Agrippa’s blockade forced Cleopatra’s 60 Egyptian warships and Antony to break out, handing Octavian mastery of the Roman world.' },
+      { name: 'Alexandria (Royal Quarter & Pharos)', modern: 'Northern Mediterranean Coast, Egypt', date: '69–30 BC', era: 'KT1', lat: 31.20, lng: 29.92, summary: 'Macedonian-Greek capital housing the Great Library, Pharos Lighthouse, Caesar’s 48–47 BC siege, 34 BC Donations, and Cleopatra’s 30 BC mausoleum.' },
+      { name: 'Pelusium', modern: 'Eastern Nile Delta, Egypt', date: '55 & 48 BC', era: 'KT1', lat: 31.04, lng: 32.55, summary: 'Frontier fortress where Gabinius restored Ptolemy XII (55 BC) and Ptolemy XIII’s advisers murdered Pompey the Great before Cleopatra’s camp (48 BC).' },
+      { name: 'Memphis & Hermonthis (Armant)', modern: 'Lower & Upper Nile Valley, Egypt', date: '51–47 BC', era: 'KT2', lat: 29.85, lng: 31.25, summary: 'Sacred Egyptian centres where Cleopatra honoured the Buchis and Apis bulls in Egyptian speech, winning native priestly loyalty.' },
+      { name: 'Temple of Hathor at Dendera', modern: 'Qena Governorate, Upper Egypt', date: 'c. 47–30 BC', era: 'KT2', lat: 26.14, lng: 32.67, summary: 'Prescribed monumental stone relief showing Cleopatra as Isis-Hathor standing behind her son Pharaoh Ptolemy XV Caesarion.' },
+      { name: 'Cyprus (Paphos & Salamis)', modern: 'Eastern Mediterranean', date: '58, 47 & 37 BC', era: 'KT2', lat: 34.77, lng: 32.42, summary: 'Annexed by Rome in 58 BC, restored to Egypt by Caesar and Antony; minted the prescribed bronze coin of Cleopatra as Isis nursing Caesarion.' },
+      { name: 'Rome (Horti Caesaris & Forum Iulium)', modern: 'Central Rome & Trastevere, Italy', date: '46–44 BC', era: 'KT2', lat: 41.89, lng: 12.48, summary: 'Cleopatra stayed at Caesar’s Tiber villa while her golden statue stood beside Venus Genetrix until Caesar’s Ides of March assassination.' },
+      { name: 'Tarsus (River Cydnus)', modern: 'Mersin Province, Southern Turkey', date: '41 BC', era: 'KT3', lat: 36.92, lng: 34.89, summary: 'Cleopatra sailed up the Cydnus in her gilded purple-sailed barge as Aphrodite meeting Dionysus to win Mark Antony’s alliance (Plutarch Antony 25–27).' },
+      { name: 'Antioch & Coele-Syria / Jericho', modern: 'Antakya, Turkey & Levant', date: '37–36 BC', era: 'KT3', lat: 36.20, lng: 36.16, summary: 'Antony reunited with Cleopatra here, granting her Cilician ship-timber, Phoenician ports, and lucrative Jericho balsam groves.' },
+      { name: 'Brundisium & Tarentum', modern: 'Southern Italy', date: '40 & 37 BC', era: 'KT3', lat: 40.63, lng: 17.94, summary: 'Italian treaty ports where Antony married Octavian’s sister Octavia to prevent civil war before returning east to Cleopatra.' },
+      { name: 'Artaxata (Armenia)', modern: 'Ararat Valley, Armenia', date: '34 BC', era: 'KT3', lat: 39.93, lng: 44.58, summary: 'Conquered by Antony in 34 BC, celebrated in an Alexandrian triumph and on the prescribed 32 BC ANTONI ARMENIA DEVICTA silver denarius.' },
+      { name: 'Ephesus, Samos & Athens', modern: 'Aegean Coast & Attica', date: '32 BC', era: 'KT4', lat: 37.94, lng: 27.34, summary: 'Allied naval mustering bases where Cleopatra contributed 200 warships and 20,000 talents while Antony sent Octavia divorce papers.' },
+      { name: 'Methone (Peloponnese)', modern: 'Messenia, SW Greece', date: 'Spring 31 BC', era: 'KT4', lat: 36.82, lng: 21.70, summary: 'Captured early in 31 BC by Octavian’s admiral Agrippa, severing Antony and Cleopatra’s Egyptian grain convoys.' },
+      { name: 'Gulf of Actium', modern: 'Preveza / Ambracian Gulf, Western Greece', date: '2 Sept 31 BC', era: 'KT4', lat: 38.95, lng: 20.77, summary: 'Decisive naval battle where Cleopatra’s 60 Egyptian ships broke through Agrippa’s blockade with the war chest, followed by Antony.' },
     ],
   },
 };
@@ -571,6 +774,7 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all') {
 
   try {
     const L = await ensureLeafletLoaded();
+    if (!modal.isConnected) return;
     const mapEl = document.getElementById('ocr-atlas-map-canvas');
     if (!mapEl) return;
     mapEl.innerHTML = '';
@@ -686,7 +890,11 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all') {
       });
     });
 
-    setTimeout(() => map.invalidateSize(), 150);
+    setTimeout(() => {
+      if (activeAtlasMap === map && map._container && map._container.isConnected) {
+        map.invalidateSize();
+      }
+    }, 150);
   } catch (err) {
     const mapEl = document.getElementById('ocr-atlas-map-canvas');
     if (mapEl) {

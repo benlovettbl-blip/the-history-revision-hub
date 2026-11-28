@@ -63,7 +63,7 @@ export const KS2_BAGHDAD_WORKSHEETS_MAP = {
 
 export const KS2_BAGHDAD_TEACHER_GUIDANCE = {
   lesson_1: {
-    curriculumLinks: 'DfE Key Stage 2 History: A non-European society that provides contrasts with British history — early Islamic civilization, including a study of Baghdad c. AD 900.',
+    curriculumLinks: 'DfE Key Stage 2 History: A non-European society that provides contrasts with British history — early Islamic civilisation, including a study of Baghdad c. AD 900.',
     timeline: [
       { time: '00–10 mins', phase: 'Do Now Baseline', activity: '5-question starter checking AD 900 timelines, Anglo-Saxon Britain, rivers, and trade routes.' },
       { time: '10–25 mins', phase: 'Choosing the Tigris Crossroads', activity: 'Use the KS2 Baghdad & Silk Roads Map to see why Caliph al-Mansur picked the narrow waist between the Tigris and Euphrates in AD 762.' },
@@ -86,7 +86,7 @@ export const KS2_BAGHDAD_TEACHER_GUIDANCE = {
     },
   },
   lesson_2: {
-    curriculumLinks: 'DfE Key Stage 2 History: Early Islamic civilization — the House of Wisdom, paper-making, and multi-faith translation.',
+    curriculumLinks: 'DfE Key Stage 2 History: Early Islamic civilisation — the House of Wisdom, paper-making, and multi-faith translation.',
     timeline: [
       { time: '00–10 mins', phase: 'Do Now Retrieval', activity: '5-question spaced retrieval of Lesson 1 (AD 762, Caliph al-Mansur, Tigris, 4 gates, Britain contrast).' },
       { time: '10–25 mins', phase: 'Paper From Samarkand', activity: 'Compare expensive European animal-skin parchment with cheap cotton-and-rag paper mills in Baghdad.' },
@@ -109,7 +109,7 @@ export const KS2_BAGHDAD_TEACHER_GUIDANCE = {
     },
   },
   lesson_3: {
-    curriculumLinks: 'DfE Key Stage 2 History: Early Islamic civilization — scientific, mathematical, astronomical, and medical breakthroughs.',
+    curriculumLinks: 'DfE Key Stage 2 History: Early Islamic civilisation — scientific, mathematical, astronomical, and medical breakthroughs.',
     timeline: [
       { time: '00–10 mins', phase: 'Do Now Retrieval', activity: '5-question spaced retrieval of Lessons 1–2 (Round City, Tigris, Samarkand paper, House of Wisdom).' },
       { time: '10–25 mins', phase: '0–9, Algebra & Astrolabes', activity: 'Try multiplying XXXVIII vs 38 to see al-Khwarizmi’s genius; inspect Mariam al-Asturlabi’s brass astrolabes and Ibn al-Haytham’s pinhole optics.' },
@@ -132,7 +132,7 @@ export const KS2_BAGHDAD_TEACHER_GUIDANCE = {
     },
   },
   lesson_4: {
-    curriculumLinks: 'DfE Key Stage 2 History: Early Islamic civilization — Silk Road & Indian Ocean trade networks and numismatic links to Viking Britain.',
+    curriculumLinks: 'DfE Key Stage 2 History: Early Islamic civilisation — Silk Road & Indian Ocean trade networks and numismatic links to Viking Britain.',
     timeline: [
       { time: '00–10 mins', phase: 'Do Now Retrieval', activity: '5-question spaced retrieval of Lessons 1–3 (al-Mansur, Samarkand paper, al-Khwarizmi, bimaristan).' },
       { time: '10–25 mins', phase: 'Caravans, Caravanserais & Dhows', activity: 'Follow camel caravans resting at roadside caravanserais and wooden lateen dhows sailing from Basra to India and China.' },
@@ -155,7 +155,7 @@ export const KS2_BAGHDAD_TEACHER_GUIDANCE = {
     },
   },
   lesson_5: {
-    curriculumLinks: 'DfE Key Stage 2 History: Early Islamic civilization — everyday urban life, architecture, geometric & calligraphic art, and cuisine in Baghdad c. AD 900.',
+    curriculumLinks: 'DfE Key Stage 2 History: Early Islamic civilisation — everyday urban life, architecture, geometric & calligraphic art, and cuisine in Baghdad c. AD 900.',
     timeline: [
       { time: '00–10 mins', phase: 'Do Now Retrieval', activity: '5-question spaced retrieval of Lessons 1–4 (Round City, House of Wisdom, astrolabe, caravanserai & dirhams).' },
       { time: '10–25 mins', phase: 'Cool Homes & New Foods', activity: 'Step inside a shaded courtyard house with a windcatcher (badgir) tower and taste citrus, pomegranates, almonds, and cane sugar.' },
@@ -178,7 +178,7 @@ export const KS2_BAGHDAD_TEACHER_GUIDANCE = {
     },
   },
   lesson_6: {
-    curriculumLinks: 'DfE Key Stage 2 History: Early Islamic civilization — the 1258 Siege of Baghdad, transmission of knowledge via Al-Andalus (Spain), and lasting global legacy.',
+    curriculumLinks: 'DfE Key Stage 2 History: Early Islamic civilisation — the 1258 Siege of Baghdad, transmission of knowledge via Al-Andalus (Spain), and lasting global legacy.',
     timeline: [
       { time: '00–10 mins', phase: 'Do Now Retrieval', activity: '5-question spaced retrieval across Lessons 1–5 (AD 762, paper, al-Khwarizmi, Viking dirhams, windcatchers & geometry).' },
       { time: '10–25 mins', phase: 'January–February 1258 Siege', activity: 'Examine the 14th-century Persian manuscript of Hulagu’s Mongol army and trebuchets surrounding Baghdad.' },

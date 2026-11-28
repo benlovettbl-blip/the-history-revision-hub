@@ -886,6 +886,7 @@ export default defineConfig({
   build: {
     outDir: 'dist',
     emptyOutDir: true,
+    chunkSizeWarningLimit: 500,
     rolldownOptions: {
       input: {
         main: 'index.html',
@@ -934,6 +935,11 @@ export default defineConfig({
               priority: 72,
             },
             {
+              name: 'arena-corners-ocr',
+              test: /src[\\/]engine[\\/]arena_corners[\\/]ocr_/,
+              priority: 71,
+            },
+            {
               name: 'arena-corners',
               test: /src[\\/]engine[\\/]arena_corners/,
               priority: 70,
@@ -960,12 +966,17 @@ export default defineConfig({
             },
             {
               name: 'chess-club-modes',
-              test: /src[\\/]chess_club_modes\.js/,
+              test: /src[\\/]chess_(?:club_modes|data|bots_and_review|play|community|realtime)\.js/,
+              priority: 52,
+            },
+            {
+              name: 'chess-core',
+              test: /src[\\/]chess_zone\.js/,
               priority: 50,
             },
             {
               name: 'classroom-reader-tools',
-              test: /src[\\/](digital_textbook_reader|engine[\\/](classroom_spotlight_and_locator|teacher_guidance_modal)|interactive_labs[\\/]lab_registry)\.js/,
+              test: /src[\\/](digital_textbook_reader|live_war_room|fbe_empire_atlas|engine[\\/](classroom_spotlight_and_locator|teacher_guidance_modal)|interactive_labs[\\/]lab_registry)\.js/,
               priority: 45,
             },
             {

@@ -829,7 +829,9 @@ export function renderLesson(lesson) {
       }
               ${unitId === 'first_british_empire' || (typeof window !== 'undefined' && window.currentUnitId === 'first_british_empire')
         ? `<button type="button" class="btn btn-empire-atlas-launcher no-print" onclick="window.openFbeEmpireAtlasModal && window.openFbeEmpireAtlasModal({ lessonIndex: ${currentIndex} })" style="padding: 6px 12px; font-size: 0.86rem; background: #eff6ff; color: #1e3a8a; border: 1.5px solid #93c5fd; font-weight: 800; border-radius: 6px; box-shadow: 0 1px 3px rgba(30, 58, 138, 0.1); display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;" title="Open 7-Era First British Empire Historical Atlas &amp; Living Timeline (Shortcut: M)"><i class="fa-solid fa-earth-americas" style="color: #0284c7;"></i> <span>Empire Atlas</span></button>`
-        : ''
+        : unitId === 'american_west' || (typeof window !== 'undefined' && window.currentUnitId === 'american_west')
+          ? `<button type="button" class="btn btn-frontier-atlas-launcher no-print" onclick="window.openAwFrontierAtlasModal && window.openAwFrontierAtlasModal({ lessonIndex: ${currentIndex} })" style="padding: 6px 12px; font-size: 0.86rem; background: #fffbeb; color: #92400e; border: 1.5px solid #fcd34d; font-weight: 800; border-radius: 6px; box-shadow: 0 1px 3px rgba(146, 64, 14, 0.12); display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;" title="Open 3-Era Chronological American West Atlas &amp; Dual-Naming Guide (Shortcut: M)"><i class="fa-solid fa-compass" style="color: #b45309;"></i> <span>Frontier Era Atlas</span></button>`
+          : ''
       }
               <button type="button" class="btn btn-lesson-arcade-launcher" onclick="window.launchUnitArcade && window.launchUnitArcade('${unitId}', ${currentIndex}, 'lobby')" style="padding: 6px 12px; font-size: 0.86rem; background: #0f172a; color: #38bdf8; border: 1.5px solid #334155; font-weight: 700; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; cursor: pointer;" title="Launch the 7-Game Revision Arcade for this lesson"><i class="fa-solid fa-gamepad" style="color: #38bdf8;"></i> <span>Arcade</span></button>
               ${(unitId === 'medieval_england' || (typeof window !== 'undefined' && window.currentUnitId === 'medieval_england')) && (currentIndex === 0 || currentIndex === 1)
@@ -2048,7 +2050,17 @@ export function renderLesson(lesson) {
                 <i class="fa-solid fa-clock-rotate-left" style="color: #2563eb;"></i> Living Timeline &rarr;
               </button>
               `
-            : ''
+            : unitId === 'american_west' ||
+                (typeof window !== 'undefined' && window.currentUnitId === 'american_west')
+              ? `
+              <button type="button" class="btn btn-atlas-spine-jump no-print" onclick="event.stopPropagation(); if(window.openAwFrontierAtlasModal){window.openAwFrontierAtlasModal({ lessonIndex: ${lIdx} });}" style="font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 800; color: #92400e; background: #fffbeb; border: 1.2px solid #fcd34d; padding: 3px 12px; border-radius: 12px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 1px 2px rgba(0,0,0,0.04); transition: all 0.15s ease;" title="Open 3-Era Chronological American West Atlas synced to this Key Topic (Shortcut: M)">
+                <i class="fa-solid fa-compass" style="color: #b45309;"></i> Era Map &amp; Atlas
+              </button>
+              <button type="button" class="btn btn-timeline-jump no-print" onclick="event.stopPropagation(); if(typeof window.saveUnitReturnOrigin==='function'){window.saveUnitReturnOrigin();} if(typeof window.switchView==='function'){window.switchView('timeline', 'american_west');}else if(typeof window.navigateTo==='function'){window.navigateTo('timeline');}" style="font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 700; color: #1e3a8a; background: #eff6ff; border: 1.2px solid #bfdbfe; padding: 3px 12px; border-radius: 12px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 1px 2px rgba(0,0,0,0.04); transition: all 0.15s ease;" title="Jump to Chronological &amp; 4-Strand Thematic Living Timeline (c1835–c1895)">
+                <i class="fa-solid fa-clock-rotate-left" style="color: #2563eb;"></i> Living Timeline &rarr;
+              </button>
+              `
+              : ''
         }
               <span style="font-size: 0.74rem; font-weight: 700; color: #475569; background: #e2e8f0; padding: 2px 8px; border-radius: 12px;">${spineItems.length} ${isThematicSpine ? 'Themes' : 'Milestones'}</span>
             </div>
@@ -4691,25 +4703,46 @@ export function renderLesson(lesson) {
       };
 
       const rawSourcesList = [];
+      const stripBannedProvenanceClues = (obj) => {
+        if (!obj || typeof obj !== 'object' || !('provenance_clues' in obj)) return obj;
+        const cleaned = { ...obj };
+        delete cleaned.provenance_clues;
+        return cleaned;
+      };
       const mergeWithLessonSource = (src) => {
-        if (!src || !lesson || !Array.isArray(lesson.sources)) return src;
+        if (!src || !lesson || !Array.isArray(lesson.sources)) {
+          return stripBannedProvenanceClues(src);
+        }
         const matched = lesson.sources.find(
           (ls) => (src.id && ls.id === src.id) || (src.letter && ls.letter === src.letter)
         );
-        if (!matched) return src;
+        if (!matched) return stripBannedProvenanceClues(src);
+        const matchedHasOwnMedia = Boolean(
+          matched.image ||
+            matched.src ||
+            matched.source ||
+            (Array.isArray(matched.plates) && matched.plates.length > 0)
+        );
+        const clearLegacyMedia =
+          matched.type === 'written' ||
+          (!matchedHasOwnMedia && Boolean(matched.text || matched.content));
         return {
-          ...matched,
           ...src,
-          text: src.text || matched.text || '',
-          content: src.content || matched.content || '',
-          caption: src.caption || matched.caption || '',
-          attribution: src.attribution || matched.attribution || '',
-          citation: src.citation || matched.citation || '',
-          source_context: src.source_context || matched.source_context || '',
-          text_type: src.text_type || matched.text_type || '',
-          perspective_pair: src.perspective_pair || matched.perspective_pair || null,
-          studio_audio: src.studio_audio || matched.studio_audio || '',
-          studio_voice_label: src.studio_voice_label || matched.studio_voice_label || '',
+          ...matched,
+          ...(clearLegacyMedia
+            ? { image: undefined, src: undefined, source: undefined, plates: undefined }
+            : {}),
+          text: matched.text || src.text || '',
+          content: matched.content || src.content || '',
+          caption: matched.caption || src.caption || '',
+          attribution: matched.attribution || src.attribution || '',
+          citation: matched.citation || src.citation || '',
+          source_context: matched.source_context || src.source_context || '',
+          text_type: matched.text_type || src.text_type || '',
+          perspective_pair: matched.perspective_pair || src.perspective_pair || null,
+          studio_audio: matched.studio_audio || src.studio_audio || '',
+          studio_voice_label: matched.studio_voice_label || src.studio_voice_label || '',
+          provenance_clues: undefined,
         };
       };
 
@@ -7344,7 +7377,7 @@ export function renderLesson(lesson) {
 
             <div>
               <label style="display: block; font-size: 0.85rem; font-weight: 700; color: #475569; margin-bottom: 6px;">
-                <i class="fa-solid fa-pen-to-square"></i> Student Planning Scratchpad (Prioritize your factor hierarchy &amp; concluding judgment):
+                <i class="fa-solid fa-pen-to-square"></i> Student Planning Scratchpad (Prioritise your factor hierarchy &amp; concluding judgement):
               </label>
               <textarea class="student-answer-input" placeholder="Jot down your 3 paragraph themes (1 agree, 2 other factors) and your overall criteria-based verdict here..." style="min-height: 80px; width: 100%; box-sizing: border-box;"></textarea>
             </div>
@@ -9027,7 +9060,7 @@ export function renderLesson(lesson) {
           const tipCopy12 =
             unitId === 'eee'
               ? `Under Pearson Edexcel Paper 2 rules, answers relying solely on the two printed stimulus prompts are <strong>capped at Level 2 (max 6/12)</strong>. Explain 3 distinct reasons (including independent own knowledge) to access Level 4 (10–12 marks). Skip intros and conclusions!`
-              : `You MUST cover at least 3 distinct aspects of content to access Level 4 (10–12 marks). Answers with only 2 aspects are capped at 8 marks. Causes do NOT need to be prioritized or linked together, and zero marks are awarded for intros/conclusions!`;
+              : `You MUST cover at least 3 distinct aspects of content to access Level 4 (10–12 marks). Answers with only 2 aspects are capped at 8 marks. Causes do NOT need to be prioritised or linked together, and zero marks are awarded for intros/conclusions!`;
           stampHtml = `
             <div class="edexcel-peel-stamp" style="margin: 10px 0 16px 0; border: 2px solid #0369a1; border-radius: 8px; background: #f0f9ff; padding: 12px 16px;">
               <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; border-bottom: 1.5px solid #bae6fd; padding-bottom: 6px;">
@@ -9143,7 +9176,7 @@ export function renderLesson(lesson) {
               </div>
               <div style="display: grid; grid-template-columns: auto 1fr; gap: 8px 12px; font-size: 0.88rem; line-height: 1.4; color: #0f172a;">
                 <span style="background: #8b5cf6; color: white; font-weight: 800; padding: 2px 8px; border-radius: 4px; font-family: monospace; text-align: center; height: fit-content;">D</span>
-                <div><strong>Identify Main Difference [1–2m]:</strong> <em>"The main difference between Interpretation 1 and Interpretation 2 is that Interpretation 1 suggests [Overall Focus/View X], whereas Interpretation 2 emphasizes [Overall Focus/View Y]..."</em></div>
+                <div><strong>Identify Main Difference [1–2m]:</strong> <em>"The main difference between Interpretation 1 and Interpretation 2 is that Interpretation 1 suggests [Overall Focus/View X], whereas Interpretation 2 emphasises [Overall Focus/View Y]..."</em></div>
                 <span style="background: #8b5cf6; color: white; font-weight: 800; padding: 2px 8px; border-radius: 4px; font-family: monospace; text-align: center; height: fit-content;">I1</span>
                 <div><strong>Evidence from Interpretation 1 [1m]:</strong> <em>"Interpretation 1 supports this by stating that '[Quote or detail 1]'..."</em></div>
                 <span style="background: #8b5cf6; color: white; font-weight: 800; padding: 2px 8px; border-radius: 4px; font-family: monospace; text-align: center; height: fit-content;">I2</span>
@@ -9174,7 +9207,7 @@ export function renderLesson(lesson) {
                 <span style="background: #8b5cf6; color: white; font-weight: 800; padding: 2px 8px; border-radius: 4px; font-family: monospace; text-align: center; height: fit-content;">R</span>
                 <div><strong>Identify Valid Reason [1–2m]:</strong> <em>"One reason why Interpretations 1 and 2 give different views is that the historians have used different sources / focused on different aspects [such as X vs Y]..."</em></div>
                 <span style="background: #8b5cf6; color: white; font-weight: 800; padding: 2px 8px; border-radius: 4px; font-family: monospace; text-align: center; height: fit-content;">E</span>
-                <div><strong>Explain with Context &amp; Sources [3–4m]:</strong> <em>"Interpretation 1 draws upon [Source/Context] showing that..., whereas Interpretation 2 emphasizes [Source/Context] because..."</em></div>
+                <div><strong>Explain with Context &amp; Sources [3–4m]:</strong> <em>"Interpretation 1 draws upon [Source/Context] showing that..., whereas Interpretation 2 emphasises [Source/Context] because..."</em></div>
                 <div style="grid-column: 1 / -1; margin-top: 6px; padding: 6px 10px; background: #ede9fe; border-left: 3px solid #8b5cf6; border-radius: 4px; font-size: 0.8rem; color: #6d28d9; font-weight: 600;">
                   <i class="fa-solid fa-lightbulb"></i> <strong>Examiner Tip (Level 2 Key):</strong> Suggest ONE reason based on the historians' research process (e.g. author of Interp 1 gave weight to Source B, while author of Interp 2 gave weight to Source C). To score Level 2 (3–4 marks), you MUST show which specific details from the sources support each interpretation. Do NOT repeat 3(b) and do NOT evaluate the reliability or dates of the historians!
                 </div>
@@ -9467,7 +9500,7 @@ export function renderLesson(lesson) {
                   <i class="fa-solid fa-scale-balanced" style="color: #10b981;"></i> ${tierKeys.length}-Tier Exam-Style Mark Scheme Ladder
                 </span>
                 <span style="font-size: 0.74rem; font-weight: 600; color: #64748b;">
-                  Toggle rungs to analyze mark boundaries
+                  Toggle rungs to analyse mark boundaries
                 </span>
               </div>
               <div style="display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px; background: #f8fafc; border: 1px solid #e2e8f0; padding: 5px; border-radius: 8px;">
@@ -10342,35 +10375,19 @@ export function renderLesson(lesson) {
         });
         gcseHtml += `</div>`;
 
-        if (lesson.gcse_task.scaffolding) {
+        if (lesson.gcse_task.scaffolding && lesson.gcse_task.scaffolding.utility_stems && lesson.gcse_task.scaffolding.utility_stems.length > 0) {
           const sc = lesson.gcse_task.scaffolding;
           gcseHtml += `
             <div class="provenance-scaffold-box" style="margin: 15px 0 20px 0; padding: 14px 18px; background: #fffbeb; border: 1.5px solid #fcd34d; border-left: 5px solid #d97706; border-radius: 6px;">
               <strong style="color: #92400e; display: flex; align-items: center; gap: 8px; font-size: 1rem; margin-bottom: 8px;">
-                <i class="fa-solid fa-magnifying-glass"></i> Provenance Clues &amp; Utility Stems (Edexcel 8-Mark Focus)
+                <i class="fa-solid fa-magnifying-glass"></i> Source Utility Sentence Starters (Edexcel 8-Mark Focus)
               </strong>
-              ${sc.provenance_clues && sc.provenance_clues.length > 0
-              ? `
-                <div style="margin-bottom: 10px;">
-                  <span style="font-weight: 700; color: #b45309; font-size: 0.88rem; text-transform: uppercase; letter-spacing: 0.5px;">Provenance Clues (Nature, Origin, Purpose):</span>
-                  <ul style="margin: 4px 0 0 0; padding-left: 20px; color: #78350f; font-size: 0.92rem; line-height: 1.5;">
-                    ${sc.provenance_clues.map((c) => `<li>${formatBold(c)}</li>`).join('')}
-                  </ul>
-                </div>
-              `
-              : ''
-            }
-              ${sc.utility_stems && sc.utility_stems.length > 0
-              ? `
-                <div>
-                  <span style="font-weight: 700; color: #b45309; font-size: 0.88rem; text-transform: uppercase; letter-spacing: 0.5px;">Tiered Sentence Starters:</span>
-                  <ul style="margin: 4px 0 0 0; padding-left: 20px; color: #92400e; font-size: 0.92rem; line-height: 1.5;">
-                    ${sc.utility_stems.map((s) => `<li>${formatBold(s)}</li>`).join('')}
-                  </ul>
-                </div>
-              `
-              : ''
-            }
+              <div>
+                <span style="font-weight: 700; color: #b45309; font-size: 0.88rem; text-transform: uppercase; letter-spacing: 0.5px;">Tiered Sentence Starters:</span>
+                <ul style="margin: 4px 0 0 0; padding-left: 20px; color: #92400e; font-size: 0.92rem; line-height: 1.5;">
+                  ${sc.utility_stems.map((s) => `<li>${formatBold(s)}</li>`).join('')}
+                </ul>
+              </div>
             </div>
           `;
         }

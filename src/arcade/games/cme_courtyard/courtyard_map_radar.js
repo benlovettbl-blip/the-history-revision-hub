@@ -54,7 +54,7 @@ export const CHAPTER_MAP_LOCATIONS = [
     defaultBox: [390, 120, 340, 310],
     borderLabel: 'Nov 1947 UN Resolution 181 Proposed Partition (55% Jewish / 43% Arab)',
     geoNote:
-      'Under UN Resolution 181, Haifa falls inside the proposed Jewish state while Jaffa sits as a tiny coastal Arab enclave surrounded by Tel Aviv.',
+      'Under UN Resolution 181, Haifa falls inside the proposed Jewish state while Jaffa sits as a tiny coastal Arab pocket surrounded by Tel Aviv.',
   },
   // Ch 3 (1948–51)
   {
@@ -152,7 +152,7 @@ export const CHAPTER_MAP_LOCATIONS = [
     aloni: 'jaffa',
     milesApart: 0,
     defaultBox: [430, 195, 265, 235],
-    borderLabel: 'Sept 1995 Oslo II Enclaves (Areas A: 3%, B: 24%, C: 73%) & 1994 Jordan Peace',
+    borderLabel: 'Sept 1995 Oslo II Zones (Areas A: 3%, B: 24%, C: 73%) & 1994 Jordan Peace',
     geoNote:
       '0 miles apart: Layla (visiting from Ramallah), Yonatan, and Grandmother Miriam stand together inside the Jaffa courtyard on 4 November 1995.',
   },
@@ -204,7 +204,7 @@ function renderEraLegendHTML(epIdx) {
   }
   if (epIdx === 11) {
     return `
-      <span><strong style="color:#4ade80;">●</strong> Oslo PNA Enclaves</span>
+      <span><strong style="color:#4ade80;">●</strong> Oslo PNA Autonomous Zones</span>
       <span><strong style="color:#fb923c;">▨</strong> Area C (73% Israeli)</span>
       <span><strong style="color:#6ee7b7;">🟢</strong> Egypt &amp; Jordan Peace</span>
     `;

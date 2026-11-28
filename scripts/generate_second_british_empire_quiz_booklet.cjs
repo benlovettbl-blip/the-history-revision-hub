@@ -263,19 +263,19 @@ const QUIZ_DATA = [
         exp: 'Kipling framed imperial conquest as a noble civilising mission to bring order and Christianity to "half-devil and half-child" colonized peoples.',
       },
       {
-        q: "How did humanitarian campaigner E.D. Morel expose the lethal reality of European imperialism in his 1920 critique The Black Man's Burden?",
-        a: 'He documented that imperialism was driven by capitalist greed for rubber and minerals, inflicting mass forced labour, mutilation, and depopulation on Africans',
-        exp: 'Morel exposed the brutal atrocities in King Leopold’s Congo and British colonies, proving that European "civilisation" was a veneer for commercial plunder.',
+        q: "How did shipping clerk E. D. Morel expose the lethal reality of King Leopold II's Congo Free State around 1900?",
+        a: 'He traced Antwerp cargo ledgers showing rubber and ivory arriving in return for rifles, bullets, and chains used in forced-labour terror',
+        exp: 'Morel proved that European "civilising" speeches masked forced rubber quotas, hostage-taking, and severed hands in the Congo Free State.',
       },
     ],
   },
 
-  // LESSON 5: Synoptic Historical Verdict: Dadabhai Naoroji's Drain Theory vs. Imperial Apologists (1851–1914)
+  // LESSON 5: Dadabhai Naoroji's Drain Theory, Swadeshi & The British Raj (1851–1914)
   {
     lesson: 5,
     lessonTitle:
-      "5. Synoptic Historical Verdict: Dadabhai Naoroji's Drain Theory vs. Imperial Apologists (1851–1914)",
-    shortTitle: 'Synoptic Verdict: Naoroji & Drain',
+      "5. Dadabhai Naoroji's Drain Theory, Swadeshi & The British Raj (1851–1914)",
+    shortTitle: 'Naoroji, Drain & Swadeshi',
     enquiry:
       'Who truly benefited from the British Empire: the British ruling elite or colonized populations?',
     items: [
@@ -315,9 +315,9 @@ const QUIZ_DATA = [
         exp: 'Fifty thousand colonial troops marched through London in an opulent display of global empire, celebrating Pax Britannica while famine ravaged colonial India.',
       },
       {
-        q: 'In a synoptic historical verdict, why was the nineteenth-century British Empire structured as an "imperial pyramid"?',
-        a: 'The British ruling elite enjoyed unmatched wealth and power at the summit, while colonized subjects at the base bore the devastating costs of de-industrialisation and famine',
-        exp: 'While British workers eventually secured votes and higher wages through collective struggle, colonized populations suffered capital drain, economic destruction, and political disenfranchisement.',
+        q: 'How did the 1905 Swadeshi movement and Tilak’s Congress challenge British pageantry like the 1911 Delhi Durbar?',
+        a: 'They boycotted imported Lancashire cotton, wore homespun khadi, and demanded Swaraj (self-rule) by 1914',
+        exp: 'After the 1905 partition of Bengal, Swadeshi bonfires of British cloth turned economic anger into organised Indian nationalist demands for Swaraj.',
       },
     ],
   },
@@ -1140,7 +1140,7 @@ async function compileQuizBookletHtml() {
         )
         .join('')}
 
-      <div class="mb-section-title">Lesson 5: Synoptic Historical Verdict: Dadabhai Naoroji's Drain Theory (Q33–Q40)</div>
+      <div class="mb-section-title">Lesson 5: Dadabhai Naoroji's Drain Theory & Swadeshi Protest (Q33–Q40)</div>
       ${QUIZ_DATA[4].items
         .map(
           (item, i) => `

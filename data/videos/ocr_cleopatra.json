@@ -1,0 +1,39 @@
+{
+  "unit_id": "ocr_cleopatra",
+  "unit_videos": [],
+  "lesson_videos": {
+    "lesson_1_1": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Y6EhRwn4zkc",
+        "title": "History vs. Cleopatra - Alex Gendler",
+        "channel": "TED-Ed",
+        "duration": "4 mins 28 secs",
+        "pathway": "Quick Summary",
+        "moment": "Starter Hook",
+        "teacher_guidance": "Puts Cleopatra VII on trial to contrast hostile Augustan Roman propaganda against her multilingual Ptolemaic education, Isis kingship, and political statecraft."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=0Qi_yw5-qCg",
+        "title": "The Ptolemaic Dynasty of Ancient Egypt: From Ptolemy I to Cleopatra VII",
+        "channel": "World History Encyclopedia",
+        "duration": "17 mins 22 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Traces Ptolemaic Alexandria, dynastic sibling conflict, Egyptian religious patronage, and Ptolemy XII Auletes' Roman debts leading up to Cleopatra VII's accession in 51 BC."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=fX1CFsaCcW8",
+        "title": "Misunderstood Moments in History - Cleopatra's Egypt",
+        "channel": "Invicta",
+        "duration": "21 mins 20 secs",
+        "pathway": "Documentary",
+        "moment": "Lesson Recap",
+        "teacher_guidance": "Reconstructs cosmopolitan Hellenistic Alexandria, Nile grain wealth, and how Cleopatra governed Egypt simultaneously as a Greek monarch and living Egyptian pharaoh."
+      }
+    ]
+  }
+}

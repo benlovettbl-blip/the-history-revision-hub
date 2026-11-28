@@ -690,7 +690,7 @@ export const EDEXCEL_MEDICINE_CORNERS = {
         label: "FLANDERS MUD",
         title: "Liquid Mud of the Ypres Salient & Passchendaele",
         detail: "Heavy clay soil, shell destruction of drainage dykes, and ceaseless rain turned Flanders into a bottomless swamp where stretchers sank and wounded men drowned.",
-        starter: "&ldquo;Our corner was decisive because liquid clay mud paralyzed ambulance transport and caused stretcher-bearers to take hours to move a single casualty...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because liquid clay mud paralysed ambulance transport and caused stretcher-bearers to take hours to move a single casualty...&rdquo;"
       },
       {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
@@ -875,7 +875,7 @@ export const EDEXCEL_MEDICINE_CORNERS = {
         corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
         label: "PROSTHETIC LIMBS",
         title: "Lightweight Metal Alloys & Rehabilitation",
-        detail: "The thousands of amputees forced engineers at Roehampton to replace heavy wooden pegs with articulated aluminum alloy prosthetic limbs with mechanical joints.",
+        detail: "The thousands of amputees forced engineers at Roehampton to replace heavy wooden pegs with articulated aluminium alloy prosthetic limbs with mechanical joints.",
         starter: "&ldquo;Our corner was decisive because advanced prosthetic engineering enabled disabled veterans to walk, work, and reintegrate into civilian society...&rdquo;"
       }
     ]

@@ -176,12 +176,12 @@ export function getStructureStrip(questionObj, marks, unitId = '') {
   if (
     qType.includes('consequence') ||
     /explain (?:one|two) consequence/i.test(qText) ||
-    ((qNum.includes('1(A)') || qNum.includes('1(B)')) && (unitId === 'cme_new' || unitId === 'gcse_cold_war' || unitId === 'cold_war'))
+    ((qNum.includes('1(A)') || qNum.includes('1(B)')) && (unitId === 'cme_new' || unitId === 'american_west' || unitId === 'gcse_cold_war' || unitId === 'cold_war'))
   ) {
     return `<strong>4-Mark Consequence PEE Structure Strip:</strong>
 <div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 2 specification format: Single direct consequence with detailed historical causation.</div>
 <ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
-  <li><strong>Identify &amp; State [1–2 Marks]:</strong> State one clear, historically accurate consequence directly resulting from the event. Name specific individuals, organizations, dates, or territories.</li>
+  <li><strong>Identify &amp; State [1–2 Marks]:</strong> State one clear, historically accurate consequence directly resulting from the event. Name specific individuals, organisations, dates, or territories.</li>
   <li><strong>Explain with Evidence &amp; Causation [3–4 Marks]:</strong> Provide precise historical context and explain <em>how and why</em> this consequence occurred. Use explicit causal connectives (e.g. <em>'As a direct result...', 'This provoked...', 'Consequently...'</em>) to show the escalation or lasting impact.</li>
 </ul>`;
   }
@@ -204,7 +204,7 @@ export function getStructureStrip(questionObj, marks, unitId = '') {
   if (
     qType.includes('narrative') ||
     /narrative account/i.test(qText) ||
-    (qNum === 'Q2' && (unitId === 'cme_new' || unitId === 'gcse_cold_war' || unitId === 'cold_war'))
+    (qNum === 'Q2' && (unitId === 'cme_new' || unitId === 'american_west' || unitId === 'gcse_cold_war' || unitId === 'cold_war'))
   ) {
     return `<strong>8-Mark Narrative Account Structure Strip (Chronological &amp; Causal Flow):</strong>
 <div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 2 Period Study question format.</div>
@@ -220,7 +220,7 @@ export function getStructureStrip(questionObj, marks, unitId = '') {
   if (
     qType.includes('importance') ||
     /importance of/i.test(qText) ||
-    ((qNum.includes('3(A)') || qNum.includes('3(B)') || qNum === 'Q3') && (unitId === 'cme_new' || unitId === 'gcse_cold_war' || unitId === 'cold_war'))
+    ((qNum.includes('3(A)') || qNum.includes('3(B)') || qNum === 'Q3') && (unitId === 'cme_new' || unitId === 'american_west' || unitId === 'gcse_cold_war' || unitId === 'cold_war'))
   ) {
     return `<strong>8-Mark Importance Question Structure Strip:</strong>
 <div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 2 Period Study question format.</div>

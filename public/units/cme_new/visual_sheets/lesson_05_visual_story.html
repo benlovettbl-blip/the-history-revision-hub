@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/icon-192.svg" />
   <title>Key Topic 2.2 • Lesson 5: Why Did Israel Win the 1967 Six-Day War in Just Three Hours? | The History Revision Hub</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -469,18 +470,19 @@
     fitSheetToViewport();
 
     const AUDIO_STEPS = [
-      { src: '/audio/visual_sheets/cme_new/l05_s1.mp3', cardId: 'card-0', bridgeId: null, bridgeHoldMs: 0 },
-      { src: '/audio/visual_sheets/cme_new/l05_s2.mp3', cardId: 'card-1', bridgeId: 'bridge-1', bridgeHoldMs: 1900 },
-      { src: '/audio/visual_sheets/cme_new/l05_s3.mp3', cardId: 'card-2', bridgeId: 'bridge-2', bridgeHoldMs: 1900 },
-      { src: '/audio/visual_sheets/cme_new/l05_s4.mp3', cardId: 'card-3', bridgeId: 'bridge-3', bridgeHoldMs: 2300 },
-      { src: '/audio/visual_sheets/cme_new/l05_s5.mp3', cardId: 'card-4', bridgeId: 'bridge-4', bridgeHoldMs: 2100 },
-      { src: '/audio/visual_sheets/cme_new/l05_s6.mp3', cardId: 'card-5', bridgeId: 'bridge-5', bridgeHoldMs: 2100 },
-      { src: '/audio/visual_sheets/cme_new/l05_takeaway.mp3', cardId: 'takeaway-box', bridgeId: null, bridgeHoldMs: 0 },
+      { src: '/audio/visual_sheets/cme_new/l05_s1.mp3', text: "Why did Israel win the 1967 Six-Day War in just three hours? Fed a false warning by the USSR that Israel threatened Syria, Nasser sent 100,000 troops into Sinai, expelled UNEF peacekeepers, and closed the Straits of Tiran.", cardId: 'card-0', bridgeId: null, bridgeHoldMs: 0 },
+      { src: '/audio/visual_sheets/cme_new/l05_s2.mp3', text: "Israel now felt completely encircled. King Hussein signed a defence pact placing Jordan’s army under Egyptian command. Surrounded on three sides, Israel appointed war hero Moshe Dayan Defence Minister to strike first.", cardId: 'card-1', bridgeId: 'bridge-1', bridgeHoldMs: 1900 },
+      { src: '/audio/visual_sheets/cme_new/l05_s3.mp3', text: "At dawn on the 5th of June came a decisive strike. At 07:45 on the fifth of June , nearly 200 Israeli jets flew beneath radar in Operation Focus . Bombing runways first, Israel wiped out Egypt’s air force in three hours and won total control of the skies.", cardId: 'card-2', bridgeId: 'bridge-2', bridgeHoldMs: 1900 },
+      { src: '/audio/visual_sheets/cme_new/l05_s4.mp3', text: "Total air control unleashed a rapid ground sweep. Protected from the air, Israeli tanks routed Egyptian forces across Sinai to the Suez Canal. After Jordan shelled West Jerusalem, paratroopers captured the West Bank and East Jerusalem .", cardId: 'card-3', bridgeId: 'bridge-3', bridgeHoldMs: 2300 },
+      { src: '/audio/visual_sheets/cme_new/l05_s5.mp3', text: "Finally, Israel turned north against Syria. With Egypt and Jordan beaten, Dayan ordered an uphill assault on Syria’s fortified Golan Heights . Backed by relentless air strikes, Israeli troops seized the plateau before the tenth of June ceasefire .", cardId: 'card-4', bridgeId: 'bridge-4', bridgeHoldMs: 2100 },
+      { src: '/audio/visual_sheets/cme_new/l05_s6.mp3', text: "In six days, the map of the Middle East was transformed. Israel tripled the land it controlled , gaining deep security buffers. Yet ruling over one million Palestinians in Gaza and the West Bank turned Israel into an occupying power.", cardId: 'card-5', bridgeId: 'bridge-5', bridgeHoldMs: 2100 },
+      { src: '/audio/visual_sheets/cme_new/l05_takeaway.mp3', text: "Here is the big story in one sentence. After Nasser closed the Straits of Tiran, Operation Focus destroyed Arab air forces in 3 hours, letting Israel capture Sinai, Gaza, the West Bank, East Jerusalem, and the Golan Heights.", cardId: 'takeaway-box', bridgeId: null, bridgeHoldMs: 0 },
     ];
 
     const player = new Audio();
     player.preload = 'none';
     let mode = 'idle';
+    let usingSynth = false;
     let currentStepIdx = 0;
     let bridgeTimer = null;
 
@@ -539,29 +541,58 @@
       }
     }
 
+    function speakFallbackStep(idx) {
+      const step = AUDIO_STEPS[idx];
+      if (!step || !('speechSynthesis' in window) || !step.text) {
+        stopAllAudio();
+        return;
+      }
+      usingSynth = true;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(step.text);
+      utter.lang = 'en-GB';
+      utter.rate = 0.97;
+      utter.onend = () => {
+        if (mode === 'playing' && currentStepIdx === idx) {
+          playStepAt(idx + 1, false);
+        }
+      };
+      utter.onerror = () => stopAllAudio();
+      window.speechSynthesis.speak(utter);
+    }
+
     function playStepAt(idx, jumpedDirectly) {
       if (idx < 0 || idx >= AUDIO_STEPS.length) {
         stopAllAudio();
         return;
       }
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      player.pause();
       currentStepIdx = idx;
       mode = 'playing';
+      usingSynth = false;
       updateHeaderButtons();
       applyStepHighlight(idx, Boolean(jumpedDirectly));
 
+      const step = AUDIO_STEPS[idx];
+      if (!step.src) {
+        speakFallbackStep(idx);
+        return;
+      }
       player.onended = () => {
         if (mode === 'playing') {
           playStepAt(idx + 1, false);
         }
       };
-      player.onerror = () => stopAllAudio();
-      player.src = AUDIO_STEPS[idx].src;
-      player.play().catch(() => stopAllAudio());
+      player.onerror = () => speakFallbackStep(idx);
+      player.src = step.src;
+      player.play().catch(() => speakFallbackStep(idx));
     }
 
     function jumpToStage(targetIdx) {
       if (mode === 'playing' && currentStepIdx === targetIdx) {
-        player.pause();
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.pause();
+        else player.pause();
         mode = 'paused';
         updateHeaderButtons();
         return;
@@ -569,7 +600,8 @@
       if (mode === 'paused' && currentStepIdx === targetIdx) {
         mode = 'playing';
         updateHeaderButtons();
-        player.play().catch(() => stopAllAudio());
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.resume();
+        else player.play().catch(() => speakFallbackStep(targetIdx));
         return;
       }
       playStepAt(targetIdx, true);
@@ -577,22 +609,26 @@
 
     function toggleFullStoryAudio() {
       if (mode === 'playing') {
-        player.pause();
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.pause();
+        else player.pause();
         mode = 'paused';
         updateHeaderButtons();
       } else if (mode === 'paused') {
         mode = 'playing';
         updateHeaderButtons();
-        player.play().catch(() => stopAllAudio());
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.resume();
+        else player.play().catch(() => speakFallbackStep(currentStepIdx));
       } else {
         playStepAt(0, false);
       }
     }
 
     function stopAllAudio() {
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
       player.pause();
       player.currentTime = 0;
       player.onended = null;
+      usingSynth = false;
       mode = 'idle';
       currentStepIdx = 0;
       clearVisualHighlights();

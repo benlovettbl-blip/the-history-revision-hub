@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/icon-192.svg" />
   <title>Year 9 • Enquiry 1: Who Were the Jewish People of Europe Before the Second World War? | The History Revision Hub</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -267,7 +268,7 @@
             <div class="card-meta-row">
               <span class="step-badge">Stage 1</span>
               <div class="card-top-right">
-                <span class="step-date">c. 1933</span>
+                <span class="step-date">9.5 Million Lives</span>
                 <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(0);" title="Listen from Stage 1">🔊</button>
               </div>
             </div>
@@ -293,7 +294,7 @@
             <div class="card-meta-row">
               <span class="step-badge">Stage 2</span>
               <div class="card-top-right">
-                <span class="step-date">1920s–1930s</span>
+                <span class="step-date">Eastern Europe</span>
                 <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(1);" title="Listen from Stage 2">🔊</button>
               </div>
             </div>
@@ -320,7 +321,7 @@
             <div class="card-meta-row">
               <span class="step-badge">Stage 3</span>
               <div class="card-top-right">
-                <span class="step-date">1871–1933</span>
+                <span class="step-date">Western &amp; Central Europe</span>
                 <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(2);" title="Listen from Stage 3">🔊</button>
               </div>
             </div>
@@ -353,7 +354,7 @@
             <div class="card-meta-row">
               <span class="step-badge">Stage 4</span>
               <div class="card-top-right">
-                <span class="step-date">c. 1910–1930s</span>
+                <span class="step-date">Southern Europe</span>
                 <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(3);" title="Listen from Stage 4">🔊</button>
               </div>
             </div>
@@ -379,7 +380,7 @@
             <div class="card-meta-row">
               <span class="step-badge">Stage 5</span>
               <div class="card-top-right">
-                <span class="step-date">Late 19th C.</span>
+                <span class="step-date">Roots of Antisemitism</span>
                 <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(4);" title="Listen from Stage 5">🔊</button>
               </div>
             </div>
@@ -467,18 +468,19 @@
     fitSheetToViewport();
 
     const AUDIO_STEPS = [
-      { src: '/audio/visual_sheets/the_shoah/l01_s1.mp3', cardId: 'card-0', bridgeId: null, bridgeHoldMs: 0 },
-      { src: '/audio/visual_sheets/the_shoah/l01_s2.mp3', cardId: 'card-1', bridgeId: 'bridge-1', bridgeHoldMs: 1900 },
-      { src: '/audio/visual_sheets/the_shoah/l01_s3.mp3', cardId: 'card-2', bridgeId: 'bridge-2', bridgeHoldMs: 1900 },
-      { src: '/audio/visual_sheets/the_shoah/l01_s4.mp3', cardId: 'card-3', bridgeId: 'bridge-3', bridgeHoldMs: 2300 },
-      { src: '/audio/visual_sheets/the_shoah/l01_s5.mp3', cardId: 'card-4', bridgeId: 'bridge-4', bridgeHoldMs: 2100 },
-      { src: '/audio/visual_sheets/the_shoah/l01_s6.mp3', cardId: 'card-5', bridgeId: 'bridge-5', bridgeHoldMs: 2100 },
-      { src: '/audio/visual_sheets/the_shoah/l01_takeaway.mp3', cardId: 'takeaway-box', bridgeId: null, bridgeHoldMs: 0 },
+      { src: '/audio/visual_sheets/the_shoah/l01_s1.mp3', text: "Who were the Jewish people of Europe before the Second World War? In 1933, around 9.5 million Jewish people lived across Europe. Over 60% lived in Eastern Europe , especially Poland and the USSR, speaking Yiddish .", cardId: 'card-0', bridgeId: null, bridgeHoldMs: 0 },
+      { src: '/audio/visual_sheets/the_shoah/l01_s2.mp3', text: "Vibrant Jewish culture flourished across towns and cities for centuries. Across Eastern Europe, Jews built a lively Yiddish culture in market shtetls and great cities like Warsaw and Vilna , filled with theatres, press, and schools.", cardId: 'card-1', bridgeId: 'bridge-1', bridgeHoldMs: 1900 },
+      { src: '/audio/visual_sheets/the_shoah/l01_s3.mp3', text: "Further west in Germany, Jewish life looked very different. After winning equality in 1871, German Jews integrated deeply into science, arts, and civic life. Over 100,000 served loyally as German soldiers in World War One .", cardId: 'card-2', bridgeId: 'bridge-2', bridgeHoldMs: 1900 },
+      { src: '/audio/visual_sheets/the_shoah/l01_s4.mp3', text: "In southern Europe, Mediterranean Jewish communities kept unique traditions alive. In Greece and the Balkans, Sephardic Jews spoke Ladino and kept Spanish roots. In the port of Thessaloniki , the whole harbour closed every Saturday for Sabbath.", cardId: 'card-3', bridgeId: 'bridge-3', bridgeHoldMs: 2300 },
+      { src: '/audio/visual_sheets/the_shoah/l01_s5.mp3', text: "Yet in the late nineteenth century, prejudice took a deadly turn. Older Christian hatred targeted faith. Late-19th-century writers like Wilhelm Marr invented false racial antisemitism , which Adolf Hitler made central to Nazism.", cardId: 'card-4', bridgeId: 'bridge-4', bridgeHoldMs: 2100 },
+      { src: '/audio/visual_sheets/the_shoah/l01_s6.mp3', text: "Before Nazi rule began, Jewish life enriched all Europe. Before 1933, European Jews were 9.5 million citizens across rich, varied cultures. Nazi racial hatred now threatened this thousand-year living civilisation .", cardId: 'card-5', bridgeId: 'bridge-5', bridgeHoldMs: 2100 },
+      { src: '/audio/visual_sheets/the_shoah/l01_takeaway.mp3', text: "Here is the big story in one sentence. Before World War Two, 9.5 million Jewish people lived richly varied lives across Europe, until Nazi racial antisemitism targeted them by ancestry rather than faith.", cardId: 'takeaway-box', bridgeId: null, bridgeHoldMs: 0 },
     ];
 
     const player = new Audio();
     player.preload = 'none';
     let mode = 'idle';
+    let usingSynth = false;
     let currentStepIdx = 0;
     let bridgeTimer = null;
 
@@ -537,29 +539,58 @@
       }
     }
 
+    function speakFallbackStep(idx) {
+      const step = AUDIO_STEPS[idx];
+      if (!step || !('speechSynthesis' in window) || !step.text) {
+        stopAllAudio();
+        return;
+      }
+      usingSynth = true;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(step.text);
+      utter.lang = 'en-GB';
+      utter.rate = 0.97;
+      utter.onend = () => {
+        if (mode === 'playing' && currentStepIdx === idx) {
+          playStepAt(idx + 1, false);
+        }
+      };
+      utter.onerror = () => stopAllAudio();
+      window.speechSynthesis.speak(utter);
+    }
+
     function playStepAt(idx, jumpedDirectly) {
       if (idx < 0 || idx >= AUDIO_STEPS.length) {
         stopAllAudio();
         return;
       }
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      player.pause();
       currentStepIdx = idx;
       mode = 'playing';
+      usingSynth = false;
       updateHeaderButtons();
       applyStepHighlight(idx, Boolean(jumpedDirectly));
 
+      const step = AUDIO_STEPS[idx];
+      if (!step.src) {
+        speakFallbackStep(idx);
+        return;
+      }
       player.onended = () => {
         if (mode === 'playing') {
           playStepAt(idx + 1, false);
         }
       };
-      player.onerror = () => stopAllAudio();
-      player.src = AUDIO_STEPS[idx].src;
-      player.play().catch(() => stopAllAudio());
+      player.onerror = () => speakFallbackStep(idx);
+      player.src = step.src;
+      player.play().catch(() => speakFallbackStep(idx));
     }
 
     function jumpToStage(targetIdx) {
       if (mode === 'playing' && currentStepIdx === targetIdx) {
-        player.pause();
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.pause();
+        else player.pause();
         mode = 'paused';
         updateHeaderButtons();
         return;
@@ -567,7 +598,8 @@
       if (mode === 'paused' && currentStepIdx === targetIdx) {
         mode = 'playing';
         updateHeaderButtons();
-        player.play().catch(() => stopAllAudio());
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.resume();
+        else player.play().catch(() => speakFallbackStep(targetIdx));
         return;
       }
       playStepAt(targetIdx, true);
@@ -575,22 +607,26 @@
 
     function toggleFullStoryAudio() {
       if (mode === 'playing') {
-        player.pause();
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.pause();
+        else player.pause();
         mode = 'paused';
         updateHeaderButtons();
       } else if (mode === 'paused') {
         mode = 'playing';
         updateHeaderButtons();
-        player.play().catch(() => stopAllAudio());
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.resume();
+        else player.play().catch(() => speakFallbackStep(currentStepIdx));
       } else {
         playStepAt(0, false);
       }
     }
 
     function stopAllAudio() {
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
       player.pause();
       player.currentTime = 0;
       player.onended = null;
+      usingSynth = false;
       mode = 'idle';
       currentStepIdx = 0;
       clearVisualHighlights();

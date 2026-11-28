@@ -353,7 +353,7 @@ export const KT1_EPISODES = [
             voiceRole: 'salma',
             speaker: 'Salma Haddad (watching 5-year-old Karim beside Ibrahim)',
             dialogue:
-              '“Even Jaffa’s citrus groves lie trapped as a tiny enclave on the UN map. Tomorrow the Arab Higher Committee calls a three-day strike—Ibrahim and I pray British police keep the Jaffa–Tel Aviv road calm until spring.”',
+              '“Even Jaffa’s citrus groves lie trapped as a tiny isolated pocket on the UN map. Tomorrow the Arab Higher Committee calls a three-day strike—Ibrahim and I pray British police keep the Jaffa–Tel Aviv road calm until spring.”',
             specFact:
               'Inter-communal civil war broke out the very morning after the UN vote (30 November 1947) as Britain focused purely on evacuating its 100,000 troops.',
           },

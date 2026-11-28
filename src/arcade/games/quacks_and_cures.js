@@ -23,7 +23,6 @@ import {
   renderEscapeBrandBarHTML,
   renderEscapeCoverSealHTML,
   renderTaskDirectiveBannerHTML,
-  bindArchivalLoupeDelegation,
   renderHistoricalCaseFileHTML,
   renderAtmosphericCinemaHTML,
   renderWorkbookCodeCardHTML,
@@ -93,11 +92,11 @@ const SHIFTS = [
     inspectorTitle: 'Guild Master & Parish Priest',
     accent: '#d97706',
     bgGrad: 'linear-gradient(135deg, #271709 0%, #170f07 100%)',
-    propHint: 'Tap hotspots or drag across the apothecary plate to magnify 2.4×!',
+    propHint: 'Magnify the glowing 2.4× detail for each patient!',
     taskWhat:
-      'Inspect the 1348 apothecary source hotspots (or hover/tap 🔍 2.4× Loupe), then prescribe the authentic medieval Galenic method for all 3 patients—avoiding modern time-traveller traps!',
+      'Step 1: Magnify the highlighted 2.4× clue on the 1348 apothecary manuscript. Step 2: Prescribe the authentic medieval Galenic method for all 3 patients (avoiding modern time-traveller traps!) to unlock Shift 2.',
     taskWhy:
-      'In c.1250–1500 the Church enforced Galen’s Four Humours and nobody knew bacteria existed—so even 100% "correct" medieval medicine saved 0/3 plague victims!',
+      'In c.1250–1500 the Church enforced Galen’s Four Humours and nobody knew bacteria existed—so even 100% "orthodox" medieval medicine saved 0/3 plague victims!',
     caseRecordTitle: '1348 Galenic & Supernatural Continuity',
     caseRecordSummary:
       'Astrology, uroscopy, bleeding, and anti-miasma posies dominated because Church authority protected Galen and germs were invisible.',
@@ -106,6 +105,13 @@ const SHIFTS = [
         patient: 'Lord Percy of York',
         ailment: 'Egg-sized black buboes in the armpits, roaring fever, and foul breath during the 1348 Pestilence!',
         avatarMood: 'sick-plague',
+        clueX: 50,
+        clueY: 42,
+        clueBtnLabel: '🔍 Magnify Apothecary Shelf Jars (2.4×)',
+        clueVisual:
+          'Two wooden shelves of ceramic spice-and-theriac jars with hanging herb pouches—zero microscopes, lab flasks, or germ stains exist in 1348!',
+        clueInsight:
+          'Medieval Guild physicians blamed God’s judgement, planetary alignments (Mars & Jupiter), and bad humours—turning to sympathetic remedies like strapping a shaved live chicken to buboes!',
         prompt: 'The Parish Priest & Guild Examiner are watching! What do you diagnose as the PRIMARY CAUSE and Official Treatment?',
         options: [
           {
@@ -138,6 +144,13 @@ const SHIFTS = [
         patient: 'Dame Margery the Baker',
         ailment: 'Flushed red cheeks, throbbing headache, and dark crimson urine in your glass Matula flask!',
         avatarMood: 'flushed',
+        clueX: 38,
+        clueY: 58,
+        clueBtnLabel: '🔍 Magnify Physician & Bedside Vessel (2.4×)',
+        clueVisual:
+          'The blue-robed university physician inspects a tall consultation vessel by sight while lecturing from ancient Galenic authority.',
+        clueInsight:
+          'Under Galen’s Four Humours, "hot, wet" excess blood had to be drained—after checking the Zodiac Man chart so the Moon wasn’t in Aries—by bleeding an arm vein!',
         prompt: 'Using Galen’s Theory of Opposites & the Four Humours, how do you balance Dame Margery?',
         options: [
           {
@@ -168,6 +181,13 @@ const SHIFTS = [
         patient: 'Alderman Giles of London',
         ailment: 'Terrified of catching the Black Death from overflowing city cesspits and smelly butcher lanes!',
         avatarMood: 'panicked',
+        clueX: 72,
+        clueY: 59,
+        clueBtnLabel: '🔍 Magnify Apprentice’s Herb Mortar (2.4×)',
+        clueVisual:
+          'On the right, a young apprentice pounds fragrant sage, rue, and rosemary in a stone mortar beside the open street counter.',
+        clueInsight:
+          'Medieval townspeople believed foul-smelling corrupt air ("Miasma") carried plague—so prevention meant sweet herbal pomanders, burning tar barrels, and barefoot prayer processions!',
         prompt: 'King Edward III demands civic & religious PREVENTION advice. What is authentic 1348 prevention?',
         options: [
           {
@@ -205,9 +225,9 @@ const SHIFTS = [
     inspectorTitle: 'Royal Society Fellow',
     accent: '#a855f7',
     bgGrad: 'linear-gradient(135deg, #211336 0%, #110a1f 100%)',
-    propHint: 'Inspect the 1665 Great Plague broadsheet clues & magnify 2.4×!',
+    propHint: 'Magnify the highlighted 1665 broadsheet panel at 2.4×!',
     taskWhat:
-      'Examine the 1665 Great Plague broadsheet clues, then navigate Vesalius’s human dissections, King Charles II’s deathbed, and Thomas Sydenham’s Peruvian bark!',
+      'Step 1: Magnify the highlighted panel on John Dunstall’s 1665 Great Plague broadsheet at 2.4×. Step 2: Diagnose all 3 Renaissance cases on the right to unlock Shift 3.',
     taskWhy:
       'Renaissance printing and human dissection overturned Galenic anatomy (Vesalius 1543, Harvey 1628), yet bedside treatment barely changed because germs remained unknown.',
     caseRecordTitle: '1543–1685 Anatomical Change vs Bedside Continuity',
@@ -218,6 +238,13 @@ const SHIFTS = [
         patient: 'Anatomy Student at Padua (1543)',
         ailment: 'Dissecting a real human cadaver alongside Andreas Vesalius—something looks VERY different from Galen’s ancient books!',
         avatarMood: 'scholar',
+        clueX: 18,
+        clueY: 19,
+        clueBtnLabel: '🔍 Magnify Printed Engraving Panel #1 (2.4×)',
+        clueVisual:
+          'Fine multi-panel woodcut/copperplate engraving printed onto paper ("PICTORIAL BROADSIDE") so identical visual evidence could spread across Europe.',
+        clueInsight:
+          'Direct human dissection + Gutenberg’s printing press let Vesalius publish 300 detailed drawings proving Galen dissected animals—revealing ONE human jawbone and a solid heart septum!',
         prompt: 'What breakthrough does Vesalius prove in "On the Fabric of the Human Body" (1543)?',
         options: [
           {
@@ -248,6 +275,13 @@ const SHIFTS = [
         patient: 'King Charles II (February 1685)',
         ailment: 'The King collapsed while shaving at Whitehall Palace with a kidney seizure!',
         avatarMood: 'royal',
+        clueX: 50,
+        clueY: 20,
+        clueBtnLabel: '🔍 Magnify 1665 Street Watchmen & Coffins (2.4×)',
+        clueVisual:
+          'Panel 2 shows armed watchmen locking doors and wheeling coffins because anatomical books still could not cure internal seizures or infections.',
+        clueInsight:
+          'Even for a King in 1685, doctors still fell back on desperate humoral continuity—draining pints of royal blood, applying blister beetles, and giving crushed human skull drops!',
         prompt: 'Despite Harvey proving blood circulates in 1628, how do Charles II’s 14 royal physicians ACTUALLY treat him?',
         options: [
           {
@@ -278,6 +312,13 @@ const SHIFTS = [
         patient: 'Merchant Samuel (Ague / Malaria Fever, 1676)',
         ailment: 'Violent shivering bouts every third day after trading ships returned from the Americas!',
         avatarMood: 'shivering',
+        clueX: 82,
+        clueY: 20,
+        clueBtnLabel: '🔍 Magnify Thames Ships in Panel #3 (2.4×)',
+        clueVisual:
+          'Panel 3 shows crowded boats and merchant vessels along the River Thames beneath Old St Paul’s—linking London to Atlantic and New World trade.',
+        clueInsight:
+          '"English Hippocrates" Thomas Sydenham ignored star charts, observed fever symptoms directly at the bedside, and prescribed Peruvian Cinchona ("Jesuits’ Bark" / quinine) brought back by overseas ships!',
         prompt: '"English Hippocrates" Thomas Sydenham arrives! What genuinely effective New World remedy does he prescribe?',
         options: [
           {
@@ -314,9 +355,9 @@ const SHIFTS = [
     inspectorTitle: 'Victorian Hospital Matron & Surgeon',
     accent: '#10b981',
     bgGrad: 'linear-gradient(135deg, #092622 0%, #071717 100%)',
-    propHint: 'Inspect Lister’s 1867 carbolic steam spray & sterile tray!',
+    propHint: 'Magnify Fig. 23’s antiseptic surgical tools at 2.4×!',
     taskWhat:
-      'Inspect Lister’s antiseptic operating theatre plate, then halt Soho’s 1854 cholera outbreak, conquer hospital gangrene, and eradicate smallpox!',
+      'Step 1: Magnify the highlighted equipment in Lister’s Fig. 23 engraving at 2.4×. Step 2: Solve all 3 Industrial Britain cases on the right to unlock Shift 4 (1917 Western Front).',
     taskWhy:
       'Pasteur’s 1861 Germ Theory + Koch’s microbe hunting finally revealed the true cause of infection—turning vaccines, clean water, and carbolic antiseptics into real life-savers!',
     caseRecordTitle: '1796–1875 Germ Theory, Snow, Jenner & Lister',
@@ -327,6 +368,13 @@ const SHIFTS = [
         patient: 'Soho Residents on Broad Street (August 1854)',
         ailment: 'Over 500 neighbours around Golden Square have collapsed with fatal rice-water cholera within 10 days!',
         avatarMood: 'panicked',
+        clueX: 80,
+        clueY: 52,
+        clueBtnLabel: '🔍 Magnify Clean Lotion Jars & Trough (2.4×)',
+        clueVisual:
+          'On the right wooden stand sit sealed glass jars and a clean liquid trough isolating uncontaminated water/lotion from street filth.',
+        clueInsight:
+          'Cholera was spread by contaminated drinking water, NOT airborne miasma—John Snow mapped Soho deaths around one leaky cesspit and removed the Broad Street water-pump handle!',
         prompt: 'Dr John Snow has mapped every death onto a street grid. How do you halt the outbreak?',
         options: [
           {
@@ -357,6 +405,13 @@ const SHIFTS = [
         patient: 'Compound Leg Fracture in Glasgow Royal Infirmary (1867)',
         ailment: 'Anaesthetic chloroform stops pain—but 46% of amputation patients are dying of "Hospital Gangrene" during Surgery’s Black Period!',
         avatarMood: 'bandaged',
+        clueX: 29,
+        clueY: 50,
+        clueBtnLabel: '🔍 Magnify Tripod Steam Sprayer (2.4×)',
+        clueVisual:
+          'Perched on the left wooden tripod stool, Joseph Lister’s carbolic steam sprayer shoots a continuous cone of mist right across the surgeon’s hands and open wound (Fig. 23).',
+        clueInsight:
+          'Anaesthetics only block PAIN, not germs! Soaking instruments, bandages, and the incision in carbolic acid mist kills airborne microbes before sepsis starts!',
         prompt: 'Joseph Lister has just read Louis Pasteur’s 1861 Germ Theory! What do you do BEFORE & DURING surgery?',
         options: [
           {
@@ -387,6 +442,13 @@ const SHIFTS = [
         patient: 'Eight-Year-Old James Phipps in Gloucestershire (1796)',
         ailment: 'Deadly Smallpox is sweeping English villages, scarring and killing rich and poor alike!',
         avatarMood: 'healthy',
+        clueX: 50,
+        clueY: 90,
+        clueBtnLabel: '🔍 Magnify Fig. 23 Preventive Caption (2.4×)',
+        clueVisual:
+          'Printed Fig. 23 caption below the engraving explains "complete... precautions" designed to stop deadly infection BEFORE it can take hold in the body.',
+        clueInsight:
+          'Unlike risky live-smallpox variolation (and remember: antibiotics NEVER cure viruses like smallpox!), Edward Jenner safely prevented smallpox by vaccinating with harmless Cowpox!',
         prompt: 'Country doctor Edward Jenner notices milkmaids like Sarah Nelmes never catch smallpox. What is your move?',
         options: [
           {
@@ -423,9 +485,9 @@ const SHIFTS = [
     accent: '#eab308',
     bgGrad: 'linear-gradient(135deg, #262110 0%, #14120a 100%)',
     isEvacShift: true,
-    propHint: 'Match each casualty to RAP → ADS → CCS → Base Hospital!',
+    propHint: 'Magnify the 1917 CCS operating hut clue at 2.4×!',
     taskWhat:
-      'Check the highlighted Chain of Evacuation station (RAP → ADS → CCS → Base Hospital) and deploy the exact 1915–1917 Western Front surgical breakthrough!',
+      'Step 1: Check the active Chain of Evacuation station (RAP → ADS → CCS → Base) and magnify the 2.4× photo clue. Step 2: Deploy the right 1915–17 Western Front breakthrough for all 3 casualties to unlock Shift 5.',
     taskWhy:
       'Industrial shellfire and manured Flanders mud forced urgent wartime innovation—producing the Thomas Splint, mobile X-rays, Carrel-Dakin irrigation, and the 1917 Cambrai Blood Depot.',
     caseRecordTitle: '1914–18 Western Front Chain of Evacuation',
@@ -436,6 +498,13 @@ const SHIFTS = [
         patient: 'Pte. Thomas Atkins (Compound Femur Fracture)',
         ailment: 'Hit by shell shrapnel in No Man’s Land! Thigh bone shattered, jagged bone ends slicing into muscle & arteries—80% fatal in 1914!',
         avatarMood: 'soldier-leg',
+        clueX: 39,
+        clueY: 24,
+        clueBtnLabel: '🔍 Magnify Electric Lamp & Timber CCS Hut (2.4×)',
+        clueVisual:
+          'Overhead hangs a wired electric surgical lamp inside a clean timber-walled Casualty Clearing Station hut—miles back from muddy front-line dugouts!',
+        clueInsight:
+          'Never attempt major leg surgery in a shelled RAP dugout! Immobilise the broken thigh in traction with a rigid Thomas Splint at the RAP/ADS and motor-ambulance him to the CCS!',
         prompt: 'Stretcher-bearers haul him through Ypres mud! Which Chain of Evacuation protocol & invention raises femur survival from 20% to 82%?',
         highlightNode: 1,
         options: [
@@ -466,6 +535,13 @@ const SHIFTS = [
         patient: 'Cpl. Arthur Jenkins (Flanders Manure-Soil Shrapnel Wound)',
         ailment: 'Deep shrapnel wound packed with heavily manured Belgian farmland soil—crackling, foul-smelling Gas Gangrene is spreading fast!',
         avatarMood: 'soldier-arm',
+        clueX: 46,
+        clueY: 58,
+        clueBtnLabel: '🔍 Magnify White-Gowned CCS Surgical Team (2.4×)',
+        clueVisual:
+          'White-gowned RAMC surgeons and a veiled nursing sister operate deep inside an open limb wound surrounded by sterilised CCS tubing and dressings.',
+        clueInsight:
+          'Penicillin wasn’t mass-produced until WWII! In 1917, rush him to the CCS for mobile X-rays, surgical debridement (cutting out dead tissue), and Carrel-Dakin sterilised salt tubes!',
         prompt: 'Lister’s surface carbolic spray cannot reach deep inside jagged shrapnel tracks, and penicillin doesn’t exist yet! Where & how do you save him?',
         highlightNode: 2,
         options: [
@@ -496,6 +572,13 @@ const SHIFTS = [
         patient: 'Pte. Harry Briggs (Severe Shock & Blood Loss — Cambrai, Nov 1917)',
         ailment: 'Pale, freezing pulse—he will bleed to death from shock before any ambulance train could ever reach a coastal Base Hospital!',
         avatarMood: 'soldier-pale',
+        clueX: 92,
+        clueY: 53,
+        clueBtnLabel: '🔍 Magnify CCS Wall Bottles & Solutions (2.4×)',
+        clueVisual:
+          'Along the right wooden wall shelf stand rows of glass medical bottles and chemical flasks ready for immediate emergency use at the CCS.',
+        clueInsight:
+          'Instead of needing a live donor side-by-side, Oswald Robertson mixed Type-O blood with Sodium Citrate & Citrate-Glucose in chilled glass bottles—creating the first Blood Bank at the CCS!',
         prompt: 'How did RAMC & US Army Captain Oswald Robertson revolutionise blood transfusions before the Battle of Cambrai (1917)?',
         highlightNode: 2,
         options: [
@@ -532,9 +615,9 @@ const SHIFTS = [
     inspectorTitle: 'NHS Chief Medical Officer',
     accent: '#38bdf8',
     bgGrad: 'linear-gradient(135deg, #0b2239 0%, #071322 100%)',
-    propHint: 'Inspect Bevan & 13-year-old Sylvia at Park Hospital (5 July 1948)!',
+    propHint: 'Magnify the 5 July 1948 NHS ward photograph at 2.4×!',
     taskWhat:
-      'Inspect the 1948 NHS launch photograph, treat bacterial pneumonia with mass-produced penicillin, deploy high-tech lung cancer diagnostics, and defeat MRSA!',
+      'Step 1: Magnify the highlighted detail in the 1948 Park Hospital photograph at 2.4×. Step 2: Solve all 3 modern NHS cases on the right to unlock the 800-Year Cinematic Finale!',
     taskWhy:
       'Modern survival combines Big Government (1948 NHS + smoking bans), Wartime/Industrial Mass Production (penicillin), and High-Tech DNA & CT Diagnostics.',
     caseRecordTitle: '1948–Present NHS, Mass Penicillin & DNA',
@@ -545,6 +628,13 @@ const SHIFTS = [
         patient: 'Working-Class Mother & Child (5 July 1948)',
         ailment: 'Severe bacterial pneumonia—before 1948 she couldn’t afford a GP consultation fee (not covered by the 1911 National Insurance Act, which only covered working men)!',
         avatarMood: 'nhs-patient',
+        clueX: 15,
+        clueY: 64,
+        clueBtnLabel: '🔍 Magnify 13-Year-Old Sylvia’s NHS Bed (2.4×)',
+        clueVisual:
+          '13-year-old Sylvia Diggory sits comfortably in crisp hospital sheets at Park Hospital, Manchester on 5 July 1948—receiving specialist care with zero fee!',
+        clueInsight:
+          'Bevan’s tax-funded NHS made hospitals and GPs free at the point of use for women and children too—delivering mass-produced wartime Penicillin (purified by Florey & Chain)!',
         prompt: 'Aneurin Bevan has just launched the National Health Service AND WWII factories scaled a miracle drug. What happens today?',
         options: [
           {
@@ -574,6 +664,13 @@ const SHIFTS = [
         patient: '62-Year-Old Persistent Cough & Chest Shadow (Modern Oncology)',
         ailment: 'Suspected early-stage lung tumour—the UK’s second biggest cancer killer.',
         avatarMood: 'modern-scan',
+        clueX: 33,
+        clueY: 38,
+        clueBtnLabel: '🔍 Magnify Health Minister Aneurin Bevan (2.4×)',
+        clueVisual:
+          'Cabinet Minister Aneurin Bevan (in dark suit) stands right beside the hospital ward team—symbolising modern government funding and state public-health law.',
+        clueInsight:
+          'Cancer is mutated human cells (antibiotics do nothing!)—modern survival unites high-tech CT/PET & biopsy diagnosis, keyhole/radiotherapy treatment, and government smoking bans!',
         prompt: 'How do modern NHS high-tech DIAGNOSIS, TREATMENT, and Government PREVENTION combine here?',
         options: [
           {
@@ -603,6 +700,13 @@ const SHIFTS = [
         patient: 'FINAL BOSS: Ward Outbreak of MRSA + Patient Demanding Antibiotics for Flu!',
         ailment: 'Two crises at once: a sneezing viral flu patient demands penicillin, while a post-op patient has antibiotic-resistant MRSA!',
         avatarMood: 'superbug',
+        clueX: 88,
+        clueY: 44,
+        clueBtnLabel: '🔍 Magnify Nurse’s Spotless Uniform & Pocket Kit (2.4×)',
+        clueVisual:
+          'On the right, a uniformed NHS nurse stands in a spotless ward with clinical scissors and thermometer instruments clipped neatly to her breast pocket.',
+        clueInsight:
+          'Over-using antibiotics breeds superbugs and NEVER cures viral flu—refuse antibiotics for flu, enforce strict aseptic isolation/hand-hygiene for MRSA, and run DNA lab sensitivity tests!',
         prompt: 'Final Career Exam! How do you defeat the 21st-century Antibiotic Resistance crisis?',
         options: [
           {
@@ -636,47 +740,32 @@ const ERA_DIORAMAS = {
   medieval: {
     img: '/images/theriac_compounding_apothecary.jpg',
     fxClass: 'diorama-candle-glow',
-    hotspots: [
-      { x: 26, y: 65, label: '🧪 Humoral Consultation', quip: 'Uroscopy & Four Humours: Galen taught that illness came from imbalanced blood, phlegm, yellow bile, or black bile—checked by urine chart and star signs!' },
-      { x: 48, y: 46, label: '🏺 Theriac Shelf Jars', quip: 'Master Apothecary’s Theriac: Up to 60 exotic spices, viper flesh, and herbs compounded into pricey "cure-all" electuaries for wealthy guild patrons.' },
-      { x: 73, y: 60, label: '🌿 Mortar & Herbs', quip: 'Apprentice grinding sage, rue, and mint—affordable herbal simples mixed alongside prayers, charms, and seasonal bloodletting!' },
-    ],
+    caption:
+      'Medieval Apothecary Compounding Theriac • Guild master, herbal shelf jars, and Four Humours consultation',
   },
   renaissance: {
     img: '/images/med_banner_kt2_5_great_plague_1665.jpg',
     fxClass: 'diorama-candle-glow',
-    hotspots: [
-      { x: 18, y: 22, label: '🛏️ 1665 Sickroom', quip: 'Great Plague Sickroom: Dried lavender, pomanders, and smoking pitch burned to ward off "Miasma"—utterly powerless against rat fleas!' },
-      { x: 50, y: 52, label: '⚰️ Watchmen & Dead-Carts', quip: '1665 Mayoral Orders: Infected houses nailed shut with a red cross ("Lord have mercy upon us") while dead-carts rolled out by torchlight.' },
-      { x: 82, y: 22, label: '⛵ Flight & New Science', quip: 'While courtiers fled down the Thames, Vesalius (1543), Harvey (1628), and Sydenham (1676) quietly overturned 1,400 years of blind faith in Galen!' },
-    ],
+    caption:
+      'London’s Great Plague of 1665 • Sickroom pomanders, sealed quarantine doors, and Thames flight',
   },
   industrial: {
     img: '/images/lister_carbolic_spray.jpg',
     fxClass: 'diorama-mist-glow',
-    hotspots: [
-      { x: 28, y: 52, label: '💨 Carbolic Steam Spray', quip: 'Joseph Lister’s 1865 Carbolic Acid Steam Sprayer: Smells like Carlisle sewage works, cracks your knuckles yellow, and slashes surgical sepsis from 46% to 15%!' },
-      { x: 48, y: 44, label: '🛌 Anaesthesia & Antisepsis', quip: 'Simpson’s 1847 Chloroform ended agonising awake surgery—and Lister’s carbolic mist finally conquered post-operative ward gangrene!' },
-      { x: 80, y: 54, label: '🧴 Sterile Instrument Tray', quip: 'Scalpels and catgut ligatures soaked in carbolic acid—paving the way to 1890s aseptic steam sterilisation, rubber gloves, and surgical masks!' },
-    ],
+    caption:
+      'Joseph Lister’s Antiseptic Operating Theatre (c.1865–70) • Carbolic steam spray, chloroform cone, and soaked tray',
   },
   ramc: {
     img: '/images/edexcel_medicine/kt5/med_kt5_l55_banner_ccs_operating_theatre_l0030464.jpg',
     fxClass: 'diorama-candle-glow',
-    hotspots: [
-      { x: 38, y: 56, label: '🩺 CCS Operating Hut', quip: 'Casualty Clearing Station (CCS): Positioned near railheads outside artillery range so mobile X-rays and urgent surgery stopped gas gangrene in time!' },
-      { x: 64, y: 74, label: '🧊 Citrated Blood & Splint', quip: '1917 Cambrai Blood Depot & Thomas Splint: Sodium citrate stored blood on ice for 26 days, while traction splints lifted femur survival from 20% to 82%!' },
-      { x: 90, y: 56, label: '🧪 Carrel-Dakin Solution', quip: 'Sterilised salt solution pumped through perforated tubes deep into shrapnel wounds where surface antiseptics could not reach!' },
-    ],
+    caption:
+      'British Casualty Clearing Station Operating Theatre, Western Front • Surgical team along the RAMC evacuation chain',
   },
   modern: {
     img: '/images/bevan_first_day_nhs_1948.jpg',
     fxClass: '',
-    hotspots: [
-      { x: 16, y: 66, label: '🏥 First NHS Patient', quip: '5 July 1948 at Park Hospital, Manchester: 13-year-old Sylvia Diggory receives universal hospital care free at the point of delivery!' },
-      { x: 34, y: 44, label: '💚 Aneurin Bevan', quip: 'Health Minister Aneurin Bevan united 2,688 voluntary and municipal hospitals into one National Health Service funded through national taxation.' },
-      { x: 74, y: 52, label: '💊 Antibiotics & Stewardship', quip: 'From Florey & Chain’s mass-produced wartime penicillin to modern DNA screening, CT/MRI imaging, and strict MRSA antibiotic stewardship!' },
-    ],
+    caption:
+      '5 July 1948, Park Hospital, Davyhulme • Health Minister Aneurin Bevan greets 13-year-old NHS patient Sylvia Diggory',
   },
 };
 
@@ -699,7 +788,7 @@ function ensureQuacksStyles() {
       color: #f8fafc;
       display: flex;
       flex-direction: column;
-      min-height: 640px;
+      min-height: 0;
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
     }
     .qac-shell.qac-is-fullscreen {
@@ -719,16 +808,16 @@ function ensureQuacksStyles() {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 8px;
+      gap: 6px;
       flex-wrap: wrap;
-      padding: 8px 14px;
+      padding: 6px 12px;
       background: #0b1120;
       border-bottom: 1px solid rgba(148, 163, 184, 0.22);
     }
     .qac-nav-pills {
       display: flex;
       align-items: center;
-      gap: 5px;
+      gap: 4px;
       flex-wrap: wrap;
     }
     .qac-step-pill {
@@ -736,9 +825,9 @@ function ensureQuacksStyles() {
       border: 1px solid #334155;
       background: #111827;
       color: #cbd5e1;
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       font-weight: 800;
-      padding: 5px 10px;
+      padding: 4px 9px;
       border-radius: 999px;
       cursor: pointer;
     }
@@ -756,9 +845,9 @@ function ensureQuacksStyles() {
       border: 1px solid rgba(251, 191, 36, 0.45);
       background: rgba(15, 23, 42, 0.9);
       color: #fef3c7;
-      font-size: 0.73rem;
+      font-size: 0.71rem;
       font-weight: 800;
-      padding: 5px 10px;
+      padding: 4px 9px;
       border-radius: 8px;
       cursor: pointer;
     }
@@ -770,10 +859,10 @@ function ensureQuacksStyles() {
     .qac-cover-stage {
       flex: 1;
       display: grid;
-      grid-template-columns: minmax(260px, 1.02fr) minmax(300px, 1.18fr);
-      gap: 24px;
+      grid-template-columns: minmax(250px, 0.98fr) minmax(300px, 1.22fr);
+      gap: 20px;
       align-items: center;
-      padding: 24px 26px;
+      padding: 16px 22px;
       background:
         radial-gradient(ellipse at 25% 35%, rgba(16, 185, 129, 0.16), transparent 60%),
         linear-gradient(180deg, #080d19 0%, #050811 100%);
@@ -787,18 +876,18 @@ function ensureQuacksStyles() {
     }
     .qac-cover-plate img {
       width: 100%;
-      max-height: 320px;
+      max-height: 230px;
       object-fit: contain;
       display: block;
     }
     .qac-cover-cta-primary {
       width: 100%;
-      padding: 12px 18px;
+      padding: 11px 16px;
       border-radius: 10px;
       border: 1.5px solid #fde047;
       background: linear-gradient(135deg, #059669 0%, #065f46 100%);
       color: #ffffff;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 900;
       letter-spacing: 0.03em;
       cursor: pointer;
@@ -809,7 +898,7 @@ function ensureQuacksStyles() {
       display: grid;
       grid-template-columns: repeat(5, minmax(0, 1fr));
       gap: 8px;
-      padding: 10px 16px;
+      padding: 8px 14px;
       background: #050811;
       border-top: 1px solid rgba(245, 158, 11, 0.28);
     }
@@ -817,8 +906,8 @@ function ensureQuacksStyles() {
       background: rgba(15, 23, 42, 0.78);
       border: 1px solid #1e293b;
       border-radius: 8px;
-      padding: 6px 8px;
-      font-size: 0.7rem;
+      padding: 5px 8px;
+      font-size: 0.69rem;
       color: #94a3b8;
       display: flex;
       flex-direction: column;
@@ -830,36 +919,82 @@ function ensureQuacksStyles() {
       background: rgba(6, 78, 59, 0.25);
     }
     .qac-wrap {
-      padding: 14px 16px;
+      padding: 10px 14px;
       width: 100%;
       flex: 1;
       overflow-x: clip;
     }
+    .qac-status-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      padding: 7px 12px;
+      margin-top: 8px;
+      background: #0b1120;
+      border: 1px solid #1e293b;
+      border-radius: 10px;
+      font-size: 0.76rem;
+      font-weight: 800;
+    }
+    .qac-status-metrics {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .qac-ramc-bar {
+      display: flex;
+      gap: 5px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
     .qac-main-split {
       display: grid;
-      grid-template-columns: minmax(270px, 0.96fr) minmax(300px, 1.14fr);
-      gap: 16px;
+      grid-template-columns: minmax(270px, 0.98fr) minmax(300px, 1.12fr);
+      gap: 14px;
       align-items: start;
-      margin-top: 12px;
+      margin-top: 10px;
     }
     .qac-stage-card {
       border-radius: 14px;
-      padding: 13px;
+      padding: 12px;
     }
     .qac-case-card {
       background: #111827;
       border: 1.5px solid #334155;
       border-radius: 14px;
-      padding: 18px;
+      padding: 15px 16px;
       color: #f8fafc;
+    }
+    .qac-clue-callout {
+      margin-top: 8px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, rgba(6, 78, 59, 0.45), rgba(15, 23, 42, 0.95));
+      border: 1.5px solid #34d399;
+      color: #ecfdf5;
+      font-size: 0.8rem;
+      line-height: 1.44;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+    }
+    .qac-clue-prompt {
+      margin-top: 8px;
+      padding: 8px 11px;
+      border-radius: 9px;
+      background: rgba(15, 23, 42, 0.88);
+      border: 1px dashed rgba(251, 191, 36, 0.55);
+      color: #fde68a;
+      font-size: 0.77rem;
+      line-height: 1.38;
     }
     .qac-remedy-grid {
       display: flex;
       flex-direction: column;
-      gap: 9px;
+      gap: 8px;
     }
     .qac-opt-btn,
-    .qac-hotspot-btn,
     .qac-shell .arcade-btn-primary {
       touch-action: manipulation;
       -webkit-tap-highlight-color: transparent;
@@ -868,7 +1003,7 @@ function ensureQuacksStyles() {
       .qac-cover-stage,
       .qac-main-split {
         grid-template-columns: 1fr;
-        padding: 14px;
+        padding: 12px;
       }
       .qac-trail-strip {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -878,20 +1013,158 @@ function ensureQuacksStyles() {
   document.head.appendChild(style);
 }
 
-function renderEraSceneWithLoupe(shift, currentCase, activeInspectText, loupePinned) {
+function computeContainedBox(stage, img) {
+  const sRect = stage.getBoundingClientRect();
+  const sw = sRect.width || 1;
+  const sh = sRect.height || 1;
+  const nw = img?.naturalWidth || sw;
+  const nh = img?.naturalHeight || sh;
+  const scale = Math.min(sw / nw, sh / nh);
+  const rw = nw * scale;
+  const rh = nh * scale;
+  const ox = (sw - rw) / 2;
+  const oy = (sh - rh) / 2;
+  return { sw, sh, rw, rh, ox, oy };
+}
+
+function syncPinToContainedImage(wrap) {
+  if (!wrap) return;
+  const stage = wrap.querySelector('[data-loupe-stage]');
+  const img = wrap.querySelector('[data-loupe-img]');
+  const pin = wrap.querySelector('[data-loupe-pin]');
+  if (!stage || !img || !pin) return;
+  const cx = Number(wrap.getAttribute('data-clue-x')) || 50;
+  const cy = Number(wrap.getAttribute('data-clue-y')) || 50;
+  const apply = () => {
+    const { sw, sh, rw, rh, ox, oy } = computeContainedBox(stage, img);
+    const px = ((ox + (cx / 100) * rw) / sw) * 100;
+    const py = ((oy + (cy / 100) * rh) / sh) * 100;
+    pin.style.left = `${px.toFixed(2)}%`;
+    pin.style.top = `${py.toFixed(2)}%`;
+  };
+  if (img.complete && img.naturalWidth > 0) apply();
+  else img.addEventListener('load', apply, { once: true });
+}
+
+function bindQuacksLoupeControls(rootEl, onClueUnlocked) {
+  if (!rootEl || rootEl.__qacLoupeBound) return;
+  rootEl.__qacLoupeBound = true;
+
+  const positionLensAtImagePct = (wrap, imgPctX, imgPctY) => {
+    const stage = wrap.querySelector('[data-loupe-stage]');
+    const lens = wrap.querySelector('[data-loupe-lens]');
+    const img = wrap.querySelector('[data-loupe-img]');
+    if (!stage || !lens || !img) return;
+    const { sw, sh, rw, rh, ox, oy } = computeContainedBox(stage, img);
+    if (sw <= 2 || sh <= 2) return;
+    const clampedX = Math.max(3, Math.min(97, imgPctX));
+    const clampedY = Math.max(3, Math.min(97, imgPctY));
+    const stageX = ox + (clampedX / 100) * rw;
+    const stageY = oy + (clampedY / 100) * rh;
+    const zoom = 2.4;
+    lens.style.left = `${stageX}px`;
+    lens.style.top = `${stageY}px`;
+    lens.style.backgroundRepeat = 'no-repeat';
+    lens.style.backgroundColor = '#050811';
+    lens.style.backgroundSize = `${rw * zoom}px ${rh * zoom}px`;
+    lens.style.backgroundPosition = `${-(clampedX / 100) * rw * zoom + 79}px ${-(clampedY / 100) * rh * zoom + 79}px`;
+    stage.classList.add('is-zooming');
+
+    const targetX = Number(wrap.getAttribute('data-clue-x')) || 50;
+    const targetY = Number(wrap.getAttribute('data-clue-y')) || 50;
+    const dist = Math.hypot(clampedX - targetX, clampedY - targetY);
+    if (dist <= 18 && typeof onClueUnlocked === 'function') {
+      onClueUnlocked(wrap.getAttribute('data-loupe-wrap'), wrap);
+    }
+  };
+
+  rootEl.addEventListener('pointermove', (e) => {
+    const stage = e.target.closest('[data-loupe-stage]');
+    if (!stage) return;
+    const wrap = stage.closest('[data-loupe-wrap]');
+    const img = wrap?.querySelector('[data-loupe-img]');
+    if (!wrap || !img) return;
+    const rect = stage.getBoundingClientRect();
+    const { rw, rh, ox, oy } = computeContainedBox(stage, img);
+    const relX = ((e.clientX - rect.left - ox) / Math.max(1, rw)) * 100;
+    const relY = ((e.clientY - rect.top - oy) / Math.max(1, rh)) * 100;
+    positionLensAtImagePct(wrap, relX, relY);
+  });
+
+  rootEl.addEventListener(
+    'pointerleave',
+    (e) => {
+      const stage = e.target.closest?.('[data-loupe-stage]');
+      if (stage && !stage.dataset.pinnedZoom) {
+        stage.classList.remove('is-zooming');
+      }
+    },
+    true,
+  );
+
+  rootEl.addEventListener('click', (e) => {
+    const spotBtn = e.target.closest('[data-loupe-spot]');
+    const stageHit = !spotBtn ? e.target.closest('[data-loupe-stage]') : null;
+    if (!spotBtn && !stageHit) return;
+    const wrap = (spotBtn || stageHit).closest('[data-loupe-wrap]');
+    if (!wrap) return;
+    const loupeId = wrap.getAttribute('data-loupe-wrap');
+    const cx = Number(wrap.getAttribute('data-clue-x')) || 50;
+    const cy = Number(wrap.getAttribute('data-clue-y')) || 50;
+    const stage = wrap.querySelector('[data-loupe-stage]');
+    if (stage) {
+      if (spotBtn && stage.dataset.pinnedZoom === '1') {
+        delete stage.dataset.pinnedZoom;
+        stage.classList.remove('is-zooming');
+      } else {
+        stage.dataset.pinnedZoom = '1';
+        positionLensAtImagePct(wrap, cx, cy);
+      }
+    }
+    if (typeof onClueUnlocked === 'function') {
+      onClueUnlocked(loupeId, wrap);
+    }
+  });
+}
+
+function renderQuacksClueCalloutHTML(curCase, clueFound) {
+  if (!clueFound) {
+    return `
+      <div class="qac-clue-prompt">
+        🔍 <strong>Step 1 — Inspect at 2.4×:</strong> Click <em>“${curCase.clueBtnLabel}”</em> (or hover the magnifying lens over the glowing pin on the medical plate) to uncover the visual clue for this patient.
+      </div>
+    `;
+  }
+  return `
+    <div class="qac-clue-callout">
+      <div style="font-size:0.7rem;font-weight:900;letter-spacing:0.06em;color:#6ee7b7;text-transform:uppercase;margin-bottom:4px;">
+        🔎 2.4× ARCHIVAL MEDICAL CLUE UNCOVERED (+20 PTS)
+      </div>
+      <div style="margin-bottom:4px;color:#fef3c7;">
+        <strong>👁️ Visible in Source:</strong> ${curCase.clueVisual}
+      </div>
+      <div style="color:#d1fae5;">
+        <strong>💡 Medical Reasoning Clue:</strong> ${curCase.clueInsight}
+      </div>
+    </div>
+  `;
+}
+
+function renderEraSceneWithLoupe(shift, currentCase, loupeId, clueFound) {
   const dio = ERA_DIORAMAS[shift.id] || ERA_DIORAMAS.medieval;
   const activeNode = currentCase?.highlightNode ?? 1;
-  const loupeId = `qac-loupe-${shift.id}`;
-  const firstHotspot = dio.hotspots[0] || { x: 50, y: 50 };
+  const cx = currentCase?.clueX ?? 50;
+  const cy = currentCase?.clueY ?? 50;
+  const btnLbl = currentCase?.clueBtnLabel || '🔍 Magnify Source 2.4×';
 
   const ramcStrip =
     shift.id === 'ramc'
       ? `
-      <div class="qac-ramc-strip" style="position:absolute;top:10px;left:10px;right:10px;display:flex;gap:5px;flex-wrap:wrap;z-index:4;">
+      <div class="qac-ramc-bar" aria-label="1917 RAMC Chain of Evacuation">
         ${['1. RAP (200m)', '2. ADS (Triage)', '3. CCS (X-Ray & Blood)', '4. Base Hospital']
           .map(
             (lbl, i) => `
-            <span style="flex:1 1 95px;text-align:center;padding:3px 7px;border-radius:7px;font-size:0.68rem;font-weight:900;background:${i === activeNode ? 'rgba(234,179,8,0.94)' : 'rgba(15,23,42,0.88)'};color:${i === activeNode ? '#0f172a' : '#cbd5e1'};border:1.5px solid ${i === activeNode ? '#fef08a' : '#475569'};">
+            <span style="flex:1 1 92px;text-align:center;padding:4px 7px;border-radius:7px;font-size:0.68rem;font-weight:900;background:${i === activeNode ? 'rgba(234,179,8,0.95)' : 'rgba(15,23,42,0.9)'};color:${i === activeNode ? '#0f172a' : '#cbd5e1'};border:1.5px solid ${i === activeNode ? '#fef08a' : '#475569'};">
               ${i === activeNode ? '📍 ' : ''}${lbl}
             </span>
           `,
@@ -902,34 +1175,33 @@ function renderEraSceneWithLoupe(shift, currentCase, activeInspectText, loupePin
       : '';
 
   return `
-    <div data-loupe-wrap="${loupeId}" data-clue-x="${firstHotspot.x}" data-clue-y="${firstHotspot.y}">
-      <div class="diorama-viewport hh-er-loupe-stage" data-loupe-stage="${loupeId}" style="min-height:260px;border-radius:10px;">
-        <img src="${dio.img}" alt="${shift.eraTitle}" class="diorama-img" data-loupe-img="${loupeId}" style="object-fit:contain;max-height:310px;" />
+    ${ramcStrip}
+    <div class="hh-er-loupe-card" data-loupe-wrap="${loupeId}" data-clue-x="${cx}" data-clue-y="${cy}">
+      <div class="diorama-viewport hh-er-loupe-stage" data-loupe-stage="${loupeId}">
+        <img src="${dio.img}" alt="${shift.eraTitle}" class="diorama-img" data-loupe-img="${loupeId}" style="object-fit:contain;" />
         <div class="diorama-vignette"></div>
         ${dio.fxClass ? `<div class="${dio.fxClass}"></div>` : ''}
-        ${ramcStrip}
-        ${dio.hotspots
-          .map(
-            (h, hIdx) => `
-            <button type="button" class="diorama-hotspot qac-hotspot-btn" data-hidx="${hIdx}" style="left:${h.x}%;top:${h.y}%;z-index:6;">
-              ${h.label}
-            </button>
-          `,
-          )
-          .join('')}
+        <button type="button"
+                class="hh-er-loupe-target-pin ${clueFound ? 'is-found' : ''}"
+                data-loupe-pin="${loupeId}"
+                data-loupe-spot="${loupeId}"
+                style="left:${cx}%;top:${cy}%;"
+                aria-label="${btnLbl}"
+                title="${btnLbl}">
+          <i class="fa-solid ${clueFound ? 'fa-check' : 'fa-magnifying-glass'}"></i>
+        </button>
         <div class="hh-er-loupe-lens" data-loupe-lens="${loupeId}" style="background-image:url('${dio.img}');"></div>
       </div>
-      <div class="hh-er-loupe-toolbar" style="border-radius:0 0 10px 10px;">
-        <button type="button" class="hh-er-loupe-btn ${loupePinned ? 'is-active' : ''}" data-loupe-spot="${loupeId}">
-          ${loupePinned ? '✓ 2.4× Brass Loupe Pinned' : '🔍 Magnify Source 2.4×'}
+      <div class="hh-er-loupe-toolbar">
+        <button type="button" class="hh-er-loupe-btn ${clueFound ? 'is-active' : ''}" data-loupe-spot="${loupeId}">
+          ${clueFound ? '✓ 2.4× Medical Clue Uncovered (Toggle Zoom)' : btnLbl}
         </button>
-        <span style="font-size:0.69rem;color:#cbd5e1;font-weight:700;">Tap hotspots or hover plate to inspect</span>
+        <span style="font-size:0.69rem;color:#94a3b8;font-weight:700;">Hover/drag plate to inspect 2.4×</span>
       </div>
-      ${
-        activeInspectText
-          ? `<div style="margin-top:8px;padding:8px 11px;border-radius:9px;background:rgba(15,23,42,0.92);border:1px solid ${shift.accent};color:#fef3c7;font-size:0.78rem;line-height:1.4;">🔍 ${activeInspectText}</div>`
-          : ''
-      }
+      <div class="hh-er-cinema-caption">${dio.caption}</div>
+    </div>
+    <div id="qac-clue-slot" aria-live="polite">
+      ${renderQuacksClueCalloutHTML(currentCase, clueFound)}
     </div>
   `;
 }
@@ -946,21 +1218,26 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
   let orthodoxyHits = 0;
   let totalDecisions = 0;
   let guildSuspicion = 0;
-  let activeInspectText = '';
   let answeredOutcome = null;
   let xpAwarded = false;
   let isFullscreen = false;
   let audioMuted = false;
   let savedByShift = SHIFTS.map(() => 0);
   const completedShifts = new Set();
-  const pinnedLoupes = new Set();
+  const inspectedLoupes = new Set();
   let pb = getArcadePersonalBest(unitId, 'quacks', 'all');
 
   const cinemaVoice = createEscapeCinemaVoicePlayer();
 
   function wakeQuacksAudio() {
+    if (audioMuted) return null;
     const aCtx = arcadeAudio.ensureContext();
     if (aCtx) window.__hhRegisterAudioCtx?.(aCtx);
+    return aCtx;
+  }
+
+  function playSfx(fn) {
+    if (!audioMuted) fn?.();
   }
 
   function toggleFullscreen(forceVal) {
@@ -986,6 +1263,7 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
   }
 
   function startCinema(targetMode) {
+    cinemaVoice.stop();
     wakeQuacksAudio();
     mode = targetMode;
     cinemaIdx = 0;
@@ -995,21 +1273,20 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
   }
 
   function restartCareer() {
-    wakeQuacksAudio();
     cinemaVoice.stop();
-    arcadeAudio.levelUp();
+    wakeQuacksAudio();
+    playSfx(() => arcadeAudio.levelUp());
     shiftIdx = 0;
     caseIdx = 0;
     score = 0;
     orthodoxyHits = 0;
     totalDecisions = 0;
     guildSuspicion = 0;
-    activeInspectText = '';
     answeredOutcome = null;
     xpAwarded = false;
     savedByShift = SHIFTS.map(() => 0);
     completedShifts.clear();
-    pinnedLoupes.clear();
+    inspectedLoupes.clear();
     mode = 'clinic';
     render();
   }
@@ -1032,7 +1309,7 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
         savedByShift[shiftIdx]++;
         score += 50;
       }
-      arcadeAudio.correct();
+      playSfx(() => arcadeAudio.correct());
       recordQuestionResult(
         qId,
         true,
@@ -1047,7 +1324,7 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
       );
     } else {
       guildSuspicion = Math.min(100, guildSuspicion + 10);
-      arcadeAudio.wrong();
+      playSfx(() => arcadeAudio.wrong());
       const rightOpt = curCase.options.find((o) => o.isOrthodox);
       recordQuestionResult(
         qId,
@@ -1072,10 +1349,10 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
   }
 
   function advanceNext() {
+    cinemaVoice.stop();
     wakeQuacksAudio();
     const shift = SHIFTS[shiftIdx];
     answeredOutcome = null;
-    activeInspectText = '';
     if (caseIdx + 1 < shift.cases.length) {
       caseIdx++;
       render();
@@ -1083,7 +1360,7 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
       completedShifts.add(shift.id);
       shiftIdx++;
       caseIdx = 0;
-      arcadeAudio.levelUp();
+      playSfx(() => arcadeAudio.levelUp());
       render();
     } else {
       completedShifts.add(shift.id);
@@ -1157,18 +1434,18 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
         </div>
         <div>
           ${renderEscapeCoverSealHTML('THE HISTORY REVISION HUB • OFFICIAL MEDICAL ESCAPE CLINIC')}
-          <div style="font-size:0.74rem;font-weight:900;letter-spacing:0.12em;color:#34d399;text-transform:uppercase;margin-bottom:6px;">
+          <div style="font-size:0.72rem;font-weight:900;letter-spacing:0.12em;color:#34d399;text-transform:uppercase;margin-bottom:4px;">
             FIVE-ERA HOSPITAL SHIFT • EDEXCEL PAPER 1 (c.1250–PRESENT)
           </div>
-          <h2 style="font-family:'Playfair Display',Georgia,serif;font-size:clamp(1.65rem,2.8vw,2.25rem);margin:0 0 10px 0;color:#fef3c7;line-height:1.12;">
+          <h2 style="font-family:'Playfair Display',Georgia,serif;font-size:clamp(1.5rem,2.5vw,2.05rem);margin:0 0 8px 0;color:#fef3c7;line-height:1.12;">
             Quacks &amp; Cures: 800 Years on Call
           </h2>
-          <p style="color:#cbd5e1;font-size:0.92rem;line-height:1.58;margin:0 0 14px 0;">
-            Step onto the ward across five historical eras—from <strong>1348 plague apothecaries</strong> and <strong>Vesalius’s Padua anatomy</strong> to <strong>Lister’s carbolic steam spray</strong>, <strong>1917 Western Front triage</strong>, and <strong>Aneurin Bevan’s 1948 NHS</strong>. Magnify authentic medical engravings with your <strong>2.4× Brass Loupe</strong>, spot time-traveller traps, and unlock your Workbook Verification Code!
+          <p style="color:#cbd5e1;font-size:0.87rem;line-height:1.5;margin:0 0 11px 0;">
+            Step onto the ward across five historical eras—from <strong>1348 plague apothecaries</strong> and <strong>Vesalius’s Padua anatomy</strong> to <strong>Lister’s carbolic steam spray</strong>, <strong>1917 Western Front triage</strong>, and <strong>Aneurin Bevan’s 1948 NHS</strong>. Magnify authentic medical plates under your <strong>2.4× Brass Loupe</strong> to uncover visual diagnostic clues and unlock your Historical Verdict Phrase!
           </p>
-          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px;">
-            <span class="hh-er-era-pill">🔍 2.4× Medical Plate Loupe</span>
-            <span class="hh-er-era-pill">🚑 1917 RAMC Evacuation Map</span>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px;">
+            <span class="hh-er-era-pill">🔍 2.4× Medical Clue Loupe</span>
+            <span class="hh-er-era-pill">🚑 1917 RAMC Evacuation Bar</span>
             <span class="hh-er-era-pill">💚 Live Era Survival Graph</span>
             <span class="hh-er-era-pill">🎙️ Voiced 1348 &amp; 1948 Cinema</span>
           </div>
@@ -1194,7 +1471,7 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
         ${
           !isLast
             ? `<button type="button" class="qac-cover-cta-primary" style="width:auto;margin:0;" id="qac-cinema-next-btn">▶ Next Finale Scene (${cinemaIdx + 2}/${slides.length}) →</button>`
-            : `<button type="button" class="qac-cover-cta-primary" style="width:auto;margin:0;" id="qac-open-report-btn">🏆 View 800-Year Career Report &amp; Workbook Code →</button>`
+            : `<button type="button" class="qac-cover-cta-primary" style="width:auto;margin:0;" id="qac-open-report-btn">🏆 View 800-Year Career Report &amp; Verdict Phrase →</button>`
         }
         <button type="button" class="qac-util-btn" id="qac-cinema-replay-btn">🔊 Replay Voiceover</button>
       `
@@ -1233,7 +1510,8 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
     const curCase = shift.cases[caseIdx];
     const totalSavedSoFar = savedByShift.reduce((a, b) => a + b, 0);
     const shiftSaved = savedByShift[shiftIdx];
-    const loupeId = `qac-loupe-${shift.id}`;
+    const loupeId = `qac-loupe-${shift.id}-${caseIdx}`;
+    const clueFound = inspectedLoupes.has(loupeId);
 
     const caseItems = SHIFTS.map((s, sIdx) => ({
       collected: completedShifts.has(s.id),
@@ -1245,14 +1523,6 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
 
     return `
       <div class="qac-wrap">
-        <div class="tlb-hud qac-hud" style="border-color:${shift.accent};margin-bottom:10px;">
-          <div class="tlb-stat"><span>Score</span><strong class="cyan">${score}</strong></div>
-          <div class="tlb-stat"><span>Period Accuracy</span><strong class="amber">${orthodoxyHits}/${totalDecisions}</strong></div>
-          <div class="tlb-stat"><span>Shift Saved</span><strong class="${shiftSaved > 0 ? 'green' : ''}">${shiftSaved}/${shift.cases.length}</strong></div>
-          <div class="tlb-stat"><span>Total Saved</span><strong class="green">${totalSavedSoFar}/15</strong></div>
-          <div class="tlb-stat"><span>Best</span><strong>${Math.max(pb, score)}</strong></div>
-        </div>
-
         ${renderTaskDirectiveBannerHTML({
           kicker: `🎯 ${shift.eraBadge} • PATIENT ${caseIdx + 1} OF ${shift.cases.length}`,
           whatToDo: shift.taskWhat,
@@ -1260,33 +1530,38 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
           solved: Boolean(answeredOutcome),
         })}
 
+        <div class="qac-status-strip" role="status" aria-label="Hospital Ward Live Status">
+          <div class="qac-status-metrics">
+            <span>🏅 Score: <strong id="qac-live-score" style="color:#38bdf8;">${score}</strong></span>
+            <span>🎯 Period Accuracy: <strong style="color:#fbbf24;">${orthodoxyHits}/${totalDecisions}</strong></span>
+            <span>🩺 Shift Saved: <strong style="color:${shiftSaved > 0 ? '#34d399' : '#cbd5e1'};">${shiftSaved}/${shift.cases.length}</strong></span>
+            <span>💚 Total Saved: <strong style="color:#34d399;">${totalSavedSoFar}/15</strong></span>
+          </div>
+          <span style="font-size:0.74rem;color:#94a3b8;">Best: <strong style="color:#f8fafc;">${Math.max(pb, score)}</strong></span>
+        </div>
+
         <div class="qac-main-split">
           <div class="qac-stage-card" style="background:${shift.bgGrad};border:2px solid ${shift.accent};">
             <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:8px;">
               <span style="background:rgba(0,0,0,0.45);border:1px solid ${shift.accent};color:#fde047;padding:3px 10px;border-radius:999px;font-size:0.71rem;font-weight:900;">
                 ${shift.eraTitle}
               </span>
-              <span style="font-size:0.73rem;color:#cbd5e1;font-weight:700;">${shift.propHint}</span>
+              <span style="font-size:0.71rem;color:#e2e8f0;font-weight:700;">Inspector: ${shift.inspectorTitle}</span>
             </div>
-            ${renderEraSceneWithLoupe(shift, curCase, activeInspectText, pinnedLoupes.has(loupeId))}
+            ${renderEraSceneWithLoupe(shift, curCase, loupeId, clueFound)}
           </div>
 
           <div class="qac-case-card">
-            <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:10px;margin-bottom:10px;">
-              <div>
-                <div style="font-size:0.72rem;font-weight:800;text-transform:uppercase;color:${shift.accent};">PATIENT ON THE COUCH</div>
-                <h3 style="margin:2px 0 0 0;font-size:1.2rem;color:#ffffff;">${curCase.patient}</h3>
-              </div>
-              <span style="background:#1e293b;border:1px solid #475569;color:#cbd5e1;font-size:0.74rem;font-weight:700;padding:4px 10px;border-radius:6px;">
-                Inspector: ${shift.inspectorTitle}
-              </span>
+            <div style="margin-bottom:8px;">
+              <div style="font-size:0.71rem;font-weight:800;text-transform:uppercase;color:${shift.accent};">PATIENT ON THE COUCH (${caseIdx + 1} OF ${shift.cases.length})</div>
+              <h3 style="margin:2px 0 0 0;font-size:1.14rem;color:#ffffff;">${curCase.patient}</h3>
             </div>
 
-            <div style="background:#0b1120;border-left:4px solid #ef4444;border-radius:8px;padding:10px 13px;margin-bottom:12px;color:#fecaca;font-size:0.9rem;line-height:1.45;">
+            <div style="background:#0b1120;border-left:4px solid #ef4444;border-radius:8px;padding:9px 12px;margin-bottom:10px;color:#fecaca;font-size:0.86rem;line-height:1.42;">
               <strong>Symptoms:</strong> &ldquo;${curCase.ailment}&rdquo;
             </div>
 
-            <p style="margin:0 0 12px 0;font-weight:800;color:#f8fafc;font-size:0.95rem;">
+            <p style="margin:0 0 10px 0;font-weight:800;color:#f8fafc;font-size:0.93rem;">
               ${curCase.prompt}
             </p>
 
@@ -1311,22 +1586,22 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
             ${
               answeredOutcome
                 ? `
-              <div style="margin-top:14px;background:${answeredOutcome.chosen.isOrthodox ? 'rgba(16,185,129,0.12)' : 'rgba(239,68,68,0.12)'};border:1.5px solid ${answeredOutcome.chosen.isOrthodox ? '#10b981' : '#ef4444'};border-radius:12px;padding:13px 15px;">
+              <div style="margin-top:12px;background:${answeredOutcome.chosen.isOrthodox ? 'rgba(16,185,129,0.12)' : 'rgba(239,68,68,0.12)'};border:1.5px solid ${answeredOutcome.chosen.isOrthodox ? '#10b981' : '#ef4444'};border-radius:12px;padding:12px 14px;">
                 <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:6px;">
-                  <strong style="color:${answeredOutcome.chosen.isOrthodox ? '#6ee7b7' : '#fca5a5'};font-size:0.9rem;">
+                  <strong style="color:${answeredOutcome.chosen.isOrthodox ? '#6ee7b7' : '#fca5a5'};font-size:0.88rem;">
                     ${answeredOutcome.chosen.inspectorQuip}
                   </strong>
-                  <span style="background:#0f172a;border:1px solid #475569;padding:3px 10px;border-radius:999px;font-size:0.73rem;font-weight:800;color:${answeredOutcome.chosen.survived ? '#34d399' : '#f87171'};">
+                  <span style="background:#0f172a;border:1px solid #475569;padding:3px 10px;border-radius:999px;font-size:0.72rem;font-weight:800;color:${answeredOutcome.chosen.survived ? '#34d399' : '#f87171'};">
                     ${answeredOutcome.chosen.survived ? '💚 PATIENT LIVED!' : '💀 PATIENT DIED!'}
                   </span>
                 </div>
-                <p style="margin:0 0 12px 0;font-size:0.84rem;color:#cbd5e1;line-height:1.45;">
+                <p style="margin:0 0 11px 0;font-size:0.83rem;color:#cbd5e1;line-height:1.44;">
                   <strong>🎓 Edexcel Paper 1 Exam Link:</strong> ${answeredOutcome.chosen.examNote}
                 </p>
                 <button type="button" class="arcade-btn-primary" id="qac-next-btn">
                   ${
                     caseIdx + 1 < shift.cases.length
-                      ? 'See Next Patient'
+                      ? `See Next Patient (${caseIdx + 2}/${shift.cases.length})`
                       : shiftIdx + 1 < SHIFTS.length
                         ? `Advance Time Machine → ${SHIFTS[shiftIdx + 1].eraBadge.split('•')[1].trim()}`
                         : '🎬 Watch Voiced 800-Year Medical Finale'
@@ -1351,7 +1626,7 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
     wakeQuacksAudio();
     if (!xpAwarded) {
       xpAwarded = true;
-      arcadeAudio.levelUp();
+      playSfx(() => arcadeAudio.levelUp());
       window.hhAwardXp?.({ amount: 30, source: 'quacks_and_cures', unitId: 'edexcel_medicine' });
     }
     const { isNewBest, best } = saveArcadePersonalBest(unitId, 'quacks', 'all', score);
@@ -1367,9 +1642,9 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
           : '🐔 Master of the Medieval Plague Chicken';
 
     return `
-      <div class="qac-wrap" style="display:flex;align-items:center;justify-content:center;padding:24px 16px;">
+      <div class="qac-wrap" style="display:flex;align-items:center;justify-content:center;padding:20px 16px;">
         <div class="arcade-result-panel" style="max-width:790px;width:100%;margin:0 auto;">
-          <div style="font-size:2.7rem;margin-bottom:4px;">${isGold ? '🥇' : isNewBest ? '🏆' : '🩺'}</div>
+          <div style="font-size:2.6rem;margin-bottom:4px;">${isGold ? '🥇' : isNewBest ? '🏆' : '🩺'}</div>
           <div style="display:inline-block;background:rgba(56,189,248,0.15);border:1.5px solid #38bdf8;color:#bae6fd;font-weight:800;padding:5px 16px;border-radius:999px;margin-bottom:12px;">
             ${isGold ? '🥇 GOLD MEDICAL HISTORIAN SEAL • ' : ''}${rank}
           </div>
@@ -1403,10 +1678,10 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
 
           <div style="text-align:left;margin-bottom:16px;">
             ${renderWorkbookCodeCardHTML({
-              slotLabel: 'MEDICINE IN BRITAIN WORKBOOK • BACK COVER VERDICT LEDGER',
+              slotLabel: 'OFFICIAL HISTORICAL VERDICT PHRASE • MEDICINE IN BRITAIN (c.1250–PRESENT)',
               phrase: 'GERM THEORY PENICILLIN AND NHS TRANSFORMED SURVIVAL',
               instruction:
-                'Write this exact unlocked verdict phrase into the Escape Room Verdict Ledger on the Back Cover of your Medicine in Britain Pupil Workbook!',
+                'Record this unlocked Historical Verdict Phrase in your planner, exercise book, or digital class assignment (Teams / Google Classroom) to verify completion!',
             })}
           </div>
 
@@ -1425,19 +1700,38 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
 
   stageEl.innerHTML = `<div class="qac-shell" id="qac-root-shell"></div>`;
   const shellEl = stageEl.querySelector('#qac-root-shell');
+  let destroyed = false;
 
-  bindArchivalLoupeDelegation(shellEl, (loupeId) => {
-    if (pinnedLoupes.has(loupeId)) pinnedLoupes.delete(loupeId);
-    else {
-      pinnedLoupes.add(loupeId);
-      score += 15;
+  bindQuacksLoupeControls(shellEl, (loupeId, wrap) => {
+    const shift = SHIFTS[shiftIdx];
+    const curCase = shift?.cases?.[caseIdx];
+    if (!shift || !curCase || loupeId !== `qac-loupe-${shift.id}-${caseIdx}`) return;
+    if (!inspectedLoupes.has(loupeId)) {
+      inspectedLoupes.add(loupeId);
+      score += 20;
+      wakeQuacksAudio();
+      playSfx(() => arcadeAudio.zoom?.());
+
+      // Update clue callout, pin, button & score IN-PLACE so the 2.4x lens stays zoomed!
+      const clueSlot = shellEl.querySelector('#qac-clue-slot');
+      if (clueSlot) clueSlot.innerHTML = renderQuacksClueCalloutHTML(curCase, true);
+      const pinEl = wrap?.querySelector('[data-loupe-pin]');
+      if (pinEl) {
+        pinEl.classList.add('is-found');
+        pinEl.innerHTML = '<i class="fa-solid fa-check"></i>';
+      }
+      const btnEl = wrap?.querySelector('.hh-er-loupe-btn');
+      if (btnEl) {
+        btnEl.classList.add('is-active');
+        btnEl.textContent = '✓ 2.4× Medical Clue Uncovered (Toggle Zoom)';
+      }
+      const scoreEl = shellEl.querySelector('#qac-live-score');
+      if (scoreEl) scoreEl.textContent = String(score);
     }
-    wakeQuacksAudio();
-    arcadeAudio.zoom?.();
   });
 
   function render() {
-    if (!shellEl) return;
+    if (destroyed || !shellEl) return;
     shellEl.classList.toggle('qac-is-fullscreen', isFullscreen);
 
     let bodyHTML = '';
@@ -1451,6 +1745,8 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
       ${renderTopChromeHTML()}
       <div class="qac-body-slot">${bodyHTML}</div>
     `;
+
+    syncPinToContainedImage(shellEl.querySelector('[data-loupe-wrap]'));
 
     shellEl.querySelector('#qac-audio-btn')?.addEventListener('click', () => {
       audioMuted = !audioMuted;
@@ -1482,7 +1778,6 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
           shiftIdx = nextShift;
           caseIdx = 0;
           answeredOutcome = null;
-          activeInspectText = '';
           mode = 'clinic';
           render();
         }
@@ -1516,21 +1811,6 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
       render();
     });
 
-    shellEl.querySelectorAll('.qac-hotspot-btn').forEach((btn) => {
-      btn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        wakeQuacksAudio();
-        const shift = SHIFTS[shiftIdx];
-        const dio = ERA_DIORAMAS[shift.id] || ERA_DIORAMAS.medieval;
-        const h = dio.hotspots[parseInt(btn.dataset.hidx, 10)];
-        if (h) {
-          activeInspectText = h.quip;
-          arcadeAudio.zoom?.();
-          render();
-        }
-      });
-    });
-
     shellEl.querySelectorAll('.qac-opt-btn').forEach((btn) => {
       btn.addEventListener('click', () => pickOption(parseInt(btn.dataset.idx, 10)));
     });
@@ -1539,15 +1819,36 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
     shellEl.querySelector('#qac-replay-btn')?.addEventListener('click', restartCareer);
   }
 
-  render();
-
-  return () => {
+  let disconnectObserver = null;
+  function teardown() {
+    if (destroyed) return;
+    destroyed = true;
+    if (disconnectObserver) {
+      disconnectObserver.disconnect();
+      disconnectObserver = null;
+    }
     cinemaVoice.destroy();
+    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+      try {
+        window.speechSynthesis.cancel();
+      } catch (_) {}
+    }
     if (typeof document !== 'undefined') {
       document.removeEventListener('fullscreenchange', onFsChange);
       if (document.fullscreenElement && document.exitFullscreen) {
         document.exitFullscreen().catch(() => {});
       }
     }
-  };
+  }
+
+  if (typeof MutationObserver !== 'undefined' && typeof document !== 'undefined' && document.body) {
+    disconnectObserver = new MutationObserver(() => {
+      if (!shellEl?.isConnected) teardown();
+    });
+    disconnectObserver.observe(document.body, { childList: true, subtree: true });
+  }
+
+  render();
+
+  return teardown;
 }

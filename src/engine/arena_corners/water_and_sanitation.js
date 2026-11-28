@@ -76,7 +76,7 @@ export const WATER_AND_SANITATION_CORNERS = {
         corner: "Corner 1", location: "Front Left", color: "#dc2626", bg: "#fef2f2", border: "#fca5a5", badgeBg: "#fee2e2",
         label: "POROUS CESSPITS",
         title: "Cellars Saturated with Leaking Human Excrement",
-        detail: "London's 200,000 residents relied on unlined cellar cesspools; as Samuel Pepys famously recorded in 1660, rising liquid sewage seeped into neighboring house cellars.",
+        detail: "London's 200,000 residents relied on unlined cellar cesspools; as Samuel Pepys famously recorded in 1660, rising liquid sewage seeped into neighbouring house cellars.",
         starter: "&ldquo;Our corner was decisive because unlined cellar cesspits continually leaked raw human sewage into basements and contaminated local wells...&rdquo;"
       },
       {
@@ -108,7 +108,7 @@ export const WATER_AND_SANITATION_CORNERS = {
       {
         corner: "Corner 1", location: "Front Left", color: "#dc2626", bg: "#fef2f2", border: "#fca5a5", badgeBg: "#fee2e2",
         label: "THE GREAT STINK (1858)",
-        title: "Summer Heatwave Paralyzing the House of Commons",
+        title: "Summer Heatwave Paralysing the House of Commons",
         detail: "In July 1858, blistering heat cooked 200,000 tons of raw sewage in the Thames; the overpowering stench forced MPs to soak curtains in chloride of lime and pass the sewer bill in 18 days.",
         starter: "&ldquo;Our corner was decisive because MPs only agreed to spend millions on sewers when the disgusting stench in Parliament threatened their own personal comfort...&rdquo;"
       },
@@ -157,7 +157,7 @@ export const WATER_AND_SANITATION_CORNERS = {
         label: "ROBERT KOCH'S MICROSCOPY",
         title: "Isolating the Vibrio Cholerae Bacterium (1883)",
         detail: "Robert Koch discovered the comma-shaped Vibrio cholerae bacteria under the microscope in India and Egypt, providing undeniable physical proof of the cholera germ.",
-        starter: "&ldquo;Our corner was decisive because Koch physically isolated and photographed the cholera bacterium, convincing the last skeptical medical authorities...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because Koch physically isolated and photographed the cholera bacterium, convincing the last sceptical medical authorities...&rdquo;"
       },
       {
         corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
@@ -189,7 +189,7 @@ export const WATER_AND_SANITATION_CORNERS = {
         corner: "Corner 3", location: "Back Left", color: "#d97706", bg: "#fffbeb", border: "#fcd34d", badgeBg: "#fef3c7",
         label: "COMPULSORY STATUTES",
         title: "The 1875 Public Health Act Ending Laissez-Faire",
-        detail: "Voluntary permissive laws failed for decades; making sanitation compulsory with heavy fines for recalcitrant councils forced nationwide compliance.",
+        detail: "Voluntary permissive laws failed for decades; making sanitation compulsory with heavy fines for defiant councils forced nationwide compliance.",
         starter: "&ldquo;Our corner was decisive because compulsory parliamentary laws forced local councils to act, ending decades of negligent laissez-faire...&rdquo;"
       },
       {

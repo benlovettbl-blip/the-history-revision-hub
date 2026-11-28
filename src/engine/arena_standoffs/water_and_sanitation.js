@@ -9,15 +9,15 @@ export const WATER_AND_SANITATION_STANDOFFS = {
     roleA: {
       name: "Sextus Julius Frontinus & Roman Aqueduct Engineers",
       title: "Imperial Engineering: Gravity Aqueducts, Thermae & Sewers",
-      objective: "Argue that Roman civil engineering revolutionized public health by channeling millions of gallons of fresh mountain water into cities, flushing sewers (Cloaca Maxima), and building communal thermae baths.",
-      starter: "&ldquo;Our gravity-fed aqueducts and vaulted sewers deliver fresh mountain water to thousands daily, elevating public health and civilization far beyond muddy barbarian wells because...&rdquo;",
+      objective: "Argue that Roman civil engineering revolutionised public health by channelling millions of gallons of fresh mountain water into cities, flushing sewers (Cloaca Maxima), and building communal thermae baths.",
+      starter: "&ldquo;Our gravity-fed aqueducts and vaulted sewers deliver fresh mountain water to thousands daily, elevating public health and civilisation far beyond muddy barbarian wells because...&rdquo;",
       keyTerms: ["Gravity Aqueducts", "Thermae Public Baths", "Cloaca Maxima Sewers", "Civil Engineering"]
     },
     roleB: {
       name: "Celtic Britons & Forensic Archaeologists",
       title: "The Illusion of Hygiene: Shared Sponges, Parasites & Lead Poisoning",
       objective: "Expose forensic realities: Roman bath waters were stagnant bacterial soups, communal latrines used a shared vinegar sponge (tersorium) spreading whipworm, and lead pipes poisoned the wealthy.",
-      starter: "&ldquo;Your grand marble baths are rarely drained and harbor infectious bacteria, while your shared tersorium sponges spread parasitic worms throughout the population because...&rdquo;",
+      starter: "&ldquo;Your grand marble baths are rarely drained and harbour infectious bacteria, while your shared tersorium sponges spread parasitic worms throughout the population because...&rdquo;",
       keyTerms: ["Tersorium Shared Sponge", "Lead Water Pipes (Plumbism)", "Intestinal Parasites", "Stagnant Bathwater"]
     }
   },
@@ -68,10 +68,10 @@ export const WATER_AND_SANITATION_STANDOFFS = {
       keyTerms: ["Joseph Bazalgette", "82 Miles Intercepting Sewers", "Abbey Mills Pumping Station", "The Great Stink (1858)"]
     },
     roleB: {
-      name: "Metropolitan Ratepayers & Parliamentary Cost-Cutters",
+      name: "London Ratepayers & Parliamentary Cost-Cutters",
       title: "Astronomical Expense & Dumping Filth into the Thames Estuary",
       objective: "Argue that the £3 million project was astronomically expensive, heavily taxed local businesses, and merely moved raw sewage downstream to Barking and Crossness without actually purifying it.",
-      starter: "&ldquo;Taxing London rate-payers millions of pounds simply to flush untreated human waste into the lower Thames estuary merely poisons our downstream neighbors because...&rdquo;",
+      starter: "&ldquo;Taxing London rate-payers millions of pounds simply to flush untreated human waste into the lower Thames estuary merely poisons our downstream neighbours because...&rdquo;",
       keyTerms: ["Astronomical £3 Million Cost", "Heavy Ratepayer Burden", "Crossness & Barking Outfalls", "Untreated Waste Dumping"]
     }
   },

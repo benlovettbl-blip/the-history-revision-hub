@@ -194,7 +194,7 @@
       "shortDate": "1069–1070",
       "shortTitle": "Harrying of the North",
       "title": "Scorched-Earth Terror: The Harrying of the North",
-      "specTag": "Enquiry 2 • State Terror & Subjugation",
+      "specTag": "Enquiry 2 • State Terror & Total Control",
       "enquiryQuestion": "How did fewer than 10,000 Normans control two million Anglo-Saxons?",
       "lessonIndex": 1,
       "stageNum": 2,
@@ -215,7 +215,7 @@
           "definition": "The systematic burning of crops, destruction of villages, and slaughter of livestock to exterminate resistance."
         },
         {
-          "term": "Subjugation",
+          "term": "Total Control",
           "definition": "The act of bringing a conquered population under total, permanent military and political control."
         }
       ]
@@ -249,7 +249,7 @@
           "definition": "The comprehensive land and property audit ordered by William I in 1086 to assess national taxable wealth."
         },
         {
-          "term": "Subjugation",
+          "term": "Total Control",
           "definition": "The act of bringing a conquered population under total, permanent military and political control."
         }
       ]
@@ -367,7 +367,7 @@
       "stageNum": 2,
       "imageUrl": "/images/ks3_med7/med7_l4_b1_king_john_crown_pandulf_1213.jpg",
       "imageCaption": "King John Offering His Crown to Papal Legate Pandulf (1563 woodcut): In May 1213, John surrendered England as a papal fief to end Pope Innocent III’s 1208 Interdict.",
-      "catalyst": "Mocked as **‘John Softsword’** after losing **Normandy** to France in **1204**, **King John** squeezed English barons with punitive taxes and feuded with **Pope Innocent III** over Stephen Langton.",
+      "catalyst": "Mocked as **‘John Softsword’** after losing **Normandy** to France in **1204**, **King John** squeezed English barons with harsh taxes and feuded with **Pope Innocent III** over Stephen Langton.",
       "turningPoint": "In **1208**, Innocent III placed England under a five-year **Papal Interdict**—locking churches and silencing bells—and excommunicated John in 1209 while John seized **£100,000** in Church wealth.",
       "impact": "Fearing a French invasion, John knelt in **1213** to surrender England as a **papal fiefdom** paying 1,000 marks yearly, alienating both clergy and heavily taxed barons.",
       "bridgeToNext": "John poured his extorted treasure into one huge continental gamble to win back Normandy in the summer of 1214.",
@@ -548,8 +548,8 @@
       ],
       "keyTerms": [
         {
-          "term": "Insurrection",
-          "definition": "A violent, organized uprising by citizens against established government authority."
+          "term": "Uprising",
+          "definition": "A violent, organised uprising by citizens against established government authority."
         },
         {
           "term": "Serfdom",

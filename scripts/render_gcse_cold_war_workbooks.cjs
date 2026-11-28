@@ -32,6 +32,15 @@ const ROOT = path.resolve(__dirname, '..');
 const HUB_BASE = 'https://historyrevisionhub.co.uk';
 const unitData = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'gcse_cold_war.json'), 'utf8'));
 
+function esc(s) {
+  return String(s ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
 function cleanQuestionStem(q) {
   return String(q || '')
     .replace(/^(?:\d+(?:\([a-b]\))?\.?\s*)/i, '')
@@ -83,9 +92,11 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum) {
     inquiryQuestion: lesson.enquiry || lesson.enquiryQuestion,
     subTitle,
     textbookPages,
+    spineMode: lesson.spine_mode || 'chronological',
     stages: lesson.workbook_stages.map((st, sIdx) => ({
       step: sIdx + 1,
       date: st.date || st.dates || '',
+      theme: st.theme || '',
       questionHeading: st.questionHeading || st.question,
     })),
     vocabBank: getShuffledVocab10(globalIdx),
@@ -173,23 +184,23 @@ const KT_METADATA = {
         },
         {
           boxNum: 3,
-          date: '1946–1948',
+          date: '1946–1947',
           title: 'Telegrams & Satellite States',
           kt: 'KT 1.2',
           leftCue: 'Kennan, Iron Curtain, Novikov',
           rightCue: 'Eastern Bloc Buffer Zone',
           teacherLeft: 'Kennan’s Long Telegram (Feb 1946), Churchill’s Fulton "Iron Curtain" speech (Mar 1946), and Novikov’s Telegram (Sept 1946) convinced each superpower the other sought domination.',
-          teacherRight: 'Using "salami tactics" and rigged elections, Stalin established one-party Communist satellite states across Poland, Hungary, Romania, Bulgaria, and Czechoslovakia (Feb 1948).',
+          teacherRight: 'Using "salami tactics" and rigged elections, Stalin consolidated Communist satellite control across Poland, Hungary, Romania, and Bulgaria by 1947.',
         },
         {
           boxNum: 4,
           date: '1947–JAN 1949',
-          title: 'Truman Doctrine & Marshall Aid',
+          title: 'Truman Doctrine, Marshall Aid & Prague',
           kt: 'KT 1.2',
           leftCue: '$400m & $13bn+ Containment',
-          rightCue: 'Cominform & Comecon Formed',
+          rightCue: 'Cominform, Czech Coup & Comecon',
           teacherLeft: 'Truman Doctrine (Mar 1947) sent $400m to Greece and Turkey to contain communism; Marshall Plan (1947–52) provided $13bn+ to rebuild 16 Western European economies.',
-          teacherRight: 'Stalin condemned Marshall Aid as "dollar imperialism", barred Eastern states from accepting it, and created Cominform (Sept 1947) and Comecon (Jan 1949).',
+          teacherRight: 'Stalin condemned Marshall Aid as "dollar imperialism", created Cominform (Sept 1947), backed the Feb 1948 Czechoslovakia coup, and formed Comecon (Jan 1949).',
         },
       ],
       rightBoxes: [
@@ -709,19 +720,24 @@ function formatMarksNowrap(text) {
 function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages = 16) {
   const lessonUrl = `${HUB_BASE}/?view=lessons&unit=gcse_cold_war&lesson=${cfg.lessonSlug}`;
   const rx = cfg.extended;
+  const isThematic = cfg.spineMode === 'thematic';
 
   const stagesHtml = cfg.stages
-    .map(
-      (st) => `
+    .map((st) => {
+      const pillText = isThematic ? st.theme || st.date || st.dates || '' : st.date || st.dates || '';
+      const badgeHtml = pillText
+        ? isThematic
+          ? `<span style="font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 800; color: #000000; background: #ffffff; border: 1.2px solid #000000; padding: 0.3px 4.5px; border-radius: 2px; text-transform: uppercase; white-space: nowrap; flex-shrink: 0;">${esc(pillText)}</span>`
+          : `<span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">${esc(pillText)}</span>`
+        : '';
+      return `
         <div class="spine-stage-block" style="display: flex; flex-direction: column; flex: 1; min-height: 0; border: 1.3px solid #000000; border-radius: 2.5px; overflow: hidden; background: #ffffff;">
           <div class="stage-banner" style="background: #f4f4f5; color: #000000; padding: 2.5px 7px; display: flex; align-items: baseline; gap: 5.5px; border-bottom: 1.2px solid #000000; flex-shrink: 0;">
             <span style="background: #000000; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 900; padding: 0.5px 5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">
               Stage ${st.step}
             </span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">
-              ${st.date}
-            </span>
-            <span style="font-weight: 900; font-size: 7.3pt; flex-shrink: 0;">&bull;</span>
+            ${badgeHtml}
+            ${pillText ? '<span style="font-weight: 900; font-size: 7.3pt; flex-shrink: 0;">&bull;</span>' : ''}
             <span style="font-family: 'Georgia', serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.16; white-space: normal; flex: 1; min-width: 0;">
               ${st.questionHeading}
             </span>
@@ -732,8 +748,8 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages 
             <div class="ruled-line"></div>
             <div class="ruled-line"></div>
           </div>
-        </div>`
-    )
+        </div>`;
+    })
     .join('\n');
 
   const vocabItemsHtml = (cfg.vocabBank || [])
@@ -798,7 +814,7 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages 
         <div style="flex: 1; min-width: 0;">
           <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 2px; flex-wrap: wrap;">
             <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; letter-spacing: 0.4px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">
-              ${cfg.code} &bull; Enquiry Notes
+              ${cfg.code} &bull; ${isThematic ? `${cfg.stages.length}-STAGE ENQUIRY ROADMAP` : 'Enquiry Notes'}
             </span>
             <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; color: #000000; border: 1.2px solid #000000; padding: 0.5px 5.5px; border-radius: 2px; background: #f4f4f5;">
               Textbook ${cfg.textbookPages}

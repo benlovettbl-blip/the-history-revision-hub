@@ -1962,7 +1962,7 @@
                 "lessonIndex": 4,
                 "stageIndex": 4,
                 "searchTerm": "Tet Offensive",
-                "gloss": "The 1968 Tet Offensive forced Vietnamization and the 1973 US withdrawal before Saigon fell in April 1975.",
+                "gloss": "The 1968 Tet Offensive forced Vietnamisation and the 1973 US withdrawal before Saigon fell in April 1975.",
                 "children": [
                   {
                     "id": "kt2_l5_s3_c1",
@@ -1998,10 +1998,10 @@
                     "id": "kt2_l5_s3_c2",
                     "tier": 4,
                     "tag": "Conseq",
-                    "label": "Vietnamization & 1973 Paris Accords",
+                    "label": "Vietnamisation & 1973 Paris Accords",
                     "lessonIndex": 4,
                     "stageIndex": 4,
-                    "searchTerm": "Vietnamization",
+                    "searchTerm": "Vietnamisation",
                     "gloss": "Nixon, Kissinger pulled troops out; Handed combat to South Vietnam.",
                     "children": [
                       {
@@ -2010,7 +2010,7 @@
                         "label": "Nixon, Kissinger pulled troops out",
                         "lessonIndex": 4,
                         "stageIndex": 4,
-                        "searchTerm": "Vietnamization",
+                        "searchTerm": "Vietnamisation",
                         "gloss": "Nixon, Kissinger pulled troops out"
                       },
                       {
@@ -2019,7 +2019,7 @@
                         "label": "Handed combat to South Vietnam",
                         "lessonIndex": 4,
                         "stageIndex": 4,
-                        "searchTerm": "Vietnamization",
+                        "searchTerm": "Vietnamisation",
                         "gloss": "Handed combat to South Vietnam"
                       }
                     ]
@@ -2058,10 +2058,10 @@
                     "id": "kt2_l5_s3_c4",
                     "tier": 4,
                     "tag": "Significance",
-                    "label": "Exposed Limits of Superpower Hegemony",
+                    "label": "Exposed Limits of Superpower Control",
                     "lessonIndex": 4,
                     "stageIndex": 4,
-                    "searchTerm": "hegemony",
+                    "searchTerm": "superpower",
                     "gloss": "Nationalist resolve outlasted US wealth; Ended automatic Asian Domino interventions.",
                     "children": [
                       {
@@ -2070,7 +2070,7 @@
                         "label": "Nationalist resolve outlasted US wealth",
                         "lessonIndex": 4,
                         "stageIndex": 4,
-                        "searchTerm": "hegemony",
+                        "searchTerm": "superpower",
                         "gloss": "Nationalist resolve outlasted US wealth"
                       },
                       {
@@ -2079,7 +2079,7 @@
                         "label": "Ended automatic Asian Domino interventions",
                         "lessonIndex": 4,
                         "stageIndex": 4,
-                        "searchTerm": "hegemony",
+                        "searchTerm": "superpower",
                         "gloss": "Ended automatic Asian Domino interventions"
                       }
                     ]
@@ -2631,7 +2631,7 @@
                     "lessonIndex": 6,
                     "stageIndex": 0,
                     "searchTerm": "Eurocentric",
-                    "gloss": "Calm Berlin contrasted burning South; Centers Asian, African, Latin voices.",
+                    "gloss": "Calm Berlin contrasted burning South; Centres Asian, African, Latin voices.",
                     "children": [
                       {
                         "id": "kt3_l7_s1_c4_t1",
@@ -2645,11 +2645,11 @@
                       {
                         "id": "kt3_l7_s1_c4_t2",
                         "tier": 5,
-                        "label": "Centers Asian, African, Latin voices",
+                        "label": "Centres Asian, African, Latin voices",
                         "lessonIndex": 6,
                         "stageIndex": 0,
                         "searchTerm": "Eurocentric",
-                        "gloss": "Centers Asian, African, Latin voices"
+                        "gloss": "Centres Asian, African, Latin voices"
                       }
                     ]
                   }
@@ -2790,7 +2790,7 @@
               {
                 "id": "kt3_l7_s3",
                 "tier": 3,
-                "label": "MAD & The Synoptic Verdict",
+                "label": "MAD & Nuclear Deterrence",
                 "dateChip": "1945–1991",
                 "lessonIndex": 6,
                 "stageIndex": 4,

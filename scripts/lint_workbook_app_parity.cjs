@@ -147,14 +147,22 @@ function extractKs3WorkbookEnquiryPrompts(unitId) {
       continue;
     }
 
+    // Explicit semantic Recto task stems (used by Next-Gen KS3 Pedagogy-First Thinking Labs without GCSE [N marks] brackets)
+    const explicitMatches = [...slice.matchAll(/<div\b[^>]*class=["'][^"']*\brecto-task-stem\b[^"']*["'][^>]*>([\s\S]*?)<\/div>/gi)];
+    let prompts = explicitMatches
+      .map((em) => decodeHtmlText(em[1]).join(' ').trim())
+      .filter(Boolean);
+
     // Extract actual pupil writing question stems ending with `[N marks]` (excluding tariff banners with `mins]`)
-    let prompts = lines.filter(
-      (l) =>
-        /\[\s*\d+\s*marks?(?:\s*\+\s*\d+(?:\s*marks?)?\s*SPaG)?\s*\]/i.test(l) &&
-        !/\bmins?\s*\]/i.test(l) &&
-        !/^Stimulus/i.test(l) &&
-        !/Assessment Pathways|Marking Grid|Total Marks|Score:/i.test(l)
-    );
+    if (prompts.length === 0) {
+      prompts = lines.filter(
+        (l) =>
+          /\[\s*\d+\s*marks?(?:\s*\+\s*\d+(?:\s*marks?)?\s*SPaG)?\s*\]/i.test(l) &&
+          !/\bmins?\s*\]/i.test(l) &&
+          !/^Stimulus/i.test(l) &&
+          !/Assessment Pathways|Marking Grid|Total Marks|Score:/i.test(l)
+      );
+    }
 
     // Fallback for KS3 single-task Recto pages whose stem omits `[N marks]` right above `Stimulus:` (e.g. water_and_sanitation)
     if (prompts.length === 0 && joinedUpper.includes('EXTENDED WRITING PRACTICE')) {

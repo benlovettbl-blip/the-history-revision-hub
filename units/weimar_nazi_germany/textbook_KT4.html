@@ -59,7 +59,7 @@
     .ftr .pg { font-weight: 800; color: var(--navy); white-space: nowrap; flex-shrink: 0; margin-left: 10px; }
 
     /* ================= PAGE 1: COVER ================= */
-    .cover-body-wrap { min-height: 0; }
+    .cover-body-wrap { flex: 1; display: flex; flex-direction: column; justify-content: space-between; padding-bottom: 12px; min-height: 0; }
     .cover-top-bar {
       display: flex;
       justify-content: space-between;
@@ -675,6 +675,12 @@
       margin-bottom: 4.5px;
       line-height: 1.28;
     }
+    .spread-stage-q-bottom {
+      break-before: avoid;
+      page-break-before: avoid;
+      break-after: auto;
+      break-inside: avoid;
+    }
     .page-lesson:not(.page-spread):not(.page-lesson-ks2) .spread-stage-q {
       font-size: 8.15pt;
       line-height: 1.22;
@@ -695,7 +701,7 @@
       hyphens: auto;
     }
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
-    .block-prose .prose-p:last-child { margin-bottom: 0; }
+    .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
     .block-prose strong { font-weight: 700; color: #0b1324; }
 
     /* ================= REFERENCE DOSSIER & VOCAB PAGES ================= */
@@ -878,14 +884,14 @@
 <body>
 
   <section class="page textbook-page page-cover" id="page-1" data-page="1">
-    <div class="cover-body-wrap">
+    <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>THE HISTORY REVISION HUB · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
         <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
       </div>
 
       
-      <div class="cover-hero-grid" style="height: 106mm;">
+      <div class="cover-hero-grid" style="height: 107mm;">
         <div class="cover-title-card">
           <div>
             <div class="cover-kicker">PEARSON EDEXCEL GCSE (9–1) · PAPER 3 MODERN DEPTH · KEY TOPIC 4</div>
@@ -908,12 +914,12 @@
         </div>
       </div>
 
-      <div class="cover-synopsis-card">
+      <div class="cover-synopsis-card" style="">
         <div class="syn-head">
-          <span class="syn-kicker">HISTORICAL OVERVIEW · 1933–1939</span>
+          <span class="syn-kicker">THE BIG STORY · 1933–1939</span>
           <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
         </div>
-        <p class="syn-body" style="font-size: 11.4pt;">Examine how Nazi Volksgemeinschaft ("People’s Community") reshaped daily life inside every home, classroom, factory, and street between 1933 and 1939. Assess Kinder, Küche, Kirche policies toward women, compulsory Hitler Youth and eugenic school curricula, RAD/Autobahn job creation and "Strength Through Joy" living standards, and the escalating persecution of Jews, Roma, disabled people, and minorities culminating in Kristallnacht.</p>
+        <p class="syn-body" style="font-size: 11.6pt;">Examine how Nazi Volksgemeinschaft ("People’s Community") reshaped daily life inside every home, classroom, factory, and street between 1933 and 1939. Assess Kinder, Küche, Kirche policies toward women, compulsory Hitler Youth and eugenic school curricula, RAD/Autobahn job creation and "Strength Through Joy" living standards, and the escalating persecution of Jews, Roma, disabled people, and minorities culminating in Kristallnacht.</p>
       </div>
 
       
@@ -934,43 +940,43 @@
           <tbody>
             
           <tr>
-            <td class="dir-code" style="padding: 20px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
-            <td class="dir-main" style="padding: 20px 10px;">
+            <td class="dir-code" style="padding: 22.4px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
+            <td class="dir-main" style="padding: 22.4px 10px;">
               <div class="dir-title">Nazi Policies Towards Women</div>
               <div class="dir-eq">How successful were Nazi policies aimed at reshaping the lives of German women?</div>
             </td>
-            <td class="dir-date" style="padding: 20px 10px;">1933–1939</td>
-            <td class="dir-pg" style="text-align: right; padding: 20px 10px;">pp. 4–5</td>
+            <td class="dir-date" style="padding: 22.4px 10px;">1933–1939</td>
+            <td class="dir-pg" style="text-align: right; padding: 22.4px 10px;">pp. 4–5</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 20px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
-            <td class="dir-main" style="padding: 20px 10px;">
+            <td class="dir-code" style="padding: 22.4px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
+            <td class="dir-main" style="padding: 22.4px 10px;">
               <div class="dir-title">Nazi Policies Towards the Young</div>
               <div class="dir-eq">How did the Nazis use schools and youth groups to control the next generation?</div>
             </td>
-            <td class="dir-date" style="padding: 20px 10px;">1933–1939</td>
-            <td class="dir-pg" style="text-align: right; padding: 20px 10px;">pp. 6–7</td>
+            <td class="dir-date" style="padding: 22.4px 10px;">1933–1939</td>
+            <td class="dir-pg" style="text-align: right; padding: 22.4px 10px;">pp. 6–7</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 20px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
-            <td class="dir-main" style="padding: 20px 10px;">
+            <td class="dir-code" style="padding: 22.4px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
+            <td class="dir-main" style="padding: 22.4px 10px;">
               <div class="dir-title">Employment and Living Standards</div>
               <div class="dir-eq">Did Nazi economic policies genuinely improve life for ordinary German workers?</div>
             </td>
-            <td class="dir-date" style="padding: 20px 10px;">1933–1939</td>
-            <td class="dir-pg" style="text-align: right; padding: 20px 10px;">pp. 8–9</td>
+            <td class="dir-date" style="padding: 22.4px 10px;">1933–1939</td>
+            <td class="dir-pg" style="text-align: right; padding: 22.4px 10px;">pp. 8–9</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 20px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
-            <td class="dir-main" style="padding: 20px 10px;">
+            <td class="dir-code" style="padding: 22.4px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
+            <td class="dir-main" style="padding: 22.4px 10px;">
               <div class="dir-title">The Persecution of Minorities</div>
               <div class="dir-eq">How and why did Nazi persecution of Jews and minorities escalate by 1939?</div>
             </td>
-            <td class="dir-date" style="padding: 20px 10px;">1933–1939</td>
-            <td class="dir-pg" style="text-align: right; padding: 20px 10px;">pp. 10–11</td>
+            <td class="dir-date" style="padding: 22.4px 10px;">1933–1939</td>
+            <td class="dir-pg" style="text-align: right; padding: 22.4px 10px;">pp. 10–11</td>
           </tr>
           </tbody>
         </table>
@@ -1294,7 +1300,7 @@
           <span>01</span>
         </div>
         <div class="hdr-tt">
-          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT4: LIFE IN NAZI GERMANY (1933–1939) · PART I (STAGES 1–2)</div>
+          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT4: LIFE IN NAZI GERMANY (1933–1939)</div>
           <h2 class="hdr-h2">Nazi Policies Towards Women</h2>
         </div>
         <div class="hdr-dt">1933–1939</div>
@@ -1303,27 +1309,27 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · 1933</div>
+          <div class="flow-kicker">Kinder, Küche, Kirche</div>
           <div class="flow-lbl">Domestic Ideal: Kinder, Küche, Kirche and the Anti-Feminist Reaction</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · Jun 1933</div>
+          <div class="flow-kicker">Marriage Loans</div>
           <div class="flow-lbl">Law for the Encouragement of Marriage: Subsidies and Childbirth Loans</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · 1935–1938</div>
-          <div class="flow-lbl">Mother's Cross and the Lebensborn Racial Breeding Program</div>
+          <div class="flow-kicker">Mother’s Cross &amp; Lebensborn</div>
+          <div class="flow-lbl">Mother's Cross and the Lebensborn Racial Breeding Programme</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · 1933–1935</div>
+          <div class="flow-kicker">Eugenic Sterilisation</div>
           <div class="flow-lbl">Forced Sterilisation and Eugenic Hygiene: The Hereditary Health Law</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · 1937–1939</div>
+          <div class="flow-kicker">1937–39 Reversal</div>
           <div class="flow-lbl">Policy Reversal: Four-Year Plan Rearmament and the Duty Year</div>
         </div>
       </div>
@@ -1338,38 +1344,38 @@
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
               <span class="block-title">The Domestic Ideal: Kinder, Küche, Kirche and the Anti-Feminist Reaction</span>
-              <span class="block-date">1933</span>
+              <span class="block-date">Kinder, Küche, Kirche</span>
             </div>
-            <div class="spread-stage-q">“How did the regime attempt to remove women from public professions?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">Reversing Weimar female emancipation, Nazi views on women and the family insisted a woman's primary duty lay in bearing healthy Aryan children. From 1933, women were barred from serving as judges or senior civil servants, female university entry was capped at 10%, and propaganda preached <strong>Kinder, Küche, Kirche</strong> (Children, Kitchen, Church) against Weimar career independence.
-
-Steering women back into <strong>traditional domestic roles</strong>, Reich Women's Leader <strong>Gertrud Scholtz-Klink</strong> merged female societies into the six-million-strong <strong>Nazi Women's League</strong> for cooking, thrifty housekeeping, and infant-care classes. Strict Nazi policies on female <strong>appearance</strong> demanded natural unpainted faces, braided hair or buns, flat shoes, and traditional long skirts while condemning cosmetics, smoking, trousers, dyed hair, and slimming diets.</p>
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Nazi views on women and the family sharply reversed Weimar female independence. Party leaders taught that men belonged in politics and battle while women guarded the home. Slogans summed up female duty in three words: <strong><em>Kinder, Küche, Kirche</em></strong> (<strong>Children, Kitchen, Church</strong>), insisting motherhood was a woman’s highest service.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">To direct <strong>Nazi policies towards women</strong>, Reich Women’s Leader <strong>Gertrud Scholtz-Klink</strong> led the <strong>Nazi Women’s League</strong>, running cooking and baby-care courses for millions of wives. Strict rules on appearance told German women to keep unpainted faces, braided hair, flat shoes, and full skirts. Propaganda condemned trousers, smoking, hair dye, and slimming diets.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did the regime attempt to remove women from public professions?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
               <span class="block-title">The Law for the Encouragement of Marriage: Subsidies and Childbirth Loans</span>
-              <span class="block-date">1933</span>
+              <span class="block-date">Marriage Loans</span>
             </div>
-            <div class="spread-stage-q">“How were financial loans used to encourage childbearing and lower unemployment?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">Confronted by falling birth rates, the government enacted <strong>the Law for the Encouragement of Marriage</strong> in June 1933 to subsidise large Aryan families. Young newlywed Aryan couples received interest-free 1,000-mark marriage loan coupons — worth nine months' factory wages — for furniture, provided the bride left her job.
-
-To boost family size directly, the law granted <strong>25% loan forgiveness per child</strong> born, so having <strong>four children</strong> cancelled the entire debt. Mothers of <strong>eight or more children</strong> later won gold honours, while childless couples faced extra income tax surcharges.</p>
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Turning family ideals into <strong>marriage</strong> and family law, the cabinet passed the <strong>Law for the Encouragement of Marriage</strong> in June 1933. The statute aimed both to lift falling birth rates and free jobs for unemployed men. Newlywed Aryan couples received interest-free 1,000-mark marriage loan coupons for furniture, provided the bride left paid employment.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">To reward large families, the government granted <strong>25% loan forgiveness</strong> per child born, so having <strong>four children</strong> cancelled the entire 1,000-mark debt. Funded by extra taxes on single adults and childless couples, marriage loans helped lift annual German births from 970,000 in 1933 to 1.4 million by 1939.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How were financial loans used to encourage childbearing and lower unemployment?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 01 (Part I): Nazi Policies Towards Women · Stages 1–2</span>
+      <span>The History Revision Hub · Enquiry 01: Nazi Policies Towards Women</span>
       <span class="pg">Page 4 / 12</span>
     </footer>
   </section>
@@ -1382,62 +1388,62 @@ To boost family size directly, the law granted <strong>25% loan forgiveness per 
           <span>01</span>
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
-          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT4: LIFE IN NAZI GERMANY (1933–1939) · PART II (STAGES 3–5)</div>
+          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT4: LIFE IN NAZI GERMANY (1933–1939)</div>
           <h2 class="hdr-h2">Nazi Policies Towards Women — Escalation &amp; Consequences</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Stages 3–5</div>
+        <div class="hdr-dt" style="background: var(--navy);">Mother’s Cross &amp; Lebensborn</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 12px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">The Mother's Cross and the Lebensborn Racial Breeding Program</span>
-              <span class="block-date">1935–1938</span>
+              <span class="block-title">The Mother's Cross and the Lebensborn Racial Breeding Programme</span>
+              <span class="block-date">Mother’s Cross &amp; Lebensborn</span>
             </div>
-            <div class="spread-stage-q">“How did honors and breeding centres aim to expand the Aryan population?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">To glorify large families, Hitler introduced <strong>the Cross of Honour of the German Mother (Mutterkreuz)</strong> in 1938, awarded each year on his mother's birthday. Medals gave <strong>four for bronze and six for silver</strong>, plus a revered gold cross for <strong>8 or more</strong> children, earning seats of honour and Hitler Youth salutes.
-
-Beyond marriage, Heinrich Himmler's SS founded the secretive <strong>Lebensborn</strong> maternity programme in 1935. Starting as private maternity homes for unmarried Nordic women, Lebensborn encouraged unmarried Aryan women to have "genetically pure" children with SS officers in state clinics.</p>
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">Symbolic honours reinforced cash incentives from 1938 every 12 August—Hitler’s mother’s birthday—through the <strong>Cross of Honour of the German Mother</strong> (<em>Mutterkreuz</em>). Awarded by family size, mothers needed <strong>four for bronze</strong> and <strong>six for silver</strong>, while eight or more children won the Gold Cross. Whenever a mother wore the Gold Cross outdoors, uniformed Hitler Youth members had to salute her.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">In December 1935, SS chief <strong>Heinrich Himmler</strong> went even further outside Christian marriage by launching the secret <strong><em>Lebensborn</em></strong> (‘Spring of Life’) breeding programme. Starting as private maternity homes for unmarried Aryan women, <em>Lebensborn</em> clinics paired racially vetted single women with SS men so thousands of ‘racially pure’ infants were born under SS care.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did honours and breeding centres aim to expand the Aryan population?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 12px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
               <span class="block-title">Forced Sterilisation and Eugenic Hygiene: The Hereditary Health Law</span>
-              <span class="block-date">1933</span>
+              <span class="block-date">Eugenic Sterilisation</span>
             </div>
-            <div class="spread-stage-q">“How did eugenics legislation enforce biological selection on German families?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">Alongside gold medals requiring Hitler Youth boys to <strong>salute her</strong> and later Duty Year rules (<strong>a policy forcing young women to work on farms or in factories</strong>), eugenics barred "unfit" births. Under the July 1933 Hereditary Health Act, Genetic Health Courts ordered <strong>compulsory sterilisation of individuals diagnosed with hereditary illnesses or disabilities</strong>.
-
-Under this harsh law, <strong>over 400,000</strong> German <strong>citizens</strong> — mostly working-class people — were sterilised against their will. Courts targeted hereditary blindness, deafness, epilepsy, schizophrenia, and severe alcoholism, while the 1935 Marital Health Law required genetic fitness certificates before marriage.</p>
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">Nazi motherhood policy had a cruel dark side for women judged ‘biologically unfit’ to bear children. Passed in July 1933, the Hereditary Health Law created over two hundred <strong>Genetic Health Courts</strong> staffed by Nazi doctors and judges. These courts ordered compulsory sterilisation of individuals diagnosed with hereditary illnesses or disabilities.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">Between 1934 and 1939, <strong>over 400,000 citizens</strong>—half of them women diagnosed with hereditary blindness, deafness, epilepsy, or schizophrenia—were sterilised by force. In October 1935, the Marriage Health Law also required engaged couples to obtain <strong>genetic fitness certificates</strong> from state doctors. Private family life became state racial selection.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did eugenics legislation enforce biological selection on German families?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
               <span class="block-title">The Policy Reversal: Four-Year Plan Rearmament and the Duty Year</span>
-              <span class="block-date">1937–1939</span>
+              <span class="block-date">1937–39 Reversal</span>
             </div>
-            <div class="spread-stage-q">“Why did the Four-Year Plan force the regime to abandon its domestic ideology?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">By the late 1930s, Nazi domestic ideals collided with <strong>the Four Year Plan for rearmament</strong>. <strong>Rapid military rearmament under the Four-Year Plan created acute labour shortages</strong> as men were conscripted, so munitions factories urgently needed women back on production lines.
-
-In 1937, marriage-loan wives were allowed back into factory jobs, and in 1938 young unmarried women faced a compulsory Duty Year in farming or textiles. As a result, female employment <strong>went up, rising from 11.6 million to 14.6 million</strong> (37% of Germany's workforce) by May 1939.</p>
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">Regarding female employment, the Nazis began in 1933 by sacking thousands of female doctors, civil servants, and teachers while capping female university students at 10%. From 1936, however, Göring’s <strong>Four-Year Plan</strong> for rearmament forced an awkward U-turn. Rapid military rearmament under the Four-Year Plan created acute <strong>labour shortages</strong> across German industry.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">Marriage-loan wives were allowed back into paid jobs in 1937 to fill factory benches. Next, the regime introduced a <strong>Compulsory Duty Year</strong>—a policy forcing young women to work on farms or in factories and domestic service. Overall female employment went up, rising from <strong>11.6 million to 14.6 million</strong> by 1939, proving rearmament outweighed domestic ideology.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did the Four-Year Plan force the regime to abandon its domestic ideology?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 01 (Part II): Nazi Policies Towards Women · Stages 3–5</span>
+      <span>The History Revision Hub · Enquiry 01: Nazi Policies Towards Women</span>
       <span class="pg">Page 5 / 12</span>
     </footer>
   </section>
@@ -1450,7 +1456,7 @@ In 1937, marriage-loan wives were allowed back into factory jobs, and in 1938 yo
           <span>02</span>
         </div>
         <div class="hdr-tt">
-          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT4: LIFE IN NAZI GERMANY (1933–1939) · PART I (STAGES 1–2)</div>
+          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT4: LIFE IN NAZI GERMANY (1933–1939)</div>
           <h2 class="hdr-h2">Nazi Policies Towards the Young</h2>
         </div>
         <div class="hdr-dt">1933–1939</div>
@@ -1459,27 +1465,27 @@ In 1937, marriage-loan wives were allowed back into factory jobs, and in 1938 yo
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · 1933–1936</div>
+          <div class="flow-kicker">Hitler Youth (Boys)</div>
           <div class="flow-lbl">Hitler Youth (Hitlerjugend): Military Drill and Battlefield Preparation</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · 1933–1936</div>
+          <div class="flow-kicker">League of Maidens</div>
           <div class="flow-lbl">League of German Maidens: Bund Deutscher Mädel and Motherhood Training</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · 1936–1939</div>
+          <div class="flow-kicker">Compulsory Membership</div>
           <div class="flow-lbl">Compulsory Indoctrination: The 1936 Youth Law and Banning Independent Clubs</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · 1933–1937</div>
+          <div class="flow-kicker">Nazi Teachers</div>
           <div class="flow-lbl">Purging the Staffroom: The National Socialist Teachers' League</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · 1933–1939</div>
+          <div class="flow-kicker">Curriculum &amp; Napolas</div>
           <div class="flow-lbl">Nazified Curriculum: Racial Biology and the Napolas Elite Cadet Schools</div>
         </div>
       </div>
@@ -1494,38 +1500,38 @@ In 1937, marriage-loan wives were allowed back into factory jobs, and in 1938 yo
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
               <span class="block-title">The Hitler Youth (Hitlerjugend): Military Drill and Battlefield Preparation</span>
-              <span class="block-date">1933–1939</span>
+              <span class="block-date">Hitler Youth (Boys)</span>
             </div>
-            <div class="spread-stage-q">“How did the Hitlerjugend train German boys for war and obedience?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">Under Reich Youth Leader <strong>Baldur von Schirach</strong>, life for boys aged 14–18 centred on the <em>Hitlerjugend</em>. Governed by <strong>the Law for the Hitler Youth</strong>, it toughened boys into fearless soldiers through obstacle courses, boxing, and rifle shooting rather than classroom study.
-
-Enrolling over <strong>8 million</strong> young Germans overall by 1939, weekend camps drilled boys in route marches with heavy packs, trench map reading, and signalling. After passing fitness tests, boys received engraved Hitler Youth daggers stamped <em>Blood and Honour</em>, cementing personal loyalty to Hitler.</p>
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Nazi aims and policies towards the young sought to mould German children outside the home from age ten into fearless soldiers and loyal mothers. Appointed Reich Youth Leader in 1933, <strong>Baldur von Schirach</strong> directed the <strong>Hitler Youth</strong> (<em>Hitlerjugend</em>) to prepare teenage boys aged fourteen to eighteen for disciplined service in the armed forces.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">As total membership across Nazi youth movements reached roughly <strong>8 million</strong> by 1939, boys swapped free weekends for uniformed camp life, route marches, map reading, and small-bore rifle shooting. Boys who passed tough military fitness tests received a sheath dagger engraved <strong><em>Blood and Honour</em></strong> and swore personal readiness to die for Hitler.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did the Hitlerjugend train German boys for war and obedience?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
               <span class="block-title">The League of German Maidens: Bund Deutscher Mädel and Motherhood Training</span>
-              <span class="block-date">1933–1939</span>
+              <span class="block-date">League of Maidens</span>
             </div>
-            <div class="spread-stage-q">“How did the BDM train adolescent girls for motherhood and domestic duty?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">Younger boys aged 10–14 entered <strong>the Deutsches Jungvolk (German Young People)</strong>, while teenage girls aged 14–18 joined <strong>the League of German Maidens</strong> (<strong>Bund Deutscher Mädel</strong>, or <strong>BDM</strong>) after passing through the <em>Jungmädelbund</em> (ages 10–14). Wearing identical dark blue skirts, white blouses, and black neckerchiefs, girls practised outdoor gymnastics, swimming, and long-distance running <strong>to become healthy, racially pure mothers</strong>.
-
-Weekly <strong>League of German Maidens</strong> meetings centred on domestic motherhood training — cooking nutritious family meals, bed-making, needlework, household thrift, and infant hygiene — alongside compulsory <strong>racial science (Rassenkunde)</strong> instruction. Girls studied genealogical charts to choose healthy Aryan husbands, shun racial intermarriage, sing folk songs, and complete rural harvest placements serving the <em>Volksgemeinschaft</em>.</p>
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Boys aged ten to fourteen began inside the <strong>Deutsches Jungvolk (German Young People)</strong>, learning marching, camping, and Hitler’s life story. Girls joined the Young Girls’ League at ten, before entering the <strong>League of German Maidens</strong> (<em>Bund Deutscher Mädel</em>, or <strong>BDM</strong>) at fourteen. Dressed in white blouses and blue skirts, girls trained to become healthy, racially pure mothers.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Whereas boys practised military fieldcraft, weekly <strong>League of German Maidens</strong> evenings combined gymnastics, swimming, and country hikes with cooking, sewing, bed-making, and infant care. BDM leaders also taught <strong>racial science (<em>Rassenkunde</em>)</strong>. Teenage girls were instructed to marry healthy Aryan husbands and avoid ‘racially inferior’ partners.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did the BDM train adolescent girls for motherhood and domestic duty?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 02 (Part I): Nazi Policies Towards the Young · Stages 1–2</span>
+      <span>The History Revision Hub · Enquiry 02: Nazi Policies Towards the Young</span>
       <span class="pg">Page 6 / 12</span>
     </footer>
   </section>
@@ -1538,62 +1544,62 @@ Weekly <strong>League of German Maidens</strong> meetings centred on domestic mo
           <span>02</span>
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
-          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT4: LIFE IN NAZI GERMANY (1933–1939) · PART II (STAGES 3–5)</div>
+          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT4: LIFE IN NAZI GERMANY (1933–1939)</div>
           <h2 class="hdr-h2">Nazi Policies Towards the Young — Escalation &amp; Consequences</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Stages 3–5</div>
+        <div class="hdr-dt" style="background: var(--navy);">Compulsory Membership</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
               <span class="block-title">Compulsory Indoctrination: The 1936 Youth Law and Banning Independent Clubs</span>
-              <span class="block-date">1933–1939</span>
+              <span class="block-date">Compulsory Membership</span>
             </div>
-            <div class="spread-stage-q">“Why did the regime make youth group attendance legally compulsory in 1939?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">To win total control over young minds, the Nazi state dismantled rival youth clubs. Independent scouts, sports teams, and church youth leagues <strong>were systematically banned</strong> after Gestapo pressure so <strong>the Hitler Youth (<em>Hitlerjugend</em>, HJ)</strong> stood alone. In December <strong>1936</strong>, the Hitler Youth Act gave Schirach sole charge of youth training outside school.
-
-A second decree in March 1939 enforced compulsory membership for all eligible German 10-to-18-year-olds. Although millions enjoyed campfires and outdoor comradeship, rebellious teenagers formed dissident groups like <strong>the Edelweiss Pirates</strong> to escape constant military drill.</p>
+              <p class="prose-p" style="font-size: 12.9pt; line-height: 1.61; margin-bottom: 6.8px;">At first, joining the <strong>Hitler Youth</strong> (<em>Hitlerjugend</em>, or <strong>HJ</strong>) stayed formally voluntary, though school pressure pushed millions to enrol. Soon independent scouting groups, sports clubs, and Protestant youth leagues were systematically banned or absorbed. Meanwhile, Catholic youth clubs faced mounting Gestapo harassment.</p>
+<p class="prose-p" style="font-size: 12.9pt; line-height: 1.61; margin-bottom: 0px;">In December <strong>1936</strong>, the <strong>Law for the Hitler Youth</strong> declared the HJ Germany’s sole official youth movement. A stricter March 1939 decree then made membership legally compulsory for all eligible ten-to-eighteen-year-olds. Even so, endless military drill bored many teenagers, sparking quiet rebellion among the <strong>Edelweiss Pirates</strong>.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did the regime make youth group attendance legally compulsory in 1939?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
               <span class="block-title">Purging the Staffroom: The National Socialist Teachers' League</span>
-              <span class="block-date">1933–1939</span>
+              <span class="block-date">Nazi Teachers</span>
             </div>
-            <div class="spread-stage-q">“How did the regime ensure that school teachers actively delivered propaganda?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">Turning German schools into ideological training grounds required tight control over staff. Under <strong>the April 1933 Civil Service Law</strong>, Jewish, socialist, and democratic teachers were sacked. Remaining educators had to join <strong>the National Socialist Teachers' League (NSLB)</strong>, enrolling 97% of all German teachers by 1937.
-
-The NSLB ran <strong>mandatory ideological summer camps</strong> during holidays, drilling teachers in physical fitness and Nazi racial biology. Every school lesson began and ended with <strong>the Nazi salute</strong>, and teachers lacking Nazi zeal risked denunciation by pupils and dismissal.</p>
+              <p class="prose-p" style="font-size: 12.9pt; line-height: 1.61; margin-bottom: 6.8px;">Nazi control of the young through education started by weeding out teachers who might encourage critical thinking. Under the <strong>April 1933 Civil Service Law</strong>, authorities sacked Jewish teachers alongside socialist and democratic educators. Remaining staff were pressed into the <strong>National Socialist Teachers’ League</strong> (<strong>NSLB</strong>), which enrolled 97% of all German teachers by 1937.</p>
+<p class="prose-p" style="font-size: 12.9pt; line-height: 1.61; margin-bottom: 0px;">During school holidays, NSLB officials sent hundreds of thousands of teachers to <strong>mandatory ideological summer camps</strong> combining fitness drill with Nazi racial indoctrination. Every classroom lesson began and ended with the <strong>Nazi salute</strong> beneath Hitler’s portrait. Teachers knew one sceptical comment reported by a pupil could bring instant dismissal.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did the regime ensure that school teachers actively delivered propaganda?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
               <span class="block-title">The Nazified Curriculum: Racial Biology and the Napolas Elite Cadet Schools</span>
-              <span class="block-date">1933–1939</span>
+              <span class="block-date">Curriculum &amp; Napolas</span>
             </div>
-            <div class="spread-stage-q">“How were academic subjects rewritten to reinforce racial theory and militarism?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">Every school curriculum was rewritten by <strong>1939</strong> to serve war preparation and racial hatred. New history textbooks portrayed the past as <strong>an endless struggle against Jewish enemies</strong>. Meanwhile, school maths problems practised <strong>calculating bombing trajectories and the financial cost of caring for the disabled</strong>.
-
-Compulsory lessons in racial biology and Eugenics taught children to measure skull shapes and rank Aryan "masters" above "subhumans". Meanwhile, elite SS-backed boarding academies called <strong>Napolas (National Political Educational Institutes)</strong> put selected boys through harsh military training to produce ruthless future commanders.</p>
+              <p class="prose-p" style="font-size: 12.9pt; line-height: 1.61; margin-bottom: 6.8px;">Education Minister Bernhard Rust rewrote the school <strong>curriculum</strong> across Germany so every subject reinforced racial pride, motherhood, and military readiness. Timetable hours for physical education doubled to 15%, while rewritten history textbooks portrayed the entire past as an endless struggle against Jewish enemies and championed eastern living space.</p>
+<p class="prose-p" style="font-size: 12.9pt; line-height: 1.61; margin-bottom: 0px;">Compulsory <strong>racial biology</strong> taught pupils to measure skulls with callipers, while mathematics textbooks set sums calculating bombing trajectories and the financial cost of caring for the disabled. Alongside state schools, SS-supervised boarding academies called <strong>Napolas</strong> (National Political Educational Institutes) trained handpicked boys as ruthless future military and party commanders.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How were academic subjects rewritten to reinforce racial theory and militarism?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 02 (Part II): Nazi Policies Towards the Young · Stages 3–5</span>
+      <span>The History Revision Hub · Enquiry 02: Nazi Policies Towards the Young</span>
       <span class="pg">Page 7 / 12</span>
     </footer>
   </section>
@@ -1606,7 +1612,7 @@ Compulsory lessons in racial biology and Eugenics taught children to measure sku
           <span>03</span>
         </div>
         <div class="hdr-tt">
-          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT4: LIFE IN NAZI GERMANY (1933–1939) · PART I (STAGES 1–2)</div>
+          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT4: LIFE IN NAZI GERMANY (1933–1939)</div>
           <h2 class="hdr-h2">Employment and Living Standards</h2>
         </div>
         <div class="hdr-dt">1933–1939</div>
@@ -1615,27 +1621,27 @@ Compulsory lessons in racial biology and Eugenics taught children to measure sku
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · May 1933</div>
+          <div class="flow-kicker">DAF &amp; Smashed Unions</div>
           <div class="flow-lbl">Smashed Unions: Robert Ley and the German Labour Front (DAF)</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · 1933–1935</div>
+          <div class="flow-kicker">RAD Labour Service</div>
           <div class="flow-lbl">Labour Army: Konstantin Hierl and the Reich Labour Service (RAD)</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · 1935–1939</div>
+          <div class="flow-kicker">Invisible Unemployment</div>
           <div class="flow-lbl">Rearmament and Conscription: The Reality of 'Invisible Unemployment'</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · 1933–1939</div>
-          <div class="flow-lbl">Strength Through Joy (KdF): Subsidized Leisure and the People's Car</div>
+          <div class="flow-kicker">KdF &amp; Beauty of Labour</div>
+          <div class="flow-lbl">Strength Through Joy (KdF): Subsidised Leisure and the People's Car</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · 1936–1939</div>
+          <div class="flow-kicker">Four-Year Plan</div>
           <div class="flow-lbl">Guns vs Butter: The Four-Year Plan and Falling Living Standards</div>
         </div>
       </div>
@@ -1650,38 +1656,38 @@ Compulsory lessons in racial biology and Eugenics taught children to measure sku
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
               <span class="block-title">Smashed Unions: Robert Ley and the German Labour Front (DAF)</span>
-              <span class="block-date">May 1933</span>
+              <span class="block-date">DAF &amp; Smashed Unions</span>
             </div>
-            <div class="spread-stage-q">“How did the DAF destroy independent collective bargaining for wages?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">Alongside expanding the <strong>National Labour Service</strong>, Hitler moved swiftly to crush organized labour on 2 May 1933. SA and SS stormtroopers raided trade union offices nationwide, jailed union officials, and abolished independent unions, while Dr <strong>Robert Ley</strong> replaced them with <strong>the German Labour Front (DAF)</strong>.
-
-Absorbing both workers and employers into one state body, the DAF banned strikes and froze wages. In 1935, compulsory workbooks (<em>Arbeitsbuch</em>) stopped workers changing jobs without written permission, while compulsory DAF dues (plus <strong>5 marks</strong> weekly for car savings) tied workers to arms factories.</p>
+              <p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 12.5px;">To tame German workers and prevent wage strikes during recovery, Hitler moved swiftly to smash independent labour representation. On 2 May 1933, SA and SS squads raided union headquarters nationwide, abolished independent <strong>Trade Unions</strong>, and jailed their leaders. In their place, Dr <strong>Robert Ley</strong> established the <strong>German Labour Front</strong> (DAF).</p>
+<p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 0px;">Enrolling over twenty million workers and employers inside one state body, the <strong>Labour Front</strong> banned strikes and let state trustees freeze wages at Depression levels. From 1935, compulsory employment workbooks stopped employees switching jobs without boss permission, while automatic pay deductions—including <strong>5 marks</strong> a week for Volkswagen car savings—trimmed take-home pay.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did the DAF destroy independent collective bargaining for wages?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
               <span class="block-title">The Labour Army: Konstantin Hierl and the Reich Labour Service (RAD)</span>
-              <span class="block-date">1933–1935</span>
+              <span class="block-date">RAD Labour Service</span>
             </div>
-            <div class="spread-stage-q">“How did compulsory RAD service and Autobahn works cut unemployment?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">Inheriting <strong>over six million registered unemployed workers</strong> in 1933, Nazi work schemes cut official figures to <strong>under 300,000 unemployed workers</strong> by 1939. Under Konstantin Hierl, <strong>the Reich Labour Service (Reichsarbeitsdienst or RAD)</strong> became compulsory in July 1935, requiring six months' labour from unmarried men aged 18–25.
-
-Living in camp barracks, RAD conscripts drilled in uniform with spades instead of rifles. Workers drained peat marshes, planted forests, and carried out <strong>Autobahn highway construction</strong> across Germany, instilling military discipline for tiny pay.</p>
+              <p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 12.5px;">When Hitler took office in January 1933, Germany had over six million registered unemployed workers. By 1939, official Nazi policies to reduce unemployment cut that figure to under 300,000 unemployed workers. A flagship scheme was the <strong>Reich Labour Service</strong> (<em>Reichsarbeitsdienst</em>, or <strong>RAD</strong>—the National Labour Service), made compulsory in July 1935 for young men aged eighteen to twenty-five for 6 months.</p>
+<p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 0px;">Living in camp barracks on tiny pocket-money pay, uniformed RAD conscripts drilled with spades like rifles, drained marshes, and planted forests. Hundreds of thousands also laboured by hand on <strong>Autobahn</strong> highway construction, building 3,500 kilometres of dual-carriageway <strong>autobahns</strong> celebrated in Goebbels’ newsreels as proof of national recovery.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did compulsory RAD service and Autobahn works cut unemployment?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 03 (Part I): Employment and Living Standards · Stages 1–2</span>
+      <span>The History Revision Hub · Enquiry 03: Employment and Living Standards</span>
       <span class="pg">Page 8 / 12</span>
     </footer>
   </section>
@@ -1694,62 +1700,62 @@ Living in camp barracks, RAD conscripts drilled in uniform with spades instead o
           <span>03</span>
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
-          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT4: LIFE IN NAZI GERMANY (1933–1939) · PART II (STAGES 3–5)</div>
+          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT4: LIFE IN NAZI GERMANY (1933–1939)</div>
           <h2 class="hdr-h2">Employment and Living Standards — Escalation &amp; Consequences</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Stages 3–5</div>
+        <div class="hdr-dt" style="background: var(--navy);">Invisible Unemployment</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
               <span class="block-title">Rearmament and Conscription: The Reality of 'Invisible Unemployment'</span>
-              <span class="block-date">1935–1939</span>
+              <span class="block-date">Invisible Unemployment</span>
             </div>
-            <div class="spread-stage-q">“Why was the Nazi claim of full employment statistically misleading?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">Nazi propaganda hailed an "economic miracle of full employment" while preparing the nation for war, as jobless counts fell from six million in 1933 to under 300,000 by 1939. Reintroducing <strong>military conscription</strong> in March <strong>1935</strong> drafted 500,000 men at first — absorbing <strong>1.4m</strong> men into the Wehrmacht by 1939 — alongside booming arms orders.
-
-Yet historians show this statistical manipulation masked <strong>Invisible Unemployment</strong>. Dismissing <strong>Jews</strong> and married <strong>women</strong> from civil service, medical, and teaching jobs excluded them from jobless counts. RAD recruits and camp prisoners were omitted too to mask real jobless numbers.</p>
+              <p class="prose-p" style="font-size: 12.85pt; line-height: 1.6; margin-bottom: 6.7px;">Far larger job growth came from massive <strong>rearmament</strong> once Hitler broke Versailles by reintroducing <strong>military conscription</strong> in March <strong>1935</strong>. Peacetime army strength grew from 100,000 to 1.4 million soldiers by 1939. State arms spending also jumped from 1.9 billion marks in 1933 to 26 billion marks in 1938 across aircraft, tank, and steel plants.</p>
+<p class="prose-p" style="font-size: 12.85pt; line-height: 1.6; margin-bottom: 0px;">Yet <strong>Nazi</strong> claims of ‘full employment’ relied heavily on <strong>invisible unemployment</strong> hidden by statistical tricks. <strong>Jews and Women</strong> pushed out of civil service, legal, medical, and teaching jobs were excluded from jobless counts. Poorly paid RAD recruits, part-time workers counted as full-time, and concentration camp prisoners were omitted too.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why was the Nazi claim of full employment statistically misleading?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Strength Through Joy (KdF): Subsidized Leisure and the People's Car</span>
-              <span class="block-date">1933–1939</span>
+              <span class="block-title">Strength Through Joy (KdF): Subsidised Leisure and the People's Car</span>
+              <span class="block-date">KdF &amp; Beauty of Labour</span>
             </div>
-            <div class="spread-stage-q">“How did leisure schemes compensate workers for lost political rights?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">To reconcile workers to lost <strong>Trade Unions</strong> and frozen pay, Dr <strong>Robert Ley</strong> set up <strong>Strength Through Joy</strong> (<em>Kraft durch Freude</em>, <strong>KdF</strong>) and <strong>Beauty of Labour</strong> (<em>Schönheit der Arbeit</em>, <strong>SdA</strong>) inside <strong>the German Labour Front (DAF)</strong>. <strong>Strength Through Joy</strong> subsidised cheap theatre tickets, concerts, sports, hiking trips, and ocean cruises to Madeira and Norway for millions of workers.
-
-Meanwhile, <strong>Beauty of Labour</strong> campaigned to improve factory conditions with cleaner canteens, brighter lighting, better ventilation, and hot washrooms — though bosses expected workers to build and paint these upgrades unpaid after shifts. KdF also launched <strong>the Volkswagen savings scheme</strong> at five marks weekly for a "People's Car", yet factories switched to military vehicles in 1939 and nobody received a car.</p>
+              <p class="prose-p" style="font-size: 12.85pt; line-height: 1.6; margin-bottom: 6.7px;">After banning <strong>Trade Unions</strong> inside the <strong>German Labour Front (DAF)</strong>, <strong>Robert Ley</strong> launched two workplace bodies to keep workers compliant. These were Strength Through Joy (<em>Kraft durch Freude</em>, KdF) and Beauty of Labour (<em>Schönheit der Arbeit</em>, SdA). Strength Through Joy provided cheap theatre tickets, sports clubs, hiking trips, and subsidised cruises to Madeira and Norway.</p>
+<p class="prose-p" style="font-size: 12.85pt; line-height: 1.6; margin-bottom: 0px;"><strong>Beauty of Labour</strong> urged factory bosses to provide brighter lighting, hot washrooms, and clean canteens, though workers usually had to paint and scrub unpaid after shifts. KdF also launched the <strong>Volkswagen savings scheme</strong> for a People’s Car. Over 336,000 workers paid weekly stamps, yet factories switched to military vehicles in 1939 and nobody received a car.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did leisure schemes compensate workers for lost political rights?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
               <span class="block-title">Guns vs Butter: The Four-Year Plan and Falling Living Standards</span>
-              <span class="block-date">1936–1939</span>
+              <span class="block-date">Four-Year Plan</span>
             </div>
-            <div class="spread-stage-q">“How did total rearmament erode real worker purchasing power by 1939?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">Alongside <strong>6 months</strong> of RAD service, <strong>Hermann Göring</strong> took command of the Four-Year Plan in 1936 <strong>to prepare the German economy for war within four years</strong>. Göring pursued <strong>Autarky</strong> (economic self-sufficiency), pouring billions into costly domestic synthetic rubber (<em>Buna</em>), synthetic oil from coal, and low-grade iron ore.
-
-Choosing military "guns before butter" strained civilian living standards with food rationing and shortages of butter, meat, and consumer goods. Average working weeks rose from 43 to 49 hours by <strong>1939</strong> while real wages barely matched 1928 levels.</p>
+              <p class="prose-p" style="font-size: 12.85pt; line-height: 1.6; margin-bottom: 6.7px;">Measuring changes in the standard of living for German workers reveals sharp trade-offs as war approached. In 1936, Hitler appointed Air Force chief <strong>Hermann Göring</strong> to head the <strong>Four-Year Plan</strong> to prepare the German economy for war within four years. Göring chased <strong>Autarky</strong> (economic self-sufficiency) by building synthetic rubber, steel, and oil-from-coal plants.</p>
+<p class="prose-p" style="font-size: 12.85pt; line-height: 1.6; margin-bottom: 0px;">Choosing ‘guns before butter’ pushed average factory weeks up from forty-three to nearly forty-nine hours by 1939. Imports of butter, meat, and fruit were curbed or rationed. Skilled arms workers earned steady overtime, yet ordinary German families worked longer hours with fewer consumer goods and zero union rights.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did total rearmament erode real worker purchasing power by 1939?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 03 (Part II): Employment and Living Standards · Stages 3–5</span>
+      <span>The History Revision Hub · Enquiry 03: Employment and Living Standards</span>
       <span class="pg">Page 9 / 12</span>
     </footer>
   </section>
@@ -1762,7 +1768,7 @@ Choosing military "guns before butter" strained civilian living standards with f
           <span>04</span>
         </div>
         <div class="hdr-tt">
-          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT4: LIFE IN NAZI GERMANY (1933–1939) · PART I (STAGES 1–2)</div>
+          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT4: LIFE IN NAZI GERMANY (1933–1939)</div>
           <h2 class="hdr-h2">The Persecution of Minorities</h2>
         </div>
         <div class="hdr-dt">1933–1939</div>
@@ -1771,27 +1777,27 @@ Choosing military "guns before butter" strained civilian living standards with f
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · 1933</div>
-          <div class="flow-lbl">Racial Hierarchy: Aryan 'Herrenvolk' Ideology and the April Boycott</div>
+          <div class="flow-kicker">1933</div>
+          <div class="flow-lbl">Racial Hierarchy, the April Boycott and the 1933 Sterilisation Law</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · Sep 1935</div>
+          <div class="flow-kicker">1933–1935</div>
+          <div class="flow-lbl">Persecution of Minorities: Slavs, Roma and Sinti, Homosexuals and Disabled People</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">Sep 1935</div>
           <div class="flow-lbl">Nuremberg Laws: Reich Citizenship and the Protection of German Blood</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · 1933–1938</div>
-          <div class="flow-lbl">Biological Purity: Treatment of Minority Groups — Slavs, Roma &amp; Sinti, Homosexuals and Disabled People</div>
-        </div>
-
-        <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · 9–10 Nov 1938</div>
+          <div class="flow-kicker">9–10 Nov 1938</div>
           <div class="flow-lbl">Kristallnacht: The Night of Broken Glass and State-Sponsored Terror</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · 1938–1939</div>
+          <div class="flow-kicker">1938–1939</div>
           <div class="flow-lbl">Economic Destruction: Aryanisation, Collective Fines and Forced Flight</div>
         </div>
       </div>
@@ -1806,38 +1812,38 @@ Choosing military "guns before butter" strained civilian living standards with f
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Racial Hierarchy: Aryan 'Herrenvolk' Ideology and the April Boycott</span>
+              <span class="block-title">Racial Hierarchy, the April Boycott and the 1933 Sterilisation Law</span>
               <span class="block-date">1933</span>
             </div>
-            <div class="spread-stage-q">“How did the regime initiate public state-sponsored antisemitic discrimination?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">Driven by fanatical <strong>Social Darwinism</strong> and biological racism, Nazi policy placed Nordic Aryan <strong>Herrenvolk</strong> ("master race") Germans at the peak of a racial hierarchy. Propaganda branded Jews, Roma, and Slavs as <strong>Untermenschen</strong> ("subhumans") threatening to poison German blood and block national rebirth.
-
-State persecution began on 1 <strong>April 1933</strong> with a one-day boycott of Jewish shops, law firms, and clinics. Armed SA men painted yellow Stars of David on windows, and six days later <strong>the Civil Service Act</strong> purged Jewish civil servants, judges, and teachers.</p>
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Nazi racial beliefs and policies twisted <strong>Social Darwinism</strong> into a rigid racial hierarchy placing Nordic Aryans—the <strong><em>Herrenvolk</em></strong> (‘master race’)—above ‘subhuman’ <strong><em>Untermenschen</em></strong> such as Jews, Slavs, and Roma. Party racial theorists claimed the German national community (<em>Volksgemeinschaft</em>) would weaken unless ‘alien’ blood and hereditary illness were ruthlessly removed.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">State persecution of Jewish people began in <strong>April 1933</strong> when SA stormtroopers picketed shopfronts during a nationwide boycott of Jewish shops and businesses. Days later, the <strong>Civil Service Act</strong> dismissed Jewish teachers, judges, and civil servants. In July 1933, the Law for the Prevention of Hereditarily Diseased Offspring ordered forced sterilisation for around 400,000 people with disabilities.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did Nazi boycotts, job purges, and sterilisation begin in 1933?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">The Nuremberg Laws: Reich Citizenship and the Protection of German Blood</span>
-              <span class="block-date">Sep 1935</span>
+              <span class="block-title">Persecution of Minorities: Slavs, Roma and Sinti, Homosexuals and Disabled People</span>
+              <span class="block-date">1933–1935</span>
             </div>
-            <div class="spread-stage-q">“Why did the Nuremberg Laws turn antisemitism into legal statute?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">At the September <strong>1935</strong> Nuremberg rally, Hitler codified racial persecution into law through two Nuremberg Laws. First, the Reich Citizenship Law <strong>stripped Jewish people of their German citizenship and the right to vote</strong> or hold office. Overnight, German Jews became stateless subjects in their own homeland.
-
-Second, the Law for the Protection of German Blood outlawed <strong>marriage and sexual relations between Jews and Aryans</strong> as criminal "racial defilement". Crucially, Jewish identity was defined by ancestry rather than faith: anyone with three or four Jewish grandparents counted legally as Jewish.</p>
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Rooted in <strong>Social Darwinism</strong>, <strong>Nazi</strong> racial beliefs drove harsh treatment of minority groups excluded from the Aryan community. Schoolbooks portrayed Eastern European Slavs as inferior future labourers. Meanwhile, Germany’s 30,000 <strong>Roma and Sinti</strong> faced racial registration, marriage bans, and municipal internment inside guarded camps such as Berlin-Marzahn before the 1936 Olympics.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Police also stepped up arrests of <strong>homosexuals</strong> as supposed threats to the German birth rate. Tightening criminal <strong>Paragraph 175</strong> in 1935 produced nearly 50,000 convictions, sending up to 15,000 gay men to concentration camps wearing <strong>pink</strong> triangles. Alongside forced sterilisations, state films urged citizens to view people with disabilities as costly burdens.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did Nazi racial beliefs drive the treatment of minority groups?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 04 (Part I): The Persecution of Minorities · Stages 1–2</span>
+      <span>The History Revision Hub · Enquiry 04: The Persecution of Minorities</span>
       <span class="pg">Page 10 / 12</span>
     </footer>
   </section>
@@ -1850,42 +1856,42 @@ Second, the Law for the Protection of German Blood outlawed <strong>marriage and
           <span>04</span>
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
-          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT4: LIFE IN NAZI GERMANY (1933–1939) · PART II (STAGES 3–5)</div>
+          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT4: LIFE IN NAZI GERMANY (1933–1939)</div>
           <h2 class="hdr-h2">The Persecution of Minorities — Escalation &amp; Consequences</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Stages 3–5</div>
+        <div class="hdr-dt" style="background: var(--navy);">1935–1939</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Biological Purity: Treatment of Minority Groups — Slavs, Roma &amp; Sinti, Homosexuals and Disabled People</span>
-              <span class="block-date">1933–1939</span>
+              <span class="block-title">The Nuremberg Laws: Reich Citizenship and the Protection of German Blood</span>
+              <span class="block-date">Sep 1935</span>
             </div>
-            <div class="spread-stage-q">“How did Nazi racial beliefs drive the treatment of minority groups?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">Grounded in <strong>Social Darwinism</strong> and eugenics, Nazi racial beliefs drove harsh <strong>treatment of minority groups</strong> excluded from the Aryan <em>Volksgemeinschaft</em>. Propaganda branded Eastern European <strong>Slavs</strong> as subhuman future labourers, while <strong>Roma and Sinti</strong> families were registered on racial indexes, barred from Aryan marriage, and rounded into guarded municipal internment camps like Berlin-<strong>Marzahn</strong> from 1936 before concentration camp detention.
-
-Under tightened <strong>Paragraph 175</strong> laws, police arrested tens of thousands of <strong>homosexuals</strong> as threats to the German birth rate, jailing over 15,000 gay men in concentration camps wearing <strong>pink</strong> triangles. Simultaneously, targeting <strong>people with disabilities</strong>, the <strong>July 1933 Law for the Prevention of Hereditarily Diseased Offspring</strong> empowered <strong>Hereditary Health Courts</strong> to forcibly sterilise around <strong>400,000</strong> citizens diagnosed with hereditary deafness, blindness, epilepsy, or mental illness.</p>
+              <p class="prose-p" style="font-size: 12.85pt; line-height: 1.6; margin-bottom: 6.7px;">Anti-Jewish persecution became permanent racial law at the September <strong>1935</strong> Party Rally through two <strong>Nuremberg Laws</strong>. First, the Reich Citizenship Law stripped Jewish people of their German citizenship and the right to vote or hold public office. Overnight, German Jews—even decorated First World War veterans—became stateless ‘subjects’ in their own country.</p>
+<p class="prose-p" style="font-size: 12.85pt; line-height: 1.6; margin-bottom: 0px;">Second, the Law for the Protection of German Blood and Honour outlawed marriage and sexual relations between Jews and Aryans. Violators faced prison terms for criminal ‘race defilement’. Follow-up decrees defined anyone with three or four Jewish grandparents as Jewish regardless of Christian faith, writing biological segregation into German law.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did the Nuremberg Laws turn antisemitism into legal statute?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
               <span class="block-title">Kristallnacht: The Night of Broken Glass and State-Sponsored Terror</span>
               <span class="block-date">Nov 1938</span>
             </div>
-            <div class="spread-stage-q">“How did the November pogrom mark a decisive shift toward violent state terror?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">On 9–10 November 1938, persecution escalated from legal discrimination into state-orchestrated terror during <strong>Kristallnacht (The Night of Broken Glass)</strong>. After a young Polish Jew shot German diplomat vom Rath in Paris, <strong>Joseph Goebbels</strong> unleashed plainclothes SA and SS mobs nationwide while police and fire crews stood back.
-
-Across the Reich, <strong>over 1,000 synagogues burned</strong>, 7,500 Jewish shops were smashed and looted, and 91 Jews were murdered. In addition, <strong>30,000</strong> Jewish men were rounded up and sent to concentration camps at Dachau, Buchenwald, and Sachsenhausen to force families to emigrate.</p>
+              <p class="prose-p" style="font-size: 12.85pt; line-height: 1.6; margin-bottom: 6.7px;">After a brief propaganda pause during the 1936 Berlin Olympics, persecution exploded into nationwide violence on 9–10 November 1938 during <em>‘Kristallnacht’</em> (The Night of Broken Glass). After desperate Polish-Jewish teenager Herschel Grynszpan shot a German diplomat in Paris, <strong>Joseph Goebbels</strong> unleashed plainclothes SA and SS mobs across Germany.</p>
+<p class="prose-p" style="font-size: 12.85pt; line-height: 1.6; margin-bottom: 0px;">Ordered by Heydrich’s police not to stop the rioters, stormtroopers smashed 7,500 Jewish shops while <strong>over 1,000 synagogues burned</strong> and 91 Jews were murdered. Over the following days, Gestapo officers rounded up <strong>30,000</strong> Jewish men. Prisoners were marched into Dachau, Buchenwald, and Sachsenhausen to terrorise families into emigrating.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did the November pogrom mark a decisive shift toward violent state terror?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1894,18 +1900,18 @@ Across the Reich, <strong>over 1,000 synagogues burned</strong>, 7,500 Jewish sh
               <span class="block-title">Economic Destruction: Aryanisation, Collective Fines and Forced Flight</span>
               <span class="block-date">1938–1939</span>
             </div>
-            <div class="spread-stage-q">“How did the regime eliminate all remaining Jewish participation in economic life?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">Following the pogrom of <strong>9-10 November 1938</strong>, Göring blamed <strong>the Jewish community</strong> for the damage, seized their insurance payouts, and imposed a 1 billion mark fine. New decrees barred Jews from public parks, cinemas, theatres, and swimming pools, and expelled Jewish children from state schools.
-
-Under forced "Aryanisation" — <strong>the forced transfer of Jewish businesses and property to Aryans</strong> at rock-bottom prices — remaining Jewish shops and factories were seized. Meanwhile, Heydrich’s <strong>Reich Office for Jewish Emigration</strong> stripped emigrants' assets as over half of Germany’s Jews fled before September 1939.</p>
+              <p class="prose-p" style="font-size: 12.85pt; line-height: 1.6; margin-bottom: 6.7px;">Adding insult to terror, Hermann Göring blamed the <strong>Jewish community</strong> itself for the November damage. He seized their insurance payouts and imposed a 1 billion mark fine on German Jews. Fresh decrees expelled Jewish children from German state schools and banned Jews from parks, cinemas, theatres, and driving cars.</p>
+<p class="prose-p" style="font-size: 12.85pt; line-height: 1.6; margin-bottom: 0px;">Under compulsory ‘Aryanisation’—the forced transfer of Jewish businesses and property to Aryans at tiny fractions of their worth—Jewish families lost their livelihoods. Pressed by Heydrich’s <strong>Reich Office for Jewish Emigration</strong> in 1939, roughly half of Germany’s 500,000 Jews fled abroad penniless. Around 250,000 remained trapped inside Nazi Germany when war broke out.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did the regime eliminate all remaining Jewish participation in economic life?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 04 (Part II): The Persecution of Minorities · Stages 3–5</span>
+      <span>The History Revision Hub · Enquiry 04: The Persecution of Minorities</span>
       <span class="pg">Page 11 / 12</span>
     </footer>
   </section>
@@ -1946,7 +1952,7 @@ Under forced "Aryanisation" — <strong>the forced transfer of Jewish businesses
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
           <ol class="quiz-ol" start="6" style="font-size: 11.25pt; line-height: 1.48;">
-            <li style="margin-bottom: 4.9px;">Who was appointed by Hitler in 1933 as the Reich Youth Leader?</li><li style="margin-bottom: 4.9px;">What law passed in December 1936 declared the Hitler Youth the sole youth movement in Germany?</li><li style="margin-bottom: 4.9px;">Roughly how many members were in the Nazi youth movements by 1939?</li><li style="margin-bottom: 4.9px;">What new compulsory school subject taught children pseudo-scientific racial theory and skull measurement?</li><li style="margin-bottom: 0px;">What youth organization was established for German boys aged ten to fourteen?</li>
+            <li style="margin-bottom: 4.9px;">Who was appointed by Hitler in 1933 as the Reich Youth Leader?</li><li style="margin-bottom: 4.9px;">What law passed in December 1936 declared the Hitler Youth the sole youth movement in Germany?</li><li style="margin-bottom: 4.9px;">Roughly how many members were in the Nazi youth movements by 1939?</li><li style="margin-bottom: 4.9px;">What new compulsory school subject taught children pseudo-scientific racial theory and skull measurement?</li><li style="margin-bottom: 0px;">What youth organisation was established for German boys aged ten to fourteen?</li>
           </ol>
         </div>
 
@@ -1956,7 +1962,7 @@ Under forced "Aryanisation" — <strong>the forced transfer of Jewish businesses
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
           <ol class="quiz-ol" start="11" style="font-size: 11.25pt; line-height: 1.48;">
-            <li style="margin-bottom: 4.9px;">What do the initials RAD stand for in English?</li><li style="margin-bottom: 4.9px;">Who was the leader of the German Labour Front (DAF) who created the 'Strength Through Joy' (KdF) organization?</li><li style="margin-bottom: 4.9px;">What Nazi organisation replaced trade unions?</li><li style="margin-bottom: 4.9px;">How much did workers pay per week into the Volkswagen savings scheme?</li><li style="margin-bottom: 0px;">How many registered unemployed workers were there in Germany when Hitler became Chancellor in January 1933?</li>
+            <li style="margin-bottom: 4.9px;">What do the initials RAD stand for in English?</li><li style="margin-bottom: 4.9px;">Who was the leader of the German Labour Front (DAF) who created the 'Strength Through Joy' (KdF) organisation?</li><li style="margin-bottom: 4.9px;">What Nazi organisation replaced trade unions?</li><li style="margin-bottom: 4.9px;">How much did workers pay per week into the Volkswagen savings scheme?</li><li style="margin-bottom: 0px;">How many registered unemployed workers were there in Germany when Hitler became Chancellor in January 1933?</li>
           </ol>
         </div>
 

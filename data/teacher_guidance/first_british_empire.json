@@ -25,8 +25,8 @@
         }
       ],
       "send_adaptation": "Pre-teach factory (in 1600s trade, an armed coastal warehouse, NOT a steam mill) and Diwani (the legal right to collect Bengal's land taxes). Walk through the five stages on the India Reference Map—1600 London Charter -> 1615 Surat -> 1756 Calcutta -> 1757 Plassey -> 1765 Allahabad—before scaffolding the causal PEEL paragraphs.",
-      "stretch_challenge": "Challenge higher-attaining pupils to interrogate the 1770s Bengal silver rupee (Source B): why did the East India Company deliberately carry on minting coins in the name of Mughal Emperor Shah Alam II even after stripping his real fiscal power in 1765?",
-      "safeguarding_impartiality": "Foreground Mughal Bengal's wealth, courtly sophistication, and political sovereignty before 1757 so South Asian history is never reduced to colonial victimhood, and handle the 1770 Bengal famine (up to ten million deaths exacerbated by unyielding Company tax extraction) with sober historical dignity."
+      "stretch_challenge": "Challenge higher-attaining pupils to interrogate the 1770s Bengal silver rupee (Source B): why did the East India Company deliberately carry on minting coins in the name of Mughal Emperor Shah Alam II even after stripping his real tax-collecting power in 1765?",
+      "safeguarding_impartiality": "Foreground Mughal Bengal's wealth, courtly sophistication, and political sovereignty before 1757 so South Asian history is never reduced to colonial victimhood, and handle the 1770 Bengal famine (up to ten million deaths worsened by unyielding Company tax extraction) with sober historical dignity."
     },
     "lesson_2": {
       "curriculum_link": "KS3 Britain & Transatlantic Slavery (1619–1807): Analysing the economic mechanics of the Triangular Trade, the brutality of chattel slavery, and abolitionist campaigning.",
@@ -43,7 +43,7 @@
         },
         {
           "misconception": "Abolition in 1807 was achieved solely by white British MPs in Westminster.",
-          "correction": "Abolition depended heavily on Black testimony, shipboard insurrections, and published leadership—above all Olaudah Equiano's bestselling 1789 autobiography and nationwide speaking tours (Source D)."
+          "correction": "Abolition depended heavily on Black testimony, shipboard revolts, and published leadership—above all Olaudah Equiano's bestselling 1789 autobiography and nationwide speaking tours (Source D)."
         }
       ],
       "send_adaptation": "Pre-teach chattel slavery (treating human beings legally as permanent property) and Middle Passage (the Atlantic voyage from West Africa to the Americas). Trace the three legs of the Triangular Trade Reference Map clearly before reading, and pair Wedgwood's medallion (Source E) with Equiano's frontispiece (Source D) to model concise two-sentence feature answers.",
@@ -114,6 +114,50 @@
       "send_adaptation": "Pre-teach hypocrisy (preaching equal liberty while owning enslaved people) and Black Loyalist (an enslaved African who escaped Patriot masters to win freedom fighting for Britain). Use the Verso 5-Stage Spine and Captain William Booth's Shelburne watercolour to separate military turning points (Saratoga, Yorktown) from human outcomes before writing the evaluative essay.",
       "stretch_challenge": "Challenge higher-attaining pupils to link the Caribbean sugar colonies (Lesson 3) to Britain's defeat at Yorktown in 1781: why was Westminster willing to divert Royal Navy fleets away from North America—risking the loss of thirteen colonies—just to protect small islands like Jamaica from the French?",
       "safeguarding_impartiality": "Contextualise the historical archive title The Book of Negroes (1783, Source D) clearly as the original eighteenth-century military register of 3,000 emancipated Black Loyalists signed by Brigadier-General Samuel Birch, modelling modern respectful language ('Black Loyalists') in classroom discussion while celebrating their self-determined pursuit of freedom in Nova Scotia and Freetown."
+    },
+    "lesson_6": {
+      "curriculum_link": "KS3 Empire, Resistance & Abolition (1787–1807): Multi-causal agency — weighing Toussaint Louverture’s Haitian Revolution, Black British testimony, women’s sugar boycotts, and Westminster bills.",
+      "hinge_question": "Did Britain abolish the slave trade in 1807 mainly because of Westminster politicians like Wilberforce, or because Caribbean revolutions and grassroots boycotts left Parliament little choice?",
+      "hinge_guidance": "Require pupils to connect all three arenas: (1) British popular mobilisation (Clarkson’s 35,000-mile evidence chest, 8,000 Brookes posters, 300,000 sugar-boycotting families, 519 petitions), (2) Sons of Africa survivor testimony (Olaudah Equiano’s 1789 memoir), and (3) Saint-Domingue/Haiti (Louverture’s victory, 40,000 British casualties, and MPs’ fear of importing rebels into Jamaica). Always check that pupils know 1807 banned slave ships ONLY, leaving 700,000 people enslaved.",
+      "misconceptions": [
+        {
+          "misconception": "The 1807 Act freed all enslaved people across the British Empire.",
+          "correction": "The March 1807 Act outlawed buying and transporting captives on British ships, but did NOT free a single one of the roughly 700,000 people already enslaved on Caribbean plantations."
+        },
+        {
+          "misconception": "William Wilberforce single-handedly abolished the slave trade inside Parliament.",
+          "correction": "Wilberforce suffered eleven Commons defeats until Equiano’s speaking tours, women’s 300,000-household sugar boycott, James Stephen’s 1806 wartime bill, and fear of another Haitian Revolution shifted parliamentary votes."
+        },
+        {
+          "misconception": "Britain supported Toussaint Louverture’s revolution against France.",
+          "correction": "Prime Minister William Pitt invaded Saint-Domingue in 1793 hoping to seize its rich sugar ports and preserve slavery, losing roughly 40,000 troops before evacuating in 1798."
+        }
+      ],
+      "send_adaptation": "Anchor the distinction between \"Slave Trade\" (ships carrying captives across the ocean — banned 1807) and \"Slavery\" (owning people on plantations — continued after 1807) at the top of the board before starting the Recto Priority Pyramid.",
+      "stretch_challenge": "Compare Wedgwood’s kneeling 1787 medallion (Source B) with Bonneville’s equestrian portrait of Toussaint Louverture: why did British commemorative prints in 1807 (Source E) prefer passive imagery over armed Black liberation?",
+      "safeguarding_impartiality": "Foreground active Black intellectual and military leadership (Equiano, Cugoano, Louverture, Dessalines) so abolition is never taught as passive rescue."
+    },
+    "lesson_7": {
+      "curriculum_link": "KS3 Emancipation, Reform & Historical Memory (1807–1838): Evaluating Demerara (1823), Sam Sharpe’s Baptist War (1831–32), the 1832 Reform Act, £20m slaveholder compensation, and 1838 emancipation.",
+      "hinge_question": "Why did Parliament finally pass the 1833 Slavery Abolition Act—and why did full freedom still take until 1 August 1838?",
+      "hinge_guidance": "Look for pupils linking Caribbean pressure from below (Demerara 1823 and Sam Sharpe’s 60,000-strong Jamaican Baptist War) with British political shifts (Elizabeth Heyrick’s women’s immediate-abolition petitions of 1.3m signatures and the 1832 Great Reform Act cutting 56 planter rotten boroughs), then explaining the two 1833 catches: £20m paid to 46,000 slaveholders and 40+ hours/week unpaid Apprenticeship exposed by James Williams in 1837.",
+      "misconceptions": [
+        {
+          "misconception": "Enslaved families received part of Britain’s £20 million payout in 1833 to start free lives.",
+          "correction": "100% of the £20 million borrowed by the British state went to 46,000 slaveholders as compensation for \"lost property\"; freed people received zero pounds and zero land."
+        },
+        {
+          "misconception": "All enslaved people in the British Caribbean became free wage-earners on 1 August 1834.",
+          "correction": "Only children under six were freed unconditionally in August 1834; everyone older was bound as an unpaid \"apprentice\" enforced by prison treadmills until 1 August 1838."
+        },
+        {
+          "misconception": "Sam Sharpe planned a violent massacre of white colonists at Christmas 1831.",
+          "correction": "Literate Baptist deacon Samuel Sharpe organised a disciplined post-Christmas general strike refusing to cut cane without wages before planter militia retaliation sparked open war."
+        }
+      ],
+      "send_adaptation": "Use the Stage 4 \"Follow the Money\" interactive stepper (£20m to 46,000 owners vs £0 + 40.5 unpaid hours to freed workers) directly alongside the 3-row Myth vs Reality grid on the Recto page.",
+      "stretch_challenge": "Trace the direct constitutional link between Year 8 Industrialisation (the 1832 Great Reform Act abolishing 56 rotten boroughs) and the sudden collapse of the West India Lobby’s veto in 1833.",
+      "safeguarding_impartiality": "Discuss penal treadmills (Source D) and the 2015 payoff of the 1833 Treasury loan through documented Parliamentary and Colonial Office evidence, maintaining sober academic precision."
     }
   }
 }

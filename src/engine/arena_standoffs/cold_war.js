@@ -80,7 +80,7 @@ export const COLD_WAR_STANDOFFS = {
     roleA: {
       name: "US Administration & General William Westmoreland",
       title: "The Domino Theory & Defending the Free World",
-      objective: "Argue that communist expansion across Southeast Asia must be halted to prevent neighboring nations from falling like dominoes, justifying US military intervention in South Vietnam.",
+      objective: "Argue that communist expansion across Southeast Asia must be halted to prevent neighbouring nations from falling like dominoes, justifying US military intervention in South Vietnam.",
       starter: "&ldquo;If South Vietnam falls to communist aggression, the entire region will collapse like a row of dominoes because...&rdquo;",
       keyTerms: ["Domino Theory", "Containment", "Gulf of Tonkin", "Defending Democracy"]
     },
@@ -100,7 +100,7 @@ export const COLD_WAR_STANDOFFS = {
       name: "Historian of Western Pressure & Reagan's Strategy",
       title: "Interpretation 1: The Impact of American Military Escalation",
       objective: "Argue that President Ronald Reagan's arms buildup (SDI 'Star Wars') and ideological firmness economically out-spent and bankrupted the Soviet Union, forcing its collapse.",
-      starter: "&ldquo;The decisive factor was American firmness and military economic pressure, which forced the Soviet system to realize that...&rdquo;",
+      starter: "&ldquo;The decisive factor was American firmness and military economic pressure, which forced the Soviet system to realise that...&rdquo;",
       keyTerms: ["SDI / Star Wars", "Arms Race Expense", "Tear Down This Wall", "Bankrupting the USSR"]
     },
     roleB: {

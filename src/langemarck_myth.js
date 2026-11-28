@@ -161,7 +161,7 @@ export function openLangemarckMythModal() {
     {
       "name": "The 7,977 'Unknowns'",
       "background": "Unidentified German Soldiers.",
-      "story": "Of the nearly 25,000 men buried in the Kameradengrab (mass grave) at the cemetery entrance, 7,977 remain completely unidentified. Their presence stands as a haunting testament to the mechanized scale of slaughter on the Western Front."
+      "story": "Of the nearly 25,000 men buried in the Kameradengrab (mass grave) at the cemetery entrance, 7,977 remain completely unidentified. Their presence stands as a haunting testament to the mechanised scale of slaughter on the Western Front."
     }
   ];
 

@@ -34,11 +34,11 @@ export const WEIMAR_NAZI_GERMANY_STANDOFFS = {
       keyTerms: ["Ruhr Occupation", "Passive Resistance", "Reparations Pressure", "External Shock"]
     },
     roleB: {
-      name: "Historian of Fiscal Irresponsibility & Currency Printing",
+      name: "Historian of Reckless Money-Printing & Debt",
       title: "Interpretation 2: Government Recklessness in Printing Paper Money",
       objective: "Argue that Weimar politicians recklessly printed trillions of paper marks instead of balancing the budget or collecting fair taxes from industrial magnates.",
       starter: "&ldquo;The collapse of the mark was caused by government financial incompetence and unrestrained printing presses because...&rdquo;",
-      keyTerms: ["Printing Paper Money", "Hyperinflation", "Wiping Out the Middle Class", "Fiscal Recklessness"]
+      keyTerms: ["Printing Paper Money", "Hyperinflation", "Wiping Out the Middle Class", "Reckless Money-Printing"]
     }
   },
   lesson_1_3: {
@@ -94,7 +94,7 @@ export const WEIMAR_NAZI_GERMANY_STANDOFFS = {
       name: "Bavarian Police & Socialist Observers",
       title: "Interpretation 2: Street Thuggery & SA Paramilitary Terror",
       objective: "Argue that the early Nazi party was an extremist fringe gang that expanded purely through physical intimidation, Ernst Röhm's SA stormtroopers, and violent disruption of opponents.",
-      starter: "&ldquo;The early Nazi party was nothing more than a violent fringe gang that terrorized political meetings with armed stormtroopers because...&rdquo;",
+      starter: "&ldquo;The early Nazi party was nothing more than a violent fringe gang that terrorised political meetings with armed stormtroopers because...&rdquo;",
       keyTerms: ["SA Brownshirts", "Ernst Röhm", "Street Intimidation", "Extremist Fringe"]
     }
   },
@@ -219,8 +219,8 @@ export const WEIMAR_NAZI_GERMANY_STANDOFFS = {
     roleA: {
       name: "Historian of Totalitarian Atomisation & Conformity",
       title: "Interpretation 1: The Crushing Impossibility of Mass Opposition",
-      objective: "Argue that the destruction of trade unions, censorship, and fear of denunciation atomized society, making organized mass resistance virtually impossible.",
-      starter: "&ldquo;Organized resistance was impossible because the regime destroyed all independent institutions and terrified individuals into conformity by...&rdquo;",
+      objective: "Argue that the destruction of trade unions, censorship, and fear of denunciation isolated citizens, making organised mass resistance virtually impossible.",
+      starter: "&ldquo;Organised resistance was impossible because the regime destroyed all independent institutions and terrified individuals into conformity by...&rdquo;",
       keyTerms: ["Atomised Society", "Banned Trade Unions", "Fear of Informers", "General Conformity"]
     },
     roleB: {

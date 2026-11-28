@@ -581,7 +581,7 @@
                 "lessonIndex": 2,
                 "stageIndex": 0,
                 "searchTerm": "Arab-Israeli War",
-                "gloss": "Key events of the Arab-Israeli war (1948–49) saw five Arab League states invade on 15 May 1948 before Israeli reorganization and Czech arms secured victory.",
+                "gloss": "Key events of the Arab-Israeli war (1948–49) saw five Arab League states invade on 15 May 1948 before Israeli reorganisation and Czech arms secured victory.",
                 "children": [
                   {
                     "id": "kt1_1_s5_c1",
@@ -1060,7 +1060,7 @@
                     "id": "kt1_2_s3_q2",
                     "tier": 4,
                     "tag": "Conseq",
-                    "label": "Austerity Eased by $100m US Loans",
+                    "label": "Rationing Eased by $100m US Loans",
                     "lessonIndex": 2,
                     "stageIndex": 4,
                     "searchTerm": "100 million",
@@ -2316,7 +2316,7 @@
                     "tag": "Conseq",
                     "label": "Blocked Suez Canal & Bar-Lev Line",
                     "lessonIndex": 6,
-                    "stageIndex": 3,
+                    "stageIndex": 4,
                     "searchTerm": "Bar-Lev Line",
                     "gloss": "Scuttled ships shut canal for 8 years; Israel built fortified Sinai sand ramparts.",
                     "children": [
@@ -2325,7 +2325,7 @@
                         "tier": 5,
                         "label": "Scuttled ships shut canal for 8 years",
                         "lessonIndex": 6,
-                        "stageIndex": 3,
+                        "stageIndex": 4,
                         "searchTerm": "Bar-Lev Line",
                         "gloss": "Scuttled ships shut canal for 8 years"
                       },
@@ -2334,7 +2334,7 @@
                         "tier": 5,
                         "label": "Israel built fortified Sinai sand ramparts",
                         "lessonIndex": 6,
-                        "stageIndex": 3,
+                        "stageIndex": 4,
                         "searchTerm": "Bar-Lev Line",
                         "gloss": "Israel built fortified Sinai sand ramparts"
                       }
@@ -2647,7 +2647,7 @@
                 "lessonIndex": 7,
                 "stageIndex": 3,
                 "searchTerm": "Munich Olympics",
-                "gloss": "Use of terrorism at the 1972 Munich Olympics by Black September triggered fierce Israeli retaliation and polarized international attitudes towards the Palestine issue.",
+                "gloss": "Use of terrorism at the 1972 Munich Olympics by Black September triggered fierce Israeli retaliation and polarised international attitudes towards the Palestine issue.",
                 "children": [
                   {
                     "id": "kt2_2_s4_e1",
@@ -2925,7 +2925,7 @@
                 "label": "Consolidating Occupied Lands",
                 "dateChip": "1967–73",
                 "lessonIndex": 6,
-                "stageIndex": 4,
+                "stageIndex": 3,
                 "searchTerm": "settlements",
                 "gloss": "Israel’s consolidation of control of the occupied territories built perimeter military defences, annexed East Jerusalem, and planted permanent Jewish settlements.",
                 "children": [
@@ -2935,7 +2935,7 @@
                     "tag": "Cause",
                     "label": "Drive for Strategic Security Buffers",
                     "lessonIndex": 6,
-                    "stageIndex": 4,
+                    "stageIndex": 3,
                     "searchTerm": "occupied territories",
                     "gloss": "Israel rejected narrow pre-1967 borders; Kept Sinai, Golan & Jordan Valley depth.",
                     "children": [
@@ -2944,7 +2944,7 @@
                         "tier": 5,
                         "label": "Israel rejected narrow pre-1967 borders",
                         "lessonIndex": 6,
-                        "stageIndex": 4,
+                        "stageIndex": 3,
                         "searchTerm": "occupied territories",
                         "gloss": "Israel rejected narrow pre-1967 borders"
                       },
@@ -2953,7 +2953,7 @@
                         "tier": 5,
                         "label": "Kept Sinai, Golan & Jordan Valley depth",
                         "lessonIndex": 6,
-                        "stageIndex": 4,
+                        "stageIndex": 3,
                         "searchTerm": "occupied territories",
                         "gloss": "Kept Sinai, Golan & Jordan Valley depth"
                       }
@@ -2965,7 +2965,7 @@
                     "tag": "Conseq",
                     "label": "Jewish Settlements Built in 4 Lands",
                     "lessonIndex": 6,
-                    "stageIndex": 4,
+                    "stageIndex": 3,
                     "searchTerm": "Israeli settlements",
                     "gloss": "State-backed outposts in West Bank & Sinai; Deepened Arab fears of permanent loss.",
                     "children": [
@@ -2974,7 +2974,7 @@
                         "tier": 5,
                         "label": "State-backed outposts in West Bank & Sinai",
                         "lessonIndex": 6,
-                        "stageIndex": 4,
+                        "stageIndex": 3,
                         "searchTerm": "Israeli settlements",
                         "gloss": "State-backed outposts in West Bank & Sinai"
                       },
@@ -2983,7 +2983,7 @@
                         "tier": 5,
                         "label": "Deepened Arab fears of permanent loss",
                         "lessonIndex": 6,
-                        "stageIndex": 4,
+                        "stageIndex": 3,
                         "searchTerm": "Israeli settlements",
                         "gloss": "Deepened Arab fears of permanent loss"
                       }
@@ -2995,7 +2995,7 @@
                     "tag": "Conseq",
                     "label": "Bar-Lev Complacency → Oct 1973 Shock",
                     "lessonIndex": 6,
-                    "stageIndex": 3,
+                    "stageIndex": 4,
                     "searchTerm": "Bar-Lev Line",
                     "gloss": "Overconfidence in Sinai canal defences; Intelligence dismissed Oct 1973 warnings.",
                     "children": [
@@ -3004,7 +3004,7 @@
                         "tier": 5,
                         "label": "Overconfidence in Sinai canal defences",
                         "lessonIndex": 6,
-                        "stageIndex": 3,
+                        "stageIndex": 4,
                         "searchTerm": "Bar-Lev Line",
                         "gloss": "Overconfidence in Sinai canal defences"
                       },
@@ -3013,7 +3013,7 @@
                         "tier": 5,
                         "label": "Intelligence dismissed Oct 1973 warnings",
                         "lessonIndex": 6,
-                        "stageIndex": 3,
+                        "stageIndex": 4,
                         "searchTerm": "Bar-Lev Line",
                         "gloss": "Intelligence dismissed Oct 1973 warnings"
                       }
@@ -3025,7 +3025,7 @@
                     "tag": "Importance",
                     "label": "Convinced Sadat & Assad to Strike",
                     "lessonIndex": 6,
-                    "stageIndex": 4,
+                    "stageIndex": 3,
                     "searchTerm": "consolidation of control",
                     "gloss": "Diplomacy frozen while settlements grew; Only military shock could break stalemate.",
                     "forTheme": "1973 War Cause",
@@ -3035,7 +3035,7 @@
                         "tier": 5,
                         "label": "Diplomacy frozen while settlements grew",
                         "lessonIndex": 6,
-                        "stageIndex": 4,
+                        "stageIndex": 3,
                         "searchTerm": "consolidation of control",
                         "gloss": "Diplomacy frozen while settlements grew"
                       },
@@ -3044,7 +3044,7 @@
                         "tier": 5,
                         "label": "Only military shock could break stalemate",
                         "lessonIndex": 6,
-                        "stageIndex": 4,
+                        "stageIndex": 3,
                         "searchTerm": "consolidation of control",
                         "gloss": "Only military shock could break stalemate"
                       }

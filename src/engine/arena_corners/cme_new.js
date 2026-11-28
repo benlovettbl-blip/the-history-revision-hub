@@ -97,7 +97,7 @@ export const CME_NEW_CORNERS = {
         corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
         label: "ARAB UPHEAVAL",
         title: "Humiliation of Arab Regimes & Rise of Nasser (1952)",
-        detail: "Military defeat discredited King Farouk and old Arab monarchies, fueling coups including the 1952 Free Officers' Revolution in Egypt.",
+        detail: "Military defeat discredited King Farouk and old Arab monarchies, fuelling coups including the 1952 Free Officers' Revolution in Egypt.",
         starter: "&ldquo;Our corner was decisive because the humiliation of 1948 toppled Egypt's monarchy and brought Gamal Abdel Nasser to power...&rdquo;"
       }
     ]

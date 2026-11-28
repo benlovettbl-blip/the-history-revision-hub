@@ -18,8 +18,6 @@ import {
   renderEscapeBrandBarHTML,
   renderEscapeCoverSealHTML,
   renderTaskDirectiveBannerHTML,
-  renderArchivalLoupeFrameHTML,
-  bindArchivalLoupeDelegation,
   renderHistoricalCaseFileHTML,
   renderAtmosphericCinemaHTML,
   renderWorkbookCodeCardHTML,
@@ -96,14 +94,16 @@ const CRISIS_DOSSIERS = [
     plateCaption:
       'Archival Plate • Mass nationalist protest outside the Berlin Reichstag against Versailles army & border terms (15 May 1919)',
     clueX: 50,
-    clueY: 56,
-    clueBtnLabel: '🔍 Magnify Reichstag Versailles Crowd',
+    clueY: 78,
+    clueBtnLabel: '🔍 Magnify Reichstag Caption & Crowd (2.4×)',
+    clueVisual:
+      'Handwritten white German caption across the bottom — "Massendemonstration gegen den Gewaltfrieden" ("against the dictated peace") — beneath tens of thousands of ordinary Berlin civilians.',
     clueInsight:
-      'Loupe Clue Verified: Fury over the Treaty of Versailles (100,000-man army cap) turned right-wing soldiers against Weimar—so the army refused to fire on Freikorps rebels!',
+      'Fury over Versailles turned regular army officers against Weimar, so soldiers will NOT shoot right-wing Freikorps—only Berlin’s civilian workers shutting off power, water, and trams can paralyse Kapp’s coup!',
     taskWhat:
-      'Magnify the Reichstag source plate, read General von Seeckt’s telegram, and choose the ONLY non-military weapon capable of paralysing Wolfgang Kapp’s coup!',
+      'Step 1: Magnify the highlighted Reichstag crowd & caption at 2.4× on the left to uncover why the army won’t help you. Step 2: Read General von Seeckt’s telegram and choose the non-military action that defeats Kapp to unlock Crisis #2.',
     taskWhy:
-      'In 1919 the army crushed left-wing Spartacists ruthlessly, yet in March 1920 it refused to shoot right-wing Freikorps—forcing Ebert to rely on Berlin’s workers instead.',
+      'In 1919 the army crushed left-wing Spartacists ruthlessly, yet in March 1920 it refused to shoot right-wing Freikorps—forcing Ebert to rely on Berlin’s workers.',
     caseRecordTitle: '1920 General Strike & Army Bias',
     caseRecordSummary:
       'Von Seeckt refused to fire on right-wing Freikorps, proving Weimar depended on trade-union workers while the army stayed disloyal.',
@@ -153,21 +153,23 @@ const CRISIS_DOSSIERS = [
     plateAlt: 'October 1923 Berliners thrusting thick bundles of paper Reichsmarks toward a baker’s wagon to buy rye bread',
     plateCaption:
       'Archival Plate • Berliners thrust thick wads of worthless Papiermarks at a street bread wagon during peak hyperinflation (October 1923)',
-    clueX: 54,
-    clueY: 50,
-    clueBtnLabel: '🔍 Magnify Paper-Mark Bread Bundles',
+    clueX: 55,
+    clueY: 48,
+    clueBtnLabel: '🔍 Magnify Baker’s Loaf & Cash Bundles (2.4×)',
+    clueVisual:
+      'Six outstretched hands in the street crowd thrusting thick folded wads of paper Reichsmark notes up to the wagon baker for one single loaf of rye bread.',
     clueInsight:
-      'Loupe Clue Verified: Printing unbacked paper money to pay striking Ruhr workers destroyed the currency—only ending passive resistance and issuing a strictly limited currency can restore trust!',
+      'Printing unbacked paper cash for striking Ruhr workers destroyed all trust in the Mark—you must end passive resistance, withdraw worthless Papiermarks, and issue a strictly limited new currency!',
     taskWhat:
-      'Inspect the 1923 Berlin bread wagon under the brass loupe, then enact Gustav Stresemann’s currency rescue package to bring bread back down from 200 billion Marks!',
+      'Step 1: Magnify the Berlin bread wagon at 2.4× to inspect what shoppers are handing the baker. Step 2: Choose Gustav Stresemann’s currency rescue package on the right to unlock Crisis #3.',
     taskWhy:
-      'Hyperinflation wiped out middle-class life savings and pensions, planting deep middle-class resentment that extremists later exploited.',
+      'Hyperinflation wiped out middle-class life savings and pensions, planting deep resentment that extremists later exploited.',
     caseRecordTitle: 'Nov 1923 Rentenmark & Middle-Class Scars',
     caseRecordSummary:
       'Stresemann ended passive resistance and stabilised the currency with the Rentenmark, but middle-class savers never forgot losing everything.',
     telegram:
       'ECONOMIC MELTDOWN: France & Belgium occupied the Ruhr industrial heartland after missed reparations! Printing paper Marks to pay striking workers triggered HYPERINFLATION—thieves just stole a woman’s wheelbarrow and left the piles of cash on the pavement!',
-    prompt: 'You are Gustav Stresemann (appointed August 1923). What decisive stabilization package rescues Germany?',
+    prompt: 'You are Gustav Stresemann (appointed August 1923). What decisive stabilisation package rescues Germany?',
     options: [
       {
         label: 'Print EVEN FASTER 100-trillion-Mark notes so everyone becomes a billionaire!',
@@ -212,15 +214,17 @@ const CRISIS_DOSSIERS = [
     plateAlt: 'Uniformed SA stormtroopers marching in Munich on 4 November 1923 days before the Beer Hall Putsch',
     plateCaption:
       'Archival Plate • SA stormtroopers march through Munich ("Münchner Trauertag 4.11.23") four days before Hitler’s Beer Hall Putsch',
-    clueX: 38,
-    clueY: 36,
-    clueBtnLabel: '🔍 Magnify 4.11.23 Munich SA Column',
+    clueX: 22,
+    clueY: 55,
+    clueBtnLabel: '🔍 Magnify Bavarian State Officers on Left (2.4×)',
+    clueVisual:
+      'Decorated Bavarian state generals in spiked Pickelhaube helmets and ceremonial sashes stand watching on the left pavement—separate from the marching SA column under the "4.11.23" inscription.',
     clueInsight:
-      'Loupe Clue Verified: Notice the conservative Bavarian officials watching on the left—once released from gunpoint, Bavarian state police crushed Hitler’s march, yet sympathetic judges spared him!',
+      'Once freed from Hitler’s pistol, Bavarian state leaders stayed loyal to the state and armed police crushed the march—yet sympathetic conservative judges spared Hitler with a light Landsberg sentence where he switched to legal elections!',
     taskWhat:
-      'Zoom into the November 1923 Munich photograph, then identify why Hitler’s armed putsch failed in 24 hours—yet gave the Nazi Party its winning long-term strategy!',
+      'Step 1: Magnify the uniformed officials on the left of the Munich photograph at 2.4×. Step 2: Identify why Hitler’s armed putsch collapsed in hours yet reshaped Nazi strategy to unlock Crisis #4.',
     taskWhy:
-      'Munich taught Hitler that he could never seize power against the German army by force; instead, he pivoted to destroying democracy legally through elections.',
+      'Munich taught Hitler he could never overthrow the German army by force; instead, he reorganised the NSDAP to destroy democracy legally via the ballot box.',
     caseRecordTitle: '1924 Landsberg Trial & Legal Strategy',
     caseRecordSummary:
       'Sympathetic judges gave Hitler just 9 months in Landsberg, where he wrote Mein Kampf and switched from armed coups to ballot-box legality.',
@@ -268,16 +272,18 @@ const CRISIS_DOSSIERS = [
     plateImg: '/images/upgraded/gcse-p3/weimar_l03_banner_locarno_treaties_1925.jpg',
     plateAlt: 'Foreign Minister Gustav Stresemann standing centrally with European delegates at Locarno, October 1925',
     plateCaption:
-      'Archival Plate • Foreign Minister Gustav Stresemann (centre) negotiates Germany’s return to international diplomacy at Locarno (October 1925)',
-    clueX: 52,
+      'Archival Plate • Foreign Minister Gustav Stresemann (centre-right) negotiates Germany’s return to international diplomacy at Locarno (October 1925)',
+    clueX: 62,
     clueY: 46,
-    clueBtnLabel: '🔍 Magnify Stresemann at Locarno',
+    clueBtnLabel: '🔍 Magnify Stresemann Among Allied Statesmen (2.4×)',
+    clueVisual:
+      'Bald Foreign Minister Gustav Stresemann (in double-breasted suit, centre-right) stands shoulder-to-shoulder as a respected equal with Allied statesmen on Locarno’s palm terrace.',
     clueInsight:
-      'Loupe Clue Verified: Stresemann restored German prestige (Dawes 1924, Locarno 1925, League 1926, Young 1929)—yet warned Germany was "dancing on a volcano" of short-term American loans!',
+      'Treaty diplomacy ended Germany’s outcast status (Dawes 1924, Locarno 1925, League 1926, Young 1929)—yet all this calm prosperity rested on short-term US Wall Street loans that could be recalled in 90 days!',
     taskWhat:
-      'Magnify Stresemann at Locarno, then select his genuine 1924–1929 diplomatic achievements AND the hidden economic timebomb beneath Weimar recovery!',
+      'Step 1: Magnify Gustav Stresemann at 2.4× on the Locarno terrace. Step 2: Select both his 1924–29 diplomatic breakthroughs AND the hidden economic danger beneath them to unlock Crisis #5.',
     taskWhy:
-      'While Nazi support shrank to just 2.6% in 1928, German factories and reparations depended on short-term US Wall Street loans that could be recalled in 90 days.',
+      'While Nazi votes shrank to 2.6% in 1928, German factories and reparations depended precariously on short-term American bank credit.',
     caseRecordTitle: '1924–29 Dawes Plan Wall Street Dependency',
     caseRecordSummary:
       '800 million marks of US loans funded recovery and cut Nazi votes to 2.6%, but tied Weimar’s survival directly to Wall Street.',
@@ -326,15 +332,17 @@ const CRISIS_DOSSIERS = [
     plateAlt: 'Chancellor Franz von Papen seated with his 1932 Cabinet of Barons and General Kurt von Schleicher standing in uniform behind',
     plateCaption:
       'Archival Plate • Chancellor Franz von Papen (seated second left) & General Kurt von Schleicher (standing left in uniform), 1932 "Cabinet of Barons"',
-    clueX: 39,
-    clueY: 42,
-    clueBtnLabel: '🔍 Magnify Papen & Schleicher (1932)',
+    clueX: 35,
+    clueY: 38,
+    clueBtnLabel: '🔍 Magnify Papen & General Schleicher (2.4×)',
+    clueVisual:
+      'General Kurt von Schleicher (standing left in military uniform with the Pour le Mérite medal) looms directly behind aristocratic Franz von Papen (seated with papers) in a 7-man salon with zero elected Reichstag leaders.',
     clueInsight:
-      'Loupe Clue Verified: Neither Papen nor Schleicher commanded a Reichstag majority—their rival backstairs scheming around ageing President Hindenburg opened the Chancellery door to Hitler!',
+      'Neither Papen nor Schleicher had Reichstag support—their rival backstairs scheming to use and "tame" Hitler persuaded President Hindenburg to appoint him Chancellor legally on 30 January 1933!',
     taskWhat:
-      'Inspect Papen and Schleicher’s 1932 Cabinet photograph under the brass loupe, then uncover why President Hindenburg appointed Hitler Chancellor on 30 January 1933!',
+      'Step 1: Magnify Von Papen and General von Schleicher at 2.4× in their 1932 salon. Step 2: Uncover how Hitler actually became Chancellor on 30 January 1933 to unlock the Finale.',
     taskWhy:
-      'Hitler NEVER won over 50% in a free election (peaking at 37.3% in July 1932)—conservative elites handed him office believing they could "tame" him.',
+      'Hitler NEVER won over 50% in a free Weimar election (peaking at 37.3% in July 1932)—conservative elites handed him office believing they could control him.',
     caseRecordTitle: 'Jan 1933 Backstairs Intrigue & Article 48 Habit',
     caseRecordSummary:
       'Years of Article 48 decrees sidelining the Reichstag allowed Von Papen and Hindenburg to appoint Hitler legally behind closed doors.',
@@ -391,7 +399,7 @@ function ensureWeimarStyles() {
       color: #f8fafc;
       display: flex;
       flex-direction: column;
-      min-height: 640px;
+      min-height: 0;
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
     }
     .wcd-shell.wcd-is-fullscreen {
@@ -411,16 +419,16 @@ function ensureWeimarStyles() {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 8px;
+      gap: 6px;
       flex-wrap: wrap;
-      padding: 8px 14px;
+      padding: 6px 12px;
       background: #0b1120;
       border-bottom: 1px solid rgba(148, 163, 184, 0.22);
     }
     .wcd-nav-pills {
       display: flex;
       align-items: center;
-      gap: 5px;
+      gap: 4px;
       flex-wrap: wrap;
     }
     .wcd-step-pill {
@@ -428,9 +436,9 @@ function ensureWeimarStyles() {
       border: 1px solid #334155;
       background: #111827;
       color: #cbd5e1;
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       font-weight: 800;
-      padding: 5px 10px;
+      padding: 4px 8px;
       border-radius: 999px;
       cursor: pointer;
       transition: all 0.15s ease;
@@ -451,7 +459,7 @@ function ensureWeimarStyles() {
     .wcd-util-btns {
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 5px;
       flex-wrap: wrap;
     }
     .wcd-util-btn {
@@ -459,9 +467,9 @@ function ensureWeimarStyles() {
       border: 1px solid rgba(251, 191, 36, 0.45);
       background: rgba(15, 23, 42, 0.9);
       color: #fef3c7;
-      font-size: 0.73rem;
+      font-size: 0.71rem;
       font-weight: 800;
-      padding: 5px 10px;
+      padding: 4px 9px;
       border-radius: 8px;
       cursor: pointer;
     }
@@ -476,10 +484,10 @@ function ensureWeimarStyles() {
     .wcd-cover-stage {
       flex: 1;
       display: grid;
-      grid-template-columns: minmax(260px, 1.02fr) minmax(300px, 1.18fr);
-      gap: 24px;
+      grid-template-columns: minmax(250px, 0.96fr) minmax(300px, 1.24fr);
+      gap: 18px;
       align-items: center;
-      padding: 24px 26px;
+      padding: 16px 20px;
       background:
         radial-gradient(ellipse at 25% 35%, rgba(180, 83, 9, 0.18), transparent 60%),
         linear-gradient(180deg, #080d19 0%, #050811 100%);
@@ -493,29 +501,29 @@ function ensureWeimarStyles() {
     }
     .wcd-cover-plate img {
       width: 100%;
-      max-height: 320px;
+      max-height: 235px;
       object-fit: contain;
       display: block;
     }
     .wcd-cover-cta-primary {
       width: 100%;
-      padding: 12px 18px;
+      padding: 10px 16px;
       border-radius: 10px;
       border: 1.5px solid #fde047;
       background: linear-gradient(135deg, #d97706 0%, #92400e 100%);
       color: #ffffff;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 900;
       letter-spacing: 0.03em;
       cursor: pointer;
       box-shadow: 0 8px 24px rgba(217, 119, 6, 0.35);
-      margin-bottom: 8px;
+      margin-bottom: 7px;
     }
     .wcd-trail-strip {
       display: grid;
       grid-template-columns: repeat(5, minmax(0, 1fr));
       gap: 8px;
-      padding: 10px 16px;
+      padding: 8px 16px;
       background: #050811;
       border-top: 1px solid rgba(245, 158, 11, 0.28);
     }
@@ -523,8 +531,8 @@ function ensureWeimarStyles() {
       background: rgba(15, 23, 42, 0.78);
       border: 1px solid #1e293b;
       border-radius: 8px;
-      padding: 6px 8px;
-      font-size: 0.7rem;
+      padding: 5px 8px;
+      font-size: 0.69rem;
       color: #94a3b8;
       display: flex;
       flex-direction: column;
@@ -536,62 +544,76 @@ function ensureWeimarStyles() {
       background: rgba(6, 78, 59, 0.25);
     }
     .wcd-wrap {
-      padding: 14px 16px;
+      padding: 12px 16px;
       width: 100%;
       flex: 1;
       overflow-x: clip;
     }
+    .wcd-status-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      padding: 7px 12px;
+      margin-top: 8px;
+      background: #0b1120;
+      border: 1px solid #1e293b;
+      border-radius: 10px;
+      font-size: 0.76rem;
+      font-weight: 800;
+    }
+    .wcd-status-metrics {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
     .wcd-main-split {
       display: grid;
-      grid-template-columns: minmax(270px, 0.96fr) minmax(300px, 1.14fr);
-      gap: 16px;
+      grid-template-columns: minmax(270px, 0.98fr) minmax(300px, 1.12fr);
+      gap: 14px;
       align-items: start;
-      margin-top: 12px;
-    }
-    .wcd-meter-bar {
-      display: none;
+      margin-top: 10px;
     }
     .wcd-dossier-card {
       background: #111827;
       border: 1.5px solid #334155;
       border-radius: 14px;
-      padding: 18px;
+      padding: 15px 16px;
       color: #f8fafc;
     }
     .wcd-telegram-brief {
       background: #1c1917;
       border-left: 4px solid #f59e0b;
       border-radius: 8px;
-      padding: 10px 13px;
-      margin-bottom: 12px;
+      padding: 9px 12px;
+      margin-bottom: 10px;
       font-family: monospace;
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       color: #fef3c7;
-      line-height: 1.48;
+      line-height: 1.45;
     }
-    .wcd-Loupe-hud-row {
-      display: flex;
-      gap: 6px;
-      flex-wrap: wrap;
-      padding: 8px 10px;
-      background: #0b1120;
-      border: 1px solid #1e293b;
-      border-radius: 10px;
+    .wcd-clue-callout {
       margin-top: 8px;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.75rem;
-      font-weight: 800;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, rgba(6, 78, 59, 0.45), rgba(15, 23, 42, 0.95));
+      border: 1.5px solid #34d399;
+      color: #ecfdf5;
+      font-size: 0.8rem;
+      line-height: 1.44;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
     }
-    .wcd-clue-toast {
+    .wcd-clue-prompt {
       margin-top: 8px;
       padding: 8px 11px;
       border-radius: 9px;
-      background: rgba(6, 78, 59, 0.35);
-      border: 1px solid #34d399;
-      color: #d1fae5;
-      font-size: 0.78rem;
-      line-height: 1.4;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px dashed rgba(251, 191, 36, 0.55);
+      color: #fde68a;
+      font-size: 0.77rem;
+      line-height: 1.38;
     }
     .wcd-opt-btn,
     #wcd-stamp-btn,
@@ -603,40 +625,128 @@ function ensureWeimarStyles() {
       .wcd-cover-stage,
       .wcd-main-split {
         grid-template-columns: 1fr;
-        padding: 14px;
+        padding: 12px;
       }
       .wcd-trail-strip {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
-      .wcd-desktop-hud {
-        display: none !important;
-      }
-      .wcd-meter-bar {
-        position: sticky;
-        top: 0;
-        z-index: 25;
-        height: 38px;
-        display: flex !important;
-        align-items: center;
-        justify-content: space-between;
-        gap: 6px;
-        padding: 0 9px;
-        margin-bottom: 8px;
-        background: rgba(15, 23, 42, 0.96);
-        border: 1.5px solid #d97706;
-        border-radius: 10px;
-      }
-      .wcd-meter-pill {
-        display: inline-flex;
-        align-items: center;
-        gap: 4px;
-        font-size: 0.68rem;
-        font-weight: 800;
-        color: #e2e8f0;
-      }
     }
   `;
   document.head.appendChild(style);
+}
+
+function computeContainedBox(stage, img) {
+  const sRect = stage.getBoundingClientRect();
+  const sw = sRect.width || 1;
+  const sh = sRect.height || 1;
+  const nw = img?.naturalWidth || sw;
+  const nh = img?.naturalHeight || sh;
+  const scale = Math.min(sw / nw, sh / nh);
+  const rw = nw * scale;
+  const rh = nh * scale;
+  const ox = (sw - rw) / 2;
+  const oy = (sh - rh) / 2;
+  return { sw, sh, rw, rh, ox, oy };
+}
+
+function syncPinToContainedImage(wrap) {
+  if (!wrap) return;
+  const stage = wrap.querySelector('[data-loupe-stage]');
+  const img = wrap.querySelector('[data-loupe-img]');
+  const pin = wrap.querySelector('[data-loupe-pin]');
+  if (!stage || !img || !pin) return;
+  const cx = Number(wrap.getAttribute('data-clue-x')) || 50;
+  const cy = Number(wrap.getAttribute('data-clue-y')) || 50;
+  const apply = () => {
+    const { sw, sh, rw, rh, ox, oy } = computeContainedBox(stage, img);
+    const px = ((ox + (cx / 100) * rw) / sw) * 100;
+    const py = ((oy + (cy / 100) * rh) / sh) * 100;
+    pin.style.left = `${px.toFixed(2)}%`;
+    pin.style.top = `${py.toFixed(2)}%`;
+  };
+  if (img.complete && img.naturalWidth > 0) apply();
+  else img.addEventListener('load', apply, { once: true });
+}
+
+function bindWeimarLoupeControls(rootEl, onClueUnlocked) {
+  if (!rootEl || rootEl.__wcdLoupeBound) return;
+  rootEl.__wcdLoupeBound = true;
+
+  const positionLensAtImagePct = (wrap, imgPctX, imgPctY) => {
+    const stage = wrap.querySelector('[data-loupe-stage]');
+    const lens = wrap.querySelector('[data-loupe-lens]');
+    const img = wrap.querySelector('[data-loupe-img]');
+    if (!stage || !lens || !img) return;
+    const { sw, sh, rw, rh, ox, oy } = computeContainedBox(stage, img);
+    if (sw <= 2 || sh <= 2) return;
+    const clampedX = Math.max(3, Math.min(97, imgPctX));
+    const clampedY = Math.max(3, Math.min(97, imgPctY));
+    const stageX = ox + (clampedX / 100) * rw;
+    const stageY = oy + (clampedY / 100) * rh;
+    const zoom = 2.4;
+    lens.style.left = `${stageX}px`;
+    lens.style.top = `${stageY}px`;
+    lens.style.backgroundRepeat = 'no-repeat';
+    lens.style.backgroundColor = '#050811';
+    lens.style.backgroundSize = `${rw * zoom}px ${rh * zoom}px`;
+    lens.style.backgroundPosition = `${-(clampedX / 100) * rw * zoom + 79}px ${-(clampedY / 100) * rh * zoom + 79}px`;
+    stage.classList.add('is-zooming');
+
+    const targetX = Number(wrap.getAttribute('data-clue-x')) || 50;
+    const targetY = Number(wrap.getAttribute('data-clue-y')) || 50;
+    const dist = Math.hypot(clampedX - targetX, clampedY - targetY);
+    if (dist <= 18 && typeof onClueUnlocked === 'function') {
+      onClueUnlocked(wrap.getAttribute('data-loupe-wrap'), wrap);
+    }
+  };
+
+  rootEl.addEventListener('pointermove', (e) => {
+    const stage = e.target.closest('[data-loupe-stage]');
+    if (!stage) return;
+    const wrap = stage.closest('[data-loupe-wrap]');
+    const img = wrap?.querySelector('[data-loupe-img]');
+    if (!wrap || !img) return;
+    const rect = stage.getBoundingClientRect();
+    const { rw, rh, ox, oy } = computeContainedBox(stage, img);
+    const relX = ((e.clientX - rect.left - ox) / Math.max(1, rw)) * 100;
+    const relY = ((e.clientY - rect.top - oy) / Math.max(1, rh)) * 100;
+    positionLensAtImagePct(wrap, relX, relY);
+  });
+
+  rootEl.addEventListener(
+    'pointerleave',
+    (e) => {
+      const stage = e.target.closest?.('[data-loupe-stage]');
+      if (stage && !stage.dataset.pinnedZoom) {
+        stage.classList.remove('is-zooming');
+      }
+    },
+    true,
+  );
+
+  rootEl.addEventListener('click', (e) => {
+    const spotBtn = e.target.closest('[data-loupe-spot]');
+    const stageHit = !spotBtn ? e.target.closest('[data-loupe-stage]') : null;
+    if (!spotBtn && !stageHit) return;
+    const wrap = (spotBtn || stageHit).closest('[data-loupe-wrap]');
+    if (!wrap) return;
+    const loupeId = wrap.getAttribute('data-loupe-wrap');
+    const cx = Number(wrap.getAttribute('data-clue-x')) || 50;
+    const cy = Number(wrap.getAttribute('data-clue-y')) || 50;
+    const stage = wrap.querySelector('[data-loupe-stage]');
+    if (stage) {
+      if (spotBtn && stage.dataset.pinnedZoom === '1') {
+        delete stage.dataset.pinnedZoom;
+        stage.classList.remove('is-zooming');
+      } else {
+        stage.dataset.pinnedZoom = '1';
+        positionLensAtImagePct(wrap, cx, cy);
+      }
+    }
+    if (typeof onClueUnlocked === 'function') {
+      onClueUnlocked(loupeId, wrap);
+    }
+  });
 }
 
 export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
@@ -662,8 +772,14 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
   const cinemaVoice = createEscapeCinemaVoicePlayer();
 
   function wakeWeimarAudio() {
+    if (audioMuted) return null;
     const aCtx = arcadeAudio.ensureContext();
     if (aCtx) window.__hhRegisterAudioCtx?.(aCtx);
+    return aCtx;
+  }
+
+  function playSfx(fn) {
+    if (!audioMuted) fn?.();
   }
 
   function toggleFullscreen(forceVal) {
@@ -689,6 +805,7 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
   }
 
   function startCinema(targetMode) {
+    cinemaVoice.stop();
     wakeWeimarAudio();
     mode = targetMode;
     cinemaIdx = 0;
@@ -700,7 +817,7 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
   function restart() {
     wakeWeimarAudio();
     cinemaVoice.stop();
-    arcadeAudio.levelUp();
+    playSfx(() => arcadeAudio.levelUp());
     idx = 0;
     score = 0;
     stability = 65;
@@ -720,7 +837,7 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
     wakeWeimarAudio();
     article48Uses++;
     stability = Math.max(10, stability - 12);
-    arcadeAudio.bomb();
+    playSfx(() => arcadeAudio.bomb());
     stampBanner = `
       <div class="tlb-banner err" style="border-color:#f59e0b;color:#fde68a;background:rgba(245,158,11,0.14);padding:8px 12px;margin-top:8px;font-size:0.81rem;">
         📜 <strong>ARTICLE 48 STAMPED (#${article48Uses})!</strong> You bypassed the elected Reichstag by presidential decree &mdash; Weimar democracy lost <strong>&minus;12% legitimacy</strong>!
@@ -743,7 +860,7 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
     if (opt.correct) {
       correctCount++;
       score += 220 + stability;
-      arcadeAudio.correct();
+      playSfx(() => arcadeAudio.correct());
       recordQuestionResult(
         qId,
         true,
@@ -757,7 +874,7 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
         unitId,
       );
     } else {
-      arcadeAudio.wrong();
+      playSfx(() => arcadeAudio.wrong());
       const right = d.options.find((o) => o.correct);
       recordQuestionResult(
         qId,
@@ -914,12 +1031,58 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
     });
   }
 
+  function renderClueCalloutHTML(d, clueFound) {
+    if (!clueFound) {
+      return `
+        <div class="wcd-clue-prompt">
+          🔍 <strong>Step 1 — Inspect at 2.4×:</strong> Click <em>“${d.clueBtnLabel}”</em> (or hover the magnifying lens over the glowing pin on the photograph) to uncover the visual clue for this crisis.
+        </div>
+      `;
+    }
+    return `
+      <div class="wcd-clue-callout">
+        <div style="font-size:0.7rem;font-weight:900;letter-spacing:0.06em;color:#6ee7b7;text-transform:uppercase;margin-bottom:4px;">
+          🔎 2.4× ARCHIVAL EVIDENCE CLUE UNCOVERED (+25 PTS)
+        </div>
+        <div style="margin-bottom:4px;color:#fef3c7;">
+          <strong>👁️ Visible in Photo:</strong> ${d.clueVisual}
+        </div>
+        <div style="color:#d1fae5;">
+          <strong>💡 Chancellery Clue:</strong> ${d.clueInsight}
+        </div>
+      </div>
+    `;
+  }
+
+  function renderWeimarLoupeCardHTML(d, loupeId, clueFound) {
+    return `
+      <div class="hh-er-loupe-card" data-loupe-wrap="${loupeId}" data-clue-x="${d.clueX}" data-clue-y="${d.clueY}">
+        <div class="hh-er-loupe-stage" data-loupe-stage="${loupeId}">
+          <img src="${d.plateImg}" alt="${d.plateAlt}" data-loupe-img="${loupeId}" />
+          <button type="button"
+                  class="hh-er-loupe-target-pin ${clueFound ? 'is-found' : ''}"
+                  data-loupe-pin="${loupeId}"
+                  style="left:${d.clueX}%;top:${d.clueY}%;"
+                  data-loupe-spot="${loupeId}"
+                  aria-label="${d.clueBtnLabel}"
+                  title="${d.clueBtnLabel}">
+            <i class="fa-solid ${clueFound ? 'fa-check' : 'fa-magnifying-glass'}"></i>
+          </button>
+          <div class="hh-er-loupe-lens" data-loupe-lens="${loupeId}" style="background-image:url('${d.plateImg}');"></div>
+        </div>
+        <div class="hh-er-loupe-toolbar">
+          <button type="button" class="hh-er-loupe-btn ${clueFound ? 'is-active' : ''}" data-loupe-spot="${loupeId}">
+            ${clueFound ? '✓ 2.4× Visual Clue Uncovered (Toggle Zoom)' : d.clueBtnLabel}
+          </button>
+          <span style="font-size:0.69rem;color:#94a3b8;font-weight:700;">Hover/drag image to inspect 2.4×</span>
+        </div>
+        <div class="hh-er-cinema-caption">${d.plateCaption}</div>
+      </div>
+    `;
+  }
+
   function renderDeskBodyHTML() {
     const d = CRISIS_DOSSIERS[idx];
-    const supportPct = Math.max(8, Math.min(95, 100 - Math.round((d.leftThreat + d.rightThreat) / 2)));
-    const econPct = d.breadAlert ? 16 : 78;
-    const supCol = supportPct >= 50 ? '#34d399' : supportPct >= 32 ? '#fbbf24' : '#f87171';
-    const econCol = econPct >= 50 ? '#38bdf8' : '#f87171';
     const demCol = stability >= 55 ? '#34d399' : stability >= 35 ? '#fbbf24' : '#f87171';
     const loupeId = `wcd-loupe-${d.id}`;
     const clueFound = inspectedLoupes.has(loupeId);
@@ -934,58 +1097,39 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
 
     return `
       <div class="wcd-wrap">
-        <div class="wcd-meter-bar" role="status" aria-label="Weimar Republic Stability Meters">
-          <div class="wcd-meter-pill"><span>Support</span><strong style="color:${supCol};">${supportPct}%</strong></div>
-          <div class="wcd-meter-pill"><span>Economy</span><strong style="color:${econCol};">${econPct}%</strong></div>
-          <div class="wcd-meter-pill"><span>Democracy</span><strong style="color:${demCol};">${stability}%</strong></div>
-          <span style="font-size:0.68rem;font-weight:900;color:#fde047;">${idx + 1}/${CRISIS_DOSSIERS.length}</span>
-        </div>
-
-        <div class="tlb-hud wcd-desktop-hud" style="border-color:#d97706;margin-bottom:10px;">
-          <div class="tlb-stat"><span>Chancellor Score</span><strong class="cyan">${score}</strong></div>
-          <div class="tlb-stat"><span>Dossier</span><strong class="amber">${idx + 1} / ${CRISIS_DOSSIERS.length} (${d.year})</strong></div>
-          <div class="tlb-stat"><span>Support / Econ</span><strong style="color:${supCol};">${supportPct}% / ${econPct}%</strong></div>
-          <div class="tlb-stat"><span>Democracy Meter</span><strong style="color:${demCol};">${stability}%</strong></div>
-          <div class="tlb-stat"><span>Best</span><strong>${Math.max(pb, score)}</strong></div>
-          <button type="button" id="wcd-stamp-btn" ${answered ? 'disabled' : ''} style="background:#7f1d1d;border:1.5px solid #ef4444;color:#fecaca;border-radius:8px;padding:6px 12px;font-size:0.78rem;font-weight:900;cursor:pointer;" title="Bypass the Reichstag by Presidential Decree (-12% Democracy Legitimacy!)">
-            📜 Stamp Article 48! (${article48Uses})
-          </button>
-        </div>
-
         ${renderTaskDirectiveBannerHTML({
-          kicker: `🎯 CHANCELLERY CRISIS #${idx + 1} OF ${CRISIS_DOSSIERS.length} • ${d.year}`,
+          kicker: `🎯 CHANCELLERY CRISIS ${idx + 1} OF ${CRISIS_DOSSIERS.length} • ${d.year}`,
           whatToDo: d.taskWhat,
           whyItMatters: d.taskWhy,
           solved: Boolean(answered),
         })}
 
+        <div class="wcd-status-strip" role="status" aria-label="Weimar Republic Live Status">
+          <div class="wcd-status-metrics">
+            <span>🍞 Rye Bread: <strong style="color:${d.breadAlert ? '#f87171' : '#34d399'};font-family:monospace;">${d.breadPrice}</strong></span>
+            <span>👷 Unemployed: <strong style="color:${d.breadAlert ? '#fbbf24' : '#cbd5e1'};">${d.unemployed}</strong></span>
+            <span>🏛️ Democracy: <strong style="color:${demCol};">${stability}%</strong></span>
+            <span>🏅 Score: <strong id="wcd-live-score" style="color:#38bdf8;">${score}</strong></span>
+          </div>
+          <button type="button" id="wcd-stamp-btn" ${answered ? 'disabled' : ''} style="background:#7f1d1d;border:1.5px solid #ef4444;color:#fecaca;border-radius:8px;padding:5px 10px;font-size:0.74rem;font-weight:900;cursor:pointer;" title="Bypass the Reichstag by Presidential Decree (-12% Democracy Legitimacy!)">
+            📜 Stamp Article 48 (${article48Uses})
+          </button>
+        </div>
+
         ${stampBanner}
 
         <div class="wcd-main-split">
           <div>
-            ${renderArchivalLoupeFrameHTML({
-              loupeId,
-              imgSrc: d.plateImg,
-              imgAlt: d.plateAlt,
-              caption: d.plateCaption,
-              clueX: d.clueX,
-              clueY: d.clueY,
-              clueButtonLabel: d.clueBtnLabel,
-              clueFound,
-              clueFoundLabel: '✓ Archival Source Clue Verified',
-            })}
-            <div class="wcd-Loupe-hud-row">
-              <span>🍞 Rye Bread: <strong style="color:${d.breadAlert ? '#f87171' : '#34d399'};font-family:monospace;">${d.breadPrice}</strong></span>
-              <span>👷 Unemployed: <strong style="color:${d.breadAlert ? '#fbbf24' : '#cbd5e1'};">${d.unemployed}</strong></span>
-              <span>⚖️ KPD ${d.leftThreat}% / Right ${d.rightThreat}%</span>
+            ${renderWeimarLoupeCardHTML(d, loupeId, clueFound)}
+            <div id="wcd-clue-slot" aria-live="polite">
+              ${renderClueCalloutHTML(d, clueFound)}
             </div>
-            ${clueFound ? `<div class="wcd-clue-toast">🔎 <strong>${d.clueInsight}</strong></div>` : ''}
           </div>
 
           <div class="wcd-dossier-card">
-            <h3 style="margin:0 0 10px 0;color:#ffffff;font-size:1.16rem;">${d.title}</h3>
+            <h3 style="margin:0 0 8px 0;color:#ffffff;font-size:1.12rem;">${d.title}</h3>
             <div class="wcd-telegram-brief">${d.telegram}</div>
-            <p style="margin:0 0 12px 0;font-weight:800;color:#f8fafc;">${d.prompt}</p>
+            <p style="margin:0 0 10px 0;font-weight:800;color:#f8fafc;font-size:0.93rem;">${d.prompt}</p>
 
             <div class="bsp-options wcd-policy-list">
               ${d.options
@@ -1008,7 +1152,7 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
             ${
               answered
                 ? `
-              <div style="margin-top:14px;" class="tlb-banner wcd-verdict-banner ${answered.opt.correct ? 'ok' : 'err'}">
+              <div style="margin-top:12px;" class="tlb-banner wcd-verdict-banner ${answered.opt.correct ? 'ok' : 'err'}">
                 <strong style="display:block;margin-bottom:6px;">${answered.opt.verdict}</strong>
                 <p style="margin:0 0 12px 0;font-size:0.84rem;color:#e2e8f0;">
                   <strong>🎓 Edexcel Paper 3 Exam Takeaway:</strong> ${answered.opt.examNote}
@@ -1070,10 +1214,10 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
 
           <div style="text-align:left;margin:14px 0 18px;">
             ${renderWorkbookCodeCardHTML({
-              slotLabel: 'WEIMAR & NAZI GERMANY WORKBOOK • BACK COVER VERDICT LEDGER',
+              slotLabel: 'OFFICIAL HISTORICAL VERDICT PHRASE • WEIMAR GERMANY (1918–1933)',
               phrase: 'ARTICLE 48 AND DEPRESSION HOLLOWED WEIMAR DEMOCRACY',
               instruction:
-                'Write this exact unlocked verdict phrase into the Escape Room Verdict Ledger on the Back Cover of your Weimar & Nazi Germany Pupil Workbook!',
+                'Record this unlocked Historical Verdict Phrase in your planner, exercise book, or digital class assignment (Teams / Google Classroom) to verify completion!',
             })}
           </div>
 
@@ -1090,22 +1234,40 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
     `;
   }
 
-  // Mount persistent outer shell once so bindArchivalLoupeDelegation works smoothly
+  // Mount persistent outer shell once so loupe controls & disconnection observer work smoothly
   stageEl.innerHTML = `<div class="wcd-shell" id="wcd-root-shell"></div>`;
   const shellEl = stageEl.querySelector('#wcd-root-shell');
+  let destroyed = false;
 
-  bindArchivalLoupeDelegation(shellEl, (loupeId) => {
+  bindWeimarLoupeControls(shellEl, (loupeId, wrap) => {
+    const d = CRISIS_DOSSIERS[idx];
+    if (!d || loupeId !== `wcd-loupe-${d.id}`) return;
     if (!inspectedLoupes.has(loupeId)) {
       inspectedLoupes.add(loupeId);
       score += 25;
       wakeWeimarAudio();
-      arcadeAudio.zoom?.();
+      playSfx(() => arcadeAudio.zoom?.());
+
+      // Update clue callout, pin, button & score IN-PLACE so the 2.4x lens stays zoomed!
+      const clueSlot = shellEl.querySelector('#wcd-clue-slot');
+      if (clueSlot) clueSlot.innerHTML = renderClueCalloutHTML(d, true);
+      const pinEl = wrap?.querySelector('[data-loupe-pin]');
+      if (pinEl) {
+        pinEl.classList.add('is-found');
+        pinEl.innerHTML = '<i class="fa-solid fa-check"></i>';
+      }
+      const btnEl = wrap?.querySelector('.hh-er-loupe-btn');
+      if (btnEl) {
+        btnEl.classList.add('is-active');
+        btnEl.textContent = '✓ 2.4× Visual Clue Uncovered (Toggle Zoom)';
+      }
+      const scoreEl = shellEl.querySelector('#wcd-live-score');
+      if (scoreEl) scoreEl.textContent = String(score);
     }
-    render();
   });
 
   function render() {
-    if (!shellEl) return;
+    if (destroyed || !shellEl) return;
     shellEl.classList.toggle('wcd-is-fullscreen', isFullscreen);
 
     let bodyHTML = '';
@@ -1119,6 +1281,8 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
       ${renderTopChromeHTML()}
       <div class="wcd-body-slot">${bodyHTML}</div>
     `;
+
+    syncPinToContainedImage(shellEl.querySelector('[data-loupe-wrap]'));
 
     shellEl.querySelector('#wcd-audio-btn')?.addEventListener('click', () => {
       audioMuted = !audioMuted;
@@ -1188,6 +1352,7 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
       btn.addEventListener('click', () => choosePolicy(parseInt(btn.dataset.idx, 10)));
     });
     shellEl.querySelector('#wcd-next-btn')?.addEventListener('click', () => {
+      cinemaVoice.stop();
       wakeWeimarAudio();
       if (idx + 1 < CRISIS_DOSSIERS.length) {
         idx++;
@@ -1201,15 +1366,36 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
     shellEl.querySelector('#wcd-replay-btn')?.addEventListener('click', restart);
   }
 
-  render();
-
-  return () => {
+  let disconnectObserver = null;
+  function teardown() {
+    if (destroyed) return;
+    destroyed = true;
+    if (disconnectObserver) {
+      disconnectObserver.disconnect();
+      disconnectObserver = null;
+    }
     cinemaVoice.destroy();
+    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+      try {
+        window.speechSynthesis.cancel();
+      } catch (_) {}
+    }
     if (typeof document !== 'undefined') {
       document.removeEventListener('fullscreenchange', onFsChange);
       if (document.fullscreenElement && document.exitFullscreen) {
         document.exitFullscreen().catch(() => {});
       }
     }
-  };
+  }
+
+  if (typeof MutationObserver !== 'undefined' && typeof document !== 'undefined' && document.body) {
+    disconnectObserver = new MutationObserver(() => {
+      if (!shellEl?.isConnected) teardown();
+    });
+    disconnectObserver.observe(document.body, { childList: true, subtree: true });
+  }
+
+  render();
+
+  return teardown;
 }

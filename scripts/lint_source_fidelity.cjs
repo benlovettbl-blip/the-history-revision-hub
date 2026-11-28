@@ -2,6 +2,7 @@ const fs = require('fs');
 const path = require('path');
 
 const ALL_UNITS = [
+  'american_west',
   'ks2_ww2',
   'medieval_england',
   'monarchy_religion_power',

@@ -1,0 +1,985 @@
+{
+  "unitId": "ocr_alexander",
+  "schemaVersion": "v1-curated-living-timeline",
+  "courseTitle": "Alexander the Great, 356–323 BC",
+  "eyebrow": "OCR GCSE ANCIENT HISTORY (J198/01 SEC D) • GREEK DEPTH STUDY • 24 MILESTONES",
+  "beatLabels": {
+    "catalyst": "1. Trigger / Campaign Context",
+    "turningPoint": "2. Decisive Action & Prescribed Evidence",
+    "impact": "3. Consequence & Significance (Q17–Q20*)",
+    "bridgeBadge": "🔗 Chronological Domino Bridge"
+  },
+  "streamFilters": [],
+  "eras": [
+    {
+      "id": "kt1",
+      "code": "KT 1",
+      "badge": "KEY TOPIC 1",
+      "pillLabel": "KT 1: Youth & Army (356–334 BC)",
+      "title": "Key Topic 1: Youth, Accession, Character & Beliefs, 356–334 BC",
+      "color": "#92400e",
+      "accent": "#d97706",
+      "softBg": "#fffbeb",
+      "softBorder": "#fde68a"
+    },
+    {
+      "id": "kt2",
+      "code": "KT 2",
+      "badge": "KEY TOPIC 2",
+      "pillLabel": "KT 2: Persia Falls (334–330 BC)",
+      "title": "Key Topic 2: Granicus, Tyre, Egypt, Gaugamela & Persepolis, 334–330 BC",
+      "color": "#991b1b",
+      "accent": "#dc2626",
+      "softBg": "#fef2f2",
+      "softBorder": "#fecaca"
+    },
+    {
+      "id": "kt3",
+      "code": "KT 3",
+      "badge": "KEY TOPIC 3",
+      "pillLabel": "KT 3: East & India (330–325 BC)",
+      "title": "Key Topic 3: Central Asia, Persian Customs, Conspiracies & India, 330–325 BC",
+      "color": "#3730a3",
+      "accent": "#4f46e5",
+      "softBg": "#eef2ff",
+      "softBorder": "#c7d2fe"
+    },
+    {
+      "id": "kt4",
+      "code": "KT 4",
+      "badge": "KEY TOPIC 4",
+      "pillLabel": "KT 4: Susa & Death (325–323 BC)",
+      "title": "Key Topic 4: Return to Babylon, Susa, Hephaestion & Death, 325–323 BC",
+      "color": "#115e59",
+      "accent": "#0d9488",
+      "softBg": "#f0fdfa",
+      "softBorder": "#99f6e4"
+    }
+  ],
+  "milestones": [
+    {
+      "num": 1,
+      "id": "ocr_alexander_ms_1",
+      "era": "kt1",
+      "date": "July 356 BC",
+      "shortDate": "July 356 BC",
+      "shortTitle": "Birth & Omens at Pella",
+      "title": "Alexander’s Birth at Pella and Olympias’ Zeus Ammon Omens",
+      "specTag": "KT 1.1 • Youth & Influence of Olympias",
+      "enquiryQuestion": "How did Olympias and Pella shape young Alexander?",
+      "lessonIndex": 0,
+      "stageNum": 2,
+      "imageUrl": "/images/ocr_ancient/alexander_lysimachus_tetradrachm.jpg",
+      "imageCaption": "Silver tetradrachm of Lysimachus showing deified Alexander with the curved ram’s horn of Zeus Ammon.",
+      "catalyst": "Polygamous court rivalry at **Pella** meant Molossian queen **Olympias** fought fiercely to elevate young **Alexander** above potential rivals.",
+      "turningPoint": "**Plutarch (2–3)** records thunderbolt and lion-seal dreams, Dionysian serpents, and **Ephesus’ Artemis Temple** burning on the day Alexander was born.",
+      "impact": "Linking his bloodline to **Achilles**, **Heracles**, and **Zeus Ammon** forged Alexander’s lifelong hunger for superhuman glory.",
+      "bridgeToNext": "Growing into a competitive teenager at Pella, Alexander soon proved his nerve before Philip II.",
+      "keyAgents": [
+        "Alexander III",
+        "Olympias",
+        "Philip II"
+      ],
+      "keyTerms": [
+        {
+          "term": "Pella",
+          "definition": "Royal capital of the Kingdom of Macedon where Alexander was born in July 356 BC at the court of Philip II."
+        },
+        {
+          "term": "Olympias",
+          "definition": "Molossian princess from Epirus, fourth wife of Philip II and mother of Alexander, famed for Dionysian rites and fierce dynastic protection of her son."
+        },
+        {
+          "term": "Zeus Ammon",
+          "definition": "Supreme Graeco-Egyptian deity combining Greek Zeus with Egyptian Amun (depicted with curved ram’s horns), claimed as Alexander’s divine father."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "id": "ocr_alexander_ms_2",
+      "era": "kt1",
+      "date": "343–337 BC",
+      "shortDate": "338–337 BC",
+      "shortTitle": "Bucephalas, Chaeronea & Brawl",
+      "title": "Mieza, Chaeronea Victory & the 337 BC Attalus Wedding Quarrel",
+      "specTag": "KT 1.1 • Relationship With Philip II",
+      "enquiryQuestion": "Why did father-son pride fracture violently in 337 BC?",
+      "lessonIndex": 0,
+      "stageNum": 4,
+      "imageUrl": "/images/ocr_ancient/alexander_bucephalus_mosaic_or_statue.jpg",
+      "imageCaption": "Alexander riding his black Thessalian stallion Bucephalas.",
+      "catalyst": "After taming **Bucephalas**, studying Homer under **Aristotle** at **Mieza**, and breaking the Sacred Band at **Chaeronea (338 BC)**, Alexander seemed secure as heir.",
+      "turningPoint": "At **Philip II’s** 337 BC wedding to Macedonian noblewoman **Cleopatra Eurydice**, her uncle **Attalus** toasted a \"legitimate heir\", sparking a cup-throwing brawl and drawn sword.",
+      "impact": "Alexander escorted **Olympias** to Epirus and fled to Illyria, exposing deep dynastic insecurity despite later recall via **Demaratus**.",
+      "bridgeToNext": "Seeking public unity before invading Persia, Philip II hosted a grand royal wedding at Aegae in October 336 BC.",
+      "keyAgents": [
+        "Alexander III",
+        "Philip II",
+        "Attalus",
+        "Aristotle"
+      ],
+      "keyTerms": [
+        {
+          "term": "Bucephalas",
+          "definition": "Wild Thessalian warhorse (\"Ox-Head\") costing thirteen talents, tamed by young Alexander after he spotted the horse feared its own shadow."
+        },
+        {
+          "term": "Mieza",
+          "definition": "Shaded sanctuary of the Nymphs in Macedon where Philip II sent thirteen-year-old Alexander to be educated by the philosopher Aristotle."
+        },
+        {
+          "term": "Attalus",
+          "definition": "Powerful Macedonian general and uncle of Philip’s new bride Cleopatra Eurydice whose toast to a \"legitimate\" heir in 337 BC provoked a violent brawl with Alexander."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "id": "ocr_alexander_ms_3",
+      "era": "kt1",
+      "date": "October 336 BC",
+      "shortDate": "Oct 336 BC",
+      "shortTitle": "Murder of Philip at Aegae",
+      "title": "Pausanias’ Dagger in Aegae’s Theatre and Differing Interpretations",
+      "specTag": "KT 1.2 • Murder of Philip II",
+      "enquiryQuestion": "Did Pausanias strike alone or serve court plotters?",
+      "lessonIndex": 1,
+      "stageNum": 1,
+      "imageUrl": "/images/ocr_ancient/alex_vergina_larnax.jpg",
+      "imageCaption": "Golden Larnax with sixteen-rayed starburst from the Royal Tombs at Vergina (ancient Aegae).",
+      "catalyst": "Parading a thirteenth god-fit statue at **Aegae**, **Philip II** walked unarmed ahead of his guards while bodyguard **Pausanias** fumed over **Attalus’** unpunished abuse.",
+      "turningPoint": "**Pausanias** stabbed Philip dead with a **Celtic dagger** (**Diodorus 16.94**) before tripping on a vine and being speared—sparking **Plutarch’s** suspicions around **Olympias**.",
+      "impact": "Backed swiftly by **Antipater**, twenty-year-old Alexander claimed the Macedonian crown and eliminated rivals including Attalus.",
+      "bridgeToNext": "After crushing rebellious Thebes in 335 BC, Alexander turned immediately toward Darius III’s Persian Empire.",
+      "keyAgents": [
+        "Philip II",
+        "Pausanias",
+        "Olympias",
+        "Antipater"
+      ],
+      "keyTerms": [
+        {
+          "term": "Aegae",
+          "definition": "Ancient ceremonial capital and royal burial site of Macedon (modern Vergina) where Philip II was assassinated in October 336 BC."
+        },
+        {
+          "term": "Pausanias",
+          "definition": "Royal Macedonian bodyguard from Orestis who stabbed Philip II dead in Aegae’s theatre after Philip left Attalus unpunished."
+        },
+        {
+          "term": "Diodorus Siculus",
+          "definition": "First-century BC Greek universal historian whose Library of History (16.91–94) preserves our fullest narrative of Philip II’s murder."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "id": "ocr_alexander_ms_4",
+      "era": "kt1",
+      "date": "335–Spring 334 BC",
+      "shortDate": "Spring 334 BC",
+      "shortTitle": "Razing Thebes & Hellespont",
+      "title": "Destroying Thebes, Leaving Antipater & Crossing the Hellespont",
+      "specTag": "KT 1.2 • Expedition Against Persia & Antipater",
+      "enquiryQuestion": "Why did Alexander invade Persia in spring 334 BC?",
+      "lessonIndex": 1,
+      "stageNum": 5,
+      "imageUrl": "/images/ocr_ancient/alex_azara_herm.jpg",
+      "imageCaption": "Louvre Azara Herm marble portrait of Alexander after court sculptor Lysippos.",
+      "catalyst": "After razing rebellious **Thebes** in 335 BC, Alexander combined **League of Corinth** revenge for Xerxes with urgent Macedonian war debts and Homeric ambition.",
+      "turningPoint": "Appointing veteran **Antipater** regent in Europe with 13,500 soldiers, Alexander ferried ~35,000 troops across the **Hellespont** and hurled his spear into Asian soil.",
+      "impact": "Securing Greece under Antipater freed Alexander for eleven unbroken years of eastern conquest.",
+      "bridgeToNext": "Landing in Asia Minor, Alexander climbed first to Troy to honour Achilles and marshal his combined-arms army.",
+      "keyAgents": [
+        "Alexander III",
+        "Antipater",
+        "Parmenio"
+      ],
+      "keyTerms": [
+        {
+          "term": "League of Corinth",
+          "definition": "Federation of Greek city-states (excluding Sparta) formed by Philip II after Chaeronea to wage a joint war of revenge against Persia."
+        },
+        {
+          "term": "Thebes",
+          "definition": "Powerful Boeotian Greek city-state that rebelled against Alexander in 335 BC and was razed to the ground as a warning to Greece."
+        },
+        {
+          "term": "Antipater",
+          "definition": "Trusted veteran general who backed Alexander’s accession in 336 BC and governed Macedonia and Greece as regent from 334 BC."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "id": "ocr_alexander_ms_5",
+      "era": "kt1",
+      "date": "Spring 334 BC",
+      "shortDate": "334 BC Troy",
+      "shortTitle": "Troy Rituals & Homeric Piety",
+      "title": "Swapping Armour at Trojan Athena’s Temple and Crowning Achilles’ Tomb",
+      "specTag": "KT 1.3 • Character & Religious Beliefs",
+      "enquiryQuestion": "How did Homeric piety drive Alexander’s leadership?",
+      "lessonIndex": 2,
+      "stageNum": 1,
+      "imageUrl": "/images/ocr_ancient/alexander_aristotle_bust.jpg",
+      "imageCaption": "Marble bust of Aristotle, editor of Alexander’s prized casket edition of Homer’s Iliad.",
+      "catalyst": "Guided daily by seer **Aristander** and restless ***pothos*** to rival **Achilles** and **Heracles**, Alexander made **Troy** his symbolic Asian launchpad.",
+      "turningPoint": "In **Arrian (1.11–12)**, Alexander sacrificed to Protesilaus, dedicated his armour inside **Trojan Athena’s** shrine, and crowned Achilles’ tomb beside **Hephaestion**.",
+      "impact": "Visible divine favour and personal frontline risk inspired fierce devotion across his Greek and Macedonian troops.",
+      "bridgeToNext": "That heroic self-belief rode atop the deadliest combined-arms war machine of antiquity.",
+      "keyAgents": [
+        "Alexander III",
+        "Hephaestion",
+        "Aristander"
+      ],
+      "keyTerms": [
+        {
+          "term": "Pothos",
+          "definition": "Arrian’s famous Greek term for Alexander’s restless \"longing\" to surpass heroes like Achilles and Heracles and explore the unknown."
+        },
+        {
+          "term": "Aristander",
+          "definition": "Trusted seer from Telmessus who interpreted sacrifices, eagles, and eclipses for both Philip II and Alexander throughout Asia."
+        },
+        {
+          "term": "Sarissa",
+          "definition": "Eighteen-foot two-handed cornel-wood pike tipped with iron, wielded by the Macedonian phalanx to create a bristling wall of points."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "id": "ocr_alexander_ms_6",
+      "era": "kt1",
+      "date": "336–323 BC",
+      "shortDate": "Army System",
+      "shortTitle": "Sarissa Anvil & Cavalry Wedge",
+      "title": "Combined-Arms Mastery: Phalanx, Companions, Hypaspists & Agrianes",
+      "specTag": "KT 1.3 • Macedonian Army & Weapons",
+      "enquiryQuestion": "How did Macedonian units combine as hammer and anvil?",
+      "lessonIndex": 2,
+      "stageNum": 4,
+      "imageUrl": "/images/ocr_ancient/alex_boeotian_helmet.jpg",
+      "imageCaption": "Fourth-century BC bronze Boeotian cavalry helmet worn by Alexander’s Companion horsemen.",
+      "catalyst": "Inherited from **Philip II**, Macedon’s army fused heavy pikes, shock horsemen, and fast light skirmishers in light **linothorax** armour.",
+      "turningPoint": "Sixteen-deep **Foot Companions** pinned foes with 18-foot ***sarissa*** pikes while **hypaspists** and **Agrianes** screened **Alexander’s** right-wing **Companion cavalry** ***xyston*** wedge.",
+      "impact": "Seamless coordination between infantry anvil, cavalry hammer, and torsion catapults conquered rivers, plains, and cliffs alike.",
+      "bridgeToNext": "Days after leaving Troy in May 334 BC, Persian satraps tested that machine at the steep River Granicus.",
+      "keyAgents": [
+        "Alexander III",
+        "Parmenio",
+        "Diades"
+      ],
+      "keyTerms": [
+        {
+          "term": "Companion Cavalry",
+          "definition": "Elite noble Macedonian heavy shock horsemen (hetairoi) led personally by Alexander on the right wing in wedge formation."
+        },
+        {
+          "term": "Xyston",
+          "definition": "Nine-to-twelve-foot double-ended cornel-wood thrusting lance carried without a shield by Alexander’s Companion cavalry."
+        },
+        {
+          "term": "Hypaspists",
+          "definition": "Three thousand elite royal \"shield-bearers\" linking the heavy sarissa phalanx to the fast Companion cavalry and leading storming attacks."
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "id": "ocr_alexander_ms_7",
+      "era": "kt2",
+      "date": "May 334 BC",
+      "shortDate": "May 334 BC",
+      "shortTitle": "Battle of the Granicus",
+      "title": "Diagonal River Charge and Cleitus Saving Alexander at the Granicus",
+      "specTag": "KT 2.1 • Battles at the Granicus",
+      "enquiryQuestion": "How did Alexander win his first pitched Persian battle?",
+      "lessonIndex": 3,
+      "stageNum": 3,
+      "imageUrl": "/images/ocr_ancient/persia_greek_hoplite_vs_persian_kylix.jpg",
+      "imageCaption": "Classical Greek warrior vs Persian fighter kylix tondo.",
+      "catalyst": "Spurning **Memnon of Rhodes’** scorched-earth advice, satrap **Arsites** lined cavalry along the steep **Granicus** bank while Alexander overruled **Parmenio**.",
+      "turningPoint": "Angling diagonally across the river with ***xyston*** lances (**Arrian 1.14–16**), bare-headed Alexander was saved when **Cleitus the Black** severed **Spithridates’** raised sword-arm.",
+      "impact": "Slaughtering ~18,000 Greek mercenaries and sending 300 **panoplies** to Athens opened Sardis’ treasury and western Asia Minor.",
+      "bridgeToNext": "Marching inland to Phrygian Gordium in spring 333 BC, Alexander confronted an ancient Asian kingship prophecy.",
+      "keyAgents": [
+        "Alexander III",
+        "Cleitus the Black",
+        "Memnon of Rhodes",
+        "Parmenio"
+      ],
+      "keyTerms": [
+        {
+          "term": "Memnon of Rhodes",
+          "definition": "Skilled Greek mercenary commander serving Persia who urged satraps at Zeleia to burn crops and starve Alexander rather than risk battle."
+        },
+        {
+          "term": "River Granicus",
+          "definition": "Steep-banked river in north-western Asia Minor where Alexander defeated the Persian satraps in May 334 BC."
+        },
+        {
+          "term": "Spithridates",
+          "definition": "Persian satrap of Lydia and Ionia whose raised scimitar was about to kill Alexander at the Granicus before Cleitus severed his arm."
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "id": "ocr_alexander_ms_8",
+      "era": "kt2",
+      "date": "Spring 333 BC",
+      "shortDate": "Spring 333 BC",
+      "shortTitle": "Cutting the Gordian Knot",
+      "title": "Sword-Stroke or Pole-Pin: Solving Midas’ Gordian Knot",
+      "specTag": "KT 2.1 • Gordium & Asian Prophecy",
+      "enquiryQuestion": "Why could Alexander not leave Midas’ knot tied?",
+      "lessonIndex": 3,
+      "stageNum": 5,
+      "imageUrl": "/images/ocr_ancient/alex_gordium_citadel.jpg",
+      "imageCaption": "Excavated Phrygian citadel walls at Gordium in central Turkey.",
+      "catalyst": "Atop **Gordium’s** citadel stood King Midas’ ox-cart bound with a hidden bark **Gordian Knot** promising rule over all Asia.",
+      "turningPoint": "Unwilling to fail publicly (**Arrian 2.3**), Alexander either sliced the knot with his sword or pulled out the wooden pole-pin (**Aristobulus**) amid overnight thunder.",
+      "impact": "Turning local Phrygian prophecy into divine momentum signalled Alexander now aimed far beyond Ionian coastal cities.",
+      "bridgeToNext": "Marching south through Cilicia in November 333 BC, Alexander met King Darius III in person at Issus.",
+      "keyAgents": [
+        "Alexander III",
+        "Aristobulus"
+      ],
+      "keyTerms": [
+        {
+          "term": "Cleitus the Black",
+          "definition": "Royal Squadron cavalry officer who saved bare-headed Alexander’s life at the Granicus by cutting off Spithridates’ shoulder."
+        },
+        {
+          "term": "Panoplies",
+          "definition": "Complete suits of captured Persian armour; Alexander sent 300 to Athena’s Parthenon in Athens after Granicus."
+        },
+        {
+          "term": "Gordium",
+          "definition": "Ancient Phrygian royal citadel in central Asia Minor where King Midas’ ox-cart stood tied with a famously complex bark knot."
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "id": "ocr_alexander_ms_9",
+      "era": "kt2",
+      "date": "Nov 333–Jul 332 BC",
+      "shortDate": "333–332 BC",
+      "shortTitle": "Issus & Seven-Month Tyre Siege",
+      "title": "Routing Darius at Issus and Storming Island Tyre via the Stone Mole",
+      "specTag": "KT 2.2 • Siege Warfare & Capture of Tyre",
+      "enquiryQuestion": "How did engineering and terror break island Tyre?",
+      "lessonIndex": 4,
+      "stageNum": 3,
+      "imageUrl": "/images/ocr_ancient/alex_tyre_al_mina.jpg",
+      "imageCaption": "Coastal ruins at Al-Mina in Tyre near the breached southern island wall.",
+      "catalyst": "After routing **Darius III** at **Issus** (celebrated on the **Pompeii Mosaic** and **Abdalonymus’ Sidon Sarcophagus**), island **Tyre** barred Alexander from **Melqart-Heracles’** shrine.",
+      "turningPoint": "Building a 1km stone **mole** with 50m towers and bringing defecting Phoenician-Cypriot ram-ships (**Arrian 2.24**), furious Macedonians killed 8,000 and enslaved 30,000 while sparing **Azemilcus** in Heracles’ temple.",
+      "impact": "Stripping Persia of its last Mediterranean naval base secured Greece’s rear before marching into Egypt.",
+      "bridgeToNext": "Welcomed into Egypt in late 332 BC, Alexander trekked across the desert to Siwah and laid out a new coastal city.",
+      "keyAgents": [
+        "Alexander III",
+        "Darius III",
+        "Abdalonymus",
+        "Azemilcus"
+      ],
+      "keyTerms": [
+        {
+          "term": "Battle of Issus",
+          "definition": "Narrow coastal battle in November 333 BC where Alexander routed Darius III in person, commemorated on the Pompeii Mosaic and Sidon Sarcophagus."
+        },
+        {
+          "term": "Abdalonymus",
+          "definition": "Phoenician client king of Sidon installed after Issus for whom the marble \"Alexander Sarcophagus\" was carved—NOT for Alexander’s own body!"
+        },
+        {
+          "term": "Tyre",
+          "definition": "Heavily walled Phoenician island port half a mile offshore in modern Lebanon, captured by Alexander in July 332 BC after a seven-month siege."
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "id": "ocr_alexander_ms_10",
+      "era": "kt2",
+      "date": "Early 331 BC",
+      "shortDate": "Early 331 BC",
+      "shortTitle": "Siwah Oracle & Alexandria",
+      "title": "Son of Zeus Ammon at Siwah and Founding Alexandria in Egypt",
+      "specTag": "KT 2.2 • Siwah & Foundation Cities",
+      "enquiryQuestion": "How did Siwah and Alexandria reshape Alexander’s empire?",
+      "lessonIndex": 4,
+      "stageNum": 5,
+      "imageUrl": "/images/ocr_ancient/persia_siwa_temple_amun.jpg",
+      "imageCaption": "Ruins of the Oracle Temple of Amun at Siwah Oasis in Egypt’s Western Desert.",
+      "catalyst": "Honouring Memphis’ **Apis bull** won Egyptian goodwill while Homeric ***pothos*** drew Alexander across the Libyan sands to **Siwah Oasis**.",
+      "turningPoint": "Hailed at Siwah as divine son of **Zeus Ammon**, Alexander marked out **Alexandria** on Egypt’s coast with barley meal—the flagship of ~20 **foundation cities**.",
+      "impact": "Foundation cities anchored Mediterranean trade, garrisoned rebellious frontiers with veterans, and spread Hellenistic culture.",
+      "bridgeToNext": "Crossing the Euphrates and Tigris in autumn 331 BC, Alexander confronted Darius III’s rebuilt host on the levelled plain of Gaugamela.",
+      "keyAgents": [
+        "Alexander III",
+        "Aristander"
+      ],
+      "keyTerms": [
+        {
+          "term": "Mole",
+          "definition": "Kilometre-long stone and timber causeway built by Alexander’s army across the sea channel to connect mainland Phoenicia to island Tyre."
+        },
+        {
+          "term": "Melqart",
+          "definition": "Patron Phoenician god of Tyre identified by Greeks with Alexander’s ancestor Heracles; refusing Alexander entry to his island shrine sparked the siege."
+        },
+        {
+          "term": "Siwah Oasis",
+          "definition": "Remote Libyan desert sanctuary in Egypt where priests of the Oracle of Ammon greeted Alexander as divine son of Zeus Ammon in 331 BC."
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "id": "ocr_alexander_ms_11",
+      "era": "kt2",
+      "date": "1 October 331 BC",
+      "shortDate": "1 Oct 331 BC",
+      "shortTitle": "Victory at Gaugamela & Babylon",
+      "title": "Defeating Scythed Chariots at Gaugamela and Entering Babylon",
+      "specTag": "KT 2.3 • Events of Battles at Gaugamela",
+      "enquiryQuestion": "How did Alexander win Gaugamela and win over Babylon?",
+      "lessonIndex": 5,
+      "stageNum": 2,
+      "imageUrl": "/images/ocr_ancient/alex_babylon_diary_gaugamela.jpg",
+      "imageCaption": "Babylonian Astronomical Diary cuneiform tablet (BM 36761) recording Gaugamela and Babylon.",
+      "catalyst": "Refusing **Parmenio’s** night raid (\"I do not steal victory\"), rested Macedonians faced **Darius III’s** 200 **scythed chariots** on **Gaugamela’s** flattened plain.",
+      "turningPoint": "**Agrianes** and open lanes defeated the chariots before Alexander’s oblique drift opened a gap for his **cavalry wedge** (**Arrian 3.14**; **Babylonian Diary**: Darius’ troops deserted him).",
+      "impact": "After turning back to rescue Parmenio’s left wing, Alexander entered **Babylon** peacefully as \"King of the World\".",
+      "bridgeToNext": "Pushing into highland Persis in January 330 BC, Alexander hit Ariobarzanes’ stone wall at the snowy Persian Gates.",
+      "keyAgents": [
+        "Alexander III",
+        "Darius III",
+        "Parmenio",
+        "Mazaeus"
+      ],
+      "keyTerms": [
+        {
+          "term": "Gaugamela",
+          "definition": "Wide levelled plain near Arbela in northern Mesopotamia where Alexander shattered Darius III’s grand imperial army on 1 October 331 BC."
+        },
+        {
+          "term": "Scythed Chariots",
+          "definition": "Two hundred Persian four-horse war chariots fitted with whirling iron wheel-blades at Gaugamela, defeated by Agrianes javelin-men and parting phalanx lanes."
+        },
+        {
+          "term": "Astronomical Diary",
+          "definition": "Contemporary 331–330 BC Babylonian cuneiform clay tablet (BM 36761) recording the lunar eclipse, Darius’ deserting troops at Gaugamela, and Alexander entering Babylon."
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "ocr_alexander_ms_12",
+      "era": "kt2",
+      "date": "Jan–May 330 BC",
+      "shortDate": "Spring 330 BC",
+      "shortTitle": "Persian Gates & Persepolis Fire",
+      "title": "Outflanking the Persian Gates and Burning Xerxes’ Persepolis Palace",
+      "specTag": "KT 2.3 • Persian Gates & Burning of Persepolis",
+      "enquiryQuestion": "Why did Alexander torch Persepolis despite Parmenio’s plea?",
+      "lessonIndex": 5,
+      "stageNum": 5,
+      "imageUrl": "/images/ocr_ancient/persia_persepolis_terrace_columns.jpg",
+      "imageCaption": "Carved double-bull limestone column capital from royal Persepolis.",
+      "catalyst": "Outflanking **Ariobarzanes** overnight through snow at the **Persian Gates** secured **Persepolis** and its 120,000-talent royal treasury.",
+      "turningPoint": "Ignoring **Parmenio’s** warning not to burn his own property, Alexander burned Xerxes’ palace—sober policy in **Arrian (3.18)** vs **Thais’** drunken torch revel in **Plutarch (38)**.",
+      "impact": "Burning Persepolis closed the League of Corinth’s war of revenge before allied Greek troops were discharged home.",
+      "bridgeToNext": "Riding north in summer 330 BC to capture fugitive Darius III, Alexander entered a darker era of plots and purges.",
+      "keyAgents": [
+        "Alexander III",
+        "Ariobarzanes",
+        "Parmenio",
+        "Thais"
+      ],
+      "keyTerms": [
+        {
+          "term": "Ariobarzanes",
+          "definition": "Persian satrap of Persis who blocked the narrow snow-bound Persian Gates against Alexander in January 330 BC until outflanked via a mountain path."
+        },
+        {
+          "term": "Persian Gates",
+          "definition": "Precipitous Zagros mountain gorge guarding Persepolis where Ariobarzanes ambushed Alexander before a night flanking march crushed the defenders."
+        },
+        {
+          "term": "Persepolis",
+          "definition": "Ceremonial homeland palace-capital of Darius I and Xerxes in Persis, looted for 120,000 talents of silver and burned by Alexander in spring 330 BC."
+        }
+      ]
+    },
+    {
+      "num": 13,
+      "id": "ocr_alexander_ms_13",
+      "era": "kt3",
+      "date": "Summer–Autumn 330 BC",
+      "shortDate": "330 BC Purge",
+      "shortTitle": "Darius’ Murder & Parmenio’s Fall",
+      "title": "Bessus’ Regicide, Philotas’ Execution & Assassinating Parmenio",
+      "specTag": "KT 3.1 • Pursuits of Darius/Bessus & Parmenio",
+      "enquiryQuestion": "How did 330 BC transform Alexander into an autocrat?",
+      "lessonIndex": 6,
+      "stageNum": 2,
+      "imageUrl": "/images/ocr_ancient/alex_ai_khanoum_bactria.jpg",
+      "imageCaption": "Hellenistic limestone relief from Ai-Khanoum on the River Oxus in Bactria.",
+      "catalyst": "After **Bessus** fatally stabbed chained **Darius III**, Alexander buried Darius royally at Persepolis and crossed the **Hindu Kush** and **Oxus** to capture Bessus.",
+      "turningPoint": "When **Philotas** failed to report Dimnus’ plot in Drangiana, the army executed Philotas and Alexander sent camel riders to assassinate seventy-year-old **Parmenio** at Ecbatana.",
+      "impact": "Eliminating Philip’s senior general without trial shocked Macedonian veterans and silenced the old guard.",
+      "bridgeToNext": "Two years of gruelling Sogdian guerrilla war against Spitamenes frayed nerves ahead of a drunken feast at Maracanda.",
+      "keyAgents": [
+        "Alexander III",
+        "Bessus",
+        "Philotas",
+        "Parmenio"
+      ],
+      "keyTerms": [
+        {
+          "term": "Bessus",
+          "definition": "Satrap of Bactria and royal kinsman who chained and murdered Darius III in 330 BC, proclaimed himself \"Artaxerxes V\", and was executed by Alexander."
+        },
+        {
+          "term": "Philotas",
+          "definition": "Arrogant commander of the Companion cavalry and son of Parmenio, executed for treason in 330 BC after failing to report a plot against Alexander."
+        },
+        {
+          "term": "Parmenio",
+          "definition": "Seventy-year-old veteran general of Philip II and Alexander, assassinated on Alexander’s secret orders at Ecbatana right after Philotas’ execution."
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "id": "ocr_alexander_ms_14",
+      "era": "kt3",
+      "date": "Autumn 328 BC",
+      "shortDate": "Autumn 328 BC",
+      "shortTitle": "Murder of Cleitus at Maracanda",
+      "title": "Drunken Banquet Quarrel and Spearing Cleitus the Black",
+      "specTag": "KT 3.1 • The Murder of Cleitus",
+      "enquiryQuestion": "Why did Alexander kill the friend who saved him at Granicus?",
+      "lessonIndex": 6,
+      "stageNum": 5,
+      "imageUrl": "/images/ocr_ancient/alex_afrasiab_samarkand.jpg",
+      "imageCaption": "Ancient Sogdian wall painting from Afrasiab (ancient Maracanda / Samarkand).",
+      "catalyst": "At **Maracanda**, after omitting Dionysus for the **Dioscuri**, flatterers belittled **Philip II** and mocked defeated Macedonians until **Cleitus** raised his Granicus right arm.",
+      "turningPoint": "When Cleitus walked back inside reciting Euripides (**Plutarch 50–51**; **Arrian 4.8–9**), enraged Alexander snatched a guard’s spear and impaled him.",
+      "impact": "After three days of suicidal fasting, **Anaxarchus** whispered that every royal act is lawful—deepening court autocracy.",
+      "bridgeToNext": "Encouraged by Anaxarchus’ flattery and Persian court dress, Alexander soon tested proskynesis at Bactra.",
+      "keyAgents": [
+        "Alexander III",
+        "Cleitus the Black",
+        "Ptolemy I",
+        "Anaxarchus"
+      ],
+      "keyTerms": [
+        {
+          "term": "Hindu Kush",
+          "definition": "Towering snow-clad mountain barrier crossed by Alexander’s freezing troops in spring 329 BC to hunt down Bessus in Bactria."
+        },
+        {
+          "term": "Spitamenes",
+          "definition": "Brilliant Sogdian nobleman who handed Bessus over in chains yet then waged a fierce nomadic guerrilla war against Alexander until 328 BC."
+        },
+        {
+          "term": "Maracanda",
+          "definition": "Royal summer capital of Sogdiana (modern Samarkand) where drunken Alexander fatally speared Cleitus the Black in autumn 328 BC."
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "id": "ocr_alexander_ms_15",
+      "era": "kt3",
+      "date": "330–327 BC",
+      "shortDate": "330–327 BC",
+      "shortTitle": "Persian Dress, Roxane & Epigoni",
+      "title": "Hybrid Persian Royal Dress, Wedding Roxane & Recruiting 30,000 Epigoni",
+      "specTag": "KT 3.2 • Persian Dress & Changing Views",
+      "enquiryQuestion": "Why did Alexander integrate Persian dress and nobles?",
+      "lessonIndex": 7,
+      "stageNum": 2,
+      "imageUrl": "/images/ocr_ancient/persia_persepolis_hundred_columns.jpg",
+      "imageCaption": "Royal audience relief at Persepolis reflecting Achaemenid court ceremonial.",
+      "catalyst": "Needing Iranian partnership to hold a vast empire permanently, Alexander appointed satraps like **Mazaeus** and trained 30,000 Asian ***epigoni***.",
+      "turningPoint": "Adopting a selective **Persian** diadem, white-striped tunic, and belt (without trousers), Alexander married **Oxyartes’** Bactrian daughter **Roxane** in 327 BC.",
+      "impact": "Sharing bread won Sogdian noble loyalty rapidly, though Macedonian veterans resented \"barbarian\" court ways.",
+      "bridgeToNext": "At Bactra in spring 327 BC, trying to unify court greeting customs triggered open intellectual defiance.",
+      "keyAgents": [
+        "Alexander III",
+        "Roxane",
+        "Oxyartes",
+        "Mazaeus"
+      ],
+      "keyTerms": [
+        {
+          "term": "Orientalism",
+          "definition": "Modern historians’ term for Alexander’s adoption of Persian royal dress, court ceremony, and Asian nobles to govern his eastern empire."
+        },
+        {
+          "term": "Epigoni",
+          "definition": "Thirty thousand young Persian and Asian nobles selected by Alexander in 327 BC to learn Greek and fight with Macedonian sarissa pikes."
+        },
+        {
+          "term": "Roxane",
+          "definition": "Bactrian-Sogdian daughter of nobleman Oxyartes whom Alexander married in 327 BC to reconcile Central Asia’s frontier aristocracy."
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "id": "ocr_alexander_ms_16",
+      "era": "kt3",
+      "date": "Spring 327 BC",
+      "shortDate": "Spring 327 BC",
+      "shortTitle": "Callisthenes & Proskynesis Clash",
+      "title": "Callisthenes’ Speech, the Goblet Kiss Test & the Pages’ Conspiracy",
+      "specTag": "KT 3.2 • Proskynesis & Callisthenes",
+      "enquiryQuestion": "Why did Callisthenes oppose proskynesis and fall in 327 BC?",
+      "lessonIndex": 7,
+      "stageNum": 4,
+      "imageUrl": "/images/ocr_ancient/persia_darius_cylinder_seal_bm.jpg",
+      "imageCaption": "Royal Achaemenid cylinder seal of Darius in the British Museum.",
+      "catalyst": "At Bactra (**Arrian 4.9–12**), flatterer **Anaxarchus** proposed living divine honours and ***proskynesis***—polite Persian etiquette viewed by Greeks as god-worship.",
+      "turningPoint": "**Callisthenes** defended free Greeks, walked away from the golden goblet \"poorer by a kiss\", and was arrested soon after whipped page **Hermolaus’** failed plot.",
+      "impact": "Whether hanged (**Ptolemy**) or dying chained of illness (**Aristobulus**), Callisthenes’ death silenced open court opposition.",
+      "bridgeToNext": "Crossing into India in 327–326 BC, Alexander sought to surpass Heracles at a towering Indus fortress.",
+      "keyAgents": [
+        "Alexander III",
+        "Callisthenes",
+        "Anaxarchus",
+        "Hermolaus"
+      ],
+      "keyTerms": [
+        {
+          "term": "Proskynesis",
+          "definition": "Persian court greeting of bowing, kneeling, or blowing a kiss to the Great King—social respect to Persians, yet blasphemous god-worship to Greeks."
+        },
+        {
+          "term": "Anaxarchus",
+          "definition": "Court philosopher who flattered Alexander after Cleitus’ murder and proposed at Bactra that Alexander deserved divine honours above Heracles."
+        },
+        {
+          "term": "Callisthenes",
+          "definition": "Aristotle’s great-nephew and official campaign historian who bravely opposed proskynesis at Bactra before dying after the Pages’ Conspiracy."
+        }
+      ]
+    },
+    {
+      "num": 17,
+      "id": "ocr_alexander_ms_17",
+      "era": "kt3",
+      "date": "Spring–May 326 BC",
+      "shortDate": "Spring 326 BC",
+      "shortTitle": "Aornus Rock & Porus’ Elephants",
+      "title": "Storming the Aornus Rock and Defeating King Porus at the Hydaspes",
+      "specTag": "KT 3.3 • Aornus Rock & Indus Campaign",
+      "enquiryQuestion": "How did Alexander conquer Aornus and Porus’ war elephants?",
+      "lessonIndex": 8,
+      "stageNum": 3,
+      "imageUrl": "/images/ocr_ancient/alex_ptolemy_elephant_obv.jpg",
+      "imageCaption": "Silver tetradrachm of Ptolemy I crowning Alexander in an Indian elephant-scalp headdress.",
+      "catalyst": "Eager to surpass **Heracles** at the 7,000-foot **Aornus Rock** (**Arrian 4.28–30**), Alexander then confronted **King Porus’** 200 war elephants at the **Hydaspes**.",
+      "turningPoint": "Soldiers cut 100 stakes each to bridge Aornus’ chasm in four days, before a stormy night crossing defeated Porus and founded **Bucephala**.",
+      "impact": "Restoring Porus \"like a king\" secured the Punjab frontier and inspired **Ptolemy I’s** elephant-scalp silver tetradrachm.",
+      "bridgeToNext": "Marching east through seventy days of rotting monsoon rains, Alexander’s unbeaten army finally drew a line.",
+      "keyAgents": [
+        "Alexander III",
+        "King Porus",
+        "Ptolemy I"
+      ],
+      "keyTerms": [
+        {
+          "term": "Aornus Rock",
+          "definition": "Sheer 7,000-foot mountain fortress above the Indus (\"birdless rock\") stormed by Alexander’s timber siege mound in spring 326 BC to surpass Heracles."
+        },
+        {
+          "term": "River Hydaspes",
+          "definition": "Monsoon-swollen Punjab tributary of the Indus (modern Jhelum) crossed by Alexander in a night thunderstorm in May 326 BC to defeat King Porus."
+        },
+        {
+          "term": "King Porus",
+          "definition": "Tall, fearless Indian king who deployed 200 war elephants at the Hydaspes and won restoration as an honoured ally by asking to be treated \"like a king\"."
+        }
+      ]
+    },
+    {
+      "num": 18,
+      "id": "ocr_alexander_ms_18",
+      "era": "kt3",
+      "date": "Summer 326–Early 325 BC",
+      "shortDate": "Summer 326 BC",
+      "shortTitle": "Hyphasis Mutiny & Mallian Wound",
+      "title": "Veteran Mutiny at the River Hyphasis and the Mallian Lung Arrow",
+      "specTag": "KT 3.3 • Mutiny at the Hyphasis",
+      "enquiryQuestion": "Why did the army mutiny at the Hyphasis in summer 326 BC?",
+      "lessonIndex": 8,
+      "stageNum": 4,
+      "imageUrl": "/images/ocr_ancient/alex_porus_medallion.jpg",
+      "imageCaption": "Contemporary silver Porus decadrachm showing horseman Alexander charging an Indian war elephant.",
+      "catalyst": "Drenched by 70 days of monsoon downpours and warned of thousands more **Ganges** war elephants, exhausted Macedonians refused to cross the **River Hyphasis**.",
+      "turningPoint": "Backed by veteran spokesman **Coenus**, troops outlasted Alexander’s three-day tent sulk; fighting south down the Indus, a **Mallian** arrow punctured Alexander’s lung.",
+      "impact": "Shielded by **Peucestas** and reaching the **Indian Ocean**, weakened Alexander had been forced back by his own men.",
+      "bridgeToNext": "Splitting his forces in autumn 325 BC, Alexander led his land column west into Balochistan’s lethal Gedrosian Desert.",
+      "keyAgents": [
+        "Alexander III",
+        "Coenus",
+        "Peucestas"
+      ],
+      "keyTerms": [
+        {
+          "term": "Bucephala",
+          "definition": "Foundation city established by Alexander on the River Hydaspes in 326 BC to honour his beloved warhorse Bucephalas, who died there aged thirty."
+        },
+        {
+          "term": "Ptolemy I",
+          "definition": "Eyewitness Macedonian general, historian, and Hellenistic King of Egypt who minted the prescribed silver coin showing Alexander in an elephant-scalp headdress."
+        },
+        {
+          "term": "River Hyphasis",
+          "definition": "Easternmost Punjab river (modern Beas) where drenched, exhausted Macedonians refused to march further toward the Ganges in summer 326 BC."
+        }
+      ]
+    },
+    {
+      "num": 19,
+      "id": "ocr_alexander_ms_19",
+      "era": "kt4",
+      "date": "Autumn 325–Early 324 BC",
+      "shortDate": "Autumn 325 BC",
+      "shortTitle": "Gedrosian Desert & Satrap Purge",
+      "title": "Sixty Days Across Gedrosia, the Helmet of Water & Purging Satraps",
+      "specTag": "KT 4.1 • Return Journey to Babylon",
+      "enquiryQuestion": "Why did Gedrosia inflict catastrophic losses in 325 BC?",
+      "lessonIndex": 9,
+      "stageNum": 1,
+      "imageUrl": "/images/ocr_ancient/alex_makran_gedrosia.jpg",
+      "imageCaption": "Scorching eroded desert ridges of Balochistan’s Makran coast (ancient Gedrosia).",
+      "catalyst": "Marching through **Gedrosia** to supply **Nearchus’** delayed fleet and outdo **Cyrus**, scorching dunes and a wadi flash flood decimated camp-followers.",
+      "turningPoint": "Alexander poured a scarce helmet of water onto the sand before thirsty troops, then executed corrupt satraps like **Abulites** (**Arrian 7.4**) who thought him dead.",
+      "impact": "Ruthless executions restored imperial fear across western provinces after years away in India.",
+      "bridgeToNext": "Reaching Susa in spring 324 BC, Alexander staged a five-day Persian spectacle to fuse his imperial elite.",
+      "keyAgents": [
+        "Alexander III",
+        "Nearchus",
+        "Craterus",
+        "Abulites"
+      ],
+      "keyTerms": [
+        {
+          "term": "Gedrosian Desert",
+          "definition": "Scorching, waterless coastal wasteland in Balochistan (Makran) where thirst, sand dunes, and a flash flood devastated Alexander’s returning column in 325 BC."
+        },
+        {
+          "term": "Nearchus",
+          "definition": "Trusted Cretan-Macedonian admiral ordered to sail a fleet from the Indus mouth up the Persian Gulf while Alexander marched along the Gedrosian coast."
+        },
+        {
+          "term": "Abulites",
+          "definition": "Persian satrap of Susa executed alongside his son Oxathres in 324 BC for maladministration and bringing coins instead of food supplies."
+        }
+      ]
+    },
+    {
+      "num": 20,
+      "id": "ocr_alexander_ms_20",
+      "era": "kt4",
+      "date": "Spring–Summer 324 BC",
+      "shortDate": "Spring 324 BC",
+      "shortTitle": "Susa Mass Marriages & Opis",
+      "title": "Ninety Bridal Thrones at Susa, 20,000 Talents & the Opis Mutiny",
+      "specTag": "KT 4.1 • Susa Marriages & Army Relations",
+      "enquiryQuestion": "How did Susa and Opis test Alexander’s army bond?",
+      "lessonIndex": 9,
+      "stageNum": 3,
+      "imageUrl": "/images/ocr_ancient/persia_susa_guards_louvre.jpg",
+      "imageCaption": "Polychrome glazed-brick royal guard relief from Susa in the Louvre Museum.",
+      "catalyst": "At **Susa** (**Arrian 7.4**), Alexander wed **Stateira** and **Parysatis**, gave **Drypetis** to **Hephaestion**, wed 80 Companions, gifted 10,000 soldiers, and paid 20,000 talents of debts.",
+      "turningPoint": "Outraged by 30,000 sarissa-armed Asian ***epigoni***, veterans at **Opis** jeered \"campaign with your father Ammon\"—until 13 executions and Persian guard titles brought tearful submission.",
+      "impact": "After a 9,000-guest reconciliation banquet, **Craterus** led 10,000 richly rewarded veterans toward Macedonia.",
+      "bridgeToNext": "Marching north to Media that autumn for festival games at Ecbatana, personal tragedy struck Alexander’s closest friend.",
+      "keyAgents": [
+        "Alexander III",
+        "Stateira",
+        "Hephaestion",
+        "Craterus"
+      ],
+      "keyTerms": [
+        {
+          "term": "Susa",
+          "definition": "Ancient Persian administrative capital where Alexander staged the five-day mass marriage ceremony and paid off army debts in spring 324 BC."
+        },
+        {
+          "term": "Stateira",
+          "definition": "Eldest daughter of King Darius III (called Barsine by Arrian) married by Alexander at Susa alongside Artaxerxes III’s daughter Parysatis."
+        },
+        {
+          "term": "Drypetis",
+          "definition": "Younger daughter of Darius III given in marriage to Hephaestion at Susa so Hephaestion’s children would be cousins to Alexander’s."
+        }
+      ]
+    },
+    {
+      "num": 21,
+      "id": "ocr_alexander_ms_21",
+      "era": "kt4",
+      "date": "Autumn 324 BC",
+      "shortDate": "Autumn 324 BC",
+      "shortTitle": "Death of Hephaestion at Ecbatana",
+      "title": "Seven-Day Fever at Ecbatana and Achilles-Style Royal Mourning",
+      "specTag": "KT 4.2 • Companions Including Hephaestion",
+      "enquiryQuestion": "Why did Hephaestion’s death devastate Alexander?",
+      "lessonIndex": 10,
+      "stageNum": 3,
+      "imageUrl": "/images/ocr_ancient/alex_pella_lion_hunt.jpg",
+      "imageCaption": "Fourth-century BC Pella pebble mosaic showing Alexander and Hephaestion hunting a lion together.",
+      "catalyst": "Lifelong \"Patroclus\" and ***philalexandros*** (**Chiliarch** of the empire), thirty-two-year-old **Hephaestion** collapsed with a seven-day fever at **Ecbatana**.",
+      "turningPoint": "Dying before Alexander reached him (**Arrian 7.14**), Alexander fasted three days, shore hair and horses’ manes, put out Persia’s sacred fire, and hanged doctor **Glaucias**.",
+      "impact": "Even sceptical Arrian confirms overwhelming Homeric grief while doubting hostile claims that Alexander razed Asclepius’ temple.",
+      "bridgeToNext": "Seeking solace in winter war and divine honours from Siwah, an isolated king marched toward Babylon.",
+      "keyAgents": [
+        "Alexander III",
+        "Hephaestion",
+        "Glaucias",
+        "Eumenes"
+      ],
+      "keyTerms": [
+        {
+          "term": "Hephaestion",
+          "definition": "Macedonian nobleman of Pella, Alexander’s lifelong closest companion, cavalry commander, and Chiliarch who died at Ecbatana in autumn 324 BC."
+        },
+        {
+          "term": "Patroclus",
+          "definition": "Beloved companion of Achilles in Homer’s Iliad whose death triggered extravagant Homeric mourning deliberately echoed by Alexander for Hephaestion."
+        },
+        {
+          "term": "Chiliarch",
+          "definition": "Persian-derived office of Grand Vizier and commander of the royal thousand-strong guard, bestowed on Hephaestion as second man in the empire."
+        }
+      ]
+    },
+    {
+      "num": 22,
+      "id": "ocr_alexander_ms_22",
+      "era": "kt4",
+      "date": "Winter 324–Spring 323 BC",
+      "shortDate": "Winter 324 BC",
+      "shortTitle": "Hero Cult & 10,000-Talent Pyre",
+      "title": "Cossaean Campaign, Permanent Chiliarchy & Ammon’s Hero Cult",
+      "specTag": "KT 4.2 • Immortalising Hephaestion",
+      "enquiryQuestion": "How did Alexander turn private grief into imperial cult?",
+      "lessonIndex": 10,
+      "stageNum": 5,
+      "imageUrl": "/images/ocr_ancient/persia_susa_lion_frieze_louvre.jpg",
+      "imageCaption": "Glazed-brick royal lion relief from Achaemenid Susa.",
+      "catalyst": "After subduing **Cossaean** hill-tribes in a winter \"funeral offering\", Alexander refused ever to appoint another Chiliarch in **Hephaestion’s** place.",
+      "turningPoint": "Envoys returned from **Zeus Ammon** at Siwah authorising perpetual empire-wide worship of Hephaestion as a divine **Hero** alongside a 10,000-talent pyre in Babylon.",
+      "impact": "Losing his sole unconditional confidant left Alexander emotionally unanchored and suspicious entering spring 323 BC.",
+      "bridgeToNext": "Outside Babylon’s walls in spring 323 BC, Chaldean astronomer-priests begged the king not to step inside.",
+      "keyAgents": [
+        "Alexander III",
+        "Hephaestion",
+        "Perdiccas"
+      ],
+      "keyTerms": [
+        {
+          "term": "Philalexandros",
+          "definition": "Greek praise meaning \"lover of Alexander\" (applied to Hephaestion), contrasted with Craterus as philobasileus (\"lover of the king\")."
+        },
+        {
+          "term": "Ecbatana",
+          "definition": "Highland summer capital of Media (modern Hamadan) where Hephaestion died after a seven-day fever during festival games in autumn 324 BC."
+        },
+        {
+          "term": "Glaucias",
+          "definition": "Unlucky physician attending Hephaestion at Ecbatana, hanged or crucified by grieving Alexander for failing to prevent Hephaestion’s fatal relapse."
+        }
+      ]
+    },
+    {
+      "num": 23,
+      "id": "ocr_alexander_ms_23",
+      "era": "kt4",
+      "date": "Spring–May 323 BC",
+      "shortDate": "May 323 BC",
+      "shortTitle": "Babylon Omens & Medius’ Banquet",
+      "title": "Chaldean Warnings, Cassander’s Terror & Onset of the Twelve-Day Fever",
+      "specTag": "KT 4.3 • Events Surrounding Death",
+      "enquiryQuestion": "What omens and court tensions preceded Alexander’s illness?",
+      "lessonIndex": 11,
+      "stageNum": 2,
+      "imageUrl": "/images/ocr_ancient/persia_babylon_marduk_dragon.jpg",
+      "imageCaption": "Glazed-brick dragon of Marduk from Babylon’s Ishtar Gate.",
+      "catalyst": "Spooked by **Chaldean** warnings and a prisoner sitting on his empty throne (**Plutarch 73–74**; **Arrian 7.24**), Alexander slammed **Cassander’s** head against a wall over *proskynesis*.",
+      "turningPoint": "While assembling ships to invade **Arabia**, Alexander drank late with **Medius of Larissa** and fell into an escalating twelve-day fever logged in the **Royal Journals**.",
+      "impact": "Losing his speech completely, dying Alexander lifted his head painfully to greet weeping Macedonian soldiers with his eyes.",
+      "bridgeToNext": "As Companions consulted Serapis on a stifling June evening in 323 BC, the empire’s future hung on a single whisper.",
+      "keyAgents": [
+        "Alexander III",
+        "Cassander",
+        "Antipater",
+        "Medius of Larissa"
+      ],
+      "keyTerms": [
+        {
+          "term": "Chaldeans",
+          "definition": "Babylonian astronomer-priests of Marduk who warned Alexander in spring 323 BC not to enter Babylon facing west."
+        },
+        {
+          "term": "Cassander",
+          "definition": "Eldest son of Macedonian regent Antipater, whose head Alexander slammed against a wall in Babylon after Cassander laughed at Persian proskynesis."
+        },
+        {
+          "term": "Medius of Larissa",
+          "definition": "Thessalian Companion whose late-night drinking party in May 323 BC preceded the onset of Alexander’s fatal twelve-day fever."
+        }
+      ]
+    },
+    {
+      "num": 24,
+      "id": "ocr_alexander_ms_24",
+      "era": "kt4",
+      "date": "10/11 June 323 BC",
+      "shortDate": "June 323 BC",
+      "shortTitle": "Babylon Death: Fever vs Poison",
+      "title": "\"To the Strongest\": Weighing Fever Against the Mule-Hoof Poison Rumour",
+      "specTag": "KT 4.3 • Death & Differing Explanations",
+      "enquiryQuestion": "Did natural fever or Antipater’s poison kill Alexander?",
+      "lessonIndex": 11,
+      "stageNum": 4,
+      "imageUrl": "/images/ocr_ancient/alex_dying_alexander.jpg",
+      "imageCaption": "Hellenistic marble sculpture of the Dying Alexander in Florence’s Uffizi Gallery.",
+      "catalyst": "Whispering ***\"kratisto\"*** (\"to the strongest\", **Arrian 7.26**) with **Roxane** pregnant and no adult heir, thirty-two-year-old Alexander died in **Babylon**.",
+      "turningPoint": "Both **Plutarch (75–77)** and **Arrian (7.25–30)** back the Royal Journals’ natural fever, debunking **Olympias’** five-year-later Styx mule-hoof poison charge against **Antipater** and **Iolaus**.",
+      "impact": "Forty years of Successor Wars fractured his empire while **Ptolemy** and **Lysimachus** stamped his Ammon-horned image onto Hellenistic silver.",
+      "keyAgents": [
+        "Alexander III",
+        "Olympias",
+        "Iolaus",
+        "Ptolemy I"
+      ],
+      "keyTerms": [
+        {
+          "term": "Royal Journals",
+          "definition": "Official court diaries (Ephemerides) cited by both Plutarch 76 and Arrian 7.25–26 logging Alexander’s daily fever, baths, sacrifices, and speechless end."
+        },
+        {
+          "term": "Iolaus",
+          "definition": "Younger son of Antipater and Alexander’s chief royal cup-bearer, accused in later propaganda of slipping poison into Alexander’s wine."
+        },
+        {
+          "term": "Serapis",
+          "definition": "Babylonian/Graeco-Egyptian healing deity consulted by Companions on Alexander’s final night, who answered that Alexander should remain in his palace."
+        }
+      ]
+    }
+  ]
+}

@@ -307,8 +307,8 @@ const UNIT_ANTHOLOGY_CONFIG = {
     unitWord: 'Enquiry',
     stageLabel: 'Key Stage 3 · Year 8 Literary & Eyewitness Anthology',
     cleanTitle: 'The First British Empire',
-    dates: '1600 – 1783',
-    subtitle: 'Mughal India, Atlantic Enslavement, Resistance & The American Revolution',
+    dates: '1600 – 1838',
+    subtitle: 'Mughal Bengal, Atlantic Slavery, Maroon & Haitian Revolutions, 1776 & 1838 Emancipation',
     accent: '#1e40af',
     accentDark: '#1e3a8a',
     accentSoft: '#dbeafe',
@@ -317,7 +317,7 @@ const UNIT_ANTHOLOGY_CONFIG = {
     heroImage: '/images/first_british_empire/battle_of_plassey_1757.jpg',
     heroCaption:
       'Eighteenth-century engraved battle plan of the Battle of Plassey along the Bhagirathi River in Bengal (23 June 1757).',
-    expectedPages: 8,
+    expectedPages: 12,
   },
   industrialisation_and_empire: {
     stage: 'KS3',

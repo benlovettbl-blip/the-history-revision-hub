@@ -14,7 +14,7 @@ export const EEE_STANDOFFS = {
       keyTerms: ["£300,000 Crown Debt", "Treaty of Cateau-Cambrésis (1559)", "Royal Prerogative", "Sir William Cecil"]
     },
     roleB: {
-      name: "Traditionalist Nobles & Marian Catholic Critics",
+      name: "Traditionalist Nobles & Mary I's Catholic Supporters",
       title: "Doubts Over Female Monarchy, Legitimacy & The Auld Alliance",
       objective: "Argue that an unmarried female ruler considered illegitimate by Catholic Europe cannot defend England against France and Scotland unless she marries immediately.",
       starter: "&ldquo;Surrounded by the French-Scottish Auld Alliance and questioned by Catholic Europe over Henry VIII's divorce, an unmarried queen leaves England dangerously exposed because...&rdquo;",
@@ -22,7 +22,7 @@ export const EEE_STANDOFFS = {
     }
   },
   lesson_1_2: {
-    title: "Elizabeth I & William Cecil vs. Marian Catholic Bishops",
+    title: "Elizabeth I & William Cecil vs. Mary I's Catholic Bishops",
     subtitle: "The 'Middle Way': The 1559 Religious Settlement",
     roleA: {
       name: "Queen Elizabeth I & Sir William Cecil",
@@ -32,7 +32,7 @@ export const EEE_STANDOFFS = {
       keyTerms: ["Act of Supremacy (1559)", "Act of Uniformity (1559)", "Supreme Governor", "Royal Injunctions & Visitations"]
     },
     roleB: {
-      name: "Marian Catholic Bishops & House of Lords Conservatives",
+      name: "Mary I's Catholic Bishops & House of Lords Conservatives",
       title: "Defending Papal Authority & Traditional Catholic Worship",
       objective: "Argue in the House of Lords against severing England from Rome, refusing to take the Oath of Supremacy or abandon the Latin Mass and seven sacraments.",
       starter: "&ldquo;No secular parliament can replace the Pope as shepherd of the Church or abolish the Latin Mass of our ancestors because...&rdquo;",
@@ -50,7 +50,7 @@ export const EEE_STANDOFFS = {
       keyTerms: ["Book of Advertisements (1566)", "Vestments Controversy", "37 London Clergy Dismissed", "Outward Conformity"]
     },
     roleB: {
-      name: "Puritan Ministers & Returned Marian Exiles",
+      name: "Puritan Ministers & Returned Protestant Exiles",
       title: "Purifying the Church of 'Popish' Crucifixes & Vestments",
       objective: "Argue that ornate priestly vestments, crucifixes, and kneeling at communion are unbiblical Catholic remnants that must be removed to create a pure Calvinist church.",
       starter: "&ldquo;Scripture alone should govern Christian worship; forcing Protestant ministers to wear Catholic-style vestments betrays the Reformation because...&rdquo;",

@@ -573,9 +573,9 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
 
   function isStepTrulyComplete(stepId) {
     if (stepId === 'cover') return state.step !== 'cover' || state.coverSecretsFound.size >= 2;
-    if (stepId === 'beat0') return state.testedPinIds.size >= 2;
+    if (stepId === 'beat0') return state.charterSolved && state.testedPinIds.size >= 2;
     if (stepId === 'beat1')
-      return state.foundFarehamAssets.size >= 3 && state.serviQuizAnswer === 'mills_servi';
+      return state.vaultUnlocked && state.serviQuizAnswer === 'mills_servi';
     if (stepId === 'beat2') return state.b2Solved.size >= 3;
     if (stepId === 'beat3') return state.assizeVerdictRevealed;
     if (stepId === 'beat4') {
@@ -601,10 +601,14 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
         ledger: state.ledger,
         bennetSightings: [...state.bennetSightings],
         coverSecretsFound: [...state.coverSecretsFound],
+        charterTiles: [...state.charterTiles],
+        charterSolved: state.charterSolved,
         selectedPinId: state.selectedPinId,
         testedPinIds: [...state.testedPinIds],
         swampSecretsFound: [...state.swampSecretsFound],
         beat1SubMode: state.beat1SubMode,
+        vaultDials: [...state.vaultDials],
+        vaultUnlocked: state.vaultUnlocked,
         foundFarehamAssets: [...state.foundFarehamAssets],
         farehamExtrasFound: [...state.farehamExtrasFound],
         serviReflected: state.serviReflected,
@@ -646,11 +650,17 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
       if (Array.isArray(s.bennetSightings)) state.bennetSightings = new Set(s.bennetSightings);
       if (Array.isArray(s.coverSecretsFound))
         state.coverSecretsFound = new Set(s.coverSecretsFound);
+      if (Array.isArray(s.charterTiles) && s.charterTiles.length === 9)
+        state.charterTiles = [...s.charterTiles];
+      state.charterSolved = Boolean(s.charterSolved);
       if (s.selectedPinId) state.selectedPinId = s.selectedPinId;
       if (Array.isArray(s.testedPinIds)) state.testedPinIds = new Set(s.testedPinIds);
       if (Array.isArray(s.swampSecretsFound))
         state.swampSecretsFound = new Set(s.swampSecretsFound);
       if (s.beat1SubMode) state.beat1SubMode = s.beat1SubMode;
+      if (Array.isArray(s.vaultDials) && s.vaultDials.length === 3)
+        state.vaultDials = [...s.vaultDials];
+      state.vaultUnlocked = Boolean(s.vaultUnlocked);
       if (Array.isArray(s.foundFarehamAssets))
         state.foundFarehamAssets = new Set(s.foundFarehamAssets);
       if (Array.isArray(s.farehamExtrasFound))
@@ -681,6 +691,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
     try {
       sessionStorage.removeItem(SESSION_SAVE_KEY);
     } catch (_) {}
+    cinemaVoice.stop();
     audio.stopVoice();
     state.step = 'cover';
     state.resetArmed = false;
@@ -701,11 +712,19 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
     };
     state.bennetSightings.clear();
     state.coverSecretsFound.clear();
+    state.charterTiles = [...INITIAL_CHARTER_TILES];
+    state.charterSelectedIdx = -1;
+    state.charterMoves = 0;
+    state.charterSolved = false;
+    state.charterPeek = false;
     state.selectedPinId = 'gosport';
     state.testedPinIds.clear();
     state.peekSwampAnyway = false;
     state.swampSecretsFound.clear();
     state.beat1SubMode = 'hunt';
+    state.vaultDials = [2, 0, 0];
+    state.vaultUnlocked = false;
+    state.vaultFeedback = '';
     state.foundFarehamAssets.clear();
     state.farehamExtrasFound.clear();
     state.serviReflected = false;
@@ -832,6 +851,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
 
   // Always stops previous speech immediately so audio NEVER bleeds across clicks or stages!
   function setSpeech(avatarKey, speaker, text, voClipId = null) {
+    cinemaVoice.stop();
     audio.stopVoice();
     state.avatarKey = avatarKey || 'salty';
     state.speakerName = speaker;
@@ -874,13 +894,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
 
   function getSceneSignature() {
     if (!data) return 'loading';
-    if (state.step === 'beat0') {
-      const selPin =
-        data.modernPins.find((p) => p.id === state.selectedPinId) || data.modernPins[0];
-      const isTested = state.testedPinIds.has(selPin.id);
-      const showSwamp = isTested && (!selPin.existed1086 || state.peekSwampAnyway);
-      return `beat0:${showSwamp ? 'swamp' : isTested ? 'dossier' : 'start'}`;
-    }
+    if (state.step === 'beat0') return 'beat0';
     if (state.step === 'beat1') return `beat1:${state.beat1SubMode}`;
     if (state.step === 'beat6') {
       return `beat6:${Object.keys(state.stampAnswers).length >= 3 ? 'won' : 'stamps'}`;
@@ -889,9 +903,25 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
   }
 
   function goToStep(nextStep) {
+    cinemaVoice.stop();
+    audio.stopVoice();
     state.step = nextStep;
     state.resetArmed = false;
     state.closeArmed = false;
+    if (nextStep === 'prologue') {
+      audio.setMode('overture');
+      persistSessionState();
+      render({ isStepNavigation: true });
+      cinemaVoice.play(`domesday_pro_${state.prologueIdx + 1}`);
+      return;
+    }
+    if (nextStep === 'epilogue') {
+      audio.setMode('victory_jubilee');
+      persistSessionState();
+      render({ isStepNavigation: true });
+      cinemaVoice.play(`domesday_end_${state.epilogueIdx + 1}`);
+      return;
+    }
     audio.setMode(resolveMusicMode());
 
     if (nextStep === 'cover') {
@@ -1104,11 +1134,17 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
   // PARTIAL HTML FRAGMENT BUILDERS
   // =========================================================================
   function getStageMicroHint() {
-    if (state.step === 'beat0') return '📍 Tap any 2 coastal towns on map';
-    if (state.step === 'beat2') return '🗺️ Drag X-Ray bar & tap shields';
+    if (state.step === 'beat0') return '🧩 Rebuild 3×3 Charter + 📍 Test 2 map towns';
+    if (state.step === 'beat1')
+      return state.beat1SubMode === 'servi'
+        ? '⚖️ Answer Gyrth’s quick check'
+        : '🔐 Read Slips A–C & dial 5–13–10';
+    if (state.step === 'beat2') return '🗺️ Drag X-Ray bar & solve 3 clues';
+    if (state.step === 'beat3') return '⚖️ Pick 2 rulings & slam gavel';
+    if (state.step === 'beat4') return '🏠 Tap 4 hut spots & solve headcount';
     if (state.step === 'beat5') return '📜 Use Scribe Key to tap 3 Latin lines';
     if (state.step === 'beat6') return '🔨 Stamp all 3 claims to beat the game!';
-    return '✨ Tap labeled items in scene';
+    return '✨ Tap labelled items in scene';
   }
 
   function renderMissionBannerHTML(text, progressText, isDone) {
@@ -1353,7 +1389,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
             : `<button type="button" class="dst-start-cta" style="width:auto;padding:11px 22px;" id="dst-btn-start-adventure">⏳ ENTER ROOM 1: 1086 SOLENT LOCK →</button>`
         }
         <button type="button" class="hh-er-cover-secondary-cta" style="width:auto;padding:10px 14px;" id="dst-cinema-replay-vo">🔊 Replay Voiceover</button>
-        <button type="button" class="hh-er-cover-secondary-cta" style="width:auto;padding:10px 16px;" id="dst-btn-start-adventure">Skip Prologue →</button>
+        <button type="button" class="hh-er-cover-secondary-cta" style="width:auto;padding:10px 16px;" data-dst-skip-prologue="1">Skip Prologue →</button>
       `,
       dotAttr: 'data-dst-prologue-idx',
       bottomRightLabel: 'British Studio Narration • 1086 Hampshire Folio 46v',
@@ -1389,9 +1425,14 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
   }
 
   // =========================================================================
-  // STAGE 1 (beat0): INSTANT 1-CLICK COASTAL TOWN REWIND
+  // STAGE 1 (beat0): BALANCED 2-COLUMN SOLENT REWIND + 3x3 BAYEUX CHARTER
   // =========================================================================
   function renderBeat0LeftMapAndPillsHTML() {
+    const selPin = data.modernPins.find((p) => p.id === state.selectedPinId) || data.modernPins[0];
+    const isTested = state.testedPinIds.has(selPin.id);
+    const vanished = isTested && !selPin.existed1086;
+    const selManor = data.manors.find((m) => m.id === state.selectedPinId);
+
     return `
       <div class="dst-map-frame" id="dst-solent-map-wrap">
         ${renderSolentGisSvgHTML({
@@ -1416,76 +1457,46 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
           })
           .join('')}
       </div>
-    `;
-  }
-
-  function renderBeat0RightHeaderHTML() {
-    const selPin = data.modernPins.find((p) => p.id === state.selectedPinId) || data.modernPins[0];
-    const isTested = state.testedPinIds.has(selPin.id);
-    const vanished = isTested && !selPin.existed1086;
-    const testedCount = state.testedPinIds.size;
-
-    return `
-      ${renderMissionBannerHTML(
-        'Tap at least 2 coastal places on the map (or buttons) to rewind 940 years!',
-        `${Math.min(2, testedCount)} / 2 Tested`,
-        testedCount >= 2,
-      )}
       ${
         isTested
           ? `
-        <div style="padding:11px 13px;border-radius:11px;margin-bottom:10px;border:2px solid ${vanished ? '#ef4444' : '#22c55e'};background:${vanished ? 'rgba(127,29,29,0.32)' : 'rgba(20,83,45,0.32)'};">
-          <div style="font-weight:900;font-size:0.98rem;color:${vanished ? '#fca5a5' : '#86efac'};margin-bottom:4px;">
-            ${selPin.headline}
+        <div style="margin-top:8px;padding:9px 12px;border-radius:10px;border:1.5px solid ${vanished ? '#ef4444' : '#22c55e'};background:${vanished ? 'rgba(127,29,29,0.28)' : 'rgba(20,83,45,0.28)'};">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:3px;">
+            <strong style="font-size:0.88rem;color:${vanished ? '#fca5a5' : '#86efac'};">${selPin.headline}</strong>
+            ${
+              selManor
+                ? `<span style="font-size:0.73rem;font-weight:800;color:#fde047;">🏠 ${selManor.households} Households • ⚙️ ${selManor.mills} Mills • ⚔️ ${selManor.lord1086}</span>`
+                : ''
+            }
           </div>
-          <p style="margin:0;font-size:0.84rem;line-height:1.42;color:#f5f5f4;">${selPin.verdict}</p>
+          <p style="margin:0;font-size:0.8rem;line-height:1.38;color:#f5f5f4;">${selPin.verdict}</p>
         </div>
       `
           : `
-        <div style="padding:14px;border-radius:11px;background:#292524;border:1.5px dashed #f59e0b;text-align:center;margin-bottom:10px;">
-          <div style="font-size:1.35rem;margin-bottom:4px;">🗺️ ⏪</div>
-          <div style="font-size:0.9rem;font-weight:800;color:#fef3c7;margin-bottom:4px;">Click Any Coastal Place to Rewind Instantly!</div>
-          <p style="margin:0;font-size:0.82rem;color:#d6d3d1;line-height:1.4;">
-            Try clicking <strong>Gosport</strong> or <strong>Portsmouth</strong> first, then compare them with <strong>Stubbington</strong>, <strong>Fareham</strong>, or <strong>Portchester</strong>!
-          </p>
+        <div style="margin-top:8px;padding:8px 11px;border-radius:10px;background:#1c1917;border:1px dashed #f59e0b;font-size:0.79rem;color:#fde68a;">
+          🗺️ <strong>Part 2 — Coastal Rewind (${Math.min(2, state.testedPinIds.size)}/2 tested):</strong> Tap any <strong>2 coastal places</strong> above (try <strong>Gosport</strong> vs <strong>Stubbington</strong> or <strong>Fareham</strong>) to see which towns existed in 1086!
         </div>
       `
       }
     `;
   }
 
+  function renderBeat0RightHeaderHTML() {
+    const aligned = countAlignedCharterTiles(state.charterTiles);
+    const testedCount = Math.min(2, state.testedPinIds.size);
+    const bothDone = state.charterSolved && testedCount >= 2;
+    return renderMissionBannerHTML(
+      '1) Swap tiles below to rebuild the 3×3 Bayeux Charter. 2) Tap 2 coastal places on the left map to unlock Room 2!',
+      `Charter ${state.charterSolved ? '✓' : `${aligned}/9`} • Map ${testedCount}/2`,
+      bothDone,
+    );
+  }
+
   function renderBeat0DossierCardHTML() {
-    const selPin = data.modernPins.find((p) => p.id === state.selectedPinId) || data.modernPins[0];
-    const selManor = data.manors.find((m) => m.id === state.selectedPinId);
-    return `
-      <div style="padding:11px 12px;border-radius:11px;background:#292524;border:1.5px solid #44403c;margin-bottom:8px;">
-        <div style="font-size:0.77rem;font-weight:900;color:#fde047;margin-bottom:6px;">
-          📜 1086 DOMESDAY SNAPSHOT: ${selManor ? `${selManor.name.toUpperCase()} (${selManor.domesdayName})` : selPin.modernName}
-        </div>
-        ${
-          selManor
-            ? `
-          <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:7px;font-size:0.81rem;margin-bottom:8px;">
-            <div style="background:#1c1917;padding:7px 9px;border-radius:7px;">🏠 <strong>${selManor.households} Households</strong> (~${selManor.households * 5} real people)</div>
-            <div style="background:#1c1917;padding:7px 9px;border-radius:7px;">⚙️ <strong>${selManor.mills} Watermills</strong> • ${selManor.ploughs} Ploughs</div>
-            <div style="background:#1c1917;padding:7px 9px;border-radius:7px;">🛡️ <strong>1066:</strong> ${selManor.lord1066}</div>
-            <div style="background:#1c1917;padding:7px 9px;border-radius:7px;">⚔️ <strong>1086:</strong> ${selManor.lord1086}</div>
-          </div>
-        `
-            : ''
-        }
-        <button type="button" class="dst-icon-btn" id="dst-btn-peek-swamp" style="width:100%;border-color:#fb923c;color:#fed7aa;">
-          🐸 Peek at Boggy Bennet in Empty 1086 Gosport Marsh (🥕 Turnip #1!)
-        </button>
-      </div>
-    `;
+    return '';
   }
 
   function renderBeat0HTML() {
-    const selPin = data.modernPins.find((p) => p.id === state.selectedPinId) || data.modernPins[0];
-    const isTested = state.testedPinIds.has(selPin.id);
-    const showSwampScene = isTested && (!selPin.existed1086 || state.peekSwampAnyway);
-
     return `
       <div class="dst-body">
         <div class="dst-speech-box" id="dst-speech-slot" role="status" aria-live="polite">${renderSpeechInnerHTML()}</div>
@@ -1495,6 +1506,8 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
           </div>
 
           <div class="dst-card-panel">
+            <div id="dst-b0-verdict-slot">${renderBeat0RightHeaderHTML()}</div>
+
             <div id="dst-svg-stage-slot">
               ${renderTornCharterPuzzleHTML({
                 tiles: state.charterTiles,
@@ -1505,22 +1518,14 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
               })}
             </div>
 
-            <div id="dst-b0-verdict-slot" style="margin-top:10px;">${renderBeat0RightHeaderHTML()}</div>
-
-            ${
-              isTested && !showSwampScene
-                ? `<div id="dst-b0-dossier-slot">${renderBeat0DossierCardHTML()}</div>`
-                : ''
-            }
-
             <div id="dst-b0-next-slot">
               ${
                 state.charterSolved && state.testedPinIds.size >= 2
                   ? `<button type="button" class="dst-next-btn" data-complete-next="beat1">
                        🔓 Escape Lock #1 Cracked! Enter Room 2: Fareham Tax Vault <i class="fa-solid fa-arrow-right"></i>
                      </button>`
-                  : `<div style="margin-top:8px;font-size:0.78rem;color:#fde68a;text-align:center;">
-                       🔒 To unlock Room 2: ${!state.charterSolved ? 'Reassemble the 3×3 Bayeux Charter above' : 'Charter ✓'} &bull; ${state.testedPinIds.size >= 2 ? '2/2 Towns ✓' : `Test ${2 - state.testedPinIds.size} more coastal place${2 - state.testedPinIds.size === 1 ? '' : 's'} on the map`}
+                  : `<div style="margin-top:8px;padding:7px 10px;border-radius:9px;background:#292524;border:1px solid #57534e;font-size:0.78rem;color:#fde68a;text-align:center;">
+                       🔒 <strong>To unlock Room 2:</strong> ${!state.charterSolved ? 'Swap tiles above to finish the 3×3 Charter' : '✓ Charter Complete'} &bull; ${state.testedPinIds.size >= 2 ? '✓ 2/2 Map Places Tested' : `Tap ${2 - state.testedPinIds.size} more coastal place${2 - state.testedPinIds.size === 1 ? '' : 's'} on the left map`}
                      </div>`
               }
             </div>
@@ -1535,11 +1540,11 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
   // =========================================================================
   function renderBeat1SubtabsInnerHTML() {
     const foundCount = state.foundFarehamAssets.size;
-    const all3Found = foundCount >= 3;
+    const all3Found = state.vaultUnlocked || foundCount >= 3;
     return `
-      <button type="button" class="dst-step-pill ${state.beat1SubMode === 'hunt' ? 'is-active' : ''} ${all3Found ? 'is-done' : ''}" id="dst-b1-tab-hunt">
-        <span class="dst-lbl-full">${all3Found ? '✓ ' : '🔎 '}Part A: Catch Reeve Odo (${foundCount}/3 Tax Assets)</span>
-        <span class="dst-lbl-short">${all3Found ? '✓ ' : '🔎 '}Part A (${foundCount}/3)</span>
+      <button type="button" class="dst-step-pill ${state.beat1SubMode === 'hunt' ? 'is-active' : ''} ${state.vaultUnlocked ? 'is-done' : ''}" id="dst-b1-tab-hunt">
+        <span class="dst-lbl-full">${state.vaultUnlocked ? '✓ ' : '🔎 '}Part A: Crack Reeve Odo’s Vault (${foundCount}/3 Slips)</span>
+        <span class="dst-lbl-short">${state.vaultUnlocked ? '✓ ' : '🔎 '}Part A (${foundCount}/3)</span>
       </button>
       <button type="button" class="dst-step-pill ${state.beat1SubMode === 'servi' ? 'is-active' : ''} ${state.serviQuizAnswer === 'mills_servi' ? 'is-done' : ''}" id="dst-b1-tab-servi">
         <span class="dst-lbl-full">${state.serviQuizAnswer === 'mills_servi' ? '✓ ' : '⚖️ '}Part B: Meet Gyrth — 10 Enslaved Workers ${all3Found ? '' : '🔒'}</span>
@@ -1550,6 +1555,11 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
 
   function renderBeat1HuntRightPanelHTML() {
     return `
+      ${renderMissionBannerHTML(
+        '1) Read Fareham Slips A–C on the left to dial 5–13–10 below. 2) Complete Part B (Gyrth) to unlock Stage 3!',
+        state.vaultUnlocked ? 'Vault Unlocked ✓' : 'Part A of 2',
+        state.vaultUnlocked,
+      )}
       ${renderTaxVaultDialHTML({
         dials: state.vaultDials,
         vaultUnlocked: state.vaultUnlocked,
@@ -2250,10 +2260,10 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
           </div>
 
           ${renderWorkbookCodeCardHTML({
-            slotLabel: 'ENQUIRY 2 BACK-COVER LEDGER',
+            slotLabel: 'OFFICIAL HISTORICAL VERDICT PHRASE • MEDIEVAL ENGLAND (1086)',
             phrase: 'WILLIAM’S 1086 SURVEY RECORDED EVERY HIDE AND PLOUGH',
             instruction:
-              'Copy this unlocked phrase into Slot 2 on the Back Cover of your Medieval England Pupil Workbook to build the Unit Verdict Chain!',
+              'Record this unlocked Historical Verdict Phrase in your planner, exercise book, or digital class assignment (Teams / Google Classroom) to verify completion!',
           })}
 
           <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;">
@@ -2833,11 +2843,19 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
     }
   }
 
+  let draggingXray = false;
+  const onWindowPointerUp = () => {
+    draggingXray = false;
+  };
+  if (typeof window !== 'undefined') {
+    window.addEventListener('pointerup', onWindowPointerUp, { passive: true });
+  }
+
   function bindDirectStageControls() {
     // Stage 3: Smooth X-Ray drag ONLY when dragging empty water or the bottom `⇄` handle — NEVER blocking manor shields!
     const xrayWrap = shellEl.querySelector('#dst-xray-map-wrap');
     if (xrayWrap) {
-      let draggingXray = false;
+      draggingXray = false;
       const updateXrayFromEvent = (e) => {
         const rect = xrayWrap.getBoundingClientRect();
         if (!rect.width) return;
@@ -2870,13 +2888,6 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
         if (!draggingXray) return;
         updateXrayFromEvent(e);
       });
-      window.addEventListener(
-        'pointerup',
-        () => {
-          draggingXray = false;
-        },
-        { passive: true },
-      );
     }
 
     shellEl.querySelector('#dst-xray-range')?.addEventListener('input', (e) => {
@@ -3095,7 +3106,8 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
       if (topAct) {
         const act = topAct.dataset.dstAction;
         if (act === 'mute') {
-          audio.toggleMute();
+          const isMuted = audio.toggleMute();
+          cinemaVoice.setMuted(isMuted);
           syncHudOnly();
         } else if (act === 'drama') {
           state.activeModal = 'drama';
@@ -3124,9 +3136,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
             }, 3200);
             syncHudOnly();
           } else {
-            cleanupMicRecorder();
-            cleanupFx();
-            audio.destroy();
+            teardown();
             ctx.onCloseModal?.();
           }
         }
@@ -3143,10 +3153,8 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
 
       if (e.target.closest('#dst-btn-start-cinema')) {
         state.prologueIdx = 0;
-        audio.stopVoice();
-        audio.startMusic('overture');
+        audio.ensureContext();
         goToStep('prologue');
-        cinemaVoice.play('domesday_pro_1');
         return;
       }
 
@@ -3172,10 +3180,8 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
 
       if (e.target.closest('#dst-btn-watch-ending')) {
         state.epilogueIdx = 0;
-        audio.stopVoice();
-        audio.startMusic('victory_jubilee');
+        audio.ensureContext();
         goToStep('epilogue');
-        cinemaVoice.play('domesday_end_1');
         return;
       }
 
@@ -3199,7 +3205,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
         return;
       }
 
-      if (e.target.closest('#dst-btn-start-adventure')) {
+      if (e.target.closest('#dst-btn-start-adventure, [data-dst-skip-prologue]')) {
         cinemaVoice.stop();
         audio.startMusic('marsh_shanty');
         audio.normanHorn();
@@ -4132,7 +4138,48 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
     });
   }
 
+  let disconnectObserver = null;
+  function teardown() {
+    if (unmounted) return;
+    unmounted = true;
+    if (disconnectObserver) {
+      disconnectObserver.disconnect();
+      disconnectObserver = null;
+    }
+    cleanupMicRecorder();
+    if (typeof window !== 'undefined') {
+      window.removeEventListener('pointerup', onWindowPointerUp);
+      if ('speechSynthesis' in window) {
+        try {
+          window.speechSynthesis.cancel();
+        } catch (_) {}
+      }
+    }
+    if (typeof document !== 'undefined') {
+      document.removeEventListener('fullscreenchange', onBrowserFsChange);
+      if (enteredBrowserFs && document.fullscreenElement && document.exitFullscreen) {
+        document.exitFullscreen().catch(() => {});
+      }
+    }
+    if (shimmerTimeout) clearTimeout(shimmerTimeout);
+    if (resetArmTimeout) clearTimeout(resetArmTimeout);
+    if (closeArmTimeout) clearTimeout(closeArmTimeout);
+    cleanupFx();
+    cinemaVoice.destroy();
+    audio.destroy();
+  }
+
   render({ isStepNavigation: true });
+
+  if (typeof MutationObserver !== 'undefined' && typeof document !== 'undefined' && document.body) {
+    disconnectObserver = new MutationObserver(() => {
+      if (!stageEl?.isConnected || (shellEl && !shellEl.isConnected)) {
+        teardown();
+      }
+    });
+    disconnectObserver.observe(document.body, { childList: true, subtree: true });
+  }
+
   loadDomesdayData()
     .then((json) => {
       data = json;
@@ -4145,17 +4192,5 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
       }
     });
 
-  return () => {
-    unmounted = true;
-    cleanupMicRecorder();
-    if (typeof document !== 'undefined') {
-      document.removeEventListener('fullscreenchange', onBrowserFsChange);
-    }
-    if (shimmerTimeout) clearTimeout(shimmerTimeout);
-    if (resetArmTimeout) clearTimeout(resetArmTimeout);
-    if (closeArmTimeout) clearTimeout(closeArmTimeout);
-    cleanupFx();
-    cinemaVoice.destroy();
-    audio.destroy();
-  };
+  return teardown;
 }

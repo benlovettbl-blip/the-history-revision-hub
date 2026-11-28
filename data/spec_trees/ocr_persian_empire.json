@@ -82,8 +82,8 @@
               "lessonIndex": 0,
               "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The background and accession of Cyrus\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The background and accession of Cyrus.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "559 BC: Cyrus II became tributary King of Anshan in Persis beneath Median overlord King Astyages.",
+                "550 BC: Astyages’ Median army mutinied (Nabonidus Chronicle; Harpagus in Herodotus 1.127), handing Ecbatana and Media to Cyrus."
               ],
               "examLens": {
                 "lensType": "OCR Paper 1 · Section A (Compulsory Period Study)",
@@ -107,8 +107,8 @@
               "lessonIndex": 0,
               "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The conquest of Lydia\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The conquest of Lydia.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "c. 547–546 BC: King Croesus of Lydia crossed the Halys after misreading Delphi’s \"destroy a great empire\" oracle and disbanded mercenaries after Pteria.",
+                "Cyrus marched in winter, used baggage camels against Lydian cavalry at Thymbra, stormed Sardis in 14 days, and subdued Ionian Greeks via Harpagus."
               ],
               "examLens": {
                 "lensType": "OCR Paper 1 · Section A (Compulsory Period Study)",
@@ -267,18 +267,18 @@
           "dateFence": "559–465 BC",
           "outsideFenceTrap": "",
           "linkedLessonIndices": [
-            0
+            3
           ],
           "anchors": [
             {
               "id": "kt2_1_a1",
               "title": "Cambyses' conquest of Egypt",
               "dateTag": "KT 2.1",
-              "lessonIndex": 0,
+              "lessonIndex": 3,
               "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"Cambyses' conquest of Egypt\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: Cambyses' conquest of Egypt.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "530–525 BC: Cambyses II built Persia’s Mediterranean fleet (Phoenicians, Cyprus, Polycrates of Samos), welcomed defector Phanes of Halicarnassus, and crossed the Sinai via Arabian water-camels.",
+                "Spring 525 BC: Defeated Pharaoh Psammetichus III at Pelusium, besieged and captured Memphis, received tribute from Libya and Cyrene, and spared Psammetichus until he plotted revolt."
               ],
               "examLens": {
                 "lensType": "OCR Paper 1 · Section A (Compulsory Period Study)",
@@ -304,18 +304,18 @@
           "dateFence": "559–465 BC",
           "outsideFenceTrap": "",
           "linkedLessonIndices": [
-            0
+            4
           ],
           "anchors": [
             {
               "id": "kt2_2_a1",
               "title": "Cambyses' attitude towards the Egyptians and their culture",
               "dateTag": "KT 2.2",
-              "lessonIndex": 0,
+              "lessonIndex": 4,
               "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"Cambyses' attitude towards the Egyptians and their culture\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: Cambyses' attitude towards the Egyptians and their culture.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Herodotus 3.16–38 accused a \"mad\" Cambyses of burning Amasis’ mummy and stabbing the Apis bull after setbacks towards Kush and Siwa Oasis.",
+                "Refuted by the 524 BC Serapeum Apis Epitaph Stele & granite sarcophagus at Saqqara plus Udjahorresnet’s Vatican statue (\"Mesuti-Re\", purifying Neith’s temple at Sais); priestly anger stemmed from Demotic temple-subsidy cuts."
               ],
               "examLens": {
                 "lensType": "OCR Paper 1 · Section A (Compulsory Period Study)",
@@ -341,18 +341,17 @@
           "dateFence": "559–465 BC",
           "outsideFenceTrap": "",
           "linkedLessonIndices": [
-            0
+            5
           ],
           "anchors": [
             {
               "id": "kt2_3_a1",
               "title": "The circumstances of Cambyses' death",
               "dateTag": "KT 2.3",
-              "lessonIndex": 0,
+              "lessonIndex": 5,
               "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The circumstances of Cambyses' death\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The circumstances of Cambyses' death.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Summer 522 BC: Returning from Egypt to face Bardiya/Smerdis’ March revolt, childless Cambyses died in Syria—from gangrene in his Apis-spot thigh (Herodotus 3.64) or \"dying his own death\" (Bisitun §11)."
               ],
               "examLens": {
                 "lensType": "OCR Paper 1 · Section A (Compulsory Period Study)",
@@ -373,11 +372,11 @@
               "id": "kt2_3_a2",
               "title": "Darius' overthrow of Smerdis/Bardiya/Gaumata",
               "dateTag": "KT 2.3",
-              "lessonIndex": 0,
+              "lessonIndex": 5,
               "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"Darius' overthrow of Smerdis/Bardiya/Gaumata\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: Darius' overthrow of Smerdis/Bardiya/Gaumata.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "29 Sept 522 BC: Darius and six Persian nobles assassinated the ruler (who had granted 3 years’ tax relief) at Sikayauvati in Media, branding him \"Gaumata the Magian\".",
+                "Darius legitimised his coup via marriages to Cyrus’ daughters (Atossa, Artystone), shared ancestor Achaemenes, and Ahuramazda on the trilingual Bisitun cliff relief—sparking 9 immediate rebellions."
               ],
               "examLens": {
                 "lensType": "OCR Paper 1 · Section A (Compulsory Period Study)",
@@ -412,18 +411,18 @@
           "dateFence": "559–465 BC",
           "outsideFenceTrap": "",
           "linkedLessonIndices": [
-            0
+            6
           ],
           "anchors": [
             {
               "id": "kt3_1_a1",
               "title": "Darius' pacification of the empire, including the restoration of control over Babylon",
               "dateTag": "KT 3.1",
-              "lessonIndex": 0,
+              "lessonIndex": 6,
               "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"Darius' pacification of the empire, including the restoration of control over Babylon\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: Darius' pacification of the empire, including the restoration of control over Babylon.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "522–521 BC: Following his coup, Darius’ forces fought 19 battles in one year against 9 divided rebel kings, including Vahyazdata in Persis.",
+                "Restored control over Babylon twice against Nidintu-Bel (crossing the Tigris on skin-floats, Dec 522 BC) and Arakha (521 BC; cf. Herodotus’ Zopyrus story)."
               ],
               "examLens": {
                 "lensType": "OCR Paper 1 · Section A (Compulsory Period Study)",
@@ -444,11 +443,11 @@
               "id": "kt3_1_a2",
               "title": "Construction of Susa, Persepolis and the Egyptian canal",
               "dateTag": "KT 3.1",
-              "lessonIndex": 0,
+              "lessonIndex": 6,
               "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"Construction of Susa, Persepolis and the Egyptian canal\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: Construction of Susa, Persepolis and the Egyptian canal.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Rebuilt Susa with Babylonian glazed-brick friezes, Lebanon cedar, Sardian gold, and Ionian stonecutters (Susa Foundation Charter DSf).",
+                "Founded ceremonial Persepolis (~518 BC, ration-paid workers & peaceful Apadana tribute reliefs) and completed the Egyptian canal from the Nile to the Red Sea."
               ],
               "examLens": {
                 "lensType": "OCR Paper 1 · Section A (Compulsory Period Study)",
@@ -469,11 +468,11 @@
               "id": "kt3_1_a3",
               "title": "Persian culture and religion under Darius",
               "dateTag": "KT 3.1",
-              "lessonIndex": 0,
+              "lessonIndex": 6,
               "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"Persian culture and religion under Darius\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: Persian culture and religion under Darius.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Elevated supreme creator god Ahuramazda, casting the Great King as defender of Truth (arta) against rebellion (\"the Lie\", drauga) and carving his Naqsh-e Rustam cliff tomb.",
+                "Maintained pragmatic foreign religious tolerance—funding Amun’s Hibis Temple and Apis in Egypt and confirming Jerusalem’s rebuilt Temple (Ezra 6)."
               ],
               "examLens": {
                 "lensType": "OCR Paper 1 · Section A (Compulsory Period Study)",
@@ -494,11 +493,11 @@
               "id": "kt3_1_a4",
               "title": "Darius' organisation and administration of the Persian Empire",
               "dateTag": "KT 3.1",
-              "lessonIndex": 0,
+              "lessonIndex": 6,
               "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"Darius' organisation and administration of the Persian Empire\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: Darius' organisation and administration of the Persian Empire.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Divided the empire into 20 satrapies paying fixed silver/gold-dust tribute (~14,560 talents/yr; \"shopkeeper\" in Herodotus 3.89) and minted 98%-pure gold Darics.",
+                "Policed satraps via independent secretaries, garrisons, \"King’s Eyes and Ears\", and 111 horse-relay stations along the 1,677-mile Royal Road (7 days Susa–Sardis)."
               ],
               "examLens": {
                 "lensType": "OCR Paper 1 · Section A (Compulsory Period Study)",
@@ -524,18 +523,18 @@
           "dateFence": "559–465 BC",
           "outsideFenceTrap": "",
           "linkedLessonIndices": [
-            0
+            7
           ],
           "anchors": [
             {
               "id": "kt3_2_a1",
               "title": "Persian expansion into the Aegean Sea; the campaign in India; the war with the Scythians",
               "dateTag": "KT 3.2",
-              "lessonIndex": 0,
+              "lessonIndex": 7,
               "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"Persian expansion into the Aegean Sea; the campaign in India; the war with the Scythians\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: Persian expansion into the Aegean Sea; the campaign in India; the war with the Scythians.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Otanes conquered Samos (~517 BC, Aegean foothold); Skylax sailed down the Indus before Darius annexed India (Hindush, paying 360 talents of gold dust yearly).",
+                "c. 513 BC war with the Scythians: bridged Bosporus (Mandrokles) & Danube; scorched-earth nomads forced retreat (Histiaeus saved bridge), yet Megabazus held Thrace & Macedon."
               ],
               "examLens": {
                 "lensType": "OCR Paper 1 · Section A (Compulsory Period Study)",
@@ -556,11 +555,11 @@
               "id": "kt3_2_a2",
               "title": "The Ionian Revolt, including its causes, course and consequences",
               "dateTag": "KT 3.2",
-              "lessonIndex": 0,
+              "lessonIndex": 7,
               "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The Ionian Revolt, including its causes, course and consequences\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The Ionian Revolt, including its causes, course and consequences.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Causes & course (499–494 BC): anti-tyrant/tribute anger + Aristagoras’ failed Naxos siege; 20 Athenian & 5 Eretrian ships helped burn lower Sardis & Cybele’s shrine (498 BC).",
+                "Collapse & consequences (494–493 BC): Samian/Lesbian desertion at Battle of Lade doomed Miletus; Artaphernes enforced fair taxes & arbitration while Darius vowed revenge on Athens."
               ],
               "examLens": {
                 "lensType": "OCR Paper 1 · Section A (Compulsory Period Study)",
@@ -581,11 +580,11 @@
               "id": "kt3_2_a3",
               "title": "Persian relations with Athens prior to the revolt",
               "dateTag": "KT 3.2",
-              "lessonIndex": 0,
+              "lessonIndex": 7,
               "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"Persian relations with Athens prior to the revolt\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: Persian relations with Athens prior to the revolt.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "After Athens expelled tyrant Hippias (510 BC), Athenian envoys seeking help against Sparta gave satrap Artaphernes \"earth and water\" at Sardis (507 BC) before Athens disowned them.",
+                "Hippias lobbied Persia from exile, and Athens’ refusal of Artaphernes’ order to restore Hippias made Athens an oath-breaking enemy prior to 499 BC."
               ],
               "examLens": {
                 "lensType": "OCR Paper 1 · Section A (Compulsory Period Study)",
@@ -611,18 +610,18 @@
           "dateFence": "559–465 BC",
           "outsideFenceTrap": "",
           "linkedLessonIndices": [
-            0
+            8
           ],
           "anchors": [
             {
               "id": "kt3_3_a1",
               "title": "Mardonius' expedition of 493–492 BC",
               "dateTag": "KT 3.3",
-              "lessonIndex": 0,
+              "lessonIndex": 8,
               "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"Mardonius' expedition of 493–492 BC\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: Mardonius' expedition of 493–492 BC.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "492 BC: Darius’ son-in-law Mardonius deposed remaining Ionian Greek tyrants and established democracies to prevent fresh Ionian revolts (Herodotus 6.43).",
+                "Secured Thasos, Thrace, and Macedon in Europe before a fierce gale off Mount Athos wrecked ~300 ships and killed ~20,000 men."
               ],
               "examLens": {
                 "lensType": "OCR Paper 1 · Section A (Compulsory Period Study)",
@@ -643,11 +642,11 @@
               "id": "kt3_3_a2",
               "title": "The expedition to Greece in 490 BC and its aftermath",
               "dateTag": "KT 3.3",
-              "lessonIndex": 0,
+              "lessonIndex": 8,
               "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The expedition to Greece in 490 BC and its aftermath\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The expedition to Greece in 490 BC and its aftermath.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "490 BC: Datis & Artaphernes sailed across the central Aegean, burned Naxos, honoured Apollo on Delos, burned/enslaved Eretria, and landed with Hippias at Marathon.",
+                "With Sparta delayed by the Carneia, Miltiades’ 10,000 Athenians & 1,000 Plataeans won by double envelopment (6,400 vs 192 dead); Darius’ 3-year mobilisation was interrupted by Egypt’s 486 BC revolt and his death."
               ],
               "examLens": {
                 "lensType": "OCR Paper 1 · Section A (Compulsory Period Study)",
@@ -682,18 +681,17 @@
           "dateFence": "559–465 BC",
           "outsideFenceTrap": "",
           "linkedLessonIndices": [
-            0
+            9
           ],
           "anchors": [
             {
               "id": "kt4_1_a1",
               "title": "Death of Darius and accession of Xerxes",
               "dateTag": "KT 4.1",
-              "lessonIndex": 0,
+              "lessonIndex": 9,
               "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"Death of Darius and accession of Xerxes\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: Death of Darius and accession of Xerxes.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Nov 486 BC: Darius died; Xerxes succeeded peacefully ahead of elder half-brother Artobazanes because he was born to reigning Darius and Cyrus’ daughter Atossa (XPf & Herodotus 7.2–3, advised by Demaratus)."
               ],
               "examLens": {
                 "lensType": "OCR Paper 1 · Section A (Compulsory Period Study)",
@@ -714,11 +712,11 @@
               "id": "kt4_1_a2",
               "title": "The suppression of revolts in Babylonia and Egypt",
               "dateTag": "KT 4.1",
-              "lessonIndex": 0,
+              "lessonIndex": 9,
               "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The suppression of revolts in Babylonia and Egypt\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The suppression of revolts in Babylonia and Egypt.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "485 BC: Xerxes crushed Egypt’s revolt, imposed stricter rule, and installed brother Achaemenes as satrap; 484 BC: Megabyzus swiftly crushed Bel-shimanni & Shamash-eriba’s Babylonian revolts.",
+                "Xerxes’ Persepolis Daiva Inscription (XPh) proclaimed smashing rebel daiva shrines under Ahuramazda, while Babylonian tablets show Esagila continued operating."
               ],
               "examLens": {
                 "lensType": "OCR Paper 1 · Section A (Compulsory Period Study)",
@@ -739,11 +737,11 @@
               "id": "kt4_1_a3",
               "title": "Persian military organisation and fighting techniques",
               "dateTag": "KT 4.1",
-              "lessonIndex": 0,
+              "lessonIndex": 9,
               "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"Persian military organisation and fighting techniques\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: Persian military organisation and fighting techniques.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Decimal command (10s to 10,000s) centred on Hydarnes’ elite 10,000 Immortals (replenished immediately, gold/silver spear pomegranates) plus multi-ethnic cavalry and Phoenician/Egyptian fleets.",
+                "Open-plain tactics paired wicker spara shields with massed composite-bow arrow volleys and flanking cavalry—vulnerable in narrow Greek passes against heavy bronze hoplites."
               ],
               "examLens": {
                 "lensType": "OCR Paper 1 · Section A (Compulsory Period Study)",
@@ -769,18 +767,18 @@
           "dateFence": "559–465 BC",
           "outsideFenceTrap": "",
           "linkedLessonIndices": [
-            0
+            10
           ],
           "anchors": [
             {
               "id": "kt4_2_a1",
               "title": "The invasion of Greece, including Persian preparation, the journey to Greece, the Battle of Thermopylae, the sack of Athens",
               "dateTag": "KT 4.2",
-              "lessonIndex": 0,
+              "lessonIndex": 10,
               "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The invasion of Greece, including Persian preparation, the journey to Greece, the Battle of Thermopylae, the sack of Athens\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The invasion of Greece, including Persian preparation, the journey to Greece, the Battle of Thermopylae, the sack of Athens.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Preparation & journey (483–480 BC): dug 1.2-mile Mount Athos canal, built twin 674-ship Hellespont bridges, stocked Thracian food depots, won medising states, and crossed for 7 days via Doriscus.",
+                "Thermopylae & Athens (Aug–Sept 480 BC): Leonidas held the 50-foot pass 2 days (guarded off Artemisium) until Ephialtes betrayed the Anopaea path; 300 Spartans & 700 Thespians fell on Day 3, and Xerxes burned the evacuated Athenian Acropolis."
               ],
               "examLens": {
                 "lensType": "OCR Paper 1 · Section A (Compulsory Period Study)",
@@ -806,18 +804,18 @@
           "dateFence": "559–465 BC",
           "outsideFenceTrap": "",
           "linkedLessonIndices": [
-            0
+            11
           ],
           "anchors": [
             {
               "id": "kt4_3_a1",
               "title": "The Battle of Salamis",
               "dateTag": "KT 4.3",
-              "lessonIndex": 0,
+              "lessonIndex": 11,
               "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The Battle of Salamis\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The Battle of Salamis.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Sept 480 BC: Ignoring Queen Artemisia and tricked by Themistocles’ night messenger Sicinnus, Xerxes sent tired crews into the narrow Straits of Salamis.",
+                "Crowded Persian ships fouled oars under Xerxes’ gaze from Mount Aegaleos and were rammed by ~378 heavier Greek triremes (Aeschylus Persians, 472 BC); Mardonius later fell at Plataea (479 BC)."
               ],
               "examLens": {
                 "lensType": "OCR Paper 1 · Section A (Compulsory Period Study)",
@@ -838,11 +836,10 @@
               "id": "kt4_3_a2",
               "title": "The completion of Darius' building projects",
               "dateTag": "KT 4.3",
-              "lessonIndex": 0,
+              "lessonIndex": 11,
               "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The completion of Darius' building projects\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The completion of Darius' building projects.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "479–465 BC: Disproving Greek tales of broken decline, Xerxes completed Darius’ Apadana at Persepolis and built the winged-bull Gate of All Nations (XPa), Palace of Xerxes (Hadish), Harem, and began the Hall of a Hundred Columns."
               ],
               "examLens": {
                 "lensType": "OCR Paper 1 · Section A (Compulsory Period Study)",
@@ -863,11 +860,11 @@
               "id": "kt4_3_a3",
               "title": "The Battle of Eurymedon and Plutarch's 'famous peace'",
               "dateTag": "KT 4.3",
-              "lessonIndex": 0,
+              "lessonIndex": 11,
               "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The Battle of Eurymedon and Plutarch's 'famous peace'\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The Battle of Eurymedon and Plutarch's 'famous peace'.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "c. 469/466 BC: Athenian general Cimon won a same-day sea-and-land double victory capturing 200 ships at the River Eurymedon, ending Persian Aegean offensives.",
+                "Plutarch (Cimon 13) claims Eurymedon forced \"that famous peace\" barring Persian warships west of the Chelidonian Isles, though Callisthenes denied any formal treaty then; Xerxes was assassinated by Artabanus in 465 BC leaving the Near Eastern empire intact."
               ],
               "examLens": {
                 "lensType": "OCR Paper 1 · Section A (Compulsory Period Study)",

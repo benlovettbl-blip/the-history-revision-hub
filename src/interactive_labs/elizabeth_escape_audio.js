@@ -1,25 +1,81 @@
 /**
  * Procedural Tudor Web Audio + Studio British Voiceover Engine for
  * "The Cipher of Fotheringhay: Escape of Mary, Queen of Scots (1568–1587)"
+ *
+ * Includes strict DOM-disconnect & route-change self-termination so zero
+ * lute oscillators, timers, or MP3 voiceovers ever bleed outside the game.
  */
 
 export class ElizabethEscapeAudio {
-  constructor() {
+  constructor(isAliveFn = null) {
     this.ctx = null;
     this.muted = false;
+    this.destroyed = false;
     this.mode = 'silent';
     this.loopTimer = null;
     this.stepIdx = 0;
     this.voiceEl = null;
     this.lastVoiceClipId = '';
+    this.isAliveFn = typeof isAliveFn === 'function' ? isAliveFn : null;
+    this.activeOscs = new Set();
+    this.pendingTimers = new Set();
+  }
+
+  checkAlive() {
+    if (this.destroyed) return false;
+    if (this.isAliveFn && !this.isAliveFn()) {
+      this.destroy();
+      return false;
+    }
+    return true;
+  }
+
+  setTrackedTimeout(fn, delayMs) {
+    if (!this.checkAlive()) return null;
+    const id = setTimeout(() => {
+      this.pendingTimers.delete(id);
+      if (!this.checkAlive()) return;
+      fn();
+    }, delayMs);
+    this.pendingTimers.add(id);
+    return id;
+  }
+
+  clearPendingTimers() {
+    this.pendingTimers.forEach((id) => clearTimeout(id));
+    this.pendingTimers.clear();
+  }
+
+  stopActiveOscillators() {
+    this.activeOscs.forEach((osc) => {
+      try {
+        osc.onended = null;
+        osc.stop();
+      } catch (_) {}
+      try {
+        osc.disconnect();
+      } catch (_) {}
+    });
+    this.activeOscs.clear();
+  }
+
+  trackOscillator(osc) {
+    this.activeOscs.add(osc);
+    osc.onended = () => {
+      this.activeOscs.delete(osc);
+      try {
+        osc.disconnect();
+      } catch (_) {}
+    };
   }
 
   ensureCtx() {
-    if (this.muted || typeof window === 'undefined') return null;
+    if (this.muted || !this.checkAlive() || typeof window === 'undefined') return null;
     const AudioCtx = window.AudioContext || window.webkitAudioContext;
     if (!AudioCtx) return null;
-    if (!this.ctx) {
+    if (!this.ctx || this.ctx.state === 'closed') {
       this.ctx = new AudioCtx();
+      window.__hhRegisterAudioCtx?.(this.ctx);
     }
     if (this.ctx.state === 'suspended') {
       this.ctx.resume().catch(() => {});
@@ -32,7 +88,7 @@ export class ElizabethEscapeAudio {
     if (this.muted) {
       this.stopMusic();
       this.stopVoice();
-    } else if (this.mode !== 'silent') {
+    } else if (this.mode !== 'silent' && this.checkAlive()) {
       this.startMusic(this.mode);
     }
   }
@@ -43,6 +99,8 @@ export class ElizabethEscapeAudio {
         this.voiceEl.onended = null;
         this.voiceEl.pause();
         this.voiceEl.currentTime = 0;
+        this.voiceEl.removeAttribute('src');
+        this.voiceEl.load();
       } catch (_) {}
       this.voiceEl = null;
     }
@@ -50,14 +108,17 @@ export class ElizabethEscapeAudio {
 
   playVoice(clipId, onEnded = null) {
     this.stopVoice();
-    if (!clipId) return;
+    if (!clipId || !this.checkAlive()) return;
     this.lastVoiceClipId = clipId;
     if (this.muted || typeof Audio === 'undefined') return;
     const el = new Audio(`/audio/labs/elizabeth_mary_escape/${clipId}.mp3`);
+    el.preload = 'auto';
     el.volume = 0.96;
     if (typeof onEnded === 'function') {
       el.onended = () => {
-        if (this.voiceEl === el) onEnded();
+        if (this.voiceEl === el && this.checkAlive()) {
+          onEnded();
+        }
       };
     }
     this.voiceEl = el;
@@ -65,7 +126,7 @@ export class ElizabethEscapeAudio {
   }
 
   replayVoice() {
-    if (this.lastVoiceClipId) {
+    if (this.lastVoiceClipId && this.checkAlive()) {
       this.playVoice(this.lastVoiceClipId);
     }
   }
@@ -75,12 +136,14 @@ export class ElizabethEscapeAudio {
       clearInterval(this.loopTimer);
       this.loopTimer = null;
     }
+    this.clearPendingTimers();
+    this.stopActiveOscillators();
   }
 
   startMusic(mode = 'prologue') {
     this.mode = mode;
     this.stopMusic();
-    if (this.muted || mode === 'silent') return;
+    if (this.muted || mode === 'silent' || !this.checkAlive()) return;
 
     const PROLOGUE_NOTES = [146.83, 220.0, 261.63, 293.66, 261.63, 220.0, 174.61, 164.81];
     const TENSION_NOTES = [146.83, 155.56, 220.0, 146.83, 174.61, 164.81, 130.81, 146.83];
@@ -89,18 +152,19 @@ export class ElizabethEscapeAudio {
     const intervalMs = mode === 'finale' ? 2600 : mode === 'tension' ? 980 : 1350;
 
     const tick = () => {
+      if (!this.checkAlive() || this.muted) return;
       const ctx = this.ensureCtx();
-      if (!ctx || this.muted) return;
+      if (!ctx) return;
       const now = ctx.currentTime;
       const seq =
         mode === 'finale' ? FINALE_NOTES : mode === 'tension' ? TENSION_NOTES : PROLOGUE_NOTES;
       const freq = seq[this.stepIdx % seq.length];
       this.stepIdx += 1;
 
-      const duck = this.voiceEl && !this.voiceEl.paused ? 0.35 : 1.0;
+      const duck = this.voiceEl && !this.voiceEl.paused ? 0.34 : 1.0;
 
       if (mode === 'finale') {
-        this.playBellTone(freq, 2.2, 0.065 * duck);
+        this.playBellTone(freq, 2.2, 0.062 * duck);
         return;
       }
 
@@ -109,13 +173,14 @@ export class ElizabethEscapeAudio {
       osc.type = mode === 'tension' ? 'triangle' : 'sine';
       osc.frequency.setValueAtTime(freq, now);
 
-      const peak = (mode === 'tension' ? 0.036 : 0.044) * duck;
+      const peak = (mode === 'tension' ? 0.034 : 0.042) * duck;
       gain.gain.setValueAtTime(0.0001, now);
       gain.gain.exponentialRampToValueAtTime(peak, now + 0.04);
       gain.gain.exponentialRampToValueAtTime(0.0001, now + (mode === 'tension' ? 0.78 : 1.15));
 
       osc.connect(gain);
       gain.connect(ctx.destination);
+      this.trackOscillator(osc);
       osc.start(now);
       osc.stop(now + 1.25);
 
@@ -125,10 +190,11 @@ export class ElizabethEscapeAudio {
         bass.type = 'sine';
         bass.frequency.setValueAtTime(73.42, now);
         bGain.gain.setValueAtTime(0.0001, now);
-        bGain.gain.exponentialRampToValueAtTime(0.038 * duck, now + 0.25);
+        bGain.gain.exponentialRampToValueAtTime(0.036 * duck, now + 0.25);
         bGain.gain.exponentialRampToValueAtTime(0.0001, now + 2.8);
         bass.connect(bGain);
         bGain.connect(ctx.destination);
+        this.trackOscillator(bass);
         bass.start(now);
         bass.stop(now + 2.9);
       }
@@ -156,6 +222,7 @@ export class ElizabethEscapeAudio {
       g.gain.exponentialRampToValueAtTime(0.0001, now + dur);
       osc.connect(g);
       g.connect(ctx.destination);
+      this.trackOscillator(osc);
       osc.start(now);
       osc.stop(now + dur + 0.05);
     });
@@ -174,6 +241,7 @@ export class ElizabethEscapeAudio {
     g.gain.exponentialRampToValueAtTime(0.001, now + 0.07);
     osc.connect(g);
     g.connect(ctx.destination);
+    this.trackOscillator(osc);
     osc.start(now);
     osc.stop(now + 0.08);
   }
@@ -192,6 +260,7 @@ export class ElizabethEscapeAudio {
       g.gain.exponentialRampToValueAtTime(0.001, now + i * 0.09 + 0.42);
       osc.connect(g);
       g.connect(ctx.destination);
+      this.trackOscillator(osc);
       osc.start(now + i * 0.09);
       osc.stop(now + i * 0.09 + 0.45);
     });
@@ -210,6 +279,7 @@ export class ElizabethEscapeAudio {
     g.gain.exponentialRampToValueAtTime(0.001, now + 0.24);
     osc.connect(g);
     g.connect(ctx.destination);
+    this.trackOscillator(osc);
     osc.start(now);
     osc.stop(now + 0.26);
   }
@@ -227,12 +297,15 @@ export class ElizabethEscapeAudio {
     g.gain.exponentialRampToValueAtTime(0.001, now + 0.46);
     osc.connect(g);
     g.connect(ctx.destination);
+    this.trackOscillator(osc);
     osc.start(now);
     osc.stop(now + 0.5);
-    setTimeout(() => this.playBellTone(98, 2.8, 0.12), 380);
+    this.setTrackedTimeout(() => this.playBellTone(98, 2.8, 0.12), 380);
   }
 
   destroy() {
+    this.destroyed = true;
+    this.mode = 'silent';
     this.stopVoice();
     this.stopMusic();
     if (this.ctx) {

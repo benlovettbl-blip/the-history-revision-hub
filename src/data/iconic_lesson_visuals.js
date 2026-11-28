@@ -627,6 +627,16 @@ export const ICONIC_LESSON_VISUALS = {
       heroCameo: "/images/ks3_fbe/fbe_l5_cameo_george_washington_stuart.jpg",
       cameoAlt: "General George Washington (1732–1799), Commander-in-Chief of the Continental Army who besieged British forces at Yorktown in 1781 and became first President of the United States (Gilbert Stuart, 1796)",
     },
+    lesson_6: {
+      cardImage: "/images/ks3_fbe/fbe_l6_card_saint_domingue_1802.jpg",
+      heroCameo: "/images/ks3_fbe/fbe_ki_toussaint_louverture_portrait.jpg",
+      cameoAlt: "Bust-length portrait engraving of General Toussaint Louverture (c. 1743–1803) in plumed revolutionary bicorne, supreme commander of Saint-Domingue whose victories defeated Spanish, British, and French armies",
+    },
+    lesson_7: {
+      cardImage: "/images/ks3_fbe/fbe_l7_card_friends_negro_emancipation_1834.jpg",
+      heroCameo: "/images/ks3_fbe/fbe_l7_s2_thomas_fowell_buxton_portrait.jpg",
+      cameoAlt: "Engraved oval portrait of Thomas Fowell Buxton MP (1786–1845), who steered the 1833 Slavery Abolition Act through the House of Commons following Sam Sharpe's Jamaican Baptist War and 1.3 million British petition signatures",
+    },
   },
 
   industrialisation_and_empire: {
@@ -638,7 +648,7 @@ export const ICONIC_LESSON_VISUALS = {
     lesson_2: {
       cardImage: "/images/ks3_ind/ind_l2_card_dinner_hour_wigan_1874.jpg",
       heroCameo: "/images/ks3_ind/ind_l2_cameo_sir_richard_arkwright.jpg",
-      cameoAlt: "Sir Richard Arkwright (1732–1792), pioneer of the regimented mechanized cotton-mill factory system at Cromford, painted by Joseph Wright of Derby (c. 1790)",
+      cameoAlt: "Sir Richard Arkwright (1732–1792), pioneer of the regimented mechanised cotton-mill factory system at Cromford, painted by Joseph Wright of Derby (c. 1790)",
     },
     lesson_3: {
       cardImage: "/images/ks3_ind/ind_l3_card_abbey_mills_pumping_station.jpg",
@@ -1242,6 +1252,68 @@ export const ICONIC_LESSON_VISUALS = {
       cardImage: '/images/upgraded/gcse-cw-cme/cw_l12_berlin_wall_mauerfall_nov_1989.jpg',
       heroCameo: '/images/upgraded/gcse-cw-cme/cw_l12_berlin_wall_mauerfall_nov_1989.jpg',
       cameoAlt: "Jubilant Berliners helping one another climb atop the graffiti-covered Berlin Wall following the opening of the East German border (10 November 1989)",
+    },
+  },
+  american_west: {
+    lesson_1: {
+      cardImage: '/images/american_west/l01_banner_lakota_camp.jpg',
+      heroCameo: '/images/american_west/l01_p1_catlin_buffalo_chase.jpg',
+      cameoAlt: "George Catlin painting of a mounted Hidatsa buffalo chase on the Great Plains, 1832–33",
+    },
+    lesson_2: {
+      cardImage: '/images/american_west/l02_banner_american_progress.jpg',
+      heroCameo: '/images/american_west/l02_p1_oregon_trail_relief_route.jpg',
+      cameoAlt: "Topographic relief map showing the 3,200-kilometre Oregon Trail route from Independence, Missouri across the Plains and Rockies",
+    },
+    lesson_3: {
+      cardImage: '/images/american_west/l03_banner_mining_camp.jpg',
+      heroCameo: '/images/american_west/l03_p3_stagecoach_wells_fargo.jpg',
+      cameoAlt: "Original red and gold Concord stagecoach No. 251 operated by Wells Fargo & Company on western mail and gold routes",
+    },
+    lesson_4: {
+      cardImage: '/images/american_west/l04_banner_fort_laramie_miller.jpg',
+      heroCameo: '/images/american_west/l04_p1_catlin_plains_council.jpg',
+      cameoAlt: "George Catlin painting of a Lakota Sioux council of elders and warriors seated in a circle",
+    },
+    lesson_5: {
+      cardImage: '/images/american_west/l05_banner_sod_house_nebraska.jpg',
+      heroCameo: '/images/american_west/l05_p1_chinese_railroad_workers.jpg',
+      cameoAlt: "1870 engraving of Chinese railroad workers cheering a Central Pacific train beside wooden snow sheds in the Sierra Nevada",
+    },
+    lesson_6: {
+      cardImage: '/images/american_west/l06_banner_cowboys_roundup.jpg',
+      heroCameo: '/images/american_west/l06_p1_texas_longhorn.jpg',
+      cameoAlt: "Wide-horned Texas Longhorn steer grazing on open pastureland",
+    },
+    lesson_7: {
+      cardImage: '/images/american_west/l07_p2_dodge_city_peace_commission.jpg',
+      heroCameo: '/images/american_west/l07_p1_wild_bill_hickok.png',
+      cameoAlt: "19th-century sepia portrait photograph of frontier scout and Abilene marshal James Butler Wild Bill Hickok with shoulder-length hair",
+    },
+    lesson_8: {
+      cardImage: '/images/american_west/l08_banner_fort_laramie_1868.jpg',
+      heroCameo: '/images/american_west/l08_p1_dakota_war_1862_camp.jpg',
+      cameoAlt: "1864 carte-de-visite photograph of members of Chief Little Crow’s family held inside the Fort Snelling military internment compound in Minnesota",
+    },
+    lesson_9: {
+      cardImage: '/images/american_west/l09_banner_oklahoma_land_rush.jpg',
+      heroCameo: '/images/american_west/l09_p1_mechanical_reaper_harvest.jpg',
+      cameoAlt: "Archival photograph of a multi-horse team pulling a mechanical reaper grain binder harvesting wheat across western plains",
+    },
+    lesson_10: {
+      cardImage: '/images/american_west/l10_banner_tombstone_arizona.jpg',
+      heroCameo: '/images/american_west/l10_p1_billy_the_kid_tintype.jpg',
+      cameoAlt: "Authenticated c.1880 ferrotype tintype portrait of teenage New Mexico outlaw Billy the Kid holding a Winchester carbine",
+    },
+    lesson_11: {
+      cardImage: '/images/american_west/l11_banner_amos_bad_heart_bull_warriors.jpg',
+      heroCameo: '/images/american_west/l11_p1_comanche_7th_cavalry_horse.jpg',
+      cameoAlt: "John Grabill archival photograph of cavalry horse Comanche tended by a soldier as the 7th Cavalry equine survivor of the 1876 Battle of the Little Bighorn",
+    },
+    lesson_12: {
+      cardImage: '/images/american_west/l12_banner_buffalo_skulls_pile.jpg',
+      heroCameo: '/images/american_west/l12_p1_buffalo_hides_dodge_city.jpg',
+      cameoAlt: "1878 National Archives photograph of Rath & Wright’s buffalo hide yard in Dodge City, Kansas stacked high with 40,000 dried buffalo hides",
     },
   },
 };

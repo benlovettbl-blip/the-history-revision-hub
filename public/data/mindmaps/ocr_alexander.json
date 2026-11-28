@@ -3,25 +3,25 @@
   "schemaVersion": "v9-5ring-twigs",
   "optionCode": "J198/01 Sec D",
   "paperType": "OCR J198/01D",
-  "paperLabel": "OCR Paper 1 · Section D (Greek Depth Study · Set Sources)",
+  "paperLabel": "OCR Paper 1 · Section D (Greek Depth Study)",
   "courseTitle": "Alexander the Great, 356–323 BC",
   "examDateBoundary": "356–323 BC",
-  "disclaimer": "Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). Independent educational resource by The History Revision Hub — not endorsed by OCR.",
+  "disclaimer": "Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). Independent educational resource by The History Revision Hub — not endorsed by Cambridge OCR.",
   "root": {
     "id": "root",
     "tier": 0,
     "label": "Alexander the Great, 356–323 BC",
     "subLabel": "OCR J198/01 Sec D",
     "dateChip": "356–323 BC",
-    "gloss": "Alexander the Great, 356–323 BC (OCR Paper 1 · Section D (Greek Depth Study · Set Sources)).",
+    "gloss": "Alexander the Great, 356–323 BC (OCR Paper 1 · Section D Greek Depth Study).",
     "children": [
       {
         "id": "kt1",
         "keyTopicNumber": 1,
         "tier": 1,
         "side": "left",
-        "color": "#b45309",
-        "label": "KT1: Youth, Accession, Character & Beliefs (",
+        "color": "#92400e",
+        "label": "KT1: Youth, Accession & Army (356–334 BC)",
         "dateChip": "KT 1",
         "lessonIndex": 0,
         "stageIndex": 0,
@@ -35,25 +35,135 @@
             "dateChip": "1.1",
             "lessonIndex": 0,
             "stageIndex": 0,
-            "gloss": "Alexander's youth; the character, political and personal influence of Olympias; Alexander's relationship with Philip",
+            "gloss": "Alexander's youth; the character, political and personal influence of Olympias; Alexander's relationship with Philip • Prescribed: Plutarch, Life of Alexander, 2–3; 6–9; Silver tetradrachm minted by Lysimachus showing Alexander with horns, Zeus Ammon and Athena",
             "children": [
               {
                 "id": "kt1_1_s1",
                 "tier": 3,
-                "label": "Alexander's youth; the character, political and p…",
-                "dateChip": "Spec",
+                "label": "Olympias & Divine Birth",
+                "dateChip": "356 BC",
                 "lessonIndex": 0,
-                "stageIndex": 0,
+                "stageIndex": 1,
                 "gloss": "Alexander's youth; the character, political and personal influence of Olympias; Alexander's relationship with Philip",
                 "children": [
                   {
                     "id": "kt1_1_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Alexander's youth; the character, political and personal influence of Olympias; Alexander's relationship with Philip",
+                    "tag": "Influence",
+                    "label": "Olympias → Achilles & Ammon myths",
+                    "lessonIndex": 0,
+                    "stageIndex": 1,
+                    "gloss": "Olympias → Achilles & Ammon myths",
+                    "children": [
+                      {
+                        "id": "kt1_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Molossian Dionysian snake rites",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "gloss": "Molossian Dionysian snake rites"
+                      },
+                      {
+                        "id": "kt1_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Lysimachus coin: Zeus Ammon horn",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "gloss": "Lysimachus coin: Zeus Ammon horn"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Court",
+                    "label": "Polygamy at Pella → rival heirs",
                     "lessonIndex": 0,
                     "stageIndex": 0,
-                    "gloss": "Alexander's youth; the character, political and personal influence of Olympias; Alexander's relationship with Philip"
+                    "gloss": "Polygamy at Pella → rival heirs",
+                    "children": [
+                      {
+                        "id": "kt1_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Philip II took seven royal wives",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "gloss": "Philip II took seven royal wives"
+                      },
+                      {
+                        "id": "kt1_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Ephesus Artemis Temple burned 356 BC",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "gloss": "Ephesus Artemis Temple burned 356 BC"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_1_s2",
+                "tier": 3,
+                "label": "Philip II, Bucephalas & Exile",
+                "dateChip": "344–337 BC",
+                "lessonIndex": 0,
+                "stageIndex": 3,
+                "gloss": "Alexander's youth; the character, political and personal influence of Olympias; Alexander's relationship with Philip",
+                "children": [
+                  {
+                    "id": "kt1_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Pride",
+                    "label": "Tamed Bucephalas → Mieza & Chaeronea",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "gloss": "Tamed Bucephalas → Mieza & Chaeronea",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Turned shadow-scared horse to sun",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "gloss": "Turned shadow-scared horse to sun"
+                      },
+                      {
+                        "id": "kt1_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Aristotle’s Iliad & Sacred Band",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "gloss": "Aristotle’s Iliad & Sacred Band"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Domino",
+                    "label": "Attalus’ toast → 337 BC wedding exile",
+                    "lessonIndex": 0,
+                    "stageIndex": 3,
+                    "gloss": "Attalus’ toast → 337 BC wedding exile",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Prayed for legitimate Macedonian heir",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "gloss": "Prayed for legitimate Macedonian heir"
+                      },
+                      {
+                        "id": "kt1_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Philip tripped; flight to Illyria",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "gloss": "Philip tripped; flight to Illyria"
+                      }
+                    ]
                   }
                 ]
               }
@@ -65,47 +175,137 @@
             "tier": 2,
             "label": "1.2 Murder of Philip and Expedition Against Persia",
             "dateChip": "1.2",
-            "lessonIndex": 0,
-            "stageIndex": 1,
-            "gloss": "The murder of Philip and the differing interpretations of the events surrounding it • The initial reasons for the expedition against Persia; Antipater",
+            "lessonIndex": 1,
+            "stageIndex": 0,
+            "gloss": "The murder of Philip and the differing interpretations of the events surrounding it • The initial reasons for the expedition against Persia; Antipater • Prescribed: Diodorus Siculus, Library of History, 16.91–16.94; Plutarch, Life of Alexander, 9",
             "children": [
               {
                 "id": "kt1_2_s1",
                 "tier": 3,
-                "label": "The murder of Philip and the differing interpreta…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
+                "label": "Murder of Philip at Aegae",
+                "dateChip": "Oct 336 BC",
+                "lessonIndex": 1,
                 "stageIndex": 0,
                 "gloss": "The murder of Philip and the differing interpretations of the events surrounding it",
                 "children": [
                   {
                     "id": "kt1_2_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The murder of Philip and the differing interpretations of the events surrounding it",
-                    "lessonIndex": 0,
+                    "tag": "Trigger",
+                    "label": "Unpunished Attalus → Pausanias strikes",
+                    "lessonIndex": 1,
                     "stageIndex": 0,
-                    "gloss": "The murder of Philip and the differing interpretations of the events surrounding it"
+                    "gloss": "Unpunished Attalus → Pausanias strikes",
+                    "children": [
+                      {
+                        "id": "kt1_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Philip paraded 13th god-fit statue",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "gloss": "Philip paraded 13th god-fit statue"
+                      },
+                      {
+                        "id": "kt1_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Diodorus 16.94: Celtic rib dagger",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "gloss": "Diodorus 16.94: Celtic rib dagger"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Debate",
+                    "label": "Differing interpretations of murder",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "gloss": "Differing interpretations of murder",
+                    "children": [
+                      {
+                        "id": "kt1_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Plutarch 9–10: Olympias & Alexander",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "gloss": "Plutarch 9–10: Olympias & Alexander"
+                      },
+                      {
+                        "id": "kt1_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Alexander blamed Persian bribery",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "gloss": "Alexander blamed Persian bribery"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt1_2_s2",
                 "tier": 3,
-                "label": "The initial reasons for the expedition against Pe…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 1,
+                "label": "Expedition Against Persia",
+                "dateChip": "335–334 BC",
+                "lessonIndex": 1,
+                "stageIndex": 3,
                 "gloss": "The initial reasons for the expedition against Persia; Antipater",
                 "children": [
                   {
                     "id": "kt1_2_s2_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The initial reasons for the expedition against Persia; Antipater",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The initial reasons for the expedition against Persia; Antipater"
+                    "tag": "Domino",
+                    "label": "Thebes razed → League backs invasion",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "gloss": "Thebes razed → League backs invasion",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "30,000 Thebans sold into slavery",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "gloss": "30,000 Thebans sold into slavery"
+                      },
+                      {
+                        "id": "kt1_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Avenging Xerxes + clearing war debt",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "gloss": "Avenging Xerxes + clearing war debt"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Regent",
+                    "label": "Antipater left → Hellespont crossed",
+                    "lessonIndex": 1,
+                    "stageIndex": 4,
+                    "gloss": "Antipater left → Hellespont crossed",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "12,000 foot & 1,500 horse in Europe",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "gloss": "12,000 foot & 1,500 horse in Europe"
+                      },
+                      {
+                        "id": "kt1_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Spear hurled into Asian soil 334 BC",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "gloss": "Spear hurled into Asian soil 334 BC"
+                      }
+                    ]
                   }
                 ]
               }
@@ -117,47 +317,137 @@
             "tier": 2,
             "label": "1.3 Character, Religious Beliefs and Macedonian Warfare",
             "dateChip": "1.3",
-            "lessonIndex": 0,
-            "stageIndex": 2,
-            "gloss": "Alexander's character and beliefs • The use of the cavalry; the use of the phalanx; the use of specialist troops; the weapons and armour of the army",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "gloss": "Alexander's character and beliefs • The use of the cavalry; the use of the phalanx; the use of specialist troops; the weapons and armour of the army • Prescribed: Arrian, The Campaigns of Alexander, 1.11–1.12; 7.28–7.30",
             "children": [
               {
                 "id": "kt1_3_s1",
                 "tier": 3,
-                "label": "Alexander's character and beliefs",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
+                "label": "Character & Homeric Beliefs",
+                "dateChip": "Beliefs",
+                "lessonIndex": 2,
                 "stageIndex": 0,
                 "gloss": "Alexander's character and beliefs",
                 "children": [
                   {
                     "id": "kt1_3_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Alexander's character and beliefs",
-                    "lessonIndex": 0,
+                    "tag": "Piety",
+                    "label": "Aristander & Troy → Achilles rivalry",
+                    "lessonIndex": 2,
                     "stageIndex": 0,
-                    "gloss": "Alexander's character and beliefs"
+                    "gloss": "Aristander & Troy → Achilles rivalry",
+                    "children": [
+                      {
+                        "id": "kt1_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Arrian 1.12: swapped Athena armour",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "gloss": "Arrian 1.12: swapped Athena armour"
+                      },
+                      {
+                        "id": "kt1_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Crowned Achilles’ tomb with pothos",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "gloss": "Crowned Achilles’ tomb with pothos"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Balance",
+                    "label": "Shared scars → temper & remorse",
+                    "lessonIndex": 2,
+                    "stageIndex": 1,
+                    "gloss": "Shared scars → temper & remorse",
+                    "children": [
+                      {
+                        "id": "kt1_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Arrian 7.28: frontline speed & care",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "gloss": "Arrian 7.28: frontline speed & care"
+                      },
+                      {
+                        "id": "kt1_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Arrian 7.29: anger, wine & remorse",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "gloss": "Arrian 7.29: anger, wine & remorse"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt1_3_s2",
                 "tier": 3,
-                "label": "The use of the cavalry; the use of the phalanx; t…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 1,
+                "label": "Macedonian Combined-Arms Army",
+                "dateChip": "Warfare",
+                "lessonIndex": 2,
+                "stageIndex": 2,
                 "gloss": "The use of the cavalry; the use of the phalanx; the use of specialist troops; the weapons and armour of the army",
                 "children": [
                   {
                     "id": "kt1_3_s2_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The use of the cavalry; the use of the phalanx; the use of specialist troops; the weapons and armour of the army",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The use of the cavalry; the use of the phalanx; the use of specialist troops; the weapons and armour of the army"
+                    "tag": "Hammer",
+                    "label": "18ft sarissa phalanx → xyston wedge",
+                    "lessonIndex": 2,
+                    "stageIndex": 3,
+                    "gloss": "18ft sarissa phalanx → xyston wedge",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Foot Companions pinned enemy line",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "gloss": "Foot Companions pinned enemy line"
+                      },
+                      {
+                        "id": "kt1_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Companions & Thessalian cavalry",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "gloss": "Companions & Thessalian cavalry"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Hinge",
+                    "label": "Specialist troops → weapons & armour",
+                    "lessonIndex": 2,
+                    "stageIndex": 4,
+                    "gloss": "Specialist troops → weapons & armour",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "3,000 hypaspists & Agrianes javelins",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "gloss": "3,000 hypaspists & Agrianes javelins"
+                      },
+                      {
+                        "id": "kt1_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Linothorax, Boeotian helm & catapults",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "gloss": "Linothorax, Boeotian helm & catapults"
+                      }
+                    ]
                   }
                 ]
               }
@@ -170,10 +460,10 @@
         "keyTopicNumber": 2,
         "tier": 1,
         "side": "right",
-        "color": "#dc2626",
-        "label": "KT2: Granicus, Tyre, Egypt, Gaugamela & Pers",
+        "color": "#991b1b",
+        "label": "KT2: Granicus to Persepolis (334–330 BC)",
         "dateChip": "KT 2",
-        "lessonIndex": 0,
+        "lessonIndex": 3,
         "stageIndex": 0,
         "gloss": "Key Topic 2: Granicus, Tyre, Egypt, Gaugamela & Persepolis (334–330 BC)",
         "children": [
@@ -183,27 +473,137 @@
             "tier": 2,
             "label": "2.1 Battle of the Granicus and the Gordian Knot",
             "dateChip": "2.1",
-            "lessonIndex": 0,
+            "lessonIndex": 3,
             "stageIndex": 0,
-            "gloss": "The Battles at the Granicus; the events of the Battles at the Granicus; the significance of the tactics used at the main battles",
+            "gloss": "The Battles at the Granicus; the events of the Battles at the Granicus; the significance of the tactics used at the main battles • Prescribed: Arrian, The Campaigns of Alexander, 1.11–1.16; 2.3",
             "children": [
               {
                 "id": "kt2_1_s1",
                 "tier": 3,
-                "label": "The Battles at the Granicus; the events of the Ba…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 0,
+                "label": "Battles at the Granicus",
+                "dateChip": "May 334 BC",
+                "lessonIndex": 3,
+                "stageIndex": 1,
                 "gloss": "The Battles at the Granicus; the events of the Battles at the Granicus; the significance of the tactics used at the main battles",
                 "children": [
                   {
                     "id": "kt2_1_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The Battles at the Granicus; the events of the Battles at the Granicus; the significance of the tactics used at the main battles",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The Battles at the Granicus; the events of the Battles at the Granicus; the significance of the tactics used at the main battles"
+                    "tag": "Tactics",
+                    "label": "Memnon spurned → oblique river charge",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "gloss": "Memnon spurned → oblique river charge",
+                    "children": [
+                      {
+                        "id": "kt2_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Arsites refused scorched-earth plan",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "gloss": "Arsites refused scorched-earth plan"
+                      },
+                      {
+                        "id": "kt2_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Xyston lances beat short javelins",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "gloss": "Xyston lances beat short javelins"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Rescue",
+                    "label": "Cleitus saves king → mercenaries slain",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "gloss": "Cleitus saves king → mercenaries slain",
+                    "children": [
+                      {
+                        "id": "kt2_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Severed Spithridates’ sword-arm",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "gloss": "Severed Spithridates’ sword-arm"
+                      },
+                      {
+                        "id": "kt2_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "2,000 chained; 300 Athens panoplies",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "gloss": "2,000 chained; 300 Athens panoplies"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_1_s2",
+                "tier": 3,
+                "label": "Gordium & Main Battle Tactics",
+                "dateChip": "333 BC",
+                "lessonIndex": 3,
+                "stageIndex": 4,
+                "gloss": "The Battles at the Granicus; the events of the Battles at the Granicus; the significance of the tactics used at the main battles",
+                "children": [
+                  {
+                    "id": "kt2_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Granicus victory → Sardis yields gold",
+                    "lessonIndex": 3,
+                    "stageIndex": 3,
+                    "gloss": "Granicus victory → Sardis yields gold",
+                    "children": [
+                      {
+                        "id": "kt2_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "25 Lysippos bronzes & tax relief",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "gloss": "25 Lysippos bronzes & tax relief"
+                      },
+                      {
+                        "id": "kt2_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Western Asia Minor cities liberated",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "gloss": "Western Asia Minor cities liberated"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Oracle",
+                    "label": "Gordian Knot → Lord of Asia claim",
+                    "lessonIndex": 3,
+                    "stageIndex": 4,
+                    "gloss": "Gordian Knot → Lord of Asia claim",
+                    "children": [
+                      {
+                        "id": "kt2_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Sword-cut vs Aristobulus’ pole-pin",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "gloss": "Sword-cut vs Aristobulus’ pole-pin"
+                      },
+                      {
+                        "id": "kt2_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Arrian 2.3: Zeus’ night thunder",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "gloss": "Arrian 2.3: Zeus’ night thunder"
+                      }
+                    ]
                   }
                 ]
               }
@@ -215,47 +615,137 @@
             "tier": 2,
             "label": "2.2 Siege of Tyre, Issus Artefacts and Foundation Cities",
             "dateChip": "2.2",
-            "lessonIndex": 0,
-            "stageIndex": 1,
-            "gloss": "The use of siege warfare at Tyre; the actions of Alexander and his army during the final capture of Tyre • The nature and role of his foundation cities",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "gloss": "The use of siege warfare at Tyre; the actions of Alexander and his army during the final capture of Tyre • The nature and role of his foundation cities • Prescribed: Arrian, The Campaigns of Alexander, 2.24; Mosaic from the House of the Faun in Pompeii depicting Darius and Alexander; The Alexander sarcophagus, showing Alexander at the Battle of Issus",
             "children": [
               {
                 "id": "kt2_2_s1",
                 "tier": 3,
-                "label": "The use of siege warfare at Tyre; the actions of …",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 0,
+                "label": "Issus & Siege Warfare at Tyre",
+                "dateChip": "333–332 BC",
+                "lessonIndex": 4,
+                "stageIndex": 1,
                 "gloss": "The use of siege warfare at Tyre; the actions of Alexander and his army during the final capture of Tyre",
                 "children": [
                   {
                     "id": "kt2_2_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The use of siege warfare at Tyre; the actions of Alexander and his army during the final capture of Tyre",
-                    "lessonIndex": 0,
+                    "tag": "Artefacts",
+                    "label": "Issus charge → Mosaic & Sidon tomb",
+                    "lessonIndex": 4,
                     "stageIndex": 0,
-                    "gloss": "The use of siege warfare at Tyre; the actions of Alexander and his army during the final capture of Tyre"
+                    "gloss": "Issus charge → Mosaic & Sidon tomb",
+                    "children": [
+                      {
+                        "id": "kt2_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Pompeii House of the Faun Mosaic",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "gloss": "Pompeii House of the Faun Mosaic"
+                      },
+                      {
+                        "id": "kt2_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Abdalonymus’ Sidon Sarcophagus",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "gloss": "Abdalonymus’ Sidon Sarcophagus"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Domino",
+                    "label": "1km mole + fleets → capture of Tyre",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "gloss": "1km mole + fleets → capture of Tyre",
+                    "children": [
+                      {
+                        "id": "kt2_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "50m towers & ship battering rams",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "gloss": "50m towers & ship battering rams"
+                      },
+                      {
+                        "id": "kt2_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Arrian 2.24: 8k slain, 30k enslaved",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "gloss": "Arrian 2.24: 8k slain, 30k enslaved"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt2_2_s2",
                 "tier": 3,
-                "label": "The nature and role of his foundation cities",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 1,
+                "label": "Siwah & Foundation Cities",
+                "dateChip": "332–331 BC",
+                "lessonIndex": 4,
+                "stageIndex": 4,
                 "gloss": "The nature and role of his foundation cities",
                 "children": [
                   {
                     "id": "kt2_2_s2_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The nature and role of his foundation cities",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The nature and role of his foundation cities"
+                    "tag": "Oracle",
+                    "label": "Pharaoh in Egypt → Zeus Ammon son",
+                    "lessonIndex": 4,
+                    "stageIndex": 3,
+                    "gloss": "Pharaoh in Egypt → Zeus Ammon son",
+                    "children": [
+                      {
+                        "id": "kt2_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Honoured Memphis’ sacred Apis bull",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "gloss": "Honoured Memphis’ sacred Apis bull"
+                      },
+                      {
+                        "id": "kt2_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Greeted as Ammon’s son at Siwah",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "gloss": "Greeted as Ammon’s son at Siwah"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Cities",
+                    "label": "Alexandria → ~20 foundation cities",
+                    "lessonIndex": 4,
+                    "stageIndex": 4,
+                    "gloss": "Alexandria → ~20 foundation cities",
+                    "children": [
+                      {
+                        "id": "kt2_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Barley-meal harbour replaced Tyre",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "gloss": "Barley-meal harbour replaced Tyre"
+                      },
+                      {
+                        "id": "kt2_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Veteran garrisons & Greek culture",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "gloss": "Veteran garrisons & Greek culture"
+                      }
+                    ]
                   }
                 ]
               }
@@ -267,47 +757,137 @@
             "tier": 2,
             "label": "2.3 Battle of Gaugamela, Persian Gates and Burning of Persepolis",
             "dateChip": "2.3",
-            "lessonIndex": 0,
-            "stageIndex": 2,
-            "gloss": "The Battles at Gaugamela and the Persian Gates; the events of the Battles at Gaugamela • The burning of Persepolis",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "gloss": "The Battles at Gaugamela and the Persian Gates; the events of the Battles at Gaugamela • The burning of Persepolis • Prescribed: Plutarch, Life of Alexander, 31–33; 38; Arrian, The Campaigns of Alexander, 3.9–3.15; 3.18; Babylonian Astronomical Diary tablet mentioning the Battle of Gaugamela",
             "children": [
               {
                 "id": "kt2_3_s1",
                 "tier": 3,
-                "label": "The Battles at Gaugamela and the Persian Gates; t…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 0,
+                "label": "Battles at Gaugamela",
+                "dateChip": "1 Oct 331 BC",
+                "lessonIndex": 5,
+                "stageIndex": 1,
                 "gloss": "The Battles at Gaugamela and the Persian Gates; the events of the Battles at Gaugamela",
                 "children": [
                   {
                     "id": "kt2_3_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The Battles at Gaugamela and the Persian Gates; the events of the Battles at Gaugamela",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The Battles at Gaugamela and the Persian Gates; the events of the Battles at Gaugamela"
+                    "tag": "Tactics",
+                    "label": "Chariot lanes → cavalry wedge charge",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "gloss": "Chariot lanes → cavalry wedge charge",
+                    "children": [
+                      {
+                        "id": "kt2_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "\"I do not steal victory\" rested men",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "gloss": "\"I do not steal victory\" rested men"
+                      },
+                      {
+                        "id": "kt2_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Rescued Parmenio’s hard-pressed left",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "gloss": "Rescued Parmenio’s hard-pressed left"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Clay",
+                    "label": "Astronomical Diary → Babylon entry",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "gloss": "Astronomical Diary → Babylon entry",
+                    "children": [
+                      {
+                        "id": "kt2_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "BM 36761: Darius’ troops deserted",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "gloss": "BM 36761: Darius’ troops deserted"
+                      },
+                      {
+                        "id": "kt2_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Promised not to enter Babylon homes",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "gloss": "Promised not to enter Babylon homes"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt2_3_s2",
                 "tier": 3,
-                "label": "The burning of Persepolis",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 1,
+                "label": "Persian Gates & Persepolis",
+                "dateChip": "Jan–May 330 BC",
+                "lessonIndex": 5,
+                "stageIndex": 4,
                 "gloss": "The burning of Persepolis",
                 "children": [
                   {
                     "id": "kt2_3_s2_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The burning of Persepolis",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The burning of Persepolis"
+                    "tag": "Pass",
+                    "label": "Snowy night trail → Persian Gates won",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "gloss": "Snowy night trail → Persian Gates won",
+                    "children": [
+                      {
+                        "id": "kt2_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Outflanked Ariobarzanes’ gorge wall",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "gloss": "Outflanked Ariobarzanes’ gorge wall"
+                      },
+                      {
+                        "id": "kt2_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Saved 120,000 talents at Persepolis",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "gloss": "Saved 120,000 talents at Persepolis"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Fire",
+                    "label": "Burning of Persepolis: policy vs Thais",
+                    "lessonIndex": 5,
+                    "stageIndex": 4,
+                    "gloss": "Burning of Persepolis: policy vs Thais",
+                    "children": [
+                      {
+                        "id": "kt2_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Arrian 3.18: Parmenio warned against",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "gloss": "Arrian 3.18: Parmenio warned against"
+                      },
+                      {
+                        "id": "kt2_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Plutarch 38: Thais’ drunken torch",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "gloss": "Plutarch 38: Thais’ drunken torch"
+                      }
+                    ]
                   }
                 ]
               }
@@ -320,10 +900,10 @@
         "keyTopicNumber": 3,
         "tier": 1,
         "side": "left",
-        "color": "#4f46e5",
-        "label": "KT3: Central Asia, Persian Customs, Conspira",
+        "color": "#3730a3",
+        "label": "KT3: Central Asia & India (330–325 BC)",
         "dateChip": "KT 3",
-        "lessonIndex": 0,
+        "lessonIndex": 6,
         "stageIndex": 0,
         "gloss": "Key Topic 3: Central Asia, Persian Customs, Conspiracies & India (330–325 BC)",
         "children": [
@@ -333,47 +913,137 @@
             "tier": 2,
             "label": "3.1 Pursuits of Darius and Bessus, Parmenio and Murder of Cleitus",
             "dateChip": "3.1",
-            "lessonIndex": 0,
+            "lessonIndex": 6,
             "stageIndex": 0,
-            "gloss": "The pursuits of Darius and Bessus; the murder of Cleitus • His relationships with companions including Parmenio, Cleitus",
+            "gloss": "The pursuits of Darius and Bessus; the murder of Cleitus • His relationships with companions including Parmenio, Cleitus • Prescribed: Plutarch, Life of Alexander, 50–51; Arrian, The Campaigns of Alexander, 4.8–4.9",
             "children": [
               {
                 "id": "kt3_1_s1",
                 "tier": 3,
-                "label": "The pursuits of Darius and Bessus; the murder of …",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
+                "label": "Pursuits of Darius & Bessus",
+                "dateChip": "330–329 BC",
+                "lessonIndex": 6,
                 "stageIndex": 0,
                 "gloss": "The pursuits of Darius and Bessus; the murder of Cleitus",
                 "children": [
                   {
                     "id": "kt3_1_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The pursuits of Darius and Bessus; the murder of Cleitus",
-                    "lessonIndex": 0,
+                    "tag": "Regicide",
+                    "label": "Bessus kills Darius → royal burial",
+                    "lessonIndex": 6,
                     "stageIndex": 0,
-                    "gloss": "The pursuits of Darius and Bessus; the murder of Cleitus"
+                    "gloss": "Bessus kills Darius → royal burial",
+                    "children": [
+                      {
+                        "id": "kt3_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Draped cloak; buried at Persepolis",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
+                        "gloss": "Draped cloak; buried at Persepolis"
+                      },
+                      {
+                        "id": "kt3_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Hindu Kush & Oxus floats took Bessus",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
+                        "gloss": "Hindu Kush & Oxus floats took Bessus"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Purge",
+                    "label": "Philotas tried → Parmenio murdered",
+                    "lessonIndex": 6,
+                    "stageIndex": 1,
+                    "gloss": "Philotas tried → Parmenio murdered",
+                    "children": [
+                      {
+                        "id": "kt3_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Philotas hid Dimnus’ Drangiana plot",
+                        "lessonIndex": 6,
+                        "stageIndex": 1,
+                        "gloss": "Philotas hid Dimnus’ Drangiana plot"
+                      },
+                      {
+                        "id": "kt3_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Camel riders stabbed 70yo Parmenio",
+                        "lessonIndex": 6,
+                        "stageIndex": 1,
+                        "gloss": "Camel riders stabbed 70yo Parmenio"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt3_1_s2",
                 "tier": 3,
-                "label": "His relationships with companions including Parme…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 1,
+                "label": "The Murder of Cleitus",
+                "dateChip": "Autumn 328 BC",
+                "lessonIndex": 6,
+                "stageIndex": 4,
                 "gloss": "His relationships with companions including Parmenio, Cleitus",
                 "children": [
                   {
                     "id": "kt3_1_s2_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "His relationships with companions including Parmenio, Cleitus",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "His relationships with companions including Parmenio, Cleitus"
+                    "tag": "Quarrel",
+                    "label": "Flatterers & wine → Granicus taunt",
+                    "lessonIndex": 6,
+                    "stageIndex": 3,
+                    "gloss": "Flatterers & wine → Granicus taunt",
+                    "children": [
+                      {
+                        "id": "kt3_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Omitted Dionysus for twin Dioscuri",
+                        "lessonIndex": 6,
+                        "stageIndex": 3,
+                        "gloss": "Omitted Dionysus for twin Dioscuri"
+                      },
+                      {
+                        "id": "kt3_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Cleitus defended Philip & raised arm",
+                        "lessonIndex": 6,
+                        "stageIndex": 3,
+                        "gloss": "Cleitus defended Philip & raised arm"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Domino",
+                    "label": "Guard’s spear → 3-day fast & remorse",
+                    "lessonIndex": 6,
+                    "stageIndex": 4,
+                    "gloss": "Guard’s spear → 3-day fast & remorse",
+                    "children": [
+                      {
+                        "id": "kt3_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Plutarch 50–51 & Arrian 4.8–9",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "gloss": "Plutarch 50–51 & Arrian 4.8–9"
+                      },
+                      {
+                        "id": "kt3_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Anaxarchus placed kings above law",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "gloss": "Anaxarchus placed kings above law"
+                      }
+                    ]
                   }
                 ]
               }
@@ -385,47 +1055,137 @@
             "tier": 2,
             "label": "3.2 Persian Dress, Proskynesis and Callisthenes",
             "dateChip": "3.2",
-            "lessonIndex": 0,
-            "stageIndex": 1,
-            "gloss": "The adoption of Persian dress and customs; the changing aims of his expeditions and changing views of Persians and the Persian empire • His relationships with companions including Callisthenes",
+            "lessonIndex": 7,
+            "stageIndex": 0,
+            "gloss": "The adoption of Persian dress and customs; the changing aims of his expeditions and changing views of Persians and the Persian empire • His relationships with companions including Callisthenes • Prescribed: Arrian, The Campaigns of Alexander, 4.9–4.12",
             "children": [
               {
                 "id": "kt3_2_s1",
                 "tier": 3,
-                "label": "The adoption of Persian dress and customs; the ch…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
+                "label": "Persian Dress & Changing Aims",
+                "dateChip": "330–327 BC",
+                "lessonIndex": 7,
                 "stageIndex": 0,
                 "gloss": "The adoption of Persian dress and customs; the changing aims of his expeditions and changing views of Persians and the Persian empire",
                 "children": [
                   {
                     "id": "kt3_2_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The adoption of Persian dress and customs; the changing aims of his expeditions and changing views of Persians and the Persian empire",
-                    "lessonIndex": 0,
+                    "tag": "Shift",
+                    "label": "King of Asia → Mazaeus & 30k epigoni",
+                    "lessonIndex": 7,
                     "stageIndex": 0,
-                    "gloss": "The adoption of Persian dress and customs; the changing aims of his expeditions and changing views of Persians and the Persian empire"
+                    "gloss": "King of Asia → Mazaeus & 30k epigoni",
+                    "children": [
+                      {
+                        "id": "kt3_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "40k Macedonians needed Iran partners",
+                        "lessonIndex": 7,
+                        "stageIndex": 0,
+                        "gloss": "40k Macedonians needed Iran partners"
+                      },
+                      {
+                        "id": "kt3_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Asian youths trained with sarissas",
+                        "lessonIndex": 7,
+                        "stageIndex": 0,
+                        "gloss": "Asian youths trained with sarissas"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Customs",
+                    "label": "Hybrid Persian dress → Roxane wed",
+                    "lessonIndex": 7,
+                    "stageIndex": 1,
+                    "gloss": "Hybrid Persian dress → Roxane wed",
+                    "children": [
+                      {
+                        "id": "kt3_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Diadem & striped tunic (no trousers)",
+                        "lessonIndex": 7,
+                        "stageIndex": 1,
+                        "gloss": "Diadem & striped tunic (no trousers)"
+                      },
+                      {
+                        "id": "kt3_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Oxyartes’ daughter calmed Sogdiana",
+                        "lessonIndex": 7,
+                        "stageIndex": 1,
+                        "gloss": "Oxyartes’ daughter calmed Sogdiana"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt3_2_s2",
                 "tier": 3,
-                "label": "His relationships with companions including Calli…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 1,
+                "label": "Proskynesis & Callisthenes",
+                "dateChip": "327 BC",
+                "lessonIndex": 7,
+                "stageIndex": 3,
                 "gloss": "His relationships with companions including Callisthenes",
                 "children": [
                   {
                     "id": "kt3_2_s2_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "His relationships with companions including Callisthenes",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "His relationships with companions including Callisthenes"
+                    "tag": "Debate",
+                    "label": "Anaxarchus vs Callisthenes at Bactra",
+                    "lessonIndex": 7,
+                    "stageIndex": 3,
+                    "gloss": "Anaxarchus vs Callisthenes at Bactra",
+                    "children": [
+                      {
+                        "id": "kt3_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Arrian 4.11: bow reserved for gods",
+                        "lessonIndex": 7,
+                        "stageIndex": 3,
+                        "gloss": "Arrian 4.11: bow reserved for gods"
+                      },
+                      {
+                        "id": "kt3_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Goblet test: \"poorer by a kiss!\"",
+                        "lessonIndex": 7,
+                        "stageIndex": 3,
+                        "gloss": "Goblet test: \"poorer by a kiss!\""
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Plot",
+                    "label": "Hermolaus’ boar → Callisthenes dies",
+                    "lessonIndex": 7,
+                    "stageIndex": 4,
+                    "gloss": "Hermolaus’ boar → Callisthenes dies",
+                    "children": [
+                      {
+                        "id": "kt3_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Whipped Royal Pages’ sleeping plot",
+                        "lessonIndex": 7,
+                        "stageIndex": 4,
+                        "gloss": "Whipped Royal Pages’ sleeping plot"
+                      },
+                      {
+                        "id": "kt3_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Ptolemy (hanged) vs Aristobulus",
+                        "lessonIndex": 7,
+                        "stageIndex": 4,
+                        "gloss": "Ptolemy (hanged) vs Aristobulus"
+                      }
+                    ]
                   }
                 ]
               }
@@ -437,47 +1197,137 @@
             "tier": 2,
             "label": "3.3 Aornus Rock, Indus Valley Campaign and Mutiny at the Hyphasis",
             "dateChip": "3.3",
-            "lessonIndex": 0,
-            "stageIndex": 2,
-            "gloss": "The use of siege warfare at the Aornus Rock • The final campaign in the Indus Valley including the mutiny at the Hyphasis",
+            "lessonIndex": 8,
+            "stageIndex": 0,
+            "gloss": "The use of siege warfare at the Aornus Rock • The final campaign in the Indus Valley including the mutiny at the Hyphasis • Prescribed: Arrian, The Campaigns of Alexander, 4.28–4.30; Silver tetradrachm minted by Ptolemy I showing Alexander with elephant scalp headdress",
             "children": [
               {
                 "id": "kt3_3_s1",
                 "tier": 3,
-                "label": "The use of siege warfare at the Aornus Rock",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 0,
+                "label": "Siege of the Aornus Rock",
+                "dateChip": "Spring 326 BC",
+                "lessonIndex": 8,
+                "stageIndex": 1,
                 "gloss": "The use of siege warfare at the Aornus Rock",
                 "children": [
                   {
                     "id": "kt3_3_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The use of siege warfare at the Aornus Rock",
-                    "lessonIndex": 0,
+                    "tag": "Rivalry",
+                    "label": "Heracles myth → Ptolemy’s ridge",
+                    "lessonIndex": 8,
                     "stageIndex": 0,
-                    "gloss": "The use of siege warfare at the Aornus Rock"
+                    "gloss": "Heracles myth → Ptolemy’s ridge",
+                    "children": [
+                      {
+                        "id": "kt3_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Arrian 4.28 doubts Heracles reached",
+                        "lessonIndex": 8,
+                        "stageIndex": 0,
+                        "gloss": "Arrian 4.28 doubts Heracles reached"
+                      },
+                      {
+                        "id": "kt3_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "80 talents guided Ptolemy up trail",
+                        "lessonIndex": 8,
+                        "stageIndex": 0,
+                        "gloss": "80 talents guided Ptolemy up trail"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Mound",
+                    "label": "100 stakes/man → 4-day ravine ramp",
+                    "lessonIndex": 8,
+                    "stageIndex": 1,
+                    "gloss": "100 stakes/man → 4-day ravine ramp",
+                    "children": [
+                      {
+                        "id": "kt3_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Catapults covered 200m/day mound",
+                        "lessonIndex": 8,
+                        "stageIndex": 1,
+                        "gloss": "Catapults covered 200m/day mound"
+                      },
+                      {
+                        "id": "kt3_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Scaled cliff first; hunted elephants",
+                        "lessonIndex": 8,
+                        "stageIndex": 1,
+                        "gloss": "Scaled cliff first; hunted elephants"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt3_3_s2",
                 "tier": 3,
-                "label": "The final campaign in the Indus Valley including …",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 1,
+                "label": "Indus Campaign & Hyphasis",
+                "dateChip": "326–325 BC",
+                "lessonIndex": 8,
+                "stageIndex": 3,
                 "gloss": "The final campaign in the Indus Valley including the mutiny at the Hyphasis",
                 "children": [
                   {
                     "id": "kt3_3_s2_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The final campaign in the Indus Valley including the mutiny at the Hyphasis",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The final campaign in the Indus Valley including the mutiny at the Hyphasis"
+                    "tag": "Porus",
+                    "label": "Stormy Hydaspes → Elephant coinage",
+                    "lessonIndex": 8,
+                    "stageIndex": 2,
+                    "gloss": "Stormy Hydaspes → Elephant coinage",
+                    "children": [
+                      {
+                        "id": "kt3_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Beat Porus’ 200 elephants; Bucephala",
+                        "lessonIndex": 8,
+                        "stageIndex": 2,
+                        "gloss": "Beat Porus’ 200 elephants; Bucephala"
+                      },
+                      {
+                        "id": "kt3_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Ptolemy I elephant-scalp tetradrachm",
+                        "lessonIndex": 8,
+                        "stageIndex": 2,
+                        "gloss": "Ptolemy I elephant-scalp tetradrachm"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Mutiny",
+                    "label": "70d monsoon → mutiny at the Hyphasis",
+                    "lessonIndex": 8,
+                    "stageIndex": 3,
+                    "gloss": "70d monsoon → mutiny at the Hyphasis",
+                    "children": [
+                      {
+                        "id": "kt3_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Coenus spoke; Ganges elephant fear",
+                        "lessonIndex": 8,
+                        "stageIndex": 3,
+                        "gloss": "Coenus spoke; Ganges elephant fear"
+                      },
+                      {
+                        "id": "kt3_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Mallian arrow pierced king’s lung",
+                        "lessonIndex": 8,
+                        "stageIndex": 3,
+                        "gloss": "Mallian arrow pierced king’s lung"
+                      }
+                    ]
                   }
                 ]
               }
@@ -490,10 +1340,10 @@
         "keyTopicNumber": 4,
         "tier": 1,
         "side": "right",
-        "color": "#0d9488",
-        "label": "KT4: Return to Babylon, Susa, Hephaestion & ",
+        "color": "#115e59",
+        "label": "KT4: Susa, Hephaestion & Death (325–323 BC)",
         "dateChip": "KT 4",
-        "lessonIndex": 0,
+        "lessonIndex": 9,
         "stageIndex": 0,
         "gloss": "Key Topic 4: Return to Babylon, Susa, Hephaestion & Alexander's Death (325–323 BC)",
         "children": [
@@ -503,47 +1353,137 @@
             "tier": 2,
             "label": "4.1 Return Journey, Mass Marriages at Susa and Army Relations",
             "dateChip": "4.1",
-            "lessonIndex": 0,
+            "lessonIndex": 9,
             "stageIndex": 0,
-            "gloss": "The difficulties encountered on the return journey to Babylon • The mass marriages at Susa; Alexander's relationship with his army",
+            "gloss": "The difficulties encountered on the return journey to Babylon • The mass marriages at Susa; Alexander's relationship with his army • Prescribed: Arrian, The Campaigns of Alexander, 7.4",
             "children": [
               {
                 "id": "kt4_1_s1",
                 "tier": 3,
-                "label": "The difficulties encountered on the return journe…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
+                "label": "Gedrosian Return Journey",
+                "dateChip": "325–324 BC",
+                "lessonIndex": 9,
                 "stageIndex": 0,
                 "gloss": "The difficulties encountered on the return journey to Babylon",
                 "children": [
                   {
                     "id": "kt4_1_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The difficulties encountered on the return journey to Babylon",
-                    "lessonIndex": 0,
+                    "tag": "Ordeal",
+                    "label": "60d Makran sand → flash wadi flood",
+                    "lessonIndex": 9,
                     "stageIndex": 0,
-                    "gloss": "The difficulties encountered on the return journey to Babylon"
+                    "gloss": "60d Makran sand → flash wadi flood",
+                    "children": [
+                      {
+                        "id": "kt4_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Delayed Nearchus fleet; ate mules",
+                        "lessonIndex": 9,
+                        "stageIndex": 0,
+                        "gloss": "Delayed Nearchus fleet; ate mules"
+                      },
+                      {
+                        "id": "kt4_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Poured scarce helmet of water out",
+                        "lessonIndex": 9,
+                        "stageIndex": 0,
+                        "gloss": "Poured scarce helmet of water out"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Purge",
+                    "label": "Rogue satraps → Abulites executed",
+                    "lessonIndex": 9,
+                    "stageIndex": 1,
+                    "gloss": "Rogue satraps → Abulites executed",
+                    "children": [
+                      {
+                        "id": "kt4_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Governors assumed he died in India",
+                        "lessonIndex": 9,
+                        "stageIndex": 1,
+                        "gloss": "Governors assumed he died in India"
+                      },
+                      {
+                        "id": "kt4_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Restored Cyrus’ Pasargadae tomb",
+                        "lessonIndex": 9,
+                        "stageIndex": 1,
+                        "gloss": "Restored Cyrus’ Pasargadae tomb"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt4_1_s2",
                 "tier": 3,
-                "label": "The mass marriages at Susa; Alexander's relations…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 1,
+                "label": "Susa Marriages & Army Opis",
+                "dateChip": "324 BC",
+                "lessonIndex": 9,
+                "stageIndex": 2,
                 "gloss": "The mass marriages at Susa; Alexander's relationship with his army",
                 "children": [
                   {
                     "id": "kt4_1_s2_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The mass marriages at Susa; Alexander's relationship with his army",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The mass marriages at Susa; Alexander's relationship with his army"
+                    "tag": "Weddings",
+                    "label": "90 Susa thrones → 20k debt payoff",
+                    "lessonIndex": 9,
+                    "stageIndex": 2,
+                    "gloss": "90 Susa thrones → 20k debt payoff",
+                    "children": [
+                      {
+                        "id": "kt4_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Arrian 7.4: Stateira & Parysatis",
+                        "lessonIndex": 9,
+                        "stageIndex": 2,
+                        "gloss": "Arrian 7.4: Stateira & Parysatis"
+                      },
+                      {
+                        "id": "kt4_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Drypetis to Hephaestion; 10k gifts",
+                        "lessonIndex": 9,
+                        "stageIndex": 2,
+                        "gloss": "Drypetis to Hephaestion; 10k gifts"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Mutiny",
+                    "label": "30k epigoni → Opis Ammon mutiny",
+                    "lessonIndex": 9,
+                    "stageIndex": 4,
+                    "gloss": "30k epigoni → Opis Ammon mutiny",
+                    "children": [
+                      {
+                        "id": "kt4_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "13 executed; Persian guard bluff",
+                        "lessonIndex": 9,
+                        "stageIndex": 4,
+                        "gloss": "13 executed; Persian guard bluff"
+                      },
+                      {
+                        "id": "kt4_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Tearful \"kinsmen\" 9,000-man feast",
+                        "lessonIndex": 9,
+                        "stageIndex": 4,
+                        "gloss": "Tearful \"kinsmen\" 9,000-man feast"
+                      }
+                    ]
                   }
                 ]
               }
@@ -555,27 +1495,137 @@
             "tier": 2,
             "label": "4.2 Hephaestion's Death and Royal Grief",
             "dateChip": "4.2",
-            "lessonIndex": 0,
-            "stageIndex": 1,
-            "gloss": "The course of his life and his relationships with companions including Hephaestion",
+            "lessonIndex": 10,
+            "stageIndex": 0,
+            "gloss": "The course of his life and his relationships with companions including Hephaestion • Prescribed: Arrian, The Campaigns of Alexander, 7.14",
             "children": [
               {
                 "id": "kt4_2_s1",
                 "tier": 3,
-                "label": "The course of his life and his relationships with…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
+                "label": "Course of Life & Hephaestion",
+                "dateChip": "356–324 BC",
+                "lessonIndex": 10,
                 "stageIndex": 0,
                 "gloss": "The course of his life and his relationships with companions including Hephaestion",
                 "children": [
                   {
                     "id": "kt4_2_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The course of his life and his relationships with companions including Hephaestion",
-                    "lessonIndex": 0,
+                    "tag": "Alter Ego",
+                    "label": "Troy Patroclus → Chiliarch & Susa",
+                    "lessonIndex": 10,
                     "stageIndex": 0,
-                    "gloss": "The course of his life and his relationships with companions including Hephaestion"
+                    "gloss": "Troy Patroclus → Chiliarch & Susa",
+                    "children": [
+                      {
+                        "id": "kt4_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Sisygambis: \"he too is Alexander\"",
+                        "lessonIndex": 10,
+                        "stageIndex": 0,
+                        "gloss": "Sisygambis: \"he too is Alexander\""
+                      },
+                      {
+                        "id": "kt4_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Philalexandros vs Craterus rivalry",
+                        "lessonIndex": 10,
+                        "stageIndex": 0,
+                        "gloss": "Philalexandros vs Craterus rivalry"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Fever",
+                    "label": "7-day Ecbatana fever → sudden death",
+                    "lessonIndex": 10,
+                    "stageIndex": 2,
+                    "gloss": "7-day Ecbatana fever → sudden death",
+                    "children": [
+                      {
+                        "id": "kt4_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Boiled fowl & wine while Glaucias out",
+                        "lessonIndex": 10,
+                        "stageIndex": 2,
+                        "gloss": "Boiled fowl & wine while Glaucias out"
+                      },
+                      {
+                        "id": "kt4_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Died during boys’ stadium races",
+                        "lessonIndex": 10,
+                        "stageIndex": 2,
+                        "gloss": "Died during boys’ stadium races"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt4_2_s2",
+                "tier": 3,
+                "label": "Royal Grief & Siwah Hero Cult",
+                "dateChip": "324–323 BC",
+                "lessonIndex": 10,
+                "stageIndex": 3,
+                "gloss": "The course of his life and his relationships with companions including Hephaestion",
+                "children": [
+                  {
+                    "id": "kt4_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Mourning",
+                    "label": "3-day fast → shorn hair & sacred fire",
+                    "lessonIndex": 10,
+                    "stageIndex": 3,
+                    "gloss": "3-day fast → shorn hair & sacred fire",
+                    "children": [
+                      {
+                        "id": "kt4_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Arrian 7.14: \"goodwill or malice\"",
+                        "lessonIndex": 10,
+                        "stageIndex": 3,
+                        "gloss": "Arrian 7.14: \"goodwill or malice\""
+                      },
+                      {
+                        "id": "kt4_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Glaucias hanged; Asclepius doubted",
+                        "lessonIndex": 10,
+                        "stageIndex": 3,
+                        "gloss": "Glaucias hanged; Asclepius doubted"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Cult",
+                    "label": "Cossaean war → Ammon’s Hero cult",
+                    "lessonIndex": 10,
+                    "stageIndex": 4,
+                    "gloss": "Cossaean war → Ammon’s Hero cult",
+                    "children": [
+                      {
+                        "id": "kt4_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Kept Chiliarchy in his name forever",
+                        "lessonIndex": 10,
+                        "stageIndex": 4,
+                        "gloss": "Kept Chiliarchy in his name forever"
+                      },
+                      {
+                        "id": "kt4_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "10,000-talent Babylon pyre planned",
+                        "lessonIndex": 10,
+                        "stageIndex": 4,
+                        "gloss": "10,000-talent Babylon pyre planned"
+                      }
+                    ]
                   }
                 ]
               }
@@ -587,27 +1637,137 @@
             "tier": 2,
             "label": "4.3 Alexander's Death in Babylon and Differing Explanations",
             "dateChip": "4.3",
-            "lessonIndex": 0,
-            "stageIndex": 2,
-            "gloss": "Alexander's death and the differing explanations of the events surrounding it",
+            "lessonIndex": 11,
+            "stageIndex": 0,
+            "gloss": "Alexander's death and the differing explanations of the events surrounding it • Prescribed: Plutarch, Life of Alexander, 73–77; Arrian, The Campaigns of Alexander, 7.24–7.26; 7.28–7.30",
             "children": [
               {
                 "id": "kt4_3_s1",
                 "tier": 3,
-                "label": "Alexander's death and the differing explanations …",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 0,
+                "label": "Babylon Omens & Fever Logs",
+                "dateChip": "May–Jun 323 BC",
+                "lessonIndex": 11,
+                "stageIndex": 2,
                 "gloss": "Alexander's death and the differing explanations of the events surrounding it",
                 "children": [
                   {
                     "id": "kt4_3_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Alexander's death and the differing explanations of the events surrounding it",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "Alexander's death and the differing explanations of the events surrounding it"
+                    "tag": "Paranoia",
+                    "label": "Chaldean omens → Cassander’s terror",
+                    "lessonIndex": 11,
+                    "stageIndex": 1,
+                    "gloss": "Chaldean omens → Cassander’s terror",
+                    "children": [
+                      {
+                        "id": "kt4_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Stranger wore robes on empty throne",
+                        "lessonIndex": 11,
+                        "stageIndex": 1,
+                        "gloss": "Stranger wore robes on empty throne"
+                      },
+                      {
+                        "id": "kt4_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Plutarch 74: slammed Cassander’s head",
+                        "lessonIndex": 11,
+                        "stageIndex": 1,
+                        "gloss": "Plutarch 74: slammed Cassander’s head"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Journals",
+                    "label": "Medius’ feast → 12-day Royal Journals",
+                    "lessonIndex": 11,
+                    "stageIndex": 2,
+                    "gloss": "Medius’ feast → 12-day Royal Journals",
+                    "children": [
+                      {
+                        "id": "kt4_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Arrian 7.25–26: sacrifices & Arabia",
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
+                        "gloss": "Arrian 7.25–26: sacrifices & Arabia"
+                      },
+                      {
+                        "id": "kt4_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Speechless eye farewell to soldiers",
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
+                        "gloss": "Speechless eye farewell to soldiers"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt4_3_s2",
+                "tier": 3,
+                "label": "Differing Death Explanations",
+                "dateChip": "June 323 BC",
+                "lessonIndex": 11,
+                "stageIndex": 3,
+                "gloss": "Alexander's death and the differing explanations of the events surrounding it",
+                "children": [
+                  {
+                    "id": "kt4_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Inquest",
+                    "label": "Natural fever vs Iolaus mule poison",
+                    "lessonIndex": 11,
+                    "stageIndex": 3,
+                    "gloss": "Natural fever vs Iolaus mule poison",
+                    "children": [
+                      {
+                        "id": "kt4_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Whispered kratisto; Serapis shrine",
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
+                        "gloss": "Whispered kratisto; Serapis shrine"
+                      },
+                      {
+                        "id": "kt4_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Plutarch 77: Olympias’ 5-yr slander",
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
+                        "gloss": "Plutarch 77: Olympias’ 5-yr slander"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Legacy",
+                    "label": "No adult heir → Successor Kingdoms",
+                    "lessonIndex": 11,
+                    "stageIndex": 4,
+                    "gloss": "No adult heir → Successor Kingdoms",
+                    "children": [
+                      {
+                        "id": "kt4_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Ptolemy hijacked corpse to Egypt",
+                        "lessonIndex": 11,
+                        "stageIndex": 4,
+                        "gloss": "Ptolemy hijacked corpse to Egypt"
+                      },
+                      {
+                        "id": "kt4_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Arrian 7.28–30: genius & remorse",
+                        "lessonIndex": 11,
+                        "stageIndex": 4,
+                        "gloss": "Arrian 7.28–30: genius & remorse"
+                      }
+                    ]
                   }
                 ]
               }

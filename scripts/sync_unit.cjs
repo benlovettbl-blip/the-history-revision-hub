@@ -1,15 +1,128 @@
 const fs = require('fs');
 const path = require('path');
+const vm = require('vm');
 const { execSync } = require('child_process');
 const { TEXTBOOK_UNIT_REGISTRY } = require('./components/master_textbook_registry.cjs');
 
+function findTopLevelObjectBounds(raw) {
+  let i = 0;
+  const n = raw.length;
+  let firstBrace = -1;
+  while (i < n) {
+    if (raw[i] === '/' && raw[i + 1] === '/') {
+      while (i < n && raw[i] !== '\n') i++;
+      continue;
+    }
+    if (raw[i] === '/' && raw[i + 1] === '*') {
+      i += 2;
+      while (i < n && !(raw[i] === '*' && raw[i + 1] === '/')) i++;
+      i += 2;
+      continue;
+    }
+    if (raw[i] === '{') {
+      firstBrace = i;
+      break;
+    }
+    i++;
+  }
+  if (firstBrace === -1) throw new Error('Could not find opening { in data.js');
+  let depth = 0;
+  let inStr = null;
+  for (let j = firstBrace; j < n; j++) {
+    const ch = raw[j];
+    if (inStr) {
+      if (ch === '\\') {
+        j++;
+        continue;
+      }
+      if (ch === inStr) inStr = null;
+      continue;
+    }
+    if (ch === '"' || ch === "'" || ch === '`') {
+      inStr = ch;
+      continue;
+    }
+    if (ch === '{') depth++;
+    else if (ch === '}') {
+      depth--;
+      if (depth === 0) return { firstBrace, closeBrace: j };
+    }
+  }
+  throw new Error('Unbalanced braces in data.js');
+}
+
+function parseUnitDataJs(filePath) {
+  const raw = fs.readFileSync(filePath, 'utf8');
+  const { firstBrace, closeBrace } = findTopLevelObjectBounds(raw);
+  const prefix = raw.slice(0, firstBrace);
+  const suffix = raw.slice(closeBrace + 1);
+  const objectLiteral = raw.slice(firstBrace, closeBrace + 1);
+  const sandbox = { window: {}, globalThis: {} };
+  vm.createContext(sandbox);
+  const obj = vm.runInContext('(' + objectLiteral + ')', sandbox);
+  return { obj, prefix, suffix };
+}
+
+function reconcileCanonicalAndDataJs(rootDir, id, preferDataJs = false) {
+  const jsonPath = path.join(rootDir, 'data', `${id}.json`);
+  const jsPath = path.join(rootDir, 'units', id, 'data.js');
+  const pubJsPath = path.join(rootDir, 'public', 'units', id, 'data.js');
+  const pubUnitJsonPath = path.join(rootDir, 'public', 'units', id, 'data.json');
+  const assetsJsonPath = path.join(rootDir, 'units', id, 'assets', 'data.json');
+
+  if (!fs.existsSync(jsonPath) || !fs.existsSync(jsPath)) return;
+
+  const jsonStat = fs.statSync(jsonPath);
+  const jsStat = fs.statSync(jsPath);
+  const jsIsNewer = preferDataJs || jsStat.mtimeMs > jsonStat.mtimeMs + 1000;
+
+  if (jsIsNewer) {
+    const { obj } = parseUnitDataJs(jsPath);
+    const existingRaw = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
+    const nextJson = existingRaw && existingRaw.data && !existingRaw.lessons ? { ...existingRaw, data: obj } : obj;
+    const serializedJson = JSON.stringify(nextJson, null, 2) + '\n';
+    if (fs.readFileSync(jsonPath, 'utf8') !== serializedJson) {
+      fs.writeFileSync(jsonPath, serializedJson, 'utf8');
+      console.log(`🔄 Mirrored newer units/${id}/data.js -> canonical data/${id}.json`);
+    }
+  }
+
+  const canonicalRaw = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
+  const canonicalPayload = canonicalRaw.data || canonicalRaw;
+
+  for (const targetJs of [jsPath, pubJsPath]) {
+    if (!fs.existsSync(targetJs)) continue;
+    const { prefix, suffix } = parseUnitDataJs(targetJs);
+    const nextJs = prefix + JSON.stringify(canonicalPayload, null, 2) + suffix;
+    if (fs.readFileSync(targetJs, 'utf8') !== nextJs) {
+      fs.writeFileSync(targetJs, nextJs, 'utf8');
+    }
+  }
+
+  for (const legacyJson of [pubUnitJsonPath, assetsJsonPath]) {
+    if (!fs.existsSync(legacyJson)) continue;
+    try {
+      const prev = JSON.parse(fs.readFileSync(legacyJson, 'utf8'));
+      if (Array.isArray((prev.data || prev).lessons)) {
+        const nextLegacy = prev && prev.data && !prev.lessons ? { ...prev, data: canonicalPayload } : canonicalPayload;
+        const nextStr = JSON.stringify(nextLegacy, null, 2) + '\n';
+        if (fs.readFileSync(legacyJson, 'utf8') !== nextStr) {
+          fs.writeFileSync(legacyJson, nextStr, 'utf8');
+        }
+      }
+    } catch (_) {}
+  }
+}
+
 const unitId = process.argv[2];
 const isWatch = process.argv.includes('--watch') || process.argv.includes('-w');
+const withAudio = process.argv.includes('--audio');
 
 if (!unitId || unitId.startsWith('-')) {
   console.error('❌ Error: Please provide a unit ID.');
   console.log('Usage:');
   console.log('  node scripts/sync_unit.cjs <unit_id>');
+  console.log('  node scripts/sync_unit.cjs <unit_id> --audio');
   console.log('  node scripts/sync_unit.cjs <unit_id> --watch');
   console.log('Example:');
   console.log('  node scripts/sync_unit.cjs early_modern_world');
@@ -31,11 +144,19 @@ if (!fs.existsSync(dataJsPath)) {
   process.exit(1);
 }
 
-async function runSync() {
+async function runSync(preferDataJs = false) {
   const startTime = Date.now();
   console.log(`\n======================================================`);
   console.log(`🚀 SAFE UNIT SYNC PIPELINE: [${unitId}]`);
   console.log(`======================================================`);
+
+  // Step 0a: Reconcile canonical data/<unit>.json <-> units/<unit>/data.js (+ mirrors) so no field ever drifts
+  try {
+    reconcileCanonicalAndDataJs(ROOT_DIR, unitId, preferDataJs);
+  } catch (err) {
+    console.error(`❌ Fatal: Could not reconcile data/${unitId}.json and units/${unitId}/data.js:`, err.message);
+    return false;
+  }
 
   // Step 0: Fact & Anti-Hallucination Audit
   console.log(
@@ -139,6 +260,7 @@ async function runSync() {
     'medieval_england',
     'monarchy_religion_power',
     'first_british_empire',
+    'second_british_empire',
     'water_and_sanitation',
     'the_shoah',
     'cold_war',
@@ -204,6 +326,14 @@ async function runSync() {
         stdio: 'inherit',
         cwd: ROOT_DIR,
       });
+      execSync(`node scripts/sync_visual_story_sheets.cjs ${unitId}`, {
+        stdio: 'inherit',
+        cwd: ROOT_DIR,
+      });
+      execSync(`node scripts/audit_readability.cjs ${unitId} --strict`, {
+        stdio: 'inherit',
+        cwd: ROOT_DIR,
+      });
     } catch (err) {
       console.error(
         `❌ Fatal: Narrative Stage Question answerability/parity gate failed for ${unitId}. Build aborted.`,
@@ -224,6 +354,7 @@ async function runSync() {
 
   // Step 2b: Audit GCSE Plain-English Language & Anti-Hindsight Guardrails
   const GCSE_UNITS = [
+    'american_west',
     'cme_new',
     'edexcel_medicine',
     'eee',
@@ -262,21 +393,27 @@ async function runSync() {
     }
   }
 
-  // Step 2c: Studio Voice Narration & Visual Story Sheet Hash Synchronizer
+  // Step 2c: Optional Studio Voice Narration (NEVER runs unless --audio is explicitly passed)
   if (unitId !== 'trip_ypres') {
-    console.log(
-      `\n[Step 2c/6] 🎙️ Syncing Visual Story Sheets & delta-checking Studio Audio hashes for ${unitId}...`,
-    );
-    try {
-      execSync(`node scripts/sync_unit_studio_media.mjs ${unitId}`, {
-        stdio: 'inherit',
-        cwd: ROOT_DIR,
-      });
-    } catch (err) {
-      console.error(
-        `❌ Fatal: Studio Media & Visual Story Sheet sync failed for ${unitId}. Build aborted.`,
+    if (withAudio) {
+      console.log(
+        `\n[Step 2c/6] 🎙️ --audio enabled: Syncing Studio Audio hashes & synthesizing modified voice clips for ${unitId}...`,
       );
-      return false;
+      try {
+        execSync(`node scripts/sync_unit_studio_media.mjs ${unitId}`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
+      } catch (err) {
+        console.error(
+          `❌ Fatal: Studio Media audio sync failed for ${unitId}. Build aborted.`,
+        );
+        return false;
+      }
+    } else {
+      console.log(
+        `\n[Step 2c/6] ⏭️ Skipping Studio TTS synthesis for ${unitId} (pass --audio explicitly when ready to synthesize voice clips).`,
+      );
     }
   }
 
@@ -338,6 +475,17 @@ async function runSync() {
           cwd: ROOT_DIR,
         });
       }
+      if (unitId === 'american_west') {
+        console.log(`\n📚 Compiling 16-page Golden double-page workbooks, 48p Master & Mark Schemes for [american_west]...`);
+        execSync(`node scripts/render_american_west_workbooks.cjs`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
+        execSync(`node scripts/render_american_west_workbook_markschemes.cjs`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
+      }
       if (unitId === 'cme_new') {
         console.log(`\n📚 Compiling KT1, KT2, KT3, 48-page Master & Mark Schemes for [cme_new]...`);
         execSync(`node scripts/render_cme_kt1_twopage_workbook.cjs`, {
@@ -369,7 +517,7 @@ async function runSync() {
         });
       }
       if (unitId === 'first_british_empire') {
-        console.log(`\n📚 Compiling 16-page pupil workbook for [first_british_empire]...`);
+        console.log(`\n📚 Compiling 20-page pupil workbook for [first_british_empire]...`);
         execSync(`node scripts/render_first_british_empire_workbook.cjs`, {
           stdio: 'inherit',
           cwd: ROOT_DIR,
@@ -463,13 +611,16 @@ async function runSync() {
       return false;
     }
 
-    // Step 4: Re-align Workbook Page Map
-    console.log(`\n[Step 4/6] 🗺️ Synchronizing digital workbook page numbers to PDF...`);
-    try {
-      execSync(`node scripts/generate_workbook_page_map.cjs`, { stdio: 'inherit', cwd: ROOT_DIR });
-      console.log(`✅ Workbook page map synchronized.`);
-    } catch (err) {
-      console.warn(`⚠️ Warning: Page map sync had issues:`, err.message);
+    // Step 4: Re-align Workbook Page Map (when present)
+    const pageMapScript = path.join(ROOT_DIR, 'scripts', 'generate_workbook_page_map.cjs');
+    if (fs.existsSync(pageMapScript)) {
+      console.log(`\n[Step 4/6] 🗺️ Synchronizing digital workbook page numbers to PDF...`);
+      try {
+        execSync(`node scripts/generate_workbook_page_map.cjs`, { stdio: 'inherit', cwd: ROOT_DIR });
+        console.log(`✅ Workbook page map synchronized.`);
+      } catch (err) {
+        console.warn(`⚠️ Warning: Page map sync had issues:`, err.message);
+      }
     }
 
     // Step 5: Layout Overflow Audit
@@ -551,10 +702,12 @@ if (isWatch) {
       clearTimeout(debounceTimer);
       debounceTimer = setTimeout(() => {
         console.log(`\n📝 Detected change in ${unitId}/data.js. Triggering auto-sync...`);
-        runSync();
+        runSync(true);
       }, 1500);
     }
   });
 } else {
-  runSync();
+  runSync().then((ok) => {
+    if (!ok) process.exit(1);
+  });
 }

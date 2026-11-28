@@ -66,8 +66,18 @@ Object.keys(db).forEach((unitId) => {
         totalErrors++;
       }
 
-      // Rule 3: Valid date
-      if (!st.date || typeof st.date !== 'string' || st.date.trim().length === 0) {
+      // Rule 3: Valid date (or non-empty theme when spine_mode === 'thematic')
+      const isThematic = lesson.spine_mode === 'thematic';
+      const hasDate = typeof st.date === 'string' && st.date.trim().length > 0;
+      const hasTheme = typeof st.theme === 'string' && st.theme.trim().length > 0;
+      if (isThematic) {
+        if (!hasTheme && !hasDate) {
+          issues.push(
+            `[${unitId}] ${lesson.id} Stage ${expectedStep}: Missing or empty theme/date for thematic spine`,
+          );
+          totalErrors++;
+        }
+      } else if (!hasDate) {
         issues.push(`[${unitId}] ${lesson.id} Stage ${expectedStep}: Missing or empty date`);
         totalErrors++;
       }

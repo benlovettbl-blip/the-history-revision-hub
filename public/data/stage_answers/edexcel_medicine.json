@@ -47,8 +47,8 @@
           }
         ],
         "watch_out": "Medieval Christians did not reject all earthly remedies—they prayed and confessed first because saving the immortal soul outweighed curing the mortal body.",
-        "prose_hash": "0f77cb6501",
-        "prose_fp": "9ca432f2",
+        "prose_hash": "06d740a221",
+        "prose_fp": "62819b79",
         "question_hash": "45e9942e50"
       },
       {
@@ -96,8 +96,8 @@
           }
         ],
         "watch_out": "Exile to Lazar houses was not modern medical quarantine based on germ theory—it fused fear of physical contagion with Biblical ideas of moral uncleanness.",
-        "prose_hash": "bdc5b61931",
-        "prose_fp": "148244cf",
+        "prose_hash": "e82c5d550f",
+        "prose_fp": "a0dd496f",
         "question_hash": "f7bc170dd0"
       },
       {
@@ -141,8 +141,8 @@
           }
         ],
         "watch_out": "Do not dismiss medieval astrology as peasant superstition—it was an elite university science learned from translated Arabic texts and accepted by the Church.",
-        "prose_hash": "255df94d03",
-        "prose_fp": "c7936805",
+        "prose_hash": "4ef214545b",
+        "prose_fp": "304faf8a",
         "question_hash": "586de0c110"
       },
       {
@@ -190,8 +190,8 @@
           }
         ],
         "watch_out": "Patients did not choose shrines solely out of blind credulity—university physicians were scarce and unaffordable for peasants, while physical purges were agonising.",
-        "prose_hash": "f49539bc7e",
-        "prose_fp": "3fe74bbb",
+        "prose_hash": "07f36ba9a9",
+        "prose_fp": "0e8f8092",
         "question_hash": "8a53d001ed"
       },
       {
@@ -239,8 +239,8 @@
           }
         ],
         "watch_out": "Galen was a pagan Roman physician, not a Christian—the Catholic Church championed his books because his belief in a single Creator suited Christian theology.",
-        "prose_hash": "e5fb7bdd60",
-        "prose_fp": "41531936",
+        "prose_hash": "1d99e96342",
+        "prose_fp": "ae513729",
         "question_hash": "07d3d7c5eb"
       }
     ],
@@ -286,8 +286,8 @@
           }
         ],
         "watch_out": "Medieval physicians studied Hippocrates as unchangeable book authority rather than copying his questioning spirit—so rational theory still coexisted with stagnation.",
-        "prose_hash": "31f9c1b26e",
-        "prose_fp": "1b870f07",
+        "prose_hash": "d79a3b977c",
+        "prose_fp": "dff14448",
         "question_hash": "4e8083684c"
       },
       {
@@ -331,8 +331,8 @@
           }
         ],
         "watch_out": "Medieval belief in the Four Humours was rational, not foolish—sufferers genuinely observed blood, phlegm, and vomit changing during fevers and winter chills.",
-        "prose_hash": "44a1b6517f",
-        "prose_fp": "2a53d564",
+        "prose_hash": "b03141ee02",
+        "prose_fp": "a67f6a75",
         "question_hash": "5732bbec5e"
       },
       {
@@ -376,8 +376,8 @@
           }
         ],
         "watch_out": "Hippocrates developed the Four Humours, whereas Galen added the Theory of Opposites—do not credit Hippocrates with the contraries-cure-contraries rule.",
-        "prose_hash": "7ee01f75c8",
-        "prose_fp": "d16d17d2",
+        "prose_hash": "e7e37f56db",
+        "prose_fp": "b42d0357",
         "question_hash": "92457b7eec"
       },
       {
@@ -421,8 +421,8 @@
           }
         ],
         "watch_out": "Checking urine was one of medieval medicine's most sensible diagnostic habits, even though linking its shades to the Four Humours and astrology was flawed.",
-        "prose_hash": "d2b838625a",
-        "prose_fp": "913c23b1",
+        "prose_hash": "00768cbc5f",
+        "prose_fp": "7889b1d0",
         "question_hash": "3da348b458"
       },
       {
@@ -466,8 +466,8 @@
           }
         ],
         "watch_out": "Miasma blamed poisonous foul-smelling vapours themselves, not airborne bacteria—germs remained completely unknown until Louis Pasteur's work in 1861.",
-        "prose_hash": "da2a6b6e01",
-        "prose_fp": "057f35a9",
+        "prose_hash": "dca0282ccb",
+        "prose_fp": "65553207",
         "question_hash": "b7970f1457"
       }
     ],
@@ -513,8 +513,8 @@
           }
         ],
         "watch_out": "Flagellants were radical lay movements during the Black Death—the Pope actually condemned them in 1349 because they bypassed official Church authority.",
-        "prose_hash": "7a679150d8",
-        "prose_fp": "49c2823c",
+        "prose_hash": "4c55f86174",
+        "prose_fp": "abc83e6d",
         "question_hash": "a4e9f2120d"
       },
       {
@@ -536,7 +536,7 @@
         "context": [
           {
             "hint": "Local craft availability",
-            "bullet": "Every town had affordable barber-surgeons and monasteries bled monks on fixed schedules → made phlebotomy cheap and ubiquitous"
+            "bullet": "Every town had affordable barber-surgeons and monasteries bled monks on fixed schedules → made bloodletting cheap and widespread"
           },
           {
             "hint": "Illustrated vein guides",
@@ -558,8 +558,8 @@
           }
         ],
         "watch_out": "Physicians rarely held the fleam themselves—they diagnosed the humour and checked star charts, while lower-status barber-surgeons performed the bleeding.",
-        "prose_hash": "5f1b8e5ec1",
-        "prose_fp": "cf4a5161",
+        "prose_hash": "3ed780f5a6",
+        "prose_fp": "0ba75215",
         "question_hash": "c7ac766dda"
       },
       {
@@ -603,8 +603,8 @@
           }
         ],
         "watch_out": "Purging meant inducing vomiting or bowel evacuation with emetics and clysters—keep it distinct from phlebotomy, which specifically drained blood.",
-        "prose_hash": "880e45d129",
-        "prose_fp": "f80d7df7",
+        "prose_hash": "79d9cb2caf",
+        "prose_fp": "56c3929a",
         "question_hash": "bf42b8a10c"
       },
       {
@@ -648,8 +648,8 @@
           }
         ],
         "watch_out": "Not every medieval herbal remedy was useless—honey, garlic, willow bark, and opium genuinely relieved pain or mild infection, though powerless against plague.",
-        "prose_hash": "96711f9028",
-        "prose_fp": "c8de64ab",
+        "prose_hash": "963f32fc1d",
+        "prose_fp": "c023ad46",
         "question_hash": "e8aaf4974d"
       },
       {
@@ -693,8 +693,8 @@
           }
         ],
         "watch_out": "Avoid the myth that medieval people never washed—wealthy households followed Regimen Sanitatis bathing rules and burned sweet herbs to ward off miasma.",
-        "prose_hash": "f4a68e501f",
-        "prose_fp": "13418a4b",
+        "prose_hash": "dfbedf129f",
+        "prose_fp": "3e5e4bbd",
         "question_hash": "55941c6d1f"
       }
     ],
@@ -740,8 +740,8 @@
           }
         ],
         "watch_out": "Medieval university physicians did not perform surgery—touching blood was viewed as manual trade work fit only for lower-status barber-surgeons.",
-        "prose_hash": "c90f059a95",
-        "prose_fp": "4989e451",
+        "prose_hash": "5f40731960",
+        "prose_fp": "75925a0c",
         "question_hash": "e7d4b4e731"
       },
       {
@@ -785,8 +785,8 @@
           }
         ],
         "watch_out": "Apothecaries were skilled guild tradesmen, not ignorant street quacks—they served seven-year apprenticeships and mixed complex prescriptions for physicians too.",
-        "prose_hash": "df5666464b",
-        "prose_fp": "bdeba1ba",
+        "prose_hash": "fcd20906d9",
+        "prose_fp": "b6161ffe",
         "question_hash": "d39d104bd7"
       },
       {
@@ -830,8 +830,8 @@
           }
         ],
         "watch_out": "Low social status did not mean zero skill—experienced surgeons like John Arderne developed effective opium pain salves and practical battlefield operations.",
-        "prose_hash": "0083768ab0",
-        "prose_fp": "0c31818b",
+        "prose_hash": "fcd10614f8",
+        "prose_fp": "c20545ad",
         "question_hash": "1dab087b9d"
       },
       {
@@ -875,8 +875,8 @@
           }
         ],
         "watch_out": "Medieval hospitals took their name from Latin hospitalis meaning guest shelter—most barred infectious patients and cared for pilgrims, travellers, and the elderly.",
-        "prose_hash": "21d215fdad",
-        "prose_fp": "a647a8d0",
+        "prose_hash": "a04822496b",
+        "prose_fp": "406b71f6",
         "question_hash": "b85536c123"
       },
       {
@@ -920,8 +920,8 @@
           }
         ],
         "watch_out": "Do not assume medieval women were absent from healthcare because universities banned them—women delivered the vast majority of everyday nursing and midwifery.",
-        "prose_hash": "5c5044b610",
-        "prose_fp": "b5dce155",
+        "prose_hash": "431d1bfa22",
+        "prose_fp": "2b684c80",
         "question_hash": "70d123c92d"
       }
     ],
@@ -967,8 +967,8 @@
           }
         ],
         "watch_out": "Rats did not transmit plague directly through rat bites—parasitic Oriental rat fleas drank infected rat blood and injected Yersinia pestis into humans.",
-        "prose_hash": "a84dc5be9d",
-        "prose_fp": "7c9ba213",
+        "prose_hash": "19d58b2387",
+        "prose_fp": "dc8bbf91",
         "question_hash": "35c342e20a"
       },
       {
@@ -1012,8 +1012,8 @@
           }
         ],
         "watch_out": "Medieval chroniclers did not diagnose two separate bacterial strains—they saw one pestilence, whereas modern historians distinguish flea-borne bubonic from airborne pneumonic plague.",
-        "prose_hash": "2a0a15ea3f",
-        "prose_fp": "464d63ac",
+        "prose_hash": "68c5c659cb",
+        "prose_fp": "98cb555a",
         "question_hash": "457c8552ab"
       },
       {
@@ -1057,8 +1057,8 @@
           }
         ],
         "watch_out": "Strapping a plucked live hen to a bubo was not random madness—it followed sympathetic logic trying to draw poison out, though it worsened bacterial infection.",
-        "prose_hash": "cd2aecc9d5",
-        "prose_fp": "fbff44a8",
+        "prose_hash": "3d977244da",
+        "prose_fp": "103bf719",
         "question_hash": "824e97f9e7"
       },
       {
@@ -1102,8 +1102,8 @@
           }
         ],
         "watch_out": "Edward III's 1349 cleaning orders prove medieval rulers did take rational public health action—it failed because miasma missed rat fleas, not because people ignored filth.",
-        "prose_hash": "ab011018f4",
-        "prose_fp": "07b6873c",
+        "prose_hash": "efaef815de",
+        "prose_fp": "94a4ee73",
         "question_hash": "1e7c1ccb43"
       },
       {
@@ -1147,8 +1147,8 @@
           }
         ],
         "watch_out": "Keep social and medical impacts distinct in exam answers—the Black Death weakened feudalism through labour shortages, yet left medieval medical ideas almost unchanged.",
-        "prose_hash": "a7cc9c332d",
-        "prose_fp": "b55c32de",
+        "prose_hash": "d53a6d43d2",
+        "prose_fp": "9e68ee75",
         "question_hash": "ff2ff1de26"
       }
     ],
@@ -1194,8 +1194,8 @@
           }
         ],
         "watch_out": "The printing press was a communication catalyst, not a medical cure itself—it spread Vesalius's breakthroughs rapidly, yet also mass-produced traditional Galenic books.",
-        "prose_hash": "f8d8c37994",
-        "prose_fp": "19e0095e",
+        "prose_hash": "67624efb6b",
+        "prose_fp": "f2d85c5a",
         "question_hash": "949db5394e"
       },
       {
@@ -1239,8 +1239,8 @@
           }
         ],
         "watch_out": "Renaissance humanists did not start out trying to destroy ancient writers—recovering pure Greek texts of Galen revealed contradictions that pushed them toward human dissection.",
-        "prose_hash": "b54e460700",
-        "prose_fp": "03fa30ea",
+        "prose_hash": "3a96c4915e",
+        "prose_fp": "eb576eaf",
         "question_hash": "9c186c664a"
       },
       {
@@ -1284,8 +1284,8 @@
           }
         ],
         "watch_out": "King Charles II gave the Royal Society prestige and a Royal Charter in 1662, not massive taxpayer funding—Fellows paid subscriptions to fund their own experiments.",
-        "prose_hash": "2640c61868",
-        "prose_fp": "12a19888",
+        "prose_hash": "26caeb2924",
+        "prose_fp": "9ad7af38",
         "question_hash": "a7f78a7ea2"
       },
       {
@@ -1329,8 +1329,8 @@
           }
         ],
         "watch_out": "Philosophical Transactions sped up elite scientific communication, yet ordinary town apothecaries and rural healers still treated fevers with medieval bleeding and herbs.",
-        "prose_hash": "795f7b8745",
-        "prose_fp": "9a67b78b",
+        "prose_hash": "7e6a12eedd",
+        "prose_fp": "1b4556bc",
         "question_hash": "7e4cd3c165"
       },
       {
@@ -1374,8 +1374,8 @@
           }
         ],
         "watch_out": "Leeuwenhoek observed bacteria—which he called animalcules—in the 1670s, NOT Louis Pasteur—but nobody linked those microbes to causing disease for nearly two centuries.",
-        "prose_hash": "a233d5594e",
-        "prose_fp": "4b360fde",
+        "prose_hash": "0a02d353f3",
+        "prose_fp": "734e419c",
         "question_hash": "48eaace044"
       }
     ],
@@ -1421,57 +1421,12 @@
           }
         ],
         "watch_out": "Sydenham was nicknamed the English Hippocrates because he revived Hippocrates's bedside observation method—not because he slavishly obeyed ancient Greek books.",
-        "prose_hash": "23b7a69ba4",
-        "prose_fp": "c321a2d7",
+        "prose_hash": "0f2adf04b0",
+        "prose_fp": "c7073f06",
         "question_hash": "c8eab115ae"
       },
       {
         "stage": 2,
-        "passage": [
-          {
-            "hint": "Botanical species model",
-            "bullet": "Applied botanical taxonomy to classify illnesses into families and species → treated diseases as uniform external entities"
-          },
-          {
-            "hint": "Identical patient symptoms",
-            "bullet": "Proved different people with the same disease showed identical core symptoms → destroyed Galen's personal humoral theory"
-          },
-          {
-            "hint": "Separating measles and scarlet fever",
-            "bullet": "Published Observationes Medicae in 1676 distinguishing measles from scarlet fever → founded accurate differential diagnosis"
-          }
-        ],
-        "context": [
-          {
-            "hint": "Path to targeted cures",
-            "bullet": "Seeing smallpox or measles as one uniform species meant doctors could hunt one specific remedy for all sufferers"
-          },
-          {
-            "hint": "Two-century textbook standard",
-            "bullet": "Observationes Medicae trained European medical students for two hundred years → embedded symptom-based classification"
-          }
-        ],
-        "stems": [
-          {
-            "badge": "SPECIES CLASSIFICATION",
-            "stem": "Borrowing taxonomy from ____________, Sydenham grouped illnesses into uniform ____________ rather than unique personal humoral upsets."
-          },
-          {
-            "badge": "DIFFERENTIAL DIAGNOSIS",
-            "stem": "In his 1676 treatise ____________, comparing shared symptom patterns allowed him to separate ____________ from ____________."
-          },
-          {
-            "badge": "THERAPEUTIC IMPACT",
-            "stem": "Recognising each disease acted identically across patients paved the way for ____________ instead of custom humoral purges."
-          }
-        ],
-        "watch_out": "Grasp the exact shift: Galen claimed each patient's illness came from their unique personal humour balance, whereas Sydenham proved a disease was one distinct species.",
-        "prose_hash": "b68eb0769b",
-        "prose_fp": "299dbf18",
-        "question_hash": "c7e3260342"
-      },
-      {
-        "stage": 3,
         "passage": [
           {
             "hint": "Specific malaria cure",
@@ -1511,12 +1466,12 @@
           }
         ],
         "watch_out": "Sydenham did not know mosquitoes spread malaria parasites or isolate pure chemical quinine—he proved empirically at the bedside that Peruvian cinchona bark worked.",
-        "prose_hash": "13cf5d6b5f",
-        "prose_fp": "73eaea3f",
+        "prose_hash": "f2ee3f5026",
+        "prose_fp": "1bba5506",
         "question_hash": "0b514a96ae"
       },
       {
-        "stage": 4,
+        "stage": 3,
         "passage": [
           {
             "hint": "Lethal Galenic sweating",
@@ -1556,9 +1511,54 @@
           }
         ],
         "watch_out": "Sydenham's cool therapy treated active smallpox fevers through supportive nursing—do not confuse him with Edward Jenner, who prevented smallpox by vaccination in 1796.",
-        "prose_hash": "66f2c88bf3",
-        "prose_fp": "42c13d9f",
+        "prose_hash": "ae8068ff35",
+        "prose_fp": "87a1223b",
         "question_hash": "ed8c803bda"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Botanical species model",
+            "bullet": "Applied botanical taxonomy to classify illnesses into families and species → treated diseases as uniform external entities"
+          },
+          {
+            "hint": "Identical patient symptoms",
+            "bullet": "Proved different people with the same disease showed identical core symptoms → destroyed Galen's personal humoral theory"
+          },
+          {
+            "hint": "Separating measles and scarlet fever",
+            "bullet": "Published Observationes Medicae in 1676 distinguishing measles from scarlet fever → founded accurate differential diagnosis"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Path to targeted cures",
+            "bullet": "Seeing smallpox or measles as one uniform species meant doctors could hunt one specific remedy for all sufferers"
+          },
+          {
+            "hint": "Two-century textbook standard",
+            "bullet": "Observationes Medicae trained European medical students for two hundred years → embedded symptom-based classification"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SPECIES CLASSIFICATION",
+            "stem": "Borrowing taxonomy from ____________, Sydenham grouped illnesses into uniform ____________ rather than unique personal humoral upsets."
+          },
+          {
+            "badge": "DIFFERENTIAL DIAGNOSIS",
+            "stem": "In his 1676 treatise ____________, comparing shared symptom patterns allowed him to separate ____________ from ____________."
+          },
+          {
+            "badge": "THERAPEUTIC IMPACT",
+            "stem": "Recognising each disease acted identically across patients paved the way for ____________ instead of custom humoral purges."
+          }
+        ],
+        "watch_out": "Grasp the exact shift: Galen claimed each patient's illness came from their unique personal humour balance, whereas Sydenham proved a disease was one distinct species.",
+        "prose_hash": "e15269ea15",
+        "prose_fp": "53a57877",
+        "question_hash": "c7e3260342"
       },
       {
         "stage": 5,
@@ -1601,8 +1601,8 @@
           }
         ],
         "watch_out": "Avoid portraying Sydenham as a modern germ scientist—he blamed atmospheric miasma for epidemics and still prescribed bleeding and purging for many non-feverish conditions.",
-        "prose_hash": "67c918d1cc",
-        "prose_fp": "dbc39e17",
+        "prose_hash": "4bf823e6fe",
+        "prose_fp": "1bd6f5b7",
         "question_hash": "f75021569f"
       }
     ],
@@ -1648,8 +1648,8 @@
           }
         ],
         "watch_out": "Human dissection was not completely banned before 1537—Vesalius was revolutionary because he cut personally to test Galen rather than reading aloud to confirm him.",
-        "prose_hash": "0ce82be86c",
-        "prose_fp": "bc385acd",
+        "prose_hash": "fe1ded4731",
+        "prose_fp": "1df49fc8",
         "question_hash": "64a6d98750"
       },
       {
@@ -1693,8 +1693,8 @@
           }
         ],
         "watch_out": "Vesalius did not achieve The Fabrica in isolation—its impact depended equally on Renaissance studio artists and Basel's movable-type printing technology.",
-        "prose_hash": "a4513f420c",
-        "prose_fp": "c761c8f0",
+        "prose_hash": "5919b8d1ab",
+        "prose_fp": "801687e8",
         "question_hash": "80a22d48f2"
       },
       {
@@ -1738,8 +1738,8 @@
           }
         ],
         "watch_out": "Learn all three specification corrections accurately: single human jawbone, three-segment human sternum, and solid heart septum with zero invisible pores.",
-        "prose_hash": "41a64c9364",
-        "prose_fp": "fe54695b",
+        "prose_hash": "e30a7334d5",
+        "prose_fp": "1b719deb",
         "question_hash": "30b5c2dd5f"
       },
       {
@@ -1783,8 +1783,8 @@
           }
         ],
         "watch_out": "Vesalius resigned from Padua because of fierce academic slander from Galenic professors—he was NOT executed or imprisoned by the Catholic Church.",
-        "prose_hash": "f149fb3a6b",
-        "prose_fp": "3010dc9b",
+        "prose_hash": "9824d3a013",
+        "prose_fp": "4719e873",
         "question_hash": "62f6e9248a"
       },
       {
@@ -1828,8 +1828,8 @@
           }
         ],
         "watch_out": "Give a balanced verdict in 16-mark essays: Vesalius revolutionised anatomical knowledge and surgical training, yet cured zero diseases and left humoral treatments intact.",
-        "prose_hash": "f1656071ee",
-        "prose_fp": "9d8f8028",
+        "prose_hash": "11bc52988a",
+        "prose_fp": "04bf0bcb",
         "question_hash": "bec80a5c98"
       }
     ],
@@ -1875,8 +1875,8 @@
           }
         ],
         "watch_out": "Vesalius exposed Galen's animal bone errors, yet Harvey validly used live frogs because cardiovascular pumping mechanics work on the same principle across vertebrates.",
-        "prose_hash": "684104cf31",
-        "prose_fp": "f532ce57",
+        "prose_hash": "6112536d47",
+        "prose_fp": "b2988d2c",
         "question_hash": "b3496f0925"
       },
       {
@@ -1920,8 +1920,8 @@
           }
         ],
         "watch_out": "State Galen's exact error clearly in exams: Galen claimed the liver endlessly made new blood from food to burn as fuel, whereas Harvey proved one fixed supply circulated.",
-        "prose_hash": "f9a3d39b78",
-        "prose_fp": "c00a6fa7",
+        "prose_hash": "d25c351000",
+        "prose_fp": "e35720ff",
         "question_hash": "8a303aa40f"
       },
       {
@@ -1965,8 +1965,8 @@
           }
         ],
         "watch_out": "Keep vessel directions exact: arteries pump blood away from the heart under high pressure, whereas veins use one-way valves to return blood toward the heart.",
-        "prose_hash": "6ffdf28101",
-        "prose_fp": "4f250ba2",
+        "prose_hash": "eafbe6acf2",
+        "prose_fp": "edadd62e",
         "question_hash": "6d72d68620"
       },
       {
@@ -2010,8 +2010,8 @@
           }
         ],
         "watch_out": "Harvey's 1628 breakthrough did NOT end bloodletting—physicians bled patients into the nineteenth century, and safe blood transfusions required Landsteiner's 1901 blood groups.",
-        "prose_hash": "be98019bdf",
-        "prose_fp": "729bc54d",
+        "prose_hash": "ca9932d344",
+        "prose_fp": "3350a4dd",
         "question_hash": "a173834323"
       },
       {
@@ -2055,8 +2055,8 @@
           }
         ],
         "watch_out": "Harvey died in 1657 without ever seeing capillaries—credit Marcello Malpighi in 1661 with using a compound microscope to observe the link between arteries and veins.",
-        "prose_hash": "bf0c0dd662",
-        "prose_fp": "650c8bb5",
+        "prose_hash": "0e6df5c7b0",
+        "prose_fp": "192bb738",
         "question_hash": "9d4a7b91c7"
       }
     ],
@@ -2106,8 +2106,8 @@
           }
         ],
         "watch_out": "Do not claim the rich survived through better Renaissance treatments—wealthy elites survived primarily by fleeing London altogether.",
-        "prose_hash": "c97064b277",
-        "prose_fp": "2f1a3a74",
+        "prose_hash": "eb36133d0e",
+        "prose_fp": "e9b52164",
         "question_hash": "60da907153"
       },
       {
@@ -2155,8 +2155,8 @@
           }
         ],
         "watch_out": "Avoid arguing that Vesalius or Harvey improved 1665 plague treatment—their anatomical breakthroughs dealt with body structure, not infectious bacteria.",
-        "prose_hash": "6fbccd8a00",
-        "prose_fp": "cb5ad44f",
+        "prose_hash": "9f81442d25",
+        "prose_fp": "eb35484e",
         "question_hash": "e1249b1bc9"
       },
       {
@@ -2204,8 +2204,8 @@
           }
         ],
         "watch_out": "Quarantine in 1665 showed real civic organisation beyond 1348, even though locking healthy relatives inside infected homes raised family death tolls.",
-        "prose_hash": "2110000b3d",
-        "prose_fp": "126be53d",
+        "prose_hash": "bf7486536e",
+        "prose_fp": "093a69b1",
         "question_hash": "e6bf8d1327"
       },
       {
@@ -2249,8 +2249,8 @@
           }
         ],
         "watch_out": "Londoners did not suspect rats in 1665—officials culled cats and dogs because they thought stray pets spread miasma and contagion on their fur.",
-        "prose_hash": "30e2a31690",
-        "prose_fp": "54e92fe0",
+        "prose_hash": "9e395cda02",
+        "prose_fp": "e9e8fb28",
         "question_hash": "93d064b11c"
       },
       {
@@ -2298,8 +2298,8 @@
           }
         ],
         "watch_out": "Do not credit the 1666 Great Fire of London with ending the 1665 plague—freezing winter temperatures in late 1665 had already killed the fleas.",
-        "prose_hash": "41b8b8d207",
-        "prose_fp": "bb7107c7",
+        "prose_hash": "3022ffa438",
+        "prose_fp": "7856142e",
         "question_hash": "fb5f7e43a6"
       }
     ],
@@ -2345,8 +2345,8 @@
           }
         ],
         "watch_out": "Doctors before 1861 knew microscopic organisms existed—their error was believing rotting tissue created germs rather than germs causing rot.",
-        "prose_hash": "29858d9dd3",
-        "prose_fp": "b83a3420",
+        "prose_hash": "06bbebf495",
+        "prose_fp": "3491699b",
         "question_hash": "95a5049cd9"
       },
       {
@@ -2390,8 +2390,8 @@
           }
         ],
         "watch_out": "Remember that Pasteur published Germ Theory in 1861 after studying sour alcohol and broth—he had not yet linked specific bacteria to human diseases.",
-        "prose_hash": "f414d27aea",
-        "prose_fp": "e4cac8ed",
+        "prose_hash": "d1f84f9142",
+        "prose_fp": "a1ef0bf5",
         "question_hash": "b812d67f11"
       },
       {
@@ -2439,8 +2439,8 @@
           }
         ],
         "watch_out": "Do not assume Germ Theory won instant acceptance in 1861—Dr Charlton Bastian and senior British doctors fiercely resisted it throughout the 1860s and 1870s.",
-        "prose_hash": "53ff66d474",
-        "prose_fp": "c4508712",
+        "prose_hash": "377d589698",
+        "prose_fp": "23ce0523",
         "question_hash": "342bf6ed4a"
       },
       {
@@ -2484,8 +2484,8 @@
           }
         ],
         "watch_out": "Distinguish Pasteur from Koch clearly: Pasteur proved germs caused decay in 1861, whereas Koch proved specific microbes caused specific human diseases from 1876.",
-        "prose_hash": "3bef0925c4",
-        "prose_fp": "fed77afe",
+        "prose_hash": "928831c92b",
+        "prose_fp": "d460a213",
         "question_hash": "d641a7c55f"
       },
       {
@@ -2528,9 +2528,9 @@
             "stem": "Documenting stained pathogens through ____________ provided irrefutable visual proof that finally destroyed centuries of ____________ orthodoxy."
           }
         ],
-        "watch_out": "Finding the tuberculosis and cholera bacteria in the 1880s revolutionized diagnosis and prevention, yet it did not instantly create antibiotic cures for sick patients.",
-        "prose_hash": "b7930d992d",
-        "prose_fp": "a9f42f45",
+        "watch_out": "Finding the tuberculosis and cholera bacteria in the 1880s revolutionised diagnosis and prevention, yet it did not instantly create antibiotic cures for sick patients.",
+        "prose_hash": "1094464614",
+        "prose_fp": "16f6ff76",
         "question_hash": "9661713090"
       }
     ],
@@ -2576,8 +2576,8 @@
           }
         ],
         "watch_out": "Never confuse inoculation with vaccination: eighteenth-century inoculation used live human smallpox matter, whereas Jenner’s 1796 vaccination used mild cowpox.",
-        "prose_hash": "d76dae9a97",
-        "prose_fp": "64c7fbcc",
+        "prose_hash": "f88a73ebe8",
+        "prose_fp": "f04b4bb5",
         "question_hash": "e044917b86"
       },
       {
@@ -2621,8 +2621,8 @@
           }
         ],
         "watch_out": "Jenner proved empirically THAT cowpox prevented smallpox, yet he had zero scientific knowledge of viruses or antibodies to explain WHY.",
-        "prose_hash": "38fb8f87dc",
-        "prose_fp": "cca67000",
+        "prose_hash": "43e1ae157c",
+        "prose_fp": "4e51447c",
         "question_hash": "fe60e1eb86"
       },
       {
@@ -2670,8 +2670,8 @@
           }
         ],
         "watch_out": "Opposition to Jenner was not merely religious superstition—commercial inoculators fought to protect high profits, and dirty needles genuinely caused fatal errors.",
-        "prose_hash": "64c6bc9790",
-        "prose_fp": "2516140d",
+        "prose_hash": "d72cc6766e",
+        "prose_fp": "d4cd6232",
         "question_hash": "597aaa6af4"
       },
       {
@@ -2715,8 +2715,8 @@
           }
         ],
         "watch_out": "Be precise with dates: the 1840 Act made vaccination free and banned inoculation, yet it did NOT make vaccination compulsory—that waited until 1853.",
-        "prose_hash": "b8cc5ad931",
-        "prose_fp": "e3469f46",
+        "prose_hash": "889e508d47",
+        "prose_fp": "3db7e318",
         "question_hash": "cda6bc9901"
       },
       {
@@ -2760,8 +2760,8 @@
           }
         ],
         "watch_out": "Distinguish the 1853 Act from the 1871 Act: 1853 introduced compulsion on paper, whereas 1871 appointed paid vaccination officers to enforce it strictly.",
-        "prose_hash": "0b66a885e6",
-        "prose_fp": "9eeedbcf",
+        "prose_hash": "f17fe268cf",
+        "prose_fp": "fe3ca26c",
         "question_hash": "097aa5c670"
       }
     ],
@@ -2807,8 +2807,8 @@
           }
         ],
         "watch_out": "Wealthy Victorians avoided hospitals whenever possible—early nineteenth-century voluntary hospitals were charity institutions for the poor, not prestige clinics.",
-        "prose_hash": "48547104e4",
-        "prose_fp": "fe6dd926",
+        "prose_hash": "ab882c9404",
+        "prose_fp": "cd25f58c",
         "question_hash": "e07272b3f1"
       },
       {
@@ -2840,7 +2840,7 @@
         "stems": [
           {
             "badge": "RIGOROUS CLEANLINESS",
-            "stem": "Arriving at ____________ in November 1854, Nightingale organised scrubbing teams to boil ____________ and sanitize filthy wards."
+            "stem": "Arriving at ____________ in November 1854, Nightingale organised scrubbing teams to boil ____________ and sanitise filthy wards."
           },
           {
             "badge": "INFRASTRUCTURE REPAIR",
@@ -2852,8 +2852,8 @@
           }
         ],
         "watch_out": "Do not credit Nightingale alone for the drop from 42 percent to 2 percent—the 1855 government Sanitary Commission flushing Scutari’s sewers was equally decisive.",
-        "prose_hash": "a1b6425cf6",
-        "prose_fp": "8c34b07f",
+        "prose_hash": "17e3b6f697",
+        "prose_fp": "4c4342e6",
         "question_hash": "b52115599a"
       },
       {
@@ -2897,8 +2897,8 @@
           }
         ],
         "watch_out": "Nightingale rejected Germ Theory for decades—her career proves a flawed theory of causation like miasma could still inspire life-saving sanitary prevention.",
-        "prose_hash": "9b18e13274",
-        "prose_fp": "6a035a62",
+        "prose_hash": "2c2a63816a",
+        "prose_fp": "3d09b21d",
         "question_hash": "ce133ebe9b"
       },
       {
@@ -2942,8 +2942,8 @@
           }
         ],
         "watch_out": "Remember that Nightingale’s Notes on Hospitals reshaped physical building design—hospital reform was architectural and environmental, not just better bedside nursing.",
-        "prose_hash": "542dfd9ace",
-        "prose_fp": "e4a665a0",
+        "prose_hash": "f1b6c4193a",
+        "prose_fp": "32ec8ea0",
         "question_hash": "25f1494bbd"
       },
       {
@@ -2986,9 +2986,9 @@
             "stem": "While ____________ bravely treated troops using herbal remedies near Balaclava, Nightingale’s graduates institutionalised ____________ across Britain."
           }
         ],
-        "watch_out": "Edexcel examiners emphasize institutional permanence: Mary Seacole delivered vital wartime care in Crimea, whereas Nightingale’s training school permanently transformed British hospitals.",
-        "prose_hash": "10190fa8b9",
-        "prose_fp": "e853c0f0",
+        "watch_out": "Edexcel examiners emphasise institutional permanence: Mary Seacole delivered vital wartime care in Crimea, whereas Nightingale’s training school permanently transformed British hospitals.",
+        "prose_hash": "521296fb24",
+        "prose_fp": "6f138ce3",
         "question_hash": "cf2d06fb0b"
       }
     ],
@@ -3034,8 +3034,8 @@
           }
         ],
         "watch_out": "Ether was already used in 1846 before Simpson discovered chloroform—its drawbacks were lung irritation, vomiting, and flammability near open gaslights.",
-        "prose_hash": "a3e6be541c",
-        "prose_fp": "ddf07e80",
+        "prose_hash": "3d54694c89",
+        "prose_fp": "a588c3b5",
         "question_hash": "483862eac9"
       },
       {
@@ -3079,8 +3079,8 @@
           }
         ],
         "watch_out": "Do not claim chloroform had zero medical critics—Hannah Greener’s 1848 overdose death made surgeons fearful until John Snow’s inhaler controlled dosages.",
-        "prose_hash": "c9a98fba59",
-        "prose_fp": "558d6af7",
+        "prose_hash": "196bfeef55",
+        "prose_fp": "80e990de",
         "question_hash": "6abdccfbf6"
       },
       {
@@ -3096,7 +3096,7 @@
           },
           {
             "hint": "Hospital gangrene surge",
-            "bullet": "Post-operative sepsis and hospital gangrene surged between 1846 and 1865 → killed up to half of patients"
+            "bullet": "Post-operative sepsis and hospital gangrene surged between 1847 and 1865 → killed up to half of patients"
           }
         ],
         "context": [
@@ -3124,8 +3124,8 @@
           }
         ],
         "watch_out": "Chloroform itself did not cause wound gangrene—mortality rose during the Black Period because painless surgery encouraged longer, deeper operations using dirty instruments.",
-        "prose_hash": "e47592e166",
-        "prose_fp": "b6361da4",
+        "prose_hash": "267456bd5f",
+        "prose_fp": "cf95929f",
         "question_hash": "5b782aef06"
       },
       {
@@ -3169,8 +3169,8 @@
           }
         ],
         "watch_out": "Lister did not invent carbolic acid—it was already used on Carlisle sewage; his genius was connecting Pasteur’s Germ Theory to surgical wound sepsis.",
-        "prose_hash": "ce85e51713",
-        "prose_fp": "e7f4988e",
+        "prose_hash": "4c811e31e0",
+        "prose_fp": "31316255",
         "question_hash": "6512133b1f"
       },
       {
@@ -3214,8 +3214,8 @@
           }
         ],
         "watch_out": "Students frequently mix up the two terms: ANTIseptic fights germs during surgery with chemicals like carbolic, whereas Aseptic prevents germs entering the theatre at all.",
-        "prose_hash": "7426cbf1bd",
-        "prose_fp": "8429918d",
+        "prose_hash": "266ceb66e5",
+        "prose_fp": "7fac6c96",
         "question_hash": "b939e50fc0"
       }
     ],
@@ -3261,8 +3261,8 @@
           }
         ],
         "watch_out": "Do not write that the government did nothing before 1875—Parliament passed the 1848 Public Health Act, yet its fatal flaw was being voluntary rather than compulsory.",
-        "prose_hash": "0e3ee1e626",
-        "prose_fp": "fdfe09a8",
+        "prose_hash": "bf48770bc9",
+        "prose_fp": "db3d152d",
         "question_hash": "a31fd47060"
       },
       {
@@ -3306,8 +3306,8 @@
           }
         ],
         "watch_out": "John Snow did NOT discover the cholera bacterium—he proved statistically in 1854 that dirty water spread cholera, whereas Robert Koch isolated Vibrio cholerae in 1883.",
-        "prose_hash": "ede6eade76",
-        "prose_fp": "410d65d3",
+        "prose_hash": "fa1ad819bd",
+        "prose_fp": "0cf8d7ac",
         "question_hash": "622ba946cf"
       },
       {
@@ -3351,8 +3351,8 @@
           }
         ],
         "watch_out": "Even after Snow’s Soho map and South London water study in 1854, the General Board of Health rejected his waterborne theory because Germ Theory did not yet exist.",
-        "prose_hash": "c1ae85141d",
-        "prose_fp": "20c71fdc",
+        "prose_hash": "878c6c8e06",
+        "prose_fp": "5abe610f",
         "question_hash": "70093d3b25"
       },
       {
@@ -3396,8 +3396,8 @@
           }
         ],
         "watch_out": "Parliament did NOT fund Bazalgette’s sewers because MPs accepted John Snow’s water theory—they acted in 1858 out of miasma panic during the Great Stink.",
-        "prose_hash": "8b98603d39",
-        "prose_fp": "df601a6a",
+        "prose_hash": "6e5c0bb6cd",
+        "prose_fp": "6fcbf208",
         "question_hash": "c258ba6f4e"
       },
       {
@@ -3441,8 +3441,8 @@
           }
         ],
         "watch_out": "Always link two catalysts to the 1875 Public Health Act: scientific proof from Germ Theory AND political pressure from working-class male voters enfranchised in 1867.",
-        "prose_hash": "0848b8e61a",
-        "prose_fp": "00095fdc",
+        "prose_hash": "45e549da22",
+        "prose_fp": "6ceefac0",
         "question_hash": "597694b02c"
       }
     ],
@@ -3488,8 +3488,8 @@
           }
         ],
         "watch_out": "Germ Theory did not explain every illness—hereditary conditions like haemophilia and cystic fibrosis have zero bacterial cause and required genetics to explain.",
-        "prose_hash": "3ddf682d07",
-        "prose_fp": "06b7d7dd",
+        "prose_hash": "9747745789",
+        "prose_fp": "ae135a81",
         "question_hash": "0f89eded81"
       },
       {
@@ -3533,8 +3533,8 @@
           }
         ],
         "watch_out": "Watson and Crick did NOT take Photograph 51—Rosalind Franklin and Raymond Gosling produced the X-ray diffraction image at King’s College London.",
-        "prose_hash": "47fc257e1c",
-        "prose_fp": "90a24661",
+        "prose_hash": "20472a5f5b",
+        "prose_fp": "070af075",
         "question_hash": "328e38266e"
       },
       {
@@ -3578,8 +3578,8 @@
           }
         ],
         "watch_out": "Discovering DNA’s double helix in 1953 explained the CAUSE of hereditary illness, yet it did not create gene cures or map individual diseases—that took fifty years.",
-        "prose_hash": "68f8670d1e",
-        "prose_fp": "7322eac4",
+        "prose_hash": "cb3085fc51",
+        "prose_fp": "5d3befea",
         "question_hash": "04b3837c26"
       },
       {
@@ -3623,8 +3623,8 @@
           }
         ],
         "watch_out": "The Human Genome Project mapped where faulty genes sit on chromosomes so doctors can diagnose inherited risk—it did NOT cure genetic disorders.",
-        "prose_hash": "6d0eab1030",
-        "prose_fp": "2e052e0d",
+        "prose_hash": "38b189b00c",
+        "prose_fp": "e046601a",
         "question_hash": "489274e2a8"
       },
       {
@@ -3667,9 +3667,9 @@
             "stem": "Consequently, twenty-first-century genetics has transformed ____________ and risk management far more than curative ____________."
           }
         ],
-        "watch_out": "In extended essays, never exaggerate modern DNA’s impact on treatment: genetics revolutionized diagnosis and preventative screening, whereas infectious cures came from antibiotics.",
-        "prose_hash": "e808b5cfb9",
-        "prose_fp": "5474ad05",
+        "watch_out": "In extended essays, never exaggerate modern DNA’s impact on treatment: genetics revolutionised diagnosis and preventative screening, whereas infectious cures came from antibiotics.",
+        "prose_hash": "482eb7af7e",
+        "prose_fp": "447b3ed5",
         "question_hash": "985357720b"
       }
     ],
@@ -3715,8 +3715,8 @@
           }
         ],
         "watch_out": "Remember X-ray limits on the Western Front: radiographs revealed metal shrapnel and broken bones clearly, yet they could NOT detect infected uniform cloth inside wounds.",
-        "prose_hash": "01a79d9a81",
-        "prose_fp": "5071019b",
+        "prose_hash": "ad97137189",
+        "prose_fp": "e09ea8e4",
         "question_hash": "cff295da48"
       },
       {
@@ -3760,8 +3760,8 @@
           }
         ],
         "watch_out": "Endoscopes started in the 1950s as diagnostic viewing tools—only later, when paired with miniature instruments, did they enable keyhole surgery for treatment.",
-        "prose_hash": "7b3e94178e",
-        "prose_fp": "4a34be54",
+        "prose_hash": "dbbeda1212",
+        "prose_fp": "955f2fe2",
         "question_hash": "eee7e2e2c1"
       },
       {
@@ -3805,8 +3805,8 @@
           }
         ],
         "watch_out": "Keep the physics clear: CT scans still use rotating X-ray radiation linked to a computer, whereas MRI scans use magnets and radio waves with zero radiation.",
-        "prose_hash": "2a17bd6bad",
-        "prose_fp": "6368cbe7",
+        "prose_hash": "d73a4371c5",
+        "prose_fp": "c232d646",
         "question_hash": "0c75204824"
       },
       {
@@ -3850,8 +3850,8 @@
           }
         ],
         "watch_out": "Lifestyle diseases rose partly because medical progress succeeded—people stopped dying young from TB or diphtheria and lived long enough to develop cancer and heart disease.",
-        "prose_hash": "0921171fd2",
-        "prose_fp": "3da03eee",
+        "prose_hash": "a197709d66",
+        "prose_fp": "152d8481",
         "question_hash": "75a111da4f"
       },
       {
@@ -3891,12 +3891,12 @@
           },
           {
             "badge": "BEHAVIOURAL NUDGES",
-            "stem": "Alongside fiscal tools like the ____________, campaigns such as ____________ educate families to prevent obesity and heart disease."
+            "stem": "Alongside tax measures like the ____________, campaigns such as ____________ educate families to prevent obesity and heart disease."
           }
         ],
         "watch_out": "Distinguish government education from statutory law: Change4Life persuades citizens voluntarily, whereas the 2007 smoking ban and sugar tax enforce change by law.",
-        "prose_hash": "217acfa6a6",
-        "prose_fp": "2f15b542",
+        "prose_hash": "73b8aa3868",
+        "prose_fp": "57aa8e46",
         "question_hash": "31a189d55f"
       }
     ],
@@ -3942,8 +3942,8 @@
           }
         ],
         "watch_out": "Salvarsan 606 was a synthetic chemical magic bullet, NOT an antibiotic—antibiotics like penicillin are derived from living moulds rather than industrial arsenic dyes.",
-        "prose_hash": "27ec0560df",
-        "prose_fp": "1895be32",
+        "prose_hash": "80b20b04a6",
+        "prose_fp": "b642a46b",
         "question_hash": "e905f76402"
       },
       {
@@ -3987,8 +3987,8 @@
           }
         ],
         "watch_out": "Like Salvarsan 606, Prontosil and sulphonamides were synthetic chemical magic bullets—do not confuse them with natural mould antibiotics like penicillin.",
-        "prose_hash": "e32147ea90",
-        "prose_fp": "4f0c0973",
+        "prose_hash": "e568adfd72",
+        "prose_fp": "9d5ac113",
         "question_hash": "c80dcae024"
       },
       {
@@ -4032,24 +4032,26 @@
           }
         ],
         "watch_out": "William Beveridge wrote the 1942 welfare report as a civil servant and economist—he did NOT launch the NHS himself; Aneurin Bevan created it in 1948.",
-        "prose_hash": "3d5b0015ea",
-        "prose_fp": "cc70cf35",
+        "prose_hash": "140e7c371c",
+        "prose_fp": "c2b1791f",
         "question_hash": "f0363e9205"
       },
       {
         "stage": 4,
+        "prose_hash": "0f3cb953c1",
+        "question_hash": "638e277b28",
         "passage": [
           {
-            "hint": "BMA salary rebellion",
-            "bullet": "Over ninety percent of BMA doctors opposed state control → feared losing clinical freedom and private income"
+            "hint": "BMA doctor opposition",
+            "bullet": "Over 90% of doctors opposed state control through the BMA → feared losing clinical freedom and private income"
           },
           {
-            "hint": "Private pay-bed deal",
-            "bullet": "Bevan granted hospital consultants high salaries plus private NHS pay beds → stuffed their mouths with gold"
+            "hint": "Bevan's golden compromise",
+            "bullet": "Bevan granted GPs per-patient capitation fees and consultants private pay beds → remarked he had stuffed their mouths with gold"
           },
           {
-            "hint": "GP capitation independence",
-            "bullet": "GPs remained self-employed contractors paid per registered patient → secured NHS launch on 5 July 1948"
+            "hint": "Free universal healthcare",
+            "bullet": "Launched on 5 July 1948 and funded by central taxation → gave free care at the point of delivery plus mass vaccinations"
           }
         ],
         "context": [
@@ -4064,22 +4066,20 @@
         ],
         "stems": [
           {
-            "badge": "MEDICAL OPPOSITION",
-            "stem": "Before July 1948, over ninety percent of doctors in the ____________ voted to boycott state control to protect their ____________."
+            "badge": "BMA RESISTANCE",
+            "stem": "Initially, over ninety percent of doctors opposed Aneurin Bevan's ____________ through the ____________ because they feared losing..."
           },
           {
-            "badge": "CONSULTANT CONCESSIONS",
-            "stem": "Health Minister ____________ won over senior specialists by permitting lucrative ____________ inside NHS hospitals alongside state salaries."
+            "badge": "BEVAN'S COMPROMISE",
+            "stem": "To win doctors over, Bevan offered GPs ____________ and allowed hospital consultants to keep ____________ inside NHS hospitals."
           },
           {
-            "badge": "UNIVERSAL LAUNCH",
-            "stem": "Paying GPs per registered patient preserved clinical autonomy and enabled ____________ funded through general taxation from 5 July 1948."
+            "badge": "UNIVERSAL ACCESS",
+            "stem": "Launched on ____________ and funded through central taxation, the NHS transformed care by offering ____________ and mass vaccinations."
           }
         ],
-        "watch_out": "Do not assume doctors welcomed the NHS in 1948—over 90 percent of the BMA initially voted against it until Bevan guaranteed private practice and capitation fees.",
-        "prose_hash": "711768d707",
-        "prose_fp": "084fb713",
-        "question_hash": "638e277b28"
+        "watch_out": "Doctors did not oppose healthcare for the poor—they feared losing professional independence and private fees until Bevan offered capitation payments and private beds.",
+        "prose_fp": "fd518a6b"
       },
       {
         "stage": 5,
@@ -4122,8 +4122,8 @@
           }
         ],
         "watch_out": "Beveridge originally predicted NHS costs would fall as Britain grew healthier—in reality, higher life expectancy and high-tech treatments made demand rise continuously.",
-        "prose_hash": "91616f0027",
-        "prose_fp": "091c8b02",
+        "prose_hash": "cbde071917",
+        "prose_fp": "2bac1495",
         "question_hash": "e081030344"
       }
     ],
@@ -4147,7 +4147,7 @@
         "context": [
           {
             "hint": "Solo bacteriologist limits",
-            "bullet": "St Mary's lacked specialist biochemists and industrial apparatus → Fleming worked alone without purification tools"
+            "bullet": "St Mary's lacked specialist biochemists and industrial equipment → Fleming worked alone without purification tools"
           },
           {
             "hint": "Pre-magic-bullet medical scepticism",
@@ -4169,8 +4169,8 @@
           }
         ],
         "watch_out": "Fleming did not invent injectable penicillin medicine in 1928—he observed mould juice killing surface bacteria on a dish, but abandoned purifying it for internal human infection.",
-        "prose_hash": "ae2835b7d6",
-        "prose_fp": "f6929670",
+        "prose_hash": "37c97d566d",
+        "prose_fp": "30cbfb50",
         "question_hash": "97181ce007"
       },
       {
@@ -4218,8 +4218,8 @@
           }
         ],
         "watch_out": "Do not credit Florey and Chain alone—technician Norman Heatley built the improvised extraction and freeze-drying rig that made purification work, despite missing out on the 1945 Nobel Prize.",
-        "prose_hash": "f9c52595f3",
-        "prose_fp": "7c2bdf07",
+        "prose_hash": "41921b697e",
+        "prose_fp": "a6d1940d",
         "question_hash": "179510f34c"
       },
       {
@@ -4263,8 +4263,8 @@
           }
         ],
         "watch_out": "Albert Alexander did not die because penicillin failed or poisoned him—his infection cleared rapidly at first, and he died solely because Oxford's tiny hand-brewed supply ran out.",
-        "prose_hash": "38ae878c3c",
-        "prose_fp": "967b3d77",
+        "prose_hash": "9104a05507",
+        "prose_fp": "1e262120",
         "question_hash": "a58e687237"
       },
       {
@@ -4308,8 +4308,8 @@
           }
         ],
         "watch_out": "Penicillin was not mass-produced by chemical synthesis like Salvarsan 606 or Prontosil—it is a living mould product that required biological deep-tank fermentation.",
-        "prose_hash": "da746766bb",
-        "prose_fp": "ee109a90",
+        "prose_hash": "a57f0c5bbe",
+        "prose_fp": "3453477a",
         "question_hash": "6cdf64155c"
       },
       {
@@ -4353,26 +4353,28 @@
           }
         ],
         "watch_out": "Never write that human patients become immune or resistant to penicillin—it is the bacteria themselves, such as MRSA, that mutate and evolve resistance to the drug.",
-        "prose_hash": "64a38301e5",
-        "prose_fp": "e72a75fb",
+        "prose_hash": "0c25cc05f0",
+        "prose_fp": "1510f81b",
         "question_hash": "c807203448"
       }
     ],
     "lesson_4_5": [
       {
         "stage": 1,
+        "prose_hash": "9a89e9395f",
+        "question_hash": "c9c7146178",
         "passage": [
           {
-            "hint": "Scarce internal nerves",
-            "bullet": "Internal alveolar lung tissues possess very few pain receptors → growing tumours trigger zero early pain"
+            "hint": "Few lung pain receptors",
+            "bullet": "Spongy inner lung tissue has very few pain receptors → growing tumours trigger no early chest pain for months"
           },
           {
-            "hint": "Masked respiratory symptoms",
-            "bullet": "Mild breathlessness and persistent coughing mimic an ordinary smoker's cough → patients delay visiting doctors"
+            "hint": "Harmless-looking early symptoms",
+            "bullet": "Early wheezing and fatigue mimic a mild smoker's cough → patients delay visiting GPs during silent growth"
           },
           {
-            "hint": "Silent metastatic spread",
-            "bullet": "Months of asymptomatic growth lead to Stage 3 or 4 detection → lymph-node spread blocks curative surgery"
+            "hint": "Late Stage 3 or 4 diagnosis",
+            "bullet": "By the time coughed blood prompts Stage 3 or 4 diagnosis → cancer has spread to lymph nodes and other organs"
           }
         ],
         "context": [
@@ -4387,22 +4389,20 @@
         ],
         "stems": [
           {
-            "badge": "ANATOMICAL BLIND SPOT",
-            "stem": "Because internal alveolar lung tissue contains ____________, expanding tumours develop for months without..."
+            "badge": "SILENT GROWTH",
+            "stem": "Because spongy inner lung tissue contains very few ____________, early tumours grow for months without causing..."
           },
           {
-            "badge": "MASKED WARNING SIGNS",
-            "stem": "Habitual smokers routinely mistake early ____________ for a harmless ____________, delaying medical checks until..."
+            "badge": "DELAYED GP VISITS",
+            "stem": "Patients often dismiss early wheezing and fatigue as a harmless ____________, delaying medical help until..."
           },
           {
-            "badge": "LATE METASTASIS",
-            "stem": "Reaching ____________ before acute symptoms like coughing blood appear means malignant cells have already..."
+            "badge": "SURGERY TOO LATE",
+            "stem": "When coughed blood finally leads to a late ____________ diagnosis, curative surgery often fails because cancer has reached..."
           }
         ],
-        "watch_out": "Patients do not simply ignore agonising early chest pain—internal lung tissue genuinely lacks pain nerves, so tumours grow silently until cancer invades surrounding organs.",
-        "prose_hash": "ff9e2a8ccf",
-        "prose_fp": "a3f604b1",
-        "question_hash": "c9c7146178"
+        "watch_out": "Do not blame late lung cancer diagnosis solely on poor NHS equipment—the biological lack of lung pain receptors hides early tumours before patients feel ill.",
+        "prose_fp": "ac08b2e9"
       },
       {
         "stage": 2,
@@ -4449,8 +4449,8 @@
           }
         ],
         "watch_out": "CT and PET-CT scans locate and stage suspicious lung growths, but they cannot confirm cellular pathology alone—doctors still need a bronchoscopy tissue biopsy to type the tumour.",
-        "prose_hash": "7a5dcf652b",
-        "prose_fp": "70f3e5d5",
+        "prose_hash": "19f2e0e094",
+        "prose_fp": "8cc30b84",
         "question_hash": "0f3da8e631"
       },
       {
@@ -4490,12 +4490,12 @@
           },
           {
             "badge": "WIDER ELIGIBILITY",
-            "stem": "Minimising collateral lung damage enables ____________ or patients weakened by ____________ to receive curative treatment."
+            "stem": "Limiting damage to healthy lung tissue enables ____________ or patients weakened by ____________ to receive curative treatment."
           }
         ],
         "watch_out": "CyberKnife is not a metal surgical knife or keyhole scalpel—it is a non-invasive robotic radiotherapy machine that destroys tumours using pinpoint beams of radiation.",
-        "prose_hash": "4ef505be0e",
-        "prose_fp": "27343ec6",
+        "prose_hash": "24e8ca8d7a",
+        "prose_fp": "67f21552",
         "question_hash": "97f3f0cd48"
       },
       {
@@ -4539,8 +4539,8 @@
           }
         ],
         "watch_out": "While DNA discoveries have not yet cured most inherited genetic conditions, tumour DNA sequencing directly guides targeted drugs and immunotherapy against acquired lung cancer mutations.",
-        "prose_hash": "f72409b422",
-        "prose_fp": "d752a698",
+        "prose_hash": "ced8639afd",
+        "prose_fp": "28078481",
         "question_hash": "af58d3b222"
       },
       {
@@ -4584,8 +4584,8 @@
           }
         ],
         "watch_out": "Distinguish government persuasion from statutory compulsion—health campaigns and Stop Smoking clinics advise citizens voluntarily, whereas the 2007 indoor ban and 2016 plain-pack law coerce compliance.",
-        "prose_hash": "2776a58188",
-        "prose_fp": "eb981f2c",
+        "prose_hash": "4c5fbf1da2",
+        "prose_fp": "3be7f56f",
         "question_hash": "1929212e75"
       }
     ],
@@ -4635,8 +4635,8 @@
           }
         ],
         "watch_out": "Do not confuse Ypres in low-lying Belgian Flanders with chalky Arras in France—Ypres sat on waterlogged clay with a high water table, making trenches flood immediately.",
-        "prose_hash": "4cfcf22272",
-        "prose_fp": "185cf021",
+        "prose_hash": "69d4facdb9",
+        "prose_fp": "6cb5a662",
         "question_hash": "9bb6cc70dd"
       },
       {
@@ -4680,8 +4680,8 @@
           }
         ],
         "watch_out": "Never mix up parapet and parados—the sandbagged parapet shielded the front facing No Man's Land, whereas the higher rear parados blocked rear shell back-blast and stopped heads silhouetting.",
-        "prose_hash": "d88d67eb62",
-        "prose_fp": "0633e5b5",
+        "prose_hash": "f6d4f3b85d",
+        "prose_fp": "221b40c9",
         "question_hash": "493866ca6e"
       },
       {
@@ -4725,8 +4725,8 @@
           }
         ],
         "watch_out": "Communication trenches ran perpendicular between the three parallel battle lines rather than facing the enemy—they jammed because reinforcements going up met stretchers coming back.",
-        "prose_hash": "7807d6364d",
-        "prose_fp": "5732be88",
+        "prose_hash": "7db100fb66",
+        "prose_fp": "4ddf72c0",
         "question_hash": "5b60775013"
       },
       {
@@ -4770,8 +4770,8 @@
           }
         ],
         "watch_out": "Thompson's Cave at Arras was an exceptional 700-bed underground hospital with electric operating theatres—do not confuse it with an ordinary cramped Regimental Aid Post dugout.",
-        "prose_hash": "671134ac6d",
-        "prose_fp": "28f915cf",
+        "prose_hash": "5440b0930a",
+        "prose_fp": "fc7926dc",
         "question_hash": "a07d0047ce"
       },
       {
@@ -4815,8 +4815,8 @@
           }
         ],
         "watch_out": "Evacuation was not static across 1914–1918—the catastrophic medical bottlenecks of 1 July 1916 on the Somme directly forced expanded rail triage and Cambrai's 1917 pre-stored blood bank.",
-        "prose_hash": "8faeba7400",
-        "prose_fp": "52d0bf49",
+        "prose_hash": "b367c3f42e",
+        "prose_fp": "99276a20",
         "question_hash": "fedf9484a4"
       }
     ],
@@ -4862,8 +4862,8 @@
           }
         ],
         "watch_out": "Trench foot was not sub-zero frostbite—it was a cold-immersion vascular injury caused by standing for days in wet mud above freezing while tight soaked puttees restricted blood flow.",
-        "prose_hash": "a88c1a2e78",
-        "prose_fp": "162b7999",
+        "prose_hash": "5937c522e9",
+        "prose_fp": "209e3a0c",
         "question_hash": "f177aabb93"
       },
       {
@@ -4907,8 +4907,8 @@
           }
         ],
         "watch_out": "Whale oil was never a cure once trench foot or gangrene developed—it worked strictly as a preventative waterproof grease alongside dry socks, drainage, and officer-enforced inspections.",
-        "prose_hash": "a53a230679",
-        "prose_fp": "c2a2d14b",
+        "prose_hash": "097f27602d",
+        "prose_fp": "ee9af66d",
         "question_hash": "88f8cc6d3c"
       },
       {
@@ -4951,9 +4951,9 @@
             "stem": "Unlike frontline candle-burning that missed eggs, rear ____________ and ____________ eradicated infestations temporarily."
           }
         ],
-        "watch_out": "Doctors did not know body lice caused trench fever at the start of the war—until 1918 proved the link, medical records logged it as PUO, meaning Pyrexia of Unknown Origin.",
-        "prose_hash": "a001bd01f2",
-        "prose_fp": "4dcd7628",
+        "watch_out": "Doctors did not know body lice caused trench fever at first. Until 1918 proved the link, medical records logged it as PUO, meaning Pyrexia of Unknown Origin.",
+        "prose_hash": "875d4a954a",
+        "prose_fp": "b0f0120d",
         "question_hash": "7ed1aa3720"
       },
       {
@@ -4997,8 +4997,8 @@
           }
         ],
         "watch_out": "Despite appalling mud, the British Army on the Western Front avoided mass cholera and typhoid epidemics because the RAMC enforced chlorinated water supplies, lime latrines, and anti-typhoid inoculation.",
-        "prose_hash": "3e1fcbba5e",
-        "prose_fp": "a35618b9",
+        "prose_hash": "0bbb00b7d6",
+        "prose_fp": "02cd054d",
         "question_hash": "88a98c1e1d"
       },
       {
@@ -5042,8 +5042,8 @@
           }
         ],
         "watch_out": "Neither were all shell-shock sufferers shot for cowardice nor were all 80,000 sent to Craiglockhart—most ordinary soldiers went to forward NYDN centres for rest near the front.",
-        "prose_hash": "2e17c7e1f8",
-        "prose_fp": "fa22b159",
+        "prose_hash": "792aa06c3f",
+        "prose_fp": "d6b08959",
         "question_hash": "af207c5777"
       }
     ],
@@ -5089,8 +5089,8 @@
           }
         ],
         "watch_out": "Shrapnel did not cause deadly wound sepsis because the metal itself was rusty—infection exploded because jagged fragments carried shreds of manure-soaked woollen uniform deep into torn muscle.",
-        "prose_hash": "0c94d781e0",
-        "prose_fp": "80bf7fa8",
+        "prose_hash": "defb09c664",
+        "prose_fp": "9421d87d",
         "question_hash": "639c604f85"
       },
       {
@@ -5134,12 +5134,57 @@
           }
         ],
         "watch_out": "Never write that anti-tetanus serum prevented gas gangrene—serum conquered tetanus lockjaw, whereas Clostridium welchii gas gangrene had no vaccine or antibiotic cure during 1914–1918.",
-        "prose_hash": "ea26b2de0f",
-        "prose_fp": "f85427aa",
+        "prose_hash": "3a648463c2",
+        "prose_fp": "bf6774ff",
         "question_hash": "43b458faf6"
       },
       {
         "stage": 3,
+        "passage": [
+          {
+            "hint": "Acidic lung drowning",
+            "bullet": "Chlorine released at Ypres in April 1915 formed hydrochloric acid in wet lungs → drowned men in internal fluid"
+          },
+          {
+            "hint": "Improvised urine pads",
+            "bullet": "Defenceless Allied troops soaked cloth pads in ammonia-rich urine → neutralised acidic chlorine vapours in emergency"
+          },
+          {
+            "hint": "Delayed colourless gas",
+            "bullet": "Colourless phosgene introduced in December 1915 was six times deadlier → triggered fatal lung collapse up to 48 hours later"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Interim chemical hoods",
+            "bullet": "Rapid British deployment of chemical-soaked Hypo and PH fabric gas helmets in 1915 → bridged protection before box respirators"
+          },
+          {
+            "hint": "Fickle prevailing winds",
+            "bullet": "Early cylinder gas releases relied entirely on wind direction → sometimes blew toxic clouds back onto attacking lines"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CHEMICAL SUFFOCATION",
+            "stem": "Unleashed at Second Ypres in April 1915, ____________ reacted with lung moisture to suffocate soldiers in..."
+          },
+          {
+            "badge": "FRONTLINE IMPROVISATION",
+            "stem": "Lacking gas masks at first, troops pressed ____________ to their faces because urinary ammonia..."
+          },
+          {
+            "badge": "ESCALATING LETHALITY",
+            "stem": "Replacing visible green clouds with colourless ____________ in December 1915 proved deadlier because symptoms..."
+          }
+        ],
+        "watch_out": "Phosgene did not burn outer skin—that was mustard gas from 1917. Phosgene was deadlier than chlorine because it was colourless and delayed fatal lung flooding for 48 hours.",
+        "prose_hash": "ed049b1d69",
+        "prose_fp": "4031e28c",
+        "question_hash": "e6fc782322"
+      },
+      {
+        "stage": 4,
         "passage": [
           {
             "hint": "Unprotected 1914 cloth caps",
@@ -5179,54 +5224,9 @@
           }
         ],
         "watch_out": "Do not claim the Brodie steel helmet stopped direct high-velocity rifle bullets—its shallow steel bowl and wide brim were designed to deflect overhead air-burst shrapnel.",
-        "prose_hash": "5c9230c485",
-        "prose_fp": "b9c15bc3",
+        "prose_hash": "92c961291b",
+        "prose_fp": "00d5dbbd",
         "question_hash": "deaf6ade20"
-      },
-      {
-        "stage": 4,
-        "passage": [
-          {
-            "hint": "Acidic lung drowning",
-            "bullet": "Chlorine released at Ypres in April 1915 formed hydrochloric acid in wet lungs → drowned men in internal fluid"
-          },
-          {
-            "hint": "Improvised urine pads",
-            "bullet": "Defenceless Allied troops soaked cloth pads in ammonia-rich urine → neutralised acidic chlorine vapours in emergency"
-          },
-          {
-            "hint": "Delayed colourless gas",
-            "bullet": "Colourless phosgene introduced in December 1915 was six times deadlier → triggered fatal lung collapse up to 48 hours later"
-          }
-        ],
-        "context": [
-          {
-            "hint": "Interim chemical hoods",
-            "bullet": "Rapid British deployment of chemical-soaked Hypo and PH fabric gas helmets in 1915 → bridged protection before box respirators"
-          },
-          {
-            "hint": "Fickle prevailing winds",
-            "bullet": "Early cylinder gas releases relied entirely on wind direction → sometimes blew toxic clouds back onto attacking lines"
-          }
-        ],
-        "stems": [
-          {
-            "badge": "CHEMICAL SUFFOCATION",
-            "stem": "Unleashed at Second Ypres in April 1915, ____________ reacted with lung moisture to suffocate soldiers in..."
-          },
-          {
-            "badge": "FRONTLINE IMPROVISATION",
-            "stem": "Lacking gas masks at first, troops pressed ____________ to their faces because urinary ammonia..."
-          },
-          {
-            "badge": "ESCALATING LETHALITY",
-            "stem": "Replacing visible green clouds with colourless ____________ in December 1915 proved deadlier because symptoms..."
-          }
-        ],
-        "watch_out": "Phosgene did not burn outer skin—that was mustard gas from 1917—instead phosgene was deadlier than chlorine because it was nearly invisible and delayed fatal lung flooding for 48 hours.",
-        "prose_hash": "aac946a792",
-        "prose_fp": "f1f2dae1",
-        "question_hash": "e6fc782322"
       },
       {
         "stage": 5,
@@ -5269,8 +5269,8 @@
           }
         ],
         "watch_out": "Avoid exaggerating poison gas mortality—although gas terrified soldiers and blinded thousands temporarily, the 1916 Small Box Respirator kept gas below 3 percent of total British war deaths.",
-        "prose_hash": "feeb16f03c",
-        "prose_fp": "a570b530",
+        "prose_hash": "8f6c362d70",
+        "prose_fp": "f889fbcc",
         "question_hash": "a8841580a6"
       }
     ],
@@ -5316,8 +5316,8 @@
           }
         ],
         "watch_out": "Each battalion of roughly 1,000 soldiers had only 16 dedicated stretcher bearers—and deep Flanders mud often took 6 to 8 men per stretcher, leaving wounded men stranded for hours.",
-        "prose_hash": "928e73d0ea",
-        "prose_fp": "cfd04c58",
+        "prose_hash": "f2fbecdd3a",
+        "prose_fp": "ff4164de",
         "question_hash": "4e7bdc2906"
       },
       {
@@ -5361,8 +5361,8 @@
           }
         ],
         "watch_out": "Never state that operations or female nurses were found at the Regimental Aid Post—it had one Regimental Medical Officer doing rapid bandaging, splinting, and pain relief under fire.",
-        "prose_hash": "b37f188797",
-        "prose_fp": "4f4cf981",
+        "prose_hash": "dc106e368c",
+        "prose_fp": "1f295bf5",
         "question_hash": "c83e9785d1"
       },
       {
@@ -5397,7 +5397,7 @@
             "stem": "Staffed by mobile RAMC ____________, Advanced Dressing Stations conducted triage and injected ____________ against lockjaw."
           },
           {
-            "badge": "MOTORIZED SPEED",
+            "badge": "MOTORISED SPEED",
             "stem": "Replacing slow horse wagons on paved French roads from 1915, ____________ delivered casualties to surgery before..."
           },
           {
@@ -5406,8 +5406,8 @@
           }
         ],
         "watch_out": "Motor ambulances never completely replaced horse-drawn ambulance wagons—motors sped smoothly along paved rear roads, whereas horse teams still hauled wagons through deep frontline mud.",
-        "prose_hash": "65da9f1470",
-        "prose_fp": "be77d663",
+        "prose_hash": "8c6f6c183c",
+        "prose_fp": "1d8985c5",
         "question_hash": "0e1b29ba8b"
       },
       {
@@ -5451,8 +5451,8 @@
           }
         ],
         "watch_out": "From 1915 onward, Casualty Clearing Stations—not coastal Base Hospitals—performed most urgent life-and-limb trauma surgery, and marked the closest point to the front where female nurses served.",
-        "prose_hash": "c7c7cb56b9",
-        "prose_fp": "4260dc37",
+        "prose_hash": "a31b4f5832",
+        "prose_fp": "c35eaa69",
         "question_hash": "63b23b0e61"
       },
       {
@@ -5496,8 +5496,8 @@
           }
         ],
         "watch_out": "Base Hospitals were far more than quiet convalescent homes—clustering thousands of matching injuries in specialist wards at Boulogne and Rouen drove major orthopaedic and wound-care breakthroughs.",
-        "prose_hash": "38ad1be043",
-        "prose_fp": "af0d758f",
+        "prose_hash": "958c51169c",
+        "prose_fp": "1c28ee17",
         "question_hash": "f57a895b65"
       }
     ],
@@ -5543,8 +5543,8 @@
           }
         ],
         "watch_out": "Aseptic operating theatres already existed before 1914—the wartime lesson was that sterile instruments alone could not save already-infected shrapnel wounds without radical debridement and delayed stitching.",
-        "prose_hash": "4e25f6ca9a",
-        "prose_fp": "764012eb",
+        "prose_hash": "7559b6afdc",
+        "prose_fp": "e6dddbaf",
         "question_hash": "43b324adde"
       },
       {
@@ -5588,8 +5588,8 @@
           }
         ],
         "watch_out": "Carrel-Dakin solution could never simply be poured onto an outer bandage—it lost strength rapidly so pharmacists mixed it fresh on-site and piped it continuously through internal rubber tubes.",
-        "prose_hash": "e3eeba3f3c",
-        "prose_fp": "e4f92a31",
+        "prose_hash": "ec267dfb58",
+        "prose_fp": "04b0a5c3",
         "question_hash": "cc4f8884cc"
       },
       {
@@ -5633,8 +5633,8 @@
           }
         ],
         "watch_out": "Robert Jones did not invent the Thomas splint in 1915—his uncle Hugh Owen Thomas designed it in the nineteenth century, and Jones revolutionised survival by mandating frontline RAP fitting.",
-        "prose_hash": "aa8ea4ae81",
-        "prose_fp": "89c8dcf6",
+        "prose_hash": "4177e97145",
+        "prose_fp": "6e5a8e0f",
         "question_hash": "08cc2d4f40"
       },
       {
@@ -5678,8 +5678,8 @@
           }
         ],
         "watch_out": "X-rays were discovered by Wilhelm Röntgen in 1895, not during the First World War—the 1914–1918 breakthrough was deploying mobile X-ray vans forward to Casualty Clearing Stations.",
-        "prose_hash": "5600ae6a91",
-        "prose_fp": "3897d4b4",
+        "prose_hash": "ad04e4b879",
+        "prose_fp": "01d1c261",
         "question_hash": "0c663721e3"
       },
       {
@@ -5723,8 +5723,8 @@
           }
         ],
         "watch_out": "X-rays showed dense metal bullets and shrapnel clearly, but they could NOT detect shreds of manure-soaked woollen uniform—missing buried cloth remained the chief cause of post-op gangrene.",
-        "prose_hash": "1c08949400",
-        "prose_fp": "79736372",
+        "prose_hash": "32e70939c7",
+        "prose_fp": "11319dc8",
         "question_hash": "526f1ec5d0"
       }
     ],
@@ -5770,8 +5770,8 @@
           }
         ],
         "watch_out": "Do not confuse Landsteiner with Lewisohn—Karl Landsteiner discovered ABO blood groups in 1901, whereas Richard Lewisohn's 1915 sodium citrate stopped blood clotting outside the body.",
-        "prose_hash": "ed3fa8df9d",
-        "prose_fp": "73b0857d",
+        "prose_hash": "a8bb56bb21",
+        "prose_fp": "74a57132",
         "question_hash": "84d6e2e4ef"
       },
       {
@@ -5815,8 +5815,8 @@
           }
         ],
         "watch_out": "Sodium citrate and glucose performed two separate jobs—citrate stopped blood clotting immediately, while Rous and Turner's 1916 glucose fed red blood cells so chilled bottles lasted four weeks.",
-        "prose_hash": "45aae0b2c9",
-        "prose_fp": "745f934f",
+        "prose_hash": "488382be4d",
+        "prose_fp": "f46788db",
         "question_hash": "5e2e2437a1"
       },
       {
@@ -5860,8 +5860,8 @@
           }
         ],
         "watch_out": "Robertson did not bleed random untested donors—he deliberately bottled Type O universal donor blood beforehand so shocked soldiers could receive emergency transfusions without cross-matching.",
-        "prose_hash": "d709a09b1f",
-        "prose_fp": "c4ac11c1",
+        "prose_hash": "c0fc435024",
+        "prose_fp": "9ddb6340",
         "question_hash": "0bfacd1f9a"
       },
       {
@@ -5905,8 +5905,8 @@
           }
         ],
         "watch_out": "General anaesthetic was actually dangerous in brain surgery—ether and chloroform increased intracranial pressure, bleeding, and vomiting, which is why Cushing pioneered local scalp anaesthetic.",
-        "prose_hash": "4d26c60393",
-        "prose_fp": "b144e531",
+        "prose_hash": "b24f58c101",
+        "prose_fp": "1b39c8e1",
         "question_hash": "e6491d6f56"
       },
       {
@@ -5950,8 +5950,8 @@
           }
         ],
         "watch_out": "Harold Gillies did not perform multi-stage plastic reconstruction in French Casualty Clearing Stations—patients were evacuated home to Queen's Hospital in Sidcup, Kent, for months of staged grafts.",
-        "prose_hash": "03284ede87",
-        "prose_fp": "1c4ebd2b",
+        "prose_hash": "a9d1fcf378",
+        "prose_fp": "fd5734bb",
         "question_hash": "1cc7229214"
       }
     ]

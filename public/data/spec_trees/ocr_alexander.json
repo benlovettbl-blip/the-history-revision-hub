@@ -1,60 +1,60 @@
 {
   "unitId": "ocr_alexander",
   "optionCode": "J198/01 Sec D",
-  "paperLabel": "OCR Paper 1 · Section D (Greek Depth Study · Set Sources)",
+  "paperLabel": "OCR Paper 1 · Section D (Greek Depth Study)",
   "courseTitle": "Alexander the Great, 356–323 BC",
   "examDateBoundary": "356–323 BC",
-  "disclaimer": "Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). Independent educational resource by The History Revision Hub — not endorsed by OCR.",
+  "disclaimer": "Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). Independent educational resource by The History Revision Hub — not endorsed by Cambridge OCR.",
   "rescueTop10": [
     {
-      "year": "356 BC (July)",
+      "year": "July 356 BC",
       "event": "Birth of Alexander at Pella",
-      "significance": "Born to Philip II and Olympias on the day Ephesus’ Temple of Artemis burned (Plutarch 2–3)."
-    },
-    {
-      "year": "c. 344–343 BC",
-      "event": "Taming Bucephalas & Aristotle at Mieza",
-      "significance": "Turns Bucephalas into the sun and studies Homer’s Iliad and science under Aristotle (Plutarch 6–8)."
+      "significance": "Born to Philip II and Molossian Olympias amid thunderbolt/serpent Zeus Ammon omens (Plutarch 2–3)."
     },
     {
       "year": "338–337 BC",
-      "event": "Battle of Chaeronea & Attalus Wedding Brawl",
-      "significance": "Breaks Sacred Band at Chaeronea (338 BC), then clashes with Attalus and Philip at the 337 BC wedding feast (Plutarch 9)."
+      "event": "Chaeronea Charge & Attalus Wedding Brawl",
+      "significance": "Breaks Theban Sacred Band (338 BC), then flees into exile after Attalus toasts a \"legitimate heir\" (337 BC)."
     },
     {
-      "year": "336 BC (Oct)",
-      "event": "Assassination of Philip II at Aegae",
-      "significance": "Bodyguard Pausanias kills Philip II (Diodorus 16.91–94); Alexander secures throne and leaves Antipater in Macedon."
+      "year": "Oct 336 BC",
+      "event": "Murder of Philip II at Aegae & Accession",
+      "significance": "Bodyguard Pausanias stabs Philip in Aegae’s theatre (Diodorus 16.91–94); Antipater backs Alexander as king."
     },
     {
-      "year": "334–333 BC",
-      "event": "River Granicus, Gordian Knot & Issus",
-      "significance": "Cleitus saves Alexander at Granicus (Arrian 1.14–16); cuts Gordian Knot (Arrian 2.3); defeats Darius III at Issus."
+      "year": "May 334 BC",
+      "event": "Hellespont, Troy & Battle of the Granicus",
+      "significance": "Leaves Antipater in Europe, crowns Achilles’ tomb (Arrian 1.12), wins Granicus as Cleitus saves his life."
     },
     {
-      "year": "332–331 BC",
-      "event": "Siege of Tyre & Oracle of Zeus Ammon at Siwah",
-      "significance": "Storms island Tyre via mole (Arrian 2.24) and is hailed son of Zeus Ammon at Siwah."
+      "year": "333–332 BC",
+      "event": "Gordian Knot, Issus & Seven-Month Siege of Tyre",
+      "significance": "Cuts/unpins Gordian Knot, routs Darius at Issus (Mosaic/Sarcophagus), and storms island Tyre via stone mole."
     },
     {
-      "year": "331–330 BC",
-      "event": "Battle of Gaugamela & Burning of Persepolis",
-      "significance": "Decisive victory over Darius III (Plutarch 31–33; Arrian 3.9–15; Astronomical Diary) followed by burning Xerxes’ palace (Plutarch 38; Arrian 3.18)."
+      "year": "331 BC",
+      "event": "Siwah Oracle, Alexandria & Battle of Gaugamela",
+      "significance": "Greeted as son of Zeus Ammon, founds Alexandria, and shatters Darius on 1 Oct 331 BC (Babylonian Diary)."
+    },
+    {
+      "year": "330 BC",
+      "event": "Persian Gates, Burning Persepolis & Parmenio’s Fall",
+      "significance": "Outflanks Ariobarzanes, burns Xerxes’ palace, buries Darius (slain by Bessus), and assassinates Parmenio."
     },
     {
       "year": "328–327 BC",
-      "event": "Murder of Cleitus, Proskynesis & Rock of Aornus",
-      "significance": "Spears Cleitus the Black in drunken rage at Maracanda, clashes with Callisthenes over proskynesis (Arrian 4.8–12), and storms Aornus (Arrian 4.28–30)."
+      "event": "Murder of Cleitus, Roxane & Callisthenes’ Arrest",
+      "significance": "Spears Cleitus at Maracanda, marries Roxane, and arrests Callisthenes after proskynesis clash and Pages’ plot."
     },
     {
-      "year": "326–324 BC",
-      "event": "Hyphasis Mutiny, Gedrosian Desert, Susa Weddings & Opis",
-      "significance": "Army halts at River Hyphasis; marches across Gedrosia; mass Persian-Macedonian weddings at Susa (Arrian 7.4) and death of Hephaestion (Arrian 7.14)."
+      "year": "326 BC",
+      "event": "Aornus Rock, Hydaspes vs Porus & Hyphasis Mutiny",
+      "significance": "4-day timber ramp takes Aornus, defeats Porus’ 200 elephants (Ptolemy coin), turned back by monsoon mutiny."
     },
     {
-      "year": "323 BC (June)",
-      "event": "Death of Alexander in Babylon",
-      "significance": "Dies aged 32 after fever and heavy banqueting amid poison rumours (Plutarch 73–77; Arrian 7.24–30)."
+      "year": "325–June 323 BC",
+      "event": "Gedrosia, Susa Weddings, Hephaestion & Death in Babylon",
+      "significance": "Survives Gedrosia, stages Susa mass marriages & Opis peace, mourns Hephaestion, dies aged 32 after 12-day fever."
     }
   ],
   "keyTopics": [
@@ -63,7 +63,7 @@
       "number": 1,
       "title": "Key Topic 1: Youth, Accession, Character & Beliefs (356–334 BC)",
       "dateFence": "356–323 BC",
-      "outsideFenceWarning": "Stay focused inside 356–323 BC (J198/01 Sec D — zero AO4 modern historians!).",
+      "outsideFenceWarning": "OCR J198/01 Sec D Depth Study: Q19 needs ZERO source provenance; Q20* awards 10/20 marks for AO3 evaluation of Prescribed Set Sources!",
       "subTopics": [
         {
           "id": "kt1_1",
@@ -80,21 +80,21 @@
               "title": "Alexander's youth; the character, political and personal influence of Olympias; Alexander's relationship with Philip",
               "dateTag": "KT 1.1",
               "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"Alexander's youth; the character, political and personal influence of Olympias; Alexander's relationship with Philip\"?",
+              "recallPrompt": "What key facts and Prescribed Set Sources must you recall for: \"Alexander's youth; the character, political and personal influence of Olympias; Alexander's relationship with Philip\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: Alexander's youth; the character, political and personal influence of Olympias; Alexander's relationship with Philip.",
-                "Prescribed Set Sources: Plutarch, Life of Alexander, 2–3; 6–9 • Silver tetradrachm minted by Lysimachus showing Alexander with horns, Zeus Ammon and Athena."
+                "Philip II married Molossian princess Olympias to seal an alliance with Epirus, while royal polygamy and no fixed eldest-son succession forced rival queens to fight for their sons.",
+                "Claiming descent from Achilles and practising Dionysian serpent rites, Olympias encouraged thunderbolt and snake omens pointing to Zeus Ammon that fuelled Alexander’s hunger for glory. (Prescribed Sources: Plutarch, Life of Alexander, 2–3; 6–9; Silver tetradrachm minted by Lysimachus showing Alexander with horns, Zeus Ammon and Athena)."
               ],
               "examLens": {
-                "lensType": "OCR Paper 1 · Section D (Greek Depth Study · Set Sources)",
+                "lensType": "OCR Paper 1 · Section D (Greek Depth Study)",
                 "points": [
                   {
-                    "label": "AO3 Set Source Link",
-                    "text": "Anchor arguments in \"Plutarch, Life of Alexander, 2–3; 6–9; Silver tetradrachm minted by Lysimachus showing Alexander with horns, Zeus Ammon and Athena\" using short \"direct quotes\" in green."
+                    "label": "Prescribed Source Q17 & Q18 (5m + 5m)",
+                    "text": "Quote directly from Plutarch, Life of Alexander, 2–3; 6–9 and evaluate its accuracy in historical context (avoid generic \"not born yet\" clichés!)."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"Alexander's youth; the character, political and personal influence of Olympias; Alexander's relationship with Philip\" against contrasting factors across Alexander the Great, 356–323 BC to reach a sustained judgement."
+                    "label": "Q20* 20-Mark Depth Essay (10 AO3)",
+                    "text": "Pair literary set extracts with archaeological coinage/artefacts to weigh \"Alexander's youth; the character, political and personal influence of Olympias; Alexander's relationship with Philip\" across 356–323 BC."
                   }
                 ]
               },
@@ -109,29 +109,29 @@
           "dateFence": "356–323 BC",
           "outsideFenceTrap": "",
           "linkedLessonIndices": [
-            0
+            1
           ],
           "anchors": [
             {
               "id": "kt1_2_a1",
               "title": "The murder of Philip and the differing interpretations of the events surrounding it",
               "dateTag": "KT 1.2",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The murder of Philip and the differing interpretations of the events surrounding it\"?",
+              "lessonIndex": 1,
+              "recallPrompt": "What key facts and Prescribed Set Sources must you recall for: \"The murder of Philip and the differing interpretations of the events surrounding it\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The murder of Philip and the differing interpretations of the events surrounding it.",
-                "Prescribed Set Sources: Diodorus Siculus, Library of History, 16.91–16.94 • Plutarch, Life of Alexander, 9."
+                "Walking unarmed behind his thirteenth god-statue at Aegae, Philip II was stabbed by Pausanias because Philip had promoted General Attalus instead of punishing him for abusing Pausanias.",
+                "Diodorus blamed Pausanias’ lone personal grudge over Attalus, whereas Plutarch noted suspicions that Olympias and Alexander encouraged the killer, and Alexander later blamed Persian gold. (Prescribed Sources: Diodorus Siculus, Library of History, 16.91–16.94; Plutarch, Life of Alexander, 9)."
               ],
               "examLens": {
-                "lensType": "OCR Paper 1 · Section D (Greek Depth Study · Set Sources)",
+                "lensType": "OCR Paper 1 · Section D (Greek Depth Study)",
                 "points": [
                   {
-                    "label": "AO3 Set Source Link",
-                    "text": "Anchor arguments in \"Diodorus Siculus, Library of History, 16.91–16.94; Plutarch, Life of Alexander, 9\" using short \"direct quotes\" in green."
+                    "label": "Prescribed Source Q17 & Q18 (5m + 5m)",
+                    "text": "Quote directly from Diodorus Siculus, Library of History, 16.91–16.94 and evaluate its accuracy in historical context (avoid generic \"not born yet\" clichés!)."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The murder of Philip and the differing interpretations of the events surrounding it\" against contrasting factors across Alexander the Great, 356–323 BC to reach a sustained judgement."
+                    "label": "Q20* 20-Mark Depth Essay (10 AO3)",
+                    "text": "Pair literary set extracts with archaeological coinage/artefacts to weigh \"The murder of Philip and the differing interpretations of the events surrounding it\" across 356–323 BC."
                   }
                 ]
               },
@@ -141,22 +141,22 @@
               "id": "kt1_2_a2",
               "title": "The initial reasons for the expedition against Persia; Antipater",
               "dateTag": "KT 1.2",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The initial reasons for the expedition against Persia; Antipater\"?",
+              "lessonIndex": 1,
+              "recallPrompt": "What key facts and Prescribed Set Sources must you recall for: \"The initial reasons for the expedition against Persia; Antipater\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The initial reasons for the expedition against Persia; Antipater.",
-                "Prescribed Set Sources: Diodorus Siculus, Library of History, 16.91–16.94 • Plutarch, Life of Alexander, 9."
+                "Backed by Antipater and the army, Alexander executed dynastic rivals and Attalus, claimed leadership of the League of Corinth, and razed rebellious Thebes while enslaving thirty thousand citizens.",
+                "Alexander inherited Philip’s League of Corinth campaign and Parmenio’s bridgehead, proclaimed pan-Hellenic revenge for Xerxes’ 480 BC invasion, needed loot to clear debts, and sought Homeric glory. (Prescribed Sources: Diodorus Siculus, Library of History, 16.91–16.94; Plutarch, Life of Alexander, 9)."
               ],
               "examLens": {
-                "lensType": "OCR Paper 1 · Section D (Greek Depth Study · Set Sources)",
+                "lensType": "OCR Paper 1 · Section D (Greek Depth Study)",
                 "points": [
                   {
-                    "label": "AO3 Set Source Link",
-                    "text": "Anchor arguments in \"Diodorus Siculus, Library of History, 16.91–16.94; Plutarch, Life of Alexander, 9\" using short \"direct quotes\" in green."
+                    "label": "Prescribed Source Q17 & Q18 (5m + 5m)",
+                    "text": "Quote directly from Diodorus Siculus, Library of History, 16.91–16.94 and evaluate its accuracy in historical context (avoid generic \"not born yet\" clichés!)."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The initial reasons for the expedition against Persia; Antipater\" against contrasting factors across Alexander the Great, 356–323 BC to reach a sustained judgement."
+                    "label": "Q20* 20-Mark Depth Essay (10 AO3)",
+                    "text": "Pair literary set extracts with archaeological coinage/artefacts to weigh \"The initial reasons for the expedition against Persia; Antipater\" across 356–323 BC."
                   }
                 ]
               },
@@ -171,29 +171,29 @@
           "dateFence": "356–323 BC",
           "outsideFenceTrap": "",
           "linkedLessonIndices": [
-            0
+            2
           ],
           "anchors": [
             {
               "id": "kt1_3_a1",
               "title": "Alexander's character and beliefs",
               "dateTag": "KT 1.3",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"Alexander's character and beliefs\"?",
+              "lessonIndex": 2,
+              "recallPrompt": "What key facts and Prescribed Set Sources must you recall for: \"Alexander's character and beliefs\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: Alexander's character and beliefs.",
-                "Prescribed Set Sources: Arrian, The Campaigns of Alexander, 1.11–1.12; 7.28–7.30."
+                "Sacrificing daily with seer Aristander, Alexander honoured Protesilaus, dedicated his armour to Athena at Troy, and crowned Achilles’ tomb while Hephaestion honoured Patroclus.",
+                "Alexander inspired fierce loyalty by charging first, collecting battle wounds, and visiting injured men, yet suffered from fiery anger, heavy banquet drinking, and desire for divine flattery. (Prescribed Sources: Arrian, The Campaigns of Alexander, 1.11–1.12; 7.28–7.30)."
               ],
               "examLens": {
-                "lensType": "OCR Paper 1 · Section D (Greek Depth Study · Set Sources)",
+                "lensType": "OCR Paper 1 · Section D (Greek Depth Study)",
                 "points": [
                   {
-                    "label": "AO3 Set Source Link",
-                    "text": "Anchor arguments in \"Arrian, The Campaigns of Alexander, 1.11–1.12; 7.28–7.30\" using short \"direct quotes\" in green."
+                    "label": "Prescribed Source Q17 & Q18 (5m + 5m)",
+                    "text": "Quote directly from Arrian, The Campaigns of Alexander, 1.11–1.12; 7.28–7.30 and evaluate its accuracy in historical context (avoid generic \"not born yet\" clichés!)."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"Alexander's character and beliefs\" against contrasting factors across Alexander the Great, 356–323 BC to reach a sustained judgement."
+                    "label": "Q20* 20-Mark Depth Essay (10 AO3)",
+                    "text": "Pair literary set extracts with archaeological coinage/artefacts to weigh \"Alexander's character and beliefs\" across 356–323 BC."
                   }
                 ]
               },
@@ -203,22 +203,22 @@
               "id": "kt1_3_a2",
               "title": "The use of the cavalry; the use of the phalanx; the use of specialist troops; the weapons and armour of the army",
               "dateTag": "KT 1.3",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The use of the cavalry; the use of the phalanx; the use of specialist troops; the weapons and armour of the army\"?",
+              "lessonIndex": 2,
+              "recallPrompt": "What key facts and Prescribed Set Sources must you recall for: \"The use of the cavalry; the use of the phalanx; the use of specialist troops; the weapons and armour of the army\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The use of the cavalry; the use of the phalanx; the use of specialist troops; the weapons and armour of the army.",
-                "Prescribed Set Sources: Arrian, The Campaigns of Alexander, 1.11–1.12; 7.28–7.30."
+                "Sixteen ranks of Foot Companions projected five rows of eighteen-foot iron-tipped sarissa pikes forward as an iron anvil while rear ranks angled shafts to deflect arrows.",
+                "Alexander led 1,800 Companion horsemen in a right-wing wedge thrusting double-ended xyston lances, while Parmenio’s Thessalian cavalry defended the left flank in diamond formations. (Prescribed Sources: Arrian, The Campaigns of Alexander, 1.11–1.12; 7.28–7.30)."
               ],
               "examLens": {
-                "lensType": "OCR Paper 1 · Section D (Greek Depth Study · Set Sources)",
+                "lensType": "OCR Paper 1 · Section D (Greek Depth Study)",
                 "points": [
                   {
-                    "label": "AO3 Set Source Link",
-                    "text": "Anchor arguments in \"Arrian, The Campaigns of Alexander, 1.11–1.12; 7.28–7.30\" using short \"direct quotes\" in green."
+                    "label": "Prescribed Source Q17 & Q18 (5m + 5m)",
+                    "text": "Quote directly from Arrian, The Campaigns of Alexander, 1.11–1.12; 7.28–7.30 and evaluate its accuracy in historical context (avoid generic \"not born yet\" clichés!)."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The use of the cavalry; the use of the phalanx; the use of specialist troops; the weapons and armour of the army\" against contrasting factors across Alexander the Great, 356–323 BC to reach a sustained judgement."
+                    "label": "Q20* 20-Mark Depth Essay (10 AO3)",
+                    "text": "Pair literary set extracts with archaeological coinage/artefacts to weigh \"The use of the cavalry; the use of the phalanx; the use of specialist troops; the weapons and armour of the army\" across 356–323 BC."
                   }
                 ]
               },
@@ -233,7 +233,7 @@
       "number": 2,
       "title": "Key Topic 2: Granicus, Tyre, Egypt, Gaugamela & Persepolis (334–330 BC)",
       "dateFence": "356–323 BC",
-      "outsideFenceWarning": "Stay focused inside 356–323 BC (J198/01 Sec D — zero AO4 modern historians!).",
+      "outsideFenceWarning": "OCR J198/01 Sec D Depth Study: Q19 needs ZERO source provenance; Q20* awards 10/20 marks for AO3 evaluation of Prescribed Set Sources!",
       "subTopics": [
         {
           "id": "kt2_1",
@@ -242,29 +242,29 @@
           "dateFence": "356–323 BC",
           "outsideFenceTrap": "",
           "linkedLessonIndices": [
-            0
+            3
           ],
           "anchors": [
             {
               "id": "kt2_1_a1",
               "title": "The Battles at the Granicus; the events of the Battles at the Granicus; the significance of the tactics used at the main battles",
               "dateTag": "KT 2.1",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The Battles at the Granicus; the events of the Battles at the Granicus; the significance of the tactics used at the main battles\"?",
+              "lessonIndex": 3,
+              "recallPrompt": "What key facts and Prescribed Set Sources must you recall for: \"The Battles at the Granicus; the events of the Battles at the Granicus; the significance of the tactics used at the main battles\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The Battles at the Granicus; the events of the Battles at the Granicus; the significance of the tactics used at the main battles.",
-                "Prescribed Set Sources: Arrian, The Campaigns of Alexander, 1.11–1.16; 2.3."
+                "Satrap Arsites refused Memnon of Rhodes’ scorched-earth plan to burn crops in his province, lining cavalry along the steep Granicus bank while Alexander overruled Parmenio’s call to wait.",
+                "Using Amyntas’ vanguard feint to draw Persian riders while Parmenio held the left, Alexander angled his Companion cavalry diagonally across the current and out-reached javelins with cornel-wood xyston lances. (Prescribed Sources: Arrian, The Campaigns of Alexander, 1.11–1.16; 2.3)."
               ],
               "examLens": {
-                "lensType": "OCR Paper 1 · Section D (Greek Depth Study · Set Sources)",
+                "lensType": "OCR Paper 1 · Section D (Greek Depth Study)",
                 "points": [
                   {
-                    "label": "AO3 Set Source Link",
-                    "text": "Anchor arguments in \"Arrian, The Campaigns of Alexander, 1.11–1.16; 2.3\" using short \"direct quotes\" in green."
+                    "label": "Prescribed Source Q17 & Q18 (5m + 5m)",
+                    "text": "Quote directly from Arrian, The Campaigns of Alexander, 1.11–1.16; 2.3 and evaluate its accuracy in historical context (avoid generic \"not born yet\" clichés!)."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The Battles at the Granicus; the events of the Battles at the Granicus; the significance of the tactics used at the main battles\" against contrasting factors across Alexander the Great, 356–323 BC to reach a sustained judgement."
+                    "label": "Q20* 20-Mark Depth Essay (10 AO3)",
+                    "text": "Pair literary set extracts with archaeological coinage/artefacts to weigh \"The Battles at the Granicus; the events of the Battles at the Granicus; the significance of the tactics used at the main battles\" across 356–323 BC."
                   }
                 ]
               },
@@ -279,29 +279,29 @@
           "dateFence": "356–323 BC",
           "outsideFenceTrap": "",
           "linkedLessonIndices": [
-            0
+            4
           ],
           "anchors": [
             {
               "id": "kt2_2_a1",
               "title": "The use of siege warfare at Tyre; the actions of Alexander and his army during the final capture of Tyre",
               "dateTag": "KT 2.2",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The use of siege warfare at Tyre; the actions of Alexander and his army during the final capture of Tyre\"?",
+              "lessonIndex": 4,
+              "recallPrompt": "What key facts and Prescribed Set Sources must you recall for: \"The use of siege warfare at Tyre; the actions of Alexander and his army during the final capture of Tyre\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The use of siege warfare at Tyre; the actions of Alexander and his army during the final capture of Tyre.",
-                "Prescribed Set Sources: Arrian, The Campaigns of Alexander, 2.24 • Mosaic from the House of the Faun in Pompeii depicting Darius and Alexander • The Alexander sarcophagus, showing Alexander at the Battle of Issus."
+                "After routing Darius III on the narrow plain of Issus, the Pompeii Mosaic shows bare-headed Alexander charging terrified Darius with a xyston, while Abdalonymus’ Sidon Sarcophagus crowns him in Heracles’ lion skin.",
+                "Alexander built a kilometre-long stone mole carrying two 50m hide-clad towers and catapults; after a fire-ship burned them, he widened the mole and used defecting Phoenician-Cypriot ships with rams to breach the wall. (Prescribed Sources: Arrian, The Campaigns of Alexander, 2.24; Mosaic from the House of the Faun in Pompeii depicting Darius and Alexander; The Alexander sarcophagus, showing Alexander at the Battle of Issus)."
               ],
               "examLens": {
-                "lensType": "OCR Paper 1 · Section D (Greek Depth Study · Set Sources)",
+                "lensType": "OCR Paper 1 · Section D (Greek Depth Study)",
                 "points": [
                   {
-                    "label": "AO3 Set Source Link",
-                    "text": "Anchor arguments in \"Arrian, The Campaigns of Alexander, 2.24; Mosaic from the House of the Faun in Pompeii depicting Darius and Alexander; The Alexander sarcophagus, showing Alexander at the Battle of Issus\" using short \"direct quotes\" in green."
+                    "label": "Prescribed Source Q17 & Q18 (5m + 5m)",
+                    "text": "Quote directly from Arrian, The Campaigns of Alexander, 2.24 and evaluate its accuracy in historical context (avoid generic \"not born yet\" clichés!)."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The use of siege warfare at Tyre; the actions of Alexander and his army during the final capture of Tyre\" against contrasting factors across Alexander the Great, 356–323 BC to reach a sustained judgement."
+                    "label": "Q20* 20-Mark Depth Essay (10 AO3)",
+                    "text": "Pair literary set extracts with archaeological coinage/artefacts to weigh \"The use of siege warfare at Tyre; the actions of Alexander and his army during the final capture of Tyre\" across 356–323 BC."
                   }
                 ]
               },
@@ -311,22 +311,22 @@
               "id": "kt2_2_a2",
               "title": "The nature and role of his foundation cities",
               "dateTag": "KT 2.2",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The nature and role of his foundation cities\"?",
+              "lessonIndex": 4,
+              "recallPrompt": "What key facts and Prescribed Set Sources must you recall for: \"The nature and role of his foundation cities\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The nature and role of his foundation cities.",
-                "Prescribed Set Sources: Arrian, The Campaigns of Alexander, 2.24 • Mosaic from the House of the Faun in Pompeii depicting Darius and Alexander • The Alexander sarcophagus, showing Alexander at the Battle of Issus."
+                "Enraged by seven months of siege and murdered captives on the walls, the army killed 8,000 Tyrians and enslaved 30,000, yet Alexander pardoned King Azemilcus and suppliants inside Heracles’ temple.",
+                "Alexander respected Egyptian temples and sacrificed to the Apis bull at Memphis before trekking across the desert to Siwah Oasis, where Ammon’s priest greeted him as son of Zeus Ammon. (Prescribed Sources: Arrian, The Campaigns of Alexander, 2.24; Mosaic from the House of the Faun in Pompeii depicting Darius and Alexander; The Alexander sarcophagus, showing Alexander at the Battle of Issus)."
               ],
               "examLens": {
-                "lensType": "OCR Paper 1 · Section D (Greek Depth Study · Set Sources)",
+                "lensType": "OCR Paper 1 · Section D (Greek Depth Study)",
                 "points": [
                   {
-                    "label": "AO3 Set Source Link",
-                    "text": "Anchor arguments in \"Arrian, The Campaigns of Alexander, 2.24; Mosaic from the House of the Faun in Pompeii depicting Darius and Alexander; The Alexander sarcophagus, showing Alexander at the Battle of Issus\" using short \"direct quotes\" in green."
+                    "label": "Prescribed Source Q17 & Q18 (5m + 5m)",
+                    "text": "Quote directly from Arrian, The Campaigns of Alexander, 2.24 and evaluate its accuracy in historical context (avoid generic \"not born yet\" clichés!)."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The nature and role of his foundation cities\" against contrasting factors across Alexander the Great, 356–323 BC to reach a sustained judgement."
+                    "label": "Q20* 20-Mark Depth Essay (10 AO3)",
+                    "text": "Pair literary set extracts with archaeological coinage/artefacts to weigh \"The nature and role of his foundation cities\" across 356–323 BC."
                   }
                 ]
               },
@@ -341,29 +341,29 @@
           "dateFence": "356–323 BC",
           "outsideFenceTrap": "",
           "linkedLessonIndices": [
-            0
+            5
           ],
           "anchors": [
             {
               "id": "kt2_3_a1",
               "title": "The Battles at Gaugamela and the Persian Gates; the events of the Battles at Gaugamela",
               "dateTag": "KT 2.3",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The Battles at Gaugamela and the Persian Gates; the events of the Battles at Gaugamela\"?",
+              "lessonIndex": 5,
+              "recallPrompt": "What key facts and Prescribed Set Sources must you recall for: \"The Battles at Gaugamela and the Persian Gates; the events of the Battles at Gaugamela\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The Battles at Gaugamela and the Persian Gates; the events of the Battles at Gaugamela.",
-                "Prescribed Set Sources: Plutarch, Life of Alexander, 31–33; 38 • Arrian, The Campaigns of Alexander, 3.9–3.15; 3.18 • Babylonian Astronomical Diary tablet mentioning the Battle of Gaugamela."
+                "Declaring \"I do not steal victory\", Alexander avoided chaotic night fighting and forced Darius’ fearful army to stand awake in armour all night while rested Macedonians formed an anti-encirclement box.",
+                "Agrianes and parting phalanx lanes neutralised scythed chariots before Alexander’s oblique march opened a gap for his cavalry wedge; Greek texts say Darius fled first, whereas the Astronomical Diary says his troops deserted him. (Prescribed Sources: Plutarch, Life of Alexander, 31–33; 38; Arrian, The Campaigns of Alexander, 3.9–3.15; 3.18; Babylonian Astronomical Diary tablet mentioning the Battle of Gaugamela)."
               ],
               "examLens": {
-                "lensType": "OCR Paper 1 · Section D (Greek Depth Study · Set Sources)",
+                "lensType": "OCR Paper 1 · Section D (Greek Depth Study)",
                 "points": [
                   {
-                    "label": "AO3 Set Source Link",
-                    "text": "Anchor arguments in \"Plutarch, Life of Alexander, 31–33; 38; Arrian, The Campaigns of Alexander, 3.9–3.15; 3.18; Babylonian Astronomical Diary tablet mentioning the Battle of Gaugamela\" using short \"direct quotes\" in green."
+                    "label": "Prescribed Source Q17 & Q18 (5m + 5m)",
+                    "text": "Quote directly from Plutarch, Life of Alexander, 31–33; 38 and evaluate its accuracy in historical context (avoid generic \"not born yet\" clichés!)."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The Battles at Gaugamela and the Persian Gates; the events of the Battles at Gaugamela\" against contrasting factors across Alexander the Great, 356–323 BC to reach a sustained judgement."
+                    "label": "Q20* 20-Mark Depth Essay (10 AO3)",
+                    "text": "Pair literary set extracts with archaeological coinage/artefacts to weigh \"The Battles at Gaugamela and the Persian Gates; the events of the Battles at Gaugamela\" across 356–323 BC."
                   }
                 ]
               },
@@ -373,22 +373,22 @@
               "id": "kt2_3_a2",
               "title": "The burning of Persepolis",
               "dateTag": "KT 2.3",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The burning of Persepolis\"?",
+              "lessonIndex": 5,
+              "recallPrompt": "What key facts and Prescribed Set Sources must you recall for: \"The burning of Persepolis\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The burning of Persepolis.",
-                "Prescribed Set Sources: Plutarch, Life of Alexander, 31–33; 38 • Arrian, The Campaigns of Alexander, 3.9–3.15; 3.18 • Babylonian Astronomical Diary tablet mentioning the Battle of Gaugamela."
+                "After boulders repulsed his frontal attack on Ariobarzanes’ wall, Alexander left Craterus burning campfires in front and led troops overnight along a snowy mountain trail to crush the pass from both sides.",
+                "After seizing 120,000 talents of treasure, Parmenio warned that burning Persepolis destroyed Alexander’s own royal property and would convince Asians he intended only to raid rather than rule. (Prescribed Sources: Plutarch, Life of Alexander, 31–33; 38; Arrian, The Campaigns of Alexander, 3.9–3.15; 3.18; Babylonian Astronomical Diary tablet mentioning the Battle of Gaugamela)."
               ],
               "examLens": {
-                "lensType": "OCR Paper 1 · Section D (Greek Depth Study · Set Sources)",
+                "lensType": "OCR Paper 1 · Section D (Greek Depth Study)",
                 "points": [
                   {
-                    "label": "AO3 Set Source Link",
-                    "text": "Anchor arguments in \"Plutarch, Life of Alexander, 31–33; 38; Arrian, The Campaigns of Alexander, 3.9–3.15; 3.18; Babylonian Astronomical Diary tablet mentioning the Battle of Gaugamela\" using short \"direct quotes\" in green."
+                    "label": "Prescribed Source Q17 & Q18 (5m + 5m)",
+                    "text": "Quote directly from Plutarch, Life of Alexander, 31–33; 38 and evaluate its accuracy in historical context (avoid generic \"not born yet\" clichés!)."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The burning of Persepolis\" against contrasting factors across Alexander the Great, 356–323 BC to reach a sustained judgement."
+                    "label": "Q20* 20-Mark Depth Essay (10 AO3)",
+                    "text": "Pair literary set extracts with archaeological coinage/artefacts to weigh \"The burning of Persepolis\" across 356–323 BC."
                   }
                 ]
               },
@@ -403,7 +403,7 @@
       "number": 3,
       "title": "Key Topic 3: Central Asia, Persian Customs, Conspiracies & India (330–325 BC)",
       "dateFence": "356–323 BC",
-      "outsideFenceWarning": "Stay focused inside 356–323 BC (J198/01 Sec D — zero AO4 modern historians!).",
+      "outsideFenceWarning": "OCR J198/01 Sec D Depth Study: Q19 needs ZERO source provenance; Q20* awards 10/20 marks for AO3 evaluation of Prescribed Set Sources!",
       "subTopics": [
         {
           "id": "kt3_1",
@@ -412,29 +412,29 @@
           "dateFence": "356–323 BC",
           "outsideFenceTrap": "",
           "linkedLessonIndices": [
-            0
+            6
           ],
           "anchors": [
             {
               "id": "kt3_1_a1",
               "title": "The pursuits of Darius and Bessus; the murder of Cleitus",
               "dateTag": "KT 3.1",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The pursuits of Darius and Bessus; the murder of Cleitus\"?",
+              "lessonIndex": 6,
+              "recallPrompt": "What key facts and Prescribed Set Sources must you recall for: \"The pursuits of Darius and Bessus; the murder of Cleitus\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The pursuits of Darius and Bessus; the murder of Cleitus.",
-                "Prescribed Set Sources: Plutarch, Life of Alexander, 50–51 • Arrian, The Campaigns of Alexander, 4.8–4.9."
+                "When Bactrian satrap Bessus chained and fatally stabbed Darius III near Hecatompylus, Alexander draped his cloak over Darius and gave him royal burial at Persepolis, claiming to avenge him as rightful successor.",
+                "After Philotas failed twice to report Dimnus’ plot and was executed for treason by the army, Alexander sent camel riders to stab seventy-year-old Parmenio at Ecbatana before he could avenge his son. (Prescribed Sources: Plutarch, Life of Alexander, 50–51; Arrian, The Campaigns of Alexander, 4.8–4.9)."
               ],
               "examLens": {
-                "lensType": "OCR Paper 1 · Section D (Greek Depth Study · Set Sources)",
+                "lensType": "OCR Paper 1 · Section D (Greek Depth Study)",
                 "points": [
                   {
-                    "label": "AO3 Set Source Link",
-                    "text": "Anchor arguments in \"Plutarch, Life of Alexander, 50–51; Arrian, The Campaigns of Alexander, 4.8–4.9\" using short \"direct quotes\" in green."
+                    "label": "Prescribed Source Q17 & Q18 (5m + 5m)",
+                    "text": "Quote directly from Plutarch, Life of Alexander, 50–51 and evaluate its accuracy in historical context (avoid generic \"not born yet\" clichés!)."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The pursuits of Darius and Bessus; the murder of Cleitus\" against contrasting factors across Alexander the Great, 356–323 BC to reach a sustained judgement."
+                    "label": "Q20* 20-Mark Depth Essay (10 AO3)",
+                    "text": "Pair literary set extracts with archaeological coinage/artefacts to weigh \"The pursuits of Darius and Bessus; the murder of Cleitus\" across 356–323 BC."
                   }
                 ]
               },
@@ -444,22 +444,22 @@
               "id": "kt3_1_a2",
               "title": "His relationships with companions including Parmenio, Cleitus",
               "dateTag": "KT 3.1",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"His relationships with companions including Parmenio, Cleitus\"?",
+              "lessonIndex": 6,
+              "recallPrompt": "What key facts and Prescribed Set Sources must you recall for: \"His relationships with companions including Parmenio, Cleitus\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: His relationships with companions including Parmenio, Cleitus.",
-                "Prescribed Set Sources: Plutarch, Life of Alexander, 50–51 • Arrian, The Campaigns of Alexander, 4.8–4.9."
+                "Marching over the snowy Hindu Kush and crossing the wide River Oxus on chaff-stuffed leather tent floats, Alexander forced Spitamenes to hand Bessus over in a wooden collar for mutilation and execution.",
+                "After Alexander sacrificed to the Dioscuri instead of Dionysus, court flatterers belittled Philip II and mocked ambushed Macedonians, provoking drunken Cleitus to raise the arm that saved Alexander at Granicus. (Prescribed Sources: Plutarch, Life of Alexander, 50–51; Arrian, The Campaigns of Alexander, 4.8–4.9)."
               ],
               "examLens": {
-                "lensType": "OCR Paper 1 · Section D (Greek Depth Study · Set Sources)",
+                "lensType": "OCR Paper 1 · Section D (Greek Depth Study)",
                 "points": [
                   {
-                    "label": "AO3 Set Source Link",
-                    "text": "Anchor arguments in \"Plutarch, Life of Alexander, 50–51; Arrian, The Campaigns of Alexander, 4.8–4.9\" using short \"direct quotes\" in green."
+                    "label": "Prescribed Source Q17 & Q18 (5m + 5m)",
+                    "text": "Quote directly from Plutarch, Life of Alexander, 50–51 and evaluate its accuracy in historical context (avoid generic \"not born yet\" clichés!)."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"His relationships with companions including Parmenio, Cleitus\" against contrasting factors across Alexander the Great, 356–323 BC to reach a sustained judgement."
+                    "label": "Q20* 20-Mark Depth Essay (10 AO3)",
+                    "text": "Pair literary set extracts with archaeological coinage/artefacts to weigh \"His relationships with companions including Parmenio, Cleitus\" across 356–323 BC."
                   }
                 ]
               },
@@ -474,29 +474,29 @@
           "dateFence": "356–323 BC",
           "outsideFenceTrap": "",
           "linkedLessonIndices": [
-            0
+            7
           ],
           "anchors": [
             {
               "id": "kt3_2_a1",
               "title": "The adoption of Persian dress and customs; the changing aims of his expeditions and changing views of Persians and the Persian empire",
               "dateTag": "KT 3.2",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The adoption of Persian dress and customs; the changing aims of his expeditions and changing views of Persians and the Persian empire\"?",
+              "lessonIndex": 7,
+              "recallPrompt": "What key facts and Prescribed Set Sources must you recall for: \"The adoption of Persian dress and customs; the changing aims of his expeditions and changing views of Persians and the Persian empire\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The adoption of Persian dress and customs; the changing aims of his expeditions and changing views of Persians and the Persian empire.",
-                "Prescribed Set Sources: Arrian, The Campaigns of Alexander, 4.9–4.12."
+                "Moving from pan-Hellenic vengeance to permanent Asian kingship, Alexander realised 40,000 Macedonians needed Persian partners—appointing satraps like Mazaeus and training 30,000 Asian epigoni in sarissa warfare.",
+                "Wearing a hybrid Persian diadem, striped tunic, and belt (without trousers or upright tiara) and wedding Oxyartes’ daughter Roxane won Iranian loyalty and pacified Sogdiana. (Prescribed Sources: Arrian, The Campaigns of Alexander, 4.9–4.12)."
               ],
               "examLens": {
-                "lensType": "OCR Paper 1 · Section D (Greek Depth Study · Set Sources)",
+                "lensType": "OCR Paper 1 · Section D (Greek Depth Study)",
                 "points": [
                   {
-                    "label": "AO3 Set Source Link",
-                    "text": "Anchor arguments in \"Arrian, The Campaigns of Alexander, 4.9–4.12\" using short \"direct quotes\" in green."
+                    "label": "Prescribed Source Q17 & Q18 (5m + 5m)",
+                    "text": "Quote directly from Arrian, The Campaigns of Alexander, 4.9–4.12 and evaluate its accuracy in historical context (avoid generic \"not born yet\" clichés!)."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The adoption of Persian dress and customs; the changing aims of his expeditions and changing views of Persians and the Persian empire\" against contrasting factors across Alexander the Great, 356–323 BC to reach a sustained judgement."
+                    "label": "Q20* 20-Mark Depth Essay (10 AO3)",
+                    "text": "Pair literary set extracts with archaeological coinage/artefacts to weigh \"The adoption of Persian dress and customs; the changing aims of his expeditions and changing views of Persians and the Persian empire\" across 356–323 BC."
                   }
                 ]
               },
@@ -506,22 +506,22 @@
               "id": "kt3_2_a2",
               "title": "His relationships with companions including Callisthenes",
               "dateTag": "KT 3.2",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"His relationships with companions including Callisthenes\"?",
+              "lessonIndex": 7,
+              "recallPrompt": "What key facts and Prescribed Set Sources must you recall for: \"His relationships with companions including Callisthenes\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: His relationships with companions including Callisthenes.",
-                "Prescribed Set Sources: Arrian, The Campaigns of Alexander, 4.9–4.12."
+                "Persians bowed or blew a kiss to honour an earthly social superior, whereas Greeks reserved prostration strictly for immortal gods and linked it to Ammon worship and slavery.",
+                "At Bactra, Callisthenes argued divine worship belonged only to gods—winning quiet Macedonian approval—then drank from the golden cup without bowing, joking he left \"poorer by a kiss\". (Prescribed Sources: Arrian, The Campaigns of Alexander, 4.9–4.12)."
               ],
               "examLens": {
-                "lensType": "OCR Paper 1 · Section D (Greek Depth Study · Set Sources)",
+                "lensType": "OCR Paper 1 · Section D (Greek Depth Study)",
                 "points": [
                   {
-                    "label": "AO3 Set Source Link",
-                    "text": "Anchor arguments in \"Arrian, The Campaigns of Alexander, 4.9–4.12\" using short \"direct quotes\" in green."
+                    "label": "Prescribed Source Q17 & Q18 (5m + 5m)",
+                    "text": "Quote directly from Arrian, The Campaigns of Alexander, 4.9–4.12 and evaluate its accuracy in historical context (avoid generic \"not born yet\" clichés!)."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"His relationships with companions including Callisthenes\" against contrasting factors across Alexander the Great, 356–323 BC to reach a sustained judgement."
+                    "label": "Q20* 20-Mark Depth Essay (10 AO3)",
+                    "text": "Pair literary set extracts with archaeological coinage/artefacts to weigh \"His relationships with companions including Callisthenes\" across 356–323 BC."
                   }
                 ]
               },
@@ -536,29 +536,29 @@
           "dateFence": "356–323 BC",
           "outsideFenceTrap": "",
           "linkedLessonIndices": [
-            0
+            8
           ],
           "anchors": [
             {
               "id": "kt3_3_a1",
               "title": "The use of siege warfare at the Aornus Rock",
               "dateTag": "KT 3.3",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The use of siege warfare at the Aornus Rock\"?",
+              "lessonIndex": 8,
+              "recallPrompt": "What key facts and Prescribed Set Sources must you recall for: \"The use of siege warfare at the Aornus Rock\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The use of siege warfare at the Aornus Rock.",
-                "Prescribed Set Sources: Arrian, The Campaigns of Alexander, 4.28–4.30 • Silver tetradrachm minted by Ptolemy I showing Alexander with elephant scalp headdress."
+                "Assacenian tribesmen sheltered atop the sheer 7,000-foot Aornus plateau, and local stories claiming even Zeus’ son Heracles had failed to capture it fired Alexander’s heroic rivalry.",
+                "Soldiers cut 100 stakes each to build a timber-and-earth mound across the ravine (200 yards a day) under catapult cover, letting Alexander haul himself up first with 700 hypaspists when defenders tried fleeing. (Prescribed Sources: Arrian, The Campaigns of Alexander, 4.28–4.30; Silver tetradrachm minted by Ptolemy I showing Alexander with elephant scalp headdress)."
               ],
               "examLens": {
-                "lensType": "OCR Paper 1 · Section D (Greek Depth Study · Set Sources)",
+                "lensType": "OCR Paper 1 · Section D (Greek Depth Study)",
                 "points": [
                   {
-                    "label": "AO3 Set Source Link",
-                    "text": "Anchor arguments in \"Arrian, The Campaigns of Alexander, 4.28–4.30; Silver tetradrachm minted by Ptolemy I showing Alexander with elephant scalp headdress\" using short \"direct quotes\" in green."
+                    "label": "Prescribed Source Q17 & Q18 (5m + 5m)",
+                    "text": "Quote directly from Arrian, The Campaigns of Alexander, 4.28–4.30 and evaluate its accuracy in historical context (avoid generic \"not born yet\" clichés!)."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The use of siege warfare at the Aornus Rock\" against contrasting factors across Alexander the Great, 356–323 BC to reach a sustained judgement."
+                    "label": "Q20* 20-Mark Depth Essay (10 AO3)",
+                    "text": "Pair literary set extracts with archaeological coinage/artefacts to weigh \"The use of siege warfare at the Aornus Rock\" across 356–323 BC."
                   }
                 ]
               },
@@ -568,22 +568,22 @@
               "id": "kt3_3_a2",
               "title": "The final campaign in the Indus Valley including the mutiny at the Hyphasis",
               "dateTag": "KT 3.3",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The final campaign in the Indus Valley including the mutiny at the Hyphasis\"?",
+              "lessonIndex": 8,
+              "recallPrompt": "What key facts and Prescribed Set Sources must you recall for: \"The final campaign in the Indus Valley including the mutiny at the Hyphasis\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The final campaign in the Indus Valley including the mutiny at the Hyphasis.",
-                "Prescribed Set Sources: Arrian, The Campaigns of Alexander, 4.28–4.30 • Silver tetradrachm minted by Ptolemy I showing Alexander with elephant scalp headdress."
+                "Crossing the flooded Hydaspes in a night thunderstorm while Craterus pinned Porus’ camp, Alexander overcame 200 war elephants, founded Bucephala, restored Porus, and inspired Ptolemy I’s elephant-scalp coin.",
+                "Battered by Porus’ elephants, seventy days of rotting monsoon rains, and reports of thousands more elephants beyond the Ganges, veterans backed Coenus’ plea until Alexander turned back after three days sulking. (Prescribed Sources: Arrian, The Campaigns of Alexander, 4.28–4.30; Silver tetradrachm minted by Ptolemy I showing Alexander with elephant scalp headdress)."
               ],
               "examLens": {
-                "lensType": "OCR Paper 1 · Section D (Greek Depth Study · Set Sources)",
+                "lensType": "OCR Paper 1 · Section D (Greek Depth Study)",
                 "points": [
                   {
-                    "label": "AO3 Set Source Link",
-                    "text": "Anchor arguments in \"Arrian, The Campaigns of Alexander, 4.28–4.30; Silver tetradrachm minted by Ptolemy I showing Alexander with elephant scalp headdress\" using short \"direct quotes\" in green."
+                    "label": "Prescribed Source Q17 & Q18 (5m + 5m)",
+                    "text": "Quote directly from Arrian, The Campaigns of Alexander, 4.28–4.30 and evaluate its accuracy in historical context (avoid generic \"not born yet\" clichés!)."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The final campaign in the Indus Valley including the mutiny at the Hyphasis\" against contrasting factors across Alexander the Great, 356–323 BC to reach a sustained judgement."
+                    "label": "Q20* 20-Mark Depth Essay (10 AO3)",
+                    "text": "Pair literary set extracts with archaeological coinage/artefacts to weigh \"The final campaign in the Indus Valley including the mutiny at the Hyphasis\" across 356–323 BC."
                   }
                 ]
               },
@@ -598,7 +598,7 @@
       "number": 4,
       "title": "Key Topic 4: Return to Babylon, Susa, Hephaestion & Alexander's Death (325–323 BC)",
       "dateFence": "356–323 BC",
-      "outsideFenceWarning": "Stay focused inside 356–323 BC (J198/01 Sec D — zero AO4 modern historians!).",
+      "outsideFenceWarning": "OCR J198/01 Sec D Depth Study: Q19 needs ZERO source provenance; Q20* awards 10/20 marks for AO3 evaluation of Prescribed Set Sources!",
       "subTopics": [
         {
           "id": "kt4_1",
@@ -607,29 +607,29 @@
           "dateFence": "356–323 BC",
           "outsideFenceTrap": "",
           "linkedLessonIndices": [
-            0
+            9
           ],
           "anchors": [
             {
               "id": "kt4_1_a1",
               "title": "The difficulties encountered on the return journey to Babylon",
               "dateTag": "KT 4.1",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The difficulties encountered on the return journey to Babylon\"?",
+              "lessonIndex": 9,
+              "recallPrompt": "What key facts and Prescribed Set Sources must you recall for: \"The difficulties encountered on the return journey to Babylon\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The difficulties encountered on the return journey to Babylon.",
-                "Prescribed Set Sources: Arrian, The Campaigns of Alexander, 7.4."
+                "Marching along Balochistan’s barren Makran coast to dig wells for Nearchus’ delayed fleet and outdo Cyrus, blistered troops starved, ate baggage animals, and left sick comrades behind across sixty days of dunes.",
+                "Alexander poured a scarce helmet of water onto the sand to share his men’s thirst, survived a flash flood that drowned camp-followers, and executed corrupt governors like Susa’s Abulites who thought him dead. (Prescribed Sources: Arrian, The Campaigns of Alexander, 7.4)."
               ],
               "examLens": {
-                "lensType": "OCR Paper 1 · Section D (Greek Depth Study · Set Sources)",
+                "lensType": "OCR Paper 1 · Section D (Greek Depth Study)",
                 "points": [
                   {
-                    "label": "AO3 Set Source Link",
-                    "text": "Anchor arguments in \"Arrian, The Campaigns of Alexander, 7.4\" using short \"direct quotes\" in green."
+                    "label": "Prescribed Source Q17 & Q18 (5m + 5m)",
+                    "text": "Quote directly from Arrian, The Campaigns of Alexander, 7.4 and evaluate its accuracy in historical context (avoid generic \"not born yet\" clichés!)."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The difficulties encountered on the return journey to Babylon\" against contrasting factors across Alexander the Great, 356–323 BC to reach a sustained judgement."
+                    "label": "Q20* 20-Mark Depth Essay (10 AO3)",
+                    "text": "Pair literary set extracts with archaeological coinage/artefacts to weigh \"The difficulties encountered on the return journey to Babylon\" across 356–323 BC."
                   }
                 ]
               },
@@ -639,22 +639,22 @@
               "id": "kt4_1_a2",
               "title": "The mass marriages at Susa; Alexander's relationship with his army",
               "dateTag": "KT 4.1",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The mass marriages at Susa; Alexander's relationship with his army\"?",
+              "lessonIndex": 9,
+              "recallPrompt": "What key facts and Prescribed Set Sources must you recall for: \"The mass marriages at Susa; Alexander's relationship with his army\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The mass marriages at Susa; Alexander's relationship with his army.",
-                "Prescribed Set Sources: Arrian, The Campaigns of Alexander, 7.4."
+                "Following Persian custom, Alexander married Darius’ daughter Stateira (Barsine) and Artaxerxes III’s daughter Parysatis, gave Drypetis to Hephaestion so their children would be cousins, and wed 80 Companions to Iranian noblewomen.",
+                "Although Alexander gave gifts to 10,000 soldiers married to Asian women and paid 20,000 talents of debts anonymously, 30,000 sarissa-armed Asian epigoni and eastern cavalry made Macedonians fear replacement. (Prescribed Sources: Arrian, The Campaigns of Alexander, 7.4)."
               ],
               "examLens": {
-                "lensType": "OCR Paper 1 · Section D (Greek Depth Study · Set Sources)",
+                "lensType": "OCR Paper 1 · Section D (Greek Depth Study)",
                 "points": [
                   {
-                    "label": "AO3 Set Source Link",
-                    "text": "Anchor arguments in \"Arrian, The Campaigns of Alexander, 7.4\" using short \"direct quotes\" in green."
+                    "label": "Prescribed Source Q17 & Q18 (5m + 5m)",
+                    "text": "Quote directly from Arrian, The Campaigns of Alexander, 7.4 and evaluate its accuracy in historical context (avoid generic \"not born yet\" clichés!)."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The mass marriages at Susa; Alexander's relationship with his army\" against contrasting factors across Alexander the Great, 356–323 BC to reach a sustained judgement."
+                    "label": "Q20* 20-Mark Depth Essay (10 AO3)",
+                    "text": "Pair literary set extracts with archaeological coinage/artefacts to weigh \"The mass marriages at Susa; Alexander's relationship with his army\" across 356–323 BC."
                   }
                 ]
               },
@@ -669,29 +669,29 @@
           "dateFence": "356–323 BC",
           "outsideFenceTrap": "",
           "linkedLessonIndices": [
-            0
+            10
           ],
           "anchors": [
             {
               "id": "kt4_2_a1",
               "title": "The course of his life and his relationships with companions including Hephaestion",
               "dateTag": "KT 4.2",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The course of his life and his relationships with companions including Hephaestion\"?",
+              "lessonIndex": 10,
+              "recallPrompt": "What key facts and Prescribed Set Sources must you recall for: \"The course of his life and his relationships with companions including Hephaestion\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The course of his life and his relationships with companions including Hephaestion.",
-                "Prescribed Set Sources: Arrian, The Campaigns of Alexander, 7.14."
+                "Growing up together at Pella and Mieza, Hephaestion crowned Patroclus’ tomb beside Alexander crowning Achilles at Troy, and after Issus Alexander told Darius’ mother Sisygambis \"he too is Alexander\".",
+                "Unlike Parmenio, Cleitus, and Callisthenes who opposed Persian customs, Hephaestion backed integration, rose to Chiliarch and wed Drypetis at Susa—praised as \"lover of Alexander\" beside Craterus \"lover of the king\". (Prescribed Sources: Arrian, The Campaigns of Alexander, 7.14)."
               ],
               "examLens": {
-                "lensType": "OCR Paper 1 · Section D (Greek Depth Study · Set Sources)",
+                "lensType": "OCR Paper 1 · Section D (Greek Depth Study)",
                 "points": [
                   {
-                    "label": "AO3 Set Source Link",
-                    "text": "Anchor arguments in \"Arrian, The Campaigns of Alexander, 7.14\" using short \"direct quotes\" in green."
+                    "label": "Prescribed Source Q17 & Q18 (5m + 5m)",
+                    "text": "Quote directly from Arrian, The Campaigns of Alexander, 7.14 and evaluate its accuracy in historical context (avoid generic \"not born yet\" clichés!)."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The course of his life and his relationships with companions including Hephaestion\" against contrasting factors across Alexander the Great, 356–323 BC to reach a sustained judgement."
+                    "label": "Q20* 20-Mark Depth Essay (10 AO3)",
+                    "text": "Pair literary set extracts with archaeological coinage/artefacts to weigh \"The course of his life and his relationships with companions including Hephaestion\" across 356–323 BC."
                   }
                 ]
               },
@@ -706,29 +706,29 @@
           "dateFence": "356–323 BC",
           "outsideFenceTrap": "",
           "linkedLessonIndices": [
-            0
+            11
           ],
           "anchors": [
             {
               "id": "kt4_3_a1",
               "title": "Alexander's death and the differing explanations of the events surrounding it",
               "dateTag": "KT 4.3",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"Alexander's death and the differing explanations of the events surrounding it\"?",
+              "lessonIndex": 11,
+              "recallPrompt": "What key facts and Prescribed Set Sources must you recall for: \"Alexander's death and the differing explanations of the events surrounding it\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: Alexander's death and the differing explanations of the events surrounding it.",
-                "Prescribed Set Sources: Plutarch, Life of Alexander, 73–77 • Arrian, The Campaigns of Alexander, 7.24–7.26; 7.28–7.30."
+                "Chaldean priests warned Alexander not to enter Babylon facing west, ravens fought overhead, his diadem blew onto royal tombs in the marshes, and an escaped prisoner sat silently on his empty throne.",
+                "Already suspicious of regent Antipater after Olympias’ complaints and ordering Craterus to replace him, Alexander exploded when Antipater’s son Cassander laughed aloud at Persians performing proskynesis. (Prescribed Sources: Plutarch, Life of Alexander, 73–77; Arrian, The Campaigns of Alexander, 7.24–7.26; 7.28–7.30)."
               ],
               "examLens": {
-                "lensType": "OCR Paper 1 · Section D (Greek Depth Study · Set Sources)",
+                "lensType": "OCR Paper 1 · Section D (Greek Depth Study)",
                 "points": [
                   {
-                    "label": "AO3 Set Source Link",
-                    "text": "Anchor arguments in \"Plutarch, Life of Alexander, 73–77; Arrian, The Campaigns of Alexander, 7.24–7.26; 7.28–7.30\" using short \"direct quotes\" in green."
+                    "label": "Prescribed Source Q17 & Q18 (5m + 5m)",
+                    "text": "Quote directly from Plutarch, Life of Alexander, 73–77 and evaluate its accuracy in historical context (avoid generic \"not born yet\" clichés!)."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"Alexander's death and the differing explanations of the events surrounding it\" against contrasting factors across Alexander the Great, 356–323 BC to reach a sustained judgement."
+                    "label": "Q20* 20-Mark Depth Essay (10 AO3)",
+                    "text": "Pair literary set extracts with archaeological coinage/artefacts to weigh \"Alexander's death and the differing explanations of the events surrounding it\" across 356–323 BC."
                   }
                 ]
               },

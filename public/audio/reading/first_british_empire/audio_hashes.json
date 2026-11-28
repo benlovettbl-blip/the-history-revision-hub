@@ -40,6 +40,22 @@
       "badge": "Studio Male Historian · Archival Reading",
       "words": 207,
       "updatedAt": "2026-11-23T18:36:29.014Z"
+    },
+    "r5": {
+      "hash": "a83a822de868227c68cb86dc",
+      "bytes": 438476,
+      "voiceKey": "female_historian",
+      "badge": "Studio Female Historian · Classic Literature",
+      "words": 234,
+      "updatedAt": "2026-11-27T17:47:23.401Z"
+    },
+    "r6": {
+      "hash": "aeb314a6ec4d192d2a97915e",
+      "bytes": 336812,
+      "voiceKey": "female_historian",
+      "badge": "Studio Female Historian · Archival Reading",
+      "words": 208,
+      "updatedAt": "2026-11-27T17:47:24.192Z"
     }
   }
 }

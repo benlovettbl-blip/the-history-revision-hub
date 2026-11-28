@@ -3,25 +3,25 @@
   "schemaVersion": "v9-5ring-twigs",
   "optionCode": "J198/02 Sec A",
   "paperType": "OCR J198/02A",
-  "paperLabel": "OCR Paper 2 · Section A (Compulsory Period Study)",
+  "paperLabel": "OCR Paper 2 · Section A (Compulsory Longer Period Study)",
   "courseTitle": "The Foundations of Rome: From Kingship to Republic, 753–440 BC",
   "examDateBoundary": "753–440 BC",
-  "disclaimer": "Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). Independent educational resource by The History Revision Hub — not endorsed by OCR.",
+  "disclaimer": "Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). Independent educational resource by The History Revision Hub — not endorsed by Cambridge OCR.",
   "root": {
     "id": "root",
     "tier": 0,
-    "label": "The Foundations of Rome",
+    "label": "Foundations of Rome, 753–440 BC",
     "subLabel": "OCR J198/02 Sec A",
     "dateChip": "753–440 BC",
-    "gloss": "The Foundations of Rome: From Kingship to Republic, 753–440 BC (OCR Paper 2 · Section A (Compulsory Period Study)).",
+    "gloss": "The foundations of Rome: from kingship to republic, 753–440 BC (OCR Paper 2 · Section A Compulsory Longer Period Study).",
     "children": [
       {
         "id": "kt1",
         "keyTopicNumber": 1,
         "tier": 1,
         "side": "left",
-        "color": "#c2410c",
-        "label": "KT1: The legendary kings: Origins of Rome, 7",
+        "color": "#92400e",
+        "label": "KT1: Legendary Kings (753–616 BC)",
         "dateChip": "KT 1",
         "lessonIndex": 0,
         "stageIndex": 0,
@@ -40,8 +40,8 @@
               {
                 "id": "kt1_1_s1",
                 "tier": 3,
-                "label": "The Aeneas and Romulus foundation myths",
-                "dateChip": "Spec",
+                "label": "Aeneas & Romulus Myths",
+                "dateChip": "753 BC",
                 "lessonIndex": 0,
                 "stageIndex": 0,
                 "gloss": "The Aeneas and Romulus foundation myths",
@@ -49,31 +49,121 @@
                   {
                     "id": "kt1_1_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The Aeneas and Romulus foundation myths",
+                    "tag": "Trojan",
+                    "label": "Fall of Troy → Aeneas & Alba Longa",
                     "lessonIndex": 0,
                     "stageIndex": 0,
-                    "gloss": "The Aeneas and Romulus foundation myths"
+                    "gloss": "Fall of Troy → Aeneas & Alba Longa",
+                    "children": [
+                      {
+                        "id": "kt1_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Lavinium & Ascanius’ Silvian kings",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "gloss": "Lavinium & Ascanius’ Silvian kings"
+                      },
+                      {
+                        "id": "kt1_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Venus piety paired with Mars grit",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "gloss": "Venus piety paired with Mars grit"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Twins",
+                    "label": "She-wolf rescue → Palatine fratricide",
+                    "lessonIndex": 0,
+                    "stageIndex": 1,
+                    "gloss": "She-wolf rescue → Palatine fratricide",
+                    "children": [
+                      {
+                        "id": "kt1_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "6 vultures vs Romulus’ 12 birds",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "gloss": "6 vultures vs Romulus’ 12 birds"
+                      },
+                      {
+                        "id": "kt1_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Remus slain leaping wall 753 BC",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "gloss": "Remus slain leaping wall 753 BC"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt1_1_s2",
                 "tier": 3,
-                "label": "The nature and origin of the historical evidence …",
-                "dateChip": "Spec",
+                "label": "Archaeology & Geography",
+                "dateChip": "900–575 BC",
                 "lessonIndex": 0,
-                "stageIndex": 1,
+                "stageIndex": 3,
                 "gloss": "The nature and origin of the historical evidence for this period, including archaeological and geographical issues",
                 "children": [
                   {
                     "id": "kt1_1_s2_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The nature and origin of the historical evidence for this period, including archaeological and geographical issues",
+                    "tag": "Site",
+                    "label": "Tiber Island ford → salt-route hub",
                     "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The nature and origin of the historical evidence for this period, including archaeological and geographical issues"
+                    "stageIndex": 2,
+                    "gloss": "Tiber Island ford → salt-route hub",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "15 miles inland safe from pirates",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "gloss": "15 miles inland safe from pirates"
+                      },
+                      {
+                        "id": "kt1_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Via Salaria & steep volcanic hills",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "gloss": "Via Salaria & steep volcanic hills"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Spade",
+                    "label": "Palatine huts → gradual village union",
+                    "lessonIndex": 0,
+                    "stageIndex": 3,
+                    "gloss": "Palatine huts → gradual village union",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "8th-c. post-holes & Villanovan urns",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "gloss": "8th-c. post-holes & Villanovan urns"
+                      },
+                      {
+                        "id": "kt1_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Lapis Niger stele: archaic recei",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "gloss": "Lapis Niger stele: archaic recei"
+                      }
+                    ]
                   }
                 ]
               }
@@ -85,67 +175,137 @@
             "tier": 2,
             "label": "1.2 Romulus' Institutions, Sabines, Senate and Army",
             "dateChip": "1.2",
-            "lessonIndex": 0,
-            "stageIndex": 1,
+            "lessonIndex": 1,
+            "stageIndex": 0,
             "gloss": "Romulus' political initiatives; Rome's relationship with the Sabines; the role of the Senate; Romulus' death • Romulus' religious initiatives • Romulus' organisation of the Roman army; Romulus' conflicts with neighbouring communities",
             "children": [
               {
                 "id": "kt1_2_s1",
                 "tier": 3,
-                "label": "Romulus' political initiatives; Rome's relationsh…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 0,
+                "label": "Sabines, Curiae & Senate",
+                "dateChip": "c. 750 BC",
+                "lessonIndex": 1,
+                "stageIndex": 1,
                 "gloss": "Romulus' political initiatives; Rome's relationship with the Sabines; the role of the Senate; Romulus' death",
                 "children": [
                   {
                     "id": "kt1_2_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Romulus' political initiatives; Rome's relationship with the Sabines; the role of the Senate; Romulus' death",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "Romulus' political initiatives; Rome's relationship with the Sabines; the role of the Senate; Romulus' death"
+                    "tag": "Sabines",
+                    "label": "Asylum & abduction → Sabine union",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "gloss": "Asylum & abduction → Sabine union",
+                    "children": [
+                      {
+                        "id": "kt1_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Tarpeia’s betrayal on Capitol Hill",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "gloss": "Tarpeia’s betrayal on Capitol Hill"
+                      },
+                      {
+                        "id": "kt1_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Hersilia’s women forged dual rule",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "gloss": "Hersilia’s women forged dual rule"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s1_c2",
+                    "tier": 4,
+                    "tag": "State",
+                    "label": "3 tribes & 30 curiae → 100 patres",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "gloss": "3 tribes & 30 curiae → 100 patres",
+                    "children": [
+                      {
+                        "id": "kt1_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Comitia Curiata confirmed laws",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "gloss": "Comitia Curiata confirmed laws"
+                      },
+                      {
+                        "id": "kt1_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "100 fathers founded patrician order",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "gloss": "100 fathers founded patrician order"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt1_2_s2",
                 "tier": 3,
-                "label": "Romulus' religious initiatives",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 1,
+                "label": "Religion, Army & Quirinus",
+                "dateChip": "c. 716 BC",
+                "lessonIndex": 1,
+                "stageIndex": 4,
                 "gloss": "Romulus' religious initiatives",
                 "children": [
                   {
                     "id": "kt1_2_s2_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Romulus' religious initiatives",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "Romulus' religious initiatives"
-                  }
-                ]
-              },
-              {
-                "id": "kt1_2_s3",
-                "tier": 3,
-                "label": "Romulus' organisation of the Roman army; Romulus'…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 2,
-                "gloss": "Romulus' organisation of the Roman army; Romulus' conflicts with neighbouring communities",
-                "children": [
+                    "tag": "Warfare",
+                    "label": "Spolia opima → 3,000-man legion",
+                    "lessonIndex": 1,
+                    "stageIndex": 3,
+                    "gloss": "Spolia opima → 3,000-man legion",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Acron’s armour to Jupiter Feretrius",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "gloss": "Acron’s armour to Jupiter Feretrius"
+                      },
+                      {
+                        "id": "kt1_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "300 Celeres; Veii & Fidenae beaten",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "gloss": "300 Celeres; Veii & Fidenae beaten"
+                      }
+                    ]
+                  },
                   {
-                    "id": "kt1_2_s3_c1",
+                    "id": "kt1_2_s2_c2",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Romulus' organisation of the Roman army; Romulus' conflicts with neighbouring communities",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "Romulus' organisation of the Roman army; Romulus' conflicts with neighbouring communities"
+                    "tag": "Exit",
+                    "label": "Cloud storm → deified as Quirinus",
+                    "lessonIndex": 1,
+                    "stageIndex": 4,
+                    "gloss": "Cloud storm → deified as Quirinus",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Julius Proculus calmed senator plot",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "gloss": "Julius Proculus calmed senator plot"
+                      },
+                      {
+                        "id": "kt1_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Rival rumour: torn apart by patres",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "gloss": "Rival rumour: torn apart by patres"
+                      }
+                    ]
                   }
                 ]
               }
@@ -157,67 +317,137 @@
             "tier": 2,
             "label": "1.3 Numa Pompilius, Tullus Hostilius and Ancus Marcius",
             "dateChip": "1.3",
-            "lessonIndex": 0,
-            "stageIndex": 2,
+            "lessonIndex": 2,
+            "stageIndex": 0,
             "gloss": "The succession of Numa; Numa's diplomacy and religious policies; Numa's religious reforms • The legal system in the reign of Tullus Hostilius; Tullus Hostilius' conflict with Alba Longa • Ancus Marcius' expansion of Rome",
             "children": [
               {
                 "id": "kt1_3_s1",
                 "tier": 3,
-                "label": "The succession of Numa; Numa's diplomacy and reli…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 0,
+                "label": "Numa’s Religious Reforms",
+                "dateChip": "715–673 BC",
+                "lessonIndex": 2,
+                "stageIndex": 1,
                 "gloss": "The succession of Numa; Numa's diplomacy and religious policies; Numa's religious reforms",
                 "children": [
                   {
                     "id": "kt1_3_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The succession of Numa; Numa's diplomacy and religious policies; Numa's religious reforms",
-                    "lessonIndex": 0,
+                    "tag": "Peace",
+                    "label": "Egeria’s counsel → Janus shut 43 yrs",
+                    "lessonIndex": 2,
                     "stageIndex": 0,
-                    "gloss": "The succession of Numa; Numa's diplomacy and religious policies; Numa's religious reforms"
+                    "gloss": "Egeria’s counsel → Janus shut 43 yrs",
+                    "children": [
+                      {
+                        "id": "kt1_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Sabine from Cures confirmed by gods",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "gloss": "Sabine from Cures confirmed by gods"
+                      },
+                      {
+                        "id": "kt1_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "12-month lunar-solar ritual year",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "gloss": "12-month lunar-solar ritual year"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Priests",
+                    "label": "Pontiffs, Vestals & Salii shields",
+                    "lessonIndex": 2,
+                    "stageIndex": 1,
+                    "gloss": "Pontiffs, Vestals & Salii shields",
+                    "children": [
+                      {
+                        "id": "kt1_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Undying hearth fire & fetial priests",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "gloss": "Undying hearth fire & fetial priests"
+                      },
+                      {
+                        "id": "kt1_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Terminus stones curbed land theft",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "gloss": "Terminus stones curbed land theft"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt1_3_s2",
                 "tier": 3,
-                "label": "The legal system in the reign of Tullus Hostilius…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 1,
+                "label": "Tullus, Alba & Ancus’ Port",
+                "dateChip": "672–616 BC",
+                "lessonIndex": 2,
+                "stageIndex": 3,
                 "gloss": "The legal system in the reign of Tullus Hostilius; Tullus Hostilius' conflict with Alba Longa",
                 "children": [
                   {
                     "id": "kt1_3_s2_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The legal system in the reign of Tullus Hostilius; Tullus Hostilius' conflict with Alba Longa",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The legal system in the reign of Tullus Hostilius; Tullus Hostilius' conflict with Alba Longa"
-                  }
-                ]
-              },
-              {
-                "id": "kt1_3_s3",
-                "tier": 3,
-                "label": "Ancus Marcius' expansion of Rome",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 2,
-                "gloss": "Ancus Marcius' expansion of Rome",
-                "children": [
+                    "tag": "Alba",
+                    "label": "Horatii duel → Alba Longa razed",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "gloss": "Horatii duel → Alba Longa razed",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Horatius’ first provocatio appeal",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "gloss": "Horatius’ first provocatio appeal"
+                      },
+                      {
+                        "id": "kt1_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Mettius torn apart; Curia Hostilia",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "gloss": "Mettius torn apart; Curia Hostilia"
+                      }
+                    ]
+                  },
                   {
-                    "id": "kt1_3_s3_c1",
+                    "id": "kt1_3_s2_c2",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Ancus Marcius' expansion of Rome",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "Ancus Marcius' expansion of Rome"
+                    "tag": "Growth",
+                    "label": "Ancus’ fetial rites → Ostia founded",
+                    "lessonIndex": 2,
+                    "stageIndex": 4,
+                    "gloss": "Ancus’ fetial rites → Ostia founded",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Janiculum fort & Pons Sublicius",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "gloss": "Janiculum fort & Pons Sublicius"
+                      },
+                      {
+                        "id": "kt1_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Aventine Latins & coastal salt pans",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "gloss": "Aventine Latins & coastal salt pans"
+                      }
+                    ]
                   }
                 ]
               }
@@ -230,10 +460,10 @@
         "keyTopicNumber": 2,
         "tier": 1,
         "side": "right",
-        "color": "#b91c1c",
-        "label": "KT2: The Etruscan kings, 616–509 BC",
+        "color": "#991b1b",
+        "label": "KT2: Etruscan Kings (616–509 BC)",
         "dateChip": "KT 2",
-        "lessonIndex": 0,
+        "lessonIndex": 3,
         "stageIndex": 0,
         "gloss": "Key Time Span 2: The Etruscan kings, 616–509 BC",
         "children": [
@@ -243,67 +473,137 @@
             "tier": 2,
             "label": "2.1 Tarquinius Priscus, Urban Rome and Etruscan Power",
             "dateChip": "2.1",
-            "lessonIndex": 0,
+            "lessonIndex": 3,
             "stageIndex": 0,
             "gloss": "The manner in which each monarch gained power; the methods adopted by the Etruscan Kings to secure their power • The development of the city of Rome; the importance of the Tarquin's personal wealth in gaining popularity • The political and economic significance of Tarquinius Priscus' victories",
             "children": [
               {
                 "id": "kt2_1_s1",
                 "tier": 3,
-                "label": "The manner in which each monarch gained power; th…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
+                "label": "Priscus Gains & Keeps Power",
+                "dateChip": "616 BC",
+                "lessonIndex": 3,
                 "stageIndex": 0,
                 "gloss": "The manner in which each monarch gained power; the methods adopted by the Etruscan Kings to secure their power",
                 "children": [
                   {
                     "id": "kt2_1_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The manner in which each monarch gained power; the methods adopted by the Etruscan Kings to secure their power",
-                    "lessonIndex": 0,
+                    "tag": "Rise",
+                    "label": "Tanaquil’s eagle → ambitus speech",
+                    "lessonIndex": 3,
                     "stageIndex": 0,
-                    "gloss": "The manner in which each monarch gained power; the methods adopted by the Etruscan Kings to secure their power"
+                    "gloss": "Tanaquil’s eagle → ambitus speech",
+                    "children": [
+                      {
+                        "id": "kt2_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Wealthy Corinthian-Etruscan Lucumo",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "gloss": "Wealthy Corinthian-Etruscan Lucumo"
+                      },
+                      {
+                        "id": "kt2_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Sent Ancus’ sons away on a hunt",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "gloss": "Sent Ancus’ sons away on a hunt"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Grip",
+                    "label": "100 new senators → Etruscan symbols",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "gloss": "100 new senators → Etruscan symbols",
+                    "children": [
+                      {
+                        "id": "kt2_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Lesser-family patres backed Priscus",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "gloss": "Lesser-family patres backed Priscus"
+                      },
+                      {
+                        "id": "kt2_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "12 fasces, curule chair & purple",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "gloss": "12 fasces, curule chair & purple"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt2_1_s2",
                 "tier": 3,
-                "label": "The development of the city of Rome; the importan…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 1,
+                "label": "Urban Boom & War Spoils",
+                "dateChip": "616–579 BC",
+                "lessonIndex": 3,
+                "stageIndex": 2,
                 "gloss": "The development of the city of Rome; the importance of the Tarquin's personal wealth in gaining popularity",
                 "children": [
                   {
                     "id": "kt2_1_s2_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The development of the city of Rome; the importance of the Tarquin's personal wealth in gaining popularity",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The development of the city of Rome; the importance of the Tarquin's personal wealth in gaining popularity"
-                  }
-                ]
-              },
-              {
-                "id": "kt2_1_s3",
-                "tier": 3,
-                "label": "The political and economic significance of Tarqui…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 2,
-                "gloss": "The political and economic significance of Tarquinius Priscus' victories",
-                "children": [
+                    "tag": "City",
+                    "label": "War plunder → Cloaca & Circus games",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "gloss": "War plunder → Cloaca & Circus games",
+                    "children": [
+                      {
+                        "id": "kt2_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Drained marsh into paved Forum",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "gloss": "Drained marsh into paved Forum"
+                      },
+                      {
+                        "id": "kt2_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Chariot tiers & Capitoline vow",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "gloss": "Chariot tiers & Capitoline vow"
+                      }
+                    ]
+                  },
                   {
-                    "id": "kt2_1_s3_c1",
+                    "id": "kt2_1_s2_c2",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The political and economic significance of Tarquinius Priscus' victories",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The political and economic significance of Tarquinius Priscus' victories"
+                    "tag": "Cavalry",
+                    "label": "Attus Navius’ razor → cavalry doubled",
+                    "lessonIndex": 3,
+                    "stageIndex": 3,
+                    "gloss": "Attus Navius’ razor → cavalry doubled",
+                    "children": [
+                      {
+                        "id": "kt2_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Augur sliced whetstone in half",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "gloss": "Augur sliced whetstone in half"
+                      },
+                      {
+                        "id": "kt2_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Beat Latins, Sabines & Etruscans",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "gloss": "Beat Latins, Sabines & Etruscans"
+                      }
+                    ]
                   }
                 ]
               }
@@ -315,47 +615,137 @@
             "tier": 2,
             "label": "2.2 Servius Tullius: Omens, Reforms and Army Reorganisation",
             "dateChip": "2.2",
-            "lessonIndex": 0,
-            "stageIndex": 1,
+            "lessonIndex": 4,
+            "stageIndex": 0,
             "gloss": "Servius Tullius' reforms; the influence of omens ascribed to Servius Tullius • Reorganisation of the army; the political and economic significance of Servius Tullius' victories",
             "children": [
               {
                 "id": "kt2_2_s1",
                 "tier": 3,
-                "label": "Servius Tullius' reforms; the influence of omens …",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 0,
+                "label": "Flames, Tanaquil & Mastarna",
+                "dateChip": "578 BC",
+                "lessonIndex": 4,
+                "stageIndex": 1,
                 "gloss": "Servius Tullius' reforms; the influence of omens ascribed to Servius Tullius",
                 "children": [
                   {
                     "id": "kt2_2_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Servius Tullius' reforms; the influence of omens ascribed to Servius Tullius",
-                    "lessonIndex": 0,
+                    "tag": "Omen",
+                    "label": "Cradle flames → Tanaquil’s regency",
+                    "lessonIndex": 4,
                     "stageIndex": 0,
-                    "gloss": "Servius Tullius' reforms; the influence of omens ascribed to Servius Tullius"
+                    "gloss": "Cradle flames → Tanaquil’s regency",
+                    "children": [
+                      {
+                        "id": "kt2_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Hid Priscus’ murder from window",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "gloss": "Hid Priscus’ murder from window"
+                      },
+                      {
+                        "id": "kt2_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Ruled without popular curiate vote",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "gloss": "Ruled without popular curiate vote"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Fresco",
+                    "label": "Claudius’ Lyon speech → Mastarna",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "gloss": "Claudius’ Lyon speech → Mastarna",
+                    "children": [
+                      {
+                        "id": "kt2_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Vulci François Tomb: Macstrna",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "gloss": "Vulci François Tomb: Macstrna"
+                      },
+                      {
+                        "id": "kt2_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Caelius Vibenna settled Caelian Hill",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "gloss": "Caelius Vibenna settled Caelian Hill"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt2_2_s2",
                 "tier": 3,
-                "label": "Reorganisation of the army; the political and eco…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 1,
+                "label": "Census & Hoplite Classes",
+                "dateChip": "c. 550 BC",
+                "lessonIndex": 4,
+                "stageIndex": 2,
                 "gloss": "Reorganisation of the army; the political and economic significance of Servius Tullius' victories",
                 "children": [
                   {
                     "id": "kt2_2_s2_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Reorganisation of the army; the political and economic significance of Servius Tullius' victories",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "Reorganisation of the army; the political and economic significance of Servius Tullius' victories"
+                    "tag": "Census",
+                    "label": "5 wealth classes → 193 centuries",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "gloss": "5 wealth classes → 193 centuries",
+                    "children": [
+                      {
+                        "id": "kt2_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "18 equites + 80 Class I = majority",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "gloss": "18 equites + 80 Class I = majority"
+                      },
+                      {
+                        "id": "kt2_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Rich armed heavily & outvoted poor",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "gloss": "Rich armed heavily & outvoted poor"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s2_c2",
+                    "tier": 4,
+                    "tag": "City",
+                    "label": "4 urban tribes → Aventine Diana",
+                    "lessonIndex": 4,
+                    "stageIndex": 4,
+                    "gloss": "4 urban tribes → Aventine Diana",
+                    "children": [
+                      {
+                        "id": "kt2_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Quirinal, Viminal & Esquiline added",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "gloss": "Quirinal, Viminal & Esquiline added"
+                      },
+                      {
+                        "id": "kt2_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Latin League shrine cemented lead",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "gloss": "Latin League shrine cemented lead"
+                      }
+                    ]
                   }
                 ]
               }
@@ -367,47 +757,137 @@
             "tier": 2,
             "label": "2.3 Tyranny of Tarquinius Superbus and Evidence for the Etruscan Era",
             "dateChip": "2.3",
-            "lessonIndex": 0,
-            "stageIndex": 2,
+            "lessonIndex": 5,
+            "stageIndex": 0,
             "gloss": "The tyranny of Tarquinius Superbus; the impact of Tarquinius Superbus' military record • The nature and origin of the historical evidence for this period, including both the literary and archaeological sources",
             "children": [
               {
                 "id": "kt2_3_s1",
                 "tier": 3,
-                "label": "The tyranny of Tarquinius Superbus; the impact of…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 0,
+                "label": "Superbus’ Tyranny & Wars",
+                "dateChip": "535–509 BC",
+                "lessonIndex": 5,
+                "stageIndex": 1,
                 "gloss": "The tyranny of Tarquinius Superbus; the impact of Tarquinius Superbus' military record",
                 "children": [
                   {
                     "id": "kt2_3_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The tyranny of Tarquinius Superbus; the impact of Tarquinius Superbus' military record",
-                    "lessonIndex": 0,
+                    "tag": "Terror",
+                    "label": "Servius murdered → unconsulted Senate",
+                    "lessonIndex": 5,
                     "stageIndex": 0,
-                    "gloss": "The tyranny of Tarquinius Superbus; the impact of Tarquinius Superbus' military record"
+                    "gloss": "Servius murdered → unconsulted Senate",
+                    "children": [
+                      {
+                        "id": "kt2_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Tullia’s chariot on Vicus Sceleratus",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "gloss": "Tullia’s chariot on Vicus Sceleratus"
+                      },
+                      {
+                        "id": "kt2_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Armed guards & forced sewer labour",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "gloss": "Armed guards & forced sewer labour"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Empire",
+                    "label": "Poppy code → Gabii & Jupiter Temple",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "gloss": "Poppy code → Gabii & Jupiter Temple",
+                    "children": [
+                      {
+                        "id": "kt2_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Sextus took Gabii; Signia & Circeii",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "gloss": "Sextus took Gabii; Signia & Circeii"
+                      },
+                      {
+                        "id": "kt2_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Capitoline shrine & Sibylline Books",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "gloss": "Capitoline shrine & Sibylline Books"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt2_3_s2",
                 "tier": 3,
-                "label": "The nature and origin of the historical evidence …",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 1,
+                "label": "6th-Century Evidence Audit",
+                "dateChip": "616–509 BC",
+                "lessonIndex": 5,
+                "stageIndex": 4,
                 "gloss": "The nature and origin of the historical evidence for this period, including both the literary and archaeological sources",
                 "children": [
                   {
                     "id": "kt2_3_s2_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The nature and origin of the historical evidence for this period, including both the literary and archaeological sources",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The nature and origin of the historical evidence for this period, including both the literary and archaeological sources"
+                    "tag": "Texts",
+                    "label": "Greek tyrant tropes → Fabius’ dates",
+                    "lessonIndex": 5,
+                    "stageIndex": 3,
+                    "gloss": "Greek tyrant tropes → Fabius’ dates",
+                    "children": [
+                      {
+                        "id": "kt2_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Poppies copied Herodotus’ Periander",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "gloss": "Poppies copied Herodotus’ Periander"
+                      },
+                      {
+                        "id": "kt2_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "70–90yo age gap Priscus to Regillus",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "gloss": "70–90yo age gap Priscus to Regillus"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Stone",
+                    "label": "Sant’Omobono → Capitol & Pyrgi gold",
+                    "lessonIndex": 5,
+                    "stageIndex": 4,
+                    "gloss": "Sant’Omobono → Capitol & Pyrgi gold",
+                    "children": [
+                      {
+                        "id": "kt2_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Huge 6th-c. Jupiter tufa podium",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "gloss": "Huge 6th-c. Jupiter tufa podium"
+                      },
+                      {
+                        "id": "kt2_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Pyrgi plaques prove Caere kingship",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "gloss": "Pyrgi plaques prove Caere kingship"
+                      }
+                    ]
                   }
                 ]
               }
@@ -420,10 +900,10 @@
         "keyTopicNumber": 3,
         "tier": 1,
         "side": "left",
-        "color": "#2563eb",
-        "label": "KT3: Origins of the Republic, 509–494 BC",
+        "color": "#3730a3",
+        "label": "KT3: Origins of Republic (509–494 BC)",
         "dateChip": "KT 3",
-        "lessonIndex": 0,
+        "lessonIndex": 6,
         "stageIndex": 0,
         "gloss": "Key Time Span 3: Origins of the Republic, 509–494 BC",
         "children": [
@@ -433,27 +913,137 @@
             "tier": 2,
             "label": "3.1 Expulsion of Superbus, Consulship and Senate",
             "dateChip": "3.1",
-            "lessonIndex": 0,
+            "lessonIndex": 6,
             "stageIndex": 0,
             "gloss": "The removal of Tarquinius Superbus; the creation of the early Republic including the development of the Consulship and the Senate",
             "children": [
               {
                 "id": "kt3_1_s1",
                 "tier": 3,
-                "label": "The removal of Tarquinius Superbus; the creation …",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
+                "label": "Removal of Superbus",
+                "dateChip": "509 BC",
+                "lessonIndex": 6,
                 "stageIndex": 0,
                 "gloss": "The removal of Tarquinius Superbus; the creation of the early Republic including the development of the Consulship and the Senate",
                 "children": [
                   {
                     "id": "kt3_1_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The removal of Tarquinius Superbus; the creation of the early Republic including the development of the Consulship and the Senate",
-                    "lessonIndex": 0,
+                    "tag": "Spark",
+                    "label": "Lucretia’s knife → Brutus’ oath",
+                    "lessonIndex": 6,
                     "stageIndex": 0,
-                    "gloss": "The removal of Tarquinius Superbus; the creation of the early Republic including the development of the Consulship and the Senate"
+                    "gloss": "Lucretia’s knife → Brutus’ oath",
+                    "children": [
+                      {
+                        "id": "kt3_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Ardea wine bet & Sextus’ threat",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
+                        "gloss": "Ardea wine bet & Sextus’ threat"
+                      },
+                      {
+                        "id": "kt3_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Swore zero regnum ever in Rome",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
+                        "gloss": "Swore zero regnum ever in Rome"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Coup",
+                    "label": "Celeres tribune → gates barred",
+                    "lessonIndex": 6,
+                    "stageIndex": 1,
+                    "gloss": "Celeres tribune → gates barred",
+                    "children": [
+                      {
+                        "id": "kt3_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Forum vote stripped royal imperium",
+                        "lessonIndex": 6,
+                        "stageIndex": 1,
+                        "gloss": "Forum vote stripped royal imperium"
+                      },
+                      {
+                        "id": "kt3_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Ardea camp defected; Caere exile",
+                        "lessonIndex": 6,
+                        "stageIndex": 1,
+                        "gloss": "Ardea camp defected; Caere exile"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_1_s2",
+                "tier": 3,
+                "label": "Consulship & 300 Senate",
+                "dateChip": "509 BC",
+                "lessonIndex": 6,
+                "stageIndex": 2,
+                "gloss": "The removal of Tarquinius Superbus; the creation of the early Republic including the development of the Consulship and the Senate",
+                "children": [
+                  {
+                    "id": "kt3_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Checks",
+                    "label": "2 annual consuls → 300 conscripti",
+                    "lessonIndex": 6,
+                    "stageIndex": 2,
+                    "gloss": "2 annual consuls → 300 conscripti",
+                    "children": [
+                      {
+                        "id": "kt3_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Mutual veto & alternating 12 fasces",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "gloss": "Mutual veto & alternating 12 fasces"
+                      },
+                      {
+                        "id": "kt3_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Rex Sacrorum took sacred rites only",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "gloss": "Rex Sacrorum took sacred rites only"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Laws",
+                    "label": "Brutus’ sons slain → Publicola appeal",
+                    "lessonIndex": 6,
+                    "stageIndex": 4,
+                    "gloss": "Brutus’ sons slain → Publicola appeal",
+                    "children": [
+                      {
+                        "id": "kt3_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Enslaved Vindicius exposed plot",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "gloss": "Enslaved Vindicius exposed plot"
+                      },
+                      {
+                        "id": "kt3_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Lowered fasces & provocatio inside",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "gloss": "Lowered fasces & provocatio inside"
+                      }
+                    ]
                   }
                 ]
               }
@@ -465,27 +1055,137 @@
             "tier": 2,
             "label": "3.2 Silva Arsia, Lars Porsena and Lake Regillus",
             "dateChip": "3.2",
-            "lessonIndex": 0,
-            "stageIndex": 1,
+            "lessonIndex": 7,
+            "stageIndex": 0,
             "gloss": "Military challenges to the early Republic and the Roman response, including the Battle of Silva Arsia, the invasion of Lars Porsena and the Battle of Lake Regillus",
             "children": [
               {
                 "id": "kt3_2_s1",
                 "tier": 3,
-                "label": "Military challenges to the early Republic and the…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 0,
+                "label": "Silva Arsia & Lars Porsena",
+                "dateChip": "509–504 BC",
+                "lessonIndex": 7,
+                "stageIndex": 1,
                 "gloss": "Military challenges to the early Republic and the Roman response, including the Battle of Silva Arsia, the invasion of Lars Porsena and the Battle of Lake Regillus",
                 "children": [
                   {
                     "id": "kt3_2_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Military challenges to the early Republic and the Roman response, including the Battle of Silva Arsia, the invasion of Lars Porsena and the Battle of Lake Regillus",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "Military challenges to the early Republic and the Roman response, including the Battle of Silva Arsia, the invasion of Lars Porsena and the Battle of Lake Regillus"
+                    "tag": "Heroes",
+                    "label": "Silva Arsia → Cocles, Mucius, Cloelia",
+                    "lessonIndex": 7,
+                    "stageIndex": 1,
+                    "gloss": "Silva Arsia → Cocles, Mucius, Cloelia",
+                    "children": [
+                      {
+                        "id": "kt3_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Brutus & Arruns speared each other",
+                        "lessonIndex": 7,
+                        "stageIndex": 1,
+                        "gloss": "Brutus & Arruns speared each other"
+                      },
+                      {
+                        "id": "kt3_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Bridge stand, fire hand, Tiber swim",
+                        "lessonIndex": 7,
+                        "stageIndex": 1,
+                        "gloss": "Bridge stand, fire hand, Tiber swim"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Reality",
+                    "label": "Tacitus surrender → Aricia rescue",
+                    "lessonIndex": 7,
+                    "stageIndex": 2,
+                    "gloss": "Tacitus surrender → Aricia rescue",
+                    "children": [
+                      {
+                        "id": "kt3_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Pliny: treaty banned iron weapons",
+                        "lessonIndex": 7,
+                        "stageIndex": 2,
+                        "gloss": "Pliny: treaty banned iron weapons"
+                      },
+                      {
+                        "id": "kt3_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Latins & Cumae beat Arruns c. 504 BC",
+                        "lessonIndex": 7,
+                        "stageIndex": 2,
+                        "gloss": "Latins & Cumae beat Arruns c. 504 BC"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_2_s2",
+                "tier": 3,
+                "label": "Dictator & Lake Regillus",
+                "dateChip": "496–493 BC",
+                "lessonIndex": 7,
+                "stageIndex": 3,
+                "gloss": "Military challenges to the early Republic and the Roman response, including the Battle of Silva Arsia, the invasion of Lars Porsena and the Battle of Lake Regillus",
+                "children": [
+                  {
+                    "id": "kt3_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Crisis",
+                    "label": "6-month Dictator → Regillus victory",
+                    "lessonIndex": 7,
+                    "stageIndex": 3,
+                    "gloss": "6-month Dictator → Regillus victory",
+                    "children": [
+                      {
+                        "id": "kt3_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Aulus Postumius beat Mamilius’ host",
+                        "lessonIndex": 7,
+                        "stageIndex": 3,
+                        "gloss": "Aulus Postumius beat Mamilius’ host"
+                      },
+                      {
+                        "id": "kt3_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Dismounted horse; Castor & Pollux",
+                        "lessonIndex": 7,
+                        "stageIndex": 3,
+                        "gloss": "Dismounted horse; Castor & Pollux"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Treaty",
+                    "label": "Cumae death → 493 Foedus Cassianum",
+                    "lessonIndex": 7,
+                    "stageIndex": 4,
+                    "gloss": "Cumae death → 493 Foedus Cassianum",
+                    "children": [
+                      {
+                        "id": "kt3_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Superbus died at Cumae in 495 BC",
+                        "lessonIndex": 7,
+                        "stageIndex": 4,
+                        "gloss": "Superbus died at Cumae in 495 BC"
+                      },
+                      {
+                        "id": "kt3_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Equal Latin mutual defence pact",
+                        "lessonIndex": 7,
+                        "stageIndex": 4,
+                        "gloss": "Equal Latin mutual defence pact"
+                      }
+                    ]
                   }
                 ]
               }
@@ -497,47 +1197,137 @@
             "tier": 2,
             "label": "3.3 Patrician-Plebeian Tensions and Early Republican Evidence",
             "dateChip": "3.3",
-            "lessonIndex": 0,
-            "stageIndex": 2,
+            "lessonIndex": 8,
+            "stageIndex": 0,
             "gloss": "Impact of the foundation of the Republic upon the plebeian and patrician class, in particular the tensions developing between the two groups • The nature and origin of the historical evidence for this period",
             "children": [
               {
                 "id": "kt3_3_s1",
                 "tier": 3,
-                "label": "Impact of the foundation of the Republic upon the…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 0,
+                "label": "Patricians vs Plebeian Debt",
+                "dateChip": "509–494 BC",
+                "lessonIndex": 8,
+                "stageIndex": 2,
                 "gloss": "Impact of the foundation of the Republic upon the plebeian and patrician class, in particular the tensions developing between the two groups",
                 "children": [
                   {
                     "id": "kt3_3_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Impact of the foundation of the Republic upon the plebeian and patrician class, in particular the tensions developing between the two groups",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "Impact of the foundation of the Republic upon the plebeian and patrician class, in particular the tensions developing between the two groups"
+                    "tag": "Closure",
+                    "label": "Patrician monopoly → nexum chains",
+                    "lessonIndex": 8,
+                    "stageIndex": 1,
+                    "gloss": "Patrician monopoly → nexum chains",
+                    "children": [
+                      {
+                        "id": "kt3_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Consuls, Senate & sacred auspices",
+                        "lessonIndex": 8,
+                        "stageIndex": 1,
+                        "gloss": "Consuls, Senate & sacred auspices"
+                      },
+                      {
+                        "id": "kt3_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Raided farms + tributum war tax",
+                        "lessonIndex": 8,
+                        "stageIndex": 1,
+                        "gloss": "Raided farms + tributum war tax"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Split",
+                    "label": "495 veteran → Servilius vs Appius",
+                    "lessonIndex": 8,
+                    "stageIndex": 2,
+                    "gloss": "495 veteran → Servilius vs Appius",
+                    "children": [
+                      {
+                        "id": "kt3_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "28 chest scars & creditor whip marks",
+                        "lessonIndex": 8,
+                        "stageIndex": 2,
+                        "gloss": "28 chest scars & creditor whip marks"
+                      },
+                      {
+                        "id": "kt3_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Appius re-chained Volscian victors",
+                        "lessonIndex": 8,
+                        "stageIndex": 2,
+                        "gloss": "Appius re-chained Volscian victors"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt3_3_s2",
                 "tier": 3,
-                "label": "The nature and origin of the historical evidence …",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 1,
+                "label": "Early Republican Evidence",
+                "dateChip": "c. 500 BC",
+                "lessonIndex": 8,
+                "stageIndex": 4,
                 "gloss": "The nature and origin of the historical evidence for this period",
                 "children": [
                   {
                     "id": "kt3_3_s2_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The nature and origin of the historical evidence for this period",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The nature and origin of the historical evidence for this period"
+                    "tag": "Caution",
+                    "label": "390 BC fire → Gracchan retrojection",
+                    "lessonIndex": 8,
+                    "stageIndex": 3,
+                    "gloss": "390 BC fire → Gracchan retrojection",
+                    "children": [
+                      {
+                        "id": "kt3_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Livy 2.21/6.1 admits sparse records",
+                        "lessonIndex": 8,
+                        "stageIndex": 3,
+                        "gloss": "Livy 2.21/6.1 admits sparse records"
+                      },
+                      {
+                        "id": "kt3_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Claudii vs Valerii family eulogies",
+                        "lessonIndex": 8,
+                        "stageIndex": 3,
+                        "gloss": "Claudii vs Valerii family eulogies"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Proof",
+                    "label": "Saturn/Ceres shrines → Satricum stone",
+                    "lessonIndex": 8,
+                    "stageIndex": 4,
+                    "gloss": "Saturn/Ceres shrines → Satricum stone",
+                    "children": [
+                      {
+                        "id": "kt3_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Early plebeian Fasti names pre-485",
+                        "lessonIndex": 8,
+                        "stageIndex": 4,
+                        "gloss": "Early plebeian Fasti names pre-485"
+                      },
+                      {
+                        "id": "kt3_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Lapis Satricanus: Poplios Valesios",
+                        "lessonIndex": 8,
+                        "stageIndex": 4,
+                        "gloss": "Lapis Satricanus: Poplios Valesios"
+                      }
+                    ]
                   }
                 ]
               }
@@ -550,10 +1340,10 @@
         "keyTopicNumber": 4,
         "tier": 1,
         "side": "right",
-        "color": "#059669",
-        "label": "KT4: Securing the Republic, 494–440 BC",
+        "color": "#115e59",
+        "label": "KT4: Securing Republic (494–440 BC)",
         "dateChip": "KT 4",
-        "lessonIndex": 0,
+        "lessonIndex": 9,
         "stageIndex": 0,
         "gloss": "Key Time Span 4: Securing the Republic, 494–440 BC",
         "children": [
@@ -563,67 +1353,137 @@
             "tier": 2,
             "label": "4.1 Sicinius, First Secession and Plebeian Soldier Leverage",
             "dateChip": "4.1",
-            "lessonIndex": 0,
+            "lessonIndex": 9,
             "stageIndex": 0,
             "gloss": "The development of Plebeian influence on government; Sicinius and the First Secession of the Plebeians • Change and continuity in patrician and plebeian lives; the power of the patricians relative to the plebeians; problems facing the plebeian class • The military implications of the plebeian revolts and the role of soldiers in those revolts; impact of war upon Roman politics",
             "children": [
               {
                 "id": "kt4_1_s1",
                 "tier": 3,
-                "label": "The development of Plebeian influence on governme…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 0,
+                "label": "Sicinius & First Secession",
+                "dateChip": "494 BC",
+                "lessonIndex": 9,
+                "stageIndex": 1,
                 "gloss": "The development of Plebeian influence on government; Sicinius and the First Secession of the Plebeians",
                 "children": [
                   {
                     "id": "kt4_1_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The development of Plebeian influence on government; Sicinius and the First Secession of the Plebeians",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The development of Plebeian influence on government; Sicinius and the First Secession of the Plebeians"
+                    "tag": "Strike",
+                    "label": "Valerius betrayed → Mons Sacer camp",
+                    "lessonIndex": 9,
+                    "stageIndex": 1,
+                    "gloss": "Valerius betrayed → Mons Sacer camp",
+                    "children": [
+                      {
+                        "id": "kt4_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "10 legions beat 3 foes; debt blocked",
+                        "lessonIndex": 9,
+                        "stageIndex": 1,
+                        "gloss": "10 legions beat 3 foes; debt blocked"
+                      },
+                      {
+                        "id": "kt4_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Sicinius marched out peacefully",
+                        "lessonIndex": 9,
+                        "stageIndex": 1,
+                        "gloss": "Sicinius marched out peacefully"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Fable",
+                    "label": "Unguarded Rome → Menenius’ Belly",
+                    "lessonIndex": 9,
+                    "stageIndex": 2,
+                    "gloss": "Unguarded Rome → Menenius’ Belly",
+                    "children": [
+                      {
+                        "id": "kt4_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Hoplite boycott forced Senate talks",
+                        "lessonIndex": 9,
+                        "stageIndex": 2,
+                        "gloss": "Hoplite boycott forced Senate talks"
+                      },
+                      {
+                        "id": "kt4_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Limbs & stomach needed concordia",
+                        "lessonIndex": 9,
+                        "stageIndex": 2,
+                        "gloss": "Limbs & stomach needed concordia"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt4_1_s2",
                 "tier": 3,
-                "label": "Change and continuity in patrician and plebeian l…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 1,
+                "label": "Tribunes & Continuity",
+                "dateChip": "494–491 BC",
+                "lessonIndex": 9,
+                "stageIndex": 3,
                 "gloss": "Change and continuity in patrician and plebeian lives; the power of the patricians relative to the plebeians; problems facing the plebeian class",
                 "children": [
                   {
                     "id": "kt4_1_s2_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Change and continuity in patrician and plebeian lives; the power of the patricians relative to the plebeians; problems facing the plebeian class",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "Change and continuity in patrician and plebeian lives; the power of the patricians relative to the plebeians; problems facing the plebeian class"
-                  }
-                ]
-              },
-              {
-                "id": "kt4_1_s3",
-                "tier": 3,
-                "label": "The military implications of the plebeian revolts…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 2,
-                "gloss": "The military implications of the plebeian revolts and the role of soldiers in those revolts; impact of war upon Roman politics",
-                "children": [
+                    "tag": "Shield",
+                    "label": "Plebeian Tribunes → lex sacrata oath",
+                    "lessonIndex": 9,
+                    "stageIndex": 3,
+                    "gloss": "Plebeian Tribunes → lex sacrata oath",
+                    "children": [
+                      {
+                        "id": "kt4_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Auxilium rescue & intercessio veto",
+                        "lessonIndex": 9,
+                        "stageIndex": 3,
+                        "gloss": "Auxilium rescue & intercessio veto"
+                      },
+                      {
+                        "id": "kt4_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Aediles at Ceres’ Aventine temple",
+                        "lessonIndex": 9,
+                        "stageIndex": 3,
+                        "gloss": "Aediles at Ceres’ Aventine temple"
+                      }
+                    ]
+                  },
                   {
-                    "id": "kt4_1_s3_c1",
+                    "id": "kt4_1_s2_c2",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The military implications of the plebeian revolts and the role of soldiers in those revolts; impact of war upon Roman politics",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The military implications of the plebeian revolts and the role of soldiers in those revolts; impact of war upon Roman politics"
+                    "tag": "Limits",
+                    "label": "491 famine → Coriolanus & land gap",
+                    "lessonIndex": 9,
+                    "stageIndex": 4,
+                    "gloss": "491 famine → Coriolanus & land gap",
+                    "children": [
+                      {
+                        "id": "kt4_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Tribunes tried Coriolanus; Veturia",
+                        "lessonIndex": 9,
+                        "stageIndex": 4,
+                        "gloss": "Tribunes tried Coriolanus; Veturia"
+                      },
+                      {
+                        "id": "kt4_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Nexum & ager publicus stayed noble",
+                        "lessonIndex": 9,
+                        "stageIndex": 4,
+                        "gloss": "Nexum & ager publicus stayed noble"
+                      }
+                    ]
                   }
                 ]
               }
@@ -635,47 +1495,137 @@
             "tier": 2,
             "label": "4.2 Volero Publilius (471 BC) and the Appius Claudius Family",
             "dateChip": "4.2",
-            "lessonIndex": 0,
-            "stageIndex": 1,
+            "lessonIndex": 10,
+            "stageIndex": 0,
             "gloss": "The Volero Publilius uprising and the reforms of 471 • The impact of Appius Claudius and his family upon patrician and plebeian relations",
             "children": [
               {
                 "id": "kt4_2_s1",
                 "tier": 3,
-                "label": "The Volero Publilius uprising and the reforms of 471",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 0,
+                "label": "Volero & Reforms of 471",
+                "dateChip": "486–471 BC",
+                "lessonIndex": 10,
+                "stageIndex": 2,
                 "gloss": "The Volero Publilius uprising and the reforms of 471",
                 "children": [
                   {
                     "id": "kt4_2_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The Volero Publilius uprising and the reforms of 471",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The Volero Publilius uprising and the reforms of 471"
+                    "tag": "Spark",
+                    "label": "Cassius & Genucius → Volero resists",
+                    "lessonIndex": 10,
+                    "stageIndex": 1,
+                    "gloss": "Cassius & Genucius → Volero resists",
+                    "children": [
+                      {
+                        "id": "kt4_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Cassius slain 485; Genucius dead 473",
+                        "lessonIndex": 10,
+                        "stageIndex": 1,
+                        "gloss": "Cassius slain 485; Genucius dead 473"
+                      },
+                      {
+                        "id": "kt4_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Ex-centurion Volero threw off lictor",
+                        "lessonIndex": 10,
+                        "stageIndex": 1,
+                        "gloss": "Ex-centurion Volero threw off lictor"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Vote",
+                    "label": "471 Lex Publilia → Concilium Plebis",
+                    "lessonIndex": 10,
+                    "stageIndex": 2,
+                    "gloss": "471 Lex Publilia → Concilium Plebis",
+                    "children": [
+                      {
+                        "id": "kt4_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Ended patrician client curia votes",
+                        "lessonIndex": 10,
+                        "stageIndex": 2,
+                        "gloss": "Ended patrician client curia votes"
+                      },
+                      {
+                        "id": "kt4_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "5 Tribunes elected by local tribes",
+                        "lessonIndex": 10,
+                        "stageIndex": 2,
+                        "gloss": "5 Tribunes elected by local tribes"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt4_2_s2",
                 "tier": 3,
-                "label": "The impact of Appius Claudius and his family upon…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 1,
+                "label": "Appius Claudius Family",
+                "dateChip": "495–470 BC",
+                "lessonIndex": 10,
+                "stageIndex": 4,
                 "gloss": "The impact of Appius Claudius and his family upon patrician and plebeian relations",
                 "children": [
                   {
                     "id": "kt4_2_s2_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The impact of Appius Claudius and his family upon patrician and plebeian relations",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The impact of Appius Claudius and his family upon patrician and plebeian relations"
+                    "tag": "Clash",
+                    "label": "Younger Appius vs Laetorius & Quinctius",
+                    "lessonIndex": 10,
+                    "stageIndex": 3,
+                    "gloss": "Younger Appius vs Laetorius & Quinctius",
+                    "children": [
+                      {
+                        "id": "kt4_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Tried arresting sacrosanct Laetorius",
+                        "lessonIndex": 10,
+                        "stageIndex": 3,
+                        "gloss": "Tried arresting sacrosanct Laetorius"
+                      },
+                      {
+                        "id": "kt4_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Calm Quinctius saved Senate peace",
+                        "lessonIndex": 10,
+                        "stageIndex": 3,
+                        "gloss": "Calm Quinctius saved Senate peace"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Mutiny",
+                    "label": "Passive Volsci loss → decimation",
+                    "lessonIndex": 10,
+                    "stageIndex": 4,
+                    "gloss": "Passive Volsci loss → decimation",
+                    "children": [
+                      {
+                        "id": "kt4_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Every 10th soldier executed by lot",
+                        "lessonIndex": 10,
+                        "stageIndex": 4,
+                        "gloss": "Every 10th soldier executed by lot"
+                      },
+                      {
+                        "id": "kt4_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Died unbowed in 470 BC tribune trial",
+                        "lessonIndex": 10,
+                        "stageIndex": 4,
+                        "gloss": "Died unbowed in 470 BC tribune trial"
+                      }
+                    ]
                   }
                 ]
               }
@@ -687,67 +1637,137 @@
             "tier": 2,
             "label": "4.3 Decemvirates, Twelve Tables, Second Secession and Valerio-Horatian Laws",
             "dateChip": "4.3",
-            "lessonIndex": 0,
-            "stageIndex": 2,
+            "lessonIndex": 11,
+            "stageIndex": 0,
             "gloss": "The Decemvirates, Second Secession and Twelve Tables • The Valerio-Horatian laws and the other reforms of the 440s • The nature and origin of the historical evidence for this period",
             "children": [
               {
                 "id": "kt4_3_s1",
                 "tier": 3,
-                "label": "The Decemvirates, Second Secession and Twelve Tables",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 0,
+                "label": "Decemvirates & 12 Tables",
+                "dateChip": "462–449 BC",
+                "lessonIndex": 11,
+                "stageIndex": 1,
                 "gloss": "The Decemvirates, Second Secession and Twelve Tables",
                 "children": [
                   {
                     "id": "kt4_3_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The Decemvirates, Second Secession and Twelve Tables",
-                    "lessonIndex": 0,
+                    "tag": "Code",
+                    "label": "Terentilius & Athens → Ten Tables",
+                    "lessonIndex": 11,
                     "stageIndex": 0,
-                    "gloss": "The Decemvirates, Second Secession and Twelve Tables"
+                    "gloss": "Terentilius & Athens → Ten Tables",
+                    "children": [
+                      {
+                        "id": "kt4_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "451 First Decemvirate ruled fairly",
+                        "lessonIndex": 11,
+                        "stageIndex": 0,
+                        "gloss": "451 First Decemvirate ruled fairly"
+                      },
+                      {
+                        "id": "kt4_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "450 Appius Crassus: 120 lictors",
+                        "lessonIndex": 11,
+                        "stageIndex": 0,
+                        "gloss": "450 Appius Crassus: 120 lictors"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Revolt",
+                    "label": "Table XI & Verginia → 449 Secession",
+                    "lessonIndex": 11,
+                    "stageIndex": 2,
+                    "gloss": "Table XI & Verginia → 449 Secession",
+                    "children": [
+                      {
+                        "id": "kt4_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Siccius murdered; Verginius’ knife",
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
+                        "gloss": "Siccius murdered; Verginius’ knife"
+                      },
+                      {
+                        "id": "kt4_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Both armies marched to Mons Sacer",
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
+                        "gloss": "Both armies marched to Mons Sacer"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt4_3_s2",
                 "tier": 3,
-                "label": "The Valerio-Horatian laws and the other reforms o…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 1,
+                "label": "Valerio-Horatian & 440s",
+                "dateChip": "449–440 BC",
+                "lessonIndex": 11,
+                "stageIndex": 3,
                 "gloss": "The Valerio-Horatian laws and the other reforms of the 440s",
                 "children": [
                   {
                     "id": "kt4_3_s2_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The Valerio-Horatian laws and the other reforms of the 440s",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The Valerio-Horatian laws and the other reforms of the 440s"
-                  }
-                ]
-              },
-              {
-                "id": "kt4_3_s3",
-                "tier": 3,
-                "label": "The nature and origin of the historical evidence …",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 2,
-                "gloss": "The nature and origin of the historical evidence for this period",
-                "children": [
+                    "tag": "Statute",
+                    "label": "449 laws → Canuleia & 444 Tribunes",
+                    "lessonIndex": 11,
+                    "stageIndex": 3,
+                    "gloss": "449 laws → Canuleia & 444 Tribunes",
+                    "children": [
+                      {
+                        "id": "kt4_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Appeal, sacrosanctity & plebiscita",
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
+                        "gloss": "Appeal, sacrosanctity & plebiscita"
+                      },
+                      {
+                        "id": "kt4_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "445 marriage; 444 Consular Tribunes",
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
+                        "gloss": "445 marriage; 444 Consular Tribunes"
+                      }
+                    ]
+                  },
                   {
-                    "id": "kt4_3_s3_c1",
+                    "id": "kt4_3_s2_c2",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The nature and origin of the historical evidence for this period",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The nature and origin of the historical evidence for this period"
+                    "tag": "Audit",
+                    "label": "12 Tables Latin vs Lucretia mirror",
+                    "lessonIndex": 11,
+                    "stageIndex": 4,
+                    "gloss": "12 Tables Latin vs Lucretia mirror",
+                    "children": [
+                      {
+                        "id": "kt4_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "443 Censors; Maelius slain 439 BC",
+                        "lessonIndex": 11,
+                        "stageIndex": 4,
+                        "gloss": "443 Censors; Maelius slain 439 BC"
+                      },
+                      {
+                        "id": "kt4_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Cicero’s clauses vs Verginia echo",
+                        "lessonIndex": 11,
+                        "stageIndex": 4,
+                        "gloss": "Cicero’s clauses vs Verginia echo"
+                      }
+                    ]
                   }
                 ]
               }

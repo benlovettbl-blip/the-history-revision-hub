@@ -82,7 +82,7 @@ export const POST_WAR_BRITAIN_CORNERS = {
       {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
         label: "WORKPLACE DEMOTION",
-        title: "Refusal to Recognize Qualifications & Trade Union Colour Bars",
+        title: "Refusal to Recognise Qualifications & Trade Union Colour Bars",
         detail: "Qualified Caribbean teachers, accountants, and skilled tradesmen were systematically denied jobs, forced to take menial positions as hospital cleaners and railway porters.",
         starter: "&ldquo;Our corner was decisive because employers and trade unions refused to recognise Caribbean qualifications, trapping skilled workers in low-wage drudgery...&rdquo;"
       },
@@ -142,7 +142,7 @@ export const POST_WAR_BRITAIN_CORNERS = {
         corner: "Corner 1", location: "Front Left", color: "#dc2626", bg: "#fef2f2", border: "#fca5a5", badgeBg: "#fee2e2",
         label: "MASS POPULAR PROTEST",
         title: "The CND & 100,000 Marchers to Aldermaston (1958)",
-        detail: "The Campaign for Nuclear Disarmament created the universal peace symbol and mobilized tens of thousands of ordinary citizens in annual protest marches across Britain.",
+        detail: "The Campaign for Nuclear Disarmament created the universal peace symbol and mobilised tens of thousands of ordinary citizens in annual protest marches across Britain.",
         starter: "&ldquo;Our corner was decisive because the CND mobilised the largest mass protest movement in post-war British history against nuclear annihilation...&rdquo;"
       },
       {
@@ -161,7 +161,7 @@ export const POST_WAR_BRITAIN_CORNERS = {
       },
       {
         corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
-        label: "CIVIL DEFENSE FARCICALITY",
+        label: "CIVIL DEFENCE FARCICALITY",
         title: "Mocking 'Protect and Survive' Pamphlets",
         detail: "Government advice to paint windowpanes white and hide under mattresses leaning against walls was widely ridiculed, fostering cynical distrust of state authority.",
         starter: "&ldquo;Our corner was decisive because the ridiculous advice in 'Protect and Survive' exposed the helplessness of the British state in the atomic age...&rdquo;"

@@ -789,7 +789,7 @@ export function renderQuizZone(container, unitData) {
       color = '#ca8a04'; // yellow
       icon = 'fa-star';
     } else {
-      message = 'Keep practicing! Review your notes and try again.';
+      message = 'Keep practising! Review your notes and try again.';
       color = '#dc2626'; // red
       icon = 'fa-book-open';
     }

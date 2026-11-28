@@ -1,0 +1,955 @@
+{
+  "unitId": "american_west",
+  "schemaVersion": "v1-curated-living-timeline",
+  "courseTitle": "The American West, c1835–c1895",
+  "eyebrow": "EDEXCEL GCSE OPTION P3 (PAPER 2P) • CHRONOLOGICAL & 4-STRAND THEMATIC TIMELINE • 24 MILESTONES",
+  "beatLabels": {
+    "catalyst": "1. Trigger / Cause",
+    "turningPoint": "2. Key Action / Turning Point",
+    "impact": "3. Consequence & Importance (Q1/Q3)",
+    "bridgeBadge": "🔗 Q2 Narrative Bridge"
+  },
+  "streamFilters": [
+    {
+      "id": "indigenous_peoples",
+      "label": "Indigenous Peoples & US Policy"
+    },
+    {
+      "id": "migration_settlement",
+      "label": "Migration, Railroads & Farming"
+    },
+    {
+      "id": "ranching_cattle",
+      "label": "Ranching & Cattle Industry"
+    },
+    {
+      "id": "law_conflict",
+      "label": "Lawlessness, Sheriffs & Range Wars"
+    }
+  ],
+  "eras": [
+    {
+      "id": "kt1",
+      "code": "KT 1",
+      "badge": "KEY TOPIC 1",
+      "pillLabel": "KT 1: Early Settlement (c1835–62)",
+      "title": "Key Topic 1: The Early Settlement of the West, c1835–c1862",
+      "color": "#92400e",
+      "accent": "#d97706",
+      "softBg": "#fffbeb",
+      "softBorder": "#fde68a"
+    },
+    {
+      "id": "kt2",
+      "code": "KT 2",
+      "badge": "KEY TOPIC 2",
+      "pillLabel": "KT 2: Development of Plains (c1862–76)",
+      "title": "Key Topic 2: Development of the Plains, c1862–c1876",
+      "color": "#1e3a8a",
+      "accent": "#2563eb",
+      "softBg": "#eff6ff",
+      "softBorder": "#bfdbfe"
+    },
+    {
+      "id": "kt3",
+      "code": "KT 3",
+      "badge": "KEY TOPIC 3",
+      "pillLabel": "KT 3: Conflict & Conquest (c1876–95)",
+      "title": "Key Topic 3: Later Developments in the West, c1876–c1895",
+      "color": "#0f766e",
+      "accent": "#0d9488",
+      "softBg": "#f0fdfa",
+      "softBorder": "#99f6e4"
+    }
+  ],
+  "milestones": [
+    {
+      "num": 1,
+      "id": "american_west_ms_1",
+      "era": "kt1",
+      "stream": "indigenous_peoples",
+      "date": "c1835–50",
+      "shortDate": "c1835",
+      "shortTitle": "The Buffalo Hunt & Means of Survival",
+      "title": "The Buffalo Hunt & Means of Survival (c1835–50)",
+      "specTag": "KT 1.1 • Indigenous Peoples",
+      "enquiryQuestion": "Why was the buffalo central to daily survival on the Plains?",
+      "lessonIndex": 0,
+      "stageNum": 2,
+      "imageUrl": "/images/american_west/l01_p1_catlin_buffalo_chase.jpg",
+      "imageCaption": "George Catlin painting of a mounted buffalo chase on the northern Plains (1832–33, Smithsonian American Art Museum), showing the horsemanship that underpinned band survival.",
+      "mapUrl": "/images/american_west/atlas/aw_atlas_era_1_early_settlement_1835_62.svg",
+      "mapCaption": "Reference Map: Early Settlement, Trails & the 1851 Fort Laramie Boundaries (c1835–c1862).",
+      "catalyst": "Those mobile bands survived by following one essential animal across the grasslands...",
+      "turningPoint": "[2.1] On the treeless grasslands, ways of life and means of survival on the Plains depended almost wholly on vast migrating herds of buffalo, known to the Lakota as *Tatanka*. Warrior societies policed communal summer hunts closely so lone riders could not startle the herd before mounted hunters rode alongside on swift horses.",
+      "impact": "Following migrating herds year-round required ingenious portable housing and transport...",
+      "bridgeToNext": "Living so closely with the prairie shaped a profound spiritual view of nature and land...",
+      "keyAgents": [],
+      "keyTerms": [
+        {
+          "term": "Indigenous peoples of the Plains",
+          "definition": "Diverse Native American nations—including the Lakota Sioux, Cheyenne, Crow, Arapaho, and Comanche—who lived across the Great Plains."
+        },
+        {
+          "term": "Band",
+          "definition": "A mobile social unit of roughly thirty to fifty Plains families who camped, migrated, and hunted together under respected chiefs and elders."
+        },
+        {
+          "term": "Tipi",
+          "definition": "A conical portable home made from tall wooden poles and sewn buffalo hides, owned by women and dismantled in about ten minutes."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "id": "american_west_ms_2",
+      "era": "kt1",
+      "stream": "indigenous_peoples",
+      "date": "Sacred Circle",
+      "shortDate": "Sacred Circle",
+      "shortTitle": "Wakan Tanka & Sacred Beliefs About Land and Nature",
+      "title": "Wakan Tanka & Sacred Beliefs About Land and Nature (Sacred Circle)",
+      "specTag": "KT 1.1 • Indigenous Peoples",
+      "enquiryQuestion": "Why did Indigenous beliefs about land clash with white settlement?",
+      "lessonIndex": 0,
+      "stageNum": 4,
+      "imageUrl": "/images/american_west/l01_p2_travois_plains.jpg",
+      "imageCaption": "A Cheyenne horse pulling a wooden A-frame travois across the Plains; the same lodge poles supported the family tipi and carried household goods on the march.",
+      "mapUrl": "/images/american_west/atlas/aw_atlas_era_1_early_settlement_1835_62.svg",
+      "mapCaption": "Reference Map: Early Settlement, Trails & the 1851 Fort Laramie Boundaries (c1835–c1862).",
+      "catalyst": "Living so closely with the prairie shaped a profound spiritual view of nature and land...",
+      "turningPoint": "[4.1] Indigenous beliefs about land and nature rested on spiritual kinship rather than private ownership. Lakota families revered Wakan Tanka, the Great Spirit, believing every rock, eagle, river, and plant shared one sacred circle of life. Young people fasted alone on a vision quest to seek a guardian spirit, while summer Sun Dance ceremonies renewed tribal harmony.",
+      "impact": "Those spiritual values also governed how Plains warriors measured wealth and fought...",
+      "bridgeToNext": "From 1836 onwards, thousands of white migrants began crossing these Plains homelands...",
+      "keyAgents": [],
+      "keyTerms": [
+        {
+          "term": "Travois",
+          "definition": "An A-frame wooden sled formed from lashed tipi poles and pulled by a horse or dog to carry camp belongings across the Plains."
+        },
+        {
+          "term": "Wakan Tanka",
+          "definition": "The Lakota name for the Great Spirit, whose spiritual power connected humans, buffalo, land, and sky inside one sacred circle."
+        },
+        {
+          "term": "Pahá Sápa",
+          "definition": "The Lakota name for the Black Hills of South Dakota and Wyoming, revered as the sacred spiritual heart of creation."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "id": "american_west_ms_3",
+      "era": "kt1",
+      "stream": "migration_settlement",
+      "date": "1846–47",
+      "shortDate": "1846",
+      "shortTitle": "Overland Hazards & the Tragedy of the Donner Party",
+      "title": "Overland Hazards & the Tragedy of the Donner Party (1846–47)",
+      "specTag": "KT 1.2 • Migration & Settlement",
+      "enquiryQuestion": "Why did the Donner Party expedition end in disaster in 1846–47?",
+      "lessonIndex": 1,
+      "stageNum": 2,
+      "imageUrl": "/images/american_west/l02_p1_oregon_trail_relief_route.jpg",
+      "imageCaption": "Topographic relief map of the Oregon Trail route from Independence, Missouri across the Great Plains and South Pass to Oregon’s fertile Willamette Valley.",
+      "mapUrl": "/images/american_west/atlas/aw_atlas_era_1_early_settlement_1835_62.svg",
+      "mapCaption": "Reference Map: Early Settlement, Trails & the 1851 Fort Laramie Boundaries (c1835–c1862).",
+      "catalyst": "Yet crossing 3,200 kilometres before winter blizzards punished any mistake in timing or route...",
+      "turningPoint": "[2.1] Early migration to c1850 demanded strict preparation across a 3,200-kilometre journey lasting five months. Families left Independence, Missouri in April so oxen found spring grass yet crossed the Sierra Nevada mountains before November blizzards, facing cholera, river drownings, and broken axles. The experiences of the Donner Party in 1846–47 exposed how fatal poor timing and untested shortcuts proved.",
+      "impact": "At that exact moment, a persecuted religious community proved what disciplined planning could achieve...",
+      "bridgeToNext": "Reaching the arid Salt Lake basin succeeded only because Young reorganised land and water—just as gold erupted in California...",
+      "keyAgents": [],
+      "keyTerms": [
+        {
+          "term": "Manifest Destiny",
+          "definition": "The 1845 belief coined by John O’Sullivan that God intended white Americans to populate, farm, and govern the entire North American continent."
+        },
+        {
+          "term": "Oregon Trail",
+          "definition": "The 3,200-kilometre overland wagon route from Independence, Missouri through South Pass to fertile Oregon, used by wheeled wagons from 1836."
+        },
+        {
+          "term": "Donner Party",
+          "definition": "An 1846–47 migrant group delayed by the untested Hastings Cutoff and trapped by early snow at Donner Pass, where starvation drove survivors to eat the dead."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "id": "american_west_ms_4",
+      "era": "kt1",
+      "stream": "migration_settlement",
+      "date": "1847–55",
+      "shortDate": "1847",
+      "shortTitle": "Salt Lake Settlement & the 1849 California Gold Rush",
+      "title": "Salt Lake Settlement & the 1849 California Gold Rush (1847–55)",
+      "specTag": "KT 1.2 • Migration & Settlement",
+      "enquiryQuestion": "How did Salt Lake settlement and the 1849 Gold Rush transform the West?",
+      "lessonIndex": 1,
+      "stageNum": 4,
+      "imageUrl": "/images/american_west/l02_p2_donner_pass_sierra.jpg",
+      "imageCaption": "Donner Lake viewed from Donner Pass in the Sierra Nevada mountains, where early October 1846 snowstorms trapped the delayed Donner Party.",
+      "mapUrl": "/images/american_west/atlas/aw_atlas_era_1_early_settlement_1835_62.svg",
+      "mapCaption": "Reference Map: Early Settlement, Trails & the 1851 Fort Laramie Boundaries (c1835–c1862).",
+      "catalyst": "Reaching the arid Salt Lake basin succeeded only because Young reorganised land and water—just as gold erupted in California...",
+      "turningPoint": "[4.1] To overcome arid Salt Lake soil, Brigham Young abolished private water rights and dug communal irrigation ditches from mountain streams. He also allocated farm plots by family size and created the Perpetual Emigrating Fund to bring poor European converts west. Even after the 1848 Mexican Cession placed Utah inside the USA, Young governed Utah Territory as a thriving religious community.",
+      "impact": "Yet almost all non-Mormon migrants still bypassed the open Great Plains themselves...",
+      "bridgeToNext": "Inside those exploding California mining camps, instant population growth created acute lawlessness...",
+      "keyAgents": [],
+      "keyTerms": [
+        {
+          "term": "Brigham Young",
+          "definition": "Leader of the Mormon Church after Joseph Smith’s 1844 murder who organised the disciplined 1846–47 trek to Utah’s Great Salt Lake Valley."
+        },
+        {
+          "term": "Perpetual Emigrating Fund",
+          "definition": "Revolving Mormon Church fund established in 1849 to pay travel costs for poor converts migrating from Europe and the East to Utah."
+        },
+        {
+          "term": "Forty-Niners",
+          "definition": "Around 100,000 prospectors from across America and the world who surged into California in 1849 following gold discoveries at Sutter’s Mill."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "id": "american_west_ms_5",
+      "era": "kt1",
+      "stream": "migration_settlement",
+      "date": "1848–60",
+      "shortDate": "1848",
+      "shortTitle": "Weak Federal Justice: Distance, Sheriffs & Corrupt Officials",
+      "title": "Weak Federal Justice: Distance, Sheriffs & Corrupt Officials (1848–60)",
+      "specTag": "KT 1.3 • Law, Order & Conflict",
+      "enquiryQuestion": "Why did official US law enforcement struggle in early western towns?",
+      "lessonIndex": 2,
+      "stageNum": 2,
+      "imageUrl": "/images/american_west/l03_p3_stagecoach_wells_fargo.jpg",
+      "imageCaption": "Original Wells Fargo Concord stagecoach No. 251; armed express guards rode shotgun to defend gold shipments from frontier road agents.",
+      "mapUrl": "/images/american_west/atlas/aw_atlas_era_1_early_settlement_1835_62.svg",
+      "mapCaption": "Reference Map: Early Settlement, Trails & the 1851 Fort Laramie Boundaries (c1835–c1862).",
+      "catalyst": "Yet territorial authorities lacked the manpower to police hundreds of scattered camps...",
+      "turningPoint": "[2.1] Early western territories lacked the legal infrastructure to police vast distances. When Washington organised a new territory, the President appointed just three federal judges and one US Marshal to cover hundreds of thousands of square kilometres. Prisoners waited months in flimsy wooden lockups for a circuit judge to arrive on horseback, while witnesses moved on to new strikes.",
+      "impact": "Left unprotected on trails and in remote gullies, companies and miners improvised their own rules...",
+      "bridgeToNext": "In exploding port cities like San Francisco, merchant frustration went even further...",
+      "keyAgents": [],
+      "keyTerms": [
+        {
+          "term": "Claim jumping",
+          "definition": "Illegally seizing another prospector’s staked gold-mining plot by force, intimidation, or tampering with boundary markers."
+        },
+        {
+          "term": "Road agents",
+          "definition": "Armed frontier highwaymen who ambushed stagecoaches and travellers along isolated mountain trails to steal gold dust and mail."
+        },
+        {
+          "term": "US Marshal",
+          "definition": "A federal law officer appointed by the US President to oversee federal court orders and pursue fugitives across an entire territory."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "id": "american_west_ms_6",
+      "era": "kt1",
+      "stream": "law_conflict",
+      "date": "1851 & 1856",
+      "shortDate": "1851 & 1856",
+      "shortTitle": "San Francisco’s Vigilance Committees of 1851 and 1856",
+      "title": "San Francisco’s Vigilance Committees of 1851 and 1856 (1851 & 1856)",
+      "specTag": "KT 1.3 • Law, Order & Conflict",
+      "enquiryQuestion": "Why did San Francisco citizens form Vigilance Committees in the 1850s?",
+      "lessonIndex": 2,
+      "stageNum": 4,
+      "imageUrl": "/images/american_west/l03_p2_san_francisco_vigilance.jpg",
+      "imageCaption": "Fort Gunnybags, fortified headquarters of the 1856 San Francisco Vigilance Committee, where 6,000 armed merchant vigilantes defied state authorities.",
+      "mapUrl": "/images/american_west/atlas/aw_atlas_era_1_early_settlement_1835_62.svg",
+      "mapCaption": "Reference Map: Early Settlement, Trails & the 1851 Fort Laramie Boundaries (c1835–c1862).",
+      "catalyst": "In exploding port cities like San Francisco, merchant frustration went even further...",
+      "turningPoint": "[4.1] In booming San Francisco, the population leapt from 1,000 in 1848 to 36,000 by 1852. Gangs such as the Australian ex-convict Sydney Ducks committed arson, murder, and dockside robbery while corrupt officials let suspects go free. In June 1851, two hundred wealthy merchants formed the first San Francisco Vigilance Committee. Vigilantes began arresting ~90 suspects, hanging four men publicly, and banishing twenty-eight.",
+      "impact": "Yet vigilante hangings exposed a troubling contradiction at the heart of frontier order...",
+      "bridgeToNext": "Meanwhile, along the Plains trails themselves, rising tension with Indigenous nations forced Washington to intervene...",
+      "keyAgents": [],
+      "keyTerms": [
+        {
+          "term": "Miners’ courts",
+          "definition": "Improvised self-governing camp assemblies elected by prospectors to register mining claims and hold rapid trials in remote districts."
+        },
+        {
+          "term": "Vigilance Committee",
+          "definition": "An organised citizen group—first formed by San Francisco merchants in 1851 and 1856—that arrested, tried, and hanged suspects outside official courts."
+        },
+        {
+          "term": "Sydney Ducks",
+          "definition": "A notorious San Francisco gang largely composed of Australian ex-convicts blamed for dockside robberies, murders, and devastating city fires in 1849–51."
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "id": "american_west_ms_7",
+      "era": "kt1",
+      "stream": "indigenous_peoples",
+      "date": "1840s–51",
+      "shortDate": "1840s",
+      "shortTitle": "Trail Friction & Ecological Causes of Tension on the Plains",
+      "title": "Trail Friction & Ecological Causes of Tension on the Plains (1840s–51)",
+      "specTag": "KT 1.4 • Indigenous Peoples",
+      "enquiryQuestion": "Why did growing wagon traffic create tension with Plains nations?",
+      "lessonIndex": 3,
+      "stageNum": 2,
+      "imageUrl": "/images/american_west/l04_p1_catlin_plains_council.jpg",
+      "imageCaption": "George Catlin painting of a Plains council (c.1850, Public Domain); the 1834 Permanent Indian Frontier promised Plains nations unceded sovereignty west of the 95th meridian.",
+      "mapUrl": "/images/american_west/atlas/aw_atlas_era_1_early_settlement_1835_62.svg",
+      "mapCaption": "Reference Map: Early Settlement, Trails & the 1851 Fort Laramie Boundaries (c1835–c1862).",
+      "catalyst": "That surge of overland wagons immediately damaged fragile Plains ecosystems...",
+      "turningPoint": "[2.1] Contrary to dramatic dime novels, white wagon trains suffered relatively few direct attacks before 1850. Yet deep causes of tension with Indigenous peoples of the Plains mounted steadily as Forty-Niners flooded west. Tens of thousands of oxen devoured vital river-valley grass along the Platte River. Meanwhile, pioneers chopped down scarce cottonwood trees needed for winter tipi camps.",
+      "impact": "Washington responded in 1851 with two landmark measures defining future Plains policy...",
+      "bridgeToNext": "Seven months later, US commissioners met 10,000 Plains people near Fort Laramie...",
+      "keyAgents": [],
+      "keyTerms": [
+        {
+          "term": "Permanent Indian Frontier",
+          "definition": "The 1834 legal boundary along the 95th meridian promising that Great Plains territory west of Missouri and Arkansas would remain Indigenous land forever."
+        },
+        {
+          "term": "Indian Appropriations Act (1851)",
+          "definition": "The February 1851 Act of Congress voting $100,000 to move and concentrate Indigenous nations onto bounded reservations in Indian Territory and Minnesota."
+        },
+        {
+          "term": "Reservation",
+          "definition": "A restricted, government-supervised tract of land where Indigenous nations were confined, pressured to farm, and made dependent on federal rations."
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "id": "american_west_ms_8",
+      "era": "kt1",
+      "stream": "indigenous_peoples",
+      "date": "Sept 1851",
+      "shortDate": "Sept 1851",
+      "shortTitle": "The First Fort Laramie Treaty (September 1851)",
+      "title": "The First Fort Laramie Treaty (September 1851) (Sept 1851)",
+      "specTag": "KT 1.4 • Indigenous Peoples",
+      "enquiryQuestion": "What terms were agreed in the first Fort Laramie Treaty of 1851?",
+      "lessonIndex": 3,
+      "stageNum": 4,
+      "imageUrl": "/images/american_west/l04_p3_old_oregon_trail_map.jpg",
+      "imageCaption": "Historical map of the old Oregon Trail cutting west along the Platte and Sweetwater valleys, right through vital Plains grazing and buffalo corridors.",
+      "mapUrl": "/images/american_west/atlas/aw_atlas_era_1_early_settlement_1835_62.svg",
+      "mapCaption": "Reference Map: Early Settlement, Trails & the 1851 Fort Laramie Boundaries (c1835–c1862).",
+      "catalyst": "Seven months later, US commissioners met 10,000 Plains people near Fort Laramie...",
+      "turningPoint": "[4.1] In September 1851, around ten thousand Lakota, Cheyenne, Arapaho, Crow, and Shoshone people gathered at Horse Creek near Fort Laramie to negotiate the first Fort Laramie Treaty (1851). Plains representatives promised to end inter-tribal warfare, guarantee safe passage for white migrants along the Oregon Trail, and allow Washington to build roads and army forts across their lands.",
+      "impact": "Built-in cultural misunderstandings and a new gold rush soon tore those promises apart...",
+      "bridgeToNext": "Once the Civil War inspired the 1862 Railroad and Homestead Acts, white settlement surged onto the Plains itself...",
+      "keyAgents": [],
+      "keyTerms": [
+        {
+          "term": "First Fort Laramie Treaty (1851)",
+          "definition": "The September 1851 agreement mapping fixed Plains tribal territories and $50,000 annual annuities in return for safe migrant passage, roads, and forts."
+        },
+        {
+          "term": "Annuities",
+          "definition": "Annual treaty payments—delivered mainly in food rations, blankets, livestock, and farm tools—promised by Washington in exchange for land or passage rights."
+        },
+        {
+          "term": "Assimilation",
+          "definition": "US policy pressuring Indigenous peoples to abandon nomadic hunting, language, and spirituality in favour of Christian Euro-American farming."
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "id": "american_west_ms_9",
+      "era": "kt2",
+      "stream": "migration_settlement",
+      "date": "1862–76",
+      "shortDate": "1862",
+      "shortTitle": "The Impact & Limits of the Homestead Act (1862)",
+      "title": "The Impact & Limits of the Homestead Act (1862) (1862–76)",
+      "specTag": "KT 2.1 • Migration & Settlement",
+      "enquiryQuestion": "What were the aims and limitations of the 1862 Homestead Act?",
+      "lessonIndex": 4,
+      "stageNum": 2,
+      "imageUrl": "/images/american_west/l05_p1_chinese_railroad_workers.jpg",
+      "imageCaption": "Chinese railroad workers beside Central Pacific snow sheds in the Sierra Nevada mountains (1870, Bancroft Library); Chinese crews formed 80–90% of Central Pacific labour.",
+      "mapUrl": "/images/american_west/atlas/aw_atlas_era_2_development_plains_1862_76.svg",
+      "mapCaption": "Reference Map: Railroads, Cattle Trails, Homesteading & Plains Wars (c1862–c1876).",
+      "catalyst": "In the very same wartime Congress, Lincoln signed a second landmark law to put farmers beside the tracks...",
+      "turningPoint": "[2.1] Alongside railroads, Lincoln signed the Homestead Act (1862) to populate the Great Plains with independent family farms rather than slave plantations. Any adult citizen or intended citizen could file a $10 claim for 160 acres of public land, including single women, European immigrants, and formerly enslaved African Americans after 1865. Claimants gained full ownership after living on and farming the plot for five years.",
+      "impact": "Once families arrived on treeless plots, survival demanded urgent housing and legal fixes...",
+      "bridgeToNext": "Factory inventions carried west by train provided the decisive breakthrough...",
+      "keyAgents": [],
+      "keyTerms": [
+        {
+          "term": "Pacific Railroad Act (1862)",
+          "definition": "The July 1862 federal law granting per-mile loans and vast chequerboard land grants to the Union Pacific and Central Pacific to build the First Transcontinental Railroad."
+        },
+        {
+          "term": "Homestead Act (1862)",
+          "definition": "The May 1862 law allowing adult citizens, women, immigrants, and freedpeople to claim 160 acres of public land for a $10 fee and own it after farming five years."
+        },
+        {
+          "term": "Timber Culture Act (1873)",
+          "definition": "The 1873 law granting homesteaders an extra 160 free acres if they planted 40 acres of trees (later reduced to 10) to provide timber and windbreaks."
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "id": "american_west_ms_10",
+      "era": "kt2",
+      "stream": "migration_settlement",
+      "date": "1868–76",
+      "shortDate": "1868",
+      "shortTitle": "New Technology & New Farming Methods on the Prairie",
+      "title": "New Technology & New Farming Methods on the Prairie (1868–76)",
+      "specTag": "KT 2.1 • Migration & Settlement",
+      "enquiryQuestion": "How did new technology and methods make Plains farming viable?",
+      "lessonIndex": 4,
+      "stageNum": 4,
+      "imageUrl": "/images/american_west/l05_p2_homestead_certificate.jpg",
+      "imageCaption": "Official Homestead Certificate No. 1 granted to Daniel Freeman in Nebraska (1868, US National Archives), transferring 160 acres after five years of \"proving up\".",
+      "mapUrl": "/images/american_west/atlas/aw_atlas_era_2_development_plains_1862_76.svg",
+      "mapCaption": "Reference Map: Railroads, Cattle Trails, Homesteading & Plains Wars (c1862–c1876).",
+      "catalyst": "Factory inventions carried west by train provided the decisive breakthrough...",
+      "turningPoint": "[4.1] Industrial factories in the East—linked directly to homesteaders by railroads—transformed prairie agriculture through the use of new methods and new technology. Heavy steel sod-buster ploughs refined by John Deere and James Oliver sliced through tangled grass roots without snapping. Meanwhile, Daniel Halladay’s wind-powered water pumps drew groundwater from deep beneath parched Nebraska and Kansas plains.",
+      "impact": "Every single one of those inventions depended on the expanding railroad network...",
+      "bridgeToNext": "Those same railroad cow towns simultaneously ignited an explosive boom in Texas cattle ranching...",
+      "keyAgents": [],
+      "keyTerms": [
+        {
+          "term": "Sod house",
+          "definition": "A frontier prairie home built from thick rectangular bricks cut out of matted grass roots (\"sod\") where no trees existed for log cabins."
+        },
+        {
+          "term": "Barbed wire",
+          "definition": "Twisted double-strand steel fencing wire with sharp barbs patented by Joseph Glidden in 1874, enabling cheap crop protection on treeless plains."
+        },
+        {
+          "term": "Dry farming",
+          "definition": "Plains cultivation method of ploughing soil immediately after rain or snowfall so a fine surface dust layer trapped precious moisture underground."
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "id": "american_west_ms_11",
+      "era": "kt2",
+      "stream": "ranching_cattle",
+      "date": "1866–72",
+      "shortDate": "1866",
+      "shortTitle": "Goodnight-Loving (1866), Joseph McCoy & Abilene (1867)",
+      "title": "Goodnight-Loving (1866), Joseph McCoy & Abilene (1867) (1866–72)",
+      "specTag": "KT 2.2 • Ranching & Cattle",
+      "enquiryQuestion": "How did Goodnight, Loving, and McCoy unlock new cattle markets?",
+      "lessonIndex": 5,
+      "stageNum": 2,
+      "imageUrl": "/images/american_west/l06_p1_texas_longhorn.jpg",
+      "imageCaption": "A wide-horned Texas Longhorn steer (USDA Public Domain); five million Longhorns multiplied wild in Texas during the 1861–65 Civil War.",
+      "mapUrl": "/images/american_west/atlas/aw_atlas_era_2_development_plains_1862_76.svg",
+      "mapCaption": "Reference Map: Railroads, Cattle Trails, Homesteading & Plains Wars (c1862–c1876).",
+      "catalyst": "Three enterprising cattlemen solved that geographic puzzle between 1866 and 1868...",
+      "turningPoint": "[2.1] Three entrepreneurs pioneered the roles of Iliff, McCoy and Goodnight alongside the increasing use of the railroad network. In 1866, Charles Goodnight and Oliver Loving bypassed eastern farmers altogether by blazing the Goodnight-Loving Trail west across arid New Mexico. They sold beef directly to US Army forts and starving Navajo and Apache reservations at Fort Sumner, while inventing the mobile chuckwagon kitchen.",
+      "impact": "Soon John Iliff showed ranchers they did not even need to drive cattle from Texas every spring...",
+      "bridgeToNext": "That shift from trail driving to ranching transformed everyday life for working cowboys...",
+      "keyAgents": [],
+      "keyTerms": [
+        {
+          "term": "Texas Longhorn",
+          "definition": "Hardy Spanish-descended cattle breed that multiplied to five million in Texas by 1865, resistant to drought and ticks carrying Texas fever."
+        },
+        {
+          "term": "Texas fever",
+          "definition": "Deadly tick-borne cattle disease carried harmlessly by Texas Longhorns that killed northern farm livestock, prompting Missouri and Kansas quarantine laws."
+        },
+        {
+          "term": "Goodnight-Loving Trail",
+          "definition": "The 1866 cattle trail blazed west through New Mexico and Colorado by Charles Goodnight and Oliver Loving to supply US Army forts and reservations."
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "american_west_ms_12",
+      "era": "kt2",
+      "stream": "ranching_cattle",
+      "date": "1866–80",
+      "shortDate": "1866",
+      "shortTitle": "The Changing Role of the Cowboy: From Long Drive to Ranch Hand",
+      "title": "The Changing Role of the Cowboy: From Long Drive to Ranch Hand (1866–80)",
+      "specTag": "KT 2.2 • Ranching & Cattle",
+      "enquiryQuestion": "How did cowboys’ work change as open-range ranches replaced long drives?",
+      "lessonIndex": 5,
+      "stageNum": 4,
+      "imageUrl": "/images/american_west/l06_p3_abilene_cattle_shipping.jpg",
+      "imageCaption": "Joseph McCoy’s Drovers Hotel and stockyard cattle shipping depot at Abilene, Kansas (photographed by Alexander Gardner, 1867, Library of Congress, LCCN 2004682071).",
+      "mapUrl": "/images/american_west/atlas/aw_atlas_era_2_development_plains_1862_76.svg",
+      "mapCaption": "Reference Map: Railroads, Cattle Trails, Homesteading & Plains Wars (c1862–c1876).",
+      "catalyst": "That shift from trail driving to ranching transformed everyday life for working cowboys...",
+      "turningPoint": "[4.1] During the heyday of the long drive from 1866 to 1876, twelve-man crews guided 2,500 cattle for three exhausting months along the Chisholm Trail. Around a quarter of trail riders were Black cowboys like Nat Love working alongside skilled Mexican *vaqueros*. Riding eighteen hours a day through lightning stampedes, quicksand rivers, and rustlers for $25–$30 a month, cowboys blew summer wages in cow-town saloons before seasonal unemployment.",
+      "impact": "Meanwhile, expanding homesteads and ranches collided over Plains water and grass...",
+      "bridgeToNext": "Policing armed cowboys in Abilene and Dodge City tested frontier lawmen to the limit...",
+      "keyAgents": [],
+      "keyTerms": [
+        {
+          "term": "Chisholm Trail",
+          "definition": "Major north–south cattle trail running from Texas across Indian Territory to Joseph McCoy’s Kansas Pacific railhead at Abilene from 1867."
+        },
+        {
+          "term": "Chuckwagon",
+          "definition": "Mobile field kitchen and tool box invented by Charles Goodnight in 1866 to feed twelve-man cowboy crews across three-month trail drives."
+        },
+        {
+          "term": "Open range",
+          "definition": "Vast unfenced public grassland across the Great Plains where cattle barons like John Iliff grazed and fattened herds year-round free of charge."
+        }
+      ]
+    },
+    {
+      "num": 13,
+      "id": "american_west_ms_13",
+      "era": "kt2",
+      "stream": "law_conflict",
+      "date": "1870–72",
+      "shortDate": "1870",
+      "shortTitle": "Policing Abilene: Gun Ordinances, Thomas Smith & Wild Bill Hickok",
+      "title": "Policing Abilene: Gun Ordinances, Thomas Smith & Wild Bill Hickok (1870–72)",
+      "specTag": "KT 2.3 • Law, Order & Conflict",
+      "enquiryQuestion": "How did Thomas Smith and Wild Bill Hickok tackle crime in Abilene?",
+      "lessonIndex": 6,
+      "stageNum": 2,
+      "imageUrl": "/images/american_west/l07_p1_wild_bill_hickok.png",
+      "imageCaption": "James Butler \"Wild Bill\" Hickok, hired as Marshal of Abilene in 1871; his fatal saloon shootout led residents to sack him and close Abilene to Texas cattle drives.",
+      "mapUrl": "/images/american_west/atlas/aw_atlas_era_2_development_plains_1862_76.svg",
+      "mapCaption": "Reference Map: Railroads, Cattle Trails, Homesteading & Plains Wars (c1862–c1876).",
+      "catalyst": "Abilene’s mayor Joseph McCoy tried two very different marshals in 1870 and 1871...",
+      "turningPoint": "[2.1] Introducing law and order in settlements forced Abilene’s mayor Joseph McCoy to curb cowboy violence after anarchic seasons in 1867–69. Town leaders built a stone jail, passed gun-control ordinances banning firearms inside town limits. In 1870 hired former New York policeman Thomas \"Bear River\" Smith as town marshal. Patroling unarmed or using his fists rather than gunplay, Smith enforced the gun ban effectively until murdered serving a warrant in November 1870.",
+      "impact": "Meanwhile, out on the railway lines themselves, fast locomotives spawned a new cross-border crime...",
+      "bridgeToNext": "Closing outlaw bolt-holes permanently required stronger municipal rules and federal authority...",
+      "keyAgents": [],
+      "keyTerms": [
+        {
+          "term": "Hell on Wheels",
+          "definition": "Nickname given to rowdy, temporary end-of-track tent towns of saloons and gambling halls that moved westward alongside Union Pacific railroad crews."
+        },
+        {
+          "term": "Cow towns",
+          "definition": "Kansas railroad shipping towns—such as Abilene, Ellsworth, Wichita, and Dodge City—where Texas cattle drives met railheads and saloons."
+        },
+        {
+          "term": "Gun-control ordinances",
+          "definition": "Municipal town laws—enforced in Abilene (1870) and north of Dodge City’s \"Dead Line\"—forbidding visitors from carrying firearms in town."
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "id": "american_west_ms_14",
+      "era": "kt2",
+      "stream": "law_conflict",
+      "date": "1875–80",
+      "shortDate": "1875",
+      "shortTitle": "Roles of Law Officers & Increases in Federal Government Influence",
+      "title": "Roles of Law Officers & Increases in Federal Government Influence (1875–80)",
+      "specTag": "KT 2.3 • Law, Order & Conflict",
+      "enquiryQuestion": "How did town ordinances and federal courts strengthen western law?",
+      "lessonIndex": 6,
+      "stageNum": 4,
+      "imageUrl": "/images/american_west/l07_p3_allan_pinkerton_portrait.jpg",
+      "imageCaption": "Allan Pinkerton (photographed by Mathew Brady’s gallery, c.1861, Library of Congress), whose private National Detective Agency pursued train and bank robbers across state lines.",
+      "mapUrl": "/images/american_west/atlas/aw_atlas_era_2_development_plains_1862_76.svg",
+      "mapCaption": "Reference Map: Railroads, Cattle Trails, Homesteading & Plains Wars (c1862–c1876).",
+      "catalyst": "Closing outlaw bolt-holes permanently required stronger municipal rules and federal authority...",
+      "turningPoint": "[4.1] Across the 1870s, the roles of law officers and increases in federal government influence steadily narrowed lawless spaces. Newer cow towns like Dodge City learned from Abilene’s mistakes. Officials drew a strict \"Dead Line\" along the Santa Fe tracks banning guns on the respectable north side. At the same time, they taxed southern saloons to pay professional deputies such as Wyatt Earp and Bat Masterson.",
+      "impact": "Behind those legal reforms stood an even deeper demographic shift...",
+      "bridgeToNext": "At the very same time (1862–75), railroads, cattle, and gold pushed Plains nations into open war...",
+      "keyAgents": [],
+      "keyTerms": [
+        {
+          "term": "Thomas \"Bear River\" Smith",
+          "definition": "Former New York police officer hired as Marshal of Abilene in 1870 who enforced gun bans calmly using his fists until murdered serving a warrant."
+        },
+        {
+          "term": "Wild Bill Hickok",
+          "definition": "Famous frontier scout and gunfighter hired as Marshal of Abilene in 1871, sacked after a saloon shootout killed Phil Coe and Deputy Mike Williams."
+        },
+        {
+          "term": "Pinkerton Detective Agency",
+          "definition": "Private national detective firm founded by Allan Pinkerton and hired by railroads and express companies to pursue train robbers across state lines."
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "id": "american_west_ms_15",
+      "era": "kt2",
+      "stream": "indigenous_peoples",
+      "date": "Aug 1862",
+      "shortDate": "Aug 1862",
+      "shortTitle": "Reservation Starvation & Little Crow’s War (1862)",
+      "title": "Reservation Starvation & Little Crow’s War (1862) (Aug 1862)",
+      "specTag": "KT 2.4 • Indigenous Peoples",
+      "enquiryQuestion": "What caused Little Crow’s War in Minnesota in August 1862?",
+      "lessonIndex": 7,
+      "stageNum": 2,
+      "imageUrl": "/images/american_west/l08_p1_dakota_war_1862_camp.jpg",
+      "imageCaption": "Members of Chief Little Crow’s family photographed inside the Fort Snelling military internment camp after Little Crow’s War (Minnesota Historical Society / Public Domain).",
+      "mapUrl": "/images/american_west/atlas/aw_atlas_era_2_development_plains_1862_76.svg",
+      "mapCaption": "Reference Map: Railroads, Cattle Trails, Homesteading & Plains Wars (c1862–c1876).",
+      "catalyst": "In Minnesota in summer 1862, reservation starvation sparked the first major uprising...",
+      "turningPoint": "[2.1] Conflict on the Plains erupted first in Minnesota during Little Crow’s War (1862). Concentrated onto two narrow strip reservations since 1851–58, around 7,000 Santee Dakota Sioux faced starvation in summer 1862. Cutworms ruined their crops just as Civil War delays held back treaty food annuities. Indian Agent Thomas Galbraith refused credit, and trader Andrew Myrick coldly remarked *\"let them eat grass\"*.",
+      "impact": "Two years later in gold-rush Colorado, volunteer militia committed an appalling atrocity...",
+      "bridgeToNext": "When the US Army built forts up the Bozeman Trail in 1866, Lakota leaders chose coordinated war...",
+      "keyAgents": [],
+      "keyTerms": [
+        {
+          "term": "Little Crow’s War (1862)",
+          "definition": "August–September 1862 uprising in Minnesota by starving Santee Dakota Sioux denied treaty annuities, ending in 38 hangings at Mankato and expulsion to Crow Creek."
+        },
+        {
+          "term": "Sand Creek Massacre (1864)",
+          "definition": "29 November 1864 dawn atrocity at Big Sandy Creek, Colorado where Colonel John Chivington’s militia slaughtered over 150 peaceful Cheyenne and Arapaho under Black Kettle’s truce flags."
+        },
+        {
+          "term": "Bozeman Trail",
+          "definition": "Overland gold-rush trail blazed in 1863 from Fort Laramie to Montana right across Lakota hunting grounds protected by the 1851 treaty."
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "id": "american_west_ms_16",
+      "era": "kt2",
+      "stream": "indigenous_peoples",
+      "date": "1866–68",
+      "shortDate": "1866",
+      "shortTitle": "Red Cloud’s War (1866–68) & the Second Fort Laramie Treaty (1868)",
+      "title": "Red Cloud’s War (1866–68) & the Second Fort Laramie Treaty (1868) (1866–68)",
+      "specTag": "KT 2.4 • Indigenous Peoples",
+      "enquiryQuestion": "How did Red Cloud force Washington to sign the 1868 treaty?",
+      "lessonIndex": 7,
+      "stageNum": 4,
+      "imageUrl": "/images/american_west/l08_p3_spotted_tail_lakota.jpg",
+      "imageCaption": "Brulé Lakota chief Sintégaleska (Spotted Tail, photographed by Henry Ulke, 1877, Library of Congress), a key signatory of the 1868 Second Fort Laramie Treaty.",
+      "mapUrl": "/images/american_west/atlas/aw_atlas_era_2_development_plains_1862_76.svg",
+      "mapCaption": "Reference Map: Railroads, Cattle Trails, Homesteading & Plains Wars (c1862–c1876).",
+      "catalyst": "When the US Army built forts up the Bozeman Trail in 1866, Lakota leaders chose coordinated war...",
+      "turningPoint": "[4.1] In 1866 the US Army began building Forts Phil Kearny, C. F. Smith, and Reno along the Bozeman Trail even while negotiating peace. Oglala Lakota leader Red Cloud stormed out of talks and launched Red Cloud’s War (1866–68). Red Cloud united 3,000 Lakota, Cheyenne, and Arapaho warriors across winter campaigns. On 21 December 1866, young decoy leader Crazy Horse lured Captain William Fetterman’s eighty-one soldiers into Fetterman’s Trap, wiping out the entire detachment.",
+      "impact": "Even that historic Lakota triumph lasted barely six years once gold glinted in the Black Hills...",
+      "bridgeToNext": "After 1876, farm technology, winter blizzards, Exodusters, and total war reshaped the West forever...",
+      "keyAgents": [],
+      "keyTerms": [
+        {
+          "term": "Red Cloud’s War (1866–68)",
+          "definition": "Successful Lakota, Cheyenne, and Arapaho war led by Red Cloud and Crazy Horse (including Fetterman’s Trap) that forced the USA to abandon Bozeman Trail forts."
+        },
+        {
+          "term": "Second Fort Laramie Treaty (1868)",
+          "definition": "Agreement ending Red Cloud’s War by closing the Bozeman Trail and creating the Great Sioux Reservation (including sacred Pahá Sápa) for exclusive Sioux use."
+        },
+        {
+          "term": "Grant’s Peace Policy (1869)",
+          "definition": "President Grant’s reform appointing Ely Parker and Quaker reservation agents to curb corruption while declaring off-reservation bands military \"hostiles\"."
+        }
+      ]
+    },
+    {
+      "num": 17,
+      "id": "american_west_ms_17",
+      "era": "kt3",
+      "stream": "ranching_cattle",
+      "date": "1880–87",
+      "shortDate": "1880",
+      "shortTitle": "Overstocking, the Winter of 1886–87 & the End of the Open Range",
+      "title": "Overstocking, the Winter of 1886–87 & the End of the Open Range (1880–87)",
+      "specTag": "KT 3.1 • Migration & Settlement",
+      "enquiryQuestion": "Why did the winter of 1886–87 end open-range cattle ranching?",
+      "lessonIndex": 8,
+      "stageNum": 2,
+      "imageUrl": "/images/american_west/l09_p1_mechanical_reaper_harvest.jpg",
+      "imageCaption": "A horse team pulling a mechanical reaper-binder cutting and tying wheat sheaves (OSU Special Collections / No Restrictions), enabling families to harvest 320-acre Plains farms.",
+      "mapUrl": "/images/american_west/atlas/aw_atlas_era_3_conflicts_conquest_1876_95.svg",
+      "mapCaption": "Reference Map: Little Bighorn, Buffalo Extermination, Dawes Allotments & Wounded Knee (c1876–c1895).",
+      "catalyst": "At the same time, reckless over-expansion pushed open-range cattle ranching toward catastrophe...",
+      "turningPoint": "[2.1] Meanwhile, dramatic changes in the cattle industry destroyed the unfenced Beef Bonanza. Between 1880 and 1885, greedy eastern and British investors overstocked northern pastures so heavily that grass eroded and beef prices slumped. A scorching summer drought in 1886 withered prairie streams, leaving millions of weakened cattle facing the catastrophic winter of 1886–87.",
+      "impact": "Surviving ranchers had no choice but to copy homesteaders’ fences and windmills...",
+      "bridgeToNext": "Meanwhile, formerly enslaved Black families sought freedom and land on Kansas prairies...",
+      "keyAgents": [],
+      "keyTerms": [
+        {
+          "term": "All-metal wind pump",
+          "definition": "Self-oiling steel windmill mass-produced in the 1880s that pumped deep Plains groundwater automatically without constant human maintenance."
+        },
+        {
+          "term": "Winter of 1886–87 (\"Great Die-Up\")",
+          "definition": "Catastrophic -55°C blizzard winter following 1886 drought and overstocking that killed millions of cattle and ended open-range ranching."
+        },
+        {
+          "term": "End of the open range",
+          "definition": "Transition after 1887 from unfenced public-domain grazing to smaller barbed-wire ranches growing winter hay for pedigree Herefords and Angus."
+        }
+      ]
+    },
+    {
+      "num": 18,
+      "id": "american_west_ms_18",
+      "era": "kt3",
+      "stream": "migration_settlement",
+      "date": "1879",
+      "shortDate": "1879",
+      "shortTitle": "The Exoduster Movement & Black Settlement in Kansas (1879)",
+      "title": "The Exoduster Movement & Black Settlement in Kansas (1879) (1879)",
+      "specTag": "KT 3.1 • Migration & Settlement",
+      "enquiryQuestion": "Why did 40,000 Black Exodusters migrate to Kansas in 1879?",
+      "lessonIndex": 8,
+      "stageNum": 4,
+      "imageUrl": "/images/american_west/l09_p2_russell_smoking_cattle_1912.jpg",
+      "imageCaption": "Montana cowboy artist Charles M. Russell’s painting Smoking Cattle Out of the Breaks (Public Domain); Russell personally sketched starving steers during the 1886–87 Great Die-Up.",
+      "mapUrl": "/images/american_west/atlas/aw_atlas_era_3_conflicts_conquest_1876_95.svg",
+      "mapCaption": "Reference Map: Little Bighorn, Buffalo Extermination, Dawes Allotments & Wounded Knee (c1876–c1895).",
+      "catalyst": "Meanwhile, formerly enslaved Black families sought freedom and land on Kansas prairies...",
+      "turningPoint": "[4.1] Continued settlement on the Plains included a courageous Black mass migration: the Exoduster movement and Kansas (1879). After federal troops withdrew from the South in 1877 ending Reconstruction, formerly enslaved families faced Ku Klux Klan terror, rigged sharecropping debt, and racial segregation. Former Tennessee cabinetmaker Benjamin \"Pap\" Singleton promoted independent Black farming colonies in free-soil Kansas, founding Nicodemus in 1877.",
+      "impact": "Finally, white land hunger targeted the last Indigenous reserve in Indian Territory...",
+      "bridgeToNext": "Squeezing smallholders and cattle barons onto closing range also ignited bitter gunfights in NM, AZ, and WY...",
+      "keyAgents": [],
+      "keyTerms": [
+        {
+          "term": "Exoduster movement (1879)",
+          "definition": "Mass migration of over 40,000 formerly enslaved African Americans from the post-Reconstruction South to Homestead plots in Kansas."
+        },
+        {
+          "term": "Benjamin \"Pap\" Singleton",
+          "definition": "Formerly enslaved Tennessee organiser who founded the Black settlement of Nicodemus (1877) and championed the 1879 Exodus to Kansas."
+        },
+        {
+          "term": "Oklahoma Land Rush (1893)",
+          "definition": "Largest US land run on 16 September 1893 when 100,000 settlers raced into 8 million acres of the Cherokee Outlet seized from Indian Territory."
+        }
+      ]
+    },
+    {
+      "num": 19,
+      "id": "american_west_ms_19",
+      "era": "kt3",
+      "stream": "law_conflict",
+      "date": "Oct 1881",
+      "shortDate": "Oct 1881",
+      "shortTitle": "Wyatt Earp & the Gunfight at the OK Corral (26 October 1881)",
+      "title": "Wyatt Earp & the Gunfight at the OK Corral (26 October 1881) (Oct 1881)",
+      "specTag": "KT 3.2 • Law, Order & Conflict",
+      "enquiryQuestion": "What caused the 1881 shootout at the OK Corral in Tombstone?",
+      "lessonIndex": 9,
+      "stageNum": 2,
+      "imageUrl": "/images/american_west/l10_p1_billy_the_kid_tintype.jpg",
+      "imageCaption": "The only authenticated tintype photograph of Billy the Kid (Henry McCarty, c.1880, Fort Sumner, New Mexico / Public Domain).",
+      "mapUrl": "/images/american_west/atlas/aw_atlas_era_3_conflicts_conquest_1876_95.svg",
+      "mapCaption": "Reference Map: Little Bighorn, Buffalo Extermination, Dawes Allotments & Wounded Knee (c1876–c1895).",
+      "catalyst": "Three months after Billy’s death, partisan policing exploded even more famously in Tombstone...",
+      "turningPoint": "[2.1] Similar factional rivalry erupted in the booming Arizona silver ore town of Tombstone, founded in 1879. Wealthy Republican mine-owners and northern businessmen backed Town Marshal Virgil Earp and his brothers Wyatt Earp and Morgan Earp. By contrast, Democrat County Sheriff Johnny Behan sided with rural cattle-rustling ranchers led by the Clanton and McLaury families (\"the Cowboys\").",
+      "impact": "An even larger war between big capital and small settlers erupted across Wyoming...",
+      "bridgeToNext": "In April 1892 a secret Union Pacific train carried fifty Invaders north toward Buffalo...",
+      "keyAgents": [],
+      "keyTerms": [
+        {
+          "term": "Billy the Kid",
+          "definition": "Teenage ranch hand Henry McCarty (William H. Bonney) who fought with Tunstall’s Regulators in the 1878 Lincoln County War until shot by Sheriff Pat Garrett in July 1881."
+        },
+        {
+          "term": "OK Corral (1881)",
+          "definition": "Famous 30-second shootout in Tombstone, Arizona on 26 October 1881 where Virgil, Wyatt, and Morgan Earp plus Doc Holliday killed Billy Clanton and Tom and Frank McLaury."
+        },
+        {
+          "term": "Vendetta ride",
+          "definition": "Wyatt Earp’s extralegal 1882 posse pursuit across Arizona after Morgan Earp’s murder, shooting Cowboy suspects dead without trial."
+        }
+      ]
+    },
+    {
+      "num": 20,
+      "id": "american_west_ms_20",
+      "era": "kt3",
+      "stream": "law_conflict",
+      "date": "April 1892",
+      "shortDate": "April 1892",
+      "shortTitle": "The \"Invaders\", Siege at KC Ranch & Cavalry Rescue (April 1892)",
+      "title": "The \"Invaders\", Siege at KC Ranch & Cavalry Rescue (April 1892) (April 1892)",
+      "specTag": "KT 3.2 • Law, Order & Conflict",
+      "enquiryQuestion": "How did Buffalo residents defeat the cattle barons’ invasion?",
+      "lessonIndex": 9,
+      "stageNum": 4,
+      "imageUrl": "/images/american_west/l10_p2_pat_garrett_portrait.jpg",
+      "imageCaption": "Lincoln County Sheriff Pat Garrett (Public Domain), elected by New Mexico ranchers in 1880 to hunt down former acquaintance Billy the Kid.",
+      "mapUrl": "/images/american_west/atlas/aw_atlas_era_3_conflicts_conquest_1876_95.svg",
+      "mapCaption": "Reference Map: Little Bighorn, Buffalo Extermination, Dawes Allotments & Wounded Knee (c1876–c1895).",
+      "catalyst": "In April 1892 a secret Union Pacific train carried fifty Invaders north toward Buffalo...",
+      "turningPoint": "[4.1] Raising a $100,000 war chest, WSGA barons hired twenty-two Texas gunmen at $5 a day plus a $50 bonus for every person killed on a seventy-name death list. Carried north from Cheyenne aboard a secret Union Pacific train that cut telegraph wires along the route. The fifty \"Invaders\" surrounded the KC Ranch on 9 April 1892.",
+      "impact": "Yet inside Cheyenne’s legal system, big money still held one final card...",
+      "bridgeToNext": "Meanwhile, on the northern Plains, 1876–90 brought the final military assault on Indigenous freedom...",
+      "keyAgents": [],
+      "keyTerms": [
+        {
+          "term": "Wyoming Stock Growers Association (WSGA)",
+          "definition": "Elite club of wealthy Wyoming cattle barons and politicians who barred small ranchers from roundups and funded the 1892 Johnson County invasion."
+        },
+        {
+          "term": "Ella \"Cattle Kate\" Watson",
+          "definition": "Independent Wyoming homesteader falsely branded a rustler and hanged alongside Jim Averell in July 1889 because their claims blocked cattle-baron water."
+        },
+        {
+          "term": "Johnson County War (1892)",
+          "definition": "April 1892 Wyoming range war in which 50 WSGA Invaders and hired Texas gunmen killed Nate Champion at KC Ranch before being besieged at TA Ranch and saved by US Cavalry."
+        }
+      ]
+    },
+    {
+      "num": 21,
+      "id": "american_west_ms_21",
+      "era": "kt3",
+      "stream": "indigenous_peoples",
+      "date": "25 June 1876",
+      "shortDate": "25 June 1876",
+      "shortTitle": "Greasy Grass: The Battle of the Little Bighorn (25 June 1876)",
+      "title": "Greasy Grass: The Battle of the Little Bighorn (25 June 1876) (25 June 1876)",
+      "specTag": "KT 3.3 • Indigenous Peoples",
+      "enquiryQuestion": "Why was Custer defeated at the Battle of the Little Bighorn?",
+      "lessonIndex": 10,
+      "stageNum": 2,
+      "imageUrl": "/images/american_west/l11_p1_comanche_7th_cavalry_horse.jpg",
+      "imageCaption": "Cavalry mount \"Comanche\" photographed by John Grabill (Library of Congress, ppmsc.02554), honoured by the 7th Cavalry as the regiment’s wounded survivor from Custer’s detachment in 1876.",
+      "mapUrl": "/images/american_west/atlas/aw_atlas_era_3_conflicts_conquest_1876_95.svg",
+      "mapCaption": "Reference Map: Little Bighorn, Buffalo Extermination, Dawes Allotments & Wounded Knee (c1876–c1895).",
+      "catalyst": "Eight days later, Custer gambled everything on an uncoordinated daylight attack...",
+      "turningPoint": "[2.1] Along the Greasy Grass, conflict on the Plains reached its climax in the Battle of the Little Bighorn (1876). Approaching the vast Lakota and Cheyenne camp, ambitious Lt-Col. Custer made fatal tactical blunders. Refusing heavy Gatling guns and four extra cavalry companies so his 7th Cavalry wouldn’t share glory, Custer marched exhausting night miles. He then attacked a day early on 25 June 1876 instead of waiting for Gibbon.",
+      "impact": "Yet arriving during America’s 4 July 1876 centenary, that victory unleashed overwhelming retaliation...",
+      "bridgeToNext": "Over the next decade, land seizures and ration cuts pushed reservation families to the brink of starvation...",
+      "keyAgents": [],
+      "keyTerms": [
+        {
+          "term": "Greasy Grass / Battle of the Little Bighorn (1876)",
+          "definition": "25 June 1876 battle in Montana where ~2,000 Lakota and Cheyenne warriors under Sitting Bull, Crazy Horse, and Gall wiped out Custer and 210 7th Cavalrymen."
+        },
+        {
+          "term": "Battle of the Rosebud (1876)",
+          "definition": "17 June 1876 engagement eight days before Little Bighorn in which Crazy Horse halted General Crook’s southern army column, breaking Sheridan’s trap."
+        },
+        {
+          "term": "Manypenny Agreement (\"Sell or Starve\", 1877)",
+          "definition": "1877 Act cutting off agency food rations until starving Lakota leaders ceded sacred Pahá Sápa (the Black Hills) and Powder River hunting lands."
+        }
+      ]
+    },
+    {
+      "num": 22,
+      "id": "american_west_ms_22",
+      "era": "kt3",
+      "stream": "indigenous_peoples",
+      "date": "1889–Dec 1890",
+      "shortDate": "1889",
+      "shortTitle": "Reservation Despair, the Ghost Dance & Sitting Bull’s Death (1890)",
+      "title": "Reservation Despair, the Ghost Dance & Sitting Bull’s Death (1890) (1889–Dec 1890)",
+      "specTag": "KT 3.3 • Indigenous Peoples",
+      "enquiryQuestion": "Why did the Ghost Dance spread and alarm US officials in 1890?",
+      "lessonIndex": 10,
+      "stageNum": 4,
+      "imageUrl": "/images/american_west/l11_p2_ghost_dance_arapaho.jpg",
+      "imageCaption": "1891 newspaper wood engraving of the Sioux Ghost Dance (Library of Congress, LCCN 2006683523); sensationalised press reports turned Wovoka’s peaceful prayer dance into panic over an \"uprising\".",
+      "mapUrl": "/images/american_west/atlas/aw_atlas_era_3_conflicts_conquest_1876_95.svg",
+      "mapCaption": "Reference Map: Little Bighorn, Buffalo Extermination, Dawes Allotments & Wounded Knee (c1876–c1895).",
+      "catalyst": "Over the next decade, land seizures and ration cuts pushed reservation families to the brink of starvation...",
+      "turningPoint": "[4.1] By 1889–90, Washington split the Great Sioux Reservation into six smaller reservations and opened nine million acres to white ranchers. Officials then slashed beef rations just as summer drought ruined crops, plunging Lakota families into starvation. Amid this despair, Paiute prophet Wovoka preached a peaceful spiritual renewal called the Ghost Dance. It promised that prayer and sacred circular dancing would bring back dead ancestors and the buffalo while washing white settlers away.",
+      "impact": "Thirteen days later, the 7th Cavalry surrounded Spotted Elk’s camp beside Wounded Knee Creek...",
+      "bridgeToNext": "Alongside military force, buffalo extermination, boarding schools, and the 1887 Dawes Act assaulted Indigenous culture itself...",
+      "keyAgents": [],
+      "keyTerms": [
+        {
+          "term": "Ghost Dance",
+          "definition": "Peaceful 1889–90 spiritual movement taught by Paiute prophet Wovoka promising sacred dancing would restore dead ancestors, the buffalo, and Indigenous lands."
+        },
+        {
+          "term": "Spotted Elk (Big Foot)",
+          "definition": "Pneumonia-stricken Miniconjou Lakota chief leading 350 followers toward Pine Ridge for safety when killed with his band at Wounded Knee."
+        },
+        {
+          "term": "Čhaŋkpé Ópi / Wounded Knee Massacre (1890)",
+          "definition": "29 December 1890 massacre in South Dakota where the 7th Cavalry fired rifles and Hotchkiss cannon into Spotted Elk’s disarmed camp, killing ~250–300 Lakota."
+        }
+      ]
+    },
+    {
+      "num": 23,
+      "id": "american_west_ms_23",
+      "era": "kt3",
+      "stream": "indigenous_peoples",
+      "date": "1876–85",
+      "shortDate": "1876",
+      "shortTitle": "Stripping Chiefs’ Authority & Policing Reservation Life",
+      "title": "Stripping Chiefs’ Authority & Policing Reservation Life (1876–85)",
+      "specTag": "KT 3.4 • Indigenous Peoples",
+      "enquiryQuestion": "How did US officials break tribal leadership inside reservations?",
+      "lessonIndex": 11,
+      "stageNum": 2,
+      "imageUrl": "/images/american_west/l12_p1_buffalo_hides_dodge_city.jpg",
+      "imageCaption": "Rath & Wright’s yard stacked with 40,000 dried buffalo hides awaiting rail shipment at Dodge City, Kansas in 1878 (US National Archives, NARA 520093).",
+      "mapUrl": "/images/american_west/atlas/aw_atlas_era_3_conflicts_conquest_1876_95.svg",
+      "mapCaption": "Reference Map: Little Bighorn, Buffalo Extermination, Dawes Allotments & Wounded Knee (c1876–c1895).",
+      "catalyst": "Trapped permanently on reservations without buffalo, bands lost political autonomy...",
+      "turningPoint": "[2.1] With the buffalo gone, Indigenous people’s lives on the reservations came under systematic political and economic control designed to erase tribal identity. Government Indian agents bypassed traditional chiefs and consensus councils altogether. Instead, they began distributing poor beef and maggot-ridden flour rations directly to individual heads of families. That way, chiefs could no longer care for widows or reward warriors.",
+      "impact": "Alongside political control, officials targeted religion and children directly...",
+      "bridgeToNext": "In 1887 Congress went one step further—breaking up communal reservation land itself...",
+      "keyAgents": [],
+      "keyTerms": [
+        {
+          "term": "Extermination of the buffalo",
+          "definition": "Industrial slaughter between 1871 and 1883—driven by $3 leather factory belts, Sharps rifles, railroads, and Army backing—that wiped out both southern (1875) and northern (1883) herds."
+        },
+        {
+          "term": "Indian Agency Police",
+          "definition": "Uniformed Indigenous officers recruited and paid by reservation agents to enforce government rules and weaken traditional chiefs and warrior societies."
+        },
+        {
+          "term": "Courts of Indian Offences",
+          "definition": "Reservation tribunals established in 1883 to punish banned Indigenous ceremonies—such as the Sun Dance and medicine men—and replace council consensus."
+        }
+      ]
+    },
+    {
+      "num": 24,
+      "id": "american_west_ms_24",
+      "era": "kt3",
+      "stream": "indigenous_peoples",
+      "date": "Feb 1887",
+      "shortDate": "Feb 1887",
+      "shortTitle": "Changing Government Attitudes & the Dawes Act (8 February 1887)",
+      "title": "Changing Government Attitudes & the Dawes Act (8 February 1887) (Feb 1887)",
+      "specTag": "KT 3.4 • Indigenous Peoples",
+      "enquiryQuestion": "What did the 1887 Dawes Act aim to achieve—and what went wrong?",
+      "lessonIndex": 11,
+      "stageNum": 4,
+      "imageUrl": "/images/american_west/l12_p3_remington_agency_policeman.png",
+      "imageCaption": "Frederic Remington’s 19th-century illustration of a uniformed Cheyenne Indian agency policeman (Public Domain); agency police and Courts of Indian Offences replaced council authority.",
+      "mapUrl": "/images/american_west/atlas/aw_atlas_era_3_conflicts_conquest_1876_95.svg",
+      "mapCaption": "Reference Map: Little Bighorn, Buffalo Extermination, Dawes Allotments & Wounded Knee (c1876–c1895).",
+      "catalyst": "In 1887 Congress went one step further—breaking up communal reservation land itself...",
+      "turningPoint": "[4.1] By the mid-1880s, significance: changing government attitudes to Indigenous peoples united land-hungry westerners with eastern Christian reformers (\"Friends of the Indians\") who argued communal reservations bred poverty and blocked assimilation. On 8 February 1887 Congress passed the Dawes Act (1887)—a \"Homestead Act for Native Americans\"—breaking up communal tribal reservations into individual private plots. 160 acres per family head, 80 acres for single adults, and 40 acres for orphans.",
+      "impact": "By 1895 the frontier was closed, yet Indigenous voices refused to be silenced...",
+      "bridgeToNext": "Across sixty years (c1835–c1895), two incompatible visions of land had remade North America.",
+      "keyAgents": [],
+      "keyTerms": [
+        {
+          "term": "Carlisle Indian Industrial School",
+          "definition": "Off-reservation Pennsylvania boarding school founded in 1879 by Richard Henry Pratt (\"Kill the Indian, save the man\") to assimilate Indigenous children."
+        },
+        {
+          "term": "Dawes Act (1887)",
+          "definition": "February 1887 General Allotment Act breaking up communal tribal reservations into 160-acre individual family plots while selling \"surplus\" land to white settlers."
+        },
+        {
+          "term": "Surplus land",
+          "definition": "Communal reservation territory left over after 160-acre Dawes Act allotments were assigned, sold off to white homesteaders and railroads—halving Native land by 1900."
+        }
+      ]
+    }
+  ]
+}

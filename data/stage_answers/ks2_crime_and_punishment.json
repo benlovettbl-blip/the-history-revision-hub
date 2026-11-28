@@ -4,787 +4,823 @@
     "lesson_1": [
       {
         "stage": 1,
+        "prose_hash": "0887cbdd0a",
+        "prose_fp": "0f2e9508",
+        "question_hash": "eb1d5dce51",
         "passage": [
           {
-            "hint": "Twelve Tables",
-            "bullet": "Twelve Tables → Ancient Roman code establishing clear written laws."
+            "hint": "First written laws",
+            "bullet": "Rome’s Twelve Tables posted on boards in Londinium → everyone knew the rules so chiefs could not invent unfair ones."
           },
           {
-            "hint": "basilica",
-            "bullet": "basilica → Grand stone town hall where Roman court cases were heard."
+            "hint": "Stone town hall",
+            "bullet": "Serious cases went to the stone basilica by the forum → gave Roman towns an official courtroom."
           },
           {
-            "hint": "magistrate",
-            "bullet": "magistrate → Senior Roman judge who weighed witness evidence and set fines."
+            "hint": "Roman town judge",
+            "bullet": "Magistrates heard witnesses and checked bronze market scales → weighed real evidence before setting sentences."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "After AD 43, Rome introduced Britain’s first written laws rooted in the Twelve Tables, judged by town magistrates inside stone basilicas."
+            "hint": "Big Roman change",
+            "bullet": "Before AD 43, British tribes had no written law codes posted in towns."
           },
           {
-            "hint": "What followed next",
-            "bullet": "Yet Roman towns still had no police detectives to hunt down everyday thieves."
+            "hint": "Still no detectives",
+            "bullet": "Even with courts and judges, Roman Britain had no police force to hunt thieves."
           }
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "During AD 43–200, roman governors and magistrates shaped justice through ____________ and ____________."
+            "badge": "WRITTEN RULES",
+            "stem": "After AD 43, Roman governors posted laws from the ____________ so everyone knew ____________."
           },
           {
-            "badge": "HISTORICAL EVIDENCE",
-            "stem": "Using Twelve Tables alongside basilica, communities ____________."
+            "badge": "INSIDE THE COURT",
+            "stem": "In the stone ____________, a judge called a ____________ listened to witnesses and set sentences."
           },
           {
-            "badge": "CONSEQUENCE",
-            "stem": "As a result of magistrate, British law and order ____________."
+            "badge": "WHY IT MATTERED",
+            "stem": "Having written laws and town courts was fairer because ____________."
           }
         ],
-        "watch_out": "After AD 43, Rome introduced Britain’s first written laws rooted in the Twelve Tables, judged by town magistrates inside stone basilicas. Yet Roman towns still had no police detectives to hunt down everyday thieves.",
-        "prose_hash": "d7b3b3eca5"
+        "watch_out": "Name both the courtroom, the basilica, and the judge, the magistrate. Explain why written laws stopped chiefs making up rules."
       },
       {
         "stage": 2,
+        "prose_hash": "f1d0f4566a",
+        "prose_fp": "984c71e8",
+        "question_hash": "3da03d6b57",
         "passage": [
           {
-            "hint": "vigiles",
-            "bullet": "vigiles → Night-watchmen who watched streets for fires rather than solving thefts."
+            "hint": "No Roman police",
+            "bullet": "Victims had to catch suspects themselves → vigiles watched streets for fires and brawls, not thefts."
           },
           {
-            "hint": "Roman citizens",
-            "bullet": "Roman citizens → Privileged people who usually paid fines or faced exile."
+            "hint": "Wealthy Roman citizens",
+            "bullet": "Roman citizens had legal rights → usually paid money fines or were sent into exile abroad."
           },
           {
-            "hint": "enslaved people",
-            "bullet": "enslaved people → Workers with no rights who faced whipping, mines, or the arena."
+            "hint": "Harsh enslaved punishments",
+            "bullet": "Enslaved people had no rights → faced whipping, hard mine work, or public arena death as deterrence."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "Victims had to catch suspects themselves, and courts fined wealthy citizens while whipping or condemning enslaved people."
+            "hint": "Scaring crowds off",
+            "bullet": "Deterrence meant using harsh public punishments to scare crowds away from copying crimes."
           },
           {
-            "hint": "What followed next",
-            "bullet": "When nobody saw a thief strike, victims could not bring anyone to court."
+            "hint": "Rank mattered most",
+            "bullet": "In Roman Britain, your wealth and status decided your punishment as much as the crime."
           }
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "During AD 43–300, citizens, vigiles and enslaved people shaped justice through ____________ and ____________."
+            "badge": "UNFAIR RANKS",
+            "stem": "Roman courts treated people differently because wealthy citizens faced ____________, whereas enslaved people faced ____________."
           },
           {
-            "badge": "HISTORICAL EVIDENCE",
-            "stem": "Using vigiles alongside Roman citizens, communities ____________."
+            "badge": "SCARING CROWDS",
+            "stem": "Romans used harsh public executions as ____________ to stop people from ____________."
           },
           {
-            "badge": "CONSEQUENCE",
-            "stem": "As a result of enslaved people, British law and order ____________."
+            "badge": "CATCHING THIEVES",
+            "stem": "Because Roman Britain had no police force, ____________ had to catch suspects themselves."
           }
         ],
-        "watch_out": "Victims had to catch suspects themselves, and courts fined wealthy citizens while whipping or condemning enslaved people. When nobody saw a thief strike, victims could not bring anyone to court.",
-        "prose_hash": "9344262a43"
+        "watch_out": "Compare citizens and enslaved people side by side. Remember that vigiles mainly spotted fires and street fights, not thieves."
       },
       {
         "stage": 3,
+        "prose_hash": "7a249e119f",
+        "prose_fp": "358c6667",
+        "question_hash": "9bb583396c",
         "passage": [
           {
-            "hint": "Aquae Sulis",
-            "bullet": "Aquae Sulis → Roman spa town at Bath built around steaming sacred springs."
+            "hint": "Steaming Roman baths",
+            "bullet": "Aquae Sulis, now Bath → bathers left warm cloaks, gloves, and coins beside the pools where thieves struck."
           },
           {
-            "hint": "curse tablets",
-            "bullet": "curse tablets → Thin folded lead sheets scratched with Latin pleas against thieves."
+            "hint": "Folded lead notes",
+            "bullet": "Lead or pewter curse tablets → angry victims scratched Latin pleas and folded them shut from human eyes."
           },
           {
-            "hint": "Sulis Minerva",
-            "bullet": "Sulis Minerva → Goddess asked to punish unseen bathhouse cloak thieves."
+            "hint": "Asking a goddess",
+            "bullet": "Dropped into the sacred spring → begged goddess Sulis Minerva to punish unseen cloak thieves."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "At Aquae Sulis Bath, angry bathers scratched Latin pleas onto folded lead curse tablets asking goddess Sulis Minerva to punish cloak thieves."
+            "hint": "No witnesses seen",
+            "bullet": "Without police or witnesses, robbed bathers could not take an unknown thief to court."
           },
           {
-            "hint": "What followed next",
-            "bullet": "When Roman rule ended in AD 410, Anglo-Saxon villages built community justice instead."
+            "hint": "Real archaeological clues",
+            "bullet": "Over a hundred Roman curse tablets have been dug up from the sacred spring at Bath."
           }
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "During c. AD 100–400, robbed bathers at aquae sulis shaped justice through ____________ and ____________."
+            "badge": "THE PROBLEM",
+            "stem": "At Aquae Sulis, bathers turned to curse tablets because ____________ and there were no police."
           },
           {
-            "badge": "HISTORICAL EVIDENCE",
-            "stem": "Using Aquae Sulis alongside curse tablets, communities ____________."
+            "badge": "HOW THEY DID IT",
+            "stem": "Robbed bathers scratched Latin messages on ____________, folded them shut, and dropped them in ____________."
           },
           {
-            "badge": "CONSEQUENCE",
-            "stem": "As a result of Sulis Minerva, British law and order ____________."
+            "badge": "BELIEF IN JUSTICE",
+            "stem": "They hoped goddess ____________ would punish the unseen thief when human courts could not."
           }
         ],
-        "watch_out": "At Aquae Sulis Bath, angry bathers scratched Latin pleas onto folded lead curse tablets asking goddess Sulis Minerva to punish cloak thieves. When Roman rule ended in AD 410, Anglo-Saxon villages built community justice instead.",
-        "prose_hash": "b2089323aa"
+        "watch_out": "Explain why bathers needed the goddess in the first place. Nobody saw the thief, and Roman Britain had no police detectives."
       }
     ],
     "lesson_2": [
       {
         "stage": 1,
+        "prose_hash": "af1c8abc4c",
+        "prose_fp": "a28983dd",
+        "question_hash": "0475237786",
         "passage": [
           {
-            "hint": "tithing",
-            "bullet": "tithing → Group of ten neighbours aged twelve and over answering for one another."
+            "hint": "Ten village neighbours",
+            "bullet": "Every male aged twelve and over joined a tithing → ten neighbours responsible for keeping the King’s Peace."
           },
           {
-            "hint": "King’s Peace",
-            "bullet": "King’s Peace → Lawful village order that every tithing promised to protect."
+            "hint": "Bringing suspects in",
+            "bullet": "If one man broke the law → the other nine in his tithing had to bring him to court."
           },
           {
-            "hint": "Hue and Cry",
-            "bullet": "Hue and Cry → Loud horn and shout alarm forcing every villager to chase a thief."
+            "hint": "Loud chase alarm",
+            "bullet": "Blowing a horn raised the Hue and Cry → every villager nearby had to stop work and chase the thief."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "Every male villager aged twelve joined a ten-person tithing and had to chase thieves immediately whenever the Hue and Cry horn sounded."
+            "hint": "Community policing",
+            "bullet": "Anglo-Saxon villages had no prisons or police, so neighbours policed each other every day."
           },
           {
-            "hint": "What followed next",
-            "bullet": "Once neighbours caught a wrongdoer, villages needed a peaceful way to settle anger."
+            "hint": "Everyone knew everyone",
+            "bullet": "Small villages made it hard for a thief to hide when all ten neighbours knew them."
           }
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "During AD 410–900, anglo-saxon village neighbours shaped justice through ____________ and ____________."
+            "badge": "TITHING TEAMWORK",
+            "stem": "In a tithing, ten neighbours aged twelve and over had to ____________ if one broke the law."
           },
           {
-            "badge": "HISTORICAL EVIDENCE",
-            "stem": "Using tithing alongside King’s Peace, communities ____________."
+            "badge": "HUE AND CRY",
+            "stem": "When someone spotted a thief, they blew a horn so every villager had to ____________."
           },
           {
-            "badge": "CONSEQUENCE",
-            "stem": "As a result of Hue and Cry, British law and order ____________."
+            "badge": "WHY IT WORKED",
+            "stem": "Without police or prisons, these community rules worked because ____________."
           }
         ],
-        "watch_out": "Every male villager aged twelve joined a ten-person tithing and had to chase thieves immediately whenever the Hue and Cry horn sounded. Once neighbours caught a wrongdoer, villages needed a peaceful way to settle anger.",
-        "prose_hash": "6de56efbe6"
+        "watch_out": "Explain both systems clearly. A tithing prevented crime among ten neighbours, while the Hue and Cry chased thieves in the act."
       },
       {
         "stage": 2,
+        "prose_hash": "c3ce615865",
+        "prose_fp": "aac204d7",
+        "question_hash": "8c87d099aa",
         "passage": [
           {
-            "hint": "blood feud",
-            "bullet": "blood feud → Deadly cycle of revenge attacks between two angry families."
+            "hint": "Stopping revenge cycles",
+            "bullet": "Early injuries sparked deadly family blood feuds → kings wanted a peaceful way to end angry revenge."
           },
           {
-            "hint": "wergild",
-            "bullet": "wergild → Fixed silver \"person-price\" paid to an injured victim’s family."
+            "hint": "Silver injury payment",
+            "bullet": "King Aethelberht and King Alfred fixed silver wergild → a set person-price paid to the victim’s family."
           },
           {
-            "hint": "King Alfred the Great",
-            "bullet": "King Alfred the Great → Ruler who gathered English laws into his written Domboc law code."
+            "hint": "Unequal social ranks",
+            "bullet": "Noble thane worth 1,200 shillings vs free ceorl at 200 shillings → rich nobles were valued six times higher."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "Royal law codes fixed silver wergild \"person-price\" payments to stop family blood feuds, though noble thanes were valued six times above ceorl farmers."
+            "hint": "Peace over prisons",
+            "bullet": "Paying silver compensation stopped families fighting, though repeat traitors still faced hanging."
           },
           {
-            "hint": "What followed next",
-            "bullet": "When no witnesses saw a crime and oaths clashed, courts turned to the Church."
+            "hint": "Written English laws",
+            "bullet": "Writing down exact silver prices meant everyone knew the penalty for each injury."
           }
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "During c. AD 600–900, king aethelberht and king alfred shaped justice through ____________ and ____________."
+            "badge": "MAIN REASON",
+            "stem": "King Alfred fixed silver wergild payments in order to stop deadly ____________."
           },
           {
-            "badge": "HISTORICAL EVIDENCE",
-            "stem": "Using blood feud alongside wergild, communities ____________."
+            "badge": "HOW IT WORKED",
+            "stem": "Instead of revenge, the offender paid a set ____________ to the injured person’s family."
           },
           {
-            "badge": "CONSEQUENCE",
-            "stem": "As a result of King Alfred the Great, British law and order ____________."
+            "badge": "FAIR OR UNFAIR?",
+            "stem": "Wergild was still unequal because a noble thane was worth ____________ compared to a ceorl farmer."
           }
         ],
-        "watch_out": "Royal law codes fixed silver wergild \"person-price\" payments to stop family blood feuds, though noble thanes were valued six times above ceorl farmers. When no witnesses saw a crime and oaths clashed, courts turned to the Church.",
-        "prose_hash": "fa434a9f43"
+        "watch_out": "Explain both why wergild was created and why it was still unequal. Remember thanes were valued six times higher than ceorls."
       },
       {
         "stage": 3,
+        "prose_hash": "cb40c4add2",
+        "prose_fp": "abd32376",
+        "question_hash": "c6e907390f",
         "passage": [
           {
-            "hint": "Hundred Court",
-            "bullet": "Hundred Court → Monthly open-air local court where elders heard witness oaths."
+            "hint": "Monthly local court",
+            "bullet": "Elders met outdoors at the Hundred Court → neighbours called oath-helpers swore the suspect was honest."
           },
           {
-            "hint": "Trial by Ordeal",
-            "bullet": "Trial by Ordeal → Last-resort church test asking God to reveal guilt or innocence."
+            "hint": "Last-resort church test",
+            "bullet": "Only when witnesses could not agree → priests held Trial by Ordeal inside church, asking God to decide."
           },
           {
-            "hint": "Trial by Hot Iron",
-            "bullet": "Trial by Hot Iron → Carrying glowing iron three paces before checking the bandaged hand three days later."
+            "hint": "Hot iron or water",
+            "bullet": "Trial by Hot Iron or Cold Water → a cleanly healing burn or sinking in blessed water proved innocence."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "When oath-helpers at the Hundred Court could not settle a dispute, priests held Trial by Hot Iron or Cold Water trusting God to judge."
+            "hint": "Not used every time",
+            "bullet": "Courts only used Trial by Ordeal when normal witness oaths could not settle the truth."
           },
           {
-            "hint": "What followed next",
-            "bullet": "In 1066, Norman Conquest brought royal Forest Laws and travelling judges."
+            "hint": "Deep religious faith",
+            "bullet": "Anglo-Saxons truly believed God would protect an innocent person during the test."
           }
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "During AD 600–1066, oath-helpers and parish priests shaped justice through ____________ and ____________."
+            "badge": "WHEN IT WAS USED",
+            "stem": "Anglo-Saxon courts only used Trial by Ordeal as a last resort when ____________."
           },
           {
-            "badge": "HISTORICAL EVIDENCE",
-            "stem": "Using Hundred Court alongside Trial by Ordeal, communities ____________."
+            "badge": "HOT IRON TEST",
+            "stem": "In Trial by Hot Iron, a suspect was judged innocent if their bandaged hand ____________ after three days."
           },
           {
-            "badge": "CONSEQUENCE",
-            "stem": "As a result of Trial by Hot Iron, British law and order ____________."
+            "badge": "COLD WATER TEST",
+            "stem": "In Trial by Cold Water, blessed water accepted an innocent person, so ____________ proved innocence."
           }
         ],
-        "watch_out": "When oath-helpers at the Hundred Court could not settle a dispute, priests held Trial by Hot Iron or Cold Water trusting God to judge. In 1066, Norman Conquest brought royal Forest Laws and travelling judges.",
-        "prose_hash": "5f2be4953d"
+        "watch_out": "Make sure you say when ordeals were used: only when Hundred Court witnesses disagreed. Remember sinking in cold water meant innocent!"
       }
     ],
     "lesson_3": [
       {
         "stage": 1,
+        "prose_hash": "1d07528f58",
+        "prose_fp": "7be38d3f",
+        "question_hash": "b28f4482a4",
         "passage": [
           {
-            "hint": "William the Conqueror",
-            "bullet": "William the Conqueror → Norman king who kept tithings yet created royal hunting reserves."
+            "hint": "King’s hunting woods",
+            "bullet": "William the Conqueror’s Forest Laws → banned ordinary villagers from hunting deer or cutting wood in royal forests."
           },
           {
-            "hint": "Forest Laws",
-            "bullet": "Forest Laws → Strict Norman rules banning villagers from hunting deer or cutting wood."
+            "hint": "Hunting became poaching",
+            "bullet": "Ordinary food hunting turned into poaching → villagers hated losing firewood and meat to Norman kings."
           },
           {
-            "hint": "poaching",
-            "bullet": "poaching → Secretly hunting deer or rabbits on royal or lordly land."
+            "hint": "King took the fines",
+            "bullet": "Normans ended wergild to families → fines went straight into the King’s treasury instead."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "William I kept Saxon tithings and the Hue and Cry, shifted fines to the King’s treasury, and banned peasant deer hunting under harsh Forest Laws."
+            "hint": "What stayed the same",
+            "bullet": "William still kept Anglo-Saxon tithings and the Hue and Cry to catch everyday village thieves."
           },
           {
-            "hint": "What followed next",
-            "bullet": "A century later, Henry II unified patchwork courts under royal judges."
+            "hint": "Robin Hood ballads",
+            "bullet": "Because villagers felt Forest Laws were unfair, stories cheered greenwood outlaws like Robin Hood."
           }
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "During 1066–1150, william the conqueror and sheriffs shaped justice through ____________ and ____________."
+            "badge": "WHY VILLAGERS HATED IT",
+            "stem": "Villagers resented William’s Forest Laws because hunting deer or cutting wood became ____________."
           },
           {
-            "badge": "HISTORICAL EVIDENCE",
-            "stem": "Using William the Conqueror alongside Forest Laws, communities ____________."
+            "badge": "NORMAN CHANGES",
+            "stem": "Normans also angered families by ending ____________ and sending fines straight to ____________."
           },
           {
-            "badge": "CONSEQUENCE",
-            "stem": "As a result of poaching, British law and order ____________."
+            "badge": "POPULAR PROTEST",
+            "stem": "Because people thought these rules were unfair, ballads cheered outlaws like ____________."
           }
         ],
-        "watch_out": "William I kept Saxon tithings and the Hue and Cry, shifted fines to the King’s treasury, and banned peasant deer hunting under harsh Forest Laws. A century later, Henry II unified patchwork courts under royal judges.",
-        "prose_hash": "fdd13684df"
+        "watch_out": "Show why Forest Laws felt unfair to ordinary villagers who needed food and firewood. Mention that William also kept tithings."
       },
       {
         "stage": 2,
+        "prose_hash": "269a2f4086",
+        "prose_fp": "20f43de8",
+        "question_hash": "f473b11be3",
         "passage": [
           {
-            "hint": "Common Law",
-            "bullet": "Common Law → One shared English legal system enforced by Henry II’s travelling judges."
+            "hint": "Travelling royal judges",
+            "bullet": "From 1154, King Henry II sent royal judges across counties → created one shared Common Law for all England."
           },
           {
-            "hint": "jury",
-            "bullet": "jury → Twelve sworn neighbours weighing courtroom evidence to decide verdicts."
+            "hint": "Twelve local neighbours",
+            "bullet": "Juries of twelve sworn neighbours → listened to courtroom evidence to decide fair verdicts."
           },
           {
-            "hint": "Magna Carta",
-            "bullet": "Magna Carta → 1215 charter sealed by King John promising lawful trials."
+            "hint": "Two 1215 turning points",
+            "bullet": "Magna Carta promised lawful trials by peers → Pope Innocent III banned priests from leading Trial by Ordeal."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "Henry II’s travelling judges built one Common Law with twelve-person juries, cemented in 1215 by Magna Carta and the Pope’s ban on Ordeals."
+            "hint": "End of church ordeals",
+            "bullet": "Without priests to bless hot iron or water, twelve-person juries became England’s main trial method."
           },
           {
-            "hint": "What followed next",
-            "bullet": "Alongside royal courts, cathedrals and market squares shaped everyday medieval justice."
+            "hint": "Limiting royal power",
+            "bullet": "King John sealed Magna Carta at Runnymede in 1215, promising free people lawful judgment."
           }
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "During 1154–1215, king henry ii and runnymede barons shaped justice through ____________ and ____________."
+            "badge": "HENRY II’S REFORM",
+            "stem": "From 1154, King Henry II improved courts by sending ____________ to enforce one shared ____________."
           },
           {
-            "badge": "HISTORICAL EVIDENCE",
-            "stem": "Using Common Law alongside jury, communities ____________."
+            "badge": "MAGNA CARTA 1215",
+            "stem": "In 1215, Magna Carta protected free people by promising ____________."
           },
           {
-            "badge": "CONSEQUENCE",
-            "stem": "As a result of Magna Carta, British law and order ____________."
+            "badge": "END OF ORDEALS",
+            "stem": "Because Pope Innocent III banned ____________ in 1215, twelve-person ____________ became the main way to judge trials."
           }
         ],
-        "watch_out": "Henry II’s travelling judges built one Common Law with twelve-person juries, cemented in 1215 by Magna Carta and the Pope’s ban on Ordeals. Alongside royal courts, cathedrals and market squares shaped everyday medieval justice.",
-        "prose_hash": "920476a98f"
+        "watch_out": "Include both Henry II’s travelling judges and the two big 1215 events: Magna Carta and the Pope’s ban on Trial by Ordeal."
       },
       {
         "stage": 3,
+        "prose_hash": "e8d6b29a51",
+        "prose_fp": "75c7b6ca",
+        "question_hash": "8a6d26dccd",
         "passage": [
           {
-            "hint": "Durham Cathedral",
-            "bullet": "Durham Cathedral → Northern cathedral famous for its twelfth-century bronze lion Sanctuary Knocker."
+            "hint": "Safe church shelter",
+            "bullet": "Striking Durham Cathedral’s bronze knocker → gave fugitives 37 to 40 days of sanctuary safe from the sheriff."
           },
           {
-            "hint": "sanctuary",
-            "bullet": "sanctuary → Safe Church shelter lasting up to forty days before trial or exile."
+            "hint": "Trial or exile",
+            "bullet": "After forty days of sanctuary → fugitives had to face trial or walk barefoot with a cross into exile."
           },
           {
-            "hint": "pillory",
-            "bullet": "pillory → Upright wooden frame locking a dishonest trader’s head and wrists."
+            "hint": "Public market shaming",
+            "bullet": "Wooden stocks locked ankles while sitting → a pillory locked a cheating baker’s head and wrists while standing."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "Fugitives striking cathedral knockers claimed up to forty days of Church sanctuary, while market towns shamed cheats in wooden stocks and pillories."
+            "hint": "Power of the Church",
+            "bullet": "Sanctuary showed how powerful medieval churches were, even able to pause a royal sheriff."
           },
           {
-            "hint": "What followed next",
-            "bullet": "By 1500, Tudor monarchs began curbing sanctuary as poverty and treason fears rose."
+            "hint": "Shame as punishment",
+            "bullet": "Market towns used public humiliation in stocks and pillories to warn traders against cheating."
           }
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "During 1100–1485, cathedral monks and town constables shaped justice through ____________ and ____________."
+            "badge": "CHURCH SANCTUARY",
+            "stem": "By striking the knocker at ____________, a fugitive gained up to ____________ days of safety from the sheriff."
           },
           {
-            "badge": "HISTORICAL EVIDENCE",
-            "stem": "Using Durham Cathedral alongside sanctuary, communities ____________."
+            "badge": "WHAT HAPPENED NEXT",
+            "stem": "Once sanctuary ended, the fugitive had to choose between ____________ or ____________."
           },
           {
-            "badge": "CONSEQUENCE",
-            "stem": "As a result of pillory, British law and order ____________."
+            "badge": "STOCKS VS PILLORY",
+            "stem": "In market squares, wooden stocks locked ____________, whereas a pillory locked ____________."
           }
         ],
-        "watch_out": "Fugitives striking cathedral knockers claimed up to forty days of Church sanctuary, while market towns shamed cheats in wooden stocks and pillories. By 1500, Tudor monarchs began curbing sanctuary as poverty and treason fears rose.",
-        "prose_hash": "280fc13563"
+        "watch_out": "Do not mix up stocks and pillories. Stocks locked a sitting person’s ankles, while a pillory locked a standing trader’s head and wrists."
       }
     ],
     "lesson_4": [
       {
         "stage": 1,
+        "prose_hash": "9c6e8a8661",
+        "prose_fp": "b47e26bb",
+        "question_hash": "286fcbdf0c",
         "passage": [
           {
-            "hint": "vagrants",
-            "bullet": "vagrants → Homeless jobless people wandering from parish to parish."
+            "hint": "Homeless Tudor travellers",
+            "bullet": "Bad harvests, rising prices, and fenced sheep fields → left farmworkers jobless and wandering as vagrants."
           },
           {
-            "hint": "1601 Poor Law",
-            "bullet": "1601 Poor Law → Elizabethan Act aiding elderly locals while punishing able-bodied beggars."
+            "hint": "Help for the sick",
+            "bullet": "1601 Poor Law helped deserving poor → elderly and sick locals received parish poor relief."
           },
           {
-            "hint": "sturdy beggars",
-            "bullet": "sturdy beggars → Tudor label for healthy jobless people whipped behind carts."
+            "hint": "Harsh beggar punishments",
+            "bullet": "Healthy sturdy beggars → whipped behind horse-drawn carts or forced to work in Bridewell houses of correction."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "Rising poverty put vagrants on Tudor roads; the 1601 Poor Law aided sick locals while whipping healthy \"sturdy beggars\" behind carts."
+            "hint": "Unpaid local watch",
+            "bullet": "Tudor towns relied on unpaid parish constables and night watchmen, so they feared wandering strangers."
           },
           {
-            "hint": "What followed next",
-            "bullet": "Alongside fear of vagrants, religious division sparked deadly treason plots."
+            "hint": "Two very different groups",
+            "bullet": "Elizabeth I’s law drew a sharp line between people who could not work and healthy beggars."
           }
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "During 1485–1603, elizabeth i and parish constables shaped justice through ____________ and ____________."
+            "badge": "WHY POVERTY ROSE",
+            "stem": "Tudor towns feared wandering vagrants because ____________ and ____________ left farmworkers jobless."
           },
           {
-            "badge": "HISTORICAL EVIDENCE",
-            "stem": "Using vagrants alongside 1601 Poor Law, communities ____________."
+            "badge": "HELPING THE SICK",
+            "stem": "Under the 1601 Poor Law, elderly or sick people called ____________ received ____________."
           },
           {
-            "badge": "CONSEQUENCE",
-            "stem": "As a result of sturdy beggars, British law and order ____________."
+            "badge": "PUNISHING BEGGARS",
+            "stem": "By contrast, healthy people called ____________ were punished by ____________."
           }
         ],
-        "watch_out": "Rising poverty put vagrants on Tudor roads; the 1601 Poor Law aided sick locals while whipping healthy \"sturdy beggars\" behind carts. Alongside fear of vagrants, religious division sparked deadly treason plots.",
-        "prose_hash": "7be26aadce"
+        "watch_out": "Explain both groups in the 1601 Poor Law. The deserving poor received help, while sturdy beggars were punished."
       },
       {
         "stage": 2,
+        "prose_hash": "6e01fe0d4d",
+        "prose_fp": "045337b5",
+        "question_hash": "fc77cae72a",
         "passage": [
           {
-            "hint": "High Treason",
-            "bullet": "High Treason → Plotting to kill the monarch or destroy Parliament."
+            "hint": "Plot against the King",
+            "bullet": "Robert Catesby led the 1605 Gunpowder Plot → planned High Treason to kill King James I in Parliament."
           },
           {
-            "hint": "Monteagle Letter",
-            "bullet": "Monteagle Letter → Unsigned warning note that tipped off King James I before 5 November 1605."
+            "hint": "Secret warning letter",
+            "bullet": "The Monteagle Letter tipped off guards on 4–5 November 1605 → led them straight to the cellar."
           },
           {
-            "hint": "dark lantern",
-            "bullet": "dark lantern → Shuttered iron candle holder seized with Guy Fawkes beside 36 barrels."
+            "hint": "Caught with gunpowder",
+            "bullet": "Guards caught Guy Fawkes holding a lantern beside 36 barrels → plotters faced harsh public execution."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "Alerted by the Monteagle Letter on 4–5 November 1605, guards caught Guy Fawkes beside 36 gunpowder barrels and punished High Treason fiercely."
+            "hint": "Scaring future rebels",
+            "bullet": "Rulers punished High Treason harshly in public to terrify anyone else thinking of plotting."
           },
           {
-            "hint": "What followed next",
-            "bullet": "Forty years later, Civil War breakdown unleashed England’s fiercest witch panic."
+            "hint": "Traitors’ Gate",
+            "bullet": "Arrested plotters were taken by boat through Traitors’ Gate into the Tower of London."
           }
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "During 1605, guy fawkes and king james i shaped justice through ____________ and ____________."
+            "badge": "THE PLOT",
+            "stem": "In 1605, ____________ led the Gunpowder Plot, while Guy Fawkes guarded ____________ under Parliament."
           },
           {
-            "badge": "HISTORICAL EVIDENCE",
-            "stem": "Using High Treason alongside Monteagle Letter, communities ____________."
+            "badge": "HOW IT WAS FOILED",
+            "stem": "Guards stopped the plot because the ____________ warned them before 5 November 1605."
           },
           {
-            "badge": "CONSEQUENCE",
-            "stem": "As a result of dark lantern, British law and order ____________."
+            "badge": "HARSH PUNISHMENT",
+            "stem": "Caught for High Treason, the plotters faced harsh public execution to ____________."
           }
         ],
-        "watch_out": "Alerted by the Monteagle Letter on 4–5 November 1605, guards caught Guy Fawkes beside 36 gunpowder barrels and punished High Treason fiercely. Forty years later, Civil War breakdown unleashed England’s fiercest witch panic.",
-        "prose_hash": "df28b6b840"
+        "watch_out": "Remember Guy Fawkes was not the leader of the plot. Robert Catesby led it, while Guy Fawkes guarded the thirty-six gunpowder barrels."
       },
       {
         "stage": 3,
+        "prose_hash": "146d9ccde5",
+        "prose_fp": "65e00813",
+        "question_hash": "40d61e5cd6",
         "passage": [
           {
-            "hint": "superstition",
-            "bullet": "superstition → Blaming bad harvests or illness on magic instead of natural causes."
+            "hint": "Fear during Civil War",
+            "bullet": "1645–1647 English Civil War broke down order → panic let witch hunts spread across East Anglia."
           },
           {
-            "hint": "Matthew Hopkins",
-            "bullet": "Matthew Hopkins → East Anglian \"Witchfinder General\" who charged towns fees in 1645–1647."
+            "hint": "Paid witch hunter",
+            "bullet": "Matthew Hopkins charged towns fees → kept poor women awake for nights until hangings followed."
           },
           {
-            "hint": "Royal Society",
-            "bullet": "Royal Society → Scientific group founded in 1660 encouraging rational proof over magic."
+            "hint": "Peace and real science",
+            "bullet": "After 1660, peace and the Royal Society spread science → judges demanded real proof until the 1736 Witchcraft Act."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "Civil War panic let Matthew Hopkins accuse East Anglian women in 1645–1647, until post-1660 peace, science, and strict judges ended witch trials."
+            "hint": "Ducking stools differed",
+            "bullet": "Towns used river ducking stools to dunk scolding neighbours, while witch trials led to deadly hangings."
           },
           {
-            "hint": "What followed next",
-            "bullet": "By 1700, witch trials faded—yet Georgian MPs soon created the \"Bloody Code\"."
+            "hint": "End of witch trials",
+            "bullet": "Once calm judges banned unfair water tests, witch trials died out and ended by law in 1736."
           }
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "During 1645–1736, matthew hopkins and royal society thinkers shaped justice through ____________ and ____________."
+            "badge": "WHY TRIALS PEAKED",
+            "stem": "Witch trials peaked in 1645–1647 because the ____________ spread fear and ____________ charged towns to hunt suspects."
           },
           {
-            "badge": "HISTORICAL EVIDENCE",
-            "stem": "Using superstition alongside Matthew Hopkins, communities ____________."
+            "badge": "WHY THEY ENDED",
+            "stem": "After 1660, witch trials faded because peace returned and the ____________ spread scientific proof."
           },
           {
-            "badge": "CONSEQUENCE",
-            "stem": "As a result of Royal Society, British law and order ____________."
+            "badge": "NEW LAW",
+            "stem": "Calm judges banned unfair water tests, and the ____________ finally ended witch trials."
           }
         ],
-        "watch_out": "Civil War panic let Matthew Hopkins accuse East Anglian women in 1645–1647, until post-1660 peace, science, and strict judges ended witch trials. By 1700, witch trials faded—yet Georgian MPs soon created the \"Bloody Code\".",
-        "prose_hash": "2d78d12f1c"
+        "watch_out": "Answer both halves of the question. Explain why fear peaked during the 1645 Civil War and why science ended trials after 1660."
       }
     ],
     "lesson_5": [
       {
         "stage": 1,
+        "prose_hash": "558432e5fe",
+        "prose_fp": "5263b645",
+        "question_hash": "ea5afeff91",
         "passage": [
           {
-            "hint": "import taxes",
-            "bullet": "import taxes → Heavy customs duties making legal tea, silk, and brandy expensive."
+            "hint": "High taxes on tea",
+            "bullet": "Heavy import taxes made legal tea, silk, and brandy costly → smuggling gangs rowed untaxed barrels onto dark coves."
           },
           {
-            "hint": "smuggling",
-            "bullet": "smuggling → Secretly landing untaxed barrels onto dark coves at night."
+            "hint": "Villagers helped smugglers",
+            "bullet": "People cheered smuggling as a social crime → ordinary villagers wanted cheaper tea and hid smugglers."
           },
           {
-            "hint": "highwaymen",
-            "bullet": "highwaymen → Mounted pistol robbers like Dick Turpin holding up lonely coaches."
+            "hint": "Dark lonely roads",
+            "bullet": "Unlit turnpike roads, stagecoaches, and flintlock pistols → let highwaymen like Dick Turpin rob rich travellers."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "Heavy tea taxes fuelled midnight coastal smuggling, while unlit roads and flintlock pistols let highwaymen rob cash-carrying stagecoaches."
+            "hint": "Cornwall and Sussex",
+            "bullet": "Long quiet coastlines in Cornwall and Sussex had too few customs officers to stop night landings."
           },
           {
-            "hint": "What followed next",
-            "bullet": "Frightened landowners in Parliament answered with over 220 death-penalty laws."
+            "hint": "Why highwaymen faded",
+            "bullet": "Paper banknotes, armed Royal Mail coaches, and horse patrols finally made highway robbery disappear."
           }
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "During 1700–1800, cornish smugglers and highwaymen shaped justice through ____________ and ____________."
+            "badge": "WHY SMUGGLING GREW",
+            "stem": "Smuggling grew in the 1700s because heavy ____________ made legal tea costly, and villagers treated it as a ____________."
           },
           {
-            "badge": "HISTORICAL EVIDENCE",
-            "stem": "Using import taxes alongside smuggling, communities ____________."
+            "badge": "WHY HIGHWAYMEN GREW",
+            "stem": "Highwaymen like ____________ robbed travellers easily because roads were ____________ and coaches carried cash."
           },
           {
-            "badge": "CONSEQUENCE",
-            "stem": "As a result of highwaymen, British law and order ____________."
+            "badge": "HOW IT ENDED",
+            "stem": "Highway robbery later faded once ____________ and ____________ made travel safer."
           }
         ],
-        "watch_out": "Heavy tea taxes fuelled midnight coastal smuggling, while unlit roads and flintlock pistols let highwaymen rob cash-carrying stagecoaches. Frightened landowners in Parliament answered with over 220 death-penalty laws.",
-        "prose_hash": "55d3c1b1bb"
+        "watch_out": "Cover both crimes in your answer. Explain why heavy import taxes caused smuggling and why dark roads helped highwaymen."
       },
       {
         "stage": 2,
+        "prose_hash": "77d860c252",
+        "prose_fp": "9904f6fd",
+        "question_hash": "75938ff82b",
         "passage": [
           {
-            "hint": "Bloody Code",
-            "bullet": "Bloody Code → Over 220 Georgian laws punishing even small thefts with death."
+            "hint": "220 hanging laws",
+            "bullet": "MPs passed the Bloody Code by 1810 → over 220 crimes, even stealing five shillings, meant death."
           },
           {
-            "hint": "five shillings",
-            "bullet": "five shillings → Shop theft amount that carried the death penalty by 1810."
+            "hint": "Deterrence failed",
+            "bullet": "Public hangings drew noisy crowds and pickpockets → harsh threats failed to scare thieves away."
           },
           {
-            "hint": "twelve-person juries",
-            "bullet": "twelve-person juries → Ordinary jurors who undervalued stolen goods to spare petty thieves."
+            "hint": "Kind twelve-person juries",
+            "bullet": "Juries hated hanging young people for tiny thefts → priced stolen goods under five shillings or acquitted suspects."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "Refusing to fund police, MPs passed over 220 death-penalty laws \"the Bloody Code\", yet sympathetic juries refused to hang petty thieves."
+            "hint": "Why MPs chose death",
+            "bullet": "Members of Parliament disliked paying taxes for police, so they tried harsh laws instead."
           },
           {
-            "hint": "What followed next",
-            "bullet": "Judges needed punishments between tiny fines and the gallows."
+            "hint": "Finding not guilty",
+            "bullet": "Acquitting a suspect meant a jury chose to find them not guilty rather than send them to hang."
           }
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "During 1688–1820, georgian mps and reluctant juries shaped justice through ____________ and ____________."
+            "badge": "THE BLOODY CODE",
+            "stem": "By 1810, the Bloody Code punished over ____________ crimes with death, even stealing ____________."
           },
           {
-            "badge": "HISTORICAL EVIDENCE",
-            "stem": "Using Bloody Code alongside five shillings, communities ____________."
+            "badge": "WHAT JURIES DID",
+            "stem": "Kind juries undermined the Bloody Code by ____________ or ____________ suspects."
           },
           {
-            "badge": "CONSEQUENCE",
-            "stem": "As a result of twelve-person juries, British law and order ____________."
+            "badge": "WHY IT FAILED",
+            "stem": "Because juries refused to hang people for small thefts, the harsh laws failed as ____________."
           }
         ],
-        "watch_out": "Refusing to fund police, MPs passed over 220 death-penalty laws \"the Bloody Code\", yet sympathetic juries refused to hang petty thieves. Judges needed punishments between tiny fines and the gallows.",
-        "prose_hash": "0bcfac1d14"
+        "watch_out": "Explain exactly how juries beat the Bloody Code. They either priced stolen items under five shillings or found suspects not guilty."
       },
       {
         "stage": 3,
+        "prose_hash": "6ae3267a91",
+        "prose_fp": "83ede089",
+        "question_hash": "ccfac578ea",
         "passage": [
           {
-            "hint": "transportation",
-            "bullet": "transportation → Shipping over 160,000 British convicts to Australia between 1787 and 1868."
+            "hint": "Floating ship jails",
+            "bullet": "Judges held convicts on Thames prison hulks → old warships packed with prisoners waiting to sail."
           },
           {
-            "hint": "Elizabeth Fry",
-            "bullet": "Elizabeth Fry → Quaker reformer who started schooling and sewing inside Newgate Prison."
+            "hint": "Convicts sent to Australia",
+            "bullet": "Transportation shipped over 160,000 prisoners to Australia → cleared British jails while building colonial roads."
           },
           {
-            "hint": "rehabilitation",
-            "bullet": "rehabilitation → Helping prisoners reform through clean wards, reading, and work skills."
+            "hint": "Reforming Newgate Prison",
+            "bullet": "Elizabeth Fry opened a school and paid sewing in 1817 → proved rehabilitation worked and inspired the 1823 Gaols Act."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "Britain transported over 160,000 convicts to Australia 1787–1868, while Elizabeth Fry’s Newgate school proved humane rehabilitation worked."
+            "hint": "Between fines and hanging",
+            "bullet": "Transportation gave judges a middle punishment when hanging felt far too cruel."
           },
           {
-            "hint": "What followed next",
-            "bullet": "By the 1820s, Sir Robert Peel slashed the Bloody Code and founded London’s police."
+            "hint": "Helping people change",
+            "bullet": "Rehabilitation means teaching prisoners skills and education so they can rebuild honest lives."
           }
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "During 1787–1868, transported convicts and elizabeth fry shaped justice through ____________ and ____________."
+            "badge": "AUSTRALIA JOURNEYS",
+            "stem": "Between 1787 and 1868, Britain used ____________ to ship over ____________ convicts to Australia."
           },
           {
-            "badge": "HISTORICAL EVIDENCE",
-            "stem": "Using transportation alongside Elizabeth Fry, communities ____________."
+            "badge": "ELIZABETH FRY’S WORK",
+            "stem": "Inside Newgate Prison, Elizabeth Fry helped women by starting ____________ and ____________."
           },
           {
-            "badge": "CONSEQUENCE",
-            "stem": "As a result of rehabilitation, British law and order ____________."
+            "badge": "NEW IDEA",
+            "stem": "Fry’s work proved that ____________ worked and helped inspire the ____________."
           }
         ],
-        "watch_out": "Britain transported over 160,000 convicts to Australia 1787–1868, while Elizabeth Fry’s Newgate school proved humane rehabilitation worked. By the 1820s, Sir Robert Peel slashed the Bloody Code and founded London’s police.",
-        "prose_hash": "24d93d1bba"
+        "watch_out": "Cover both big changes. Transportation sent convicts far away to Australia, while Elizabeth Fry showed prisons could reform and help people."
       }
     ],
     "lesson_6": [
       {
         "stage": 1,
+        "prose_hash": "ae8b20bfbc",
+        "prose_fp": "3ca27017",
+        "question_hash": "a4dd5bf8d9",
         "passage": [
           {
-            "hint": "Sir Robert Peel",
-            "bullet": "Sir Robert Peel → Home Secretary who founded London’s Metropolitan Police in 1829."
+            "hint": "London’s first police",
+            "bullet": "Home Secretary Sir Robert Peel founded London’s paid police in 1829 → 1,000 Bobbies marched from Scotland Yard."
           },
           {
-            "hint": "Bobbies",
-            "bullet": "Bobbies → Friendly nickname for uniformed police wearing blue coats and top hats."
+            "hint": "Blue coats not red",
+            "bullet": "Civilian dark blue coats and top hats → looked friendly and different from red-coated army soldiers."
           },
           {
-            "hint": "policing by consent",
-            "bullet": "policing by consent → Keeping peace with public trust and wooden truncheons rather than guns."
+            "hint": "Preventing crime peacefully",
+            "bullet": "Carried only a wooden truncheon and rattle → walked street beats to prevent crime with public trust."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "Sir Robert Peel’s 1829 Metropolitan Police Act put 1,000 blue-coated unarmed Bobbies onto London beats to prevent crime by public consent."
+            "hint": "Cutting hanging laws",
+            "bullet": "Before starting the police, Peel had already cut 180 harsh hanging laws from the Bloody Code."
           },
           {
-            "hint": "What followed next",
-            "bullet": "With transportation fading, prisons replaced hangings as the main sentence."
+            "hint": "Two friendly nicknames",
+            "bullet": "Londoners nicknamed the new officers Bobbies and Peelers after Sir Robert Peel’s own name."
           }
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "During 1829–1856, sir robert peel and london peelers shaped justice through ____________ and ____________."
+            "badge": "NOT SOLDIERS",
+            "stem": "Sir Robert Peel dressed his 1829 Bobbies in ____________ instead of red army uniforms so Londoners would ____________."
           },
           {
-            "badge": "HISTORICAL EVIDENCE",
-            "stem": "Using Sir Robert Peel alongside Bobbies, communities ____________."
+            "badge": "PEACEFUL TOOLS",
+            "stem": "Carrying only a ____________ and ____________, Bobbies walked street beats to ____________."
           },
           {
-            "badge": "CONSEQUENCE",
-            "stem": "As a result of policing by consent, British law and order ____________."
+            "badge": "PUBLIC TRUST",
+            "stem": "Peel’s new police won public trust because they aimed to ____________ peacefully."
           }
         ],
-        "watch_out": "Sir Robert Peel’s 1829 Metropolitan Police Act put 1,000 blue-coated unarmed Bobbies onto London beats to prevent crime by public consent. With transportation fading, prisons replaced hangings as the main sentence.",
-        "prose_hash": "67c6b67ca0"
+        "watch_out": "Focus on how Peel won Londoners’ trust. Explain why blue uniforms and carrying no guns made Bobbies feel safe, not like soldiers."
       },
       {
         "stage": 2,
+        "prose_hash": "93e7ea6077",
+        "prose_fp": "3943a83c",
+        "question_hash": "15c6d62d35",
         "passage": [
           {
-            "hint": "Pentonville Prison",
-            "bullet": "Pentonville Prison → 1842 London prison built for solitary cells and hard labour."
+            "hint": "Silent Victorian cells",
+            "bullet": "1842 Pentonville Prison used the Separate System → kept prisoners alone in silent cells with hard treadwheel labour."
           },
           {
-            "hint": "Separate System",
-            "bullet": "Separate System → Strict Victorian regime keeping inmates silent and isolated."
+            "hint": "Ending the death penalty",
+            "bullet": "Public hanging ended in 1868 → Britain abolished executions for murder completely in 1965."
           },
           {
-            "hint": "1965",
-            "bullet": "1965 → Year Parliament abolished the death penalty for murder in Britain."
+            "hint": "Modern fair justice",
+            "bullet": "Reform replaced harshness → courts today use youth courts, probation supervision, and community payback."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "Pentonville 1842 tested solitary cells and treadwheels, before Britain ended public hanging 1868, abolished murder executions 1965, and expanded rehabilitation."
+            "hint": "Prisons took over",
+            "bullet": "As transportation to Australia ended, purpose-built prisons became Britain’s main punishment."
           },
           {
-            "hint": "What followed next",
-            "bullet": "Meanwhile, laboratory science revolutionised how detectives proved the truth."
+            "hint": "Shift to rehabilitation",
+            "bullet": "Over 120 years, British punishment moved from silent hard labour to helping offenders reform."
           }
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "During 1842–1965, victorian warders and 20th-century mps shaped justice through ____________ and ____________."
+            "badge": "VICTORIAN PRISONS",
+            "stem": "In 1842, Pentonville Prison punished inmates using the silent ____________ and hard labour on the ____________."
           },
           {
-            "badge": "HISTORICAL EVIDENCE",
-            "stem": "Using Pentonville Prison alongside Separate System, communities ____________."
+            "badge": "ENDING HANGING",
+            "stem": "Over time, Britain ended public hanging in ____________ and abolished murder executions in ____________."
           },
           {
-            "badge": "CONSEQUENCE",
-            "stem": "As a result of 1965, British law and order ____________."
+            "badge": "TODAY’S COURTS",
+            "stem": "Today, courts focus more on rehabilitation through ____________ and ____________."
           }
         ],
-        "watch_out": "Pentonville 1842 tested solitary cells and treadwheels, before Britain ended public hanging 1868, abolished murder executions 1965, and expanded rehabilitation. Meanwhile, laboratory science revolutionised how detectives proved the truth.",
-        "prose_hash": "0bb03dfe7a"
+        "watch_out": "Show the clear change over time. Start with harsh 1842 Pentonville, then give the 1868 and 1965 hanging dates, then modern rehabilitation."
       },
       {
         "stage": 3,
+        "prose_hash": "91a2b8b448",
+        "prose_fp": "4997bbe3",
+        "question_hash": "28bc36fb85",
         "passage": [
           {
-            "hint": "Fingerprint Bureau",
-            "bullet": "Fingerprint Bureau → Opened at Scotland Yard in 1901 to match unique fingertip ridges."
+            "hint": "Matching unique prints",
+            "bullet": "1901 Scotland Yard Fingerprint Bureau → matched unique fingertip marks left behind at crime scenes."
           },
           {
-            "hint": "Sir Alec Jeffreys",
-            "bullet": "Sir Alec Jeffreys → Leicester University scientist who discovered genetic DNA profiling in 1984."
+            "hint": "Fast emergency calls",
+            "bullet": "1937 999 phone calls and later CCTV → linked citizens quickly to patrol cars and recorded clues."
           },
           {
-            "hint": "DNA profiling",
-            "bullet": "DNA profiling → Forensic test identifying guilty offenders and clearing innocent suspects."
+            "hint": "1984 DNA breakthrough",
+            "bullet": "Sir Alec Jeffreys at Leicester discovered DNA profiling → proved an innocent teenager free and caught the culprit."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "Scotland Yard’s 1901 Fingerprint Bureau, 1937 999 calls, and Sir Alec Jeffreys’s 1984 Leicester DNA profiling replaced guesswork with scientific forensics."
+            "hint": "Science beats guesswork",
+            "bullet": "Forensics replaced old guesswork and church ordeals with solid scientific proof in court."
           },
           {
-            "hint": "What followed next",
-            "bullet": "Across 2,000 years, British justice moved from curses and ordeals to science and rights."
+            "hint": "Protecting the innocent",
+            "bullet": "DNA profiling did not just catch guilty offenders; it also cleared innocent suspects fairly."
           }
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "During 1901–Present, scotland yard and sir alec jeffreys shaped justice through ____________ and ____________."
+            "badge": "FINGERPRINT CLUES",
+            "stem": "In 1901, Scotland Yard’s ____________ helped detectives match ____________ at crime scenes."
           },
           {
-            "badge": "HISTORICAL EVIDENCE",
-            "stem": "Using Fingerprint Bureau alongside Sir Alec Jeffreys, communities ____________."
+            "badge": "DNA BREAKTHROUGH",
+            "stem": "In 1984, ____________ discovered ____________, which proved an arrested teenager innocent."
           },
           {
-            "badge": "CONSEQUENCE",
-            "stem": "As a result of DNA profiling, British law and order ____________."
+            "badge": "FAIRER TRIALS",
+            "stem": "Together with ____________ and cyber-crime teams, scientific forensics made modern trials much ____________."
           }
         ],
-        "watch_out": "Scotland Yard’s 1901 Fingerprint Bureau, 1937 999 calls, and Sir Alec Jeffreys’s 1984 Leicester DNA profiling replaced guesswork with scientific forensics. Across 2,000 years, British justice moved from curses and ordeals to science and rights.",
-        "prose_hash": "e5fa1be973"
+        "watch_out": "Mention both 1901 fingerprints and 1984 DNA profiling. Remember that DNA also proved an innocent teenager was not guilty!"
       }
     ]
   }

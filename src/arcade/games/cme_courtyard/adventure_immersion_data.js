@@ -370,7 +370,7 @@ export const CHARACTER_DIALOGUE_TREES = {
     {
       ask: 'Is full-scale war coming soon?',
       reply:
-        '“Our jets shot down **six Syrian MiGs** on **7 April 1967**, and **false Soviet rumours** are now pushing Egypt and Syria toward mobilization.”',
+        '“Our jets shot down **six Syrian MiGs** on **7 April 1967**, and **false Soviet rumours** are now pushing Egypt and Syria toward mobilisation.”',
       note: 'Nasser’s **Nov 1966 defence pact** bound Egypt to protect Syria.',
     },
   ],

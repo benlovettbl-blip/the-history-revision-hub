@@ -63,7 +63,7 @@ export const KS2_MAYA_WORKSHEETS_MAP = {
 
 export const KS2_MAYA_TEACHER_GUIDANCE = {
   lesson_1: {
-    curriculumLinks: 'DfE Key Stage 2 History: A non-European society that provides contrasts with British history — Mayan civilization c. AD 900 (geography, water engineering, and Three Sisters agriculture).',
+    curriculumLinks: 'DfE Key Stage 2 History: A non-European society that provides contrasts with British history — Mayan civilisation c. AD 900 (geography, water engineering, and Three Sisters agriculture).',
     timeline: [
       { time: '00–10 mins', phase: 'Do Now Baseline', activity: '5-question starter locating Central America/Mesoamerica, rainforest climates, and AD 900 Britain.' },
       { time: '10–25 mins', phase: 'Three Maya Zones & Cenotes', activity: 'Use the KS2 Mesoamerica Map to compare volcanic highlands, rainforest lowlands, and northern limestone cenotes.' },
@@ -86,7 +86,7 @@ export const KS2_MAYA_TEACHER_GUIDANCE = {
     },
   },
   lesson_2: {
-    curriculumLinks: 'DfE Key Stage 2 History: Mayan civilization c. AD 900 — rival city-states, step-pyramids, royal courts, and archaeological evidence at Palenque.',
+    curriculumLinks: 'DfE Key Stage 2 History: Mayan civilisation c. AD 900 — rival city-states, step-pyramids, royal courts, and archaeological evidence at Palenque.',
     timeline: [
       { time: '00–10 mins', phase: 'Do Now Retrieval', activity: '5-question spaced retrieval of Lesson 1 (Mesoamerica, cenotes, Three Sisters, Maya vs Mayan).' },
       { time: '10–25 mins', phase: 'Rival City-States & Step Pyramids', activity: 'Compare Tikal vs Snake-Kingdom Calakmul, corbelled stone vaults, and bright red-and-blue stucco pyramids.' },
@@ -109,7 +109,7 @@ export const KS2_MAYA_TEACHER_GUIDANCE = {
     },
   },
   lesson_3: {
-    curriculumLinks: 'DfE Key Stage 2 History: Mayan civilization c. AD 900 — hieroglyphic writing, bark-paper codices, base-20 mathematics, zero, and astronomy.',
+    curriculumLinks: 'DfE Key Stage 2 History: Mayan civilisation c. AD 900 — hieroglyphic writing, bark-paper codices, base-20 mathematics, zero, and astronomy.',
     timeline: [
       { time: '00–10 mins', phase: 'Do Now Retrieval', activity: '5-question spaced retrieval of Lessons 1–2 (cenotes, Three Sisters, Ajaw city-states, King Pakal’s jade mask).' },
       { time: '10–25 mins', phase: '800+ Glyphs & Bark Codices', activity: 'Inspect Palenque glyph blocks, Copán’s 2,200-glyph stairway, and the accordion-folded fig-bark Dresden Codex.' },
@@ -132,7 +132,7 @@ export const KS2_MAYA_TEACHER_GUIDANCE = {
     },
   },
   lesson_4: {
-    curriculumLinks: 'DfE Key Stage 2 History: Mayan civilization c. AD 900 — everyday diet, cacao trade, volcanic obsidian, and the sacred ballgame Pok-ta-Pok.',
+    curriculumLinks: 'DfE Key Stage 2 History: Mayan civilisation c. AD 900 — everyday diet, cacao trade, volcanic obsidian, and the sacred ballgame Pok-ta-Pok.',
     timeline: [
       { time: '00–10 mins', phase: 'Do Now Retrieval', activity: '5-question spaced retrieval of Lessons 1–3 (Three Sisters, Pakal, shell=0/dot=1/bar=5, Dresden Codex).' },
       { time: '10–25 mins', phase: 'Tortillas & Frothy Spiced Cacao', activity: 'Follow soaked maize onto stone metates and compare bitter chilli-spiced royal cacao with sweet modern milk chocolate!' },
@@ -155,7 +155,7 @@ export const KS2_MAYA_TEACHER_GUIDANCE = {
     },
   },
   lesson_5: {
-    curriculumLinks: 'DfE Key Stage 2 History: Mayan civilization c. AD 900 — cosmology, Popol Vuh myths, Chaac & Kukulkan, and Chichén Itzá’s equinox astronomy.',
+    curriculumLinks: 'DfE Key Stage 2 History: Mayan civilisation c. AD 900 — cosmology, Popol Vuh myths, Chaac & Kukulkan, and Chichén Itzá’s equinox astronomy.',
     timeline: [
       { time: '00–10 mins', phase: 'Do Now Retrieval', activity: '5-question spaced retrieval of Lessons 1–4 (cenotes, Pakal, base-20 zero, cacao & Pok-ta-Pok).' },
       { time: '10–25 mins', phase: 'Popol Vuh & Maize Humans', activity: 'Read the K’iche’ Maya creation story (mud -> wood -> yellow & white maize dough!) and the Hero Twins in Xibalba.' },
@@ -178,7 +178,7 @@ export const KS2_MAYA_TEACHER_GUIDANCE = {
     },
   },
   lesson_6: {
-    curriculumLinks: 'DfE Key Stage 2 History: Mayan civilization c. AD 900 — multi-causal abandonment of southern lowland cities, northern continuity, and 7 million living Maya today.',
+    curriculumLinks: 'DfE Key Stage 2 History: Mayan civilisation c. AD 900 — multi-causal abandonment of southern lowland cities, northern continuity, and 7 million living Maya today.',
     timeline: [
       { time: '00–10 mins', phase: 'Do Now Retrieval', activity: '5-question spaced retrieval across Lessons 1–5 (cenotes, Pakal, zero, cacao, Popol Vuh & El Castillo).' },
       { time: '10–25 mins', phase: 'Solving the AD 900 Mystery', activity: 'Test three linked causes (severe multi-year droughts, deforestation for lime plaster, and city-state warfare) in the southern rainforest.' },

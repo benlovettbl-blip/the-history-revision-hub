@@ -33,6 +33,15 @@ const { auditPageBudget, printSpaceAuditReport } = require('./audit_page_budget.
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 
+function esc(s) {
+  return String(s ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
 // Helper to convert local image to Base64 data URI for zero-latency rendering
 function getBase64Image(relativePath) {
   if (!relativePath) return '';
@@ -95,15 +104,32 @@ function formatMarkdown(text) {
   return text.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>').replace(/\*(.*?)\*/g, '<em>$1</em>');
 }
 
-// Load canonical unit data from units/eee/data.js or database.json
+function extractParagraphs(rawHtml) {
+  if (!rawHtml) return [];
+  return String(rawHtml)
+    .replace(/<\/p>\s*<p[^>]*>/gi, '\n\n')
+    .replace(/<br\s*\/?>\s*<br\s*\/?>/gi, '\n\n')
+    .replace(/<\/?p[^>]*>/gi, '')
+    .split(/\n\s*\n|\n/)
+    .map((p) => cleanProse(p))
+    .filter((p) => p.length > 0);
+}
+
+function normaliseUkEditorialText(str) {
+  if (!str) return '';
+  return String(str)
+    .replace(/\bSpanish hegemony\b/gi, 'Spanish dominance')
+    .replace(/\bhegemony\b/gi, 'dominance')
+    .replace(/\ba alarming\b/g, 'an alarming')
+    .replace(/\bunauthorized\b/gi, 'unauthorised')
+    .replace(/\bpreemptive\b/gi, 'pre-emptive');
+}
+
+// Load canonical unit data directly from data/eee.json (SSoT)
 function loadEeeData() {
-  const dbPath = path.join(ROOT_DIR, 'public', 'database.json');
-  if (fs.existsSync(dbPath)) {
-    try {
-      const db = JSON.parse(fs.readFileSync(dbPath, 'utf8'));
-      if (db.eee && db.eee.data) return db.eee.data;
-      if (db.eee && db.eee.lessons) return db.eee;
-    } catch (e) {}
+  const jsonPath = path.join(ROOT_DIR, 'data', 'eee.json');
+  if (fs.existsSync(jsonPath)) {
+    return JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
   }
   const dataPath = path.join(ROOT_DIR, 'units', 'eee', 'data.js');
   let raw = fs.readFileSync(dataPath, 'utf8');
@@ -132,7 +158,7 @@ const MILESTONE_SPINE = [
   {
     date: '24 Jun 1559',
     title: 'Royal Injunctions Enforce Uniformity & Church Visitations',
-    desc: 'Royal Injunctions mandate English liturgy, enforce clerical vestments, ban unauthorized preaching, and initiate nation-wide inspections by royal commissioners.',
+    desc: 'Royal Injunctions mandate English liturgy, enforce clerical vestments, ban unauthorised preaching, and initiate nation-wide inspections by royal commissioners.',
     ref: '2.4',
   },
   {
@@ -216,7 +242,7 @@ const MILESTONE_SPINE = [
   {
     date: '19 Apr 1587',
     title: 'Drake\'s Raid on Cadiz ("Singeing the King of Spain\'s Beard")',
-    desc: 'Sir Francis Drake leads an audacity-fueled preemptive naval assault on Cadiz harbour, destroying over thirty Spanish warships and burning thousands of seasoned oak barrel staves.',
+    desc: 'Sir Francis Drake leads an audacity-fuelled pre-emptive naval assault on Cadiz harbour, destroying over thirty Spanish warships and burning thousands of seasoned oak barrel staves.',
     ref: '7.3',
   },
   {
@@ -266,15 +292,15 @@ const QUIZ_QUESTIONS = {
     'In which Northamptonshire castle was Mary, Queen of Scots beheaded on 8 February 1587?',
   ],
   card4: [
-    'What lucrative commercial licenses granted courtiers exclusive rights to trade specific goods?',
-    'What Spanish cargo ship carrying 26 tons of silver bullion was seized by Francis Drake in 1579?',
+    'What lucrative commercial licences granted courtiers exclusive rights to trade specific goods?',
+    'What Spanish cargo ship carrying 26 tons of silver treasure was seized by Francis Drake in 1579?',
     'What was the name of Drake’s flagship in which he completed his 1577–1580 global circumnavigation?',
     'At which royal dockyard did Queen Elizabeth knight Francis Drake aboard his ship in April 1581?',
     'Approximately how much plunder did Drake return to the English treasury following his voyage?',
     'What 1584 secret treaty allied Philip II of Spain with the French Catholic League against Protestants?',
     'What August 1585 treaty committed Elizabeth to send 7,400 English troops to the Netherlands?',
     'Which royal favourite was appointed commander-in-chief of English forces in the Low Countries?',
-    'In which Spanish harbour did Francis Drake launch his daring preemptive raid in April 1587?',
+    'In which Spanish harbour did Francis Drake launch his daring pre-emptive raid in April 1587?',
     'How many Spanish warships and supply vessels did Drake destroy during the "singeing of the King\'s beard"?',
   ],
   card5: [
@@ -333,7 +359,7 @@ const ENQUIRY_EDITORIAL = [
     shortTitle: 'The Elizabethan Religious Settlement',
     enquiryQuestion:
       'To what extent was the 1559 Religious Settlement an enduring theological compromise designed to prevent civil war?',
-    versoSubtitle: 'Part I: The Marian Trauma, Act of Supremacy & The Title of Supreme Governor',
+    versoSubtitle: 'Part I: Mary I’s Legacy, Act of Supremacy & The Title of Supreme Governor',
     rectoSubtitle: 'Part II: The Act of Uniformity, Injunctions & Church Visitation Courts (1559)',
     decisiveMechanism:
       'The Via Media Compromise &bull; Deliberate Doctrinal Ambiguity and Monarchical Supremacy',
@@ -395,7 +421,7 @@ const ENQUIRY_EDITORIAL = [
     rectoSubtitle:
       "Part II: Walsingham's Spy Network, The Babington Cipher Trap & The Block at Fotheringhay (1583–1587)",
     decisiveMechanism:
-      'Preemptive Surveillance &bull; Cryptanalysis, Agent Provocateurs, and State Security Law',
+      'Pre-emptive Surveillance &bull; Cryptanalysis, Agent Provocateurs, and State Security Law',
     rectoAnchor:
       'Faced with papal excommunication and systematic assassination plots, Walsingham’s intelligence apparatus weaponised intercepted ciphers to force the execution of Mary Stuart.',
     lessonIdx: 4, // lesson_2_1
@@ -414,7 +440,7 @@ const ENQUIRY_EDITORIAL = [
     rectoSubtitle:
       "Part II: Drake's Global Circumnavigation, The Deptford Knighthood & The Joinville Alliance (1577–1585)",
     decisiveMechanism:
-      'Asymmetric Maritime Aggression &bull; State-Sanctioned Piracy and Dutch Strategic Buffer Defense',
+      'Asymmetric Maritime Aggression &bull; State-Sanctioned Piracy and Dutch Strategic Buffer Defence',
     rectoAnchor:
       'By backing privateers who raided Spanish treasure routes and knighting Francis Drake in public defiance of Philip II, Elizabeth provoked open war to defend England’s geopolitical frontiers.',
     lessonIdx: 5, // lesson_2_2
@@ -433,7 +459,7 @@ const ENQUIRY_EDITORIAL = [
     rectoSubtitle:
       "Part II: Singeing the King's Beard at Cadiz, Barrel Scorching & The Armada Staging at Lisbon (1587–1588)",
     decisiveMechanism:
-      "Logistical Disruption &bull; Drake's Preemptive Strike and the Fragility of Oceanic Staging",
+      "Logistical Disruption &bull; Drake's Pre-emptive Strike and the Fragility of Oceanic Staging",
     rectoAnchor:
       'Although Leicester’s expedition in the Netherlands floundered, Drake’s daring 1587 raid on Cadiz destroyed critical shipping and barrel staves, buying England sixteen vital months to prepare.',
     lessonIdx: 6, // lesson_2_3
@@ -444,7 +470,7 @@ const ENQUIRY_EDITORIAL = [
     ktCode: 'KT 2.4',
     ktGroup: 'KEY TOPIC 2: CHALLENGES AT HOME & ABROAD (1569–1588)',
     title:
-      'The Spanish Armada: Crescent Defense, Midnight Fireships & Protestant Deliverance (1588)',
+      'The Spanish Armada: Crescent Defence, Midnight Fireships & Protestant Deliverance (1588)',
     shortTitle: 'The Spanish Armada Campaign',
     enquiryQuestion:
       'Was the defeat of the Spanish Armada primarily the result of superior English naval technology or catastrophic Spanish command and weather?',
@@ -453,7 +479,7 @@ const ENQUIRY_EDITORIAL = [
     rectoSubtitle:
       'Part II: The Battle of Gravelines, The North Sea Gales, Irish Shipwrecks & Tilbury Triumph (1588)',
     decisiveMechanism:
-      'Naval Gunfire Revolution &bull; Race-Built Maneuverability, Fireship Disruption, and Atlantic Tempests',
+      'Naval Gunfire Revolution &bull; Race-Built Manoeuvrability, Fireship Disruption, and Atlantic Tempests',
     rectoAnchor:
       "Hawkins' race-built galleons and fast-reloading culverins outmatched the cumbersome Spanish fleet, while hell-burners at Calais and lethal northern gales completed the Armada’s destruction.",
     lessonIdx: 7, // lesson_2_4
@@ -571,9 +597,9 @@ function generateInsideFrontCover(unitData) {
       const rowsHtml = sec.topics
         .map((t, tIdx) => {
           const code = t.code || `KT ${ktNum}.${tIdx + 1}`;
-          const title = t.title.replace(/^\d+\.\s*/, '').trim();
+          const title = normaliseUkEditorialText(t.title.replace(/^\d+\.\s*/, '').trim());
           const pages = t.spreads || '';
-          const blurb = (t.narrative_blurb || '')
+          const blurb = normaliseUkEditorialText(t.narrative_blurb || '')
             .replace(/\*\*\*([^*]+)\*\*\*/g, '<strong><em>$1</em></strong>')
             .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
 
@@ -727,32 +753,45 @@ function buildTextbookHtml(unitData) {
     // Normalize block data (5 blocks per lesson)
     const parsedBlocks = rawBlocks.map((b, bIdx) => {
       let rawTitle = b.theme_heading || b.title || `Section ${bIdx + 1}`;
-      rawTitle = rawTitle.replace(/^\d+\.\s*/, '').trim();
+      rawTitle = rawTitle
+        .replace(/^\d+\.\s*/, '')
+        .replace(/\bSpanish Bullion Clash\b/gi, 'Spanish Silver Ship Seizure')
+        .replace(/\bbullion\b/gi, 'Silver Treasure')
+        .trim();
 
-      let date = b.period || '';
-      const dateMatch = rawTitle.match(/\(([^)]+)\)$/);
-      if (dateMatch && !date) {
-        date = dateMatch[1];
-        rawTitle = rawTitle.replace(/\s*\([^)]+\)$/, '').trim();
-      }
-
-      // Split paragraphs
-      const cleaned = cleanProse(b.text);
-      const paras = cleaned
-        .split(/\n\s*\n|\n/)
-        .map((p) => p.trim())
-        .filter((p) => p.length > 0);
-
+      const isThematic = lesson.spine_mode === 'thematic';
       const stages = (lesson.causal_domino_spine && lesson.causal_domino_spine.stages) || [];
+      const wbStages = Array.isArray(lesson.workbook_stages) ? lesson.workbook_stages : [];
       const stage =
         stages[bIdx] ||
         stages.find((s) => s.para_ref && s.para_ref.includes('.' + (bIdx + 1))) ||
         null;
+      const wbStage = wbStages[bIdx] || null;
+
+      let date = isThematic
+        ? (stage && stage.theme) ||
+          (wbStage && wbStage.theme) ||
+          b.period ||
+          (stage && stage.date) ||
+          (wbStage && (wbStage.date || wbStage.dates)) ||
+          ''
+        : b.period || '';
+      const dateMatch = rawTitle.match(/\(([^)]+)\)$/);
+      if (dateMatch && !date && !isThematic) {
+        date = dateMatch[1];
+        rawTitle = rawTitle.replace(/\s*\([^)]+\)$/, '').trim();
+      } else if (dateMatch && isThematic) {
+        rawTitle = rawTitle.replace(/\s*\([^)]+\)$/, '').trim();
+      }
+
+      // Split paragraphs cleanly without nested <p> tags
+      const paras = extractParagraphs(b.text);
+
       const question = stage ? stage.question || stage.workbook_question : '';
 
       return {
         ref: `${num}.${bIdx + 1}`,
-        date: date || '1558–1588',
+        date: isThematic ? date : date || '1558–1588',
         title: rawTitle,
         paras,
         question,
@@ -770,7 +809,7 @@ function buildTextbookHtml(unitData) {
         <section class="narrative-block">
           <div class="block-header">
             <span class="block-ref">[${b.ref}]</span>
-            <span class="block-date">${b.date}</span>
+            ${b.date ? `<span class="block-date">${esc(b.date)}</span>` : ''}
             <h3 class="block-title">${b.title}</h3>
           </div>
           ${
@@ -1614,7 +1653,7 @@ function buildTextbookHtml(unitData) {
       flex: 1;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
+      justify-content: flex-start;
       overflow: hidden;
       min-height: 0;
     }
@@ -1625,7 +1664,6 @@ function buildTextbookHtml(unitData) {
       column-fill: balance;
       text-align: justify;
       hyphens: auto;
-      flex: 1;
     }
 
     .narrative-block {
@@ -2290,17 +2328,17 @@ function buildTextbookHtml(unitData) {
         // Step 2: Scale UP if underflowing
         const targetBottom = nexus ? nexus.getBoundingClientRect().top - 6 : footerTop - 6;
         let upAttempts = 0;
-        const maxAllowedFs = isRecto ? 15.5 : 13.2;
+        const maxAllowedFs = isRecto ? 16.5 : 13.2;
 
-        while (!checkOverflow() && upAttempts < 80 && pSize < maxAllowedFs) {
+        while (!checkOverflow() && upAttempts < 120 && pSize < maxAllowedFs) {
           const currentBottom = getTextBottom();
           if (targetBottom - currentBottom <= 8) break;
 
           upAttempts++;
-          const testSize = pSize + 0.04;
-          const testLine = pLine + 0.004;
-          const testMb = mb + 0.12;
-          const testBlockMb = blockMb + 0.10;
+          const testSize = pSize + 0.05;
+          const testLine = Math.min(1.72, pLine + 0.005);
+          const testMb = Math.min(13.0, mb + 0.12);
+          const testBlockMb = Math.min(13.0, blockMb + 0.10);
 
           apply(testSize, testLine, testMb, testBlockMb);
           if (checkOverflow()) {
@@ -2417,7 +2455,7 @@ async function main() {
 
   console.log('5. Rendering PDF publication...');
   const pdfPath = path.join(pdfOutputDir, 'eee_textbook.pdf');
-  const pdfPathLegacy = path.join(pdfOutputDir, 'eee_textbook.pdf');
+  const unifiedPdfPath = path.join(pdfOutputDir, 'eee_textbook_UNIFIED.pdf');
 
   await page.pdf({
     path: pdfPath,
@@ -2427,12 +2465,9 @@ async function main() {
     margin: { top: 0, right: 0, bottom: 0, left: 0 },
   });
 
-  if (path.resolve(pdfPath) !== path.resolve(pdfPathLegacy)) fs.copyFileSync(pdfPath, pdfPathLegacy);
-  const canonicalPdfPath = path.join(pdfOutputDir, 'eee_textbook.pdf');
-  try {
-    if (path.resolve(pdfPath) !== path.resolve(canonicalPdfPath)) fs.copyFileSync(pdfPath, canonicalPdfPath);
-  } catch (e) {}
-  console.log(`   Compiled Master PDF: ${pdfPath}`);
+  fs.copyFileSync(pdfPath, unifiedPdfPath);
+  console.log(`   Compiled Master PDF:  ${pdfPath}`);
+  console.log(`   Synced Unified PDF:   ${unifiedPdfPath}`);
 
   // Take preview screenshots for key milestone spreads
   const previewDir = path.join(htmlOutputDir, 'previews', 'unified');

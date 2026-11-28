@@ -42,6 +42,13 @@ export const GCSE_EXAM_COURSES = [
     optionCode: 'Option 31 (1HI0/31)',
   },
   {
+    id: 'american_west',
+    pillLabel: 'American West',
+    shortTitle: 'The American West',
+    fullTitle: 'The American West, c1835–c1895',
+    paperLabel: 'Paper 2 · Period Study',
+  },
+  {
     id: 'gcse_cold_war',
     pillLabel: 'Cold War',
     shortTitle: 'Superpower Relations & Cold War',
@@ -151,6 +158,11 @@ const CANONICAL_KT_TITLES = {
     KT2: 'Hitler’s Rise to Power, 1919–33',
     KT3: 'Nazi Control & Dictatorship, 1933–39',
     KT4: 'Life in Nazi Germany, 1933–39',
+  },
+  american_west: {
+    KT1: 'Early Settlement of the West, c1835–c1862',
+    KT2: 'Development of the Plains, c1862–c1876',
+    KT3: 'Later Developments in the West, c1876–c1895',
   },
   gcse_cold_war: {
     KT1: 'Origins of the Cold War, 1941–58',

@@ -1,0 +1,187 @@
+{
+  "unit_id": "ks2_crime_and_punishment",
+  "unit_videos": [],
+  "lesson_videos": {
+    "lesson_1": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=8NGBG5pKAAY",
+        "title": "How much do you really know about Ancient Rome? - Stephanie Honchell Smith",
+        "channel": "TED-Ed",
+        "pathway": "Core Overview",
+        "moment": "Starter Hook",
+        "teacher_guidance": "Child-safe animated overview examining Roman citizenship, unequal social ranks, and everyday civic life across the Roman Empire."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=3X7D8yz6QFg",
+        "title": "The Roman Empire and its effect on Britain | Primary History - Roman Voices",
+        "channel": "BBC Bitesize for Teachers",
+        "pathway": "Core Overview",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Bettany Hughes explains how Roman governors, written Latin administration, and civic basilicas brought imperial rule and order to Romano-British towns."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=YBE-HyspaDw",
+        "title": "Discover the world famous Curse Tablets here at the Roman Baths",
+        "channel": "The Roman Baths",
+        "pathway": "Quick Summary",
+        "moment": "After Block 3",
+        "block_index": 3,
+        "teacher_guidance": "Curatorial close-up of the inscribed lead curse tablets thrown into the sacred spring of Sulis Minerva at Aquae Sulis by bathers reporting stolen cloaks and coins."
+      }
+    ],
+    "lesson_2": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=hjqEpznc0gM",
+        "title": "Saxon law courts | History - The Strange Case of the Law",
+        "channel": "BBC Bitesize for Teachers",
+        "pathway": "Core Overview",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Explains how Anglo-Saxon communities policed themselves without a police force through local shire and hundred courts, neighbourly responsibility, and sworn oaths."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=BYZeCA4dTzk",
+        "title": "The Vikings and their Thing - BBC Bitesize",
+        "channel": "BBC Northern Ireland",
+        "pathway": "Quick Summary",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Shows how early medieval outdoor law-assemblies settled feuds, set compensation tariffs to prevent blood vengeance, and judged community disputes."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=IUa4u0N0MCY",
+        "title": "Trial by ordeal | History - The Strange Case of the Law",
+        "channel": "BBC Bitesize for Teachers",
+        "pathway": "Core Overview",
+        "moment": "After Block 3",
+        "block_index": 3,
+        "teacher_guidance": "Examines why medieval courts turned to Church-supervised trials by ordeal when witnesses and oath-helpers could not determine an accused person's guilt."
+      }
+    ],
+    "lesson_3": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=KGDu-_vi8sg",
+        "title": "How William the Conquerer secured power after 1066 (5/6) | History - The Norman Conquest",
+        "channel": "BBC Bitesize for Teachers",
+        "pathway": "Core Overview",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Explores how William I asserted strict royal authority across England after 1066 through castles, land control, and harsh new Norman laws."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=ICOxP1UTssM",
+        "title": "The Development of the Jury | History - The Strange Case of the Law",
+        "channel": "BBC Bitesize for Teachers",
+        "pathway": "Core Overview",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Traces King Henry II's travelling royal judges, the rise of English Common Law, and how local twelve-person juries replaced trial by ordeal."
+      }
+    ],
+    "lesson_4": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=wsVn_XXMPK8",
+        "title": "GCSE History | Early Modern Crime & Punishment Explained| Bitesize | GCSE Revision",
+        "channel": "BBC Bitesize - GCSE Revision Support",
+        "pathway": "Core Overview",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Clear BBC Bitesize overview explaining why Tudor poverty and vagrancy rose, how Poor Laws distinguished categories of poor people, and why treason and witchcraft laws intensified."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=YptNONmnXH0",
+        "title": "Gunpowder Plot – Stories from Parliament (Part 1 of 2)",
+        "channel": "UK Parliament",
+        "pathway": "Core Overview",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Official UK Parliament Education narrative examining why Robert Catesby and Guy Fawkes hid thirty-six barrels of gunpowder beneath the House of Lords in November 1605."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=zT_wCZE3azk",
+        "title": "What really happened to witches 400 years ago? 🧙‍♀️🐈‍⬛🧹 BBC",
+        "channel": "BBC",
+        "pathway": "Documentary",
+        "moment": "After Block 3",
+        "block_index": 3,
+        "teacher_guidance": "Explores why 17th-century wartime fear and hardship sparked witchcraft accusations in communities like East Anglia before scientific scepticism ended witch trials."
+      }
+    ],
+    "lesson_5": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=7S9W_k_W4ns",
+        "title": "GCSE History | Crime and Punishment in 18th and 19th century Britain ⛓️🤫 | Bitesize | GCSE Revision",
+        "channel": "BBC Bitesize - GCSE Revision Support",
+        "pathway": "Core Overview",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "BBC Bitesize explainer covering 18th-century smuggling and highway robbery, convict transportation to Australia, and changing attitudes toward punishment."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=TK5FzUPLrwg",
+        "title": "The Bloody Code | History - The Strange Case of the Law",
+        "channel": "BBC Bitesize for Teachers",
+        "pathway": "Core Overview",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Investigates why Parliament expanded capital laws to over two hundred offences under the Bloody Code and why reluctant juries often refused to convict petty thieves."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=VRnTEBHkhk4",
+        "title": "The life and work of Elizabeth Fry (dramatisation) | History - True Stories",
+        "channel": "BBC Bitesize for Teachers",
+        "pathway": "Core Overview",
+        "moment": "After Block 3",
+        "block_index": 3,
+        "teacher_guidance": "Primary-school dramatisation of Quaker reformer Elizabeth Fry visiting Newgate Prison to campaign for clean clothes, schooling, and humane treatment for women and children."
+      }
+    ],
+    "lesson_6": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=WMGmPvMzaSc",
+        "title": "Who created the Metropolitan Police? | Bobbies, Peelers or Blue Devils?",
+        "channel": "History Hub",
+        "pathway": "Quick Summary",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Explains how Home Secretary Sir Robert Peel passed the 1829 Metropolitan Police Act to create London's first uniformed, unarmed civilian police force."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=_IAGJGwoLss",
+        "title": "What was life like in prison for young Victorian offenders? | History - Victorian Villains",
+        "channel": "BBC Bitesize for Teachers",
+        "pathway": "Core Overview",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Archival BBC Teach case study showing strict silence, separate cells, and hard-labour routines inside 19th-century Victorian prisons."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=vX4vYJIrTE4",
+        "title": "Professor Sir Alec Jeffreys - 30th Anniversary of Genetic Fingerprinting",
+        "channel": "University of Leicester",
+        "pathway": "Documentary",
+        "moment": "After Block 3",
+        "block_index": 3,
+        "teacher_guidance": "Professor Sir Alec Jeffreys recalls his September 1984 discovery of DNA fingerprinting at the University of Leicester and how it transformed modern forensic justice."
+      }
+    ]
+  }
+}

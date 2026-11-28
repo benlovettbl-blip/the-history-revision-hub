@@ -59,7 +59,7 @@
     .ftr .pg { font-weight: 800; color: var(--navy); white-space: nowrap; flex-shrink: 0; margin-left: 10px; }
 
     /* ================= PAGE 1: COVER ================= */
-    .cover-body-wrap { min-height: 0; }
+    .cover-body-wrap { flex: 1; display: flex; flex-direction: column; justify-content: space-between; padding-bottom: 12px; min-height: 0; }
     .cover-top-bar {
       display: flex;
       justify-content: space-between;
@@ -675,6 +675,12 @@
       margin-bottom: 4.5px;
       line-height: 1.28;
     }
+    .spread-stage-q-bottom {
+      break-before: avoid;
+      page-break-before: avoid;
+      break-after: auto;
+      break-inside: avoid;
+    }
     .page-lesson:not(.page-spread):not(.page-lesson-ks2) .spread-stage-q {
       font-size: 8.15pt;
       line-height: 1.22;
@@ -695,7 +701,7 @@
       hyphens: auto;
     }
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
-    .block-prose .prose-p:last-child { margin-bottom: 0; }
+    .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
     .block-prose strong { font-weight: 700; color: #0b1324; }
 
     /* ================= REFERENCE DOSSIER & VOCAB PAGES ================= */
@@ -878,14 +884,14 @@
 <body>
 
   <section class="page textbook-page page-cover" id="page-1" data-page="1">
-    <div class="cover-body-wrap">
+    <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>THE HISTORY REVISION HUB · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
         <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
       </div>
 
       
-      <div class="cover-hero-grid" style="height: 106mm;">
+      <div class="cover-hero-grid" style="height: 101mm;">
         <div class="cover-title-card">
           <div>
             <div class="cover-kicker">KEY STAGE 3 · YEAR 9 CLASSROOM TEXTBOOK</div>
@@ -908,12 +914,12 @@
         </div>
       </div>
 
-      <div class="cover-synopsis-card">
+      <div class="cover-synopsis-card" style="">
         <div class="syn-head">
-          <span class="syn-kicker">HISTORICAL OVERVIEW · 1871–1914</span>
+          <span class="syn-kicker">THE BIG STORY · 1871–1914</span>
           <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
         </div>
-        <p class="syn-body" style="font-size: 11.4pt;">Decades of imperial rivalry, rigid alliance blocs, and dreadnought arms races wound the clockwork of European catastrophe. When nineteen-year-old Gavrilo Princip fired two fatal shots in Sarajevo on 28 June 1914, thirty-seven days of diplomatic brinkmanship and unstoppable railway timetables plunged an entire continent into industrialised total war.</p>
+        <p class="syn-body" style="font-size: 11.44pt;">Decades of imperial rivalry, rigid alliance blocs, and dreadnought arms races wound the clockwork of European catastrophe. When nineteen-year-old Gavrilo Princip fired two fatal shots in Sarajevo on 28 June 1914, thirty-seven days of diplomatic brinkmanship and unstoppable railway timetables plunged an entire continent into industrialised total war.</p>
       </div>
 
       
@@ -934,53 +940,53 @@
           <tbody>
             
           <tr>
-            <td class="dir-code" style="padding: 20px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
-            <td class="dir-main" style="padding: 20px 10px;">
+            <td class="dir-code" style="padding: 19.4px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
+            <td class="dir-main" style="padding: 19.4px 10px;">
               <div class="dir-title">German Unification, Franco-Prussian War &amp; Bismarck</div>
               <div class="dir-eq">How did German unification in 1871 unsettle the balance of power in Europe?</div>
             </td>
-            <td class="dir-date" style="padding: 20px 10px;">1871–1890</td>
-            <td class="dir-pg" style="text-align: right; padding: 20px 10px;">Page 3</td>
+            <td class="dir-date" style="padding: 19.4px 10px;">1871–1890</td>
+            <td class="dir-pg" style="text-align: right; padding: 19.4px 10px;">Page 3</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 20px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
-            <td class="dir-main" style="padding: 20px 10px;">
+            <td class="dir-code" style="padding: 19.4px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
+            <td class="dir-main" style="padding: 19.4px 10px;">
               <div class="dir-title">Imperial Rivalry, the Scramble for Africa &amp; the Moroccan Crises</div>
               <div class="dir-eq">How did colonial rivalry in Africa and Kaiser Wilhelm’s ambitions fuel tension?</div>
             </td>
-            <td class="dir-date" style="padding: 20px 10px;">1884–1911</td>
-            <td class="dir-pg" style="text-align: right; padding: 20px 10px;">Page 4</td>
+            <td class="dir-date" style="padding: 19.4px 10px;">1884–1911</td>
+            <td class="dir-pg" style="text-align: right; padding: 19.4px 10px;">Page 4</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 20px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
-            <td class="dir-main" style="padding: 20px 10px;">
+            <td class="dir-code" style="padding: 19.4px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
+            <td class="dir-main" style="padding: 19.4px 10px;">
               <div class="dir-title">The Anglo-German Naval Arms Race &amp; HMS Dreadnought</div>
               <div class="dir-eq">Why did the Dreadnought battleship race poison relations between Britain and Germany?</div>
             </td>
-            <td class="dir-date" style="padding: 20px 10px;">1898–1914</td>
-            <td class="dir-pg" style="text-align: right; padding: 20px 10px;">Page 5</td>
+            <td class="dir-date" style="padding: 19.4px 10px;">1898–1914</td>
+            <td class="dir-pg" style="text-align: right; padding: 19.4px 10px;">Page 5</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 20px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
-            <td class="dir-main" style="padding: 20px 10px;">
+            <td class="dir-code" style="padding: 19.4px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
+            <td class="dir-main" style="padding: 19.4px 10px;">
               <div class="dir-title">The Alliance Systems &amp; the Balkan Powder Keg</div>
               <div class="dir-eq">Did rival European alliances protect peace or make a wider war more likely?</div>
             </td>
-            <td class="dir-date" style="padding: 20px 10px;">1879–1913</td>
-            <td class="dir-pg" style="text-align: right; padding: 20px 10px;">Page 6</td>
+            <td class="dir-date" style="padding: 19.4px 10px;">1879–1913</td>
+            <td class="dir-pg" style="text-align: right; padding: 19.4px 10px;">Page 6</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 20px 10px;"><span class="code-pill">ENQUIRY 05</span></td>
-            <td class="dir-main" style="padding: 20px 10px;">
+            <td class="dir-code" style="padding: 19.4px 10px;"><span class="code-pill">ENQUIRY 05</span></td>
+            <td class="dir-main" style="padding: 19.4px 10px;">
               <div class="dir-title">The July Crisis: Sarajevo to the Outbreak of War</div>
               <div class="dir-eq">Why did one assassination in Sarajevo trigger a world war within five weeks?</div>
             </td>
-            <td class="dir-date" style="padding: 20px 10px;">June–August 1914</td>
-            <td class="dir-pg" style="text-align: right; padding: 20px 10px;">Page 7</td>
+            <td class="dir-date" style="padding: 19.4px 10px;">June–August 1914</td>
+            <td class="dir-pg" style="text-align: right; padding: 19.4px 10px;">Page 7</td>
           </tr>
           </tbody>
         </table>
@@ -1228,27 +1234,27 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · 1862–1866</div>
+          <div class="flow-kicker">1862–1866</div>
           <div class="flow-lbl">Fragmented Chessboard, Zollverein &amp; Prussian Power</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · Sept 1870</div>
+          <div class="flow-kicker">Sept 1870</div>
           <div class="flow-lbl">Sedan Debacle &amp; Proclamation at Versailles</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · Jan–May 1871</div>
+          <div class="flow-kicker">Jan–May 1871</div>
           <div class="flow-lbl">Treaty of Frankfurt &amp; Annexation of Alsace-Lorraine</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · 1871–1889</div>
+          <div class="flow-kicker">1871–1889</div>
           <div class="flow-lbl">French Revanche &amp; The Cult of the Lost Provinces</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · 1873–1890</div>
+          <div class="flow-kicker">1873–1890</div>
           <div class="flow-lbl">Bismarckian Isolation, The Reinsurance Treaty &amp; Two-Front Dread</div>
         </div>
       </div>
@@ -1263,56 +1269,60 @@
     <div class="prose-wrap">
       <div class="prose-columns">
         
-        <div class="block-section" style="margin-bottom: 5.8px;">
+        <div class="block-section" style="margin-bottom: 5.7px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 1</span>
             <span class="block-title">The Fragmented Chessboard, Zollverein &amp; Prussian Power</span>
             <span class="block-date">1862–1866</span>
           </div>
-          <div class="spread-stage-q">“How did Bismarck’s "Blood and Iron" policy make Prussia dominant?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.45pt; line-height: 1.43; margin-bottom: 4px;">Before startled Berlin deputies in September 1862, Prussian Minister-President Otto von Bismarck declared that history’s great questions would be settled not by parliamentary speeches and majority votes, but by "iron and blood". Central Europe remained split into 39 separate German states, though Prussia’s 1834 Zollverein customs union already bound most together economically.</p>
-<p class="prose-p" style="font-size: 10.45pt; line-height: 1.43; margin-bottom: 0px;">Rejecting liberal debate, Bismarck harnessed fast troop railways and breech-loading Krupp steel guns forged in Essen to wage short, clinical wars. Prussian firepower swiftly outgunned Denmark in 1864 and rival Austria in 1866, making Prussia the unchallenged master of Northern Germany before turning south against France.</p>
+            <p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 4.2px;">Before 1871, Central Europe was divided into 39 separate German states, though Prussia’s 1834 Zollverein customs union linked their trade. In September 1862, Otto von Bismarck became Minister-President of Prussia, the strongest northern German kingdom. He told startled deputies in Berlin that great questions required "iron and blood", not speeches and votes.</p>
+<p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 0px;">Ignoring parliament, Bismarck used fast railways and modern Krupp steel guns from Essen to fight short wars. Prussia defeated Denmark in 1864 and rival Austria in 1866. Victory made Prussia dominant across northern Germany and left only France standing in Bismarck’s path.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did Bismarck’s "Blood and Iron" policy make Prussia dominant?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 5.8px;">
+        <div class="block-section" style="margin-bottom: 5.7px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 2</span>
             <span class="block-title">The Sedan Debacle &amp; Proclamation at Versailles</span>
             <span class="block-date">1870–1871</span>
           </div>
-          <div class="spread-stage-q">“How did defeat at Sedan lead to the 1871 German Empire at Versailles?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.45pt; line-height: 1.43; margin-bottom: 4px;">Outside a weaver’s cottage near Sedan in September 1870, captured French Emperor Napoleon III sat slumped beside Prussian Chancellor Bismarck. Goaded into war in July 1870, France suffered a catastrophic encirclement at the Battle of Sedan, where Prussia trapped Napoleon III alongside 80,000 troops and toppled his imperial regime.</p>
-<p class="prose-p" style="font-size: 10.45pt; line-height: 1.43; margin-bottom: 0px;">Victory rallied the independent southern German states behind powerful Prussia while Paris starved under siege. On 18 January 1871, spiked helmets and heavy Prussian boots echoed beneath crystal chandeliers in the Hall of Mirrors inside France’s royal Palace of Versailles, where German princes proclaimed Kaiser Wilhelm I emperor.</p>
+            <p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 4.2px;">Outside a weaver’s cottage near Sedan in September 1870, captured French Emperor Napoleon III sat slumped beside Otto von Bismarck. Provoked into the Franco-Prussian War in July 1870, France had suffered a crushing encirclement at the Battle of Sedan. Prussian armies trapped Napoleon III with 80,000 soldiers and toppled his imperial government.</p>
+<p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 0px;">Shared victory persuaded the independent southern German kingdoms to unite behind powerful Prussia while besieged Paris starved. On 18 January 1871, German princes gathered beneath crystal chandeliers in the Hall of Mirrors at France’s royal Palace of Versailles. There they proclaimed Prussia’s King Wilhelm I the first Kaiser, or emperor, of Germany.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did defeat at Sedan lead to the 1871 German Empire at Versailles?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 5.8px;">
+        <div class="block-section" style="margin-bottom: 5.7px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 3</span>
             <span class="block-title">The Treaty of Frankfurt &amp; Annexation of Alsace-Lorraine</span>
             <span class="block-date">May 1871</span>
           </div>
-          <div class="spread-stage-q">“Why did the 1871 Treaty of Frankfurt create bitter hatred in France?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.45pt; line-height: 1.43; margin-bottom: 4px;">Inside Frankfurt’s Swan Hotel in May 1871, Bismarck sealed his triumph of blood and iron with the punitive 1871 Treaty of Frankfurt. Defeated France had to pay a war indemnity of 5 billion gold francs, while German occupation troops remained stationed across northern French cities until every last coin arrived.</p>
-<p class="prose-p" style="font-size: 10.45pt; line-height: 1.43; margin-bottom: 0px;">Astonishingly, patriotic French citizens paid off that colossal debt ahead of schedule, yet a deeper wound refused to heal. Germany seized the border provinces of Alsace-Lorraine, rich in coal and iron ore around fortress Metz, breeding bitter hatred that poisoned Franco-German diplomacy for the next four decades.</p>
+            <p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 4.2px;">Inside Frankfurt’s Swan Hotel in May 1871, Bismarck sealed his victory of blood and iron with the harsh Treaty of Frankfurt. Defeated France had to pay a huge war fine, or indemnity, of 5 billion gold francs. German occupation soldiers stayed in northern French towns until every coin was paid.</p>
+<p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 0px;">Patriotic French families raised loans to clear that debt early, yet a deeper territorial wound remained open. Germany annexed the eastern French border provinces of Alsace-Lorraine, including the fortress city of Metz and rich coal and iron mines. That loss bred bitter hatred across France for the next four decades.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did the 1871 Treaty of Frankfurt create bitter hatred in France?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 5.8px;">
+        <div class="block-section" style="margin-bottom: 5.7px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 4</span>
             <span class="block-title">French Revanche &amp; The Cult of the Lost Provinces</span>
             <span class="block-date">1871–1889</span>
           </div>
-          <div class="spread-stage-q">“How did French schools and conscription prepare youth for revanche?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.45pt; line-height: 1.43; margin-bottom: 4px;">Every morning inside primary schools across the French Third Republic, children stood before classroom maps where the eastern provinces of Alsace-Lorraine hung veiled in black crepe paper. Patriotic teachers taught pupils to mourn their lost provinces daily, turning <em>revanche</em>—a burning national desire for vengeance against Germany—into a sacred duty.</p>
-<p class="prose-p" style="font-size: 10.45pt; line-height: 1.43; margin-bottom: 0px;">Schoolboys drilled with wooden rifles in village yards and grew up dreaming of liberating their stolen borderland. Backing classroom grief with steel, the Republic introduced universal army conscription for young men reaching twenty, training millions of citizens so France would never face a continental war unready again.</p>
+            <p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 4.2px;">Across France’s new democratic government, the Third Republic, primary school children began each morning staring at classroom wall maps. On every map, the lost eastern provinces of Alsace-Lorraine hung veiled in black crepe paper like a family bereavement. Teachers urged pupils to remember <em>revanche</em>, the French word for national vengeance against Germany.</p>
+<p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 0px;">In village courtyards, schoolboys marched in ranks with wooden rifles and dreamed of winning back their lost borderland. To match grief with military strength, the Republic introduced universal army conscription for young men reaching twenty. Millions of trained reservists ensured France would never face Germany unready again.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did French schools and conscription prepare youth for revanche?</div>
         </div>
 
         <div class="block-section" style="margin-bottom: 0px;">
@@ -1321,11 +1331,12 @@
             <span class="block-title">Bismarckian Isolation, The Reinsurance Treaty &amp; Two-Front Dread</span>
             <span class="block-date">1871–1890</span>
           </div>
-          <div class="spread-stage-q">“How did Bismarck’s 1887 treaty with Russia keep France isolated?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.45pt; line-height: 1.43; margin-bottom: 4px;">Having forged the German Reich by the sword since becoming Prussia’s Prime Minister in 1862, Imperial Chancellor Otto von Bismarck ironically spent the next nineteen years losing sleep over preserving European peace. Above all, Bismarck dreaded a war on two fronts against vengeful France in the west and Tsarist Russia in the east.</p>
-<p class="prose-p" style="font-size: 10.45pt; line-height: 1.43; margin-bottom: 0px;">His golden rule was keeping France diplomatically isolated without any powerful continental ally. Alongside his defensive 1879 Dual Alliance with Austria-Hungary, Bismarck negotiated the secret 1887 Reinsurance Treaty with Tsarist Russia, pledging mutual neutrality so St Petersburg would never join Paris in a war of revanche.</p>
+            <p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 4.2px;">Having led Prussia since 1862 and built Germany through war, Imperial Chancellor Otto von Bismarck now worked to preserve peace. Above all, he dreaded a war on two fronts against vengeful France in the west and Russia in the east. His golden rule was keeping France isolated without any strong European ally.</p>
+<p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 0px;">Bismarck signed a defensive 1879 Dual Alliance with neighbouring Austria-Hungary for security. He then agreed the secret 1887 Reinsurance Treaty with Tsarist Russia, ruled by the Russian emperor, promising mutual neutrality. That delicate web of treaties held firm only as long as Bismarck remained in office.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did Bismarck’s 1887 treaty with Russia keep France isolated?</div>
         </div>
       </div>
     </div>
@@ -1353,27 +1364,27 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · 1884–1885</div>
+          <div class="flow-kicker">1884–1885</div>
           <div class="flow-lbl">Scramble for Africa &amp; The Berlin Conference</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · 1890–1897</div>
+          <div class="flow-kicker">1890–1897</div>
           <div class="flow-lbl">Kaiser Wilhelm II, "Weltpolitik" &amp; "A Place in the Sun"</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · Mar 1905</div>
+          <div class="flow-kicker">Mar 1905</div>
           <div class="flow-lbl">First Moroccan Crisis &amp; The Landing at Tangier</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · Jan–Apr 1906</div>
+          <div class="flow-kicker">Jan–Apr 1906</div>
           <div class="flow-lbl">Algeciras Conference &amp; German Diplomatic Isolation</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · July 1911</div>
+          <div class="flow-kicker">July 1911</div>
           <div class="flow-lbl">Second Moroccan Crisis: The Panther at Agadir &amp; Mansion House</div>
         </div>
       </div>
@@ -1388,56 +1399,60 @@
     <div class="prose-wrap">
       <div class="prose-columns">
         
-        <div class="block-section" style="margin-bottom: 5.6px;">
+        <div class="block-section" style="margin-bottom: 5.8px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 1</span>
             <span class="block-title">The Scramble for Africa &amp; The Berlin Conference</span>
             <span class="block-date">1884–1885</span>
           </div>
-          <div class="spread-stage-q">“Why did European empires agree "effective occupation" rules in 1884?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.35pt; line-height: 1.42; margin-bottom: 3.8px;">Beneath a giant wall map of Africa inside Berlin’s Wilhelmstrasse palace in November 1884, diplomats in gilded coats sliced up a continent without inviting a single African ruler. Hungry for industrial raw materials—especially rubber, copper, palm oil, and cotton—European powers were racing headlong into the Scramble for Africa.</p>
-<p class="prose-p" style="font-size: 10.35pt; line-height: 1.42; margin-bottom: 0px;">Hosting the 1884 Berlin Conference to regulate European colonisation and trade in Africa before rival empires clashed in war, Bismarck secured agreement on "effective occupation". Because claimants now had to prove real control on the ground with flags and troops, European armies marched ruthlessly into the African interior.</p>
+            <p class="prose-p" style="font-size: 10.45pt; line-height: 1.43; margin-bottom: 4.3px;">Beneath a vast wall map of Africa in Berlin in November 1884, European diplomats met without inviting a single African ruler. Industrial powers were racing into the Scramble for Africa to seize rubber, copper, palm oil, and cotton for their factories. Rival land claims threatened to spark war between European empires.</p>
+<p class="prose-p" style="font-size: 10.45pt; line-height: 1.43; margin-bottom: 0px;">Bismarck hosted the 1884 Berlin Conference to regulate European colonisation and trade in Africa peacefully. Delegates agreed on the legal rule of "effective occupation", requiring empires to place soldiers and officials on the ground to claim land. European armies soon marched deep into Africa while Britain and France took the richest prizes.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did European empires agree "effective occupation" rules in 1884?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 5.6px;">
+        <div class="block-section" style="margin-bottom: 5.8px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 2</span>
             <span class="block-title">Kaiser Wilhelm II, "Weltpolitik" &amp; "A Place in the Sun"</span>
             <span class="block-date">1890–1897</span>
           </div>
-          <div class="spread-stage-q">“Why did Kaiser Wilhelm II sack Bismarck and launch Weltpolitik in 1890?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.35pt; line-height: 1.42; margin-bottom: 3.8px;">In March 1890, impatient twenty-nine-year-old Kaiser Wilhelm II forced veteran Chancellor Otto von Bismarck to resign, briskly dropping the cautious pilot who had balanced European diplomacy. Tired of quiet continental restraint, Wilhelm launched <em>Weltpolitik</em>—an aggressive "World Policy" aimed at turning industrial Germany into a global superpower.</p>
-<p class="prose-p" style="font-size: 10.35pt; line-height: 1.42; margin-bottom: 0px;">Envious of vast British and French territories overseas, Wilhelm wanted Germany to have a global empire like Britain and France, loudly demanding Germany’s own "place in the sun". Acquiring distant colonies across Africa, Asia, and the Pacific, however, meant building a battlefleet rivalling Great Britain.</p>
+            <p class="prose-p" style="font-size: 10.45pt; line-height: 1.43; margin-bottom: 4.3px;">In March 1890, Germany’s impatient twenty-nine-year-old emperor, Kaiser Wilhelm II, forced veteran Chancellor Otto von Bismarck to resign. Tired of cautious European diplomacy, Wilhelm wanted bold overseas prestige instead. He launched an aggressive foreign course called <em>Weltpolitik</em>, or "World Policy", to turn industrial Germany into a global power.</p>
+<p class="prose-p" style="font-size: 10.45pt; line-height: 1.43; margin-bottom: 0px;">Wilhelm envied older empires and wanted Germany to have a global empire like Britain and France. His ministers loudly demanded Germany’s rightful "place in the sun" across Africa and the Pacific. Winning distant colonies, however, required building an ocean battlefleet strong enough to challenge Great Britain.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did Kaiser Wilhelm II sack Bismarck and launch Weltpolitik in 1890?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 5.6px;">
+        <div class="block-section" style="margin-bottom: 5.8px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 3</span>
             <span class="block-title">The First Moroccan Crisis &amp; The Landing at Tangier</span>
             <span class="block-date">March 1905</span>
           </div>
-          <div class="spread-stage-q">“Why did Kaiser Wilhelm II ride into Tangier on a white horse in 1905?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.35pt; line-height: 1.42; margin-bottom: 3.8px;">Clattering through Tangier’s steep streets in March 1905 astride a nervous white horse while brass bands blared, Kaiser Wilhelm II staged a theatrical provocation in North Africa. Greeting the Sultan’s envoys unannounced, Wilhelm publicly backed Moroccan independence—declaring Morocco a free, independent sovereign state to block French colonial control.</p>
-<p class="prose-p" style="font-size: 10.35pt; line-height: 1.42; margin-bottom: 0px;">Wilhelm cared precious little for Moroccan liberty; Berlin was probing the 1904 Entente Cordiale signed between Britain and France. With France’s ally Russia reeling from defeat in Asia, Wilhelm gambled that London would stand aside, humiliating Paris publicly and splitting the Anglo-French partnership apart.</p>
+            <p class="prose-p" style="font-size: 10.45pt; line-height: 1.43; margin-bottom: 4.3px;">In March 1905, Kaiser Wilhelm II landed unannounced at the North African port of Tangier and rode through town on a white horse. Greeting representatives of Morocco’s ruler, the Sultan, Wilhelm sparked the First Moroccan Crisis. He declared Morocco a free, independent sovereign state to block growing French influence there.</p>
+<p class="prose-p" style="font-size: 10.45pt; line-height: 1.43; margin-bottom: 0px;">In truth, Wilhelm cared little about Moroccan freedom. Berlin wanted to test and break the 1904 Entente Cordiale, a friendly colonial agreement signed between Britain and France. With France’s ally Russia weakened by war in Asia, Wilhelm gambled that Britain would abandon Paris.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did Kaiser Wilhelm II ride into Tangier on a white horse in 1905?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 5.6px;">
+        <div class="block-section" style="margin-bottom: 5.8px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 4</span>
             <span class="block-title">The Algeciras Conference &amp; German Diplomatic Isolation</span>
             <span class="block-date">1906</span>
           </div>
-          <div class="spread-stage-q">“How did the 1906 Algeciras Conference backfire on German diplomacy?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.35pt; line-height: 1.42; margin-bottom: 3.8px;">Around polished tables inside Spain’s Reina Cristina Hotel during the 1906 Algeciras Conference, Berlin’s Moroccan stunt collapsed into stinging diplomatic isolation. Far from abandoning Paris, imperial Britain—already ruling the largest empire in Africa—joined Russia, Spain, and even Italy to outvote Germany twelve nations to two, leaving only Austria-Hungary loyal.</p>
-<p class="prose-p" style="font-size: 10.35pt; line-height: 1.42; margin-bottom: 0px;">Worse still for Kaiser Wilhelm, his bullying produced the exact alliance solidarity he had hoped to shatter. Britain backed France resolutely and opened secret joint military staff conversations in London, turning colonial friendship into shared defence planning while deepening German fears of hostile encirclement.</p>
+            <p class="prose-p" style="font-size: 10.45pt; line-height: 1.43; margin-bottom: 4.3px;">At the 1906 Algeciras Conference in southern Spain, Kaiser Wilhelm’s Moroccan gamble ended in humiliating diplomatic isolation. Britain, which already ruled the largest empire in Africa, refused to desert Paris. Instead, Britain, Russia, Spain, and Italy outvoted Germany twelve nations to two, leaving only Austria-Hungary standing beside Berlin.</p>
+<p class="prose-p" style="font-size: 10.45pt; line-height: 1.43; margin-bottom: 0px;">Worse still for Wilhelm, his pressure forged the exact partnership he had hoped to break. Alarmed by German bullying, Britain and France began secret joint military staff conversations in London to plan shared defence. Colonial rivalry had drawn London and Paris far closer together.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did the 1906 Algeciras Conference backfire on German diplomacy?</div>
         </div>
 
         <div class="block-section" style="margin-bottom: 0px;">
@@ -1446,11 +1461,12 @@
             <span class="block-title">The Second Moroccan Crisis: The Panther at Agadir &amp; Mansion House</span>
             <span class="block-date">July 1911</span>
           </div>
-          <div class="spread-stage-q">“Why did sending the gunboat Panther to Agadir in 1911 alarm Britain?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.35pt; line-height: 1.42; margin-bottom: 3.8px;">When French troops marched inland to suppress unrest in Fez, Berlin answered in July 1911 with blunt gunboat diplomacy: Germany sent the gunboat <em>SMS Panther</em>, anchoring off Morocco’s port of Agadir. That move sparked immediate alarm in London, as British leaders feared Germany sought an Atlantic naval base.</p>
-<p class="prose-p" style="font-size: 10.35pt; line-height: 1.42; margin-bottom: 0px;">Rising at a formal Mansion House banquet, Chancellor David Lloyd George publicly warned Berlin that Britain would fight rather than yield its international standing. Once Germany retreated in humiliation for minor Congo swamps, the crisis pushed Britain and France into joint wartime naval planning.</p>
+            <p class="prose-p" style="font-size: 10.45pt; line-height: 1.43; margin-bottom: 4.3px;">In spring 1911, French troops marched into the Moroccan city of Fez to put down a rebellion. That July, Germany sent the gunboat <em>SMS Panther</em> to the Moroccan port of Agadir, sparking the Second Moroccan Crisis. British leaders feared Germany sought an Atlantic naval base threatening British sea routes.</p>
+<p class="prose-p" style="font-size: 10.45pt; line-height: 1.43; margin-bottom: 0px;">At London’s Mansion House, Britain’s finance minister, Chancellor of the Exchequer David Lloyd George, warned that Britain would fight before being pushed aside. Germany backed down in exchange for small strips of French Congo swamp. Twice humiliated in Morocco, Berlin grew convinced that hostile powers were encircling Germany.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did sending the gunboat Panther to Agadir in 1911 alarm Britain?</div>
         </div>
       </div>
     </div>
@@ -1478,27 +1494,27 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · 1889–1897</div>
+          <div class="flow-kicker">1889–1897</div>
           <div class="flow-lbl">Two-Power Standard &amp; British Maritime Survival</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · 1898–1900</div>
+          <div class="flow-kicker">1898–1900</div>
           <div class="flow-lbl">Admiral von Tirpitz, German Naval Laws &amp; "Risk Theory"</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · Feb 1906</div>
+          <div class="flow-kicker">Feb 1906</div>
           <div class="flow-lbl">Dreadnought Revolution: All-Big-Gun Technology</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · 1908–1909</div>
+          <div class="flow-kicker">1908–1909</div>
           <div class="flow-lbl">1909 Naval Panic: "We Want Eight and We Won't Wait!"</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · 1912–1914</div>
+          <div class="flow-kicker">1912–1914</div>
           <div class="flow-lbl">Haldane Mission Failure &amp; Strategic Redeployment</div>
         </div>
       </div>
@@ -1513,56 +1529,60 @@
     <div class="prose-wrap">
       <div class="prose-columns">
         
-        <div class="block-section" style="margin-bottom: 5.9px;">
+        <div class="block-section" style="margin-bottom: 5.7px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 1</span>
             <span class="block-title">The Two-Power Standard &amp; British Maritime Survival</span>
             <span class="block-date">1889–1897</span>
           </div>
-          <div class="spread-stage-q">“Why did island Britain pass the Two-Power Standard naval law in 1889?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 4px;">Every loaf of bread on a London breakfast table depended on unchallenged command of the waves. Because Great Britain is an island importing over sixty percent of its essential food by ship, it relied entirely on its navy for survival and trade; any enemy blockade meant rapid civilian starvation.</p>
-<p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 0px;">To lock in maritime supremacy, Parliament passed the Naval Defence Act in 1889, codifying the Two-Power Standard into national law. This benchmark required the Royal Navy to outmatch its next two largest rivals—France and Russia—combined, protecting global merchant shipping lanes linking distant colonies to Britain.</p>
+            <p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 4.2px;">Every loaf of bread on a Victorian London table depended on safe ocean shipping lanes. As an island nation importing over sixty percent of its essential food by ship, Britain relied entirely on its navy for survival and trade. If enemy warships ever blockaded British ports, millions faced rapid starvation.</p>
+<p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 0px;">To protect those lifelines, Parliament passed the Naval Defence Act in 1889, writing the Two-Power Standard into law. Under this rule, the Royal Navy had to remain at least as large as the next two biggest fleets, France and Russia, combined. This naval shield guarded global trade routes without European alliances.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did island Britain pass the Two-Power Standard naval law in 1889?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 5.9px;">
+        <div class="block-section" style="margin-bottom: 5.7px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 2</span>
             <span class="block-title">Admiral von Tirpitz, German Naval Laws &amp; "Risk Theory"</span>
             <span class="block-date">1898–1900</span>
           </div>
-          <div class="spread-stage-q">“How did Admiral von Tirpitz’s 1898 "Risk Theory" threaten Britain?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 4px;">Fork-bearded Admiral Alfred von Tirpitz flooded German classrooms and beer halls with model warships before steering the Naval Laws of 1898 and 1900 through the Reichstag to fund a powerful High Seas Fleet. Under his calculated "Risk Theory", Germany did not even need to outnumber the Royal Navy outright.</p>
-<p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 0px;">Tirpitz gambled that a battlefleet able to inflict heavy battle losses would scare Britain into diplomatic neutrality during European crises. Yet concentrating modern German battleships in North Sea ports directly opposite England backfired, convincing London that its coastline, home waters, and survival faced mortal danger.</p>
+            <p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 4.2px;">Across Germany in the late 1890s, Naval Secretary Admiral Alfred von Tirpitz placed model warships inside classrooms to win public backing for sea power. He steered the Naval Laws of 1898 and 1900 through Germany’s parliament, building the powerful High Seas Fleet.</p>
+<p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 0px;">Under his "Risk Theory", Tirpitz calculated that Germany did not need to outnumber Britain’s Royal Navy. A fleet able to inflict heavy battle losses, he hoped, would scare Britain into neutrality during European wars. Instead, stationing German battleships across the North Sea convinced London that Britain’s survival faced mortal danger.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did Admiral von Tirpitz’s 1898 "Risk Theory" threaten Britain?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 5.9px;">
+        <div class="block-section" style="margin-bottom: 5.7px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 3</span>
             <span class="block-title">The Dreadnought Revolution: All-Big-Gun Technology</span>
             <span class="block-date">February 1906</span>
           </div>
-          <div class="spread-stage-q">“Why did launching HMS Dreadnought in 1906 wipe out Britain’s lead?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 4px;">Working by floodlight at Portsmouth Dockyard for a record 366 days, shipwrights riveted together First Sea Lord Sir John Fisher’s masterpiece: <em>HMS Dreadnought</em>, launched in February 1906. As the world’s first all-big-gun battleship powered by fast modern steam turbines and armed with ten 12-inch guns, she outgunned and outran every warship afloat.</p>
-<p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 0px;">Yet Fisher’s engineering triumph carried a biting strategic irony: her revolutionary design made older pre-dreadnought battleships obsolete overnight and erased Britain’s huge numerical cushion in older vessels. Starting the dreadnought count near zero allowed Germany’s shipyards to widen the Kiel Canal and compete on equal terms.</p>
+            <p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 4.2px;">Working under floodlights at Portsmouth Dockyard for 366 days, shipbuilders launched First Sea Lord Sir John Fisher’s bold new warship, <em>HMS Dreadnought</em>, in February 1906. She was the world’s first all-big-gun battleship powered by modern steam turbines. Armed with ten 12-inch guns, she could outrun and outshoot every battleship afloat.</p>
+<p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 0px;">Yet Fisher’s engineering triumph carried a sharp strategic catch for Britain. Because <em>Dreadnought</em> made all older battleships outdated overnight, Britain’s huge lead in older warships suddenly mattered far less. With the new battleship race starting near zero, German yards widened the Kiel Canal and raced to catch up.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did launching HMS Dreadnought in 1906 wipe out Britain’s lead?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 5.9px;">
+        <div class="block-section" style="margin-bottom: 5.7px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 4</span>
             <span class="block-title">The 1909 Naval Panic: "We Want Eight and We Won't Wait!"</span>
             <span class="block-date">1909</span>
           </div>
-          <div class="spread-stage-q">“Why did British crowds chant "We want eight and we won’t wait" in 1909?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 4px;">By spring 1909, invasion novels and sensational newspaper headlines had whipped British voters into nationwide naval panic. Alarming intelligence reports of accelerating German yards left an anxious public fearing secret German docks constructing hidden battleships along the Baltic coast to overtake the Royal Navy by stealth.</p>
-<p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 0px;">At packed town-hall rallies, marching crowds demanded immediate government spending with the chant: "'We want eight and we won't wait!'" Although ministers originally wanted only four new dreadnoughts, public pressure forced Parliament in 1909 to fund eight battleships in a single year to preserve Britain’s lead.</p>
+            <p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 4.2px;">By spring 1909, invasion stories and alarming newspaper headlines had stirred British voters into a nationwide naval panic. Intelligence reports showed German shipyards gathering steel plates faster than expected. Anxious readers feared secret German docks constructing hidden battleships along the Baltic coast to overtake the Royal Navy by surprise.</p>
+<p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 0px;">At packed town-hall rallies, crowds marched behind Navy League banners and chanted, "We want eight and we won’t wait!" Liberal ministers had originally planned to build only four new dreadnoughts that year. Under fierce public pressure, Parliament agreed in 1909 to fund all eight battleships to protect Britain’s lead.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why did British crowds chant "We want eight and we won’t wait" in 1909?</div>
         </div>
 
         <div class="block-section" style="margin-bottom: 0px;">
@@ -1571,11 +1591,12 @@
             <span class="block-title">The Haldane Mission Failure &amp; Strategic Redeployment</span>
             <span class="block-date">1912–1914</span>
           </div>
-          <div class="spread-stage-q">“Why did Lord Haldane’s 1912 naval talks in Berlin end in failure?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 4px;">Stepping off the Berlin train in February 1912 with a diplomatic olive branch, British War Secretary Lord Haldane offered colonial territory in Africa hoping Germany would slow dreadnought construction. Behind closed doors, however, Kaiser Wilhelm II and Admiral Tirpitz killed the talks with an unacceptable demand.</p>
-<p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 0px;">Berlin refused to curb shipbuilding without an unconditional British neutrality pledge in a European war—a price that would have abandoned France and Russia to German dominance. Empty-handed, the Admiralty recalled battleships from the Mediterranean to guard North Sea waters, preparing directly for a German war.</p>
+            <p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 4.2px;">In February 1912, British War Secretary Lord Haldane travelled to Berlin hoping to negotiate a peaceful pause in the battleship race. He offered Germany colonial gains in Africa if Berlin slowed dreadnought building. Behind closed doors, however, Kaiser Wilhelm II and Admiral Tirpitz made an unacceptable demand.</p>
+<p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 0px;">Germany refused to slow shipbuilding without a British neutrality pledge in a European war, which meant abandoning France and Russia. After Haldane returned empty-handed, Britain recalled battleships from the Mediterranean to guard North Sea waters, while France agreed to patrol the Mediterranean. Two rival fleets now faced each other across grey home seas.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did Lord Haldane’s 1912 naval talks in Berlin end in failure?</div>
         </div>
       </div>
     </div>
@@ -1603,27 +1624,27 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · 1879–1882</div>
+          <div class="flow-kicker">1879–1882</div>
           <div class="flow-lbl">Central European Bloc: Dual Alliance &amp; Triple Alliance</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · 1894–1907</div>
+          <div class="flow-kicker">1894–1907</div>
           <div class="flow-lbl">Counter-Alliance: Franco-Russian Alliance &amp; Triple Entente</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · 1900–1908</div>
+          <div class="flow-kicker">1900–1908</div>
           <div class="flow-lbl">"Balkan Powder Keg", Ottoman Decline &amp; Pan-Slavism</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · Oct 1908</div>
+          <div class="flow-kicker">Oct 1908</div>
           <div class="flow-lbl">1908 Bosnian Annexation Crisis &amp; Russian Humiliation</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · 1912–1913</div>
+          <div class="flow-kicker">1912–1913</div>
           <div class="flow-lbl">1912–1913 Balkan Wars &amp; The Pre-emptive War Urge</div>
         </div>
       </div>
@@ -1644,11 +1665,12 @@
             <span class="block-title">The Central European Bloc: Dual Alliance &amp; Triple Alliance</span>
             <span class="block-date">1879–1882</span>
           </div>
-          <div class="spread-stage-q">“Why did Germany, Austria-Hungary, and Italy form the Triple Alliance?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.6pt; line-height: 1.44; margin-bottom: 4.2px;">Behind guarded doors in Vienna in October 1879, Bismarck bound Germany and Austria-Hungary inside the secret Dual Alliance, pledging mutual defence to deter Russian expansion across Eastern Europe and the Balkans. When ambitious Italy joined Berlin and Vienna in May 1882, the coalition widened into the Triple Alliance.</p>
-<p class="prose-p" style="font-size: 10.6pt; line-height: 1.44; margin-bottom: 0px;">Although Italy still coveted Austrian-held borderlands and remained the bloc’s reluctant weak link, guaranteed military aid split mainland Europe into armed, suspicious camps. That central pact eventually stood opposite the rival 1907 Triple Entente of Britain, France, and Russia—while Italy later switched sides in 1915.</p>
+            <p class="prose-p" style="font-size: 10.6pt; line-height: 1.44; margin-bottom: 4.5px;">In October 1879, Otto von Bismarck signed the secret Dual Alliance with Austria-Hungary in Vienna. Both empires promised mutual defence if Russia attacked either state. Three years later, in May 1882, ambitious Italy joined Berlin and Vienna to create the Triple Alliance across Central Europe.</p>
+<p class="prose-p" style="font-size: 10.6pt; line-height: 1.44; margin-bottom: 0px;">Italy coveted Austrian-held borderlands and remained the alliance’s weak link, later switching sides in 1915. Even so, this central bloc alarmed neighbouring powers across Europe and pushed isolated rivals to search for defensive allies of their own.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did Germany, Austria-Hungary, and Italy form the Triple Alliance?</div>
         </div>
 
         <div class="block-section" style="margin-bottom: 6.2px;">
@@ -1657,11 +1679,12 @@
             <span class="block-title">The Counter-Alliance: Franco-Russian Alliance &amp; Triple Entente</span>
             <span class="block-date">1894–1907</span>
           </div>
-          <div class="spread-stage-q">“How did France break its isolation between 1894 and 1907?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.6pt; line-height: 1.44; margin-bottom: 4.2px;">French officers stood bareheaded in Kronstadt harbour as a Tsarist band played the revolutionary <em>Marseillaise</em>—the exact partnership Bismarck had dreaded. Once Berlin let its Russian treaty lapse, French loans funded factories, financing Russian industrialisation and strategic military railways to seal the 1894 Franco-Russian Military Alliance.</p>
-<p class="prose-p" style="font-size: 10.6pt; line-height: 1.44; margin-bottom: 0px;">Alarmed by German naval and colonial ambitions, Great Britain abandoned its traditional policy of Splendid Isolation. Settling overseas disputes with Paris in the 1904 Entente Cordiale and resolving Asian rivalries with Russia in 1907 completed the rival Triple Entente counterbalancing the Central Powers.</p>
+            <p class="prose-p" style="font-size: 10.6pt; line-height: 1.44; margin-bottom: 4.5px;">At Russia’s Kronstadt harbour, French officers listened as a Tsarist band played the French national anthem, sealing the exact partnership Bismarck had feared. After Kaiser Wilhelm II dropped Germany’s Russian treaty, Paris sent huge loans east, financing Russian industrialisation and strategic military railways. In 1894, both powers signed the formal Franco-Russian Military Alliance.</p>
+<p class="prose-p" style="font-size: 10.6pt; line-height: 1.44; margin-bottom: 0px;">Meanwhile, German naval expansion persuaded Great Britain to end its traditional policy of Splendid Isolation, or staying clear of foreign pledges. Britain settled colonial disputes with France in the 1904 Entente Cordiale. A similar 1907 agreement with Russia over Asia united Britain, France, and Russia in the rival Triple Entente.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did France break its isolation between 1894 and 1907?</div>
         </div>
 
         <div class="block-section" style="margin-bottom: 6.2px;">
@@ -1670,11 +1693,12 @@
             <span class="block-title">The "Balkan Powder Keg", Ottoman Decline &amp; Pan-Slavism</span>
             <span class="block-date">1900–1908</span>
           </div>
-          <div class="spread-stage-q">“Why did Ottoman decline turn the Balkans into Europe’s "powder keg"?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.6pt; line-height: 1.44; margin-bottom: 4.2px;">Bismarck once grimly predicted that some "damned foolish thing in the Balkans" would set Europe alight, earning the mountainous peninsula its nickname as the "powder keg of Europe". As the ancient Ottoman Empire crumbled, collapsing Turkish rule left a power vacuum where young Balkan states battled over territory.</p>
-<p class="prose-p" style="font-size: 10.6pt; line-height: 1.44; margin-bottom: 0px;">Millions of Orthodox Slavic peoples sought national freedom under the banner of Pan-Slavism, looking to independent Serbia and protector Tsarist Russia—now aligned with Britain and France. Because Slavic nationalism threatened multi-ethnic Austria-Hungary’s survival, expansionist Austria and Russia clashed directly across the unstable peninsula.</p>
+            <p class="prose-p" style="font-size: 10.6pt; line-height: 1.44; margin-bottom: 4.5px;">South-eastern Europe’s mountainous Balkan peninsula grew so unstable before 1914 that diplomats called it the "powder keg of Europe". For centuries, the Turkish Ottoman Empire had ruled the region, but Ottoman power was now crumbling fast. Young Balkan nations competed fiercely to seize territory left behind.</p>
+<p class="prose-p" style="font-size: 10.6pt; line-height: 1.44; margin-bottom: 0px;">Millions of Slavic peoples in the region backed Pan-Slavism, the belief that all Slavs shared one family. Independent Serbia hoped to unite them with backing from fellow Slavic Russia. Because Slavic nationalism threatened multi-ethnic Austria-Hungary’s survival, Austria and Russia clashed for control across the Balkans.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did Ottoman decline turn the Balkans into Europe’s "powder keg"?</div>
         </div>
 
         <div class="block-section" style="margin-bottom: 6.2px;">
@@ -1683,11 +1707,12 @@
             <span class="block-title">The 1908 Bosnian Annexation Crisis &amp; Russian Humiliation</span>
             <span class="block-date">October 1908</span>
           </div>
-          <div class="spread-stage-q">“Why did Austria’s 1908 seizure of Bosnia anger Serbia and Russia?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.6pt; line-height: 1.44; margin-bottom: 4.2px;">Furious crowds burned Habsburg flags in Belgrade streets in October 1908 after Austria-Hungary abruptly proclaimed the formal annexation of Bosnia and Herzegovina without international consent. Annexing Slavic Bosnia-Herzegovina enraged Belgrade and blocked Serbia’s hopes because Serbian nationalists dreamed of uniting South Slavs into a single state.</p>
-<p class="prose-p" style="font-size: 10.6pt; line-height: 1.44; margin-bottom: 0px;">Tsarist Russia protested strongly on Serbia’s behalf, only for Germany in Berlin to back Vienna with a blunt military ultimatum. Still weakened by recent defeat in Asia and unready for major war, publicly humiliated Russia backed down—vowing never to yield to Austro-German intimidation again.</p>
+            <p class="prose-p" style="font-size: 10.6pt; line-height: 1.44; margin-bottom: 4.5px;">Angry crowds burned Austrian flags across Serbia’s capital, Belgrade, in October 1908. Without international agreement, neighbouring Austria-Hungary had suddenly announced the formal annexation, or takeover, of Bosnia and Herzegovina. That seizure outraged Belgrade because Serbian nationalists dreamed of uniting South Slavs into a single state reaching the Adriatic Sea.</p>
+<p class="prose-p" style="font-size: 10.6pt; line-height: 1.44; margin-bottom: 0px;">Russia protested strongly on Serbia’s behalf, but Germany stepped squarely behind Austria-Hungary with a blunt military warning. Still weakened by defeat in Asia and unready for major war, Russia had to back down in public disgrace. Humiliated Russian leaders vowed never to yield to Austro-German intimidation again.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why did Austria’s 1908 seizure of Bosnia anger Serbia and Russia?</div>
         </div>
 
         <div class="block-section" style="margin-bottom: 0px;">
@@ -1696,11 +1721,12 @@
             <span class="block-title">The 1912–1913 Balkan Wars &amp; The Pre-emptive War Urge</span>
             <span class="block-date">1912–1913</span>
           </div>
-          <div class="spread-stage-q">“How did Serbia’s victories in the 1912–1913 Balkan Wars alarm Vienna?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.6pt; line-height: 1.44; margin-bottom: 4.2px;">Mud-spattered Serbian regiments marched home through cheering Belgrade avenues after the Balkan League’s whirlwind Balkan Wars of 1912 and 1913 expelled Ottoman rule from almost all of Europe. Winning two wars in rapid succession left victorious Serbia with double the land and army strength it had held before.</p>
-<p class="prose-p" style="font-size: 10.6pt; line-height: 1.44; margin-bottom: 0px;">Inside Vienna’s Hofburg war ministry, Austrian chiefs watched soaring Serbian prestige inspire militant Pan-Slavism among Slav nationalists living inside Austria-Hungary. Terrified of ethnic break-up, hawkish generals in Vienna concluded that Austria had to crush Serbia in a pre-emptive strike at the earliest excuse.</p>
+            <p class="prose-p" style="font-size: 10.6pt; line-height: 1.44; margin-bottom: 4.5px;">Mud-stained Serbian regiments marched home in triumph after the Balkan Wars of 1912 and 1913 pushed Ottoman rule almost completely out of Europe. Those two swift victories left Serbia with double the land and army strength it had possessed before.</p>
+<p class="prose-p" style="font-size: 10.6pt; line-height: 1.44; margin-bottom: 0px;">In Vienna, Austro-Hungarian leaders watched rising Serbian pride inspire Pan-Slavism among Slav subjects inside their own empire. Fearing ethnic break-up, hawkish generals concluded that Austria had to crush Serbia in a pre-emptive strike. Vienna’s commanders now waited only for an excuse to march.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did Serbia’s victories in the 1912–1913 Balkan Wars alarm Vienna?</div>
         </div>
       </div>
     </div>
@@ -1728,27 +1754,27 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · 28 June 1914</div>
+          <div class="flow-kicker">28 June 1914</div>
           <div class="flow-lbl">Assassination of Franz Ferdinand in Sarajevo</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · 5 July 1914</div>
+          <div class="flow-kicker">5 July 1914</div>
           <div class="flow-lbl">"Blank Cheque" &amp; The Escalation of the Crisis</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · 23–28 July 1914</div>
+          <div class="flow-kicker">23–28 July 1914</div>
           <div class="flow-lbl">Ten-Point Ultimatum &amp; Declaration of War on Serbia</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · 29–31 July 1914</div>
+          <div class="flow-kicker">29–31 July 1914</div>
           <div class="flow-lbl">Railway Mobilisation Schedules &amp; The Domino Effect</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · 1–4 Aug 1914</div>
+          <div class="flow-kicker">1–4 Aug 1914</div>
           <div class="flow-lbl">Schlieffen Plan, Belgian Neutrality &amp; British Entry</div>
         </div>
       </div>
@@ -1763,56 +1789,60 @@
     <div class="prose-wrap">
       <div class="prose-columns">
         
-        <div class="block-section" style="margin-bottom: 5.8px;">
+        <div class="block-section" style="margin-bottom: 5.9px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 1</span>
             <span class="block-title">The Assassination of Franz Ferdinand in Sarajevo</span>
             <span class="block-date">28 June 1914</span>
           </div>
-          <div class="spread-stage-q">“How did Gavrilo Princip assassinate Archduke Franz Ferdinand in Sarajevo?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.45pt; line-height: 1.43; margin-bottom: 4px;">Green ostrich plumes nodded in the sunshine on 28 June 1914 as Archduke Franz Ferdinand, heir to the Austro-Hungarian throne, rode through Sarajevo in an open-top car beside his wife Sophie. Along the Appel Quay, their convoy narrowly survived an early grenade thrown by conspirators armed by Serbia’s secret Black Hand.</p>
-<p class="prose-p" style="font-size: 10.45pt; line-height: 1.43; margin-bottom: 0px;">Moments later, the royal chauffeur took a fatal wrong turn onto Franz Josef Street and stalled in reverse outside Schiller’s delicatessen—directly beside nineteen-year-old Gavrilo Princip. Stepping off the kerb, Princip fired two point-blank pistol shots killing Franz Ferdinand and his wife Sophie, igniting the deadly July Crisis.</p>
+            <p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 4.3px;">On 28 June 1914, Archduke Franz Ferdinand, heir to the Austro-Hungarian throne, rode through Sarajevo in an open-top car beside his wife Sophie. Waiting along the route were young Bosnian Serb assassins armed with pistols and bombs by the Black Hand, a secret Serbian nationalist group. Their car narrowly escaped a morning bomb attack.</p>
+<p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 0px;">Moments later, the royal driver took a wrong turn onto Franz Josef Street and stopped outside Schiller’s delicatessen. Standing right beside the car was nineteen-year-old Gavrilo Princip. Princip stepped forward and fired two pistol shots, killing Franz Ferdinand and his wife Sophie.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did Gavrilo Princip assassinate Archduke Franz Ferdinand in Sarajevo?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 5.8px;">
+        <div class="block-section" style="margin-bottom: 5.9px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 2</span>
             <span class="block-title">The "Blank Cheque" &amp; The Escalation of the Crisis</span>
             <span class="block-date">5 July 1914</span>
           </div>
-          <div class="spread-stage-q">“How did the Kaiser’s 5 July "blank cheque" embolden Austria-Hungary?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.45pt; line-height: 1.43; margin-bottom: 4px;">Over lunch at Potsdam Palace on 5 July 1914, Kaiser Wilhelm II assured Vienna’s envoy of total backing before boarding his yacht. Austria-Hungary—having annexed Bosnia in 1908—burned to crush Serbia militarily, yet feared an invasion of Serbia would trigger Russian military intervention to protect Slavic independence.</p>
-<p class="prose-p" style="font-size: 10.45pt; line-height: 1.43; margin-bottom: 0px;">Wilhelm’s fateful promise of unconditional support to Austria-Hungary and elderly Emperor Franz Joseph against Serbia—remembered by historians as Germany’s "blank cheque"—swept away Vienna’s caution. Guaranteed total German military protection under all circumstances, reckless Austrian ministers pressed ahead to attack Serbia regardless of wider European war.</p>
+            <p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 4.3px;">Austria-Hungary, which had annexed Bosnia in 1908, blamed Belgrade for the Sarajevo murders and wanted to crush Serbia by force. Yet ministers in Vienna hesitated at first. They feared an invasion of Serbia would trigger Russian military intervention to protect Slavic independence.</p>
+<p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 0px;">Seeking backing, Vienna sent an envoy to Potsdam Palace on 5 July 1914 to meet Germany’s Kaiser Wilhelm II. Wilhelm gave Germany’s promise of unconditional support to Austria-Hungary and elderly Emperor Franz Joseph against Serbia. Historians call this fateful guarantee the "blank cheque", because it encouraged Austrian hawks to risk wider war.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did the Kaiser’s 5 July "blank cheque" embolden Austria-Hungary?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 5.8px;">
+        <div class="block-section" style="margin-bottom: 5.9px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 3</span>
             <span class="block-title">The Ten-Point Ultimatum &amp; Declaration of War on Serbia</span>
             <span class="block-date">23–28 July 1914</span>
           </div>
-          <div class="spread-stage-q">“Why did Austria-Hungary’s ten-point ultimatum to Serbia lead to war?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.45pt; line-height: 1.43; margin-bottom: 4px;">Waiting until French leaders were at sea returning from Russia, Austria-Hungary sent an impossibly harsh forty-eight-hour ultimatum of ten-point demands to Serbia on 23 July 1914, giving Belgrade forty-eight hours to reply. Vienna drafted those terms deliberately to ensure Serbia would reject them and give Austria-Hungary an excuse to declare war.</p>
-<p class="prose-p" style="font-size: 10.45pt; line-height: 1.43; margin-bottom: 0px;">Despite Serbia accepting nine of ten points, Belgrade rejected Clause Six—demanding that Austrian police be allowed into Belgrade to arrest dissidents, since allowing foreign officers inside Serbia stripped its independent national sovereignty. Dismissing compromise, Austria-Hungary declared war on 28 July and shelled Belgrade from the Danube.</p>
+            <p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 4.3px;">On 23 July 1914, Austria-Hungary sent an impossibly harsh ultimatum of ten demands to Serbia. Belgrade was given just forty-eight hours to accept every word. Ministers in Vienna wrote those terms deliberately to ensure Serbia would reject them and give Austria-Hungary an excuse to declare war.</p>
+<p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 0px;">Hoping for peace, Serbia accepted nine of the ten demands, but rejected Clause Six. That clause threatened Serbian independence by demanding that Austrian police be allowed into Belgrade to arrest dissidents. Refusing any talks, Austria-Hungary declared war on 28 July 1914 and shelled Belgrade across the River Danube.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did Austria-Hungary’s ten-point ultimatum to Serbia lead to war?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 5.8px;">
+        <div class="block-section" style="margin-bottom: 5.9px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 4</span>
             <span class="block-title">Railway Mobilisation Schedules &amp; The Domino Effect</span>
             <span class="block-date">29–31 July 1914</span>
           </div>
-          <div class="spread-stage-q">“Why did Russian mobilisation and railway timetables make war hard to stop?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.45pt; line-height: 1.43; margin-bottom: 4px;">Frantic midnight telegrams flashed between Berlin and St Petersburg, yet diplomats were losing control to steel rails and pocket watches. Refusing another humiliation and bound by sacred honour to protect Slavic Serbia, Tsar Nicholas II ordered general mobilisation across the vast Russian Empire at the end of July 1914.</p>
-<p class="prose-p" style="font-size: 10.45pt; line-height: 1.43; margin-bottom: 0px;">Moving millions of conscripts toward European frontiers relied on rigid railway mobilisation timetables planned years earlier. Panicked generals warned monarchs that troop trains could not be paused mid-deployment: halting trains risked leaving borders unready and suffering total defeat, pushing rulers to strike first.</p>
+            <p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 4.3px;">Urgent midnight telegrams flashed between European capitals, yet diplomats were fast losing control to generals and pocket watches. Russia’s emperor, Tsar Nicholas II, felt bound by sacred honour to protect Slavic Serbia after 1908. At the end of July 1914, he ordered general mobilisation across the Russian Empire.</p>
+<p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 0px;">Moving millions of soldiers toward borders relied on strict railway mobilisation timetables. Generals insisted that troop trains could not pause once started. Halting trains risked leaving borders unready and suffering total defeat, pushing leaders to strike first.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why did Russian mobilisation and railway timetables make war hard to stop?</div>
         </div>
 
         <div class="block-section" style="margin-bottom: 0px;">
@@ -1821,11 +1851,12 @@
             <span class="block-title">The Schlieffen Plan, Belgian Neutrality &amp; British Entry</span>
             <span class="block-date">1–4 August 1914</span>
           </div>
-          <div class="spread-stage-q">“Why did Germany’s invasion of Belgium bring Britain into the war?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.45pt; line-height: 1.43; margin-bottom: 4px;">Facing war on two fronts, Berlin triggered the Schlieffen Plan—sweeping west to knock France out swiftly before slow-moving Russian armies could fully mobilise. At dawn on 4 August 1914, German troops invaded neutral Belgium, violating the 1839 Treaty of London that Chancellor Bethmann-Hollweg scorned as a mere "scrap of paper".</p>
-<p class="prose-p" style="font-size: 10.45pt; line-height: 1.43; margin-bottom: 0px;">When Berlin ignored London’s withdrawal ultimatum, Big Ben’s strokes at eleven in Whitehall—midnight in Berlin on 4 August 1914—brought Great Britain and its empire into the war. Thirty-seven days after Sarajevo, rigid timetables and broken treaties plunged Europe into catastrophic slaughter.</p>
+            <p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 4.3px;">Facing war against both France and Russia, Berlin activated its pre-war strategy, the Schlieffen Plan. German generals aimed to knock France out swiftly before slow-moving Russian armies could fully mobilise in the east. At dawn on 4 August 1914, German troops invaded neutral Belgium to outflank French border forts.</p>
+<p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 0px;">That invasion violated the 1839 Treaty of London, which German Chancellor Bethmann-Hollweg mocked as a mere "scrap of paper". When Berlin ignored London’s midnight deadline to withdraw, Britain declared war on 4 August 1914. Across Europe’s capitals, streetlamps dimmed over a continent marching into four years of industrial slaughter.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did Germany’s invasion of Belgium bring Britain into the war?</div>
         </div>
       </div>
     </div>
@@ -1872,7 +1903,7 @@
             <span class="quiz-card-loc">Page 4 · Stages 1–5</span>
           </div>
           <ol class="quiz-ol" start="6" style="font-size: 10.6pt; line-height: 1.44;">
-            <li style="margin-bottom: 4.2px;">What term describes the rapid colonization of Africa by European powers in the late 19th century?</li><li style="margin-bottom: 4.2px;">What was the purpose of the 1884 Berlin Conference?</li><li style="margin-bottom: 4.2px;">Which valuable African raw materials are named as prizes sought by industrial European empires?</li><li style="margin-bottom: 4.2px;">Which German leader famously stated that Germany wanted its 'place in the sun'?</li><li style="margin-bottom: 0px;">Why did Kaiser Wilhelm II demand a 'place in the sun'?</li>
+            <li style="margin-bottom: 4.2px;">What term describes the rapid colonisation of Africa by European powers in the late 19th century?</li><li style="margin-bottom: 4.2px;">What was the purpose of the 1884 Berlin Conference?</li><li style="margin-bottom: 4.2px;">Which valuable African raw materials are named as prizes sought by industrial European empires?</li><li style="margin-bottom: 4.2px;">Which German leader famously stated that Germany wanted its 'place in the sun'?</li><li style="margin-bottom: 0px;">Why did Kaiser Wilhelm II demand a 'place in the sun'?</li>
           </ol>
         </div>
 
@@ -1892,7 +1923,7 @@
             <span class="quiz-card-loc">Page 6 · Stages 1–5</span>
           </div>
           <ol class="quiz-ol" start="16" style="font-size: 10.6pt; line-height: 1.44;">
-            <li style="margin-bottom: 4.2px;">Which three countries formed the Triple Entente in 1907?</li><li style="margin-bottom: 4.2px;">Which country left the Triple Alliance and joined the Entente in 1915?</li><li style="margin-bottom: 4.2px;">Which three countries made up the Triple Alliance of 1882?</li><li style="margin-bottom: 4.2px;">What was Britain's traditional foreign policy before forming alliances?</li><li style="margin-bottom: 0px;">How did French financial loans help strengthen Russia near Germany's eastern frontier after 1894?</li>
+            <li style="margin-bottom: 4.2px;">Which two empires signed the secret Dual Alliance in October 1879?</li><li style="margin-bottom: 4.2px;">Which country left the Triple Alliance and joined the Entente in 1915?</li><li style="margin-bottom: 4.2px;">Which three countries made up the Triple Alliance of 1882?</li><li style="margin-bottom: 4.2px;">What was Britain's traditional foreign policy before forming alliances?</li><li style="margin-bottom: 0px;">How did French financial loans help strengthen Russia near Germany's eastern frontier after 1894?</li>
           </ol>
         </div>
 
@@ -1902,7 +1933,7 @@
             <span class="quiz-card-loc">Page 7 · Stages 1–5</span>
           </div>
           <ol class="quiz-ol" start="21" style="font-size: 10.6pt; line-height: 1.44;">
-            <li style="margin-bottom: 4.2px;">Who assassinated Archduke Franz Ferdinand?</li><li style="margin-bottom: 4.2px;">Who was the heir to the Austro-Hungarian throne that visited Sarajevo?</li><li style="margin-bottom: 4.2px;">Which clandestine Serbian secret society supplied the assassins with weapons and bombs?</li><li style="margin-bottom: 4.2px;">Which empire had annexed Bosnia in 1908, angering Serbian nationalists?</li><li style="margin-bottom: 0px;">What was the 'Blank Cheque'?</li>
+            <li style="margin-bottom: 4.2px;">Who assassinated Archduke Franz Ferdinand?</li><li style="margin-bottom: 4.2px;">Who was the heir to the Austro-Hungarian throne that visited Sarajevo?</li><li style="margin-bottom: 4.2px;">Which underground Serbian secret society supplied the assassins with weapons and bombs?</li><li style="margin-bottom: 4.2px;">Which empire had annexed Bosnia in 1908, angering Serbian nationalists?</li><li style="margin-bottom: 0px;">What was the 'Blank Cheque'?</li>
           </ol>
         </div>
       </div>

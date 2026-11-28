@@ -1,0 +1,150 @@
+{
+  "unit_id": "ks2_victorian_britain",
+  "unit_videos": [],
+  "lesson_videos": {
+    "lesson_1": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=RpINSCh9mE0",
+        "title": "Life before railways | History - History of Railways",
+        "channel": "BBC Bitesize for Teachers",
+        "duration": "7 mins 48 secs",
+        "pathway": "Core Overview",
+        "moment": "Starter Hook",
+        "block_index": 1,
+        "teacher_guidance": "Contrasts slow stagecoaches and early horse-drawn coal wagonways with the arrival of steam locomotives across nineteenth-century Britain."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=tPMQ8y_SHZE",
+        "title": "How to build a railway | History - History of Railways",
+        "channel": "BBC Bitesize for Teachers",
+        "duration": "8 mins 0 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Follows Victorian engineers and navvies excavating deep cuttings, tunnels, and brick viaducts during 1840s Railway Mania."
+      }
+    ],
+    "lesson_2": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=ZlpymRAoOp0",
+        "title": "History | KS3 | Industrialisation | BBC Teach",
+        "channel": "BBC Bitesize for Teachers",
+        "duration": "3 mins 28 secs",
+        "pathway": "Quick Summary",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Animated BBC Teach overview showing how steam engines, cotton mills, and coal pits turned rural villages into crowded mill towns."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=h8urkRSNQkQ",
+        "title": "Amazing Day Out at the National Coal Mining Museum",
+        "channel": "National Coal Mining Museum for England",
+        "duration": "1 mins 32 secs",
+        "pathway": "Quick Summary",
+        "moment": "After Block 3",
+        "block_index": 3,
+        "teacher_guidance": "Introduces the preserved nineteenth-century colliery buildings, pithead gear, and underground coal seams at Caphouse Colliery in Yorkshire."
+      }
+    ],
+    "lesson_3": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=iuDIko8-2kw",
+        "title": "Diary of a Victorian Workhouse Boy (KS2)",
+        "channel": "Past Productions Education LTD",
+        "duration": "11 mins 49 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "KS2 dramatisation following a young boy entering a Union Workhouse to illustrate separated family wards, gruel rations, and oakum-picking."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=5BvMWUc0yiA",
+        "title": "What was life like at a Victorian Industrial School? | History - Victorian Villains",
+        "channel": "BBC Bitesize for Teachers",
+        "duration": "6 mins 47 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 3",
+        "block_index": 3,
+        "teacher_guidance": "BBC Teach primary-source reconstruction examining how Victorian reformers and industrial schools trained destitute city children."
+      }
+    ],
+    "lesson_4": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=W1ducF4MTlM",
+        "title": "Meet your new teacher, Miss Periwinkle in the Victorian schoolroom",
+        "channel": "ryedalefolkmuseum",
+        "duration": "7 mins 46 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Ryedale Folk Museum's costumed schoolmistress demonstrates Victorian Three Rs chanting, slate boards, and dip-pen handwriting."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=wXpNUTEuqD0",
+        "title": "What was punishment like for Victorian school children?",
+        "channel": "HistoryExtra",
+        "duration": "1 mins 6 secs",
+        "pathway": "Quick Summary",
+        "moment": "After Block 3",
+        "block_index": 3,
+        "teacher_guidance": "Historian Ruth Goodman explains strict Victorian schoolroom silence rules, posture checks, and classroom discipline."
+      }
+    ],
+    "lesson_5": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=wLWIRPyJ9FA",
+        "title": "Inside the Crystal Palace: the must-see exhibition of Victorian England",
+        "channel": "Great Exhibition Road Festival",
+        "duration": "60 mins 42 secs",
+        "pathway": "Documentary",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Victoria and Albert Museum curator Julius Bryant explores paintings, cast-iron architecture, and global displays from Hyde Park's 1851 Great Exhibition."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=FZDfibPtBlI",
+        "title": "The Life of Mary Seacole part 1 (of 3) | The Victorians | BBC Teach",
+        "channel": "BBC Bitesize for Teachers",
+        "duration": "4 mins 57 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 3",
+        "block_index": 3,
+        "teacher_guidance": "BBC Teach dramatisation introducing Jamaican-Scottish nurse Mary Seacole's medical training and journey to care for sick and wounded soldiers."
+      }
+    ],
+    "lesson_6": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=9MDZ7mqUBvM",
+        "title": "What Was Life Like? Episode 10: Victorians | Meet Victorian Cook Mrs Crocombe",
+        "channel": "English Heritage",
+        "duration": "5 mins 4 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Young visitors explore English Heritage's Audley End House kitchens to see the daily below-stairs work of Victorian domestic staff."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=3tukuVweJS0",
+        "title": "Unlock history | Moments from Osborne",
+        "channel": "English Heritage",
+        "duration": "3 mins 5 secs",
+        "pathway": "Quick Summary",
+        "moment": "After Block 3",
+        "block_index": 3,
+        "teacher_guidance": "Visits Queen Victoria's seaside family home at Osborne on the Isle of Wight to reflect on royal family life and her sixty-three-year reign."
+      }
+    ]
+  }
+}

@@ -286,7 +286,7 @@ module.exports = {
     },
     {
       number: 5,
-      lessonTitle: '5. The Gold Rush, Eureka Stockade & Federation (1851–1901)',
+      lessonTitle: '5. The Gold Rush, Eureka Stockade & Federation (1851–Present)',
       shortTitle: 'Gold Rush, Eureka & Federation',
       enquiryFocus: 'How did the 1851 Gold Rush and Eureka Stockade transform Australian society and democracy?',
       focus: "1851 Victorian Gold Rush, Chinese diggers and anti-Chinese racism, Eureka Stockade rebellion, secret ballot & 1901 Federation",

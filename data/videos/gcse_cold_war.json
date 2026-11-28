@@ -1,0 +1,157 @@
+{
+  "unit_id": "gcse_cold_war",
+  "unit_videos": [],
+  "lesson_videos": {
+    "lesson_1": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=49s1EHBzmFQ",
+        "title": "When did the Cold War actually start? (Short Animated Documentary)",
+        "channel": "History Matters",
+        "duration": "9 mins 33 secs",
+        "pathway": "Core Overview",
+        "moment": "Lesson Recap",
+        "teacher_guidance": "Animated synthesis examining ideological rivalry in the Grand Alliance, compromises and tensions across Tehran, Yalta, and Potsdam, and the impact of US atomic diplomacy in 1945."
+      }
+    ],
+    "lesson_2": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=tMXjsVLOznc",
+        "title": "What Was the Marshall Plan? | History",
+        "channel": "HISTORY",
+        "duration": "3 mins 16 secs",
+        "pathway": "Quick Summary",
+        "moment": "After Block 4",
+        "block_index": 4,
+        "teacher_guidance": "Concise archival overview explaining how George Marshall's 1947 European Recovery Program sought to contain communism economically and why Stalin condemned it as 'dollar imperialism'."
+      }
+    ],
+    "lesson_3": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=H2AcipKm3cY",
+        "title": "What was the Berlin Airlift?",
+        "channel": "Imperial War Museums",
+        "duration": "1 mins 6 secs",
+        "pathway": "Quick Summary",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Imperial War Museums explainer detailing how Allied transport aircraft sustained West Berlin during Stalin's 1948–49 blockade without triggering direct military confrontation."
+      }
+    ],
+    "lesson_4": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=PZ72FpywJAw",
+        "title": "The Cold War: The Hungarian Revolution 1956 - Episode 25",
+        "channel": "I'm Stuck - GCSE and A-Level Revision",
+        "duration": "4 mins 18 secs",
+        "pathway": "Core Overview",
+        "moment": "Lesson Recap",
+        "teacher_guidance": "Structured GCSE revision breakdown covering Rákosi's Stalinist rule, Imre Nagy's reforms and withdrawal from the Warsaw Pact, Khrushchev's November 1956 tank invasion, and Western inaction."
+      }
+    ],
+    "lesson_5": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=A9fQPzZ1-hg",
+        "title": "The rise and fall of the Berlin Wall - Konrad H. Jarausch",
+        "channel": "TED-Ed",
+        "duration": "6 mins 26 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 4",
+        "block_index": 4,
+        "teacher_guidance": "TED-Ed historical animation tracing the East German refugee crisis, the August 1961 construction of the Berlin Wall, and its impact on divided Berliners and superpower relations."
+      }
+    ],
+    "lesson_6": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=bwWW3sbk4EU",
+        "title": "The history of the Cuban Missile Crisis - Matthew A. Jordan",
+        "channel": "TED-Ed",
+        "duration": "4 mins 52 secs",
+        "pathway": "Core Overview",
+        "moment": "Lesson Recap",
+        "teacher_guidance": "TED-Ed explainer analysing Castro's alignment with Moscow, the failed Bay of Pigs invasion, U-2 discovery of Soviet missiles in October 1962, Kennedy's naval quarantine, and subsequent nuclear treaties."
+      }
+    ],
+    "lesson_7": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=D3l5kT9y1E4",
+        "title": "1968: How The Soviet Union Crushed The Prague Spring",
+        "channel": "Radio Free Europe/Radio Liberty",
+        "duration": "4 mins 39 secs",
+        "pathway": "Documentary",
+        "moment": "Lesson Recap",
+        "teacher_guidance": "Archival documentary account of Alexander Dubček's 1968 'Socialism with a human face' reforms, lifting of censorship in Prague, and growing alarm among Warsaw Pact hardliners."
+      }
+    ],
+    "lesson_8": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=-XgxLgnpRYw",
+        "title": "1968 Invasion of Prague",
+        "channel": "Radio Free Europe/Radio Liberty",
+        "duration": "5 mins 31 secs",
+        "pathway": "Documentary",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Contemporary 1968 archival film documenting Warsaw Pact tanks entering Prague and courageous Czech passive resistance on the city's streets."
+      }
+    ],
+    "lesson_9": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=4Y_5xQc18tM",
+        "title": "The handshake in space that brought hope to the world - Witness History, BBC World Service",
+        "channel": "BBC World Service",
+        "pathway": "Documentary",
+        "moment": "After Block 3",
+        "block_index": 3,
+        "teacher_guidance": "BBC Witness History feature on the July 1975 Apollo-Soyuz orbital docking and handshake, illustrating the symbolic peak of 1970s US–Soviet Détente."
+      }
+    ],
+    "lesson_10": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=JCBE3GqUDYs",
+        "title": "Why didn't the Warsaw Pact help invade Afghanistan? (Short Animated History Documentary)",
+        "channel": "History Matters",
+        "duration": "3 mins 9 secs",
+        "pathway": "Quick Summary",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Concise animated analysis of Moscow's December 1979 intervention in Afghanistan, Eastern Bloc reluctance, and the collapse of Détente."
+      }
+    ],
+    "lesson_11": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=VwNS-DshCuQ",
+        "title": "GCSE Rapid Revision: Superpower Relations/Cold War - Gorbachev, Perestroika and Glasnost",
+        "channel": "MrClokeHistory",
+        "duration": "11 mins 47 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Targeted Edexcel GCSE revision guide explaining Soviet economic exhaustion by 1985, Gorbachev's 'New Thinking' reforms of Perestroika and Glasnost, and superpower summit diplomacy."
+      }
+    ],
+    "lesson_12": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=YuVs6En_D28",
+        "title": "Why did the Berlin Wall fall?",
+        "channel": "Imperial War Museums",
+        "duration": "4 mins 20 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Imperial War Museums curatorial explainer examining Gorbachev's rejection of the Brezhnev Doctrine, mass protests across East Germany, and the opening of the Berlin Wall in November 1989."
+      }
+    ]
+  }
+}

@@ -14,7 +14,7 @@ export default {
   "enquiry": "Who had the right to rule Britain: King, Church, or Parliament?",
   "description": "From the spark of the Protestant Reformation and Henry VIII’s Break with Rome to the execution of Charles I and the 1689 Bill of Rights, explore how 170 years of religious conflict, civil war, and constitutional struggle transformed Britain from an absolute monarchy into a parliamentary state.",
   "cover_image": "/images/family_of_henry_viii_c1545.jpg",
-  "cover_image_position": "center 12%",
+  "cover_image_position": "centre 12%",
   "is_ks3": true,
   "year_group": "Key Stage 3",
   "timeline": [
@@ -297,12 +297,12 @@ export default {
       "subtitle": "From Martin Luther’s Hammer to Henry VIII’s Crowned Supremacy",
       "skill": "Causation & Motivation",
       "card_image": "/images/ks3_mrp/mrp_l1_card_field_of_cloth_of_gold_1520.jpg",
-      "card_position": "center 2%",
+      "card_position": "centre 2%",
       "banner": {
         "image": "/images/upgraded/ks3-early/mrp_l1_banner_henry_viii_dover.jpg",
         "alt": "Monumental Tudor oil painting The Embarkation of Henry VIII at Dover (c. 1540, Royal Collection) showing England's carrack warships with golden sails and St George pennants departing Dover fortified harbour towers",
         "caption": "The Embarkation of Henry VIII at Dover (c. 1540), showing the Tudor warship Henry Grace à Dieu and royal fleet sailing from Dover harbour beneath St George banners.",
-        "position": "center 46%"
+        "position": "centre 46%"
       },
       "margin_spine": [
         {
@@ -340,7 +340,7 @@ export default {
             "trigger": "Martin Luther nailed his 95 Theses to Wittenberg church door, attacking corrupt Catholic indulgences that promised salvation in exchange for money.",
             "connective": "Shattered European religious unity and provoked Henry VIII to defend the Papacy, earning the royal title ‘Defender of the Faith’.",
             "question": "How did Martin Luther’s 95 arguments spark the Reformation in 1517?",
-            "prose_hash": "d609f7eba1"
+            "prose_hash": "3f7f3f5408"
           },
           {
             "step": 2,
@@ -352,7 +352,7 @@ export default {
             "trigger": "Catherine of Aragon failed to produce a surviving male heir, convincing Henry that their marriage was cursed by God and threatening England with dynastic civil war.",
             "connective": "Propelled Henry to demand a papal annulment and fall passionately in love with Anne Boleyn, setting the Crown on a collision course with Rome.",
             "question": "Why did King Henry desperately want a royal annulment by 1527?",
-            "prose_hash": "bf327ce876"
+            "prose_hash": "3c1524067a"
           },
           {
             "step": 3,
@@ -362,9 +362,9 @@ export default {
             "actor": "Pope Clement VII & Emperor Charles V",
             "tag": "🔒 ROME IMPASSE",
             "trigger": "Emperor Charles V’s imperial troops sacked Rome and held Pope Clement VII captive, preventing the Pope from insulting the Emperor by annulling his aunt Catherine’s marriage.",
-            "connective": "Paralyzed English diplomacy, destroyed Cardinal Wolsey’s career, and convinced Henry that foreign popes must not control English domestic affairs.",
+            "connective": "Paralysed English diplomacy, destroyed Cardinal Wolsey’s career, and convinced Henry that foreign popes must not control English domestic affairs.",
             "question": "Why did Pope Clement VII refuse to end Henry’s marriage to Catherine?",
-            "prose_hash": "392bae3483"
+            "prose_hash": "7c259c775e"
           },
           {
             "step": 4,
@@ -376,7 +376,7 @@ export default {
             "trigger": "Thomas Cromwell drafted parliamentary statutes that banned financial payments to Rome and declared England an autonomous empire subject to no foreign jurisdiction.",
             "connective": "Stripped the English clergy of papal protection, validated Henry’s secret marriage to Anne Boleyn, and legally severed England from Rome.",
             "question": "How did Thomas Cromwell use Parliament to break Rome’s power by 1533?",
-            "prose_hash": "5bccfdfe69"
+            "prose_hash": "4545a35522"
           },
           {
             "step": 5,
@@ -388,7 +388,7 @@ export default {
             "trigger": "Parliament passed the 1534 Act of Supremacy, declaring the King to be the only Supreme Head on Earth of the Church of England, enforced by lethal Treason oaths.",
             "connective": "Completed the constitutional revolution, ending 1,000 years of papal jurisdiction and transferring immense monastic wealth to the Crown.",
             "question": "How did the 1534 Act of Supremacy increase King Henry’s power and wealth?",
-            "prose_hash": "2cdfcb6b28"
+            "prose_hash": "c3cddffb71"
           }
         ]
       },
@@ -464,7 +464,7 @@ export default {
         {
           "act": 1,
           "title": "The Spark at Wittenberg (1517–1521)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In October 1517, German monk Martin Luther nailed 95 fiery arguments to the <strong>Wittenberg church door</strong>. Luther attacked corrupt friars selling an <strong>indulgence</strong>—a certificate promising that paying for forgiveness would free dead relatives from the agonies of <strong>Purgatory</strong>.</p><p class=\"prose-p\">Printed copies spread across Europe, triggering the Protestant <strong>Reformation</strong>. When young King Henry VIII wrote a book defending Catholic sacraments against Luther, Pope Leo X rewarded him with the proud <strong>Defender of the Faith title</strong>.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In October 1517, a German monk named Martin Luther nailed 95 arguments to the castle church door in <strong>Wittenberg</strong>. He attacked Catholic friars for selling paper certificates called <strong>indulgences</strong>. Friars claimed these cash payments freed dead relatives from suffering in <strong>Purgatory</strong>.</p><p class=\"prose-p\">Printing presses quickly spread Luther’s protest across Europe, sparking the Protestant <strong>Reformation</strong>. In England, young King Henry VIII stayed loyal to Rome and wrote a book defending Catholic sacraments against Luther. Grateful Pope Leo X rewarded Henry in 1521 with the proud title <strong>Defender of the Faith</strong>.</p>",
           "source": {
             "id": "monarchy_religion_power_l1_src_a",
             "letter": "A",
@@ -483,6 +483,7 @@ export default {
               "hinge_question": "Why was the invention of printing crucial for turning Luther's local protest into an unstoppable European revolution?",
               "source_context": "Luther's 95 Theses attacked papal indulgence sales in 1517, sparking the European Protestant Reformation. **Hinge Question:** Why was the invention of printing crucial for turning Luther's local protest into an unstoppable European revolution?"
             },
+            "source_context": "In October 1517, Martin Luther attacked papal corruption by circulating his 95 Theses in Wittenberg, sparking the Protestant Reformation across Europe.",
             "image_alt": "1529 oil panel portrait by Lucas Cranach the Elder and workshop (Uffizi Gallery, Florence) signed with Cranach's winged serpent cipher and dated 1529, depicting Martin Luther in black academic doctor's robe and beret against a bright blue ground."
           },
           "sources": [
@@ -504,10 +505,11 @@ export default {
                 "hinge_question": "Why was the invention of printing crucial for turning Luther's local protest into an unstoppable European revolution?",
                 "source_context": "Luther's 95 Theses attacked papal indulgence sales in 1517, sparking the European Protestant Reformation. **Hinge Question:** Why was the invention of printing crucial for turning Luther's local protest into an unstoppable European revolution?"
               },
+              "source_context": "In October 1517, Martin Luther attacked papal corruption by circulating his 95 Theses in Wittenberg, sparking the Protestant Reformation across Europe.",
               "image_alt": "1529 oil panel portrait by Lucas Cranach the Elder and workshop (Uffizi Gallery, Florence) signed with Cranach's winged serpent cipher and dated 1529, depicting Martin Luther in black academic doctor's robe and beret against a bright blue ground."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In October 1517, German monk Martin Luther nailed 95 fiery arguments to the <strong>Wittenberg church door</strong>. Luther attacked corrupt friars selling an <strong>indulgence</strong>—a certificate promising that paying for forgiveness would free dead relatives from the agonies of <strong>Purgatory</strong>.</p><p class=\"prose-p\">Printed copies spread across Europe, triggering the Protestant <strong>Reformation</strong>. When young King Henry VIII wrote a book defending Catholic sacraments against Luther, Pope Leo X rewarded him with the proud <strong>Defender of the Faith title</strong>.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In October 1517, a German monk named Martin Luther nailed 95 arguments to the castle church door in <strong>Wittenberg</strong>. He attacked Catholic friars for selling paper certificates called <strong>indulgences</strong>. Friars claimed these cash payments freed dead relatives from suffering in <strong>Purgatory</strong>.</p><p class=\"prose-p\">Printing presses quickly spread Luther’s protest across Europe, sparking the Protestant <strong>Reformation</strong>. In England, young King Henry VIII stayed loyal to Rome and wrote a book defending Catholic sacraments against Luther. Grateful Pope Leo X rewarded Henry in 1521 with the proud title <strong>Defender of the Faith</strong>.</p>",
           "slide_compare": {
             "eyebrow": "Slide-Across Church Comparison",
             "title": "Catholic Sanctuary vs. Protestant Reformation Church",
@@ -525,7 +527,7 @@ export default {
         {
           "act": 2,
           "title": "The King’s Dynastic Crisis (1525–1527)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> By 1527, Henry faced an agonizing <strong>dynastic</strong> crisis. Catherine of Aragon was past forty and had borne only one living daughter, Princess Mary. Driven by a desperate need for a son to protect royal <strong>succession</strong>, Henry feared civil war if the Tudor dynasty collapsed without a male heir.</p><p class=\"prose-p\">Having fallen deeply in love with Anne Boleyn, Henry cited a strict Bible warning on marriage from Leviticus, claiming his marriage to Catherine was cursed. He demanded an official papal <strong>annulment</strong> to marry again.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> By 1527, Henry VIII faced an urgent royal <strong>succession</strong> crisis. His Spanish wife, Queen Catherine of Aragon, was past forty and had only one surviving child, Princess Mary. Henry feared England would slide back into civil war without a male heir to inherit the Tudor throne.</p><p class=\"prose-p\">Meanwhile, the king had fallen deeply in love with an English court lady named Anne Boleyn. Reading the Bible book of Leviticus, Henry claimed his marriage to his dead brother’s widow, Catherine, was cursed by God. He asked the Pope for an official <strong>annulment</strong> to marry again.</p>",
           "source": {
             "id": "monarchy_religion_power_l1_src_b",
             "letter": "B",
@@ -543,7 +545,8 @@ export default {
             "teacher_notes": {
               "hinge_question": "Was Henry VIII's break with Rome driven primarily by religious conviction, romantic passion, or dynastic survival?",
               "source_context": "Henry's obsession with a male heir led to his marriage annulment and break from the Catholic Church. **Hinge Question:** Was Henry VIII's break with Rome driven primarily by religious conviction, romantic passion, or dynastic survival?"
-            }
+            },
+            "source_context": "Henry VIII's desperate quest for a legitimate male heir led him to seek the annulment of his marriage to Catherine of Aragon, triggering the Break with Rome."
           },
           "sources": [
             {
@@ -563,10 +566,11 @@ export default {
               "teacher_notes": {
                 "hinge_question": "Was Henry VIII's break with Rome driven primarily by religious conviction, romantic passion, or dynastic survival?",
                 "source_context": "Henry's obsession with a male heir led to his marriage annulment and break from the Catholic Church. **Hinge Question:** Was Henry VIII's break with Rome driven primarily by religious conviction, romantic passion, or dynastic survival?"
-              }
+              },
+              "source_context": "Henry VIII's desperate quest for a legitimate male heir led him to seek the annulment of his marriage to Catherine of Aragon, triggering the Break with Rome."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> By 1527, Henry faced an agonizing <strong>dynastic</strong> crisis. Catherine of Aragon was past forty and had borne only one living daughter, Princess Mary. Driven by a desperate need for a son to protect royal <strong>succession</strong>, Henry feared civil war if the Tudor dynasty collapsed without a male heir.</p><p class=\"prose-p\">Having fallen deeply in love with Anne Boleyn, Henry cited a strict Bible warning on marriage from Leviticus, claiming his marriage to Catherine was cursed. He demanded an official papal <strong>annulment</strong> to marry again.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> By 1527, Henry VIII faced an urgent royal <strong>succession</strong> crisis. His Spanish wife, Queen Catherine of Aragon, was past forty and had only one surviving child, Princess Mary. Henry feared England would slide back into civil war without a male heir to inherit the Tudor throne.</p><p class=\"prose-p\">Meanwhile, the king had fallen deeply in love with an English court lady named Anne Boleyn. Reading the Bible book of Leviticus, Henry claimed his marriage to his dead brother’s widow, Catherine, was cursed by God. He asked the Pope for an official <strong>annulment</strong> to marry again.</p>",
           "concept_widget": {
             "type": "profile_deck",
             "eyebrow": "Interactive Dynastic Explorer",
@@ -724,7 +728,7 @@ export default {
         {
           "act": 3,
           "title": "The Roman Deadlock (1527–1529)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Normally, popes readily granted royal annulments, but Pope Clement VII was trapped. In May 1527, Holy Roman Emperor Charles V—Catherine’s nephew—led imperial troops that attacks Rome, ransacked the city, and left the Pope held prisoner in Castel Sant’Angelo.</p><p class=\"prose-p\">Charles warned the <strong>papacy</strong> that ending Catherine’s marriage would bring ruin. When Henry’s chief minister Cardinal Wolsey opened a legatine court in London, Clement revoked the case, the church trial cancelled, and English <strong>sovereignty</strong> was defied, causing Wolsey’s immediate arrest.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Popes had ended royal marriages before, yet Pope Clement VII in Rome was trapped. In May 1527, Holy Roman Emperor Charles V—Catherine’s powerful nephew—sent troops who attacked and looted Rome. Imperial soldiers held Pope Clement VII prisoner inside the Roman fortress of Castel Sant’Angelo.</p><p class=\"prose-p\">Emperor Charles warned the <strong>papacy</strong> never to shame his aunt by ending her marriage. Henry’s chief minister, Cardinal Thomas Wolsey, opened a church trial in London, yet Clement cancelled the case. Furious at Wolsey’s failure, Henry stripped the cardinal of his titles and ordered his arrest.</p>",
           "image": "/images/ks3_mrp/mrp_l1_b2_cardinal_thomas_wolsey_portrait.jpg",
           "image_alt": "Tudor oval oil portrait of Cardinal Thomas Wolsey in profile wearing scarlet cardinal's mozzetta and biretta while holding a rolled state petition (after Sampson Strong, National Trust Blickling Hall NT 129751).",
           "caption": "Cardinal Thomas Wolsey (c. 1473–1530) in scarlet cardinal's robes holding a rolled petition (after Sampson Strong, National Trust NT 129751): Charged by Henry VIII with securing an annulment from Pope Clement VII, Wolsey fell from power in 1529 when Rome revoked the Blackfriars legatine trial.",
@@ -746,6 +750,7 @@ export default {
               "hinge_question": "How did Holbein's visual propaganda help establish the concept of the 'Imperial Crown' of England?",
               "source_context": "Holbein's iconic portrait projected Henry's supreme sovereignty over Church and State. **Hinge Question:** How did Holbein's visual propaganda help establish the concept of the 'Imperial Crown' of England?"
             },
+            "source_context": "Following the Break with Rome, Henry used royal portraiture to project supreme imperium, styling himself as an Old Testament king and Supreme Head of the Church.",
             "image_alt": "Full-length Tudor oil portrait of King Henry VIII after Hans Holbein the Younger's 1537 Whitehall mural (Walker Art Gallery, Liverpool WAG 1350), standing feet apart in a jewel-slashed doublet, fur-trimmed crimson gown, and feathered bonnet."
           },
           "sources": [
@@ -767,15 +772,16 @@ export default {
                 "hinge_question": "How did Holbein's visual propaganda help establish the concept of the 'Imperial Crown' of England?",
                 "source_context": "Holbein's iconic portrait projected Henry's supreme sovereignty over Church and State. **Hinge Question:** How did Holbein's visual propaganda help establish the concept of the 'Imperial Crown' of England?"
               },
+              "source_context": "Following the Break with Rome, Henry used royal portraiture to project supreme imperium, styling himself as an Old Testament king and Supreme Head of the Church.",
               "image_alt": "Full-length Tudor oil portrait of King Henry VIII after Hans Holbein the Younger's 1537 Whitehall mural (Walker Art Gallery, Liverpool WAG 1350), standing feet apart in a jewel-slashed doublet, fur-trimmed crimson gown, and feathered bonnet."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Normally, popes readily granted royal annulments, but Pope Clement VII was trapped. In May 1527, Holy Roman Emperor Charles V—Catherine’s nephew—led imperial troops that attacks Rome, ransacked the city, and left the Pope held prisoner in Castel Sant’Angelo.</p><p class=\"prose-p\">Charles warned the <strong>papacy</strong> that ending Catherine’s marriage would bring ruin. When Henry’s chief minister Cardinal Wolsey opened a legatine court in London, Clement revoked the case, the church trial cancelled, and English <strong>sovereignty</strong> was defied, causing Wolsey’s immediate arrest.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Popes had ended royal marriages before, yet Pope Clement VII in Rome was trapped. In May 1527, Holy Roman Emperor Charles V—Catherine’s powerful nephew—sent troops who attacked and looted Rome. Imperial soldiers held Pope Clement VII prisoner inside the Roman fortress of Castel Sant’Angelo.</p><p class=\"prose-p\">Emperor Charles warned the <strong>papacy</strong> never to shame his aunt by ending her marriage. Henry’s chief minister, Cardinal Thomas Wolsey, opened a church trial in London, yet Clement cancelled the case. Furious at Wolsey’s failure, Henry stripped the cardinal of his titles and ordered his arrest.</p>"
         },
         {
           "act": 4,
           "title": "Cromwell’s Parliamentary Siege (1529–1533)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> A ruthless lawyer named Thomas Cromwell showed Henry how to bypass Rome. Cromwell used the Reformation Parliament to pass revolutionary <strong>statute</strong> laws. Henry cowed the English clergy by threatening church fines under ancient treason laws, forcing bishops into complete royal submission.</p><p class=\"prose-p\">Cromwell escalated the siege by stopping taxes to Rome (annates) and passing the 1533 Act in Restraint of Appeals, banning appeals to the Pope. Archbishop Cranmer declared Henry’s marriage void and crowned Anne Boleyn, sealing England’s legal independence.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> A shrewd royal lawyer named Thomas Cromwell showed Henry VIII that England was an \"Empire\" answerable to no foreign Pope. Cromwell used the Reformation Parliament at Westminster to pass bold new <strong>statute</strong> laws. Henry frightened English bishops with heavy fines until the clergy bowed to royal control.</p><p class=\"prose-p\">Parliament halted church taxes paid to Rome, called <strong>annates</strong>, and passed the 1533 Act in Restraint of Appeals. That landmark statute outlawed all legal appeals from English courts to the Pope, paving the way for the 1534 Act of Supremacy. Newly appointed Archbishop Thomas Cranmer ended Henry’s marriage and crowned Anne Boleyn queen.</p>",
           "image": "/images/thomas_cromwell.jpg",
           "image_alt": "Portrait of Thomas Cromwell, Earl of Essex, by Hans Holbein the Younger",
           "caption": "Thomas Cromwell (c. 1485–1540), Earl of Essex and King Henry VIII's chief minister, who orchestrated the statutory break with Rome via the Reformation Parliament (Hans Holbein the Younger, 1532–1533, The Frick Collection, New York / Accession 1915.1.79).",
@@ -790,13 +796,14 @@ export default {
             "author": "Hans Holbein the Younger / Thomas Cromwell",
             "date": "1539",
             "question_badge": "STATE-SANCTIONED REFORMATION & HIERARCHY",
-            "question": "How does the frontispiece of the Great Bible illustrate the new hierarchy of power established by the Henrician Reformation?",
+            "question": "How does the frontispiece of the Great Bible illustrate the new hierarchy of power established by Henry VIII's Reformation?",
             "model_answer": "God appears at the top passing scripture directly to King Henry, completely bypassing the Pope. Henry distributes the Bible to Cranmer (clergy) and Cromwell (nobility), while ordinary subjects shout 'Vivat Rex!' below; this frames the King as God's sole terrestrial vicar on earth.",
             "context": "In 1538, Cromwell ordered every parish church in England to purchase a copy of the English Great Bible, placing vernacular scripture under royal oversight.",
             "teacher_notes": {
               "hinge_question": "Why did Henry VIII allow the Bible in English while brutally burning Protestants who challenged Catholic doctrine?",
               "source_context": "In 1539, the Great Bible placed English scripture under royal authority, bypassing Rome. **Hinge Question:** Why did Henry VIII allow the Bible in English while brutally burning Protestants who challenged Catholic doctrine?"
             },
+            "source_context": "In 1538, Cromwell ordered every parish church in England to purchase a copy of the English Great Bible, placing vernacular scripture under royal oversight.",
             "image_alt": "Hand-coloured 1539 woodcut title page inscribed The Byble in Englyshe (Great Bible), showing King Henry VIII enthroned at the top handing Verbum Dei Bibles to Archbishop Thomas Cranmer and Thomas Cromwell above English subjects crying Vivat Rex and God Save the Kynge."
           },
           "sources": [
@@ -811,22 +818,23 @@ export default {
               "author": "Hans Holbein the Younger / Thomas Cromwell",
               "date": "1539",
               "question_badge": "STATE-SANCTIONED REFORMATION & HIERARCHY",
-              "question": "How does the frontispiece of the Great Bible illustrate the new hierarchy of power established by the Henrician Reformation?",
+              "question": "How does the frontispiece of the Great Bible illustrate the new hierarchy of power established by Henry VIII's Reformation?",
               "model_answer": "God appears at the top passing scripture directly to King Henry, completely bypassing the Pope. Henry distributes the Bible to Cranmer (clergy) and Cromwell (nobility), while ordinary subjects shout 'Vivat Rex!' below; this frames the King as God's sole terrestrial vicar on earth.",
               "context": "In 1538, Cromwell ordered every parish church in England to purchase a copy of the English Great Bible, placing vernacular scripture under royal oversight.",
               "teacher_notes": {
                 "hinge_question": "Why did Henry VIII allow the Bible in English while brutally burning Protestants who challenged Catholic doctrine?",
                 "source_context": "In 1539, the Great Bible placed English scripture under royal authority, bypassing Rome. **Hinge Question:** Why did Henry VIII allow the Bible in English while brutally burning Protestants who challenged Catholic doctrine?"
               },
+              "source_context": "In 1538, Cromwell ordered every parish church in England to purchase a copy of the English Great Bible, placing vernacular scripture under royal oversight.",
               "image_alt": "Hand-coloured 1539 woodcut title page inscribed The Byble in Englyshe (Great Bible), showing King Henry VIII enthroned at the top handing Verbum Dei Bibles to Archbishop Thomas Cranmer and Thomas Cromwell above English subjects crying Vivat Rex and God Save the Kynge."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> A ruthless lawyer named Thomas Cromwell showed Henry how to bypass Rome. Cromwell used the Reformation Parliament to pass revolutionary <strong>statute</strong> laws. Henry cowed the English clergy by threatening church fines under ancient treason laws, forcing bishops into complete royal submission.</p><p class=\"prose-p\">Cromwell escalated the siege by stopping taxes to Rome (annates) and passing the 1533 Act in Restraint of Appeals, banning appeals to the Pope. Archbishop Cranmer declared Henry’s marriage void and crowned Anne Boleyn, sealing England’s legal independence.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> A shrewd royal lawyer named Thomas Cromwell showed Henry VIII that England was an \"Empire\" answerable to no foreign Pope. Cromwell used the Reformation Parliament at Westminster to pass bold new <strong>statute</strong> laws. Henry frightened English bishops with heavy fines until the clergy bowed to royal control.</p><p class=\"prose-p\">Parliament halted church taxes paid to Rome, called <strong>annates</strong>, and passed the 1533 Act in Restraint of Appeals. That landmark statute outlawed all legal appeals from English courts to the Pope, paving the way for the 1534 Act of Supremacy. Newly appointed Archbishop Thomas Cranmer ended Henry’s marriage and crowned Anne Boleyn queen.</p>"
         },
         {
           "act": 5,
           "title": "Royal Supremacy & Monastic Meltdown (1534–1540)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> In November 1534, Parliament passed the historic <strong>Act of Supremacy</strong>, formally breaking ties with Rome. The statute declared Henry the supreme head of the Church of England, holding absolute spiritual authority over English subjects.</p><p class=\"prose-p\">Henry enforced loyalty through forced treason oaths; those refusing, including Sir Thomas More, were executed for <strong>treason</strong>. Cromwell then surveyed church wealth, dissolving over 800 Catholic monasteries between 1536 and 1540, selling monastic lands to gentry allies and permanently enriching the Crown.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> In November 1534, Parliament passed the <strong>Act of Supremacy</strong>, making King Henry VIII Supreme Head of the Church of England. Backed by Archbishop Thomas Cranmer, Henry forced every subject to swear the <strong>Oath of Supremacy</strong>. Loyal Catholics who refused, including former Lord Chancellor Sir Thomas More in 1535, were executed for <strong>treason</strong>.</p><p class=\"prose-p\">Between 1536 and 1540, Thomas Cromwell surveyed church wealth across England. Over 800 Catholic monasteries were dissolved, looted, and their lands sold by the Crown to local gentry. Seventeen years after defending the Pope against Luther, Henry had shattered Rome’s rule in England.</p>",
           "source": {
             "id": "monarchy_religion_power_l1_src_e",
             "letter": "E",
@@ -844,7 +852,8 @@ export default {
             "teacher_notes": {
               "hinge_question": "Was the Dissolution of the Monasteries primarily a religious reform or an act of financial plunder?",
               "source_context": "Between 1536 and 1540, Cromwell dissolved over 800 monasteries, enriching the Crown. **Hinge Question:** Was the Dissolution of the Monasteries primarily a religious reform or an act of financial plunder?"
-            }
+            },
+            "source_context": "Between 1536 and 1540, Thomas Cromwell dissolved over 800 monasteries, confiscating monastic revenues and redistributing vast estates to royal loyalists."
           },
           "photo_slider": {
             "type": "photo_slider",
@@ -890,10 +899,11 @@ export default {
               "teacher_notes": {
                 "hinge_question": "Was the Dissolution of the Monasteries primarily a religious reform or an act of financial plunder?",
                 "source_context": "Between 1536 and 1540, Cromwell dissolved over 800 monasteries, enriching the Crown. **Hinge Question:** Was the Dissolution of the Monasteries primarily a religious reform or an act of financial plunder?"
-              }
+              },
+              "source_context": "Between 1536 and 1540, Thomas Cromwell dissolved over 800 monasteries, confiscating monastic revenues and redistributing vast estates to royal loyalists."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> In November 1534, Parliament passed the historic <strong>Act of Supremacy</strong>, formally breaking ties with Rome. The statute declared Henry the supreme head of the Church of England, holding absolute spiritual authority over English subjects.</p><p class=\"prose-p\">Henry enforced loyalty through forced treason oaths; those refusing, including Sir Thomas More, were executed for <strong>treason</strong>. Cromwell then surveyed church wealth, dissolving over 800 Catholic monasteries between 1536 and 1540, selling monastic lands to gentry allies and permanently enriching the Crown.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> In November 1534, Parliament passed the <strong>Act of Supremacy</strong>, making King Henry VIII Supreme Head of the Church of England. Backed by Archbishop Thomas Cranmer, Henry forced every subject to swear the <strong>Oath of Supremacy</strong>. Loyal Catholics who refused, including former Lord Chancellor Sir Thomas More in 1535, were executed for <strong>treason</strong>.</p><p class=\"prose-p\">Between 1536 and 1540, Thomas Cromwell surveyed church wealth across England. Over 800 Catholic monasteries were dissolved, looted, and their lands sold by the Crown to local gentry. Seventeen years after defending the Pope against Luther, Henry had shattered Rome’s rule in England.</p>",
           "image": "/images/monarchy_religion_power/sir_thomas_more_holbein_1527.jpg",
           "image_alt": "Portrait of Sir Thomas More by Hans Holbein the Younger (1527)",
           "caption": "Sir Thomas More (Hans Holbein the Younger, 1527, Frick Collection, New York). Henry VIII’s devout Catholic former Lord Chancellor, beheaded in July 1535 for refusing the Oath of Supremacy."
@@ -973,7 +983,7 @@ export default {
           "author": "Hans Holbein the Younger / Thomas Cromwell",
           "date": "1539",
           "question_badge": "STATE-SANCTIONED REFORMATION & HIERARCHY",
-          "question": "How does the frontispiece of the Great Bible illustrate the new hierarchy of power established by the Henrician Reformation?",
+          "question": "How does the frontispiece of the Great Bible illustrate the new hierarchy of power established by Henry VIII's Reformation?",
           "model_answer": "God appears at the top passing scripture directly to King Henry, completely bypassing the Pope. Henry distributes the Bible to Cranmer (clergy) and Cromwell (nobility), while ordinary subjects shout 'Vivat Rex!' below; this frames the King as God's sole terrestrial vicar on earth.",
           "context": "In 1538, Cromwell ordered every parish church in England to purchase a copy of the English Great Bible, placing vernacular scripture under royal oversight.",
           "teacher_notes": {
@@ -1021,7 +1031,7 @@ export default {
           },
           {
             "objective": "Analyse why the dynastic succession made an annulment an existential crisis for Henry VIII.",
-            "primer": "Examine Section 1.2. Emphasize Henry’s genuine fear of another civil war like the Wars of the Roses if he died without a male heir. Use Source B (The Family of Henry VIII) to explore how Henry obsessively promoted the male succession.",
+            "primer": "Examine Section 1.2. Emphasise Henry’s genuine fear of another civil war like the Wars of the Roses if he died without a male heir. Use Source B (The Family of Henry VIII) to explore how Henry obsessively promoted the male succession.",
             "question": "Why did Henry believe that the lack of a surviving son was divine punishment rather than natural misfortune?"
           },
           {
@@ -1083,7 +1093,7 @@ export default {
             ]
           }
         },
-        "curriculum_link": "KS3 Britain 1509–1745: The Henrician Reformation — evaluating religious, dynastic, geopolitical, and financial causes of the Break with Rome (1517–1540).",
+        "curriculum_link": "KS3 Britain 1509–1745: Henry VIII's Reformation — evaluating religious, dynastic, geopolitical, and financial causes of the Break with Rome (1517–1540).",
         "hinge_question": "If Popes normally granted marriage annulments to European kings, why couldn't Pope Clement VII grant Henry VIII an annulment from Catherine of Aragon in 1527–1529—and how did Thomas Cromwell solve Henry's deadlock?",
         "hinge_guidance": "Strong responses identify two crucial mechanisms: geopolitically, Catherine's nephew Emperor Charles V had sacked Rome in May 1527 and held Pope Clement VII captive in Castel Sant'Angelo; constitutionally, Thomas Cromwell bypassed Rome by using the Reformation Parliament to pass English statutes—culminating in the 1534 Act of Supremacy—before dissolving over 800 monasteries to enrich the Crown.",
         "misconceptions": [
@@ -1166,8 +1176,8 @@ export default {
             "Explanation: Show how European politics blocked an annulment and how Cromwell’s parliamentary statutes legally ended papal authority in England.",
             "Link: Connect each paragraph back to the question and weigh why dynastic urgency triggered a permanent constitutional revolution."
           ],
-          "model_answer": "A primary reason was Henry VIII’s dynastic desperation for a legitimate male heir. Catherine of Aragon had failed to produce a surviving son, and Henry feared the Tudor dynasty would collapse into civil war without a male successor. Because Emperor Charles V controlled Pope Clement VII after 1527, the Pope refused an annulment, driving Henry to break with Rome so he could marry Anne Boleyn.<br><br>Furthermore, Henry desired absolute royal sovereignty and Church wealth. Guided by Thomas Cromwell, Parliament banned legal appeals to Rome in 1533 and passed the 1534 Act of Supremacy, making Henry Supreme Head of the Church of England. Subordinating the Church also opened the door to seizing vast ecclesiastical revenues and monastic lands, enriching the Crown and binding English nobles to the Reformation.",
-          "model": "A primary reason was Henry VIII’s dynastic desperation for a legitimate male heir. Catherine of Aragon had failed to produce a surviving son, and Henry feared the Tudor dynasty would collapse into civil war without a male successor. Because Emperor Charles V controlled Pope Clement VII after 1527, the Pope refused an annulment, driving Henry to break with Rome so he could marry Anne Boleyn.<br><br>Furthermore, Henry desired absolute royal sovereignty and Church wealth. Guided by Thomas Cromwell, Parliament banned legal appeals to Rome in 1533 and passed the 1534 Act of Supremacy, making Henry Supreme Head of the Church of England. Subordinating the Church also opened the door to seizing vast ecclesiastical revenues and monastic lands, enriching the Crown and binding English nobles to the Reformation."
+          "model_answer": "A primary reason was Henry VIII’s dynastic desperation for a legitimate male heir. Catherine of Aragon had failed to produce a surviving son, and Henry feared the Tudor dynasty would collapse into civil war without a male successor. Because Emperor Charles V controlled Pope Clement VII after 1527, the Pope refused an annulment, driving Henry to break with Rome so he could marry Anne Boleyn.<br><br>Furthermore, Henry desired absolute royal sovereignty and Church wealth. Guided by Thomas Cromwell, Parliament banned legal appeals to Rome in 1533 and passed the 1534 Act of Supremacy, making Henry Supreme Head of the Church of England. Subordinating the Church also opened the door to seizing vast church revenues and monastic lands, enriching the Crown and binding English nobles to the Reformation.",
+          "model": "A primary reason was Henry VIII’s dynastic desperation for a legitimate male heir. Catherine of Aragon had failed to produce a surviving son, and Henry feared the Tudor dynasty would collapse into civil war without a male successor. Because Emperor Charles V controlled Pope Clement VII after 1527, the Pope refused an annulment, driving Henry to break with Rome so he could marry Anne Boleyn.<br><br>Furthermore, Henry desired absolute royal sovereignty and Church wealth. Guided by Thomas Cromwell, Parliament banned legal appeals to Rome in 1533 and passed the 1534 Act of Supremacy, making Henry Supreme Head of the Church of England. Subordinating the Church also opened the door to seizing vast church revenues and monastic lands, enriching the Crown and binding English nobles to the Reformation."
         }
       ],
       "right_page_task": {
@@ -1567,18 +1577,8 @@ export default {
           "duration": "5 mins 25 secs",
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Animated courtroom trial debating Henry VIII's legacy: was he a tyrannical despot who executed wives and ministers, or an astute Renaissance nation-builder? Recommended Watch Window: 00:45–04:45 • Lesson Phase: Guided Instruction & Historical Evaluation. Tone Alert: Engaging philosophical courtroom deconstruction.",
-          "viewing_task": "<ol><li><strong>[01:30] Recall:</strong> What specific constitutional transformation did the 1534 Act of Supremacy establish for the English Crown?</li><li><strong>[03:15] Explain:</strong> Explain how Thomas Cromwell and Thomas Cranmer used parliamentary statute to dismantle papal authority and centralize state power.</li><li><strong>[04:30] Challenge:</strong> Evaluate whether Henry VIII was a true Protestant theological reformer or merely a self-interested Catholic monarch without a Pope.</li></ol>",
+          "viewing_task": "<ol><li><strong>[01:30] Recall:</strong> What specific constitutional transformation did the 1534 Act of Supremacy establish for the English Crown?</li><li><strong>[03:15] Explain:</strong> Explain how Thomas Cromwell and Thomas Cranmer used parliamentary statute to dismantle papal authority and centralise state power.</li><li><strong>[04:30] Challenge:</strong> Evaluate whether Henry VIII was a true Protestant theological reformer or merely a self-interested Catholic monarch without a Pope.</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> The Act declared the King to be the sole supreme earthly head of the Church of England, terminating the Pope's legal and taxation jurisdiction in England.</li><li><strong>Explain:</strong> Cromwell drafted parliamentary acts that outlawed appeals to Rome and redirected church taxes (First Fruits and Tenths) to the royal treasury, making Parliament an indispensable partner in royal governance.</li><li><strong>Challenge:</strong> Henry executed Protestants who denied transubstantiation (such as John Lambert) alongside Catholics who refused the Oath of Supremacy (such as Thomas More). Henry's 1539 Act of Six Articles reaffirmed traditional Catholic theology (clerical celibacy, private masses, confession), proving his Reformation was driven by dynastic succession and state sovereignty rather than Protestant doctrine.</li></ol>"
-        },
-        {
-          "type": "youtube",
-          "url": "https://www.youtube.com/watch?v=dxfpXoXBYRA",
-          "title": "A Man for All Seasons (1966, Fred Zinnemann) | Official Trailer",
-          "duration": "3 mins 19 secs",
-          "pathway": "Cinematic",
-          "teacher_guidance": "Six-time Academy Award-winning historical drama starring Paul Scofield as Sir Thomas More and Robert Shaw as Henry VIII. Depicts More’s refusal to swear the Oath of Succession, preferring martyrdom over compromising his conscience. Recommended Watch Window: 00:00–03:18 (Full Trailer). Lesson Phase: Cinematic Starter Hook & Conscience vs Tyranny. Tone Alert: Tense, intellectually profound Tudor drama.",
-          "viewing_task": "<p><strong>Cinematic Discussion Focus:</strong> Notice Paul Scofield's portrayal of Sir Thomas More refusing to sign Henry VIII's oath, declaring: \"Some men think the Earth is round, others think it flat; but if it is flat, could the King's command make it round?\" How does this cinematic sequence dramatize the terrifying clash between absolute royal authority and individual moral conscience during the Tudor Reformation?</p>",
-          "model_answer": "<p><strong>Cinematic Analysis:</strong> The trailer captures the moral integrity of Thomas More, who used legal silence to protect himself before facing perjury from Richard Rich. It highlights how Henry VIII demanded total subservience: loyalty to the monarch was no longer merely military and political, but extended into the private thoughts and religious souls of subjects, illustrating the birth of Tudor royal absolutism.</p>"
         },
         {
           "type": "youtube",
@@ -1586,7 +1586,7 @@ export default {
           "title": "Henry VIII: Mind of a Tyrant Part One with David Starkey",
           "duration": "47 mins 31 secs",
           "pathway": "Documentary",
-          "teacher_guidance": "Dr. David Starkey analyzes the royal manuscript letters, parliamentary scrolls, and the psychological descent of Henry VIII from an idealistic Renaissance prince into a ruthless autocrat. Recommended Watch Window: 14:00–26:00 • Lesson Phase: In-Depth Documentary Investigation & Royal Psychology. Tone Alert: Rigorous documentary featuring primary Tudor state papers.",
+          "teacher_guidance": "Dr. David Starkey analyses the royal manuscript letters, parliamentary scrolls, and the psychological descent of Henry VIII from an idealistic Renaissance prince into a ruthless autocrat. Recommended Watch Window: 14:00–26:00 • Lesson Phase: In-Depth Documentary Investigation & Royal Psychology. Tone Alert: Rigorous documentary featuring primary Tudor state papers.",
           "viewing_task": "<ol><li><strong>[08:15] Recall:</strong> What biblical verse from the Book of Leviticus did Henry VIII cite to argue that his marriage to his brother Arthur's widow Catherine was cursed by God?</li><li><strong>[18:40] Explain:</strong> Explain how the fall of Cardinal Thomas Wolsey in 1529 demonstrated the perilous danger of failing to deliver Henry VIII's marital annulment.</li><li><strong>[24:15] Challenge:</strong> Evaluate how the execution of Bishop John Fisher and Sir Thomas More in 1535 shocked Christian Europe and permanently branded Henry as a bloodthirsty tyrant.</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> Leviticus 20:21 (\"If a man shall take his brother's wife, it is an unclean thing... they shall be childless\").</li><li><strong>Explain:</strong> Wolsey was Lord Chancellor and Papal Legate, holding immense power. When Pope Clement VII stalled due to pressure from Catherine's nephew Emperor Charles V, Henry stripped Wolsey of his palaces (Hampton Court) and charged him with praemunire (treasonous allegiance to the Pope), showing that no minister was safe from royal wrath.</li><li><strong>Challenge:</strong> Fisher was a Catholic Cardinal and More was internationally renowned as Europe's leading humanist scholar and author of <em>Utopia</em>. Executing both men for refusing to acknowledge royal supremacy over the Church horrified the Pope, Emperor Charles V, and King Francis I, isolating England diplomatically and proving that Henry would eliminate anyone who challenged his supremacy.</li></ol>"
         }
@@ -1881,7 +1881,7 @@ export default {
           "focusClue": "How did Martin Luther’s 95 arguments spark the Reformation in 1517?",
           "para_ref": "[1.1]",
           "paraRef": "[1.1]",
-          "prose_hash": "d609f7eba1"
+          "prose_hash": "3f7f3f5408"
         },
         {
           "step": 2,
@@ -1891,7 +1891,7 @@ export default {
           "words": [
             {
               "term": "dynastic",
-              "clue": "But by 1527, Henry faced an agonizing dynastic emergency."
+              "clue": "But by 1527, Henry faced an agonising dynastic emergency."
             },
             {
               "term": "annulment",
@@ -1910,7 +1910,7 @@ export default {
           "focusClue": "Why did King Henry desperately want a royal annulment by 1527?",
           "para_ref": "[1.2]",
           "paraRef": "[1.2]",
-          "prose_hash": "bf327ce876"
+          "prose_hash": "3c1524067a"
         },
         {
           "step": 3,
@@ -1939,7 +1939,7 @@ export default {
           "focusClue": "Why did Pope Clement VII refuse to end Henry’s marriage to Catherine?",
           "para_ref": "[1.3]",
           "paraRef": "[1.3]",
-          "prose_hash": "392bae3483"
+          "prose_hash": "7c259c775e"
         },
         {
           "step": 4,
@@ -1968,7 +1968,7 @@ export default {
           "focusClue": "How did Thomas Cromwell use Parliament to break Rome’s power by 1533?",
           "para_ref": "[1.4]",
           "paraRef": "[1.4]",
-          "prose_hash": "5bccfdfe69"
+          "prose_hash": "4545a35522"
         },
         {
           "step": 5,
@@ -1997,7 +1997,7 @@ export default {
           "focusClue": "How did the 1534 Act of Supremacy increase King Henry’s power and wealth?",
           "para_ref": "[1.5]",
           "paraRef": "[1.5]",
-          "prose_hash": "2cdfcb6b28"
+          "prose_hash": "c3cddffb71"
         }
       ],
       "visual_story_sheet": {
@@ -2111,7 +2111,7 @@ export default {
       "vocab_cloze_text": "Sparked across Europe by Martin Luther’s attack on papal abuses in 1517, the [Reformation] collided with Henry VIII’s [Dynastic] need for a male heir. When the [Papacy] refused to grant a royal [Annulment] of Henry’s marriage to Catherine of Aragon, Thomas Cromwell steered laws through Parliament ending Rome’s rule. The 1534 Act of [Supremacy] and the [Dissolution] of the monasteries transferred vast church wealth to the Crown.",
       "banner_image": "/images/upgraded/ks3-early/mrp_l1_banner_henry_viii_dover.jpg",
       "hero_image": "/images/upgraded/ks3-early/mrp_l1_banner_henry_viii_dover.jpg",
-      "banner_position": "center 46%",
+      "banner_position": "centre 46%",
       "enquiry_question": "Why did Henry VIII break with Rome and destroy the monasteries?",
       "enquiryQuestion": "Why did Henry VIII break with Rome and destroy the monasteries?",
       "banner_caption": "The Embarkation of Henry VIII at Dover (c. 1540), showing the Tudor warship Henry Grace à Dieu and royal fleet sailing from Dover harbour beneath St George banners.",
@@ -2125,12 +2125,12 @@ export default {
       "subtitle": "From the Fires of Smithfield to the Golden Age Settlement",
       "skill": "Historical Significance & Compromise",
       "card_image": "/images/eee/iconic/elizabeth_i_coronation_portrait_npg_hires.jpg",
-      "card_position": "center 12%",
+      "card_position": "centre 12%",
       "banner": {
         "image": "/images/eee/kt1/banner_l2_coronation_procession_1559.jpg",
         "alt": "Contemporary 1559 Tudor pen-and-ink heraldic drawing showing Queen Elizabeth I crowned and holding her sceptre inside a horse-drawn open litter beneath a canopy of state flanked by Lord Robert Dudley and royal footmen",
         "caption": "Contemporary College of Arms manuscript drawing of Queen Elizabeth I’s coronation procession through London (14 January 1559), carried in an open royal litter beneath a canopy of state.",
-        "position": "center 28%"
+        "position": "centre 28%"
       },
       "margin_spine": [
         {
@@ -2162,13 +2162,13 @@ export default {
             "step": 1,
             "para_ref": "[2.1]",
             "date": "1558–1559",
-            "title": "A Fractured Realm: The Marian Legacy",
+            "title": "A Fractured Realm: Queen Mary I's Legacy",
             "actor": "Queen Mary I & Protestant Returnees",
-            "tag": "🔥 MARIAN BURNINGS",
-            "trigger": "Mary I’s execution of nearly 300 Protestant martyrs at the stake created bitter religious trauma, while returning Marian exiles demanded radical Calvinist reform.",
-            "connective": "Confronted the young Queen Elizabeth with a deeply polarized realm on the brink of sectarian rebellion and foreign Catholic intervention.",
+            "tag": "🔥 MARY I'S BURNINGS",
+            "trigger": "Mary I’s execution of nearly 300 Protestant martyrs at the stake created bitter religious trauma, while Protestants returning from exile under Queen Mary I demanded radical Calvinist reform.",
+            "connective": "Confronted the young Queen Elizabeth with a deeply polarised realm on the brink of sectarian rebellion and foreign Catholic intervention.",
             "question": "Why was England bitterly divided by religion when Elizabeth became Queen?",
-            "prose_hash": "1e000dbc3c"
+            "prose_hash": "657d47ef71"
           },
           {
             "step": 2,
@@ -2180,7 +2180,7 @@ export default {
             "trigger": "Parliament passed the 1559 Act of Supremacy, adopting the diplomatic title ‘Supreme Governor’ and requiring loyalty oaths while depriving resisting Catholic bishops.",
             "connective": "Restored royal control over the national church while calming moderate Catholics who believed Christ alone was the Church’s supreme head.",
             "question": "How did the 1559 Act of Supremacy help Elizabeth avoid civil war?",
-            "prose_hash": "0126ec4374"
+            "prose_hash": "791e048c6d"
           },
           {
             "step": 3,
@@ -2192,7 +2192,7 @@ export default {
             "trigger": "The Act of Uniformity enforced a single Book of Common Prayer with ambiguous communion wording, backed by a 12-pence fine for missing Sunday church.",
             "connective": "Established a practical Protestant settlement with traditional ceremonies, famously avoiding making ‘windows into men’s souls’.",
             "question": "How did the 1559 Act of Uniformity create a religious Middle Way?",
-            "prose_hash": "5b37bb19d6"
+            "prose_hash": "d4c69c2291"
           },
           {
             "step": 4,
@@ -2202,9 +2202,9 @@ export default {
             "actor": "Pope Pius V & Northern Earls",
             "tag": "📜 PAPAL BULL (1570)",
             "trigger": "The arrival of Mary Queen of Scots triggered the 1569 Northern Rebellion, prompting Pope Pius V to issue the papal bull Regnans in Excelsis deposing Elizabeth.",
-            "connective": "Transformed practicing English Catholics in the eyes of the law from religious dissenters into potential political traitors.",
+            "connective": "Transformed practising English Catholics in the eyes of the law from religious dissenters into potential political traitors.",
             "question": "How did the Northern Earls and Pope Pius V threaten Elizabeth by 1570?",
-            "prose_hash": "63d8d29638"
+            "prose_hash": "7904e63b24"
           },
           {
             "step": 5,
@@ -2216,7 +2216,7 @@ export default {
             "trigger": "Spymaster Walsingham deciphered coded beer-barrel letters proving Mary Stuart’s direct complicity in the Babington conspiracy to assassinate Queen Elizabeth.",
             "connective": "Forced Elizabeth to sign Mary’s death warrant in 1587, eliminating the Catholic figurehead but provoking Philip II’s retaliatory Spanish Armada.",
             "question": "How did Walsingham’s spies prove Mary Stuart was plotting treason?",
-            "prose_hash": "7e7f736af0"
+            "prose_hash": "21a7d199fe"
           }
         ]
       },
@@ -2292,10 +2292,10 @@ export default {
         {
           "act": 1,
           "title": "A Fractured Kingdom (1558–1559)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In November 1558, twenty-five-year-old Elizabeth I inherited an acutely divided nation. Her Catholic half-sister Queen Mary I had launched fierce religious persecution, seeing almost three hundred Protestants burned at stake as heretics. Each brave Protestant <strong>martyr</strong> died holding English prayer books, inflaming fierce religious hatred across the country.</p><p class=\"prose-p\">Simultaneously, the return of strict Puritans from European exile put pressure on the young queen. These militant Calvinists demanded that Elizabeth purge all Catholic ritual, Latin prayers, and bishops from the English Church.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In November 1558, twenty-five-year-old Elizabeth Tudor inherited a bitterly divided kingdom. Her Catholic half-sister, Queen Mary I, had restored papal rule and burned almost three hundred Protestants at the stake as heretics. Each Protestant <strong>martyr</strong> died bravely, leaving deep religious anger across England.</p><p class=\"prose-p\">Strict Calvinist Protestants called <strong>Puritans</strong> now returned from European exile. They demanded that Elizabeth purge all Catholic ritual, Latin prayers, and bishops from English churches. Meanwhile, devout Catholics looked toward Elizabeth’s Catholic cousin, Mary, Queen of Scots, who fled Scotland in 1568.</p>",
           "image": "/images/book_of_common_prayer_1559.jpg",
           "image_alt": "Title page of Queen Elizabeth I's 1559 Book of Common Prayer",
-          "caption": "Title page of Queen Elizabeth I's 1559 Book of Common Prayer, establishing standardized uniform liturgy across all English parish churches under the Act of Uniformity (British Library, C.25.m.7).",
+          "caption": "Title page of Queen Elizabeth I's 1559 Book of Common Prayer, establishing standardised uniform liturgy across all English parish churches under the Act of Uniformity (British Library, C.25.m.7).",
           "source": {
             "id": "monarchy_religion_power_l2_src_a",
             "letter": "A",
@@ -2309,11 +2309,12 @@ export default {
             "question_badge": "CIVIC CEREMONIAL & ROYAL POPULARITY",
             "question": "How did Elizabeth I use public royal processions to heal religious divisions and command national allegiance?",
             "model_answer": "Elizabeth presented herself in public on an elevated litter, directly accessible to ordinary people while projecting courtly splendour. By styling herself as the mother of the Protestant nation, she fostered intense personal loyalty that transcended factional religious hostility.",
-            "context": "Inheriting a fractured realm following Mary I's Marian persecutions, Elizabeth embarked on frequent summer progresses to consolidate public popularity.",
+            "context": "Inheriting a fractured realm following Queen Mary I's religious persecutions, Elizabeth embarked on frequent summer progresses to consolidate public popularity.",
             "teacher_notes": {
               "hinge_question": "Why was female royal display so crucial for securing obedience in a patriarchal sixteenth-century society?",
               "source_context": "Elizabeth used royal progresses and accessible ceremonies to win public popularity. **Hinge Question:** Why was female royal display so crucial for securing obedience in a patriarchal sixteenth-century society?"
-            }
+            },
+            "source_context": "Inheriting a fractured realm following Queen Mary I's religious persecutions, Elizabeth embarked on frequent summer progresses to consolidate public popularity."
           },
           "sources": [
             {
@@ -2329,19 +2330,20 @@ export default {
               "question_badge": "CIVIC CEREMONIAL & ROYAL POPULARITY",
               "question": "How did Elizabeth I use public royal processions to heal religious divisions and command national allegiance?",
               "model_answer": "Elizabeth presented herself in public on an elevated litter, directly accessible to ordinary people while projecting courtly splendour. By styling herself as the mother of the Protestant nation, she fostered intense personal loyalty that transcended factional religious hostility.",
-              "context": "Inheriting a fractured realm following Mary I's Marian persecutions, Elizabeth embarked on frequent summer progresses to consolidate public popularity.",
+              "context": "Inheriting a fractured realm following Queen Mary I's religious persecutions, Elizabeth embarked on frequent summer progresses to consolidate public popularity.",
               "teacher_notes": {
                 "hinge_question": "Why was female royal display so crucial for securing obedience in a patriarchal sixteenth-century society?",
                 "source_context": "Elizabeth used royal progresses and accessible ceremonies to win public popularity. **Hinge Question:** Why was female royal display so crucial for securing obedience in a patriarchal sixteenth-century society?"
-              }
+              },
+              "source_context": "Inheriting a fractured realm following Queen Mary I's religious persecutions, Elizabeth embarked on frequent summer progresses to consolidate public popularity."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In November 1558, twenty-five-year-old Elizabeth I inherited an acutely divided nation. Her Catholic half-sister Queen Mary I had launched fierce religious persecution, seeing almost three hundred Protestants burned at stake as heretics. Each brave Protestant <strong>martyr</strong> died holding English prayer books, inflaming fierce religious hatred across the country.</p><p class=\"prose-p\">Simultaneously, the return of strict Puritans from European exile put pressure on the young queen. These militant Calvinists demanded that Elizabeth purge all Catholic ritual, Latin prayers, and bishops from the English Church.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In November 1558, twenty-five-year-old Elizabeth Tudor inherited a bitterly divided kingdom. Her Catholic half-sister, Queen Mary I, had restored papal rule and burned almost three hundred Protestants at the stake as heretics. Each Protestant <strong>martyr</strong> died bravely, leaving deep religious anger across England.</p><p class=\"prose-p\">Strict Calvinist Protestants called <strong>Puritans</strong> now returned from European exile. They demanded that Elizabeth purge all Catholic ritual, Latin prayers, and bishops from English churches. Meanwhile, devout Catholics looked toward Elizabeth’s Catholic cousin, Mary, Queen of Scots, who fled Scotland in 1568.</p>"
         },
         {
           "act": 2,
           "title": "Restoring Control: Supreme Governor (1559)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Elizabeth needed an enduring political <strong>compromise</strong> to avoid civil war. In early 1559, Parliament passed the Act of Supremacy. To soothe Catholics who believed only Christ or the Pope could lead the Church, Elizabeth adopted the clever title of <strong>Supreme Governor</strong> rather than Supreme Head.</p><p class=\"prose-p\">The Act required strict loyalty oaths for priests and public officials. When all but one Marian Catholic bishop refused to take the oath, Elizabeth showed steel by sacking Catholic bishops and appointing moderate Protestants in their place.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Elizabeth I needed a lasting religious <strong>compromise</strong> to prevent civil war. In early 1559, Parliament passed the 1559 Act of Supremacy to restore royal authority over the English Church. Elizabeth chose the title <strong>Supreme Governor</strong> rather than Henry VIII’s Supreme Head. That calmer title helped soothe Catholics who believed only Christ or the Pope could lead the Church.</p><p class=\"prose-p\">Priests and royal officials had to swear a strict oath of loyalty to the queen. When all but one of Queen Mary I’s Catholic bishops refused the oath, Elizabeth acted firmly. She sacked the Catholic bishops and appointed moderate Protestants instead.</p>",
           "source": {
             "id": "monarchy_religion_power_l2_src_b",
             "letter": "B",
@@ -2359,8 +2361,11 @@ export default {
             "context": "In 1559, Parliament passed the Acts of Supremacy and Uniformity, creating the Elizabethan Religious Settlement (the Via Media).",
             "teacher_notes": {
               "hinge_question": "Did the compromise title of 'Supreme Governor' reflect genuine moderation or cunning political pragmatism?",
-              "source_context": "In 1559, Elizabeth adopted the title 'Supreme Governor' to placate Catholics and Puritans. **Hinge Question:** Did the compromise title of 'Supreme Governor' reflect genuine moderation or cunning political pragmatism?"
-            }
+              "source_context": "In 1559, Elizabeth adopted the title 'Supreme Governor' to calm Catholics and Puritans. **Hinge Question:** Did the compromise title of 'Supreme Governor' reflect genuine moderation or cunning political pragmatism?"
+            },
+            "source_context": "In 1559, Parliament passed the Acts of Supremacy and Uniformity, creating the Elizabethan Religious Settlement (the Via Media).",
+            "studio_audio": "/audio/sources/monarchy_religion_power/lesson_2_sB.mp3",
+            "studio_voice_label": "The Act of Supremacy 1559 (1 Eli…"
           },
           "sources": [
             {
@@ -2380,13 +2385,14 @@ export default {
               "context": "In 1559, Parliament passed the Acts of Supremacy and Uniformity, creating the Elizabethan Religious Settlement (the Via Media).",
               "teacher_notes": {
                 "hinge_question": "Did the compromise title of 'Supreme Governor' reflect genuine moderation or cunning political pragmatism?",
-                "source_context": "In 1559, Elizabeth adopted the title 'Supreme Governor' to placate Catholics and Puritans. **Hinge Question:** Did the compromise title of 'Supreme Governor' reflect genuine moderation or cunning political pragmatism?"
+                "source_context": "In 1559, Elizabeth adopted the title 'Supreme Governor' to calm Catholics and Puritans. **Hinge Question:** Did the compromise title of 'Supreme Governor' reflect genuine moderation or cunning political pragmatism?"
               },
+              "source_context": "In 1559, Parliament passed the Acts of Supremacy and Uniformity, creating the Elizabethan Religious Settlement (the Via Media).",
               "studio_audio": "/audio/sources/monarchy_religion_power/lesson_2_sB.mp3",
               "studio_voice_label": "The Act of Supremacy 1559 (1 Eli…"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Elizabeth needed an enduring political <strong>compromise</strong> to avoid civil war. In early 1559, Parliament passed the Act of Supremacy. To soothe Catholics who believed only Christ or the Pope could lead the Church, Elizabeth adopted the clever title of <strong>Supreme Governor</strong> rather than Supreme Head.</p><p class=\"prose-p\">The Act required strict loyalty oaths for priests and public officials. When all but one Marian Catholic bishop refused to take the oath, Elizabeth showed steel by sacking Catholic bishops and appointing moderate Protestants in their place.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Elizabeth I needed a lasting religious <strong>compromise</strong> to prevent civil war. In early 1559, Parliament passed the 1559 Act of Supremacy to restore royal authority over the English Church. Elizabeth chose the title <strong>Supreme Governor</strong> rather than Henry VIII’s Supreme Head. That calmer title helped soothe Catholics who believed only Christ or the Pope could lead the Church.</p><p class=\"prose-p\">Priests and royal officials had to swear a strict oath of loyalty to the queen. When all but one of Queen Mary I’s Catholic bishops refused the oath, Elizabeth acted firmly. She sacked the Catholic bishops and appointed moderate Protestants instead.</p>",
           "image": "/images/elizabeth_i_in_parliament_1559.jpg",
           "image_alt": "Contemporary engraving of Queen Elizabeth I enthroned in Parliament",
           "caption": "Queen Elizabeth I enthroned in the House of Lords surrounded by peers, bishops, and Commons MPs (engraving from Robert Glover & Thomas Milles, Nobilitas Politica vel Civilis, 1608), illustrating royal supremacy through statute law."
@@ -2394,7 +2400,7 @@ export default {
         {
           "act": 3,
           "title": "The Via Media & The Prayer Book (1559)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Alongside supremacy, the 1559 Act of <strong>Uniformity</strong> established Elizabeth's famed <strong>Via Media</strong> (Middle Way). It introduced one shared prayer book for every parish, written in English. The communion service featured clever compromise wording that satisfied both Protestants and Catholics.</p><p class=\"prose-p\">Attendance was strictly compulsory. Any Catholic <strong>recusant</strong> who refused to attend Sunday church services was punished with Sunday church fines (12d)—roughly a day’s wages for a labourer. Elizabeth avoided probing private conscience, famously declaring she had no desire to make windows into men's souls.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Alongside royal supremacy, the 1559 Act of <strong>Uniformity</strong> established Elizabeth’s famous <strong>Via Media</strong>, or Middle Way. It introduced one shared English prayer book for every parish while keeping traditional robes and church ornaments. Careful communion wording allowed Protestants and moderate Catholics to kneel side by side.</p><p class=\"prose-p\">Sunday church attendance became strictly compulsory across England. Any Catholic <strong>recusant</strong> who stayed away faced a steep 12d fine, roughly a labourer’s daily wage. Even so, Elizabeth refused to \"make windows into men’s souls\" by policing secret thoughts.</p>",
           "source": {
             "id": "monarchy_religion_power_l2_src_c",
             "letter": "C",
@@ -2408,12 +2414,15 @@ export default {
             "content": "The body of our Lord Jesus Christ, which was given for thee, preserve thy body and soul into everlasting life. Take and eat this in remembrance that Christ died for thee, and feed on him in thy heart by faith with thanksgiving.",
             "question_badge": "THE VIA MEDIA & THEOLOGICAL AMBIGUITY",
             "question": "How does the 1559 communion formula in Source C demonstrate Elizabeth's desire to avoid making 'windows into men's souls'?",
-            "model_answer": "The formula combined two opposing views: the first sentence suggested Catholic real presence, while the second emphasized Protestant memorialism. This deliberate ambiguity allowed Catholics and Protestants to hear what their consciences preferred, keeping outward uniformity without enforcing theological conformity.",
+            "model_answer": "The formula combined two opposing views: the first sentence suggested Catholic real presence, while the second emphasised Protestant memorialism. This deliberate ambiguity allowed Catholics and Protestants to hear what their consciences preferred, keeping outward uniformity without enforcing theological conformity.",
             "context": "The 1559 Book of Common Prayer was designed to encompass as many moderate believers as possible, penalising non-attendance with small 12d recusancy fines.",
             "teacher_notes": {
               "hinge_question": "Can an intentionally ambiguous religious service maintain long-term peace in a deeply divided country?",
               "source_context": "The 1559 Prayer Book blended Catholic and Protestant wording to achieve broad conformity. **Hinge Question:** Can an intentionally ambiguous religious service maintain long-term peace in a deeply divided country?"
-            }
+            },
+            "source_context": "The 1559 Book of Common Prayer was designed to encompass as many moderate believers as possible, penalising non-attendance with small 12d recusancy fines.",
+            "studio_audio": "/audio/sources/monarchy_religion_power/lesson_2_sC.mp3",
+            "studio_voice_label": "The Book of Common Prayer (1559)"
           },
           "sources": [
             {
@@ -2429,17 +2438,18 @@ export default {
               "content": "The body of our Lord Jesus Christ, which was given for thee, preserve thy body and soul into everlasting life. Take and eat this in remembrance that Christ died for thee, and feed on him in thy heart by faith with thanksgiving.",
               "question_badge": "THE VIA MEDIA & THEOLOGICAL AMBIGUITY",
               "question": "How does the 1559 communion formula in Source C demonstrate Elizabeth's desire to avoid making 'windows into men's souls'?",
-              "model_answer": "The formula combined two opposing views: the first sentence suggested Catholic real presence, while the second emphasized Protestant memorialism. This deliberate ambiguity allowed Catholics and Protestants to hear what their consciences preferred, keeping outward uniformity without enforcing theological conformity.",
+              "model_answer": "The formula combined two opposing views: the first sentence suggested Catholic real presence, while the second emphasised Protestant memorialism. This deliberate ambiguity allowed Catholics and Protestants to hear what their consciences preferred, keeping outward uniformity without enforcing theological conformity.",
               "context": "The 1559 Book of Common Prayer was designed to encompass as many moderate believers as possible, penalising non-attendance with small 12d recusancy fines.",
               "teacher_notes": {
                 "hinge_question": "Can an intentionally ambiguous religious service maintain long-term peace in a deeply divided country?",
                 "source_context": "The 1559 Prayer Book blended Catholic and Protestant wording to achieve broad conformity. **Hinge Question:** Can an intentionally ambiguous religious service maintain long-term peace in a deeply divided country?"
               },
+              "source_context": "The 1559 Book of Common Prayer was designed to encompass as many moderate believers as possible, penalising non-attendance with small 12d recusancy fines.",
               "studio_audio": "/audio/sources/monarchy_religion_power/lesson_2_sC.mp3",
               "studio_voice_label": "The Book of Common Prayer (1559)"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Alongside supremacy, the 1559 Act of <strong>Uniformity</strong> established Elizabeth's famed <strong>Via Media</strong> (Middle Way). It introduced one shared prayer book for every parish, written in English. The communion service featured clever compromise wording that satisfied both Protestants and Catholics.</p><p class=\"prose-p\">Attendance was strictly compulsory. Any Catholic <strong>recusant</strong> who refused to attend Sunday church services was punished with Sunday church fines (12d)—roughly a day’s wages for a labourer. Elizabeth avoided probing private conscience, famously declaring she had no desire to make windows into men's souls.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Alongside royal supremacy, the 1559 Act of <strong>Uniformity</strong> established Elizabeth’s famous <strong>Via Media</strong>, or Middle Way. It introduced one shared English prayer book for every parish while keeping traditional robes and church ornaments. Careful communion wording allowed Protestants and moderate Catholics to kneel side by side.</p><p class=\"prose-p\">Sunday church attendance became strictly compulsory across England. Any Catholic <strong>recusant</strong> who stayed away faced a steep 12d fine, roughly a labourer’s daily wage. Even so, Elizabeth refused to \"make windows into men’s souls\" by policing secret thoughts.</p>",
           "concept_widget": {
             "type": "spectrum_slider",
             "eyebrow": "Interactive Religious Scale",
@@ -2540,7 +2550,7 @@ export default {
         {
           "act": 4,
           "title": "The Catholic Storm Gathers (1568–1570)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Elizabeth’s Middle Way soon faced violent Catholic resistance. In 1569, traditionalist Northern Earls rebel against royal authority, marching into Durham Cathedral, tearing down Protestant communion tables, and celebrating secret Catholic mass. Elizabeth swiftly crushed the rebellion, executing four hundred rebels.</p><p class=\"prose-p\">In response, Pope Pius V issued the 1570 <strong>papal bull</strong> <em>Regnans in Excelsis</em>, ordering Elizabeth's <strong>excommunication</strong>. By declaring Elizabeth a heretic and usurper, the Pope orders Elizabeth deposed, freeing English Catholics from their allegiance and turning every Catholic subject into a suspected traitor.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Peaceful compromise cracked after Elizabeth’s cousin Mary, Queen of Scots arrived in England in 1568. In 1569, northern Catholic lords launched the Northern Earls Rebellion to depose Elizabeth and crown Mary. Rebels seized Durham Cathedral and held an outlawed Catholic Mass before royal forces crushed the uprising.</p><p class=\"prose-p\">In 1570, Pope Pius V issued the <strong>papal bull</strong> <em>Regnans in Excelsis</em>, ordering Elizabeth’s <strong>excommunication</strong>. Calling Elizabeth a heretic, the Pope ordered English Catholics to overthrow her. In response, royal spymaster Sir Francis Walsingham built an espionage network to intercept letters written in secret ciphers.</p>",
           "image": "/images/eee/kt2/pope_pius_v_passarotti_walters.jpg",
           "image_alt": "c. 1566–1572 oil portrait by Bartolomeo Passarotti showing bearded Pope Pius V enthroned in crimson velvet mozzetta and camauro raising his right hand in papal blessing while holding a bound volume (Walters Art Museum 37.453).",
           "caption": "Pope Pius V (r. 1566–1572), painted by Bartolomeo Passarotti (Walters Art Museum 37.453): On 25 February 1570, Pius V issued the papal bull Regnans in Excelsis excommunicating Elizabeth I as a heretic and releasing English Catholics from their oath of allegiance.",
@@ -2562,7 +2572,10 @@ export default {
             "teacher_notes": {
               "hinge_question": "Did the Pope's bull protect English Catholics or seal their doom as suspected traitors?",
               "source_context": "In 1570, Pope Pius V excommunicated Elizabeth, absolving English subjects of loyalty. **Hinge Question:** Did the Pope's bull protect English Catholics or seal their doom as suspected traitors?"
-            }
+            },
+            "source_context": "Following the 1569 Northern Rebellion, Pius V issued Regnans in Excelsis, inciting assassination plots and ushering in Walsingham's surveillance network.",
+            "studio_audio": "/audio/sources/monarchy_religion_power/lesson_2_sD.mp3",
+            "studio_voice_label": "Pope Pius V"
           },
           "sources": [
             {
@@ -2584,16 +2597,17 @@ export default {
                 "hinge_question": "Did the Pope's bull protect English Catholics or seal their doom as suspected traitors?",
                 "source_context": "In 1570, Pope Pius V excommunicated Elizabeth, absolving English subjects of loyalty. **Hinge Question:** Did the Pope's bull protect English Catholics or seal their doom as suspected traitors?"
               },
+              "source_context": "Following the 1569 Northern Rebellion, Pius V issued Regnans in Excelsis, inciting assassination plots and ushering in Walsingham's surveillance network.",
               "studio_audio": "/audio/sources/monarchy_religion_power/lesson_2_sD.mp3",
               "studio_voice_label": "Pope Pius V"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Elizabeth’s Middle Way soon faced violent Catholic resistance. In 1569, traditionalist Northern Earls rebel against royal authority, marching into Durham Cathedral, tearing down Protestant communion tables, and celebrating secret Catholic mass. Elizabeth swiftly crushed the rebellion, executing four hundred rebels.</p><p class=\"prose-p\">In response, Pope Pius V issued the 1570 <strong>papal bull</strong> <em>Regnans in Excelsis</em>, ordering Elizabeth's <strong>excommunication</strong>. By declaring Elizabeth a heretic and usurper, the Pope orders Elizabeth deposed, freeing English Catholics from their allegiance and turning every Catholic subject into a suspected traitor.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Peaceful compromise cracked after Elizabeth’s cousin Mary, Queen of Scots arrived in England in 1568. In 1569, northern Catholic lords launched the Northern Earls Rebellion to depose Elizabeth and crown Mary. Rebels seized Durham Cathedral and held an outlawed Catholic Mass before royal forces crushed the uprising.</p><p class=\"prose-p\">In 1570, Pope Pius V issued the <strong>papal bull</strong> <em>Regnans in Excelsis</em>, ordering Elizabeth’s <strong>excommunication</strong>. Calling Elizabeth a heretic, the Pope ordered English Catholics to overthrow her. In response, royal spymaster Sir Francis Walsingham built an espionage network to intercept letters written in secret ciphers.</p>"
         },
         {
           "act": 5,
           "title": "Spies, Ciphers & The Scaffold (1571–1588)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Mary Queen of Scots' arrival in England sparked deadly Catholic assassination plots. Elizabeth's spymaster Sir Francis Walsingham ran a sophisticated network of <strong>espionage</strong> to trap conspirators. In 1586, Anthony Babington plotted Elizabeth’s murder, smuggling letters hidden in barrels of beer to Mary.</p><p class=\"prose-p\">Walsingham intercepted the letters and had Mary's secret code broken by expert cryptographers. Confronted with Mary’s treason, Parliament demanded blood. With deep reluctance, Elizabeth finally saw Mary's death warrant signed, and Mary Stuart was beheaded at Fotheringhay Castle in February 1587.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Guarded inside English castles, Mary, Queen of Scots became the figurehead for deadly plots against Elizabeth’s life. In 1586, a young Catholic conspirator named Anthony Babington led the Babington Plot to murder Elizabeth. Conspirators smuggled coded letters to Mary inside wooden beer barrels.</p><p class=\"prose-p\">Principal Secretary Sir Francis Walsingham intercepted every barrel, and codebreakers cracked Mary’s cipher backing the murder plot. Faced with clear proof of treason, reluctant Elizabeth finally signed the warrant. Mary Stuart was beheaded at Fotheringhay Castle in February 1587, giving Catholic Spain its excuse for open war.</p>",
           "source": {
             "id": "monarchy_religion_power_l2_src_e",
             "letter": "E",
@@ -2606,12 +2620,13 @@ export default {
             "date": "1587",
             "question_badge": "REGICIDE & BABINGTON CONSPIRACY",
             "question": "Why did Elizabeth I resist signing the death warrant of Mary Queen of Scots despite proven evidence of the Babington Plot?",
-            "model_answer": "Mary was an anointed sovereign queen. Executing a divinely appointed monarch created a terrifying precedent for regicide, horrified fellow European rulers, and made an immediate Spanish Catholic invasion inevitable; Only Walsingham's intercepted cipher letters forced Elizabeth's hand.",
+            "model_answer": "Mary was an anointed sovereign queen. Executing a divinely appointed monarch created a terrifying earlier example for regicide, horrified fellow European rulers, and made an immediate Spanish Catholic invasion inevitable; Only Walsingham's intercepted cipher letters forced Elizabeth's hand.",
             "context": "In 1586, Sir Francis Walsingham unmasked the Babington Plot to assassinate Elizabeth and install Mary on the English throne, leading to Mary's execution in February 1587.",
             "teacher_notes": {
               "hinge_question": "Was the execution of Mary Queen of Scots necessary for Elizabeth's survival or an act of illegal regicide?",
               "source_context": "In February 1587, Mary Queen of Scots was beheaded following the Babington Plot. **Hinge Question:** Was the execution of Mary Queen of Scots necessary for Elizabeth's survival or an act of illegal regicide?"
-            }
+            },
+            "source_context": "In 1586, Sir Francis Walsingham unmasked the Babington Plot to assassinate Elizabeth and install Mary on the English throne, leading to Mary's execution in February 1587."
           },
           "sources": [
             {
@@ -2626,15 +2641,16 @@ export default {
               "date": "1587",
               "question_badge": "REGICIDE & BABINGTON CONSPIRACY",
               "question": "Why did Elizabeth I resist signing the death warrant of Mary Queen of Scots despite proven evidence of the Babington Plot?",
-              "model_answer": "Mary was an anointed sovereign queen. Executing a divinely appointed monarch created a terrifying precedent for regicide, horrified fellow European rulers, and made an immediate Spanish Catholic invasion inevitable; Only Walsingham's intercepted cipher letters forced Elizabeth's hand.",
+              "model_answer": "Mary was an anointed sovereign queen. Executing a divinely appointed monarch created a terrifying earlier example for regicide, horrified fellow European rulers, and made an immediate Spanish Catholic invasion inevitable; Only Walsingham's intercepted cipher letters forced Elizabeth's hand.",
               "context": "In 1586, Sir Francis Walsingham unmasked the Babington Plot to assassinate Elizabeth and install Mary on the English throne, leading to Mary's execution in February 1587.",
               "teacher_notes": {
                 "hinge_question": "Was the execution of Mary Queen of Scots necessary for Elizabeth's survival or an act of illegal regicide?",
                 "source_context": "In February 1587, Mary Queen of Scots was beheaded following the Babington Plot. **Hinge Question:** Was the execution of Mary Queen of Scots necessary for Elizabeth's survival or an act of illegal regicide?"
-              }
+              },
+              "source_context": "In 1586, Sir Francis Walsingham unmasked the Babington Plot to assassinate Elizabeth and install Mary on the English throne, leading to Mary's execution in February 1587."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Mary Queen of Scots' arrival in England sparked deadly Catholic assassination plots. Elizabeth's spymaster Sir Francis Walsingham ran a sophisticated network of <strong>espionage</strong> to trap conspirators. In 1586, Anthony Babington plotted Elizabeth’s murder, smuggling letters hidden in barrels of beer to Mary.</p><p class=\"prose-p\">Walsingham intercepted the letters and had Mary's secret code broken by expert cryptographers. Confronted with Mary’s treason, Parliament demanded blood. With deep reluctance, Elizabeth finally saw Mary's death warrant signed, and Mary Stuart was beheaded at Fotheringhay Castle in February 1587.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Guarded inside English castles, Mary, Queen of Scots became the figurehead for deadly plots against Elizabeth’s life. In 1586, a young Catholic conspirator named Anthony Babington led the Babington Plot to murder Elizabeth. Conspirators smuggled coded letters to Mary inside wooden beer barrels.</p><p class=\"prose-p\">Principal Secretary Sir Francis Walsingham intercepted every barrel, and codebreakers cracked Mary’s cipher backing the murder plot. Faced with clear proof of treason, reluctant Elizabeth finally signed the warrant. Mary Stuart was beheaded at Fotheringhay Castle in February 1587, giving Catholic Spain its excuse for open war.</p>",
           "image": "/images/eee/kt2/sir_francis_walsingham_npg.jpg",
           "image_alt": "Oil portrait of Sir Francis Walsingham in black doublet and white ruff by John de Critz the Elder (c. 1585, NPG 1807)",
           "caption": "Sir Francis Walsingham (c. 1532–1590), Queen Elizabeth I’s Principal Secretary and Protestant spymaster whose cryptographer Thomas Phelippes deciphered the Babington Plot (John de Critz the Elder, c. 1585, National Portrait Gallery, NPG 1807)."
@@ -2654,12 +2670,12 @@ export default {
           "question_badge": "CIVIC CEREMONIAL & ROYAL POPULARITY",
           "question": "How did Elizabeth I use public royal processions to heal religious divisions and command national allegiance?",
           "model_answer": "Elizabeth presented herself in public on an elevated litter, directly accessible to ordinary people while projecting courtly splendour. By styling herself as the mother of the Protestant nation, she fostered intense personal loyalty that transcended factional religious hostility.",
-          "context": "Inheriting a fractured realm following Mary I's Marian persecutions, Elizabeth embarked on frequent summer progresses to consolidate public popularity.",
+          "context": "Inheriting a fractured realm following Queen Mary I's religious persecutions, Elizabeth embarked on frequent summer progresses to consolidate public popularity.",
           "teacher_notes": {
             "hinge_question": "Why was female royal display so crucial for securing obedience in a patriarchal sixteenth-century society?",
             "source_context": "Elizabeth used royal progresses and accessible ceremonies to win public popularity. **Hinge Question:** Why was female royal display so crucial for securing obedience in a patriarchal sixteenth-century society?"
           },
-          "source_context": "Inheriting a fractured realm following Mary I's Marian persecutions, Elizabeth embarked on frequent summer progresses to consolidate public popularity."
+          "source_context": "Inheriting a fractured realm following Queen Mary I's religious persecutions, Elizabeth embarked on frequent summer progresses to consolidate public popularity."
         },
         {
           "id": "monarchy_religion_power_l2_src_b",
@@ -2678,7 +2694,7 @@ export default {
           "context": "In 1559, Parliament passed the Acts of Supremacy and Uniformity, creating the Elizabethan Religious Settlement (the Via Media).",
           "teacher_notes": {
             "hinge_question": "Did the compromise title of 'Supreme Governor' reflect genuine moderation or cunning political pragmatism?",
-            "source_context": "In 1559, Elizabeth adopted the title 'Supreme Governor' to placate Catholics and Puritans. **Hinge Question:** Did the compromise title of 'Supreme Governor' reflect genuine moderation or cunning political pragmatism?"
+            "source_context": "In 1559, Elizabeth adopted the title 'Supreme Governor' to calm Catholics and Puritans. **Hinge Question:** Did the compromise title of 'Supreme Governor' reflect genuine moderation or cunning political pragmatism?"
           },
           "source_context": "In 1559, Parliament passed the Acts of Supremacy and Uniformity, creating the Elizabethan Religious Settlement (the Via Media).",
           "studio_audio": "/audio/sources/monarchy_religion_power/lesson_2_sB.mp3",
@@ -2697,7 +2713,7 @@ export default {
           "content": "The body of our Lord Jesus Christ, which was given for thee, preserve thy body and soul into everlasting life. Take and eat this in remembrance that Christ died for thee, and feed on him in thy heart by faith with thanksgiving.",
           "question_badge": "THE VIA MEDIA & THEOLOGICAL AMBIGUITY",
           "question": "How does the 1559 communion formula in Source C demonstrate Elizabeth's desire to avoid making 'windows into men's souls'?",
-          "model_answer": "The formula combined two opposing views: the first sentence suggested Catholic real presence, while the second emphasized Protestant memorialism. This deliberate ambiguity allowed Catholics and Protestants to hear what their consciences preferred, keeping outward uniformity without enforcing theological conformity.",
+          "model_answer": "The formula combined two opposing views: the first sentence suggested Catholic real presence, while the second emphasised Protestant memorialism. This deliberate ambiguity allowed Catholics and Protestants to hear what their consciences preferred, keeping outward uniformity without enforcing theological conformity.",
           "context": "The 1559 Book of Common Prayer was designed to encompass as many moderate believers as possible, penalising non-attendance with small 12d recusancy fines.",
           "teacher_notes": {
             "hinge_question": "Can an intentionally ambiguous religious service maintain long-term peace in a deeply divided country?",
@@ -2742,7 +2758,7 @@ export default {
           "date": "1587",
           "question_badge": "REGICIDE & BABINGTON CONSPIRACY",
           "question": "Why did Elizabeth I resist signing the death warrant of Mary Queen of Scots despite proven evidence of the Babington Plot?",
-          "model_answer": "Mary was an anointed sovereign queen. Executing a divinely appointed monarch created a terrifying precedent for regicide, horrified fellow European rulers, and made an immediate Spanish Catholic invasion inevitable; Only Walsingham's intercepted cipher letters forced Elizabeth's hand.",
+          "model_answer": "Mary was an anointed sovereign queen. Executing a divinely appointed monarch created a terrifying earlier example for regicide, horrified fellow European rulers, and made an immediate Spanish Catholic invasion inevitable; Only Walsingham's intercepted cipher letters forced Elizabeth's hand.",
           "context": "In 1586, Sir Francis Walsingham unmasked the Babington Plot to assassinate Elizabeth and install Mary on the English throne, leading to Mary's execution in February 1587.",
           "teacher_notes": {
             "hinge_question": "Was the execution of Mary Queen of Scots necessary for Elizabeth's survival or an act of illegal regicide?",
@@ -2754,7 +2770,7 @@ export default {
       "teacher_notes": {
         "primer": "This enquiry analyses Elizabeth I’s pragmatic statecraft in surviving the \"Tudor Rollercoaster.\" Students must understand the mechanics of the 1559 Religious Settlement (the Via Media), how legislative compromise defused immediate civil rebellion, and how external Catholic hostility (the 1570 Papal Bull, Mary Queen of Scots, and Spanish espionage) forged a fiercely unified Protestant national identity.",
         "source_context": {
-          "Source A": "Inheriting a fractured realm following Mary I's Marian persecutions, Elizabeth embarked on frequent summer progresses to consolidate public popularity. **Hinge Question:** Why was female royal display so crucial for securing obedience in a patriarchal sixteenth-century society?",
+          "Source A": "Inheriting a fractured realm following Queen Mary I's religious persecutions, Elizabeth embarked on frequent summer progresses to consolidate public popularity. **Hinge Question:** Why was female royal display so crucial for securing obedience in a patriarchal sixteenth-century society?",
           "Source B": "In 1559, Parliament passed the Acts of Supremacy and Uniformity, creating the Elizabethan Religious Settlement (the Via Media). **Hinge Question:** Did the compromise title of 'Supreme Governor' reflect genuine moderation or cunning political pragmatism?",
           "Source C": "The 1559 Book of Common Prayer was designed to encompass as many moderate believers as possible, penalising non-attendance with small 12d recusancy fines. **Hinge Question:** Can an intentionally ambiguous religious service maintain long-term peace in a deeply divided country?",
           "Source D": "Following the 1569 Northern Rebellion, Pius V issued Regnans in Excelsis, inciting assassination plots and ushering in Walsingham's surveillance network. **Hinge Question:** Did the Pope's bull protect English Catholics or seal their doom as suspected traitors?",
@@ -2763,7 +2779,7 @@ export default {
         "objectives": [
           {
             "objective": "Explain why England was religiously fractured in 1558 following Mary I’s reign.",
-            "primer": "Examine Section 2.1. Discuss the psychological impact of Foxe’s Book of Martyrs and how Mary’s 284 burnings linked Roman Catholicism in the popular mind with foreign cruelty. Use Source B (Mary I) to understand the Marian background.",
+            "primer": "Examine Section 2.1. Discuss the psychological impact of Foxe’s Book of Martyrs and how Mary’s 284 burnings linked Roman Catholicism in the popular mind with foreign cruelty. Use Source B (Mary I) to understand Queen Mary I's religious policies.",
             "question": "Why did Mary’s persecution of Protestants harden resistance rather than restore Catholic loyalty?"
           },
           {
@@ -2844,7 +2860,7 @@ export default {
           },
           {
             "misconception": "Elizabeth I eagerly executed her Catholic cousin Mary, Queen of Scots as soon as Mary arrived in England in 1568.",
-            "correction": "Elizabeth kept Mary in custody for nineteen years—fearing the dangerous precedent of executing an anointed monarch (Source E)—until Sir Francis Walsingham's codebreakers proved Mary's treason in the 1586 Babington Plot."
+            "correction": "Elizabeth kept Mary in custody for nineteen years—fearing the dangerous earlier example of executing an anointed monarch (Source E)—until Sir Francis Walsingham's codebreakers proved Mary's treason in the 1586 Babington Plot."
           }
         ],
         "send_adaptation": "Pre-teach Via Media ('The Middle Way' religious compromise) and recusant (a Catholic refusing Sunday Church of England services). Use the Block 3 interactive Concept Widget to sort settlement features into 'Pleased Protestants' vs 'Reassured Moderate Catholics' before writing the two-paragraph explanation.",
@@ -2898,7 +2914,7 @@ export default {
           },
           "hints": [
             "Point: Identify one clear policy difference (e.g. treatment of religious dissenters or royal vs papal authority over the Church).",
-            "Evidence (Mary I, 1553–1558): Cite Mary restoring the Pope’s authority, reviving heresy laws, and burning nearly 300 Protestants at the stake [2.1].",
+            "Evidence (Mary I, 1553–1558): Cite Mary restoring the Pope’s authority, reviving heresy laws, and burning nearly 300 Protestants at the stake.",
             "Explanation (Elizabeth I, 1559): Contrast this with Elizabeth taking the moderate title 'Supreme Governor' and imposing 12d Sunday recusancy fines rather than burning dissenters, seeking outward conformity rather than 'windows into men’s souls' [2.2, 2.3]."
           ],
           "model_answer": "One key difference was how the two queens enforced religious conformity and treated dissenters. Under Mary I (1553–1558), England restored papal authority and revived medieval heresy laws, burning nearly 300 Protestants at the stake to enforce strict Catholicism. In contrast, Elizabeth I’s 1559 Religious Settlement established a moderate Protestant 'Middle Way' (Via Media): she took the compromise title 'Supreme Governor' and fined Catholic recusants 12 pence for missing Sunday services rather than executing them for their private beliefs.",
@@ -3023,7 +3039,7 @@ export default {
           ],
           "answer": "Puritans",
           "a": "Puritans",
-          "explanation": "Returning Marian exiles known as Puritans pressured Elizabeth I to strip vestments, bishops, and ceremonies from the English Church."
+          "explanation": "Protestant exiles returning after Queen Mary I's reign, known as Puritans, pressured Elizabeth I to strip vestments, bishops, and ceremonies from the English Church."
         },
         {
           "stage": 2,
@@ -3051,12 +3067,12 @@ export default {
           ],
           "answer": "The 1559 Act of Supremacy",
           "a": "The 1559 Act of Supremacy",
-          "explanation": "Parliament passed the 1559 Act of Supremacy, restoring royal ecclesiastical independence from Rome."
+          "explanation": "Parliament passed the 1559 Act of Supremacy, restoring royal church independence from Rome."
         },
         {
           "stage": 2,
-          "question": "How did Elizabeth I respond when all but one Marian Catholic bishop refused to swear the 1559 loyalty oath?",
-          "q": "How did Elizabeth I respond when all but one Marian Catholic bishop refused to swear the 1559 loyalty oath?",
+          "question": "How did Elizabeth I respond when all but one of Queen Mary I's Catholic bishops refused to swear the 1559 loyalty oath?",
+          "q": "How did Elizabeth I respond when all but one of Queen Mary I's Catholic bishops refused to swear the 1559 loyalty oath?",
           "options": [
             "She resigned the throne in favour of Mary Stuart",
             "She invited the Pope to choose replacement bishops",
@@ -3065,7 +3081,7 @@ export default {
           ],
           "answer": "She sacked the Catholic bishops and appointed moderate Protestants",
           "a": "She sacked the Catholic bishops and appointed moderate Protestants",
-          "explanation": "Elizabeth showed firm political resolve by dismissing defiant Marian bishops and replacing them with moderate Protestants."
+          "explanation": "Elizabeth showed firm political resolve by dismissing Queen Mary I's defiant bishops and replacing them with moderate Protestants."
         },
         {
           "stage": 2,
@@ -3338,7 +3354,7 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Investigates Elizabeth's accession in 1558 following the violent religious pendulum swings of Edward VI (strict Protestantism) and Mary I (Catholic persecutions). Recommended Watch Window: 00:00–03:45 • Lesson Phase: Quick Starter Check (0–3m). Tone Alert: Fast, accessible educational biography.",
           "viewing_task": "<ol><li><strong>[01:15] Quick Check:</strong> What violent religious pendulum swings occurred in England between Henry VIII's death in 1547 and Elizabeth I's accession in 1558?</li><li><strong>[02:45] Hinge Question:</strong> Why did Elizabeth famously declare that she had \"no desire to make windows into men's souls\", and how did this shape her 1559 Religious Settlement?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> Her half-brother Edward VI imposed radical Protestantism (destroying altars, Latin mass banned), while her half-sister Mary I restored papal authority and burned nearly 300 Protestants at the stake.</li><li><strong>Hinge Question:</strong> Elizabeth recognized that religious extremism sparked rebellion and civil war. By establishing an outward compromise (the <em>Via Media</em>), she demanded outward conformity and loyalty to the Crown, allowing moderate Catholics to worship privately as long as they attended church and posed no political threat.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> Her half-brother Edward VI imposed radical Protestantism (destroying altars, Latin mass banned), while her half-sister Mary I restored papal authority and burned nearly 300 Protestants at the stake.</li><li><strong>Hinge Question:</strong> Elizabeth recognised that religious extremism sparked rebellion and civil war. By establishing an outward compromise (the <em>Via Media</em>), she demanded outward conformity and loyalty to the Crown, allowing moderate Catholics to worship privately as long as they attended church and posed no political threat.</li></ol>"
         },
         {
           "type": "youtube",
@@ -3348,17 +3364,7 @@ export default {
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Detailed breakdown of the 1559 Via Media: the Act of Supremacy ('Supreme Governor') and the Act of Uniformity (Common Prayer Book and clerical vestments). Recommended Watch Window: 00:45–05:00 • Lesson Phase: Guided Instruction & Legislative Analysis. Tone Alert: Structured Key Stage 3 syllabus breakdown with primary text extracts.",
           "viewing_task": "<ol><li><strong>[01:20] Recall:</strong> What specific title did Elizabeth choose in the 1559 Act of Supremacy, and why did she reject her father's title of \"Supreme Head\"?</li><li><strong>[03:15] Explain:</strong> Explain how the 1559 Act of Uniformity combined Protestant theology with traditional Catholic ceremony to appease both sides.</li><li><strong>[04:45] Challenge:</strong> Evaluate why both Catholic recusants and radical Puritans fiercely criticized Elizabeth's compromise: why did the Middle Way satisfy neither extreme?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> \"Supreme Governor of the Church of England\". She chose \"Governor\" to placate Catholics who believed only Christ or the Pope could be \"Head\", and Protestants who believed a woman could not hold spiritual headship over priests.</li><li><strong>Explain:</strong> Services were conducted in English using Cranmer's 1552 Book of Common Prayer, but communion phrasing was deliberately ambiguous (blending Catholic transubstantiation with Protestant commemoration), and churches retained crucifixes, candles, and clerical vestments (surplices).</li><li><strong>Challenge:</strong> Strict Catholics viewed any break with Rome as heresy and refused to attend church (becoming recusants who paid fines), while zealous Puritans viewed candles, music, and vestments as \"popish rags\" and idols that must be purged. Elizabeth's settlement was a political triumph for stability, but left lingering religious divisions that erupted into plots.</li></ol>"
-        },
-        {
-          "type": "youtube",
-          "url": "https://www.youtube.com/watch?v=DyGBwrtIamw",
-          "title": "Elizabeth (1998, Shekhar Kapur / Cate Blanchett) | Official Trailer",
-          "duration": "2 mins 43 secs",
-          "pathway": "Cinematic",
-          "teacher_guidance": "Academy Award-winning feature film starring Cate Blanchett and Geoffrey Rush. Illustrates young Elizabeth surviving house arrest under Queen Mary, confronting the Council's demands to marry, and surviving Catholic assassination plots. Recommended Watch Window: 00:00–02:42 (Full Trailer). Lesson Phase: Cinematic Starter Hook & Royal Survival. Tone Alert: Atmospheric, thrilling historical drama.",
-          "viewing_task": "<p><strong>Cinematic Discussion Focus:</strong> Notice young Elizabeth's vulnerability upon her accession in November 1558: surrounded by hostile Catholic powers (Spain and France), an empty treasury, and councilors insisting that a female ruler cannot survive without a foreign husband. How does Cate Blanchett's transformation into the \"Virgin Queen\" illustrate how she constructed an icon of royal power to secure her throne?</p>",
-          "model_answer": "<p><strong>Cinematic Analysis:</strong> The trailer dramatizes Elizabeth's realization that marrying an English noble would spark factional civil war, while marrying a foreign prince (like Philip II of Spain) would subordinate England to foreign empire. By rejecting marriage and dedicating herself to England (\"I am married to England\"), she created a brilliant political mythology that elevated her above factional squabbling.</p>"
+          "model_answer": "<ol><li><strong>Recall:</strong> \"Supreme Governor of the Church of England\". She chose \"Governor\" to calm Catholics who believed only Christ or the Pope could be \"Head\", and Protestants who believed a woman could not hold spiritual headship over priests.</li><li><strong>Explain:</strong> Services were conducted in English using Cranmer's 1552 Book of Common Prayer, but communion phrasing was deliberately ambiguous (blending Catholic transubstantiation with Protestant commemoration), and churches retained crucifixes, candles, and clerical vestments (surplices).</li><li><strong>Challenge:</strong> Strict Catholics viewed any break with Rome as heresy and refused to attend church (becoming recusants who paid fines), while zealous Puritans viewed candles, music, and vestments as \"popish rags\" and idols that must be purged. Elizabeth's settlement was a political triumph for stability, but left lingering religious divisions that erupted into plots.</li></ol>"
         },
         {
           "type": "youtube",
@@ -3671,7 +3677,7 @@ export default {
           "focusClue": "Why was England bitterly divided by religion when Elizabeth became Queen?",
           "para_ref": "[2.1]",
           "paraRef": "[2.1]",
-          "prose_hash": "1e000dbc3c"
+          "prose_hash": "657d47ef71"
         },
         {
           "step": 2,
@@ -3700,7 +3706,7 @@ export default {
           "focusClue": "How did the 1559 Act of Supremacy help Elizabeth avoid civil war?",
           "para_ref": "[2.2]",
           "paraRef": "[2.2]",
-          "prose_hash": "0126ec4374"
+          "prose_hash": "791e048c6d"
         },
         {
           "step": 3,
@@ -3729,7 +3735,7 @@ export default {
           "focusClue": "How did the 1559 Act of Uniformity create a religious Middle Way?",
           "para_ref": "[2.3]",
           "paraRef": "[2.3]",
-          "prose_hash": "5b37bb19d6"
+          "prose_hash": "d4c69c2291"
         },
         {
           "step": 4,
@@ -3739,11 +3745,11 @@ export default {
           "words": [
             {
               "term": "papal bull",
-              "clue": "The revolt was crushed, but in 1570, Pope Pius V dropped a theological bomb: he issued a formal papal bull named Regnans in Excelsis , declaring the excommunication of Elizabeth."
+              "clue": "The revolt was crushed, but in 1570, Pope Pius V dropped a theological bomb: he issued a formal papal bull named Regnans in Excelsis, declaring the excommunication of Elizabeth."
             },
             {
               "term": "excommunication",
-              "clue": "The revolt was crushed, but in 1570, Pope Pius V dropped a theological bomb: he issued a formal papal bull named Regnans in Excelsis , declaring the excommunication of Elizabeth."
+              "clue": "The revolt was crushed, but in 1570, Pope Pius V dropped a theological bomb: he issued a formal papal bull named Regnans in Excelsis, declaring the excommunication of Elizabeth."
             },
             {
               "term": "Pope Pius V & Northern Earls",
@@ -3758,7 +3764,7 @@ export default {
           "focusClue": "How did the Northern Earls and Pope Pius V threaten Elizabeth by 1570?",
           "para_ref": "[2.4]",
           "paraRef": "[2.4]",
-          "prose_hash": "63d8d29638"
+          "prose_hash": "7904e63b24"
         },
         {
           "step": 5,
@@ -3787,7 +3793,7 @@ export default {
           "focusClue": "How did Walsingham’s spies prove Mary Stuart was plotting treason?",
           "para_ref": "[2.5]",
           "paraRef": "[2.5]",
-          "prose_hash": "7e7f736af0"
+          "prose_hash": "21a7d199fe"
         }
       ],
       "visual_story_sheet": {
@@ -3875,7 +3881,7 @@ export default {
             "date": "By 1588",
             "img": "/images/elizabeth_procession_1601.jpg",
             "mode": "landscape",
-            "pos": "center 25%",
+            "pos": "centre 25%",
             "stat": "45-Year Reign Anchors Moderate Protestant Church",
             "html": "Blending <strong>moderate Church laws</strong> with sharp <strong>intelligence spies</strong>, Elizabeth’s <strong>Via Media</strong> spared England religious war and rooted a lasting Protestant identity.",
             "spoken": "While religious wars tore Europe apart, Elizabeth’s settlement held firm. <short pause> Blending moderate Church laws with sharp intelligence spies , Elizabeth’s Via Media spared England religious war and rooted a lasting Protestant identity.",
@@ -3902,7 +3908,7 @@ export default {
       "vocab_cloze_text": "Inheriting a divided kingdom in 1558, Elizabeth I sought religious stability through her [Via Media] settlement. Taking the careful title of [Supreme Governor], she enforced common prayer-book worship through the 1559 Act of [Uniformity] while fining any Catholic [Recusant] who stayed away. After the Pope’s 1570 decree of [Excommunication] encouraged Catholic plots, Sir Francis Walsingham used [Espionage] and codebreaking to protect the Queen.",
       "banner_image": "/images/eee/kt1/banner_l2_coronation_procession_1559.jpg",
       "hero_image": "/images/eee/kt1/banner_l2_coronation_procession_1559.jpg",
-      "banner_position": "center 28%",
+      "banner_position": "centre 28%",
       "enquiry_question": "How did Elizabeth I try to settle England’s religious divisions after 1558?",
       "enquiryQuestion": "How did Elizabeth I try to settle England’s religious divisions after 1558?",
       "banner_caption": "Contemporary College of Arms manuscript drawing of Queen Elizabeth I’s coronation procession through London (14 January 1559), carried in an open royal litter beneath a canopy of state.",
@@ -3916,12 +3922,12 @@ export default {
       "subtitle": "From Drake’s Fireships to the Protestant Wind",
       "skill": "Causation & Strategic Evaluation",
       "card_image": "/images/ks3_mrp/mrp_l3_card_armada_gravelines_broadsides_1588.jpg",
-      "card_position": "center 40%",
+      "card_position": "centre 40%",
       "banner": {
         "image": "/images/eee/kt2/wieringen_spanish_armada_banner.jpg",
         "alt": "Early-17th-century Dutch maritime oil painting by Cornelis Claesz van Wieringen showing Spanish Armada and English galleons locked in cannon combat amid choppy Channel swells with swimming horses cast overboard in the foreground",
         "caption": "Cornelis Claesz van Wieringen’s The Spanish Armada off the English Coast (c. 1620–1625), showing English race-built galleons engaging Philip II’s towering warships in the Channel in 1588.",
-        "position": "center 35%"
+        "position": "centre 35%"
       },
       "margin_spine": [
         {
@@ -3959,7 +3965,7 @@ export default {
             "trigger": "English military aid to Dutch Protestant rebels, Drake’s privateering raids on Spanish silver fleets, and Mary Stuart’s execution incensed Catholic Spain.",
             "connective": "Convinced Philip II to assemble the ‘Enterprise of England’—a grand crusade to overthrow Elizabeth and re-Catholicize England by naval force.",
             "question": "Why did King Philip II of Spain send an Armada to conquer England?",
-            "prose_hash": "955e962330"
+            "prose_hash": "da1e485456"
           },
           {
             "step": 2,
@@ -3971,7 +3977,7 @@ export default {
             "trigger": "Drake led a pre-emptive strike into Cadiz harbour, destroying 30 Spanish vessels and incinerating thousands of tons of seasoned barrel staves.",
             "connective": "Delayed the Armada’s departure by a full year and ensured Spanish food and fresh water would rapidly rot at sea inside unseasoned barrels.",
             "question": "How did Francis Drake’s 1587 raid on Cadiz weaken the Spanish fleet?",
-            "prose_hash": "7ce1314c3c"
+            "prose_hash": "69d4e95baa"
           },
           {
             "step": 3,
@@ -3983,7 +3989,7 @@ export default {
             "trigger": "Medina Sidonia sailed 130 warships up the Channel in an impenetrable crescent formation, shadowed by nimble English race-built galleons firing long-range culverins.",
             "connective": "Prevented English broadsides from breaking the Spanish formation while preventing the Armada from securing a deep-water port on the English coast.",
             "question": "How did faster English ships outfight the Armada in the Channel?",
-            "prose_hash": "0503ecb20a"
+            "prose_hash": "458b7511e9"
           },
           {
             "step": 4,
@@ -3995,7 +4001,7 @@ export default {
             "trigger": "The English dispatched eight blazing fireships packed with pitch and gunpowder into the anchored Spanish fleet off Calais in the dead of night.",
             "connective": "Panicked Spanish captains severed their anchor cables and scattered into the dark, permanently destroying their defensive crescent formation.",
             "question": "How did burning fireships at Calais break the Spanish fleet’s shape?",
-            "prose_hash": "bc80e5a439"
+            "prose_hash": "f9e78ccad2"
           },
           {
             "step": 5,
@@ -4007,7 +4013,7 @@ export default {
             "trigger": "English race-built galleons battered vulnerable Spanish hulls at close range at Gravelines before fierce North Atlantic gales drove the fleet onto Irish rocks.",
             "connective": "Annihilated over half the Armada, secured England’s Protestant independence, and established the Royal Navy as a formidable European naval power.",
             "question": "How did the Battle of Gravelines and fierce storms wreck Spain’s fleet?",
-            "prose_hash": "ba618a8c2f"
+            "prose_hash": "fd08f01819"
           }
         ]
       },
@@ -4056,7 +4062,7 @@ export default {
             "stage": 2,
             "question": "Which parliamentary law of early 1559 restored royal authority over the English Church under Elizabeth I?",
             "answer": "The 1559 Act of Supremacy",
-            "explanation": "Parliament passed the 1559 Act of Supremacy, restoring royal ecclesiastical independence from Rome."
+            "explanation": "Parliament passed the 1559 Act of Supremacy, restoring royal church independence from Rome."
           },
           {
             "stage": 3,
@@ -4083,7 +4089,7 @@ export default {
         {
           "act": 1,
           "title": "The Catholic Crusade (1585–1587)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By 1585, King Philip II of Spain launched a holy Catholic <strong>crusade</strong> to conquer Protestant England. Philip was infuriated by English help for Dutch rebels fighting Spanish rule in the Netherlands, and enraged by English <strong>privateer</strong> Sir Francis Drake stealing Spanish gold and raiding Caribbean treasure fleets.</p><p class=\"prose-p\">When Mary Queen of Scots was beheaded in 1587, Philip secured papal blessings to depose Elizabeth. Philip assembled an invincible Armada to sail up the English Channel, ferry the Duke of Parma's veteran army from Flanders, and overthrow the Protestant Crown.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By 1585, King Philip II of Spain prepared a holy Catholic <strong>crusade</strong> to overthrow Protestant England. Philip was angered when Elizabeth sent soldiers to help Protestant Dutch rebels fighting Spanish rule in the Netherlands. Worse still, licensed English sea-captains called <strong>privateers</strong>, led by Sir Francis Drake, raided Spanish treasure ships.</p><p class=\"prose-p\">After Mary, Queen of Scots was executed in 1587, the Pope blessed Philip’s invasion plan. Philip gathered a huge fleet, the Armada, to sail up the Channel and ferry the Duke of Parma’s army from Flanders. Few guessed that fierce Atlantic gales—nicknamed the Protestant Wind—would wreck that crusade.</p>",
           "image": "/images/ks3_mrp/mrp_l3_b0_king_philip_ii_prado_anguissola.jpg",
           "image_alt": "Oil portrait by Sofonisba Anguissola (Museo del Prado P001036) showing King Philip II of Spain in austere black velvet court dress and high crowned hat wearing the golden Order of the Golden Fleece and holding rosary beads.",
           "caption": "King Philip II of Spain (1527–1598) wearing the Order of the Golden Fleece and holding rosary beads (painted by Sofonisba Anguissola, 1565/1573, Museo Nacional del Prado P001036): Devout Catholic ruler who launched the 1588 Spanish Armada crusade against Protestant England.",
@@ -4100,12 +4106,15 @@ export default {
             "content": "His Holiness promises to give to the Catholic King, as soon as his fleet shall have set foot on English territory, a million ducats of gold... to aid in so holy and pious an undertaking, which is designed for the total extirpation of heresy and the restoration of that ancient kingdom to the Holy Catholic Church.",
             "question_badge": "HOLY CRUSADE & GLOBAL GEOPOLITICS",
             "question": "How does Source A illustrate that the Spanish Armada was regarded as a sacred international crusade rather than a simple territorial war?",
-            "model_answer": "Pope Sixtus V offered one million ducats of gold and full spiritual remission of sins for troops participating in the 'Enterprise of England'. This shows that Philip II acted not merely as King of Spain, but as the military champion of the Counter-Reformation tasked with crushing northern Protestant heresy.",
+            "model_answer": "Pope Sixtus V offered one million ducats of gold and full spiritual forgiveness of sins for troops participating in the 'Enterprise of England'. This shows that Philip II acted not merely as King of Spain, but as the military champion of the Counter-Reformation tasked with crushing northern Protestant heresy.",
             "context": "Following the execution of Mary Stuart and Elizabeth's Treaty of Nonsuch aiding Dutch rebels, Philip II assembled the Armada with papal blessing.",
             "teacher_notes": {
               "hinge_question": "Did Philip II launch the Armada out of genuine religious duty or strategic imperial ambition?",
               "source_context": "Pope Sixtus V pledged 1,000,000 gold ducats to support Philip II's Armada. **Hinge Question:** Did Philip II launch the Armada out of genuine religious duty or strategic imperial ambition?"
-            }
+            },
+            "source_context": "Following the execution of Mary Stuart and Elizabeth's Treaty of Nonsuch aiding Dutch rebels, Philip II assembled the Armada with papal blessing.",
+            "studio_audio": "/audio/sources/monarchy_religion_power/lesson_3_sA.mp3",
+            "studio_voice_label": "Pope Sixtus V Promises 1 (1587)"
           },
           "sources": [
             {
@@ -4121,22 +4130,23 @@ export default {
               "content": "His Holiness promises to give to the Catholic King, as soon as his fleet shall have set foot on English territory, a million ducats of gold... to aid in so holy and pious an undertaking, which is designed for the total extirpation of heresy and the restoration of that ancient kingdom to the Holy Catholic Church.",
               "question_badge": "HOLY CRUSADE & GLOBAL GEOPOLITICS",
               "question": "How does Source A illustrate that the Spanish Armada was regarded as a sacred international crusade rather than a simple territorial war?",
-              "model_answer": "Pope Sixtus V offered one million ducats of gold and full spiritual remission of sins for troops participating in the 'Enterprise of England'. This shows that Philip II acted not merely as King of Spain, but as the military champion of the Counter-Reformation tasked with crushing northern Protestant heresy.",
+              "model_answer": "Pope Sixtus V offered one million ducats of gold and full spiritual forgiveness of sins for troops participating in the 'Enterprise of England'. This shows that Philip II acted not merely as King of Spain, but as the military champion of the Counter-Reformation tasked with crushing northern Protestant heresy.",
               "context": "Following the execution of Mary Stuart and Elizabeth's Treaty of Nonsuch aiding Dutch rebels, Philip II assembled the Armada with papal blessing.",
               "teacher_notes": {
                 "hinge_question": "Did Philip II launch the Armada out of genuine religious duty or strategic imperial ambition?",
                 "source_context": "Pope Sixtus V pledged 1,000,000 gold ducats to support Philip II's Armada. **Hinge Question:** Did Philip II launch the Armada out of genuine religious duty or strategic imperial ambition?"
               },
+              "source_context": "Following the execution of Mary Stuart and Elizabeth's Treaty of Nonsuch aiding Dutch rebels, Philip II assembled the Armada with papal blessing.",
               "studio_audio": "/audio/sources/monarchy_religion_power/lesson_3_sA.mp3",
               "studio_voice_label": "Pope Sixtus V Promises 1 (1587)"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By 1585, King Philip II of Spain launched a holy Catholic <strong>crusade</strong> to conquer Protestant England. Philip was infuriated by English help for Dutch rebels fighting Spanish rule in the Netherlands, and enraged by English <strong>privateer</strong> Sir Francis Drake stealing Spanish gold and raiding Caribbean treasure fleets.</p><p class=\"prose-p\">When Mary Queen of Scots was beheaded in 1587, Philip secured papal blessings to depose Elizabeth. Philip assembled an invincible Armada to sail up the English Channel, ferry the Duke of Parma's veteran army from Flanders, and overthrow the Protestant Crown.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By 1585, King Philip II of Spain prepared a holy Catholic <strong>crusade</strong> to overthrow Protestant England. Philip was angered when Elizabeth sent soldiers to help Protestant Dutch rebels fighting Spanish rule in the Netherlands. Worse still, licensed English sea-captains called <strong>privateers</strong>, led by Sir Francis Drake, raided Spanish treasure ships.</p><p class=\"prose-p\">After Mary, Queen of Scots was executed in 1587, the Pope blessed Philip’s invasion plan. Philip gathered a huge fleet, the Armada, to sail up the Channel and ferry the Duke of Parma’s army from Flanders. Few guessed that fierce Atlantic gales—nicknamed the Protestant Wind—would wreck that crusade.</p>"
         },
         {
           "act": 2,
           "title": "Singeing the King’s Beard (April 1587)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In April 1587, Francis Drake struck a daring pre-emptive blow, sailing directly into Cadiz harbour. In this raid, known as 'singeing the King of Spain’s beard', Drake destroyed thirty Spanish warships and burned vast warehouses of seasoned barrel staves, devastating Spanish naval <strong>logistics</strong>.</p><p class=\"prose-p\">Burning food barrels forced the Spanish to construct fresh casks from unseasoned green wood. Consequently, rotten water and bread contaminated supplies before the fleet even sailed. Drake's audacious raid caused the invasion fleet held back for a year, buying precious time for English coastal defenses.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Before Spain could launch, Sir Francis Drake led a daring strike into the Spanish naval port of Cadiz in April 1587. In an attack nicknamed \"singeing the King of Spain’s beard\", Drake destroyed thirty Spanish warships at anchor. His sailors also burned vast dockyard stores of seasoned wooden barrel staves.</p><p class=\"prose-p\">Lacking dry oak, Spanish coopers built replacement casks from damp, unseasoned green wood. Those leaky barrels rotted the Armada’s water and bread at sea. Better still, Drake’s raid delayed the invasion fleet for a year, buying time to strengthen English coastal defences.</p>",
           "source": {
             "id": "monarchy_religion_power_l3_src_b",
             "letter": "B",
@@ -4155,6 +4165,7 @@ export default {
               "hinge_question": "Why do logistics, food, and water barrels matter just as much as cannons in winning naval campaigns?",
               "source_context": "In April 1587, Drake attacked Cadiz, destroying supplies and delaying the Armada for a year. **Hinge Question:** Why do logistics, food, and water barrels matter just as much as cannons in winning naval campaigns?"
             },
+            "source_context": "In April 1587, Elizabeth dispatched Drake to 'singe the King of Spain's beard'. His tactical triumph delayed the invasion until the summer of 1588.",
             "image_alt": "Detailed naval engraving by Matthew White Ridley depicting Sir Francis Drake's English galleons firing broadsides at close range into towering Spanish ships inside Cadiz Harbour during the April 1587 raid."
           },
           "sources": [
@@ -4176,10 +4187,11 @@ export default {
                 "hinge_question": "Why do logistics, food, and water barrels matter just as much as cannons in winning naval campaigns?",
                 "source_context": "In April 1587, Drake attacked Cadiz, destroying supplies and delaying the Armada for a year. **Hinge Question:** Why do logistics, food, and water barrels matter just as much as cannons in winning naval campaigns?"
               },
+              "source_context": "In April 1587, Elizabeth dispatched Drake to 'singe the King of Spain's beard'. His tactical triumph delayed the invasion until the summer of 1588.",
               "image_alt": "Detailed naval engraving by Matthew White Ridley depicting Sir Francis Drake's English galleons firing broadsides at close range into towering Spanish ships inside Cadiz Harbour during the April 1587 raid."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In April 1587, Francis Drake struck a daring pre-emptive blow, sailing directly into Cadiz harbour. In this raid, known as 'singeing the King of Spain’s beard', Drake destroyed thirty Spanish warships and burned vast warehouses of seasoned barrel staves, devastating Spanish naval <strong>logistics</strong>.</p><p class=\"prose-p\">Burning food barrels forced the Spanish to construct fresh casks from unseasoned green wood. Consequently, rotten water and bread contaminated supplies before the fleet even sailed. Drake's audacious raid caused the invasion fleet held back for a year, buying precious time for English coastal defenses.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Before Spain could launch, Sir Francis Drake led a daring strike into the Spanish naval port of Cadiz in April 1587. In an attack nicknamed \"singeing the King of Spain’s beard\", Drake destroyed thirty Spanish warships at anchor. His sailors also burned vast dockyard stores of seasoned wooden barrel staves.</p><p class=\"prose-p\">Lacking dry oak, Spanish coopers built replacement casks from damp, unseasoned green wood. Those leaky barrels rotted the Armada’s water and bread at sea. Better still, Drake’s raid delayed the invasion fleet for a year, buying time to strengthen English coastal defences.</p>",
           "image": "/images/ks3_mrp/mrp_l3_b1_sir_francis_drake_gheeraerts_1591.jpg",
           "image_alt": "1591 oil portrait by Marcus Gheeraerts the Younger showing Vice-Admiral Sir Francis Drake in black doublet and lace ruff wearing the gold Armada Jewel beside a terrestrial globe beneath his coat of arms Sic Parvis Magna.",
           "caption": "Vice-Admiral Sir Francis Drake standing beside a terrestrial globe and wearing the Queen's Armada Jewel (Marcus Gheeraerts the Younger, 1591, National Maritime Museum, Greenwich BHC2662): In April 1587, Drake raided Cadiz harbour to 'singe the King of Spain's beard'."
@@ -4187,7 +4199,7 @@ export default {
         {
           "act": 3,
           "title": "Channel Standoff & Gun Tactics (July 1588)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> On 29 July 1588, the Armada entered the English Channel under the Duke of Medina Sidonia. The Spanish sailed 130 ships in crescent line formation, designed to resist boarding attacks and protect slow transport vessels with lumbering floating castles.</p><p class=\"prose-p\">Lord Howard and Drake counterattacked using faster race-built ships designed by John Hawkins. Rather than grappling, the nimble English ships delivered rapid naval <strong>broadside</strong> firepower, firing cannons from afar using long-range brass <strong>culverin</strong> guns that battered the Spanish formation while staying out of reach.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> On 29 July 1588, 130 ships of the Spanish Armada entered the English Channel under the Duke of Medina Sidonia. The tall Spanish warships sailed in a tight crescent formation to shield slow supply vessels. Spanish captains hoped to grapple English ships and board them with armed soldiers.</p><p class=\"prose-p\">Lord Howard and Sir Francis Drake fought back using faster, lower \"race-built\" galleons designed by Sir John Hawkins. Staying safely beyond boarding reach, nimble English ships fired rapid <strong>broadsides</strong>. Their long-range brass cannons, called <strong>culverins</strong>, battered the high Spanish hulls from afar.</p>",
           "image": "/images/monarchy_religion_power/maps/mrp7_map_l3_spanish_armada_voyage_wrecks_1588.svg",
           "image_alt": "KS3 Year 7 historical GIS map of the 1588 Spanish Armada voyage and wrecks showing Lisbon, Corunna, Plymouth, the English Channel crescent advance, a zoomed Straits of Dover inset of the Calais midnight fireships, Dunkirk, and Battle of Gravelines, and the northward Protestant Wind gale retreat and shipwrecks around Scotland and unpartitioned Ireland",
           "caption": "Reference Map: Voyage & Wrecks of the 1588 Spanish Armada—tracking Philip II’s 130-ship fleet from Lisbon and Corunna up the English Channel past Plymouth, the midnight fireships at Calais and Battle of Gravelines (inset), and the devastating \"Protestant Wind\" shipwrecks off Scotland and Ireland.",
@@ -4208,7 +4220,8 @@ export default {
             "teacher_notes": {
               "hinge_question": "Why was naval artillery technology more decisive than fleet size in the Channel fighting?",
               "source_context": "Adams and Ryther's 1590 chart illustrates English broadside gunnery breaking the Spanish crescent. **Hinge Question:** Why was naval artillery technology more decisive than fleet size in the Channel fighting?"
-            }
+            },
+            "source_context": "Under John Hawkins, English shipwrights stripped tall forecastles off warships, creating sleek, fast galleons equipped for stand-off broadside gunnery."
           },
           "sources": [
             {
@@ -4228,10 +4241,11 @@ export default {
               "teacher_notes": {
                 "hinge_question": "Why was naval artillery technology more decisive than fleet size in the Channel fighting?",
                 "source_context": "Adams and Ryther's 1590 chart illustrates English broadside gunnery breaking the Spanish crescent. **Hinge Question:** Why was naval artillery technology more decisive than fleet size in the Channel fighting?"
-              }
+              },
+              "source_context": "Under John Hawkins, English shipwrights stripped tall forecastles off warships, creating sleek, fast galleons equipped for stand-off broadside gunnery."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> On 29 July 1588, the Armada entered the English Channel under the Duke of Medina Sidonia. The Spanish sailed 130 ships in crescent line formation, designed to resist boarding attacks and protect slow transport vessels with lumbering floating castles.</p><p class=\"prose-p\">Lord Howard and Drake counterattacked using faster race-built ships designed by John Hawkins. Rather than grappling, the nimble English ships delivered rapid naval <strong>broadside</strong> firepower, firing cannons from afar using long-range brass <strong>culverin</strong> guns that battered the Spanish formation while staying out of reach.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> On 29 July 1588, 130 ships of the Spanish Armada entered the English Channel under the Duke of Medina Sidonia. The tall Spanish warships sailed in a tight crescent formation to shield slow supply vessels. Spanish captains hoped to grapple English ships and board them with armed soldiers.</p><p class=\"prose-p\">Lord Howard and Sir Francis Drake fought back using faster, lower \"race-built\" galleons designed by Sir John Hawkins. Staying safely beyond boarding reach, nimble English ships fired rapid <strong>broadsides</strong>. Their long-range brass cannons, called <strong>culverins</strong>, battered the high Spanish hulls from afar.</p>",
           "stage_hook_map": {
             "id": "mrp7-l3-spanish-armada-voyage-wrecks-map",
             "image": "/images/monarchy_religion_power/maps/mrp7_map_l3_spanish_armada_voyage_wrecks_1588.svg",
@@ -4362,7 +4376,7 @@ export default {
         {
           "act": 4,
           "title": "Midnight Hellburners at Calais (7–8 August 1588)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> On 7 August, the Armada anchored at Calais, waiting for Parma’s delayed troops. Trapped in a vulnerable open <strong>anchorage</strong>, the Spanish were terrorized at midnight when English captains launched eight burning ghost ships coated in pitch and gunpowder directly toward their fleet.</p><p class=\"prose-p\">Panicked Spanish captains shouted orders for cutting anchor ropes in panic to escape the blazing <strong>fireship</strong> threat. Scattering in the dark into the open North Sea, the Armada lost its defensive crescent formation forever, leaving individual vessels helpless against English gunfire.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> On 7 August 1588, the Armada anchored off the exposed port of Calais to meet the Duke of Parma’s army from the Netherlands. Parma’s troops were delayed inland, leaving Spanish ships waiting in open water. At midnight, Francis Drake and English captains steered eight blazing <strong>fireships</strong> packed with pitch and gunpowder toward Calais.</p><p class=\"prose-p\">Fearing giant floating bombs, the Spanish crews were <strong>terrorised</strong> in the dark. Captains cut their anchor ropes in panic and scattered into the North Sea. In a single night, Spain’s protective crescent formation was broken forever.</p>",
           "source": {
             "id": "monarchy_religion_power_l3_src_d",
             "letter": "D",
@@ -4380,7 +4394,8 @@ export default {
             "teacher_notes": {
               "hinge_question": "Why was panic in the dark more dangerous to the Armada than a pitched battle by day?",
               "source_context": "At midnight on 7–8 August 1588, English fireships scattered the Armada off Calais. **Hinge Question:** Why was panic in the dark more dangerous to the Armada than a pitched battle by day?"
-            }
+            },
+            "source_context": "At midnight on 7 August 1588, Lord Howard and Drake launched eight loaded fireships towards Calais roads, scattering the Spanish fleet into open waters."
           },
           "sources": [
             {
@@ -4400,10 +4415,11 @@ export default {
               "teacher_notes": {
                 "hinge_question": "Why was panic in the dark more dangerous to the Armada than a pitched battle by day?",
                 "source_context": "At midnight on 7–8 August 1588, English fireships scattered the Armada off Calais. **Hinge Question:** Why was panic in the dark more dangerous to the Armada than a pitched battle by day?"
-              }
+              },
+              "source_context": "At midnight on 7 August 1588, Lord Howard and Drake launched eight loaded fireships towards Calais roads, scattering the Spanish fleet into open waters."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> On 7 August, the Armada anchored at Calais, waiting for Parma’s delayed troops. Trapped in a vulnerable open <strong>anchorage</strong>, the Spanish were terrorized at midnight when English captains launched eight burning ghost ships coated in pitch and gunpowder directly toward their fleet.</p><p class=\"prose-p\">Panicked Spanish captains shouted orders for cutting anchor ropes in panic to escape the blazing <strong>fireship</strong> threat. Scattering in the dark into the open North Sea, the Armada lost its defensive crescent formation forever, leaving individual vessels helpless against English gunfire.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> On 7 August 1588, the Armada anchored off the exposed port of Calais to meet the Duke of Parma’s army from the Netherlands. Parma’s troops were delayed inland, leaving Spanish ships waiting in open water. At midnight, Francis Drake and English captains steered eight blazing <strong>fireships</strong> packed with pitch and gunpowder toward Calais.</p><p class=\"prose-p\">Fearing giant floating bombs, the Spanish crews were <strong>terrorised</strong> in the dark. Captains cut their anchor ropes in panic and scattered into the North Sea. In a single night, Spain’s protective crescent formation was broken forever.</p>",
           "image": "/images/spanish_armada_1588_ryther_maritime_museum_auth.jpg",
           "image_alt": "1590 hand-coloured chart of the Spanish Armada’s route through the Channel and around Britain by Robert Adams and Augustine Ryther",
           "caption": "Hand-coloured Elizabethan naval chart by Robert Adams and Augustine Ryther (1590, National Maritime Museum, Greenwich), tracing the Armada’s scatter from Calais northward around Scotland and Ireland."
@@ -4411,7 +4427,7 @@ export default {
         {
           "act": 5,
           "title": "Gravelines & The Protestant Wind (August–September 1588)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> At the Battle of Gravelines, English warships closed in, blasting wooden hulls of each Spanish <strong>galleon</strong> at point-blank range. Blown northward into fierce North Sea gales, Medina Sidonia had no choice but to steer his battered fleet around Scotland and Ireland.</p><p class=\"prose-p\">Furious Atlantic storms drove dozens of ships onto jagged Irish rocks, causing devastating shipwrecks. Only sixty-seven damaged vessels limped back to Spain. Elizabeth celebrated divine <strong>providence</strong>, striking a famous medal declaring: 'God blew and they were scattered', cementing England’s naval and Protestant identity.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> On 8 August 1588, English warships attacked the scattered Spaniards at the Battle of Gravelines, blasting wooden <strong>galleon</strong> hulls at close range. Strong winds blew the seasick Duke of Medina Sidonia northward into the North Sea. With the Channel blocked, Spanish captains had to circumnavigate Scotland and Ireland to reach home.</p><p class=\"prose-p\">Fierce Atlantic storms smashed dozens of leaking ships against rocky Irish and Scottish cliffs. Only sixty-seven damaged vessels limped back to Spain. Joyful Elizabeth struck a medal reading \"God blew and they were scattered\", celebrating Protestant England’s survival.</p>",
           "source": {
             "id": "monarchy_religion_power_l3_src_e",
             "letter": "E",
@@ -4429,7 +4445,8 @@ export default {
             "teacher_notes": {
               "hinge_question": "Did England win because of naval superior gunnery or because of North Atlantic gale force winds?",
               "source_context": "Struck in 1588, this medal proclaimed that God intervened to scatter the Spanish Armada. **Hinge Question:** Did England win because of naval superior gunnery or because of North Atlantic gale force winds?"
-            }
+            },
+            "source_context": "Following the Battle of Gravelines, prevailing south-westerly gales drove the Armada north into the Atlantic, wrecking dozens of ships on Irish shores."
           },
           "sources": [
             {
@@ -4449,10 +4466,11 @@ export default {
               "teacher_notes": {
                 "hinge_question": "Did England win because of naval superior gunnery or because of North Atlantic gale force winds?",
                 "source_context": "Struck in 1588, this medal proclaimed that God intervened to scatter the Spanish Armada. **Hinge Question:** Did England win because of naval superior gunnery or because of North Atlantic gale force winds?"
-              }
+              },
+              "source_context": "Following the Battle of Gravelines, prevailing south-westerly gales drove the Armada north into the Atlantic, wrecking dozens of ships on Irish shores."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> At the Battle of Gravelines, English warships closed in, blasting wooden hulls of each Spanish <strong>galleon</strong> at point-blank range. Blown northward into fierce North Sea gales, Medina Sidonia had no choice but to steer his battered fleet around Scotland and Ireland.</p><p class=\"prose-p\">Furious Atlantic storms drove dozens of ships onto jagged Irish rocks, causing devastating shipwrecks. Only sixty-seven damaged vessels limped back to Spain. Elizabeth celebrated divine <strong>providence</strong>, striking a famous medal declaring: 'God blew and they were scattered', cementing England’s naval and Protestant identity.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> On 8 August 1588, English warships attacked the scattered Spaniards at the Battle of Gravelines, blasting wooden <strong>galleon</strong> hulls at close range. Strong winds blew the seasick Duke of Medina Sidonia northward into the North Sea. With the Channel blocked, Spanish captains had to circumnavigate Scotland and Ireland to reach home.</p><p class=\"prose-p\">Fierce Atlantic storms smashed dozens of leaking ships against rocky Irish and Scottish cliffs. Only sixty-seven damaged vessels limped back to Spain. Joyful Elizabeth struck a medal reading \"God blew and they were scattered\", celebrating Protestant England’s survival.</p>",
           "image": "/images/upgraded/ks3-early/mrp_l3_b4_armada_shipwreck_ireland_1588.jpg",
           "image_alt": "19th-century engraving of a storm-battered Spanish Armada warship smashing onto jagged Irish cliffs at Port-na-Spaniagh in 1588",
           "caption": "Wreck of a Spanish Armada warship on the jagged basalt cliffs of Port-na-Spaniagh, County Antrim (October 1588), after North Sea gales forced the Duke of Medina Sidonia’s battered fleet northward around Scotland and Ireland."
@@ -4472,7 +4490,7 @@ export default {
           "content": "His Holiness promises to give to the Catholic King, as soon as his fleet shall have set foot on English territory, a million ducats of gold... to aid in so holy and pious an undertaking, which is designed for the total extirpation of heresy and the restoration of that ancient kingdom to the Holy Catholic Church.",
           "question_badge": "HOLY CRUSADE & GLOBAL GEOPOLITICS",
           "question": "How does Source A illustrate that the Spanish Armada was regarded as a sacred international crusade rather than a simple territorial war?",
-          "model_answer": "Pope Sixtus V offered one million ducats of gold and full spiritual remission of sins for troops participating in the 'Enterprise of England'. This shows that Philip II acted not merely as King of Spain, but as the military champion of the Counter-Reformation tasked with crushing northern Protestant heresy.",
+          "model_answer": "Pope Sixtus V offered one million ducats of gold and full spiritual forgiveness of sins for troops participating in the 'Enterprise of England'. This shows that Philip II acted not merely as King of Spain, but as the military champion of the Counter-Reformation tasked with crushing northern Protestant heresy.",
           "context": "Following the execution of Mary Stuart and Elizabeth's Treaty of Nonsuch aiding Dutch rebels, Philip II assembled the Armada with papal blessing.",
           "teacher_notes": {
             "hinge_question": "Did Philip II launch the Armada out of genuine religious duty or strategic imperial ambition?",
@@ -4586,7 +4604,7 @@ export default {
           },
           {
             "objective": "Evaluate the decisive impact of the Calais fireships and Atlantic storms.",
-            "primer": "Examine Sections 3.4 and 3.5. Emphasize that cutting anchors at Calais left the Spanish unable to shelter when the storms hit Scotland and Ireland.",
+            "primer": "Examine Sections 3.4 and 3.5. Emphasise that cutting anchors at Calais left the Spanish unable to shelter when the storms hit Scotland and Ireland.",
             "question": "Would the Spanish fleet have survived the Atlantic gales if they had not cut their anchors at Calais?"
           }
         ],
@@ -4677,12 +4695,12 @@ export default {
             "structure_strip": [
               {
                 "col": "1. Identify Feature",
-                "prompt": "Name a specific design feature such as sleeker, lower-profile hulls or long-range culverin gun decks [3.3].",
+                "prompt": "Name a specific design feature such as sleeker, lower-profile hulls or long-range culverin gun decks.",
                 "starter": "One key feature of the English race-built warships designed by Sir John Hawkins was their sleek, low-profile hull design..."
               },
               {
                 "col": "2. Supporting Detail",
-                "prompt": "Explain how removing high bow and stern castles increased speed and manoeuvrability, letting English ships fire broadsides from afar without being boarded [3.3].",
+                "prompt": "Explain how removing high bow and stern castles increased speed and manoeuvrability, letting English ships fire broadsides from afar without being boarded.",
                 "starter": "In detail, this involved cutting down towering forecastles so English galleons could sail faster and..."
               }
             ],
@@ -4707,7 +4725,7 @@ export default {
           },
           "hints": [
             "Point: Identify one clear feature of Hawkins’s race-built galleons (streamlined hull profile or long-range artillery configuration).",
-            "Evidence: Cite the removal of towering medieval forecastles, longer narrower keels, and heavy long-range culverin cannons mounted on four-wheeled carriages [3.3].",
+            "Evidence: Cite the removal of towering medieval forecastles, longer narrower keels, and heavy long-range culverin cannons mounted on four-wheeled carriages.",
             "Explanation: Show how this let English captains out-sail heavier Spanish galleons, stay out of grappling range, and reload broadsides rapidly."
           ],
           "model_answer": "One key feature of the English race-built warships designed by Sir John Hawkins was their streamlined, low-profile hull design built for speed and long-range gunnery. In detail, Hawkins cut down the towering forecastles and sterncastles found on traditional warships and lengthened the keel, making English galleons far faster and more manoeuvrable in Channel winds. Armed with long-range culverin cannons on fast-reloading carriages, these ships could stay safely outside Spanish boarding range while pounding enemy hulls with repeated broadsides.",
@@ -4734,12 +4752,12 @@ export default {
               },
               {
                 "col": "2. Tactical Turning Point",
-                "prompt": "Evaluate how eight midnight fireships at Calais forced Spanish captains to cut their anchor cables in panic, scattering their defensive formation [3.4].",
+                "prompt": "Evaluate how eight midnight fireships at Calais forced Spanish captains to cut their anchor cables in panic, scattering their defensive formation.",
                 "starter": "A decisive turning point occurred on the night of 7–8 August at Calais when the English launched eight burning fireships..."
               },
               {
                 "col": "3. Retreat & Adverse Conditions",
-                "prompt": "Explain how close-range English broadsides at Gravelines and fierce North Sea and Atlantic gales wrecked the anchorless fleet around Scotland and Ireland [3.5].",
+                "prompt": "Explain how close-range English broadsides at Gravelines and fierce North Sea and Atlantic gales wrecked the anchorless fleet around Scotland and Ireland.",
                 "starter": "Consequently, at the Battle of Gravelines the scattered Spanish ships were pounded at close range, which ultimately resulted in..."
               }
             ],
@@ -4770,9 +4788,9 @@ export default {
             ]
           },
           "hints": [
-            "Beginning (Trigger): Trace the Armada’s 130 ships entering the Channel in July 1588 in crescent formation while English race-built ships harried them from afar toward Calais [3.3].",
-            "Middle (Development): Explain why anchoring at Calais to await Parma’s army exposed the Spanish to eight midnight fireships, forcing captains to cut their anchor cables [3.4].",
-            "End (Outcome): Show how breaking formation enabled destructive English broadsides at Gravelines and forced the anchorless fleet north into Atlantic gales off Scotland and Ireland [3.5]."
+            "Beginning (Trigger): Trace the Armada’s 130 ships entering the Channel in July 1588 in crescent formation while English race-built ships harried them from afar toward Calais.",
+            "Middle (Development): Explain why anchoring at Calais to await Parma’s army exposed the Spanish to eight midnight fireships, forcing captains to cut their anchor cables.",
+            "End (Outcome): Show how breaking formation enabled destructive English broadsides at Gravelines and forced the anchorless fleet north into Atlantic gales off Scotland and Ireland."
           ],
           "model_answer": "Initially, in July 1588, King Philip II’s 130 warships entered the English Channel under the Duke of Medina Sidonia in a tight defensive crescent formation, aiming to link up with the Duke of Parma’s army in the Netherlands. Using faster race-built galleons and long-range culverin cannons, Lord Howard and Sir Francis Drake harried the Armada up the Channel without letting the Spanish board, forcing Medina Sidonia to anchor off Calais.<br><br>A decisive turning point occurred around midnight on 7–8 August when the English sent eight blazing fireships packed with pitch and gunpowder drifting toward the crowded Calais anchorage. In panic, Spanish captains cut their heavy anchor cables and scattered into the dark, shattering their protective crescent.<br><br>Consequently, on 8 August at the Battle of Gravelines, English gunners closed in and battered the disorganised Spanish hulls. Unable to return down the Channel or anchor safely, the damaged fleet was driven north into fierce Atlantic gales ('the Protestant Wind'), wrecking dozens of ships along the coasts of Scotland and Ireland and ending Philip’s invasion.",
           "model": "Initially, in July 1588, King Philip II’s 130 warships entered the English Channel under the Duke of Medina Sidonia in a tight defensive crescent formation, aiming to link up with the Duke of Parma’s army in the Netherlands. Using faster race-built galleons and long-range culverin cannons, Lord Howard and Sir Francis Drake harried the Armada up the Channel without letting the Spanish board, forcing Medina Sidonia to anchor off Calais.<br><br>A decisive turning point occurred around midnight on 7–8 August when the English sent eight blazing fireships packed with pitch and gunpowder drifting toward the crowded Calais anchorage. In panic, Spanish captains cut their heavy anchor cables and scattered into the dark, shattering their protective crescent.<br><br>Consequently, on 8 August at the Battle of Gravelines, English gunners closed in and battered the disorganised Spanish hulls. Unable to return down the Channel or anchor safely, the damaged fleet was driven north into fierce Atlantic gales ('the Protestant Wind'), wrecking dozens of ships along the coasts of Scotland and Ireland and ending Philip’s invasion."
@@ -4820,8 +4838,8 @@ export default {
         },
         {
           "stage": 1,
-          "question": "What was an officially licensed English sea-captain authorized to raid enemy treasure ships called?",
-          "q": "What was an officially licensed English sea-captain authorized to raid enemy treasure ships called?",
+          "question": "What was an officially licensed English sea-captain authorised to raid enemy treasure ships called?",
+          "q": "What was an officially licensed English sea-captain authorised to raid enemy treasure ships called?",
           "options": [
             "A pirate",
             "A privateer",
@@ -4830,7 +4848,7 @@ export default {
           ],
           "answer": "A privateer",
           "a": "A privateer",
-          "explanation": "Privateers like Drake held official letters of marque from Queen Elizabeth authorizing them to attack Spanish shipping."
+          "explanation": "Privateers like Drake held official letters of marque from Queen Elizabeth authorising them to attack Spanish shipping."
         },
         {
           "stage": 1,
@@ -5294,11 +5312,11 @@ export default {
           ],
           "answer": "American silver",
           "a": "American silver",
-          "explanation": "Mines in Potosí and Mexico provided massive silver bullion that funded Spanish military campaigns."
+          "explanation": "Mines in Potosí and Mexico provided massive silver treasure that funded Spanish military campaigns."
         },
         {
-          "question": "What was an officially licensed English sea-captain authorized to raid enemy treasure ships called?",
-          "q": "What was an officially licensed English sea-captain authorized to raid enemy treasure ships called?",
+          "question": "What was an officially licensed English sea-captain authorised to raid enemy treasure ships called?",
+          "q": "What was an officially licensed English sea-captain authorised to raid enemy treasure ships called?",
           "options": [
             "A privateer",
             "A pirate",
@@ -5307,7 +5325,7 @@ export default {
           ],
           "answer": "A privateer",
           "a": "A privateer",
-          "explanation": "Privateers like Drake held official letters of marque from Queen Elizabeth authorizing them to attack Spanish shipping."
+          "explanation": "Privateers like Drake held official letters of marque from Queen Elizabeth authorising them to attack Spanish shipping."
         },
         {
           "question": "What was King Philip II's master strategic plan for invading England officially named?",
@@ -5468,7 +5486,7 @@ export default {
           "focusClue": "Why did King Philip II of Spain send an Armada to conquer England?",
           "para_ref": "[3.1]",
           "paraRef": "[3.1]",
-          "prose_hash": "955e962330"
+          "prose_hash": "da1e485456"
         },
         {
           "step": 2,
@@ -5497,7 +5515,7 @@ export default {
           "focusClue": "How did Francis Drake’s 1587 raid on Cadiz weaken the Spanish fleet?",
           "para_ref": "[3.2]",
           "paraRef": "[3.2]",
-          "prose_hash": "7ce1314c3c"
+          "prose_hash": "69d4e95baa"
         },
         {
           "step": 3,
@@ -5526,7 +5544,7 @@ export default {
           "focusClue": "How did faster English ships outfight the Armada in the Channel?",
           "para_ref": "[3.3]",
           "paraRef": "[3.3]",
-          "prose_hash": "0503ecb20a"
+          "prose_hash": "458b7511e9"
         },
         {
           "step": 4,
@@ -5555,7 +5573,7 @@ export default {
           "focusClue": "How did burning fireships at Calais break the Spanish fleet’s shape?",
           "para_ref": "[3.4]",
           "paraRef": "[3.4]",
-          "prose_hash": "bc80e5a439"
+          "prose_hash": "f9e78ccad2"
         },
         {
           "step": 5,
@@ -5584,7 +5602,7 @@ export default {
           "focusClue": "How did the Battle of Gravelines and fierce storms wreck Spain’s fleet?",
           "para_ref": "[3.5]",
           "paraRef": "[3.5]",
-          "prose_hash": "ba618a8c2f"
+          "prose_hash": "fd08f01819"
         }
       ],
       "visual_story_sheet": {
@@ -5672,7 +5690,7 @@ export default {
             "date": "Late 1588",
             "img": "/images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg",
             "mode": "landscape",
-            "pos": "center 20%",
+            "pos": "centre 20%",
             "stat": "1588 Medal: “God Blew and They Were Scattered”",
             "html": "Elizabeth struck medals praising the <strong>“Protestant Wind”</strong>: nimble <strong>broadside gunnery</strong> reshaped sea warfare and kept <strong>England independent</strong> from Catholic Spain.",
             "spoken": "Half of Philip’s great fleet never saw Spain again. <short pause> Elizabeth struck medals praising the “Protestant Wind” : nimble broadside gunnery reshaped sea warfare and kept England independent from Catholic Spain.",
@@ -5699,7 +5717,7 @@ export default {
       "vocab_cloze_text": "In 1588, Philip II of Spain launched a Catholic [Crusade] to overthrow Elizabeth I, despite English [Privateer] Francis Drake raiding Spanish supplies at Cadiz in 1587. In the English Channel, nimble race-built warships outmanoeuvred each towering Spanish [Galleon], firing long-range [Broadside] volleys. On the night of 7–8 August, eight blazing [Fireship] vessels scattered Spain’s fleet at Calais before Atlantic storms completed what Protestants hailed as divine [Providence].",
       "banner_image": "/images/eee/kt2/wieringen_spanish_armada_banner.jpg",
       "hero_image": "/images/eee/kt2/wieringen_spanish_armada_banner.jpg",
-      "banner_position": "center 35%",
+      "banner_position": "centre 35%",
       "enquiry_question": "Why did Philip II’s Spanish Armada fail to invade England in 1588?",
       "enquiryQuestion": "Why did Philip II’s Spanish Armada fail to invade England in 1588?",
       "banner_caption": "Cornelis Claesz van Wieringen’s The Spanish Armada off the English Coast (c. 1620–1625), showing English race-built galleons engaging Philip II’s towering warships in the Channel in 1588.",
@@ -5713,12 +5731,12 @@ export default {
       "subtitle": "From the Battle of Naseby to Parliamentary Sovereignty",
       "skill": "Causation & Constitutional Change",
       "card_image": "/images/ks3_mrp/mrp_l4_card_cromwell_at_dunbar_gow.jpg",
-      "card_position": "center 65%",
+      "card_position": "centre 65%",
       "banner": {
         "image": "/images/upgraded/ks3-early/mrp_l4_banner_william_landing_torbay_1688.jpg",
         "alt": "Engraving after J. M. W. Turner's painting The Prince of Orange, William III, Embarked from Holland, and Landed at Torbay, November 4th, 1688, after a Stormy Passage showing Dutch warships and rowboats in rolling Channel surf",
         "caption": "William Miller after J. M. W. Turner, The Prince of Orange Landing at Torbay, November 1688 (published 1852 after 1832 Tate painting): William of Orange's Protestant fleet arriving off Devon during the Glorious Revolution.",
-        "position": "center 72%"
+        "position": "centre 72%"
       },
       "margin_spine": [
         {
@@ -5756,7 +5774,7 @@ export default {
             "trigger": "Charles I governed for eleven years without summoning Parliament, unlawfully levying coastal Ship Money on landlocked inland towns to bypass parliamentary taxation.",
             "connective": "Provoked constitutional fury across the gentry and united MPs against royal tyranny when bankruptcy forced Charles to recall Parliament in 1640.",
             "question": "Why did Charles I’s eleven years of Personal Rule anger English MPs?",
-            "prose_hash": "14a36b576a"
+            "prose_hash": "d888cfe949"
           },
           {
             "step": 2,
@@ -5768,7 +5786,7 @@ export default {
             "trigger": "Charles I breached parliamentary privilege by personally marching 400 armed guards into the House of Commons to arrest five leading parliamentary opponents.",
             "connective": "Irrevocably shattered political trust, forced the King to flee London, and led both sides to raise rival armies, initiating open civil war in August 1642.",
             "question": "How did Charles’s failed raid on the Five MPs start a civil war?",
-            "prose_hash": "c5230e450e"
+            "prose_hash": "5b42ade677"
           },
           {
             "step": 3,
@@ -5780,7 +5798,7 @@ export default {
             "trigger": "Parliament created the professional, meritocratic New Model Army, whose disciplined redcoat cavalry crushed the Royalist forces at the decisive Battle of Naseby.",
             "connective": "Destroyed Charles I’s main military forces and captured his secret correspondence, exposing his treacherous plans to recruit foreign and Catholic armies.",
             "question": "How did the New Model Army defeat Charles I at Naseby in 1645?",
-            "prose_hash": "096a152790"
+            "prose_hash": "e9988e09b8"
           },
           {
             "step": 4,
@@ -5792,7 +5810,7 @@ export default {
             "trigger": "The Army purged moderate MPs from Parliament, establishing a High Court that tried and publicly beheaded Charles I outside Whitehall for high treason against his people.",
             "connective": "Destroyed the mystical doctrine of the Divine Right of Kings, abolished the monarchy, and declared England a republic (Commonwealth).",
             "question": "Why was King Charles I put on trial and beheaded in January 1649?",
-            "prose_hash": "b6ccc5c890"
+            "prose_hash": "9f94b8f897"
           },
           {
             "step": 5,
@@ -5804,7 +5822,7 @@ export default {
             "trigger": "Following the flight of Catholic James II, Parliament invited William and Mary to take the throne only after swearing strict allegiance to the 1689 Bill of Rights.",
             "connective": "Permanently prohibited monarchs from suspending laws, levying taxes, or maintaining armies without Parliament, establishing modern constitutional monarchy.",
             "question": "How did the Glorious Revolution and 1689 Bill of Rights limit kings?",
-            "prose_hash": "9268d95a57"
+            "prose_hash": "3796e5ceeb"
           }
         ]
       },
@@ -5880,7 +5898,7 @@ export default {
         {
           "act": 1,
           "title": "The Eleven Years’ Tyranny (1629–1640)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Believing in the absolute <strong>Divine Right</strong> of Kings, Charles I insisted monarchs answered only to God. When MPs challenged his religious policy and taxation in 1629, Charles dismissed Parliament and ruled for eleven years with no MPs, a period opponents branded the 'Eleven Years' Tyranny' or <strong>Personal Rule</strong>.</p><p class=\"prose-p\">To raise funds without Parliament, Charles levied <strong>Ship Money</strong> on inland towns, an ancient naval tax traditionally charged only to coastal counties. In 1637, wealthy landowner John Hampden refuses to pay, sparking widespread tax boycotts across England.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Crowned in 1625, Stuart monarch King Charles I believed firmly in the <strong>Divine Right of Kings</strong>. He insisted that kings were appointed directly by God and could not be questioned by Parliament. In 1629, after MPs challenged his taxes, Charles dismissed Parliament and began eleven years of <strong>Personal Rule</strong>.</p><p class=\"prose-p\">To raise money without MPs, Charles forced inland towns to pay <strong>Ship Money</strong>, an ancient coastal naval tax. In 1637, wealthy MP John Hampden refused to pay this inland demand. His narrow court defeat stirred angry tax protests across England.</p>",
           "source": {
             "id": "monarchy_religion_power_l4_src_a",
             "letter": "A",
@@ -5899,6 +5917,7 @@ export default {
               "hinge_question": "Can an absolutist king rule indefinitely without parliamentary taxation?",
               "source_context": "Van Dyck's portrait captured Charles I's divine right ideology during his 11-year Personal Rule. **Hinge Question:** Can an absolutist king rule indefinitely without parliamentary taxation?"
             },
+            "source_context": "Between 1629 and 1640, Charles I ruled without calling Parliament (the 'Eleven Years\\' Tyranny'), raising illegal revenues through Ship Money and Distraint of Knighthood.",
             "image_alt": "1635–1636 oil painting Charles I in Three Positions by Sir Anthony van Dyck (Royal Collection RCIN 404420), depicting King Charles I in left profile, full-face, and right three-quarter view wearing silk doublets, lace collars, and the blue Garter ribbon."
           },
           "sources": [
@@ -5920,18 +5939,19 @@ export default {
                 "hinge_question": "Can an absolutist king rule indefinitely without parliamentary taxation?",
                 "source_context": "Van Dyck's portrait captured Charles I's divine right ideology during his 11-year Personal Rule. **Hinge Question:** Can an absolutist king rule indefinitely without parliamentary taxation?"
               },
+              "source_context": "Between 1629 and 1640, Charles I ruled without calling Parliament (the 'Eleven Years\\' Tyranny'), raising illegal revenues through Ship Money and Distraint of Knighthood.",
               "image_alt": "1635–1636 oil painting Charles I in Three Positions by Sir Anthony van Dyck (Royal Collection RCIN 404420), depicting King Charles I in left profile, full-face, and right three-quarter view wearing silk doublets, lace collars, and the blue Garter ribbon."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Believing in the absolute <strong>Divine Right</strong> of Kings, Charles I insisted monarchs answered only to God. When MPs challenged his religious policy and taxation in 1629, Charles dismissed Parliament and ruled for eleven years with no MPs, a period opponents branded the 'Eleven Years' Tyranny' or <strong>Personal Rule</strong>.</p><p class=\"prose-p\">To raise funds without Parliament, Charles levied <strong>Ship Money</strong> on inland towns, an ancient naval tax traditionally charged only to coastal counties. In 1637, wealthy landowner John Hampden refuses to pay, sparking widespread tax boycotts across England.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Crowned in 1625, Stuart monarch King Charles I believed firmly in the <strong>Divine Right of Kings</strong>. He insisted that kings were appointed directly by God and could not be questioned by Parliament. In 1629, after MPs challenged his taxes, Charles dismissed Parliament and began eleven years of <strong>Personal Rule</strong>.</p><p class=\"prose-p\">To raise money without MPs, Charles forced inland towns to pay <strong>Ship Money</strong>, an ancient coastal naval tax. In 1637, wealthy MP John Hampden refused to pay this inland demand. His narrow court defeat stirred angry tax protests across England.</p>",
           "image": "/images/monarchy_religion_power/john_hampden_portrait.jpg",
           "image_alt": "17th-century portrait engraving of Parliamentary MP John Hampden in armour",
-          "caption": "John Hampden (c. 1595–1643), Buckinghamshire landowner and MP whose 1637 legal challenge against King Charles I’s inland Ship Money tax galvanized national resistance to the Eleven Years’ Personal Rule."
+          "caption": "John Hampden (c. 1595–1643), Buckinghamshire landowner and MP whose 1637 legal challenge against King Charles I’s inland Ship Money tax galvanised national resistance to the Eleven Years’ Personal Rule."
         },
         {
           "act": 2,
           "title": "The Breakdown of Trust (1640–1642)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Scottish rebellion forced Charles to recall Parliament in 1640. Furious MPs dismantled royal courts and pursued the <strong>impeachment</strong> of Charles's closest ministers. Tensions exploded on 4 January 1642, when armed royal guards raid the Commons chamber as Charles attempted to arrest Five MPs for high treason.</p><p class=\"prose-p\">Warned beforehand, the Five MPs escape by river boat into the protective shelter of the City of London. Humiliated and furious, Charles fled London. In August 1642, the King raises war flag at Nottingham, plunging England into brutal civil war.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In 1640, a Scottish rebellion against royal prayer books forced bankrupt Charles to end Personal Rule and recall Parliament. Furious MPs shut royal courts and put the king’s chief ministers on trial through <strong>impeachment</strong>. On 4 January 1642, Charles marched armed guards into the Commons chamber to arrest Five MPs.</p><p class=\"prose-p\">Warned minutes beforehand, the targeted Five MPs escaped by river boat into the City of London. Humiliated by London crowds, Charles fled north from the capital. In August 1642, he raised his Royal Standard at Nottingham, plunging England into civil war.</p>",
           "image": "/images/ks3_mrp/mrp_l4_b1_archbishop_william_laud_vandyck.jpg",
           "image_alt": "c. 1638 oil portrait from the workshop of Sir Anthony van Dyck showing William Laud, Archbishop of Canterbury, in black square cap, white lawn rochet sleeves, and black chimere leaning beside a stone column.",
           "caption": "William Laud (1573–1645), Archbishop of Canterbury under Charles I (Workshop of Sir Anthony van Dyck, c. 1638, State Hermitage Museum): Laud's ceremonial High Church reforms and Star Chamber punishments inflamed Puritan MPs as trust collapsed between 1640 and 1642.",
@@ -5953,7 +5973,10 @@ export default {
             "teacher_notes": {
               "hinge_question": "Was the Grand Remonstrance a reasonable safeguard of English liberties or an unconstitutional coup by Parliament?",
               "source_context": "In December 1641, Parliament presented the Grand Remonstrance, precipitating the Civil War. **Hinge Question:** Was the Grand Remonstrance a reasonable safeguard of English liberties or an unconstitutional coup by Parliament?"
-            }
+            },
+            "source_context": "Passed by only 11 votes in November 1641, the Grand Remonstrance split Parliament and provoked Charles into his failed attempt to arrest the Five Members in January 1642.",
+            "studio_audio": "/audio/sources/monarchy_religion_power/lesson_4_sB.mp3",
+            "studio_voice_label": "The Grand Remonstrance"
           },
           "sources": [
             {
@@ -5975,16 +5998,17 @@ export default {
                 "hinge_question": "Was the Grand Remonstrance a reasonable safeguard of English liberties or an unconstitutional coup by Parliament?",
                 "source_context": "In December 1641, Parliament presented the Grand Remonstrance, precipitating the Civil War. **Hinge Question:** Was the Grand Remonstrance a reasonable safeguard of English liberties or an unconstitutional coup by Parliament?"
               },
+              "source_context": "Passed by only 11 votes in November 1641, the Grand Remonstrance split Parliament and provoked Charles into his failed attempt to arrest the Five Members in January 1642.",
               "studio_audio": "/audio/sources/monarchy_religion_power/lesson_4_sB.mp3",
               "studio_voice_label": "The Grand Remonstrance"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Scottish rebellion forced Charles to recall Parliament in 1640. Furious MPs dismantled royal courts and pursued the <strong>impeachment</strong> of Charles's closest ministers. Tensions exploded on 4 January 1642, when armed royal guards raid the Commons chamber as Charles attempted to arrest Five MPs for high treason.</p><p class=\"prose-p\">Warned beforehand, the Five MPs escape by river boat into the protective shelter of the City of London. Humiliated and furious, Charles fled London. In August 1642, the King raises war flag at Nottingham, plunging England into brutal civil war.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In 1640, a Scottish rebellion against royal prayer books forced bankrupt Charles to end Personal Rule and recall Parliament. Furious MPs shut royal courts and put the king’s chief ministers on trial through <strong>impeachment</strong>. On 4 January 1642, Charles marched armed guards into the Commons chamber to arrest Five MPs.</p><p class=\"prose-p\">Warned minutes beforehand, the targeted Five MPs escaped by river boat into the City of London. Humiliated by London crowds, Charles fled north from the capital. In August 1642, he raised his Royal Standard at Nottingham, plunging England into civil war.</p>"
         },
         {
           "act": 3,
           "title": "War & The New Model Army (1642–1648)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Early royalist victories exposed Parliament's weak regional militias. In 1645, Parliament created the revolutionary <strong>New Model Army</strong>: Britain’s first professional national force of full-time paid redcoats, promoted purely on merit rather than noble birth, commanded by Sir Thomas Fairfax and Oliver Cromwell.</p><p class=\"prose-p\">At the decisive Battle of Naseby in June 1645, Cromwell’s cavalry charges smashed the King’s flanks. Royalists routed and captured surrendered their artillery and private royal correspondence, completely destroying Charles’s military hopes and sealing Parliamentary victory.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Early Civil War battles brought deadlock because local militias hated marching far from home. In 1645, Oliver Cromwell and MPs formed a professional national army called the <strong>New Model Army</strong>, led by Sir Thomas Fairfax and Cromwell. Its full-time soldiers and officers were promoted purely on merit rather than noble birth.</p><p class=\"prose-p\">That strict discipline proved decisive at the Battle of Naseby in June 1645. Cromwell’s cavalry wheeled round and smashed the king’s main Royalist army. Capturing Charles’s cannons and secret letters destroyed his remaining hopes of battlefield victory.</p>",
           "source": {
             "id": "monarchy_religion_power_l4_src_c",
             "letter": "C",
@@ -6002,7 +6026,8 @@ export default {
             "teacher_notes": {
               "hinge_question": "Why was meritocratic promotion in the New Model Army more effective than aristocratic lineage in the Royalist cavalry?",
               "source_context": "On 14 June 1645, Cromwell and Fairfax destroyed the Royalist army at Naseby. **Hinge Question:** Why was meritocratic promotion in the New Model Army more effective than aristocratic lineage in the Royalist cavalry?"
-            }
+            },
+            "source_context": "On 14 June 1645, the New Model Army destroyed Charles I's main field army at Naseby, capturing royal baggage containing secret letters proving Charles sought foreign Catholic troops."
           },
           "sources": [
             {
@@ -6022,10 +6047,11 @@ export default {
               "teacher_notes": {
                 "hinge_question": "Why was meritocratic promotion in the New Model Army more effective than aristocratic lineage in the Royalist cavalry?",
                 "source_context": "On 14 June 1645, Cromwell and Fairfax destroyed the Royalist army at Naseby. **Hinge Question:** Why was meritocratic promotion in the New Model Army more effective than aristocratic lineage in the Royalist cavalry?"
-              }
+              },
+              "source_context": "On 14 June 1645, the New Model Army destroyed Charles I's main field army at Naseby, capturing royal baggage containing secret letters proving Charles sought foreign Catholic troops."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Early royalist victories exposed Parliament's weak regional militias. In 1645, Parliament created the revolutionary <strong>New Model Army</strong>: Britain’s first professional national force of full-time paid redcoats, promoted purely on merit rather than noble birth, commanded by Sir Thomas Fairfax and Oliver Cromwell.</p><p class=\"prose-p\">At the decisive Battle of Naseby in June 1645, Cromwell’s cavalry charges smashed the King’s flanks. Royalists routed and captured surrendered their artillery and private royal correspondence, completely destroying Charles’s military hopes and sealing Parliamentary victory.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Early Civil War battles brought deadlock because local militias hated marching far from home. In 1645, Oliver Cromwell and MPs formed a professional national army called the <strong>New Model Army</strong>, led by Sir Thomas Fairfax and Cromwell. Its full-time soldiers and officers were promoted purely on merit rather than noble birth.</p><p class=\"prose-p\">That strict discipline proved decisive at the Battle of Naseby in June 1645. Cromwell’s cavalry wheeled round and smashed the king’s main Royalist army. Capturing Charles’s cannons and secret letters destroyed his remaining hopes of battlefield victory.</p>",
           "image": "/images/ks3_mrp/mrp_l4_b2_sir_thomas_fairfax_portrait.jpg",
           "image_alt": "Mid-17th-century oil portrait by Robert Walker and studio showing Parliamentary Commander-in-Chief General Sir Thomas Fairfax in polished black steel breastplate and plain white linen collar.",
           "caption": "General Sir Thomas Fairfax (1612–1671) in steel armour (painted by Robert Walker and studio, National Portrait Gallery, London): Appointed Commander-in-Chief of Parliament's professional New Model Army in 1645 alongside Oliver Cromwell, routing King Charles I's forces at Naseby."
@@ -6033,7 +6059,7 @@ export default {
         {
           "act": 4,
           "title": "The Trial & Execution of Charles I (1648–1649)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Charles refused to accept defeat, sparking a second civil war by plotting with Scottish allies. Determined to punish the 'man of blood', Colonel Pride used troops to purge Parliament; the Army kicks out moderate MPs, leaving a radical 'Rump'.</p><p class=\"prose-p\">In January 1649, Charles was a king put on trial for treason before a High Court of Justice. Found guilty of <strong>high treason</strong> against his people, Charles was beheaded outside Whitehall on 30 January 1649, abolishing monarchy and establishing a revolutionary republic.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Even in defeat, Charles secretly plotted with Scottish allies and sparked a brief Second Civil War in 1648. Army leaders decided this \"man of blood\" had to face justice. In December 1648, Colonel Pride arrested moderate MPs in <strong>Pride’s Purge</strong>, leaving behind the Rump Parliament.</p><p class=\"prose-p\">In January 1649, a special High Court of Justice convicted Charles of <strong>high treason</strong> against his own people. The king was beheaded outside Whitehall on 30 January 1649. Weeks later, MPs abolished the monarchy and established a <strong>republican Commonwealth</strong>.</p>",
           "source": {
             "id": "monarchy_religion_power_l4_src_d",
             "letter": "D",
@@ -6051,7 +6077,8 @@ export default {
             "teacher_notes": {
               "hinge_question": "Was the execution of Charles I a lawful trial of a traitor or an armed military coup?",
               "source_context": "On 29 January 1649, 59 commissioners signed the death warrant of King Charles I. **Hinge Question:** Was the execution of Charles I a lawful trial of a traitor or an armed military coup?"
-            }
+            },
+            "source_context": "Following Charles's secret alliance with the Scots in the Second Civil War, the Army purged Parliament (Pride's Purge) and tried the King for treason."
           },
           "sources": [
             {
@@ -6071,10 +6098,11 @@ export default {
               "teacher_notes": {
                 "hinge_question": "Was the execution of Charles I a lawful trial of a traitor or an armed military coup?",
                 "source_context": "On 29 January 1649, 59 commissioners signed the death warrant of King Charles I. **Hinge Question:** Was the execution of Charles I a lawful trial of a traitor or an armed military coup?"
-              }
+              },
+              "source_context": "Following Charles's secret alliance with the Scots in the Second Civil War, the Army purged Parliament (Pride's Purge) and tried the King for treason."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Charles refused to accept defeat, sparking a second civil war by plotting with Scottish allies. Determined to punish the 'man of blood', Colonel Pride used troops to purge Parliament; the Army kicks out moderate MPs, leaving a radical 'Rump'.</p><p class=\"prose-p\">In January 1649, Charles was a king put on trial for treason before a High Court of Justice. Found guilty of <strong>high treason</strong> against his people, Charles was beheaded outside Whitehall on 30 January 1649, abolishing monarchy and establishing a revolutionary republic.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Even in defeat, Charles secretly plotted with Scottish allies and sparked a brief Second Civil War in 1648. Army leaders decided this \"man of blood\" had to face justice. In December 1648, Colonel Pride arrested moderate MPs in <strong>Pride’s Purge</strong>, leaving behind the Rump Parliament.</p><p class=\"prose-p\">In January 1649, a special High Court of Justice convicted Charles of <strong>high treason</strong> against his own people. The king was beheaded outside Whitehall on 30 January 1649. Weeks later, MPs abolished the monarchy and established a <strong>republican Commonwealth</strong>.</p>",
           "image": "/images/monarchy_religion_power/trial_charles_i_westminster_1649.jpg",
           "image_alt": "Historical engraving of the Trial of King Charles I in Westminster Hall, January 1649",
           "caption": "The Trial of King Charles I in Westminster Hall, January 1649 (Library of Congress, LCCN 2003677954). Charles stands wearing his hat in defiance of Lord President John Bradshaw and the High Court of Justice."
@@ -6082,7 +6110,7 @@ export default {
         {
           "act": 5,
           "title": "The Glorious Revolution & The Bill of Rights (1660–1689)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> The 1660 Stuart <strong>Restoration</strong> brought back the Crown, but religious conflict reignited under Catholic King James II. In 1688, Protestant nobles invited Dutch Prince William of Orange to intervene. A Dutch army lands at Torbay, and James II flees the country to France in the Glorious Revolution.</p><p class=\"prose-p\">Parliament offered the crown to William and Mary on strict conditions, enacting the 1689 <strong>Bill of Rights</strong>. Monarchy was permanently bound by the law: kings could neither cancel statutes nor raise taxes without parliamentary consent, cementing constitutional rule.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> After Cromwell’s death, Parliament restored the monarchy under Charles II in the 1660 <strong>Restoration</strong>. Yet fear returned after 1685 under his Catholic brother, King James II. In 1688, seven leading nobles invited Dutch Protestant ruler William of Orange to invade England.</p><p class=\"prose-p\">When William’s Dutch army landed at Torbay, James fled to France in the Glorious Revolution. In February 1689, William and Mary accepted the <strong>Bill of Rights</strong>, barring kings from taxing without Parliament. Forty years after Whitehall’s scaffold, absolute monarchy in England was dead.</p>",
           "image": "/images/ks3_mrp/mrp_l4_b4_coronation_william_mary_westminster_1689.jpg",
           "image_alt": "1689 multi-panel Dutch copperplate etching by Romeyn de Hooghe depicting the joint Westminster Abbey coronation, Bible oath, and royal procession of King William III and Queen Mary II in April 1689.",
           "caption": "Romeyn de Hooghe, The Joint Coronation of King William III and Queen Mary II in Westminster Abbey, April 1689 (Rijksmuseum RP-P-OB-67.721): Following the 1688 Glorious Revolution, William and Mary accepted the Crown bound by parliamentary consent and the 1689 Bill of Rights.",
@@ -6090,10 +6118,10 @@ export default {
             "id": "monarchy_religion_power_l4_src_e",
             "letter": "E",
             "type": "visual",
-            "src": "/images/bill_of_rights.jpg",
-            "image": "/images/bill_of_rights.jpg",
+            "src": "/images/upgraded/ks3-early/mrp_l4_s4_bill_of_rights_1689_text.jpg",
+            "image": "/images/upgraded/ks3-early/mrp_l4_s4_bill_of_rights_1689_text.jpg",
             "title": "Source E (Constitutional Monarchy): The Bill of Rights Parchment Roll (16 December 1689)",
-            "caption": "The landmark statute (Parliamentary Archives HL/PO/PU/1/1689/1W&M2s2n1) establishing that monarchs cannot suspend laws, levy taxes, or raise armies without parliamentary consent.",
+            "caption": "Printed statute text of the 1689 Bill of Rights ('An Act declaring the Rights and Liberties of the Subject, and settling the Succession of the Crown', 1 William & Mary Sess. 2 c. 2), establishing that monarchs cannot suspend laws, levy taxes, or raise standing armies without parliamentary consent.",
             "author": "Convention Parliament of England under William and Mary",
             "date": "16 December 1689",
             "question_badge": "PARLIAMENTARY SUPREMACY & RULE OF LAW",
@@ -6103,17 +6131,18 @@ export default {
             "teacher_notes": {
               "hinge_question": "Did the Bill of Rights give power to ordinary British people or merely to wealthy aristocratic landowners?",
               "source_context": "The 1689 Bill of Rights permanently established parliamentary supremacy over the British Crown. **Hinge Question:** Did the Bill of Rights give power to ordinary British people or merely to wealthy aristocratic landowners?"
-            }
+            },
+            "source_context": "Following the Glorious Revolution of 1688 which ousted the Catholic James II, Parliament presented the Declaration of Rights to William III and Mary II."
           },
           "sources": [
             {
               "id": "monarchy_religion_power_l4_src_e",
               "letter": "E",
               "type": "visual",
-              "src": "/images/bill_of_rights.jpg",
-              "image": "/images/bill_of_rights.jpg",
+              "src": "/images/upgraded/ks3-early/mrp_l4_s4_bill_of_rights_1689_text.jpg",
+              "image": "/images/upgraded/ks3-early/mrp_l4_s4_bill_of_rights_1689_text.jpg",
               "title": "Source E (Constitutional Monarchy): The Bill of Rights Parchment Roll (16 December 1689)",
-              "caption": "The landmark statute (Parliamentary Archives HL/PO/PU/1/1689/1W&M2s2n1) establishing that monarchs cannot suspend laws, levy taxes, or raise armies without parliamentary consent.",
+              "caption": "Printed statute text of the 1689 Bill of Rights ('An Act declaring the Rights and Liberties of the Subject, and settling the Succession of the Crown', 1 William & Mary Sess. 2 c. 2), establishing that monarchs cannot suspend laws, levy taxes, or raise standing armies without parliamentary consent.",
               "author": "Convention Parliament of England under William and Mary",
               "date": "16 December 1689",
               "question_badge": "PARLIAMENTARY SUPREMACY & RULE OF LAW",
@@ -6123,10 +6152,11 @@ export default {
               "teacher_notes": {
                 "hinge_question": "Did the Bill of Rights give power to ordinary British people or merely to wealthy aristocratic landowners?",
                 "source_context": "The 1689 Bill of Rights permanently established parliamentary supremacy over the British Crown. **Hinge Question:** Did the Bill of Rights give power to ordinary British people or merely to wealthy aristocratic landowners?"
-              }
+              },
+              "source_context": "Following the Glorious Revolution of 1688 which ousted the Catholic James II, Parliament presented the Declaration of Rights to William III and Mary II."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> The 1660 Stuart <strong>Restoration</strong> brought back the Crown, but religious conflict reignited under Catholic King James II. In 1688, Protestant nobles invited Dutch Prince William of Orange to intervene. A Dutch army lands at Torbay, and James II flees the country to France in the Glorious Revolution.</p><p class=\"prose-p\">Parliament offered the crown to William and Mary on strict conditions, enacting the 1689 <strong>Bill of Rights</strong>. Monarchy was permanently bound by the law: kings could neither cancel statutes nor raise taxes without parliamentary consent, cementing constitutional rule.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> After Cromwell’s death, Parliament restored the monarchy under Charles II in the 1660 <strong>Restoration</strong>. Yet fear returned after 1685 under his Catholic brother, King James II. In 1688, seven leading nobles invited Dutch Protestant ruler William of Orange to invade England.</p><p class=\"prose-p\">When William’s Dutch army landed at Torbay, James fled to France in the Glorious Revolution. In February 1689, William and Mary accepted the <strong>Bill of Rights</strong>, barring kings from taxing without Parliament. Forty years after Whitehall’s scaffold, absolute monarchy in England was dead.</p>"
         }
       ],
       "sources": [
@@ -6236,7 +6266,7 @@ export default {
         }
       ],
       "teacher_notes": {
-        "primer": "This enquiry examines the constitutional breakdown that culminated in the trial and public execution of Charles I. Students must trace the collision between the Stuart doctrine of the Divine Right of Kings and Parliament’s control over taxation. Emphasize that the regicide in 1649 was not inevitable, but resulted from Charles’s obstinate duplicity, the radicalization of the New Model Army, and the failure of negotiated compromises.",
+        "primer": "This enquiry examines the constitutional breakdown that culminated in the trial and public execution of Charles I. Students must trace the collision between the Stuart doctrine of the Divine Right of Kings and Parliament’s control over taxation. Emphasise that the regicide in 1649 was not inevitable, but resulted from Charles’s obstinate duplicity, the radicalisation of the New Model Army, and the failure of negotiated compromises.",
         "source_context": {
           "Source A": "Between 1629 and 1640, Charles I ruled without calling Parliament (the 'Eleven Years\\' Tyranny'), raising illegal revenues through Ship Money and Distraint of Knighthood. **Hinge Question:** Can an absolutist king rule indefinitely without parliamentary taxation?",
           "Source B": "Passed by only 11 votes in November 1641, the Grand Remonstrance split Parliament and provoked Charles into his failed attempt to arrest the Five Members in January 1642. **Hinge Question:** Was the Grand Remonstrance a reasonable safeguard of English liberties or an unconstitutional coup by Parliament?",
@@ -6251,7 +6281,7 @@ export default {
             "question": "Why did John Hampden’s refusal to pay 20 shillings in Ship Money turn into a national test case?"
           },
           {
-            "objective": "Analyse how the New Model Army defeated the King and radicalized politics.",
+            "objective": "Analyse how the New Model Army defeated the King and radicalised politics.",
             "primer": "Examine Section 4.3. Highlight how meritocratic promotion and Puritan religious conviction made Cromwell’s army a revolutionary political force. Use Source B (Battle of Naseby) to evaluate military factors in the Royalist defeat.",
             "question": "Why did Charles I’s secret pact with the Scots in 1648 make the New Model Army demand his execution as a \"man of blood\"?"
           },
@@ -6356,12 +6386,12 @@ export default {
               },
               {
                 "col": "2. Second Civil War (1648)",
-                "prompt": "Explain how Charles’s secret pact with the Scots restarted bloodshed in 1648 and branded him a treacherous 'man of blood' [4.3].",
+                "prompt": "Explain how Charles’s secret pact with the Scots restarted bloodshed in 1648 and branded him a treacherous 'man of blood'.",
                 "starter": "Furthermore, an additional cause was Charles I’s secret alliance with the Scots, which provoked the Second Civil War in 1648..."
               },
               {
                 "col": "3. Political Radicalisation",
-                "prompt": "Evaluate how the New Model Army carried out Pride’s Purge to remove moderate MPs and establish the High Court of Justice [4.4].",
+                "prompt": "Evaluate how the New Model Army carried out Pride’s Purge to remove moderate MPs and establish the High Court of Justice.",
                 "starter": "Consequently, this culminated in the radicalised New Model Army purging Parliament in December 1648 so that..."
               }
             ],
@@ -6369,7 +6399,7 @@ export default {
               "A decisive factor was...",
               "In particular, this led to...",
               "Furthermore, an additional cause was...",
-              "Crucially, this exacerbated tensions because...",
+              "Crucially, this worsened tensions because...",
               "Consequently, this culminated in..."
             ],
             "word_bank": [
@@ -6389,7 +6419,7 @@ export default {
               "A decisive factor was...",
               "In particular, this led to...",
               "Furthermore, an additional cause was...",
-              "Crucially, this exacerbated tensions because...",
+              "Crucially, this worsened tensions because...",
               "Consequently, this culminated in..."
             ]
           },
@@ -6410,7 +6440,7 @@ export default {
           "image": "/images/charles_i_execution.jpg",
           "title": "Source B: The Execution of Charles I at Whitehall (1649)",
           "caption": "The execution of Charles I on 30 January 1649 before a stunned crowd outside the Banqueting House.",
-          "question": "On what constitutional grounds did Charles I refuse to recognize the legal authority of the High Court of Justice?"
+          "question": "On what constitutional grounds did Charles I refuse to recognise the legal authority of the High Court of Justice?"
         },
         "written_task_prompt": "Explain why Parliament put King Charles I on trial and executed him in January 1649. [12 marks]"
       },
@@ -6770,7 +6800,7 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Fast-paced animated summary exploring the clash between Charles I's belief in the Divine Right of Kings, 11 Years' Tyranny, Ship Money, William Laud's prayer book, and the attempt to arrest the Five Members. Recommended Watch Window: 00:00–04:00 • Lesson Phase: Quick Starter Check (0–3m). Tone Alert: Fast, accessible animated constitutional summary.",
           "viewing_task": "<ol><li><strong>[01:10] Quick Check:</strong> What medieval tax on coastal ports did Charles I unlawfully impose on inland English towns during his \"Eleven Years' Tyranny\" without parliamentary consent?</li><li><strong>[03:15] Hinge Question:</strong> Why did Charles I's attempt to arrest Five Members of Parliament inside the House of Commons in January 1642 make armed civil war unavoidable?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> Ship Money.</li><li><strong>Hinge Question:</strong> Entering the Commons chamber with 400 armed soldiers violated parliamentary privilege and centuries of constitutional tradition. When Speaker William Lenthall famously replied that he had \"neither eyes to see nor tongue to speak in this place, but as the House is pleased to direct me\", Charles recognized he had lost London, fled the capital, and raised his royal standard at Nottingham.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> Ship Money.</li><li><strong>Hinge Question:</strong> Entering the Commons chamber with 400 armed soldiers violated parliamentary privilege and centuries of constitutional tradition. When Speaker William Lenthall famously replied that he had \"neither eyes to see nor tongue to speak in this place, but as the House is pleased to direct me\", Charles recognised he had lost London, fled the capital, and raised his royal standard at Nottingham.</li></ol>"
         },
         {
           "type": "youtube",
@@ -6779,18 +6809,8 @@ export default {
           "duration": "23 mins 44 secs",
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Andrew Chater chronicles Pride's Purge, the creation of the High Court of Justice, Charles I's refusal to plead (\"by what lawful authority am I brought here?\"), and his public beheading outside the Banqueting House on 30 January 1649. Recommended Watch Window: 04:00–15:00 • Lesson Phase: Guided Instruction & Regicide Investigation. Tone Alert: Superb, somber narrative documentary examining the most radical moment in British history.",
-          "viewing_task": "<ol><li><strong>[05:20] Recall:</strong> What unprecedented charge was brought against King Charles I at his trial in Westminster Hall in January 1649?</li><li><strong>[09:15] Explain:</strong> Explain Charles I's constitutional defense at his trial: why did he refuse to remove his hat or enter a plea of guilty or not guilty?</li><li><strong>[13:40] Challenge:</strong> Evaluate Oliver Cromwell and the regicides' dilemma: why did they conclude that executing an anointed monarch was the only way to prevent renewed civil war?</li></ol>",
+          "viewing_task": "<ol><li><strong>[05:20] Recall:</strong> What unprecedented charge was brought against King Charles I at his trial in Westminster Hall in January 1649?</li><li><strong>[09:15] Explain:</strong> Explain Charles I's constitutional defence at his trial: why did he refuse to remove his hat or enter a plea of guilty or not guilty?</li><li><strong>[13:40] Challenge:</strong> Evaluate Oliver Cromwell and the regicides' dilemma: why did they conclude that executing an anointed monarch was the only way to prevent renewed civil war?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> \"Tyrant, traitor, murderer, and a public enemy to the good people of this nation.\"</li><li><strong>Explain:</strong> Charles argued that as King, his authority was derived directly from God, and no earthly court possessed the legal right to judge their sovereign. He maintained that pleading would surrender the constitutional liberties of all English subjects to an illegal military dictatorship.</li><li><strong>Challenge:</strong> Charles had secretly negotiated with Scots and foreign Catholic powers to invade England even after military defeat in the First Civil War, provoking the Second Civil War of 1648. Cromwell and the army officers viewed Charles as a \"man of blood\" who had shed the blood of his own people; they believed as long as Charles lived, he would perpetually plot royalist uprisings.</li></ol>"
-        },
-        {
-          "type": "youtube",
-          "url": "https://www.youtube.com/watch?v=XdP35Jc__nc",
-          "title": "Cromwell (1970, Ken Hughes / Richard Harris, Alec Guinness) | Official Trailer",
-          "duration": "3 mins 22 secs",
-          "pathway": "Cinematic",
-          "teacher_guidance": "Oscar-winning historical epic starring Richard Harris as Oliver Cromwell and Sir Alec Guinness as King Charles I. Recreates the New Model Army at Naseby, parliamentary debates, and the storming of the House of Commons. Recommended Watch Window: 00:00–03:22 (Full Trailer). Lesson Phase: Cinematic Starter Hook & Regicide. Tone Alert: Grand, dramatic cinematic confrontation of power.",
-          "viewing_task": "<p><strong>Cinematic Discussion Focus:</strong> Notice the stark visual contrast between the decadent, aristocratic royal court of Charles I and the austere, puritanical discipline of Oliver Cromwell's New Model Army (\"Ironsides\"). How does the film capture the deep ideological and religious hatred that divided Royalist Cavaliers and Parliamentary Roundheads?</p>",
-          "model_answer": "<p><strong>Cinematic Analysis:</strong> The trailer contrasts Alec Guinness's dignified, autocratic King Charles—convinced his power comes from divine appointment—with Richard Harris's passionate Cromwell, driven by Calvinist religious conviction that Parliament must protect English liberties. It highlights how political disagreement mutated into a holy war, transforming ordinary farmers and MPs into revolutionary soldiers.</p>"
         },
         {
           "type": "youtube",
@@ -6968,8 +6988,8 @@ export default {
           "explanation": "Imposing the English prayer book triggered an armed Scottish invasion, bankrupting the Crown."
         },
         {
-          "question": "Who was the chief parliamentary leader who organized the legislative offensive in November 1640?",
-          "q": "Who was the chief parliamentary leader who organized the legislative offensive in November 1640?",
+          "question": "Who was the chief parliamentary leader who organised the legislative offensive in November 1640?",
+          "q": "Who was the chief parliamentary leader who organised the legislative offensive in November 1640?",
           "options": [
             "John Pym",
             "Oliver Cromwell",
@@ -7113,7 +7133,7 @@ export default {
           "focusClue": "Why did Charles I’s eleven years of Personal Rule anger English MPs?",
           "para_ref": "[4.1]",
           "paraRef": "[4.1]",
-          "prose_hash": "14a36b576a"
+          "prose_hash": "d888cfe949"
         },
         {
           "step": 2,
@@ -7142,7 +7162,7 @@ export default {
           "focusClue": "How did Charles’s failed raid on the Five MPs start a civil war?",
           "para_ref": "[4.2]",
           "paraRef": "[4.2]",
-          "prose_hash": "c5230e450e"
+          "prose_hash": "5b42ade677"
         },
         {
           "step": 3,
@@ -7163,7 +7183,7 @@ export default {
               "clue": "The decisive defeat of Charles I's royalist forces by Oliver Cromwell and Sir Thomas Fairfax's disciplined New Model Army in June 1645."
             }
           ],
-          "model_sentence": "Organized under the joint command of <strong>Oliver Cromwell & Sir Thomas Fairfax</strong>, the disciplined <strong>New Model Army</strong> achieved the decisive <strong>Parliamentary Victory at Naseby</strong> in 1645.",
+          "model_sentence": "Organised under the joint command of <strong>Oliver Cromwell & Sir Thomas Fairfax</strong>, the disciplined <strong>New Model Army</strong> achieved the decisive <strong>Parliamentary Victory at Naseby</strong> in 1645.",
           "title": "War & The New Model Army (1642–1648)",
           "dates": "1645–1648",
           "question": "How did the New Model Army defeat Charles I at Naseby in 1645?",
@@ -7171,7 +7191,7 @@ export default {
           "focusClue": "How did the New Model Army defeat Charles I at Naseby in 1645?",
           "para_ref": "[4.3]",
           "paraRef": "[4.3]",
-          "prose_hash": "096a152790"
+          "prose_hash": "e9988e09b8"
         },
         {
           "step": 4,
@@ -7200,7 +7220,7 @@ export default {
           "focusClue": "Why was King Charles I put on trial and beheaded in January 1649?",
           "para_ref": "[4.4]",
           "paraRef": "[4.4]",
-          "prose_hash": "b6ccc5c890"
+          "prose_hash": "9f94b8f897"
         },
         {
           "step": 5,
@@ -7229,7 +7249,7 @@ export default {
           "focusClue": "How did the Glorious Revolution and 1689 Bill of Rights limit kings?",
           "para_ref": "[4.5]",
           "paraRef": "[4.5]",
-          "prose_hash": "9268d95a57"
+          "prose_hash": "3796e5ceeb"
         }
       ],
       "visual_story_sheet": {
@@ -7241,7 +7261,7 @@ export default {
         "title": "Why Did Clash Over Divine Right Lead to Charles I’s Execution?",
         "spokenTitle": "Why did clash over Divine Right lead to Charles the First’s execution?",
         "thumbUrl": "/images/monarchy_religion_power/battle_of_naseby_1645.jpg",
-        "provenanceNote": "Royal Collection Trust, Fitzwilliam Museum, Yale Center for British Art & UK Parliamentary Archives (Zero AI Imagery)",
+        "provenanceNote": "Royal Collection Trust, Fitzwilliam Museum, Yale Centre for British Art & UK Parliamentary Archives (Zero AI Imagery)",
         "bridges": [
           "Commons Raid",
           "New Model Army",
@@ -7343,7 +7363,7 @@ export default {
       "vocab_cloze_text": "Believing firmly in the [Divine Right] of kings, Charles I governed without Parliament during eleven years of [Personal Rule] and collected unpopular [Ship Money] taxes inland. Civil war broke out in 1642, and Oliver Cromwell’s disciplined [New Model Army] crushed royalist forces at Naseby. Charles’s trial and [Regicide] in January 1649 shocked Europe, paving the way by 1689 for William and Mary to accept Parliament’s [Bill of Rights].",
       "banner_image": "/images/upgraded/ks3-early/mrp_l4_banner_william_landing_torbay_1688.jpg",
       "hero_image": "/images/upgraded/ks3-early/mrp_l4_banner_william_landing_torbay_1688.jpg",
-      "banner_position": "center 72%",
+      "banner_position": "centre 72%",
       "enquiry_question": "Why did conflict with Parliament cost King Charles I his head—and reshape monarchy?",
       "enquiryQuestion": "Why did conflict with Parliament cost King Charles I his head—and reshape monarchy?",
       "banner_caption": "William Miller after J. M. W. Turner, The Prince of Orange Landing at Torbay, November 1688 (published 1852 after 1832 Tate painting): William of Orange's Protestant fleet arriving off Devon during the Glorious Revolution.",
@@ -7357,12 +7377,12 @@ export default {
       "subtitle": "The 170-Year Struggle for Sovereign Power in Britain",
       "skill": "Synoptic Evaluation & Extent of Change",
       "card_image": "/images/ks3_mrp/mrp_l5_card_charles_i_house_of_commons_copley.jpg",
-      "card_position": "center 20%",
+      "card_position": "centre 20%",
       "banner": {
         "image": "/images/upgraded/ks3-early/mrp_l5_banner_hollar_westminster_1647.jpg",
         "alt": "1647 copperplate etching by Wenceslaus Hollar inscribed Sala Regalis cum Curia West-monasterij, vulgo Westminster Haall showing horse-drawn coaches and citizens in New Palace Yard before the great Gothic doorway of Westminster Hall and clock tower",
         "caption": "Wenceslaus Hollar, Sala Regalis cum Curia West-monasterij, vulgo Westminster Haall (1647, British Museum / Metropolitan Museum of Art): New Palace Yard and Westminster Hall, seat of England's royal law courts, parliamentary state trials, and constitutional struggle.",
-        "position": "center 24%"
+        "position": "centre 24%"
       },
       "margin_spine": [
         {
@@ -7400,7 +7420,7 @@ export default {
             "trigger": "Henry VIII severed the English Church from Rome by using parliamentary statutes, inadvertently elevating Parliament into a supreme legislative partner.",
             "connective": "Created the enduring constitutional doctrine of the ‘King-in-Parliament’, ensuring all future royal religious changes required parliamentary consent.",
             "question": "How did Henry VIII’s Break with Rome strengthen Parliament’s role?",
-            "prose_hash": "67954c94e9"
+            "prose_hash": "09d484fdd5"
           },
           {
             "step": 2,
@@ -7412,7 +7432,7 @@ export default {
             "trigger": "Elizabeth I worked cooperatively with Parliament to preserve the Middle Way against Catholic assassination conspiracies and the Spanish Armada.",
             "connective": "Fused Protestant religious identity with English national sovereignty, creating a shared constitutional bond between Crown and elected MPs.",
             "question": "How did Elizabeth’s settlement and the Armada unite Protestant England?",
-            "prose_hash": "9dcd99b9ad"
+            "prose_hash": "384869ad18"
           },
           {
             "step": 3,
@@ -7424,7 +7444,7 @@ export default {
             "trigger": "Stuart monarchs asserted absolute Divine Right authority, ruling without Parliament and extracting arbitrary taxes like Ship Money without voter consent.",
             "connective": "Radically alienated the landed gentry and urban merchants, turning constitutional debates over taxation into an ideological struggle over sovereignty.",
             "question": "Why did Stuart Divine Right claims cause a clash with MPs by 1640?",
-            "prose_hash": "45d6a7511a"
+            "prose_hash": "9ac7002985"
           },
           {
             "step": 4,
@@ -7436,7 +7456,7 @@ export default {
             "trigger": "Parliament’s citizen army defeated the Royalists in the Civil War, trying and beheading Charles I as a traitor who waged war against his own realm.",
             "connective": "Proved that sovereign power derived from the people rather than heavenly appointment, permanently destroying the inviolability of kings.",
             "question": "Why was the 1649 execution of Charles I a turning point for monarchy?",
-            "prose_hash": "1a31ba4300"
+            "prose_hash": "25aebcea65"
           },
           {
             "step": 5,
@@ -7448,7 +7468,7 @@ export default {
             "trigger": "The 1689 Bill of Rights formally made the Crown subject to the rule of law, stripping kings of the power to raise money or suspend statutes without MPs.",
             "connective": "Concluded the 170-year struggle by firmly enthroning Parliamentary Supremacy and establishing the foundation of Britain’s modern democracy.",
             "question": "How did the 1689 Bill of Rights shift power from Crown to Parliament?",
-            "prose_hash": "f3528cc95d"
+            "prose_hash": "0cd4066151"
           }
         ]
       },
@@ -7477,9 +7497,9 @@ export default {
           },
           {
             "stage": 4,
-            "question": "On what exact date was King Charles I publicly beheaded outside Whitehall Banqueting House?",
-            "answer": "30 January 1649",
-            "explanation": "Charles I was executed on 30 January 1649, wearing two shirts against the freezing weather."
+            "question": "For what unprecedented crime was King Charles I put on trial and found guilty by the High Court of Justice in January 1649?",
+            "answer": "High treason against his own people",
+            "explanation": "In an unprecedented constitutional act, the High Court of Justice found Charles I guilty of high treason against his people, leading to his execution and the abolition of the monarchy."
           },
           {
             "stage": 5,
@@ -7524,7 +7544,7 @@ export default {
         {
           "act": 1,
           "title": "Henry VIII & Sovereign Statehood (1517–1547)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> The Break with Rome transformed national authority. Under Henry VIII, the Pope lost all English power as the Crown established sovereign national independence. Crucially, Henry achieved this not by royal decree, but through <strong>statute law</strong> passed by the Reformation Parliament.</p><p class=\"prose-p\">New laws made with MPs forged an unprecedented partnership between King and Parliament. Furthermore, vast monastery lands given away or sold to local gentry bound England’s landowning classes to royal supremacy, laying the foundations of modern English parliamentary <strong>sovereignty</strong>.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In 1517, both the English king and the English Church still answered spiritually to the Pope in Rome. When Henry VIII carried out the Break with Rome in the 1530s, he did not rule by royal command alone. Instead, he used <strong>statute laws</strong> passed by the Reformation Parliament to validate royal supremacy and seize church land.</p><p class=\"prose-p\">Inviting MPs to alter religion and succession turned Parliament into a vital partner in governing England. Selling dissolved monastery estates to the local gentry also tied wealthy landowners firmly to parliamentary <strong>sovereignty</strong>.</p>",
           "image": "/images/parliament_of_henry_viii_1523.jpg",
           "image_alt": "Contemporary illumination of King Henry VIII enthroned in Parliament from the Wriothesley Garter Book (1523)",
           "caption": "King Henry VIII enthroned during the State Opening of Parliament, flanked by Cardinal Wolsey, bishops, and peers, with the Speaker and Commons assembled at the bar (Sir Thomas Wriothesley, Garter Book, 1523, Royal Collection Trust / British Library).",
@@ -7542,11 +7562,14 @@ export default {
             "question_badge": "SYNOPTIC FOUNDATION: ROYAL AUTONOMY",
             "question": "How did Henry VIII's Act of Supremacy in 1534 lay the groundwork for 150 years of religious and political turmoil in England?",
             "model_answer": "By uniting spiritual and temporal sword in the Crown, Henry abolished papal authority and made religious doctrine a matter of royal command. Every subsequent monarch could reshape church law, turning succession into a life-or-death ideological battleground between Catholics, Anglicans, and Puritans.",
-            "context": "In 1534, Parliament passed the Act of Supremacy, officially severing England from the Roman Catholic Church and vesting supreme ecclesiastical power in the monarch.",
+            "context": "In 1534, Parliament passed the Act of Supremacy, officially severing England from the Roman Catholic Church and vesting supreme church power in the monarch.",
             "teacher_notes": {
               "hinge_question": "Looking back across 1517–1689, was Henry VIII the creator of royal power or the accidental spark of its ultimate downfall?",
               "source_context": "Passed in 1534, the Act of Supremacy inaugurated English royal church sovereignty. **Hinge Question:** Looking back across 1517–1689, was Henry VIII the creator of royal power or the accidental spark of its ultimate downfall?"
-            }
+            },
+            "source_context": "In 1534, Parliament passed the Act of Supremacy, officially severing England from the Roman Catholic Church and vesting supreme church power in the monarch.",
+            "studio_audio": "/audio/sources/monarchy_religion_power/lesson_5_sA.mp3",
+            "studio_voice_label": "The Act of Supremacy 1534"
           },
           "sources": [
             {
@@ -7563,21 +7586,22 @@ export default {
               "question_badge": "SYNOPTIC FOUNDATION: ROYAL AUTONOMY",
               "question": "How did Henry VIII's Act of Supremacy in 1534 lay the groundwork for 150 years of religious and political turmoil in England?",
               "model_answer": "By uniting spiritual and temporal sword in the Crown, Henry abolished papal authority and made religious doctrine a matter of royal command. Every subsequent monarch could reshape church law, turning succession into a life-or-death ideological battleground between Catholics, Anglicans, and Puritans.",
-              "context": "In 1534, Parliament passed the Act of Supremacy, officially severing England from the Roman Catholic Church and vesting supreme ecclesiastical power in the monarch.",
+              "context": "In 1534, Parliament passed the Act of Supremacy, officially severing England from the Roman Catholic Church and vesting supreme church power in the monarch.",
               "teacher_notes": {
                 "hinge_question": "Looking back across 1517–1689, was Henry VIII the creator of royal power or the accidental spark of its ultimate downfall?",
                 "source_context": "Passed in 1534, the Act of Supremacy inaugurated English royal church sovereignty. **Hinge Question:** Looking back across 1517–1689, was Henry VIII the creator of royal power or the accidental spark of its ultimate downfall?"
               },
+              "source_context": "In 1534, Parliament passed the Act of Supremacy, officially severing England from the Roman Catholic Church and vesting supreme church power in the monarch.",
               "studio_audio": "/audio/sources/monarchy_religion_power/lesson_5_sA.mp3",
               "studio_voice_label": "The Act of Supremacy 1534"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> The Break with Rome transformed national authority. Under Henry VIII, the Pope lost all English power as the Crown established sovereign national independence. Crucially, Henry achieved this not by royal decree, but through <strong>statute law</strong> passed by the Reformation Parliament.</p><p class=\"prose-p\">New laws made with MPs forged an unprecedented partnership between King and Parliament. Furthermore, vast monastery lands given away or sold to local gentry bound England’s landowning classes to royal supremacy, laying the foundations of modern English parliamentary <strong>sovereignty</strong>.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In 1517, both the English king and the English Church still answered spiritually to the Pope in Rome. When Henry VIII carried out the Break with Rome in the 1530s, he did not rule by royal command alone. Instead, he used <strong>statute laws</strong> passed by the Reformation Parliament to validate royal supremacy and seize church land.</p><p class=\"prose-p\">Inviting MPs to alter religion and succession turned Parliament into a vital partner in governing England. Selling dissolved monastery estates to the local gentry also tied wealthy landowners firmly to parliamentary <strong>sovereignty</strong>.</p>"
         },
         {
           "act": 2,
           "title": "The Elizabethan Protestant Identity (1558–1603)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Elizabeth I anchored national unity through pragmatic statecraft. Her 1559 Elizabethan Religious Settlement provided a compromise for both sides, creating a Protestant national church with moderate ceremonies that allowed broad outward <strong>conformity</strong> without religious inquisitions.</p><p class=\"prose-p\">She enforced order through modest fines for missing church on Sundays to penalize recusants. When Spain invaded in 1588, England was united by Armada victory, forging a lasting patriotic myth that God favoured Protestant England and strengthening parliamentary support for the Crown.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Under Elizabeth I, shared lawmaking through the <strong>King-in-Parliament</strong>—monarch, Lords, and Commons acting together—grew stronger still. Her 1559 Elizabethan Religious Settlement created a moderate Protestant national church without harsh religious inquisitions. Elizabeth asked her subjects for outward <strong>conformity</strong> rather than fanatical zeal.</p><p class=\"prose-p\">Modest Sunday fines penalised stubborn Catholic recusants while keeping domestic peace across the parishes. Defeating the 1588 Armada convinced generations of English citizens that God protected their island. Together, Protestantism and parliamentary partnership formed the proud core of English identity.</p>",
           "source": {
             "id": "monarchy_religion_power_l5_src_b",
             "letter": "B",
@@ -7589,13 +7613,14 @@ export default {
             "author": "George Gower",
             "date": "c. 1588",
             "question_badge": "SYNOPTIC THEME: NATIONAL PROTESTANT IDENTITY",
-            "question": "How does the Armada Portrait symbolize the transformation of England into an independent, global Protestant maritime power?",
-            "model_answer": "Elizabeth rests her hand directly over the Americas on the globe, flanked by windows showing the stormy destruction of the Catholic Armada on one side and peaceful English ships on the other. It projects that under the Protestant Crown, England had defeated European Catholic hegemony and stood destined for global empire.",
+            "question": "How does the Armada Portrait symbolise the transformation of England into an independent, global Protestant maritime power?",
+            "model_answer": "Elizabeth rests her hand directly over the Americas on the globe, flanked by windows showing the stormy destruction of the Catholic Armada on one side and peaceful English ships on the other. It projects that under the Protestant Crown, England had defeated European Catholic supremacy and stood destined for global empire.",
             "context": "Commissioned following the defeat of the Spanish Armada in 1588, the portrait forged an indissoluble bond between English national identity and Protestantism.",
             "teacher_notes": {
               "hinge_question": "How did anti-Catholicism become the glue of English national identity under the Tudors?",
               "source_context": "The 1588 Armada Portrait celebrated England's emergence as an imperial Protestant maritime power. **Hinge Question:** How did anti-Catholicism become the glue of English national identity under the Tudors?"
             },
+            "source_context": "Commissioned following the defeat of the Spanish Armada in 1588, the portrait forged an indissoluble bond between English national identity and Protestantism.",
             "image_alt": "c. 1588 Woburn Abbey Armada Portrait of Queen Elizabeth I in pearl-studded black and gold gown with her right hand resting on the Americas upon a terrestrial globe, flanked by the imperial crown and twin seascapes of English fireships and wrecked Spanish Armada galleons."
           },
           "sources": [
@@ -7610,17 +7635,18 @@ export default {
               "author": "George Gower",
               "date": "c. 1588",
               "question_badge": "SYNOPTIC THEME: NATIONAL PROTESTANT IDENTITY",
-              "question": "How does the Armada Portrait symbolize the transformation of England into an independent, global Protestant maritime power?",
-              "model_answer": "Elizabeth rests her hand directly over the Americas on the globe, flanked by windows showing the stormy destruction of the Catholic Armada on one side and peaceful English ships on the other. It projects that under the Protestant Crown, England had defeated European Catholic hegemony and stood destined for global empire.",
+              "question": "How does the Armada Portrait symbolise the transformation of England into an independent, global Protestant maritime power?",
+              "model_answer": "Elizabeth rests her hand directly over the Americas on the globe, flanked by windows showing the stormy destruction of the Catholic Armada on one side and peaceful English ships on the other. It projects that under the Protestant Crown, England had defeated European Catholic supremacy and stood destined for global empire.",
               "context": "Commissioned following the defeat of the Spanish Armada in 1588, the portrait forged an indissoluble bond between English national identity and Protestantism.",
               "teacher_notes": {
                 "hinge_question": "How did anti-Catholicism become the glue of English national identity under the Tudors?",
                 "source_context": "The 1588 Armada Portrait celebrated England's emergence as an imperial Protestant maritime power. **Hinge Question:** How did anti-Catholicism become the glue of English national identity under the Tudors?"
               },
+              "source_context": "Commissioned following the defeat of the Spanish Armada in 1588, the portrait forged an indissoluble bond between English national identity and Protestantism.",
               "image_alt": "c. 1588 Woburn Abbey Armada Portrait of Queen Elizabeth I in pearl-studded black and gold gown with her right hand resting on the Americas upon a terrestrial globe, flanked by the imperial crown and twin seascapes of English fireships and wrecked Spanish Armada galleons."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Elizabeth I anchored national unity through pragmatic statecraft. Her 1559 Elizabethan Religious Settlement provided a compromise for both sides, creating a Protestant national church with moderate ceremonies that allowed broad outward <strong>conformity</strong> without religious inquisitions.</p><p class=\"prose-p\">She enforced order through modest fines for missing church on Sundays to penalize recusants. When Spain invaded in 1588, England was united by Armada victory, forging a lasting patriotic myth that God favoured Protestant England and strengthening parliamentary support for the Crown.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Under Elizabeth I, shared lawmaking through the <strong>King-in-Parliament</strong>—monarch, Lords, and Commons acting together—grew stronger still. Her 1559 Elizabethan Religious Settlement created a moderate Protestant national church without harsh religious inquisitions. Elizabeth asked her subjects for outward <strong>conformity</strong> rather than fanatical zeal.</p><p class=\"prose-p\">Modest Sunday fines penalised stubborn Catholic recusants while keeping domestic peace across the parishes. Defeating the 1588 Armada convinced generations of English citizens that God protected their island. Together, Protestantism and parliamentary partnership formed the proud core of English identity.</p>",
           "image": "/images/ks3_mrp/mrp_l5_b1_elizabeth_i_coronation_robes_npg5175.jpg",
           "image_alt": "c. 1600 panel portrait after the lost 1559 original showing Queen Elizabeth I wearing St Edward's Crown and ermine-trimmed cloth-of-gold coronation robes while clasping the royal sceptre and orb (National Portrait Gallery NPG 5175).",
           "caption": "Queen Elizabeth I in her cloth-of-gold coronation robes clasping the royal sceptre and orb (c. 1600 after 1559 original, National Portrait Gallery, London NPG 5175), embodying England's confident Protestant national monarchy."
@@ -7628,7 +7654,7 @@ export default {
         {
           "act": 3,
           "title": "The Stuart Rupture: Divine Right (1603–1640)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> The Stuart accession shattered Tudor harmony. James I and Charles I embraced <strong>absolutism</strong>, insisting through Divine Right that kings claim only God rules them, free from parliamentary consent. Charles ruled eleven years without MPs, extracting illegal taxes without votes through Ship Money.</p><p class=\"prose-p\">This tyranny collapsed when Scots rebel against English rules and prayer books. Bankrupted by military resistance, Charles was forced to recall MPs in 1640, triggering an ideological showdown between absolute royal power and parliamentary privilege.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Tudor harmony broke down after the Stuart accession brought Scottish rulers James I and Charles I to London in 1603. Both kings held rigid theories of royal <strong>absolutism</strong> and the Divine Right of kings, claiming they answered only to God. From 1629, Charles ruled for eleven years without summoning MPs and collected inland <strong>Ship Money</strong>.</p><p class=\"prose-p\">Personal Rule collapsed when Scottish Protestants rebelled against new prayer books and bankrupted the king. Forced to recall angry MPs in 1640, Charles triggered a struggle that eventually led to the Bill of Rights.</p>",
           "image": "/images/ks3_mrp/mrp_l5_b2_king_james_i_decritz_npg.jpg",
           "image_alt": "c. 1606 oil portrait by John de Critz the Elder showing King James I of England and VI of Scotland in a plumed jewelled hat, white silk doublet, fur-lined cloak, and Great George collar of the Order of the Garter.",
           "caption": "King James I of England and VI of Scotland (1566–1625), painted by John de Critz the Elder (c. 1606): First Stuart king of England, who proclaimed the Divine Right of Kings and clashed repeatedly with MPs over royal prerogative and taxation.",
@@ -7650,7 +7676,10 @@ export default {
             "teacher_notes": {
               "hinge_question": "Why did the Stuart belief in Divine Right lead to civil war under Charles I, while the Tudors ruled without rebellion?",
               "source_context": "In 1610, James I told Parliament that questioning the King's prerogative was blasphemy. **Hinge Question:** Why did the Stuart belief in Divine Right lead to civil war under Charles I, while the Tudors ruled without rebellion?"
-            }
+            },
+            "source_context": "The accession of the Scottish Stuart dynasty in 1603 imported absolutist political theories that caused escalating constitutional conflict with Parliament.",
+            "studio_audio": "/audio/sources/monarchy_religion_power/lesson_5_sC.mp3",
+            "studio_voice_label": "King James I"
           },
           "sources": [
             {
@@ -7672,16 +7701,17 @@ export default {
                 "hinge_question": "Why did the Stuart belief in Divine Right lead to civil war under Charles I, while the Tudors ruled without rebellion?",
                 "source_context": "In 1610, James I told Parliament that questioning the King's prerogative was blasphemy. **Hinge Question:** Why did the Stuart belief in Divine Right lead to civil war under Charles I, while the Tudors ruled without rebellion?"
               },
+              "source_context": "The accession of the Scottish Stuart dynasty in 1603 imported absolutist political theories that caused escalating constitutional conflict with Parliament.",
               "studio_audio": "/audio/sources/monarchy_religion_power/lesson_5_sC.mp3",
               "studio_voice_label": "King James I"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> The Stuart accession shattered Tudor harmony. James I and Charles I embraced <strong>absolutism</strong>, insisting through Divine Right that kings claim only God rules them, free from parliamentary consent. Charles ruled eleven years without MPs, extracting illegal taxes without votes through Ship Money.</p><p class=\"prose-p\">This tyranny collapsed when Scots rebel against English rules and prayer books. Bankrupted by military resistance, Charles was forced to recall MPs in 1640, triggering an ideological showdown between absolute royal power and parliamentary privilege.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Tudor harmony broke down after the Stuart accession brought Scottish rulers James I and Charles I to London in 1603. Both kings held rigid theories of royal <strong>absolutism</strong> and the Divine Right of kings, claiming they answered only to God. From 1629, Charles ruled for eleven years without summoning MPs and collected inland <strong>Ship Money</strong>.</p><p class=\"prose-p\">Personal Rule collapsed when Scottish Protestants rebelled against new prayer books and bankrupted the king. Forced to recall angry MPs in 1640, Charles triggered a struggle that eventually led to the Bill of Rights.</p>"
         },
         {
           "act": 4,
           "title": "The Shock of Regicide & Republic (1642–1649)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> The Civil War transformed English constitutional history. Parliament's citizen army beat the King at Naseby, ending royal hopes of military victory. Following Charles’s repeated intrigues, Pride's Purge cleared dissenters from Parliament, abolishing the House of Lords and monarchy to establish a republican <strong>Commonwealth</strong>.</p><p class=\"prose-p\">Beheading Charles I in 1649 set a revolutionary <strong>precedent</strong>: an anointed monarch was held to the law. A ruler who broke his constitutional trust with the people could be tried and executed for treason.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Civil war turned Westminster debates into armed revolution. After Parliament’s citizen army crushed Royalist troops at Naseby in 1645, Pride’s Purge cleared moderate MPs from the Commons. The Rump abolished both the monarchy and the House of Lords to form a revolutionary <strong>Commonwealth</strong> republic.</p><p class=\"prose-p\">Putting King Charles I on public trial and executing him in 1649 stunned royal courts across Europe. That bold act set a lasting <strong>precedent</strong>: monarchs are legally accountable to the law and their people.</p>",
           "source": {
             "id": "monarchy_religion_power_l5_src_d",
             "letter": "D",
@@ -7699,7 +7729,8 @@ export default {
             "teacher_notes": {
               "hinge_question": "Did the shock of Charles I's execution prove that England required an absolute ruler or constitutional checks?",
               "source_context": "Published in 1651, Hobbes' Leviathan examined how sovereign authority prevents civil chaos. **Hinge Question:** Did the shock of Charles I's execution prove that England required an absolute ruler or constitutional checks?"
-            }
+            },
+            "source_context": "Published in 1651 during the Cromwellian Commonwealth, Leviathan founded modern political philosophy by arguing that government authority rests on a social contract to prevent anarchy."
           },
           "sources": [
             {
@@ -7719,10 +7750,11 @@ export default {
               "teacher_notes": {
                 "hinge_question": "Did the shock of Charles I's execution prove that England required an absolute ruler or constitutional checks?",
                 "source_context": "Published in 1651, Hobbes' Leviathan examined how sovereign authority prevents civil chaos. **Hinge Question:** Did the shock of Charles I's execution prove that England required an absolute ruler or constitutional checks?"
-              }
+              },
+              "source_context": "Published in 1651 during the Cromwellian Commonwealth, Leviathan founded modern political philosophy by arguing that government authority rests on a social contract to prevent anarchy."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> The Civil War transformed English constitutional history. Parliament's citizen army beat the King at Naseby, ending royal hopes of military victory. Following Charles’s repeated intrigues, Pride's Purge cleared dissenters from Parliament, abolishing the House of Lords and monarchy to establish a republican <strong>Commonwealth</strong>.</p><p class=\"prose-p\">Beheading Charles I in 1649 set a revolutionary <strong>precedent</strong>: an anointed monarch was held to the law. A ruler who broke his constitutional trust with the people could be tried and executed for treason.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Civil war turned Westminster debates into armed revolution. After Parliament’s citizen army crushed Royalist troops at Naseby in 1645, Pride’s Purge cleared moderate MPs from the Commons. The Rump abolished both the monarchy and the House of Lords to form a revolutionary <strong>Commonwealth</strong> republic.</p><p class=\"prose-p\">Putting King Charles I on public trial and executing him in 1649 stunned royal courts across Europe. That bold act set a lasting <strong>precedent</strong>: monarchs are legally accountable to the law and their people.</p>",
           "image": "/images/ks3_mrp/mrp_l5_b3_execution_charles_i_whitehall_1649.jpg",
           "image_alt": "Contemporary 1649 German broadside engraving inscribed Bancket Haus showing the public beheading of King Charles I on a crowded timber scaffold outside Whitehall's Banqueting House beneath portrait roundels of Fairfax, Charles I, and Cromwell.",
           "caption": "Contemporary 1649 German broadside engraving (signed C.R.V.N., National Portrait Gallery, London) depicting the public execution of King Charles I outside the Banqueting House, Whitehall on 30 January 1649, proving that an anointed king could be held accountable to the law."
@@ -7730,7 +7762,7 @@ export default {
         {
           "act": 5,
           "title": "The 1689 Bill of Rights: Parliamentary Supremacy (1689)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> The 1688 Glorious Revolution and 1689 Bill of Rights established permanent <strong>constitutional monarchy</strong> across the realm. Parliament drafted a binding statutory contract with new rulers William III and Mary II, legally ending centuries of royal claims to absolute divine power.</p><p class=\"prose-p\">The statute confirmed that the King cannot cancel laws without Parliament, prohibited royal taxes without MP votes, and removed the Crown's royal <strong>veto</strong> over parliamentary statutes. Sovereignty had shifted decisively from the personal will of the monarch to the supreme authority of the King-in-Parliament.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> The 1688 Glorious Revolution permanently ended Stuart ambitions for absolute royal power. Offering the throne to William III and Mary II under the 1689 Bill of Rights established <strong>constitutional monarchy</strong> in Britain. By earlier using statute law to alter the succession, Henry VIII had turned Parliament into a permanent pillar of sovereign national law.</p><p class=\"prose-p\">The 1689 settlement shifted power decisively from the Crown to Parliament, ending the royal <strong>veto</strong> and unapproved taxes. After 170 years of violent conflict since 1517, Britain was ruled by the King-in-Parliament rather than the personal will of a King.</p>",
           "source": {
             "id": "monarchy_religion_power_l5_src_e",
             "letter": "E",
@@ -7742,13 +7774,14 @@ export default {
             "author": "Contemporary London Printmaker",
             "date": "February 1689",
             "question_badge": "SYNOPTIC RESOLUTION: PARLIAMENTARY SOVEREIGNTY",
-            "question": "How does the ceremony depicted in Source E symbolize the ultimate outcome of the 1517–1689 struggle for power in England?",
+            "question": "How does the ceremony depicted in Source E symbolise the ultimate outcome of the 1517–1689 struggle for power in England?",
             "model_answer": "In the very Banqueting House where Charles I was stepped out to his execution in 1649, William and Mary were offered the English crown only on strict condition that they accept Parliament's Declaration of Rights. Monarchy was transformed from divine right to a contract revocable by Parliament.",
             "context": "On 13 February 1689, the Convention Parliament formally offered the joint crown to William of Orange and Mary Stuart on condition of upholding parliamentary supremacy.",
             "teacher_notes": {
               "hinge_question": "By 1689, who held supreme power in Britain: the Crown, the Church, or Parliament?",
               "source_context": "In February 1689, William and Mary accepted the Crown on condition of parliamentary rights. **Hinge Question:** By 1689, who held supreme power in Britain: the Crown, the Church, or Parliament?"
-            }
+            },
+            "source_context": "On 13 February 1689, the Convention Parliament formally offered the joint crown to William of Orange and Mary Stuart on condition of upholding parliamentary supremacy."
           },
           "sources": [
             {
@@ -7762,16 +7795,17 @@ export default {
               "author": "Contemporary London Printmaker",
               "date": "February 1689",
               "question_badge": "SYNOPTIC RESOLUTION: PARLIAMENTARY SOVEREIGNTY",
-              "question": "How does the ceremony depicted in Source E symbolize the ultimate outcome of the 1517–1689 struggle for power in England?",
+              "question": "How does the ceremony depicted in Source E symbolise the ultimate outcome of the 1517–1689 struggle for power in England?",
               "model_answer": "In the very Banqueting House where Charles I was stepped out to his execution in 1649, William and Mary were offered the English crown only on strict condition that they accept Parliament's Declaration of Rights. Monarchy was transformed from divine right to a contract revocable by Parliament.",
               "context": "On 13 February 1689, the Convention Parliament formally offered the joint crown to William of Orange and Mary Stuart on condition of upholding parliamentary supremacy.",
               "teacher_notes": {
                 "hinge_question": "By 1689, who held supreme power in Britain: the Crown, the Church, or Parliament?",
                 "source_context": "In February 1689, William and Mary accepted the Crown on condition of parliamentary rights. **Hinge Question:** By 1689, who held supreme power in Britain: the Crown, the Church, or Parliament?"
-              }
+              },
+              "source_context": "On 13 February 1689, the Convention Parliament formally offered the joint crown to William of Orange and Mary Stuart on condition of upholding parliamentary supremacy."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> The 1688 Glorious Revolution and 1689 Bill of Rights established permanent <strong>constitutional monarchy</strong> across the realm. Parliament drafted a binding statutory contract with new rulers William III and Mary II, legally ending centuries of royal claims to absolute divine power.</p><p class=\"prose-p\">The statute confirmed that the King cannot cancel laws without Parliament, prohibited royal taxes without MP votes, and removed the Crown's royal <strong>veto</strong> over parliamentary statutes. Sovereignty had shifted decisively from the personal will of the monarch to the supreme authority of the King-in-Parliament.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> The 1688 Glorious Revolution permanently ended Stuart ambitions for absolute royal power. Offering the throne to William III and Mary II under the 1689 Bill of Rights established <strong>constitutional monarchy</strong> in Britain. By earlier using statute law to alter the succession, Henry VIII had turned Parliament into a permanent pillar of sovereign national law.</p><p class=\"prose-p\">The 1689 settlement shifted power decisively from the Crown to Parliament, ending the royal <strong>veto</strong> and unapproved taxes. After 170 years of violent conflict since 1517, Britain was ruled by the King-in-Parliament rather than the personal will of a King.</p>",
           "concept_widget": {
             "type": "power_seesaw",
             "eyebrow": "Interactive Constitutional Meter",
@@ -7928,12 +7962,12 @@ export default {
           "question_badge": "SYNOPTIC FOUNDATION: ROYAL AUTONOMY",
           "question": "How did Henry VIII's Act of Supremacy in 1534 lay the groundwork for 150 years of religious and political turmoil in England?",
           "model_answer": "By uniting spiritual and temporal sword in the Crown, Henry abolished papal authority and made religious doctrine a matter of royal command. Every subsequent monarch could reshape church law, turning succession into a life-or-death ideological battleground between Catholics, Anglicans, and Puritans.",
-          "context": "In 1534, Parliament passed the Act of Supremacy, officially severing England from the Roman Catholic Church and vesting supreme ecclesiastical power in the monarch.",
+          "context": "In 1534, Parliament passed the Act of Supremacy, officially severing England from the Roman Catholic Church and vesting supreme church power in the monarch.",
           "teacher_notes": {
             "hinge_question": "Looking back across 1517–1689, was Henry VIII the creator of royal power or the accidental spark of its ultimate downfall?",
             "source_context": "Passed in 1534, the Act of Supremacy inaugurated English royal church sovereignty. **Hinge Question:** Looking back across 1517–1689, was Henry VIII the creator of royal power or the accidental spark of its ultimate downfall?"
           },
-          "source_context": "In 1534, Parliament passed the Act of Supremacy, officially severing England from the Roman Catholic Church and vesting supreme ecclesiastical power in the monarch.",
+          "source_context": "In 1534, Parliament passed the Act of Supremacy, officially severing England from the Roman Catholic Church and vesting supreme church power in the monarch.",
           "studio_audio": "/audio/sources/monarchy_religion_power/lesson_5_sA.mp3",
           "studio_voice_label": "The Act of Supremacy 1534"
         },
@@ -7948,8 +7982,8 @@ export default {
           "author": "George Gower",
           "date": "c. 1588",
           "question_badge": "SYNOPTIC THEME: NATIONAL PROTESTANT IDENTITY",
-          "question": "How does the Armada Portrait symbolize the transformation of England into an independent, global Protestant maritime power?",
-          "model_answer": "Elizabeth rests her hand directly over the Americas on the globe, flanked by windows showing the stormy destruction of the Catholic Armada on one side and peaceful English ships on the other. It projects that under the Protestant Crown, England had defeated European Catholic hegemony and stood destined for global empire.",
+          "question": "How does the Armada Portrait symbolise the transformation of England into an independent, global Protestant maritime power?",
+          "model_answer": "Elizabeth rests her hand directly over the Americas on the globe, flanked by windows showing the stormy destruction of the Catholic Armada on one side and peaceful English ships on the other. It projects that under the Protestant Crown, England had defeated European Catholic supremacy and stood destined for global empire.",
           "context": "Commissioned following the defeat of the Spanish Armada in 1588, the portrait forged an indissoluble bond between English national identity and Protestantism.",
           "teacher_notes": {
             "hinge_question": "How did anti-Catholicism become the glue of English national identity under the Tudors?",
@@ -8012,7 +8046,7 @@ export default {
           "author": "Contemporary London Printmaker",
           "date": "February 1689",
           "question_badge": "SYNOPTIC RESOLUTION: PARLIAMENTARY SOVEREIGNTY",
-          "question": "How does the ceremony depicted in Source E symbolize the ultimate outcome of the 1517–1689 struggle for power in England?",
+          "question": "How does the ceremony depicted in Source E symbolise the ultimate outcome of the 1517–1689 struggle for power in England?",
           "model_answer": "In the very Banqueting House where Charles I was stepped out to his execution in 1649, William and Mary were offered the English crown only on strict condition that they accept Parliament's Declaration of Rights. Monarchy was transformed from divine right to a contract revocable by Parliament.",
           "context": "On 13 February 1689, the Convention Parliament formally offered the joint crown to William of Orange and Mary Stuart on condition of upholding parliamentary supremacy.",
           "teacher_notes": {
@@ -8025,7 +8059,7 @@ export default {
       "teacher_notes": {
         "primer": "This synoptic capstone enquiry brings together the entire 170-year arc from 1517 to 1689. Students must evaluate the changing balance of power across three distinct institutions: the Crown (monarchy), the Church (papal authority vs national church), and Parliament (from tax-granting assembly to supreme law-maker). Push pupils to weigh which turning point was most transformative: Henry VIII’s Break with Rome (1534), the Regicide of Charles I (1649), or the Bill of Rights (1689).",
         "source_context": {
-          "Source A": "In 1534, Parliament passed the Act of Supremacy, officially severing England from the Roman Catholic Church and vesting supreme ecclesiastical power in the monarch. **Hinge Question:** Looking back across 1517–1689, was Henry VIII the creator of royal power or the accidental spark of its ultimate downfall?",
+          "Source A": "In 1534, Parliament passed the Act of Supremacy, officially severing England from the Roman Catholic Church and vesting supreme church power in the monarch. **Hinge Question:** Looking back across 1517–1689, was Henry VIII the creator of royal power or the accidental spark of its ultimate downfall?",
           "Source B": "Commissioned following the defeat of the Spanish Armada in 1588, the portrait forged an indissoluble bond between English national identity and Protestantism. **Hinge Question:** How did anti-Catholicism become the glue of English national identity under the Tudors?",
           "Source C": "The accession of the Scottish Stuart dynasty in 1603 imported absolutist political theories that caused escalating constitutional conflict with Parliament. **Hinge Question:** Why did the Stuart belief in Divine Right lead to civil war under Charles I, while the Tudors ruled without rebellion?",
           "Source D": "Published in 1651 during the Cromwellian Commonwealth, Leviathan founded modern political philosophy by arguing that government authority rests on a social contract to prevent anarchy. **Hinge Question:** Did the shock of Charles I's execution prove that England required an absolute ruler or constitutional checks?",
@@ -8034,7 +8068,7 @@ export default {
         "objectives": [
           {
             "objective": "Analyse how Henry VIII inadvertently empowered Parliament during the Reformation.",
-            "primer": "Review Section 5.1. Emphasize that Henry needed statute law to validate his supremacy, creating a precedent that statute was superior to royal proclamation.",
+            "primer": "Review Section 5.1. Emphasise that Henry needed statute law to validate his supremacy, creating an earlier example that statute was superior to royal proclamation.",
             "question": "Why could Henry VIII not simply declare himself Supreme Head by royal decree without Parliament?"
           },
           {
@@ -8103,7 +8137,7 @@ export default {
         },
         "curriculum_link": "KS3 Britain 1509–1745 (Synoptic Capstone): Evaluating turning points in the shifting balance of sovereignty across Crown, Church, and Parliament (1517–1689).",
         "hinge_question": "Across the whole 170-year story from 1517 to 1689, which single turning point did the most to make Parliament supreme: Henry VIII's 1534 Act of Supremacy, the 1649 execution of Charles I, or the 1689 Bill of Rights?",
-        "hinge_guidance": "Reward any historically defended choice provided pupils weigh comparative criteria (precedent vs permanence): 1534 (Source A) accidentally made parliamentary statute the vehicle for changing England's religion and land ownership; 1649 proved no monarch stood above treason law, though monarchy returned in 1660; 1689 (Source E) permanently locked constitutional monarchy into law by banning unvoted taxes, standing armies, and royal suspension of statutes.",
+        "hinge_guidance": "Reward any historically defended choice provided pupils weigh comparative criteria (earlier example vs permanence): 1534 (Source A) accidentally made parliamentary statute the vehicle for changing England's religion and land ownership; 1649 proved no monarch stood above treason law, though monarchy returned in 1660; 1689 (Source E) permanently locked constitutional monarchy into law by banning unvoted taxes, standing armies, and royal suspension of statutes.",
         "misconceptions": [
           {
             "misconception": "Henry VIII weakened Parliament because he was a terrifying, all-powerful Tudor autocrat.",
@@ -8131,9 +8165,9 @@ export default {
           "question": "Explain one consequence of the Bill of Rights passed by Parliament in 1689. [4 marks]",
           "prompt": "Explain one direct consequence of the 1689 Bill of Rights on the balance of sovereign power between Crown and Parliament.",
           "hints": [
-            "Point: State the permanent transfer of sovereign authority over taxation, standing armies, and legislative suspension to the elected assembly [5.5].",
-            "Evidence: Cite specific statutory terms: the Crown could not suspend laws, levy taxes without parliamentary grant, or maintain a standing army in peacetime [5.5].",
-            "Explanation: Explain how this permanently bound William and Mary (and all future monarchs) to rule through regular parliamentary sessions, creating a constitutional monarchy [5.5]."
+            "Point: State the permanent transfer of sovereign authority over taxation, standing armies, and legislative suspension to the elected assembly.",
+            "Evidence: Cite specific statutory terms: the Crown could not suspend laws, levy taxes without parliamentary grant, or maintain a standing army in peacetime.",
+            "Explanation: Explain how this permanently bound William and Mary (and all future monarchs) to rule through regular parliamentary sessions, creating a constitutional monarchy."
           ],
           "scaffolding": {
             "sentence_starters": [
@@ -8170,12 +8204,12 @@ export default {
             "acronym": "PEEL Evaluative Essay Framework",
             "acronym_title": "12-Mark Evaluative Judgement Standard",
             "structure_strip": [
-              "Paragraph 1 (Radical Regicide & Abolition): Analyse how judicial regicide shattered the sacrosanct status of Divine Right and temporarily abolished monarchical governance [5.4].",
-              "Paragraph 2 (Statutory Settlement): Evaluate how permanent statutory limits bound the Crown to legal governance, parliamentary consent, and financial oversight in 1689 [5.5].",
+              "Paragraph 1 (Radical Regicide & Abolition): Analyse how judicial regicide shattered the sacrosanct status of Divine Right and temporarily abolished monarchical governance.",
+              "Paragraph 2 (Statutory Settlement): Evaluate how permanent statutory limits bound the Crown to legal governance, parliamentary consent, and financial oversight in 1689.",
               "Paragraph 3 (Comparative Verdict): Weigh whether physical overthrow and republican experiments represented a more profound transformation than permanent statutory compromise [5.1–5.5]."
             ],
             "sentence_starters": [
-              "To a large extent, it can be argued that...",
+              "Overall, there is strong evidence to agree that...",
               "On the one hand, a key factor was...",
               "Furthermore, this was significant because...",
               "On the other hand, an alternative perspective is that...",
@@ -8192,7 +8226,7 @@ export default {
               "Parliamentary Sovereignty"
             ],
             "connective_bank": [
-              "To a large extent, it can be argued that...",
+              "One decisive reason was that...",
               "On the one hand, a key factor was...",
               "Furthermore, this was significant because...",
               "On the other hand, an alternative perspective is that...",
@@ -8203,7 +8237,7 @@ export default {
             "Thesis / Argument: State your overall evaluation: agree that 1649 broke the mystical barrier of Divine Right, but argue that 1689 established the permanent legal settlement.",
             "Evidence for 1649 (Regicide): Detail how the High Court of Justice tried Charles I for tyranny and treason, beheading him on 30 January 1649 and abolishing the monarchy.",
             "Evidence for 1689 (Bill of Rights): Detail how William and Mary accepted statutory limits on taxes, armies, and law suspension, making annual Parliaments legally indispensable.",
-            "Comparative Conclusion: Synthesize why 1649 was a temporary military upheaval followed by the 1660 Restoration, whereas 1689 was the permanent constitutional victory."
+            "Comparative Conclusion: Synthesise why 1649 was a temporary military upheaval followed by the 1660 Restoration, whereas 1689 was the permanent constitutional victory."
           ],
           "model_answer": "On the one hand, the public execution of King Charles I in January 1649 was an unprecedented revolutionary turning point. By putting an anointed monarch on trial for high treason against his own people, Parliament irreversibly shattered the Divine Right of Kings. The regicide abolished both the monarchy and the House of Lords, creating England’s first and only republic (the Commonwealth under Oliver Cromwell), demonstrating that a king was legally accountable to the law and to the nation.<br><br>On the other hand, the constitutional impact of 1649 proved fragile and short-lived compared to the lasting settlement of 1688–1689. Following Cromwell’s military dictatorship, the Commonwealth collapsed, resulting in the 1660 Restoration where Charles II and James II attempted to reassert absolute royal prerogative. In contrast, the Glorious Revolution of 1688 and the 1689 Bill of Rights permanently established constitutional monarchy and parliamentary supremacy. The Crown agreed never to suspend laws, maintain an army, or levy taxes without parliamentary consent, creating a permanent constitutional framework that endures to this day. Therefore, while 1649 was the most radical ideological shock, 1688–1689 was the more enduring and decisive turning point.",
           "model": "On the one hand, the public execution of King Charles I in January 1649 was an unprecedented revolutionary turning point. By putting an anointed monarch on trial for high treason against his own people, Parliament irreversibly shattered the Divine Right of Kings. The regicide abolished both the monarchy and the House of Lords, creating England’s first and only republic (the Commonwealth under Oliver Cromwell), demonstrating that a king was legally accountable to the law and to the nation.<br><br>On the other hand, the constitutional impact of 1649 proved fragile and short-lived compared to the lasting settlement of 1688–1689. Following Cromwell’s military dictatorship, the Commonwealth collapsed, resulting in the 1660 Restoration where Charles II and James II attempted to reassert absolute royal prerogative. In contrast, the Glorious Revolution of 1688 and the 1689 Bill of Rights permanently established constitutional monarchy and parliamentary supremacy. The Crown agreed never to suspend laws, maintain an army, or levy taxes without parliamentary consent, creating a permanent constitutional framework that endures to this day. Therefore, while 1649 was the most radical ideological shock, 1688–1689 was the more enduring and decisive turning point."
@@ -8242,12 +8276,12 @@ export default {
           "options": [
             "He used statute laws passed by Parliament to validate royal supremacy and seize church land",
             "He made MPs permanent generals in the Royal Navy",
-            "He gave Parliament the royal crown jewels as collateral",
+            "He gave Parliament the royal crown jewels as security",
             "He allowed the House of Commons to choose his wives"
           ],
           "answer": "He used statute laws passed by Parliament to validate royal supremacy and seize church land",
           "a": "He used statute laws passed by Parliament to validate royal supremacy and seize church land",
-          "explanation": "By repeatedly using parliamentary statute to legitimize his supremacy, Henry elevated Parliament into a permanent law-making body."
+          "explanation": "By repeatedly using parliamentary statute to legitimise his supremacy, Henry elevated Parliament into a permanent law-making body."
         },
         {
           "stage": 1,
@@ -8303,7 +8337,7 @@ export default {
           ],
           "answer": "Protestantism and parliamentary partnership",
           "a": "Protestantism and parliamentary partnership",
-          "explanation": "Under Elizabeth I, the English state forged a national identity centered on Protestantism and parliamentary partnership."
+          "explanation": "Under Elizabeth I, the English state forged a national identity centred on Protestantism and parliamentary partnership."
         },
         {
           "stage": 2,
@@ -8579,7 +8613,7 @@ export default {
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Andrew Chater traces the constitutional culmination of the 17th century: how James II's pro-Catholic policies provoked Parliament to invite William of Orange, cementing the 1689 Bill of Rights. Recommended Watch Window: 00:45–05:15 • Lesson Phase: Guided Instruction & Constitutional Analysis. Tone Alert: Superb narrative documentary with period prints and constitutional charters.",
           "viewing_task": "<ol><li><strong>[01:15] Recall:</strong> Why did the birth of a healthy son to Catholic King James II in June 1688 prompt English politicians to send a secret invitation to William of Orange?</li><li><strong>[03:20] Explain:</strong> Explain why the overthrow of James II in 1688 was branded the \"Glorious Revolution\", and why this title is contested by Irish and Scottish historians.</li><li><strong>[04:50] Challenge:</strong> Synoptic Synthesis: Across the 170-year struggle from Henry VIII (1517) to William and Mary (1689), how did supreme political power shift from Crown to Church to Parliament?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Protestant MPs had tolerated James II believing his Protestant daughter Mary would succeed him; the birth of a prince guaranteed a permanent Catholic dynasty.</li><li><strong>Explain:</strong> English Whigs branded it \"Glorious\" because the transfer of power in London occurred without widespread bloodshed or civil war. However, in Ireland and Scotland, the revolution provoked brutal, bloody warfare (the Battle of the Boyne, the Siege of Derry, and Glencoe), establishing centuries of sectarian oppression.</li><li><strong>Challenge:</strong> Henry VIII broke with Rome to centralize supreme religious and political power into the absolute royal monarchy. However, royal claims to Divine Right under the Stuarts provoked the Civil War and the execution of Charles I. By 1689, Parliament successfully established that the monarch was a constitutional servant bound by law, making elected Parliament the supreme governing power in Britain.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Protestant MPs had tolerated James II believing his Protestant daughter Mary would succeed him; the birth of a prince guaranteed a permanent Catholic dynasty.</li><li><strong>Explain:</strong> English Whigs branded it \"Glorious\" because the transfer of power in London occurred without widespread bloodshed or civil war. However, in Ireland and Scotland, the revolution provoked brutal, bloody warfare (the Battle of the Boyne, the Siege of Derry, and Glencoe), establishing centuries of sectarian oppression.</li><li><strong>Challenge:</strong> Henry VIII broke with Rome to centralise supreme religious and political power into the absolute royal monarchy. However, royal claims to Divine Right under the Stuarts provoked the Civil War and the execution of Charles I. By 1689, Parliament successfully established that the monarch was a constitutional servant bound by law, making elected Parliament the supreme governing power in Britain.</li></ol>"
         },
         {
           "type": "youtube",
@@ -8587,9 +8621,9 @@ export default {
           "title": "To Kill a King (2003, Mike Barker / Tim Roth, Dougray Scott) | Official Scene",
           "duration": "2 mins 44 secs",
           "pathway": "Cinematic",
-          "teacher_guidance": "Historical feature scene starring Tim Roth as Oliver Cromwell and Dougray Scott as Lord Fairfax. Dramatizes the high-stakes confrontation between parliamentary puritans and moderate parliamentarians over the fate of the nation. Recommended Watch Window: 00:00–02:43 (Full Clip) • Lesson Phase: Cinematic Starter Hook & Parliamentary Sovereignty. Tone Alert: Tense, gritty political drama.",
+          "teacher_guidance": "Historical feature scene starring Tim Roth as Oliver Cromwell and Dougray Scott as Lord Fairfax. Dramatises the high-stakes confrontation between parliamentary puritans and moderate parliamentarians over the fate of the nation. Recommended Watch Window: 00:00–02:43 (Full Clip) • Lesson Phase: Cinematic Starter Hook & Parliamentary Sovereignty. Tone Alert: Tense, gritty political drama.",
           "viewing_task": "<p><strong>Cinematic Discussion Focus:</strong> Notice the debate between Cromwell and Fairfax regarding whether military power should dictate terms to Parliament, and the struggle to establish a stable government after the overthrow of the King. How does this film capture the danger of political power sliding into military dictatorship when traditional constitutional checks are destroyed?</p>",
-          "model_answer": "<p><strong>Cinematic Analysis:</strong> The scene dramatizes the tragic paradox of the English Civil War: having fought to protect Parliament from the King's tyranny, Cromwell and the New Model Army found themselves repeatedly purging and dissolving Parliament to enforce their own policies, demonstrating how difficult it is to build a constitutional democracy in the vacuum of revolution.</p>"
+          "model_answer": "<p><strong>Cinematic Analysis:</strong> The scene dramatises the tragic paradox of the English Civil War: having fought to protect Parliament from the King's tyranny, Cromwell and the New Model Army found themselves repeatedly purging and dissolving Parliament to enforce their own policies, demonstrating how difficult it is to build a constitutional democracy in the vacuum of revolution.</p>"
         },
         {
           "type": "youtube",
@@ -8632,12 +8666,12 @@ export default {
           "options": [
             "He made MPs permanent generals in the Royal Navy",
             "He used statute laws passed by Parliament to validate royal supremacy and seize church land",
-            "He gave Parliament the royal crown jewels as collateral",
+            "He gave Parliament the royal crown jewels as security",
             "He allowed the House of Commons to choose his wives"
           ],
           "answer": "He used statute laws passed by Parliament to validate royal supremacy and seize church land",
           "a": "He used statute laws passed by Parliament to validate royal supremacy and seize church land",
-          "explanation": "By repeatedly using parliamentary statute to legitimize his supremacy, Henry elevated Parliament into a permanent law-making body."
+          "explanation": "By repeatedly using parliamentary statute to legitimise his supremacy, Henry elevated Parliament into a permanent law-making body."
         },
         {
           "question": "What radical principle was established by the public trial and execution of King Charles I in 1649?",
@@ -8692,8 +8726,8 @@ export default {
           "explanation": "Charles I locked out Parliament and levied illegal Ship Money on inland counties during his Personal Rule."
         },
         {
-          "question": "What permanent legal precedent was established by the public execution of King Charles I on 30 January 1649?",
-          "q": "What permanent legal precedent was established by the public execution of King Charles I on 30 January 1649?",
+          "question": "What permanent legal earlier example was established by the public execution of King Charles I on 30 January 1649?",
+          "q": "What permanent legal earlier example was established by the public execution of King Charles I on 30 January 1649?",
           "options": [
             "That British monarchs were not above the law and could be executed for tyranny",
             "That Parliament had no authority to try crowned kings",
@@ -8702,7 +8736,7 @@ export default {
           ],
           "answer": "That British monarchs were not above the law and could be executed for tyranny",
           "a": "That British monarchs were not above the law and could be executed for tyranny",
-          "explanation": "It established the permanent legal precedent that British monarchs were not above the law."
+          "explanation": "It established the permanent legal earlier example that British monarchs were not above the law."
         },
         {
           "question": "What term describes the system where British laws are enacted jointly by the monarch, Lords, and Commons?",
@@ -8754,19 +8788,19 @@ export default {
           ],
           "answer": "Protestantism and parliamentary partnership",
           "a": "Protestantism and parliamentary partnership",
-          "explanation": "Under Elizabeth I, the English state forged a national identity centered on Protestantism and parliamentary partnership."
+          "explanation": "Under Elizabeth I, the English state forged a national identity centred on Protestantism and parliamentary partnership."
         },
         {
           "question": "How did Queen Elizabeth I manage Parliament compared to subsequent Stuart monarchs?",
           "q": "How did Queen Elizabeth I manage Parliament compared to subsequent Stuart monarchs?",
           "options": [
-            "She managed Parliament as a trusted partner, consulting MPs on trade, defense, and succession",
+            "She managed Parliament as a trusted partner, consulting MPs on trade, defence, and succession",
             "She dismissed Parliament for eleven consecutive years",
             "She arrested five MPs inside the House of Commons chamber",
             "She banned MPs from debating religious settlement laws"
           ],
-          "answer": "She managed Parliament as a trusted partner, consulting MPs on trade, defense, and succession",
-          "a": "She managed Parliament as a trusted partner, consulting MPs on trade, defense, and succession",
+          "answer": "She managed Parliament as a trusted partner, consulting MPs on trade, defence, and succession",
+          "a": "She managed Parliament as a trusted partner, consulting MPs on trade, defence, and succession",
           "explanation": "Elizabeth consulted MPs as trusted partners, leaving the Crown immensely popular and financially secure."
         },
         {
@@ -8800,7 +8834,7 @@ export default {
           "q": "What actions did Charles I take during his eleven-year Personal Rule from 1629 to 1640?",
           "options": [
             "Locking out Parliament and levying illegal Ship Money on inland counties",
-            "Abolishing the Church of England in favor of Puritanism",
+            "Abolishing the Church of England in favour of Puritanism",
             "Declaring war on France and Spain simultaneously",
             "Surrendering royal control over Ireland"
           ],
@@ -8809,8 +8843,8 @@ export default {
           "explanation": "Charles locked out Parliament for eleven years, levying illegal Ship Money on inland farming counties."
         },
         {
-          "question": "What permanent constitutional precedent was established by the trial and beheading of Charles I on 30 January 1649?",
-          "q": "What permanent constitutional precedent was established by the trial and beheading of Charles I on 30 January 1649?",
+          "question": "What permanent constitutional earlier example was established by the trial and beheading of Charles I on 30 January 1649?",
+          "q": "What permanent constitutional earlier example was established by the trial and beheading of Charles I on 30 January 1649?",
           "options": [
             "That British monarchs were not above the law and could be held legally accountable",
             "That the military would rule Britain permanently",
@@ -8819,7 +8853,7 @@ export default {
           ],
           "answer": "That British monarchs were not above the law and could be held legally accountable",
           "a": "That British monarchs were not above the law and could be held legally accountable",
-          "explanation": "It established the permanent legal precedent that monarchs were not above the law."
+          "explanation": "It established the permanent legal earlier example that monarchs were not above the law."
         },
         {
           "question": "What revolutionary republic was established following Pride's Purge and the execution of the King?",
@@ -8902,7 +8936,7 @@ export default {
           "focusClue": "How did Henry VIII’s Break with Rome strengthen Parliament’s role?",
           "para_ref": "[5.1]",
           "paraRef": "[5.1]",
-          "prose_hash": "67954c94e9"
+          "prose_hash": "09d484fdd5"
         },
         {
           "step": 2,
@@ -8931,7 +8965,7 @@ export default {
           "focusClue": "How did Elizabeth’s settlement and the Armada unite Protestant England?",
           "para_ref": "[5.2]",
           "paraRef": "[5.2]",
-          "prose_hash": "9dcd99b9ad"
+          "prose_hash": "384869ad18"
         },
         {
           "step": 3,
@@ -8960,7 +8994,7 @@ export default {
           "focusClue": "Why did Stuart Divine Right claims cause a clash with MPs by 1640?",
           "para_ref": "[5.3]",
           "paraRef": "[5.3]",
-          "prose_hash": "45d6a7511a"
+          "prose_hash": "9ac7002985"
         },
         {
           "step": 4,
@@ -8973,15 +9007,15 @@ export default {
               "clue": "When Parliament’s New Model Army defeated the King at Naseby and Charles refused to negotiate peace, the Army executed Pride’s Purge and established a revolutionary Commonwealth republic."
             },
             {
-              "term": "precedent",
-              "clue": "It established the permanent legal precedent that British monarchs were not above the law: if a king ruled as a tyrant and shed his people’s blood, he could be held legally accountable and executed by the nation."
+              "term": "earlier example",
+              "clue": "It established the permanent legal earlier example that British monarchs were not above the law: if a king ruled as a tyrant and shed his people’s blood, he could be held legally accountable and executed by the nation."
             },
             {
               "term": "New Model Army & The Rump Parliament",
               "clue": "When Parliament’s New Model Army defeated the King at Naseby and Charles refused to negotiate peace, the Army executed Pride’s Purge and established a revolutionary Commonwealth republic."
             }
           ],
-          "model_sentence": "The revolutionary birth of the English <strong>Commonwealth</strong> established an irreversible legal <strong>precedent</strong> enforced by the <strong>New Model Army & The Rump Parliament</strong>.",
+          "model_sentence": "The revolutionary birth of the English <strong>Commonwealth</strong> established an irreversible legal <strong>earlier example</strong> enforced by the <strong>New Model Army & The Rump Parliament</strong>.",
           "title": "The Shock of Regicide & Republic (1642–1649)",
           "dates": "1642–1649",
           "question": "Why was the 1649 execution of Charles I a turning point for monarchy?",
@@ -8989,7 +9023,7 @@ export default {
           "focusClue": "Why was the 1649 execution of Charles I a turning point for monarchy?",
           "para_ref": "[5.4]",
           "paraRef": "[5.4]",
-          "prose_hash": "1a31ba4300"
+          "prose_hash": "25aebcea65"
         },
         {
           "step": 5,
@@ -9018,7 +9052,7 @@ export default {
           "focusClue": "How did the 1689 Bill of Rights shift power from Crown to Parliament?",
           "para_ref": "[5.5]",
           "paraRef": "[5.5]",
-          "prose_hash": "f3528cc95d"
+          "prose_hash": "0cd4066151"
         }
       ],
       "visual_story_sheet": {
@@ -9057,7 +9091,7 @@ export default {
             "date": "1558–1603",
             "img": "/images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg",
             "mode": "landscape",
-            "pos": "center 20%",
+            "pos": "centre 20%",
             "stat": "1559 Settlement & Armada Forge National Pride",
             "html": "<strong>Elizabeth I’s</strong> moderate 1559 <strong>Religious Settlement</strong> and the <strong>1588 Armada victory</strong> united Crown and Parliament behind a shared Protestant national identity.",
             "spoken": "Under Queen Elizabeth, Crown and Parliament mostly pulled together. <short pause> Elizabeth I’s moderate 1559 Religious Settlement and the 1588 Armada victory united Crown and Parliament behind a shared Protestant national identity.",
@@ -9094,7 +9128,7 @@ export default {
             "date": "1688–1689",
             "img": "/images/william_mary_declaration_of_rights_1689.jpg",
             "mode": "landscape",
-            "pos": "center 25%",
+            "pos": "centre 25%",
             "stat": "Feb 1689: William & Mary Accept Parliament’s Law",
             "html": "In 1689, MPs handed the crown to <strong>William III and Mary II</strong> under the <strong>Bill of Rights</strong>—banning royal taxes or cancelled laws without <strong>Parliament’s vote</strong>.",
             "spoken": "Forty years later, the Glorious Revolution settled the question permanently. <short pause> In 1689, MPs handed the crown to William III and Mary II under the Bill of Rights, banning royal taxes or cancelled laws without Parliament’s vote .",
@@ -9134,7 +9168,7 @@ export default {
       "vocab_cloze_text": "Between 1517 and 1689, supreme [Sovereignty] in England shifted decisively away from royal [Absolutism]. Henry VIII relied on written [Statute Law] in Parliament to break with Rome, creating a lasting [Precedent] that major religious and tax changes needed MPs’ consent. After Stuart civil war and the republican [Commonwealth], the Glorious Revolution of 1688–89 established a permanent [Constitutional Monarchy] under parliamentary supremacy.",
       "banner_image": "/images/upgraded/ks3-early/mrp_l5_banner_hollar_westminster_1647.jpg",
       "hero_image": "/images/upgraded/ks3-early/mrp_l5_banner_hollar_westminster_1647.jpg",
-      "banner_position": "center 24%",
+      "banner_position": "centre 24%",
       "enquiry_question": "Which turning point shifted power most decisively from monarchs to Parliament?",
       "enquiryQuestion": "Which turning point shifted power most decisively from monarchs to Parliament?",
       "banner_caption": "Wenceslaus Hollar, Sala Regalis cum Curia West-monasterij, vulgo Westminster Haall (1647, British Museum / Metropolitan Museum of Art): New Palace Yard and Westminster Hall, seat of England's royal law courts, parliamentary state trials, and constitutional struggle.",
@@ -9158,7 +9192,7 @@ export default {
       "lifespan": "1483 – 1546",
       "role": "German Monk, Professor of Theology & Catalyst of the Reformation",
       "image": "/images/ks3_mrp/mrp_l1_s0_martin_luther_cranach_1529.jpg",
-      "image_position": "center 18%",
+      "image_position": "centre 18%",
       "origins": "German monk and scholar in Wittenberg outraged by friars selling papal indulgences—certificates claiming cash payments could free souls from Purgatory.",
       "significance": "Challenged papal authority in October 1517 with his Ninety-Five Theses; rapidly multiplied by printing presses across Europe, his ideas shattered Catholic unity and launched the Protestant Reformation.",
       "achievements": [
@@ -9175,7 +9209,7 @@ export default {
       "lifespan": "1491 – 1547",
       "role": "Tudor King Who Broke with Rome (1509–1547)",
       "image": "/images/ks3_mrp/mrp_l1_s2_henry_viii_walker_holbein.jpg",
-      "image_position": "center 14%",
+      "image_position": "centre 14%",
       "origins": "Second Tudor monarch desperate by 1527 for a legitimate male heir to secure the Tudor succession and marry Anne Boleyn, yet blocked when Emperor Charles V’s troops held Pope Clement VII captive in Rome.",
       "significance": "Used statute laws passed through the Reformation Parliament to sever England from the Pope—declaring himself Supreme Head of the Church of England under the 1534 Act of Supremacy and dissolving over 800 monasteries (1536–40).",
       "achievements": [
@@ -9196,7 +9230,7 @@ export default {
       "lifespan": "Wolsey: c. 1473–1530 · Cromwell: c. 1485–1540",
       "role": "Chief Ministers of King Henry VIII Before & During the Break with Rome",
       "image": "/images/thomas_cromwell.jpg",
-      "image_position": "center 22%",
+      "image_position": "centre 22%",
       "origins": "Cardinal Wolsey served as Lord Chancellor and papal legate trying to win an annulment through diplomacy with Rome; lawyer Thomas Cromwell succeeded him with a revolutionary parliamentary strategy.",
       "significance": "Where Wolsey fell in 1529 because Pope Clement VII (dominated by Emperor Charles V) revoked the London annulment trial, Cromwell engineered England’s statutory Break with Rome (1533–34) and the Dissolution of the Monasteries (1536–40).",
       "achievements": [
@@ -9214,7 +9248,7 @@ export default {
       "lifespan": "1533 – 1603",
       "role": "Tudor Queen & Architect of the 1559 \"Middle Way\" (1558–1603)",
       "image": "/images/ks3_mrp/mrp_l2_cameo_elizabeth_darnley_npg2082.jpg",
-      "image_position": "center 16%",
+      "image_position": "centre 16%",
       "origins": "Daughter of Henry VIII and Anne Boleyn who inherited a religiously fractured England in November 1558 after Mary I burned nearly 300 Protestant martyrs and exiled Puritans demanded radical Calvinist reform.",
       "significance": "Stabilised England via the 1559 Elizabethan Religious Settlement (Via Media / Middle Way), survived Pope Pius V’s 1570 excommunication and Catholic plots centred on Mary, Queen of Scots, and defeated Philip II’s 1588 Spanish Armada.",
       "achievements": [
@@ -9233,7 +9267,7 @@ export default {
       "lifespan": "1542 – 1587",
       "role": "Catholic Claimant to the English Throne",
       "image": "/images/mary_queen_of_scots_mary_stuart.jpg",
-      "image_position": "center 20%",
+      "image_position": "centre 20%",
       "origins": "Catholic cousin of Elizabeth I who fled Scotland into English captivity in 1568 and immediately became the figurehead for Catholic plots to depose Elizabeth, especially after Pope Pius V’s 1570 papal bull Regnans in Excelsis.",
       "significance": "Caught endorsing Anthony Babington’s 1586 assassination plot in coded letters smuggled inside beer barrels and decrypted by Walsingham’s codebreakers, leading to her execution at Fotheringhay Castle in February 1587—and giving Philip II his final pretext to launch the Armada.",
       "achievements": [
@@ -9251,7 +9285,7 @@ export default {
       "lifespan": "c. 1532 – 1590",
       "role": "Principal Secretary & Protestant Spymaster to Queen Elizabeth I",
       "image": "/images/eee/kt2/sir_francis_walsingham_npg.jpg",
-      "image_position": "center 18%",
+      "image_position": "centre 18%",
       "origins": "Devout Protestant statesman who built an intelligence network of double agents, overseas informers, and cryptographers across Europe to protect Elizabeth I after her 1570 papal excommunication.",
       "significance": "Uncovered Catholic assassination conspiracies culminating in the 1586 Babington Plot—intercepting letters hidden in beer-barrel bungs and breaking Mary Stuart’s cipher to secure the hard proof Parliament needed for Mary’s execution.",
       "achievements": [
@@ -9268,7 +9302,7 @@ export default {
       "lifespan": "1527 – 1598",
       "role": "Catholic Ruler of the Spanish Empire & Architect of the 1588 Armada",
       "image": "/images/ks3_mrp/mrp_l3_b0_king_philip_ii_prado_anguissola.jpg",
-      "image_position": "center 18%",
+      "image_position": "centre 18%",
       "origins": "Devout Catholic Habsburg monarch provoked by English military support for Protestant Dutch rebels, Sir Francis Drake’s privateering raids on Spanish treasure, and the February 1587 execution of Mary, Queen of Scots.",
       "significance": "Launched the 130-ship Spanish Armada under the Duke of Medina Sidonia in July 1588 to ferry the Duke of Parma’s Flanders army across the Channel and overthrow Protestant England—ending in catastrophic defeat off Calais, Gravelines, and stormy Scottish and Irish coasts.",
       "achievements": [
@@ -9286,7 +9320,7 @@ export default {
       "lifespan": "c. 1540 – 1596",
       "role": "Elizabethan Privateer, Circumnavigator & Vice-Admiral Against the Armada",
       "image": "/images/ks3_mrp/mrp_l3_b1_sir_francis_drake_gheeraerts_1591.jpg",
-      "image_position": "center 18%",
+      "image_position": "centre 18%",
       "origins": "Audacious English sea captain and privateer whose raids on Spanish Caribbean ports and treasure fleets infuriated King Philip II.",
       "significance": "Delayed the Spanish Armada for a crucial year by raiding Cadiz in April 1587 (\"singeing the King of Spain’s beard\") and served alongside Lord Howard in 1588 using fast race-built galleons, long-range culverin broadsides, and Calais fireships.",
       "achievements": [
@@ -9306,7 +9340,7 @@ export default {
       "lifespan": "James I: 1566–1625 · Charles I: 1600–1649",
       "role": "Stuart Monarchs Who Championed the Divine Right of Kings",
       "image": "/images/ks3_mrp/mrp_ki8_charles_i_garter_robes_vandyck.jpg",
-      "image_position": "center 15%",
+      "image_position": "centre 15%",
       "origins": "Scottish Stuart monarchs (from 1603) who embraced absolutism and the Divine Right of Kings—insisting monarchs answered to God alone rather than to elected Members of Parliament.",
       "significance": "Charles I ruled for eleven years without Parliament (1629–40, taxing inland counties via Ship Money defied by John Hampden in 1637), backed Archbishop William Laud’s unpopular High Church reforms, raided the Commons to arrest Five MPs (January 1642), lost the Civil War, and was tried and beheaded for high treason on 30 January 1649.",
       "achievements": [
@@ -9325,7 +9359,7 @@ export default {
       "lifespan": "1573 – 1645",
       "role": "Archbishop of Canterbury Under King Charles I (1633–1645)",
       "image": "/images/ks3_mrp/mrp_l4_b1_archbishop_william_laud_vandyck.jpg",
-      "image_position": "center 18%",
+      "image_position": "centre 18%",
       "origins": "Charles I’s chief religious minister during the Personal Rule, who enforced ceremonial \"beauty of holiness\" reforms (railed altars, vestments) that Puritans feared were a secret return to Catholicism.",
       "significance": "Persecuted Puritan critics and attempted to impose a new English-style prayer book on Presbyterian Scotland—triggering the Scottish rebellion that bankrupted Charles I and forced him to recall Parliament in 1640.",
       "achievements": [
@@ -9343,7 +9377,7 @@ export default {
       "lifespan": "1599 – 1658 (New Model Army founded 1645)",
       "role": "Parliamentary Cavalry Commander & Lord Protector of the Commonwealth (1653–1658)",
       "image": "/images/ks3_fbe/fbe_l3_cameo_oliver_cromwell_cooper.jpg",
-      "image_position": "center 18%",
+      "image_position": "centre 18%",
       "origins": "Puritan East Anglian MP who helped create Parliament’s professional, merit-promoted New Model Army in 1645 alongside Sir Thomas Fairfax.",
       "significance": "Routed Charles I’s Royalists with disciplined cavalry charges at the Battle of Naseby (June 1645), signed Charles I’s 1649 death warrant after Pride’s Purge, and ruled republican Britain as Lord Protector of the Commonwealth (1653–58).",
       "achievements": [
@@ -9363,7 +9397,7 @@ export default {
       "lifespan": "Glorious Revolution (1688) & Bill of Rights (December 1689)",
       "role": "Joint Constitutional Monarchs Bound by the 1689 Bill of Rights",
       "image": "/images/william_mary_declaration_of_rights_1689.jpg",
-      "image_position": "center 28%",
+      "image_position": "centre 28%",
       "origins": "After the 1660 Restoration, Catholic King James II’s clashes with Parliament led Protestant nobles in 1688 to invite his Protestant daughter Mary and her husband, Dutch Prince William of Orange, to intervene.",
       "significance": "Landed at Torbay in November 1688 as James II fled to France (\"Glorious Revolution\") and accepted the Crown under the binding December 1689 Bill of Rights—permanently ending royal absolutism and establishing constitutional monarchy under King-in-Parliament.",
       "achievements": [

@@ -13,7 +13,7 @@
     "label": "The Persian Empire, 559–465 BC",
     "subLabel": "OCR J198/01 Sec A",
     "dateChip": "559–465 BC",
-    "gloss": "The Persian Empire, 559–465 BC (OCR Paper 1 · Section A (Compulsory Period Study)).",
+    "gloss": "The Persian Empire, 559–465 BC (OCR Paper 1 · Section A Compulsory Period Study).",
     "children": [
       {
         "id": "kt1",
@@ -21,7 +21,7 @@
         "tier": 1,
         "side": "left",
         "color": "#c2410c",
-        "label": "KT1: The rise of the Persian Empire under Cy",
+        "label": "KT1: Cyrus the Great (559–530 BC)",
         "dateChip": "KT 1",
         "lessonIndex": 0,
         "stageIndex": 0,
@@ -31,7 +31,7 @@
             "id": "kt1_1",
             "code": "1.1",
             "tier": 2,
-            "label": "1.1 Rise of Cyrus and the Conquest of Lydia",
+            "label": "1.1 Rise of Cyrus & Conquest of Lydia",
             "dateChip": "1.1",
             "lessonIndex": 0,
             "stageIndex": 0,
@@ -40,8 +40,8 @@
               {
                 "id": "kt1_1_s1",
                 "tier": 3,
-                "label": "The background and accession of Cyrus",
-                "dateChip": "Spec",
+                "label": "Background & Accession of Cyrus",
+                "dateChip": "559–550 BC",
                 "lessonIndex": 0,
                 "stageIndex": 0,
                 "gloss": "The background and accession of Cyrus",
@@ -49,31 +49,121 @@
                   {
                     "id": "kt1_1_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The background and accession of Cyrus",
+                    "tag": "Origin",
+                    "label": "Vassal King of Anshan under Media (559 BC)",
                     "lessonIndex": 0,
                     "stageIndex": 0,
-                    "gloss": "The background and accession of Cyrus"
+                    "gloss": "The background and accession of Cyrus in Anshan under Median overlord Astyages",
+                    "children": [
+                      {
+                        "id": "kt1_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Ruled Anshan in highland Persis",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "gloss": "Ruled Anshan in highland Persis"
+                      },
+                      {
+                        "id": "kt1_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Paid tribute to Median King Astyages",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "gloss": "Paid tribute to Median King Astyages"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Domino",
+                    "label": "Median mutiny → Ecbatana falls (550 BC)",
+                    "lessonIndex": 0,
+                    "stageIndex": 1,
+                    "gloss": "Nabonidus Chronicle & Harpagus defection topple Astyages in 550 BC",
+                    "children": [
+                      {
+                        "id": "kt1_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Nabonidus Chronicle: army mutinied",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "gloss": "Nabonidus Chronicle: army mutinied"
+                      },
+                      {
+                        "id": "kt1_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Harpagus defected; Astyages spared",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "gloss": "Harpagus defected; Astyages spared"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt1_1_s2",
                 "tier": 3,
-                "label": "The conquest of Lydia",
-                "dateChip": "Spec",
+                "label": "The Conquest of Lydia",
+                "dateChip": "c. 547–546 BC",
                 "lessonIndex": 0,
-                "stageIndex": 1,
+                "stageIndex": 2,
                 "gloss": "The conquest of Lydia",
                 "children": [
                   {
                     "id": "kt1_1_s2_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The conquest of Lydia",
+                    "tag": "Trigger",
+                    "label": "Croesus misreads Delphi & crosses Halys",
                     "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The conquest of Lydia"
+                    "stageIndex": 2,
+                    "gloss": "Croesus misinterprets Delphi oracle and disbands mercenaries after Pteria",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "\"Destroy a great empire\" prophecy",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "gloss": "\"Destroy a great empire\" prophecy"
+                      },
+                      {
+                        "id": "kt1_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Disbanded mercenaries before winter",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "gloss": "Disbanded mercenaries before winter"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Domino",
+                    "label": "Thymbra camels → Sardis & Ionia taken",
+                    "lessonIndex": 0,
+                    "stageIndex": 3,
+                    "gloss": "Winter march, Thymbra camel tactic, 14-day siege of Sardis and conquest of Ionia",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Camels spooked Lydian horses at Thymbra",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "gloss": "Camels spooked Lydian horses at Thymbra"
+                      },
+                      {
+                        "id": "kt1_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Sardis fell; Harpagus subdued Ionia",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "gloss": "Sardis fell; Harpagus subdued Ionia"
+                      }
+                    ]
                   }
                 ]
               }
@@ -83,17 +173,17 @@
             "id": "kt1_2",
             "code": "1.2",
             "tier": 2,
-            "label": "1.2 Babylon and Cyrus' Imperial Toleration",
+            "label": "1.2 Babylon & Imperial Toleration",
             "dateChip": "1.2",
             "lessonIndex": 1,
-            "stageIndex": 1,
-            "gloss": "The conquest of Babylon • Cyrus' attitude towards conquered peoples and his liberation of the Jews",
+            "stageIndex": 0,
+            "gloss": "The conquest of Babylon • Cyrus’ attitude towards conquered peoples and his liberation of the Jews",
             "children": [
               {
                 "id": "kt1_2_s1",
                 "tier": 3,
-                "label": "The conquest of Babylon",
-                "dateChip": "Spec",
+                "label": "The Conquest of Babylon",
+                "dateChip": "Oct 539 BC",
                 "lessonIndex": 1,
                 "stageIndex": 0,
                 "gloss": "The conquest of Babylon",
@@ -101,31 +191,121 @@
                   {
                     "id": "kt1_2_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The conquest of Babylon",
+                    "tag": "Cause",
+                    "label": "Nabonidus alienates Marduk’s priests",
                     "lessonIndex": 1,
                     "stageIndex": 0,
-                    "gloss": "The conquest of Babylon"
+                    "gloss": "Nabonidus favoured moon-god Sin and stayed 10 years at Tayma halting Akitu",
+                    "children": [
+                      {
+                        "id": "kt1_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Promoted moon-god Sin of Harran",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "gloss": "Promoted moon-god Sin of Harran"
+                      },
+                      {
+                        "id": "kt1_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "10 years at Tayma halted Akitu rites",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "gloss": "10 years at Tayma halted Akitu rites"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Domino",
+                    "label": "Victory at Opis → Ugbaru enters Babylon",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "gloss": "Pitched battle at Opis on Tigris followed by peaceful entry vs Herodotus Euphrates tale",
+                    "children": [
+                      {
+                        "id": "kt1_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Crushed Babylonian army at Opis",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "gloss": "Crushed Babylonian army at Opis"
+                      },
+                      {
+                        "id": "kt1_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Entered 12 Oct vs Euphrates story",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "gloss": "Entered 12 Oct vs Euphrates story"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt1_2_s2",
                 "tier": 3,
-                "label": "Cyrus' attitude towards conquered peoples and his…",
-                "dateChip": "Spec",
+                "label": "Toleration & Liberation of the Jews",
+                "dateChip": "539–538 BC",
                 "lessonIndex": 1,
-                "stageIndex": 1,
-                "gloss": "Cyrus' attitude towards conquered peoples and his liberation of the Jews",
+                "stageIndex": 2,
+                "gloss": "Cyrus’ attitude towards conquered peoples and his liberation of the Jews",
                 "children": [
                   {
                     "id": "kt1_2_s2_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Cyrus' attitude towards conquered peoples and his liberation of the Jews",
+                    "tag": "Policy",
+                    "label": "Cyrus Cylinder restores Marduk & cults",
                     "lessonIndex": 1,
-                    "stageIndex": 0,
-                    "gloss": "Cyrus' attitude towards conquered peoples and his liberation of the Jews"
+                    "stageIndex": 2,
+                    "gloss": "Cyrus Cylinder in Akkadian proclaims Marduk chose Cyrus to restore temples",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Gutian guards protected Esagila",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "gloss": "Gutian guards protected Esagila"
+                      },
+                      {
+                        "id": "kt1_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Returned divine statues across Tigris",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "gloss": "Returned divine statues across Tigris"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Edict",
+                    "label": "538 BC liberation of the Jews (Ezra 1)",
+                    "lessonIndex": 1,
+                    "stageIndex": 4,
+                    "gloss": "Cyrus’ attitude towards conquered peoples and his liberation of the Jews to rebuild Jerusalem",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Returned Jerusalem Temple vessels",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "gloss": "Returned Jerusalem Temple vessels"
+                      },
+                      {
+                        "id": "kt1_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Hailed as Yahweh’s anointed (Isaiah 45)",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "gloss": "Hailed as Yahweh’s anointed (Isaiah 45)"
+                      }
+                    ]
                   }
                 ]
               }
@@ -135,17 +315,17 @@
             "id": "kt1_3",
             "code": "1.3",
             "tier": 2,
-            "label": "1.3 Pasargadae and the Death of Cyrus",
+            "label": "1.3 Pasargadae & Death of Cyrus",
             "dateChip": "1.3",
             "lessonIndex": 2,
-            "stageIndex": 2,
-            "gloss": "The construction of Pasargadae • The circumstances of Cyrus' death",
+            "stageIndex": 0,
+            "gloss": "The construction of Pasargadae • The circumstances of Cyrus’ death",
             "children": [
               {
                 "id": "kt1_3_s1",
                 "tier": 3,
-                "label": "The construction of Pasargadae",
-                "dateChip": "Spec",
+                "label": "The Construction of Pasargadae",
+                "dateChip": "c. 546–530 BC",
                 "lessonIndex": 2,
                 "stageIndex": 0,
                 "gloss": "The construction of Pasargadae",
@@ -153,31 +333,121 @@
                   {
                     "id": "kt1_3_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The construction of Pasargadae",
+                    "tag": "Synthesis",
+                    "label": "Lydian ashlar, Gate R & pairidaeza garden",
                     "lessonIndex": 2,
-                    "stageIndex": 0,
-                    "gloss": "The construction of Pasargadae"
+                    "stageIndex": 1,
+                    "gloss": "The construction of Pasargadae blending Lydian, Mesopotamian, Egyptian, and Elamite art",
+                    "children": [
+                      {
+                        "id": "kt1_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Gate R four-winged guardian relief",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "gloss": "Gate R four-winged guardian relief"
+                      },
+                      {
+                        "id": "kt1_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Four-quarter irrigated pairidaeza park",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "gloss": "Four-quarter irrigated pairidaeza park"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Monument",
+                    "label": "Six-tier white limestone Tomb of Cyrus",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "gloss": "Stepped ziggurat plinth and gabled Iranian chamber housing golden coffin",
+                    "children": [
+                      {
+                        "id": "kt1_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Raised corpse above sacred Persian soil",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "gloss": "Raised corpse above sacred Persian soil"
+                      },
+                      {
+                        "id": "kt1_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Golden coffin recorded by Arrian 6.29",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "gloss": "Golden coffin recorded by Arrian 6.29"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt1_3_s2",
                 "tier": 3,
-                "label": "The circumstances of Cyrus' death",
-                "dateChip": "Spec",
+                "label": "The Circumstances of Cyrus’ Death",
+                "dateChip": "530 BC",
                 "lessonIndex": 2,
-                "stageIndex": 1,
-                "gloss": "The circumstances of Cyrus' death",
+                "stageIndex": 3,
+                "gloss": "The circumstances of Cyrus’ death",
                 "children": [
                   {
                     "id": "kt1_3_s2_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The circumstances of Cyrus' death",
+                    "tag": "Clash",
+                    "label": "Herodotus’ Queen Tomyris vs rival versions",
                     "lessonIndex": 2,
-                    "stageIndex": 0,
-                    "gloss": "The circumstances of Cyrus' death"
+                    "stageIndex": 3,
+                    "gloss": "The circumstances of Cyrus’ death: Massagetae blood-wineskin vs Ctesias and Xenophon",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Herodotus 1.214: Massagetae revenge",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "gloss": "Herodotus 1.214: Massagetae revenge"
+                      },
+                      {
+                        "id": "kt1_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Tomb proves intact body came home",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "gloss": "Tomb proves intact body came home"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Domino",
+                    "label": "Secure empire → Cambyses II succeeds",
+                    "lessonIndex": 2,
+                    "stageIndex": 4,
+                    "gloss": "Remembered as a father (Herodotus 3.89); Cambyses II takes power smoothly in 530 BC",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Remembered by Persians as a \"father\"",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "gloss": "Remembered by Persians as a \"father\""
+                      },
+                      {
+                        "id": "kt1_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Zero revolts on Cambyses’ accession",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "gloss": "Zero revolts on Cambyses’ accession"
+                      }
+                    ]
                   }
                 ]
               }
@@ -191,9 +461,9 @@
         "tier": 1,
         "side": "right",
         "color": "#d97706",
-        "label": "KT2: Cambyses II, Smerdis and the accession ",
+        "label": "KT2: Cambyses, Bardiya & Darius (530–522 BC)",
         "dateChip": "KT 2",
-        "lessonIndex": 0,
+        "lessonIndex": 3,
         "stageIndex": 0,
         "gloss": "Key Time Span 2: Cambyses II, Smerdis and the accession of Darius, 530–522 BC",
         "children": [
@@ -201,29 +471,112 @@
             "id": "kt2_1",
             "code": "2.1",
             "tier": 2,
-            "label": "2.1 Cambyses' Conquest of Egypt",
+            "label": "2.1 Cambyses’ Conquest of Egypt",
             "dateChip": "2.1",
-            "lessonIndex": 0,
+            "lessonIndex": 3,
             "stageIndex": 0,
-            "gloss": "Cambyses' conquest of Egypt",
+            "gloss": "Cambyses’ conquest of Egypt",
             "children": [
               {
                 "id": "kt2_1_s1",
                 "tier": 3,
-                "label": "Cambyses' conquest of Egypt",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 0,
-                "gloss": "Cambyses' conquest of Egypt",
+                "label": "Preparation: Camels & War Fleet",
+                "dateChip": "530–525 BC",
+                "lessonIndex": 3,
+                "stageIndex": 1,
+                "gloss": "Cambyses’ conquest of Egypt: Sinai logistics and Phoenician-Cypriot navy",
                 "children": [
                   {
                     "id": "kt2_1_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Cambyses' conquest of Egypt",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "Cambyses' conquest of Egypt"
+                    "tag": "Logistics",
+                    "label": "Phanes & Arabian Sinai water-camels",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "gloss": "Defector Phanes of Halicarnassus and King of the Arabs supply Sinai water-skins",
+                    "children": [
+                      {
+                        "id": "kt2_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Phanes shared Saite frontier secrets",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "gloss": "Phanes shared Saite frontier secrets"
+                      },
+                      {
+                        "id": "kt2_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Arabian camels watered 3-day Sinai march",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "gloss": "Arabian camels watered 3-day Sinai march"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Sea Power",
+                    "label": "Phoenician, Cypriot & Samian war fleet",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "gloss": "Cambyses forged Persia’s first Mediterranean navy with Polycrates of Samos",
+                    "children": [
+                      {
+                        "id": "kt2_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Phoenicia & Cyprus joined willingly",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "gloss": "Phoenicia & Cyprus joined willingly"
+                      },
+                      {
+                        "id": "kt2_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Polycrates of Samos sent 40 triremes",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "gloss": "Polycrates of Samos sent 40 triremes"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_1_s2",
+                "tier": 3,
+                "label": "Pelusium, Memphis & North Africa",
+                "dateChip": "Spring 525 BC",
+                "lessonIndex": 3,
+                "stageIndex": 3,
+                "gloss": "Cambyses’ conquest of Egypt at Pelusium and Memphis",
+                "children": [
+                  {
+                    "id": "kt2_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Domino",
+                    "label": "Victory at Pelusium → Siege of Memphis",
+                    "lessonIndex": 3,
+                    "stageIndex": 3,
+                    "gloss": "Cambyses routed Psammetichus III at Pelusium and captured walled Memphis",
+                    "children": [
+                      {
+                        "id": "kt2_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Defeated new Pharaoh Psammetichus III",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "gloss": "Defeated new Pharaoh Psammetichus III"
+                      },
+                      {
+                        "id": "kt2_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Besieged Memphis; Libya & Cyrene bowed",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "gloss": "Besieged Memphis; Libya & Cyrene bowed"
+                      }
+                    ]
                   }
                 ]
               }
@@ -233,29 +586,101 @@
             "id": "kt2_2",
             "code": "2.2",
             "tier": 2,
-            "label": "2.2 Cambyses and Egyptian Culture",
+            "label": "2.2 Cambyses & Egyptian Culture",
             "dateChip": "2.2",
-            "lessonIndex": 0,
-            "stageIndex": 1,
-            "gloss": "Cambyses' attitude towards the Egyptians and their culture",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "gloss": "Cambyses’ attitude towards the Egyptians and their culture",
             "children": [
               {
                 "id": "kt2_2_s1",
                 "tier": 3,
-                "label": "Cambyses' attitude towards the Egyptians and thei…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 0,
-                "gloss": "Cambyses' attitude towards the Egyptians and their culture",
+                "label": "Herodotus vs Egyptian Monuments",
+                "dateChip": "525–522 BC",
+                "lessonIndex": 4,
+                "stageIndex": 2,
+                "gloss": "Cambyses’ attitude towards the Egyptians and their culture",
                 "children": [
                   {
                     "id": "kt2_2_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Cambyses' attitude towards the Egyptians and their culture",
-                    "lessonIndex": 0,
+                    "tag": "Slander",
+                    "label": "Herodotus claims Apis bull stabbed",
+                    "lessonIndex": 4,
                     "stageIndex": 0,
-                    "gloss": "Cambyses' attitude towards the Egyptians and their culture"
+                    "gloss": "Herodotus Book 3 accused mad Cambyses of burning Amasis and stabbing Apis after Kush/Siwa",
+                    "children": [
+                      {
+                        "id": "kt2_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Setbacks toward Siwa Oasis and Kush",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "gloss": "Setbacks toward Siwa Oasis and Kush"
+                      },
+                      {
+                        "id": "kt2_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Allegedly stabbed sacred Apis in thigh",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "gloss": "Allegedly stabbed sacred Apis in thigh"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Refutation",
+                    "label": "524 BC Saqqara Stele & Udjahorresnet",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "gloss": "Serapeum Apis Epitaph Stele and Udjahorresnet statue prove pharaonic respect",
+                    "children": [
+                      {
+                        "id": "kt2_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Saqqara Stele & sarcophagus for Apis",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "gloss": "Saqqara Stele & sarcophagus for Apis"
+                      },
+                      {
+                        "id": "kt2_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Udjahorresnet: \"Mesuti-Re\" purified Sais",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "gloss": "Udjahorresnet: \"Mesuti-Re\" purified Sais"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s1_c3",
+                    "tier": 4,
+                    "tag": "Motive",
+                    "label": "Demotic temple-cut decree angered priests",
+                    "lessonIndex": 4,
+                    "stageIndex": 4,
+                    "gloss": "Demotic papyrus proves Cambyses slashed temple subsidies, explaining priestly hostility",
+                    "children": [
+                      {
+                        "id": "kt2_2_s1_c3_t1",
+                        "tier": 5,
+                        "label": "Cut silver & grain grants to temples",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "gloss": "Cut silver & grain grants to temples"
+                      },
+                      {
+                        "id": "kt2_2_s1_c3_t2",
+                        "tier": 5,
+                        "label": "Angry priests fed slander to Greeks",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "gloss": "Angry priests fed slander to Greeks"
+                      }
+                    ]
                   }
                 ]
               }
@@ -265,49 +690,85 @@
             "id": "kt2_3",
             "code": "2.3",
             "tier": 2,
-            "label": "2.3 Death of Cambyses and Accession of Darius",
+            "label": "2.3 Cambyses’ Death & Darius’ Coup",
             "dateChip": "2.3",
-            "lessonIndex": 0,
-            "stageIndex": 2,
-            "gloss": "The circumstances of Cambyses' death • Darius' overthrow of Smerdis/Bardiya/Gaumata",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "gloss": "The circumstances of Cambyses’ death • Darius’ overthrow of Smerdis/Bardiya/Gaumata",
             "children": [
               {
                 "id": "kt2_3_s1",
                 "tier": 3,
-                "label": "The circumstances of Cambyses' death",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 0,
-                "gloss": "The circumstances of Cambyses' death",
+                "label": "The Circumstances of Cambyses’ Death",
+                "dateChip": "Summer 522 BC",
+                "lessonIndex": 5,
+                "stageIndex": 1,
+                "gloss": "The circumstances of Cambyses’ death",
                 "children": [
                   {
                     "id": "kt2_3_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The circumstances of Cambyses' death",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The circumstances of Cambyses' death"
+                    "tag": "Mystery",
+                    "label": "Syrian thigh wound vs \"died his own death\"",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "gloss": "The circumstances of Cambyses’ death childless in Syria during Bardiya’s March 522 BC revolt",
+                    "children": [
+                      {
+                        "id": "kt2_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Herodotus 3.64: Apis-spot thigh gangrene",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "gloss": "Herodotus 3.64: Apis-spot thigh gangrene"
+                      },
+                      {
+                        "id": "kt2_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Bisitun §11: \"died his own death\"",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "gloss": "Bisitun §11: \"died his own death\""
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt2_3_s2",
                 "tier": 3,
-                "label": "Darius' overthrow of Smerdis/Bardiya/Gaumata",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 1,
-                "gloss": "Darius' overthrow of Smerdis/Bardiya/Gaumata",
+                "label": "Overthrow of Smerdis/Bardiya/Gaumata",
+                "dateChip": "Sept 522 BC",
+                "lessonIndex": 5,
+                "stageIndex": 2,
+                "gloss": "Darius’ overthrow of Smerdis/Bardiya/Gaumata",
                 "children": [
                   {
                     "id": "kt2_3_s2_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Darius' overthrow of Smerdis/Bardiya/Gaumata",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "Darius' overthrow of Smerdis/Bardiya/Gaumata"
+                    "tag": "Domino",
+                    "label": "Seven kill \"Gaumata\" → 9 revolts & Bisitun",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "gloss": "Darius’ overthrow of Smerdis/Bardiya/Gaumata at Sikayauvati and Bisitun propaganda",
+                    "children": [
+                      {
+                        "id": "kt2_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Killed Sept 522 BC; 9 provinces rebelled",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "gloss": "Killed Sept 522 BC; 9 provinces rebelled"
+                      },
+                      {
+                        "id": "kt2_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Wed Atossa; Bisitun alibi (c. 520–519 BC)",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "gloss": "Wed Atossa; Bisitun alibi (c. 520–519 BC)"
+                      }
+                    ]
                   }
                 ]
               }
@@ -321,9 +782,9 @@
         "tier": 1,
         "side": "left",
         "color": "#2563eb",
-        "label": "KT3: The reign of Darius the Great, 522–486 ",
+        "label": "KT3: Reign of Darius the Great (522–486 BC)",
         "dateChip": "KT 3",
-        "lessonIndex": 0,
+        "lessonIndex": 6,
         "stageIndex": 0,
         "gloss": "Key Time Span 3: The reign of Darius the Great, 522–486 BC",
         "children": [
@@ -331,89 +792,161 @@
             "id": "kt3_1",
             "code": "3.1",
             "tier": 2,
-            "label": "3.1 Pacification, Building Projects and Imperial Administration",
+            "label": "3.1 Pacification, Palaces & Administration",
             "dateChip": "3.1",
-            "lessonIndex": 0,
+            "lessonIndex": 6,
             "stageIndex": 0,
-            "gloss": "Darius' pacification of the empire, including the restoration of control over Babylon • Construction of Susa, Persepolis and the Egyptian canal • Persian culture and religion under Darius • Darius' organisation and administration of the Persian Empire",
+            "gloss": "Darius’ pacification of the empire, including the restoration of control over Babylon • Construction of Susa, Persepolis and the Egyptian canal • Persian culture and religion under Darius • Darius’ organisation and administration of the Persian Empire",
             "children": [
               {
                 "id": "kt3_1_s1",
                 "tier": 3,
-                "label": "Darius' pacification of the empire, including the…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
+                "label": "Pacification & Control Over Babylon",
+                "dateChip": "522–521 BC",
+                "lessonIndex": 6,
                 "stageIndex": 0,
-                "gloss": "Darius' pacification of the empire, including the restoration of control over Babylon",
+                "gloss": "Darius’ pacification of the empire, including the restoration of control over Babylon",
                 "children": [
                   {
                     "id": "kt3_1_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Darius' pacification of the empire, including the restoration of control over Babylon",
-                    "lessonIndex": 0,
+                    "tag": "Domino",
+                    "label": "19 battles → Babylon retaken twice",
+                    "lessonIndex": 6,
                     "stageIndex": 0,
-                    "gloss": "Darius' pacification of the empire, including the restoration of control over Babylon"
+                    "gloss": "Darius’ pacification of the empire, including the restoration of control over Babylon",
+                    "children": [
+                      {
+                        "id": "kt3_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Crushed 9 rebel kings incl. Vahyazdata",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
+                        "gloss": "Crushed 9 rebel kings incl. Vahyazdata"
+                      },
+                      {
+                        "id": "kt3_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Defeated Nidintu-Bel & Arakha in Babylon",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
+                        "gloss": "Defeated Nidintu-Bel & Arakha in Babylon"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt3_1_s2",
                 "tier": 3,
-                "label": "Construction of Susa, Persepolis and the Egyptian…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
+                "label": "Susa, Persepolis & Egyptian Canal",
+                "dateChip": "c. 520–497 BC",
+                "lessonIndex": 6,
                 "stageIndex": 1,
                 "gloss": "Construction of Susa, Persepolis and the Egyptian canal",
                 "children": [
                   {
                     "id": "kt3_1_s2_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Construction of Susa, Persepolis and the Egyptian canal",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "Construction of Susa, Persepolis and the Egyptian canal"
+                    "tag": "Projects",
+                    "label": "Susa Charter, Persepolis & Red Sea canal",
+                    "lessonIndex": 6,
+                    "stageIndex": 1,
+                    "gloss": "Construction of Susa, Persepolis and the Egyptian canal",
+                    "children": [
+                      {
+                        "id": "kt3_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Susa glazed lions & Nile–Red Sea canal",
+                        "lessonIndex": 6,
+                        "stageIndex": 1,
+                        "gloss": "Susa glazed lions & Nile–Red Sea canal"
+                      },
+                      {
+                        "id": "kt3_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Persepolis Apadana paid-ration reliefs",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "gloss": "Persepolis Apadana paid-ration reliefs"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt3_1_s3",
                 "tier": 3,
-                "label": "Persian culture and religion under Darius",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 2,
+                "label": "Persian Culture & Religion Under Darius",
+                "dateChip": "522–486 BC",
+                "lessonIndex": 6,
+                "stageIndex": 3,
                 "gloss": "Persian culture and religion under Darius",
                 "children": [
                   {
                     "id": "kt3_1_s3_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Persian culture and religion under Darius",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "Persian culture and religion under Darius"
+                    "tag": "Ideology",
+                    "label": "Ahuramazda vs \"the Lie\" + foreign tolerance",
+                    "lessonIndex": 6,
+                    "stageIndex": 3,
+                    "gloss": "Persian culture and religion under Darius at Naqsh-e Rustam, Hibis, and Jerusalem",
+                    "children": [
+                      {
+                        "id": "kt3_1_s3_c1_t1",
+                        "tier": 5,
+                        "label": "Naqsh-e Rustam cliff tomb & fire altar",
+                        "lessonIndex": 6,
+                        "stageIndex": 3,
+                        "gloss": "Naqsh-e Rustam cliff tomb & fire altar"
+                      },
+                      {
+                        "id": "kt3_1_s3_c1_t2",
+                        "tier": 5,
+                        "label": "Funded Hibis in Egypt & Temple (Ezra 6)",
+                        "lessonIndex": 6,
+                        "stageIndex": 3,
+                        "gloss": "Funded Hibis in Egypt & Temple (Ezra 6)"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt3_1_s4",
                 "tier": 3,
-                "label": "Darius' organisation and administration of the Pe…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 3,
-                "gloss": "Darius' organisation and administration of the Persian Empire",
+                "label": "Organisation & Administration",
+                "dateChip": "c. 518–500 BC",
+                "lessonIndex": 6,
+                "stageIndex": 4,
+                "gloss": "Darius’ organisation and administration of the Persian Empire",
                 "children": [
                   {
                     "id": "kt3_1_s4_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Darius' organisation and administration of the Persian Empire",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "Darius' organisation and administration of the Persian Empire"
+                    "tag": "System",
+                    "label": "20 satrapies, gold Darics & Royal Road",
+                    "lessonIndex": 6,
+                    "stageIndex": 4,
+                    "gloss": "Darius’ organisation and administration of the Persian Empire",
+                    "children": [
+                      {
+                        "id": "kt3_1_s4_c1_t1",
+                        "tier": 5,
+                        "label": "Fixed silver/gold tribute (\"shopkeeper\")",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "gloss": "Fixed silver/gold tribute (\"shopkeeper\")"
+                      },
+                      {
+                        "id": "kt3_1_s4_c1_t2",
+                        "tier": 5,
+                        "label": "1,677-mile Royal Road & \"King’s Eyes\"",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "gloss": "1,677-mile Royal Road & \"King’s Eyes\""
+                      }
+                    ]
                   }
                 ]
               }
@@ -423,69 +956,177 @@
             "id": "kt3_2",
             "code": "3.2",
             "tier": 2,
-            "label": "3.2 Imperial Expansion and the Ionian Revolt",
+            "label": "3.2 Expansion & The Ionian Revolt",
             "dateChip": "3.2",
-            "lessonIndex": 0,
-            "stageIndex": 1,
-            "gloss": "Persian expansion into the Aegean Sea; the campaign in India; the war with the Scythians • The Ionian Revolt, including its causes, course and consequences • Persian relations with Athens prior to the revolt",
+            "lessonIndex": 7,
+            "stageIndex": 0,
+            "gloss": "Persian expansion into the Aegean Sea; the campaign in India; the war with the Scythians • Persian relations with Athens prior to the revolt • The Ionian Revolt, including its causes, course and consequences",
             "children": [
               {
                 "id": "kt3_2_s1",
                 "tier": 3,
-                "label": "Persian expansion into the Aegean Sea; the campai…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
+                "label": "Aegean, India & Scythian War",
+                "dateChip": "c. 518–513 BC",
+                "lessonIndex": 7,
                 "stageIndex": 0,
                 "gloss": "Persian expansion into the Aegean Sea; the campaign in India; the war with the Scythians",
                 "children": [
                   {
                     "id": "kt3_2_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Persian expansion into the Aegean Sea; the campaign in India; the war with the Scythians",
-                    "lessonIndex": 0,
+                    "tag": "East/West",
+                    "label": "Samos taken & 360 gold talents from India",
+                    "lessonIndex": 7,
                     "stageIndex": 0,
-                    "gloss": "Persian expansion into the Aegean Sea; the campaign in India; the war with the Scythians"
+                    "gloss": "Persian expansion into the Aegean Sea and the campaign in India via Skylax",
+                    "children": [
+                      {
+                        "id": "kt3_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Otanes took Samos for Syloson (~517 BC)",
+                        "lessonIndex": 7,
+                        "stageIndex": 0,
+                        "gloss": "Otanes took Samos for Syloson (~517 BC)"
+                      },
+                      {
+                        "id": "kt3_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Skylax explored Indus; Hindush annexed",
+                        "lessonIndex": 7,
+                        "stageIndex": 0,
+                        "gloss": "Skylax explored Indus; Hindush annexed"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Europe",
+                    "label": "Scythian retreat yet Thrace & Macedon won",
+                    "lessonIndex": 7,
+                    "stageIndex": 1,
+                    "gloss": "The war with the Scythians across the Bosporus and Danube (~513 BC)",
+                    "children": [
+                      {
+                        "id": "kt3_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Scorched-earth Scythians; Histiaeus bridge",
+                        "lessonIndex": 7,
+                        "stageIndex": 1,
+                        "gloss": "Scorched-earth Scythians; Histiaeus bridge"
+                      },
+                      {
+                        "id": "kt3_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Megabazus subdued Thrace and Macedon",
+                        "lessonIndex": 7,
+                        "stageIndex": 1,
+                        "gloss": "Megabazus subdued Thrace and Macedon"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt3_2_s2",
                 "tier": 3,
-                "label": "The Ionian Revolt, including its causes, course a…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 1,
-                "gloss": "The Ionian Revolt, including its causes, course and consequences",
+                "label": "Relations With Athens Prior to Revolt",
+                "dateChip": "510–500 BC",
+                "lessonIndex": 7,
+                "stageIndex": 2,
+                "gloss": "Persian relations with Athens prior to the revolt",
                 "children": [
                   {
                     "id": "kt3_2_s2_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The Ionian Revolt, including its causes, course and consequences",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The Ionian Revolt, including its causes, course and consequences"
+                    "tag": "Rift",
+                    "label": "507 BC earth & water + exiled Hippias",
+                    "lessonIndex": 7,
+                    "stageIndex": 2,
+                    "gloss": "Persian relations with Athens prior to the revolt",
+                    "children": [
+                      {
+                        "id": "kt3_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Athens disowned 507 BC Sardis oath",
+                        "lessonIndex": 7,
+                        "stageIndex": 2,
+                        "gloss": "Athens disowned 507 BC Sardis oath"
+                      },
+                      {
+                        "id": "kt3_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Refused Artaphernes’ Hippias ultimatum",
+                        "lessonIndex": 7,
+                        "stageIndex": 2,
+                        "gloss": "Refused Artaphernes’ Hippias ultimatum"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt3_2_s3",
                 "tier": 3,
-                "label": "Persian relations with Athens prior to the revolt",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 2,
-                "gloss": "Persian relations with Athens prior to the revolt",
+                "label": "The Ionian Revolt (499–493 BC)",
+                "dateChip": "499–493 BC",
+                "lessonIndex": 7,
+                "stageIndex": 3,
+                "gloss": "The Ionian Revolt, including its causes, course and consequences",
                 "children": [
                   {
                     "id": "kt3_2_s3_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Persian relations with Athens prior to the revolt",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "Persian relations with Athens prior to the revolt"
+                    "tag": "Domino",
+                    "label": "Failed Naxos → 20 Athenian ships burn Sardis",
+                    "lessonIndex": 7,
+                    "stageIndex": 3,
+                    "gloss": "Causes and early course of the Ionian Revolt (499–498 BC)",
+                    "children": [
+                      {
+                        "id": "kt3_2_s3_c1_t1",
+                        "tier": 5,
+                        "label": "Aristagoras toppled Persian-backed tyrants",
+                        "lessonIndex": 7,
+                        "stageIndex": 3,
+                        "gloss": "Aristagoras toppled Persian-backed tyrants"
+                      },
+                      {
+                        "id": "kt3_2_s3_c1_t2",
+                        "tier": 5,
+                        "label": "498 BC: Sardis & Cybele’s temple burned",
+                        "lessonIndex": 7,
+                        "stageIndex": 3,
+                        "gloss": "498 BC: Sardis & Cybele’s temple burned"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s3_c2",
+                    "tier": 4,
+                    "tag": "Outcome",
+                    "label": "Lade & Miletus (494 BC) + fair 493 BC tax",
+                    "lessonIndex": 7,
+                    "stageIndex": 4,
+                    "gloss": "Consequences of the Ionian Revolt: sack of Miletus and Artaphernes’ settlement",
+                    "children": [
+                      {
+                        "id": "kt3_2_s3_c2_t1",
+                        "tier": 5,
+                        "label": "Desertion at Lade doomed Miletus",
+                        "lessonIndex": 7,
+                        "stageIndex": 4,
+                        "gloss": "Desertion at Lade doomed Miletus"
+                      },
+                      {
+                        "id": "kt3_2_s3_c2_t2",
+                        "tier": 5,
+                        "label": "Artaphernes fixed courts & fair tribute",
+                        "lessonIndex": 7,
+                        "stageIndex": 4,
+                        "gloss": "Artaphernes fixed courts & fair tribute"
+                      }
+                    ]
                   }
                 ]
               }
@@ -495,49 +1136,112 @@
             "id": "kt3_3",
             "code": "3.3",
             "tier": 2,
-            "label": "3.3 Expeditions of 493–490 BC and Marathon",
+            "label": "3.3 Mardonius, Marathon & Aftermath",
             "dateChip": "3.3",
-            "lessonIndex": 0,
-            "stageIndex": 2,
-            "gloss": "Mardonius' expedition of 493–492 BC • The expedition to Greece in 490 BC and its aftermath",
+            "lessonIndex": 8,
+            "stageIndex": 0,
+            "gloss": "Mardonius’ expedition of 493–492 BC • The expedition to Greece in 490 BC and its aftermath",
             "children": [
               {
                 "id": "kt3_3_s1",
                 "tier": 3,
-                "label": "Mardonius' expedition of 493–492 BC",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
+                "label": "Mardonius’ Expedition of 493–492 BC",
+                "dateChip": "493–492 BC",
+                "lessonIndex": 8,
                 "stageIndex": 0,
-                "gloss": "Mardonius' expedition of 493–492 BC",
+                "gloss": "Mardonius’ expedition of 493–492 BC",
                 "children": [
                   {
                     "id": "kt3_3_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Mardonius' expedition of 493–492 BC",
-                    "lessonIndex": 0,
+                    "tag": "Advance",
+                    "label": "Ionian democracies & Macedon vs Athos gale",
+                    "lessonIndex": 8,
                     "stageIndex": 0,
-                    "gloss": "Mardonius' expedition of 493–492 BC"
+                    "gloss": "Mardonius’ expedition of 493–492 BC",
+                    "children": [
+                      {
+                        "id": "kt3_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Replaced Ionian tyrants with democracies",
+                        "lessonIndex": 8,
+                        "stageIndex": 0,
+                        "gloss": "Replaced Ionian tyrants with democracies"
+                      },
+                      {
+                        "id": "kt3_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Secured Macedon; 300 ships lost off Athos",
+                        "lessonIndex": 8,
+                        "stageIndex": 0,
+                        "gloss": "Secured Macedon; 300 ships lost off Athos"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt3_3_s2",
                 "tier": 3,
-                "label": "The expedition to Greece in 490 BC and its aftermath",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 1,
+                "label": "490 BC Marathon Expedition & Aftermath",
+                "dateChip": "490–486 BC",
+                "lessonIndex": 8,
+                "stageIndex": 3,
                 "gloss": "The expedition to Greece in 490 BC and its aftermath",
                 "children": [
                   {
                     "id": "kt3_3_s2_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The expedition to Greece in 490 BC and its aftermath",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The expedition to Greece in 490 BC and its aftermath"
+                    "tag": "Battle",
+                    "label": "Eretria burned; Miltiades wins Marathon",
+                    "lessonIndex": 8,
+                    "stageIndex": 3,
+                    "gloss": "Datis and Artaphernes sack Eretria before Miltiades’ double envelopment at Marathon",
+                    "children": [
+                      {
+                        "id": "kt3_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Naxos & Eretria burned; Delos honoured",
+                        "lessonIndex": 8,
+                        "stageIndex": 1,
+                        "gloss": "Naxos & Eretria burned; Delos honoured"
+                      },
+                      {
+                        "id": "kt3_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Thin centre, strong wings: 6,400 vs 192",
+                        "lessonIndex": 8,
+                        "stageIndex": 3,
+                        "gloss": "Thin centre, strong wings: 6,400 vs 192"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Domino",
+                    "label": "3-year war levy → 486 BC Egypt revolt",
+                    "lessonIndex": 8,
+                    "stageIndex": 4,
+                    "gloss": "Aftermath of the expedition to Greece in 490 BC up to Darius’ death",
+                    "children": [
+                      {
+                        "id": "kt3_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Furious Darius shook Asia for 3 years",
+                        "lessonIndex": 8,
+                        "stageIndex": 4,
+                        "gloss": "Furious Darius shook Asia for 3 years"
+                      },
+                      {
+                        "id": "kt3_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "486 BC: Egypt revolted & Darius died",
+                        "lessonIndex": 8,
+                        "stageIndex": 4,
+                        "gloss": "486 BC: Egypt revolted & Darius died"
+                      }
+                    ]
                   }
                 ]
               }
@@ -551,9 +1255,9 @@
         "tier": 1,
         "side": "right",
         "color": "#7c3aed",
-        "label": "KT4: Xerxes I and the Greeks, 486–465 BC",
+        "label": "KT4: Xerxes I & the Greeks (486–465 BC)",
         "dateChip": "KT 4",
-        "lessonIndex": 0,
+        "lessonIndex": 9,
         "stageIndex": 0,
         "gloss": "Key Time Span 4: Xerxes I and the Greeks, 486–465 BC",
         "children": [
@@ -561,69 +1265,112 @@
             "id": "kt4_1",
             "code": "4.1",
             "tier": 2,
-            "label": "4.1 Accession of Xerxes, Revolts and Invasion Preparation",
+            "label": "4.1 Accession, Revolts & Persian Army",
             "dateChip": "4.1",
-            "lessonIndex": 0,
+            "lessonIndex": 9,
             "stageIndex": 0,
             "gloss": "Death of Darius and accession of Xerxes • The suppression of revolts in Babylonia and Egypt • Persian military organisation and fighting techniques",
             "children": [
               {
                 "id": "kt4_1_s1",
                 "tier": 3,
-                "label": "Death of Darius and accession of Xerxes",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
+                "label": "Accession & Crushing Egypt/Babylonia",
+                "dateChip": "486–484 BC",
+                "lessonIndex": 9,
                 "stageIndex": 0,
-                "gloss": "Death of Darius and accession of Xerxes",
+                "gloss": "Death of Darius and accession of Xerxes • The suppression of revolts in Babylonia and Egypt",
                 "children": [
                   {
                     "id": "kt4_1_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Death of Darius and accession of Xerxes",
-                    "lessonIndex": 0,
+                    "tag": "Crown",
+                    "label": "Atossa’s son succeeds ahead of Artobazanes",
+                    "lessonIndex": 9,
                     "stageIndex": 0,
-                    "gloss": "Death of Darius and accession of Xerxes"
+                    "gloss": "Death of Darius and accession of Xerxes (XPf & Demaratus)",
+                    "children": [
+                      {
+                        "id": "kt4_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Born to reigning Darius & Cyrus’ Atossa",
+                        "lessonIndex": 9,
+                        "stageIndex": 0,
+                        "gloss": "Born to reigning Darius & Cyrus’ Atossa"
+                      },
+                      {
+                        "id": "kt4_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Peaceful handover confirmed on XPf",
+                        "lessonIndex": 9,
+                        "stageIndex": 0,
+                        "gloss": "Peaceful handover confirmed on XPf"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Domino",
+                    "label": "Egypt (485 BC) & Babylon (484 BC) crushed",
+                    "lessonIndex": 9,
+                    "stageIndex": 1,
+                    "gloss": "The suppression of revolts in Babylonia and Egypt plus Daiva Inscription XPh",
+                    "children": [
+                      {
+                        "id": "kt4_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Brother Achaemenes ruled pacified Egypt",
+                        "lessonIndex": 9,
+                        "stageIndex": 1,
+                        "gloss": "Brother Achaemenes ruled pacified Egypt"
+                      },
+                      {
+                        "id": "kt4_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Megabyzus crushed Babylon; XPh daivas",
+                        "lessonIndex": 9,
+                        "stageIndex": 1,
+                        "gloss": "Megabyzus crushed Babylon; XPh daivas"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt4_1_s2",
                 "tier": 3,
-                "label": "The suppression of revolts in Babylonia and Egypt",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 1,
-                "gloss": "The suppression of revolts in Babylonia and Egypt",
-                "children": [
-                  {
-                    "id": "kt4_1_s2_c1",
-                    "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The suppression of revolts in Babylonia and Egypt",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The suppression of revolts in Babylonia and Egypt"
-                  }
-                ]
-              },
-              {
-                "id": "kt4_1_s3",
-                "tier": 3,
-                "label": "Persian military organisation and fighting techni…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
+                "label": "Military Organisation & Fighting",
+                "dateChip": "484–480 BC",
+                "lessonIndex": 9,
                 "stageIndex": 2,
                 "gloss": "Persian military organisation and fighting techniques",
                 "children": [
                   {
-                    "id": "kt4_1_s3_c1",
+                    "id": "kt4_1_s2_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Persian military organisation and fighting techniques",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "Persian military organisation and fighting techniques"
+                    "tag": "Tactics",
+                    "label": "10,000 Immortals, spara & bow vs bronze",
+                    "lessonIndex": 9,
+                    "stageIndex": 3,
+                    "gloss": "Persian military organisation and fighting techniques",
+                    "children": [
+                      {
+                        "id": "kt4_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Decimal units & 10,000 Immortals core",
+                        "lessonIndex": 9,
+                        "stageIndex": 2,
+                        "gloss": "Decimal units & 10,000 Immortals core"
+                      },
+                      {
+                        "id": "kt4_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Spara archers & cavalry vs Greek bronze",
+                        "lessonIndex": 9,
+                        "stageIndex": 3,
+                        "gloss": "Spara archers & cavalry vs Greek bronze"
+                      }
+                    ]
                   }
                 ]
               }
@@ -633,29 +1380,112 @@
             "id": "kt4_2",
             "code": "4.2",
             "tier": 2,
-            "label": "4.2 The 480 BC Invasion: Journey, Thermopylae and Athens",
+            "label": "4.2 Preparation, Thermopylae & Athens",
             "dateChip": "4.2",
-            "lessonIndex": 0,
-            "stageIndex": 1,
+            "lessonIndex": 10,
+            "stageIndex": 0,
             "gloss": "The invasion of Greece, including Persian preparation, the journey to Greece, the Battle of Thermopylae, the sack of Athens",
             "children": [
               {
                 "id": "kt4_2_s1",
                 "tier": 3,
-                "label": "The invasion of Greece, including Persian prepara…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
+                "label": "Preparation & Journey to Greece",
+                "dateChip": "483–480 BC",
+                "lessonIndex": 10,
                 "stageIndex": 0,
-                "gloss": "The invasion of Greece, including Persian preparation, the journey to Greece, the Battle of Thermopylae, the sack of Athens",
+                "gloss": "Persian preparation and the journey to Greece",
                 "children": [
                   {
                     "id": "kt4_2_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The invasion of Greece, including Persian preparation, the journey to Greece, the Battle of Thermopylae, the sack of Athens",
-                    "lessonIndex": 0,
+                    "tag": "Logistics",
+                    "label": "Athos canal, 674-ship bridges & depots",
+                    "lessonIndex": 10,
                     "stageIndex": 0,
-                    "gloss": "The invasion of Greece, including Persian preparation, the journey to Greece, the Battle of Thermopylae, the sack of Athens"
+                    "gloss": "Persian preparation and the journey to Greece across the Hellespont via Doriscus",
+                    "children": [
+                      {
+                        "id": "kt4_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "1.2-mile Mount Athos canal & grain dumps",
+                        "lessonIndex": 10,
+                        "stageIndex": 0,
+                        "gloss": "1.2-mile Mount Athos canal & grain dumps"
+                      },
+                      {
+                        "id": "kt4_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Twin Hellespont bridges; 7-day crossing",
+                        "lessonIndex": 10,
+                        "stageIndex": 1,
+                        "gloss": "Twin Hellespont bridges; 7-day crossing"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt4_2_s2",
+                "tier": 3,
+                "label": "Battle of Thermopylae & Sack of Athens",
+                "dateChip": "Aug–Sept 480 BC",
+                "lessonIndex": 10,
+                "stageIndex": 3,
+                "gloss": "The Battle of Thermopylae and the sack of Athens",
+                "children": [
+                  {
+                    "id": "kt4_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Domino",
+                    "label": "Ephialtes’ path → Leonidas falls on Day 3",
+                    "lessonIndex": 10,
+                    "stageIndex": 3,
+                    "gloss": "The Battle of Thermopylae guarded at sea off Artemisium",
+                    "children": [
+                      {
+                        "id": "kt4_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "50-ft pass foiled Immortals Days 1–2",
+                        "lessonIndex": 10,
+                        "stageIndex": 2,
+                        "gloss": "50-ft pass foiled Immortals Days 1–2"
+                      },
+                      {
+                        "id": "kt4_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Ephialtes path: 300 Spartans & Thespians",
+                        "lessonIndex": 10,
+                        "stageIndex": 3,
+                        "gloss": "Ephialtes path: 300 Spartans & Thespians"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Vengeance",
+                    "label": "Wooden-wall evacuation & Acropolis burned",
+                    "lessonIndex": 10,
+                    "stageIndex": 4,
+                    "gloss": "The sack of Athens in September 480 BC fulfilling Darius’ vow for Sardis",
+                    "children": [
+                      {
+                        "id": "kt4_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Themistocles evacuated citizens to fleet",
+                        "lessonIndex": 10,
+                        "stageIndex": 4,
+                        "gloss": "Themistocles evacuated citizens to fleet"
+                      },
+                      {
+                        "id": "kt4_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Xerxes burned Acropolis; rider to Susa",
+                        "lessonIndex": 10,
+                        "stageIndex": 4,
+                        "gloss": "Xerxes burned Acropolis; rider to Susa"
+                      }
+                    ]
                   }
                 ]
               }
@@ -665,69 +1495,123 @@
             "id": "kt4_3",
             "code": "4.3",
             "tier": 2,
-            "label": "4.3 Salamis, Building Projects and Eurymedon",
+            "label": "4.3 Salamis, Persepolis & Eurymedon",
             "dateChip": "4.3",
-            "lessonIndex": 0,
-            "stageIndex": 2,
-            "gloss": "The Battle of Salamis • The completion of Darius' building projects • The Battle of Eurymedon and Plutarch's 'famous peace'",
+            "lessonIndex": 11,
+            "stageIndex": 0,
+            "gloss": "The Battle of Salamis • The completion of Darius’ building projects • The Battle of Eurymedon and Plutarch’s ‘famous peace’",
             "children": [
               {
                 "id": "kt4_3_s1",
                 "tier": 3,
-                "label": "The Battle of Salamis",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 0,
+                "label": "The Battle of Salamis & 479 BC",
+                "dateChip": "480–479 BC",
+                "lessonIndex": 11,
+                "stageIndex": 1,
                 "gloss": "The Battle of Salamis",
                 "children": [
                   {
                     "id": "kt4_3_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The Battle of Salamis",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The Battle of Salamis"
+                    "tag": "Domino",
+                    "label": "Sicinnus ruse → jammed Persian fleet lost",
+                    "lessonIndex": 11,
+                    "stageIndex": 1,
+                    "gloss": "The Battle of Salamis despite Artemisia’s warning, followed by Plataea and Mycale",
+                    "children": [
+                      {
+                        "id": "kt4_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Ignored Artemisia; jammed oars in strait",
+                        "lessonIndex": 11,
+                        "stageIndex": 1,
+                        "gloss": "Ignored Artemisia; jammed oars in strait"
+                      },
+                      {
+                        "id": "kt4_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "479 BC: Mardonius killed at Plataea",
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
+                        "gloss": "479 BC: Mardonius killed at Plataea"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt4_3_s2",
                 "tier": 3,
-                "label": "The completion of Darius' building projects",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 1,
-                "gloss": "The completion of Darius' building projects",
+                "label": "Completing Darius’ Building Projects",
+                "dateChip": "479–465 BC",
+                "lessonIndex": 11,
+                "stageIndex": 3,
+                "gloss": "The completion of Darius’ building projects",
                 "children": [
                   {
                     "id": "kt4_3_s2_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The completion of Darius' building projects",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The completion of Darius' building projects"
+                    "tag": "Majesty",
+                    "label": "Apadana, Gate of All Nations & 100 Columns",
+                    "lessonIndex": 11,
+                    "stageIndex": 3,
+                    "gloss": "The completion of Darius’ building projects at Persepolis",
+                    "children": [
+                      {
+                        "id": "kt4_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Winged-bull Gate of All Nations (XPa)",
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
+                        "gloss": "Winged-bull Gate of All Nations (XPa)"
+                      },
+                      {
+                        "id": "kt4_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Hadish & Hall of 100 Columns prove wealth",
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
+                        "gloss": "Hadish & Hall of 100 Columns prove wealth"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt4_3_s3",
                 "tier": 3,
-                "label": "The Battle of Eurymedon and Plutarch's 'famous pe…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 2,
-                "gloss": "The Battle of Eurymedon and Plutarch's 'famous peace'",
+                "label": "Eurymedon & Plutarch’s \"Famous Peace\"",
+                "dateChip": "c. 466–465 BC",
+                "lessonIndex": 11,
+                "stageIndex": 4,
+                "gloss": "The Battle of Eurymedon and Plutarch’s ‘famous peace’",
                 "children": [
                   {
                     "id": "kt4_3_s3_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The Battle of Eurymedon and Plutarch's 'famous peace'",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The Battle of Eurymedon and Plutarch's 'famous peace'"
+                    "tag": "Debate",
+                    "label": "Cimon’s double win & \"famous peace\" clash",
+                    "lessonIndex": 11,
+                    "stageIndex": 4,
+                    "gloss": "The Battle of Eurymedon and Plutarch’s ‘famous peace’ up to 465 BC",
+                    "children": [
+                      {
+                        "id": "kt4_3_s3_c1_t1",
+                        "tier": 5,
+                        "label": "200 ships & camp routed on one day",
+                        "lessonIndex": 11,
+                        "stageIndex": 4,
+                        "gloss": "200 ships & camp routed on one day"
+                      },
+                      {
+                        "id": "kt4_3_s3_c1_t2",
+                        "tier": 5,
+                        "label": "Callisthenes doubted formal 460s treaty",
+                        "lessonIndex": 11,
+                        "stageIndex": 4,
+                        "gloss": "Callisthenes doubted formal 460s treaty"
+                      }
+                    ]
                   }
                 ]
               }

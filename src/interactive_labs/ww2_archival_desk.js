@@ -1,381 +1,320 @@
 /**
- * KS2 World War II & The Home Front ("The Suitcase on Platform Four")
- * IWM Archival Evidence Desk + Authentic 1939–1945 British Government Posters & Diagrams
+ * KS2 World War II & The Home Front ("The Home Front Escape: 1939–1945")
+ * Calm Single-Plate Museum Archival Evidence Desk
  *
- * Zero childish clip-art or stick-figure SVGs: every stage pairs a full, uncropped
- * Imperial War Museums archival photograph or Ministry of Information diagram with
- * tactile 1940s inspection cards, blackout switches, and coupon stamps.
+ * Design Standard:
+ *  - Strictly ONE large, uncropped archival photograph or official wartime diagram visible at a time
+ *    (`object-fit: contain`, zero 4-photo collages, zero duplicate task buttons on the left).
+ *  - Where a stage compares two historical records, a clean 2-pill Source Toggle (`Source A` / `Source B`)
+ *    switches the single museum frame calmly without screen clutter.
  */
 
 function escapeAttr(str) {
   return String(str || '').replace(/"/g, '&quot;');
 }
 
-function renderEvidenceHeroPlate({ img, alt, badge, caption, statusPill = '' }) {
-  return `
-    <div class="ww2-desk-hero-frame">
-      <img src="${img}" alt="${escapeAttr(alt)}" class="ww2-desk-hero-img" />
-      <div class="ww2-desk-hero-bar">
-        <span class="ww2-desk-hero-badge">📷 ${badge}</span>
-        ${statusPill ? `<span class="ww2-desk-status-pill">${statusPill}</span>` : ''}
-      </div>
-    </div>
-    <p class="ww2-desk-hero-caption">${caption}</p>
-  `;
-}
+function renderSingleMuseumFrameHTML({
+  deskKey = 'stage',
+  plates = [],
+  activeIdx = 0,
+  statusPill = '',
+  statusTone = 'green', // 'green' | 'amber'
+  witnessButtons = [],
+  extraClass = '',
+}) {
+  const safeIdx = Math.max(0, Math.min(plates.length - 1, Number(activeIdx) || 0));
+  const cur = plates[safeIdx] || plates[0];
+  if (!cur) return '';
 
-function renderArtifactTile({ img, alt, title, sub, dataAttr, hzKey, done = false, warn = false, stampText = '' }) {
-  const cls = done ? 'is-found' : warn ? 'is-warn' : '';
-  const stamp = stampText || (done ? '✓ RECORDED' : warn ? '✗ TOO HEAVY' : 'INSPECT');
+  const tabsHTML =
+    plates.length > 1
+      ? `
+      <div class="ww2-source-tabs" role="tablist" aria-label="Historical Source Views">
+        ${plates
+          .map(
+            (p, idx) => `
+          <button type="button"
+                  role="tab"
+                  aria-selected="${idx === safeIdx ? 'true' : 'false'}"
+                  class="ww2-source-tab ${idx === safeIdx ? 'is-active' : ''}"
+                  data-desk-key="${deskKey}"
+                  data-desk-plate="${idx}">
+            <span>${p.tabIcon || '📷'}</span>
+            <span>${p.tabLabel}</span>
+          </button>
+        `,
+          )
+          .join('')}
+      </div>
+    `
+      : '';
+
+  const witnessHTML =
+    witnessButtons.length > 0
+      ? `
+      <div class="ww2-desk-witness-row">
+        ${witnessButtons
+          .map(
+            (w) => `
+          <button type="button"
+                  class="ww2-witness-btn ${w.done ? 'is-found' : ''}"
+                  ${w.dataAttr}
+                  ${w.hzKey ? `data-hz-key="${w.hzKey}"` : ''}>
+            ${w.label} ${w.done ? '✓' : '🔊'}
+          </button>
+        `,
+          )
+          .join('')}
+      </div>
+    `
+      : '';
+
   return `
-    <button type="button" class="ww2-artifact-tile ${cls}" ${dataAttr} data-hz-key="${hzKey}">
-      <div class="ww2-artifact-thumb">
-        <img src="${img}" alt="${escapeAttr(alt || title)}" loading="lazy" />
+    <div class="ww2-evidence-desk ${extraClass}">
+      ${tabsHTML}
+      <div class="ww2-single-plate-frame">
+        <img src="${cur.img}" alt="${escapeAttr(cur.alt)}" class="ww2-single-plate-img" />
       </div>
-      <div class="ww2-artifact-copy">
-        <div class="ww2-artifact-title">${title}</div>
-        <div class="ww2-artifact-sub">${sub}</div>
+      <div class="ww2-single-plate-meta">
+        <div class="ww2-single-plate-head">
+          <span class="ww2-desk-hero-badge">${cur.badgeIcon || '📷'} ${cur.badge}</span>
+          ${
+            statusPill
+              ? `<span class="ww2-desk-status-pill ${statusTone === 'amber' ? 'is-amber' : ''}">${statusPill}</span>`
+              : ''
+          }
+        </div>
+        <p class="ww2-single-plate-caption">${cur.caption}</p>
       </div>
-      <span class="ww2-artifact-stamp">${stamp}</span>
-    </button>
+      ${witnessHTML}
+    </div>
   `;
 }
 
 /**
- * STAGE 1A (beat0:pack): Platform Four — IWM Photograph + 1939 Ministry Packing Desk
+ * STAGE 1A (beat0:pack): Platform Four — Single IWM 1939 Evacuation Photograph
  */
 export function renderPlatformEvidenceDeskHTML({
   packedItems = new Set(),
-  gramophoneTried = false,
   stationExtrasFound = new Set(),
 } = {}) {
-  return `
-    <div class="ww2-evidence-desk">
-      ${renderEvidenceHeroPlate({
+  const allPacked = packedItems.size >= 4;
+  return renderSingleMuseumFrameHTML({
+    deskKey: 'beat0',
+    activeIdx: 0,
+    statusPill: `${packedItems.size}/4 Suitcase Items Packed`,
+    statusTone: allPacked ? 'green' : 'amber',
+    plates: [
+      {
         img: '/units/ks2_ww2/assets/evacuees_railway_1939.jpg',
-        alt: 'September 1939 photograph of British evacuee children carrying cardboard gas-mask boxes and small suitcases on a railway platform',
-        badge: 'IWM Archive • Operation Pied Piper (1 Sept 1939)',
-        caption: 'Over 1.5 million British children and mothers were evacuated from cities in three days—carrying only what one child could lift onto a train.',
-        statusPill: `${packedItems.size}/4 Official Items Packed`,
-      })}
-
-      <div class="ww2-desk-section-label">🧳 Tap Real 1939 Artefacts &amp; Witness Clips on the Platform Desk:</div>
-      <div class="ww2-artifact-grid">
-        ${renderArtifactTile({
-          img: '/units/ks2_ww2/assets/gas_mask_box_1939.jpg',
-          title: 'Cardboard Gas-Mask Box',
-          sub: 'Carried on a string over the shoulder everywhere',
-          dataAttr: 'data-pack-item="gasmask"',
-          hzKey: 'pack_gasmask',
-          done: packedItems.has('gasmask'),
-          stampText: packedItems.has('gasmask') ? '✓ PACKED' : 'PACK ITEM',
-        })}
-        ${renderArtifactTile({
-          img: '/units/ks2_ww2/assets/evacuee_luggage_tag.jpg',
-          title: 'Spare Jumper, Mug & Label',
-          sub: 'Name tag pinned to coat + warm woollens & tin mug',
-          dataAttr: 'data-pack-item="clothes_wash"',
-          hzKey: 'pack_clothes_wash',
-          done: packedItems.has('clothes_wash'),
-          stampText: packedItems.has('clothes_wash') ? '✓ PACKED' : 'PACK ITEM',
-        })}
-        ${renderArtifactTile({
-          img: '/units/ks2_ww2/assets/evacuation_poster_inf3_87_1939.jpg',
-          title: 'Train Rations & Apple',
-          sub: 'Sandwiches and an apple for the long steam journey',
-          dataAttr: 'data-pack-item="sandwiches"',
-          hzKey: 'pack_sandwiches',
-          done: packedItems.has('sandwiches'),
-          stampText: packedItems.has('sandwiches') ? '✓ PACKED' : 'PACK ITEM',
-        })}
-        ${renderArtifactTile({
-          img: '/units/ks2_ww2/assets/evacuees_station_1940_hu36871.jpg',
-          title: 'One Small Toy & Postcard',
-          sub: 'A pocket keepsake and pre-addressed card for Mum',
-          dataAttr: 'data-pack-item="teddy"',
-          hzKey: 'pack_teddy',
-          done: packedItems.has('teddy'),
-          stampText: packedItems.has('teddy') ? '✓ PACKED' : 'PACK ITEM',
-        })}
-      </div>
-
-      <div class="ww2-desk-witness-row">
-        <button type="button" class="ww2-witness-btn ${gramophoneTried ? 'is-warn' : ''}" data-pack-item="gramophone" data-hz-key="pack_gramophone">
-          📯 Test Decoy: Heavy Brass Gramophone ${gramophoneTried ? '✗' : ''}
-        </button>
-        <button type="button" class="ww2-witness-btn ${stationExtrasFound.has('guard') ? 'is-found' : ''}" data-b0-extra="guard" data-hz-key="b0_guard">
-          🎙️ Hear Guard Mr Higgins ${stationExtrasFound.has('guard') ? '✓' : '🔊'}
-        </button>
-        <button type="button" class="ww2-witness-btn ${stationExtrasFound.has('carriage') ? 'is-found' : ''}" data-b0-extra="carriage" data-hz-key="b0_carriage">
-          🚂 Evacuee Special Train ${stationExtrasFound.has('carriage') ? '✓' : '🔊'}
-        </button>
-      </div>
-    </div>
-  `;
+        alt: 'September 1939 Imperial War Museums photograph of a policeman checking an evacuee toddler’s coat label beside a railway luggage carriage while older children wait with suitcases and gas-mask boxes',
+        badge: 'Imperial War Museums • Operation Pied Piper (1 Sept 1939)',
+        caption:
+          '<strong>1 September 1939:</strong> Over <strong>1.5 million</strong> children, mothers, and teachers evacuated from target cities in three days. Every ten-year-old wore a brown coat label and had to carry their own luggage onto the train unaided.',
+      },
+    ],
+    witnessButtons: [
+      {
+        label: '🎙️ Hear Guard Mr Higgins',
+        dataAttr: 'data-b0-extra="guard"',
+        hzKey: 'b0_guard',
+        done: stationExtrasFound.has('guard'),
+      },
+      {
+        label: '🚂 Hear Carriage Window Memory',
+        dataAttr: 'data-b0-extra="carriage"',
+        hzKey: 'b0_carriage',
+        done: stationExtrasFound.has('carriage'),
+      },
+    ],
+  });
 }
 
 /**
- * STAGE 2 (beat1): Country Billet & Kindertransport Archival Comparison Board
+ * STAGE 2 (beat1): Country Billet vs Kindertransport — 1-at-a-time Source A / Source B Toggle
  */
-export function renderCountryBilletDeskHTML({ billetSpotsFound = new Set() } = {}) {
-  return `
-    <div class="ww2-evidence-desk">
-      ${renderEvidenceHeroPlate({
+export function renderCountryBilletDeskHTML({
+  billetSpotsFound = new Set(),
+  activePlateIdx = 0,
+} = {}) {
+  return renderSingleMuseumFrameHTML({
+    deskKey: 'beat1',
+    activeIdx: activePlateIdx,
+    statusPill: activePlateIdx === 0 ? 'Source A of 2' : 'Source B of 2',
+    statusTone: 'green',
+    plates: [
+      {
+        tabIcon: '🌾',
+        tabLabel: 'Source A: British Farm Billet',
         img: '/units/ks2_ww2/assets/evacuee_feeding_farm_pigs_devon_1941.jpg',
-        alt: '1941 archival photograph of British evacuee children helping feed pigs on a rural Devon farm',
-        badge: 'IWM Archive • Rural Devon Farm Billet (1941)',
-        caption: 'Compare British city evacuees billeted on countryside farms with nearly 10,000 Kindertransport refugee children escaping Nazi Europe alone.',
-        statusPill: `${billetSpotsFound.size}/5 Evidence Files Inspected`,
-      })}
-
-      <div class="ww2-desk-section-label">📂 Inspect Paired Evacuation &amp; Kindertransport Primary Records:</div>
-      <div class="ww2-artifact-grid">
-        ${renderArtifactTile({
-          img: '/units/ks2_ww2/assets/kindertransport_harwich_dec1938.jpg',
-          title: 'Lotte from Prague (Kindertransport)',
-          sub: 'Dec 1938–Sept 1939: Nearly 10,000 child refugees arrived alone',
-          dataAttr: 'data-billet-spot="lotte"',
-          hzKey: 'b1_lotte',
-          done: billetSpotsFound.has('lotte'),
-        })}
-        ${renderArtifactTile({
-          img: '/units/ks2_ww2/assets/kindertransport_hilfsverein_tag_pd.jpg',
-          title: 'Kindertransport Numbered Tag #412',
-          sub: 'One small suitcase allowed—families could not travel with them',
-          dataAttr: 'data-billet-spot="lotte_case"',
-          hzKey: 'b1_case',
-          done: billetSpotsFound.has('lotte_case'),
-        })}
-        ${renderArtifactTile({
-          img: '/units/ks2_ww2/assets/evacuees_devon_arrival.jpg',
-          title: 'Farmer Mr Oakley’s Billeting Slip',
-          sub: 'Country hosts received 10s 6d weekly from the government',
-          dataAttr: 'data-billet-spot="farmer"',
-          hzKey: 'b1_farmer',
-          done: billetSpotsFound.has('farmer'),
-        })}
-        ${renderArtifactTile({
-          img: '/units/ks2_ww2/assets/dig_for_victory_allotment_london_1942.jpg',
-          title: 'Country Farmyard & Orchard',
-          sub: 'Many city children saw cows, pigs, and orchards for the first time',
-          dataAttr: 'data-billet-spot="orchard"',
-          hzKey: 'b1_orchard',
-          done: billetSpotsFound.has('orchard'),
-        })}
-      </div>
-
-      <div class="ww2-desk-witness-row">
-        <button type="button" class="ww2-witness-btn ${billetSpotsFound.has('horse') ? 'is-found' : ''}" data-billet-spot="horse" data-hz-key="b1_horse">
-          🐴 Hear About Farm Life &amp; Shire Horses ${billetSpotsFound.has('horse') ? '✓' : '🔊'}
-        </button>
-      </div>
-    </div>
-  `;
+        alt: '1941 Imperial War Museums photograph of a British evacuee boy tipping a bucket to feed white pigs inside a rural Devon farm barn',
+        badge: 'IWM Archive • British Evacuee on a Devon Farm (1941)',
+        caption:
+          '<strong>British Evacuees:</strong> Moved safely inside Britain away from city bombing. Because few bombs fell during the quiet first winter—nicknamed the <strong>‘Phoney War’</strong>—thousands of homesick evacuees drifted back home to their parents before the 1940 Blitz.',
+      },
+      {
+        tabIcon: '🏷️',
+        tabLabel: 'Source B: Kindertransport Arrival',
+        img: '/units/ks2_ww2/assets/kindertransport_harwich_dec1938.jpg',
+        alt: 'December 1938 photograph of three Jewish Kindertransport refugee girls wearing numbered landing tags around their necks and carrying rolled blankets at Harwich docks',
+        badge: 'Harwich Docks (Dec 1938) • Kindertransport Child Refugees',
+        caption:
+          '<strong>The Kindertransport (Dec 1938 – Sept 1939):</strong> Nearly <strong>10,000</strong> mostly Jewish child refugees escaped Nazi persecution in Germany, Austria, and Czechoslovakia <strong>alone without their parents</strong>—and could not return home.',
+      },
+    ],
+    witnessButtons: [
+      {
+        label: '🌾 Hear Farmer Mr Oakley',
+        dataAttr: 'data-billet-spot="farmer"',
+        hzKey: 'b1_farmer',
+        done: billetSpotsFound.has('farmer'),
+      },
+      {
+        label: '🧸 Hear Lotte (Refugee from Prague)',
+        dataAttr: 'data-billet-spot="lotte"',
+        hzKey: 'b1_lotte',
+        done: billetSpotsFound.has('lotte'),
+      },
+    ],
+  });
 }
 
 /**
- * STAGE 3 (beat2): 1940 Blitz — Authentic IWM Shelter Photos + Official 1941 Morrison Cutaway + ARP Control Switchboard
+ * STAGE 3 (beat2): 1940 Blitz Shelters — 1-at-a-time Source A (Garden Anderson) / Source B (Indoor Morrison)
  */
-export function renderBlitzEvidenceDeskHTML({ blitzChecks = new Set(), blackoutShut = false } = {}) {
-  return `
-    <div class="ww2-evidence-desk ${blackoutShut ? 'is-blackout-sealed' : 'is-blackout-alert'}">
-      <div class="ww2-paired-plates">
-        <div class="ww2-paired-plate-card">
-          <div class="ww2-paired-img-wrap">
-            <img src="/units/ks2_ww2/assets/anderson_shelter_family.jpg" alt="1940 archival photograph of a British family outside their corrugated-steel garden Anderson shelter" />
-          </div>
-          <div class="ww2-paired-cap"><strong>Garden Anderson Shelter (1940):</strong> Curved steel buried under soil to absorb bomb blasts.</div>
-        </div>
-        <div class="ww2-paired-plate-card">
-          <div class="ww2-paired-img-wrap">
-            <img src="/units/ks2_ww2/assets/morrison_shelter_indoor_1941.jpg" alt="1941 Ministry of Information official technical cutaway drawing of an indoor steel-topped Morrison table shelter" />
-          </div>
-          <div class="ww2-paired-cap"><strong>Official 1941 Morrison Diagram:</strong> Indoor steel table-cage for city flats with no garden.</div>
-        </div>
-      </div>
-
-      <div class="ww2-arp-switchboard">
-        <div class="ww2-arp-switchboard-head">
-          <span>🔦 ARP WARDEN’S 1940 NIGHT SAFETY SWITCHBOARD</span>
-          <span class="ww2-arp-status-badge ${blackoutShut ? 'is-ok' : 'is-alert'}">
-            ${blackoutShut ? '🔒 BLACKOUT SEALED' : '⚠️ LIGHT LEAKING!'}
-          </span>
-        </div>
-
-        <div class="ww2-artifact-grid">
-          ${renderArtifactTile({
-            img: '/units/ks2_ww2/assets/blackout_kerb_precautions_london_1941.jpg',
-            title: blackoutShut ? 'Blackout Blind Pulled Shut' : 'Pull Leaking Blackout Blind!',
-            sub: 'Heavy black curtains hid city streets from night bombers',
-            dataAttr: 'data-blitz-check="blackout"',
-            hzKey: 'b2_blackout',
-            done: blitzChecks.has('blackout'),
-            stampText: blackoutShut ? '🔒 SEALED' : 'PULL SHUT',
-          })}
-          ${renderArtifactTile({
-            img: '/units/ks2_ww2/assets/arp_warden_duty_1941.jpg',
-            title: 'Crisscross Window Blast Tape',
-            sub: 'Gummed paper strips reduced flying shattered glass',
-            dataAttr: 'data-blitz-check="tape"',
-            hzKey: 'b2_tape',
-            done: blitzChecks.has('tape'),
-            stampText: blitzChecks.has('tape') ? '✓ CHECKED' : 'INSPECT',
-          })}
-          ${renderArtifactTile({
-            img: '/units/ks2_ww2/assets/blitz_bomb_damage_london_1940.jpg',
-            title: 'Red Stirrup-Pump & Bucket',
-            sub: 'Street fire-watchers doused incendiary sparks fast',
-            dataAttr: 'data-blitz-check="stirrup"',
-            hzKey: 'b2_stirrup',
-            done: blitzChecks.has('stirrup'),
-            stampText: blitzChecks.has('stirrup') ? '✓ READY' : 'INSPECT',
-          })}
-          ${renderArtifactTile({
-            img: '/units/ks2_ww2/assets/tube_station_shelter_1940.jpg',
-            title: 'Anderson & Underground Shelters',
-            sub: 'Garden shelters, Morrison cages, and London Tube platforms',
-            dataAttr: 'data-blitz-check="anderson"',
-            hzKey: 'b2_anderson',
-            done: blitzChecks.has('anderson'),
-            stampText: blitzChecks.has('anderson') ? '✓ CHECKED' : 'INSPECT',
-          })}
-        </div>
-      </div>
-    </div>
-  `;
+export function renderBlitzEvidenceDeskHTML({
+  blitzChecks = new Set(),
+  blackoutShut = false,
+  activePlateIdx = 0,
+} = {}) {
+  return renderSingleMuseumFrameHTML({
+    deskKey: 'beat2',
+    activeIdx: activePlateIdx,
+    extraClass: blackoutShut ? 'is-blackout-sealed' : 'is-blackout-alert',
+    statusPill: blackoutShut ? '🔒 Blackout Sealed ✓' : `⚠️ Blackout Leaking (${blitzChecks.size}/4)`,
+    statusTone: blackoutShut ? 'green' : 'amber',
+    plates: [
+      {
+        tabIcon: '🏡',
+        tabLabel: 'Source A: Garden Anderson Shelter',
+        img: '/units/ks2_ww2/assets/anderson_shelter_family.jpg',
+        alt: '1940 Imperial War Museums photograph of a boy carrying his cardboard gas-mask box stepping out of a curved corrugated-steel garden Anderson shelter',
+        badge: 'IWM Archive • Outdoor Garden Anderson Shelter (1940)',
+        caption:
+          '<strong>For Homes WITH a Garden:</strong> Families bolted six curved corrugated-steel sheets into a trench and piled 15 inches of garden soil on top to absorb bomb shockwaves while blackout curtains hid street light.',
+      },
+      {
+        tabIcon: '📐',
+        tabLabel: 'Source B: Indoor Morrison Shelter',
+        badgeIcon: '📐',
+        img: '/units/ks2_ww2/assets/morrison_shelter_indoor_1941.jpg',
+        alt: '1941 Ministry of Information cutaway diagram showing a father lifting the wire-mesh side of a rectangular steel-topped indoor Morrison table shelter in a living room',
+        badge: 'Ministry of Information (1941) • Indoor Morrison Table Shelter',
+        caption:
+          '<strong>For Upstairs Flats with NO Garden:</strong> City families slept inside a heavy steel-topped <strong>Morrison Shelter</strong> cage in the ground-floor room (which doubled as a dinner table by day!) or sheltered on Underground Tube platforms.',
+      },
+    ],
+  });
 }
 
 /**
- * STAGE 4 (beat3): 1941 Village Grocer — IWM Photo + Ministry of Food Posters & Ration Stamp Cards
+ * STAGE 4 (beat3): 1941 Ration Shop — 1-at-a-time Source A (Grocer Counter) / Source B (Dig for Victory Poster)
  */
 export function renderRationEvidenceDeskHTML({
   rationBasket = new Set(),
   rationExtrasFound = new Set(),
+  activePlateIdx = 0,
 } = {}) {
-  return `
-    <div class="ww2-evidence-desk">
-      <div class="ww2-paired-plates">
-        <div class="ww2-paired-plate-card">
-          <div class="ww2-paired-img-wrap">
-            <img src="/units/ks2_ww2/assets/housewife_ration_book_grocer_1941.jpg" alt="1941 Imperial War Museums photograph of a British shopper presenting her ration book to a village grocer" />
-          </div>
-          <div class="ww2-paired-cap"><strong>IWM 1941 Grocer Counter:</strong> Shoppers registered at one shop so scarce food was shared fairly.</div>
-        </div>
-        <div class="ww2-paired-plate-card">
-          <div class="ww2-paired-img-wrap">
-            <img src="/units/ks2_ww2/assets/dig_for_victory_poster.jpg" alt="Official British Ministry of Agriculture Dig for Victory wartime poster" />
-          </div>
-          <div class="ww2-paired-cap"><strong>Official Ministry Poster:</strong> Home-grown carrots &amp; potatoes stayed unrationed throughout the war.</div>
-        </div>
-      </div>
-
-      <div class="ww2-desk-section-label">📔 Ministry of Food Counter — Stamp Each Weekly Adult Portion:</div>
-      <div class="ww2-artifact-grid">
-        ${renderArtifactTile({
-          img: '/units/ks2_ww2/assets/ration_book_coupons_1940.jpg',
-          title: '1 Single Fresh Egg / Week',
-          sub: 'Supplemented by tins of American dried egg powder',
-          dataAttr: 'data-ration-item="egg"',
-          hzKey: 'rat_egg',
-          done: rationBasket.has('egg'),
-          stampText: rationBasket.has('egg') ? '✓ SNIPPED' : 'STAMP',
-        })}
-        ${renderArtifactTile({
-          img: '/units/ks2_ww2/assets/ministry_of_food_wartime_guide_1941.jpg',
-          title: '2oz Butter & 4oz Bacon',
-          sub: 'Tiny weekly dairy and meat shares per ration book',
-          dataAttr: 'data-ration-item="butter_bacon"',
-          hzKey: 'rat_butter_bacon',
-          done: rationBasket.has('butter_bacon'),
-          stampText: rationBasket.has('butter_bacon') ? '✓ SNIPPED' : 'STAMP',
-        })}
-        ${renderArtifactTile({
-          img: '/units/ks2_ww2/assets/atlantic_convoy_iwm_1943.jpg',
-          title: '8oz Sugar & 2oz Tea',
-          sub: 'Imported across U-boat-hunted Atlantic sea lanes',
-          dataAttr: 'data-ration-item="sugar_tea"',
-          hzKey: 'rat_sugar_tea',
-          done: rationBasket.has('sugar_tea'),
-          stampText: rationBasket.has('sugar_tea') ? '✓ SNIPPED' : 'STAMP',
-        })}
-        ${renderArtifactTile({
-          img: '/units/ks2_ww2/assets/doctor_carrot_poster_1941.jpg',
-          title: 'Carrots & Woolton Pie',
-          sub: 'Home-grown allotment vegetables — ZERO coupons needed!',
-          dataAttr: 'data-ration-item="woolton_veg"',
-          hzKey: 'rat_woolton_veg',
-          done: rationBasket.has('woolton_veg'),
-          stampText: rationBasket.has('woolton_veg') ? '✓ UNRATIONED' : 'COLLECT',
-        })}
-      </div>
-
-      <div class="ww2-desk-witness-row">
-        <button type="button" class="ww2-witness-btn ${rationExtrasFound.has('wireless') ? 'is-found' : ''}" data-b3-extra="wireless" data-hz-key="b3_wireless">
-          📻 BBC Kitchen Front Wireless ${rationExtrasFound.has('wireless') ? '✓' : '🔊'}
-        </button>
-        <button type="button" class="ww2-witness-btn ${rationExtrasFound.has('grocer') ? 'is-found' : ''}" data-b3-extra="grocer" data-hz-key="b3_grocer">
-          🎙️ Hear Mrs Wilkins (Grocer) ${rationExtrasFound.has('grocer') ? '✓' : '🔊'}
-        </button>
-        <button type="button" class="ww2-witness-btn ${rationExtrasFound.has('book') ? 'is-found' : ''}" data-b3-extra="book" data-hz-key="b3_book">
-          📔 Inspect Ration Book Rules ${rationExtrasFound.has('book') ? '✓' : '🔊'}
-        </button>
-      </div>
-    </div>
-  `;
+  return renderSingleMuseumFrameHTML({
+    deskKey: 'beat3',
+    activeIdx: activePlateIdx,
+    statusPill: `${rationBasket.size}/4 Rations Stamped`,
+    statusTone: rationBasket.size >= 4 ? 'green' : 'amber',
+    plates: [
+      {
+        tabIcon: '⚖️',
+        tabLabel: 'Source A: 1941 Grocer’s Counter',
+        img: '/units/ks2_ww2/assets/housewife_ration_book_grocer_1941.jpg',
+        alt: '1941 Imperial War Museums photograph of a British shopper and grocer beside brass balance scales and tins of Bird’s Egg Substitute Powder',
+        badge: 'IWM Archive (1941) • Ration Counter & Egg Powder',
+        caption:
+          '<strong>Fair Shares for All (Jan 1940 – July 1954):</strong> Every shopper registered at one grocer. Adults received just <strong>1 fresh egg</strong>, <strong>2 oz butter</strong>, <strong>4 oz bacon</strong>, and <strong>8 oz sugar</strong> per week so U-boat blockades could not starve poorer families.',
+      },
+      {
+        tabIcon: '🥕',
+        tabLabel: 'Source B: ‘Dig for Victory’ Poster',
+        badgeIcon: '🎨',
+        img: '/units/ks2_ww2/assets/dig_for_victory_poster.jpg',
+        alt: 'Official British Ministry of Agriculture Dig for Victory poster showing a child carrying a garden hoe and spade',
+        badge: 'Ministry of Agriculture • Official ‘Dig for Victory’ Poster',
+        caption:
+          '<strong>Zero Coupons Needed:</strong> Fresh home-grown British vegetables like <strong>carrots, potatoes, and cabbages were NEVER rationed</strong>—millions dug up parks, lawns, and school fields to bake wartime Woolton Pie!',
+      },
+    ],
+    witnessButtons: [
+      {
+        label: '🎙️ Hear Grocer Rules',
+        dataAttr: 'data-b3-extra="grocer"',
+        hzKey: 'b3_grocer',
+        done: rationExtrasFound.has('grocer'),
+      },
+      {
+        label: '📻 BBC ‘Kitchen Front’ Wireless',
+        dataAttr: 'data-b3-extra="wireless"',
+        hzKey: 'b3_wireless',
+        done: rationExtrasFound.has('wireless'),
+      },
+    ],
+  });
 }
 
 /**
- * STAGE 5 (beat4): Bletchley Park Hut 8 — Real WRNS, Bombe & Enigma Rotor Archival Board
+ * STAGE 5 (beat4): Bletchley Park Hut 8 — 1-at-a-time Source A (Women Codebreakers) / Source B (Bombe Machine)
  */
 export function renderBletchleyEvidenceDeskHTML({
   bletchleySpotsFound = new Set(),
   solvedCount = 0,
+  activePlateIdx = 0,
 } = {}) {
-  return `
-    <div class="ww2-evidence-desk">
-      ${renderEvidenceHeroPlate({
+  return renderSingleMuseumFrameHTML({
+    deskKey: 'beat4',
+    activeIdx: activePlateIdx,
+    statusPill: `${solvedCount}/3 Enigma Steps Cracked`,
+    statusTone: solvedCount >= 3 ? 'green' : 'amber',
+    plates: [
+      {
+        tabIcon: '🔐',
+        tabLabel: 'Source A: Women Codebreakers',
         img: '/units/ks2_ww2/assets/bletchley_park_wrens.jpg',
-        alt: 'Wartime archival photograph of WRNS Wrens operating electromechanical Bombe codebreaking drums at Bletchley Park',
-        badge: 'Bletchley Park Archive • WRNS Bombe Operators (Hut 8)',
-        caption: 'Over 75% of Bletchley Park’s 10,000 staff were women—cracking naval Enigma ciphers to steer Atlantic food convoys past U-boats.',
-        statusPill: `${solvedCount}/3 Cipher Steps Decoded`,
-      })}
-
-      <div class="ww2-desk-section-label">🔐 Top-Secret Hut 8 Archival Files (Click to Inspect &amp; Hear Briefings):</div>
-      <div class="ww2-artifact-grid">
-        ${renderArtifactTile({
-          img: '/units/ks2_ww2/assets/bombe_bletchley_park.jpg',
-          title: 'Turing-Welchman Bombe Drums',
-          sub: 'Tested thousands of Enigma rotor settings automatically',
-          dataAttr: 'data-bletchley-spot="bombe"',
-          hzKey: 'b4_bombe',
-          done: bletchleySpotsFound.has('bombe'),
-        })}
-        ${renderArtifactTile({
-          img: '/units/ks2_ww2/assets/enigma_rotors_detail_bletchley.jpg',
-          title: '6:00 AM Weather Crib & Rotors',
-          sub: 'Daily predictable German forecasts exposed daily keys',
-          dataAttr: 'data-bletchley-spot="cipher"',
-          hzKey: 'b4_cipher',
-          done: bletchleySpotsFound.has('cipher'),
-        })}
-        ${renderArtifactTile({
-          img: '/units/ks2_ww2/assets/bletchley_park_hut_8_office.jpg',
-          title: 'Leading Wren Miss Bennett',
-          sub: 'Official Secrets Act kept Bletchley hidden until the 1970s',
-          dataAttr: 'data-bletchley-spot="wren"',
-          hzKey: 'b4_wren',
-          done: bletchleySpotsFound.has('wren'),
-        })}
-        ${renderArtifactTile({
-          img: '/units/ks2_ww2/assets/ve_day_street_party_1945.jpg',
-          title: '8 May 1945: VE Day Dispatch',
-          sub: 'Church bells rang across Britain when war in Europe ended',
-          dataAttr: 'data-bletchley-spot="veday_door"',
-          hzKey: 'b4_veday_door',
-          done: bletchleySpotsFound.has('veday_door'),
-        })}
-      </div>
-    </div>
-  `;
+        alt: 'Wartime archival photograph of women codebreakers and clerks working at wooden cipher desks inside Bletchley Park',
+        badge: 'Bletchley Park Archive • Cipher Room Staff',
+        caption:
+          '<strong>Secret Listeners:</strong> Over <strong>75% of Bletchley Park’s 10,000 staff were women</strong> (WRNS ‘Wrens’ and civilian clerks). Every worker signed the Official Secrets Act and kept silent for <strong>roughly 30 years—until the 1970s</strong>!',
+      },
+      {
+        tabIcon: '⚙️',
+        tabLabel: 'Source B: Bombe Rotor Machine',
+        badgeIcon: '⚙️',
+        img: '/units/ks2_ww2/assets/bombe_bletchley_park.jpg',
+        alt: 'Electromechanical Turing-Welchman Bombe cabinet with rows of coloured rotating codebreaking drums at Bletchley Park',
+        badge: 'Bletchley Park Archive • Turing-Welchman Bombe Drums',
+        caption:
+          '<strong>Cracking Enigma:</strong> Using predictable <strong>6:00 AM German weather forecasts</strong> (‘cribs’), spinning Bombe drums found the daily Enigma rotor setting (<strong>B – R – K</strong>) to steer Allied food ships safely past Atlantic U-boats!',
+      },
+    ],
+    witnessButtons: [
+      {
+        label: '🎙️ Hear Wren Miss Bennett',
+        dataAttr: 'data-bletchley-spot="wren"',
+        hzKey: 'b4_wren',
+        done: bletchleySpotsFound.has('wren'),
+      },
+      {
+        label: '⚙️ Hear Bombe Machine Brief',
+        dataAttr: 'data-bletchley-spot="bombe"',
+        hzKey: 'b4_bombe',
+        done: bletchleySpotsFound.has('bombe'),
+      },
+    ],
+  });
 }

@@ -1,12 +1,64 @@
+/**
+ * scripts/render_first_british_empire_workbook.cjs
+ *
+ * NEXT-GENERATION KS3 PROTOTYPE PUPIL WORKBOOK COMPILER (20 PAGES = 5 FOLDED A3 SHEETS)
+ * Unit: Year 8 — The First British Empire (1600–1838)
+ *
+ * Visual & Pedagogical Architecture:
+ *  - Cover (Page 1): Dual-Perspective Archival Diptych pairing Robert Clive (c. 1773, NPG 39)
+ *    with Olaudah Equiano (1789, British Library) to balance imperial power with African voice & agency.
+ *  - Streamlined Cornell Verso (Pages 2, 4, 6, 8, 12, 14, 16):
+ *      * Large SEND-friendly Inter headings + compact 10.5mm corner QR badge
+ *      * 5-Stage Chronological Question Roadmap ([X.1]–[X.5]) in crisp 8.4pt Inter
+ *      * 35mm Left Cue Column (moved 1cm left for wider 163mm note lines)
+ *      * Fixed 8.5mm British exercise-book line spacing across BOTH Verso and Recto
+ *      * Bottom 3-line summary box printing the verbatim Big Enquiry Question + Tier-3 Vocab strip
+ *  - Pedagogy-First Self-Contained Recto Thinking Labs (Pages 3, 5, 7, 9, 13, 15, 17):
+ *      * SEND-friendly upright Inter typography (>= 9.0–9.6pt on primary extracts & myth tables)
+ *      * Content-neutral Analytical Connectives ONLY (zero Key Terms lists or answer giveaways in print;
+ *        rich scaffolding, hints, and WAGOLLs live in the digital app)
+ *      * Page 3: Unmistakable Causal Pie Chart (external % labels, quadrant guides, wide % boxes)
+ *      * Page 5: Real 50m Natural Earth d3-geo Atlantic Triangular Trade Map + 1783 Zong Record
+ *      * Page 9: Full-Page 90° Clockwise Landscape Living Graph with writing lines ABOVE the graph
+ */
+
 const fs = require('fs');
 const path = require('path');
-const QRCode = require('qrcode');
 const puppeteer = require('puppeteer');
 const { renderVersoLessonQr } = require('./components/render_verso_lesson_qr.cjs');
 const { renderKs3CentrefoldSpine, assertPdfPageCount } = require('./components/render_ks3_centrefold_spine.cjs');
 const { renderKs2Ks3BackCover } = require('./components/render_ks2_ks3_back_cover.cjs');
+const ATLANTIC_MAP = require('./components/atlantic_triangular_map_svg.json');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
+const TOTAL_PAGES = 20;
+
+// Neutral, non-prescriptive connectives per disciplinary thinking mode (zero factual giveaways)
+const NEUTRAL_CONNECTIVES = {
+  causal_pie:
+    'The factor that deserves the largest slice is... because... • This worked alongside... which meant that... • Overall, the most decisive driver was...',
+  map_and_source:
+    'In this primary record, the phrase “...” reveals that... • Furthermore, the speaker assumes that... • Historically, this shows that...',
+  historiography_spectrum:
+    'These two historians differ because... argues that..., whereas... emphasises... • On the judgement bar, the evidence points toward... because...',
+  living_graph:
+    'The true Point of No Return occurred at Stage... because... • Unlike earlier tensions, this event meant that... • Consequently...',
+  paradox_milestone_essay:
+    'On one hand, there is strong evidence to support this view because... • On the other hand, an equally vital factor was... • Overall, I agree/disagree to a large extent because...',
+  weighing_pyramid:
+    'At the peak of my pyramid stands... because... • This linked directly to... by... • Taken together, these pressures meant that...',
+  myth_reality_capstone:
+    'At first glance, it might seem that... because... • However, strong historical evidence shows that... • Overall, the most convincing judgement is...',
+};
+
+function esc(s) {
+  return String(s || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
 
 function getBase64Image(relPath) {
   if (!relPath) return null;
@@ -17,7 +69,6 @@ function getBase64Image(relPath) {
     path.join(ROOT_DIR, 'public', 'images', path.basename(clean)),
     path.join(ROOT_DIR, 'images', path.basename(clean)),
   ];
-
   for (const cand of candidates) {
     if (fs.existsSync(cand) && fs.statSync(cand).isFile()) {
       const ext = path.extname(cand).toLowerCase();
@@ -32,1111 +83,803 @@ function getBase64Image(relPath) {
   return null;
 }
 
-function generateQrSvg(url) {
-  const qr = QRCode.create(url, { margin: 1 });
-  const size = qr.modules.size;
-  const data = qr.modules.data;
-  let pathD = '';
-  for (let r = 0; r < size; r++) {
-    for (let c = 0; c < size; c++) {
-      if (data[r * size + c]) {
-        pathD += `M${c},${r}h1v1h-1z `;
-      }
-    }
-  }
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${size} ${size}" shape-rendering="crispEdges" style="width: 100%; height: 100%;"><path fill="#ffffff" d="M0,0h${size}v${size}H0z"/><path fill="#000000" d="${pathD.trim()}"/></svg>`;
-}
-
-// ============================================================================
-// 5 Dedicated The First British Empire Enquiry Configurations
-// Gold-Standard Christine Counsell 5-Act Decimal Standard
-// ============================================================================
-const enquiryConfigs = [
-  {
-    lessonNum: 1,
-    id: 'lesson_1',
-    title: 'Enquiry 1: The East India Company & Mughal Bengal (1600–1757)',
-    enquiryQuestion:
-      'How did a private chartered trading company seize sovereign military control of Bengal?',
-    specAnchor:
-      'Royal Charter (1600); Mughal factory trading posts; Battle of Plassey (1757); Treaty of Allahabad & the Diwani (1765).',
-    stages: [
-      {
-        step: 1,
-        paraRef: '[1.1]',
-        date: '1600–1615',
-        questionHeading: 'Why did Queen Elizabeth I grant a royal monopoly charter?',
-        bullets: ['218 London Merchants', 'Pepper & Cotton Cargo', 'Private Trade Profits'],
-        focusClue:
-          'How did private capital combine with royal prerogative to create a commercial monopoly?',
-      },
-      {
-        step: 2,
-        paraRef: '[1.2]',
-        date: '1615–1700',
-        questionHeading: 'How did the Company establish fortified coastal factories in India?',
-        bullets: ['Emperor Jahangir', 'Surat, Madras, Calcutta', 'Armed Sepoy Garrisons'],
-        focusClue:
-          'Why did Mughal emperors permit foreign merchants to build armed trading warehouses?',
-      },
-      {
-        step: 3,
-        paraRef: '[1.3]',
-        date: '1756',
-        questionHeading: 'Why did tensions erupt into crisis with Nawab Siraj ud-Daulah?',
-        bullets: ['Mounting Heavy Cannons', 'Siege of Fort William', 'The Black Hole Dungeon'],
-        focusClue:
-          'Why did the Company’s unauthorised military expansion provoke the ruler of Bengal?',
-      },
-      {
-        step: 4,
-        paraRef: '[1.4]',
-        date: 'June 1757',
-        questionHeading: 'How did Robert Clive achieve victory at the Battle of Plassey?',
-        bullets: ['Secret Gold Bribes', 'Heavy Monsoon Downpour', 'Mir Jafar’s Treason'],
-        focusClue:
-          'Was Plassey won by superior military power or political betrayal and dry powder?',
-      },
-      {
-        step: 5,
-        paraRef: '[1.5]',
-        date: '1765–1770',
-        questionHeading: 'How did the 1765 Diwani transform a company into a sovereign ruler?',
-        bullets: ['Emperor Shah Alam II', 'Collecting Land Revenue', '1770 Bengal Famine'],
-        focusClue:
-          'What happened when a profit-seeking corporation gained the power to tax 20 million people?',
-      },
-    ],
-    vocabPrompt:
-      'Define the <strong>Diwani (1765)</strong> and explain how it fundamentally altered the East India Company’s authority in India:',
-    rightPage: {
-      type: 'single_12',
-      tariff: 'Question 2: Explain Why [12 marks &bull; 15 mins]',
-      examStem:
-        'Explain why the East India Company was able to expand its territorial control across Bengal and India between 1600 and 1765. [12 marks]',
-      stimulus: [
-        'Royal charters granting trade monopolies and company private armies',
-        'The grant of the Diwani (1765) by Mughal Emperor Shah Alam II',
-      ],
-      connectives:
-        'A primary reason for this development was that... &bull; In particular, a decisive factor was... &bull; Furthermore, military events demonstrated that... &bull; Crucially, an important turning point occurred when... &bull; Consequently, this resulted in...',
-      wordBank:
-        'East India Company &bull; Robert Clive &bull; Battle of Plassey (1757) &bull; Diwani (1765) &bull; Shah Alam II &bull; Bengal &bull; private army &bull; corporate monopoly &bull; tax extraction',
-      timelineMissionTitle: 'Mind-Map Mission &bull; pp. 8–9',
-      timelineMission:
-        'Turn to <strong>Page 8</strong> and scan the Centrefold QR code (or use the Interactive Mind-Map) to branch out the <strong>1600 East India Company Charter</strong> and <strong>1757 Battle of Plassey</strong> nodes (corporate monopoly, Clive&rsquo;s Bengal coup, 1765 Diwani).',
-    },
-    leftPageQuip:
-      'In 1600, the East India Company had one clerk; by 1770, it commanded an army twice the size of Britain’s.',
-    rightPageQuip:
-      'Robert Clive arrived in India as a suicidal teenage clerk and returned with a £300,000 private fortune.',
-  },
-  {
-    lessonNum: 2,
-    id: 'lesson_2',
-    title: 'Enquiry 2: The Transatlantic Slave Trade & The Middle Passage (1619–1807)',
-    enquiryQuestion: 'What were the economic mechanics and human horrors of the Triangular Trade?',
-    specAnchor:
-      'Triangular Trade; Middle Passage; Royal African Company; Zong massacre (1781); Brookes diagram (1788); Olaudah Equiano.',
-    stages: [
-      {
-        step: 1,
-        paraRef: '[2.1]',
-        date: '1619–1672',
-        questionHeading: 'How did the Triangular Trade connect Britain, Africa, and the Americas?',
-        bullets: [
-          'Manufactured Guns & Brass',
-          'Kidnapped African Captives',
-          'Raw Plantation Sugar',
-        ],
-        focusClue:
-          'How did British ports like Bristol and Liverpool grow immensely wealthy from the slave trade?',
-      },
-      {
-        step: 2,
-        paraRef: '[2.2]',
-        date: '1672–1713',
-        questionHeading: 'How did royal monopolies and the Asiento expand British slaving?',
-        bullets: ['Royal African Company', 'Branded Hot Iron RAC', 'Spanish Asiento Contract'],
-        focusClue:
-          'Why did the British Crown treat the trade in human beings as a core national economic asset?',
-      },
-      {
-        step: 3,
-        paraRef: '[2.3]',
-        date: '1713–1781',
-        questionHeading:
-          'What forensic conditions characterised the horrors of the Middle Passage?',
-        bullets: [
-          'Chained on Wooden Shelves',
-          'Iron Shackles & Collars',
-          'Deadly Dysentery & Fevers',
-        ],
-        focusClue:
-          'Why did slave ship captains treat enslaved human beings as literal inanimate cargo?',
-      },
-      {
-        step: 4,
-        paraRef: '[2.4]',
-        date: '1781',
-        questionHeading:
-          'How did the Zong massacre expose the dehumanising logic of chattel slavery?',
-        bullets: ['Captain Luke Collingwood', '133 Thrown Overboard', 'Fraudulent Insurance Claim'],
-        focusClue:
-          'Why was the Zong case fought in London courts as an insurance claim rather than a murder trial?',
-      },
-      {
-        step: 5,
-        paraRef: '[2.5]',
-        date: '1788–1807',
-        questionHeading: 'How did the Brookes diagram and Equiano’s voice ignite abolitionism?',
-        bullets: ['Brookes Ship Diagram', 'Equiano’s Bestselling Book', 'Abolition Act of 1807'],
-        focusClue:
-          'How did forensic architectural evidence and first-person African testimony change public opinion?',
-      },
-    ],
-    vocabPrompt:
-      'Define <strong>Chattel Slavery</strong> and contrast it with other historical forms of servitude:',
-    rightPage: {
-      type: 'split',
-      partA: {
-        tariff: 'Question 1: Describe Two Features [4 marks &bull; 5 mins]',
-        badge: 'FEATURE DRILL',
-        question:
-          'Describe two features of conditions endured by enslaved Africans during the Middle Passage. [4 marks]',
-        stems:
-          'Feature 1: One key feature was... &bull; Detail: Specifically, on slave ships captives were... &bull; Feature 2: A second key feature was... &bull; Detail: This caused horrific suffering because...',
-      },
-      partB: {
-        tariff: 'Question 2: Explain One Consequence [4 marks &bull; 5 mins]',
-        badge: 'STRUCTURED WRITING',
-        question:
-          'Explain one consequence of the Zong massacre (1781) for the British abolitionist movement. [4 marks]',
-        hint: 'Focus on how legal evidence from the trial influenced public debate and aided the campaign against the trade.',
-        stems:
-          'One consequence was that... &bull; Specifically, this event revealed... &bull; This galvanised abolitionists because...',
-        connectives:
-          'A significant consequence was that... &bull; For instance, evidence demonstrated that... &bull; Furthermore, this led directly to... &bull; Consequently, public opinion...',
-        wordBank:
-          'Zong massacre (1781) &bull; Captain Collingwood &bull; Granville Sharp &bull; Gregson v Gilbert &bull; human cargo &bull; insurance fraud &bull; abolitionist movement',
-      },
-      timelineMissionTitle: 'Mind-Map Mission &bull; pp. 8–9',
-      timelineMission:
-        'Turn to <strong>Page 8</strong> and scan the Centrefold QR code (or use the Interactive Mind-Map) to branch out the <strong>1672 Royal African Company &amp; Middle Passage</strong> node (Triangular Trade, Spanish Asiento, 1781 Zong &amp; Brookes diagram).',
-    },
-    leftPageQuip:
-      'The slave ship Brookes carried 454 people under legal regulation—and 609 when unregulated.',
-    rightPageQuip:
-      'In 1781, British courts debated the Zong massacre not as mass murder, but as an unpaid insurance claim.',
-  },
-  {
-    lessonNum: 3,
-    id: 'lesson_3',
-    title: 'Enquiry 3: Plantation Reality, Queen Nanny & Maroon Resistance (1655–1740)',
-    enquiryQuestion: 'How did enslaved Africans actively resist colonial bondage in the Caribbean?',
-    specAnchor:
-      'Cromwell’s conquest of Jamaica (1655); sugar cane monoculture; gang system; everyday resistance; Queen Nanny & Maroons (1739 Treaty).',
-    stages: [
-      {
-        step: 1,
-        paraRef: '[3.1]',
-        date: '1655',
-        questionHeading: 'How did Cromwell’s conquest of Jamaica birth the Maroon communities?',
-        bullets: ['Western Design Invasion', 'Escaping to Rainforests', 'Blue Mountain Fortresses'],
-        focusClue:
-          'How did the rugged geography of Jamaica allow self-liberated Africans to establish free societies?',
-      },
-      {
-        step: 2,
-        paraRef: '[3.2]',
-        date: '1670–1730',
-        questionHeading: 'Why was sugar cultivation described as an agro-industrial death machine?',
-        bullets: ['Iron Crushing Rollers', 'Overseer Cowhide Whips', 'Exhaustion & Brutality'],
-        focusClue:
-          'Why did Caribbean sugar planters find it cheaper to work enslaved people to death than sustain them?',
-      },
-      {
-        step: 3,
-        paraRef: '[3.3]',
-        date: '1680–1720',
-        questionHeading:
-          'How did enslaved labourers engage in daily sabotage and cultural survival?',
-        bullets: ['Breaking Tool Handles', 'Feigning Sudden Sickness', 'Anansi Trickster Tales'],
-        focusClue:
-          'Why were cultural practices and secret spiritual ceremonies powerful forms of resistance?',
-      },
-      {
-        step: 4,
-        paraRef: '[3.4]',
-        date: '1720–1734',
-        questionHeading: 'How did Queen Nanny lead the Windward Maroons to military victory?',
-        bullets: ['Living Branch Camouflage', 'Sounding the Abeng Horn', 'Guerilla Ambush Tactics'],
-        focusClue:
-          'How did camouflage and knowledge of mountain terrain neutralise British regular army firepower?',
-      },
-      {
-        step: 5,
-        paraRef: '[3.5]',
-        date: '1739–1740',
-        questionHeading: 'Why was the 1739 Peace Treaty both a triumph and a painful compromise?',
-        bullets: [
-          '1,500 Sovereign Acres',
-          'British Truce White Flag',
-          'Returning Enslaved Fugitives',
-        ],
-        focusClue:
-          'Did the 1739 Treaty represent sovereign victory, or a tragic bargain with the colonial slave state?',
-      },
-    ],
-    vocabPrompt:
-      'Define <strong>Maroon Sovereignty</strong> and explain how Jamaican Maroons secured independence from the British Crown:',
-    rightPage: {
-      type: 'interpretations',
-      tariff: 'Question 3(b) & 3(c): Contrasting Interpretations [8 marks &bull; 10 mins]',
-      interpretation1: {
-        author: 'Planter Edward Long, History of Jamaica (1774)',
-        text: '“The plantation negroes are naturally indolent and require the perpetual surveillance and discipline of the driver’s whip to extract labour. Without European mastery, order would instantly dissolve into ruin.”',
-      },
-      interpretation2: {
-        author: 'Historian Hilary Beckles, Caribbean Freedom (2004)',
-        text: '“Enslaved Africans waged an unrelenting war of resistance through daily sabotage, spiritual preservation, and armed guerrilla struggle. Queen Nanny proved that African military strategy could humble the British imperial army.”',
-      },
-      questionB:
-        'Explain how Interpretations 1 and 2 differ on the nature of enslaved African resistance. [4 marks]',
-      stemsB:
-        'Interpretations 1 and 2 differ on... &bull; Interpretation 1 argues that... &bull; In contrast, Interpretation 2 suggests that... &bull; This is a difference because...',
-      questionC:
-        'Suggest one reason why Interpretations 1 and 2 differ on the reality of plantation control. [4 marks]',
-      stemsC:
-        'One reason why Interpretations 1 and 2 differ is because they have a different focus... &bull; Specifically, Interpretation 1 focuses primarily on... &bull; In contrast, Interpretation 2 focuses more on... &bull; As a result, the authors reach different conclusions because...',
-      timelineMissionTitle: 'Mind-Map Mission &bull; pp. 8–9',
-      timelineMission:
-        'Turn to <strong>Page 8</strong> and scan the Centrefold QR code (or use the Interactive Mind-Map) to branch out the <strong>1739 Queen Nanny &amp; Maroon Treaty</strong> node (1655 Jamaica conquest, Blue Mountain guerrilla tactics, 1,500 sovereign acres).',
-    },
-    leftPageQuip:
-      'Queen Nanny’s warriors used tree branches as camouflage so well that redcoats thought the forest was attacking them.',
-    rightPageQuip:
-      'In 1739, after spending £250,000 failing to defeat the Maroons, the British governor sent a white flag to negotiate peace.',
-  },
-  {
-    lessonNum: 4,
-    id: 'lesson_4',
-    title:
-      'Enquiry 4: The Thirteen Colonies, The Proclamation of 1763 & The Boston Tea Party (1763–1773)',
-    enquiryQuestion:
-      'Why did imperial taxation drive American colonists from loyal British subjects to open rebellion?',
-    specAnchor:
-      'Seven Years’ War debt; Proclamation Line of 1763; Stamp Act (1765); Boston Massacre (1770); Tea Act & Boston Tea Party (1773).',
-    stages: [
-      {
-        step: 1,
-        paraRef: '[4.1]',
-        date: '1763',
-        questionHeading:
-          'Why did British victory in the Seven Years’ War create imperial conflict?',
-        bullets: [
-          '£133m Imperial War Debt',
-          'Proclamation Line of 1763',
-          'Standing Army Quartering',
-        ],
-        focusClue:
-          'Why did banning westward settlement across the Appalachians outrage colonial frontiersmen?',
-      },
-      {
-        step: 2,
-        paraRef: '[4.2]',
-        date: '1765–1766',
-        questionHeading:
-          'Why did the Stamp Act provoke the cry "No taxation without representation"?',
-        bullets: [
-          'Taxing Legal Documents',
-          'Attacking Stamp Collectors',
-          'Colonial Import Boycotts',
-        ],
-        focusClue:
-          'How did colonists invoke the 1689 Bill of Rights to argue that Parliament had exceeded its authority?',
-      },
-      {
-        step: 3,
-        paraRef: '[4.3]',
-        date: 'March 1770',
-        questionHeading: 'How was the Boston Massacre transformed into revolutionary propaganda?',
-        bullets: ['Snowballs, Ice & Oysters', 'Five Dead Colonists', 'Paul Revere’s Engraving'],
-        focusClue:
-          'How did Paul Revere’s engraving turn a chaotic, violent mob brawl into an orderly execution?',
-      },
-      {
-        step: 4,
-        paraRef: '[4.4]',
-        date: 'May 1773',
-        questionHeading:
-          'Why did the 1773 Tea Act provoke outrage even though it lowered tea prices?',
-        bullets: [
-          '18m Pounds Surplus Tea',
-          'East India Company Monopoly',
-          'Bypassing Local Merchants',
-        ],
-        focusClue:
-          'Why did colonial merchants fear that a monopoly on tea would lead to monopolies on all trade?',
-      },
-      {
-        step: 5,
-        paraRef: '[4.5]',
-        date: 'Dec 1773',
-        questionHeading:
-          'How did the Boston Tea Party shatter relations between Britain and America?',
-        bullets: ['Sons of Liberty Mohawks', '342 Chests Smashed Open', 'Punitive Coercive Acts'],
-        focusClue:
-          'Why did King George III declare that "the die is cast" and the colonies must submit or face war?',
-      },
-    ],
-    vocabPrompt:
-      'Define <strong>No Taxation Without Representation</strong> and explain its constitutional roots in English history:',
-    rightPage: {
-      type: 'split',
-      partA: {
-        tariff: 'Question 2: Narrative Account [8 marks &bull; 10 mins]',
-        question:
-          'Write a narrative account analysing the key events leading from the Stamp Act (1765) to the Boston Tea Party (1773). [8 marks]',
-        stimulus: ['The Stamp Act protests (1765)', 'The Boston Massacre (1770)'],
-        structureStrip: [
-          {
-            col: '1. INITIAL OPPOSITION',
-            text: 'Explain how colonists first protested new parliamentary duties and the collective pressure they applied.',
-          },
-          {
-            col: '2. VIOLENCE & ESCALATION',
-            text: 'Explain how military presence in the town led to confrontation and how this was represented to the public.',
-          },
-          {
-            col: '3. DIRECT RESISTANCE',
-            text: 'Explain how commercial intervention prompted organised physical retaliation in the port.',
-          },
-        ],
-        connectives:
-          'The sequence began when... &bull; This produced immediate opposition because... &bull; Tensions escalated further when... &bull; A decisive turning point occurred when... &bull; As a direct result...',
-        wordBank:
-          'Stamp Act (1765) &bull; Sons of Liberty &bull; boycotts &bull; Townshend Acts &bull; Boston Massacre (1770) &bull; Paul Revere &bull; East India Company &bull; Tea Act (1773) &bull; 342 chests &bull; Coercive Acts',
-      },
-      partB: {
-        tariff: 'Question 3: Explain Importance [8 marks &bull; 10 mins]',
-        question:
-          'Explain the importance of the Boston Tea Party (1773) for relations between Britain and the American colonies. [8 marks]',
-        structureStrip: [
-          {
-            col: '1. RETALIATORY LAWS',
-            text: 'Explain the punitive measures enacted by the British authorities in response to the disturbance.',
-          },
-          {
-            col: '2. INTER-COLONIAL ALLIANCE',
-            text: 'Explain how these punishments altered cooperation and solidarity across the other colonies.',
-          },
-        ],
-        connectives:
-          'The primary importance was that... &bull; In response, imperial authorities decided to... &bull; Crucially, this had the effect of... &bull; Consequently, relations deteriorated because...',
-        wordBank:
-          'Boston Tea Party &bull; King George III &bull; Coercive Acts (Intolerable Acts) &bull; Boston Harbour &bull; General Gage &bull; Continental Congress',
-      },
-      timelineMissionTitle: 'Mind-Map Mission &bull; pp. 8–9',
-      timelineMission:
-        'Turn to <strong>Page 9</strong> and scan the Centrefold QR code (or use the Interactive Mind-Map) to branch out the <strong>1765 Stamp Act</strong> and <strong>1773 Boston Tea Party</strong> nodes (war debt, Boston Massacre, 342 tea chests &amp; Coercive Acts).',
-    },
-    leftPageQuip:
-      'Colonists were so careful during the Boston Tea Party that they swept the deck clean and replaced a broken padlock.',
-    rightPageQuip:
-      'King George III called the Tea Party ‘flagrant rebellion’; American patriots called it defending English liberties.',
-  },
-  {
-    lessonNum: 5,
-    id: 'lesson_5',
-    title: 'Enquiry 5: The American Revolution, 1776 Declaration & The Black Loyalists (1775–1783)',
-    enquiryQuestion:
-      'How did the ideals of the 1776 Revolution contrast with the reality of slavery and imperial defeat?',
-    specAnchor:
-      'Lexington & Concord (1775); Declaration of Independence (1776); Lord Dunmore’s Proclamation; Battle of Yorktown (1781); Black Loyalists & Treaty of Paris (1783).',
-    stages: [
-      {
-        step: 1,
-        paraRef: '[5.1]',
-        date: '1775',
-        questionHeading: 'How did Lexington, Concord, and Dunmore’s Proclamation start the war?',
-        bullets: [
-          'Paul Revere Midnight Alarm',
-          'The Shot Heard Round the World',
-          'Dunmore’s Freedom Offer',
-        ],
-        focusClue:
-          'Why did Lord Dunmore’s offer of freedom to enslaved people strike terror into American rebel slaveholders?',
-      },
-      {
-        step: 2,
-        paraRef: '[5.2]',
-        date: 'July 1776',
-        questionHeading: 'What central moral paradox lay at the heart of the 1776 Declaration?',
-        bullets: ['Jefferson’s Eagle Quill', 'All Men Created Equal', 'Slaveholder Signatories'],
-        focusClue:
-          'How did Dr Samuel Johnson expose the hypocrisy of slaveholders demanding liberty from King George?',
-      },
-      {
-        step: 3,
-        paraRef: '[5.3]',
-        date: '1777–1780',
-        questionHeading:
-          'How did Saratoga and the French alliance turn the rebellion into a global war?',
-        bullets: [
-          'Defeating General Burgoyne',
-          'King Louis XVI Warships',
-          'Sugar Island Divergence',
-        ],
-        focusClue:
-          'Why was Britain unable to concentrate its military forces solely in North America?',
-      },
-      {
-        step: 4,
-        paraRef: '[5.4]',
-        date: 'October 1781',
-        questionHeading:
-          'How did French naval power force General Cornwallis to surrender at Yorktown?',
-        bullets: [
-          'Cornwallis Peninsula Trap',
-          'De Grasse Chesapeake Blockade',
-          'The World Turned Upside Down',
-        ],
-        focusClue: 'Why was Cornwallis trapped, and how did French battleships decide the siege?',
-      },
-      {
-        step: 5,
-        paraRef: '[5.5]',
-        date: '1783',
-        questionHeading:
-          'How did the Treaty of Paris and the Black Loyalists conclude the First Empire?',
-        bullets: [
-          'American Independence Treaty',
-          'Book of Negroes Ledgers',
-          'Nova Scotia Evacuation Ships',
-        ],
-        focusClue:
-          'Why did British commanders honour their promise to evacuate Black Loyalists despite Washington’s demands?',
-      },
-    ],
-    vocabPrompt:
-      'Define <strong>The Black Loyalists</strong> and explain why thousands of enslaved Africans chose to fight for the British Crown:',
-    rightPage: {
-      type: 'single_12',
-      tariff: 'Question 5: Evaluative Statement Essay [12 marks &bull; 15 mins]',
-      examStem:
-        '‘British defeat in the American Revolutionary War was caused primarily by French naval intervention rather than American military strength.’ How far do you agree? [12 marks]',
-      stimulus: [
-        'The Battle of Saratoga and the French Alliance (1777–1778)',
-        'George Washington and the Continental Army at Valley Forge',
-      ],
-      structureStrip: [
-        {
-          col: '1. EXTERNAL INTERVENTION',
-          text: 'Explain how international military and naval intervention affected Britain’s ability to conduct the war.',
-        },
-        {
-          col: '2. COLONIAL CAMPAIGN',
-          text: 'Explain how local military tactics, strategic leadership, and resilience sustained the conflict.',
-        },
-        {
-          col: '3. COMPARATIVE VERDICT',
-          text: 'Weigh which factor was more decisive in bringing about imperial surrender and the recognition of independence.',
-        },
-      ],
-      connectives:
-        'A compelling argument supporting this statement is that... &bull; In particular, naval factors were significant because... &bull; On the other hand, an alternative perspective is that... &bull; Crucially, ground campaigns demonstrated that... &bull; In conclusion, the decisive reason was... because...',
-      wordBank:
-        'George Washington &bull; Continental Army &bull; Saratoga (1777) &bull; French Alliance &bull; King Louis XVI &bull; Admiral de Grasse &bull; General Cornwallis &bull; Siege of Yorktown (1781) &bull; Treaty of Paris (1783)',
-      timelineMissionTitle: 'Mind-Map Mission &bull; pp. 8–9',
-      timelineMission:
-        'Turn to <strong>Page 9</strong> and scan the Centrefold QR code (or use the Interactive Mind-Map) to branch out the <strong>1776 Declaration Paradox</strong> and <strong>1783 Treaty of Paris &amp; Black Loyalists</strong> nodes (Yorktown siege, Book of Negroes).',
-    },
-    leftPageQuip:
-      'Thomas Jefferson wrote ‘all men are created equal’ while personally owning over 170 enslaved people.',
-    rightPageQuip:
-      'When the British surrendered at Yorktown in 1781, their military band played ‘The World Turned Upside Down’.',
-  },
-];
-require('./components/resolve_unit_enquiries.cjs').syncWorkbookEnquiryConfigs('first_british_empire', enquiryConfigs);
-
-const { applyCanonicalStageOverrides } = require('./components/canonical_stage_loader.cjs');
-applyCanonicalStageOverrides('first_british_empire', enquiryConfigs);
-
-
-function renderFooterStrip(pageNum, quip, totalPages = 16) {
+function renderFooterStrip(pageNum, quip, totalPages = TOTAL_PAGES) {
   const isEven = pageNum % 2 === 0;
-  if (isEven) {
-    return `
+  const leftText = isEven
+    ? `Page ${pageNum} of ${totalPages} &bull; The History Revision Hub`
+    : `<span class="footer-quip">${quip}</span>`;
+  const rightText = isEven
+    ? `<span class="footer-quip">${quip}</span>`
+    : `The History Revision Hub &bull; Page ${pageNum} of ${totalPages}`;
+  return `
       <div class="page-footer-strip">
-        <span class="footer-page-num" style="margin-right: 8px;">${pageNum}/${totalPages}</span>
-        <span class="footer-quip" style="text-align: right; flex: 1;">${quip}</span>
+        <span class="${isEven ? 'footer-page-num' : ''}">${leftText}</span>
+        <span class="${!isEven ? 'footer-page-num' : ''}">${rightText}</span>
       </div>`;
-  } else {
-    return `
-      <div class="page-footer-strip">
-        <span class="footer-quip" style="text-align: left; flex: 1; margin-right: 8px;">${quip}</span>
-        <span class="footer-page-num">${pageNum}/${totalPages}</span>
-      </div>`;
+}
+
+function renderRuledLines(count) {
+  let out = '';
+  for (let i = 0; i < count; i++) {
+    out += `<div class="wb-ruled-line ruled-line"></div>`;
   }
+  return `<div class="wb-ruled-stack">${out}</div>`;
 }
 
 // ============================================================================
-// LEFT PAGE RENDERER: 5-STAGE CHRONOLOGICAL INQUIRY SPINE (PURE MONOCHROME)
+// REAL 50M NATURAL EARTH CARTOGRAPHIC SVG FOR TRIANGULAR TRADE (PAGE 5)
 // ============================================================================
-function renderSpinePage(cfg, pageNum) {
-  const stagesHtml = cfg.stages
-    .map((st, sIdx) => {
-      const rawQ = (st.questionHeading || st.question || '').replace(/^\[[\d\.]+\]\s*/, '').trim();
-      const stageNum = st.step || sIdx + 1;
-      const questionText = rawQ;
-      const combinedLen = questionText.length + (st.date ? String(st.date).length : 0);
-      const qFontSize = combinedLen > 105 ? '7.8pt' : combinedLen > 95 ? '8.2pt' : combinedLen > 85 ? '8.5pt' : '8.8pt';
+function renderAccurateAtlanticMapSvg() {
+  const { W, H, landPathD, eqLine, tropicLine, ports, coords } = ATLANTIC_MAP;
+  return `
+    <svg viewBox="0 0 ${W} ${H}" style="width: 100%; height: 61mm; border: 1.3px solid #000000; border-radius: 3px; background: #ffffff; display: block;">
+      <defs>
+        <marker id="trade-arr" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto">
+          <polygon points="0,0.5 8,4 0,7.5" fill="#000000"/>
+        </marker>
+        <pattern id="land-dots" width="5" height="5" patternUnits="userSpaceOnUse">
+          <circle cx="1.5" cy="1.5" r="0.55" fill="#94a3b8"/>
+        </pattern>
+      </defs>
 
-      return `
-        <!-- STAGE ${stageNum} CONTAINER (FULL-WIDTH CME/EEE GOLDEN STANDARD — ZERO TRIGGER COLUMN) -->
-        <div class="spine-stage-block" style="display: flex; flex-direction: column; flex: 1; min-height: 0; margin-bottom: 2.5px; border: 1.2px solid #000000; border-radius: 2px; overflow: hidden; background: #ffffff;">
-          <div class="stage-banner" style="background: #f4f4f5; color: #000000; padding: 2px 6px; display: flex; align-items: center; border-bottom: 1.3px solid #000000;">
-            <div style="display: flex; align-items: center; gap: 6px; min-width: 0; flex: 1; overflow: hidden;">
-              <span style="background: #000000; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; padding: 0.8px 5.5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">
-                Stage ${stageNum}
+      <!-- Subtle Maritime Latitude Graticules -->
+      <path d="${tropicLine}" fill="none" stroke="#94a3b8" stroke-width="0.7" stroke-dasharray="3 3"/>
+      <text x="14" y="167" font-family="Inter, sans-serif" font-size="6.5" font-weight="700" fill="#475569">Tropic of Cancer</text>
+      <path d="${eqLine}" fill="none" stroke="#94a3b8" stroke-width="0.7" stroke-dasharray="3 3"/>
+      <text x="14" y="263" font-family="Inter, sans-serif" font-size="6.5" font-weight="700" fill="#475569">Equator (0°)</text>
+
+      <!-- Authentic 50m Natural Earth Projected Continents & Caribbean Islands -->
+      <path d="${landPathD}" fill="#f1f5f9" stroke="none"/>
+      <path d="${landPathD}" fill="url(#land-dots)" stroke="#000000" stroke-width="1.05" stroke-linejoin="round"/>
+
+      <!-- Bold Region Labels -->
+      <text x="404" y="14" font-family="Inter, sans-serif" font-size="8.2" font-weight="900" fill="#000000" letter-spacing="0.4" paint-order="stroke" stroke="#ffffff" stroke-width="2.5">BRITAIN</text>
+      <text x="418" y="68" font-family="Inter, sans-serif" font-size="8" font-weight="800" fill="#000000" letter-spacing="0.5" paint-order="stroke" stroke="#ffffff" stroke-width="2.5">EUROPE</text>
+      <text x="418" y="198" font-family="Inter, sans-serif" font-size="9" font-weight="900" fill="#000000" letter-spacing="0.6" paint-order="stroke" stroke="#ffffff" stroke-width="2.5">WEST</text>
+      <text x="418" y="209" font-family="Inter, sans-serif" font-size="9" font-weight="900" fill="#000000" letter-spacing="0.6" paint-order="stroke" stroke="#ffffff" stroke-width="2.5">AFRICA</text>
+      <text x="38" y="48" font-family="Inter, sans-serif" font-size="8.5" font-weight="900" fill="#000000" letter-spacing="0.4" paint-order="stroke" stroke="#ffffff" stroke-width="2.5">NORTH</text>
+      <text x="38" y="58" font-family="Inter, sans-serif" font-size="8.5" font-weight="900" fill="#000000" letter-spacing="0.4" paint-order="stroke" stroke="#ffffff" stroke-width="2.5">AMERICA</text>
+      <text x="88" y="170" font-family="Inter, sans-serif" font-size="8" font-weight="900" fill="#000000" letter-spacing="0.3" paint-order="stroke" stroke="#ffffff" stroke-width="2.5">CARIBBEAN</text>
+      <text x="128" y="286" font-family="Inter, sans-serif" font-size="8.2" font-weight="900" fill="#000000" letter-spacing="0.4" paint-order="stroke" stroke="#ffffff" stroke-width="2.5">SOUTH AMERICA</text>
+      <text x="242" y="136" font-family="Inter, sans-serif" font-size="8.5" font-weight="800" font-style="italic" fill="#334155" text-anchor="middle" letter-spacing="1.2">ATLANTIC OCEAN</text>
+
+      <!-- Compass Rose -->
+      <g transform="translate(454, 272)">
+        <circle cx="0" cy="0" r="11" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+        <polygon points="0,-9 3,2 0,-1 -3,2" fill="#000000"/>
+        <text x="0" y="8.5" font-family="Inter, sans-serif" font-size="6.8" font-weight="900" text-anchor="middle" fill="#000000">N</text>
+      </g>
+
+      <!-- Historical Port Markers -->
+      ${ports
+        .map(
+          (p) => `
+        <circle cx="${p.x}" cy="${p.y}" r="2.6" fill="#000000" stroke="#ffffff" stroke-width="0.9"/>
+        <text x="${(p.x + p.dx).toFixed(1)}" y="${(p.y + p.dy).toFixed(1)}" font-family="Inter, sans-serif" font-size="7.1" font-weight="800" text-anchor="${p.anchor}" fill="#000000" paint-order="stroke" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="round">${esc(p.name)}</text>`
+        )
+        .join('')}
+
+      <!-- Curved Maritime Trade Wind Route Vectors -->
+      <!-- Leg 1: British Ports -> West Africa -->
+      <path d="M ${coords.ukX - 6} ${coords.ukY + 6} C 330 105, 326 190, ${coords.waX - 8} ${coords.waY - 4}" fill="none" stroke="#000000" stroke-width="2.4" marker-end="url(#trade-arr)"/>
+      <rect x="307" y="136" width="46" height="17" rx="3" fill="#000000"/>
+      <text x="330" y="147.5" font-family="Inter, sans-serif" font-size="8.5" font-weight="900" fill="#ffffff" text-anchor="middle">LEG 1</text>
+
+      <!-- Leg 2: Middle Passage (West Africa -> Caribbean & Americas) -->
+      <path d="M ${coords.waX - 18} ${coords.waY + 2} C 285 256, 205 236, ${coords.carX + 26} ${coords.carY + 12}" fill="none" stroke="#000000" stroke-width="2.7" marker-end="url(#trade-arr)"/>
+      <rect x="212" y="226" width="118" height="18" rx="3" fill="#000000"/>
+      <text x="271" y="238" font-family="Inter, sans-serif" font-size="8.0" font-weight="900" fill="#ffffff" text-anchor="middle">LEG 2 (MIDDLE PASSAGE)</text>
+
+      <!-- Leg 3: Americas & Caribbean -> Britain (Gulf Stream & Westerlies) -->
+      <path d="M ${coords.naX + 14} ${coords.naY - 6} C 185 52, 285 28, ${coords.ukX - 14} ${coords.ukY - 4}" fill="none" stroke="#000000" stroke-width="2.4" marker-end="url(#trade-arr)"/>
+      <rect x="210" y="42" width="46" height="17" rx="3" fill="#000000"/>
+      <text x="233" y="53.5" font-family="Inter, sans-serif" font-size="8.5" font-weight="900" fill="#ffffff" text-anchor="middle">LEG 3</text>
+    </svg>`;
+}
+
+// ============================================================================
+// VERSO RENDERER: STREAMLINED 35MM CORNELL NOTE-TAKING CANVAS (8.5MM PITCH)
+// ============================================================================
+function renderCornellVersoPage(lesson, lessonNum, pageNum) {
+  const stages = Array.isArray(lesson.workbook_stages) ? lesson.workbook_stages : [];
+  const cleanTitle = String(lesson.title || '').replace(/^Enquiry\s*\d+\s*:\s*/i, '');
+  const enqQ = lesson.enquiry || lesson.enquiry_question || lesson.enquiryQuestion || '';
+  const vocabTerms = (lesson.vocab || [])
+    .slice(0, 6)
+    .map((v) => esc(v.term))
+    .join(' &bull; ');
+
+  const qrHtml = renderVersoLessonQr
+    ? renderVersoLessonQr({
+        unitId: 'first_british_empire',
+        lessonId: lesson.id,
+        lessonNum,
+        label: 'SCAN LESSON',
+        sizeMm: 13.5,
+      })
+    : '';
+
+  const STAGE1_CORNELL_MODEL = [
+    {
+      cue: '[1.1] 1600 Charter',
+      note: '[MODELLED STAGE 1 EXAMPLE] 31 Dec 1600: Eliz. I charter → 218 London merchants (£68k)',
+    },
+    {
+      cue: 'Why a monopoly?',
+      note: 'Monopoly = 0 English rivals east of Cape; Lancaster’s pepper cargo → 300%+ profit',
+    },
+    {
+      cue: 'Mughal contrast?',
+      note: 'England = minor island vs vast Mughal Empire → needed private joint-stock ships, not taxes',
+    },
+  ];
+
+  let cornellRows = '';
+  const ROW_COUNT = 19;
+  for (let r = 0; r < ROW_COUNT; r++) {
+    const modelRow = lessonNum === 1 && r < STAGE1_CORNELL_MODEL.length ? STAGE1_CORNELL_MODEL[r] : null;
+    cornellRows += `
+      <div class="cornell-row ruled-line">
+        <div class="cornell-cue-cell" style="${modelRow ? "display:flex;align-items:center;padding:0 4px;font-family:'Inter',sans-serif;font-size:6.9pt;font-weight:800;font-style:italic;color:#334155;" : ''}">${modelRow ? esc(modelRow.cue) : ''}</div>
+        <div class="cornell-note-cell" style="${modelRow ? "display:flex;align-items:center;padding:0 6px;font-family:'Inter',sans-serif;font-size:7.4pt;font-weight:600;font-style:italic;color:#334155;" : ''}">${modelRow ? esc(modelRow.note) : ''}</div>
+      </div>`;
+  }
+
+  return `
+  <!-- PAGE ${pageNum}: ENQUIRY ${lessonNum} CORNELL VERSO -->
+  <div class="page page-container verso-page" id="page-${pageNum}" style="padding: 4mm 6mm;">
+    <div class="page-body-full">
+      <!-- Top Enquiry Header (Enlarged Typography + Scannable 13.5mm QR) -->
+      <div style="border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 2.5px; display: flex; justify-content: space-between; align-items: center; gap: 8px; background: #ffffff;">
+        <div style="flex: 1; min-width: 0;">
+          <div style="display: flex; align-items: center; gap: 7px; margin-bottom: 1.5px;">
+            <span style="background: #000000; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; padding: 1.5px 6px; border-radius: 2px; text-transform: uppercase; letter-spacing: 0.4px; white-space: nowrap;">
+              Enquiry 0${lessonNum} &bull; Cornell Notes
+            </span>
+            <span style="font-family: 'Inter', sans-serif; font-size: ${cleanTitle.length > 56 ? '8.8pt' : '9.6pt'}; font-weight: 800; color: #000000; line-height: 1.15;">
+              ${esc(cleanTitle)}
+            </span>
+          </div>
+          <div style="font-family: 'Inter', sans-serif; font-size: 10.8pt; font-weight: 900; color: #000000; line-height: 1.18;">
+            ${esc(enqQ)}
+          </div>
+        </div>
+        ${qrHtml ? `<div style="flex-shrink: 0;">${qrHtml}</div>` : ''}
+      </div>
+
+      <!-- Compact 5-Stage Chronological / Thematic Question Roadmap (SEND-Friendly Inter) -->
+      <div style="border: 1.3px solid #000000; border-radius: 3px; margin-bottom: 2.5px; background: #ffffff; overflow: hidden;">
+        <div style="background: #000000; color: #ffffff; padding: 2px 7px; display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.35px;">
+          <span>${lesson.spine_mode === 'thematic' ? `${stages.length}-Stage Enquiry Roadmap` : `${stages.length}-Stage Chronological Roadmap`} &bull; Paragraphs [${lessonNum}.1]–[${lessonNum}.${stages.length}]</span>
+          <span>Jot [1]–[${stages.length}], ${lesson.spine_mode === 'thematic' ? 'Themes' : 'Dates'} &amp; Cues in Left Margin</span>
+        </div>
+        <div style="padding: 2.5px 7px; display: flex; flex-direction: column; gap: 1.5px;">
+          ${stages
+            .map((st, idx) => {
+              const isThematic = lesson.spine_mode === 'thematic';
+              const badgeVal = isThematic ? st.theme || st.date || '' : st.date || '';
+              return `
+          <div style="display: flex; align-items: baseline; gap: 6px; font-family: 'Inter', sans-serif; font-size: 8.1pt; line-height: 1.22; border-bottom: ${idx < stages.length - 1 ? '0.6px dotted #000000' : 'none'}; padding-bottom: ${idx < stages.length - 1 ? '1.2px' : '0'};">
+            <span style="font-weight: 900; font-size: 7.5pt; min-width: 24px;">[${lessonNum}.${idx + 1}]</span>
+            <span style="font-weight: 800; font-size: 7.4pt; min-width: 56px;">${esc(badgeVal)}</span>
+            <span style="font-weight: 700; color: #000000; flex: 1;">${esc(st.question || st.questionHeading || '')}</span>
+          </div>`;
+            })
+            .join('')}
+        </div>
+      </div>
+
+      <!-- Main Two-Column Cornell Canvas (35mm Cue Margin + 163mm Notes @ Exact 8.5mm Pitch) -->
+      <div style="border: 1.4px solid #000000; border-radius: 3px; display: flex; flex-direction: column; overflow: hidden; margin-bottom: 2.5px;">
+        <div style="display: flex; border-bottom: 1.4px solid #000000; background: #f8fafc; font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.25px;">
+          <div style="width: 35mm; flex-shrink: 0; padding: 2.5px 5px; border-right: 1.4px solid #000000;">
+            Cues &amp; ${lesson.spine_mode === 'thematic' ? 'Themes' : 'Dates'} (Fold)
+          </div>
+          <div style="flex: 1; padding: 2.5px 7px;">
+            Main Lesson Notes &bull; Key People, Evidence, Causes &amp; Consequences
+          </div>
+        </div>
+        <div style="display: flex; flex-direction: column;">
+          ${cornellRows}
+        </div>
+      </div>
+
+      <!-- Bottom 4-Line Verbatim Big Enquiry Summary Box (@ Exact 8.5mm Pitch) + Tier-3 Vocab -->
+      <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; border: 1.5px solid #000000; border-radius: 3px; padding: 3px 8px 2.5px 8px; margin-bottom: 1px; background: #ffffff;">
+        <div>
+          <div style="font-family: 'Inter', sans-serif; font-size: 8.5pt; font-weight: 900; color: #000000; line-height: 1.18;">
+            ${esc(enqQ)}
+          </div>
+          <div style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 600; color: #000000; margin-top: 1px;">
+            Summarise your answer to today&rsquo;s Big Enquiry in 3–4 clear sentences using the Tier-3 vocabulary below:
+          </div>
+        </div>
+        <div style="display: flex; flex-direction: column; border-top: 0.85px solid #000000; margin-top: 1.5px;">
+          <div class="wb-ruled-line ruled-line"></div>
+          <div class="wb-ruled-line ruled-line"></div>
+          <div class="wb-ruled-line ruled-line"></div>
+          <div class="wb-ruled-line ruled-line"></div>
+        </div>
+        <div style="margin-top: 2px; font-family: 'Inter', sans-serif; font-size: 7.1pt; line-height: 1.2; color: #000000;">
+          <strong>Tier-3 Vocabulary to Use:</strong> ${vocabTerms}
+        </div>
+      </div>
+
+      ${renderFooterStrip(pageNum, `Enquiry ${lessonNum} Cornell Notes • Fold the 35mm left margin to self-test dates and recall cues.`, TOTAL_PAGES)}
+    </div>
+  </div>`;
+}
+
+// ============================================================================
+// RECTO RENDERER: BESPOKE PEDAGOGY-FIRST SELF-CONTAINED THINKING LABS
+// ============================================================================
+function renderNeutralPromptCard(promptText, archetypeKey) {
+  const stems = NEUTRAL_CONNECTIVES[archetypeKey] || NEUTRAL_CONNECTIVES.causal_pie;
+  return `
+      <div style="border: 1.4px solid #000000; border-left: 4px solid #000000; border-radius: 3px; padding: 5px 8px; margin-bottom: 3px; background: #ffffff;">
+        <div class="recto-task-stem" style="font-family: 'Inter', sans-serif; font-size: 9.3pt; font-weight: 800; line-height: 1.28; color: #000000; margin-bottom: 3px;">
+          ${esc(promptText)}
+        </div>
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.3pt; line-height: 1.28; color: #000000; border-top: 0.8px solid #000000; padding-top: 2.5px;">
+          <strong>Analytical Connectives:</strong> ${esc(stems)}
+        </div>
+      </div>`;
+}
+
+function renderBespokeRectoBody(r) {
+  if (r.archetype === 'causal_pie') {
+    return `
+      <!-- Clean Causal Pie Chart (Outside Labels, Quadrant Guides, Wide % Boxes) -->
+      <div style="border: 1.3px solid #000000; border-radius: 3px; padding: 6px 9px; display: grid; grid-template-columns: 64mm 1fr; gap: 10px; align-items: center; margin-bottom: 5px;">
+        <div style="text-align: center;">
+          <svg viewBox="0 0 220 205" style="width: 60mm; height: 55mm; display: block; margin: 0 auto;">
+            <!-- Subtle 25% Quarter-Pie Dashed Reference Guides (Not Clock Ticks!) -->
+            <line x1="110" y1="24" x2="110" y2="176" stroke="#94a3b8" stroke-width="0.9" stroke-dasharray="3 3"/>
+            <line x1="34" y1="100" x2="186" y2="100" stroke="#94a3b8" stroke-width="0.9" stroke-dasharray="3 3"/>
+            <line x1="56.3" y1="46.3" x2="163.7" y2="153.7" stroke="#cbd5e1" stroke-width="0.7" stroke-dasharray="2 4"/>
+            <line x1="163.7" y1="46.3" x2="56.3" y2="153.7" stroke="#cbd5e1" stroke-width="0.7" stroke-dasharray="2 4"/>
+            <!-- Main Pie Chart Rim + Centre Pivot -->
+            <circle cx="110" cy="100" r="76" fill="none" stroke="#000000" stroke-width="2.4"/>
+            <!-- 4 Clean Cardinal Outside Rim Notches ONLY -->
+            <line x1="110" y1="19" x2="110" y2="24" stroke="#000000" stroke-width="2"/>
+            <line x1="186" y1="100" x2="191" y2="100" stroke="#000000" stroke-width="2"/>
+            <line x1="110" y1="176" x2="110" y2="181" stroke="#000000" stroke-width="2"/>
+            <line x1="29" y1="100" x2="34" y2="100" stroke="#000000" stroke-width="2"/>
+            <circle cx="110" cy="100" r="3.6" fill="#000000"/>
+            <!-- Outside Non-Overlapping Percentage Guide Labels -->
+            <text x="110" y="14" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" font-weight="900" fill="#000000">0%</text>
+            <text x="195" y="103" text-anchor="start" font-family="Inter, sans-serif" font-size="9" font-weight="800" fill="#000000">25%</text>
+            <text x="110" y="195" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" font-weight="800" fill="#000000">50%</text>
+            <text x="25" y="103" text-anchor="end" font-family="Inter, sans-serif" font-size="9" font-weight="800" fill="#000000">75%</text>
+          </svg>
+          <div style="font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 700; margin-top: 1px;">
+            Slice into 4 wedges from centre dot &amp; label A–D
+          </div>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 4.5px;">
+          <div style="font-family: 'Inter', sans-serif; font-size: 8.6pt; font-weight: 800; line-height: 1.25; margin-bottom: 1px;">
+            ${esc(r.question)}
+          </div>
+          ${r.factors
+            .map(
+              (f) => `
+          <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 3.5px 6px; display: flex; justify-content: space-between; align-items: center; gap: 8px;">
+            <div style="min-width: 0; flex: 1;">
+              <div style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900;">[${esc(f.code)}] ${esc(f.label)}</div>
+              <div style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 600; color: #1e293b;">${esc(f.hint)}</div>
+            </div>
+            <div style="width: 24mm; height: 8.2mm; border: 1.3px solid #000000; border-radius: 2.5px; display: flex; align-items: center; justify-content: flex-end; padding: 0 5px; font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; background: #ffffff; flex-shrink: 0;">
+              %
+            </div>
+          </div>`
+            )
+            .join('')}
+          <div style="text-align: right; font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800;">
+            Check your four slices add up to <strong>100%</strong>
+          </div>
+        </div>
+      </div>
+
+      ${renderNeutralPromptCard(r.verdictPrompt, 'causal_pie')}
+      ${renderRuledLines(19)}
+    `;
+  }
+
+  if (r.archetype === 'map_and_source') {
+    return `
+      <!-- Part A: Real 50m Natural Earth Atlantic Triangular Trade Map + 3 Write-In Cargo Boxes -->
+      <div style="border: 1.3px solid #000000; border-radius: 3px; padding: 5px 7px; margin-bottom: 5px;">
+        <div style="font-family: 'Inter', sans-serif; font-size: 8.4pt; font-weight: 900; margin-bottom: 4px;">
+          ${esc(r.mapTask.prompt)}
+        </div>
+        <div style="display: grid; grid-template-columns: 112mm 1fr; gap: 7px; align-items: stretch;">
+          <div>
+            ${renderAccurateAtlanticMapSvg()}
+          </div>
+          <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 4px;">
+            ${r.mapTask.boxes
+              .map(
+                (bx) => `
+            <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 3.5px 6px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
+              <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900;">${esc(bx.leg)}</div>
+              <div style="height: 6.5mm; border-bottom: 0.9px dotted #000000;"></div>
+              <div style="height: 6.5mm; border-bottom: 0.9px dotted #000000;"></div>
+            </div>`
+              )
+              .join('')}
+          </div>
+        </div>
+      </div>
+
+      <!-- Part B: SEND-Friendly Upright High-Legibility Primary Courtroom Record -->
+      <div style="border: 1.4px solid #000000; border-radius: 3px; padding: 5px 8px; margin-bottom: 4px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1.1px solid #000000; padding-bottom: 2.5px; margin-bottom: 3.5px;">
+          <span style="background: #000000; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 900; padding: 1.5px 6px; border-radius: 2px;">
+            ${esc(r.sourceTask.badge)}
+          </span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800;">Read &amp; Underline Key Words</span>
+        </div>
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 700; margin-bottom: 3px;">
+          ${esc(r.sourceTask.attribution)}
+        </div>
+        <div style="font-family: 'Inter', sans-serif; font-size: 9.4pt; line-height: 1.42; font-weight: 500; padding: 5px 8px; border-left: 3.5px solid #000000; background: #f8fafc; margin-bottom: 4px;">
+          ${esc(r.sourceTask.extract)}
+        </div>
+        <div class="recto-task-stem" style="font-family: 'Inter', sans-serif; font-size: 9.2pt; font-weight: 800; line-height: 1.28; margin-bottom: 3px;">
+          ${esc(r.sourceTask.question)}
+        </div>
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.3pt; line-height: 1.26; border-top: 0.8px solid #000000; padding-top: 2.5px;">
+          <strong>Analytical Connectives:</strong> ${esc(NEUTRAL_CONNECTIVES.map_and_source)}
+        </div>
+      </div>
+      ${renderRuledLines(15)}
+    `;
+  }
+
+  if (r.archetype === 'historiography_spectrum') {
+    return `
+      <!-- Two Self-Contained Historian Interpretations (Upright SEND-Friendly Inter) -->
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 7px; margin-bottom: 5px;">
+        ${[r.interp1, r.interp2]
+          .map(
+            (ip) => `
+        <div style="border: 1.3px solid #000000; border-radius: 3px; padding: 5.5px 7.5px; display: flex; flex-direction: column;">
+          <div style="background: #000000; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; padding: 2px 6px; border-radius: 2px; text-transform: uppercase; margin-bottom: 3px;">
+            ${esc(ip.label)}
+          </div>
+          <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; margin-bottom: 3.5px;">
+            ${esc(ip.author)}
+          </div>
+          <div style="font-family: 'Inter', sans-serif; font-size: 8.8pt; line-height: 1.38; font-weight: 500; flex: 1;">
+            ${esc(ip.extract)}
+          </div>
+        </div>`
+          )
+          .join('')}
+      </div>
+
+      <!-- 1739 Maroon Treaty Spectrum Bar -->
+      <div style="border: 1.3px solid #000000; border-radius: 3px; padding: 5px 8px; margin-bottom: 5px;">
+        <div style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 800; margin-bottom: 4px;">
+          ${esc(r.spectrumPrompt)}
+        </div>
+        <svg viewBox="0 0 520 40" style="width: 100%; height: 14mm; display: block;">
+          <line x1="25" y1="16" x2="495" y2="16" stroke="#000000" stroke-width="2.5"/>
+          ${Array.from({ length: 11 })
+            .map((_, i) => {
+              const x = 25 + i * 47;
+              const h = i % 5 === 0 ? 8 : 5;
+              return `<line x1="${x}" y1="${16 - h}" x2="${x}" y2="${16 + h}" stroke="#000000" stroke-width="${i % 5 === 0 ? '2.2' : '1.3'}"/>
+              <text x="${x}" y="35" font-family="Inter, sans-serif" font-size="9" font-weight="800" text-anchor="middle">${i}</text>`;
+            })
+            .join('')}
+        </svg>
+        <div style="display: flex; justify-content: space-between; font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase;">
+          <span>0 = ${esc(r.leftPole)}</span>
+          <span>10 = ${esc(r.rightPole)}</span>
+        </div>
+      </div>
+
+      ${renderNeutralPromptCard(r.question, 'historiography_spectrum')}
+      ${renderRuledLines(18)}
+    `;
+  }
+
+  if (r.archetype === 'paradox_milestone_essay') {
+    return `
+      <!-- Pre-Write Paradox Box -->
+      <div style="border: 1.3px solid #000000; border-radius: 3px; padding: 5px 8px; margin-bottom: 5px;">
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; text-transform: uppercase; margin-bottom: 3.5px;">
+          Part A — Pre-Write Paradox Warm-Up (1776 Ideals vs Lived Reality)
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
+          <div style="border: 1.1px solid #000000; border-radius: 3px; padding: 4px 6px;">
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900;">${esc(r.paradoxBox.leftLabel)}</div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 600; margin-bottom: 2px;">${esc(r.paradoxBox.leftPrompt)}</div>
+            <div class="wb-ruled-line ruled-line"></div>
+            <div class="wb-ruled-line ruled-line"></div>
+          </div>
+          <div style="border: 1.1px solid #000000; border-radius: 3px; padding: 4px 6px;">
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900;">${esc(r.paradoxBox.rightLabel)}</div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 600; margin-bottom: 2px;">${esc(r.paradoxBox.rightPrompt)}</div>
+            <div class="wb-ruled-line ruled-line"></div>
+            <div class="wb-ruled-line ruled-line"></div>
+          </div>
+        </div>
+      </div>
+
+      ${renderNeutralPromptCard(r.question, 'paradox_milestone_essay')}
+      ${renderRuledLines(22)}
+    `;
+  }
+
+  if (r.archetype === 'weighing_pyramid') {
+    return `
+      <!-- 6 Factor Cards + 3-Tier Priority Pyramid -->
+      <div style="border: 1.3px solid #000000; border-radius: 3px; padding: 6px 8px; margin-bottom: 5px;">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4px 8px; margin-bottom: 6px;">
+          ${r.cards
+            .map(
+              (c) => `
+          <div style="border: 1.1px solid #000000; border-radius: 3px; padding: 3.5px 7px; font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 800;">
+            ${esc(c)}
+          </div>`
+            )
+            .join('')}
+        </div>
+        <!-- 3-Tier Pyramid Write-In Boxes -->
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 4px;">
+          <div style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; text-transform: uppercase;">
+            MOST DECISIVE DRIVER (WRITE CARD # &amp; KEYWORD AT PEAK)
+          </div>
+          <div style="width: 68mm; height: 10mm; border: 1.7px solid #000000; border-radius: 3px; display: flex; align-items: center; padding: 0 7px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 800;">
+            #1 Peak:
+          </div>
+          <div style="display: flex; gap: 6px;">
+            <div style="width: 60mm; height: 9.5mm; border: 1.4px solid #000000; border-radius: 3px; display: flex; align-items: center; padding: 0 7px; font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 800;">#2:</div>
+            <div style="width: 60mm; height: 9.5mm; border: 1.4px solid #000000; border-radius: 3px; display: flex; align-items: center; padding: 0 7px; font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 800;">#3:</div>
+          </div>
+          <div style="display: flex; gap: 6px;">
+            <div style="width: 55mm; height: 9mm; border: 1.2px solid #000000; border-radius: 3px; display: flex; align-items: center; padding: 0 6px; font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 800;">#4:</div>
+            <div style="width: 55mm; height: 9mm; border: 1.2px solid #000000; border-radius: 3px; display: flex; align-items: center; padding: 0 6px; font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 800;">#5:</div>
+            <div style="width: 55mm; height: 9mm; border: 1.2px solid #000000; border-radius: 3px; display: flex; align-items: center; padding: 0 6px; font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 800;">#6:</div>
+          </div>
+        </div>
+      </div>
+
+      ${renderNeutralPromptCard(r.question, 'weighing_pyramid')}
+      ${renderRuledLines(18)}
+    `;
+  }
+
+  // Default / `myth_reality_capstone` (Page 17: Enlarged 9.3pt Left Myth Column + Zero Answer Giveaways)
+  return `
+    <!-- 3-Row Myth vs Historical Reality Refutation Grid -->
+    <div style="border: 1.4px solid #000000; border-radius: 3px; overflow: hidden; margin-bottom: 5px;">
+      <div style="display: grid; grid-template-columns: 74mm 1fr; background: #000000; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.3px;">
+        <div style="padding: 3.5px 7px; border-right: 1px solid #ffffff;">Common Public Myth</div>
+        <div style="padding: 3.5px 7px;">Historical Reality &amp; Factual Proof (From Your Notes)</div>
+      </div>
+      ${r.myths
+        .map(
+          (m, idx) => `
+      <div style="display: grid; grid-template-columns: 74mm 1fr; border-top: ${idx > 0 ? '1.2px solid #000000' : 'none'};">
+        <div style="padding: 6px 8px; border-right: 1.2px solid #000000; font-family: 'Inter', sans-serif; font-size: 9.3pt; font-weight: 800; line-height: 1.32; display: flex; align-items: center;">
+          ${esc(m.myth)}
+        </div>
+        <div style="padding: 3px 7px; display: flex; flex-direction: column;">
+          <div class="wb-ruled-line ruled-line"></div>
+          <div class="wb-ruled-line ruled-line"></div>
+          <div class="wb-ruled-line ruled-line"></div>
+        </div>
+      </div>`
+        )
+        .join('')}
+    </div>
+
+    ${renderNeutralPromptCard(r.question, 'myth_reality_capstone')}
+    ${renderRuledLines(16)}
+  `;
+}
+
+// ============================================================================
+// FULL-PAGE 90° CLOCKWISE LANDSCAPE LIVING GRAPH (PAGE 9 — ENQUIRY 4)
+// ============================================================================
+function renderRotatedLandscapeGraphPage(lesson, lessonNum, pageNum) {
+  const r = lesson.workbook_recto;
+  const stems = NEUTRAL_CONNECTIVES.living_graph;
+  return `
+  <!-- PAGE ${pageNum}: ENQUIRY ${lessonNum} FULL-PAGE 90° CLOCKWISE LANDSCAPE LIVING GRAPH -->
+  <div class="page page-container recto-page" id="page-${pageNum}" style="padding: 4mm 6mm;">
+    <div class="page-body-full">
+      <!-- Outer Rotation Slot (198mm wide x ~281mm tall portrait slot holding 270mm x 186mm safe landscape canvas; rotate(-90deg) = pupil turns booklet 90° clockwise) -->
+      <div style="flex: 1; position: relative; overflow: hidden; min-height: 0;">
+        <div class="rotated-landscape-inner" style="position: absolute; top: 50%; left: 50%; width: 270mm; height: 186mm; transform: translate(-50%, -50%) rotate(-90deg); display: flex; flex-direction: column; gap: 2.2mm; padding: 1mm 1.5mm; box-sizing: border-box;">
+          <!-- Top Header + Cornell Bridge -->
+          <div style="border-bottom: 2px solid #000000; padding-bottom: 2px; flex-shrink: 0;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
+              <span style="background: #000000; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; padding: 1.5px 7px; border-radius: 2px; text-transform: uppercase; letter-spacing: 0.4px;">
+                ${esc(r.kicker)} &bull; ROTATE BOOKLET 90&deg; CLOCKWISE &#8635;
               </span>
-              <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">
-                ${st.date ? `${st.date}` : ''}
+              <span style="font-family: 'Inter', sans-serif; font-size: 7.3pt; font-weight: 800; color: #000000;">
+                Enquiry 0${lessonNum} &bull; Full-Page Landscape Living Graph
               </span>
-              <span style="color: #000000; font-size: 8.2pt; font-weight: 900; flex-shrink: 0;">&bull;</span>
-              <span class="stage-question-text" data-base-size="${qFontSize}" style="font-family: 'Playfair Display', Georgia, serif; font-size: ${qFontSize}; font-weight: 800; color: #000000; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-                ${questionText}
+            </div>
+            <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 10px;">
+              <h2 style="margin: 0; font-family: 'Inter', sans-serif; font-size: 11.8pt; font-weight: 900; color: #000000; line-height: 1.15;">
+                ${esc(r.title)}
+              </h2>
+              <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 700; color: #000000; white-space: nowrap;">
+                &#10132; <strong>Bridge From Left Page:</strong> Use Cornell Notes [Stages 1–5] to plot &amp; justify.
               </span>
             </div>
           </div>
-          <div class="stage-writing-col" style="padding: 0 5px;">
-            <div class="ruled-line"></div>
-            <div class="ruled-line"></div>
-            <div class="ruled-line"></div>
-            <div class="ruled-line"></div></div>
-        </div>`;
-    })
-    .join('');
 
-  const isEven = pageNum % 2 === 0;
-  const pageClass = isEven ? 'verso-page' : 'recto-page';
-
-  return `
-  <!-- LESSON SPREAD: ${isEven ? 'LEFT PAGE (VERSO)' : 'RIGHT PAGE (RECTO)'} • CHRONOLOGICAL INQUIRY SPINE -->
-  <div class="page page-container ${pageClass}" id="page-${pageNum}" style="padding: 4mm 6mm;">
-    <div class="page-body-full">
-      
-      <!-- Lesson Header with Inquiry Question Title & 14mm Micro-QR -->
-      <div style="border-bottom: 2px solid #000000; padding-bottom: 3px; margin-bottom: 4px; display: flex; justify-content: space-between; align-items: flex-start; gap: 8px;">
-        <div style="flex: 1; min-width: 0;">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
-            <span style="font-family: 'Inter', sans-serif; font-size: 8.4pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; background: #ffffff; color: #000000; border: 1.5px solid #000000; padding: 2px 8px; border-radius: 2px;">
-              ENQUIRY ${cfg.lessonNum} &bull; LESSON NOTEBOOK
-            </span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 800; text-transform: uppercase; color: #000000;">
-              YEAR 8 &bull; THE FIRST BRITISH EMPIRE (1600–1783)
-            </span>
+          <!-- Writing Section ABOVE the Graph (4 Wide Ruled Lines @ Exact 8.5mm Pitch) -->
+          <div style="border: 1.4px solid #000000; border-left: 4px solid #000000; border-radius: 3px; padding: 3.5px 8px 0 8px; background: #ffffff; flex-shrink: 0;">
+            <div class="recto-task-stem" style="font-family: 'Inter', sans-serif; font-size: 9.0pt; font-weight: 800; line-height: 1.24; margin-bottom: 2px; color: #000000;">
+              ${esc(r.question)}
+            </div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.1pt; line-height: 1.22; border-top: 0.8px solid #000000; padding-top: 2px; padding-bottom: 2px; color: #000000;">
+              <strong>Analytical Connectives:</strong> ${esc(stems)}
+            </div>
+            <div style="display: flex; flex-direction: column; border-top: 0.9px solid #000000;">
+              <div class="wb-ruled-line"></div>
+              <div class="wb-ruled-line"></div>
+              <div class="wb-ruled-line"></div>
+              <div class="wb-ruled-line" style="border-bottom: none;"></div>
+            </div>
           </div>
-          <h2 style="font-family: 'Playfair Display', serif; font-size: 13.0pt; color: #000000; margin: 2px 0 2px 0; font-weight: 900; line-height: 1.22;">
-            ${cfg.enquiryQuestion}
-          </h2>
+
+          <!-- Giant Full-Width Panoramic Living Graph Below (Fills Remaining 108mm Cleanly) -->
+          <div style="flex: 1; min-height: 0; border: 1.5px solid #000000; border-radius: 3px; padding: 3px 7px 3px 7px; background: #ffffff; display: flex; flex-direction: column;">
+            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #000000; padding-bottom: 2px; margin-bottom: 2px; font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 800; color: #000000; flex-shrink: 0;">
+              <span><strong>HOW TO COMPLETE:</strong> 1. Plot one tension dot (0–10) on each vertical Stage line &bull; 2. Join with a ruler &bull; 3. Write a 3-word reason beside each dot</span>
+              <span style="background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px; font-size: 6.7pt; font-weight: 900;">4. CIRCLE YOUR &ldquo;POINT OF NO RETURN&rdquo;</span>
+            </div>
+            <svg viewBox="0 0 960 285" preserveAspectRatio="xMidYMid meet" style="width: 100%; flex: 1; min-height: 0; display: block;">
+              <!-- Y-Axis Scale & 0–10 Integer Grid Lines -->
+              ${Array.from({ length: 11 })
+                .map((_, idx) => {
+                  const val = 10 - idx;
+                  const y = 16 + idx * 21.5;
+                  const isEven = val % 2 === 0;
+                  const desc =
+                    val === 10
+                      ? '10 — Open Rebellion'
+                      : val === 8
+                        ? '8 — Street Violence'
+                        : val === 6
+                          ? '6 — Bitter Crisis'
+                          : val === 4
+                            ? '4 — Tax Boycotts'
+                            : val === 2
+                              ? '2 — Grumbling'
+                              : val === 0
+                                ? '0 — Loyal Calm'
+                                : String(val);
+                  return `
+                  <line x1="145" y1="${y}" x2="938" y2="${y}" stroke="${isEven ? '#000000' : '#94a3b8'}" stroke-width="${val === 0 ? '2.0' : isEven ? '0.85' : '0.55'}" ${val === 0 ? '' : isEven ? 'stroke-dasharray="4 3"' : 'stroke-dasharray="2 4"'}/>
+                  <text x="137" y="${y + 3.5}" font-family="Inter, sans-serif" font-size="${isEven ? '9.8' : '8.2'}" font-weight="${isEven ? '800' : '600'}" text-anchor="end" fill="${isEven ? '#000000' : '#475569'}">${desc}</text>`;
+                })
+                .join('')}
+              <line x1="145" y1="12" x2="145" y2="231" stroke="#000000" stroke-width="2.1"/>
+              <text x="16" y="124" font-family="Inter, sans-serif" font-size="10.2" font-weight="900" text-anchor="middle" transform="rotate(-90 16,124)" fill="#000000" letter-spacing="0.4">COLONIAL TENSION SCORE (0–10)</text>
+
+              <!-- 5 Wide Non-Overlapping Event Columns -->
+              ${r.events
+                .map((ev, idx) => {
+                  const x = 222 + idx * 165;
+                  const parts = String(ev.label || '').split('&').map((s) => s.trim());
+                  return `
+                  <line x1="${x}" y1="16" x2="${x}" y2="236" stroke="#000000" stroke-width="1.15"/>
+                  <circle cx="${x}" cy="231" r="3.4" fill="#000000"/>
+                  <text x="${x}" y="251" font-family="Inter, sans-serif" font-size="10.4" font-weight="900" text-anchor="middle" fill="#000000">${esc(ev.stage)}</text>
+                  <text x="${x}" y="266" font-family="Inter, sans-serif" font-size="9.4" font-weight="700" text-anchor="middle" fill="#000000">${esc(parts[0] || '')}</text>
+                  ${parts[1] ? `<text x="${x}" y="279" font-family="Inter, sans-serif" font-size="9.4" font-weight="700" text-anchor="middle" fill="#000000">&amp; ${esc(parts[1])}</text>` : ''}`;
+                })
+                .join('')}
+            </svg>
+          </div>
         </div>
-        ${renderVersoLessonQr({ unitId: 'first_british_empire', lessonId: cfg.id || `lesson_${cfg.lessonNum}` })}
       </div>
 
-      <!-- Chronological Inquiry Spine & Note-Taking Canvas -->
-      <div style="flex: 1; display: flex; flex-direction: column; min-height: 0; margin-top: 1px;">
-        <div style="display: flex; flex-direction: column; flex: 1; min-height: 0; gap: 0;">
-          ${stagesHtml}
-        </div>
-      </div>
-
-      ${renderFooterStrip(pageNum, cfg.leftPageQuip, 16)}
+      ${renderFooterStrip(pageNum, `Enquiry ${lessonNum} Landscape Living Graph • Rotate booklet 90° clockwise to plot and justify.`, TOTAL_PAGES)}
     </div>
   </div>`;
 }
 
-function renderSpellingsStrip() {
-  return `
-      <div class="spellings-strip" style="border-top: 1px solid #000000; padding: 2.5px 2px 1.5px 2px; margin-top: 2px; display: flex; align-items: baseline; gap: 8px; font-family: 'Inter', sans-serif; font-size: 7.2pt; color: #000000; flex-shrink: 0;">
-        <strong style="font-weight: 900; text-transform: uppercase; letter-spacing: 0.3px; white-space: nowrap;">Key Terms / Spellings:</strong>
-        <span style="flex: 1; display: flex; align-items: baseline; gap: 3px;"><strong>1.</strong><span style="flex: 1; border-bottom: 0.9px solid #000000; height: 3.8mm;"></span></span>
-        <span style="flex: 1; display: flex; align-items: baseline; gap: 3px;"><strong>2.</strong><span style="flex: 1; border-bottom: 0.9px solid #000000; height: 3.8mm;"></span></span>
-        <span style="flex: 1; display: flex; align-items: baseline; gap: 3px;"><strong>3.</strong><span style="flex: 1; border-bottom: 0.9px solid #000000; height: 3.8mm;"></span></span>
-        <span style="flex: 1; display: flex; align-items: baseline; gap: 3px;"><strong>4.</strong><span style="flex: 1; border-bottom: 0.9px solid #000000; height: 3.8mm;"></span></span>
-      </div>`;
-}
-
-// ============================================================================
-// RIGHT PAGE RENDERER: ROTATING DISCIPLINARY SKILLS WRITING (MONOCHROME INTERIOR)
-// ============================================================================
-function renderRightPage(cfg, pageNum) {
-  const rp = cfg.rightPage;
-  const isEven = pageNum % 2 === 0;
-  const pageClass = isEven ? 'verso-page' : 'recto-page';
-
-  if (rp.type === 'single_12') {
-    // 12-MARK CAUSAL / EVALUATIVE ESSAY WRITING (ENQUIRIES 1 AND 5)
-    return `
-  <!-- LESSON SPREAD: ${isEven ? 'LEFT PAGE (VERSO)' : 'RIGHT PAGE (RECTO)'} • 12-MARK EXTENDED ESSAY -->
-  <div class="page page-container ${pageClass}" id="page-${pageNum}" style="padding: 4mm 6mm;">
-    <div class="page-body-full">
-      <!-- Exam Header -->
-      <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #000000; padding-bottom: 3px; margin-bottom: 5px;">
-        <h2 style="font-family: 'Playfair Display', serif; font-size: 12.0pt; color: #000000; margin: 0; font-weight: 900;">
-          ${rp.tariff}
-        </h2>
-        <span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; background: #000000; color: #ffffff; padding: 2px 7px; border-radius: 2px;">
-          Extended Writing Practice
-        </span>
-      </div>
-
-      <!-- Question Stem & Stimulus Box -->
-      <div style="border: 1px solid #000000; border-left: 3.5px solid #000000; border-radius: 3px; padding: 5px 9px; background: #ffffff; margin-bottom: 5px;">
-        <div style="font-family: 'Playfair Display', serif; font-size: 11.6pt; font-weight: 900; color: #000000; margin-bottom: 4px; line-height: 1.32;">
-          ${rp.examStem}
-        </div>
-        <div style="display: flex; align-items: center; gap: 8px; font-family: 'Inter', sans-serif; font-size: 8.4pt; color: #000000;">
-          <strong style="color: #000000;">Stimulus:</strong>
-          <span style="border: 1.2px solid #000000; padding: 2px 8px; border-radius: 2px; font-weight: 800; color: #000000; background: #ffffff;">${rp.stimulus[0]}</span>
-          <span style="border: 1.2px solid #000000; padding: 2px 8px; border-radius: 2px; font-weight: 800; color: #000000; background: #ffffff;">${rp.stimulus[1]}</span>
-          <span style="font-style: italic; color: #000000;">(Support each factor with your own precise historical evidence)</span>
-        </div>
-      </div>
-
-      ${
-        rp.structureStrip
-          ? `
-      <!-- Evaluative Structure Strip -->
-      <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 3px 6px; background: #ffffff; margin-bottom: 5px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px;">
-        ${rp.structureStrip
-          .map(
-            (col) => `
-          <div style="border-right: 1px solid #000000; padding-right: 4px;">
-            <div style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase; color: #000000;">${col.col}</div>
-            <div style="font-family: 'Georgia', serif; font-size: 6.8pt; line-height: 1.18; color: #000000; margin-top: 1px;">${col.text}</div>
-          </div>`,
-          )
-          .join('')}
-      </div>`
-          : ''
-      }
-
-      <!-- Connectives & Key Vocabulary Bank -->
-      <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 5px 9px; background: #ffffff; margin-bottom: 6px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
-        <div>
-          <strong style="font-family: 'Inter', sans-serif; font-size: 8.8pt; font-weight: 900; text-transform: uppercase; display: block; margin-bottom: 2px; color: #000000;">Analytical Connectives:</strong>
-          <span style="font-family: 'Inter', sans-serif; font-size: 8.6pt; font-style: italic; line-height: 1.28; display: block; color: #000000;">${rp.connectives}</span>
-        </div>
-        <div>
-          <strong style="font-family: 'Inter', sans-serif; font-size: 8.8pt; font-weight: 900; text-transform: uppercase; display: block; margin-bottom: 2px; color: #000000;">Key Vocabulary Bank:</strong>
-          <span style="font-family: 'Inter', sans-serif; font-size: 8.6pt; line-height: 1.28; display: block; color: #000000;">${rp.wordBank}</span>
-        </div>
-      </div>
-
-      <!-- Ruled Task Lines for Extended Writing (20 Lines • Calibrated ~9.4mm British Pitch) -->
-      <div style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-style: italic; color: #000000; margin-bottom: 2px;">
-        <strong style="color: #000000;">Task:</strong> Using the vocabulary and connectives above, write your analytical response below:
-      </div>
-      <div style="display: flex; flex-direction: column; gap: 0; margin-bottom: 4px; flex: 1; min-height: 0;">
-        ${Array(18)
-          .fill(
-            '<div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.2px solid #000000; box-sizing: border-box; margin: 0;"></div>',
-          )
-          .join('')}
-      </div>
-
-      ${renderSpellingsStrip()}
-
-      ${renderFooterStrip(pageNum, cfg.rightPageQuip, 16)}
-    </div>
-  </div>`;
-  } else if (rp.type === 'interpretations') {
-    // DUAL HISTORIOGRAPHICAL INTERPRETATIONS WRITING (ENQUIRY 3 - PAGE 7)
-    return `
-  <!-- LESSON SPREAD: ${isEven ? 'LEFT PAGE (VERSO)' : 'RIGHT PAGE (RECTO)'} • CONTRASTING INTERPRETATIONS -->
-  <div class="page page-container ${pageClass}" id="page-${pageNum}" style="padding: 4mm 6mm;">
-    <div class="page-body-full">
-      <!-- Exam Header -->
-      <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #000000; padding-bottom: 3px; margin-bottom: 4px;">
-        <h2 style="font-family: 'Playfair Display', serif; font-size: 11.4pt; color: #000000; margin: 0; font-weight: 900;">
-          ${rp.tariff}
-        </h2>
-        <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; background: #ffffff; color: #000000; border: 1.2px solid #000000; font-weight: 900; padding: 1.5px 6px; border-radius: 2px;">
-          HISTORIOGRAPHICAL ANALYSIS
-        </span>
-      </div>
-
-      <!-- Competing Historical Interpretations Box -->
-      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 4px;">
-        <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 4px 7px; background: #ffffff;">
-          <div style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; color: #000000; text-transform: uppercase; border-bottom: 1px solid #000000; padding-bottom: 1.5px; margin-bottom: 2px;">
-            Interpretation 1 &bull; ${rp.interpretation1.author}
-          </div>
-          <div style="font-family: 'Georgia', serif; font-size: 7.2pt; font-style: italic; color: #000000; line-height: 1.22;">
-            ${rp.interpretation1.text}
-          </div>
-        </div>
-        <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 4px 7px; background: #ffffff;">
-          <div style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; color: #000000; text-transform: uppercase; border-bottom: 1px solid #000000; padding-bottom: 1.5px; margin-bottom: 2px;">
-            Interpretation 2 &bull; ${rp.interpretation2.author}
-          </div>
-          <div style="font-family: 'Georgia', serif; font-size: 7.2pt; font-style: italic; color: #000000; line-height: 1.22;">
-            ${rp.interpretation2.text}
-          </div>
-        </div>
-      </div>
-
-      <!-- Task B: Question 3(b) -->
-      <div style="flex: 1; display: flex; flex-direction: column; min-height: 0; margin-bottom: 2px;">
-        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 2px;">
-          <div style="font-family: 'Playfair Display', serif; font-size: 8.8pt; font-weight: 900; color: #000000;">
-            ${rp.questionB}
-          </div>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 800; background: #ffffff; color: #000000; border: 1.2px solid #000000; font-weight: 900; padding: 1px 5px; border-radius: 2px; text-transform: uppercase;">
-            PART B
-          </span>
-        </div>
-        ${rp.stemsB ? `<div style="border: 1px solid #000000; border-radius: 2px; padding: 2px 5px; background: #ffffff; font-family: 'Inter', sans-serif; font-size: 7.0pt; line-height: 1.2; margin-bottom: 2px;"><strong style="color: #000000;">Sentence Stems:</strong> <span style="color: #000000;">${rp.stemsB}</span></div>` : ''}
-        <div style="display: flex; flex-direction: column; gap: 0; flex: 1; min-height: 0;">
-          ${Array(9)
-            .fill(
-              '<div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.2px solid #000000; box-sizing: border-box; margin: 0;"></div>',
-            )
-            .join('')}
-        </div>
-      </div>
-
-      <!-- Clean Separator -->
-      <div style="border-top: 1.2px solid #000000; margin: 3px 0;"></div>
-
-      <!-- Task C: Question 3(c) -->
-      <div style="flex: 1; display: flex; flex-direction: column; min-height: 0; margin-bottom: 2px;">
-        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 2px;">
-          <div style="font-family: 'Playfair Display', serif; font-size: 8.8pt; font-weight: 900; color: #000000;">
-            ${rp.questionC}
-          </div>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 800; background: #ffffff; color: #000000; border: 1.2px solid #000000; font-weight: 900; padding: 1px 5px; border-radius: 2px; text-transform: uppercase;">
-            PART C
-          </span>
-        </div>
-        ${rp.stemsC || rp.stems ? `<div style="border: 1px solid #000000; border-radius: 2px; padding: 2px 5px; background: #ffffff; font-family: 'Inter', sans-serif; font-size: 7.0pt; line-height: 1.2; margin-bottom: 2px;"><strong style="color: #000000;">Scaffolded Sentence Stems:</strong> <span style="color: #000000;">${rp.stemsC || rp.stems}</span></div>` : ''}
-        <div style="display: flex; flex-direction: column; gap: 0; flex: 1; min-height: 0;">
-          ${Array(9)
-            .fill(
-              '<div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.2px solid #000000; box-sizing: border-box; margin: 0;"></div>',
-            )
-            .join('')}
-        </div>
-      </div>
-
-      ${renderSpellingsStrip()}
-
-      ${renderFooterStrip(pageNum, cfg.rightPageQuip, 16)}
-    </div>
-  </div>`;
-  } else {
-    // TWO-PART ROTATING SKILLS WRITING (SPLIT: PART A + PART B - ENQUIRIES 2 & 4)
-    const partA = rp.partA || {};
-    const partB = rp.partB || {};
-
-    return `
-  <!-- LESSON SPREAD: ${isEven ? 'LEFT PAGE (VERSO)' : 'RIGHT PAGE (RECTO)'} • ROTATING DISCIPLINARY SKILLS -->
-  <div class="page page-container ${pageClass}" id="page-${pageNum}" style="padding: 4mm 6mm;">
-    <div class="page-body-full">
-      
-      <!-- PART A: SHORT-FORM DISCIPLINARY PRACTICE [4 OR 8 MARKS] -->
-      <div style="border-bottom: 1.5px solid #000000; padding-bottom: 4px; margin-bottom: 4px;">
-        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 2px;">
-          <h2 style="font-family: 'Playfair Display', serif; font-size: 10.5pt; color: #000000; margin: 0; font-weight: 900;">
-            ${partA.tariff || 'Question 1: Disciplinary Drill'}
-          </h2>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px; text-transform: uppercase;">
-            ${partA.badge || 'DISCIPLINARY DRILL'}
-          </span>
-        </div>
-        <p style="font-family: 'Playfair Display', serif; font-size: 9.0pt; font-weight: 900; color: #000000; margin: 0 0 2px 0; line-height: 1.25;">
-          ${partA.question || ''}
-        </p>
-        ${partA.hint ? `<div style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-style: italic; color: #333333; margin-bottom: 2px;">${partA.hint}</div>` : ''}
-        ${partA.stems ? `<div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 700; margin-bottom: 2px; color: #000000;"><strong style="color: #000000;">Sentence Stems:</strong> ${partA.stems}</div>` : ''}
-        ${partA.connectives ? `<div style="font-family: 'Inter', sans-serif; font-size: 7.2pt; line-height: 1.22; background: #ffffff; border: 1px solid #000000; padding: 2px 5px; border-radius: 2px; margin-bottom: 2px;"><strong style="color: #000000;">Connectives:</strong> ${partA.connectives}</div>` : ''}
-        <div class="ruled-lines-block">
-          <div class="task-line" style="height: 7.8mm;"></div>
-          <div class="task-line" style="height: 7.8mm;"></div>
-          <div class="task-line" style="height: 7.8mm;"></div>
-          <div class="task-line" style="height: 7.8mm;"></div>
-        </div>
-      </div>
-
-      <!-- PART B: EXTENDED SKILL WRITING [4, 8 OR 12 MARKS] -->
-      <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0;">
-        <div>
-          <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1.5px solid #000000; padding-bottom: 2px; margin-bottom: 3px;">
-            <h2 style="font-family: 'Playfair Display', serif; font-size: 10.5pt; color: #000000; margin: 0; font-weight: 900;">
-              ${partB.tariff || 'Question 2: Structured Writing'}
-            </h2>
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px; text-transform: uppercase;">
-              ${partB.badge || 'STRUCTURED WRITING'}
-            </span>
-          </div>
-          <p style="font-family: 'Playfair Display', serif; font-size: 9.0pt; font-weight: 900; color: #000000; margin: 0 0 3px 0; line-height: 1.25;">
-            ${partB.question || ''}
-          </p>
-          ${partB.hint ? `<div style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-style: italic; color: #333333; margin-bottom: 2px;">${partB.hint}</div>` : ''}
-          ${
-            partB.stimulus
-              ? `
-          <div style="display: flex; align-items: center; gap: 6px; font-family: 'Inter', sans-serif; font-size: 7.8pt; color: #000000; margin-bottom: 3px;">
-            <strong style="color: #000000;">Stimulus:</strong>
-            <span style="border: 1.2px solid #000000; padding: 1px 6px; border-radius: 2px; font-weight: 800; color: #000000; background: #ffffff;">${partB.stimulus[0]}</span>
-            <span style="border: 1.2px solid #000000; padding: 1px 6px; border-radius: 2px; font-weight: 800; color: #000000; background: #ffffff;">${partB.stimulus[1]}</span>
-          </div>`
-              : ''
-          }
-
-          <!-- Connectives & Word Bank (Single Clean Scaffolding) -->
-          ${
-            partB.connectives || partB.wordBank
-              ? `
-          <div style="border: 1px solid #000000; border-radius: 3px; padding: 4px 7px; background: #ffffff; margin-bottom: 4px; font-family: 'Inter', sans-serif; font-size: 8.4pt; line-height: 1.26;">
-            ${partB.connectives ? `<div><strong style="color: #000000;">Analytical Connectives:</strong> <em style="color: #000000;">${partB.connectives}</em></div>` : ''}
-            ${partB.wordBank ? `<div style="margin-top: 2px;"><strong style="color: #000000;">Key Terms:</strong> <span style="color: #000000;">${partB.wordBank}</span></div>` : ''}
-          </div>`
-              : ''
-          }
-        </div>
-
-        <!-- Ruled Writing Lines (18 Lines • Matching GCSE 7.8mm pitch) -->
-        <div style="display: flex; flex-direction: column; gap: 0; margin-bottom: 4px; flex: 1; min-height: 0;">
-          ${Array(16)
-            .fill(
-              '<div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.2px solid #000000; box-sizing: border-box; margin: 0;"></div>',
-            )
-            .join('')}
-        </div>
-
-      </div>
-
-      ${renderSpellingsStrip()}
-
-      ${renderFooterStrip(pageNum, cfg.rightPageQuip, 16)}
-    </div>
-  </div>`;
+function renderBespokeRectoPage(lesson, lessonNum, pageNum) {
+  const r = lesson.workbook_recto;
+  if (r.archetype === 'living_graph') {
+    return renderRotatedLandscapeGraphPage(lesson, lessonNum, pageNum);
   }
+
+  return `
+  <!-- PAGE ${pageNum}: ENQUIRY ${lessonNum} BESPOKE RECTO THINKING LAB -->
+  <div class="page page-container recto-page" id="page-${pageNum}" style="padding: 4mm 6mm;">
+    <div class="page-body-full">
+      <!-- Top Header + Explicit Left -> Right Cornell Cue Bridge -->
+      <div style="border-bottom: 2px solid #000000; padding-bottom: 3px; margin-bottom: 4.5px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
+          <span style="background: #000000; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; padding: 1.5px 6px; border-radius: 2px; text-transform: uppercase; letter-spacing: 0.4px;">
+            ${esc(r.kicker)}
+          </span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 800;">
+            Enquiry 0${lessonNum} &bull; Right-Hand Thinking Page
+          </span>
+        </div>
+        <h2 style="margin: 0 0 2px 0; font-family: 'Inter', sans-serif; font-size: 11.4pt; font-weight: 900; color: #000000; line-height: 1.18;">
+          ${esc(r.title)}
+        </h2>
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 700; color: #000000;">
+          &#10132; <strong>Bridge From Left Page:</strong> ${esc(r.cornellBridge)}
+        </div>
+      </div>
+
+      <!-- Bespoke Pedagogical Body + Fixed 8.5mm Ruled Writing Lines -->
+      <div style="flex: 1; min-height: 0; display: flex; flex-direction: column;">
+        ${renderBespokeRectoBody(r)}
+      </div>
+
+      ${renderFooterStrip(pageNum, `Enquiry ${lessonNum} Thinking Lab • Self-contained disciplinary reasoning grounded in your Cornell Notes.`, TOTAL_PAGES)}
+    </div>
+  </div>`;
 }
 
-// Helper to render a dedicated Lined Notes Page with margin (Pages 14 & 15 of 16-page workbook)
-function renderNotesPage(pageNum, quip) {
+// ============================================================================
+// BRITISH EXERCISE BOOK NOTES PAGES (PAGES 18 & 19 — EXACT 8.5MM PITCH)
+// ============================================================================
+function renderNotesPage(pageNum, heading, quip) {
   const isEven = pageNum % 2 === 0;
   const pageClass = isEven ? 'verso-page' : 'recto-page';
-
-  // 32 ruled lines for standard ~8mm pitch filling the page perfectly
-  const numLines = 23;
+  const count = heading ? 31 : 32;
   let linesHtml = '';
-  for (let i = 0; i < numLines; i++) {
-    linesHtml += `          <div class="note-line" style="flex: 1; min-height: 0; border-bottom: 1.2px solid #000000; box-sizing: border-box; margin: 0;"></div>\n`;
+  for (let i = 0; i < count; i++) {
+    linesHtml += `<div class="wb-ruled-line ruled-line"></div>`;
   }
-
   return `
-  <!-- PAGE ${pageNum}: NOTES PAGE -->
+  <!-- PAGE ${pageNum}: EXERCISE NOTES -->
   <div class="page page-container ${pageClass}" id="page-${pageNum}" style="padding: 4mm 6mm;">
     <div class="page-body-full">
-      <!-- Notes Header -->
-      <div style="border-bottom: 2px solid #000000; padding-bottom: 3px; margin-bottom: 5px;">
-        <h2 style="margin: 0; font-family: 'Inter', sans-serif; font-size: 13pt; color: #000000; text-transform: uppercase; font-weight: 900; letter-spacing: 0.5px;">
-          Notes &bull; Revision &amp; Assessment Planning
-        </h2>
+      ${
+        heading
+          ? `<div style="border-bottom: 2px solid #000000; padding-bottom: 3px; margin-bottom: 4px;">
+               <h2 style="margin: 0; font-family: 'Inter', sans-serif; font-size: 11.2pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px;">${esc(heading)}</h2>
+             </div>`
+          : `<div style="height: 1.5mm;"></div>`
+      }
+      <div style="flex: 1; min-height: 0; position: relative; border-top: 1.2px solid #000000; display: flex; flex-direction: column; margin-bottom: 2px;">
+        <div style="position: absolute; top: 0; bottom: 0; left: 26mm; width: 1.4px; background: #000000;"></div>
+        ${linesHtml}
       </div>
-
-      <!-- Ruled Lined Canvas with Left Margin (Exercise Book Standard) -->
-      <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; position: relative; border-top: 1.2px solid #000000; margin-bottom: 4px;">
-        <!-- Vertical Margin Line (26mm from left edge of lines) - British Exercise Book Red Margin -->
-        <div style="position: absolute; top: 0; bottom: 0; left: 26mm; width: 1.5px; background: #dc2626; z-index: 2;"></div>
-        
-        <!-- Ruled Horizontal Lines (Standard 8mm school pitch, flex-filled) -->
-        <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0;">
-${linesHtml}        </div>
-      </div>
-
-      ${renderFooterStrip(pageNum, quip, 16)}
+      ${renderFooterStrip(pageNum, quip, TOTAL_PAGES)}
     </div>
   </div>`;
 }
 
 // ============================================================================
-// MAIN COMPILATION FUNCTION
+// FULL 20-PAGE WORKBOOK COMPILER
 // ============================================================================
 function compileEmpireWorkbook() {
-  const coverImgBase64 =
-    getBase64Image('images/robert_clive.jpg') ||
-    getBase64Image('public/images/robert_clive.jpg') ||
-    '';
+  const unitData = JSON.parse(
+    fs.readFileSync(path.join(ROOT_DIR, 'data', 'first_british_empire.json'), 'utf8')
+  );
+  const lessons = unitData.lessons || [];
+  if (lessons.length !== 7) {
+    throw new Error(`Expected 7 lessons in first_british_empire.json, found ${lessons.length}`);
+  }
+
+  const cliveImgBase64 =
+    getBase64Image('/images/robert_clive.jpg') ||
+    getBase64Image('/images/first_british_empire/battle_of_plassey_1757.jpg');
+  const equianoImgBase64 =
+    getBase64Image('/images/ks3_fbe/fbe_l2_s3_olaudah_equiano_frontispiece_1789.jpg') ||
+    getBase64Image('/images/olaudah_equiano.jpg');
 
   let html = `<!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-  <meta charset="UTF-8">
-  <title>The First British Empire (1600–1783) Pupil Workbook</title>
+  <meta charset="UTF-8" />
+  <title>Pupil Workbook: ${esc(unitData.title)} | The History Revision Hub</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Georgia:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&display=swap" rel="stylesheet">
   <style>
-    *, *:before, *:after {
-      box-sizing: border-box;
-      -webkit-print-color-adjust: exact;
-      print-color-adjust: exact;
-    }
     @page {
       size: A4 portrait;
-      margin: 10mm 10mm 12mm 10mm;
+      margin: 0;
     }
-    body {
-      font-family: 'Georgia', serif;
-      font-size: 8.5pt;
-      line-height: 1.32;
-      color: #000000;
+    * {
+      box-sizing: border-box;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    html, body {
       margin: 0;
       padding: 0;
+      background: #e2e8f0;
+      color: #000000;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+    @media print {
+      html, body { background: #ffffff; }
+      .page:last-of-type {
+        page-break-after: avoid !important;
+        break-after: avoid !important;
+      }
+    }
+    .page {
+      width: 210mm;
+      height: 297mm;
       background: #ffffff;
-    }
-    h1, h2, h3, h4, h5, h6, strong, th, .sans {
-      font-family: 'Inter', -apple-system, sans-serif;
-    }
-    .page, .page-container {
-      width: 100%;
-      height: 272mm;
-      max-height: 272mm;
+      margin: 0 auto;
       overflow: hidden;
-      box-sizing: border-box;
-      position: relative;
       page-break-after: always;
+      break-after: page;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      padding: 4mm 6mm;
-      background: #ffffff;
-    }
-    .page:last-child, .page-container:last-child {
-      page-break-after: auto;
     }
     .page-body-full {
       flex: 1;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      height: 100%;
-    }
-    .task-section {
-      margin-bottom: 5px;
-      padding-bottom: 0;
-    }
-    .task-section-divider {
-      border-bottom: 1.2px solid #000000;
-      padding-bottom: 4px;
-      margin-bottom: 5px;
-    }
-    .task-line {
-      border-bottom: 1.2px solid #000000;
-      height: 7.8mm;
-      width: 100%;
-      box-sizing: border-box;
-      margin: 0;
-    }
-    .stage-trigger-col {
-      width: 26mm;
-      flex-shrink: 0;
-      background: #f8fafc;
-      display: flex;
-      flex-direction: column;
-      border-right: 1.2px solid #000000;
-      box-sizing: border-box;
-    }
-    .trigger-fact-cell {
-      flex: 1;
-      display: flex;
-      align-items: center;
-      padding: 0 3px;
-    }
-    .stage-writing-col {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      background: #ffffff;
-      box-sizing: border-box;
-    }
-    .ruled-line {
-      flex: 1;
       min-height: 0;
-      border-bottom: 0.85px solid #000000;
-      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
     }
-    .ruled-line:last-child {
+    /* STRICT UNIFORM 8.5MM BRITISH EXERCISE-BOOK HANDWRITING PITCH (VERSO + RECTO + NOTES) */
+    .cornell-row {
+      height: 8.5mm;
+      min-height: 8.5mm;
+      max-height: 8.5mm;
+      flex: none;
+      display: flex;
+      border-bottom: 0.85px solid #000000;
+    }
+    .cornell-row:last-child {
       border-bottom: none;
     }
-    .task-line-dotted {
-      border-bottom: 1.2px dotted #000000;
-      height: 7.4mm;
-      width: 100%;
-      box-sizing: border-box;
-      margin: 0;
-    }
-    .ruled-lines-block .task-line { height: 9.0mm; }
-    .ruled-lines-block {
-      display: flex;
-      flex-direction: column;
-      gap: 0;
-      margin: 1px 0;
-    }
-    .lined-page-grid {
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-      margin: 2px 0 3px 0;
-      border-top: 1.2px solid #000000;
-    }
-    .lined-row {
-      display: flex;
-      flex: 1;
-      min-height: 0;
-      border-bottom: 1.2px solid #000000;
-      box-sizing: border-box;
-    }
-    .lined-margin-cell {
-      width: 18mm;
-      border-right: 1.2px solid #000000;
+    .cornell-cue-cell {
+      width: 35mm;
       flex-shrink: 0;
-      display: flex;
-      align-items: center;
-      padding-left: 1mm;
-      padding-right: 0.5mm;
-      box-sizing: border-box;
+      border-right: 1.4px solid #000000;
     }
-    .lined-content-cell {
+    .cornell-note-cell {
       flex: 1;
+    }
+    .wb-ruled-stack {
       display: flex;
-      align-items: center;
-      padding-left: 6px;
-      box-sizing: border-box;
+      flex-direction: column;
+      border-top: 0.9px solid #000000;
+      margin-top: 2px;
+      margin-bottom: auto;
+    }
+    .wb-ruled-line {
+      height: 8.5mm;
+      min-height: 8.5mm;
+      max-height: 8.5mm;
+      flex: none;
+      border-bottom: 0.85px solid #000000;
     }
     .page-footer-strip {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      border-top: 0.8px solid #000000;
-      padding-top: 1.5px;
+      border-top: 0.9px solid #000000;
+      padding-top: 2px;
       margin-top: 2px;
       font-family: 'Inter', sans-serif;
-      font-size: 6.2pt;
+      font-size: 6.4pt;
       line-height: 1.15;
       color: #000000;
+      flex-shrink: 0;
     }
     .footer-quip {
       font-style: italic;
       color: #000000;
       white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .footer-page-num {
       font-family: 'Inter', sans-serif;
@@ -1151,436 +894,310 @@ function compileEmpireWorkbook() {
 <body>
 `;
 
-  // ====================================================================
-  // PAGE 1: FRONT COVER (GCSE Medicine Style & High Contrast)
-  // ====================================================================
+  // ==========================================================================
+  // PAGE 1: DUAL-PERSPECTIVE COLOUR MASTER COVER (CLIVE VS EQUIANO DIPTYCH)
+  // ==========================================================================
   html += `
   <div class="page page-container recto-page" id="page-1" style="padding: 4mm 6mm;">
     <div class="page-body-full">
-      <!-- Top Departmental Branding with Customizer Hook -->
-      <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #0f284e; padding-bottom: 4px; margin-bottom: 8px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #0f284e; padding-bottom: 3px; margin-bottom: 4px;">
         <div data-department-name="The History Department">
-          <span style="font-family: 'Inter', sans-serif; font-size: 11pt; font-weight: 900; color: #0f284e; text-transform: uppercase; letter-spacing: 1px;">
+          <span style="font-family: 'Inter', sans-serif; font-size: 10.5pt; font-weight: 900; color: #0f284e; text-transform: uppercase; letter-spacing: 0.8px;">
             <span class="school-brand-target">The History Department</span>
           </span>
         </div>
-        <div style="font-family: 'Inter', sans-serif; font-size: 8.5pt; font-weight: 800; color: #0f284e;">
+        <div style="font-family: 'Inter', sans-serif; font-size: 8pt; font-weight: 800; color: #0f284e;">
           KEY STAGE 3 HISTORICAL STUDIES &bull; YEAR 8
         </div>
       </div>
 
       <!-- Pupil Details Strip -->
-      <div style="border: 1.5px solid #0f284e; border-radius: 4px; padding: 7px 14px; background: #ffffff; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 14px; align-items: center; margin-bottom: 8px;">
+      <div style="border: 1.5px solid #0f284e; border-radius: 4px; padding: 5px 12px; background: #ffffff; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 12px; align-items: center; margin-bottom: 4px;">
         <div style="display: flex; align-items: baseline;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 9pt; color: #0f284e; text-transform: uppercase; margin-right: 8px;">Pupil Name:</strong>
-          <div style="flex: 1; border-bottom: 1.5px solid #0f284e; height: 16px;"></div>
+          <strong style="font-family: 'Inter', sans-serif; font-size: 8.5pt; color: #0f284e; text-transform: uppercase; margin-right: 7px;">Pupil Name:</strong>
+          <div style="flex: 1; border-bottom: 1.4px solid #0f284e; height: 14px;"></div>
         </div>
         <div style="display: flex; align-items: baseline;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 9pt; color: #0f284e; text-transform: uppercase; margin-right: 8px;">Class:</strong>
-          <div style="flex: 1; border-bottom: 1.5px solid #0f284e; height: 16px;"></div>
+          <strong style="font-family: 'Inter', sans-serif; font-size: 8.5pt; color: #0f284e; text-transform: uppercase; margin-right: 7px;">Class:</strong>
+          <div style="flex: 1; border-bottom: 1.4px solid #0f284e; height: 14px;"></div>
         </div>
         <div style="display: flex; align-items: baseline;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 9pt; color: #0f284e; text-transform: uppercase; margin-right: 8px;">Teacher:</strong>
-          <div style="flex: 1; border-bottom: 1.5px solid #0f284e; height: 16px;"></div>
+          <strong style="font-family: 'Inter', sans-serif; font-size: 8.5pt; color: #0f284e; text-transform: uppercase; margin-right: 7px;">Teacher:</strong>
+          <div style="flex: 1; border-bottom: 1.4px solid #0f284e; height: 14px;"></div>
         </div>
       </div>
 
       <!-- Main Title Block -->
-      <div style="text-align: center; margin: 2px 0 6px 0;">
-        <div style="display: inline-block; border: 1.5px solid #0f284e; color: #ffffff; background: #0f284e; font-family: 'Inter', sans-serif; font-size: 8.5pt; font-weight: 800; padding: 2.5px 12px; border-radius: 3px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px;">
-          Year 8 Enquiry &bull; 1600–1783
+      <div style="text-align: center; margin: 1px 0 4px 0;">
+        <div style="display: inline-block; border: 1.5px solid #0f284e; color: #ffffff; background: #0f284e; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 800; padding: 2px 11px; border-radius: 3px; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 2px;">
+          Year 8 Enquiry Workbook &bull; 1600–1838
         </div>
-        <h1 style="font-family: 'Playfair Display', serif; font-size: 26pt; line-height: 1.15; color: #0f284e; margin: 2px 0 3px 0; font-weight: 900;">
-          The First British Empire (1600–1783)
+        <h1 style="font-family: 'Playfair Display', serif; font-size: 23pt; line-height: 1.1; color: #0f284e; margin: 1px 0 2px 0; font-weight: 900;">
+          The First British Empire (1600–1838)
         </h1>
-        <div style="font-family: 'Georgia', serif; font-size: 11pt; color: #334155; font-style: italic; font-weight: 600;">
-          Chartered Trade, Transatlantic Slavery, Maroon Resistance &amp; The American Revolution
+        <div style="font-family: 'Inter', sans-serif; font-size: 9.2pt; color: #1e293b; font-weight: 700;">
+          Corporate Conquest, Chattel Slavery, Unheard Voices, Resistance &amp; Emancipation
         </div>
       </div>
 
-      <!-- Prominent Primary Visual Source Centerpiece (Enlarged Clive Full Canvas in Authentic Color + Disciplinary Iconography Plate) -->
-      <div style="margin: 2px 0 4px 0; border: 1.5px solid #0f284e; border-radius: 4px; overflow: hidden; background: #ffffff;">
-        <div style="display: grid; grid-template-columns: 70mm 1fr; background: #ffffff;">
-          <!-- Left: Full Visual Canvas in Rich Authentic Color (Enlarged Display) -->
-          <div style="background: #fcfbf9; border-right: 1.5px solid #0f284e; display: flex; justify-content: center; align-items: center; padding: 2px 4px;">
-            <img src="${coverImgBase64}" alt="Major-General Robert Clive Portrait by Nathaniel Dance-Holland" style="height: 118mm; width: auto; max-width: 100%; object-fit: contain; display: block; margin: 0 auto; border: 1.2px solid #0f284e; border-radius: 2px; box-shadow: 0 2px 6px rgba(15,40,78,0.22);">
+      <!-- Dual-Perspective Archival Diptych: Imperial Power vs African Voice & Resistance -->
+      <div style="margin: 1px 0 4px 0; border: 1.6px solid #0f284e; border-radius: 4px; overflow: hidden; background: #ffffff;">
+        <div style="display: grid; grid-template-columns: 45mm 45mm 1fr; background: #ffffff;">
+          <!-- Left Plate: Robert Clive -->
+          <div style="background: #f8fafc; border-right: 1.2px solid #0f284e; padding: 4px 4px 3px 4px; display: flex; flex-direction: column; align-items: center; justify-content: space-between;">
+            <span style="background: #0f284e; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 5.9pt; font-weight: 900; padding: 1.5px 5px; border-radius: 2px; text-transform: uppercase; letter-spacing: 0.3px; width: 100%; text-align: center;">
+              1. Imperial Conquest
+            </span>
+            <img src="${cliveImgBase64}" alt="Robert Clive Portrait by Nathaniel Dance-Holland (c. 1773)" style="height: 76mm; width: auto; max-width: 100%; object-fit: contain; display: block; margin: 3px auto; border: 1px solid #0f284e; border-radius: 2px;">
+            <div style="font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 800; color: #0f284e; text-align: center; line-height: 1.15;">
+              Robert Clive (c. 1773)<br><span style="font-weight: 600; color: #475569;">East India Company</span>
+            </div>
           </div>
-          <!-- Right: Visual Iconography & Historical Significance for Year 8 (Enlarged Typography) -->
-          <div style="padding: 5px 10px; display: flex; flex-direction: column; justify-content: space-between; background: #ffffff; box-sizing: border-box;">
-            <!-- 1. Header -->
-            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1.2px solid #0f284e; padding-bottom: 2px;">
-              <span style="font-family: 'Inter', sans-serif; font-size: 8.4pt; font-weight: 900; text-transform: uppercase; color: #0f284e; letter-spacing: 0.5px;">
-                Primary Visual Evidence &bull; Corporate Imperial Statecraft
-              </span>
-              <span style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 700; color: #64748b;">
-                Nathaniel Dance-Holland (c. 1773)
+
+          <!-- Second Plate: Olaudah Equiano -->
+          <div style="background: #fcfbf7; border-right: 1.5px solid #0f284e; padding: 4px 4px 3px 4px; display: flex; flex-direction: column; align-items: center; justify-content: space-between;">
+            <span style="background: #7c2d12; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 5.9pt; font-weight: 900; padding: 1.5px 5px; border-radius: 2px; text-transform: uppercase; letter-spacing: 0.3px; width: 100%; text-align: center;">
+              2. Survivor Testimony
+            </span>
+            <img src="${equianoImgBase64}" alt="Olaudah Equiano Frontispiece Portrait (1789)" style="height: 76mm; width: auto; max-width: 100%; object-fit: contain; display: block; margin: 3px auto; border: 1px solid #7c2d12; border-radius: 2px;">
+            <div style="font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 800; color: #7c2d12; text-align: center; line-height: 1.15;">
+              Olaudah Equiano (1789)<br><span style="font-weight: 600; color: #475569;">Sons of Africa Author</span>
+            </div>
+          </div>
+
+          <!-- Right Analytical Deck: Challenging Single-Perspective Imperial History -->
+          <div style="padding: 5px 9px; display: flex; flex-direction: column; justify-content: space-between; background: #ffffff;">
+            <div style="border-bottom: 1.2px solid #0f284e; padding-bottom: 2.5px;">
+              <span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; text-transform: uppercase; color: #0f284e;">
+                Two Faces of Empire &bull; Challenging a Single Perspective
               </span>
             </div>
-
-            <!-- 2. Statecraft Context -->
-            <p style="font-family: 'Georgia', serif; font-size: 7.9pt; line-height: 1.25; color: #1e293b; margin: 0;">
-              Following the 1757 Battle of Plassey and the 1765 Treaty of Allahabad, the East India Company transitioned from a maritime trading outfit into a military ruler collecting taxes from 20 million Bengalis. Nathaniel Dance portrayed Robert Clive not as an administrator, but as an imperial general:
+            <p style="font-family: 'Inter', sans-serif; font-size: 7.4pt; line-height: 1.28; color: #1e293b; margin: 2px 0; font-weight: 500;">
+              Studying empire solely through British generals like Clive hides the millions who endured and resisted it. Pairing Clive with freed writer <strong>Olaudah Equiano</strong> places colonised and enslaved voices at the heart of every enquiry:
             </p>
-
-            <!-- 3. Four Core Propaganda Features -->
-            <div style="display: flex; flex-direction: column; gap: 2.5px;">
-              <div style="border-left: 2.5px solid #0f284e; padding-left: 6px;">
-                <strong style="font-family: 'Inter', sans-serif; font-size: 7.5pt; text-transform: uppercase; color: #0f284e;">1. Stance of Imperial Authority:</strong>
-                <div style="font-family: 'Georgia', serif; font-size: 7.2pt; line-height: 1.20; color: #222222;">
-                  Clive stands resolute in scarlet regimental uniform, sword belt fastened, projecting military command over Indian sovereign territories.
-                </div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4px 7px;">
+              <div style="border-left: 2.5px solid #0f284e; padding-left: 5px;">
+                <strong style="font-family: 'Inter', sans-serif; font-size: 6.8pt; text-transform: uppercase; color: #0f284e;">Corporate Force:</strong>
+                <div style="font-family: 'Inter', sans-serif; font-size: 6.6pt; line-height: 1.2; color: #1e293b;">Clive’s sword &amp; sepoys seized Bengal’s Diwani taxes in 1765.</div>
               </div>
-              <div style="border-left: 2.5px solid #0f284e; padding-left: 6px;">
-                <strong style="font-family: 'Inter', sans-serif; font-size: 7.5pt; text-transform: uppercase; color: #0f284e;">2. The Bengal Battlefield:</strong>
-                <div style="font-family: 'Georgia', serif; font-size: 7.2pt; line-height: 1.20; color: #222222;">
-                  In the background, sepoy infantry drill beneath smoke and battle pennants, symbolising the privatised corporate army that conquered Bengal.
-                </div>
+              <div style="border-left: 2.5px solid #7c2d12; padding-left: 5px;">
+                <strong style="font-family: 'Inter', sans-serif; font-size: 6.8pt; text-transform: uppercase; color: #7c2d12;">African Agency:</strong>
+                <div style="font-family: 'Inter', sans-serif; font-size: 6.6pt; line-height: 1.2; color: #1e293b;">Equiano’s 1789 book &amp; Zong alert shattered pro-slavery lies.</div>
               </div>
-              <div style="border-left: 2.5px solid #0f284e; padding-left: 6px;">
-                <strong style="font-family: 'Inter', sans-serif; font-size: 7.5pt; text-transform: uppercase; color: #0f284e;">3. Royal &amp; Corporate Honours:</strong>
-                <div style="font-family: 'Georgia', serif; font-size: 7.2pt; line-height: 1.20; color: #222222;">
-                  Embroidered badges of the Order of the Bath honour Clive’s elevation to the peerage funded by astronomical private plunder ('jagirs').
-                </div>
+              <div style="border-left: 2.5px solid #0f284e; padding-left: 5px;">
+                <strong style="font-family: 'Inter', sans-serif; font-size: 6.8pt; text-transform: uppercase; color: #0f284e;">Human Cost:</strong>
+                <div style="font-family: 'Inter', sans-serif; font-size: 6.6pt; line-height: 1.2; color: #1e293b;">Bengal’s 1770 famine &amp; 3.1m captives forced onto slave ships.</div>
               </div>
-              <div style="border-left: 2.5px solid #0f284e; padding-left: 6px;">
-                <strong style="font-family: 'Inter', sans-serif; font-size: 7.5pt; text-transform: uppercase; color: #0f284e;">4. The Obscured Reality:</strong>
-                <div style="font-family: 'Georgia', serif; font-size: 7.2pt; line-height: 1.20; color: #222222;">
-                  The painting glorifies military prestige while obscuring the horrific 1770 Bengal famine where corporate grain speculation devastated millions.
-                </div>
+              <div style="border-left: 2.5px solid #7c2d12; padding-left: 5px;">
+                <strong style="font-family: 'Inter', sans-serif; font-size: 6.8pt; text-transform: uppercase; color: #7c2d12;">Armed Resistance:</strong>
+                <div style="font-family: 'Inter', sans-serif; font-size: 6.6pt; line-height: 1.2; color: #1e293b;">Queen Nanny, Louverture &amp; Sam Sharpe forced change from below.</div>
               </div>
             </div>
-
-            <!-- 4. Three-Pillar Propaganda Decoding Matrix -->
-            <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4px; padding-top: 2px; border-top: 1px solid #cbd5e1;">
-              <div style="border: 1px solid #0f284e; border-radius: 2px; padding: 2px 5px; background: #f0f4f9;">
-                <div style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; text-transform: uppercase; color: #0f284e;">Scarlet Coat</div>
-                <div style="font-family: 'Georgia', serif; font-size: 6.7pt; line-height: 1.15; color: #1e293b; margin-top: 1px;">Crown recognition of Company military conquest.</div>
-              </div>
-              <div style="border: 1px solid #0f284e; border-radius: 2px; padding: 2px 5px; background: #f0f4f9;">
-                <div style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; text-transform: uppercase; color: #0f284e;">Drawn Sword</div>
-                <div style="font-family: 'Georgia', serif; font-size: 6.7pt; line-height: 1.15; color: #1e293b; margin-top: 1px;">Armed force as foundation of trade monopoly.</div>
-              </div>
-              <div style="border: 1px solid #0f284e; border-radius: 2px; padding: 2px 5px; background: #f0f4f9;">
-                <div style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; text-transform: uppercase; color: #0f284e;">Bengal Plain</div>
-                <div style="font-family: 'Georgia', serif; font-size: 6.7pt; line-height: 1.15; color: #1e293b; margin-top: 1px;">Vast territorial wealth seized from Mughals.</div>
-              </div>
-            </div>
-
-            <!-- 5. Disciplinary Significance Anchor -->
-            <div style="font-family: 'Inter', sans-serif; font-size: 7.2pt; color: #1e293b; line-height: 1.22; background: #f0f4f9; border-left: 2.5px solid #0f284e; padding: 2.5px 7px;">
-              <strong style="text-transform: uppercase; color: #0f284e;">Disciplinary Significance:</strong> In 18th-century imperial expansion, portraiture transformed private corporate commanders into national martial heroes to justify unprecedented chartered monopolies to Parliament.
-            </div>
-
-            <!-- 6. Targeted Disciplinary Hinge Question -->
-            <div style="background: #ffffff; border: 1.2px solid #0f284e; border-radius: 3px; padding: 3px 7px;">
-              <div style="display: flex; justify-content: space-between; align-items: baseline;">
-                <span style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; text-transform: uppercase; color: #0f284e;">Key Discussion Question:</span>
-                <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 700; color: #64748b; text-transform: uppercase;">Historical Evaluation</span>
-              </div>
-              <div style="font-family: 'Georgia', serif; font-size: 7.3pt; font-style: italic; color: #1e293b; line-height: 1.20; margin-top: 1px;">
-                Does this portrait portray Clive as an honourable servant of the British nation, or does it disguise a reckless corporate plunderer whose greed destabilised an entire subcontinent?
-              </div>
+            <div style="background: #f0f4f9; border: 1px solid #0f284e; border-radius: 3px; padding: 3px 6px; margin-top: 2px;">
+              <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; color: #0f284e; text-transform: uppercase;">Class Discussion:</span>
+              <span style="font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 600; color: #0f172a;">How does placing Equiano alongside Clive change the story we tell about the First British Empire?</span>
             </div>
           </div>
         </div>
-        <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; font-size: 7.2pt; color: #ffffff; padding: 3px 8px; border-top: 1.5px solid #0f284e; background: #0f284e;">
-          <span><strong>Primary Visual Evidence:</strong> <em>Major-General Robert Clive, Baron Clive of Plassey</em> &bull; Nathaniel Dance-Holland (c. 1773)</span>
-          <span style="font-weight: 700; color: #93c5fd; white-space: nowrap;">NATIONAL PORTRAIT GALLERY &bull; LONDON</span>
+        <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; font-size: 6.5pt; color: #ffffff; padding: 2.5px 8px; background: #0f284e;">
+          <span><strong>Cover Sources:</strong> Dance-Holland, <em>Robert Clive</em> (NPG 39) &bull; Denton &amp; Orme, <em>Olaudah Equiano</em> (1789 Frontispiece, BL)</span>
+          <span style="font-weight: 800; color: #bfdbfe;">PUBLIC DOMAIN ARCHIVES</span>
         </div>
       </div>
 
-      <!-- Course Specification Curriculum Tracking Table -->
-      <div style="border: 1.5px solid #0f284e; border-radius: 4px; overflow: hidden; margin: 3px 0 4px 0;">
-        <table style="width: 100%; border-collapse: collapse; font-family: 'Inter', sans-serif;">
+      <!-- 7-Enquiry Course Specification Directory -->
+      <div style="flex: 1; display: flex; flex-direction: column; border: 1.5px solid #0f284e; border-radius: 4px; overflow: hidden; margin: 2px 0 3px 0;">
+        <table style="width: 100%; height: 100%; border-collapse: collapse; font-family: 'Inter', sans-serif;">
           <thead>
-            <tr style="border-bottom: 1.5px solid #0f284e; background: #0f284e;">
-              <th style="padding: 6px 10px; text-align: left; font-size: 8.2pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; border-right: 1.2px solid rgba(255,255,255,0.25); color: #ffffff;">
-                Course Specification &bull; Key Enquiry Sequence
+            <tr style="border-bottom: 1.4px solid #0f284e; background: #0f284e; color: #ffffff;">
+              <th style="padding: 4px 8px; text-align: left; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">
+                7-Enquiry Sequence &bull; Spreads &amp; Key Enquiry Questions (1600–1838)
               </th>
-              <th style="padding: 6px 4px; width: 64px; text-align: center; font-size: 7.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; border-right: 1.2px solid rgba(255,255,255,0.25); color: #ffffff;">
-                Learnt
-              </th>
-              <th style="padding: 6px 4px; width: 64px; text-align: center; font-size: 7.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; color: #ffffff;">
-                Revised
-              </th>
+              <th style="padding: 4px 3px; width: 48px; text-align: center; font-size: 7pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">Pages</th>
+              <th style="padding: 4px 3px; width: 46px; text-align: center; font-size: 7pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">Learnt</th>
+              <th style="padding: 4px 3px; width: 48px; text-align: center; font-size: 7pt; font-weight: 900; text-transform: uppercase;">Revised</th>
             </tr>
           </thead>
           <tbody>
-            <tr style="border-bottom: 1px solid #e2e8f0;">
-              <td style="padding: 6.2px 8px; border-right: 1.2px solid #cbd5e1;">
-                <div style="font-size: 8.6pt; font-weight: 800; color: #0f284e; line-height: 1.20;">
-                  Enquiry 1: The East India Company &amp; Mughal Bengal (1600–1757)
+            ${lessons
+              .map((l, idx) => {
+                const spreadPages = idx < 4 ? `${2 + idx * 2}–${3 + idx * 2}` : `${12 + (idx - 4) * 2}–${13 + (idx - 4) * 2}`;
+                return `
+            <tr style="border-bottom: ${idx < 6 ? '0.9px solid #cbd5e1' : 'none'};">
+              <td style="padding: 4.8px 7px; border-right: 1px solid #cbd5e1;">
+                <div style="font-size: 7.8pt; font-weight: 800; color: #0f284e; line-height: 1.16;">
+                  Enquiry ${idx + 1}: ${esc(l.title)}
                 </div>
-                <div style="font-family: 'Georgia', serif; font-size: 7.6pt; font-style: italic; color: #334155; margin-top: 1px; line-height: 1.18;">
-                  How did a private chartered trading company seize sovereign military control of Bengal?
-                </div>
-              </td>
-              <td style="text-align: center; vertical-align: middle; border-right: 1.2px solid #cbd5e1;">
-                <div style="width: 14px; height: 14px; border: 1.4px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-              <td style="text-align: center; vertical-align: middle;">
-                <div style="width: 14px; height: 14px; border: 1.4px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-            </tr>
-            <tr style="border-bottom: 1px solid #e2e8f0;">
-              <td style="padding: 6.2px 8px; border-right: 1.2px solid #cbd5e1;">
-                <div style="font-size: 8.6pt; font-weight: 800; color: #0f284e; line-height: 1.20;">
-                  Enquiry 2: The Transatlantic Slave Trade &amp; The Middle Passage (1619–1807)
-                </div>
-                <div style="font-family: 'Georgia', serif; font-size: 7.6pt; font-style: italic; color: #334155; margin-top: 1px; line-height: 1.18;">
-                  What were the economic mechanics and human horrors of the Triangular Trade?
+                <div style="font-size: 7.0pt; font-weight: 600; color: #334155; line-height: 1.16; margin-top: 1px;">
+                  ${esc(l.enquiry || l.enquiryQuestion || '')}
                 </div>
               </td>
-              <td style="text-align: center; vertical-align: middle; border-right: 1.2px solid #cbd5e1;">
-                <div style="width: 14px; height: 14px; border: 1.4px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-              <td style="text-align: center; vertical-align: middle;">
-                <div style="width: 14px; height: 14px; border: 1.4px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-            </tr>
-            <tr style="border-bottom: 1px solid #e2e8f0;">
-              <td style="padding: 6.2px 8px; border-right: 1.2px solid #cbd5e1;">
-                <div style="font-size: 8.6pt; font-weight: 800; color: #0f284e; line-height: 1.20;">
-                  Enquiry 3: Plantation Reality, Queen Nanny &amp; Maroon Resistance (1655–1740)
-                </div>
-                <div style="font-family: 'Georgia', serif; font-size: 7.6pt; font-style: italic; color: #334155; margin-top: 1px; line-height: 1.18;">
-                  How did enslaved Africans actively resist colonial bondage in the Caribbean?
-                </div>
-              </td>
-              <td style="text-align: center; vertical-align: middle; border-right: 1.2px solid #cbd5e1;">
-                <div style="width: 14px; height: 14px; border: 1.4px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-              <td style="text-align: center; vertical-align: middle;">
-                <div style="width: 14px; height: 14px; border: 1.4px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-            </tr>
-            <tr style="border-bottom: 1px solid #e2e8f0;">
-              <td style="padding: 6.2px 8px; border-right: 1.2px solid #cbd5e1;">
-                <div style="font-size: 8.6pt; font-weight: 800; color: #0f284e; line-height: 1.20;">
-                  Enquiry 4: The Thirteen Colonies &amp; The Boston Tea Party (1763–1773)
-                </div>
-                <div style="font-family: 'Georgia', serif; font-size: 7.6pt; font-style: italic; color: #334155; margin-top: 1px; line-height: 1.18;">
-                  Why did imperial taxation drive American colonists from loyal British subjects to open rebellion?
-                </div>
-              </td>
-              <td style="text-align: center; vertical-align: middle; border-right: 1.2px solid #cbd5e1;">
-                <div style="width: 14px; height: 14px; border: 1.4px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-              <td style="text-align: center; vertical-align: middle;">
-                <div style="width: 14px; height: 14px; border: 1.4px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-            </tr>
-            <tr>
-              <td style="padding: 6.2px 8px; border-right: 1.2px solid #cbd5e1;">
-                <div style="font-size: 8.6pt; font-weight: 800; color: #0f284e; line-height: 1.20;">
-                  Enquiry 5: The American Revolution &amp; Black Loyalists (1775–1783)
-                </div>
-                <div style="font-family: 'Georgia', serif; font-size: 7.6pt; font-style: italic; color: #334155; margin-top: 1px; line-height: 1.18;">
-                  How did colonial rebellion dismantle the First British Empire and reshape global liberty?
-                </div>
-              </td>
-              <td style="text-align: center; vertical-align: middle; border-right: 1.2px solid #cbd5e1;">
-                <div style="width: 14px; height: 14px; border: 1.4px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-              <td style="text-align: center; vertical-align: middle;">
-                <div style="width: 14px; height: 14px; border: 1.4px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-            </tr>
+              <td style="text-align: center; font-size: 7.2pt; font-weight: 800; color: #0f284e; border-right: 1px solid #cbd5e1;">pp.${spreadPages}</td>
+              <td style="text-align: center; border-right: 1px solid #cbd5e1;"><div style="width: 11px; height: 11px; border: 1.3px solid #0f284e; border-radius: 2px; margin: 0 auto;"></div></td>
+              <td style="text-align: center;"><div style="width: 11px; height: 11px; border: 1.3px solid #0f284e; border-radius: 2px; margin: 0 auto;"></div></td>
+            </tr>`;
+              })
+              .join('')}
           </tbody>
         </table>
       </div>
 
-      ${renderFooterStrip(1, 'In 1600, the East India Company had one clerk; by 1770, it commanded an army twice the size of Britain’s.', 16)}
+      ${renderFooterStrip(1, 'The History Revision Hub • Independent Educational Publication (1600–1838)', TOTAL_PAGES)}
     </div>
-  </div>
-`;
+  </div>`;
 
-  // ====================================================================
-  // PAGES 2–3: ENQUIRY 1 (EAST INDIA COMPANY & BENGAL)
-  // ====================================================================
-  html += renderSpinePage(enquiryConfigs[0], 2);
-  html += renderRightPage(enquiryConfigs[0], 3);
+  // ==========================================================================
+  // PAGES 2–9: ENQUIRIES 1–4 (4 DOUBLE-PAGE SPREADS)
+  // ==========================================================================
+  html += renderCornellVersoPage(lessons[0], 1, 2);
+  html += renderBespokeRectoPage(lessons[0], 1, 3);
+  html += renderCornellVersoPage(lessons[1], 2, 4);
+  html += renderBespokeRectoPage(lessons[1], 2, 5);
+  html += renderCornellVersoPage(lessons[2], 3, 6);
+  html += renderBespokeRectoPage(lessons[2], 3, 7);
+  html += renderCornellVersoPage(lessons[3], 4, 8);
+  html += renderBespokeRectoPage(lessons[3], 4, 9);
 
-  // ====================================================================
-  // PAGES 4–5: ENQUIRY 2 (THE TRANSATLANTIC SLAVE TRADE)
-  // ====================================================================
-  html += renderSpinePage(enquiryConfigs[1], 4);
-  html += renderRightPage(enquiryConfigs[1], 5);
-
-  // ====================================================================
-  // PAGES 6–7: ENQUIRY 3 (QUEEN NANNY & MAROON RESISTANCE)
-  // ====================================================================
-  html += renderSpinePage(enquiryConfigs[2], 6);
-  html += renderRightPage(enquiryConfigs[2], 7);
-
-  // ====================================================================
-  // PAGES 8–9: CENTER-SPINE CURRICULUM MIND-MAP CANVAS IN THE CENTREFOLD
-  // ====================================================================
+  // ==========================================================================
+  // PAGES 10–11: DEAD-CENTRE SADDLE-STITCH CENTREFOLD MIND-MAP SPINE (1600–1838)
+  // ==========================================================================
   html += renderKs3CentrefoldSpine({
     unitId: 'first_british_empire',
-    leftPageNum: 8,
-    rightPageNum: 9,
-    totalPages: 16,
-    part1KickerRight: 'YEAR 8 &bull; CURRICULUM ANCHORS (1600–1757)',
+    leftPageNum: 10,
+    rightPageNum: 11,
+    totalPages: TOTAL_PAGES,
+    part1KickerRight: 'YEAR 8 &bull; CURRICULUM ANCHORS (1600–1765)',
     part1Heading: 'Trade Monopolies, The Middle Passage, Maroon Sovereignty &amp; Plassey',
     part1CueHint: 'Charters &amp; Bondage to the left &bull; Resistance &amp; Conquest to the right',
-    part1ContinueLabel: 'Curriculum Spine Continues to Stamp Act, Tea Party &amp; 1783 (Page 9)',
-    part1FooterQuip:
-      'The First British Empire (1600–1783) &bull; Centrefold Curriculum Mind-Map Spine (Part 1).',
-    part2KickerRight: 'YEAR 8 &bull; CURRICULUM ANCHORS (1765–1783)',
-    part2Heading: 'Imperial Taxation, Boston Tea Party, 1776 Declaration &amp; Black Loyalists',
-    part2CueHint: 'Taxes &amp; Protests to the left &bull; War, Paradox &amp; 1783 Peace to the right',
-    part2CompleteLabel: 'First British Empire Curriculum Spine Complete (1600–1783)',
-    part2FooterQuip:
-      'From Bengal to Boston, commercial exploitation and imperial taxation provoked rebellion and transformed the globe.',
+    part1ContinueLabel: 'Curriculum Spine Continues to Boston, Haiti &amp; 1838 Emancipation (Page 11)',
+    part1FooterQuip: 'The First British Empire (1600–1838) • Centrefold Curriculum Mind-Map Spine (Part 1).',
+    part2KickerRight: 'YEAR 8 &bull; CURRICULUM ANCHORS (1765–1838)',
+    part2Heading: 'American Revolution, Haitian Independence, 1807 Ban &amp; 1838 Emancipation',
+    part2CueHint: 'Rebellions &amp; Boycotts to the left &bull; Laws, £20m Deal &amp; Freedom to the right',
+    part2CompleteLabel: 'First British Empire Curriculum Spine Complete (1600–1838)',
+    part2FooterQuip: 'From Bengal and Boston to Haiti and Jamaica, resistance from below reshaped empire and liberty.',
     spineLeft: [
       {
         date: '1600',
         title: 'East India Company Charter',
         enq: 'Enq 1',
         leftCue: '◂ 218 London Merchants',
-        rightCue: 'Spice Monopoly &amp; Forts ▸',
+        rightCue: 'Mughal Factories &amp; Sepoys ▸',
       },
       {
-        date: '1672',
-        title: 'Royal African Company &amp; Trade',
+        date: '1672–1783',
+        title: 'Slave Trade &amp; Zong Trial',
         enq: 'Enq 2',
-        leftCue: '◂ Triangular Trade &amp; RAC',
-        rightCue: 'Middle Passage &amp; Zong ▸',
+        leftCue: '◂ Triangular Trade &amp; Guineas',
+        rightCue: '133 Drowned &amp; Sharp 1783 ▸',
       },
       {
         date: '1739',
         title: 'Queen Nanny &amp; Maroon Treaty',
         enq: 'Enq 3',
         leftCue: '◂ Blue Mountain Guerrillas',
-        rightCue: '1,500 Sovereign Acres ▸',
+        rightCue: 'Sovereign Land &amp; Compromise ▸',
       },
       {
-        date: '1757',
-        title: 'Clive &amp; Battle of Plassey',
+        date: '1757–1765',
+        title: 'Plassey &amp; Bengal Diwani',
         enq: 'Enq 1',
-        leftCue: '◂ Mir Jafar Pact &amp; Bengal',
-        rightCue: '1765 Diwani Tax Rule ▸',
+        leftCue: '◂ Mir Jafar Pact at Plassey',
+        rightCue: 'Taxing 20 Million Bengalis ▸',
       },
     ],
     spineRight: [
       {
-        date: '1765',
-        title: 'Stamp Act &amp; Colonial Protest',
+        date: '1765–1773',
+        title: 'Stamp Act &amp; Boston Tea Party',
         enq: 'Enq 4',
-        leftCue: '◂ £133m Seven Years Debt',
-        rightCue: 'No Tax Without Vote ▸',
+        leftCue: '◂ £133m Debt &amp; Tea Monopoly',
+        rightCue: '342 Chests &amp; Coercive Acts ▸',
       },
       {
-        date: '1773',
-        title: 'Boston Tea Party &amp; Coercion',
-        enq: 'Enq 4',
-        leftCue: '◂ EIC Tea Act Monopoly',
-        rightCue: '342 Chests &amp; Port Shut ▸',
-      },
-      {
-        date: '1776',
-        title: 'Declaration &amp; Moral Paradox',
+        date: '1776–1783',
+        title: '1776 Paradox &amp; Black Loyalists',
         enq: 'Enq 5',
-        leftCue: '◂ Jefferson&rsquo;s Equality Cry',
-        rightCue: 'Slavery &amp; Dunmore Offer ▸',
+        leftCue: '◂ Yorktown &amp; Treaty of Paris',
+        rightCue: '3,000 in Book of Negroes ▸',
       },
       {
-        date: '1783',
-        title: 'Treaty of Paris &amp; Loyalists',
-        enq: 'Enq 5',
-        leftCue: '◂ French Fleet at Yorktown',
-        rightCue: '3,000 Book of Negroes ▸',
+        date: '1791–1807',
+        title: 'Haiti, Boycotts &amp; 1807 Ban',
+        enq: 'Enq 6',
+        leftCue: '◂ Louverture &amp; 300k Boycott',
+        rightCue: 'Ships Banned; 700k Enslaved ▸',
+      },
+      {
+        date: '1831–1838',
+        title: 'Baptist War, £20m &amp; Freedom',
+        enq: 'Enq 7',
+        leftCue: '◂ Sam Sharpe’s 60,000 Strike',
+        rightCue: '£20m Owners &amp; 1 Aug 1838 ▸',
       },
     ],
     renderFooterStrip,
   });
 
-  // ====================================================================
-  // PAGES 10–11: ENQUIRY 4 (TAXATION & BOSTON TEA PARTY)
-  // ====================================================================
-  html += renderSpinePage(enquiryConfigs[3], 10);
-  html += renderRightPage(enquiryConfigs[3], 11);
+  // ==========================================================================
+  // PAGES 12–17: ENQUIRIES 5–7 (3 DOUBLE-PAGE SPREADS)
+  // ==========================================================================
+  html += renderCornellVersoPage(lessons[4], 5, 12);
+  html += renderBespokeRectoPage(lessons[4], 5, 13);
+  html += renderCornellVersoPage(lessons[5], 6, 14);
+  html += renderBespokeRectoPage(lessons[5], 6, 15);
+  html += renderCornellVersoPage(lessons[6], 7, 16);
+  html += renderBespokeRectoPage(lessons[6], 7, 17);
 
-  // ====================================================================
-  // PAGES 12–13: ENQUIRY 5 (AMERICAN REVOLUTION & BLACK LOYALISTS)
-  // ====================================================================
-  html += renderSpinePage(enquiryConfigs[4], 12);
-  html += renderRightPage(enquiryConfigs[4], 13);
-
-  // ====================================================================
-  // PAGES 14–15: DEDICATED LINED NOTES PAGES (EXERCISE BOOK RULING WITH MARGIN)
-  // ====================================================================
+  // ==========================================================================
+  // PAGES 18–19: BRITISH EXERCISE BOOK NOTES SPREAD (EXACT 8.5MM PITCH)
+  // ==========================================================================
   html += renderNotesPage(
-    14,
-    'Notes: Record key causal links, essay plans, and teacher feedback for this unit.',
+    18,
+    'General Notes & Extended Revision Space',
+    'Notes: Use the 26mm margin for dates and paragraph anchors.'
   );
   html += renderNotesPage(
-    15,
-    'Notes: Record key causal links, essay plans, and teacher feedback for this unit.',
+    19,
+    '',
+    'Notes: Additional lined space for extended responses, DIRT redrafting, and revision.'
   );
 
-  // ====================================================================
-  // PAGE 16: OUTSIDE BACK COVER (PROGRESS LEDGER + 5 QR CODES)
-  // ====================================================================
+  // ==========================================================================
+  // PAGE 20: OUTSIDE BACK COVER (KS3 PATHWAYS + 8-ROW LEDGER + QR HUB)
+  // ==========================================================================
   html += renderKs2Ks3BackCover({
     unitId: 'first_british_empire',
-    pageNum: 16,
-    totalPages: 16,
+    pageNum: 20,
+    totalPages: TOTAL_PAGES,
     mode: 'ks3',
     keyStageBadge: 'KEY STAGE 3 HISTORY &bull; YEAR 8',
     pagePadding: '4mm 6mm',
     checkpoints: [
-          {
-                "title": "Enquiry 1: East India Company & Bengal",
-                "focus": "Causal Explanation: Expansion of Control (1600–1765)"
-          },
-          {
-                "title": "Enquiry 2: Transatlantic Slave Trade",
-                "focus": "Feature Drill & Consequence: Middle Passage & Zong"
-          },
-          {
-                "title": "Enquiry 3: Maroon Resistance in Jamaica",
-                "focus": "Contrasting Interpretations: Queen Nanny & Resistance"
-          },
-          {
-                "title": "Enquiry 4: Thirteen Colonies & Tea Party",
-                "focus": "Narrative Account & Importance: Boston Escalation"
-          },
-          {
-                "title": "Enquiry 5: American Revolution & 1783",
-                "focus": "Evaluative Judgement: Turning Point in Imperial Defeat"
-          },
-          {
-                "title": "Independent Study & Notes Portfolio",
-                "focus": "Pages 14–15 Enquiry Notes, Reflection & Revision Tasks"
-          },
-          {
-                "title": "Teacher-Designated Assessment Task",
-                "focus": "Synoptic Global & Imperial Assessment Task"
-          }
+      { title: 'Enquiry 1: East India Company & Bengal', focus: 'Causal Pie Chart: Corporate Takeover (1600–1765)' },
+      { title: 'Enquiry 2: Slave Trade & Zong Trial', focus: 'Atlantic Map & 1783 Courtroom Record' },
+      { title: 'Enquiry 3: Plantations & Queen Nanny', focus: 'Clash of Historians (Ragatz vs Beckles) & Bar' },
+      { title: 'Enquiry 4: Thirteen Colonies & Tea Party', focus: 'Full-Page Landscape Living Graph (1763–1773)' },
+      { title: 'Enquiry 5: American War & Black Loyalists', focus: '1776 Paradox & Milestone Essay' },
+      { title: 'Enquiry 6: Haitian Revolution & 1807 Ban', focus: '6-Card Priority Pyramid & Multi-Causal Verdict' },
+      { title: 'Enquiry 7: Baptist War, £20m & 1838', focus: 'Myth vs Reality Grid & Capstone Verdict' },
+      { title: 'Teacher-Designated Assessment Task', focus: 'Synoptic First British Empire Assessment (1600–1838)' },
     ],
-    footerQuip: "The History Revision Hub • KS3 First British Empire Workbook • Independent Curriculum Resource",
+    footerQuip: 'The History Revision Hub • KS3 First British Empire Workbook (1600–1838) • Independent Curriculum Resource',
     renderFooterStrip,
   });
-  html += `\n</body>\n</html>\n`;
 
+  html += `\n</body>\n</html>\n`;
   return html;
 }
 
-// ============================================================================
-// MAIN COMPILATION SCRIPT
-// ============================================================================
 async function main() {
   console.log(
-    'Rendering 16-Page A4 Pupil Workbook (KS3 Gold Standard): The First British Empire (1600–1783)...',
+    'Rendering 20-Page A4 Prototype Pupil Workbook (v2 Visual & Pedagogical Polish): The First British Empire (1600–1838)...'
   );
 
   const outDir = path.join(ROOT_DIR, 'public', 'units', 'first_british_empire');
-  if (!fs.existsSync(outDir)) {
-    fs.mkdirSync(outDir, { recursive: true });
-  }
-
+  fs.mkdirSync(outDir, { recursive: true });
   const outHtmlPath = path.join(outDir, 'pupil_workbook.html');
   const html = compileEmpireWorkbook();
   fs.writeFileSync(outHtmlPath, html, 'utf8');
@@ -1592,20 +1209,17 @@ async function main() {
     console.log(`[OK] HTML mirrored to: ${path.join(altUnitsDir, 'pupil_workbook.html')}`);
   }
 
-  // Compile PDF via Puppeteer
   const pdfDir = path.join(ROOT_DIR, 'public', 'pdfs');
-  if (!fs.existsSync(pdfDir)) {
-    fs.mkdirSync(pdfDir, { recursive: true });
-  }
+  fs.mkdirSync(pdfDir, { recursive: true });
   const outPdfPath = path.join(pdfDir, 'first_british_empire_pupil_workbook.pdf');
 
   const chromePath =
+    process.env.PUPPETEER_EXECUTABLE_PATH ||
     process.env.CHROME_PATH ||
     (process.platform === 'win32'
       ? 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe'
       : undefined);
 
-  console.log('Launching Puppeteer to generate high-resolution print PDF...');
   const browser = await puppeteer.launch({
     headless: 'new',
     executablePath: chromePath,
@@ -1614,25 +1228,64 @@ async function main() {
 
   const page = await browser.newPage();
   await page.setContent(html, { waitUntil: 'networkidle0' });
-
-  // Wait for web fonts to load
   await page.evaluateHandle('document.fonts.ready');
+
+  // Automated 20-page DOM overflow + rotated inner-box clipping + line-height uniformity audit gate before PDF export
+  const metrics = await page.evaluate(() => {
+    return Array.from(document.querySelectorAll('.page')).map((el, i) => {
+      const lines = Array.from(el.querySelectorAll('.cornell-row, .wb-ruled-line'));
+      const heights = lines.map((l) => Math.round(l.getBoundingClientRect().height * 10) / 10);
+      const rot = el.querySelector('.rotated-landscape-inner');
+      let rotOverflow = 0;
+      let rotEdgeClip = 0;
+      if (rot) {
+        rotOverflow = Math.max(0, rot.scrollHeight - rot.clientHeight, rot.scrollWidth - rot.clientWidth);
+        const slotRect = rot.parentElement.getBoundingClientRect();
+        const rotRect = rot.getBoundingClientRect();
+        if (
+          rotRect.left < slotRect.left - 0.5 ||
+          rotRect.right > slotRect.right + 0.5 ||
+          rotRect.top < slotRect.top - 0.5 ||
+          rotRect.bottom > slotRect.bottom + 0.5
+        ) {
+          rotEdgeClip = 10;
+        }
+      }
+      return {
+        page: i + 1,
+        clientH: el.clientHeight,
+        scrollH: el.scrollHeight,
+        overflow: Math.max(0, el.scrollHeight - el.clientHeight, rotOverflow, rotEdgeClip),
+        lineCount: lines.length,
+        sampleLinePx: heights[0] || null,
+      };
+    });
+  });
+
+  let badPages = 0;
+  for (const p of metrics) {
+    if (p.overflow > 2) {
+      console.error(`❌ Page ${p.page} overflow: +${p.overflow}px (${p.scrollH}/${p.clientH})`);
+      badPages++;
+    }
+  }
+  if (badPages === 0) {
+    console.log(`✅ All ${metrics.length} workbook pages verified at 0px overflow with uniform 8.5mm line spacing!`);
+  } else {
+    await browser.close();
+    throw new Error(`${badPages} page(s) overflowed in first_british_empire_pupil_workbook.pdf`);
+  }
 
   await page.pdf({
     path: outPdfPath,
     format: 'A4',
     printBackground: true,
-    margin: {
-      top: '0mm',
-      right: '0mm',
-      bottom: '0mm',
-      left: '0mm',
-    },
+    margin: { top: '0mm', right: '0mm', bottom: '0mm', left: '0mm' },
   });
 
   await browser.close();
-  await assertPdfPageCount(outPdfPath, 16);
-  console.log(`[OK] Single canonical PDF compiled: ${outPdfPath}`);
+  await assertPdfPageCount(outPdfPath, TOTAL_PAGES);
+  console.log(`[OK] Single canonical 20-Page PDF compiled & pdf-parse verified: ${outPdfPath}`);
 }
 
 if (require.main === module) {

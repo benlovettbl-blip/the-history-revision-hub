@@ -88,8 +88,8 @@
           }
         ],
         "watch_out": "Baghdad did not grow by accident—architects planned its exact two-kilometre circle before laying a single mud brick.",
-        "prose_hash": "33333c7d96",
-        "prose_fp": "7fc3df2c",
+        "prose_hash": "5743dd257e",
+        "prose_fp": "c640488d",
         "question_hash": "ed856c1955"
       },
       {
@@ -269,7 +269,7 @@
             "stem": "Both visionary women acted as generous ____________ whose public works shaped ____________ and travel for centuries."
           }
         ],
-        "watch_out": "Do not assume only male caliphs funded Golden Age projects—wealthy women like Fatima al-Fihri and Zubayda built major colleges and water networks.",
+        "watch_out": "Do not assume only male caliphs funded Golden Age projects. Wealthy women like Fatima al-Fihri and Zubayda built colleges and water systems.",
         "prose_hash": "1f27aa76ce",
         "prose_fp": "9c8f5890",
         "question_hash": "95bf2ff978"
@@ -361,7 +361,7 @@
             "stem": "When patients left to rest at home, bimaristans even gave them clean ____________ and ____________."
           }
         ],
-        "watch_out": "Ancient Greeks thought rays shot out from human eyes—Ibn al-Haytham proved the exact opposite, showing light enters our eyes in straight lines.",
+        "watch_out": "Ancient Greeks thought light rays shot out of human eyes. Ibn al-Haytham proved the opposite: light travels into our eyes in straight lines.",
         "prose_hash": "c24e0be053",
         "prose_fp": "cb48a3b5",
         "question_hash": "17214389d3"
@@ -543,7 +543,7 @@
             "stem": "Swirling ____________ letters stamped onto coins found in Britain prove that Islamic ____________ networks stretched across Europe."
           }
         ],
-        "watch_out": "King Offa of Mercia did not convert to Islam—he copied an Abbasid gold dinar because Islamic coins were widely trusted in international trade.",
+        "watch_out": "King Offa of Mercia did not convert to Islam. He copied an Abbasid gold dinar because merchants trusted Islamic coins across the world.",
         "prose_hash": "bdaa9ae2ca",
         "prose_fp": "43b31b3c",
         "question_hash": "48746ce8fe"
@@ -728,8 +728,8 @@
           }
         ],
         "watch_out": "Baghdad did not fall simply because Mongols rode fast horses—Abbasid political division and heavy wooden trebuchets broke the city’s defences.",
-        "prose_hash": "9e9f4ae105",
-        "prose_fp": "5eae2e8d",
+        "prose_hash": "7169789769",
+        "prose_fp": "a2303563",
         "question_hash": "90473f2deb"
       },
       {
@@ -817,7 +817,7 @@
             "stem": "Everyday English words such as ____________, lemon, ____________, and cotton arrived through Arabic trade and science."
           }
         ],
-        "watch_out": "Do not think the Golden Age ended in the past without trace—its numerals, optics, hospital wards, and words remain part of daily life.",
+        "watch_out": "The Islamic Golden Age did not vanish without a trace. Its numbers, eye science, hospitals, and everyday words still shape life today.",
         "prose_hash": "65832996de",
         "prose_fp": "eb89f825",
         "question_hash": "a5207758f1"

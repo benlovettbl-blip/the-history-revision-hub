@@ -46,7 +46,7 @@ const FIELD_MANUALS = [
     id: 'guide_02',
     num: '02',
     title: 'Pupil Workbook Standards & Assessment Ledgers',
-    subtitle: 'Standardized Booklet Structure, Writing Scaffolding & Progress Ledgers',
+    subtitle: 'Standardised Booklet Structure, Writing Scaffolding & Progress Ledgers',
     category: 'Curriculum & Assessment',
     badgeClass: 'badge-purple',
     summary:
@@ -84,7 +84,7 @@ const FIELD_MANUALS = [
     category: 'Evidence-Informed Pedagogy',
     badgeClass: 'badge-amber',
     summary:
-      'The theoretical research compendium grounding the platform. Synthesizes Christine Counsell’s disciplinary enquiry, Alex Quigley’s vocabulary tiers and Golden Sentences, Judith Hochman’s Writing Revolution sentence scaffolds, and John Sweller’s Cognitive Load Theory for SEND accessibility.',
+      'The theoretical research compendium grounding the platform. Synthesises Christine Counsell’s disciplinary enquiry, Alex Quigley’s vocabulary tiers and Golden Sentences, Judith Hochman’s Writing Revolution sentence scaffolds, and John Sweller’s Cognitive Load Theory for SEND accessibility.',
     pdfUrl:
       '/history_revision_hub_guidance/Guide_04_Disciplinary_Pedagogy_and_Research_Evidence.pdf',
     htmlUrl:
@@ -333,12 +333,12 @@ const UNIT_HEALTH_DATA = [
     year: 'Key Stage 3',
     ks: 'KS3 Core',
     uid: 'first_british_empire',
-    name: 'The First British Empire (1585–1807)',
-    enquiries: '8 Enquiries',
-    hours: '16 Hours',
-    workbookText: '16-Page Pupil Workbook',
-    textbookText: '8-Page Master Textbook',
-    mapText: 'Atlantic Triangular Trade & Mughal Bengal',
+    name: 'The First British Empire (1600–1838)',
+    enquiries: '7 Enquiries',
+    hours: '14 Hours',
+    workbookText: '20-Page Pupil Workbook',
+    textbookText: '12-Page Master Textbook',
+    mapText: 'Atlantic World, Bengal, Haiti & Jamaica',
     workbookPdf: '/pdfs/first_british_empire_pupil_workbook.pdf',
     textbookPdf: '/pdfs/first_british_empire_textbook.pdf',
   },
@@ -476,6 +476,19 @@ const UNIT_HEALTH_DATA = [
   {
     year: 'GCSE (9–1)',
     ks: 'Edexcel Paper 2',
+    uid: 'american_west',
+    name: 'The American West (c1835–c1895)',
+    enquiries: '12 Lessons',
+    hours: '24 Hours',
+    workbookText: 'Consumable Pupil Workbooks (KT1–3)',
+    textbookText: 'Key Topic Textbooks (KT1–3) + 28p Master',
+    mapText: '3-Era Chronological Frontier Atlas & Dual-Naming',
+    workbookPdf: '/pdfs/american_west_pupil_workbook_KT1.pdf',
+    textbookPdf: '/pdfs/american_west_textbook_KT1.pdf',
+  },
+  {
+    year: 'GCSE (9–1)',
+    ks: 'Edexcel Paper 2',
     uid: 'gcse_cold_war',
     name: 'Superpower Relations & the Cold War (1941–1991)',
     enquiries: '12 Lessons',
@@ -521,7 +534,7 @@ const UNIT_HEALTH_DATA = [
     hours: '28 Hours',
     workbookText: 'Consumable Pupil Workbooks (KT1–4)',
     textbookText: 'Key Topic Textbooks (KT1–4)',
-    mapText: 'Civil Rights Movement & Vietnam Theater',
+    mapText: 'Civil Rights Movement & Vietnam Theatre',
     workbookPdf: '/pdfs/usa_pupil_workbook_KT1.pdf',
     textbookPdf: '/pdfs/usa_textbook_KT1.pdf',
   },
@@ -1172,7 +1185,7 @@ function renderPedagogyTab(container) {
             The Pedagogical Research &amp; Disciplinary Evidence Hub
           </h2>
           <p style="margin: 0; max-width: 820px; font-size: 0.95rem; line-height: 1.6; color: #e2e8f0;">
-            A pragmatic, growing resource bank synthesizing cognitive science, disciplinary history, explicit literacy, and SEND accessibility. Designed for history departments, instructional coaching, and multi-school collaboration.
+            A pragmatic, growing resource bank synthesising cognitive science, disciplinary history, explicit literacy, and SEND accessibility. Designed for history departments, instructional coaching, and multi-school collaboration.
           </p>
         </div>
         <div>

@@ -11,7 +11,7 @@
 ### Overarching Curricular Enquiry:
 > **"How was power won, maintained, contested, and transformed in Medieval England (1066–1485)?"**
 
-This Year 7 enquiry investigates the delicate and volatile balance of medieval power between the **Crown**, the **Catholic Church**, the **Barons**, and the **Peasant Commons**. Grounded in Christine Counsell’s principles of vertical curriculum coherence, this unit introduces Year 7 pupils to rigorous historical thinking: interrogating medieval monastic chronicles, analyzing visual material culture (Bayeux Tapestry, parish Doom frescoes), understanding feudal socioeconomic structures, and evaluating the long-term institutional shifts that ultimately birthed the early modern state.
+This Year 7 enquiry investigates the delicate and volatile balance of medieval power between the **Crown**, the **Catholic Church**, the **Barons**, and the **Peasant Commons**. Grounded in Christine Counsell’s principles of vertical curriculum coherence, this unit introduces Year 7 pupils to rigorous historical thinking: interrogating medieval monastic chronicles, analysing visual material culture (Bayeux Tapestry, parish Doom frescoes), understanding feudal socioeconomic structures, and evaluating the long-term institutional shifts that ultimately birthed the early modern state.
 
 ---
 
@@ -23,7 +23,7 @@ Every enquiry explicitly traces four continuous thematic threads mapped across K
 |---|---|---|
 | **1. Sovereignty, State & Power** | *Monarchy, Law & State Power* | Norman autocratic conquest → Angevin royal justice & Clarendon → Magna Carta checks → Dynastic bloodbath & Tudor settlement (L1–L4, L8) |
 | **2. Trade, Technology & Empire** | *Feudal Economy & Military Tech* | Motte-and-bailey engineering → Domesday bureaucratic land audit → Open-field strip farming → Post-plague market & wage economy (L1, L2, L5, L6) |
-| **3. Ideology, Faith & Causation** | *Catholic Hegemony & Ideology* | Supreme papal authority → Becket’s cathedral martyrdom → Hellmouth Doom frescoes & tithes → Divine retribution etiology during 1348 pestilence (L3, L5, L6) |
+| **3. Ideology, Faith & Causation** | *Catholic Supremacy & Ideology* | Supreme papal authority → Becket’s cathedral martyrdom → Hellmouth Doom frescoes & tithes → Divine retribution etiology during 1348 pestilence (L3, L5, L6) |
 | **4. Resistance, Agency & Rights** | *Popular & Baronial Resistance* | Anglo-Saxon rebellions & Hereward the Wake → 1215 Baronial revolt at Runnymede → Peasant wage bargaining → 1381 March on London (L2, L4, L7) |
 
 ---
@@ -35,10 +35,10 @@ To build balanced second-order historical competence and prevent pupil fatigue, 
 | Enquiry | Lesson Title | Disciplinary Focus / Second-Order Concept | Core Archival Sources | Key Historical Actor / Voice | Taxonomy Category | Key Disciplinary Terms |
 |---|---|---|---|---|---|---|
 | **1** | **1066 & The Battle of Hastings** | *Change & Continuity / Causal Interaction* | Bayeux Tapestry; Anglo-Saxon Chronicle (MS C); William of Poitiers | Duke William of Normandy | `KEY HISTORICAL INDIVIDUAL` | *Housecarl, Fyrd, Witan, Feigned Retreat, Succession Crisis, Shield Wall* |
-| **2** | **Castles, Terror & Domesday** | *Dual-Source Utility & Provenance* | Bayeux Tapestry (Hastings motte); Orderic Vitalis; Domesday Book (Portchester/Fareham) | Orderic Vitalis | `KEY HISTORICAL INDIVIDUAL` | *Motte-and-Bailey, Castellan, Harrying of the North, Domesday Book, Subjugation, Feudal Tenure* |
+| **2** | **Castles, Terror & Domesday** | *Dual-Source Utility & Provenance* | Bayeux Tapestry (Hastings motte); Orderic Vitalis; Domesday Book (Portchester/Fareham) | Orderic Vitalis | `KEY HISTORICAL INDIVIDUAL` | *Motte-and-Bailey, Castellan, Harrying of the North, Domesday Book, Control, Feudal Tenure* |
 | **3** | **Crown vs Church: Henry II & Becket** | *Causation & Transformation* | Clause 3 Constitutions of Clarendon (1164); Edward Grim Eyewitness Account (1170) | Thomas Becket | `KEY HISTORICAL INDIVIDUAL` | *Benefit of Clergy, Criminous Clerks, Excommunication, Martyrdom, Papal Supremacy, Penance* |
 | **4** | **Magna Carta (1215): Liberty or Grab?** | *Historical Significance & Anachronism* | Roger of Wendover (Extortions); Magna Carta Clauses 12, 39, 61; Papal Annulment Bull | King John ("Lackland") | `KEY HISTORICAL INDIVIDUAL` | *Scutage, Baronial Oligarchy, Due Process, Habeas Corpus, Annulment, Constitutional Monarchy* |
-| **5** | **Doom Paintings, Tithes & Village Life** | *Historiographical Debate & Social Structure* | Luttrell Psalter (1330); Bishop’s Waltham Pipe Rolls (1210); Parish Doom Fresco | The Manorial Reeve | `REPRESENTATIVE HISTORICAL VOICE` | *Villein / Serf, Tithe, Manorialism, Open-Field System, Doom Painting, Corvée Labour* |
+| **5** | **Doom Paintings, Tithes & Village Life** | *Historical Debate & Social Structure* | Luttrell Psalter (1330); Bishop’s Waltham Pipe Rolls (1210); Parish Doom Fresco | The Manorial Reeve | `REPRESENTATIVE HISTORICAL VOICE` | *Villein / Serf, Tithe, Manorialism, Open-Field System, Doom Painting, Corvée Labour* |
 | **6** | **1348: Black Death & Social Shatter** | *Turning Point Analysis & Demography* | Henry Knighton (Leicester Chronicle); Bishop Ralph of Shrewsbury (1349); Statute of Labourers (1351) | Henry Knighton | `KEY HISTORICAL INDIVIDUAL` | *Bubonic Plague, Pneumonic Plague, Miasma, Flagellant, Flagrant Scarcity, Labourer Wage-Bargaining* |
 | **7** | **1381: The Peasants' Revolt** | *Historical Evidence & Forensic Extraction* | Jean Froissart (John Ball’s Sermon); Anonimalle Chronicle (Tower execution & Smithfield) | Wat Tyler & John Ball | `KEY HISTORICAL INDIVIDUAL` | *Poll Tax, Serfdom Abolition, Radical Egalitarianism, Charter Revocation, Smithfield Climax* |
 | **8** | **Wars of the Roses & Bosworth (1455–1485)** | *Agency, Causation & Long-Term Legacy* | Crowland Chronicle; Chronicle of the Brut (Towton); Polydore Vergil (*Anglica Historia*) | King Richard III | `KEY HISTORICAL INDIVIDUAL` | *Bastard Feudalism, Dynastic Factionalism, Usurpation, Retinue, Bosworth Field, Tudor Settlement* |
@@ -69,7 +69,7 @@ To ensure balanced classroom parity between top-down political state actors and 
 
 ### Enquiry 2: Castles, Terror & Domesday: How Did William Control England?
 * **Enquiry Question:** *How did William the Conqueror establish and maintain control over a hostile Anglo-Saxon population?*
-* **Historical Core:** The defensive challenge of a minority Norman garrison (c. 7,000 Normans ruling 2 million Saxons); rapid motte-and-bailey timber castle construction; regional rebellions (Hereward in Ely, Edgar in York); the brutal Harrying of the North (1069–1070) and resultant famine; the Domesday Book (1086) as an unprecedented fiscal and military inventory of national wealth; local Hampshire examples (Portchester Castle keep and Fareham hundred entries).
+* **Historical Core:** The defensive challenge of a minority Norman garrison (c. 7,000 Normans ruling 2 million Saxons); rapid motte-and-bailey timber castle construction; regional rebellions (Hereward in Ely, Edgar in York); the brutal Harrying of the North (1069–1070) and resultant famine; the Domesday Book (1086) as an unprecedented financial and military inventory of national wealth; local Hampshire examples (Portchester Castle keep and Fareham hundred entries).
 * **Disciplinary Skill:** *Dual-Source Utility* — Cross-referencing monastic chronicles of northern destruction with the cold bureaucratic audit of Domesday.
 * **Task 1 Vocabulary Practice:** *Contextual Cloze* (Motte-and-bailey, castellan, Harrying, subjection, Domesday).
 * **Task 2 Archival Interrogation:** Orderic Vitalis (*Ecclesiastical History*) on the scorched-earth devastation.
@@ -79,7 +79,7 @@ To ensure balanced classroom parity between top-down political state actors and 
 
 ### Enquiry 3: Crown vs Church: Why Did Henry II Clash with Thomas Becket?
 * **Enquiry Question:** *Why did the dispute between Henry II and Thomas Becket escalate into cathedral murder?*
-* **Historical Core:** The dual legal system of medieval England (King’s courts vs Ecclesiastical courts); "benefit of clergy" and lenient sentences for criminous clerks; Henry II appoints his loyal Chancellor Thomas Becket as Archbishop of Canterbury (1162); Becket’s dramatic spiritual transformation into champion of Church autonomy; the 1164 Constitutions of Clarendon; Becket’s six-year exile; coronation of the Young King; Becket’s excommunications; the fateful royal outburst and the four knights’ murder in Canterbury Cathedral (29 December 1170); Henry’s 1174 public whipping penance.
+* **Historical Core:** The dual legal system of medieval England (King’s courts vs Church courts); "benefit of clergy" and lenient sentences for criminous clerks; Henry II appoints his loyal Chancellor Thomas Becket as Archbishop of Canterbury (1162); Becket’s dramatic spiritual transformation into champion of Church autonomy; the 1164 Constitutions of Clarendon; Becket’s six-year exile; coronation of the Young King; Becket’s excommunications; the fateful royal outburst and the four knights’ murder in Canterbury Cathedral (29 December 1170); Henry’s 1174 public whipping penance.
 * **Disciplinary Skill:** *Causation & Transformation* — Unpicking structural institutional friction (secular vs canon law) from personal clash of loyalties.
 * **Task 1 Vocabulary Practice:** *Vocabulary Mapping* (Benefit of Clergy, Excommunication, Martyrdom).
 * **Task 2 Archival Interrogation:** Clause 3 of Constitutions of Clarendon vs Edward Grim eyewitness testimony.
@@ -93,16 +93,16 @@ To ensure balanced classroom parity between top-down political state actors and 
 * **Disciplinary Skill:** *Historical Significance & Anachronism* — Distinguishing 13th-century baronial self-interest from modern constitutional mythology.
 * **Task 1 Vocabulary Practice:** *Dual-Term Analytical Distinction* (Scutage vs Feudal Relief).
 * **Task 2 Archival Interrogation:** Magna Carta Clause 39 vs Pope Innocent III’s Bull of Annulment.
-* **Extended Writing Focus:** Historiographical debate weighing baronial oligopoly against the emergence of the Rule of Law.
+* **Extended Writing Focus:** Historical debate weighing baronial oligopoly against the emergence of the Rule of Law.
 
 ---
 
 ### Enquiry 5: Doom Paintings, Tithes & Village Life: What Was Life Like for Medieval Peasants?
 * **Enquiry Question:** *How far did the Catholic Church and the manor court maintain total control over medieval peasants?*
 * **Historical Core:** The Three Estates of medieval society (*bellatores*, *oratores*, *laboratores*); the manorial system: demesne land, strip farming, open-field rotation; the onerous burdens of the serf/villein: week-work, boon-work, merchet, heriot, and the parish tithe (one-tenth of all grain and livestock); the parish church as the physical and psychological centre of village existence; visual theology: church Doom wall paintings illustrating the Last Judgment, weighing of souls by St Michael, and eternal torment in the Hellmouth; local Hampshire case: Bishop’s Waltham Palace and the episcopal estates.
-* **Disciplinary Skill:** *Historiographical Debate & Social Structure* — Contrasting the "feudal oppression" model with modern social history revealing peasant communal resilience and court negotiation.
+* **Disciplinary Skill:** *Historical Debate & Social Structure* — Contrasting the "feudal oppression" model with modern social history revealing peasant communal resilience and court negotiation.
 * **Task 1 Vocabulary Practice:** *Contextual Cloze* (Villein, Tithe, Demesne, Hellmouth, Manorialism).
-* **Task 2 Archival Interrogation:** Luttrell Psalter agrarian illustration vs Bishop’s Waltham Pipe Roll extraction.
+* **Task 2 Archival Interrogation:** Luttrell Psalter farming illustration vs Bishop’s Waltham Pipe Roll extraction.
 * **Extended Writing Focus:** Evaluating the psychological, spiritual, and physical constraints governing peasant life.
 
 ---

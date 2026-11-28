@@ -59,7 +59,7 @@
     .ftr .pg { font-weight: 800; color: var(--navy); white-space: nowrap; flex-shrink: 0; margin-left: 10px; }
 
     /* ================= PAGE 1: COVER ================= */
-    .cover-body-wrap { min-height: 0; }
+    .cover-body-wrap { flex: 1; display: flex; flex-direction: column; justify-content: space-between; padding-bottom: 12px; min-height: 0; }
     .cover-top-bar {
       display: flex;
       justify-content: space-between;
@@ -666,12 +666,30 @@
       white-space: nowrap;
     }
     .spread-stage-q {
+      break-after: avoid;
+      break-inside: avoid;
       font-family: 'Playfair Display', Georgia, serif;
       font-style: italic;
       font-size: 9.2pt;
       color: var(--acc-dark);
-      margin-bottom: 5px;
-      line-height: 1.3;
+      margin-bottom: 4.5px;
+      line-height: 1.28;
+    }
+    .spread-stage-q-bottom {
+      break-before: avoid;
+      page-break-before: avoid;
+      break-after: auto;
+      break-inside: avoid;
+    }
+    .page-lesson:not(.page-spread):not(.page-lesson-ks2) .spread-stage-q {
+      font-size: 8.15pt;
+      line-height: 1.22;
+      margin-bottom: 3px;
+    }
+    .page-lesson-ks2 .spread-stage-q {
+      font-size: 9.4pt;
+      line-height: 1.28;
+      margin-bottom: 4px;
     }
     .block-prose .prose-p {
       font-family: 'Lora', Georgia, serif;
@@ -683,7 +701,7 @@
       hyphens: auto;
     }
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
-    .block-prose .prose-p:last-child { margin-bottom: 0; }
+    .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
     .block-prose strong { font-weight: 700; color: #0b1324; }
 
     /* ================= REFERENCE DOSSIER & VOCAB PAGES ================= */
@@ -866,14 +884,14 @@
 <body>
 
   <section class="page textbook-page page-cover" id="page-1" data-page="1">
-    <div class="cover-body-wrap">
+    <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>THE HISTORY REVISION HUB · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
         <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
       </div>
 
       
-      <div class="cover-hero-grid" style="height: 97mm;">
+      <div class="cover-hero-grid" style="height: 90mm;">
         <div class="cover-title-card">
           <div>
             <div class="cover-kicker">PEARSON EDEXCEL GCSE (9–1) · PAPER 1 THEMATIC STUDY · ERA 4</div>
@@ -896,12 +914,12 @@
         </div>
       </div>
 
-      <div class="cover-synopsis-card">
+      <div class="cover-synopsis-card" style="">
         <div class="syn-head">
-          <span class="syn-kicker">HISTORICAL OVERVIEW · c1900–Present</span>
+          <span class="syn-kicker">THE BIG STORY · c1900–Present</span>
           <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
         </div>
-        <p class="syn-body" style="font-size: 10.83pt;">Since 1900, big-science teamwork, WWII government funding, and universal state healthcare have doubled British life expectancy. Trace Watson, Crick, Franklin, and Wilkins’s 1953 DNA double helix, lifestyle epidemiology, and CT/MRI diagnostics; follow Ehrlich’s Salvarsan 606, Domagk’s Prontosil, and Fleming, Florey &amp; Chain’s mass-produced Penicillin; and examine Bevan’s 1948 NHS alongside modern surgery and government campaigns against lung cancer.</p>
+        <p class="syn-body" style="font-size: 10.74pt;">Since 1900, big-science teamwork, WWII government funding, and universal state healthcare have doubled British life expectancy. Trace Watson, Crick, Franklin, and Wilkins’s 1953 DNA double helix, lifestyle epidemiology, and CT/MRI diagnostics; follow Ehrlich’s Salvarsan 606, Domagk’s Prontosil, and Fleming, Florey &amp; Chain’s mass-produced Penicillin; and examine Bevan’s 1948 NHS alongside modern surgery and government campaigns against lung cancer.</p>
       </div>
 
       
@@ -922,53 +940,53 @@
           <tbody>
             
           <tr>
-            <td class="dir-code" style="padding: 14px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
-            <td class="dir-main" style="padding: 14px 10px;">
+            <td class="dir-code" style="padding: 14.4px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
+            <td class="dir-main" style="padding: 14.4px 10px;">
               <div class="dir-title">Ideas on Causes: Genetics, DNA &amp; The Human Genome Project</div>
               <div class="dir-eq">How did unlocking the double helix and mapping the human genome revolutionise our understanding of disease causation?</div>
             </td>
-            <td class="dir-date" style="padding: 14px 10px;">c.1953–present</td>
-            <td class="dir-pg" style="text-align: right; padding: 14px 10px;">pp. 4–5</td>
+            <td class="dir-date" style="padding: 14.4px 10px;">c.1953–present</td>
+            <td class="dir-pg" style="text-align: right; padding: 14.4px 10px;">pp. 4–5</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 14px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
-            <td class="dir-main" style="padding: 14px 10px;">
+            <td class="dir-code" style="padding: 14.4px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
+            <td class="dir-main" style="padding: 14.4px 10px;">
               <div class="dir-title">Lifestyle Factors &amp; The Technological Revolution in Diagnosis</div>
               <div class="dir-eq">How did the shift toward lifestyle diseases and the rise of diagnostic scanning transform 20th-century medicine?</div>
             </td>
-            <td class="dir-date" style="padding: 14px 10px;">c.1900–present</td>
-            <td class="dir-pg" style="text-align: right; padding: 14px 10px;">pp. 6–7</td>
+            <td class="dir-date" style="padding: 14.4px 10px;">c.1900–present</td>
+            <td class="dir-pg" style="text-align: right; padding: 14.4px 10px;">pp. 6–7</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 14px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
-            <td class="dir-main" style="padding: 14px 10px;">
+            <td class="dir-code" style="padding: 14.4px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
+            <td class="dir-main" style="padding: 14.4px 10px;">
               <div class="dir-title">The Search for Magic Bullets, High-Tech Treatments &amp; The Birth of the NHS</div>
               <div class="dir-eq">How did synthetic magic bullets and the foundation of the NHS dismantle medical inequality in Britain?</div>
             </td>
-            <td class="dir-date" style="padding: 14px 10px;">1909–1948</td>
-            <td class="dir-pg" style="text-align: right; padding: 14px 10px;">pp. 8–9</td>
+            <td class="dir-date" style="padding: 14.4px 10px;">1909–1948</td>
+            <td class="dir-pg" style="text-align: right; padding: 14.4px 10px;">pp. 8–9</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 14px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
-            <td class="dir-main" style="padding: 14px 10px;">
+            <td class="dir-code" style="padding: 14.4px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
+            <td class="dir-main" style="padding: 14.4px 10px;">
               <div class="dir-title">Case Study 1: The Antibiotic Revolution: Fleming, Florey &amp; Chain and Penicillin</div>
               <div class="dir-eq">How did an accidental laboratory mould transform into humanity’s first mass-produced antibiotic wonder drug?</div>
             </td>
-            <td class="dir-date" style="padding: 14px 10px;">1928–1945</td>
-            <td class="dir-pg" style="text-align: right; padding: 14px 10px;">pp. 10–11</td>
+            <td class="dir-date" style="padding: 14.4px 10px;">1928–1945</td>
+            <td class="dir-pg" style="text-align: right; padding: 14.4px 10px;">pp. 10–11</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 14px 10px;"><span class="code-pill">ENQUIRY 05</span></td>
-            <td class="dir-main" style="padding: 14px 10px;">
+            <td class="dir-code" style="padding: 14.4px 10px;"><span class="code-pill">ENQUIRY 05</span></td>
+            <td class="dir-main" style="padding: 14.4px 10px;">
               <div class="dir-title">Case Study 2: Public Health &amp; The Fight Against Lung Cancer</div>
               <div class="dir-eq">How have modern science and government action combined to fight lung cancer?</div>
             </td>
-            <td class="dir-date" style="padding: 14px 10px;">c.1950–present</td>
-            <td class="dir-pg" style="text-align: right; padding: 14px 10px;">pp. 12–13</td>
+            <td class="dir-date" style="padding: 14.4px 10px;">c.1950–present</td>
+            <td class="dir-pg" style="text-align: right; padding: 14.4px 10px;">pp. 12–13</td>
           </tr>
           </tbody>
         </table>
@@ -1292,7 +1310,7 @@
           <span>01</span>
         </div>
         <div class="hdr-tt">
-          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 4: MEDICINE IN MODERN BRITAIN (c1900–PRESENT) · PART I (STAGES 1–2)</div>
+          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 4: MEDICINE IN MODERN BRITAIN (c1900–PRESENT)</div>
           <h2 class="hdr-h2">Ideas on Causes: Genetics, DNA &amp; The Human Genome Project</h2>
         </div>
         <div class="hdr-dt">c.1953–present</div>
@@ -1301,27 +1319,27 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · c1900–1940s</div>
+          <div class="flow-kicker">c1900–1940s</div>
           <div class="flow-lbl">Mendel, Heredity &amp; The Chromosomal Mystery</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · 1951–1952</div>
+          <div class="flow-kicker">1951–1952</div>
           <div class="flow-lbl">Rosalind Franklin &amp; Photograph 51</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · 1953</div>
+          <div class="flow-kicker">1953</div>
           <div class="flow-lbl">Watson &amp; Crick’s Double Helix Model</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · 1990–2003</div>
+          <div class="flow-kicker">1990–2003</div>
           <div class="flow-lbl">Human Genome Project</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · 2000s–Present</div>
+          <div class="flow-kicker">2000s–Present</div>
           <div class="flow-lbl">Genetic Screening &amp; The Treatment Gap</div>
         </div>
       </div>
@@ -1336,17 +1354,18 @@
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
               <span class="block-title">Mendel, Heredity &amp; The Chromosomal Mystery</span>
               <span class="block-date">c1900–1940s</span>
             </div>
-            <div class="spread-stage-q">“Why did doctors assume proteins carried hereditary traits?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 6.4px;">In the early twentieth century, Germ Theory explained how external bacteria caused epidemic infections, but doctors could not explain why conditions like haemophilia ran in families. In 1900, scientists rediscovered <strong>Gregor Mendel’s genetics</strong> research from 1866. By cross-breeding thousands of pea plants, Mendel proved that physical characteristics were inherited in predictable mathematical ratios through invisible units later named genes.</p>
-<p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 0px;">Under high-powered laboratory compound microscopes, cellular <strong>chromosomes were observed</strong> inside cell nuclei, but scientists could not decipher their complex chemical structure. For decades, researchers operated with an <strong>unknown hereditary mechanism</strong>, mistakenly assuming complex bodily proteins carried genetic instructions. Without understanding how genetic code was chemically stored, doctors remained entirely powerless to treat hereditary disorders or prevent inherited diseases.</p>
+              <p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 12.5px;">Across modern Britain, major advances in understanding the causes of illness and disease revealed the influence of <strong>genetic</strong> and lifestyle factors on health. Family bleeding disorders like <strong>haemophilia</strong> proved bacteria could not explain every inherited illness. In 1900, scientists rediscovered Austrian monk <strong>Gregor Mendel</strong> and his 1866 pea-plant cross-breeding laws showing traits passed in mathematical ratios.</p>
+<p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 0px;">High-powered compound microscopes soon showed thread-like <strong>chromosomes</strong> inside cell nuclei, yet glass lenses could not reveal the molecular code inside DNA. Because proteins looked far more varied than nucleic acids, researchers mistakenly assumed complex <strong>bodily proteins</strong> stored inherited instructions. That false lead left the true chemical carrier of heredity unknown until the 1940s.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did doctors assume proteins carried hereditary traits?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1355,17 +1374,18 @@
               <span class="block-title">Rosalind Franklin &amp; Photograph 51</span>
               <span class="block-date">1951–1952</span>
             </div>
-            <div class="spread-stage-q">“How did Photograph 51 prove DNA’s helical structure?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 6.4px;">In 1951, physical chemist <strong>Rosalind Franklin</strong> joined King's College London to investigate the physical structure of DNA. A pioneer in <strong>X-ray crystallography</strong>, Franklin used high-powered X-ray beams to photograph shadow diffraction patterns of microscopic molecules. Working with PhD student Raymond Gosling, Franklin painstakingly exposed delicate crystallised DNA fibres to sixty-two continuous hours of radiation in a basement laboratory.</p>
-<p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 0px;">In May 1952, Franklin captured the famous X-ray diffraction image <strong>Photograph 51</strong>, revealing a distinct dark X-shaped pattern that proved DNA was a double-stranded helical spiral. In January 1953, Maurice Wilkins showed this image to James Watson without Franklin’s knowledge or permission. Seeing the clear diffraction pattern provided Watson and Francis Crick with the crucial mathematical data needed to solve DNA's structure.</p>
+              <p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 12.5px;">In 1951, British physical chemist <strong>Rosalind Franklin</strong> joined King's College London to investigate DNA's molecular structure alongside PhD student <strong>Raymond Gosling</strong>. Using <strong>X-ray crystallography</strong>, they beamed narrow X-rays through delicate hydrated DNA fibres for sixty-two continuous hours in a basement laboratory. Those narrow X-ray beams cast sharp atomic shadow patterns onto photographic glass plates.</p>
+<p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 0px;">In May 1952, Franklin captured <strong>Photograph 51</strong>, whose sharp dark X-shaped cross proved DNA formed a double-stranded helical spiral with outer sugar-phosphate backbones. In January 1953, King's colleague <strong>Maurice Wilkins</strong> showed Photograph 51 to James Watson without Franklin's knowledge or permission. Seeing her sharp image gave Cambridge researchers the exact physical measurements needed to solve DNA.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did Photograph 51 prove DNA’s helical structure?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 01 (Part I): Ideas on Causes: Genetics, DNA &amp; The Human Genome Project · Stages 1–2</span>
+      <span>The History Revision Hub · Enquiry 01: Ideas on Causes: Genetics, DNA &amp; The Human Genome Project</span>
       <span class="pg">Page 4 / 16</span>
     </footer>
   </section>
@@ -1378,40 +1398,42 @@
           <span>01</span>
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
-          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 4: MEDICINE IN MODERN BRITAIN (c1900–PRESENT) · PART II (STAGES 3–5)</div>
+          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 4: MEDICINE IN MODERN BRITAIN (c1900–PRESENT)</div>
           <h2 class="hdr-h2">Ideas on Causes: Genetics, DNA &amp; The Human Genome Project — Escalation &amp; Consequences</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Stages 3–5</div>
+        <div class="hdr-dt" style="background: var(--navy);">1953–2000</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 10.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
               <span class="block-title">Watson &amp; Crick’s Double Helix Model</span>
               <span class="block-date">1953</span>
             </div>
-            <div class="spread-stage-q">“How did base pairing explain hereditary replication?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.35pt; line-height: 1.51; margin-bottom: 5.5px;">Using Franklin’s crystallography measurements, Cambridge scientists James Watson and Francis Crick assembled their celebrated <strong>double-helix DNA model</strong> at the Cavendish Laboratory. Rather than performing wet chemical experiments, they constructed a physical wire-and-metal upright structure, proving that DNA formed a twisting <strong>double helix structure</strong> resembling a spiralling ladder held together by paired chemical bases.</p>
-<p class="prose-p" style="font-size: 12.35pt; line-height: 1.51; margin-bottom: 0px;">Their decisive scientific discovery was <strong>DNA base pairing</strong>: adenine bonded strictly with thymine, while cytosine paired only with guanine. This explained how genetic information is copied during cell division, as unzipping strands act as templates to assemble identical replicas. Publishing in <em>Nature</em> in April 1953, they revealed the physical mechanism of heredity, revolutionising biological science and modern medical pathology.</p>
+              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.57; margin-bottom: 6px;">Armed with Franklin's crystallography measurements, researchers <strong>James Watson</strong> and <strong>Francis Crick</strong> built three-dimensional wire-and-metal models at the <strong>Cavendish Laboratory</strong> in Cambridge. Rather than running wet test-tube trials, they tested how atomic angles fitted physically. In 1953, they proved DNA formed a twisting double helix structure resembling a spiralling ladder held together by paired chemical rungs.</p>
+<p class="prose-p" style="font-size: 12.55pt; line-height: 1.57; margin-bottom: 0px;">Crucially, they solved hereditary replication by discovering exact <strong>base-pairing</strong> rules where adenine paired with thymine, and cytosine paired with guanine along the spiral. Unzipping the two strands during cell division turned each half into an exact copying template for new cells. Publishing their brief landmark paper in <strong><em>Nature</em></strong> in April 1953, they revealed the molecular blueprint of life.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did base pairing explain hereditary replication?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 10.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
               <span class="block-title">The Human Genome Project</span>
               <span class="block-date">1990–2003</span>
             </div>
-            <div class="spread-stage-q">“Why was mapping 3 billion base pairs a medical milestone?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.35pt; line-height: 1.51; margin-bottom: 5.5px;">Deciphering DNA's molecular structure led directly to the launch of the <strong>Human Genome Project</strong> in 1990. Coordinated by international public bodies, including Britain’s Wellcome Trust and Medical Research Council alongside American laboratories, this global scientific consortium set out to decode the complete instruction manual of human life. It was an extraordinary triumph of <strong>international teamwork</strong>, publishing all genomic findings freely online.</p>
-<p class="prose-p" style="font-size: 12.35pt; line-height: 1.51; margin-bottom: 0px;">By April 2003, researchers had successfully <strong>mapped three billion base pairs</strong> across twenty-five thousand human genes. Utilising automated computer sequencing, scientists pinpointed the precise chromosomal locations of over four thousand faulty genes responsible for inherited conditions, including sickle cell anaemia, cystic fibrosis, and hereditary forms of breast and bowel cancer, transforming medical understanding of pathology.</p>
+              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.57; margin-bottom: 6px;">Solving DNA's double helix eventually inspired the international <strong>Human Genome Project</strong> from <strong>1990 to 2003</strong>. Coordinated by the <strong>Wellcome Trust</strong> and the Medical Research Council in Britain alongside major US laboratories, research teams across six nations pooled resources. Every decoded genetic sequence was published free online each night to prevent private monopolies and speed worldwide diagnostic research.</p>
+<p class="prose-p" style="font-size: 12.55pt; line-height: 1.57; margin-bottom: 0px;">Using automated supercomputers, scientists sequenced all <strong>three billion base pairs</strong> across 25,000 human genes by April 2003, decoding humanity's complete genetic instruction book. Researchers pinpointed over four thousand faulty genes behind inherited conditions such as <strong>cystic fibrosis</strong>, sickle cell anaemia, muscular dystrophy, and hereditary BRCA breast cancers. Opening that genetic blueprint transformed twenty-first-century clinical medicine.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why was mapping 3 billion base pairs a medical milestone?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1420,17 +1442,18 @@
               <span class="block-title">Genetic Screening &amp; The Treatment Gap</span>
               <span class="block-date">2000s–Present</span>
             </div>
-            <div class="spread-stage-q">“Why did understanding causes outpace finding cures?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.35pt; line-height: 1.51; margin-bottom: 5.5px;">Decoding the human genome transformed clinical diagnostics, enabling routine <strong>genetic screening</strong> to identify individuals carrying hereditary disorders before clinical symptoms appear. For instance, <strong>BRCA1/2 gene testing</strong> allows women with family histories of breast cancer to assess their personal risk and elect for preventative mastectomies, transforming medicine from reactive emergency treatment into proactive, personalised genetic risk management.</p>
-<p class="prose-p" style="font-size: 12.35pt; line-height: 1.51; margin-bottom: 0px;">However, a persistent <strong>gene therapy lag</strong> means that while identifying faulty chromosomes is now rapid and inexpensive, repairing or replacing defective genes inside living tissues remains extraordinarily difficult and costly. Doctors can diagnose thousands of inherited conditions with absolute precision, but effective clinical cures remain elusive, leaving a substantial gap between scientific diagnosis and practical bedside treatment.</p>
+              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.57; margin-bottom: 6px;">Cheap DNA tests like <strong>BRCA1/2 gene testing</strong> soon let women with family breast-cancer histories spot inherited cancer risk early and elect a <strong>preventative mastectomy</strong>. Routine genetic screening shifted clinical care from reactive emergency treatment toward proactive personalised risk management long before malignant tumours formed.</p>
+<p class="prose-p" style="font-size: 12.55pt; line-height: 1.57; margin-bottom: 0px;">Doctors accurately diagnosed thousands of genetic disorders from a simple blood or saliva swab, yet replacing defective genes inside billions of living adult cells stayed technically hard. A stubborn <strong>treatment gap</strong> persisted because diagnosing faulty genes was fast, while repairing genes inside living tissue remained difficult. Scientists could read all three billion letters of human DNA, yet rewriting faulty genes still lay mostly out of reach.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did understanding causes outpace finding cures?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 01 (Part II): Ideas on Causes: Genetics, DNA &amp; The Human Genome Project · Stages 3–5</span>
+      <span>The History Revision Hub · Enquiry 01: Ideas on Causes: Genetics, DNA &amp; The Human Genome Project</span>
       <span class="pg">Page 5 / 16</span>
     </footer>
   </section>
@@ -1443,7 +1466,7 @@
           <span>02</span>
         </div>
         <div class="hdr-tt">
-          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 4: MEDICINE IN MODERN BRITAIN (c1900–PRESENT) · PART I (STAGES 1–2)</div>
+          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 4: MEDICINE IN MODERN BRITAIN (c1900–PRESENT)</div>
           <h2 class="hdr-h2">Lifestyle Factors &amp; The Technological Revolution in Diagnosis</h2>
         </div>
         <div class="hdr-dt">c.1900–present</div>
@@ -1452,27 +1475,27 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · 1895–1918</div>
+          <div class="flow-kicker">Early X-Rays</div>
           <div class="flow-lbl">Wilhelm Röntgen &amp; The Discovery of X-Rays</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · 1930s–1960s</div>
+          <div class="flow-kicker">Lab Tests &amp; Scopes</div>
           <div class="flow-lbl">Blood Testing &amp; Flexible Endoscopy</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · 1971–1980s</div>
+          <div class="flow-kicker">CT &amp; MRI Scans</div>
           <div class="flow-lbl">Godfrey Hounsfield, CT Scans &amp; MRI</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · c1950–1980s</div>
+          <div class="flow-kicker">Lifestyle Disease Shift</div>
           <div class="flow-lbl">Shift to Chronic &amp; Lifestyle Diseases</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · 1980s–Present</div>
+          <div class="flow-kicker">Health Campaigns</div>
           <div class="flow-lbl">State Lifestyle Campaigns &amp; Prevention vs Cure</div>
         </div>
       </div>
@@ -1487,36 +1510,38 @@
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.9px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
               <span class="block-title">Wilhelm Röntgen &amp; The Discovery of X-Rays</span>
-              <span class="block-date">1895–1918</span>
+              <span class="block-date">Early X-Rays</span>
             </div>
-            <div class="spread-stage-q">“How did X-rays transform surgical trauma diagnosis in WWI?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 6.4px;">Before 1895, diagnosing internal fractures and gunshot wounds required agonising exploratory surgery. This limitation ended when German physicist <strong>Wilhelm Röntgen</strong> discovered in <strong>1895</strong> an invisible form of electromagnetic radiation while experimenting with cathode-ray tubes. Observing that these unknown rays penetrated flesh and cardboard but were absorbed by dense bone, Röntgen created the first diagnostic radiograph of his wife's hand.</p>
-<p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 0px;">During the First World War, Polish-French scientist Marie Curie equipped twenty <strong>Marie Curie mobile vans</strong> to bring radiographic equipment directly to frontline Casualty Clearing Stations. These mobile vehicles enabled military surgeons to achieve rapid <strong>shrapnel detection</strong>, locating bullets and jagged metal fragments lodged in soldiers' muscles before performing surgery, preventing catastrophic tissue damage and fatal battlefield infections.</p>
+              <p class="prose-p" style="font-size: 14pt; line-height: 1.76; margin-bottom: 12.3px;">Modern improvements in diagnosis began in November <strong>1895</strong>, when German physicist <strong>Wilhelm Röntgen</strong> discovered electromagnetic <strong>X-rays</strong> while testing glass cathode-ray tubes in a darkened laboratory. Invisible rays passed straight through soft human flesh while dense bone and metal blocked them. Röntgen captured the first diagnostic radiograph showing the finger bones and wedding ring of his wife's hand.</p>
+<p class="prose-p" style="font-size: 14pt; line-height: 1.76; margin-bottom: 0px;">During the First World War, Polish-French scientist <strong>Marie Curie</strong> equipped twenty <strong>mobile X-ray vans</strong> to bring rapid radiography straight to frontline Casualty Clearing Stations. Imaging deep wounds before surgery saved thousands of wounded soldiers by rapidly locating bullets and jagged shrapnel lodged in muscles, ending the agonising need to probe deep wounds blindly.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did X-rays transform surgical trauma diagnosis in WWI?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
               <span class="block-title">Blood Testing &amp; Flexible Endoscopy</span>
-              <span class="block-date">1930s–1960s</span>
+              <span class="block-date">Lab Tests &amp; Scopes</span>
             </div>
-            <div class="spread-stage-q">“Why was fibre-optic endoscopy superior to exploratory surgery?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 6.4px;">In the mid-twentieth century, clinical diagnosis expanded from imaging bones to analysing body chemistry. The introduction of routine <strong>blood testing and ABO blood-group typing</strong> enabled doctors to identify anaemia, monitor blood glucose levels in diabetics, and match compatible donors safely for blood transfusions. Laboratory <strong>centrifuges and tissue biopsies</strong> allowed pathologists to detect abnormal cellular changes and identify cancerous growths without major exploratory operations.</p>
-<p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 0px;">In the 1950s, optical physicists developed flexible fibre-optic glass cables capable of transmitting light and images around physical curves. Modern <strong>fibre-optic endoscopes</strong> allowed physicians to inspect digestive tracts, stomachs, and bronchial airways through natural bodily openings. This eliminated dangerous open-cavity exploratory surgery, allowing specialists to visualise internal bleeding, ulceration, and malignant tumours with minimal patient trauma.</p>
+              <p class="prose-p" style="font-size: 14pt; line-height: 1.76; margin-bottom: 12.3px;">Mid-twentieth-century hospital labs transformed diagnosis through the wide availability of <strong>blood tests</strong>, scans, and electronic monitors. Routine blood testing and <strong>ABO blood-group typing</strong> let clinicians check diabetes glucose, detect anaemia, and match safe blood transfusions. Meanwhile, high-speed centrifuges and <strong>tissue biopsies</strong> spotted cancerous cellular changes under laboratory microscopes without major exploratory operations.</p>
+<p class="prose-p" style="font-size: 14pt; line-height: 1.76; margin-bottom: 0px;">In the 1950s, optical physicists bundled flexible glass threads into <strong>fibre-optic endoscopes</strong> that bent bright light around internal curves to inspect stomachs, bowels, and airways directly. Passing slim endoscopes through natural body openings alongside tiny biopsy clips largely ended open-cavity <strong>exploratory surgery</strong>. Patients left hospital wards faster with far less post-operative pain and infection risk.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why was fibre-optic endoscopy superior to exploratory surgery?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 02 (Part I): Lifestyle Factors &amp; The Technological Revolution in Diagnosis · Stages 1–2</span>
+      <span>The History Revision Hub · Enquiry 02: Lifestyle Factors &amp; The Technological Revolution in Diagnosis</span>
       <span class="pg">Page 6 / 16</span>
     </footer>
   </section>
@@ -1529,59 +1554,62 @@
           <span>02</span>
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
-          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 4: MEDICINE IN MODERN BRITAIN (c1900–PRESENT) · PART II (STAGES 3–5)</div>
+          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 4: MEDICINE IN MODERN BRITAIN (c1900–PRESENT)</div>
           <h2 class="hdr-h2">Lifestyle Factors &amp; The Technological Revolution in Diagnosis — Escalation &amp; Consequences</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Stages 3–5</div>
+        <div class="hdr-dt" style="background: var(--navy);">CT &amp; MRI Scans</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 9px;">
+          <div class="block-section spread-block" style="margin-bottom: 11px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
               <span class="block-title">Godfrey Hounsfield, CT Scans &amp; MRI</span>
-              <span class="block-date">1971–1980s</span>
+              <span class="block-date">CT &amp; MRI Scans</span>
             </div>
-            <div class="spread-stage-q">“Why did CT scans transform internal soft-tissue diagnosis?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.1pt; line-height: 1.48; margin-bottom: 5px;">While conventional X-rays clearly revealed dense skeletal structures, they could not depict soft internal organs, leaving brain tumours and internal bleeding invisible behind bone shadows. In 1971, British electrical engineer <strong>Godfrey Hounsfield</strong> resolved this problem by inventing Computerised Tomography, creating commercial <strong>EMI CT body scanning</strong> systems that revolutionised diagnostic imaging across modern hospital medicine.</p>
-<p class="prose-p" style="font-size: 12.1pt; line-height: 1.48; margin-bottom: 0px;">CT scanners directed rotating X-ray beams through patients, using powerful computers to assemble thousands of cross-sectional measurements into detailed three-dimensional images of internal organs. By the 1980s, <strong>MRI magnetic imaging</strong> advanced diagnostics further, using strong magnetic fields and radio frequencies to image delicate brain tissue, spinal cords, and ligaments without exposing patients to ionising radiation, achieving unprecedented diagnostic clarity.</p>
+              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 5.9px;">Standard flat radiographs still carried a major blind spot: conventional X-rays could not depict soft internal organs hidden behind bone shadows of the skull and ribs. In <strong>1971</strong>, British electrical engineer <strong>Godfrey Hounsfield</strong> solved that barrier at EMI Laboratories by inventing the <strong>CT body scanner</strong>. Spinning narrow beams round the patient, computers assembled thousands of rotating X-ray cross-sections into detailed 3D organ slices.</p>
+<p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 0px;">Hospital scans leaped forward again in the 1980s with <strong>Magnetic Resonance Imaging</strong> (MRI). MRI scanners mapped soft tissue using strong magnetic fields and radio frequencies without ionising radiation, imaging delicate brain and spinal tissue safely. Paired with continuous electronic bedside heart and oxygen <strong>monitors</strong>, doctors could track internal organs in real time.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did CT scans transform internal soft-tissue diagnosis?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 9px;">
+          <div class="block-section spread-block" style="margin-bottom: 11px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
               <span class="block-title">The Shift to Chronic &amp; Lifestyle Diseases</span>
-              <span class="block-date">c1950–1980s</span>
+              <span class="block-date">Lifestyle Disease Shift</span>
             </div>
-            <div class="spread-stage-q">“What drove the shift from infectious to lifestyle diseases?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.1pt; line-height: 1.48; margin-bottom: 5px;">In 1900, infectious epidemics like tuberculosis, pneumonia, and cholera caused most deaths in Britain. By the mid-twentieth century, clean municipal water infrastructure, compulsory childhood immunisations, and <strong>antibiotics curbed infectious fevers</strong>, bringing bacterial epidemics under historic control. Consequently, Britain experienced a <strong>higher life expectancy</strong>, with average lifespans rising past seventy-five years for both men and women across the nation.</p>
-<p class="prose-p" style="font-size: 12.1pt; line-height: 1.48; margin-bottom: 0px;">However, living decades longer generated a profound epidemiological shift: modern mortality became dominated by <strong>cancer, stroke, and coronary heart disease</strong>. Medical researchers proved that chronic illnesses were driven by daily lifestyle choices, including cigarette smoking, high-sugar diets, physical inactivity, and excessive alcohol consumption, compelling the medical profession to shift attention from treating acute infections to managing long-term lifestyle conditions.</p>
+              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 5.9px;">Meanwhile, Britain's pattern of sickness changed completely after clean municipal water, compulsory childhood immunisations, and <strong>antibiotics</strong> curbed bacterial epidemics that had dominated death certificates in 1900. Average British lifespans climbed past <strong>seventy-five years</strong> for both men and women across the post-war decades. Living decades longer meant older populations increasingly developed slow-growing non-infectious conditions.</p>
+<p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 0px;">Modern British mortality was soon led by cancer, stroke, and <strong>coronary heart disease</strong>, as population studies proved the influence of genetic and <strong>lifestyle factors</strong> on health. Mass cigarette smoking, high-sugar diets, physical inactivity, and excessive alcohol fuelled chronic illnesses across post-war society. Treating these preventable conditions placed immense financial strain on NHS hospital wards.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> What drove the shift from infectious to lifestyle diseases?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
               <span class="block-title">State Lifestyle Campaigns &amp; Prevention vs Cure</span>
-              <span class="block-date">1980s–Present</span>
+              <span class="block-date">Health Campaigns</span>
             </div>
-            <div class="spread-stage-q">“Why do governments favour lifestyle prevention over treatment?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.1pt; line-height: 1.48; margin-bottom: 5px;">Treating advanced chronic conditions placed enormous financial pressure on the NHS, prompting the British government to embrace preventive public health campaigns. Parliament introduced statutory safety measures, including mandatory <strong>seatbelt legislation (1983)</strong> to slash motor vehicle trauma, alongside nationwide public health initiatives such as the <strong>Change4Life</strong> campaign and the <strong>Soft Drinks Industry Levy</strong> (sugar tax), educating families to improve daily nutrition and reduce childhood obesity.</p>
-<p class="prose-p" style="font-size: 12.1pt; line-height: 1.48; margin-bottom: 0px;">The most impactful statutory intervention was the <strong>2007 smoking ban</strong>, prohibiting smoking in all enclosed workplaces and public venues across England. By eliminating secondhand smoke in pubs and restaurants, the law reduced hospital admissions for heart attacks and established the modern principle that government legislation and preventive education save vastly more lives than expensive hospital technology.</p>
+              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 5.9px;">Because treating advanced heart disease, diabetes, and cancer drained billions from NHS budgets, Whitehall embraced new approaches to prevention through <strong>government lifestyle campaigns</strong>. Parliament passed mandatory <strong>seatbelt legislation</strong> in 1983 to slash road trauma. Meanwhile, the <strong>Change4Life</strong> campaign and the Soft Drinks Industry Levy—the sugar tax—promoted healthy diets to cut childhood obesity.</p>
+<p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 0px;">England's landmark <strong>2007 smoking ban</strong> prohibited smoking in all enclosed workplaces and public venues, swiftly bringing reduced hospital admissions for heart attacks linked to <strong>secondhand smoke</strong>. Even in an age of computerised 3D body scanners, Britain's sharpest gains in public health still came from preventing chronic sickness before hospitalisation.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why do governments favour lifestyle prevention over treatment?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 02 (Part II): Lifestyle Factors &amp; The Technological Revolution in Diagnosis · Stages 3–5</span>
+      <span>The History Revision Hub · Enquiry 02: Lifestyle Factors &amp; The Technological Revolution in Diagnosis</span>
       <span class="pg">Page 7 / 16</span>
     </footer>
   </section>
@@ -1594,7 +1622,7 @@
           <span>03</span>
         </div>
         <div class="hdr-tt">
-          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 4: MEDICINE IN MODERN BRITAIN (c1900–PRESENT) · PART I (STAGES 1–2)</div>
+          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 4: MEDICINE IN MODERN BRITAIN (c1900–PRESENT)</div>
           <h2 class="hdr-h2">The Search for Magic Bullets, High-Tech Treatments &amp; The Birth of the NHS</h2>
         </div>
         <div class="hdr-dt">1909–1948</div>
@@ -1603,27 +1631,27 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · 1906–1909</div>
+          <div class="flow-kicker">1906–1909</div>
           <div class="flow-lbl">Paul Ehrlich &amp; Salvarsan 606</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · 1932–1935</div>
+          <div class="flow-kicker">1932–1935</div>
           <div class="flow-lbl">Gerhard Domagk &amp; Prontosil</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · 1942</div>
+          <div class="flow-kicker">1942</div>
           <div class="flow-lbl">Beveridge Report &amp; Wartime Reconstruction</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · 1945–1948</div>
+          <div class="flow-kicker">1945–1948</div>
           <div class="flow-lbl">Aneurin Bevan &amp; The Launch of the NHS</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · 1950s–Present</div>
+          <div class="flow-kicker">1950s–Present</div>
           <div class="flow-lbl">High-Tech Care, Surgical Milestones &amp; Escalating Costs</div>
         </div>
       </div>
@@ -1644,11 +1672,12 @@
               <span class="block-title">Paul Ehrlich &amp; Salvarsan 606</span>
               <span class="block-date">1906–1909</span>
             </div>
-            <div class="spread-stage-q">“Why was Salvarsan 606 termed the first "magic bullet"?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 6.4px;">By 1900, bacteriology had identified specific disease-causing microbes, but doctors lacked chemical treatments that could kill bacteria inside living patients without causing fatal poisoning. In Germany, scientist <strong>Paul Ehrlich</strong> pioneered chemotherapy, introducing the revolutionary <strong>magic bullet concept</strong>—a synthetic chemical compound that would seek out and destroy specific microbes while leaving surrounding bodily tissues completely unharmed.</p>
-<p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 0px;">Working with Japanese bacteriologist Sahachiro Hata, Ehrlich systematically tested hundreds of arsenic chemical derivatives. In 1909, their 606th experimental compound successfully destroyed the spirochaete bacterium responsible for syphilis. Developed in <strong>1909</strong> and marketed internationally as <strong>Salvarsan 606</strong>, this became the world's first synthetic chemical cure, proving scientifically that targeted chemical compounds could eradicate specific internal bacterial infections inside the living human body.</p>
+              <p class="prose-p" style="font-size: 13.8pt; line-height: 1.74; margin-bottom: 11.7px;">Once German bacteriologist Robert Koch identified specific disease bacteria, scientist <strong>Paul Ehrlich</strong> pioneered chemical advances in medicines by hunting <strong>magic bullets</strong>. Reasoning from selective bacterial dyes, Ehrlich sought synthetic chemical compounds that would seek out and destroy specific microbes while leaving body tissues unharmed inside living human patients.</p>
+<p class="prose-p" style="font-size: 13.8pt; line-height: 1.74; margin-bottom: 0px;">Testing hundreds of arsenic derivatives systematically alongside Japanese bacteriologist <strong>Sahachiro Hata</strong>, Ehrlich achieved success when Hata re-tested their 606th compound in <strong>1909</strong>. Marketed worldwide, <strong>Salvarsan 606</strong> cured syphilis bacteria safely inside the human bloodstream. Where toxic surface carbolic acid burned living flesh, Salvarsan 606 became the world's first internal chemical cure, launching modern medical chemotherapy.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why was Salvarsan 606 termed the first "magic bullet"?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1657,17 +1686,18 @@
               <span class="block-title">Gerhard Domagk &amp; Prontosil</span>
               <span class="block-date">1932–1935</span>
             </div>
-            <div class="spread-stage-q">“How did Prontosil prove synthetic drugs could kill microbes?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 6.4px;">While Salvarsan 606 cured syphilis, it was ineffective against common bacterial killers like blood poisoning, scarlet fever, and pneumonia. In 1932, German pathologist <strong>Gerhard Domagk</strong> discovered that a bright-red chemical dye named <strong>Prontosil</strong> killed lethal streptococcal bacteria in laboratory mice without damaging their healthy internal organs or causing fatal toxicity.</p>
-<p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 0px;">In 1935, Domagk treated his own daughter with Prontosil when she faced fatal blood poisoning from an infected embroidery needle, achieving a rapid clinical recovery. Researchers at the Pasteur Institute discovered its active ingredient, sulphonamide, triggering the global <strong>sulphonamide drug revolution</strong>. Inexpensive, mass-produced sulphonamides slashed maternal puerperal fever mortality and saved millions of civilian lives from deadly bacterial infections.</p>
+              <p class="prose-p" style="font-size: 13.8pt; line-height: 1.74; margin-bottom: 11.7px;">Because arsenic-based Salvarsan 606 could not cure everyday blood poisoning or pneumonia, German pathologist <strong>Gerhard Domagk</strong> screened hundreds of industrial leather dyes at Bayer laboratories. In <strong>1932</strong>, Domagk showed bright-red <strong>Prontosil</strong> killed deadly streptococcal bacteria in mice while sparing healthy internal organs. In 1935, desperate to save his child, he cured his own daughter after an infected embroidery needle prick caused fatal sepsis.</p>
+<p class="prose-p" style="font-size: 13.8pt; line-height: 1.74; margin-bottom: 0px;">Researchers at the <strong>Pasteur Institute</strong> in Paris soon isolated Prontosil's colourless active chemical group, <strong>sulphonamide</strong>, proving synthetic drugs worked far beyond syphilis. Inexpensive mass-produced sulphonamide tablets slashed maternal puerperal fever, pneumonia, meningitis, and scarlet fever mortality across the late 1930s. Those synthetic breakthroughs heralded the modern age of <strong>antibiotics</strong>.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did Prontosil prove synthetic drugs could kill microbes?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 03 (Part I): The Search for Magic Bullets, High-Tech Treatments &amp; The Birth of the NHS · Stages 1–2</span>
+      <span>The History Revision Hub · Enquiry 03: The Search for Magic Bullets, High-Tech Treatments &amp; The Birth of the NHS</span>
       <span class="pg">Page 8 / 16</span>
     </footer>
   </section>
@@ -1680,40 +1710,42 @@
           <span>03</span>
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
-          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 4: MEDICINE IN MODERN BRITAIN (c1900–PRESENT) · PART II (STAGES 3–5)</div>
+          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 4: MEDICINE IN MODERN BRITAIN (c1900–PRESENT)</div>
           <h2 class="hdr-h2">The Search for Magic Bullets, High-Tech Treatments &amp; The Birth of the NHS — Escalation &amp; Consequences</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Stages 3–5</div>
+        <div class="hdr-dt" style="background: var(--navy);">1942–1950</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 10px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
               <span class="block-title">The Beveridge Report &amp; Wartime Reconstruction</span>
               <span class="block-date">1942</span>
             </div>
-            <div class="spread-stage-q">“How did WWII unity create momentum for state healthcare?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.5; margin-bottom: 5.4px;">Before 1948, healthcare in Britain was deeply unequal. Under the 1911 National Insurance Act, only insured male workers received subsidised GP care, leaving wives, children, and the elderly dependent on charity hospitals or personal savings. The shared dangers of the Blitz, mass evacuation, and food rationing created widespread public solidarity and demand for egalitarian state welfare reform across all classes.</p>
-<p class="prose-p" style="font-size: 12.3pt; line-height: 1.5; margin-bottom: 0px;">In December 1942, economist William Beveridge published the landmark <strong>1942 Beveridge Report</strong>, proposing a comprehensive system of social insurance to slay the <strong>Five Giant Evils</strong>: Want, Disease, Ignorance, Squalor, and Idleness. The report became an instant bestseller, laying the architectural foundation for a <strong>post-war welfare state</strong> that guaranteed medical care as a fundamental universal right for all citizens.</p>
+              <p class="prose-p" style="font-size: 12.6pt; line-height: 1.57; margin-bottom: 6.1px;">Despite life-saving new medicines, access to doctors in Britain before 1948 stayed deeply unequal under the <strong>1911 National Insurance Act</strong>. Only insured male workers received GP care, excluding wives, children, and the elderly, who relied on charity wards or costly doctors' bills. During the Second World War, shared <strong>Blitz</strong> bombing, mass evacuation, and food rationing exposed urban child squalor and united classes behind fair reform.</p>
+<p class="prose-p" style="font-size: 12.6pt; line-height: 1.57; margin-bottom: 0px;">In December <strong>1942</strong>, civil servant and economist <strong>William Beveridge</strong> published his bestselling report urging cradle-to-grave social insurance against the <strong>Five Giant Evils</strong>: Want, Disease, Ignorance, Squalor, and Idleness. Over 600,000 copies sold rapidly to wartime queues across Britain, building unstoppable public momentum for universal tax-funded healthcare.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did WWII unity create momentum for state healthcare?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 10px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
               <span class="block-title">Aneurin Bevan &amp; The Launch of the NHS</span>
               <span class="block-date">1945–1948</span>
             </div>
-            <div class="spread-stage-q">“How did Bevan compromise to persuade resistant doctors?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.5; margin-bottom: 5.4px;">In 1945, the newly elected Labour government appointed former Welsh coalminer <strong>Aneurin Bevan</strong> as Minister of Health to spearhead the creation of the <strong>National Health Service (1948)</strong>. Bevan was determined to establish a state-run National Health Service founded on <strong>free universal healthcare</strong>, funded entirely through central taxation and available to every resident without charge at the point of delivery, transforming medical access across post-war Britain.</p>
-<p class="prose-p" style="font-size: 12.3pt; line-height: 1.5; margin-bottom: 0px;">Over ninety per cent of doctors initially opposed state control through the British Medical Association, fearing the loss of clinical independence. Bevan secured a crucial <strong>BMA doctor compromise</strong> by granting GPs a capitation fee and allowing hospital consultants to retain lucrative private beds inside NHS hospitals, famously remarking that he had 'stuffed their mouths with gold'. On 5 July 1948, the NHS launched, providing comprehensive medical care to millions.</p>
+              <p class="prose-p" style="font-size: 12.6pt; line-height: 1.57; margin-bottom: 6.1px;">Britain's biggest transformation in care and treatment arrived after 1945, when Labour appointed former Welsh coalminer <strong>Aneurin Bevan</strong> as Minister of Health to build the <strong>NHS</strong>. Over ninety percent of doctors initially opposed state control through the <strong>British Medical Association</strong> (BMA), fearing lost clinical freedom and private income.</p>
+<p class="prose-p" style="font-size: 12.6pt; line-height: 1.57; margin-bottom: 0px;">Bevan won doctors over by granting per-patient capitation fees for GPs and private pay beds for consultants inside NHS hospitals. Afterward, he remarked he had "stuffed their mouths with gold". Launched on <strong>5 July 1948</strong>, the service was funded through central taxation and completely <strong>free at the point</strong> of delivery. Soon the impact of the NHS brought improved access to care and <strong>mass vaccinations</strong> against diphtheria and polio.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did Bevan compromise to persuade resistant doctors?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1722,17 +1754,18 @@
               <span class="block-title">High-Tech Care, Surgical Milestones &amp; Escalating Costs</span>
               <span class="block-date">1950s–Present</span>
             </div>
-            <div class="spread-stage-q">“Why has modern medical success created financial strain?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.5; margin-bottom: 5.4px;">Following the creation of the NHS, British hospitals embraced high-tech surgery. In 1962, Sir John Charnley perfected low-friction <strong>hip replacement surgery</strong>, restoring mobility to hundreds of thousands of elderly patients. Simultaneously, mechanical <strong>kidney dialysis units</strong> cleansed toxic blood in patients suffering renal failure, while organ transplants and minimally invasive keyhole operations drastically accelerated patient recovery and reduced surgical trauma.</p>
-<p class="prose-p" style="font-size: 12.3pt; line-height: 1.5; margin-bottom: 0px;">However, clinical success created severe financial challenges. An aging population, public expectations of modern pharmaceuticals, and expensive diagnostic technologies generated <strong>rising NHS cost pressures</strong>. Managing escalating hospital budgets for cutting-edge treatments while maintaining Bevan’s founding principle of free universal access at the point of delivery remains the primary structural dilemma of contemporary British healthcare.</p>
+              <p class="prose-p" style="font-size: 12.6pt; line-height: 1.57; margin-bottom: 6.1px;">Post-war science and technology also delivered high-tech medical and surgical treatment in hospitals free across Britain. In 1962, orthopaedic surgeon <strong>Sir John Charnley</strong> perfected low-friction hip replacements for arthritic pensioners. Meanwhile, mechanical <strong>kidney dialysis units</strong> cleansed toxic blood alongside organ transplants, minimally invasive <strong>keyhole operations</strong>, and cutting-edge diagnostic scans.</p>
+<p class="prose-p" style="font-size: 12.6pt; line-height: 1.57; margin-bottom: 0px;">Paradoxically, keeping citizens alive into their eighties swelled demand for chronic care, prescriptions, and joint surgery. Rising lifespans created rising cost pressures from an <strong>ageing population</strong> and expensive drugs and technology across every health trust. Bevan's universal service had transformed British lives since 1948, yet its own clinical success stretched finite taxpayer NHS budgets relentlessly.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why has modern medical success created financial strain?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 03 (Part II): The Search for Magic Bullets, High-Tech Treatments &amp; The Birth of the NHS · Stages 3–5</span>
+      <span>The History Revision Hub · Enquiry 03: The Search for Magic Bullets, High-Tech Treatments &amp; The Birth of the NHS</span>
       <span class="pg">Page 9 / 16</span>
     </footer>
   </section>
@@ -1745,7 +1778,7 @@
           <span>04</span>
         </div>
         <div class="hdr-tt">
-          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 4: MEDICINE IN MODERN BRITAIN (c1900–PRESENT) · PART I (STAGES 1–2)</div>
+          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 4: MEDICINE IN MODERN BRITAIN (c1900–PRESENT)</div>
           <h2 class="hdr-h2">Case Study 1: The Antibiotic Revolution: Fleming, Florey &amp; Chain and Penicillin</h2>
         </div>
         <div class="hdr-dt">1928–1945</div>
@@ -1754,27 +1787,27 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · 1928–1929</div>
+          <div class="flow-kicker">1928–1929</div>
           <div class="flow-lbl">Alexander Fleming’s Accidental Discovery</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · 1938–1940</div>
+          <div class="flow-kicker">1938–1940</div>
           <div class="flow-lbl">Florey, Chain &amp; The Oxford Team</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · 1940–1941</div>
+          <div class="flow-kicker">1940–1941</div>
           <div class="flow-lbl">Mice Trials &amp; The Tragic Case of Albert Alexander</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · 1941–1944</div>
+          <div class="flow-kicker">1941–1944</div>
           <div class="flow-lbl">Peoria &amp; US Industrial Mass Production</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · 1944–Present</div>
+          <div class="flow-kicker">1944–Present</div>
           <div class="flow-lbl">D-Day Allied Victory &amp; The Superbug Threat</div>
         </div>
       </div>
@@ -1789,17 +1822,18 @@
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.9px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
               <span class="block-title">Alexander Fleming’s Accidental Discovery</span>
               <span class="block-date">1928–1929</span>
             </div>
-            <div class="spread-stage-q">“Why could Fleming not turn mould into a clinical medicine?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 6.4px;">During the First World War, Scottish bacteriologist <strong>Alexander Fleming</strong> witnessed thousands of soldiers die from infected wounds, observing that carbolic antiseptics damaged white blood cells without reaching deep bacterial infections. In September 1928, returning from holiday to his untidy laboratory at St Mary's Hospital, London, Fleming examined discarded culture plates of pathogenic bacteria piled on his workbench.</p>
-<p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 0px;">Fleming noticed a drifting spore of <strong>Penicillium notatum mould</strong> had contaminated a petri dish, surrounded by a distinct <strong>staphylococcus halo</strong> where bacteria had dissolved completely. Fleming named the non-toxic fluid "penicillin." Although publishing his findings in 1929, Fleming could not extract or chemically stabilise pure penicillin, leaving it an unexploited laboratory curiosity for nearly a decade.</p>
+              <p class="prose-p" style="font-size: 13.7pt; line-height: 1.72; margin-bottom: 11.4px;">Treating wounded troops during the First World War showed Scottish bacteriologist <strong>Alexander Fleming</strong> how badly chemical antiseptics failed inside shrapnel wounds. Harsh antiseptics like carbolic acid failed because they damaged white blood cells without reaching deep bacterial infections. Returning from summer holiday to <strong>St Mary's Hospital</strong>, London, in <strong>September 1928</strong>, Fleming sorted discarded culture dishes on his bench.</p>
+<p class="prose-p" style="font-size: 13.7pt; line-height: 1.72; margin-bottom: 0px;">Drifting <strong><em>Penicillium notatum</em></strong> mould spores had landed on one dish and killed nearby staphylococci, leaving a clear halo where bacteria had dissolved completely. Recognising the mould juice's rare non-toxic promise, Fleming named it <strong>penicillin</strong>. Yet crude mould broth stayed unstable, and after 1929 Fleming could not extract or stabilise pure penicillin, leaving it an unused curiosity.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why could Fleming not turn mould into a clinical medicine?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1808,17 +1842,18 @@
               <span class="block-title">Florey, Chain &amp; The Oxford Team</span>
               <span class="block-date">1938–1940</span>
             </div>
-            <div class="spread-stage-q">“How did Norman Heatley solve the purification challenge?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 6.4px;">In 1938, Australian pathologist Howard Florey and German-Jewish refugee biochemist Ernst Chain re-examined Fleming's paper at Oxford University. Leading an interdisciplinary research team of chemists and bacteriologists, <strong>Howard Florey and Ernst Chain</strong> at Oxford recognised penicillin's revolutionary potential, securing essential research funding from the British Medical Research Council and the American Rockefeller Foundation to investigate its clinical properties.</p>
-<p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 0px;">The team faced the enormous technical obstacle of <strong>purifying active penicillin</strong> in usable therapeutic quantities. Oxford technician Norman Heatley designed ingenious laboratory equipment, assembling a makeshift <strong>Norman Heatley apparatus</strong> of milk churns, hospital bedpans, and glass flasks to brew culture fluid in university basements, freeze-drying the delicate chemical into a stable brown therapeutic powder that could be safely injected into living patients.</p>
+              <p class="prose-p" style="font-size: 13.7pt; line-height: 1.72; margin-bottom: 11.4px;">In 1938, Australian pathologist <strong>Howard Florey</strong> and German-Jewish refugee biochemist <strong>Ernst Chain</strong> revived Fleming's research at Oxford University. Their Oxford team united biochemists and pathologists possessing the chemical skills Fleming lacked to develop <strong>penicillin</strong> as a medicine. Grants from the British Medical Research Council and American Rockefeller Foundation funded trials in purifying active penicillin in usable therapeutic quantities.</p>
+<p class="prose-p" style="font-size: 13.7pt; line-height: 1.72; margin-bottom: 0px;">Improvising wartime laboratory apparatus in Oxford basements, biochemist <strong>Norman Heatley</strong> rigged milk churns, hospital bedpans, and glass flasks to brew mould broth in bulk. Using careful chemical back-extraction, Heatley <strong>freeze-dried</strong> the fragile liquid into a stable brown therapeutic powder. Tiny purified brown vials were finally ready for safe clinical injection into living human patients.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did Norman Heatley solve the purification challenge?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 04 (Part I): Case Study 1: The Antibiotic Revolution: Fleming, Florey &amp; Chain and Penicillin · Stages 1–2</span>
+      <span>The History Revision Hub · Enquiry 04: Case Study 1: The Antibiotic Revolution: Fleming, Florey &amp; Chain and Penicillin</span>
       <span class="pg">Page 10 / 16</span>
     </footer>
   </section>
@@ -1831,40 +1866,42 @@
           <span>04</span>
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
-          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 4: MEDICINE IN MODERN BRITAIN (c1900–PRESENT) · PART II (STAGES 3–5)</div>
+          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 4: MEDICINE IN MODERN BRITAIN (c1900–PRESENT)</div>
           <h2 class="hdr-h2">Case Study 1: The Antibiotic Revolution: Fleming, Florey &amp; Chain and Penicillin — Escalation &amp; Consequences</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Stages 3–5</div>
+        <div class="hdr-dt" style="background: var(--navy);">1940–1944</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 9.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
               <span class="block-title">Mice Trials &amp; The Tragic Case of Albert Alexander</span>
               <span class="block-date">1940–1941</span>
             </div>
-            <div class="spread-stage-q">“Why was Alexander’s trial both a success and a tragedy?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.2pt; line-height: 1.49; margin-bottom: 5.2px;">In May 1940, the Oxford researchers conducted their decisive <strong>mouse-protection trial</strong>. Eight mice were injected with fatal doses of streptococcus bacteria; four were treated with penicillin while four remained untreated. Within twenty-four hours, the untreated mice died, whereas the four penicillin-treated mice recovered completely, providing indisputable experimental evidence that penicillin cured fatal bacterial infections in living animals.</p>
-<p class="prose-p" style="font-size: 12.2pt; line-height: 1.49; margin-bottom: 0px;">In February 1941, the team treated forty-three-year-old Oxford policeman <strong>Albert Alexander</strong>, who was dying from severe facial blood poisoning. Alexander improved dramatically after receiving penicillin, but supplies were so scarce that doctors recycled the drug from his urine. When stocks ran out, Alexander suffered a tragic <strong>supply exhaustion death</strong>, demonstrating that clinical survival required industrial mass-production.</p>
+              <p class="prose-p" style="font-size: 12.65pt; line-height: 1.58; margin-bottom: 6.2px;">In May <strong>1940</strong>, the Oxford team staged their decisive animal trial: eight mice were injected with deadly <strong>streptococci</strong> bacteria, and four were treated with penicillin. Within twenty-four hours, the four penicillin-treated mice recovered completely while the four untreated mice died, proving purified penicillin cured fatal systemic bacterial infections cleanly.</p>
+<p class="prose-p" style="font-size: 12.65pt; line-height: 1.58; margin-bottom: 0px;">First human trials followed in February <strong>1941</strong> on forty-three-year-old Oxford policeman <strong>Albert Alexander</strong>, who lay dying after a rose-thorn scratch turned septic. Alexander rallied dramatically at first, even as doctors recycled scarce penicillin traces from his urine. Tragically, scarce supplies of penicillin ran out before his infection cleared, and fatal <strong>blood poisoning</strong> returned within days to claim his life.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why was Alexander’s trial both a success and a tragedy?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 9.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
               <span class="block-title">Peoria &amp; US Industrial Mass Production</span>
               <span class="block-date">1941–1944</span>
             </div>
-            <div class="spread-stage-q">“How did US industrial fermentation enable mass production?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.2pt; line-height: 1.49; margin-bottom: 5.2px;">With British chemical plants committed to wartime explosives and vulnerable to Luftwaffe bombing, Florey and Heatley travelled to the United States in July 1941. Working with the US Department of Agriculture in Peoria, Illinois, researchers discovered that corn-steep liquor and a cantaloupe mould strain yielded two hundred times more penicillin, securing substantial <strong>US government funding</strong> for industrial manufacturing across major pharmaceutical corporations.</p>
-<p class="prose-p" style="font-size: 12.2pt; line-height: 1.49; margin-bottom: 0px;">American pharmaceutical corporations constructed massive industrial <strong>deep fermentation tanks</strong>, pumping sterile air through thousands of gallons of nutrient broth to mass-produce pure antibiotic medicine. By June 1944, American factories supplied <strong>2.3m D-Day doses</strong> to Allied armed forces, preventing gangrene, eliminating surgical amputations, and ensuring thousands of wounded soldiers survived battlefield trauma.</p>
+              <p class="prose-p" style="font-size: 12.65pt; line-height: 1.58; margin-bottom: 6.2px;">Because British chemical plants were making explosives and faced Luftwaffe bombing, Florey and Heatley flew to the United States in July <strong>1941</strong> carrying mould spores in their coat linings. At the government lab in <strong>Peoria, Illinois</strong>, corn-steep liquor and a cantaloupe melon mould boosted yields two hundredfold. Once America entered the war in December 1941, substantial <strong>US government funding</strong> financed giant drug factories.</p>
+<p class="prose-p" style="font-size: 12.65pt; line-height: 1.58; margin-bottom: 0px;">Major American pharmaceutical firms built multi-thousand-gallon <strong>deep fermentation tanks</strong> pumped with sterile air to brew pure antibiotic round the clock. By D-Day in <strong>June 1944</strong>, American factories supplied <strong>2.3 million doses</strong> for Allied invasion forces, preventing battlefield gas gangrene and saving thousands of wounded troops from amputation.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did US industrial fermentation enable mass production?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1873,17 +1910,18 @@
               <span class="block-title">D-Day Allied Victory &amp; The Superbug Threat</span>
               <span class="block-date">1944–Present</span>
             </div>
-            <div class="spread-stage-q">“Why did Fleming warn that antibiotic overuse causes resistance?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.2pt; line-height: 1.49; margin-bottom: 5.2px;">Penicillin transformed military surgery, securing <strong>Allied troop survival</strong> across the European theatre and slashing wound infection fatalities during the Normandy campaign. Following their joint <strong>1945 Nobel Prize</strong>, Fleming, Florey, and Chain were celebrated globally. Available freely through the NHS, penicillin wiped out deadly streptococcal throat infections, pneumonia, and syphilis, launching the twentieth-century golden age of antibiotic chemotherapy across Britain.</p>
-<p class="prose-p" style="font-size: 12.2pt; line-height: 1.49; margin-bottom: 0px;">However, widespread clinical over-prescription and agricultural misuse created a dangerous modern crisis: antimicrobial resistance. Bacterial strains evolved genetic defences, creating the lethal <strong>MRSA superbug threat</strong> in modern hospital wards. This demonstrated how revolutionary biomedical breakthroughs require continuous scientific innovation, strict prescription stewardship, and hospital infection control to preserve their life-saving clinical efficacy for future generations.</p>
+              <p class="prose-p" style="font-size: 12.65pt; line-height: 1.58; margin-bottom: 6.2px;">Mass-produced penicillin slashed Allied wound sepsis across Normandy and won Fleming, Florey, and Chain the joint <strong>Nobel Prize</strong> in Medicine in <strong>1945</strong>. Dispensed free on the post-war NHS after 1948, penicillin wiped out throat infections, pneumonia, and syphilis. Scarlet fever and childbed infections fell sharply as modern <strong>antibiotics</strong> transformed civilian hospital wards.</p>
+<p class="prose-p" style="font-size: 12.65pt; line-height: 1.58; margin-bottom: 0px;">In his 1945 Nobel lecture, however, Fleming warned that careless under-dosing would breed resistant microbes. Across later decades, widespread clinical <strong>over-prescription</strong> and agricultural misuse exposed bacteria to frequent non-lethal antibiotic courses. Mutated strains evolved genetic defences and created lethal hospital superbugs such as <strong>MRSA</strong>. Even St Mary's miracle mould never permanently ended the scientific race against evolving bacteria.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did Fleming warn that antibiotic overuse causes resistance?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 04 (Part II): Case Study 1: The Antibiotic Revolution: Fleming, Florey &amp; Chain and Penicillin · Stages 3–5</span>
+      <span>The History Revision Hub · Enquiry 04: Case Study 1: The Antibiotic Revolution: Fleming, Florey &amp; Chain and Penicillin</span>
       <span class="pg">Page 11 / 16</span>
     </footer>
   </section>
@@ -1896,7 +1934,7 @@
           <span>05</span>
         </div>
         <div class="hdr-tt">
-          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 4: MEDICINE IN MODERN BRITAIN (c1900–PRESENT) · PART I (STAGES 1–2)</div>
+          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 4: MEDICINE IN MODERN BRITAIN (c1900–PRESENT)</div>
           <h2 class="hdr-h2">Case Study 2: Public Health &amp; The Fight Against Lung Cancer</h2>
         </div>
         <div class="hdr-dt">c.1950–present</div>
@@ -1905,27 +1943,27 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · c1950–Present</div>
+          <div class="flow-kicker">The Smoking Epidemic</div>
           <div class="flow-lbl">Diagnostic Challenge: Why Early Lung Cancer Eludes Detection</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · 1970s–Present</div>
+          <div class="flow-kicker">Diagnostic Scans</div>
           <div class="flow-lbl">High-Tech Diagnostic Scans: CT, PET-CT &amp; Bronchoscopy</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · 1990s–Present</div>
+          <div class="flow-kicker">High-Tech Surgery</div>
           <div class="flow-lbl">Precision Interventions: Keyhole Surgery &amp; CyberKnife Radiotherapy</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · 2000s–Present</div>
+          <div class="flow-kicker">Genetic Therapies</div>
           <div class="flow-lbl">Targeted Genetic Oncology: Gene Sequencing &amp; Immunotherapy</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · 1965–2016</div>
+          <div class="flow-kicker">Government Bans &amp; Law</div>
           <div class="flow-lbl">Government Statutory Action: Legislation &amp; Prevention Campaigns</div>
         </div>
       </div>
@@ -1940,36 +1978,38 @@
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
               <span class="block-title">The Diagnostic Challenge: Why Early Lung Cancer Eludes Detection</span>
-              <span class="block-date">c1950–Present</span>
+              <span class="block-date">The Smoking Epidemic</span>
             </div>
-            <div class="spread-stage-q">“Why do scarce lung pain receptors cause late Stage 3 or 4 diagnosis?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 6.4px;">In the twentieth century, lung cancer emerged as the deadliest malignant epidemic in Great Britain, driven by the mass popularity of cigarette smoking. Early diagnosis remained extraordinarily difficult because human lungs possess <strong>few pain receptors</strong> inside internal alveolar tissues. Patients do not feel developing tumours expanding, mistaking early symptoms for a harmless smoker's cough or mild breathlessness.</p>
-<p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 0px;">Consequently, malignant tumours develop through silent <strong>asymptomatic growth</strong> for months or years without causing clinical distress. By the time patients experience acute warning signs like persistent chest pain or coughing blood, the disease has reached <strong>late Stage 3/4 detection</strong>. At this advanced stage, cancer cells have metastasised to the lymph nodes and other organs, rendering curative surgery impossible.</p>
+              <p class="prose-p" style="font-size: 13.55pt; line-height: 1.71; margin-bottom: 10.9px;">Driven by mass twentieth-century <strong>cigarette smoking</strong>, lung cancer became Britain's deadliest cancer epidemic and a central challenge in the fight against <strong>lung cancer</strong> in the twenty-first century. Spotting tumours early proved extraordinarily difficult because spongy inner tissue in human lungs possessed few <strong>pain receptors</strong>. Growing lung tumours therefore triggered zero early chest pain for months.</p>
+<p class="prose-p" style="font-size: 13.55pt; line-height: 1.71; margin-bottom: 0px;">Early chest wheezing and fatigue mimicked a harmless smoker's cough or mild breathlessness, leading patients to delay visiting family GPs during long months of silent, symptom-free growth. Most sufferers sought medical help far too late. When coughed blood finally prompted late <strong>Stage 3 or 4</strong> diagnosis, curative surgery failed because the cancer had reached the <strong>lymph nodes</strong> and other organs.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why do scarce lung pain receptors cause late Stage 3 or 4 diagnosis?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
               <span class="block-title">High-Tech Diagnostic Scans: CT, PET-CT &amp; Bronchoscopy</span>
-              <span class="block-date">1970s–Present</span>
+              <span class="block-date">Diagnostic Scans</span>
             </div>
-            <div class="spread-stage-q">“How do CT, PET-CT scans, and bronchoscopy detect lung tumours early?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 6.4px;">Conventional 2D chest X-rays were inadequate for detecting early lung cancer, as small tumours remained hidden behind the heart and ribcage shadows. Modern diagnosis was revolutionised by <strong>high-resolution CT scans</strong>, which rotate around the patient's thorax to assemble hundreds of digital cross-sections, pinpointing microscopic nodules long before they cause noticeable physical symptoms or severe respiratory distress.</p>
-<p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 0px;">Oncology centres combine CT with advanced <strong>PET-CT tracer imaging</strong>, injecting radioactive glucose that lights up fast-growing cancer cells to show whether tumours are active and spreading. Specialists then perform a <strong>bronchoscopy and tissue biopsy</strong>, sliding a thin flexible camera down the airways to extract cellular tissue, confirming the precise histological subtype of cancer to design targeted clinical treatments.</p>
+              <p class="prose-p" style="font-size: 13.55pt; line-height: 1.71; margin-bottom: 10.9px;">Conventional flat 2D chest radiographs often missed curable early nodules because small tumours remained hidden behind the heart and ribcage shadows. Twenty-first-century hospitals transformed <strong>diagnosis</strong> through the use of science and technology, led by high-resolution <strong>CT scans</strong>. Rotating X-ray gantries worked with computers by assembling hundreds of digital cross-sections to pinpoint tiny symptomless lung nodules early.</p>
+<p class="prose-p" style="font-size: 13.55pt; line-height: 1.71; margin-bottom: 0px;">Specialist NHS oncology centres combined CT imaging with <strong>PET-CT</strong> scans after injecting <strong>radioactive glucose</strong> into the patient's arm vein. Fast-dividing malignant cells absorbed the glowing sugar rapidly, revealing active spread across distant organs. Specialists then confirmed the exact cancer subtype via <strong>bronchoscopy</strong>, sliding a thin flexible camera down the airways for a tissue biopsy under local anaesthetic.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How do CT, PET-CT scans, and bronchoscopy detect lung tumours early?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 05 (Part I): Case Study 2: Public Health &amp; The Fight Against Lung Cancer · Stages 1–2</span>
+      <span>The History Revision Hub · Enquiry 05: Case Study 2: Public Health &amp; The Fight Against Lung Cancer</span>
       <span class="pg">Page 12 / 16</span>
     </footer>
   </section>
@@ -1982,59 +2022,62 @@
           <span>05</span>
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
-          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 4: MEDICINE IN MODERN BRITAIN (c1900–PRESENT) · PART II (STAGES 3–5)</div>
+          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 4: MEDICINE IN MODERN BRITAIN (c1900–PRESENT)</div>
           <h2 class="hdr-h2">Case Study 2: Public Health &amp; The Fight Against Lung Cancer — Escalation &amp; Consequences</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Stages 3–5</div>
+        <div class="hdr-dt" style="background: var(--navy);">High-Tech Surgery</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 9px;">
+          <div class="block-section spread-block" style="margin-bottom: 9.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
               <span class="block-title">Precision Interventions: Keyhole Surgery &amp; CyberKnife Radiotherapy</span>
-              <span class="block-date">1990s–Present</span>
+              <span class="block-date">High-Tech Surgery</span>
             </div>
-            <div class="spread-stage-q">“How have VATS keyhole surgery and CyberKnife helped frail lung patients?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.1pt; line-height: 1.48; margin-bottom: 5px;">Historically, surgical removal of lung tumours required major open thoracotomy, a high-risk operation cutting through chest muscles and spreading ribs that caused severe pain and prolonged recovery. Modern thoracic surgeons instead utilise <strong>VATS keyhole lobectomy</strong>, inserting microscopic cameras and surgical instruments through tiny incisions, meaning traumatic <strong>open-chest rib spreading</strong> was avoided and patient recovery times were drastically reduced in hospital wards.</p>
-<p class="prose-p" style="font-size: 12.1pt; line-height: 1.48; margin-bottom: 0px;">For elderly patients or those too frail for surgery, modern oncology utilises advanced radiotherapy systems like the <strong>CyberKnife pinpoint rays</strong>. This robotic machine fires targeted beams of high-dose radiation from hundreds of angles directly into the tumour while tracking patient breathing, destroying malignant cancer cells while preserving surrounding healthy lung tissue from destructive radiation damage.</p>
+              <p class="prose-p" style="font-size: 12.25pt; line-height: 1.53; margin-bottom: 5.3px;">Traditional open-chest lung operations cut through thick chest muscles and spread ribs wide apart, causing severe post-operative pain and slow recovery. Modern thoracic surgeons instead adopted video-assisted <strong>keyhole surgery</strong>—a <strong>VATS</strong> keyhole lobectomy—using miniature cameras and slim tools through tiny incisions. Avoiding traumatic open-chest rib spreading helped patients heal far faster, cutting hospital stays to just a few days.</p>
+<p class="prose-p" style="font-size: 12.25pt; line-height: 1.53; margin-bottom: 0px;">For elderly or frail lung patients unable to withstand general surgery, hospitals deployed robotic <strong>CyberKnife</strong> radiotherapy. Tracking subtle lung movement with every breath, the robotic arm destroyed inoperable tumours cleanly. It worked by firing targeted beams of <strong>high-dose radiation</strong> from hundreds of angles while tracking breathing, sparing healthy surrounding lung tissue.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How have VATS keyhole surgery and CyberKnife helped frail lung patients?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 9px;">
+          <div class="block-section spread-block" style="margin-bottom: 9.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
               <span class="block-title">Targeted Genetic Oncology: Gene Sequencing &amp; Immunotherapy</span>
-              <span class="block-date">2000s–Present</span>
+              <span class="block-date">Genetic Therapies</span>
             </div>
-            <div class="spread-stage-q">“How do DNA sequencing and immunotherapy improve on blunt chemotherapy?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.1pt; line-height: 1.48; margin-bottom: 5px;">In the twenty-first century, decoding the human genome transformed modern lung cancer treatment from blunt chemotherapy into precision genetic oncology. Pathologists perform routine <strong>tumour DNA sequencing</strong> on biopsy tissue to identify specific genetic mutations that stimulate tumour growth, such as EGFR mutations, allowing oncologists to personalise therapy to each individual patient's unique cellular profile and cancer characteristics.</p>
-<p class="prose-p" style="font-size: 12.1pt; line-height: 1.48; margin-bottom: 0px;">Doctors prescribe advanced <strong>targeted pharmacotherapy</strong> drugs that block the specific molecular proteins feeding the tumour, halting cancer progression without destroying healthy blood cells. Alongside this, <strong>targeted immunotherapy</strong> medications unmask cancer cells, training the patient’s own immune system to identify and destroy malignant tumours, significantly extending life expectancy for patients with advanced lung cancer across NHS hospitals.</p>
+              <p class="prose-p" style="font-size: 12.25pt; line-height: 1.53; margin-bottom: 5.3px;">Decoding the <strong>human genome</strong> in 2003 also shifted advanced lung-cancer treatment beyond blunt chemotherapy toward precision genetic oncology. Hospital pathologists routinely sequenced tumour biopsy <strong>DNA</strong> to identify specific <strong>genetic mutations</strong> that stimulated tumour growth, such as EGFR or ALK faults. Oncologists could then match daily oral tablets to each patient's exact cellular cancer profile.</p>
+<p class="prose-p" style="font-size: 12.25pt; line-height: 1.53; margin-bottom: 0px;">Targeted <strong>genetic drugs</strong> blocked specific tumour-feeding proteins, halting cancer progression without destroying healthy blood cells or immune defences like older chemotherapy. Patients suffered far fewer harsh side effects during recovery. Alongside them, targeted <strong>immunotherapy</strong> drips unmasked disguised malignant cells by training the patient's own immune system to identify and destroy malignant tumours, extending survival across NHS wards.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How do DNA sequencing and immunotherapy improve on blunt chemotherapy?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
               <span class="block-title">Government Statutory Action: Legislation &amp; Prevention Campaigns</span>
-              <span class="block-date">1965–2016</span>
+              <span class="block-date">Government Bans &amp; Law</span>
             </div>
-            <div class="spread-stage-q">“Why did Britain pass the 2007 smoking ban and 2016 plain-pack laws?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.1pt; line-height: 1.48; margin-bottom: 5px;">While high-tech oncology improved survival rates, the British government recognised that prevention was vastly more effective than attempting to cure advanced disease. The decisive legislative breakthrough was the landmark <strong>2007 smoking ban</strong>, prohibiting smoking in all enclosed workplaces, restaurants, and public transport across England, virtually eliminating deadly secondhand smoke exposure and encouraging thousands of citizens to quit permanently.</p>
-<p class="prose-p" style="font-size: 12.1pt; line-height: 1.48; margin-bottom: 0px;">Parliament reinforced prevention through <strong>standardised plain tobacco packaging (2016)</strong>, replacing branded logos with standardised drab olive boxes covered in graphic health warnings. Looking ahead, statutory initiatives like the proposed <strong>smoke-free generation law</strong> aim to raise the legal smoking age annually, proving that government legislation and public health education remain the most decisive weapons against lung cancer.</p>
+              <p class="prose-p" style="font-size: 12.25pt; line-height: 1.53; margin-bottom: 5.3px;">High mortality once lung cancer spread convinced Whitehall to pair hospital technology with firm <strong>government action</strong>, since prevention was vastly more effective than attempting to cure advanced disease. Following earlier television and print cigarette ad bans, England's landmark <strong>2007 smoking ban</strong> outlawed smoking in all enclosed workplaces, restaurants, and public transport. Passive cigarette smoke vanished from pubs overnight.</p>
+<p class="prose-p" style="font-size: 12.25pt; line-height: 1.53; margin-bottom: 0px;">In <strong>2016</strong>, Parliament enforced drab standardised <strong>plain tobacco packaging</strong> covered in graphic health warnings to strip away youth brand appeal, alongside banning smoking inside cars carrying children. Backed by a proposed <strong>smoke-free generation</strong> law raising the legal smoking age annually, stopping young people lighting their first cigarette remained Britain's strongest public-health defence.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did Britain pass the 2007 smoking ban and 2016 plain-pack laws?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 05 (Part II): Case Study 2: Public Health &amp; The Fight Against Lung Cancer · Stages 3–5</span>
+      <span>The History Revision Hub · Enquiry 05: Case Study 2: Public Health &amp; The Fight Against Lung Cancer</span>
       <span class="pg">Page 13 / 16</span>
     </footer>
   </section>

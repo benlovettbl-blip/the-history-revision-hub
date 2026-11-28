@@ -3,9 +3,9 @@
 
 export const NARRATIVE_FRAMINGS = {
   "subtopic_1_1": [
-    "**Legal Baseline:** The 1896 *Plessy v. Ferguson* Supreme Court ruling legalized segregation under the 'separate but equal' doctrine.",
+    "**Legal Baseline:** The 1896 *Plessy v. Ferguson* Supreme Court ruling legalised segregation under the 'separate but equal' doctrine.",
     "**Systemic Barriers:** Southern states enforced Jim Crow segregation in all public facilities and systematically denied voting rights through literacy tests and poll taxes.",
-    "**Active Challenge:** In response to this oppression, early organizations emerged: the NAACP focused on legal litigation, while CORE pioneered non-violent direct action."
+    "**Active Challenge:** In response to this oppression, early organisations emerged: the NAACP focused on legal litigation, while CORE pioneered non-violent direct action."
   ],
   "subtopic_1_2": [
     "**Legal Victory:** In 1954, the NAACP won the landmark *Brown v. Board of Education* case, declaring segregated public education unconstitutional.",
@@ -13,13 +13,13 @@ export const NARRATIVE_FRAMINGS = {
     "**Federal Enforcement:** The crisis forced President Eisenhower to deploy the 101st Airborne Division, demonstrating that federal military power was necessary to enforce civil rights."
   ],
   "subtopic_1_3": [
-    "**Grassroots Spark:** Following Rosa Parks' arrest on December 1, 1955, the Black community of Montgomery organized a unified boycott of city buses.",
+    "**Grassroots Spark:** Following Rosa Parks' arrest on December 1, 1955, the Black community of Montgomery organised a unified boycott of city buses.",
     "**MLK's Rise:** Under the leadership of Martin Luther King Jr., the Montgomery Improvement Association sustained the boycott for 381 days despite bombings and threats.",
-    "**Legal Success:** In 1956, the Supreme Court ruled transit segregation unconstitutional in *Browder v. Gayle*, proving the effectiveness of organized economic boycotts."
+    "**Legal Success:** In 1956, the Supreme Court ruled transit segregation unconstitutional in *Browder v. Gayle*, proving the effectiveness of organised economic boycotts."
   ],
   "subtopic_1_4": [
     "**White Backlash:** Early integration victories provoked a fierce white backlash, leading to the signing of the 'Southern Manifesto' by over 100 politicians.",
-    "**Vigilante Action:** White Citizens' Councils weaponized economic retaliation, while the KKK launched violent bombings to intimidate civil rights activists.",
+    "**Vigilante Action:** White Citizens' Councils weaponised economic retaliation, while the KKK launched violent bombings to intimidate civil rights activists.",
     "**Federal Response:** Despite a record 24-hour filibuster by Senator Strom Thurmond, Congress passed the Civil Rights Acts of 1957 and 1960 to protect voting rights."
   ],
   "subtopic_2_1": [
@@ -35,7 +35,7 @@ export const NARRATIVE_FRAMINGS = {
   "subtopic_2_3": [
     "**Ideological Shift:** Frustrated by slow economic progress and persistent police brutality, some Black activists began to reject non-violent integration.",
     "**Malcolm X's Voice:** Malcolm X championed Black nationalism, self-reliance, and the right to self-defense 'by any means necessary' before his 1965 assassination.",
-    "**Black Panthers:** Founded in 1966, the Black Panther Party institutionalized the 'Black Power' slogan, organizing armed neighborhood patrols and community programs."
+    "**Black Panthers:** Founded in 1966, the Black Panther Party institutionalised the 'Black Power' slogan, organising armed neighbourhood patrols and community programmes."
   ],
   "subtopic_2_4": [
     "**Urban Explosions:** Between 1965 and 1967, deep socio-economic grievances sparked massive urban riots in cities like Watts and Detroit.",
@@ -44,8 +44,8 @@ export const NARRATIVE_FRAMINGS = {
   ],
   "subtopic_3_1": [
     "**Cold War Containment:** Following the 1954 Geneva Accords partitioning Vietnam, the US committed to blocking communist expansion in Southeast Asia.",
-    "**Domino Theory:** President Eisenhower warned that if Vietnam fell to communism, neighboring nations would collapse like dominos.",
-    "**Diem's Failures:** The US backed Ngo Dinh Diem's corrupt anti-communist regime, but his persecution of Buddhists fueled support for the Vietcong, leading to his 1963 coup."
+    "**Domino Theory:** President Eisenhower warned that if Vietnam fell to communism, neighbouring nations would collapse like dominos.",
+    "**Diem's Failures:** The US backed Ngo Dinh Diem's corrupt anti-communist regime, but his persecution of Buddhists fuelled support for the Vietcong, leading to his 1963 coup."
   ],
   "subtopic_3_2": [
     "**Military Vacuum:** The coup against Diem left South Vietnam politically unstable, allowing the communist Vietcong insurgency to gain rapid ground.",
@@ -54,8 +54,8 @@ export const NARRATIVE_FRAMINGS = {
   ],
   "subtopic_3_3": [
     "**Attrition Doctrine:** General Westmoreland pursued a war of attrition, deploying 'Search and Destroy' missions to kill enemy forces and count bodies.",
-    "**Guerrilla Tactics:** The Vietcong neutralized US tech superiority by avoiding large-scale battles, blending with civilians, and using tunnel networks and booby traps.",
-    "**Chemical Warfare:** US forces sprayed Agent Orange defoliant and dropped Napalm, which alienated Vietnamese peasants and fueled anti-US propaganda."
+    "**Guerrilla Tactics:** The Vietcong neutralised US tech superiority by avoiding large-scale battles, blending with civilians, and using tunnel networks and booby traps.",
+    "**Chemical Warfare:** US forces sprayed Agent Orange defoliant and dropped Napalm, which alienated Vietnamese peasants and fuelled anti-US propaganda."
   ],
   "subtopic_3_4": [
     "**Nixon's Promise:** Elected in 1968, President Nixon promised 'Peace with Honor' and introduced 'Vietnamization' to train the ARVN to fight alone.",
@@ -87,22 +87,22 @@ export const NARRATIVE_FRAMINGS = {
 export const SYNTHESIS_CHALLENGES = {
   "subtopic_1_1": {
     "front": "Synthesis Challenge: Based on the facts reviewed in this deck, which factor was the greatest obstacle to Black Americans achieving civil rights in the early 1950s: legal Jim Crow laws or voter disenfranchisement?",
-    "back": "### Model Synthesis Guide\n\n* **Jim Crow Laws:** Legally segregated public spaces, transit, and schools, creating constant physical and psychological barriers that institutionalized Black Americans as second-class citizens.\n* **Voter Disenfranchisement:** The use of poll taxes, literacy tests, and violent intimidation. This was the *primary* obstacle because it denied Black citizens the democratic power to elect sympathetic judges, sheriffs, and officials, locking the political system under white supremacist control.\n* **Synthesis Conclusion:** While Jim Crow was the visible face of oppression, **voter disenfranchisement was the structural foundation** that made it impossible to challenge segregation locally, forcing the NAACP to bypass local politics and sue in federal courts."
+    "back": "### Model Synthesis Guide\n\n* **Jim Crow Laws:** Legally segregated public spaces, transit, and schools, creating constant physical and psychological barriers that institutionalised Black Americans as second-class citizens.\n* **Voter Disenfranchisement:** The use of poll taxes, literacy tests, and violent intimidation. This was the *primary* obstacle because it denied Black citizens the democratic power to elect sympathetic judges, sheriffs, and officials, locking the political system under white supremacist control.\n* **Synthesis Conclusion:** While Jim Crow was the visible face of oppression, **voter disenfranchisement was the structural foundation** that made it impossible to challenge segregation locally, forcing the NAACP to bypass local politics and sue in federal courts."
   },
   "subtopic_1_2": {
     "front": "Synthesis Challenge: Looking back at this deck, to what extent did the Little Rock crisis prove that the *Brown v. Board* ruling was a success or a failure for the civil rights movement?",
     "back": "### Model Synthesis Guide\n\n* **Evidence of Success:** *Brown* established the vital legal precedent that segregation was unconstitutional, giving the federal government the legal authority and duty to intervene when local states rebelled.\n* **Evidence of Failure/Limits:** *Brown* lacked enforcement teeth ('with all deliberate speed'), enabling Southern Governors like Faubus to directly defy court orders. The crisis also led to the 'Lost Year' when schools were closed rather than integrated.\n* **Synthesis Conclusion:** *Brown* was a **legal triumph but a practical failure** until federal executive power (the 101st Airborne) was deployed. Little Rock proved that court victories were meaningless in the South without active federal enforcement."
   },
   "subtopic_1_3": {
-    "front": "Synthesis Challenge: Which was more critical to the success of the Montgomery Bus Boycott: the internal community organization (carpools/solidarity) or external legal intervention (*Browder v. Gayle*)?",
-    "back": "### Model Synthesis Guide\n\n* **Community Organization:** The MIA coordinated 300+ carpools and sustained 90%+ community solidarity for 381 days. This applied intense economic pressure by depriving the bus company of 70% of its passengers.\n* **Legal Intervention:** The Supreme Court's ruling in *Browder v. Gayle* was the formal mechanism that declared bus segregation unconstitutional, legally forcing the city of Montgomery to capitulate.\n* **Synthesis Conclusion:** Both were essential, but **community organization was the true engine of success**. Without the sustained, disciplined economic pressure of the boycott, the NAACP would have had no case to argue, and Montgomery would have ignored the legal ruling."
+    "front": "Synthesis Challenge: Which was more critical to the success of the Montgomery Bus Boycott: the internal community organisation (carpools/solidarity) or external legal intervention (*Browder v. Gayle*)?",
+    "back": "### Model Synthesis Guide\n\n* **Community Organisation:** The MIA coordinated 300+ carpools and sustained 90%+ community solidarity for 381 days. This applied intense economic pressure by depriving the bus company of 70% of its passengers.\n* **Legal Intervention:** The Supreme Court's ruling in *Browder v. Gayle* was the formal mechanism that declared bus segregation unconstitutional, legally forcing the city of Montgomery to capitulate.\n* **Synthesis Conclusion:** Both were essential, but **community organisation was the true engine of success**. Without the sustained, disciplined economic pressure of the boycott, the NAACP would have had no case to argue, and Montgomery would have ignored the legal ruling."
   },
   "subtopic_1_4": {
     "front": "Synthesis Challenge: Based on the opposition tactics in this deck, was political obstruction (filibusters/Manifesto) or grassroots white terror (KKK/WCC) a more effective barrier to civil rights progress?",
-    "back": "### Model Synthesis Guide\n\n* **Political Obstruction:** Southern congressmen used the filibuster (e.g., Thurmond's 24-hour speech) and the Southern Manifesto to dilute and delay civil rights laws, weaponizing state power.\n* **Grassroots Terror:** The KKK used bombs and violence to physically threaten lives, while White Citizens' Councils fired Black activists and foreclosed their mortgages, applying economic terror.\n* **Synthesis Conclusion:** **Grassroots white terror was more immediately destructive** on the ground, but **political obstruction was more structurally effective** because it allowed a minority of Southern segregationists to delay federal civil rights legislation for years."
+    "back": "### Model Synthesis Guide\n\n* **Political Obstruction:** Southern congressmen used the filibuster (e.g., Thurmond's 24-hour speech) and the Southern Manifesto to dilute and delay civil rights laws, weaponising state power.\n* **Grassroots Terror:** The KKK used bombs and violence to physically threaten lives, while White Citizens' Councils fired Black activists and foreclosed their mortgages, applying economic terror.\n* **Synthesis Conclusion:** **Grassroots white terror was more immediately destructive** on the ground, but **political obstruction was more structurally effective** because it allowed a minority of Southern segregationists to delay federal civil rights legislation for years."
   },
   "subtopic_2_1": {
-    "front": "Synthesis Challenge: Reflecting on the Greensboro sit-ins and Freedom Rides, did young student activists or established organizations like the NAACP drive civil rights progress more effectively in the early 1960s?",
+    "front": "Synthesis Challenge: Reflecting on the Greensboro sit-ins and Freedom Rides, did young student activists or established organisations like the NAACP drive civil rights progress more effectively in the early 1960s?",
     "back": "### Model Synthesis Guide\n\n* **Student Activists (SNCC/CORE):** Pioneered high-risk non-violent direct action (lunch counters, interstate buses) to expose Southern brutality on national television, forcing immediate crises.\n* **Established Groups (NAACP):** Provided vital legal defense, funding, and coordination, bailing out arrested students and arguing their constitutional cases in federal courts.\n* **Synthesis Conclusion:** **Young student activists were the primary drivers** of progress because their direct-action methods forced federal intervention, while the NAACP played a crucial supporting role by securing their legal protection."
   },
   "subtopic_2_2": {
@@ -135,7 +135,7 @@ export const SYNTHESIS_CHALLENGES = {
   },
   "subtopic_4_1": {
     "front": "Synthesis Challenge: Based on the events in this deck, did the Tet Offensive or the home front revelations (My Lai/draft) do more to make the Vietnam War unwinnable for the United States?",
-    "back": "### Model Synthesis Guide\n\n* **Tet Offensive (1968):** A massive military failure for the communists but a psychological victory. It shattered US government claims of imminent victory and created the 'credibility gap.'\n* **Home Front Revelations:** My Lai exposed moral decay in the US military, while the draft lottery forced ordinary middle-class youths to risk their lives, fueling massive campus protests.\n* **Synthesis Conclusion:** The **Tet Offensive was the decisive turning point**. It proved that military containment was failing, forcing Johnson to halt escalation and set the US on the path to withdrawal."
+    "back": "### Model Synthesis Guide\n\n* **Tet Offensive (1968):** A massive military failure for the communists but a psychological victory. It shattered US government claims of imminent victory and created the 'credibility gap.'\n* **Home Front Revelations:** My Lai exposed moral decay in the US military, while the draft lottery forced ordinary middle-class youths to risk their lives, fuelling massive campus protests.\n* **Synthesis Conclusion:** The **Tet Offensive was the decisive turning point**. It proved that military containment was failing, forcing Johnson to halt escalation and set the US on the path to withdrawal."
   },
   "subtopic_4_2": {
     "front": "Synthesis Challenge: Reflecting on the Silent Majority, did domestic division at home play a greater role in ending US involvement in Vietnam than military failure in the field?",
@@ -182,7 +182,7 @@ export const EXPLANATION_SPLITS = {
     "significance": "His actions directly defied a federal court order, precipitating a major constitutional crisis over state rights versus federal authority."
   },
   "q_1_2_s5": {
-    "context": "President Eisenhower federalized the Arkansas National Guard and deployed 1,200 soldiers from the elite 101st Airborne Division to patrol the school.",
+    "context": "President Eisenhower federalised the Arkansas National Guard and deployed 1,200 soldiers from the elite 101st Airborne Division to patrol the school.",
     "significance": "This intervention proved that the federal government was prepared to use military force to uphold civil rights laws and desegregation orders against local state resistance."
   },
   "q_1_3_s1": {
@@ -208,7 +208,7 @@ export const EXPLANATION_SPLITS = {
     "significance": "This launched a massive wave of student-led sit-ins across the South, demonstrating the power of youth-driven non-violent direct action."
   },
   "q_2_1_s3": {
-    "context": "The Freedom Rides were bus trips organized by CORE in 1961 to test the desegregation of interstate buses and terminals in the Deep South.",
+    "context": "The Freedom Rides were bus trips organised by CORE in 1961 to test the desegregation of interstate buses and terminals in the Deep South.",
     "significance": "The riders faced extreme violence and firebombings, which forced the federal government to intervene and actively ban transit terminal segregation."
   },
   "q_2_2_s1": {
@@ -234,7 +234,7 @@ export const EXPLANATION_SPLITS = {
     "significance": "Fearful of a landslide communist victory by Ho Chi Minh, the US supported Ngo Dinh Diem's refusal to hold the elections, dividing the nation."
   },
   "q_3_1_s4": {
-    "context": "The Domino Theory was the Cold War belief that if one Southeast Asian nation fell to communism, neighboring nations would follow.",
+    "context": "The Domino Theory was the Cold War belief that if one Southeast Asian nation fell to communism, neighbouring nations would follow.",
     "significance": "This containment doctrine blinded US presidents, leading them to support corrupt dictators and steadily increase military involvement in Vietnam."
   },
   "q_3_2_s2": {
@@ -247,7 +247,7 @@ export const EXPLANATION_SPLITS = {
   },
   "q_3_3_s1": {
     "context": "Vietcong guerrilla tactics included avoiding pitched battles, hiding in tunnel networks, and deploying deadly booby traps.",
-    "significance": "These tactics neutralized US technological superiority, created constant psychological terror, and severely wore down US soldier morale."
+    "significance": "These tactics neutralised US technological superiority, created constant psychological terror, and severely wore down US soldier morale."
   },
   "q_3_3_s10": {
     "context": "The Tet Offensive was a massive coordinated surprise attack launched by communist forces on 100+ cities in January 1968.",
@@ -265,7 +265,7 @@ export const EXPLANATION_SPLITS = {
   },
   "q_4_1_s2": {
     "context": "Ohio National Guardsmen opened fire on unarmed students protesting Nixon's invasion of Cambodia, killing four and wounding nine.",
-    "significance": "The tragedy shocked the nation, polarizing public opinion and triggering a nationwide student strike of over 4 million students."
+    "significance": "The tragedy shocked the nation, polarising public opinion and triggering a nationwide student strike of over 4 million students."
   },
   "q_4_1_s4": {
     "context": "Protesters publicly destroyed draft cards at major campus rallies, often coordinated by the Students for a Democratic Society (SDS).",
@@ -285,7 +285,7 @@ export const EXPLANATION_SPLITS = {
   },
   "q_4_2_s1": {
     "context": "The Silent Majority was President Nixon's term for moderate, conservative Americans who supported the government and opposed anti-war protests.",
-    "significance": "Nixon successfully mobilized this group to counter anti-war demonstrations, securing a landslide political re-election in 1972."
+    "significance": "Nixon successfully mobilised this group to counter anti-war demonstrations, securing a landslide political re-election in 1972."
   },
   "q_4_3_s5": {
     "context": "The Paris Peace Accords were signed in January 1973, establishing a ceasefire and withdrawing all remaining US combat forces.",
@@ -462,7 +462,7 @@ export const ELABORATIVE_INTERROGATIONS = {
   "q_1_3_s2": "Why was King's appeal to non-violence and Christian love essential to keeping the 381-day boycott peaceful?",
   "q_1_4_s1": "Why did Southern congressmen write a Manifesto instead of ignoring the Brown ruling altogether?",
   "q_1_4_s2": "How was economic intimidation by the WCC just as effective as violent terror by the KKK?",
-  "q_2_1_s1": "How did sit-ins at Woolworth's counters weaponize private business spaces to expose public discrimination?",
+  "q_2_1_s1": "How did sit-ins at Woolworth's counters weaponise private business spaces to expose public discrimination?",
   "q_2_1_s2": "Why did Freedom Riders deliberately target interstate buses that crossed state lines rather than local transit?",
   "q_2_2_s1": "Why did Bull Connor's use of police dogs on children fail as a containment strategy for the protests?",
   "q_2_2_s3": "If a critic argues that the Civil Rights Act of 1964 ended all forms of discrimination, what did it leave unresolved?",

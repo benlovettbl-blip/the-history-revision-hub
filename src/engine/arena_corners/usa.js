@@ -109,7 +109,7 @@ export const USA_CORNERS = {
         corner: "Corner 1", location: "Front Left", color: "#dc2626", bg: "#fef2f2", border: "#fca5a5", badgeBg: "#fee2e2",
         label: "RACIAL TERROR & MURDER",
         title: "The KKK & The Murder of Emmett Till (August 1955)",
-        detail: "The brutal murder of fourteen-year-old Emmett Till in Mississippi—and the 67-minute acquittal of Roy Bryant and J. W. Milam by an all-white jury—exposed lethal impunity, though Mamie Till's open-casket funeral galvanized national outrage.",
+        detail: "The brutal murder of fourteen-year-old Emmett Till in Mississippi—and the 67-minute acquittal of Roy Bryant and J. W. Milam by an all-white jury—exposed lethal impunity, though Mamie Till's open-casket funeral galvanised national outrage.",
         starter: "&ldquo;Our corner was decisive because lynching and all-white jury acquittals showed violent racists could murder Black citizens without punishment...&rdquo;"
       },
       {
@@ -262,7 +262,7 @@ export const USA_CORNERS = {
         corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
         label: "KING'S ASSASSINATION (1968)",
         title: "Memphis Murder, 100-City Riots & Shift to 1970s Politics",
-        detail: "James Earl Ray's murder of MLK on 4 April 1968 sparked riots in over 100 cities, helped pass the 1968 Fair Housing Act, yet fueled white 'law-and-order' backlash as Vietnam drained funding.",
+        detail: "James Earl Ray's murder of MLK on 4 April 1968 sparked riots in over 100 cities, helped pass the 1968 Fair Housing Act, yet fuelled white 'law-and-order' backlash as Vietnam drained funding.",
         starter: "&ldquo;Our corner was decisive because King's assassination robbed the movement of its unifying leader and triggered white backlash despite the 1968 Fair Housing Act...&rdquo;"
       }
     ]
@@ -526,7 +526,7 @@ export const USA_CORNERS = {
         corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
         label: "HOME FRONT & COST",
         title: "$168 Billion Cost, 58,000 US Dead, Media & Anti-War Pressure",
-        detail: "Spending $168 billion fueled inflation and killed Great Society spending, while 58,220 US deaths, TV coverage, and mass protest broke Washington's political will to continue.",
+        detail: "Spending $168 billion fuelled inflation and killed Great Society spending, while 58,220 US deaths, TV coverage, and mass protest broke Washington's political will to continue.",
         starter: "&ldquo;Our corner was decisive because America was never defeated in a major pitched battle—it lost the political and financial will to keep fighting at home...&rdquo;"
       }
     ]

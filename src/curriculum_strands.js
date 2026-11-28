@@ -74,7 +74,7 @@ export const CANONICAL_ALL_THROUGH_UNITS = [
   { unitId: 'water_and_sanitation', phase: 'KS3', cohort: 'Year 7', displayTitle: 'Water & Sanitation Through Time (1250–Present)' },
   { unitId: 'medieval_england', phase: 'KS3', cohort: 'Year 7', displayTitle: 'Medieval England (1066–1485)' },
   { unitId: 'monarchy_religion_power', phase: 'KS3', cohort: 'Year 8', displayTitle: 'Crown, Church & Parliament (1517–1689)' },
-  { unitId: 'first_british_empire', phase: 'KS3', cohort: 'Year 8', displayTitle: 'The First British Empire (1600–1783)' },
+  { unitId: 'first_british_empire', phase: 'KS3', cohort: 'Year 8', displayTitle: 'The First British Empire (1600–1838)' },
   { unitId: 'industrialisation_and_empire', phase: 'KS3', cohort: 'Year 8', displayTitle: 'Industrialisation, Empire & Power (1750–1900)' },
   { unitId: 'second_british_empire', phase: 'KS3', cohort: 'Year 8', displayTitle: 'The Second British Empire (1783–1914)' },
   { unitId: 'australia', phase: 'KS3', cohort: 'Year 8', displayTitle: 'Invasion & Survival in Australia (1770–1901)' },
@@ -84,9 +84,10 @@ export const CANONICAL_ALL_THROUGH_UNITS = [
   { unitId: 'cold_war', phase: 'KS3', cohort: 'Year 9', displayTitle: 'The Cold War (1945–1991)' },
   { unitId: 'post_war_britain', phase: 'KS3', cohort: 'Year 9', displayTitle: 'Rights, Protest & Post-War Britain (1945–1990s)' },
 
-  // Key Stage 4 / GCSE (6 Courses)
+  // Key Stage 4 / GCSE (7 Edexcel Courses)
   { unitId: 'edexcel_medicine', phase: 'GCSE', cohort: 'Paper 1 (Y10–11)', displayTitle: 'Medicine in Britain & Western Front (c1250–Present)' },
   { unitId: 'eee', phase: 'GCSE', cohort: 'Paper 2B (Y10–11)', displayTitle: 'Early Elizabethan England (1558–1588)' },
+  { unitId: 'american_west', phase: 'GCSE', cohort: 'Paper 2P (Y10–11)', displayTitle: 'The American West (c1835–c1895)' },
   { unitId: 'gcse_cold_war', phase: 'GCSE', cohort: 'Paper 2P (Y10–11)', displayTitle: 'Superpower Relations & Cold War (1941–1991)' },
   { unitId: 'cme_new', phase: 'GCSE', cohort: 'Paper 2P (Y10–11)', displayTitle: 'Conflict in the Middle East (1945–1995)' },
   { unitId: 'weimar_nazi_germany', phase: 'GCSE', cohort: 'Paper 3 (Y10–11)', displayTitle: 'Weimar & Nazi Germany (1918–1939)' },
@@ -568,31 +569,31 @@ export const UNIT_THEMATIC_STRANDS = {
   first_british_empire: [
     {
       id: 'sovereignty_state_power',
-      title: 'Colonial Charters to American Independence',
+      title: 'Charters, Independence & Westminster Law',
       color: '#1e3a8a',
-      trajectory: 'Jamestown & Thirteen Colonies → East India Company rule in Bengal → 1776 Declaration of Independence (L1, L2, L5)',
-      lessonsCovered: [1, 2, 5],
+      trajectory: 'Royal charters & Bengal Diwani → 1776 American independence → 1807 & 1833 parliamentary abolition acts (L1, L4, L5, L6, L7)',
+      lessonsCovered: [1, 4, 5, 6, 7],
     },
     {
       id: 'trade_technology_empire',
-      title: 'Mercantilism, EIC & Transatlantic Trade',
+      title: 'Mercantilism, Sugar & The £20m Payout',
       color: '#0369a1',
-      trajectory: 'Joint-stock monopolies → Plassey & Bengal Diwani taxation → Atlantic plantation commodities (L1, L2, L3)',
-      lessonsCovered: [1, 2, 3],
+      trajectory: 'Joint-stock monopolies → Plassey & Atlantic slave economy → £20m slaveholder compensation in 1833 (L1, L2, L3, L7)',
+      lessonsCovered: [1, 2, 3, 7],
     },
     {
       id: 'ideology_faith_causation',
-      title: 'Enlightenment Liberty vs Racial Slavery',
+      title: 'Enlightenment Liberty vs Racial Chattel Law',
       color: '#b91c1c',
-      trajectory: 'Puritan & mercantile colonisation ideas → Racialised plantation codes vs Enlightenment natural rights (L1, L3, L5)',
-      lessonsCovered: [1, 3, 5],
+      trajectory: 'Zong insurance law & plantation codes vs 1776 natural rights, Equiano’s memoir & 1.3m abolitionist petitions (L2, L3, L5, L6, L7)',
+      lessonsCovered: [2, 3, 5, 6, 7],
     },
     {
       id: 'resistance_agency_rights',
-      title: 'Indigenous, Enslaved & Colonial Resistance',
+      title: 'Maroon, Haitian & Enslaved Resistance',
       color: '#15803d',
-      trajectory: 'Indigenous diplomacy & conflict → Maroon wars, Equiano & enslaved resistance → 1773–83 American Revolution (L1, L4, L5)',
-      lessonsCovered: [1, 4, 5],
+      trajectory: 'Queen Nanny’s Maroons & Black Loyalists → Louverture’s Haiti & Sam Sharpe’s Baptist War forcing 1838 freedom (L3, L4, L5, L6, L7)',
+      lessonsCovered: [3, 4, 5, 6, 7],
     },
   ],
 
@@ -1030,6 +1031,37 @@ export const UNIT_THEMATIC_STRANDS = {
       color: '#15803d',
       trajectory: 'Rosa Parks, Greensboro sit-ins, Freedom Riders & Selma → Student, draft-resistance, Kent State & veteran peace movements (KT1, KT2, KT4)',
       lessonsCovered: [1, 2, 4],
+    },
+  ],
+
+  american_west: [
+    {
+      id: 'sovereignty_state_power',
+      title: 'Federal Expansion, Broken Treaties, Lawmen & Range Wars',
+      color: '#1e3a8a',
+      trajectory: '1834 Permanent Indian Frontier & 1851/1868 Fort Laramie Treaties → frontier marshals & vigilance committees → OK Corral, Johnson County War & 1887 Dawes Act (L3, L4, L7, L8, L10, L12)',
+      lessonsCovered: [3, 4, 7, 8, 10, 12],
+    },
+    {
+      id: 'trade_technology_empire',
+      title: 'Oregon Trail, Transcontinental Railroads, Ranching & Dry Farming',
+      color: '#0369a1',
+      trajectory: '1836 Oregon Trail & 1849 Gold Rush → 1862 Homestead/Railroad Acts, Goodnight/McCoy/Iliff cattle boom → wind pumps, barbed wire & 1886–87 end of open range (L2, L5, L6, L9)',
+      lessonsCovered: [2, 5, 6, 9],
+    },
+    {
+      id: 'ideology_faith_causation',
+      title: 'Sacred Land Worldviews vs Manifest Destiny & Assimilation',
+      color: '#b91c1c',
+      trajectory: 'Plains reverence for Wakan Tanka & Pahá Sápa (Black Hills) vs white Manifest Destiny & Mormon Zion → Wovoka’s 1889 Ghost Dance vs Carlisle boarding schools (L1, L2, L11, L12)',
+      lessonsCovered: [1, 2, 11, 12],
+    },
+    {
+      id: 'resistance_agency_rights',
+      title: 'Indigenous Resistance, Exodusters & Diverse Frontier Lives',
+      color: '#15803d',
+      trajectory: 'Red Cloud’s War (1866–68) & Little Bighorn / Greasy Grass (1876) → Black cowboys, Chinese railway crews & 1879 Kansas Exodusters → Wounded Knee (1890) & Zitkála-Šá (L1, L5, L6, L8, L9, L11, L12)',
+      lessonsCovered: [1, 5, 6, 8, 9, 11, 12],
     },
   ],
 };

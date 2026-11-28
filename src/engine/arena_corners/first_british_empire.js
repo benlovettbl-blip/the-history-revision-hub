@@ -1,6 +1,6 @@
 /**
- * ARENA CORNERS: The First British Empire c1600–1783 (first_british_empire)
- * Complete 5-lesson KS3 specification alignment.
+ * ARENA CORNERS: The First British Empire c1600–1838 (first_british_empire)
+ * Complete 7-lesson KS3 specification alignment.
  */
 export const FIRST_BRITISH_EMPIRE_CORNERS = {
   lesson_1: {
@@ -11,7 +11,7 @@ export const FIRST_BRITISH_EMPIRE_CORNERS = {
         label: "POLITICAL TREACHERY",
         title: "Robert Clive's Bribe of Mir Jafar at Plassey",
         detail: "Clive secretly conspired with the Nawab's chief commander Mir Jafar, who kept one-third of the Bengal army completely inactive during the battle in exchange for the throne.",
-        starter: "&ldquo;Our corner was decisive because Clive's bribery of Mir Jafar paralyzed the Nawab's largest division and won the battle without major fighting...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because Clive's bribery of Mir Jafar paralysed the Nawab's largest division and won the battle without major fighting...&rdquo;"
       },
       {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
@@ -37,35 +37,35 @@ export const FIRST_BRITISH_EMPIRE_CORNERS = {
     ]
   },
   lesson_2: {
-    enquiry: "Which factor was MOST RESPONSIBLE for the abolition of the British slave trade in 1807?",
+    enquiry: "What was the MOST significant factor driving and exposing the Transatlantic Slave Trade by 1783?",
     corners: [
       {
         corner: "Corner 1", location: "Front Left", color: "#dc2626", bg: "#fef2f2", border: "#fca5a5", badgeBg: "#fee2e2",
-        label: "ENSLAVED RESISTANCE",
-        title: "The Haitian Revolution & Constant Slave Rebellions",
-        detail: "Toussaint Louverture's successful defeat of British and French armies in Haiti terrified British planters that continuing to import enslaved Africans would spark fatal island rebellions.",
-        starter: "&ldquo;Our corner was decisive because the terrifying reality of the Haitian Revolution convinced Britain that slave imports would trigger an unstoppable Caribbean race war...&rdquo;"
+        label: "ROYAL MONOPOLY",
+        title: "The Royal African Company (1672) & Asiento Contract (1713)",
+        detail: "Backed directly by King Charles II, the Duke of York, and the 1713 Treaty of Utrecht Asiento, the British state turned human trafficking into official royal policy.",
+        starter: "&ldquo;Our corner was decisive because royal charters and the 1713 Asiento put the full naval and legal might of the British Crown behind the slave trade...&rdquo;"
       },
       {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
-        label: "GRASSROOTS PETITIONS",
-        title: "Thomas Clarkson, Wedgwood & The Consumer Boycott",
-        detail: "Thomas Clarkson gathered chains and thumbscrews in a travelling box, while 300,000 British citizens boycotted slave-grown sugar in the world's first mass human rights campaign.",
-        starter: "&ldquo;Our corner was decisive because mass public petitions and the sugar boycott turned British public opinion irrevocably against the slave trade...&rdquo;"
+        label: "TRIANGULAR PROFITS",
+        title: "Bristol & Liverpool Ships Trading Guns, Iron & Cloth",
+        detail: "British port merchants grew immensely wealthy trading Birmingham muskets, iron bars, and textiles on the West African coast for captives sold in Caribbean sugar markets.",
+        starter: "&ldquo;Our corner was decisive because British port cities and factories made triple profits across every leg of the Atlantic Triangular Trade...&rdquo;"
       },
       {
         corner: "Corner 3", location: "Back Left", color: "#d97706", bg: "#fffbeb", border: "#fcd34d", badgeBg: "#fef3c7",
-        label: "AFRICAN FIRSTHAND VOICE",
-        title: "Olaudah Equiano & The Sons of Africa",
-        detail: "Equiano's bestselling 1789 autobiography provided undeniable firsthand proof of African humanity and the barbaric cruelty of the Middle Passage, destroying pro-slavery lies.",
-        starter: "&ldquo;Our corner was decisive because Equiano's powerful firsthand testimony shattered the racist myth that enslaved Africans were subhuman or contented...&rdquo;"
+        label: "CHATTEL LAW",
+        title: "Tight-Packing on the Middle Passage & Human Cargo Law",
+        detail: "English maritime and colonial law classified African captives as insured commercial cargo rather than human beings, enabling captains to chain hundreds below decks.",
+        starter: "&ldquo;Our corner was decisive because English commercial law dehumanised African captives as insurable cargo, making Middle Passage atrocities legally routine...&rdquo;"
       },
       {
         corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
-        label: "ECONOMIC DECLINE",
-        title: "Soil Exhaustion & Free-Market Capitalist Shift",
-        detail: "Economist Adam Smith argued free labour was cheaper than slave labour; overproduction of sugar and soil exhaustion in Jamaica made the slave trade less commercially vital to Britain.",
-        starter: "&ldquo;Our corner was decisive because the plantation economy was declining in profitability, allowing Parliament to abolish the trade without bankrupting Britain...&rdquo;"
+        label: "THE 1783 ZONG TRIAL",
+        title: "Olaudah Equiano & Granville Sharp Exposing the Zong Massacre",
+        detail: "When Liverpool slave-ship investors claimed £30 insurance per drowned captive in 1783, Equiano alerted Granville Sharp—turning a routine insurance lawsuit into a moral scandal.",
+        starter: "&ldquo;Our corner was decisive because Equiano and Sharp exposed the 1783 Zong courtroom outrage, proving English law valued insurance money above 133 human lives...&rdquo;"
       }
     ]
   },
@@ -121,7 +121,7 @@ export const FIRST_BRITISH_EMPIRE_CORNERS = {
       },
       {
         corner: "Corner 3", location: "Back Left", color: "#d97706", bg: "#fffbeb", border: "#fcd34d", badgeBg: "#fef3c7",
-        label: "MILITARY COERCION",
+        label: "MILITARY FORCE",
         title: "The Boston Massacre (1770) & Quartering of Troops",
         detail: "Stationing redcoats in colonial towns and the killing of five civilian protesters at the Boston Massacre convinced Americans that Britain ruled through military tyranny.",
         starter: "&ldquo;Our corner was decisive because the Boston Massacre proved Britain was prepared to use standing armies to shoot unarmed colonial citizens...&rdquo;"
@@ -130,7 +130,7 @@ export const FIRST_BRITISH_EMPIRE_CORNERS = {
         corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
         label: "SONS OF LIBERTY",
         title: "Radical Propaganda & The Boston Tea Party",
-        detail: "Samuel Adams organized tavern committees, tarred and feathered tax collectors, and coordinated the dumping of 342 chests of tea into Boston Harbor to make compromise impossible.",
+        detail: "Samuel Adams organised tavern committees, tarred and feathered tax collectors, and coordinated the dumping of 342 chests of tea into Boston Harbor to make compromise impossible.",
         starter: "&ldquo;Our corner was decisive because the Sons of Liberty deliberately escalated confrontations to force Britain into enacting tyrannical Coercive Acts...&rdquo;"
       }
     ]
@@ -167,6 +167,71 @@ export const FIRST_BRITISH_EMPIRE_CORNERS = {
         starter: "&ldquo;Our corner was decisive because Britain could capture cities but could never pacify or hold a vast, armed continent of rural rebellion...&rdquo;"
       }
     ]
+  },
+  lesson_6: {
+    enquiry: "Which force was MOST decisive in compelling Parliament to abolish the British slave trade in 1807?",
+    corners: [
+      {
+        corner: "Corner 1", location: "Front Left", color: "#dc2626", bg: "#fef2f2", border: "#fca5a5", badgeBg: "#fee2e2",
+        label: "HAITIAN REVOLUTION",
+        title: "Toussaint Louverture & Britain's 40,000 Casualties",
+        detail: "Haiti's victory shattered Pitt's Caribbean army and convinced MPs that importing fresh captives risked igniting an unstoppable revolution in Jamaica.",
+        starter: "&ldquo;Our corner was decisive because Haiti proved enslaved majorities could defeat European empires, making further slave imports militarily reckless...&rdquo;"
+      },
+      {
+        corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
+        label: "BLACK BRITISH TESTIMONY",
+        title: "Olaudah Equiano & The Sons of Africa (1789)",
+        detail: "Equiano's nine-edition bestselling autobiography and nationwide speaking tours placed unanswerable survivor truth directly before British voters and MPs.",
+        starter: "&ldquo;Our corner was decisive because Equiano's firsthand eyewitness voice demolished every racist pro-slavery excuse used by planters...&rdquo;"
+      },
+      {
+        corner: "Corner 3", location: "Back Left", color: "#d97706", bg: "#fffbeb", border: "#fcd34d", badgeBg: "#fef3c7",
+        label: "GRASSROOTS BOYCOTTS",
+        title: "Clarkson's Evidence, 519 Petitions & 300k Sugar Boycotters",
+        detail: "Ordinary women and families turned tea-tables into political weapons, flooding Westminster with 519 petitions in 1792 alone.",
+        starter: "&ldquo;Our corner was decisive because 300,000 sugar-boycotting households turned abolition into an unstoppable mass movement across Britain...&rdquo;"
+      },
+      {
+        corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
+        label: "WESTMINSTER STRATEGY",
+        title: "Wilberforce's Persistence & Stephen's 1806 Wartime Bill",
+        detail: "Only Members of Parliament could change statute law, and James Stephen's clever 1806 Foreign Slave Trade Bill broke the West India Lobby's blockade.",
+        starter: "&ldquo;Our corner was decisive because public outrage still needed Wilberforce and Stephen's parliamentary tactics to pass legal statute in 1807...&rdquo;"
+      }
+    ]
+  },
+  lesson_7: {
+    enquiry: "What was the MOST decisive factor behind full British Caribbean emancipation by 1 August 1838?",
+    corners: [
+      {
+        corner: "Corner 1", location: "Front Left", color: "#dc2626", bg: "#fef2f2", border: "#fca5a5", badgeBg: "#fee2e2",
+        label: "CARIBBEAN UPRISINGS",
+        title: "Sam Sharpe's 60,000-Strong Jamaican Baptist War (1831–32)",
+        detail: "Following Demerara (1823), Sharpe's massive Christmas strike convinced British ministers that holding down enslaved workers by military force was impossible.",
+        starter: "&ldquo;Our corner was decisive because Sam Sharpe's 60,000 strikers proved to London that delaying emancipation guaranteed island-wide war...&rdquo;"
+      },
+      {
+        corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
+        label: "WOMEN'S PETITIONS",
+        title: "Elizabeth Heyrick & 1.3 Million Signatures (1833)",
+        detail: "Ladies' Anti-Slavery Associations rejected slow gradualism, presenting monster scrolls—including 187,000 women on a single petition—demanding immediate freedom.",
+        starter: "&ldquo;Our corner was decisive because women's door-to-door campaigning forced MPs to abandon gradualism and abolish Apprenticeship early...&rdquo;"
+      },
+      {
+        corner: "Corner 3", location: "Back Left", color: "#d97706", bg: "#fffbeb", border: "#fcd34d", badgeBg: "#fef3c7",
+        label: "1832 GREAT REFORM ACT",
+        title: "Sweeping Away 56 Planter Rotten Boroughs",
+        detail: "Reforming Britain's own Parliament stripped absentee sugar barons of bought seats and gave representation to anti-slavery industrial cities.",
+        starter: "&ldquo;Our corner was decisive because Buxton could never pass the 1833 Act until the 1832 Reform Act broke the West India Lobby's Commons veto...&rdquo;"
+      },
+      {
+        corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
+        label: "THE £20M BUYOUT & EXPOSURE",
+        title: "£20m Slaveholder Payout & James Williams's 1837 Testimony",
+        detail: "Buying off the House of Lords with £20m passed the 1833 Act, while James Williams's 1837 treadmill revelations shattered Apprenticeship in 1838.",
+        starter: "&ldquo;Our corner was decisive because the £20m payout unlocked the House of Lords in 1833, and James Williams's testimony finished Apprenticeship in 1838...&rdquo;"
+      }
+    ]
   }
 };
-

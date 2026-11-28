@@ -49,7 +49,7 @@ export const DECISIONS_DATA = [
     phase1: {
       choiceA: {
         text: "Send Department of Justice lawyers to quietly negotiate a local truce.",
-        fallout: "The local truce is weak and segregationists refuse to honor it. Protests continue, and Martin Luther King Jr. begins to lose control of the angry crowds.",
+        fallout: "The local truce is weak and segregationists refuse to honour it. Protests continue, and Martin Luther King Jr. begins to lose control of the angry crowds.",
         choice1: {
           text: "Step in with massive federal force to crush the rising riots.",
           verdict: "Birmingham burns. You look like a tyrant to the Left and weak to the Right. The Civil Rights movement splinters permanently.",
@@ -227,7 +227,7 @@ export const DECISIONS_DATA = [
         },
         choice2: {
           text: "Order your men to 'hang onto American belts' (extreme close-quarters combat).",
-          verdict: "A brutal, bloody stalemate. By staying within 50 yards of the enemy during ambushes, you neutralize their air and artillery support (fear of friendly fire). You wage a successful war of attrition that eventually outlasts the political will of the American public.",
+          verdict: "A brutal, bloody stalemate. By staying within 50 yards of the enemy during ambushes, you neutralise their air and artillery support (fear of friendly fire). You wage a successful war of attrition that eventually outlasts the political will of the American public.",
           isHistorical: true
         }
       }

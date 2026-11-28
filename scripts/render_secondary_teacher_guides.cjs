@@ -57,7 +57,8 @@ const ALL_SECONDARY_UNITS = [
   'the_shoah',
   'cold_war',
   'post_war_britain',
-  // 6 GCSE Units
+  // 7 GCSE Units
+  'american_west',
   'cme_new',
   'eee',
   'gcse_cold_war',
@@ -111,17 +112,17 @@ const UNIT_META = {
   },
   first_british_empire: {
     stage: 'KS3',
-    cohortBadge: 'Year 8 • KS3 Global & Imperial Study (1600–1783)',
+    cohortBadge: 'Year 8 • KS3 Global & Imperial Study (1600–1838)',
     accent: '#9a3412',
     accentDark: '#431407',
     accentSoft: '#fff7ed',
     accentBorder: '#fdba74',
     curriculumFocus:
-      'KS3 National Curriculum: Ideas, political power, industry, and empire — early Stuart/Georgian maritime expansion, Mughal trade, transatlantic slavery, and American independence.',
+      'KS3 National Curriculum: Ideas, political power, industry, and empire — East India Company expansion, transatlantic chattel slavery, Maroon and Haitian revolutions, American independence, 1807 abolition, and 1838 emancipation.',
     disciplinaryThreads:
       'Causation, Evidential Provenance, Lived Experience & Resistance, and Contested Historical Interpretations.',
     summaryFallback:
-      'Investigates how chartered companies, Caribbean plantation slavery, Mughal Indian factories, and Atlantic warfare forged the First British Empire between 1600 and its fracture in the American Revolution (1776–83).',
+      'Investigates how chartered companies, Caribbean plantation slavery, Mughal Indian factories, and Atlantic revolutions shaped the First British Empire from 1600 through the Haitian Revolution, the 1807 Slave Trade Act, Sam Sharpe’s 1831–32 Baptist War, and full emancipation in 1838.',
     safeguardingDefault:
       'Pastoral & Terminology Note: Teach transatlantic slavery centering African humanity, pre-colonial West African civilisations, and active resistance; use "enslaved people" rather than "slaves" and never stage classroom roleplay of auctions or crossings.',
   },
@@ -245,6 +246,22 @@ const UNIT_META = {
   },
 
   // --- PEARSON EDEXCEL GCSE (9–1) ---
+  american_west: {
+    stage: 'GCSE',
+    cohortBadge: 'Pearson Edexcel GCSE (9–1) • Paper 2 Period Study Option P3 (1HI0/P3)',
+    accent: '#92400e',
+    accentDark: '#451a03',
+    accentSoft: '#fffbeb',
+    accentBorder: '#fcd34d',
+    curriculumFocus:
+      'Pearson Edexcel GCSE (9–1) History Paper 2 Option P3: The American West, c1835–c1895 (KT1 Early Settlement c1835–c1862; KT2 Development of the Plains c1862–c1876; KT3 Later Developments c1876–c1895).',
+    disciplinaryThreads:
+      'Paper 2 Period Study Tariffs: Q1 Two Consequences (2×4m = 8m), Q2 Analytical Narrative Account (8m), and Q3 Explain the Importance of X for Y (2×8m = 16m).',
+    summaryFallback:
+      'Structures all twelve canonical enquiries across both Route A (Chronological) and Route B (4-Strand Thematic: Indigenous Peoples, Migration & Settlement, Ranching & Cattle, Law, Order & Conflict), spanning Plains ways of life, trails, Mormons, 1849 Gold Rush, 1851 Treaties, railroads, homesteading, cattle ranching, cow towns, Plains Wars, Little Bighorn, Wounded Knee, buffalo extermination, and the 1887 Dawes Act.',
+    safeguardingDefault:
+      'Terminology & Multi-Perspective Balance: Use Pearson’s updated official phrasing ("Indigenous peoples of the Plains") alongside specific nation names (Lakota Sioux, Cheyenne, Arapaho, Santee Dakota) and dual-named sacred sites (Pahá Sápa / Black Hills, Greasy Grass / Little Bighorn, Čhaŋkpé Ópi / Wounded Knee). Teach Sand Creek and Wounded Knee with solemn historical dignity and zero classroom roleplay.',
+  },
   cme_new: {
     stage: 'GCSE',
     cohortBadge: 'Pearson Edexcel GCSE (9–1) • Paper 2 Period Study Option P5 (1HI0/P5)',
@@ -564,6 +581,15 @@ function extractObjectives(lesson) {
 }
 
 function extractDeliveryPlan(lesson) {
+  const isThematic = lesson?.spine_mode === 'thematic';
+  const stageCount =
+    Array.isArray(lesson?.workbook_stages) && lesson.workbook_stages.length > 0
+      ? lesson.workbook_stages.length
+      : Array.isArray(lesson?.causal_domino_spine?.stages) &&
+          lesson.causal_domino_spine.stages.length > 0
+        ? lesson.causal_domino_spine.stages.length
+        : 5;
+  const spineLabel = isThematic ? `${stageCount}-Stage Enquiry Roadmap` : 'Chronology Spine';
   const dp = lesson.teacher_notes?.delivery_plan || lesson.delivery_plan || {};
   const formatLessonCard = (card, fallbackTitle, defaultPhases) => {
     const title = condense(card?.title || fallbackTitle, 78);
@@ -588,13 +614,13 @@ function extractDeliveryPlan(lesson) {
   return {
     l1: formatLessonCard(dp.lesson_1, 'Lesson 1: Context, Shared Reading & Stages 1–3 (50 mins)', [
       { time: '00–08m', label: 'Spaced Retrieval', inst: 'Complete 5-question Do Now retrieving prior lesson & unit knowledge.' },
-      { time: '08–26m', label: 'Narrative & Spine 1–3', inst: 'Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.' },
+      { time: '08–26m', label: 'Narrative & Spine 1–3', inst: `Read Blocks 1–3 aloud and complete Verso ${spineLabel} Stages 1–3.` },
       { time: '26–42m', label: 'Source Scrutiny', inst: 'Examine Sources A–C in pairs and model concise 1–2 sentence inferences.' },
       { time: '42–50m', label: 'Hinge Check', inst: 'Run whole-class diagnostic Hinge Question check before Lesson 2.' },
     ]),
     l2: formatLessonCard(dp.lesson_2, 'Lesson 2: Stages 4–5, Sources D–E & Extended Writing (50 mins)', [
       { time: '00–06m', label: 'Oral Recap', inst: 'Cold-call Stage 1–3 causal links and key vocabulary terms.' },
-      { time: '06–20m', label: 'Narrative & Spine 4–5', inst: 'Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.' },
+      { time: '06–20m', label: 'Narrative & Spine 4–5', inst: `Read Blocks 4–5 and complete Verso ${spineLabel} Stages 4–5.` },
       { time: '20–30m', label: 'Sources D–E & Plan', inst: 'Interrogate Sources D–E and model paragraph structure on board.' },
       { time: '30–50m', label: 'Independent Writing', inst: 'Complete Recto Workbook / GCSE task and self-assess against WAGOLL.' },
     ]),
@@ -677,12 +703,20 @@ function extractHingeAndMisconceptions(lesson) {
   // SEND & Stretch
   let sendAdaptation = cleanText(tn.send_adaptation);
   if (!sendAdaptation) {
+    const isThematic = lesson?.spine_mode === 'thematic';
+    const stageCount =
+      Array.isArray(lesson?.workbook_stages) && lesson.workbook_stages.length > 0
+        ? lesson.workbook_stages.length
+        : Array.isArray(lesson?.causal_domino_spine?.stages) &&
+            lesson.causal_domino_spine.stages.length > 0
+          ? lesson.causal_domino_spine.stages.length
+          : 5;
     const vocabTerms = (lesson.vocab || [])
       .slice(0, 2)
       .map((v) => cleanText(v.term || v.word))
       .filter(Boolean);
     const vocabHint = vocabTerms.length ? `pre-teach key terms (${vocabTerms.join(', ')}), ` : '';
-    sendAdaptation = `Project the 1-page Visual Story Sheet or play Studio Audio alongside shared reading; ${vocabHint}and chunk the Verso 5-Stage Chronological Spine one stage at a time before extended writing.`;
+    sendAdaptation = `Project the 1-page Visual Story Sheet or play Studio Audio alongside shared reading; ${vocabHint}and chunk the Verso ${isThematic ? `${stageCount}-Stage Enquiry Roadmap` : '5-Stage Chronological Spine'} one stage at a time before extended writing.`;
   }
 
   let stretchChallenge = cleanText(tn.stretch_challenge);

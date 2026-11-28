@@ -58,14 +58,16 @@ function esc(str) {
 function formatNarrativeProseHtml(rawText, vocabList = []) {
   if (!rawText) return '';
   const paragraphs = String(rawText)
+    .replace(/<\/p>\s*<p[^>]*>/gi, '\n\n')
     .split(/\n\s*\n/)
-    .map((p) => p.trim())
+    .map((p) => p.replace(/<\/?p[^>]*>/gi, '').trim())
     .filter(Boolean);
 
   return paragraphs
     .map((p, idx) => {
-      // Strip pre-baked <span class="para-ref">[1.1]</span> wrappers cleanly before escaping so raw tags never leak
+      // Strip pre-baked <span class="para-ref">[1.1]</span> wrappers and any outer <p> tags cleanly before escaping so raw tags never leak
       const cleanedP = p
+        .replace(/<\/?p[^>]*>/gi, '')
         .replace(/<span\s+class=["']para-ref["'][^>]*>\s*(\[\d+\.\d+\])\s*<\/span>/gi, '$1')
         .replace(/`([^`]+)`/g, '$1');
       let html = esc(cleanedP)
@@ -320,7 +322,7 @@ function ensureAncientLessonStyles() {
     .ocr-coin-stage {
       perspective: 1100px;
       width: 100%;
-      max-width: 310px;
+      max-width: 340px;
       aspect-ratio: 1 / 1;
       margin: 0 auto;
     }
@@ -352,27 +354,36 @@ function ensureAncientLessonStyles() {
     }
     .ocr-hotspot-pin {
       position: absolute;
-      width: 26px;
-      height: 26px;
+      width: 9px;
+      height: 9px;
+      padding: 0;
       border-radius: 50%;
-      background: #ea580c;
-      color: #ffffff;
-      border: 2px solid #ffffff;
-      font-size: 0.75rem;
-      font-weight: 800;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      background: rgba(255, 255, 255, 0.88);
+      border: 1.5px solid rgba(15, 23, 42, 0.85);
+      font-size: 0;
+      color: transparent;
       cursor: pointer;
-      box-shadow: 0 3px 10px rgba(0,0,0,0.45);
+      box-shadow: 0 1px 4px rgba(0,0,0,0.55);
       transform: translate(-50%, -50%);
       z-index: 6;
-      transition: transform 0.15s ease, background 0.15s ease;
+      transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+    }
+    .ocr-hotspot-pin::after {
+      content: '';
+      position: absolute;
+      inset: -8px;
+      border-radius: 50%;
     }
     .ocr-hotspot-pin:hover,
     .ocr-hotspot-pin.is-active {
-      transform: translate(-50%, -50%) scale(1.18);
-      background: #16a34a;
+      transform: translate(-50%, -50%) scale(1.28);
+      background: #10b981;
+      border-color: #ffffff;
+      box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.35), 0 1px 5px rgba(0,0,0,0.5);
+    }
+    .ocr-artefact-lab.ocr-pins-hidden .ocr-hotspot-pin {
+      opacity: 0;
+      pointer-events: none;
     }
     @media (max-width: 820px) {
       .ocr-ancient-shell {
@@ -403,7 +414,88 @@ function ensureAncientLessonStyles() {
 }
 
 function renderVisualAnchorHtml(block, unitId, beatIdx) {
-  const widgetSvg = block.concept_widget_svg || block.concept_widget?.svg || '';
+  const cw = block.concept_widget || null;
+  const stepperSteps = Array.isArray(cw?.steps) ? cw.steps : null;
+
+  if (stepperSteps && stepperSteps.length > 0) {
+    const widgetBadge = block.widget_badge || cw.eyebrow || 'Step-by-Step Mechanism';
+    const widgetTitle = cw.title || '';
+    const widgetCap = block.caption || cw.caption || '';
+    const stepDomId = `ocr-stepper-${beatIdx}`;
+    const total = stepperSteps.length;
+    const isMapWidget = /geography|map|frontier|campaign/i.test(`${widgetBadge} ${widgetTitle}`);
+
+    return `
+      <div id="${stepDomId}" data-active-step="0" data-show-all="0" style="background:#ffffff;border:1.5px solid #cbd5e1;border-radius:14px;padding:15px 16px;box-shadow:0 4px 12px rgba(15,23,42,0.05);">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px;flex-wrap:wrap;">
+          <span style="font-size:0.73rem;font-weight:800;text-transform:uppercase;letter-spacing:0.05em;color:#9a3412;">
+            <i class="fa-solid fa-layer-group"></i> ${esc(widgetBadge)}
+          </span>
+          <div style="display:flex;gap:6px;align-items:center;">
+            ${
+              isMapWidget
+                ? `<button type="button" onclick="window.openOcrAncientAtlas && window.openOcrAncientAtlas('${esc(unitId)}', 'KT1')" style="background:#0284c7;border:none;color:#ffffff;border-radius:7px;padding:4px 9px;font-size:0.74rem;font-weight:800;cursor:pointer;">
+                    <i class="fa-solid fa-map-location-dot"></i> Atlas ↗
+                  </button>`
+                : ''
+            }
+            <button type="button" id="${stepDomId}-all-btn" onclick="window.ocrToggleStepperAll('${stepDomId}')" style="background:#f8fafc;border:1px solid #94a3b8;color:#0f172a;border-radius:7px;padding:4px 10px;font-size:0.75rem;font-weight:800;cursor:pointer;">
+              Show All (${total})
+            </button>
+          </div>
+        </div>
+
+        ${widgetTitle ? `<div style="font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:800;color:#0f172a;margin-bottom:10px;line-height:1.3;">${esc(widgetTitle)}</div>` : ''}
+
+        <div class="ocr-stepper-cards-stack" style="display:flex;flex-direction:column;gap:10px;">
+          ${stepperSteps
+            .map(
+              (st, idx) => `
+            <div class="ocr-stepper-card" data-step-idx="${idx}" onclick="window.ocrAdvanceStepperCard('${stepDomId}', event)" style="display:${idx === 0 ? 'block' : 'none'};background:linear-gradient(180deg,#fffaf5 0%,#ffffff 100%);border:1.5px solid #fed7aa;border-left:5px solid #ea580c;border-radius:11px;padding:15px 17px;cursor:pointer;transition:border-color 0.15s ease;">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px;flex-wrap:wrap;">
+                <span style="background:#ffedd5;color:#9a3412;font-size:0.72rem;font-weight:800;padding:2px 9px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">
+                  Step ${idx + 1} of ${total}${st.kicker ? ` • ${esc(st.kicker)}` : ''}
+                </span>
+                <span class="ocr-stepper-tap-hint" style="font-size:0.72rem;color:#64748b;font-weight:700;">Tap card for next ▸</span>
+              </div>
+              <div style="font-size:1.03rem;font-weight:800;color:#0f172a;margin-bottom:6px;line-height:1.35;">
+                ${esc(st.heading || '')}
+              </div>
+              <p style="margin:0;font-size:0.96rem;line-height:1.62;color:#1e293b;">
+                ${esc(st.body || '')}
+              </p>
+            </div>
+          `,
+            )
+            .join('')}
+        </div>
+
+        <div id="${stepDomId}-nav" style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:11px;padding-top:9px;border-top:1px solid #f1f5f9;">
+          <button type="button" onclick="window.ocrSetStepperIdx('${stepDomId}', -1, true)" style="background:#f8fafc;border:1px solid #cbd5e1;color:#334155;border-radius:7px;padding:5px 11px;font-size:0.78rem;font-weight:800;cursor:pointer;">
+            ◀ Prev
+          </button>
+          <div style="display:flex;gap:6px;align-items:center;">
+            ${stepperSteps
+              .map(
+                (_, idx) => `
+              <button type="button" class="ocr-stepper-pill" data-pill-idx="${idx}" onclick="window.ocrSetStepperIdx('${stepDomId}', ${idx}, false)" style="width:28px;height:28px;border-radius:999px;border:1.5px solid ${idx === 0 ? '#ea580c' : '#cbd5e1'};background:${idx === 0 ? '#ea580c' : '#ffffff'};color:${idx === 0 ? '#ffffff' : '#334155'};font-size:0.78rem;font-weight:800;cursor:pointer;">
+                ${idx + 1}
+              </button>
+            `,
+              )
+              .join('')}
+          </div>
+          <button type="button" onclick="window.ocrSetStepperIdx('${stepDomId}', 1, true)" style="background:#9a3412;border:1px solid #9a3412;color:#ffffff;border-radius:7px;padding:5px 11px;font-size:0.78rem;font-weight:800;cursor:pointer;">
+            Next ▶
+          </button>
+        </div>
+
+        ${widgetCap ? `<div style="margin-top:9px;font-size:0.86rem;line-height:1.48;color:#475569;">${esc(widgetCap)}</div>` : ''}
+      </div>
+    `;
+  }
+
+  const widgetSvg = block.concept_widget_svg || cw?.svg || '';
   if (widgetSvg) {
     const widgetBadge =
       block.widget_badge || block.concept_widget?.eyebrow || 'Classical Schematic & Mechanism';
@@ -467,75 +559,138 @@ function renderWitnessStationHtml(src, sIdx, unitId, isDepth) {
     const obvUrl = getAssetUrl(src.obverse_image || src.image, unitId);
     const hasReverse = Boolean(src.reverse_svg || src.reverse_image);
     const hotspots = Array.isArray(src.hotspots) ? src.hotspots : [];
+    const isLysimachus = String(src.obverse_image || src.image || '').includes('lysimachus');
+    const obvLabel =
+      src.obverse_label || (isLysimachus ? 'Obverse (Deified Alexander)' : 'Obverse (Front)');
+    const revLabel =
+      src.reverse_label || (isLysimachus ? 'Reverse (Athena Nikephoros)' : 'Reverse (Back)');
 
     mediaBodyHtml = `
-      <div class="ocr-artefact-lab" id="${domId}-lab" data-cold-mode="0" style="background:#ffffff;border:1.5px solid #e2e8f0;border-radius:12px;padding:14px;margin-bottom:12px;">
+      <div class="ocr-artefact-lab" id="${domId}-lab" data-cold-mode="0" data-obv-label="${esc(obvLabel)}" data-rev-label="${esc(revLabel)}" style="background:#ffffff;border:1.5px solid #e2e8f0;border-radius:12px;padding:14px;margin-bottom:12px;">
         <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
             ${
               hasReverse
-                ? `<button type="button" class="ocr-dock-btn ocr-dock-btn-primary" onclick="window.ocrFlipCoin('${domId}')">
-                <i class="fa-solid fa-rotate"></i> <span id="${domId}-flip-lbl">Flip Coin: View Reverse (Athena)</span>
+                ? `<button type="button" class="ocr-dock-btn ocr-dock-btn-primary" id="${domId}-flip-btn" onclick="window.ocrFlipCoin('${domId}')">
+                <i class="fa-solid fa-rotate"></i> <span id="${domId}-flip-lbl">Flip Coin: View ${esc(revLabel)}</span>
+              </button>
+              <button type="button" class="ocr-dock-btn" id="${domId}-both-sides-btn" onclick="window.ocrToggleBothCoinSides('${domId}')">
+                <i class="fa-solid fa-columns"></i> <span>Show Both Sides</span>
               </button>`
                 : ''
             }
+            <button type="button" class="ocr-dock-btn" id="${domId}-pins-btn" onclick="window.ocrToggleArtefactPins('${domId}')">
+              <i class="fa-regular fa-eye-slash"></i> <span>Hide Pins</span>
+            </button>
             <button type="button" class="ocr-dock-btn" id="${domId}-cold-btn" onclick="window.ocrToggleColdTest('${domId}')">
               <i class="fa-solid fa-crosshairs"></i> <span>Test Me Cold (Hide Clues)</span>
             </button>
           </div>
-          <span style="font-size:0.75rem;font-weight:700;color:#64748b;">Tap numbered pins [1]–[${hotspots.length}] to inspect exam evidence</span>
+          <span style="font-size:0.74rem;font-weight:700;color:#64748b;">Tap pinpoint dots on source (or 1–${hotspots.length} beside it) • Click image to zoom</span>
         </div>
 
-        <div style="display:grid;grid-template-columns:minmax(240px,380px) minmax(0,1fr);gap:16px;align-items:center;" class="ocr-beat-grid">
-          <div class="ocr-coin-stage">
-            <div class="ocr-coin-inner" id="${domId}-coin-inner">
-              <div class="ocr-coin-face ocr-coin-obverse">
-                <img src="${esc(obvUrl)}" alt="${esc(src.title || 'Ancient Artefact Obverse')}" style="width:100%;height:100%;object-fit:contain;display:block;padding:6px;box-sizing:border-box;" />
+        <div style="display:grid;grid-template-columns:minmax(240px,380px) minmax(0,1fr);gap:16px;align-items:center;" class="ocr-beat-grid" id="${domId}-main-grid">
+          <div>
+            <div class="ocr-coin-stage" id="${domId}-3d-stage">
+              <div class="ocr-coin-inner" id="${domId}-coin-inner">
+                <div class="ocr-coin-face ocr-coin-obverse">
+                  <img src="${esc(obvUrl)}" alt="${esc(src.title || 'Ancient Artefact Obverse')}" data-action="open-modal" data-src="${esc(obvUrl)}" data-caption="${esc(src.caption || src.title || '')}" style="width:100%;height:100%;object-fit:contain;display:block;padding:6px;box-sizing:border-box;cursor:zoom-in;" />
+                  ${hotspots
+                    .map((h, hIdx) => ({ h, hIdx }))
+                    .filter(({ h }) => (h.side || 'obverse') === 'obverse')
+                    .map(
+                      ({ h, hIdx }) => `
+                    <button type="button" class="ocr-hotspot-pin ${hIdx === 0 ? 'is-active' : ''}" data-pin-idx="${hIdx}" style="left:${h.x}%;top:${h.y}%;" onclick="window.ocrSelectHotspot('${domId}', ${hIdx})" title="Inspect detail ${hIdx + 1}">${hIdx + 1}</button>
+                  `,
+                    )
+                    .join('')}
+                </div>
+                ${
+                  hasReverse
+                    ? `<div class="ocr-coin-face ocr-coin-reverse">
+                    ${
+                      src.reverse_image
+                        ? `<img src="${esc(getAssetUrl(src.reverse_image, unitId))}" alt="Coin Reverse" data-action="open-modal" data-src="${esc(getAssetUrl(src.reverse_image, unitId))}" data-caption="${esc(src.caption || src.title || '')}" style="width:100%;height:100%;object-fit:contain;display:block;padding:6px;box-sizing:border-box;cursor:zoom-in;" />`
+                        : `<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;padding:6px;box-sizing:border-box;">${src.reverse_svg || ''}</div>`
+                    }
+                    ${hotspots
+                      .map((h, hIdx) => ({ h, hIdx }))
+                      .filter(({ h }) => h.side === 'reverse')
+                      .map(
+                        ({ h, hIdx }) => `
+                      <button type="button" class="ocr-hotspot-pin" data-pin-idx="${hIdx}" style="left:${h.x}%;top:${h.y}%;" onclick="window.ocrSelectHotspot('${domId}', ${hIdx})" title="Inspect detail ${hIdx + 1}">${hIdx + 1}</button>
+                    `,
+                      )
+                      .join('')}
+                  </div>`
+                    : ''
+                }
+              </div>
+            </div>
+            ${
+              hasReverse
+                ? `<div id="${domId}-side-by-side" style="display:none;grid-template-columns:1fr 1fr;gap:10px;">
+                    <div style="position:relative;aspect-ratio:1/1;background:#0f172a;border-radius:12px;overflow:hidden;border:1.5px solid #cbd5e1;">
+                      <img src="${esc(obvUrl)}" alt="Obverse" data-action="open-modal" data-src="${esc(obvUrl)}" data-caption="${esc(src.caption || src.title || '')}" style="width:100%;height:100%;object-fit:contain;display:block;padding:6px;box-sizing:border-box;cursor:zoom-in;" />
+                      <span style="position:absolute;bottom:6px;left:8px;background:rgba(15,23,42,0.82);color:#fff;font-size:0.66rem;font-weight:800;padding:2px 7px;border-radius:5px;">Obverse</span>
+                      ${hotspots
+                        .map((h, hIdx) => ({ h, hIdx }))
+                        .filter(({ h }) => (h.side || 'obverse') === 'obverse')
+                        .map(
+                          ({ h, hIdx }) => `<button type="button" class="ocr-hotspot-pin ${hIdx === 0 ? 'is-active' : ''}" data-pin-idx="${hIdx}" style="left:${h.x}%;top:${h.y}%;" onclick="window.ocrSelectHotspot('${domId}', ${hIdx})">${hIdx + 1}</button>`,
+                        )
+                        .join('')}
+                    </div>
+                    <div style="position:relative;aspect-ratio:1/1;background:#0f172a;border-radius:12px;overflow:hidden;border:1.5px solid #cbd5e1;">
+                      ${
+                        src.reverse_image
+                          ? `<img src="${esc(getAssetUrl(src.reverse_image, unitId))}" alt="Reverse" data-action="open-modal" data-src="${esc(getAssetUrl(src.reverse_image, unitId))}" data-caption="${esc(src.caption || src.title || '')}" style="width:100%;height:100%;object-fit:contain;display:block;padding:6px;box-sizing:border-box;cursor:zoom-in;" />`
+                          : src.reverse_svg || ''
+                      }
+                      <span style="position:absolute;bottom:6px;left:8px;background:rgba(15,23,42,0.82);color:#fff;font-size:0.66rem;font-weight:800;padding:2px 7px;border-radius:5px;">Reverse</span>
+                      ${hotspots
+                        .map((h, hIdx) => ({ h, hIdx }))
+                        .filter(({ h }) => h.side === 'reverse')
+                        .map(
+                          ({ h, hIdx }) => `<button type="button" class="ocr-hotspot-pin" data-pin-idx="${hIdx}" style="left:${h.x}%;top:${h.y}%;" onclick="window.ocrSelectHotspot('${domId}', ${hIdx})">${hIdx + 1}</button>`,
+                        )
+                        .join('')}
+                    </div>
+                  </div>`
+                : ''
+            }
+          </div>
+
+          <div id="${domId}-hotspot-list" data-hs-show-all="0" style="display:flex;flex-direction:column;gap:10px;">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+              <div style="display:flex;gap:5px;align-items:center;flex-wrap:wrap;">
+                <span style="font-size:0.74rem;font-weight:800;color:#475569;margin-right:3px;">Detail:</span>
                 ${hotspots
-                  .filter((h) => (h.side || 'obverse') === 'obverse')
                   .map(
-                    (h, hIdx) => `
-                  <button type="button" class="ocr-hotspot-pin" style="left:${h.x}%;top:${h.y}%;" onclick="window.ocrSelectHotspot('${domId}', ${hIdx})" title="Inspect detail ${hIdx + 1}">${hIdx + 1}</button>
+                    (_, hIdx) => `
+                  <button type="button" class="ocr-hs-nav-pill" data-hs-pill="${hIdx}" onclick="window.ocrSelectHotspot('${domId}', ${hIdx})" style="width:26px;height:26px;border-radius:999px;border:1.5px solid ${hIdx === 0 ? '#059669' : '#cbd5e1'};background:${hIdx === 0 ? '#059669' : '#ffffff'};color:${hIdx === 0 ? '#ffffff' : '#334155'};font-size:0.76rem;font-weight:800;cursor:pointer;">
+                    ${hIdx + 1}
+                  </button>
                 `,
                   )
                   .join('')}
               </div>
-              ${
-                hasReverse
-                  ? `<div class="ocr-coin-face ocr-coin-reverse">
-                  ${
-                    src.reverse_svg
-                      ? `<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;padding:6px;box-sizing:border-box;">${src.reverse_svg}</div>`
-                      : `<img src="${esc(getAssetUrl(src.reverse_image, unitId))}" alt="Reverse" style="width:100%;height:100%;object-fit:contain;display:block;padding:6px;box-sizing:border-box;" />`
-                  }
-                  ${hotspots
-                    .map((h, hIdx) => ({ h, hIdx }))
-                    .filter(({ h }) => h.side === 'reverse')
-                    .map(
-                      ({ h, hIdx }) => `
-                    <button type="button" class="ocr-hotspot-pin" style="left:${h.x}%;top:${h.y}%;" onclick="window.ocrSelectHotspot('${domId}', ${hIdx})" title="Inspect detail ${hIdx + 1}">${hIdx + 1}</button>
-                  `,
-                    )
-                    .join('')}
-                </div>`
-                  : ''
-              }
+              <button type="button" id="${domId}-hs-all-btn" onclick="window.ocrToggleAllHotspotCards('${domId}')" style="background:#f8fafc;border:1px solid #94a3b8;color:#0f172a;border-radius:7px;padding:3px 9px;font-size:0.74rem;font-weight:800;cursor:pointer;">
+                Show All (${hotspots.length})
+              </button>
             </div>
-          </div>
-
-          <div id="${domId}-hotspot-list" style="display:flex;flex-direction:column;gap:8px;">
             ${hotspots
               .map(
                 (h, hIdx) => `
-              <div class="ocr-hotspot-card" data-hidx="${hIdx}" onclick="window.ocrSelectHotspot('${domId}', ${hIdx})" style="background:${hIdx === 0 ? '#ecfdf5' : '#f8fafc'};border:1.5px solid ${hIdx === 0 ? '#34d399' : '#e2e8f0'};border-radius:10px;padding:9px 12px;cursor:pointer;transition:all 0.15s ease;">
+              <div class="ocr-hotspot-card" data-hidx="${hIdx}" data-side="${esc(h.side === 'reverse' ? 'reverse' : 'obverse')}" onclick="window.ocrSelectHotspot('${domId}', ${hIdx})" style="display:${hIdx === 0 ? 'block' : 'none'};background:#ecfdf5;border:1.5px solid #34d399;border-left:5px solid #059669;border-radius:10px;padding:12px 15px;cursor:pointer;transition:all 0.15s ease;">
                 <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
-                  <span style="font-size:0.9rem;font-weight:800;color:#0f172a;">
-                    <span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:#ea580c;color:#fff;font-size:0.75rem;margin-right:7px;">${hIdx + 1}</span>
+                  <span style="font-size:0.95rem;font-weight:800;color:#0f172a;">
+                    <span style="display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:#059669;color:#fff;font-size:0.7rem;margin-right:7px;">${hIdx + 1}</span>
                     <span class="ocr-hs-title">${esc(h.label)}</span>
                   </span>
-                  <span style="font-size:0.72rem;font-weight:800;text-transform:uppercase;color:#64748b;">${esc(h.side === 'reverse' ? 'Reverse' : 'Obverse')}</span>
+                  <span style="font-size:0.7rem;font-weight:800;text-transform:uppercase;color:#065f46;background:#d1fae5;padding:2px 7px;border-radius:999px;">${esc(h.side === 'reverse' ? 'Reverse' : 'Obverse')}</span>
                 </div>
-                <div class="ocr-hs-detail" style="margin-top:6px;font-size:0.9rem;line-height:1.52;color:#1e293b;">
+                <div class="ocr-hs-detail" style="margin-top:7px;font-size:0.95rem;line-height:1.58;color:#1e293b;">
                   ${highlightGreenQuotesHtml(esc(h.detail), [h.microQuote].filter(Boolean))}
                 </div>
               </div>
@@ -781,12 +936,55 @@ export function renderAncientLesson(lesson, unitData, unitId) {
   );
   const blocks = Array.isArray(lesson.narrative_blocks) ? lesson.narrative_blocks : [];
   const stages = Array.isArray(lesson.workbook_stages) ? lesson.workbook_stages : [];
+  const spineStages = Array.isArray(lesson.causal_domino_spine?.stages)
+    ? lesson.causal_domino_spine.stages
+    : [];
+  const isThematic = lesson.spine_mode === 'thematic';
   const sources = Array.isArray(lesson.sources) ? lesson.sources : [];
   const vocab = Array.isArray(lesson.vocab) ? lesson.vocab : [];
 
   // Register stages for Classroom Spotlight 1-to-1 compatibility
   try {
-    registerActiveLessonStages(lesson, unitId);
+    const lessonIdx = Array.isArray(unitData?.lessons)
+      ? Math.max(
+          0,
+          unitData.lessons.findIndex((l) => l === lesson || (l && lesson.id && l.id === lesson.id)),
+        )
+      : Number(window.currentLessonIndex || 0);
+    const ocrSpotlightStages = blocks.map((block, bIdx) => {
+      const stg = stages[bIdx] || {};
+      const spStg = spineStages[bIdx] || {};
+      const beatTheme = isThematic
+        ? stg.theme || spStg.theme || stg.date || spStg.date || ''
+        : '';
+      const beatDate = isThematic ? '' : stg.date || spStg.date || '';
+      const rawQ = stg.question || stg.questionHeading || spStg.question || '';
+      return {
+        index: bIdx,
+        stageNum: stg.step || spStg.step || bIdx + 1,
+        spineMode: isThematic ? 'thematic' : 'chronological',
+        theme: beatTheme,
+        date: beatDate,
+        title: block.title || stg.title || `Stage ${bIdx + 1}`,
+        question: String(rawQ).replace(/^[“"']+|[”"']+$/g, '').trim(),
+        rawText: String(block.text || block.content || ''),
+        htmlProse: formatNarrativeProseHtml(block.text || block.content || '', vocab),
+        imageUrl: block.image ? getAssetUrl(block.image) : '',
+        imageCaption: block.caption || '',
+        studioAudioUrl:
+          block.studio_audio || `/audio/lessons/${unitId}/${lesson.id}_b${bIdx + 1}.mp3`,
+        studioVoiceLabel: block.studio_voice_label || 'Studio Historian',
+        turningPoint: spStg.trigger || spStg.title || stg.title || '',
+        consequence: spStg.therefore || spStg.connective || stg.model_sentence || stg.summary || '',
+        priorContext: '',
+      };
+    });
+    registerActiveLessonStages(ocrSpotlightStages, {
+      unitId,
+      lessonId: lesson.id || '',
+      lessonIndex: lessonIdx,
+      lessonTitle: lesson.title || '',
+    });
   } catch (_) {}
 
   // Group sources by which story beat they dock beneath (via inlineSourceIds OR docked_at_stage)
@@ -825,7 +1023,13 @@ export function renderAncientLesson(lesson, unitData, unitId) {
             <span style="background:rgba(255,255,255,0.16);border:1px solid rgba(254,215,170,0.45);color:#ffedd5;font-size:0.68rem;font-weight:800;padding:3px 10px;border-radius:999px;text-transform:uppercase;letter-spacing:0.06em;">
               ${esc(unitData?.paper_code || 'Cambridge OCR J198')} • ${isDepth ? 'Depth Study (Prescribed Set Sources)' : 'Compulsory Period Study'}
             </span>
-            ${lesson.dates_badge ? `<span style="background:#ea580c;color:#ffffff;font-size:0.7rem;font-weight:800;padding:3px 9px;border-radius:999px;">${esc(lesson.dates_badge)}</span>` : ''}
+            ${
+              isThematic
+                ? `<span style="background:#0f766e;border:1px solid #5eead4;color:#f0fdfa;font-size:0.68rem;font-weight:800;padding:3px 9px;border-radius:999px;display:inline-flex;align-items:center;gap:4px;"><i class="fa-solid fa-layer-group" style="font-size:0.62rem;"></i> ${stages.length || blocks.length || 5}-Stage Enquiry Roadmap</span>`
+                : lesson.dates_badge
+                  ? `<span style="background:#ea580c;color:#ffffff;font-size:0.7rem;font-weight:800;padding:3px 9px;border-radius:999px;">${esc(lesson.dates_badge)}</span>`
+                  : ''
+            }
           </div>
           <span style="font-size:0.7rem;color:#fed7aa;opacity:0.92;">Independent Hub Resource • Aligned to OCR J198</span>
         </div>
@@ -931,19 +1135,29 @@ export function renderAncientLesson(lesson, unitData, unitId) {
       ${blocks
         .map((block, bIdx) => {
           const stg = stages[bIdx] || {};
+          const spStg = spineStages[bIdx] || {};
           const beatNum = bIdx + 1;
           const isReversed = bIdx % 2 === 1;
           const dockedList = sourcesByBeat.get(beatNum) || [];
           const proseHtml = formatNarrativeProseHtml(block.text || block.content || '', vocab);
           const visualHtml = renderVisualAnchorHtml(block, unitId, bIdx);
+          const beatTheme = isThematic
+            ? stg.theme || spStg.theme || stg.date || spStg.date || ''
+            : '';
+          const beatDate = !isThematic ? stg.date || spStg.date || '' : '';
 
           return `
             <article class="ocr-beat-station" id="narrative-block-${beatNum}" data-stage-num="${beatNum}">
               <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:12px;padding-bottom:9px;border-bottom:1px solid #f1f5f9;">
                 <div style="display:flex;align-items:center;gap:9px;flex-wrap:wrap;">
                   <span style="background:#9a3412;color:#ffffff;font-size:0.7rem;font-weight:800;padding:3px 9px;border-radius:6px;text-transform:uppercase;letter-spacing:0.05em;">
-                    ${esc(block.beat_badge || `Story Beat ${beatNum}`)}${stg.date ? ` • ${esc(stg.date)}` : ''}
+                    ${esc(block.beat_badge || `Story Beat ${beatNum}`)}${beatDate ? ` • ${esc(beatDate)}` : ''}
                   </span>
+                  ${
+                    isThematic && beatTheme
+                      ? `<span class="ocr-theme-pill" style="background:#f0fdfa;color:#0f766e;border:1px solid #99f6e4;font-size:0.7rem;font-weight:800;padding:3px 9px;border-radius:6px;display:inline-flex;align-items:center;gap:4px;"><i class="fa-solid fa-layer-group" style="font-size:0.64rem;"></i> ${esc(beatTheme)}</span>`
+                      : ''
+                  }
                   <h2 style="margin:0;font-family:'Playfair Display',serif;font-size:1.18rem;color:#0f172a;font-weight:800;">
                     ${esc(block.title || stg.title || `Stage ${beatNum}`)}
                   </h2>
@@ -971,12 +1185,27 @@ export function renderAncientLesson(lesson, unitData, unitId) {
 
               ${
                 block.myth_vs_spade
-                  ? `<div style="margin-top:14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;">
-                  <div style="background:#fffbeb;border:1.5px solid #fde68a;border-radius:10px;padding:12px 14px;font-size:0.93rem;line-height:1.55;color:#78350f;">
-                    <strong><i class="fa-solid fa-scroll"></i> ${esc(block.myth_vs_spade.literary_label || 'Literary Tradition Claims')}:</strong> ${esc(block.myth_vs_spade.myth || block.myth_vs_spade.literary_claim || '')}
+                  ? `<div id="ocr-mvs-${beatNum}" data-mvs-mode="0" style="margin-top:14px;background:#ffffff;border:1.5px solid #cbd5e1;border-radius:12px;padding:13px 15px;">
+                  <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+                    <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                      <button type="button" class="ocr-mvs-tab" data-mvs-tab="0" onclick="window.ocrSwitchMythSpade('ocr-mvs-${beatNum}', '0')" style="background:#92400e;border:1.5px solid #92400e;color:#ffffff;border-radius:8px;padding:5px 12px;font-size:0.8rem;font-weight:800;cursor:pointer;">
+                        <i class="fa-solid fa-scroll"></i> 1. ${esc(block.myth_vs_spade.literary_label || 'Literary Tradition')}
+                      </button>
+                      <button type="button" class="ocr-mvs-tab" data-mvs-tab="1" onclick="window.ocrSwitchMythSpade('ocr-mvs-${beatNum}', '1')" style="background:#f8fafc;border:1.5px solid #cbd5e1;color:#334155;border-radius:8px;padding:5px 12px;font-size:0.8rem;font-weight:800;cursor:pointer;">
+                        <i class="fa-solid fa-trowel"></i> 2. ${esc(block.myth_vs_spade.archaeology_label || 'Clay / Archaeological Proof')}
+                      </button>
+                    </div>
+                    <button type="button" class="ocr-mvs-all-btn" onclick="window.ocrSwitchMythSpade('ocr-mvs-${beatNum}', 'all')" style="background:#f8fafc;border:1px solid #94a3b8;color:#0f172a;border-radius:7px;padding:4px 10px;font-size:0.75rem;font-weight:800;cursor:pointer;">
+                      Show Both
+                    </button>
                   </div>
-                  <div style="background:#f0fdf4;border:1.5px solid #bbf7d0;border-radius:10px;padding:12px 14px;font-size:0.93rem;line-height:1.55;color:#14532d;">
-                    <strong><i class="fa-solid fa-trowel"></i> ${esc(block.myth_vs_spade.archaeology_label || 'What Archaeology / Cuneiform Proves')}:</strong> ${esc(block.myth_vs_spade.spade || block.myth_vs_spade.archaeology_fact || '')}
+                  <div class="ocr-mvs-panel" data-mvs-idx="0" style="display:block;background:#fffbeb;border:1.5px solid #fde68a;border-left:5px solid #d97706;border-radius:10px;padding:13px 16px;font-size:0.96rem;line-height:1.6;color:#78350f;">
+                    <div style="font-size:0.74rem;font-weight:800;text-transform:uppercase;letter-spacing:0.04em;color:#92400e;margin-bottom:4px;">${esc(block.myth_vs_spade.literary_label || 'Literary Tradition Claims')}</div>
+                    ${esc(block.myth_vs_spade.myth || block.myth_vs_spade.literary_claim || '')}
+                  </div>
+                  <div class="ocr-mvs-panel" data-mvs-idx="1" style="display:none;margin-top:0;background:#f0fdf4;border:1.5px solid #bbf7d0;border-left:5px solid #16a34a;border-radius:10px;padding:13px 16px;font-size:0.96rem;line-height:1.6;color:#14532d;">
+                    <div style="font-size:0.74rem;font-weight:800;text-transform:uppercase;letter-spacing:0.04em;color:#166534;margin-bottom:4px;">${esc(block.myth_vs_spade.archaeology_label || 'What Archaeology / Cuneiform Proves')}</div>
+                    ${esc(block.myth_vs_spade.spade || block.myth_vs_spade.archaeology_fact || '')}
                   </div>
                 </div>`
                   : ''
@@ -1216,14 +1445,34 @@ if (typeof window !== 'undefined') {
   };
 
   window.ocrFlipCoin = function (domId) {
+    const lab = document.getElementById(`${domId}-lab`);
     const inner = document.getElementById(`${domId}-coin-inner`);
     const lbl = document.getElementById(`${domId}-flip-lbl`);
     if (!inner) return;
+    const obvLabel = lab?.getAttribute('data-obv-label') || 'Obverse (Front)';
+    const revLabel = lab?.getAttribute('data-rev-label') || 'Reverse (Back)';
     const flipped = inner.classList.toggle('is-flipped');
     if (lbl) {
       lbl.textContent = flipped
-        ? 'Flip Coin: View Obverse (Alexander)'
-        : 'Flip Coin: View Reverse (Athena)';
+        ? `Flip Coin: View ${obvLabel}`
+        : `Flip Coin: View ${revLabel}`;
+    }
+  };
+
+  window.ocrToggleBothCoinSides = function (domId) {
+    const stage3d = document.getElementById(`${domId}-3d-stage`);
+    const sideBySide = document.getElementById(`${domId}-side-by-side`);
+    const flipBtn = document.getElementById(`${domId}-flip-btn`);
+    const bothBtn = document.getElementById(`${domId}-both-sides-btn`);
+    if (!stage3d || !sideBySide) return;
+    const showingBoth = sideBySide.style.display === 'none';
+    sideBySide.style.display = showingBoth ? 'grid' : 'none';
+    stage3d.style.display = showingBoth ? 'none' : 'block';
+    if (flipBtn) flipBtn.style.display = showingBoth ? 'none' : 'inline-flex';
+    if (bothBtn) {
+      bothBtn.innerHTML = showingBoth
+        ? '<i class="fa-solid fa-rotate"></i> <span>Single 3D Flip View</span>'
+        : '<i class="fa-solid fa-columns"></i> <span>Show Both Sides</span>';
     }
   };
 
@@ -1244,23 +1493,84 @@ if (typeof window !== 'undefined') {
     }
   };
 
+  window.ocrToggleArtefactPins = function (domId) {
+    const lab = document.getElementById(`${domId}-lab`);
+    const btn = document.getElementById(`${domId}-pins-btn`);
+    if (!lab) return;
+    const hidden = lab.classList.toggle('ocr-pins-hidden');
+    if (btn) {
+      btn.innerHTML = hidden
+        ? '<i class="fa-solid fa-location-dot"></i> <span>Show Pins</span>'
+        : '<i class="fa-regular fa-eye-slash"></i> <span>Hide Pins</span>';
+    }
+  };
+
   window.ocrSelectHotspot = function (domId, hIdx) {
     const lab = document.getElementById(`${domId}-lab`);
     const inner = document.getElementById(`${domId}-coin-inner`);
     if (!lab) return;
+    lab.classList.remove('ocr-pins-hidden');
+    const pinsBtn = document.getElementById(`${domId}-pins-btn`);
+    if (pinsBtn) {
+      pinsBtn.innerHTML = '<i class="fa-regular fa-eye-slash"></i> <span>Hide Pins</span>';
+    }
+    lab.querySelectorAll('.ocr-hotspot-pin').forEach((pin) => {
+      pin.classList.toggle('is-active', Number(pin.getAttribute('data-pin-idx')) === Number(hIdx));
+    });
+    const listWrap = document.getElementById(`${domId}-hotspot-list`);
+    const showingAll = listWrap && listWrap.getAttribute('data-hs-show-all') === '1';
+    lab.querySelectorAll('.ocr-hs-nav-pill').forEach((pill) => {
+      const match = Number(pill.getAttribute('data-hs-pill')) === Number(hIdx);
+      pill.style.background = match ? '#059669' : '#ffffff';
+      pill.style.borderColor = match ? '#059669' : '#cbd5e1';
+      pill.style.color = match ? '#ffffff' : '#334155';
+    });
     lab.querySelectorAll('.ocr-hotspot-card').forEach((card) => {
       const match = Number(card.getAttribute('data-hidx')) === Number(hIdx);
+      card.style.display = showingAll || match ? 'block' : 'none';
       card.style.background = match ? '#ecfdf5' : '#f8fafc';
       card.style.borderColor = match ? '#34d399' : '#e2e8f0';
       if (match) {
         const det = card.querySelector('.ocr-hs-detail');
         if (det) det.style.filter = 'none';
-        const isRev = card.textContent.includes('Reverse');
+        const sideAttr = card.getAttribute('data-side');
+        const isRev = sideAttr ? sideAttr === 'reverse' : card.textContent.includes('Reverse');
         if (inner) {
           inner.classList.toggle('is-flipped', isRev);
+          const lbl = document.getElementById(`${domId}-flip-lbl`);
+          if (lbl) {
+            const obvLabel = lab.getAttribute('data-obv-label') || 'Obverse (Front)';
+            const revLabel = lab.getAttribute('data-rev-label') || 'Reverse (Back)';
+            lbl.textContent = isRev
+              ? `Flip Coin: View ${obvLabel}`
+              : `Flip Coin: View ${revLabel}`;
+          }
         }
       }
     });
+  };
+
+  window.ocrToggleAllHotspotCards = function (domId) {
+    const listWrap = document.getElementById(`${domId}-hotspot-list`);
+    const btn = document.getElementById(`${domId}-hs-all-btn`);
+    if (!listWrap) return;
+    const nextAll = listWrap.getAttribute('data-hs-show-all') !== '1';
+    listWrap.setAttribute('data-hs-show-all', nextAll ? '1' : '0');
+    const cards = Array.from(listWrap.querySelectorAll('.ocr-hotspot-card'));
+    cards.forEach((c, idx) => {
+      if (nextAll) {
+        c.style.display = 'block';
+      } else {
+        const activePill = listWrap.querySelector('.ocr-hs-nav-pill[style*="rgb(5, 150, 105)"], .ocr-hs-nav-pill[style*="#059669"]');
+        const activeIdx = activePill ? Number(activePill.getAttribute('data-hs-pill')) : 0;
+        c.style.display = idx === activeIdx ? 'block' : 'none';
+      }
+    });
+    if (btn) {
+      btn.textContent = nextAll ? 'Single Clue View' : `Show All (${cards.length})`;
+      btn.style.background = nextAll ? '#0f172a' : '#f8fafc';
+      btn.style.color = nextAll ? '#ffffff' : '#0f172a';
+    }
   };
 
   window.ocrToggleAoBreakdown = function () {
@@ -1302,5 +1612,93 @@ if (typeof window !== 'undefined') {
       focusVaultId ? 'sources' : '',
       focusVaultId,
     );
+  };
+
+  window.ocrSetStepperIdx = function (stepDomId, targetOrDelta, isRelative) {
+    const wrap = document.getElementById(stepDomId);
+    if (!wrap) return;
+    const cards = Array.from(wrap.querySelectorAll('.ocr-stepper-card'));
+    if (!cards.length) return;
+    if (wrap.getAttribute('data-show-all') === '1') {
+      window.ocrToggleStepperAll(stepDomId, false);
+    }
+    const cur = Number(wrap.getAttribute('data-active-step') || 0);
+    const next = isRelative
+      ? (cur + Number(targetOrDelta) + cards.length) % cards.length
+      : Math.max(0, Math.min(cards.length - 1, Number(targetOrDelta)));
+    wrap.setAttribute('data-active-step', String(next));
+    cards.forEach((c, idx) => {
+      c.style.display = idx === next ? 'block' : 'none';
+    });
+    wrap.querySelectorAll('.ocr-stepper-pill').forEach((p, idx) => {
+      const active = idx === next;
+      p.style.background = active ? '#ea580c' : '#ffffff';
+      p.style.borderColor = active ? '#ea580c' : '#cbd5e1';
+      p.style.color = active ? '#ffffff' : '#334155';
+    });
+  };
+
+  window.ocrAdvanceStepperCard = function (stepDomId, ev) {
+    const wrap = document.getElementById(stepDomId);
+    if (!wrap || wrap.getAttribute('data-show-all') === '1') return;
+    if (ev && window.getSelection && String(window.getSelection()).length > 0) return;
+    window.ocrSetStepperIdx(stepDomId, 1, true);
+  };
+
+  window.ocrToggleStepperAll = function (stepDomId, forceState) {
+    const wrap = document.getElementById(stepDomId);
+    if (!wrap) return;
+    const cards = Array.from(wrap.querySelectorAll('.ocr-stepper-card'));
+    const nav = document.getElementById(`${stepDomId}-nav`);
+    const btn = document.getElementById(`${stepDomId}-all-btn`);
+    const showAll =
+      typeof forceState === 'boolean' ? forceState : wrap.getAttribute('data-show-all') !== '1';
+    wrap.setAttribute('data-show-all', showAll ? '1' : '0');
+    const cur = Number(wrap.getAttribute('data-active-step') || 0);
+    cards.forEach((c, idx) => {
+      c.style.display = showAll || idx === cur ? 'block' : 'none';
+      c.style.cursor = showAll ? 'default' : 'pointer';
+      const hint = c.querySelector('.ocr-stepper-tap-hint');
+      if (hint) hint.style.display = showAll ? 'none' : 'inline';
+    });
+    if (nav) nav.style.display = showAll ? 'none' : 'flex';
+    if (btn) {
+      btn.textContent = showAll ? 'Single Card View' : `Show All (${cards.length})`;
+      btn.style.background = showAll ? '#0f172a' : '#f8fafc';
+      btn.style.color = showAll ? '#ffffff' : '#0f172a';
+    }
+  };
+
+  window.ocrSwitchMythSpade = function (domId, target) {
+    const wrap = document.getElementById(domId);
+    if (!wrap) return;
+    const panels = Array.from(wrap.querySelectorAll('.ocr-mvs-panel'));
+    const tabs = Array.from(wrap.querySelectorAll('.ocr-mvs-tab'));
+    const allBtn = wrap.querySelector('.ocr-mvs-all-btn');
+    const curMode = wrap.getAttribute('data-mvs-mode') || '0';
+    const nextMode = target === 'all' ? (curMode === 'all' ? '0' : 'all') : String(target);
+    wrap.setAttribute('data-mvs-mode', nextMode);
+    panels.forEach((p, idx) => {
+      if (nextMode === 'all') {
+        p.style.display = 'block';
+        p.style.marginTop = idx === 1 ? '10px' : '0';
+      } else {
+        p.style.display = String(idx) === nextMode ? 'block' : 'none';
+        p.style.marginTop = '0';
+      }
+    });
+    tabs.forEach((t, idx) => {
+      const active = nextMode !== 'all' && String(idx) === nextMode;
+      const accent = idx === 0 ? '#92400e' : '#166534';
+      t.style.background = active ? accent : '#f8fafc';
+      t.style.borderColor = active ? accent : '#cbd5e1';
+      t.style.color = active ? '#ffffff' : '#334155';
+    });
+    if (allBtn) {
+      const isAll = nextMode === 'all';
+      allBtn.textContent = isAll ? 'Single Card View' : 'Show Both';
+      allBtn.style.background = isAll ? '#0f172a' : '#f8fafc';
+      allBtn.style.color = isAll ? '#ffffff' : '#0f172a';
+    }
   };
 }

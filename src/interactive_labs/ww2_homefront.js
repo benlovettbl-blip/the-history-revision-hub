@@ -34,6 +34,7 @@ import { saveArcadePersonalBest } from '../arcade/arcade_audio.js';
 import {
   renderEscapeBrandBarHTML,
   renderEscapeCoverSealHTML,
+  renderTaskDirectiveBannerHTML,
   renderAtmosphericCinemaHTML,
   renderWorkbookCodeCardHTML,
   createEscapeCinemaVoicePlayer,
@@ -72,12 +73,12 @@ const preloadNextStage = createStageAssetPreloader({
 const STEPS = [
   { id: 'cover', short: '🚂 Cover', mob: '🚂 Cover' },
   { id: 'prologue', short: '🎬 Opening', mob: '🎬 Opening' },
-  { id: 'beat0', short: '1. Platform & Map', mob: '1/6 Station' },
-  { id: 'beat1', short: '2. Two Suitcases', mob: '2/6 Billet' },
-  { id: 'beat2', short: '3. Blitz Shelter', mob: '3/6 Blitz' },
-  { id: 'beat3', short: '4. Ration Shop', mob: '4/6 Rations' },
-  { id: 'beat4', short: '5. Bletchley Code', mob: '5/6 Code' },
-  { id: 'beat5', short: '6. VE Day & IWM', mob: '6/6 VE Day' },
+  { id: 'beat0', short: '1. Platform', mob: '1/6 Station' },
+  { id: 'beat1', short: '2. Billet', mob: '2/6 Billet' },
+  { id: 'beat2', short: '3. Blitz', mob: '3/6 Blitz' },
+  { id: 'beat3', short: '4. Rations', mob: '4/6 Rations' },
+  { id: 'beat4', short: '5. Enigma', mob: '5/6 Code' },
+  { id: 'beat5', short: '6. VE Day', mob: '6/6 VE Day' },
   { id: 'epilogue', short: '🎬 Ending', mob: '🎬 Ending' },
 ];
 
@@ -234,6 +235,8 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     coverSpotsFound: new Set(),
     prologueIdx: 0,
     epilogueIdx: 0,
+    deskPlateIdx: { beat1: 0, beat2: 0, beat3: 0, beat4: 0 },
+    reviewStep1Open: { beat2: false, beat3: false },
 
     // Beat 0: Platform Suitcase Packing + 7-Region All-UK Evacuation Map
     beat0Tab: 'pack', // 'pack' | 'map'
@@ -357,6 +360,8 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
       rationBasket: [...state.rationBasket],
       rationExtrasFound: [...state.rationExtrasFound],
       unrationedQuiz: state.unrationedQuiz,
+      rationDials: state.rationDials,
+      rationVaultUnlocked: state.rationVaultUnlocked,
       bletchleySpotsFound: [...state.bletchleySpotsFound],
       cipherStepIdx: state.cipherStepIdx,
       solvedCipherIds: [...state.solvedCipherIds],
@@ -392,6 +397,10 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     if (Array.isArray(saved.rationBasket)) state.rationBasket = new Set(saved.rationBasket);
     if (Array.isArray(saved.rationExtrasFound)) state.rationExtrasFound = new Set(saved.rationExtrasFound);
     if (saved.unrationedQuiz) state.unrationedQuiz = saved.unrationedQuiz;
+    if (Array.isArray(saved.rationDials) && saved.rationDials.length === 4) {
+      state.rationDials = saved.rationDials.map((n) => Number(n) || 1);
+    }
+    state.rationVaultUnlocked = Boolean(saved.rationVaultUnlocked);
     if (Array.isArray(saved.bletchleySpotsFound)) state.bletchleySpotsFound = new Set(saved.bletchleySpotsFound);
     if (typeof saved.cipherStepIdx === 'number') state.cipherStepIdx = saved.cipherStepIdx;
     if (Array.isArray(saved.solvedCipherIds)) state.solvedCipherIds = new Set(saved.solvedCipherIds);
@@ -466,27 +475,54 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     state.step = nextStep;
     state.resetArmed = false;
 
+    if (nextStep === 'prologue') {
+      audio.stopVoice();
+      audio.setCinemaDuck(true);
+      syncMusicMode();
+      saveSession();
+      preloadNextStage(nextStep);
+      updateLab(true);
+      cinemaVoice.play(`ww2_pro_${state.prologueIdx + 1}`, () => {
+        audio.setCinemaDuck(false);
+      });
+      return;
+    }
+
+    if (nextStep === 'epilogue') {
+      audio.stopVoice();
+      audio.setCinemaDuck(true);
+      syncMusicMode();
+      saveSession();
+      preloadNextStage(nextStep);
+      updateLab(true);
+      cinemaVoice.play(`ww2_end_${state.epilogueIdx + 1}`, () => {
+        audio.setCinemaDuck(false);
+      });
+      return;
+    }
+
+    cinemaVoice.stop();
+    audio.setCinemaDuck(false);
+
     if (nextStep === 'cover') {
       say(
         'clara',
         'Clara (Age 10) • 1939 Evacuee Narrator',
-        '1 September 1939! Mum pinned brown labels to our coats and walked us to Platform Four. Explore the platform or press Start!',
+        '1 September 1939! Mum pinned brown labels to our coats and walked us to Platform Four. Watch the Opening or jump straight into Room 1!',
         'cover_clara_welcome',
       );
     } else if (nextStep === 'beat0') {
       say(
         'guard',
         'Mr Higgins • Platform Four Railway Guard',
-        isCoarseTouchUI()
-          ? 'Tap the 4 official evacuee items on the trolley to pack Clara’s suitcase—and watch out for anything too heavy!'
-          : 'Hover over the platform trolley to pack the 4 official evacuee items—and leave anything too heavy behind!',
+        'Welcome to Platform Four! Complete Step 1 (pack the 4 official evacuee items on the right) and Step 2 (trace 2 UK train routes on the map) to unlock Lock #1!',
         'beat0_guard_suitcase',
       );
     } else if (nextStep === 'beat1') {
       say(
         'farmer',
         'Mr Oakley • Meadowbrook Farm Host',
-        'Welcome to the countryside! Meet Captain the Shire horse—and say hello to Lotte, who arrived from Prague on the Kindertransport.',
+        'Welcome to the countryside! Compare Source A (Devon Farm) and Source B (Kindertransport) on the left, then answer both questions on the right!',
         'beat1_farmer_welcome',
       );
     } else if (nextStep === 'beat2') {
@@ -494,29 +530,29 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         'warden',
         'ARP Warden Miller • Night Patrol (1940)',
         state.blackoutShut
-          ? 'Street dark and Anderson shelter cosy! Finish checking all 4 Blitz protections and solve the flat-dweller question.'
-          : 'Put that light out! Spot the golden chink in the house blackout curtain—tap it to pull it shut, then check all 4 Blitz defences!',
+          ? 'Blackout curtain sealed! Finish checking all 4 Blitz safety items and answer Step 2 about indoor shelters to unlock Lock #2!'
+          : 'Air-raid patrol! Follow Step 1 on the right to seal the blackout and check all 4 Blitz protections, then solve Step 2 to unlock Lock #2!',
         state.blackoutShut ? 'beat2_blackout_shut' : 'beat2_warden_blackout',
       );
     } else if (nextStep === 'beat3') {
       say(
         'grocer',
         'Mrs Wilkins • Village Grocer (1941)',
-        'Morning, my dears! Tap all 4 weekly food portions along my counter to weigh out a fair 1941 ration basket!',
+        'Morning, my dears! Stamp all 4 weekly food shares on the right, answer the Dig for Victory check, then dial 1–2–4–8 on the Ration Vault!',
         'beat3_grocer_welcome',
       );
     } else if (nextStep === 'beat4') {
       say(
         'wren',
         'Leading Wren Miss Bennett • Bletchley Park Hut 8',
-        'Hush—Official Secrets Act! Over three-quarters of Bletchley Park staff are women. Help me crack the 6:00 AM weather crib!',
+        'Hush—Official Secrets Act! Over three-quarters of Bletchley Park staff are women. Follow the 3 Enigma steps on the right to unlock Lock #4!',
         'beat4_wren_welcome',
       );
     } else if (nextStep === 'beat5') {
       say(
         'clara',
         'Clara • VE Day (8 May 1945)',
-        '8 May 1945—Victory in Europe Day! Test 3 wartime myths, then open the real Imperial War Museums archive to claim your Medal!',
+        '8 May 1945—Victory in Europe Day! Solve the 3 wartime myth checks and 2 Imperial War Museums archive questions below to earn your Medal!',
         'beat5_veday_bells',
       );
       if (!state.xpAwarded) {
@@ -532,12 +568,18 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
   }
 
   function resetAdventure() {
+    cinemaVoice.stop();
+    audio.setCinemaDuck(false);
     persistence.clear();
     state.step = 'cover';
     state.resetArmed = false;
     state.score = 0;
     state.xpAwarded = false;
     state.coverSpotsFound.clear();
+    state.prologueIdx = 0;
+    state.epilogueIdx = 0;
+    state.deskPlateIdx = { beat1: 0, beat2: 0, beat3: 0, beat4: 0 };
+    state.reviewStep1Open = { beat2: false, beat3: false };
     state.beat0Tab = 'pack';
     state.packedItems.clear();
     state.gramophoneTried = false;
@@ -553,6 +595,8 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     state.rationBasket.clear();
     state.rationExtrasFound.clear();
     state.unrationedQuiz = null;
+    state.rationDials = [3, 6, 8, 2];
+    state.rationVaultUnlocked = false;
     state.bletchleySpotsFound.clear();
     state.cipherStepIdx = 0;
     state.solvedCipherIds.clear();
@@ -568,7 +612,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     say(
       'clara',
       'Clara (Age 10) • 1939 Evacuee Narrator',
-      'Fresh 1939 suitcase ready on Platform Four! Explore the station or press BEGIN 1939 HOME FRONT JOURNEY.',
+      'Fresh 1939 suitcase ready on Platform Four! Watch the Opening or jump straight to Room 1.',
       'cover_clara_welcome',
     );
     updateLab(true);
@@ -659,13 +703,6 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
 
       <div class="ww2-ctrl-group">
         <span class="ww2-score-chip" title="Home Front Historian Points">🏅 ${state.score}<span class="ww2-score-verb"> pts</span></span>
-        ${
-          state.step !== 'beat5' && !(state.step === 'beat0' && state.beat0Tab === 'map')
-            ? `<button type="button" class="ww2-icon-btn ww2-hide-narrow" id="ww2-hint-btn" title="Briefly shimmer hidden picture clues">
-                 <i class="fa-solid fa-wand-magic-sparkles" style="color:#fde047;"></i> <span class="ww2-btn-lbl">Clue Pulse</span>
-               </button>`
-            : ''
-        }
         <button type="button" class="ww2-icon-btn ${!audio.muted ? 'is-active' : ''}" id="ww2-mute-btn" title="1940s Soundtrack: ${audio.getActiveTrackTitle()} — Click to Mute/Unmute">
           <i class="fa-solid ${audio.muted ? 'fa-volume-xmark' : 'fa-music'}"></i>
           <span class="ww2-btn-lbl">${audio.muted ? 'Muted' : 'Music'}</span>
@@ -693,9 +730,18 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
   }
 
   function getContextHintLabel() {
-    if (state.step === 'beat5') return '🏅 Complete Part 1 & Part 2 below';
-    if (state.step === 'beat0' && state.beat0Tab === 'map') return '🗺️ Tap any of the 7 UK target cities';
-    return '✨ Tap labeled items in scene';
+    if (isStepTrulyComplete(state.step)) return '✅ Stage Complete — Ready to Advance!';
+    if (state.step === 'beat0') {
+      return state.beat0Tab === 'map'
+        ? `🗺️ Step 2 of 2: Click 2+ UK Cities (${Math.min(2, state.visitedRoutes.size)}/2)`
+        : `🧳 Step 1 of 2: Pack 4 Items (${state.packedItems.size}/4)`;
+    }
+    if (state.step === 'beat1') return '🤝 Compare Source A & B → Answer 2 Questions';
+    if (state.step === 'beat2') return '🔦 Complete Step 1 & Step 2 on the right';
+    if (state.step === 'beat3') return '📔 Stamp Rations → Dial 1–2–4–8 Vault';
+    if (state.step === 'beat4') return `🔐 Decode Enigma (${state.solvedCipherIds.size}/3 Steps)`;
+    if (state.step === 'beat5') return '🏅 Solve Part 1 & Part 2 below';
+    return '🎯 Follow Your Task on the right';
   }
 
   function renderSpeechInnerHTML() {
@@ -778,11 +824,25 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
               <button type="button" class="ww2-start-cta" id="ww2-start-cinema-btn" style="width:100%;">
                 🎬 WATCH VOICED 1939 CINEMATIC OPENING &amp; ENTER ROOM 1
               </button>
-              <button type="button" class="hh-er-cover-secondary-cta" id="ww2-start-btn">
+              <button type="button" class="hh-er-cover-secondary-cta" data-enter-beat0="1">
                 ⚡ Skip Opening Credits → Jump Straight to Room 1 (Platform Four)
               </button>
             </div>
           </div>
+        </div>
+
+        <div class="ww2-escape-trail-strip" aria-label="4-Lock Home Front Escape Trail">
+          <span class="ww2-trail-node"><strong>🔒 Lock 1:</strong> Pack 1939 Suitcase &amp; UK Map</span>
+          <span class="ww2-trail-arrow" aria-hidden="true">→</span>
+          <span class="ww2-trail-node"><strong>🤝 Stage 2:</strong> Farm &amp; Kindertransport</span>
+          <span class="ww2-trail-arrow" aria-hidden="true">→</span>
+          <span class="ww2-trail-node"><strong>🔒 Lock 2:</strong> 1940 Blitz Shelters</span>
+          <span class="ww2-trail-arrow" aria-hidden="true">→</span>
+          <span class="ww2-trail-node"><strong>🔒 Lock 3:</strong> 1941 Ration Vault (1–2–4–8)</span>
+          <span class="ww2-trail-arrow" aria-hidden="true">→</span>
+          <span class="ww2-trail-node"><strong>🔒 Lock 4:</strong> Bletchley Rotors (B–R–K)</span>
+          <span class="ww2-trail-arrow" aria-hidden="true">→</span>
+          <span class="ww2-trail-node is-finale"><strong>🏅 Finale:</strong> VE Day 1945 Medal</span>
         </div>
       </div>
     `;
@@ -807,10 +867,10 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         ${
           !isLast
             ? `<button type="button" class="ww2-start-cta" style="width:auto;padding:10px 20px;" id="ww2-prologue-next">Next Scene →</button>`
-            : `<button type="button" class="ww2-start-cta" style="width:auto;padding:11px 22px;" id="ww2-start-btn">🚂 ENTER ROOM 1: PLATFORM FOUR →</button>`
+            : `<button type="button" class="ww2-start-cta" style="width:auto;padding:11px 22px;" data-enter-beat0="1">🚂 ENTER ROOM 1: PLATFORM FOUR →</button>`
         }
         <button type="button" class="hh-er-cover-secondary-cta" style="width:auto;padding:10px 14px;" id="ww2-cinema-replay-vo">🔊 Replay Voiceover</button>
-        <button type="button" class="hh-er-cover-secondary-cta" style="width:auto;padding:10px 16px;" id="ww2-start-btn">Skip Prologue →</button>
+        ${!isLast ? `<button type="button" class="hh-er-cover-secondary-cta" style="width:auto;padding:10px 16px;" data-enter-beat0="1">Skip Prologue →</button>` : ''}
       `,
       dotAttr: 'data-ww2-prologue-idx',
       bottomRightLabel: 'British Studio Narration • Imperial War Museums Archival Plates',
@@ -859,50 +919,58 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
 
   function renderBeat0RightHTML() {
     const totalRoutes = data.evacuationRoutes.length;
+    const officialDone = state.packedItems.size >= 4;
+    const routesDone = state.visitedRoutes.size >= 2;
+    const lock1Solved = officialDone && routesDone;
+
     if (state.beat0Tab === 'pack') {
-      const officialDone = state.packedItems.size >= 4;
       return `
         <div class="ww2-card-panel">
-          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;">
-            <span style="font-size:0.73rem;font-weight:900;color:#fbbf24;text-transform:uppercase;letter-spacing:0.5px;">
-              🧳 1939 MINISTRY EVACUEE CHECKLIST
-            </span>
-            <span style="font-size:0.76rem;font-weight:900;color:${officialDone ? '#86efac' : '#fde68a'};">
-              ${state.packedItems.size} / 4 Packed
-            </span>
-          </div>
-          <p style="margin:0 0 10px;font-size:0.82rem;color:#cbd5e1;line-height:1.38;">
-            Tap the <strong>4 official items</strong> inside the open suitcase on the trolley (or tap below)—and see why one item on the trolley must stay behind!
-          </p>
+          ${renderTaskDirectiveBannerHTML({
+            kicker: officialDone
+              ? '✅ STEP 1 OF 2 COMPLETE!'
+              : `🎯 YOUR TASK • STEP 1 OF 2 (${state.packedItems.size}/4 PACKED)`,
+            whatToDo: officialDone
+              ? 'All 4 official suitcase items are packed! Click the orange button below for Step 2: Trace 2 UK Evacuation Routes.'
+              : 'Click the 4 official wartime items below to pack Clara’s 1939 suitcase. Leave the heavy item behind!',
+            whyItMatters:
+              'Every ten-year-old evacuee had to carry their own luggage from the steam train to the village Billeting Hall.',
+            solved: officialDone,
+          })}
 
-          ${data.suitcaseItems
-            .map((item) => {
-              const isPacked = state.packedItems.has(item.id);
-              const isDecoyTried = !item.isOfficial && state.gramophoneTried;
-              const cls = isPacked ? 'is-correct' : isDecoyTried ? 'is-selected-wrong' : '';
-              const icon = isPacked ? '✅' : isDecoyTried ? '🚫' : item.isOfficial ? '🧳' : '📯';
-              return `
-                <button type="button" class="ww2-choice-btn ${cls}" data-pack-item="${item.id}">
-                  <span style="font-size:1.05rem;flex-shrink:0;">${icon}</span>
-                  <div style="flex:1;min-width:0;">
-                    <div style="font-weight:800;font-size:0.84rem;">${item.label}</div>
-                    ${
-                      isPacked || isDecoyTried
-                        ? `<div style="font-size:0.75rem;opacity:0.92;margin-top:2px;font-weight:600;">${item.note}</div>`
-                        : ''
-                    }
-                  </div>
-                </button>
-              `;
-            })
-            .join('')}
+          <div style="margin-top:10px;">
+            ${data.suitcaseItems
+              .map((item, idx) => {
+                const isPacked = state.packedItems.has(item.id);
+                const isDecoyTried = !item.isOfficial && state.gramophoneTried;
+                const cls = isPacked ? 'is-correct' : isDecoyTried ? 'is-selected-wrong' : '';
+                const badge = isPacked ? '✓ PACKED' : isDecoyTried ? '✗ TOO HEAVY' : 'PACK';
+                return `
+                  <button type="button" class="ww2-choice-btn ${cls}" data-pack-item="${item.id}">
+                    <span class="ww2-num-badge">${idx + 1}</span>
+                    <div style="flex:1;min-width:0;">
+                      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:800;font-size:0.84rem;">
+                        <span>${item.label}</span>
+                        <span class="ww2-action-tag">${badge}</span>
+                      </div>
+                      ${
+                        isPacked || isDecoyTried
+                          ? `<div style="font-size:0.75rem;opacity:0.94;margin-top:3px;font-weight:600;">${item.note}</div>`
+                          : ''
+                      }
+                    </div>
+                  </button>
+                `;
+              })
+              .join('')}
+          </div>
 
           ${
             officialDone
               ? `<button type="button" class="ww2-next-btn" data-b0-switch="map">
-                   🗺️ Next: Trace UK Evacuation Trains (${state.visitedRoutes.size}/${totalRoutes} Cities) <i class="fa-solid fa-arrow-right"></i>
+                   🗺️ Go to Step 2 of 2: Trace UK Evacuation Map (${Math.min(2, state.visitedRoutes.size)}/2 Cities) <i class="fa-solid fa-arrow-right"></i>
                  </button>`
-              : ''
+              : `<div class="ww2-lock-progress-foot">🔒 Pack ${4 - state.packedItems.size} more official item${4 - state.packedItems.size === 1 ? '' : 's'} to unlock Step 2 (UK Evacuation Map).</div>`
           }
         </div>
       `;
@@ -910,36 +978,45 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
 
     const activeRoute =
       data.evacuationRoutes.find((r) => r.id === state.selectedRouteId) || data.evacuationRoutes[0];
-    const readyNext = state.packedItems.size >= 4 && state.visitedRoutes.size >= 2;
+
+    let mapKicker = `🎯 YOUR TASK • STEP 2 OF 2 (${Math.min(2, state.visitedRoutes.size)}/2 CITIES)`;
+    let mapWhat =
+      'London is shown first. Click at least 1 more UK target city on the map (or the city buttons below) to trace Operation Pied Piper trains!';
+    if (routesDone && !officialDone) {
+      mapKicker = `⚠️ ALMOST UNLOCKED • FINISH STEP 1 (${state.packedItems.size}/4 PACKED)`;
+      mapWhat =
+        'Great map work! Click "Step 1: Pack 1939 Suitcase" above to finish packing all 4 official evacuee items.';
+    } else if (lock1Solved) {
+      mapKicker = '✅ LOCK #1 UNLOCKED!';
+      mapWhat =
+        'Suitcase packed (4/4) and UK evacuation routes traced! Click the button below to board the train to Stage 2.';
+    }
 
     return `
       <div class="ww2-card-panel">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;">
-          <span style="font-size:0.73rem;font-weight:900;color:#fbbf24;text-transform:uppercase;">
-            🚂 ALL-UK OPERATION PIED PIPER ROUTES
-          </span>
-          <span style="font-size:0.75rem;font-weight:800;color:${state.visitedRoutes.size >= 2 ? '#86efac' : '#fde68a'};">
-            ${state.visitedRoutes.size}/${totalRoutes} Explored (Goal: 2+)
-          </span>
-        </div>
+        ${renderTaskDirectiveBannerHTML({
+          kicker: mapKicker,
+          whatToDo: mapWhat,
+          solved: lock1Solved,
+        })}
 
-        <div class="ww2-route-info-card">
-          <div style="font-size:0.9rem;font-weight:900;color:#fef08a;margin-bottom:3px;">
-            🔴 From: ${activeRoute.city}
+        <div class="ww2-route-info-card" style="margin-top:10px;">
+          <div style="font-size:0.88rem;font-weight:900;color:#fef08a;margin-bottom:3px;">
+            🔴 Evacuating From: ${activeRoute.city}
           </div>
-          <div style="font-size:0.8rem;font-weight:800;color:#86efac;margin-bottom:6px;">
-            🟢 Safe Billet: ${activeRoute.destName} (${activeRoute.evacuees})
+          <div style="font-size:0.8rem;font-weight:800;color:#86efac;margin-bottom:5px;">
+            🟢 Safe Countryside Area: ${activeRoute.destName} (${activeRoute.evacuees})
           </div>
-          <p style="margin:0 0 6px;font-size:0.8rem;color:#e2e8f0;line-height:1.36;">
+          <p style="margin:0 0 5px;font-size:0.79rem;color:#e2e8f0;line-height:1.36;">
             <strong>Why evacuate?</strong> ${activeRoute.riskReason}
           </p>
-          <p style="margin:0;font-size:0.79rem;color:#cbd5e1;line-height:1.36;">
+          <p style="margin:0;font-size:0.78rem;color:#cbd5e1;line-height:1.36;">
             <strong>Journey:</strong> ${activeRoute.receptionNote}
           </p>
         </div>
 
-        <div style="font-size:0.74rem;color:#93c5fd;font-weight:700;margin-bottom:6px;">
-          🎯 Tap at least <strong>2 target cities</strong> on the UK map or below (+8 pts each):
+        <div style="font-size:0.73rem;color:#fde68a;font-weight:800;margin-bottom:6px;text-transform:uppercase;letter-spacing:0.04em;">
+          🚂 Click UK Target Cities (${state.visitedRoutes.size}/${totalRoutes} explored • Need 2+):
         </div>
 
         <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;">
@@ -959,37 +1036,46 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
             .join('')}
         </div>
 
-        <button type="button" class="ww2-next-btn" data-step-jump="beat1" style="margin-top:11px;">
-          ${readyNext ? '🏡 Board the Train to Meadowbrook Farm!' : '🏡 Continue to Stage 2: Country Billet'} <i class="fa-solid fa-arrow-right"></i>
-        </button>
+        ${
+          lock1Solved
+            ? `<button type="button" class="ww2-next-btn" data-step-jump="beat1" style="margin-top:11px;">
+                 🔓 Lock #1 Unlocked — Enter Stage 2: Country Billet <i class="fa-solid fa-arrow-right"></i>
+               </button>`
+            : routesDone && !officialDone
+              ? `<button type="button" class="ww2-next-btn" data-b0-switch="pack" style="margin-top:11px;">
+                   🧳 Return to Step 1: Pack 1939 Suitcase (${state.packedItems.size}/4) <i class="fa-solid fa-arrow-left"></i>
+                 </button>`
+              : `<div class="ww2-lock-progress-foot" style="margin-top:10px;">🔒 Click 1 more UK city above to unlock Lock #1!</div>`
+        }
       </div>
     `;
   }
 
   function renderBeat1RightHTML() {
-    const bothDone = state.kinderQ1 === 'refugee' && state.kinderQ2 === 'phoney';
+    const q1Right = state.kinderQ1 === 'refugee';
+    const q2Right = state.kinderQ2 === 'phoney';
+    const solvedCount = (q1Right ? 1 : 0) + (q2Right ? 1 : 0);
+    const bothDone = q1Right && q2Right;
+
     return `
       <div class="ww2-card-panel">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;">
-          <span style="font-size:0.73rem;font-weight:900;color:#fbbf24;text-transform:uppercase;">
-            🤝 TWO SUITCASES: EVACUEES & KINDERTRANSPORT
-          </span>
-          <span style="font-size:0.74rem;font-weight:800;color:#93c5fd;">
-            Scene clues: ${state.billetSpotsFound.size}/5
-          </span>
-        </div>
+        ${renderTaskDirectiveBannerHTML({
+          kicker: bothDone
+            ? '✅ STAGE 2 COMPLETE!'
+            : `🎯 YOUR TASK • ANSWER 2 QUESTIONS (${solvedCount}/2 SOLVED)`,
+          whatToDo: bothDone
+            ? 'Both historical questions solved! Click below to enter Stage 3: The 1940 Blitz Shelter.'
+            : 'Use the Source A and Source B tabs on the left to compare British farm evacuees with Kindertransport refugees, then answer Questions 1 and 2 below.',
+          solved: bothDone,
+        })}
 
-        <div class="ww2-clue-note">
-          📜 <strong>1939 Billeting Notebook:</strong> Tap Lotte &amp; Farmer Oakley in the picture! Nearly <strong>10,000 Kindertransport refugee children</strong> escaped Nazi persecution in Europe alone without their parents. Meanwhile, because few bombs fell on Britain during the quiet first winter—nicknamed the <strong>‘Phoney War’</strong>—thousands of homesick British evacuees drifted back home before the 1940 Blitz!
-        </div>
-
-        <div style="margin-bottom:10px;">
-          <div style="font-size:0.8rem;font-weight:800;color:#fef3c7;margin-bottom:5px;">
-            1. How was Lotte’s <em>Kindertransport</em> journey different from Clara’s British evacuation?
+        <div style="margin-top:10px;margin-bottom:10px;">
+          <div style="font-size:0.8rem;font-weight:800;color:#fef3c7;margin-bottom:6px;">
+            <span style="color:#fbbf24;">QUESTION 1 OF 2:</span> How was Lotte’s <em>Kindertransport</em> journey (Source B) different from Clara’s British evacuation (Source A)?
           </div>
-          <button type="button" class="ww2-choice-btn ${state.kinderQ1 === 'refugee' ? 'is-correct' : ''}" data-kinder-q1="refugee">
-            <span>🕊️</span>
-            <span>Nearly 10,000 child refugees escaped Nazi persecution across Europe alone—and could not simply write or travel back home.</span>
+          <button type="button" class="ww2-choice-btn ${q1Right ? 'is-correct' : ''}" data-kinder-q1="refugee">
+            <span>${q1Right ? '✅' : '🕊️'}</span>
+            <span>Nearly 10,000 child refugees escaped Nazi persecution in Europe alone without their parents—and could not return home.</span>
           </button>
           <button type="button" class="ww2-choice-btn ${state.kinderQ1 === 'holiday' ? 'is-selected-wrong' : ''}" data-kinder-q1="holiday">
             <span>🏖️</span>
@@ -998,11 +1084,11 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         </div>
 
         <div>
-          <div style="font-size:0.8rem;font-weight:800;color:#fef3c7;margin-bottom:5px;">
-            2. Why did thousands of British evacuees drift back home in late 1939 before the Blitz?
+          <div style="font-size:0.8rem;font-weight:800;color:#fef3c7;margin-bottom:6px;">
+            <span style="color:#fbbf24;">QUESTION 2 OF 2:</span> Why did thousands of British evacuees drift back home in late 1939 before the Blitz?
           </div>
-          <button type="button" class="ww2-choice-btn ${state.kinderQ2 === 'phoney' ? 'is-correct' : ''}" data-kinder-q2="phoney">
-            <span>⏳</span>
+          <button type="button" class="ww2-choice-btn ${q2Right ? 'is-correct' : ''}" data-kinder-q2="phoney">
+            <span>${q2Right ? '✅' : '⏳'}</span>
             <span>During the quiet ‘Phoney War’ winter, heavy bombing hadn’t started yet and many missed home!</span>
           </button>
           <button type="button" class="ww2-choice-btn ${state.kinderQ2 === 'stayed6' ? 'is-selected-wrong' : ''}" data-kinder-q2="stayed6">
@@ -1014,9 +1100,9 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         ${
           bothDone
             ? `<button type="button" class="ww2-next-btn" data-step-jump="beat2">
-                 🌙 Continue to Stage 3: Sept 1940 Blitz & Shelter <i class="fa-solid fa-arrow-right"></i>
+                 🌙 Continue to Stage 3: 1940 Blitz Shelter (Lock #2) <i class="fa-solid fa-arrow-right"></i>
                </button>`
-            : ''
+            : `<div class="ww2-lock-progress-foot">🔒 Answer ${2 - solvedCount} more question${2 - solvedCount === 1 ? '' : 's'} to unlock Stage 3.</div>`
         }
       </div>
     `;
@@ -1026,67 +1112,99 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     const items = [
       {
         id: 'blackout',
-        title: 'Pull the Leaking Blackout Curtain Shut',
-        doneNote: 'Sealed! Heavy black curtains stopped night bombers using street glow to aim.',
+        title: 'Pull Heavy Blackout Curtains Shut',
+        doneNote: 'Sealed! Heavy black curtains stopped night bombers using street light to aim.',
       },
       {
         id: 'tape',
-        title: 'Crisscross Sticky Tape on Glass Panes',
-        doneNote: 'Checked! Paper tape helped stop glass shattering into dangerous flying splinters.',
+        title: 'Crisscross Sticky Tape on Window Glass',
+        doneNote: 'Checked! Gummed paper strips reduced flying shattered glass splinters.',
       },
       {
         id: 'stirrup',
-        title: 'Red Garden Stirrup-Pump & Water Bucket',
-        doneNote: 'Ready! Neighbours pumped water onto small incendiary sparks before fires spread.',
+        title: 'Ready Red Stirrup-Pump & Water Bucket',
+        doneNote: 'Ready! Fire-watchers pumped water onto incendiary sparks before fires spread.',
       },
       {
         id: 'anderson',
-        title: 'Earth-Covered Corrugated-Steel Anderson Shelter',
-        doneNote: 'Cosy & strong! Half-buried curved steel + soil absorbed shockwaves outside in the garden.',
+        title: 'Inspect Soil-Covered Garden Anderson Shelter',
+        doneNote: 'Strong! Curved steel buried under 15 inches of garden soil absorbed shockwaves.',
       },
     ];
-    const allDone = state.blitzChecks.size >= 4 && state.morrisonAnswer === 'morrison';
+    const step1Done = state.blitzChecks.size >= 4;
+    const step2Done = state.morrisonAnswer === 'morrison';
+    const allDone = step1Done && step2Done;
+    const showStep1List = !step1Done || state.reviewStep1Open.beat2;
+
+    let kicker = `🎯 YOUR TASK • STEP 1 OF 2 (${state.blitzChecks.size}/4 CHECKS)`;
+    let whatToDo =
+      'Click all 4 Blitz night-safety checks below to seal the blackout and secure the garden shelter.';
+    if (step1Done && !step2Done) {
+      kicker = '🎯 YOUR TASK • STEP 2 OF 2 (INDOOR SHELTER CHECK)';
+      whatToDo =
+        'Step 1 complete! Check Source B (Indoor Morrison Diagram) on the left, then answer Step 2 below to unlock Lock #2.';
+    } else if (allDone) {
+      kicker = '✅ LOCK #2 UNLOCKED!';
+      whatToDo =
+        'All 4 Blitz defences checked and indoor Morrison shelter verified! Click below to enter Stage 4: 1941 Ration Shop.';
+    }
 
     return `
       <div class="ww2-card-panel">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;">
-          <span style="font-size:0.73rem;font-weight:900;color:#fbbf24;text-transform:uppercase;">
-            🔦 1940 BLITZ NIGHT SAFETY CHECK
-          </span>
-          <span style="font-size:0.75rem;font-weight:900;color:${state.blitzChecks.size >= 4 ? '#86efac' : '#fde68a'};">
-            ${state.blitzChecks.size}/4 Checked
-          </span>
+        ${renderTaskDirectiveBannerHTML({
+          kicker,
+          whatToDo,
+          solved: allDone,
+        })}
+
+        <div style="margin-top:10px;">
+          ${
+            step1Done && !showStep1List
+              ? `
+              <div class="ww2-compact-step-done">
+                <span>✅ <strong>Step 1 Complete:</strong> Blackout curtain, window tape, stirrup-pump &amp; Anderson shelter checked (4/4).</span>
+                <button type="button" class="ww2-mini-link-btn" data-toggle-review="beat2">Review</button>
+              </div>
+            `
+              : `
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+                <span style="font-size:0.74rem;font-weight:900;color:#fde047;text-transform:uppercase;">
+                  🔦 Step 1 of 2: Complete All 4 Night-Safety Checks (${state.blitzChecks.size}/4)
+                </span>
+                ${
+                  step1Done
+                    ? `<button type="button" class="ww2-mini-link-btn" data-toggle-review="beat2">Collapse</button>`
+                    : ''
+                }
+              </div>
+              ${items
+                .map((it, idx) => {
+                  const done = state.blitzChecks.has(it.id);
+                  return `
+                    <button type="button" class="ww2-choice-btn ${done ? 'is-correct' : ''}" data-blitz-check="${it.id}">
+                      <span class="ww2-num-badge">${done ? '✓' : idx + 1}</span>
+                      <div style="flex:1;min-width:0;">
+                        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:800;font-size:0.83rem;">
+                          <span>${it.title}</span>
+                          <span class="ww2-action-tag">${done ? '✓ CHECKED' : 'CHECK'}</span>
+                        </div>
+                        ${done ? `<div style="font-size:0.74rem;opacity:0.92;margin-top:2px;">${it.doneNote}</div>` : ''}
+                      </div>
+                    </button>
+                  `;
+                })
+                .join('')}
+            `
+          }
         </div>
 
-        <p style="margin:0 0 8px;font-size:0.8rem;color:#cbd5e1;line-height:1.35;">
-          Tap all <strong>4 wartime protections</strong> in the garden cutaway (watch the leaking window light when you shut the curtain!):
-        </p>
-
-        ${items
-          .map((it) => {
-            const done = state.blitzChecks.has(it.id);
-            return `
-              <button type="button" class="ww2-choice-btn ${done ? 'is-correct' : ''}" data-blitz-check="${it.id}">
-                <span>${done ? '✅' : '🔦'}</span>
-                <div>
-                  <div style="font-weight:800;font-size:0.83rem;">${it.title}</div>
-                  ${done ? `<div style="font-size:0.74rem;opacity:0.92;margin-top:2px;">${it.doneNote}</div>` : ''}
-                </div>
-              </button>
-            `;
-          })
-          .join('')}
-
-        <div style="margin-top:9px;padding-top:9px;border-top:1px solid #334155;">
-          <div class="ww2-clue-note" style="margin-bottom:7px;">
-            🏠 <strong>Warden’s Shelter Guide:</strong> Garden families dug outdoor steel <strong>Anderson shelters</strong>, while city families in upstairs flats used indoor steel table-cages called <strong>Morrison shelters</strong> or slept on <strong>Underground</strong> Tube platforms!
+        <div style="margin-top:10px;padding-top:10px;border-top:1px solid #334155;">
+          <div style="font-size:0.8rem;font-weight:800;color:#fef3c7;margin-bottom:6px;">
+            <span style="color:#fbbf24;">STEP 2 OF 2:</span> What if a city family lived in an upstairs flat with NO garden (see Source B)?
           </div>
-          <div style="font-size:0.8rem;font-weight:800;color:#fef3c7;margin-bottom:5px;">
-            Quick Check: What if a city family lived in an upstairs flat with NO garden?
-          </div>
-          <button type="button" class="ww2-choice-btn ${state.morrisonAnswer === 'morrison' ? 'is-correct' : ''}" data-morrison-opt="morrison">
-            <span>🛏️</span>
-            <span>They slept inside a steel-topped indoor <strong>Morrison Shelter</strong> (or sheltered in Underground stations)!</span>
+          <button type="button" class="ww2-choice-btn ${step2Done ? 'is-correct' : ''}" data-morrison-opt="morrison">
+            <span>${step2Done ? '✅' : '🛏️'}</span>
+            <span>They slept inside a heavy steel-topped indoor <strong>Morrison Shelter</strong> (or on Underground Tube platforms)!</span>
           </button>
           <button type="button" class="ww2-choice-btn ${state.morrisonAnswer === 'tent' ? 'is-selected-wrong' : ''}" data-morrison-opt="tent">
             <span>⛺</span>
@@ -1097,77 +1215,123 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         ${
           allDone
             ? `<button type="button" class="ww2-next-btn" data-step-jump="beat3">
-                 🥕 Continue to Stage 4: 1941 Ration Shop <i class="fa-solid fa-arrow-right"></i>
+                 🔓 Lock #2 Unlocked — Enter Stage 4: 1941 Ration Shop <i class="fa-solid fa-arrow-right"></i>
                </button>`
-            : ''
+            : `<div class="ww2-lock-progress-foot">🔒 ${!step1Done ? `Tick ${4 - state.blitzChecks.size} more check${4 - state.blitzChecks.size === 1 ? '' : 's'} in Step 1` : 'Answer Step 2 above'} to unlock Lock #2!</div>`
         }
       </div>
     `;
   }
 
   function renderBeat3RightHTML() {
-    const couponsUsed = [...state.rationBasket].filter((id) => id !== 'woolton_veg').length;
-    const allWeighed = state.rationBasket.size >= 4;
-    const stageReady = allWeighed && state.unrationedQuiz === 'veg' && state.rationVaultUnlocked;
+    const step1Done = state.rationBasket.size >= 4;
+    const step2Done = state.unrationedQuiz === 'veg';
+    const step3Done = state.rationVaultUnlocked;
+    const stageReady = step1Done && step2Done && step3Done;
+    const showStep1List = !step1Done || state.reviewStep1Open.beat3;
+
+    let kicker = `🎯 YOUR TASK • STEP 1 OF 3 (${state.rationBasket.size}/4 STAMPED)`;
+    let whatToDo =
+      'Click all 4 weekly food shares below to stamp your 1941 Ration Book and learn the official weights.';
+    if (step1Done && !step2Done) {
+      kicker = '🎯 YOUR TASK • STEP 2 OF 3 (UNRATIONED FOOD CHECK)';
+      whatToDo =
+        'Step 1 stamped! Check Source B (‘Dig for Victory’ Poster) on the left and answer why garden vegetables needed zero coupons.';
+    } else if (step1Done && step2Done && !step3Done) {
+      kicker = '🎯 YOUR TASK • STEP 3 OF 3 (UNLOCK 1941 RATION VAULT)';
+      whatToDo =
+        'Now dial the 4 weekly adult limits from Step 1 (1 Egg • 2 oz Butter • 4 oz Bacon • 8 oz Sugar) and press UNLOCK RATION VAULT!';
+    } else if (stageReady) {
+      kicker = '✅ LOCK #3 UNLOCKED!';
+      whatToDo =
+        '1941 Ration Book stamped and Vault Lock (1–2–4–8) cracked! Click below to enter Bletchley Park.';
+    }
+
+    const weightPillMap = {
+      egg: '1 egg / wk',
+      butter_bacon: '2 oz butter • 4 oz bacon',
+      sugar_tea: '8 oz sugar • 2 oz tea',
+      woolton_veg: 'UNRATIONED (0 coupons)',
+    };
 
     return `
       <div class="ww2-card-panel">
-        <div class="ww2-ration-book">
-          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
-            <strong style="font-size:0.76rem;text-transform:uppercase;letter-spacing:0.5px;color:#78350f;">
-              📔 MINISTRY OF FOOD • WEEKLY RATION BOOK
-            </strong>
-            <span style="font-size:0.74rem;font-weight:900;color:#9a3412;">
-              Coupons Stamped: ${couponsUsed}/3
-            </span>
-          </div>
-          <div style="font-size:0.77rem;color:#451a03;margin-top:3px;">
-            Tap all <strong>4 weekly food portions</strong> on Mrs Wilkins’s counter! Rationing started in Jan 1940 so rich and poor shared scarce imports fairly—and carried on for years after the war ended.
-          </div>
-        </div>
+        ${renderTaskDirectiveBannerHTML({
+          kicker,
+          whatToDo,
+          solved: stageReady,
+        })}
 
-        ${data.rationItems
-          .map((item) => {
-            const got = state.rationBasket.has(item.id);
-            return `
-              <button type="button" class="ww2-choice-btn ${got ? 'is-correct' : ''}" data-ration-item="${item.id}">
-                <span>${got ? '✅' : item.couponRequired ? '🎟️' : '🥕'}</span>
-                <div style="flex:1;min-width:0;">
-                  <div style="display:flex;justify-content:space-between;gap:6px;font-weight:800;font-size:0.83rem;">
-                    <span>${item.name}</span>
-                    <span style="color:#fde047;font-size:0.73rem;">${item.oz}</span>
-                  </div>
-                  ${got ? `<div style="font-size:0.74rem;opacity:0.94;margin-top:2px;">${item.fact}</div>` : ''}
-                </div>
-              </button>
-            `;
-          })
-          .join('')}
+        <div style="margin-top:10px;">
+          ${
+            step1Done && !showStep1List
+              ? `
+              <div class="ww2-compact-step-done">
+                <span>✅ <strong>Step 1 Stamped:</strong> <strong>1</strong> Egg • <strong>2 oz</strong> Butter • <strong>4 oz</strong> Bacon • <strong>8 oz</strong> Sugar (+ Unrationed Veg)</span>
+                <button type="button" class="ww2-mini-link-btn" data-toggle-review="beat3">Review</button>
+              </div>
+            `
+              : `
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+                <span style="font-size:0.74rem;font-weight:900;color:#fde047;text-transform:uppercase;">
+                  📔 Step 1 of 3: Stamp All 4 Weekly Food Shares (${state.rationBasket.size}/4)
+                </span>
+                ${
+                  step1Done
+                    ? `<button type="button" class="ww2-mini-link-btn" data-toggle-review="beat3">Collapse</button>`
+                    : ''
+                }
+              </div>
+              ${data.rationItems
+                .map((item, idx) => {
+                  const got = state.rationBasket.has(item.id);
+                  return `
+                    <button type="button" class="ww2-choice-btn ${got ? 'is-correct' : ''}" data-ration-item="${item.id}">
+                      <span class="ww2-num-badge">${got ? '✓' : idx + 1}</span>
+                      <div style="flex:1;min-width:0;">
+                        <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;font-weight:800;font-size:0.83rem;">
+                          <span>${item.name}</span>
+                          <span style="color:#fde047;font-size:0.73rem;white-space:nowrap;">${weightPillMap[item.id] || item.oz}</span>
+                        </div>
+                        ${got ? `<div style="font-size:0.74rem;opacity:0.94;margin-top:2px;">${item.fact}</div>` : ''}
+                      </div>
+                    </button>
+                  `;
+                })
+                .join('')}
+            `
+          }
+        </div>
 
         <div style="margin-top:8px;padding-top:8px;border-top:1px solid #334155;">
           ${
-            !state.rationBasket.has('woolton_veg')
-              ? `<div style="font-size:0.74rem;color:#93c5fd;font-weight:700;margin-bottom:4px;">💡 Tip: Tap the carrots, potatoes &amp; Woolton Pie on the counter for a clue!</div>`
-              : ''
+            step2Done && step1Done
+              ? `
+              <div class="ww2-compact-step-done">
+                <span>✅ <strong>Step 2 Solved:</strong> Home-grown ‘Dig for Victory’ carrots &amp; potatoes needed ZERO coupons!</span>
+              </div>
+            `
+              : `
+              <div style="font-size:0.8rem;font-weight:800;color:#fef3c7;margin-bottom:5px;">
+                <span style="color:#fbbf24;">STEP 2 OF 3:</span> Why didn’t the grocer snip a coupon for carrots, potatoes &amp; Woolton Pie?
+              </div>
+              <button type="button" class="ww2-choice-btn ${step2Done ? 'is-correct' : ''}" data-ration-quiz="veg">
+                <span>🌱</span>
+                <span>Fresh home-grown vegetables were <strong>never rationed</strong>—families grew them in ‘Dig for Victory’ gardens!</span>
+              </button>
+              <button type="button" class="ww2-choice-btn ${state.unrationedQuiz === 'bacon' ? 'is-selected-wrong' : ''}" data-ration-quiz="bacon">
+                <span>🚢</span>
+                <span>Carrots were imported by submarine from South America every Tuesday.</span>
+              </button>
+            `
           }
-          <div style="font-size:0.8rem;font-weight:800;color:#fef3c7;margin-bottom:5px;">
-            Why didn’t Mrs Wilkins snip a coupon for the carrots, potatoes &amp; Woolton Pie?
-          </div>
-          <button type="button" class="ww2-choice-btn ${state.unrationedQuiz === 'veg' ? 'is-correct' : ''}" data-ration-quiz="veg">
-            <span>🌱</span>
-            <span>Fresh home-grown vegetables were <strong>never rationed</strong>—Britain grew its own in ‘Dig for Victory’ gardens!</span>
-          </button>
-          <button type="button" class="ww2-choice-btn ${state.unrationedQuiz === 'bacon' ? 'is-selected-wrong' : ''}" data-ration-quiz="bacon">
-            <span>🚢</span>
-            <span>Carrots were imported by submarine from South America every Tuesday.</span>
-          </button>
         </div>
 
         <div class="hh-er-dial-vault" aria-label="1941 Weekly Ration Weight Combination Lock">
           <div class="hh-er-dial-vault-head">
-            <span class="hh-er-dial-title">🔐 LOCK #3: 1941 WEEKLY RATION VAULT</span>
-            <span style="font-size:0.72rem;font-weight:900;color:${state.rationVaultUnlocked ? '#86efac' : '#fde68a'};">
-              ${state.rationVaultUnlocked ? '🔓 VAULT UNLOCKED (1–2–4–8)!' : 'Set official 1941 adult weekly limits'}
+            <span class="hh-er-dial-title">🔐 STEP 3 OF 3 • LOCK #3: 1941 RATION VAULT</span>
+            <span style="font-size:0.72rem;font-weight:900;color:${step3Done ? '#86efac' : '#fde68a'};">
+              ${step3Done ? '🔓 UNLOCKED (1–2–4–8)!' : 'Dial weekly limits: 1 • 2 • 4 • 8'}
             </span>
           </div>
           <div class="hh-er-dial-grid">
@@ -1179,9 +1343,8 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
             ]
               .map((d) => {
                 const val = state.rationDials[d.idx];
-                const ok = state.rationVaultUnlocked || val === d.target;
                 return `
-                  <div class="hh-er-dial-cell ${state.rationVaultUnlocked ? 'is-locked-right' : ''}">
+                  <div class="hh-er-dial-cell ${step3Done ? 'is-locked-right' : ''}">
                     <span class="hh-er-dial-label">${d.label}</span>
                     <div class="hh-er-dial-controls">
                       <button type="button" class="hh-er-dial-btn" data-ration-dial="${d.idx}" data-ration-dir="-1" aria-label="Decrease ${d.label}">−</button>
@@ -1194,18 +1357,18 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
               .join('')}
           </div>
           ${
-            !state.rationVaultUnlocked
-              ? `<button type="button" class="ww2-choice-btn" id="ww2-test-ration-vault-btn" style="justify-content:center;background:rgba(245,158,11,0.18);border-color:#fbbf24;color:#fef3c7;font-weight:900;">
-                   🔑 TEST 1941 RATION VAULT CODE
+            !step3Done
+              ? `<button type="button" class="ww2-choice-btn" id="ww2-test-ration-vault-btn" style="justify-content:center;background:rgba(245,158,11,0.18);border-color:#fbbf24;color:#fef3c7;font-weight:900;margin-bottom:0;">
+                   🔑 UNLOCK 1941 RATION VAULT
                  </button>`
-              : `<div style="font-size:0.76rem;font-weight:800;color:#86efac;">✅ Spot on! 1 egg, 2 oz butter, 4 oz bacon &amp; 8 oz sugar per adult per week kept Britain fed during the U-boat blockade!</div>`
+              : `<div style="font-size:0.76rem;font-weight:800;color:#86efac;">✅ Spot on! 1 egg, 2 oz butter, 4 oz bacon &amp; 8 oz sugar per adult per week kept Britain fed!</div>`
           }
         </div>
 
         ${
           stageReady
             ? `<button type="button" class="ww2-next-btn" data-step-jump="beat4">
-                 🔐 Unlock Stage 5: Bletchley Park Enigma Lock <i class="fa-solid fa-arrow-right"></i>
+                 🔓 Lock #3 Unlocked — Enter Stage 5: Bletchley Park Code <i class="fa-solid fa-arrow-right"></i>
                </button>`
             : ''
         }
@@ -1217,11 +1380,11 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     const locked = areRotorsLocked();
     const isStep2 = activeClueId === 'bc2';
     const statusText = locked
-      ? '🟢 ROTORS LOCKED (B - R - K)!'
+      ? '🟢 ROTORS LOCKED (B – R – K)!'
       : isStep2
-        ? '🔴 NOW SPIN DIALS TO B - R - K!'
-        : '⚙️ READY FOR STEP 2 (TARGET: B - R - K)';
-    const statusCol = locked ? '#86efac' : isStep2 ? '#fca5a5' : '#fde68a';
+        ? '🔴 SPIN ▲ / ▼ TO SET: B – R – K'
+        : '🟢 ROTORS VERIFIED';
+    const statusCol = locked ? '#86efac' : '#fde047';
     return `
       <div class="ww2-rotor-cabinet" style="${isStep2 && !locked ? 'border-color:#fbbf24;box-shadow:0 0 14px rgba(251,191,36,0.28);' : ''}">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:0.72rem;font-weight:900;">
@@ -1234,7 +1397,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
               const ok = letter === TARGET_ROTORS[idx];
               return `
                 <div class="ww2-rotor-slot ${ok ? 'is-locked' : ''}">
-                  <div style="font-size:0.65rem;color:#cbd5e1;font-weight:800;">ROTOR ${idx + 1}</div>
+                  <div style="font-size:0.65rem;color:#cbd5e1;font-weight:800;">ROTOR ${idx + 1} (Target: ${TARGET_ROTORS[idx]})</div>
                   <button type="button" class="ww2-rotor-step-btn" data-rotor-idx="${idx}" data-rotor-dir="1" aria-label="Spin Rotor ${idx + 1} Up">▲</button>
                   <div class="ww2-rotor-letter">${letter}</div>
                   <button type="button" class="ww2-rotor-step-btn" data-rotor-idx="${idx}" data-rotor-dir="-1" aria-label="Spin Rotor ${idx + 1} Down">▼</button>
@@ -1251,37 +1414,71 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     const allCracked = state.solvedCipherIds.size >= data.bletchleyClues.length;
     const activeClue =
       data.bletchleyClues[Math.min(state.cipherStepIdx, data.bletchleyClues.length - 1)];
+    const rotorsLocked = areRotorsLocked();
+    const isStep2 = activeClue?.id === 'bc2';
+    const stepNum = Math.min(state.cipherStepIdx + 1, 3);
+
+    let kicker = `🎯 YOUR TASK • ENIGMA STEP ${stepNum} OF 3 (LOCK #4)`;
+    let whatToDo =
+      'Step 1: Read the 6:00 AM German radio intercept below and choose the predictable daily phrase (‘crib’) codebreakers used.';
+    if (allCracked) {
+      kicker = '✅ LOCK #4 UNLOCKED • ALL 4 ESCAPE LOCKS CRACKED!';
+      whatToDo =
+        'Ultra intelligence decoded and Atlantic food convoy saved! Click below to celebrate VE Day 1945.';
+    } else if (isStep2 && !rotorsLocked) {
+      kicker = '🎯 YOUR TASK • STEP 2A OF 3 (SPIN ROTORS TO B – R – K)';
+      whatToDo =
+        'First, click ▲ / ▼ on the 3 Brass Rotor Dials below to set B – R – K until all three slots turn green!';
+    } else if (isStep2 && rotorsLocked) {
+      kicker = '🎯 YOUR TASK • STEP 2B OF 3 (SELECT DECODED TARGET)';
+      whatToDo =
+        'Rotors locked on B – R – K! Now click which secret messages Hut 8 can read below.';
+    } else if (activeClue?.id === 'bc3') {
+      kicker = '🎯 YOUR TASK • STEP 3 OF 3 (OFFICIAL SECRETS ACT)';
+      whatToDo =
+        'Final question! Check Source A on the left: How long did Bletchley Park’s women and codebreakers keep their work secret?';
+    }
 
     return `
       <div class="ww2-card-panel ww2-beat4-card">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px;">
-          <span style="font-size:0.73rem;font-weight:900;color:#fbbf24;text-transform:uppercase;">
-            🔐 HUT 8 ENIGMA DESK • WOMEN AT WAR
-          </span>
-          <span style="font-size:0.75rem;font-weight:900;color:${allCracked ? '#86efac' : '#fde68a'};">
-            ${state.solvedCipherIds.size}/3 Steps Decoded
-          </span>
-        </div>
+        ${renderTaskDirectiveBannerHTML({
+          kicker,
+          whatToDo,
+          solved: allCracked,
+        })}
 
         ${
           !allCracked
             ? `
-          <div class="ww2-clue-note" style="margin-bottom:6px;">
-            ⚓ <strong>Hut 8 Intelligence Brief:</strong> Over <strong>75% of Bletchley Park’s staff were women</strong>. Using daily <strong>6:00 AM German weather forecasts</strong>, Hut 8 locked rotor settings to track <strong>Atlantic U-boat wolfpacks</strong>—and kept their Official Secrets Act vow for <strong>30 years (until the 1970s)</strong>!
-          </div>
-          <div style="font-size:0.75rem;font-weight:800;color:#93c5fd;margin-top:2px;">
-            ${activeClue.stepBadge}
+          <div style="display:flex;gap:6px;margin-top:10px;margin-bottom:4px;">
+            ${[1, 2, 3]
+              .map((n) => {
+                const done = n <= state.solvedCipherIds.size;
+                const cur = n === stepNum;
+                return `<span class="ww2-mini-step-chip ${done ? 'is-done' : cur ? 'is-cur' : ''}">${done ? '✓' : `${n}.`} Step ${n}</span>`;
+              })
+              .join('')}
           </div>
           <div class="ww2-cipher-strip">${activeClue.cipherLine}</div>
-          ${renderRotorCabinetHTML(activeClue.id)}
+          ${isStep2 ? renderRotorCabinetHTML(activeClue.id) : ''}
           <p style="margin:0 0 9px;font-size:0.83rem;color:#f1f5f9;font-weight:700;line-height:1.36;">
             ${activeClue.question}
           </p>
+          ${
+            isStep2 && !rotorsLocked
+              ? `<div class="ww2-lock-progress-foot" style="margin-bottom:8px;border-color:#f59e0b;color:#fde68a;">
+                   ⚙️ Spin Rotor 1 → <strong>B</strong>, Rotor 2 → <strong>R</strong>, Rotor 3 → <strong>K</strong> above to unlock the answer choices!
+                 </div>`
+              : ''
+          }
           ${activeClue.options
             .map((opt) => {
               const isWrong = state.wrongCipherOpt === `${activeClue.id}:${opt.id}`;
+              const disabledByRotors = isStep2 && !rotorsLocked;
               return `
-                <button type="button" class="ww2-choice-btn ${isWrong ? 'is-selected-wrong' : ''}"
+                <button type="button"
+                        class="ww2-choice-btn ${isWrong ? 'is-selected-wrong' : ''}"
+                        style="${disabledByRotors ? 'opacity:0.52;' : ''}"
                         data-cipher-opt="${opt.id}">
                   <span>${opt.label}</span>
                 </button>
@@ -1290,15 +1487,17 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
             .join('')}
         `
             : `
-          ${renderRotorCabinetHTML('done')}
+          <div style="margin-top:10px;">
+            ${renderRotorCabinetHTML('done')}
+          </div>
           <div class="ww2-cipher-strip" style="border-color:#22c55e;color:#86efac;">
             ✅ ULTRA ALERT SENT: ATLANTIC FOOD CONVOY SAFELY REROUTED AROUND U-BOATS!
           </div>
           <p style="margin:0 0 10px;font-size:0.83rem;color:#dcfce7;line-height:1.42;">
-            Brilliant work! Over <strong>75% of Bletchley Park’s 10,000 staff were women</strong>—and they kept their life-saving work secret until the 1970s! Meanwhile, listen: parish church bells are ringing outside for <strong>8 May 1945</strong>!
+            Brilliant work! Over <strong>75% of Bletchley Park’s 10,000 staff were women</strong>—and they kept their life-saving work secret until the 1970s! Listen: parish church bells are ringing outside for <strong>8 May 1945</strong>!
           </p>
           <button type="button" class="ww2-next-btn" data-step-jump="beat5">
-            🎉 Step Outside into VE Day 1945 &amp; Live IWM Archive! <i class="fa-solid fa-arrow-right"></i>
+            🎉 Enter Final Stage: VE Day 1945 &amp; Claim Your Medal! <i class="fa-solid fa-arrow-right"></i>
           </button>
         `
         }
@@ -1307,41 +1506,57 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
   }
 
   function renderBeat5InnerHTML() {
+    const factsSolvedCount = data.factChecks.filter(
+      (f) => state.factAnswers[f.id] === f.isTrue,
+    ).length;
     const bountySolvedCount =
       (state.iwmBounty1 === '1.5m' ? 1 : 0) + (state.iwmBounty2 === '1954' ? 1 : 0);
-    const allFactsRight = data.factChecks.every((fc) => state.factAnswers[fc.id] === fc.isTrue);
-    const medalUnlocked = bountySolvedCount === 2;
+    const allFactsRight = factsSolvedCount === data.factChecks.length;
+    const medalUnlocked = allFactsRight && bountySolvedCount === 2;
+    const totalFinalSolved = factsSolvedCount + bountySolvedCount;
 
     const pillars = [
       { label: '1939 Suitcase (4/4)', ok: state.packedItems.size >= 4 },
       { label: 'All-UK Atlas', ok: state.visitedRoutes.size >= 2 },
       { label: 'Kindertransport Check', ok: isStepTrulyComplete('beat1') },
       { label: 'Blitz Blackout & Shelter', ok: isStepTrulyComplete('beat2') },
-      { label: '1941 Ration Basket', ok: isStepTrulyComplete('beat3') },
+      { label: '1941 Ration Vault', ok: isStepTrulyComplete('beat3') },
       { label: 'Bletchley Enigma Crib', ok: isStepTrulyComplete('beat4') },
       { label: 'VE Day Truth Check', ok: allFactsRight },
-      { label: 'IWM Archive Bounties', ok: medalUnlocked },
+      { label: 'IWM Archive Bounties', ok: bountySolvedCount === 2 },
     ];
 
     return `
+      <div style="margin-bottom:12px;">
+        ${renderTaskDirectiveBannerHTML({
+          kicker: medalUnlocked
+            ? '🏅 JUNIOR HOME FRONT HISTORIAN MEDAL UNLOCKED!'
+            : `🎯 FINAL STAGE TASK • ${totalFinalSolved} OF 5 CHECKS SOLVED`,
+          whatToDo: medalUnlocked
+            ? 'All 5 VE Day and Imperial War Museums checks solved! Print your Historian Certificate or watch the Voiced 1945 Cinematic Ending below.'
+            : 'Complete Part 1 (stamp TRUE or MYTH on 3 wartime statements) and Part 2 (answer 2 Imperial War Museums archive questions) below!',
+          solved: medalUnlocked,
+        })}
+      </div>
+
       <!-- PART 1: 3-CARD WARTIME FACT OR MYTH CHECK -->
       <div class="ww2-card-panel" style="margin-bottom:14px;">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
           <span style="font-size:0.78rem;font-weight:900;color:#fbbf24;text-transform:uppercase;letter-spacing:0.5px;">
-            🎉 PART 1: VE DAY (8 MAY 1945) — TRUE OR WARTIME MYTH?
+            🎉 PART 1 OF 2: VE DAY (8 MAY 1945) — TRUE OR WARTIME MYTH?
           </span>
           <span style="font-size:0.75rem;font-weight:800;color:#86efac;">
-            Verified: ${data.factChecks.filter((f) => state.factAnswers[f.id] === f.isTrue).length} / ${data.factChecks.length}
+            Verified: ${factsSolvedCount} / ${data.factChecks.length}
           </span>
         </div>
 
         <div class="ww2-clue-note" style="margin-bottom:10px;">
-          🎊 <strong>8 May 1945 Clue:</strong> Street parties celebrated the end of war in Europe (though war in Asia continued until August 1945)—and because ships and farms were badly damaged, <strong>British food rationing did NOT end on VE Day</strong>; families still used ration books into the 1950s!
+          🎊 <strong>8 May 1945 Clue:</strong> Street parties celebrated the end of war in Europe (though war in Asia continued until August 1945)—and because ships and farms were badly damaged, <strong>British food rationing did NOT end on VE Day</strong>; families still used ration books until July 1954!
         </div>
 
         <div class="ww2-stamp-grid">
           ${data.factChecks
-            .map((fc) => {
+            .map((fc, idx) => {
               const ans = state.factAnswers[fc.id];
               const answered = typeof ans === 'boolean';
               const right = answered && ans === fc.isTrue;
@@ -1352,7 +1567,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
               return `
                 <div style="background:#0f172a;border:1.5px solid ${answered ? (right ? '#22c55e' : '#ef4444') : '#334155'};border-radius:12px;padding:11px 12px;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
                   <p style="margin:0;font-size:0.83rem;font-weight:700;color:#f8fafc;line-height:1.36;">
-                    “${fc.statement}”
+                    <span style="color:#fbbf24;">#${idx + 1}:</span> “${fc.statement}”
                   </p>
                   <div style="display:flex;gap:6px;">
                     <button type="button" class="ww2-step-pill ${trueCls}"
@@ -1382,15 +1597,15 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
       <div class="ww2-archive-quest-box">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px;">
           <span style="font-size:0.78rem;font-weight:900;color:#7dd3fc;text-transform:uppercase;letter-spacing:0.6px;">
-            🏛️ PART 2: LIVE IMPERIAL WAR MUSEUMS (IWM) ARCHIVE QUEST
+            🏛️ PART 2 OF 2: IMPERIAL WAR MUSEUMS (IWM) ARCHIVE VERIFICATION
           </span>
-          <span style="font-size:0.76rem;font-weight:900;color:${medalUnlocked ? '#fde047' : '#bae6fd'};">
-            ${medalUnlocked ? '🏅 JUNIOR HOME FRONT HISTORIAN MEDAL UNLOCKED!' : `Archive Bounties: ${bountySolvedCount}/2`}
+          <span style="font-size:0.76rem;font-weight:900;color:${bountySolvedCount === 2 ? '#fde047' : '#bae6fd'};">
+            Archive Questions: ${bountySolvedCount} / 2
           </span>
         </div>
 
-        <p style="margin:0;font-size:0.84rem;color:#e2e8f0;line-height:1.42;">
-          Real historians verify stories against museum records! Open the official <strong>Imperial War Museums</strong> guides below (our music pauses automatically while you read in a new tab), then bring back two real facts:
+        <p style="margin:0;font-size:0.83rem;color:#e2e8f0;line-height:1.42;">
+          Verify two real figures from the official <strong>Imperial War Museums</strong> records (open the IWM links or read the classroom summary box below):
         </p>
 
         <div class="ww2-ext-link-row">
@@ -1402,15 +1617,11 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
              target="_blank" rel="noopener noreferrer" class="ww2-ext-link-btn">
             <i class="fa-solid fa-book"></i> 2. Open IWM Wartime Rationing File <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:0.7rem;"></i>
           </a>
-          <a href="https://www.iwm.org.uk/collections"
-             target="_blank" rel="noopener noreferrer" class="ww2-ext-link-btn">
-            <i class="fa-solid fa-magnifying-glass"></i> Search IWM for Your Town <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:0.7rem;"></i>
-          </a>
         </div>
 
-        <details style="background:rgba(15,23,42,0.72);border:1px solid rgba(56,189,248,0.45);border-radius:10px;padding:8px 12px;margin-bottom:11px;">
+        <details open style="background:rgba(15,23,42,0.72);border:1px solid rgba(56,189,248,0.45);border-radius:10px;padding:8px 12px;margin-bottom:11px;">
           <summary style="cursor:pointer;font-size:0.78rem;font-weight:800;color:#7dd3fc;">
-            📜 Using a Classroom Tablet with Restricted Web Access? Tap to Read the Two Official IWM File Extracts
+            📜 Official IWM Archive Extracts (Quick Reference)
           </summary>
           <div style="margin-top:7px;font-size:0.79rem;color:#e2e8f0;line-height:1.42;display:grid;gap:6px;">
             <div>• <strong>IWM Evacuated Children Record:</strong> Under <em>Operation Pied Piper</em> (beginning 1 September 1939), <strong>1.5 million</strong> schoolchildren, mothers with infants, and teachers were evacuated from British cities in the first <strong>three days</strong>.</div>
@@ -1421,7 +1632,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         <div class="ww2-stamp-grid">
           <div style="background:rgba(15,23,42,0.85);border:1.5px solid #334155;border-radius:11px;padding:11px 12px;">
             <div style="font-size:0.8rem;font-weight:800;color:#fef3c7;margin-bottom:6px;">
-              🔎 IWM Bounty 1: How many people were evacuated in the first THREE days of Operation Pied Piper (Sept 1939)?
+              🔎 Question A: How many people were evacuated in the first THREE days of Operation Pied Piper (Sept 1939)?
             </div>
             <button type="button" class="ww2-choice-btn ${state.iwmBounty1 === '1.5m' ? 'is-correct' : ''}" data-bounty1="1.5m">
               <span>🚂</span> <span><strong>1.5 million</strong> children, mothers &amp; teachers</span>
@@ -1433,7 +1644,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
 
           <div style="background:rgba(15,23,42,0.85);border:1.5px solid #334155;border-radius:11px;padding:11px 12px;">
             <div style="font-size:0.8rem;font-weight:800;color:#fef3c7;margin-bottom:6px;">
-              🔎 IWM Bounty 2: In which year did wartime food rationing finally end completely in Britain?
+              🔎 Question B: In which year did wartime food rationing finally end completely in Britain?
             </div>
             <button type="button" class="ww2-choice-btn ${state.iwmBounty2 === '1954' ? 'is-correct' : ''}" data-bounty2="1954">
               <span>🥩</span> <span><strong>1954</strong> (nine whole years after VE Day!)</span>
@@ -1445,20 +1656,20 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         </div>
 
         ${renderWorkbookCodeCardHTML({
-          slotLabel: 'KS2 WW2 BACK-COVER LEDGER',
+          slotLabel: 'KS2 WW2 ESCAPE VERIFICATION PHRASE',
           phrase: 'MILLIONS EVACUATED SHARED RATIONS AND BROKE ENIGMA',
           instruction:
-            'Copy this unlocked phrase into the Escape Room Ledger on the Back Cover of your KS2 World War II Pupil Workbook!',
+            'Record this unlocked historical verdict in your exercise book, planner, or digital class assignment to verify completion!',
         })}
 
         <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;">
           <button type="button" class="ww2-start-cta" id="ww2-watch-ending-btn" style="flex:1;">
-            🎬 Watch 3-Scene Voiced VE Day Cinematic Ending
+            🎬 Watch 3-Scene Voiced VE Day Cinematic Ending →
           </button>
         </div>
 
         ${
-          medalUnlocked
+          medalUnlocked || bountySolvedCount === 2
             ? `<div class="ww2-cert-card">
                  <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
                    <div style="font-size:0.94rem;font-weight:900;color:#fde047;">
@@ -1556,17 +1767,13 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         </div>
       `;
       leftWorkspaceHTML = `
-        <div>
-          <div id="ww2-fx-stage">
-            <div id="ww2-svg-stage-slot">
-              ${renderPlatformEvidenceDeskHTML({
-                packedItems: state.packedItems,
-                gramophoneTried: state.gramophoneTried,
-                stationExtrasFound: state.stationExtrasFound,
-              })}
-            </div>
+        <div id="ww2-fx-stage">
+          <div id="ww2-svg-stage-slot">
+            ${renderPlatformEvidenceDeskHTML({
+              packedItems: state.packedItems,
+              stationExtrasFound: state.stationExtrasFound,
+            })}
           </div>
-          <div class="ww2-scene-caption-strip" id="ww2-caption-slot">${renderCaptionInnerHTML()}</div>
         </div>
       `;
     } else if (sig === 'beat0:map') {
@@ -1590,55 +1797,49 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
       `;
     } else if (sig === 'beat1') {
       leftWorkspaceHTML = `
-        <div>
-          <div id="ww2-fx-stage">
-            <div id="ww2-svg-stage-slot">
-              ${renderCountryBilletDeskHTML({ billetSpotsFound: state.billetSpotsFound })}
-            </div>
+        <div id="ww2-fx-stage">
+          <div id="ww2-svg-stage-slot">
+            ${renderCountryBilletDeskHTML({
+              billetSpotsFound: state.billetSpotsFound,
+              activePlateIdx: state.deskPlateIdx.beat1,
+            })}
           </div>
-          <div class="ww2-scene-caption-strip" id="ww2-caption-slot">${renderCaptionInnerHTML()}</div>
         </div>
       `;
     } else if (sig === 'beat2') {
       leftWorkspaceHTML = `
-        <div>
-          <div id="ww2-fx-stage">
-            <div id="ww2-svg-stage-slot">
-              ${renderBlitzEvidenceDeskHTML({
-                blitzChecks: state.blitzChecks,
-                blackoutShut: state.blackoutShut,
-              })}
-            </div>
+        <div id="ww2-fx-stage">
+          <div id="ww2-svg-stage-slot">
+            ${renderBlitzEvidenceDeskHTML({
+              blitzChecks: state.blitzChecks,
+              blackoutShut: state.blackoutShut,
+              activePlateIdx: state.deskPlateIdx.beat2,
+            })}
           </div>
-          <div class="ww2-scene-caption-strip" id="ww2-caption-slot">${renderCaptionInnerHTML()}</div>
         </div>
       `;
     } else if (sig === 'beat3') {
       leftWorkspaceHTML = `
-        <div>
-          <div id="ww2-fx-stage">
-            <div id="ww2-svg-stage-slot">
-              ${renderRationEvidenceDeskHTML({
-                rationBasket: state.rationBasket,
-                rationExtrasFound: state.rationExtrasFound,
-              })}
-            </div>
+        <div id="ww2-fx-stage">
+          <div id="ww2-svg-stage-slot">
+            ${renderRationEvidenceDeskHTML({
+              rationBasket: state.rationBasket,
+              rationExtrasFound: state.rationExtrasFound,
+              activePlateIdx: state.deskPlateIdx.beat3,
+            })}
           </div>
-          <div class="ww2-scene-caption-strip" id="ww2-caption-slot">${renderCaptionInnerHTML()}</div>
         </div>
       `;
     } else if (sig === 'beat4') {
       leftWorkspaceHTML = `
-        <div>
-          <div id="ww2-fx-stage">
-            <div id="ww2-svg-stage-slot">
-              ${renderBletchleyEvidenceDeskHTML({
-                bletchleySpotsFound: state.bletchleySpotsFound,
-                solvedCount: state.solvedCipherIds.size,
-              })}
-            </div>
+        <div id="ww2-fx-stage">
+          <div id="ww2-svg-stage-slot">
+            ${renderBletchleyEvidenceDeskHTML({
+              bletchleySpotsFound: state.bletchleySpotsFound,
+              solvedCount: state.solvedCipherIds.size,
+              activePlateIdx: state.deskPlateIdx.beat4,
+            })}
           </div>
-          <div class="ww2-scene-caption-strip" id="ww2-caption-slot">${renderCaptionInnerHTML()}</div>
         </div>
       `;
     }
@@ -1656,15 +1857,16 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
   }
 
   function renderBeat0SubtabInnerHTML() {
-    const totalRoutes = data.evacuationRoutes.length;
+    const step1Done = state.packedItems.size >= 4;
+    const step2Done = state.visitedRoutes.size >= 2;
     return `
-      <button type="button" class="ww2-step-pill ${state.beat0Tab === 'pack' ? 'is-active' : state.packedItems.size >= 4 ? 'is-done' : ''}" data-b0-switch="pack">
-        <span class="ww2-lbl-full">🧳 Part A: Pack the 1939 Suitcase (${state.packedItems.size}/4)</span>
-        <span class="ww2-lbl-short">🧳 A: Suitcase (${state.packedItems.size}/4)</span>
+      <button type="button" class="ww2-step-pill ${state.beat0Tab === 'pack' ? 'is-active' : step1Done ? 'is-done' : ''}" data-b0-switch="pack">
+        <span class="ww2-lbl-full">${step1Done ? '✓ ' : ''}🧳 Step 1 of 2: Pack 1939 Suitcase (${state.packedItems.size}/4)</span>
+        <span class="ww2-lbl-short">${step1Done ? '✓ ' : ''}🧳 Step 1: Suitcase (${state.packedItems.size}/4)</span>
       </button>
-      <button type="button" class="ww2-step-pill ${state.beat0Tab === 'map' ? 'is-active' : state.visitedRoutes.size >= 2 ? 'is-done' : ''}" data-b0-switch="map">
-        <span class="ww2-lbl-full">🗺️ Part B: All-UK Evacuation Map (${state.visitedRoutes.size}/${totalRoutes})</span>
-        <span class="ww2-lbl-short">🗺️ B: UK Map (${state.visitedRoutes.size}/${totalRoutes})</span>
+      <button type="button" class="ww2-step-pill ${state.beat0Tab === 'map' ? 'is-active' : step2Done ? 'is-done' : ''}" data-b0-switch="map">
+        <span class="ww2-lbl-full">${step2Done ? '✓ ' : ''}🗺️ Step 2 of 2: UK Evacuation Map (${Math.min(2, state.visitedRoutes.size)}/2 Cities)</span>
+        <span class="ww2-lbl-short">${step2Done ? '✓ ' : ''}🗺️ Step 2: UK Map (${Math.min(2, state.visitedRoutes.size)}/2)</span>
       </button>
     `;
   }
@@ -1817,27 +2019,30 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
           if (nextSig === 'beat0:pack') {
             svgStageSlot.innerHTML = renderPlatformEvidenceDeskHTML({
               packedItems: state.packedItems,
-              gramophoneTried: state.gramophoneTried,
               stationExtrasFound: state.stationExtrasFound,
             });
           } else if (nextSig === 'beat1') {
             svgStageSlot.innerHTML = renderCountryBilletDeskHTML({
               billetSpotsFound: state.billetSpotsFound,
+              activePlateIdx: state.deskPlateIdx.beat1,
             });
           } else if (nextSig === 'beat2') {
             svgStageSlot.innerHTML = renderBlitzEvidenceDeskHTML({
               blitzChecks: state.blitzChecks,
               blackoutShut: state.blackoutShut,
+              activePlateIdx: state.deskPlateIdx.beat2,
             });
           } else if (nextSig === 'beat3') {
             svgStageSlot.innerHTML = renderRationEvidenceDeskHTML({
               rationBasket: state.rationBasket,
               rationExtrasFound: state.rationExtrasFound,
+              activePlateIdx: state.deskPlateIdx.beat3,
             });
           } else if (nextSig === 'beat4') {
             svgStageSlot.innerHTML = renderBletchleyEvidenceDeskHTML({
               bletchleySpotsFound: state.bletchleySpotsFound,
               solvedCount: state.solvedCipherIds.size,
+              activePlateIdx: state.deskPlateIdx.beat4,
             });
           }
         }
@@ -1885,7 +2090,35 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     </div>
   `;
   shellEl = stageEl.querySelector('.ww2-shell');
+  audio.bindHost(shellEl);
+  cinemaVoice.bindHost(shellEl);
   scrollLock.bindShellPointerGuards(shellEl);
+
+  let hostDisconnectObserver = null;
+  const teardownLab = () => {
+    if (unmounted) return;
+    unmounted = true;
+    if (hostDisconnectObserver) {
+      hostDisconnectObserver.disconnect();
+      hostDisconnectObserver = null;
+    }
+    if (shimmerTimeout) clearTimeout(shimmerTimeout);
+    if (resetArmTimeout) clearTimeout(resetArmTimeout);
+    scrollLock.dispose();
+    fsController.dispose();
+    destroyFx();
+    cinemaVoice.destroy();
+    audio.destroy();
+  };
+
+  if (typeof MutationObserver !== 'undefined' && typeof document !== 'undefined' && document.body) {
+    hostDisconnectObserver = new MutationObserver(() => {
+      if (shellEl && !shellEl.isConnected) {
+        teardownLab();
+      }
+    });
+    hostDisconnectObserver.observe(document.body, { childList: true, subtree: true });
+  }
 
   // Unlock & start 1940s background soundtrack on first pointer/keyboard gesture anywhere inside the lab
   shellEl.addEventListener(
@@ -1925,6 +2158,31 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
       return;
     }
 
+    // Toggle Source A / Source B plate on single museum frame
+    const plateTab = e.target.closest('[data-desk-plate]');
+    if (plateTab) {
+      const key = plateTab.getAttribute('data-desk-key');
+      const idx = Number(plateTab.getAttribute('data-desk-plate')) || 0;
+      if (key && Object.prototype.hasOwnProperty.call(state.deskPlateIdx, key)) {
+        state.deskPlateIdx[key] = idx;
+        audio.suitcaseClick();
+        updateLab(false);
+      }
+      return;
+    }
+
+    // Expand/collapse completed Step 1 review list
+    const revBtn = e.target.closest('[data-toggle-review]');
+    if (revBtn) {
+      const key = revBtn.getAttribute('data-toggle-review');
+      if (key && Object.prototype.hasOwnProperty.call(state.reviewStep1Open, key)) {
+        state.reviewStep1Open[key] = !state.reviewStep1Open[key];
+        audio.suitcaseClick();
+        updateLab(false);
+      }
+      return;
+    }
+
     // 1. Step navigation
     const stepBtn = e.target.closest('[data-step-jump]');
     if (stepBtn) {
@@ -1937,15 +2195,14 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     }
 
     if (e.target.closest('#ww2-cinema-replay-vo')) {
+      audio.setCinemaDuck(true);
       cinemaVoice.replay();
       return;
     }
 
     if (e.target.closest('#ww2-start-cinema-btn')) {
       state.prologueIdx = 0;
-      audio.stopVoice();
       setStep('prologue');
-      cinemaVoice.play('ww2_pro_1');
       return;
     }
 
@@ -1953,8 +2210,11 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
       if (state.prologueIdx < WW2_PROLOGUE_SLIDES.length - 1) {
         state.prologueIdx += 1;
         audio.suitcaseClick();
+        audio.setCinemaDuck(true);
         updateLab(false);
-        cinemaVoice.play(`ww2_pro_${state.prologueIdx + 1}`);
+        cinemaVoice.play(`ww2_pro_${state.prologueIdx + 1}`, () => {
+          audio.setCinemaDuck(false);
+        });
       }
       return;
     }
@@ -1962,16 +2222,17 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     const ww2ProDot = e.target.closest('[data-ww2-prologue-idx]');
     if (ww2ProDot) {
       state.prologueIdx = Number(ww2ProDot.getAttribute('data-ww2-prologue-idx')) || 0;
+      audio.setCinemaDuck(true);
       updateLab(false);
-      cinemaVoice.play(`ww2_pro_${state.prologueIdx + 1}`);
+      cinemaVoice.play(`ww2_pro_${state.prologueIdx + 1}`, () => {
+        audio.setCinemaDuck(false);
+      });
       return;
     }
 
     if (e.target.closest('#ww2-watch-ending-btn')) {
       state.epilogueIdx = 0;
-      audio.stopVoice();
       setStep('epilogue');
-      cinemaVoice.play('ww2_end_1');
       return;
     }
 
@@ -1979,8 +2240,11 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
       if (state.epilogueIdx < WW2_EPILOGUE_SLIDES.length - 1) {
         state.epilogueIdx += 1;
         audio.chimeSuccess();
+        audio.setCinemaDuck(true);
         updateLab(false);
-        cinemaVoice.play(`ww2_end_${state.epilogueIdx + 1}`);
+        cinemaVoice.play(`ww2_end_${state.epilogueIdx + 1}`, () => {
+          audio.setCinemaDuck(false);
+        });
       }
       return;
     }
@@ -1988,26 +2252,25 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     const ww2EpDot = e.target.closest('[data-ww2-epilogue-idx]');
     if (ww2EpDot) {
       state.epilogueIdx = Number(ww2EpDot.getAttribute('data-ww2-epilogue-idx')) || 0;
+      audio.setCinemaDuck(true);
       updateLab(false);
-      cinemaVoice.play(`ww2_end_${state.epilogueIdx + 1}`);
+      cinemaVoice.play(`ww2_end_${state.epilogueIdx + 1}`, () => {
+        audio.setCinemaDuck(false);
+      });
       return;
     }
 
-    if (e.target.closest('#ww2-start-btn')) {
+    if (e.target.closest('[data-enter-beat0], #ww2-start-btn')) {
       cinemaVoice.stop();
+      audio.setCinemaDuck(false);
       audio.trainWhistle();
       setStep('beat0');
       return;
     }
 
-    if (e.target.closest('#ww2-hint-btn, #ww2-cover-hint-btn')) {
-      audio.suitcaseClick();
-      triggerHintPulse();
-      return;
-    }
-
     if (e.target.closest('#ww2-mute-btn')) {
-      audio.toggleMute();
+      const nowMuted = audio.toggleMute();
+      cinemaVoice.setMuted(nowMuted);
       updateLab(false);
       return;
     }
@@ -2413,6 +2676,9 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
           'beat2_anderson_cocoa',
         );
       }
+      if (state.blitzChecks.size >= 4 && state.morrisonAnswer !== 'morrison') {
+        state.deskPlateIdx.beat2 = 1;
+      }
       saveSession();
       updateLab(false);
       return;
@@ -2488,6 +2754,9 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         say('grocer', `Weighed: ${item.name}`, item.fact, 'beat3_egg_butter');
       } else {
         say('grocer', `Weighed: ${item.name}`, item.fact, 'beat3_sugar_tea');
+      }
+      if (state.rationBasket.size >= 4 && state.unrationedQuiz !== 'veg') {
+        state.deskPlateIdx.beat3 = 1;
       }
       saveSession();
       updateLab(false);
@@ -2612,6 +2881,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         activeFx?.burst(54, 65, 'green');
         if (state.cipherStepIdx < data.bletchleyClues.length - 1) {
           state.cipherStepIdx += 1;
+          state.deskPlateIdx.beat4 = state.cipherStepIdx === 1 ? 1 : 0;
           say('wren', 'Leading Wren Miss Bennett', clue.explain);
         } else {
           syncMusicMode();
@@ -2717,14 +2987,5 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
       `;
     });
 
-  return () => {
-    unmounted = true;
-    if (shimmerTimeout) clearTimeout(shimmerTimeout);
-    if (resetArmTimeout) clearTimeout(resetArmTimeout);
-    scrollLock.dispose();
-    fsController.dispose();
-    destroyFx();
-    cinemaVoice.destroy();
-    audio.destroy();
-  };
+  return teardownLab;
 }

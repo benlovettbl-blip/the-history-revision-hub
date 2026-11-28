@@ -40,6 +40,15 @@ const { USA_SECTION_B } = require('./components/usa_section_b_data.cjs');
 
 const ROOT_DIR = path.join(__dirname, '..');
 
+function esc(s) {
+  return String(s ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
 function generateQrSvg(url) {
   const qr = QRCode.create(url, { margin: 1 });
   const size = qr.modules.size;
@@ -108,13 +117,21 @@ function renderFooterStrip(pageNum, text, totalPages = 20) {
 function renderSpinePage(cfg, pageNum, quip) {
   const isEven = pageNum % 2 === 0;
   const pageClass = isEven ? 'verso-page' : 'recto-page';
-  const { keyTopicBadge, enquiryQuestion, stages } = cfg;
+  const { keyTopicBadge, enquiryQuestion, stages, spineMode } = cfg;
+  const isThematic = spineMode === 'thematic';
 
   const stagesHtml = stages
     .map((stg, sIdx) => {
       const stageNum = sIdx + 1;
       const questionText = (stg.questionHeading || stg.focusClue || stg.title || '').trim();
-      const stageDate = stg.dates || stg.date || '';
+      const stageDate = isThematic
+        ? stg.theme || stg.dates || stg.date || ''
+        : stg.dates || stg.date || '';
+      const badgeHtml = stageDate
+        ? isThematic
+          ? `<span style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 800; color: #000000; background: #f4f4f5; border: 1.2px solid #000000; padding: 0.5px 5px; border-radius: 2px; text-transform: uppercase; white-space: nowrap; flex-shrink: 0;">${esc(stageDate)}</span><span style="color: #000000; font-size: 8.5pt; font-weight: 900; flex-shrink: 0;">&bull;</span>`
+          : `<span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">${esc(stageDate)}</span><span style="color: #000000; font-size: 8.5pt; font-weight: 900; flex-shrink: 0;">&bull;</span>`
+        : '';
 
       return `
         <!-- STAGE ${stageNum} CONTAINER -->
@@ -126,7 +143,7 @@ function renderSpinePage(cfg, pageNum, quip) {
               <span style="background: #ffffff; color: #000000; border: 1.4px solid #000000; font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; padding: 0.5px 5.5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">
                 ${stageNum}
               </span>
-              ${stageDate ? `<span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">${stageDate}</span><span style="color: #000000; font-size: 8.5pt; font-weight: 900; flex-shrink: 0;">&bull;</span>` : ''}
+              ${badgeHtml}
               <span class="stage-question-text" style="font-family: 'Playfair Display', serif; font-size: 8.8pt; font-weight: 900; color: #000000; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
                 ${questionText}
               </span>
@@ -157,7 +174,7 @@ function renderSpinePage(cfg, pageNum, quip) {
         <div style="flex: 1; min-width: 0;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1px;">
             <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; background: #ffffff; color: #000000; border: 1.5px solid #000000; padding: 1.5px 7px; border-radius: 2px;">
-              ${keyTopicBadge} &bull; LESSON NOTEBOOK
+              ${keyTopicBadge} &bull; ${isThematic ? `${stages.length}-STAGE ENQUIRY ROADMAP` : 'LESSON NOTEBOOK'}
             </span>
             <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; color: #000000;">
               EDEXCEL GCSE (9–1) HISTORY &bull; PAPER 3 (1HI0/33)

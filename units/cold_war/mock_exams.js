@@ -76,7 +76,7 @@ export const mock_exams = [
         options: [
           'The importance of the Potsdam Conference (1945) for relations between the USA and the Soviet Union.',
           'The importance of the Brezhnev Doctrine (1968) for Soviet control of Eastern Europe.',
-          "The importance of Ronald Reagan's Strategic Defense Initiative (SDI, 1983) for the arms race.",
+          "The importance of Ronald Reagan's Strategic Defence Initiative (SDI, 1983) for the arms race.",
         ],
         lines_per_option: 24,
       },
@@ -148,7 +148,7 @@ export const mock_exams = [
         lines: 35,
         bullet_points: [
           'The US boycott of the Moscow Olympic Games (1980)',
-          'The announcement of the Strategic Defense Initiative (1983)',
+          'The announcement of the Strategic Defence Initiative (1983)',
         ],
       },
       {

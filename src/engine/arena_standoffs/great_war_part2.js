@@ -63,7 +63,7 @@ export const GREAT_WAR_PART2_STANDOFFS = {
     subtitle: "Total War & DORA: Rationing, Censorship & Conscription (1914–1918)",
     roleA: {
       name: "David Lloyd George & Ministry of Munitions",
-      title: "Total War: The Defense of the Realm Act (DORA) & National Survival",
+      title: "Total War: The Defence of the Realm Act (DORA) & National Survival",
       objective: "Defend unprecedented state control under DORA (censoring press, watering down beer, rationing food, taking over factories, and directing women into munitions) as vital to prevent national starvation.",
       starter: "&ldquo;When fighting a total war for national survival against German U-boats, the state must take absolute control of factories, food, and manpower because...&rdquo;",
       keyTerms: ["DORA (1914)", "Ministry of Munitions", "Food Rationing (1918)", "Women Munitionettes"]

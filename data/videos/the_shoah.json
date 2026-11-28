@@ -1,0 +1,19 @@
+{
+  "unit_id": "the_shoah",
+  "unit_videos": [],
+  "lesson_videos": {
+    "lesson_6": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=RCP--ghID7c",
+        "title": "Some Were Neighbors | Holocaust Education | USHMM",
+        "channel": "United States Holocaust Memorial Museum",
+        "duration": "5 mins 30 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 3",
+        "block_index": 3,
+        "teacher_guidance": "United States Holocaust Memorial Museum educational film examining why ordinary officials, police, neighbours, and bystanders collaborated or remained silent across Nazi-occupied Europe."
+      }
+    ]
+  }
+}

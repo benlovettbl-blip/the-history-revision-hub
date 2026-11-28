@@ -16,6 +16,7 @@
 
 import { CME_NEW_STANDOFFS } from './arena_standoffs/cme_new.js';
 import { GCSE_COLD_WAR_STANDOFFS } from './arena_standoffs/gcse_cold_war.js';
+import { AMERICAN_WEST_STANDOFFS } from './arena_standoffs/american_west.js';
 import { THE_SHOAH_STANDOFFS } from './arena_standoffs/the_shoah.js';
 import { COLD_WAR_STANDOFFS } from './arena_standoffs/cold_war.js';
 import { WEIMAR_NAZI_GERMANY_STANDOFFS } from './arena_standoffs/weimar_nazi_germany.js';
@@ -44,10 +45,15 @@ import { KS2_CRIME_AND_PUNISHMENT_STANDOFFS } from './arena_standoffs/ks2_crime_
 import { KS2_KINGDOM_OF_BENIN_STANDOFFS } from './arena_standoffs/ks2_kingdom_of_benin.js';
 import { KS2_VICTORIAN_BRITAIN_STANDOFFS } from './arena_standoffs/ks2_victorian_britain.js';
 import { KS2_LOCAL_HISTORY_DETECTIVE_STANDOFFS } from './arena_standoffs/ks2_local_history_detective.js';
+import { OCR_PERSIAN_EMPIRE_STANDOFFS } from './arena_standoffs/ocr_persian_empire.js';
+import { OCR_ALEXANDER_STANDOFFS } from './arena_standoffs/ocr_alexander.js';
+import { OCR_FOUNDATIONS_OF_ROME_STANDOFFS } from './arena_standoffs/ocr_foundations_of_rome.js';
+import { OCR_CLEOPATRA_STANDOFFS } from './arena_standoffs/ocr_cleopatra.js';
 
 export const ARENA_STANDOFF_REGISTRY = {
   cme_new: CME_NEW_STANDOFFS,
   gcse_cold_war: GCSE_COLD_WAR_STANDOFFS,
+  american_west: AMERICAN_WEST_STANDOFFS,
   the_shoah: THE_SHOAH_STANDOFFS,
   cold_war: COLD_WAR_STANDOFFS,
   weimar_nazi_germany: WEIMAR_NAZI_GERMANY_STANDOFFS,
@@ -76,6 +82,10 @@ export const ARENA_STANDOFF_REGISTRY = {
   ks2_kingdom_of_benin: KS2_KINGDOM_OF_BENIN_STANDOFFS,
   ks2_victorian_britain: KS2_VICTORIAN_BRITAIN_STANDOFFS,
   ks2_local_history_detective: KS2_LOCAL_HISTORY_DETECTIVE_STANDOFFS,
+  ocr_persian_empire: OCR_PERSIAN_EMPIRE_STANDOFFS,
+  ocr_alexander: OCR_ALEXANDER_STANDOFFS,
+  ocr_foundations_of_rome: OCR_FOUNDATIONS_OF_ROME_STANDOFFS,
+  ocr_cleopatra: OCR_CLEOPATRA_STANDOFFS,
 };
 
 /**

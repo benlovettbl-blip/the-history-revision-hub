@@ -1,0 +1,149 @@
+{
+  "unit_id": "ks2_local_history_detective",
+  "unit_videos": [],
+  "lesson_videos": {
+    "lesson_1": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=ZpIOisr3lf8",
+        "title": "Anglo Saxon Place Names | KS2 History",
+        "channel": "60 Second Histories",
+        "duration": "1 mins 59 secs",
+        "pathway": "Quick Summary",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Shows how British town and village name endings preserve Old English clues left behind by early medieval settlers."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=EUv2lD7031c",
+        "title": "Geography | KS1 | KS2 | Cities, towns and villages | BBC Teach",
+        "channel": "BBC Bitesize for Teachers",
+        "duration": "3 mins 27 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Helps pupils identify core settlement layouts, transport links, and anchor landmarks when comparing historic and modern local maps."
+      }
+    ],
+    "lesson_2": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=ZPDx60bfZo8",
+        "title": "A 500-Year-Old Tudor Gem ✨ #history #england #uk",
+        "channel": "Historic England",
+        "duration": "1 mins 0 secs",
+        "pathway": "Quick Summary",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Historic England close-up of exposed oak timber framing and overhanging upper storeys on a surviving five-hundred-year-old Tudor building."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=FMjUYBDzCig",
+        "title": "Homes Through History | Episode 6: Meet the Housekeeper at Apsley House",
+        "channel": "English Heritage",
+        "duration": "5 mins 32 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Explores classical stone symmetry, tall sash windows, and period interiors inside English Heritage's Apsley House."
+      }
+    ],
+    "lesson_3": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=BBiesiBkTec",
+        "title": "Time Travel TV: Census Detectives (Part Two)",
+        "channel": "The National Archives UK",
+        "duration": "2 mins 33 secs",
+        "pathway": "Quick Summary",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Young archive detectives at The National Archives examine Victorian Census columns to uncover household jobs, ages, and birthplaces."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=rq-E1e_kiSU",
+        "title": "Researching your local history",
+        "channel": "The National Archives UK",
+        "duration": "13 mins 37 secs",
+        "pathway": "Documentary",
+        "moment": "Lesson Recap",
+        "teacher_guidance": "Archivists demonstrate how historians combine ten-year Census schedules, parish registers, maps, and local records to trace one street."
+      }
+    ],
+    "lesson_4": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=MFYTnVJIUgY",
+        "title": "Why was the canal built?",
+        "channel": "Canal & River Trust",
+        "duration": "2 mins 14 secs",
+        "pathway": "Quick Summary",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "KS2 Canal & River Trust film explaining why horse-drawn narrowboats on smooth water moved heavy coal and goods far better than muddy roads."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=xx3RRqbymP8",
+        "title": "Living and travelling on a canal boat | Geography - William Whiskerson",
+        "channel": "BBC Bitesize for Teachers",
+        "duration": "9 mins 44 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Follows a traditional narrowboat journey along a British canal towpath, through tunnels, and up working lock chambers."
+      }
+    ],
+    "lesson_5": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=24DfjKMYKVA",
+        "title": "England's War Memorials",
+        "channel": "Historic England",
+        "duration": "3 mins 49 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Historic England explains why villages and towns raised local war memorials after 1918 and how pupils can read and protect them respectfully."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=eaIkkah8nqo",
+        "title": "R is for Remembrance | History - A-Z of WW1",
+        "channel": "BBC Bitesize for Teachers",
+        "duration": "1 mins 55 secs",
+        "pathway": "Quick Summary",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "KS2 BBC Teach guide to war cemeteries, local memorials, service records, and national acts of remembrance."
+      }
+    ],
+    "lesson_6": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=sGu2NKIpqQo",
+        "title": "Building Coventry Cathedral",
+        "channel": "Historic England",
+        "duration": "6 mins 15 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Follows Year 5 primary pupils combining Historic England archive photographs with live oral history interviews to record local living memory."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=BAmnwsVfu1U",
+        "title": "Blue Plaques: The Story Behind How They're Made",
+        "channel": "English Heritage",
+        "duration": "3 mins 6 secs",
+        "pathway": "Quick Summary",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "English Heritage behind-the-scenes film showing how ceramic Blue Plaques are handmade to commemorate historic pioneers and buildings."
+      }
+    ]
+  }
+}

@@ -16,7 +16,13 @@ import {
   BEGINNER_PIECES_GUIDE,
   BEGINNER_GOLDEN_RULES,
   HISTORICAL_CHESS_QUOTES,
+  DEFAULT_LOCAL_NAME_MAP,
+  PLAYER_USERNAMES,
+  CALLSIGN_MAP,
+  CALLSIGN_TO_FIRST_NAME,
 } from './chess_data.js';
+
+export { DEFAULT_LOCAL_NAME_MAP, PLAYER_USERNAMES, CALLSIGN_MAP, CALLSIGN_TO_FIRST_NAME };
 
 import {
   broadcastStateToCloud,
@@ -188,91 +194,6 @@ export function sanitizePupilName(rawName) {
 if (typeof window !== 'undefined') {
   window.sanitizePupilName = sanitizePupilName;
 }
-
-// Pupil Callsign & Handle Reference Registry (100% GDPR Anonymous)
-export const DEFAULT_LOCAL_NAME_MAP = {
-  p_1789653842949: 'Sir Francis Drake',
-  p_1789653874979: 'Andreas Vesalius',
-  p_1789653816754: 'Alexander Fleming',
-  p_1789653887768: 'The Shuttle Diplomat',
-  p_1789653828428: 'The Thomas Splint',
-  p_1789653854856: 'Joseph Lister',
-  p_1789653903667: 'The Tudor Spymaster',
-  p_1789653983357: 'The Golden Stresemann',
-  p_1789653925819: 'The White Rose',
-  p_1789653972946: 'The RAMC Field Medic',
-  p_1789653960520: 'William Harvey',
-  p_1789653940195: 'The Bar Lev Defender',
-  p_1791467946326: 'The Armada Fireship',
-};
-
-// Pupil Username Handles (@username)
-export const PLAYER_USERNAMES = {
-  p_1789653842949: 'FrancisDrake',
-  p_1789653874979: 'AndreasVesalius',
-  p_1789653816754: 'AlexanderFleming',
-  p_1789653887768: 'ShuttleDiplomat',
-  p_1789653828428: 'ThomasSplint',
-  p_1789653854856: 'JosephLister',
-  p_1789653903667: 'TudorSpymaster',
-  p_1789653983357: 'GoldenStresemann',
-  p_1789653925819: 'WhiteRose',
-  p_1789653972946: 'RAMCFieldMedic',
-  p_1789653960520: 'WilliamHarvey',
-  p_1789653940195: 'BarLevDefender',
-  p_1791467946326: 'ArmadaFireship',
-};
-
-export const CALLSIGN_MAP = {
-  // Legacy rank/piece callsigns to Canonical Callsigns
-  Grandmaster_01: 'Sir Francis Drake',
-  Grandmaster_02: 'Andreas Vesalius',
-  Grandmaster_04: 'The Shuttle Diplomat',
-  Grandmaster_07: 'The Tudor Spymaster',
-  Grandmaster_12: 'The Bar Lev Defender',
-  Knight_04: 'The Shuttle Diplomat',
-  Knight_09: 'The White Rose',
-  Bishop_05: 'The Thomas Splint',
-  Bishop_10: 'The RAMC Field Medic',
-  Rook_03: 'Alexander Fleming',
-  Rook_08: 'The Golden Stresemann',
-  Pawn_06: 'Joseph Lister',
-  Pawn_11: 'William Harvey',
-  Knight_13: 'The Armada Fireship',
-  'The Armada Fireship': 'The Armada Fireship',
-  'Sir Francis Drake': 'Sir Francis Drake',
-  'Andreas Vesalius': 'Andreas Vesalius',
-  'Alexander Fleming': 'Alexander Fleming',
-  'The Shuttle Diplomat': 'The Shuttle Diplomat',
-  'The Thomas Splint': 'The Thomas Splint',
-  'Joseph Lister': 'Joseph Lister',
-  'The Tudor Spymaster': 'The Tudor Spymaster',
-  'The Golden Stresemann': 'The Golden Stresemann',
-  'The White Rose': 'The White Rose',
-  'The RAMC Field Medic': 'The RAMC Field Medic',
-  'William Harvey': 'William Harvey',
-  'The Bar Lev Defender': 'The Bar Lev Defender',
-
-  // Previous generation callsigns mapping to GCSE personas
-  'The Iron Chancellor': 'The Golden Stresemann',
-  'The Dreadnought Admiral': 'Sir Francis Drake',
-  'The Black Prince': 'The Thomas Splint',
-  'The Trafalgar Admiral': 'The Shuttle Diplomat',
-  'The Viking Berserker': 'The Armada Fireship',
-  'The Jutland Tactician': 'Andreas Vesalius',
-  'The Ironside': 'Joseph Lister',
-  "The Barons' Champion": 'The Bar Lev Defender',
-  'The Mechanical Turk': 'William Harvey',
-  'The Iron Duke': 'Alexander Fleming',
-  'The Viking Jarl': 'The White Rose',
-  'The Waterloo Grenadier': 'The RAMC Field Medic',
-};
-if (Array.isArray(APPROVED_CHESS_CALLSIGNS)) {
-  APPROVED_CHESS_CALLSIGNS.forEach((cs) => {
-    CALLSIGN_MAP[cs] = cs;
-  });
-}
-export const CALLSIGN_TO_FIRST_NAME = CALLSIGN_MAP; // Backwards-compatible alias ensuring 100% GDPR anonymity
 
 // Combinatorial Historical Naval Chess Themes
 export const HOUSE_NICKNAME_THEMES = {
@@ -8973,7 +8894,7 @@ window.concludePeriod6Session = function () {
   if (isChessViewActive()) {
     renderChessHubView();
     showChessToast(
-      `🏁 Period 6 Concluded! ${drawCount > 0 ? `${drawCount} active game(s) adjudicated as draws (+2 House points each).` : 'All games finished.'} Standings finalized!`,
+      `🏁 Period 6 Concluded! ${drawCount > 0 ? `${drawCount} active game(s) adjudicated as draws (+2 House points each).` : 'All games finished.'} Standings finalised!`,
       'success',
     );
   }
@@ -10232,7 +10153,7 @@ window.openAssemblySlideModal = function () {
                 The History Portal · PERIOD 6 CHESS CLUB
               </div>
               <h1 style="font-family: 'Playfair Display', serif; font-size: 1.65rem; margin: 3px 0 0 0; color: #ffffff; font-weight: 900; letter-spacing: -0.01em;">
-                Weekly House Championship & Grandmaster Honors
+                Weekly House Championship & Grandmaster Honours
               </h1>
             </div>
             <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center;">
@@ -10271,7 +10192,7 @@ window.openAssemblySlideModal = function () {
                   </span>
                 </div>
                 <div style="font-size: 0.7rem; color: #e2e8f0; margin-top: 1px; font-style: italic;">
-                  "Champion of the Board — Master tactician holding the #1 spot on the The History Portal Ladder!"
+                  "Champion of the Board — Master tactician holding the #1 spot on The History Portal Ladder!"
                 </div>
               </div>
             </div>
@@ -10374,11 +10295,11 @@ window.copyAssemblyNoticeText = function () {
     ? Math.max(0, (champ.games || 0) - (champ.won || 0) - (champ.drawn || 0))
     : 0;
 
-  const text = `👑 HISTORY REVISION HUB CHESS CLUB — WEEKLY ASSEMBLY HONORS (Period 6 Thursdays)
+  const text = `👑 HISTORY REVISION HUB CHESS CLUB — WEEKLY ASSEMBLY HONOURS (Period 6 Thursdays)
 
 ⭐ INDIVIDUAL SCHOOL GRANDMASTER OF THE WEEK:
 🥇 Huge congratulations to ${champ ? champ.name : 'our club champion'} (${champHouseName})!
-${champ ? champ.name : 'They'} currently sit at RANK #1 on the The History Portal Master Ladder with ${champPts} points (${champ ? champ.won : 0} Wins, ${champ ? champ.drawn : 0} Draws, ${champLosses} Losses, Elo ${champ ? champ.rating : 1000})! An outstanding display of tactical mastery and sportsmanship on the boards!
+${champ ? champ.name : 'They'} currently sit at RANK #1 on The History Portal Master Ladder with ${champPts} points (${champ ? champ.won : 0} Wins, ${champ ? champ.drawn : 0} Draws, ${champLosses} Losses, Elo ${champ ? champ.rating : 1000})! An outstanding display of tactical mastery and sportsmanship on the boards!
 
 🏰 WEEKLY HOUSE CHAMPIONSHIP STANDINGS:
 1st Place: ${HOUSES[sorted[0].id].name} — ${sorted[0].points} pts (${sorted[0].wins}W, ${sorted[0].draws}D, ${sorted[0].losses}L)
@@ -10420,7 +10341,7 @@ window.downloadAssemblySlidePNG = function () {
   ctx.fillStyle = '#e2e8f0';
   ctx.font = 'italic 26px sans-serif';
   ctx.fillText(
-    '"Champion of the Board — Master tactician holding the #1 spot on the The History Portal Ladder!"',
+    '"Champion of the Board — Master tactician holding the #1 spot on The History Portal Ladder!"',
     cX + 150,
     cY + 185,
   );

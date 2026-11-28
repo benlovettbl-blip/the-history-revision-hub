@@ -21,12 +21,14 @@ const fs = require('fs');
 const path = require('path');
 const puppeteer = require('puppeteer');
 const QRCode = require('qrcode');
+const pdfParse = require('pdf-parse');
 
 const ROOT_DIR = path.join(__dirname, '..');
 const UNIT_DIR = path.join(ROOT_DIR, 'public', 'units', 'ks2_ww2');
 const LOCAL_UNIT_DIR = path.join(ROOT_DIR, 'units', 'ks2_ww2');
 const PDFS_DIR = path.join(ROOT_DIR, 'public', 'pdfs');
 const KS2_PDFS_DIR = path.join(ROOT_DIR, 'public', 'pdfs', 'ks2_ww2');
+const CANONICAL_JSON_PATH = path.join(ROOT_DIR, 'data', 'ks2_ww2.json');
 
 if (!fs.existsSync(PDFS_DIR)) fs.mkdirSync(PDFS_DIR, { recursive: true });
 if (!fs.existsSync(KS2_PDFS_DIR)) fs.mkdirSync(KS2_PDFS_DIR, { recursive: true });
@@ -59,380 +61,89 @@ function getBase64Image(relPath) {
 }
 
 // --------------------------------------------------------------------------
-// 40 RIGOROUS QUESTIONS ACROSS ALL 10 ENQUIRIES (WITH WARM-UP SCAFFOLDING)
+// DYNAMIC 33-QUESTION RETRIEVAL BANK ACROSS ALL 11 CANONICAL ENQUIRIES
 // --------------------------------------------------------------------------
-const QUIZ_DATA = [
-  {
-    enquiry: 1,
-    title: '1. Outbreak 1939 & Home Front Mobilisation',
-    shortTitle: 'Outbreak & Gas Masks',
-    narrative: "Chamberlain's Broadcast • 38 Million Gas Masks • Blackout Drills",
-    pageRef: 'p. 2 • Q1–4',
-    items: [
-      {
-        q: 'On what date did Prime Minister Neville Chamberlain announce that Britain was at war with Germany? [ 3 September 1939 / 11 November 1918 ]',
-        a: '3 September 1939 (at 11:15am)',
-        exp: "Chamberlain broadcast from 10 Downing Street after Hitler ignored Britain's ultimatum to withdraw from Poland.",
-        tier: 'Bronze',
-        stem: null,
-      },
-      {
-        q: 'How many million civilian gas masks in cardboard boxes did the British government distribute in 1939?',
-        a: '38 million gas masks',
-        exp: 'Fearing poison gas bombs remembered from the First World War, the government issued gas masks to every citizen.',
-        tier: 'Silver',
-        stem: null,
-      },
-      {
-        q: 'Why did volunteer ARP wardens enforce the blackout so strictly across British cities?',
-        a: 'To prevent German bomber pilots from seeing streetlights or illuminated landmarks at night',
-        exp: 'Every window had to be covered with heavy black curtains so enemy bombers flying in darkness could not navigate.',
-        tier: 'Silver',
-        stem: 'Because...',
-      },
-      {
-        q: 'How did carrying a gas mask change the daily school routine for British children?',
-        a: 'Children carried the cardboard box on their shoulder everywhere and practiced wearing respirators in regular drills',
-        exp: 'Pupils could not enter school or board buses without their box, practicing reading and writing while wearing rubber masks.',
-        tier: 'Gold',
-        stem: 'This meant that...',
-      },
-    ],
-  },
-  {
-    enquiry: 2,
-    title: '2. Operation Pied Piper & British Evacuation',
-    shortTitle: 'The Evacuation Experience',
-    narrative: 'Operation Pied Piper • Railway Luggage Labels • Billeting Officers',
-    pageRef: 'p. 2 • Q5–8',
-    items: [
-      {
-        q: 'What official code name was given to the government’s evacuation plan in September 1939? [ Operation Pied Piper / Operation Dynamo ]',
-        a: 'Operation Pied Piper',
-        exp: 'In four days, 1.5 million schoolchildren, teachers, and mothers with babies were evacuated to rural reception areas.',
-        tier: 'Bronze',
-        stem: null,
-      },
-      {
-        q: 'Why did authorities attach cardboard luggage labels directly onto children’s coats?',
-        a: 'So billeting officers and volunteers could immediately identify bewildered children at busy railway stations',
-        exp: "Labels recorded each child's name, home address, school, and destination station to keep classes and families organized.",
-        tier: 'Silver',
-        stem: 'So that...',
-      },
-      {
-        q: 'What was the official title of the local person responsible for finding foster homes for arriving evacuees?',
-        a: 'The Billeting Officer',
-        exp: 'Billeting officers inspected village cottages and assigned children to foster families, often in local village halls.',
-        tier: 'Silver',
-        stem: null,
-      },
-      {
-        q: 'Why was evacuation both an exciting adventure and a heartbreaking separation for families?',
-        a: 'Children discovered green fields and farm animals, but suffered deep homesickness separated from parents',
-        exp: 'Many city children had never seen cows or orchards, but missed their mothers and fathers with only letters to stay in touch.',
-        tier: 'Gold',
-        stem: 'Because...',
-      },
-    ],
-  },
-  {
-    enquiry: 3,
-    title: "3. One Small Suitcase — The Kindertransport",
-    shortTitle: 'The Kindertransport Rescue',
-    narrative: 'Kristallnacht (1938) • 10,000 Refugee Children • One Small Suitcase',
-    pageRef: 'p. 2 • Q9–12',
-    items: [
-      {
-        q: 'Following which violent event in November 1938 did Britain agree to accept child refugees? [ The November Pogrom (Kristallnacht) / The Blitz ]',
-        a: 'The November Pogrom (Kristallnacht)',
-        exp: 'After widespread violent Nazi attacks against Jewish homes and synagogues, Britain permitted unaccompanied child refugees.',
-        tier: 'Bronze',
-        stem: null,
-      },
-      {
-        q: 'Approximately how many predominantly Jewish refugee children were rescued on the Kindertransport?',
-        a: 'Nearly 10,000 children (approx. 9,354)',
-        exp: 'Rescue trains brought children from Germany, Austria, and Czechoslovakia to the Netherlands and by ferry to Harwich.',
-        tier: 'Silver',
-        stem: null,
-      },
-      {
-        q: 'How many suitcases was each child permitted to pack when boarding the rescue train?',
-        a: 'Only one small suitcase',
-        exp: 'Nazi authorities strictly limited children to one bag with clothes and keepsakes; no money or valuables were allowed.',
-        tier: 'Silver',
-        stem: null,
-      },
-      {
-        q: 'Why did children like 9-year-old Vera Schaufeld wear a numbered identity card around their neck?',
-        a: 'To allow British volunteers and foster families to identify the correct child upon arrival in London',
-        exp: 'Most children spoke only German or Czech; their numbered neck tags matched records held at Liverpool Street Station.',
-        tier: 'Gold',
-        stem: 'So that...',
-      },
-    ],
-  },
-  {
-    enquiry: 4,
-    title: '4. The Blitz & Air Raid Shelters',
-    shortTitle: 'The Blitz & Shelters',
-    narrative: '57 Nights of the Blitz • Anderson Garden Shelters • Tube Station Platforms',
-    pageRef: 'p. 2 • Q13–16',
-    items: [
-      {
-        q: 'For how many consecutive nights was the city of London bombed during the Blitz in 1940? [ 57 consecutive nights / 7 consecutive nights ]',
-        a: '57 consecutive nights',
-        exp: 'Between September 1940 and May 1941, German bombers attacked London and industrial ports to crush civilian morale.',
-        tier: 'Bronze',
-        stem: null,
-      },
-      {
-        q: 'Name the garden air raid shelter made of curved corrugated steel covered with soil.',
-        a: 'The Anderson shelter',
-        exp: 'Over 3 million Anderson shelters were distributed free to low-income families to bury in back gardens.',
-        tier: 'Silver',
-        stem: null,
-      },
-      {
-        q: 'Which indoor steel-cage shelter was designed to be built inside a room and double as a dining table?',
-        a: 'The Morrison shelter',
-        exp: 'Designed by Herbert Morrison, this steel cage protected families in homes without gardens from falling debris.',
-        tier: 'Silver',
-        stem: null,
-      },
-      {
-        q: 'Where did over 150,000 London civilians choose to sleep each night to escape the bombing?',
-        a: 'On Underground tube station platforms',
-        exp: 'Civilians camped along deep tube platforms where dozens of feet of earth protected them from explosive bomb blasts.',
-        tier: 'Gold',
-        stem: null,
-      },
-    ],
-  },
-  {
-    enquiry: 5,
-    title: '5. Blackout & ARP Wardens',
-    shortTitle: 'Blackout & ARP Wardens',
-    narrative: "Air Raid Precautions • 'Put That Light Out!' • Wailing Warning Sirens",
-    pageRef: 'p. 2 • Q17–20',
-    items: [
-      {
-        q: 'What does the abbreviation "ARP" stand for in Second World War Britain? [ Air Raid Precautions / Armed Royal Patrol ]',
-        a: 'Air Raid Precautions',
-        exp: 'ARP wardens were civilian volunteers who patrolled streets, directed people to shelters, and gave first aid.',
-        tier: 'Bronze',
-        stem: null,
-      },
-      {
-        q: 'What warning phrase did ARP wardens shout when spotting a chink of light from a window?',
-        a: '"Put that light out!"',
-        exp: 'Wardens patrolled streets on foot and bicycle checking for light leaks that could guide enemy bombers.',
-        tier: 'Silver',
-        stem: null,
-      },
-      {
-        q: 'What did town councils paint white on streets and trees to help pedestrians walk in the dark?',
-        a: 'Curbs, lampposts, tree trunks, and car bumpers',
-        exp: 'Because streetlights and normal car headlights were banned, white paint prevented accidents in total darkness.',
-        tier: 'Silver',
-        stem: null,
-      },
-      {
-        q: 'What sound warned that an enemy air raid was approaching, and what sound signalled the danger had passed?',
-        a: 'A rising and falling wailing siren (warning), followed by a continuous single-pitch tone (All Clear)',
-        exp: 'Sirens were mounted on police stations and town halls to give people enough time to enter shelters.',
-        tier: 'Gold',
-        stem: null,
-      },
-    ],
-  },
-  {
-    enquiry: 6,
-    title: '6. Dig for Victory & Food Rationing',
-    shortTitle: 'Rationing & Dig for Victory',
-    narrative: "Atlantic U-Boat Blockade • The Ration Book • 'Dig for Victory' Gardens",
-    pageRef: 'p. 3 • Q21–24',
-    items: [
-      {
-        q: 'Why did Britain introduce food rationing in January 1940? [ German U-boats sank merchant cargo ships / Britain ran out of money ]',
-        a: 'German U-boats sank merchant cargo ships in the Atlantic, causing dangerous food shortages',
-        exp: 'Britain imported 55 million tonnes of food yearly; rationing guaranteed equal, fair shares for every civilian.',
-        tier: 'Bronze',
-        stem: null,
-      },
-      {
-        q: 'What was the official document containing tear-out coupons that every citizen had to carry to buy food?',
-        a: 'The Ration Book',
-        exp: 'Coupons were registered with local shopkeepers who stamped or clipped them when buying meat, butter, and sugar.',
-        tier: 'Silver',
-        stem: null,
-      },
-      {
-        q: 'What nationwide campaign urged families to turn flowerbeds and parks into vegetable allotments?',
-        a: '"Dig for Victory"',
-        exp: 'The government urged families to grow potatoes and cabbages, producing over 3 million tonnes of domestic food.',
-        tier: 'Silver',
-        stem: null,
-      },
-      {
-        q: 'Why was throwing away leftover food made a criminal offence punishable by fines during wartime?',
-        a: 'Because waste squandered supplies that Merchant Navy sailors had risked their lives to bring across the ocean',
-        exp: 'Wasting food was treated as helping the enemy; kitchen scraps were collected in pig swill bins to feed livestock.',
-        tier: 'Gold',
-        stem: 'Because...',
-      },
-    ],
-  },
-  {
-    enquiry: 7,
-    title: '7. Women at War & The Land Army',
-    shortTitle: 'Women at War',
-    narrative: "The Women's Land Army • Aircraft Assembly Lines • Breaking Gender Barriers",
-    pageRef: 'p. 3 • Q25–28',
-    items: [
-      {
-        q: 'What popular nickname was given to the 80,000 volunteers who joined the Women’s Land Army? [ "Land Girls" / "Wren Cadets" ]',
-        a: '"Land Girls"',
-        exp: 'Land Girls worked 50-hour weeks milking cows, ploughing fields, driving tractors, and harvesting food across Britain.',
-        tier: 'Bronze',
-        stem: null,
-      },
-      {
-        q: 'Name the specialized branch of the Women’s Land Army who worked in forestry felling timber.',
-        a: 'The "Lumber Jills" (Women’s Timber Corps)',
-        exp: 'Over 6,000 women operated heavy crosscut saws and worked in sawmills to produce timber for pit props and construction.',
-        tier: 'Silver',
-        stem: null,
-      },
-      {
-        q: 'Name two vital roles women performed in wartime Britain outside of agricultural farming.',
-        a: 'Assembling aircraft in factories, driving ambulances, operating radar, or codebreaking at Bletchley Park',
-        exp: 'Women entered heavy industry, engineering, and the auxiliary armed services (ATS, WAAF, WRNS) in record numbers.',
-        tier: 'Silver',
-        stem: null,
-      },
-      {
-        q: 'How did wartime service permanently alter women’s position in British society?',
-        a: 'It proved women could master skilled, demanding jobs equally with men, accelerating the move toward equality',
-        exp: 'Earning independent wages and running vital national infrastructure challenged outdated domestic stereotypes.',
-        tier: 'Gold',
-        stem: 'It proved that...',
-      },
-    ],
-  },
-  {
-    enquiry: 8,
-    title: '8. Pre-War Everyday Life & Rights Lost',
-    shortTitle: 'Pre-War Life & Lost Rights',
-    narrative: 'Pre-War Jewish Life • Nuremberg Anti-Jewish Laws • Rights & Freedom Stripped',
-    pageRef: 'p. 3 • Q29–32',
-    items: [
-      {
-        q: 'Approximately how many Jewish people lived across the cities and towns of Europe before 1939? [ Over 9 million / Under 50,000 ]',
-        a: 'Over 9 million Jewish people',
-        exp: 'Jewish families lived in 21 European countries, attending ordinary schools, playing sports, and running businesses.',
-        tier: 'Bronze',
-        stem: null,
-      },
-      {
-        q: 'What traditional cardboard cone filled with sweets did German children carry on their first school day?',
-        a: 'A Schultüte (school cone)',
-        exp: 'The Schultüte celebrated entering school and was cherished by German children of all backgrounds before Nazi rule.',
-        tier: 'Silver',
-        stem: null,
-      },
-      {
-        q: 'In what year were Jewish pupils completely banned from attending state schools in Germany?',
-        a: 'November 1938',
-        exp: 'Following the November Pogrom, Nazi decrees expelled all Jewish children from state schools into segregation.',
-        tier: 'Silver',
-        stem: null,
-      },
-      {
-        q: 'How did discriminatory laws systematically strip away ordinary childhood joys between 1933 and 1939?',
-        a: 'Jewish children were banned from sports clubs, swimming pools, public parks, riding bicycles, and owning pets',
-        exp: 'Step-by-step exclusion isolated Jewish children from friends and public life long before deportations began.',
-        tier: 'Gold',
-        stem: 'This meant that...',
-      },
-    ],
-  },
-  {
-    enquiry: 9,
-    title: '9. Bletchley Park & Codebreakers',
-    shortTitle: 'Bletchley Park Codebreakers',
-    narrative: "The Enigma Cipher • Alan Turing's Bombe • Top-Secret Women of Station X",
-    pageRef: 'p. 3 • Q33–36',
-    items: [
-      {
-        q: 'What was the name of the German electro-mechanical cipher machine used to scramble secret orders? [ The Enigma machine / The Telegraph ]',
-        a: 'The Enigma machine',
-        exp: 'Enigma used rotating wheels and a plugboard to scramble text into billions of mathematical code combinations.',
-        tier: 'Bronze',
-        stem: null,
-      },
-      {
-        q: 'Which Buckinghamshire country estate served as Britain’s top-secret codebreaking headquarters?',
-        a: 'Bletchley Park (Station X)',
-        exp: 'Over 10,000 codebreakers, mathematicians, and service personnel worked in wooden huts intercepting enemy radio signals.',
-        tier: 'Silver',
-        stem: null,
-      },
-      {
-        q: 'Name the brilliant mathematician who designed the "Bombe" machines to crack Enigma codes.',
-        a: 'Alan Turing',
-        exp: 'Turing and his team designed electromechanical Bombe machines that tested rotor positions in minutes.',
-        tier: 'Silver',
-        stem: null,
-      },
-      {
-        q: 'What percentage of the Bletchley Park workforce were women, and how long was their work kept secret?',
-        a: 'About 75% were women, and their work was kept secret for over 30 years (until the 1970s)',
-        exp: 'Women operated complex Bombe machines and decoded messages, strictly obeying the Official Secrets Act.',
-        tier: 'Gold',
-        stem: null,
-      },
-    ],
-  },
-  {
-    enquiry: 10,
-    title: '10. Rescuers, VE Day & Remembrance',
-    shortTitle: 'Rescuers, VE Day & Legacy',
-    narrative: 'Sir Nicholas Winton • Upstanders vs Bystanders • VE Day Street Celebrations',
-    pageRef: 'p. 3 • Q37–40',
-    items: [
-      {
-        q: 'Who was the 29-year-old London stockbroker who organized rescue trains saving 669 Czech children? [ Nicholas Winton / Winston Churchill ]',
-        a: 'Nicholas Winton (later Sir Nicholas Winton)',
-        exp: 'Winton cancelled a Swiss holiday in December 1938, opened an office in Prague, and arranged British foster homes.',
-        tier: 'Bronze',
-        stem: null,
-      },
-      {
-        q: 'What is the definition of an "upstander" in historical studies?',
-        a: 'A person who takes active moral action to help or defend others in danger rather than remaining a bystander',
-        exp: 'Upstanders like Winton, Trevor Chadwick, and volunteer foster parents actively stepped forward to rescue innocent children.',
-        tier: 'Silver',
-        stem: null,
-      },
-      {
-        q: 'What does "VE Day" stand for, and on what exact date was it celebrated across Britain in 1945?',
-        a: 'Victory in Europe Day, celebrated on 8 May 1945',
-        exp: "Following Germany's surrender, a national holiday was declared with joyful street parties and community feasts.",
-        tier: 'Silver',
-        stem: null,
-      },
-      {
-        q: 'Why is it vital that we continue to remember the courage and sacrifices of the Second World War generation?',
-        a: 'To honour those who defended freedom, protect democracy, and learn from past atrocities to prevent prejudice',
-        exp: 'Remembrance ensures younger generations understand that freedom and human dignity must be protected.',
-        tier: 'Gold',
-        stem: 'To ensure that...',
-      },
-    ],
-  },
-];
+function cleanPlain(str) {
+  return String(str || '')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\*\*|\*/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function buildDynamicQuizData() {
+  const unitData = JSON.parse(fs.readFileSync(CANONICAL_JSON_PATH, 'utf8'));
+  const lessons = Array.isArray(unitData.lessons) ? unitData.lessons : [];
+  const SHORT_TITLES = [
+    'Outbreak & Gas Masks',
+    'British Evacuation',
+    'Pre-War Jewish Life',
+    'The Kindertransport',
+    'Prague Rescuers',
+    'Blitz & Air Shelters',
+    'Rationing & Victory',
+    'Women at War',
+    'Bletchley Codebreakers',
+    'VE Day & Remembrance',
+    'Windermere Children',
+  ];
+
+  return lessons.map((lesson, idx) => {
+    const num = idx + 1;
+    const rawTitle = cleanPlain(lesson.title).replace(/^Enquiry\s*\d+:\s*/i, '');
+    const stages = Array.isArray(lesson.workbook_stages) ? lesson.workbook_stages : [];
+    const narrative = stages
+      .slice(0, 3)
+      .map((s) => cleanPlain(s.theme || s.title).replace(/\s*\([^)]*\)\s*/g, ' ').trim())
+      .filter(Boolean)
+      .join(' • ');
+
+    const quiz = Array.isArray(lesson.quiz) ? lesson.quiz : [];
+    const picked = [];
+    for (const [stNum, tierName] of [
+      [1, 'Bronze'],
+      [2, 'Silver'],
+      [3, 'Gold'],
+    ]) {
+      const candidate =
+        quiz.find((q) => Number(q.stage) === stNum && !picked.includes(q)) ||
+        quiz.find((q) => !picked.includes(q));
+      if (!candidate) continue;
+      picked.push(candidate);
+      const opts = Array.isArray(candidate.options) ? candidate.options : [];
+      const ans = cleanPlain(candidate.answer || candidate.a || opts[candidate.correct] || opts[0] || '');
+      let qPrompt = cleanPlain(candidate.question || candidate.q || '');
+      if (stNum === 1 && opts.length >= 2) {
+        const distractor = cleanPlain(opts.find((o) => cleanPlain(o) !== ans) || opts[1] || '');
+        if (ans && distractor && ans.length + distractor.length < 68) {
+          qPrompt = `${qPrompt} [ ${ans} / ${distractor} ]`;
+        }
+      }
+      const exp = cleanPlain(candidate.explanation || '');
+      picked[picked.length - 1] = {
+        q: qPrompt,
+        a: ans,
+        exp,
+        tier: tierName,
+        stem: stNum === 3 && /^Why\b/i.test(qPrompt) ? 'Because...' : null,
+      };
+    }
+
+    const pageRefPage = num <= 5 ? 2 : 3;
+    const qStart = (num - 1) * 3 + 1;
+    const qEnd = num * 3;
+    return {
+      enquiry: num,
+      title: `${num}. ${rawTitle}`,
+      shortTitle: SHORT_TITLES[idx] || rawTitle,
+      narrative,
+      pageRef: `p. ${pageRefPage} • Q${qStart}–${qEnd}`,
+      items: picked,
+    };
+  });
+}
+
+const QUIZ_DATA = buildDynamicQuizData();
 
 async function compileQuizBookletHtml() {
   const heroImageBase64 = getBase64Image('evacuees_railway_1939.jpg') || '';
@@ -490,6 +201,7 @@ async function compileQuizBookletHtml() {
     @media print {
       body { background: transparent; }
       .a4-page { margin: 0; box-shadow: none; page-break-after: always; }
+      .a4-page:last-of-type { page-break-after: avoid !important; break-after: avoid !important; }
     }
 
     /* Common Header & Masthead */
@@ -575,7 +287,7 @@ async function compileQuizBookletHtml() {
       margin-bottom: 1.8mm;
     }
     .cover-hero-img {
-      max-height: 48mm;
+      max-height: 41mm;
       max-width: 100%;
       object-fit: contain;
       border-radius: 4px;
@@ -675,7 +387,7 @@ async function compileQuizBookletHtml() {
     }
     .tracking-table td {
       border: 1px solid var(--border-gray);
-      padding: 0.9mm 2.0mm;
+      padding: 0.72mm 2.0mm;
       text-align: center;
       vertical-align: middle;
     }
@@ -1056,7 +768,7 @@ async function compileQuizBookletHtml() {
       </div>
 
       <div class="cover-top-box">
-        <span class="cover-date-pill">Curriculum Retrieval Standard • 40 Recall Checkpoints</span>
+        <span class="cover-date-pill">Curriculum Retrieval Standard • 33 Recall Checkpoints</span>
         <h1 class="cover-main-title">WORLD WAR II &amp; THE HOME FRONT</h1>
         <p class="cover-subtitle">Master Knowledge Retrieval &amp; Assessment Companion</p>
       </div>
@@ -1069,7 +781,7 @@ async function compileQuizBookletHtml() {
       <div class="id-block">
         <div class="id-field"><span class="id-label">Pupil Name:</span> <div class="id-line"></div></div>
         <div class="id-field"><span class="id-label">Class / Teacher:</span> <div class="id-line"></div></div>
-        <div class="id-field"><span class="id-label">Target Score:</span> <span style="font-weight:800; color:#1e3a8a;">____ / 40</span></div>
+        <div class="id-field"><span class="id-label">Target Score:</span> <span style="font-weight:800; color:#1e3a8a;">____ / 33</span></div>
       </div>
 
       <div class="instructions-banner">
@@ -1078,8 +790,8 @@ async function compileQuizBookletHtml() {
       </div>
 
       <div class="ledger-header">
-        <span>10-Enquiry Knowledge Tracking Ledger</span>
-        <span style="font-size:7.2pt; color:#1e3a8a; font-weight:700;">Target: 40/40 Mastery Standard</span>
+        <span>11-Enquiry Knowledge Tracking Ledger</span>
+        <span style="font-size:7.2pt; color:#1e3a8a; font-weight:700;">Target: 33/33 Mastery Standard</span>
       </div>
 
       <table class="tracking-table">
@@ -1103,8 +815,8 @@ async function compileQuizBookletHtml() {
                 <div class="ks2-td-narrative">${q.narrative}</div>
               </td>
               <td class="page-col">${q.pageRef}</td>
-              <td><strong>____ / 4</strong></td>
-              <td><strong>____ / 4</strong></td>
+              <td><strong>____ / 3</strong></td>
+              <td><strong>____ / 3</strong></td>
               <td></td>
             </tr>
           `,
@@ -1113,9 +825,9 @@ async function compileQuizBookletHtml() {
       </table>
 
       <div class="mastery-standard-strip">
-        <span class="standard-item"><span class="badge-mastery">Greater Depth: 36–40 / 40</span> Secure recall from long-term memory.</span>
-        <span class="standard-item"><span class="badge-secure">Expected Standard: 30–35 / 40</span> Solid understanding of wartime events.</span>
-        <span class="standard-item"><span class="badge-review">Focused Review: &le; 29 / 40</span> Review answers on Page 4.</span>
+        <span class="standard-item"><span class="badge-mastery">Greater Depth: 30–33 / 33</span> Secure recall from long-term memory.</span>
+        <span class="standard-item"><span class="badge-secure">Expected Standard: 24–29 / 33</span> Solid understanding of wartime events.</span>
+        <span class="standard-item"><span class="badge-review">Focused Review: &le; 23 / 33</span> Review answers on Page 4.</span>
       </div>
 
       <div class="pillars-anchor-box">
@@ -1154,12 +866,12 @@ async function compileQuizBookletHtml() {
           <span class="brand-badge">PART 1 DRILL</span>
           <span class="brand-text">Enquiries 01 to 05</span>
         </div>
-        <div class="masthead-right">KS2 WWII RETRIEVAL • QUESTIONS 1–20</div>
+        <div class="masthead-right">KS2 WWII RETRIEVAL • QUESTIONS 1–15</div>
       </div>
 
       <div class="page-overview-bar">
-        <span>Part 1: The Outbreak, Evacuation, Kindertransport, The Blitz &amp; Blackout</span>
-        <span>20 Marks Available</span>
+        <span>Part 1: Outbreak, Evacuation, Pre-War Jewish Life, Kindertransport &amp; Rescuers</span>
+        <span>15 Marks Available</span>
       </div>
 
       ${QUIZ_DATA.slice(0, 5)
@@ -1171,13 +883,13 @@ async function compileQuizBookletHtml() {
               <span class="enquiry-badge-num">ENQUIRY 0${enq.enquiry}</span>
               <span class="enquiry-card-title">${enq.title}</span>
             </div>
-            <span class="enquiry-score-pill">Score: ____ / 4</span>
+            <span class="enquiry-score-pill">Score: ____ / 3</span>
           </div>
 
           <div class="questions-grid">
             ${enq.items
               .map((it, idx) => {
-                const qNum = (enq.enquiry - 1) * 4 + idx + 1;
+                const qNum = (enq.enquiry - 1) * 3 + idx + 1;
                 let formattedPrompt = it.q;
                 if (formattedPrompt.includes('[')) {
                   const parts = formattedPrompt.split('[');
@@ -1205,50 +917,50 @@ async function compileQuizBookletHtml() {
 
       <div class="page-keyterm-vault">
         <span class="vault-tag">KEY TERM VAULT (PART 1)</span>
-        <span class="vault-terms">Blackout &bull; Operation Pied Piper &bull; Billeting Officer &bull; Kindertransport &bull; Anderson Shelter &bull; ARP Warden</span>
+        <span class="vault-terms">Blackout &bull; Operation Pied Piper &bull; Billeting Officer &bull; Nuremberg Laws &bull; Kindertransport &bull; Upstander</span>
       </div>
     </div>
 
     <div class="sheet-footer">
       <span>The History Revision Hub • KS2 WWII Retrieval Companion</span>
-      <span>Part 1 Checkpoints (Questions 1–20) • Page 2 of 4</span>
+      <span>Part 1 Checkpoints (Questions 1–15) • Page 2 of 4</span>
     </div>
   </div>
 
   <!-- ========================================================================= -->
-  <!-- PAGE 3: PART 2 RETRIEVAL DRILLS • ENQUIRIES 6 TO 10 (QUESTIONS 21 TO 40)   -->
+  <!-- PAGE 3: PART 2 RETRIEVAL DRILLS • ENQUIRIES 6 TO 11 (QUESTIONS 16 TO 33)  -->
   <!-- ========================================================================= -->
   <div class="a4-page" id="page-3">
     <div>
       <div class="sheet-masthead">
         <div class="brand-left">
           <span class="brand-badge">PART 2 DRILL</span>
-          <span class="brand-text">Enquiries 06 to 10</span>
+          <span class="brand-text">Enquiries 06 to 11</span>
         </div>
-        <div class="masthead-right">KS2 WWII RETRIEVAL • QUESTIONS 21–40</div>
+        <div class="masthead-right">KS2 WWII RETRIEVAL • QUESTIONS 16–33</div>
       </div>
 
       <div class="page-overview-bar" style="background: linear-gradient(135deg, #0f766e 0%, #0d9488 100%);">
-        <span>Part 2: Rationing, Women's Work, Pre-War Rights, Codebreaking &amp; VE Day</span>
-        <span>20 Marks Available</span>
+        <span>Part 2: The Blitz, Rationing, Women at War, Bletchley Park, VE Day &amp; Windermere</span>
+        <span>18 Marks Available</span>
       </div>
 
-      ${QUIZ_DATA.slice(5, 10)
+      ${QUIZ_DATA.slice(5, 11)
         .map(
           (enq) => `
-        <div class="enquiry-card">
-          <div class="enquiry-card-header">
+        <div class="enquiry-card" style="padding: 0.8mm 2.0mm 0.7mm 2.0mm; margin-bottom: 0.6mm;">
+          <div class="enquiry-card-header" style="margin-bottom: 0.45mm; padding-bottom: 0.4mm;">
             <div style="display:flex; align-items:center; gap:2mm;">
               <span class="enquiry-badge-num" style="background:#f0fdfa; color:#0f766e; border-color:#99f6e4;">ENQUIRY ${enq.enquiry < 10 ? '0' + enq.enquiry : enq.enquiry}</span>
-              <span class="enquiry-card-title">${enq.title}</span>
+              <span class="enquiry-card-title" style="font-size: 8.2pt;">${enq.title}</span>
             </div>
-            <span class="enquiry-score-pill" style="color:#0f766e;">Score: ____ / 4</span>
+            <span class="enquiry-score-pill" style="color:#0f766e;">Score: ____ / 3</span>
           </div>
 
-          <div class="questions-grid">
+          <div class="questions-grid" style="gap: 0.45mm;">
             ${enq.items
               .map((it, idx) => {
-                const qNum = (enq.enquiry - 1) * 4 + idx + 1;
+                const qNum = (enq.enquiry - 1) * 3 + idx + 1;
                 let formattedPrompt = it.q;
                 if (formattedPrompt.includes('[')) {
                   const parts = formattedPrompt.split('[');
@@ -1256,11 +968,11 @@ async function compileQuizBookletHtml() {
                 }
                 return `
               <div class="q-item">
-                <div class="q-header-row">
+                <div class="q-header-row" style="font-size: 7.7pt;">
                   <span class="q-tier-badge ${it.tier === 'Bronze' ? 'tier-bronze' : it.tier === 'Silver' ? 'tier-silver' : 'tier-gold'}">${it.tier}</span>
                   <span class="q-num-text"><strong>${qNum}.</strong> ${formattedPrompt}</span>
                 </div>
-                <div class="q-line-wrap">
+                <div class="q-line-wrap" style="height: 3.4mm;">
                   ${it.stem ? `<span class="q-stem">${it.stem}</span>` : ''}
                   <div class="q-writing-line"></div>
                 </div>
@@ -1276,18 +988,18 @@ async function compileQuizBookletHtml() {
 
       <div class="page-keyterm-vault">
         <span class="vault-tag" style="background:#0f766e;">KEY TERM VAULT (PART 2)</span>
-        <span class="vault-terms">Ration Book &bull; Dig for Victory &bull; Women’s Land Army &bull; Kristallnacht &bull; Enigma Machine &bull; Upstander</span>
+        <span class="vault-terms">Anderson Shelter &bull; Ration Book &bull; Dig for Victory &bull; Women’s Land Army &bull; Enigma Machine &bull; Windermere</span>
       </div>
     </div>
 
     <div class="sheet-footer">
       <span>The History Revision Hub • KS2 WWII Retrieval Companion</span>
-      <span>Part 2 Checkpoints (Questions 21–40) • Page 3 of 4</span>
+      <span>Part 2 Checkpoints (Questions 16–33) • Page 3 of 4</span>
     </div>
   </div>
 
   <!-- ========================================================================= -->
-  <!-- PAGE 4: MASTER DEPARTMENT MARKING BANK (ALL 40 QUESTIONS) & CONCEPTS VAULT -->
+  <!-- PAGE 4: MASTER DEPARTMENT MARKING BANK (ALL 33 QUESTIONS) & CONCEPTS VAULT -->
   <!-- ========================================================================= -->
   <div class="a4-page" id="page-4">
     <div>
@@ -1296,30 +1008,30 @@ async function compileQuizBookletHtml() {
           <span class="brand-badge" style="background:#78350f;">MARKING BANK</span>
           <span class="brand-text" style="color:#78350f;">Teacher &amp; Self-Assessment Key</span>
         </div>
-        <div class="masthead-right">ALL 40 QUESTIONS • ENQUIRIES 1 TO 10</div>
+        <div class="masthead-right">ALL 33 QUESTIONS • ENQUIRIES 1 TO 11</div>
       </div>
 
       <div class="bank-header-bar">
         <span>Award 1 mark per correct historical fact. Pupils use green pen for peer assessment.</span>
-        <span>Total: 40 Marks</span>
+        <span>Total: 33 Marks</span>
       </div>
 
       <div class="marking-grid-container">
-        <!-- Left Column: Enquiries 1 to 5 -->
+        <!-- Left Column: Enquiries 1 to 6 -->
         <div>
-          ${QUIZ_DATA.slice(0, 5)
+          ${QUIZ_DATA.slice(0, 6)
             .map(
               (enq) => `
             <div class="answer-enquiry-block">
               <div class="answer-enquiry-header">
-                <span>Enquiry 0${enq.enquiry}: ${enq.shortTitle}</span>
-                <span>Q${(enq.enquiry - 1) * 4 + 1}–${enq.enquiry * 4}</span>
+                <span>Enquiry ${enq.enquiry < 10 ? '0' + enq.enquiry : enq.enquiry}: ${enq.shortTitle}</span>
+                <span>Q${(enq.enquiry - 1) * 3 + 1}–${enq.enquiry * 3}</span>
               </div>
               ${enq.items
                 .map(
                   (it, idx) => `
                 <div class="answer-item">
-                  <span class="answer-q-tag">Q${(enq.enquiry - 1) * 4 + idx + 1}:</span>
+                  <span class="answer-q-tag">Q${(enq.enquiry - 1) * 3 + idx + 1}:</span>
                   <span class="answer-bold">${it.a}</span>
                   <span class="answer-exp">(${it.exp})</span>
                 </div>
@@ -1332,21 +1044,21 @@ async function compileQuizBookletHtml() {
             .join('')}
         </div>
 
-        <!-- Right Column: Enquiries 6 to 10 -->
+        <!-- Right Column: Enquiries 7 to 11 -->
         <div>
-          ${QUIZ_DATA.slice(5, 10)
+          ${QUIZ_DATA.slice(6, 11)
             .map(
               (enq) => `
             <div class="answer-enquiry-block">
               <div class="answer-enquiry-header">
-                <span>Enquiry 0${enq.enquiry}: ${enq.shortTitle}</span>
-                <span>Q${(enq.enquiry - 1) * 4 + 1}–${enq.enquiry * 4}</span>
+                <span>Enquiry ${enq.enquiry < 10 ? '0' + enq.enquiry : enq.enquiry}: ${enq.shortTitle}</span>
+                <span>Q${(enq.enquiry - 1) * 3 + 1}–${enq.enquiry * 3}</span>
               </div>
               ${enq.items
                 .map(
                   (it, idx) => `
                 <div class="answer-item">
-                  <span class="answer-q-tag">Q${(enq.enquiry - 1) * 4 + idx + 1}:</span>
+                  <span class="answer-q-tag">Q${(enq.enquiry - 1) * 3 + idx + 1}:</span>
                   <span class="answer-bold">${it.a}</span>
                   <span class="answer-exp">(${it.exp})</span>
                 </div>
@@ -1454,15 +1166,23 @@ async function run() {
     margin: { top: '0mm', right: '0mm', bottom: '0mm', left: '0mm' },
   });
 
-  fs.copyFileSync(CANONICAL_PDF, PDF_SUBDIR);
+  const parsedPdf = await pdfParse(fs.readFileSync(CANONICAL_PDF));
+  if (parsedPdf.numpages !== 4) {
+    throw new Error(`❌ Skia PDF page-count gate failed: expected 4 pages, got ${parsedPdf.numpages}`);
+  }
 
-  console.log(`🖨️ Successfully generated 4-page Retrieval Companion PDF: ${CANONICAL_PDF}`);
+  fs.copyFileSync(CANONICAL_PDF, PDF_SUBDIR);
+  fs.copyFileSync(CANONICAL_PDF, path.join(PDFS_DIR, 'ks2_ww2_retrieval_companion.pdf'));
+
+  console.log(`🖨️ Successfully generated & verified 4-page Retrieval Companion PDF (${parsedPdf.numpages}/4 pages): ${CANONICAL_PDF}`);
 
   // Capture preview screenshots of all 4 pages for visual inspection
+  const shotsDir = path.join(ROOT_DIR, 'public', 'screenshots');
+  fs.mkdirSync(shotsDir, { recursive: true });
   for (let i = 1; i <= 4; i++) {
     const el = await page.$(`#page-${i}`);
     if (el) {
-      const outImg = path.join(ROOT_DIR, 'public', 'screenshots', `ks2_quiz_pack_page${i}.png`);
+      const outImg = path.join(shotsDir, `ks2_quiz_pack_page${i}.png`);
       await el.screenshot({ path: outImg });
       console.log(`📸 Captured Page ${i} preview: ${outImg}`);
     }

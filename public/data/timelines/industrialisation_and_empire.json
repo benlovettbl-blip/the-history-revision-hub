@@ -151,7 +151,7 @@
         },
         {
           "term": "Grooved Rolling Mill",
-          "definition": "Cort’s mechanized grooved iron cylinders that squeezed out glassy slag and shaped bars fifteen times faster than forge hammers."
+          "definition": "Cort’s mechanised grooved iron cylinders that squeezed out glassy slag and shaped bars fifteen times faster than forge hammers."
         },
         {
           "term": "Wrought Iron",
@@ -278,7 +278,7 @@
       "imageUrl": "/images/captain_swing_portrait.jpg",
       "imageCaption": "An Original Portrait of Captain Swing (December 1830, British Museum 1948,0214.941): Satirical print personifying the mythical leader of the southern harvest riots out of burning straw ricks.",
       "mapUrl": "/images/industrialisation_and_empire/maps/ind_map_l5_rotten_boroughs_protest_reform_1819_1872.svg",
-      "mapCaption": "Reference Map: Southern England agrarian unrest, Winchester, and Tolpuddle alongside Britain’s parliamentary reform flashpoints (1819–1872).",
+      "mapCaption": "Reference Map: Southern England rural unrest, Winchester, and Tolpuddle alongside Britain’s parliamentary reform flashpoints (1819–1872).",
       "catalyst": "Enclosure of common land and newly introduced **mechanical threshing machines** wiped out winter farm wages across Hampshire and southern England, leaving rural families facing starvation.",
       "turningPoint": "Sending letters signed **\"Captain Swing\"** demanding two shillings a day, labourers smashed threshers and burned hayricks—until **December 1830 Winchester Special Assizes** tried 300 Hampshire workers.",
       "impact": "Judges publicly hanged nineteen-year-old **Henry Cook** of Micheldever and sentenced over **400 farmhands** nationwide to **Australian penal transportation**, crushing open rural revolt.",
@@ -348,7 +348,7 @@
       "imageUrl": "/images/ks3_ind/ind_l5_b2_earl_grey_lawrence_npg.jpg",
       "imageCaption": "Charles Grey, 2nd Earl Grey (after Sir Thomas Lawrence, National Portrait Gallery NPG 51): Whig Prime Minister whose June 1832 Great Reform Act abolished 56 rotten boroughs while keeping a £10 voter threshold.",
       "mapUrl": "/images/ks3_ind/ind_l5_s0_map_rotten_boroughs_1832.jpg",
-      "mapCaption": "W. & A. K. Johnston, Parliamentary Representation Down to the Reform Bill of 1832 (1902): Highlighting decayed southern rotten boroughs like Old Sarum disenfranchised in 1832.",
+      "mapCaption": "W. & A. K. Johnston, Parliamentary Representation Down to the Reform Bill of 1832 (1902): Highlighting decayed southern rotten boroughs like Old Sarum stripped of its MPs in 1832.",
       "catalyst": "Under **5% of adult men** could vote: deserted **Old Sarum** returned two MPs while **Manchester, Birmingham, and Leeds** had zero—and Lords rejection sparked the **October 1831 Bristol Riots**.",
       "turningPoint": "After the May 1832 **\"Stop the Duke, go for gold\"** bank run forced the Lords to yield, **Earl Grey’s June 1832 Great Reform Act** abolished **56 rotten boroughs** and enfranchised industrial cities.",
       "impact": "By restricting borough votes to **£10 male householders**, the Act enfranchised middle-class factory owners while shutting out working-class labourers in a **\"Great Betrayal\"**.",
@@ -453,7 +453,7 @@
       "catalyst": "Repeated typhus and cholera outbreaks drained parish Poor Law budgets as breadwinners died young in unsewered northern industrial tenements.",
       "turningPoint": "In **July 1842**, civil servant **Edwin Chadwick** published statistical surveys proving **Manchester labourers averaged 17–19 years of life** compared with **38 years in rural Rutland**.",
       "impact": "Proving clean piped water cost less than supporting widows propelled the **1848 Public Health Act**, before Dr John Snow’s **1854 Soho pump map** confirmed cholera was waterborne.",
-      "bridgeToNext": "Alongside sanitary reform, millions of disenfranchised workers rallied behind **Chartism**, culminating in the April 1848 Kennington Common demonstration.",
+      "bridgeToNext": "Alongside sanitary reform, millions of workers denied the vote rallied behind **Chartism**, culminating in the April 1848 Kennington Common demonstration.",
       "keyAgents": [
         "Edwin Chadwick"
       ],
@@ -542,7 +542,7 @@
       "shortDate": "Aug 1872",
       "shortTitle": "1872 Secret Ballot Act",
       "title": "Gladstone’s 1872 Secret Ballot Act & Pontefract’s Wax Box",
-      "specTag": "Ending Landlord & Employer Coercion",
+      "specTag": "Ending Voter Intimidation",
       "enquiryQuestion": "How did the 1872 Ballot Act protect voters from bullying by landlords?",
       "lessonIndex": 4,
       "stageNum": 5,

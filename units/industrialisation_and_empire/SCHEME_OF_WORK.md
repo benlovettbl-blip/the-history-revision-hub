@@ -11,7 +11,7 @@
 ### Overarching Curricular Enquiry:
 > **"How did the twin engines of industrial manufacturing and imperial expansion transform Victorian Britain and the wider world (1750–1901)?"**
 
-This Year 8 enquiry investigates Britain's dramatic transition from an agrarian society to the world's first industrial superpower. Grounded in Christine Counsell’s principles of disciplinary coherence, pupils examine the technological breakthroughs that powered the factory system, the devastating human toll on child labourers in northern mills, the squalor and epidemics of urban slums, the aggressive expansion of the British Empire in India and across the oceans, and the fierce popular struggles for democratic representation and human dignity.
+This Year 8 enquiry investigates Britain's dramatic transition from a rural farming society to the world's first industrial superpower. Grounded in Christine Counsell’s principles of disciplinary coherence, pupils examine the technological breakthroughs that powered the factory system, the devastating human toll on child labourers in northern mills, the squalor and epidemics of urban slums, the aggressive expansion of the British Empire in India and across the oceans, and the fierce popular struggles for democratic representation and human dignity.
 
 ---
 
@@ -37,11 +37,11 @@ To build balanced second-order historical competence and prevent pupil fatigue, 
 | **1** | **The Dawn of Steam & Iron Revolution** | *Technological Causation & National Security* | De Loutherbourg (*Coalbrookdale by Night*); Henry Cort Patent Drawings (1783–84) | Henry Cort | *Fareham Ironmaster & Inventor* | *Pig Iron, Wrought Iron, Puddling Process, Reverberatory Furnace, Domestic System, Grooved Rollers* |
 | **2** | **Factory Work & Child Labour** | *Evidence & Forensic Interrogation* | Allom (*Powerloom Weaving Shed*); 1832 Sadler Committee (Matthew Crabtree) | Matthew Crabtree | *Former Child Worker & Parliamentary Witness* | *Factory System, Laissez-Faire, Scavenger, Piecer, Overlooker, Ten Hours Act* |
 | **3** | **Urban Slums & Public Health** | *Causation & Consequence / Public Policy* | Doré (*Over London by Rail*); John Leech (*A Court for King Cholera*, 1852) | Sir Edwin Chadwick | *Poor Law Commissioner & Sanitarian* | *Miasma Theory, Back-to-Backs, Cesspool, Great Stink of 1858, Arterial Sewers, Public Health Act* |
-| **4** | **Empire Building & Naval Supremacy** | *Historical Utility & Imperial Extraction* | Walter Crane (*Imperial Federation Map*); HMS Warrior; 1840 Bengal Handloom Report | Isambard Kingdom Brunel | *Imperial Engineer & Steamship Builder* | *Gunboat Diplomacy, Coaling Stations, Free Trade Imperialism, Mercantilism, Naval Hegemony, Deindustrialisation* |
-| **5** | **The 1857 Indian Rebellion** | *Historiographical Debate & Causation* | Illustrated London News (Meerut Outbreak); 1857 Azamgarh Rebel Proclamation | Rani Lakshmibai of Jhansi | *Sovereign Ruler & Rebel General* | *Doctrine of Lapse, Sepoy Mutiny, East India Company, Crown Raj, Princely States, Anti-Colonial Resistance* |
+| **4** | **Empire Building & Naval Supremacy** | *Historical Utility & Imperial Extraction* | Walter Crane (*Imperial Federation Map*); HMS Warrior; 1840 Bengal Handloom Report | Isambard Kingdom Brunel | *Imperial Engineer & Steamship Builder* | *Gunboat Diplomacy, Coaling Stations, Free Trade Imperialism, Mercantilism, Naval Supremacy, Deindustrialisation* |
+| **5** | **The 1857 Indian Rebellion** | *Historical Debate & Causation* | Illustrated London News (Meerut Outbreak); 1857 Azamgarh Rebel Proclamation | Rani Lakshmibai of Jhansi | *Sovereign Ruler & Rebel General* | *Doctrine of Lapse, Sepoy Mutiny, East India Company, Crown Raj, Princely States, Anti-Colonial Resistance* |
 | **6** | **Radical Protest & Chartism** | *Historical Significance & Resistance Strategies* | Kennington Common Photograph (1848); "Captain Swing" Hampshire Threat Letter | George Mellor | *Cloth Cropper & Yorkshire Luddite Leader* | *Chartism, People’s Charter, Moral Force, Physical Force, Universal Suffrage, Swing Riots* |
 | **7** | **The Road to Democracy** | *Change & Continuity / Political Transformation* | 1832 Rotten Boroughs Map; Cruikshank (*The Reform Tree*); 1869 Bribery Evidence | Charles Grey, 2nd Earl Grey | *Whig Prime Minister & Reformer* | *Rotten Borough, Hustings, Great Reform Act 1832, Secret Ballot Act 1872, Franchise, Oligarchy* |
-| **8** | **The Imperial & Industrial Verdict** | *Synoptic Evaluation & Historiographical Debate* | Leech (*Capital and Labour*, 1843); 1851 Great Exhibition Official Catalogue | Queen Victoria | *Constitutional Monarch & Empress* | *Workshop of the World, Optimist School, Pessimist School, Drain of Wealth, Standard of Living, Victorian Era* |
+| **8** | **The Imperial & Industrial Verdict** | *Synoptic Evaluation & Historical Debate* | Leech (*Capital and Labour*, 1843); 1851 Great Exhibition Official Catalogue | Queen Victoria | *Constitutional Monarch & Empress* | *Workshop of the World, Optimist School, Pessimist School, Drain of Wealth, Standard of Living, Victorian Era* |
 
 ---
 
@@ -55,7 +55,7 @@ To maintain rigorous historical authenticity and student engagement, every enqui
 
 ## Detailed Enquiry Breakdown
 
-### Enquiry 1: The Dawn of Steam & The Iron Revolution: Why Did Britain Industrialize First?
+### Enquiry 1: The Dawn of Steam & The Iron Revolution: Why Did Britain Industrialise First?
 * **Enquiry Question:** *How did Henry Cort’s puddling process at Funtley eliminate Britain’s strategic vulnerability and power the Industrial Revolution?*
 * **Historical Core:** The transition from charcoal to coal; the limits of brittle pig iron; Britain’s dangerous reliance on Baltic naval iron on the eve of the French Revolutionary Wars; Henry Cort’s double breakthrough at Funtley Ironworks in Hampshire: the reverberatory puddling furnace (1783) deflecting coal flames to burn off carbon, and grooved rollers (1784) squeezing out slag; trials at Portsmouth Royal Dockyard (1787); the cheap, unbreakable wrought iron that made steam boilers, iron rails, and naval hulls possible.
 * **Disciplinary Skill:** *Technological Causation & National Security* — Understanding how metallurgical breakthroughs solved acute geopolitical bottlenecks.
@@ -65,7 +65,7 @@ To maintain rigorous historical authenticity and student engagement, every enqui
 
 ### Enquiry 2: Factory Work & Child Labour: How Did the Factory Clock Transform Childhood?
 * **Enquiry Question:** *Why did early Victorian mill masters defend fourteen-hour child labour, and how was state regulation finally won?*
-* **Historical Core:** The shift from the domestic artisan system to steam-powered centralized textile mills; the strict discipline of the factory clock; the exploitation of parish workhouse apprentice children; roles of scavengers (crawling under moving mules) and piecers (tying broken threads); overlooker corporal punishment and workplace injuries; the doctrine of *laissez-faire* and freedom of contract; evangelical reform campaigns led by Lord Shaftesbury; Matthew Crabtree and Robert Blincoe's testimonies to the 1832 Sadler Committee; the 1833 Factory Act establishing state factory inspectors.
+* **Historical Core:** The shift from the domestic artisan system to steam-powered centralised textile mills; the strict discipline of the factory clock; the exploitation of parish workhouse apprentice children; roles of scavengers (crawling under moving mules) and piecers (tying broken threads); overlooker corporal punishment and workplace injuries; the doctrine of *laissez-faire* and freedom of contract; evangelical reform campaigns led by Lord Shaftesbury; Matthew Crabtree and Robert Blincoe's testimonies to the 1832 Sadler Committee; the 1833 Factory Act establishing state factory inspectors.
 * **Disciplinary Skill:** *Evidence & Forensic Interrogation* — Evaluating parliamentary testimonies and identifying the ideological resistance to state intervention.
 * **Key Figure:** Matthew Crabtree (*Former Child Labourer, Blanket Mill Apprentice & Parliamentary Witness*).
 
@@ -80,8 +80,8 @@ To maintain rigorous historical authenticity and student engagement, every enqui
 ---
 
 ### Enquiry 4: Empire Building & Naval Supremacy: Was the Empire an Engine of Progress or Exploitation?
-* **Enquiry Question:** *How did steam ironclads, coaling stations, and "gunboat diplomacy" enforce British global commercial hegemony?*
-* **Historical Core:** The industrialization of the Royal Navy: HMS Warrior (1860) and Portsmouth Dockyard; strategic worldwide coaling stations (Gibraltar, Malta, Aden, Singapore); "free trade" backed by military force: the Opium Wars in China and the Treaty of Nanking; the deindustrialization of India: dumping Lancashire machine-made calico onto colonial markets under unequal 2.5% tariffs while taxing Indian handloom cloth at 30%; the destruction of Bengal's traditional hand-spinners; Isambard Kingdom Brunel's steamships (SS Great Britain, SS Great Eastern).
+* **Enquiry Question:** *How did steam ironclads, coaling stations, and "gunboat diplomacy" enforce British global commercial supremacy?*
+* **Historical Core:** The industrialisation of the Royal Navy: HMS Warrior (1860) and Portsmouth Dockyard; strategic worldwide coaling stations (Gibraltar, Malta, Aden, Singapore); "free trade" backed by military force: the Opium Wars in China and the Treaty of Nanking; the deindustrialization of India: dumping Lancashire machine-made calico onto colonial markets under unequal 2.5% tariffs while taxing Indian handloom cloth at 30%; the destruction of Bengal's traditional hand-spinners; Isambard Kingdom Brunel's steamships (SS Great Britain, SS Great Eastern).
 * **Disciplinary Skill:** *Historical Utility & Imperial Extraction* — Evaluating the stark contrast between imperial celebratory propaganda and colonial economic dispossession.
 * **Key Historical Actor:** Isambard Kingdom Brunel (`KEY HISTORICAL INDIVIDUAL`).
 
@@ -89,8 +89,8 @@ To maintain rigorous historical authenticity and student engagement, every enqui
 
 ### Enquiry 5: The 1857 Indian Rebellion: Mutiny or War of Independence?
 * **Enquiry Question:** *Why did the 1857 Rebellion break out, and how did it end the rule of the British East India Company?*
-* **Historical Core:** Decades of aggressive East India Company expansion; Governor-General Dalhousie’s "Doctrine of Lapse" annexing princely states (including Jhansi); high taxation of zamindars and peasant cultivators; aggressive Christian missionary activity; the immediate spark: Enfield rifle cartridges greased with cow and pig fat; the sepoy mutiny at Meerut (10 May 1857) and the march to Delhi; Rani Lakshmibai’s defense of Jhansi; the Azamgarh Rebel Proclamation uniting Hindus and Muslims; brutal British military suppression; the Government of India Act 1858 dissolving the Company and establishing the British Crown Raj.
-* **Disciplinary Skill:** *Historiographical Debate & Causation* — Examining competing historical interpretations: military mutiny vs national liberation struggle.
+* **Historical Core:** Decades of aggressive East India Company expansion; Governor-General Dalhousie’s "Doctrine of Lapse" annexing princely states (including Jhansi); high taxation of zamindars and peasant cultivators; aggressive Christian missionary activity; the immediate spark: Enfield rifle cartridges greased with cow and pig fat; the sepoy mutiny at Meerut (10 May 1857) and the march to Delhi; Rani Lakshmibai’s defence of Jhansi; the Azamgarh Rebel Proclamation uniting Hindus and Muslims; brutal British military suppression; the Government of India Act 1858 dissolving the Company and establishing the British Crown Raj.
+* **Disciplinary Skill:** *Historical Debate & Causation* — Examining competing historical interpretations: military mutiny vs national liberation struggle.
 * **Key Historical Actor:** Rani Lakshmibai of Jhansi (`KEY HISTORICAL INDIVIDUAL`).
 
 ---
@@ -105,7 +105,7 @@ To maintain rigorous historical authenticity and student engagement, every enqui
 
 ### Enquiry 7: The Road to Democracy: Was Parliamentary Reform Conceded or Conquered?
 * **Enquiry Question:** *How did Britain transition from corrupt rotten boroughs to a secret ballot and a mass electorate?*
-* **Historical Core:** The unreformed electoral system: deserted rotten boroughs (Old Sarum) vs unrepresented industrial powerhouses (Manchester, Birmingham); public voting at open wooden "hustings" marked by bribery, free beer, and landlord coercion; the 1830–32 reform crisis: Whig Prime Minister Earl Grey vs Tory Lords; the threat of revolution and the passage of the 1832 Great Reform Act; middle-class enfranchisement and working-class exclusion; the 1867 and 1884 Reform Acts; the Secret Ballot Act 1872 ending open voter intimidation.
+* **Historical Core:** The unreformed electoral system: deserted rotten boroughs (Old Sarum) vs unrepresented industrial powerhouses (Manchester, Birmingham); public voting at open wooden "hustings" marked by bribery, free beer, and landlord force; the 1830–32 reform crisis: Whig Prime Minister Earl Grey vs Tory Lords; the threat of revolution and the passage of the 1832 Great Reform Act; middle-class enfranchisement and working-class exclusion; the 1867 and 1884 Reform Acts; the Secret Ballot Act 1872 ending open voter intimidation.
 * **Disciplinary Skill:** *Change & Continuity / Political Transformation* — Debating whether democratic concessions were granted by benevolent elites or forced by revolutionary fear.
 * **Key Historical Actor:** Charles Grey, 2nd Earl Grey (`KEY HISTORICAL INDIVIDUAL`).
 
@@ -113,8 +113,8 @@ To maintain rigorous historical authenticity and student engagement, every enqui
 
 ### Enquiry 8: The Imperial & Industrial Verdict: The Standard of Living Debate
 * **Enquiry Question:** *Did the 19th century represent unprecedented progress or brutal human sacrifice for the British working class and colonial subjects?*
-* **Historical Core:** The Great Exhibition of 1851 at the Crystal Palace: celebrating Britain as the "Workshop of the World" under Queen Victoria; the historiographical "Standard of Living Debate": "Optimists" (pointing to rising real wages, consumer goods, railways, eradication of cholera, rising literacy after 1850) vs "Pessimists" (highlighting two generations of stunted growth, industrial maiming, displacement of artisans, and squalid housing); international critique: Dadabhai Naoroji’s "Drain of Wealth" theory demonstrating the uncompensated extraction of £30–40 million annually from India to Britain.
-* **Disciplinary Skill:** *Synoptic Evaluation & Historiographical Debate* — Weighing competing economic evidence to construct a balanced historical verdict.
+* **Historical Core:** The Great Exhibition of 1851 at the Crystal Palace: celebrating Britain as the "Workshop of the World" under Queen Victoria; the historical "Standard of Living Debate": "Optimists" (pointing to rising real wages, consumer goods, railways, eradication of cholera, rising literacy after 1850) vs "Pessimists" (highlighting two generations of stunted growth, industrial maiming, displacement of artisans, and squalid housing); international critique: Dadabhai Naoroji’s "Drain of Wealth" theory demonstrating the uncompensated extraction of £30–40 million annually from India to Britain.
+* **Disciplinary Skill:** *Synoptic Evaluation & Historical Debate* — Weighing competing economic evidence to construct a balanced historical verdict.
 * **Key Historical Actor:** Queen Victoria (`KEY HISTORICAL INDIVIDUAL`).
 
 ---

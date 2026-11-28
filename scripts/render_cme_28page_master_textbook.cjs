@@ -33,6 +33,15 @@ const { auditPageBudget, printSpaceAuditReport } = require('./audit_page_budget.
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 
+function esc(s) {
+  return String(s ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
 // Helper to convert local image to Base64 data URI for zero-latency rendering
 function getBase64Image(relativePath) {
   if (!relativePath) return '';
@@ -91,14 +100,22 @@ function formatMarkdown(text) {
   return text.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>').replace(/\*(.*?)\*/g, '<em>$1</em>');
 }
 
-// Load canonical unit data from units/cme_new/data.js (or public/database.json)
+function extractParagraphs(rawHtml) {
+  if (!rawHtml) return [];
+  return String(rawHtml)
+    .replace(/<\/p>\s*<p[^>]*>/gi, '\n\n')
+    .replace(/<br\s*\/?>\s*<br\s*\/?>/gi, '\n\n')
+    .replace(/<\/?p[^>]*>/gi, '')
+    .split(/\n\s*\n|\n/)
+    .map((p) => cleanProse(p))
+    .filter((p) => p.length > 0);
+}
+
+// Load canonical unit data directly from data/cme_new.json (SSoT)
 function loadCmeData() {
-  const dbPath = path.join(ROOT_DIR, 'public', 'database.json');
-  if (fs.existsSync(dbPath)) {
-    try {
-      const db = JSON.parse(fs.readFileSync(dbPath, 'utf8'));
-      if (db.cme_new && db.cme_new.data) return db.cme_new.data;
-    } catch (e) {}
+  const jsonPath = path.join(ROOT_DIR, 'data', 'cme_new.json');
+  if (fs.existsSync(jsonPath)) {
+    return JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
   }
   const dataPath = path.join(ROOT_DIR, 'units', 'cme_new', 'data.js');
   let raw = fs.readFileSync(dataPath, 'utf8');
@@ -231,13 +248,13 @@ const QUIZ_QUESTIONS = {
     'What political union was formed between Egypt and Syria between 1958 and 1961?',
   ],
   card3: [
-    'In what city and year was the Palestine Liberation Organization (PLO) founded?',
+    'In what city and year was the Palestine Liberation Organisation (PLO) founded?',
     'Which armed guerrilla faction was founded by Yasser Arafat in 1959?',
     'What vital river water diversion project triggered clashes between Israel and Syria in 1964?',
     'Which border village in the Jordanian West Bank was raided by the IDF in November 1966?',
     'What false intelligence did the Soviet Union feed to Egypt in May 1967?',
     'Which maritime bottleneck at the mouth of Aqaba did Nasser blockade in May 1967?',
-    'What was the code name of the Israeli preemptive air strike on 5 June 1967?',
+    'What was the code name of the Israeli pre-emptive air strike on 5 June 1967?',
     'Approximately how many Egyptian aircraft were destroyed in the first three hours of the Six-Day War?',
     'Which four territorial areas did Israel conquer during the Six-Day War?',
     'What famous three-word holy site did Israeli paratroopers capture in East Jerusalem?',
@@ -246,10 +263,10 @@ const QUIZ_QUESTIONS = {
     'What was the number of the landmark November 1967 UN Security Council resolution?',
     'What diplomatic formula did UN Resolution 242 establish for Middle East peace?',
     'What were the "Three Noes" declared at the August 1967 Arab League summit in Khartoum?',
-    'In which Jordanian town did Palestinian fedayeen resist an Israeli armored assault in 1968?',
+    'In which Jordanian town did Palestinian fedayeen resist an Israeli armoured assault in 1968?',
     'Which Marxist-Leninist Palestinian faction hijacked multiple airliners to Dawson’s Field in 1970?',
     'What was the term for the civil war in September 1970 that expelled the PLO from Jordan?',
-    'To which neighboring capital city did the PLO leadership relocate after expulsion from Jordan?',
+    'To which neighbouring capital city did the PLO leadership relocate after expulsion from Jordan?',
     'Which Palestinian terrorist faction executed the Munich Olympics hostage attack in 1972?',
     'How many Israeli athletes and coaches were murdered during the Munich massacre?',
     'What was the code name of the Mossad covert assassination campaign targeting Munich conspirators?',
@@ -259,7 +276,7 @@ const QUIZ_QUESTIONS = {
     'What heavily fortified defensive barrier did Israel construct along the east bank of the Suez Canal?',
     'On which sacred Jewish holiday did Egyptian and Syrian forces launch their surprise attack in 1973?',
     'Which Syrian president coordinated the northern offensive on the Golan Heights in 1973?',
-    'Which cartel weaponized the global oil supply by imposing an oil embargo on Western nations in 1973?',
+    'Which cartel weaponised the global oil supply by imposing an oil embargo on Western nations in 1973?',
     'Which US Secretary of State conducted "shuttle diplomacy" to negotiate post-war disengagements?',
     'In what year did Egyptian President Anwar Sadat make his historic address to the Israeli Knesset?',
     'At which presidential retreat did Jimmy Carter broker the 1978 Middle East accords?',
@@ -284,46 +301,46 @@ const QUIZ_QUESTIONS = {
 const ENQUIRY_EDITORIAL = [
   {
     num: 1,
-    ktCode: 'KT 1.1',
-    ktGroup: 'KEY TOPIC 1 (1945–1963)',
-    title: 'The Post-War Crisis & The Collapse of the British Mandate, 1945–1947',
-    shortTitle: 'Post-War Crisis & Mandate Collapse',
+    ktCode: 'KT 1.0',
+    ktGroup: 'KEY TOPIC 1 (1915–1963)',
+    title: 'Imperial Promises & The British Mandate, 1915–1939',
+    shortTitle: 'Imperial Promises & British Mandate',
     enquiryQuestion:
-      'Why did British imperial control in Mandatory Palestine collapse between 1945 and 1947?',
-    versoSubtitle: 'Part I: Post-War Impasse, Arab Opposition & The Insurgency (1945–1946)',
+      'How did contradictory British wartime promises and rising migration ignite conflict in Mandatory Palestine before 1939?',
+    versoSubtitle: 'Part I: McMahon-Hussein Letters, Sykes-Picot & The Balfour Declaration (1915–1917)',
     rectoSubtitle:
-      'Part II: King David Hotel, The Sergeants Affair & Mandate Surrender (1946–1947)',
+      'Part II: The British Mandate, Rising Immigration & The Arab Revolt (1920–1939)',
     rectoAnchor:
-      'Paramilitary insurgency, domestic economic exhaustion, and international outrage over Holocaust refugees rendered the British Mandate ungovernable, forcing Britain to surrender Palestine to the United Nations.',
+      'Irreconcilable British wartime pledges to Arabs and Zionists, compounded by surging 1930s Jewish immigration from Nazi Europe, provoked the 1936–39 Arab Revolt and the restrictive 1939 White Paper.',
     densityClass: 'spread-density-medium',
   },
   {
     num: 2,
     ktCode: 'KT 1.1',
     ktGroup: 'KEY TOPIC 1 (1945–1963)',
-    title: 'UN Partition, Civil War & The Creation of Israel, 1947–1949',
-    shortTitle: 'UN Partition & Creation of Israel',
+    title: 'The Post-War Crisis & The End of the British Mandate, 1945–1947',
+    shortTitle: 'End of the British Mandate',
     enquiryQuestion:
-      'How was the State of Israel established and defended amidst communal civil war and international invasion?',
-    versoSubtitle: 'Part I: UN Resolution 181, Communal Civil War & Plan Dalet (1947–1948)',
+      'Why did British imperial control in Mandatory Palestine collapse between 1945 and 1947?',
+    versoSubtitle: 'Part I: Holocaust Survivors, Immigration Quotas & Zionist Insurgency (1945–1946)',
     rectoSubtitle:
-      'Part II: Declaration of Independence, The 1948–49 War & The Green Line (1948–1949)',
+      'Part II: King David Hotel, The Sergeants Affair, SS Exodus & UN Handover (1946–1947)',
     rectoAnchor:
-      'Decisive international diplomacy, Zionist organizational cohesion, and vital Czech weaponry secured Israeli victory against invading Arab armies, resulting in the partition of Mandatory Palestine along the 1949 Green Line.',
+      'Paramilitary insurgency, domestic economic exhaustion, and international outrage over Holocaust refugees aboard the SS Exodus rendered the British Mandate ungovernable, forcing Britain to hand Palestine to the United Nations.',
     densityClass: 'spread-density-medium',
   },
   {
     num: 3,
     ktCode: 'KT 1.2',
     ktGroup: 'KEY TOPIC 1 (1945–1963)',
-    title: 'The Aftermath of the 1948–49 War & The Palestinian Refugee Crisis',
-    shortTitle: 'Aftermath of 1948 War & Refugee Crisis',
+    title: 'The Creation of Israel, The 1948–49 War & The Nakba',
+    shortTitle: 'Creation of Israel, 1948 War & Nakba',
     enquiryQuestion:
-      'What were the territorial, human, and geopolitical consequences of the 1948–49 War?',
-    versoSubtitle: 'Part I: Al-Nakba, The Green Line & The Demographic Transformation',
-    rectoSubtitle: 'Part II: State Consolidation, Border Tensions & Retaliatory Raids',
+      'How was the State of Israel established and defended, and what were the consequences of the 1948–49 War?',
+    versoSubtitle: 'Part I: Israeli Independence, Pan-Arab Invasion, UN Truce & Czech Arms (1948)',
+    rectoSubtitle: 'Part II: Al-Nakba Refugee Crisis, The 1949 Green Line & The Law of Return (1948–1950)',
     rectoAnchor:
-      'Mass refugee displacement and irreversible demographic engineering transformed an imperial dispute into an existential demographic confrontation.',
+      'Decisive international diplomacy, Zionist organisational cohesion, and vital Czech weaponry secured Israeli victory and expanded borders to the 1949 Green Line, while over 700,000 displaced Palestinians became refugees.',
     densityClass: 'spread-density-medium',
   },
   {
@@ -337,7 +354,7 @@ const ENQUIRY_EDITORIAL = [
     versoSubtitle: 'Part I: Nasser’s Ascendancy, Arms Deals & The Sèvres Collusion',
     rectoSubtitle: 'Part II: The Tripartite Invasion, Superpower Ultimatum & Aftermath',
     rectoAnchor:
-      'Nasser’s defiance of Anglo-French imperialism elevated Egyptian prestige, while Eisenhower’s ultimatum proved that Middle Eastern hegemony now belonged to Cold War superpowers.',
+      'Nasser’s defiance of Anglo-French imperialism elevated Egyptian prestige, while Eisenhower’s ultimatum proved that Middle Eastern dominance now belonged to Cold War superpowers.',
     densityClass: 'spread-density-medium',
   },
   {
@@ -365,7 +382,7 @@ const ENQUIRY_EDITORIAL = [
     versoSubtitle: 'Part I: The May Crisis, Straits of Tiran & Arab Encirclement',
     rectoSubtitle: 'Part II: Operation Focus & Lightning Victory Across Three Fronts',
     rectoAnchor:
-      'Total pre-emptive air dominance achieved in Operation Focus neutralized Arab numerical superiority, allowing rapid Israeli armored columns to shatter three armies on three fronts.',
+      'Total pre-emptive air dominance achieved in Operation Focus neutralised Arab numerical superiority, allowing rapid Israeli armoured columns to shatter three armies on three fronts.',
     densityClass: 'spread-density-ultra-light',
   },
   {
@@ -421,7 +438,7 @@ const ENQUIRY_EDITORIAL = [
     versoSubtitle: 'Part I: Kissinger’s Step-by-Step Diplomacy & Sadat’s Historic Journey',
     rectoSubtitle: 'Part II: The Camp David Accords, The 1979 Treaty & Arab Backlash',
     rectoAnchor:
-      'Sadat’s courageous bilateral gamble recovered the Sinai and neutralized Israel’s most powerful military foe, but isolated Egypt from the Arab world while postponing the unresolved core issue of Palestinian sovereignty.',
+      'Sadat’s courageous bilateral gamble recovered the Sinai and neutralised Israel’s most powerful military foe, but isolated Egypt from the Arab world while postponing the unresolved core issue of Palestinian sovereignty.',
     densityClass: 'spread-density-dense',
   },
   {
@@ -645,62 +662,52 @@ function buildCmeHtml() {
     const rectoPage = versoPage + 1;
 
     // Helper to parse single narrative block
-    function parseSingleBlock(b, ref) {
+    function parseSingleBlock(b, ref, sourceLesson = null, bIdx = 0) {
       let rawTitle = b.theme_heading || b.title || 'Section';
       rawTitle = rawTitle.replace(/^\d+\.\s*/, '').trim();
 
-      let date = b.period || '';
+      const isThematic = sourceLesson && sourceLesson.spine_mode === 'thematic';
+      const stages = (sourceLesson && sourceLesson.causal_domino_spine && sourceLesson.causal_domino_spine.stages) || [];
+      const wbStages = (sourceLesson && Array.isArray(sourceLesson.workbook_stages)) ? sourceLesson.workbook_stages : [];
+      const stage = stages[bIdx] || null;
+      const wbStage = wbStages[bIdx] || null;
+
+      let date = isThematic
+        ? (stage && stage.theme) ||
+          (wbStage && wbStage.theme) ||
+          b.period ||
+          (stage && stage.date) ||
+          (wbStage && (wbStage.date || wbStage.dates)) ||
+          ''
+        : b.period || '';
       const dateMatch = rawTitle.match(/\(([^)]+)\)$/);
-      if (dateMatch && !date) {
+      if (dateMatch && !date && !isThematic) {
         date = dateMatch[1];
+        rawTitle = rawTitle.replace(/\s*\([^)]+\)$/, '').trim();
+      } else if (dateMatch && isThematic) {
         rawTitle = rawTitle.replace(/\s*\([^)]+\)$/, '').trim();
       }
 
-      // Split paragraphs
-      const cleaned = cleanProse(b.text);
-      const paras = cleaned
-        .split(/\n\s*\n|\n/)
-        .map((p) => p.trim())
-        .filter((p) => p.length > 0);
+      // Split paragraphs cleanly without nested <p> tags
+      const paras = extractParagraphs(b.text);
 
       return {
         ref,
         date,
         title: rawTitle,
         paras,
-        rawText: cleaned,
+        rawText: paras.join(' '),
         rawOriginalText: b.text,
       };
     }
 
-    // Determine Verso vs Recto block distribution
-    let versoBlocks = [];
-    let rectoBlocks = [];
-
-    if (num === 1) {
-      // Enquiry 1 (Spread 1, pp. 4–5): Mandate Collapse (Blocks 0–6 of lesson_1_2)
-      const lesson1 = unitData.lessons[1];
-      const rawBlocks = (lesson1.narrative_blocks || []).filter((b) => b.text && b.text.trim());
-      versoBlocks = rawBlocks.slice(0, 4).map((b, bIdx) => parseSingleBlock(b, `1.${bIdx + 1}`));
-      rectoBlocks = rawBlocks.slice(4, 7).map((b, bIdx) => parseSingleBlock(b, `1.${bIdx + 5}`));
-    } else if (num === 2) {
-      // Enquiry 2 (Spread 2, pp. 6–7): Creation of Israel (Blocks 7–11 of lesson_1_2)
-      const lesson1 = unitData.lessons[1];
-      const rawBlocks = (lesson1.narrative_blocks || []).filter((b) => b.text && b.text.trim());
-      versoBlocks = rawBlocks.slice(7, 9).map((b, bIdx) => parseSingleBlock(b, `2.${bIdx + 1}`));
-      rectoBlocks = rawBlocks.slice(9, 12).map((b, bIdx) => parseSingleBlock(b, `2.${bIdx + 3}`));
-    } else {
-      const lesson = unitData.lessons[idx];
-      const rawBlocks = (lesson.narrative_blocks || []).filter((b) => b.text && b.text.trim());
-      const parsedBlocks = rawBlocks.map((b, bIdx) => parseSingleBlock(b, `${num}.${bIdx + 1}`));
-      if (num === 3 || num === 4) {
-        versoBlocks = parsedBlocks.slice(0, 4);
-        rectoBlocks = parsedBlocks.slice(4);
-      } else {
-        versoBlocks = parsedBlocks.slice(0, 2);
-        rectoBlocks = parsedBlocks.slice(2);
-      }
-    }
+    // 1:1 Canonical Lesson Mapping (12 Lessons x 5 Blocks = 60 Blocks across Spreads 1–12)
+    const rawBlocks = (lesson.narrative_blocks || []).filter((b) => b.text && b.text.trim());
+    const parsedBlocks = rawBlocks.map((b, bIdx) =>
+      parseSingleBlock(b, `${num}.${bIdx + 1}`, lesson, bIdx),
+    );
+    const versoBlocks = parsedBlocks.slice(0, 3);
+    const rectoBlocks = parsedBlocks.slice(3, 5);
 
     // Helper to render narrative block HTML
     function renderNarrativeBlock(b) {
@@ -708,7 +715,7 @@ function buildCmeHtml() {
         <section class="narrative-block">
           <div class="block-header">
             <span class="block-ref">[${b.ref}]</span>
-            ${b.date ? `<span class="block-date">${b.date}</span>` : ''}
+            ${b.date ? `<span class="block-date">${esc(b.date)}</span>` : ''}
             <h2 class="block-title">${b.title}</h2>
           </div>
           ${b.paras.map((p) => `<p class="prose-p">${formatMarkdown(p)}</p>`).join('')}
@@ -793,24 +800,24 @@ function buildCmeHtml() {
 
   // 4. MASTER RETRIEVAL QUIZ (Page 28)
   const quizCardsConfig = [
-    { num: 1, range: 'pp. 4–7 • Ref [1.1]–[2.5]', title: 'THE MANDATE & 1948 WAR', qKey: 'card1' },
-    { num: 2, range: 'pp. 8–11 • Ref [3.1]–[4.8]', title: 'REFUGEES & SUEZ CRISIS', qKey: 'card2' },
+    { num: 1, range: 'pp. 4–7 • Ref [1.1]–[2.5]', title: 'MANDATE & INSURGENCY', qKey: 'card1' },
+    { num: 2, range: 'pp. 8–11 • Ref [3.1]–[4.5]', title: '1948 WAR, NAKBA & SUEZ', qKey: 'card2' },
     {
       num: 3,
       range: 'pp. 12–15 • Ref [5.1]–[6.5]',
       title: 'SIX-DAY WAR & ESCALATION',
       qKey: 'card3',
     },
-    { num: 4, range: 'pp. 16–19 • Ref [7.1]–[8.4]', title: 'OCCUPIED LANDS & PLO', qKey: 'card4' },
+    { num: 4, range: 'pp. 16–19 • Ref [7.1]–[8.5]', title: 'OCCUPIED LANDS & PLO', qKey: 'card4' },
     {
       num: 5,
-      range: 'pp. 20–23 • Ref [9.1]–[10.4]',
+      range: 'pp. 20–23 • Ref [9.1]–[10.5]',
       title: 'YOM KIPPUR & CAMP DAVID',
       qKey: 'card5',
     },
     {
       num: 6,
-      range: 'pp. 24–27 • Ref [11.1]–[12.4]',
+      range: 'pp. 24–27 • Ref [11.1]–[12.5]',
       title: 'LEBANON, INTIFADA & OSLO',
       qKey: 'card6',
     },
@@ -1902,10 +1909,10 @@ function buildCmeHtml() {
       </div>
       <div class="cover-synopsis-body" id="cover-synopsis-body">
         <p>
-          Imperial promises carved across desert sand, post-Holocaust desperation, and sacred claims to the same ancient earth ignited fifty years of unrelenting conflict. From the fiery collapse of the British Mandate and the 1948–49 War of Independence to Gamal Abdel Nasser’s defiance during the 1956 Suez Crisis, the lightning preemptive strikes of the 1967 Six-Day War, and the existential shock of the 1973 Yom Kippur assault, the Middle East became the world’s most volatile geopolitical crucible.
+          Imperial promises carved across desert sand, post-Holocaust desperation, and sacred claims to the same ancient earth ignited fifty years of unrelenting conflict. From the fiery collapse of the British Mandate and the 1948–49 War of Independence to Gamal Abdel Nasser’s defiance during the 1956 Suez Crisis, the lightning pre-emptive strikes of the 1967 Six-Day War, and the existential shock of the 1973 Yom Kippur assault, the Middle East became the world’s most volatile geopolitical crucible.
         </p>
         <p>
-          As displaced Palestinian refugees mobilized through the PLO and asymmetric resistance, the contest evolved from interstate warfare into insurgent confrontation and urban intifada. Yet amidst recurrent tragedy, courageous diplomatic gambits emerged—from Anwar Sadat’s historic journey to Jerusalem and the Camp David Accords to the secret Norwegian backchannels of the Oslo Peace Process. This master classroom textbook provides an authoritative, unbroken 28-page historical narrative charting five decades of war, diplomacy, and the elusive search for peace.
+          As displaced Palestinian refugees mobilised through the PLO and asymmetric resistance, the contest evolved from interstate warfare into insurgent confrontation and urban intifada. Yet amidst recurrent tragedy, courageous diplomatic gambits emerged—from Anwar Sadat’s historic journey to Jerusalem and the Camp David Accords to the secret Norwegian backchannels of the Oslo Peace Process. This master classroom textbook provides an authoritative, unbroken 28-page historical narrative charting five decades of war, diplomacy, and the elusive search for peace.
         </p>
       </div>
     </div>
@@ -2268,15 +2275,105 @@ function buildCmeHtml() {
       autoFitPage3Milestones();
       autoFitSpreadTypography();
     });
+
+    window.autoFitCoverBlurb = autoFitCoverBlurb;
+    window.autoFitInsideCoverDirectory = autoFitInsideCoverDirectory;
+    window.autoFitPage3Milestones = autoFitPage3Milestones;
+    window.autoFitSpreadTypography = autoFitSpreadTypography;
   </script>
 </body>
 </html>`;
 }
 
-// Main execution function
+// Main execution function — renders live SSoT buildCmeHtml() directly via Puppeteer + auditPageBudget
 async function main() {
-  const { run } = require('./render_gcse_textbook_engine.cjs');
-  return run();
+  console.log('================================================================');
+  console.log('🏛️ COMPILING UNIFIED 28-PAGE MASTER TEXTBOOK: CONFLICT IN THE MIDDLE EAST');
+  console.log('================================================================\n');
+
+  const unitData = loadCmeData();
+  console.log(`1. Loaded ${unitData.lessons.length} canonical lessons from data/cme_new.json.`);
+
+  const htmlContent = buildCmeHtml();
+
+  const htmlOutputDir = path.join(ROOT_DIR, 'public', 'units', 'cme_new');
+  const rootHtmlOutputDir = path.join(ROOT_DIR, 'units', 'cme_new');
+  const pdfOutputDir = path.join(ROOT_DIR, 'public', 'pdfs');
+
+  fs.mkdirSync(htmlOutputDir, { recursive: true });
+  fs.mkdirSync(rootHtmlOutputDir, { recursive: true });
+  fs.mkdirSync(pdfOutputDir, { recursive: true });
+
+  const htmlPath = path.join(htmlOutputDir, 'textbook_UNIFIED.html');
+  const rootHtmlPath = path.join(rootHtmlOutputDir, 'textbook_UNIFIED.html');
+
+  fs.writeFileSync(htmlPath, htmlContent, 'utf8');
+  fs.writeFileSync(rootHtmlPath, htmlContent, 'utf8');
+  console.log(`2. Saved unified HTML mirrors:\n   - ${htmlPath}\n   - ${rootHtmlPath}`);
+
+  const chromePath =
+    process.env.PUPPETEER_EXECUTABLE_PATH ||
+    (fs.existsSync('C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe')
+      ? 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe'
+      : undefined);
+
+  const browser = await puppeteer.launch({
+    headless: 'new',
+    executablePath: chromePath,
+    args: ['--no-sandbox', '--disable-setuid-sandbox', '--allow-file-access-from-files', '--font-render-hinting=none'],
+  });
+
+  try {
+    const page = await browser.newPage();
+    await page.setViewport({ width: 1200, height: 1697, deviceScaleFactor: 2 });
+    await page.goto(`file://${htmlPath.replace(/\\/g, '/')}`, { waitUntil: ['load', 'networkidle0'] });
+    await page.evaluateHandle('document.fonts.ready');
+
+    await page.evaluate(() => {
+      if (typeof autoFitCoverBlurb === 'function') autoFitCoverBlurb();
+      if (typeof autoFitInsideCoverDirectory === 'function') autoFitInsideCoverDirectory();
+      if (typeof autoFitPage3Milestones === 'function') autoFitPage3Milestones();
+      if (typeof autoFitSpreadTypography === 'function') autoFitSpreadTypography();
+    });
+
+    await new Promise((r) => setTimeout(r, 1000));
+
+    const calibratedHtml = await page.content();
+    fs.writeFileSync(htmlPath, calibratedHtml, 'utf8');
+    fs.writeFileSync(rootHtmlPath, calibratedHtml, 'utf8');
+
+    console.log('3. Executing Reprographics Budget & Clutter Audit...');
+    const auditResults = await auditPageBudget(page, {
+      maxPages: 28,
+      exactPageCount: 28,
+      footerVoidWarningThresholdPx: 45,
+      pageSelector: '.a4-page',
+    });
+
+    printSpaceAuditReport(auditResults, 'cme_new/textbook_UNIFIED.html');
+
+    if (auditResults.hasErrors) {
+      const errorPages = auditResults.results.filter(
+        (r) => r.totalOverflow > 0 || r.clutterViolations.length > 0,
+      );
+      console.error('❌ REPROGRAPHIC AUDIT FAILED:', JSON.stringify(errorPages, null, 2));
+      throw new Error('CME 28-page reprographic audit failed');
+    }
+
+    const pdfPath = path.join(pdfOutputDir, 'cme_new_textbook.pdf');
+    await page.pdf({
+      path: pdfPath,
+      format: 'A4',
+      printBackground: true,
+      preferCSSPageSize: true,
+      margin: { top: 0, right: 0, bottom: 0, left: 0 },
+    });
+
+    console.log(`4. Compiled Master 28-Page PDF: ${pdfPath}`);
+    return { htmlPath, pdfPath, auditResults };
+  } finally {
+    await browser.close();
+  }
 }
 
 if (require.main === module) {
@@ -2286,4 +2383,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { buildCmeHtml, main };
+module.exports = { buildCmeHtml, loadCmeData, main };

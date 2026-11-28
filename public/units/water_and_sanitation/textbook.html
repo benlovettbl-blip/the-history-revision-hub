@@ -675,6 +675,12 @@
       margin-bottom: 4.5px;
       line-height: 1.28;
     }
+    .spread-stage-q-bottom {
+      break-before: avoid;
+      page-break-before: avoid;
+      break-after: auto;
+      break-inside: avoid;
+    }
     .page-lesson:not(.page-spread):not(.page-lesson-ks2) .spread-stage-q {
       font-size: 8.15pt;
       line-height: 1.22;
@@ -695,7 +701,7 @@
       hyphens: auto;
     }
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
-    .block-prose .prose-p:last-child { margin-bottom: 0; }
+    .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
     .block-prose strong { font-weight: 700; color: #0b1324; }
 
     /* ================= REFERENCE DOSSIER & VOCAB PAGES ================= */
@@ -908,9 +914,9 @@
         </div>
       </div>
 
-      <div class="cover-synopsis-card">
+      <div class="cover-synopsis-card" style="">
         <div class="syn-head">
-          <span class="syn-kicker">HISTORICAL OVERVIEW · AD 43–1900</span>
+          <span class="syn-kicker">THE BIG STORY · AD 43–1900</span>
           <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
         </div>
         <p class="syn-body" style="font-size: 11.38pt;">For nearly two thousand years, human survival in British towns depended on securing clean water and removing deadly waste. Trace the dramatic arc of public health across four eras: from monumental Roman aqueducts and bathhouses, through medieval cesspits and early-modern plague orders, to industrial cholera epidemics, the 1858 Great Stink, Dr John Snow’s epidemiology, and Joseph Bazalgette’s Victorian sewer network.</p>
@@ -1228,28 +1234,28 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · AD 43</div>
+          <div class="flow-kicker">AD 43</div>
           <div class="flow-lbl">Celtic Settlement and the Roman Conquest (AD 43)</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · c.AD 43–100</div>
+          <div class="flow-kicker">c.AD 43–100</div>
           <div class="flow-lbl">Gravity Hydraulics: Aqueducts and Water Towers</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · c.AD 100</div>
+          <div class="flow-kicker">c.AD 100</div>
           <div class="flow-lbl">Thermae: Public Baths and Hypocaust Heating</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · c.AD 150</div>
+          <div class="flow-kicker">c.AD 150</div>
           <div class="flow-lbl">Public Latrines, the Tersorium and the Lead Paradox</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · AD 410</div>
-          <div class="flow-lbl">Historical Verdict: Romanitas and the AD 410 Collapse</div>
+          <div class="flow-kicker">AD 410</div>
+          <div class="flow-lbl">Romanitas and the AD 410 Collapse</div>
         </div>
       </div>
 
@@ -1263,69 +1269,74 @@
     <div class="prose-wrap">
       <div class="prose-columns">
         
-        <div class="block-section" style="margin-bottom: 5.9px;">
+        <div class="block-section" style="margin-bottom: 7.1px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 1</span>
             <span class="block-title">Celtic Settlement and the Roman Conquest (AD 43)</span>
             <span class="block-date">AD 43</span>
           </div>
-          <div class="spread-stage-q">“Why did the Roman conquest of AD 43 create new town health problems?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 4px;">Across Iron Age Britain, farming families lived in small, dispersed settlements of thatched timber Celtic roundhouses. Disposing of waste required no stone sewers: villagers dug shallow cesspits in open fields, where human waste rotted harmlessly into crop manure far from clean streams and gravel wells.</p>
-<p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 0px;">Everything changed in AD 43 when Emperor Claudius invaded Britain with four imperial legions. Roman administrators built cramped stone-walled cities such as Londinium in London and Eboracum in York, packing thousands of soldiers and civilians together where fouled wells risked devastating urban epidemics without pipes and drains.</p>
+            <p class="prose-p" style="font-size: 11pt; line-height: 1.47; margin-bottom: 5.2px;">Before the Romans arrived, Celtic Britons lived in small, dispersed farming settlements made up of thatched timber roundhouses. Because few people lived together, villagers dug shallow cesspits in open fields. Human waste rotted safely into soil far from clean streams.</p>
+<p class="prose-p" style="font-size: 11pt; line-height: 1.47; margin-bottom: 0px;">Everything changed in AD 43 when Roman Emperor Claudius invaded Britain with four imperial legions. Roman governors built crowded walled cities such as Londinium in London and Eboracum in York. Packing thousands of residents together without drains risked deadly urban epidemics.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did the Roman conquest of AD 43 create new town health problems?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 5.9px;">
+        <div class="block-section" style="margin-bottom: 7.1px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 2</span>
             <span class="block-title">Gravity Hydraulics: Aqueducts and Water Towers</span>
             <span class="block-date">c.AD 43–100</span>
           </div>
-          <div class="spread-stage-q">“How did Roman engineers use aqueducts and pipes to bring clean water?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 4px;">Because town rivers quickly grew fouled with street filth, Roman military engineers surveyed pure upland hills and distant mountain springs. Without steam engines, surveyors at walled towns such as Lindum in Lincoln relied on gravity, building stone aqueducts along a gentle downward slope of mere inches per hundred yards.</p>
-<p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 0px;">Day and night, those arched stone channels carried millions of gallons of fresh spring water into town distribution towers called castella. From those high storage tanks, pressurized lead and terracotta clay pipes fed three priority destinations: public street fountains, communal thermae baths, and wealthy private villas.</p>
+            <p class="prose-p" style="font-size: 11pt; line-height: 1.47; margin-bottom: 5.2px;">Because local rivers became fouled with urban filth, Roman army engineers surveyed pure upland hills and distant mountain springs. Lacking steam pumps, builders at towns like Lindum in Lincoln relied on gravity. They constructed stone aqueducts along a gentle downward slope toward each town.</p>
+<p class="prose-p" style="font-size: 11pt; line-height: 1.47; margin-bottom: 0px;">Arched channels carried fresh spring water into high storage tanks called castella, or distribution towers. From there, pressurised clay and lead pipes supplied public street fountains, communal thermae baths, and wealthy private villas.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did Roman engineers use aqueducts and pipes to bring clean water?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 5.9px;">
+        <div class="block-section" style="margin-bottom: 7.1px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 3</span>
             <span class="block-title">The Thermae: Public Baths and Hypocaust Heating</span>
             <span class="block-date">c.AD 100</span>
           </div>
-          <div class="spread-stage-q">“How did Roman public bathhouses help town citizens stay clean?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 4px;">Steam curled above emerald pools at Aquae Sulis in Bath as townsfolk paid a tiny copper coin to enter the public bathhouses known as thermae. Beneath suspended mosaic floors, an underground hypocaust furnace pumped roaring hot air and smoke through hollow brick pillars to heat the steam rooms.</p>
-<p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 0px;">Instead of washing with soap, Roman bathers rubbed scented olive oil onto their skin while enslaved attendants scraped away sweat, grime, and dead skin with a curved bronze strigil. Visitors then gasped in the icy frigidarium cold plunge pool, turning daily washing into a lively civic habit.</p>
+            <p class="prose-p" style="font-size: 11pt; line-height: 1.47; margin-bottom: 5.2px;">At Roman towns such as Aquae Sulis in Bath, citizens paid a tiny copper coin to enter public bathhouses called thermae. Beneath raised mosaic floors, an underground hypocaust furnace burned wood to heat the rooms. Hot air flowed through hollow brick pillars to warm the pools.</p>
+<p class="prose-p" style="font-size: 11pt; line-height: 1.47; margin-bottom: 0px;">Instead of using soap, bathers applied olive oil and scraped with a bronze strigil to clean sweat and grime from their skin. Afterwards, visitors jumped into the icy frigidarium plunge pool, making daily washing a lively town habit.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did Roman public bathhouses help town citizens stay clean?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 5.9px;">
+        <div class="block-section" style="margin-bottom: 7.1px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 4</span>
             <span class="block-title">Public Latrines, the Tersorium and the Lead Paradox</span>
             <span class="block-date">c.AD 150</span>
           </div>
-          <div class="spread-stage-q">“What hidden health dangers still spread disease in Roman towns?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 4px;">Inside the stone multi-seat latrine at Housesteads fort on Hadrian's Wall, soldiers sat side by side on carved benches with zero cubicles while bathhouse wastewater flushed the sewer trench below. Instead of paper, citizens wiped with a shared sea sponge on a stick called a tersorium, rinsed in a floor channel.</p>
-<p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 0px;">Behind that polished stonework lurked invisible health dangers. Because firewood was costly, warm bathhouse pools were rarely drained, leaving intestinal parasite eggs that spread whipworm and deadly dysentery, while drinking water carried through toxic lead pipes gave Roman townsfolk slow lead poisoning known as plumbism.</p>
+            <p class="prose-p" style="font-size: 11pt; line-height: 1.47; margin-bottom: 5.2px;">At stone forts like Housesteads on Hadrian’s Wall, soldiers sat side by side on multi-seat latrines flushed by bathhouse wastewater. Instead of paper, Romans used a tersorium—a communal sea sponge on a stick for wiping—rinsed in a shared floor channel.</p>
+<p class="prose-p" style="font-size: 11pt; line-height: 1.47; margin-bottom: 0px;">Hidden germs still thrived behind Rome’s gleaming stonework. Because firewood cost money, warm bath pools were rarely drained, spreading whipworm and dysentery among bathers. Worse still, water flowing through toxic lead pipes caused slow lead poisoning called plumbism.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> What hidden health dangers still spread disease in Roman towns?</div>
         </div>
 
         <div class="block-section" style="margin-bottom: 0px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 5</span>
-            <span class="block-title">Historical Verdict: Romanitas and the AD 410 Collapse</span>
+            <span class="block-title">Romanitas and the AD 410 Collapse</span>
             <span class="block-date">AD 410</span>
           </div>
-          <div class="spread-stage-q">“Why did Roman water systems decay after the legions left in AD 410?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 4px;">Modern historians argue that Roman governors built grand stone aqueducts and marble baths to display Romanitas—imperial power and civilised prestige—rather than fight microscopic germs. Across conquered Britain, monumental water networks relied completely on centralized imperial administration, army engineers, and steady provincial taxes.</p>
-<p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 0px;">That total dependence on centralized imperial administration proved a fatal weakness when the Roman legions left Britain in AD 410. Overnight, skilled upkeep vanished, crumbling stone aqueducts into weeds and rubble while scavengers melted lead pipes, plunging Britain into a thousand-year urban sanitation gap.</p>
+            <p class="prose-p" style="font-size: 11pt; line-height: 1.47; margin-bottom: 5.2px;">Roman governors built grand aqueducts and marble baths to display imperial power and civilised prestige—an ideal called <em>Romanitas</em>—rather than fight unseen germs. Across Britain, these costly stone networks depended completely on Rome’s central imperial administration, army engineers, and Roman taxes.</p>
+<p class="prose-p" style="font-size: 11pt; line-height: 1.47; margin-bottom: 0px;">When the Roman legions withdrew from Britain in AD 410, skilled engineers and tax money vanished overnight. Weeds cracked the stone aqueducts and scavengers melted down lead pipes, leaving British towns without piped water for a thousand years.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did Roman water systems decay after the legions left in AD 410?</div>
         </div>
       </div>
     </div>
@@ -1353,28 +1364,28 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · 1100–1250</div>
+          <div class="flow-kicker">1100–1250</div>
           <div class="flow-lbl">Medieval Borough Boom and Polluted Lanes</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · c.1250–1348</div>
+          <div class="flow-kicker">c.1150–1300</div>
           <div class="flow-lbl">Municipal Waste Battles: Rakers, Gong Farmers and Court Leet Fines</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · c.1300</div>
+          <div class="flow-kicker">c.1165–1300</div>
           <div class="flow-lbl">Monastic Hydraulics: Christchurch Priory and Five Settling Tanks</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · 1348–1350</div>
+          <div class="flow-kicker">1348–1350</div>
           <div class="flow-lbl">Black Death Catastrophe and Miasma Belief</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · 1388</div>
-          <div class="flow-lbl">Historical Verdict: The 1388 Statute of Cambridge and Civic Effort</div>
+          <div class="flow-kicker">1388</div>
+          <div class="flow-lbl">1388 Statute of Cambridge and Civic Effort</div>
         </div>
       </div>
 
@@ -1388,69 +1399,74 @@
     <div class="prose-wrap">
       <div class="prose-columns">
         
-        <div class="block-section" style="margin-bottom: 5.7px;">
+        <div class="block-section" style="margin-bottom: 7.5px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 1</span>
             <span class="block-title">The Medieval Borough Boom and Polluted Lanes</span>
             <span class="block-date">1100–1250</span>
           </div>
-          <div class="spread-stage-q">“Why did growing medieval market towns pollute local streets and rivers?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 3.9px;">Centuries after Roman stone aqueducts crumbled into weeds, Anglo-Saxon and Norman trade revived self-governing walled market towns called boroughs, each granted a royal charter. By the twelfth century, rapid growth packed thousands of citizens into narrow, unpaved muddy lanes overhung by timber tenements with zero central sewers.</p>
-<p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 0px;">Shallow garden wells sat dangerously close to neighbouring latrines while messy street trades fouled local rivers. Butchers tossed bloody animal offal into gutters, tanners soaked hides in vats of foul urine, and cloth dyers emptied toxic chemical dyes directly into polluted rivers used downstream for drinking water.</p>
+            <p class="prose-p" style="font-size: 11.2pt; line-height: 1.48; margin-bottom: 5.5px;">Centuries after Roman stone pipes failed, medieval trade revived walled, self-governing market towns granted royal charters, each called a borough. By 1200, growing populations packed narrow, muddy lanes with tall timber tenements and zero underground sewers.</p>
+<p class="prose-p" style="font-size: 11.2pt; line-height: 1.48; margin-bottom: 0px;">Shallow drinking wells sat close to leaking backyard toilets, while street trades such as butchers, tanners, and dyers fouled local water. Butchers threw offal into gutters, and tanners soaked hides in vats of urine. Worst of all, dyers poured toxic chemical dyes directly into rivers used downstream for drinking water.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did growing medieval market towns pollute local streets and rivers?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 5.7px;">
+        <div class="block-section" style="margin-bottom: 7.5px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 2</span>
             <span class="block-title">Municipal Waste Battles: Rakers, Gong Farmers and Court Leet Fines</span>
-            <span class="block-date">c.1250–1348</span>
+            <span class="block-date">c.1150–1300</span>
           </div>
-          <div class="spread-stage-q">“How did medieval towns try to clear human waste and street rubbish?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 3.9px;">After dark in crowded boroughs such as London, York, and Coventry, lantern light flickered behind tall timber tenements where wooden privies stood over deep backyard cesspits. Under cover of darkness, specialist gong farmers—also called gongfermors or nightmen—shovelled human waste into oak barrels and carted it to fields as manure.</p>
-<p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 0px;">By daylight, medieval councils fought a stubborn battle to keep public lanes passable. Town bailiffs hired municipal rakers to shovel horse dung and household rubbish from thoroughfares, while the local Court Leet prosecuted and fined landlords, butchers, and neighbours caught dumping filth into the street.</p>
+            <p class="prose-p" style="font-size: 11.2pt; line-height: 1.48; margin-bottom: 5.5px;">Behind crowded timber homes in London, York, and Coventry, families built wooden privies above a deep backyard pit called a cesspit. After midnight, hired workers called gong farmers (nightmen) dug out the waste by lantern light and carted it to fields.</p>
+<p class="prose-p" style="font-size: 11.2pt; line-height: 1.48; margin-bottom: 0px;">In daylight, town bailiffs paid municipal rakers to shovel horse dung and rubbish from public lanes. Meanwhile, a neighbourhood court called the Court Leet fined landlords, butchers, and householders caught dumping filth in the street.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did medieval towns try to clear human waste and street rubbish?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 5.7px;">
+        <div class="block-section" style="margin-bottom: 7.5px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 3</span>
             <span class="block-title">Monastic Hydraulics: Christchurch Priory and Five Settling Tanks</span>
             <span class="block-date">c.1165</span>
           </div>
-          <div class="spread-stage-q">“Why did medieval monasteries have much cleaner water than busy towns?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 3.9px;">Behind high stone walls at Christchurch Priory—also known as Canterbury Priory—twelfth-century Benedictine monks drank far purer water than townsfolk outside. Drawn from hillside springs through underground lead conduits, water passed through five successive settling tanks that trapped sand and silt before feeding kitchens, infirmaries, and stone lavatorium handwashing troughs.</p>
-<p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 0px;">Protected inside segregated monastic cloisters, monks built stone latrines directly over diverted streams so running water flushed the latrines clean. In Hampshire, wealthy Titchfield Abbey likewise engineered freshwater fishponds and stone river channels, proving medieval builders could deliver clean sanitation wherever Church wealth funded upkeep.</p>
+            <p class="prose-p" style="font-size: 11.2pt; line-height: 1.48; margin-bottom: 5.5px;">Inside high stone walls at Christchurch Priory in Canterbury, Benedictine monks drank far cleaner water than townsfolk outside. Pure hillside spring water flowed through underground lead conduits into the monastery. It passed through five successive settling tanks to trap grit before reaching the kitchens.</p>
+<p class="prose-p" style="font-size: 11.2pt; line-height: 1.48; margin-bottom: 0px;">Monks also built stone toilets over diverted streams so running water flushed the latrines clean. In Hampshire, Titchfield Abbey engineered clean fishponds and stone river channels, showing medieval builders could achieve high hygiene when Church wealth paid the cost.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did medieval monasteries have much cleaner water than busy towns?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 5.7px;">
+        <div class="block-section" style="margin-bottom: 7.5px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 4</span>
             <span class="block-title">The Black Death Catastrophe and Miasma Belief</span>
             <span class="block-date">1348</span>
           </div>
-          <div class="spread-stage-q">“How did councils fight the 1348 Black Death while blaming foul air?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 3.9px;">When merchant ships entered Dorset ports in summer 1348, bubonic plague unleashed a terrifying epidemic remembered as the Black Death. Caused by the bacterium <em>Yersinia pestis</em> carried on flea-infested black rats, the contagion killed between thirty and fifty percent of Britain's population in eighteen months.</p>
-<p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 0px;">Unaware of microscopic germs, medieval physicians blamed angry stars, divine wrath, and miasma theory—believing poisonous, foul-smelling air spread plague. Desperate councils lit street bonfires, barred travellers, enforced forty-day port quarantines, and dug deep mass burial trenches at London's Smithfield.</p>
+            <p class="prose-p" style="font-size: 11.2pt; line-height: 1.48; margin-bottom: 5.5px;">In summer 1348, merchant ships carried the terrifying Black Death epidemic into English ports. Caused by the bacterium <em>Yersinia pestis</em> carried on flea-infested black rats, the plague killed up to half of Britain’s people in eighteen months.</p>
+<p class="prose-p" style="font-size: 11.2pt; line-height: 1.48; margin-bottom: 0px;">Knowing nothing of microscopic germs, medieval doctors blamed angry stars, God’s anger, and miasma theory. They believed poisonous, foul-smelling air spread plague through town streets. Desperate councils lit bonfires, enforced forty-day ship quarantines, and dug deep plague pits at Smithfield.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did councils fight the 1348 Black Death while blaming foul air?</div>
         </div>
 
         <div class="block-section" style="margin-bottom: 0px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 5</span>
-            <span class="block-title">Historical Verdict: The 1388 Statute of Cambridge and Civic Effort</span>
+            <span class="block-title">The 1388 Statute of Cambridge and Civic Effort</span>
             <span class="block-date">1388</span>
           </div>
-          <div class="spread-stage-q">“How does the 1388 Statute of Cambridge show leaders fought river filth?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 3.9px;">Modern historian Carole Rawcliffe has overturned the old myth that medieval townsfolk lived contentedly in dirt and ignorance. In 1388, Richard II's Parliament passed Britain's first national sanitary act, the Statute of Cambridge, threatening colossal £20 fines against anyone dumping animal entrails, offal, or dung into rivers and ditches.</p>
-<p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 0px;">Civic court rolls reveal similar determination in Coventry, where aldermen banned tipping filth into the River Sherbourne and ordered cartloads taken to waste dumps outside the walls. Medieval boroughs struggled not from indifference, but because small councils lacked tax revenues, mechanical pumps, and full-time inspectors.</p>
+            <p class="prose-p" style="font-size: 11.2pt; line-height: 1.48; margin-bottom: 5.5px;">Alarmed by rotting waste after repeated plague outbreaks, Parliament met in 1388 and passed England’s first national health law, the Statute of Cambridge. It threatened heavy £20 fines against anyone dumping animal entrails, offal, or dung into town rivers and ditches.</p>
+<p class="prose-p" style="font-size: 11.2pt; line-height: 1.48; margin-bottom: 0px;">Court rolls in Coventry show aldermen banning waste in the River Sherbourne and building rubbish dumps outside the walls. Medieval leaders clearly tried to fight filth, yet councils lacked tax money, mechanical pumps, and full-time inspectors to keep towns clean.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How does the 1388 Statute of Cambridge show leaders fought river filth?</div>
         </div>
       </div>
     </div>
@@ -1478,28 +1494,28 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · 1500–1600</div>
+          <div class="flow-kicker">1500–1600</div>
           <div class="flow-lbl">Great Metropolis: Tudor and Stuart London's Population Boom</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · 1596</div>
+          <div class="flow-kicker">1596</div>
           <div class="flow-lbl">Royal Curiosity: Sir John Harington's Flush Toilet</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · 1609–1613</div>
+          <div class="flow-kicker">1609–1613</div>
           <div class="flow-lbl">Private Water for Paying Homes: Hugh Myddelton and the New River</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · 1660–1665</div>
+          <div class="flow-kicker">1660–1665</div>
           <div class="flow-lbl">Nightsoil and Leaking Vaults: Samuel Pepys's Cellar</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · 1665</div>
-          <div class="flow-lbl">Historical Verdict: The 1665 Great Plague and Red Plague Crosses</div>
+          <div class="flow-kicker">1665</div>
+          <div class="flow-lbl">1665 Great Plague and Red Plague Crosses</div>
         </div>
       </div>
 
@@ -1513,69 +1529,74 @@
     <div class="prose-wrap">
       <div class="prose-columns">
         
-        <div class="block-section" style="margin-bottom: 6.2px;">
+        <div class="block-section" style="margin-bottom: 7.4px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 1</span>
             <span class="block-title">The Great Metropolis: Tudor and Stuart London's Population Boom</span>
             <span class="block-date">1500–1600</span>
           </div>
-          <div class="spread-stage-q">“How did London’s fast population growth overwhelm Tudor waste systems?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.6pt; line-height: 1.44; margin-bottom: 4.2px;">Between 1500 and 1700, England's national population doubled from 2.5 million to over 5 million, swelling Tudor and Stuart London into a crowded metropolis of over 500,000 residents by 1665. Rural migrants flooded the capital, dividing old houses into overhanging multi-family timber tenements along narrow unpaved alleys.</p>
-<p class="prose-p" style="font-size: 10.6pt; line-height: 1.44; margin-bottom: 0px;">While rich merchants moved west toward Covent Garden, poorer families packed damp cellars choked with nightsoil and animal refuse. Rapid crowding overwhelmed Tudor waste disposal, backyard cesspits, and leaky water pipes carved from hollowed-out elm tree trunks until the September 1666 Great Fire of London burned those slums.</p>
+            <p class="prose-p" style="font-size: 11.15pt; line-height: 1.48; margin-bottom: 5.4px;">Between 1500 and 1700, England’s population doubled from 2.5 million to over 5 million. Rural migrants crowded into Tudor and Stuart London, swelling the metropolis to over 500,000 residents packed into overhanging timber tenements along narrow alleys.</p>
+<p class="prose-p" style="font-size: 11.15pt; line-height: 1.48; margin-bottom: 0px;">Poorer families lived in damp cellars choked with nightsoil and animal refuse. Rapid crowding overwhelmed Tudor waste systems, backyard cesspits, and leaky water pipes bored from hollowed-out elm tree trunks. Only the Great Fire of London in September 1666 cleared many of those wooden slums.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did London’s fast population growth overwhelm Tudor waste systems?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 6.2px;">
+        <div class="block-section" style="margin-bottom: 7.4px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 2</span>
             <span class="block-title">Royal Curiosity: Sir John Harington's Flush Toilet</span>
             <span class="block-date">1596</span>
           </div>
-          <div class="spread-stage-q">“Why did John Harington’s 1596 flush toilet fail to change Tudor society?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.6pt; line-height: 1.44; margin-bottom: 4.2px;">Inside Richmond Palace in 1596, Queen Elizabeth I inspected an ingenious contraption built by her outspoken godson, Sir John Harington: England's first mechanical flushing water closet. Described in his witty book <em>The Metamorphosis of Ajax</em>, the 'Ajax' released water from an overhead cistern through a brass valve to scour waste below.</p>
-<p class="prose-p" style="font-size: 10.6pt; line-height: 1.44; margin-bottom: 0px;">Despite royal praise, Harington's invention failed to transform Tudor sanitation. Because early modern towns had zero pressurized running water mains or underground street sewers, the flush toilet remained a palace curiosity, leaving ordinary families to empty pottery chamber pots and wooden close-stools for two centuries more.</p>
+            <p class="prose-p" style="font-size: 11.15pt; line-height: 1.48; margin-bottom: 5.4px;">Inside Richmond Palace in 1596, Queen Elizabeth I inspected a clever machine built by her witty godson, courtier Sir John Harington. Harington described the gadget in his satirical book <em>The Metamorphosis of Ajax</em>. Opening a brass valve released water from an overhead tank, making it the world’s first mechanical flush toilet.</p>
+<p class="prose-p" style="font-size: 11.15pt; line-height: 1.48; margin-bottom: 0px;">Although Elizabeth kept a working model at Richmond Palace, Harington’s "Ajax" toilet failed to change Tudor life. Without pressurised water mains or street sewers, ordinary families still emptied chamber pots for two more centuries.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did John Harington’s 1596 flush toilet fail to change Tudor society?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 6.2px;">
+        <div class="block-section" style="margin-bottom: 7.4px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 3</span>
             <span class="block-title">Private Water for Paying Homes: Hugh Myddelton and the New River</span>
             <span class="block-date">1613</span>
           </div>
-          <div class="spread-stage-q">“How did Sir Hugh Myddelton’s New River bring fresh water to London?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.6pt; line-height: 1.44; margin-bottom: 4.2px;">Poisoned parish wells prompted goldsmith and financier Sir Hugh Myddelton in 1609—backed by King James I—to fund a private clean-water canal. Opened in 1613, the hand-dug New River wound 38 miles to carry fresh Hertfordshire spring water from Amwell and Chadwell into Islington.</p>
-<p class="prose-p" style="font-size: 10.6pt; line-height: 1.44; margin-bottom: 0px;">Underground pipes bored from hollowed-out elm tree trunks delivered fresh water across London, yet only to wealthy households paying yearly fees. Poor tenement families unable to afford private connections still bought buckets from street water-carriers or drank polluted water from wells and the Thames.</p>
+            <p class="prose-p" style="font-size: 11.15pt; line-height: 1.48; margin-bottom: 5.4px;">Shallow London wells tasted foul by 1609, so King James I backed goldsmith and financier Sir Hugh Myddelton’s clean-water plan. Opened in 1613, the hand-dug New River wound 38 miles from fresh springs in Hertfordshire (Amwell and Chadwell) into Islington.</p>
+<p class="prose-p" style="font-size: 11.15pt; line-height: 1.48; margin-bottom: 0px;">Hollowed-out elm pipes carried clean spring water across London, yet only to wealthy homes paying yearly fees. Poorer families unable to afford private pipes still bought buckets from street carriers or drank dirty river water.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did Sir Hugh Myddelton’s New River bring fresh water to London?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 6.2px;">
+        <div class="block-section" style="margin-bottom: 7.4px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 4</span>
             <span class="block-title">Nightsoil and Leaking Vaults: Samuel Pepys's Cellar</span>
             <span class="block-date">1660</span>
           </div>
-          <div class="spread-stage-q">“What did Samuel Pepys’s 1660 diary reveal about leaking town cellars?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.6pt; line-height: 1.44; margin-bottom: 4.2px;">Carrying a candle down to his London basement on the morning of 20 October 1660, naval official Samuel Pepys stepped straight into a foul heap of his neighbour's waste. As Pepys recorded with disgust in his diary, Mr Turner's overflowing brick cesspit next door had cracked and leaked through the cellar wall.</p>
-<p class="prose-p" style="font-size: 10.6pt; line-height: 1.44; margin-bottom: 0px;">Across seventeenth-century London, fractured brick cesspits routinely seeped raw sewage through porous soil into neighbouring cellars and shallow drinking wells. Even prosperous householders had to hire nightsoil men with horse-drawn filth carts at midnight to shovel out subterranean vaults and haul the waste beyond city walls.</p>
+            <p class="prose-p" style="font-size: 11.15pt; line-height: 1.48; margin-bottom: 5.4px;">Even wealthy seventeenth-century streets suffered disgusting leaks underground. On the morning of 20 October 1660, naval official and diarist Samuel Pepys carried a candle down into his London basement. He stepped straight into raw sewage because his neighbour’s cesspit cracked and leaked through the wall.</p>
+<p class="prose-p" style="font-size: 11.15pt; line-height: 1.48; margin-bottom: 0px;">Across London, fractured brick cesspits cracked and leaked raw sewage into nearby cellars and shallow wells. Rich and poor householders alike paid nightsoil men with filth carts at midnight to shovel out deep vaults.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> What did Samuel Pepys’s 1660 diary reveal about leaking town cellars?</div>
         </div>
 
         <div class="block-section" style="margin-bottom: 0px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 5</span>
-            <span class="block-title">Historical Verdict: The 1665 Great Plague and Red Plague Crosses</span>
+            <span class="block-title">The 1665 Great Plague and Red Plague Crosses</span>
             <span class="block-date">1665</span>
           </div>
-          <div class="spread-stage-q">“Why did London’s actions in the 1665 Great Plague fail to stop fleas?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.6pt; line-height: 1.44; margin-bottom: 4.2px;">Although the Scientific Revolution saw Harvey and Hooke advance anatomy and microscopy, epidemic medicine remained trapped in medieval miasma theory during the 1665 Great Plague. Officials tracked nearly 100,000 Londoners dying in weekly Bills of Mortality compiled by Searchers of the Dead, yet still blamed foul miasma air.</p>
-<p class="prose-p" style="font-size: 10.6pt; line-height: 1.44; margin-bottom: 0px;">Killing 200,000 cats and 40,000 dogs backfired terribly by removing the predators that hunted flea-carrying black rats. Watchmen locked families inside red-cross houses painted with <em>"Lord Have Mercy Upon Us"</em> while Eton College boys smoked tobacco, powerless to stop biting rat fleas.</p>
+            <p class="prose-p" style="font-size: 11.15pt; line-height: 1.48; margin-bottom: 5.4px;">During the Scientific Revolution, royal doctor William Harvey mapped blood flow and Robert Hooke built microscopes, yet epidemic medicine remained trapped in medieval miasma theory. When the Great Plague killed nearly 100,000 Londoners in 1665, officials still blamed foul night air.</p>
+<p class="prose-p" style="font-size: 11.15pt; line-height: 1.48; margin-bottom: 0px;">Watchmen locked infected families behind doors painted with a red cross with "Lord Have Mercy Upon Us". Meanwhile, schoolboys at Eton College were ordered to smoke tobacco against bad air. Killing cats and dogs only helped rat fleas spread, proving doctors still missed the real cause.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did London’s actions in the 1665 Great Plague fail to stop fleas?</div>
         </div>
       </div>
     </div>
@@ -1603,27 +1624,27 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · 1780–1840</div>
+          <div class="flow-kicker">1780–1840</div>
           <div class="flow-lbl">Boomtown Squalor: Back-to-Backs and Overflowing Privies</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · 1831–1832</div>
+          <div class="flow-kicker">1831–1832</div>
           <div class="flow-lbl">Blue Death: Asiatic Cholera and the Miasma Trap</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · 1842–1848</div>
+          <div class="flow-kicker">1842–1848</div>
           <div class="flow-lbl">Edwin Chadwick's 1842 Lifespan Tables and the Permissive 1848 Act</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · June 1858</div>
+          <div class="flow-kicker">June 1858</div>
           <div class="flow-lbl">Toxic Thames and the Great Stink of June 1858</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · 1858–1865</div>
+          <div class="flow-kicker">1858–1865</div>
           <div class="flow-lbl">Joseph Bazalgette's 318 Million Bricks and Intercepting Sewers</div>
         </div>
       </div>
@@ -1638,56 +1659,60 @@
     <div class="prose-wrap">
       <div class="prose-columns">
         
-        <div class="block-section" style="margin-bottom: 5.7px;">
+        <div class="block-section" style="margin-bottom: 6.9px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 1</span>
             <span class="block-title">Boomtown Squalor: Back-to-Backs and Overflowing Privies</span>
             <span class="block-date">1780–1840</span>
           </div>
-          <div class="spread-stage-q">“Why did Industrial Revolution boomtowns cut working-class life spans?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 3.9px;">Between 1780 and 1850, steam-powered cotton mills and rapid industrialisation caused factory boomtowns such as Manchester, Birmingham, and Leeds to explode. Unregulated builders packed workers into damp cellars and unventilated back-to-back slums around unpaved courts without taps or drains.</p>
-<p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 0px;">Up to sixty people shared one wooden privy over an overflowing cesspool or midden, spilling raw sewage across children's yards and breeding typhus and cholera. Filthy water and overcrowding cut Manchester working-class life spans to nineteen years, compared with forty years in rural villages.</p>
+            <p class="prose-p" style="font-size: 10.95pt; line-height: 1.46; margin-bottom: 5.1px;">During the Industrial Revolution between 1780 and 1850, steam mills drew millions of country workers into factory boomtowns like Manchester, Birmingham, and Leeds. Builders crammed families into damp cellars and airless back-to-back slums around muddy courts without taps or drains.</p>
+<p class="prose-p" style="font-size: 10.95pt; line-height: 1.46; margin-bottom: 0px;">Up to sixty people in one court often shared a single privy above an overflowing midden heap. Raw sewage poisoned street pumps and cut working-class life spans in Manchester to nineteen years, compared with forty in rural villages.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did Industrial Revolution boomtowns cut working-class life spans?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 5.7px;">
+        <div class="block-section" style="margin-bottom: 6.9px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 2</span>
             <span class="block-title">The Blue Death: Asiatic Cholera and the Miasma Trap</span>
             <span class="block-date">1831</span>
           </div>
-          <div class="spread-stage-q">“Why did burning tar barrels fail to stop the 1831 cholera epidemic?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 3.9px;">In October 1831, ships from the Baltic brought a lethal waterborne epidemic into the port of Sunderland: Asiatic cholera. Nicknamed the 'Blue Death' because catastrophic dehydration thickened victims' blood and turned their skin blue, cholera caused over 52,000 fatalities across Great Britain by 1832.</p>
-<p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 0px;">Because doctors still blamed foul miasma smells, town councils burned barrels of pitch and tar in the streets to purify the air. Smoke could not stop cholera bacteria seeping from leaking cesspools into shared street water pumps, exposing the utter failure of miasma theory.</p>
+            <p class="prose-p" style="font-size: 10.95pt; line-height: 1.46; margin-bottom: 5.1px;">In October 1831, ships from the Baltic brought a deadly waterborne disease into the port of Sunderland: Asiatic cholera. Catastrophic dehydration thickened victims’ blood and turned their skin blue, earning it the fearful nickname the "Blue Death". By 1832, the epidemic had caused over 52,000 fatalities across Great Britain.</p>
+<p class="prose-p" style="font-size: 10.95pt; line-height: 1.46; margin-bottom: 0px;">Because doctors still blamed foul miasma air, councils burned barrels of pitch and tar to purify foul air in the streets. Tar smoke could not stop cholera bacteria seeping from leaking cesspools into shared water pumps.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did burning tar barrels fail to stop the 1831 cholera epidemic?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 5.7px;">
+        <div class="block-section" style="margin-bottom: 6.9px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 3</span>
             <span class="block-title">Edwin Chadwick's 1842 Lifespan Tables and the Permissive 1848 Act</span>
             <span class="block-date">1842–1848</span>
           </div>
-          <div class="spread-stage-q">“Why did Edwin Chadwick’s 1848 Public Health Act fail to clean up towns?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 3.9px;">Armed with shocking mortality tables from poor-law doctors nationwide, civil servant Edwin Chadwick published his landmark <em>Report on the Sanitary Condition of the Labouring Population</em> in 1842. Chadwick proved statistically that slum filth and fouled water killed breadwinners young, arguing clean drains would save ratepayers money by cutting epidemic deaths and workhouse dependency.</p>
-<p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 0px;">Pressured by returning cholera, Parliament passed the Public Health Act of 1848 and created a General Board of Health. Yet the statute proved toothless: because its rules were strictly permissive rather than compulsory, laissez-faire town councils and stingy ratepayers simply refused to fund underground sewers.</p>
+            <p class="prose-p" style="font-size: 10.95pt; line-height: 1.46; margin-bottom: 5.1px;">Determined to prove filth caused poverty, civil servant Edwin Chadwick published his <em>Report on the Sanitary Condition of the Labouring Population</em> in 1842. Using death tables, Chadwick argued clean drains would save taxpayers money by reducing epidemic deaths and workhouse dependency.</p>
+<p class="prose-p" style="font-size: 10.95pt; line-height: 1.46; margin-bottom: 0px;">When cholera returned, Parliament passed the Public Health Act of 1848 and created a General Board of Health. Yet the law stalled because it was strictly permissive rather than compulsory. Guided by laissez-faire—the hands-off belief that government should not interfere—local councils refused to spend taxes on sewers.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did Edwin Chadwick’s 1848 Public Health Act fail to clean up towns?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 5.7px;">
+        <div class="block-section" style="margin-bottom: 6.9px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 4</span>
             <span class="block-title">The Toxic Thames and the Great Stink of June 1858</span>
             <span class="block-date">June 1858</span>
           </div>
-          <div class="spread-stage-q">“Why did the 1858 Great Stink force MPs to fund new London drains?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 3.9px;">By 1855, Londoners had fitted over 200,000 flushing water closets that poured raw sewage through storm drains into the tidal Thames, where Michael Faraday watched dropped white cards vanish into brown filth. Worse still, private companies pumped London's drinking water out of that same polluted river.</p>
-<p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 0px;">During a June 1858 summer heatwave above 35°C, baked sewage mud unleashed the Great Stink right outside Parliament, and curtains soaked in chloride of lime failed. Fearing miasma poisoning in Westminster, panicked MPs fled the chamber, abandoned laissez-faire delay, and voted a £3m sewer grant in eighteen days.</p>
+            <p class="prose-p" style="font-size: 10.95pt; line-height: 1.46; margin-bottom: 5.1px;">By 1855, Londoners had fitted over 200,000 flushing water closets, and they poured raw sewage through storm drains into the tidal Thames. Scientist Michael Faraday watched white cards vanish into the filthy river that still fed London’s drinking pipes.</p>
+<p class="prose-p" style="font-size: 10.95pt; line-height: 1.46; margin-bottom: 0px;">In June 1858, a summer heatwave above 35°C baked river sewage and caused The Great Stink outside Parliament. Soaking Westminster’s curtains in chloride of lime failed to block the stench. Choked MPs abandoned laissez-faire delay and voted a £3m grant for new drains in eighteen days.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why did the 1858 Great Stink force MPs to fund new London drains?</div>
         </div>
 
         <div class="block-section" style="margin-bottom: 0px;">
@@ -1696,11 +1721,12 @@
             <span class="block-title">Joseph Bazalgette's 318 Million Bricks and Intercepting Sewers</span>
             <span class="block-date">1858–1865</span>
           </div>
-          <div class="spread-stage-q">“How did Joseph Bazalgette’s 82 miles of sewers clean up the Thames?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 3.9px;">Backed by Parliament's grant, Metropolitan Board of Works chief engineer Joseph Bazalgette led a triumph of Victorian civil engineering between 1859 and 1875. Beneath new river embankments, thousands of navvies laid 318 million bricks bonded with waterproof Portland cement to form 82 miles of giant underground intercepting sewers along the Thames.</p>
-<p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 0px;">Sloped gently eastward by gravity, those egg-shaped brick tunnels caught waste before it touched central London's river. At Abbey Mills and Crossness—mirrored on the south coast at Portsmouth's Eastney station—cathedral-like steam pumping engines lifted sewage into the outgoing tide, banishing cholera from connected districts.</p>
+            <p class="prose-p" style="font-size: 10.95pt; line-height: 1.46; margin-bottom: 5.1px;">Backed by Parliament’s grant, London’s Board of Works chief engineer Joseph Bazalgette rebuilt the capital’s drainage between 1859 and 1875. Beneath new stone embankments, workers used 318 million bricks and Portland cement to build 82 miles of giant intercepting sewers along the River Thames.</p>
+<p class="prose-p" style="font-size: 10.95pt; line-height: 1.46; margin-bottom: 0px;">Gently sloped tunnels caught waste before it entered central London’s river. At Abbey Mills and Crossness, giant steam pumping stations lifted sewage into the outgoing tide. Though built to banish bad smells, Bazalgette’s clean sewers wiped out cholera across London.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did Joseph Bazalgette’s 82 miles of sewers clean up the Thames?</div>
         </div>
       </div>
     </div>
@@ -1728,27 +1754,27 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · 1854</div>
+          <div class="flow-kicker">1854</div>
           <div class="flow-lbl">Panic in Soho and the Miasma Blind Spot</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · Sept 1854</div>
+          <div class="flow-kicker">Sept 1854</div>
           <div class="flow-lbl">Detective Epidemiology: Dr John Snow's Soho Spot Map</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · 1854–1855</div>
+          <div class="flow-kicker">1854–1855</div>
           <div class="flow-lbl">Baby Frances Lewis, 40 Broad Street and the Pump Handle</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · 1861–1884</div>
+          <div class="flow-kicker">1861–1884</div>
           <div class="flow-lbl">Pasteur's Swan-Neck Flasks (1861) and Koch's Cholera Microbe</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · 1875</div>
+          <div class="flow-kicker">1875</div>
           <div class="flow-lbl">Disraeli's Compulsory 1875 Public Health Act</div>
         </div>
       </div>
@@ -1763,56 +1789,60 @@
     <div class="prose-wrap">
       <div class="prose-columns">
         
-        <div class="block-section" style="margin-bottom: 5.9px;">
+        <div class="block-section" style="margin-bottom: 7.3px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 1</span>
             <span class="block-title">Panic in Soho and the Miasma Blind Spot</span>
             <span class="block-date">August 1854</span>
           </div>
-          <div class="spread-stage-q">“What did doctors blame when cholera killed over 500 people in Soho?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 4px;">Shutters slammed across Golden Square in late August 1854 as a sudden cholera outbreak killed over 500 residents within 250 yards of Broad Street in Soho—reaching 616 in ten days—while three-quarters of the neighbourhood fled. Families kept drinking contaminated well water drawn from communal street pumps.</p>
-<p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 0px;">Blinded by airborne miasma theories, London's entrenched medical establishment ignored the pumps completely. Health authorities insisted that summer heat had released poisonous miasmatic vapours rising from decaying matter in cesspools to choke sleeping Soho residents through the night air.</p>
+            <p class="prose-p" style="font-size: 11.1pt; line-height: 1.48; margin-bottom: 5.3px;">In late August 1854, a sudden cholera outbreak struck the crowded London district of Soho. It caused over 500 deaths within ten days inside 250 yards of Broad Street. Terror gripped the alleys as three-quarters of the neighbourhood packed carts and fled.</p>
+<p class="prose-p" style="font-size: 11.1pt; line-height: 1.48; margin-bottom: 0px;">Even so, families who stayed behind kept drinking cold water from the busy street pump. Stubborn senior doctors in the medical establishment ignored the water supply completely. Health officials insisted victims had breathed in poisonous miasma vapours rising from decaying waste in cesspools.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> What did doctors blame when cholera killed over 500 people in Soho?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 5.9px;">
+        <div class="block-section" style="margin-bottom: 7.3px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 2</span>
             <span class="block-title">Detective Epidemiology: Dr John Snow's Soho Spot Map</span>
             <span class="block-date">1854</span>
           </div>
-          <div class="spread-stage-q">“How did Dr John Snow’s spot map link cholera deaths to Broad Street?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 4px;">Walking Soho's mourning alleys notebook in hand, London physician and royal anaesthetist Dr John Snow rejected miasma dogma. Because cholera attacked the digestive tract rather than the lungs, Snow deduced victims were swallowing contaminated water, pioneering modern epidemiology by plotting every death as black bars on an empirical cholera spot map.</p>
-<p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 0px;">His map revealed a damning pattern: deaths clustered tightly around the public water pump on Broad Street. Better still, Snow uncovered a clinching control clue next door at the Lion Brewery, where all 70 workers drank free beer instead of water from the Broad Street pump and suffered zero deaths.</p>
+            <p class="prose-p" style="font-size: 11.1pt; line-height: 1.48; margin-bottom: 5.3px;">Local physician and anaesthetist Dr John Snow rejected miasma theory. Because cholera attacked the digestive tract rather than the lungs, Snow deduced victims had swallowed polluted water. Walking Soho’s streets, he plotted every death as a black bar on a detailed cholera spot map.</p>
+<p class="prose-p" style="font-size: 11.1pt; line-height: 1.48; margin-bottom: 0px;">Deaths clustered tightly around the public pump on Broad Street. Next door at the Lion Brewery, Snow found his clinching clue when all 70 workers escaped cholera. They drank free beer instead of water from the Broad Street pump.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did Dr John Snow’s spot map link cholera deaths to Broad Street?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 5.9px;">
+        <div class="block-section" style="margin-bottom: 7.3px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 3</span>
             <span class="block-title">Baby Frances Lewis, 40 Broad Street and the Pump Handle</span>
             <span class="block-date">1854–1855</span>
           </div>
-          <div class="spread-stage-q">“How had dirty water from 40 Broad Street leaked into the public well?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 4px;">Armed with his spot map on 7 September 1854, Dr John Snow urged St James's parish guardians to shut the suspect well. Next morning, on 8 September 1854, workmen removed the Broad Street pump handle, cutting off the poisoned supply as Soho's deadly cholera outbreak rapidly subsided.</p>
-<p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 0px;">Local curate Reverend Henry Whitehead, who had first doubted Snow, dug into parish burial records and uncovered the exact source at 40 Broad Street. There, five-month-old infant Frances Lewis had died after her mother rinsed soiled nappies into a cracked brick cesspool less than three feet from the public well.</p>
+            <p class="prose-p" style="font-size: 11.1pt; line-height: 1.48; margin-bottom: 5.3px;">Snow showed his map to parish officials, and on 8 September 1854 workmen removed the Broad Street pump handle. Soho’s outbreak quickly faded, yet critics still asked how cholera had reached the deep well.</p>
+<p class="prose-p" style="font-size: 11.1pt; line-height: 1.48; margin-bottom: 0px;">Local clergyman Reverend Henry Whitehead checked burial records and traced the first victim to 40 Broad Street. Five-month-old infant Frances Lewis had died there just before the epidemic began. Her mother had rinsed soiled nappies into a cracked brick cesspool less than three feet from the public well.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How had dirty water from 40 Broad Street leaked into the public well?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 5.9px;">
+        <div class="block-section" style="margin-bottom: 7.3px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 4</span>
             <span class="block-title">Pasteur's Swan-Neck Flasks (1861) and Koch's Cholera Microbe</span>
             <span class="block-date">1884</span>
           </div>
-          <div class="spread-stage-q">“How did Louis Pasteur and Robert Koch prove germs caused cholera?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 4px;">Stubborn London officials still dismissed Snow's water theory because no microscope had yet revealed the unseen killer. That changed in 1861 when French chemist Louis Pasteur published his Germ Theory of disease, using curved glass swan-neck flasks to trap airborne microbes and disprove centuries of belief in spontaneous generation.</p>
-<p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 0px;">Twenty-three years later, in 1884, German microbiologist Robert Koch peered through his laboratory microscope and isolated the comma-shaped cholera bacterium, <em>Vibrio cholerae</em>, thriving in polluted water. Together, Pasteur's flasks and Koch's stained slides vindicated Dr John Snow completely and buried miasma theory forever.</p>
+            <p class="prose-p" style="font-size: 11.1pt; line-height: 1.48; margin-bottom: 5.3px;">Stubborn officials still doubted Snow because no microscope had yet shown the germ causing cholera. In 1861, French chemist Louis Pasteur published his revolutionary Germ Theory of Disease. Using curved glass swan-neck flasks to trap airborne dust microbes, Pasteur disproved old beliefs in spontaneous generation.</p>
+<p class="prose-p" style="font-size: 11.1pt; line-height: 1.48; margin-bottom: 0px;">Twenty-three years later, in 1884, German microbiologist Robert Koch isolated the comma-shaped cholera bacterium, <em>Vibrio cholerae</em>, thriving in dirty water. Hard laboratory science finally proved Dr John Snow right and buried miasma theory forever.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did Louis Pasteur and Robert Koch prove germs caused cholera?</div>
         </div>
 
         <div class="block-section" style="margin-bottom: 0px;">
@@ -1821,11 +1851,12 @@
             <span class="block-title">Disraeli's Compulsory 1875 Public Health Act</span>
             <span class="block-date">1875</span>
           </div>
-          <div class="spread-stage-q">“Why did the 1875 Public Health Act succeed across all of Great Britain?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 4px;">Once working-class town men won the vote in 1867 alongside Pasteur's germ proof and Bazalgette's sewers, Westminster politicians could no longer ignore filthy slums. In 1875, Prime Minister Benjamin Disraeli steered the landmark Public Health Act of 1875 through Parliament, permanently ending laissez-faire excuses in British sanitation.</p>
-<p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 0px;">Unlike Chadwick's optional 1848 law, the 1875 Act was strictly compulsory across Great Britain. Every local council had to tax ratepayers, appoint qualified Medical Officers of Health and water inspectors, and provide clean piped water, refuse collection, and covered sewers for rich and poor streets alike.</p>
+            <p class="prose-p" style="font-size: 11.1pt; line-height: 1.48; margin-bottom: 5.3px;">Once working-class town men won the vote in 1867 alongside Pasteur’s germ proof, politicians could no longer ignore filthy slums. In 1875, Prime Minister Benjamin Disraeli steered the Public Health Act of 1875 through Parliament, ending laissez-faire excuses in sanitation.</p>
+<p class="prose-p" style="font-size: 11.1pt; line-height: 1.48; margin-bottom: 0px;">Unlike the weak 1848 Act, the new law succeeded because it was strictly compulsory across Great Britain. Councils had to appoint Medical Officers of Health and water inspectors, and provide clean piped water, refuse collection, and covered sewers. Two millennia after Roman aqueducts, clean water had become a legal right for every street.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did the 1875 Public Health Act succeed across all of Great Britain?</div>
         </div>
       </div>
     </div>

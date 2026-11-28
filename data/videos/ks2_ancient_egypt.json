@@ -1,0 +1,160 @@
+{
+  "unit_id": "ks2_ancient_egypt",
+  "unit_videos": [],
+  "lesson_videos": {
+    "lesson_1": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=lZOPWSXMvzI",
+        "title": "Introducing Ancient Egypt | History - Lost Lands",
+        "channel": "BBC Bitesize for Teachers",
+        "duration": "5 mins 24 secs",
+        "pathway": "Core Overview",
+        "moment": "Starter Hook",
+        "block_index": 1,
+        "teacher_guidance": "Introduces how Ancient Egyptian civilisation flourished along the fertile banks of the River Nile surrounded by desert."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=g_BeB7Awjxg",
+        "title": "Ancient Egypt: The life of Nanu - a farm girl | History | BBC Teach",
+        "channel": "BBC Bitesize for Teachers",
+        "duration": "4 mins 8 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Follows young Egyptian farm girl Nanu through seasonal Nile harvests, irrigation ditches, and riverfront village life."
+      }
+    ],
+    "lesson_2": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=DklFWjDJMzA",
+        "title": "Ancient Egypt: Pyramids | History | BBC Teach",
+        "channel": "BBC Bitesize for Teachers",
+        "duration": "4 mins 19 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Traces how Egyptian tomb design evolved from early stepped pyramids into the smooth-sided royal pyramids at Giza."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=fJBlEPOj4Fk",
+        "title": "How did they build the Great Pyramid of Giza? - Soraya Field Fiorio",
+        "channel": "TED-Ed",
+        "duration": "5 mins 33 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Explains how skilled paid crews quarried limestone, floated granite down the Nile, and hauled heavy blocks up ramps to build Khufu's Great Pyramid."
+      }
+    ],
+    "lesson_3": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=MZESkvKTCvY",
+        "title": "Daily life in Ancient Egypt | Primary History - Ancient Egypt",
+        "channel": "BBC Bitesize for Teachers",
+        "duration": "10 mins 5 secs",
+        "pathway": "Documentary",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Explores Egyptian mud-brick houses, family meals, linen clothing, board games, and everyday work across the social hierarchy."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Z8dZSySRX_g",
+        "title": "Why was the Rosetta Stone so important? - Franziska Naether",
+        "channel": "TED-Ed",
+        "duration": "5 mins 17 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 3",
+        "block_index": 3,
+        "teacher_guidance": "Shows how the three scripts carved on the 196 BC Rosetta Stone enabled scholars like Jean-Francois Champollion to decipher Egyptian hieroglyphs."
+      }
+    ],
+    "lesson_4": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=PjURqStIXII",
+        "title": "Ancient Egypt: Gods and goddesses | History | BBC Teach",
+        "channel": "BBC Bitesize for Teachers",
+        "duration": "4 mins 13 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Introduces major Egyptian deities including Ra, Osiris, Isis, Anubis, and Horus and explains their roles in creation and the afterlife."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=1yv_MXNYbAo",
+        "title": "The Egyptian Book of the Dead: A guidebook for the underworld - Tejal Gala",
+        "channel": "TED-Ed",
+        "duration": "4 mins 32 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 3",
+        "block_index": 3,
+        "teacher_guidance": "Follows an animated papyrus Book of the Dead scroll into the Hall of Maat to see the Weighing of the Heart against the feather of truth."
+      }
+    ],
+    "lesson_5": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=8bYRy_wZEJI",
+        "title": "The pharaoh that wouldn't be forgotten - Kate Green",
+        "channel": "TED-Ed",
+        "duration": "4 mins 34 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Charts Pharaoh Hatshepsut's peaceful New Kingdom reign, her trading expedition to Punt, and her mortuary temple at Deir el-Bahari."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=fVcKBox97P0",
+        "title": "History vs. Egypt’s \"most powerful\" pharaoh - Jessica Tomkins",
+        "channel": "TED-Ed",
+        "duration": "6 mins 25 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 3",
+        "block_index": 3,
+        "teacher_guidance": "Examines Ramesses II's 66-year reign, the chariot Battle of Kadesh, the world's earliest surviving peace treaty, and his colossal temples."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Nk3gwFsb9eo",
+        "title": "Engineers to the Rescue! | National Geographic",
+        "channel": "National Geographic",
+        "duration": "4 mins 15 secs",
+        "pathway": "Quick Summary",
+        "moment": "Lesson Recap",
+        "teacher_guidance": "Shows how international engineers cut and relocated Ramesses II's cliffside temples at Abu Simbel to save them from rising Nile waters."
+      }
+    ],
+    "lesson_6": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Y6EhRwn4zkc",
+        "title": "History vs. Cleopatra - Alex Gendler",
+        "channel": "TED-Ed",
+        "duration": "4 mins 28 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Separates Roman propaganda from historical evidence to show Cleopatra VII as a multilingual Ptolemaic scholar-ruler defending Egypt's independence."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=SVh89B1oItg",
+        "title": "Ancient Egypt: Hussein - The Water Boy (Howard Carter/Valley of the Kings) | History | BBC Teach",
+        "channel": "BBC Bitesize for Teachers",
+        "duration": "4 mins 14 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 3",
+        "block_index": 3,
+        "teacher_guidance": "Tells the 1922 discovery of Tutankhamun's tomb KV62 through the eyes of Egyptian water boy Hussein Abdel-Rassoul working alongside Howard Carter."
+      }
+    ]
+  }
+}

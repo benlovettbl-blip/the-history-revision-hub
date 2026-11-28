@@ -45,7 +45,7 @@ export const KS2_ANCIENT_GREECE_STANDOFFS = {
     roleA: {
       name: "Stadion Runner Arriving Under the Sacred Truce",
       title: "Honouring Zeus, Pausing Wars & Winning the Wild Olive Wreath",
-      objective: "Describe traveling safely to Olympia during the sacred truce (ekecheiria) to honour Zeus: racing the dusty 192-metre stadion track and competing in pentathlon not for money, but for a sacred wild olive wreath!",
+      objective: "Describe travelling safely to Olympia during the sacred truce (ekecheiria) to honour Zeus: racing the dusty 192-metre stadion track and competing in pentathlon not for money, but for a sacred wild olive wreath!",
       starter: "&ldquo;Thanks to the Sacred Olympic Truce pausing wars across Greece, athletes from rival cities race barefoot at Olympia to honour Zeus and win a sacred olive wreath because...&rdquo;",
       keyTerms: ["776 BC Olympia", "Sacred Truce (Ekecheiria)", "192m Stadion Sprint", "Wild Olive Wreath"]
     },

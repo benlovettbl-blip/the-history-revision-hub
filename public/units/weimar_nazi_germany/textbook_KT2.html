@@ -59,7 +59,7 @@
     .ftr .pg { font-weight: 800; color: var(--navy); white-space: nowrap; flex-shrink: 0; margin-left: 10px; }
 
     /* ================= PAGE 1: COVER ================= */
-    .cover-body-wrap { min-height: 0; }
+    .cover-body-wrap { flex: 1; display: flex; flex-direction: column; justify-content: space-between; padding-bottom: 12px; min-height: 0; }
     .cover-top-bar {
       display: flex;
       justify-content: space-between;
@@ -675,6 +675,12 @@
       margin-bottom: 4.5px;
       line-height: 1.28;
     }
+    .spread-stage-q-bottom {
+      break-before: avoid;
+      page-break-before: avoid;
+      break-after: auto;
+      break-inside: avoid;
+    }
     .page-lesson:not(.page-spread):not(.page-lesson-ks2) .spread-stage-q {
       font-size: 8.15pt;
       line-height: 1.22;
@@ -695,7 +701,7 @@
       hyphens: auto;
     }
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
-    .block-prose .prose-p:last-child { margin-bottom: 0; }
+    .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
     .block-prose strong { font-weight: 700; color: #0b1324; }
 
     /* ================= REFERENCE DOSSIER & VOCAB PAGES ================= */
@@ -878,14 +884,14 @@
 <body>
 
   <section class="page textbook-page page-cover" id="page-1" data-page="1">
-    <div class="cover-body-wrap">
+    <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>THE HISTORY REVISION HUB · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
         <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
       </div>
 
       
-      <div class="cover-hero-grid" style="height: 106mm;">
+      <div class="cover-hero-grid" style="height: 107mm;">
         <div class="cover-title-card">
           <div>
             <div class="cover-kicker">PEARSON EDEXCEL GCSE (9–1) · PAPER 3 MODERN DEPTH · KEY TOPIC 2</div>
@@ -908,12 +914,12 @@
         </div>
       </div>
 
-      <div class="cover-synopsis-card">
+      <div class="cover-synopsis-card" style="">
         <div class="syn-head">
-          <span class="syn-kicker">HISTORICAL OVERVIEW · 1919–1933</span>
+          <span class="syn-kicker">THE BIG STORY · 1919–1933</span>
           <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
         </div>
-        <p class="syn-body" style="font-size: 11.4pt;">Trace how Adolf Hitler transformed a tiny Munich fringe group into Germany’s largest party. Follow the 1920 Twenty-Five Point Programme, the failed 1923 Munich Putsch, and party reorganisation during the "Lean Years" (1924–28); analyse how 6 million unemployed after the 1929 Wall Street Crash fuelled SA street power and Goebbels’ propaganda; and explain why Hindenburg and von Papen appointed Hitler Chancellor on 30 January 1933.</p>
+        <p class="syn-body" style="font-size: 11.6pt;">Trace how Adolf Hitler transformed a tiny Munich fringe group into Germany’s largest party. Follow the 1920 Twenty-Five Point Programme, the failed 1923 Munich Putsch, and party reorganisation during the "Lean Years" (1924–28); analyse how 6 million unemployed after the 1929 Wall Street Crash fuelled SA street power and Goebbels’ propaganda; and explain why Hindenburg and von Papen appointed Hitler Chancellor on 30 January 1933.</p>
       </div>
 
       
@@ -934,43 +940,43 @@
           <tbody>
             
           <tr>
-            <td class="dir-code" style="padding: 20px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
-            <td class="dir-main" style="padding: 20px 10px;">
+            <td class="dir-code" style="padding: 22.4px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
+            <td class="dir-main" style="padding: 22.4px 10px;">
               <div class="dir-title">The Early Development of the Nazi Party</div>
               <div class="dir-eq">How did Hitler turn a tiny Munich fringe group into the violent Nazi Party?</div>
             </td>
-            <td class="dir-date" style="padding: 20px 10px;">1919–1922</td>
-            <td class="dir-pg" style="text-align: right; padding: 20px 10px;">pp. 4–5</td>
+            <td class="dir-date" style="padding: 22.4px 10px;">1919–1922</td>
+            <td class="dir-pg" style="text-align: right; padding: 22.4px 10px;">pp. 4–5</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 20px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
-            <td class="dir-main" style="padding: 20px 10px;">
+            <td class="dir-code" style="padding: 22.4px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
+            <td class="dir-main" style="padding: 22.4px 10px;">
               <div class="dir-title">The Munich Putsch and the Lean Years</div>
               <div class="dir-eq">How did Hitler turn the failed 1923 Munich Putsch into a new path to power?</div>
             </td>
-            <td class="dir-date" style="padding: 20px 10px;">1923–1929</td>
-            <td class="dir-pg" style="text-align: right; padding: 20px 10px;">pp. 6–7</td>
+            <td class="dir-date" style="padding: 22.4px 10px;">1923–1929</td>
+            <td class="dir-pg" style="text-align: right; padding: 22.4px 10px;">pp. 6–7</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 20px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
-            <td class="dir-main" style="padding: 20px 10px;">
+            <td class="dir-code" style="padding: 22.4px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
+            <td class="dir-main" style="padding: 22.4px 10px;">
               <div class="dir-title">The Growth of Nazi Support</div>
               <div class="dir-eq">Why did the Great Depression turn the Nazis into Germany’s largest party by 1932?</div>
             </td>
-            <td class="dir-date" style="padding: 20px 10px;">1929–1932</td>
-            <td class="dir-pg" style="text-align: right; padding: 20px 10px;">pp. 8–9</td>
+            <td class="dir-date" style="padding: 22.4px 10px;">1929–1932</td>
+            <td class="dir-pg" style="text-align: right; padding: 22.4px 10px;">pp. 8–9</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 20px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
-            <td class="dir-main" style="padding: 20px 10px;">
+            <td class="dir-code" style="padding: 22.4px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
+            <td class="dir-main" style="padding: 22.4px 10px;">
               <div class="dir-title">Hitler’s Appointment as Chancellor</div>
               <div class="dir-eq">Why did Germany’s conservative elites hand Hitler the Chancellorship in January 1933?</div>
             </td>
-            <td class="dir-date" style="padding: 20px 10px;">1932–1933</td>
-            <td class="dir-pg" style="text-align: right; padding: 20px 10px;">pp. 10–11</td>
+            <td class="dir-date" style="padding: 22.4px 10px;">1932–1933</td>
+            <td class="dir-pg" style="text-align: right; padding: 22.4px 10px;">pp. 10–11</td>
           </tr>
           </tbody>
         </table>
@@ -1294,7 +1300,7 @@
           <span>01</span>
         </div>
         <div class="hdr-tt">
-          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT2: HITLER’S RISE TO POWER (1919–1933) · PART I (STAGES 1–2)</div>
+          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT2: HITLER’S RISE TO POWER (1919–1933)</div>
           <h2 class="hdr-h2">The Early Development of the Nazi Party</h2>
         </div>
         <div class="hdr-dt">1919–1922</div>
@@ -1303,27 +1309,27 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · Sep 1919</div>
+          <div class="flow-kicker">Sep 1919</div>
           <div class="flow-lbl">Furrier's Son in the Sterneckerbräu: Anton Drexler and the German Workers’ Party</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · Feb 1920</div>
+          <div class="flow-kicker">Feb 1920</div>
           <div class="flow-lbl">Twenty-Five Point Programme: Anti-Versailles Grievances and Populist Rhetoric</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · 1920–1921</div>
+          <div class="flow-kicker">1920–1921</div>
           <div class="flow-lbl">Hooked Cross: Rebranding the NSDAP, the Völkischer Beobachter and the Swastika Standard</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · Jul 1921</div>
+          <div class="flow-kicker">Jul 1921</div>
           <div class="flow-lbl">Autocratic Dictator: Hitler Seizes the Führerprinzip and Ousts Drexler</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · Aug 1921</div>
+          <div class="flow-kicker">Aug 1921</div>
           <div class="flow-lbl">Brownshirt Brawlers: Ernst Röhm and the Formation of the Sturmabteilung</div>
         </div>
       </div>
@@ -1338,18 +1344,18 @@
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.7px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
               <span class="block-title">The Furrier's Son in the Sterneckerbräu: Anton Drexler and the German Workers’ Party</span>
               <span class="block-date">Sep 1919</span>
             </div>
-            <div class="spread-stage-q">“How did military surveillance lead directly to party membership?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">In September 1919, army intelligence agent Adolf Hitler was ordered to watch fringe political groups in <strong>Munich</strong> in <strong>Bavaria</strong>. Visiting small <strong>Munich beer-cellar meetings</strong> at the Sterneckerbräu, he checked on the tiny <strong>DAP (German Workers' Party)</strong> founded by railway locksmith <strong>Anton Drexler</strong>. At the time, the group had just fifty members and little money.
-
-When a speaker urged Bavaria to break away from Germany, Hitler jumped up and gave a fiery nationalist reply. Impressed, <strong>Anton Drexler</strong> invited him to join in <strong>1919</strong> as committee member number 555; Hitler soon took charge of propaganda and turned small beer-hall talks into packed rallies.</p>
+              <p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 12.2px;">Adolf Hitler’s early career in politics began in <strong>Munich</strong>, capital of <strong>Bavaria</strong>, amid post-war turmoil in 1919. Staying in uniform after Germany’s defeat, Corporal Hitler worked as an army intelligence agent lecturing troops against communism and watching tiny extremist clubs. In September 1919, he attended a beer-cellar meeting of the German Workers’ Party (DAP), founded by locksmith <strong>Anton Drexler</strong>.</p>
+<p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 0px;">Numbering barely forty members with no office or funds, the nationalist club debated Versailles grievances in Munich back rooms. When a speaker proposed splitting Bavaria from Germany, Hitler leapt up and delivered a fiery pan-German reply. Deeply impressed, <strong>Anton Drexler</strong> invited Hitler into joining the <strong>German Workers’ Party</strong> committee, where Hitler soon took charge of party propaganda.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did military surveillance lead directly to party membership?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1358,18 +1364,18 @@ When a speaker urged Bavaria to break away from Germany, Hitler jumped up and ga
               <span class="block-title">The Twenty-Five Point Programme: Anti-Versailles Grievances and Populist Rhetoric</span>
               <span class="block-date">Feb 1920</span>
             </div>
-            <div class="spread-stage-q">“How did the 25-Point Programme combine nationalist and socialist appeals?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">On 24 February <strong>1920</strong>, before two thousand listeners inside Munich’s <strong>Hofbräuhaus</strong>, Hitler and Anton Drexler unveiled <strong>the Twenty-Five Point Programme</strong> (<strong>25-Point Programme</strong>). Combining fierce nationalism with populist anti-capitalist pledges, the manifesto demanded the abolition of the hated Treaty of Versailles, the union of all Germans into a Greater Germany, old-age pensions, and state profit-sharing in giant industrial trusts.
-
-Above all, Point 4 placed racial anti-Semitism at the heart of party doctrine. It declared that no person of Jewish blood could be a member of the German nation or hold German citizenship, and demanded non-citizens be expelled during food shortages. Blending anti-Versailles fury, worker welfare promises, and anti-Jewish scapegoating gave the early Nazi Party its broad appeal.</p>
+              <p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 12.2px;">In February 1920, before 2,000 listeners inside Munich’s <strong>Hofbräuhaus</strong> beer hall, Hitler and Drexler unveiled the <strong>Twenty-Five Point Programme</strong> while setting up the renamed <strong>Nazi Party</strong>. Mixing fierce nationalism with populist pledges, the manifesto demanded the revocation of the Treaty of Versailles and the unification of all Germans. It also promised old-age pensions and state profit-sharing in giant industries.</p>
+<p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 0px;">Crucially, <strong>Point 4</strong> placed racial <strong>anti-Semitism</strong> at the heart of party doctrine, declaring that no person of Jewish blood could remain a German citizen. Non-citizens were to lose voting rights and face expulsion during food shortages. Blaming Jewish scapegoats alongside foreign banks let the young party court angry ex-soldiers, anxious shopkeepers, and nationalist workers together.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did the 25-Point Programme combine nationalist and socialist appeals?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 01 (Part I): The Early Development of the Nazi Party · Stages 1–2</span>
+      <span>The History Revision Hub · Enquiry 01: The Early Development of the Nazi Party</span>
       <span class="pg">Page 4 / 12</span>
     </footer>
   </section>
@@ -1382,42 +1388,42 @@ Above all, Point 4 placed racial anti-Semitism at the heart of party doctrine. I
           <span>01</span>
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
-          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT2: HITLER’S RISE TO POWER (1919–1933) · PART II (STAGES 3–5)</div>
+          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT2: HITLER’S RISE TO POWER (1919–1933)</div>
           <h2 class="hdr-h2">The Early Development of the Nazi Party — Escalation &amp; Consequences</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Stages 3–5</div>
+        <div class="hdr-dt" style="background: var(--navy);">1920–1921</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
               <span class="block-title">The Hooked Cross: Rebranding the NSDAP, the Völkischer Beobachter and the Swastika Standard</span>
               <span class="block-date">1920–1921</span>
             </div>
-            <div class="spread-stage-q">“Why was visual branding crucial for attracting working-class recruits?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">In summer 1920, Hitler rebranded the <strong>German Workers' Party (DAP)</strong> as the <strong>NSDAP (National Socialist German Workers' Party)</strong> to attract both nationalists and workers. Knowing the pull of bold visual theatre, he designed a red, white, and black banner carrying the crooked black <strong>swastika</strong> emblem.
-
-In December 1920, wealthy nationalist donors helped buy the Munich newspaper <strong>Völkischer Beobachter</strong>, giving Hitler a print voice for anti-Weimar propaganda and racial conspiracy theories. Backed by uniformed insignia, party newspapers, and beer-hall rallies drawing thousands of paying spectators, Hitler became the party’s dominant public figure.</p>
+              <p class="prose-p" style="font-size: 12.6pt; line-height: 1.57; margin-bottom: 6.1px;">By summer 1920, Hitler renamed the <strong>German Workers’ Party (DAP)</strong> as the <strong>National Socialist German Workers’ Party</strong> (<strong>NSDAP</strong>, or ‘Nazi’). The new name deliberately combined nationalist pride with working-class appeal. Grasping the power of visual theatre, Hitler personally designed a striking red, white, and black banner carrying the crooked black hooked cross—the swastika.</p>
+<p class="prose-p" style="font-size: 12.6pt; line-height: 1.57; margin-bottom: 0px;">In December 1920, sympathetic army officers and wealthy Munich patrons helped buy a struggling local newspaper, the <em>Völkischer Beobachter</em> (‘People’s Observer’). Owning a newspaper gave the party a daily print megaphone across Bavaria. Uniformed marches, the <strong>Swastika</strong> armband, and fiery beer-hall speeches lifted NSDAP membership from 1,100 in mid-1920 to 3,000 by summer 1921.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why was visual branding crucial for attracting working-class recruits?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
               <span class="block-title">The Autocratic Dictator: Hitler Seizes the Führerprinzip and Ousts Drexler</span>
               <span class="block-date">Jul 1921</span>
             </div>
-            <div class="spread-stage-q">“How did personal oratory secure complete dominance over party rivals?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">By July <strong>1921</strong>, sharp rivalries broke out between Hitler and the founding committee when Drexler sought a merger with rival nationalist groups. Hitler issued a dramatic <strong>resignation ultimatum</strong>, knowing the party faced ruin without its star speaker. Committee leaders gave in and voted to grant Hitler sole power.
-
-Founder <strong>Anton Drexler</strong> was pushed into a powerless honorary role as Hitler enforced the <strong>Führerprinzip</strong> ("Leadership Principle") across the party. Democratic voting ended; every local branch and party official now owed unquestioned personal obedience to Hitler's commands from above.</p>
+              <p class="prose-p" style="font-size: 12.6pt; line-height: 1.57; margin-bottom: 6.1px;">Rapid growth sparked a leadership crisis in July <strong>1921</strong> while Hitler was visiting Berlin. Alarmed by Hitler’s bossy temper, Anton Drexler and moderate committee members held talks to merge with rival southern nationalist groups. Furious, Hitler <strong>issued a dramatic resignation ultimatum</strong>, knowing the NSDAP would lose its crowds and donors overnight without its star speaker.</p>
+<p class="prose-p" style="font-size: 12.6pt; line-height: 1.57; margin-bottom: 0px;">Unwilling to lose their main attraction, committee leaders backed down within days. Drexler was sidelined into a <strong>powerless honorary role</strong> as honorary president, while Hitler became sole party chairman with unchecked power. From July 1921 onward, Hitler enforced the <strong><em>Führerprinzip</em></strong> (‘Leader Principle’), abolishing internal voting so every party branch owed unquestioning obedience to him.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did personal oratory secure complete dominance over party rivals?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1426,18 +1432,18 @@ Founder <strong>Anton Drexler</strong> was pushed into a powerless honorary role
               <span class="block-title">The Brownshirt Brawlers: Ernst Röhm and the Formation of the Sturmabteilung</span>
               <span class="block-date">Aug 1921</span>
             </div>
-            <div class="spread-stage-q">“What role did organized paramilitary violence play in protecting meetings?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">As rallies of the <strong>National Socialist German Workers' Party (NSDAP)</strong> grew, meetings faced fierce heckling from communists and socialists. In August 1921, Hitler organised the <strong>Sturmabteilung (SA or Brownshirts)</strong> from jobless ex-soldiers, brawlers, and Freikorps veterans wearing brown surplus army uniforms.
-
-Led by Captain <strong>Ernst Röhm</strong>, <strong>the Brownshirts</strong> gained hidden army weapons, guarded Nazi speakers, attacked left-wing offices, and beat up communist newspaper sellers across Munich. By 1922, over six thousand armed SA men gave Hitler a violent private army dominating Bavaria's streets.</p>
+              <p class="prose-p" style="font-size: 12.6pt; line-height: 1.57; margin-bottom: 6.1px;">To dominate Munich’s rowdy beer halls for the <strong>National Socialist German Workers’ Party</strong> (NSDAP), Hitler set up a paramilitary squad in August 1921. Officially named the <strong>Sturmabteilung</strong> (<strong>SA</strong>), it recruited jobless ex-soldiers, students, and former Freikorps brawlers. Stormtroopers wore cheap surplus colonial brown shirts—earning the nickname Brownshirts—alongside heavy leather boots.</p>
+<p class="prose-p" style="font-size: 12.6pt; line-height: 1.57; margin-bottom: 0px;">Led by scarred wartime officer Captain <strong>Ernst Röhm</strong>, the <strong>SA</strong> guarded Nazi speakers and handed out leaflets. Armed with clubs and brass knuckles, stormtroopers also smashed up Social Democratic and Communist meetings across Munich. By autumn 1923, Röhm’s restless private army numbered over 50,000 armed men, tempting Hitler to seize power by force.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> What role did organised paramilitary violence play in protecting meetings?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 01 (Part II): The Early Development of the Nazi Party · Stages 3–5</span>
+      <span>The History Revision Hub · Enquiry 01: The Early Development of the Nazi Party</span>
       <span class="pg">Page 5 / 12</span>
     </footer>
   </section>
@@ -1450,7 +1456,7 @@ Led by Captain <strong>Ernst Röhm</strong>, <strong>the Brownshirts</strong> ga
           <span>02</span>
         </div>
         <div class="hdr-tt">
-          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT2: HITLER’S RISE TO POWER (1919–1933) · PART I (STAGES 1–2)</div>
+          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT2: HITLER’S RISE TO POWER (1919–1933)</div>
           <h2 class="hdr-h2">The Munich Putsch and the Lean Years</h2>
         </div>
         <div class="hdr-dt">1923–1929</div>
@@ -1459,27 +1465,27 @@ Led by Captain <strong>Ernst Röhm</strong>, <strong>the Brownshirts</strong> ga
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · 8–9 Nov 1923</div>
+          <div class="flow-kicker">8–9 Nov 1923</div>
           <div class="flow-lbl">Pistol Shots in the Bürgerbräukeller: Von Kahr Held at Gunpoint in the Munich Putsch</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · Feb 1924</div>
+          <div class="flow-kicker">Feb 1924</div>
           <div class="flow-lbl">Bloodshed at the Feldherrnhalle: Bavarian Police Fire and the Collapse of the Coup</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · 1924</div>
+          <div class="flow-kicker">1924</div>
           <div class="flow-lbl">A Treason Trial as a Stage: Sympathetic Judges, Landsberg Fortress and Mein Kampf</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · 1925–1926</div>
+          <div class="flow-kicker">1925–1926</div>
           <div class="flow-lbl">Bamberg Conference: Crushing Strasser’s Left Wing and Pledging the Legal Path to Power</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · May 1928</div>
+          <div class="flow-kicker">May 1928</div>
           <div class="flow-lbl">Electoral Wilderness: 2.6% of the Reichstag Vote in the Golden Twenties</div>
         </div>
       </div>
@@ -1494,18 +1500,18 @@ Led by Captain <strong>Ernst Röhm</strong>, <strong>the Brownshirts</strong> ga
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.1px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
               <span class="block-title">Pistol Shots in the Bürgerbräukeller: Von Kahr Held at Gunpoint in the Munich Putsch</span>
               <span class="block-date">8 Nov 1923</span>
             </div>
-            <div class="spread-stage-q">“Why did Hitler’s November 1923 Munich Beer Hall coup collapse?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">In <strong>November 1923</strong>, amid national fury over the Ruhr occupation and hyperinflation, Hitler plotted to copy Mussolini’s 1922 March on Rome by launching a coup in Munich. To win military backing, he enlisted First World War hero <strong>General Erich Ludendorff</strong> to lead a march on Berlin.
-
-On 8 November 1923, Hitler and 600 armed SA men stormed the <strong>Bürgerbräukeller Beer Hall</strong>. Firing a pistol into the ceiling, Hitler forced Bavarian leader <strong>Gustav von Kahr</strong> at gunpoint to back his revolt. Next day, armed police gunfire blocked the Nazi march in Munich, leaving 16 Nazis dead and crushing the coup.</p>
+              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.73; margin-bottom: 11.5px;">Support for an armed coup in Bavaria peaked in <strong>November 1923</strong> as French troops held the Ruhr, hyperinflation ruined savers, and Stresemann ended passive resistance. Convinced the Republic was hated enough to fall like liberal Italy under Mussolini in 1922, Hitler planned the <strong>Munich Putsch</strong>. To win over the German army, he enlisted wartime hero <strong>General Erich Ludendorff</strong>.</p>
+<p class="prose-p" style="font-size: 13.75pt; line-height: 1.73; margin-bottom: 0px;">On 8 November 1923, Hitler and 600 armed SA men burst into the <strong>Bürgerbräukeller</strong> Beer Hall, where Bavarian state commissioner <strong>Gustav von Kahr</strong> was speaking. Firing a pistol into the ceiling, Hitler held Kahr at gunpoint to back a march on Berlin, yet Kahr alerted police once freed. Next morning, armed police blocked the Nazi column, killing sixteen stormtroopers and crushing the revolt.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did Hitler’s November 1923 Munich Beer Hall coup collapse?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1514,18 +1520,18 @@ On 8 November 1923, Hitler and 600 armed SA men stormed the <strong>Bürgerbräu
               <span class="block-title">Bloodshed at the Feldherrnhalle: Bavarian Police Fire and the Collapse of the Coup</span>
               <span class="block-date">9 Nov 1923</span>
             </div>
-            <div class="spread-stage-q">“How did Hitler turn his 1924 Munich treason trial into propaganda?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">Put on trial for <strong>High Treason</strong> in <strong>Munich</strong> in February 1924, Hitler turned the courtroom into a national propaganda platform. Right-wing Weimar judges sympathised with his nationalist, anti-Weimar views. They let him attack Weimar democracy at length and defend his coup as patriotic duty before reporters.
-
-Front-page press coverage turned Hitler from a Bavarian agitator into a national right-wing martyr. Although treason normally carried life in prison, biased judges gave Hitler a lenient five-year sentence. Eligible for early parole, he walked free after barely <strong>nine months</strong> in comfortable rooms at Landsberg.</p>
+              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.73; margin-bottom: 11.5px;">Remarkably, the consequences of the Munich Putsch rescued Hitler’s political career when he stood trial for <strong>High Treason</strong> in February 1924. Because the Weimar judges were right-wing and sympathised with his nationalist, anti-Weimar views, they let him speak freely. Over twenty-four days, Hitler turned the courtroom into a <strong>national propaganda platform</strong>, boasting that toppling the ‘November Criminals’ was patriotic duty.</p>
+<p class="prose-p" style="font-size: 13.75pt; line-height: 1.73; margin-bottom: 0px;">Newspaper reporters carried Hitler’s speeches onto front pages nationwide, turning a defeated Bavarian agitator into Germany’s best-known nationalist figure. Although high treason carried life imprisonment, sympathetic judges handed Hitler the minimum five-year sentence and acquitted Ludendorff outright. Paroled early for good conduct from <strong>Landsberg Prison</strong>, Hitler walked free after serving barely <strong>nine months</strong>.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did Hitler turn his 1924 Munich treason trial into propaganda?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 02 (Part I): The Munich Putsch and the Lean Years · Stages 1–2</span>
+      <span>The History Revision Hub · Enquiry 02: The Munich Putsch and the Lean Years</span>
       <span class="pg">Page 6 / 12</span>
     </footer>
   </section>
@@ -1538,42 +1544,42 @@ Front-page press coverage turned Hitler from a Bavarian agitator into a national
           <span>02</span>
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
-          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT2: HITLER’S RISE TO POWER (1919–1933) · PART II (STAGES 3–5)</div>
+          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT2: HITLER’S RISE TO POWER (1919–1933)</div>
           <h2 class="hdr-h2">The Munich Putsch and the Lean Years — Escalation &amp; Consequences</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Stages 3–5</div>
+        <div class="hdr-dt" style="background: var(--navy);">1924–1928</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 12px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
               <span class="block-title">A Treason Trial as a Stage: Sympathetic Judges, Landsberg Fortress and Mein Kampf</span>
               <span class="block-date">1924</span>
             </div>
-            <div class="spread-stage-q">“What core ideas and strategy did Hitler set out in Landsberg Fortress?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">Held in spacious quarters during his <strong>Landsberg Fortress</strong> detention, Hitler welcomed party visitors and dictated <strong>Mein Kampf ('My Struggle')</strong> to deputy Rudolf Hess. The book set out his core beliefs: Aryan racial supremacy, fierce hatred of Jews and communism, and total obedience under the <em>Führerprinzip</em>.
-
-Hitler also demanded <strong>Lebensraum</strong> ("living space") conquered across Eastern Europe and Russia. Crucially, the failed putsch taught him to abandon armed revolt. Instead, he focused on pursuing power through legal constitutional elections rather than armed rebellion, winning votes to dismantle Weimar democracy from within.</p>
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">Held inside comfortable rooms at Landsberg Fortress in 1924, Hitler welcomed party visitors daily. There he dictated his political manifesto <strong><em>Mein Kampf</em> (‘My Struggle’)</strong> to loyal deputy Rudolf Hess. Its pages set out his core beliefs: Aryan racial supremacy, fierce hatred of Jews and communism, and total obedience to one Führer.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">Hitler also insisted Germany’s Aryan population needed <strong><em>Lebensraum</em></strong> (‘living space’) conquered across Poland and Soviet Russia. Above all, the failed 1923 gun battle taught him a decisive political lesson. Instead of fighting German soldiers in the streets, the Nazis committed to pursuing power through legal constitutional elections rather than armed rebellion.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> What core ideas and strategy did Hitler set out in Landsberg Fortress?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 12px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
               <span class="block-title">The Bamberg Conference: Crushing Strasser’s Left Wing and Pledging the Legal Path to Power</span>
               <span class="block-date">1925–1926</span>
             </div>
-            <div class="spread-stage-q">“Why did the Führer demand absolute obedience and legal election tactics?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">Freed from Landsberg Fortress in December 1924, Hitler persuaded Bavarian authorities to lift the party ban and re-founded the NSDAP in February <strong>1925</strong> on a legal electoral path. Launching nationwide <strong>Party reorganisation</strong> from Munich headquarters, he built specialist branches for women, students, teachers, and youth alongside his elite black-shirted <strong>Schutzstaffel (SS)</strong> personal bodyguard sworn directly to him.
-
-To crush an ideological split between southern nationalists and northern socialist-leaning Nazis who wanted land and factory seizures, Hitler summoned regional leaders to the February <strong>1926 Bamberg Conference</strong>. Speaking for almost five hours, he enforced <strong>the Führerprinzip</strong>, defeated <strong>Gregor Strasser</strong>, won <strong>Joseph Goebbels</strong> over as Berlin <em>Gauleiter</em>, and locked every regional branch into unquestioning personal obedience.</p>
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">Freed in December 1924, Hitler persuaded Bavaria to lift the NSDAP ban in February <strong>1925</strong> and began nationwide party reorganisation. From Munich’s ‘Brown House’ headquarters, he created specialist sections for women, students, teachers, farmers, and youth. That same year he formed a disciplined black-shirted personal bodyguard—the <strong>SS</strong> (<em>Schutzstaffel</em>)—sworn solely to him.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">Meanwhile, northern Nazis led by Gregor Strasser pushed anti-capitalist policies attacking big business, threatening to split the movement. Summoning the <strong>Bamberg Conference</strong> in February 1926, Hitler spoke for nearly five hours to defeat Strasser’s socialist wing and reassert the <strong><em>Führerprinzip</em></strong>. Winning young <strong>Joseph Goebbels</strong> over as Berlin party chief, Hitler united every branch behind electoral discipline.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why did the Führer demand absolute obedience and legal election tactics?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1582,18 +1588,18 @@ To crush an ideological split between southern nationalists and northern sociali
               <span class="block-title">The Electoral Wilderness: 2.6% of the Reichstag Vote in the Golden Twenties</span>
               <span class="block-date">May 1928</span>
             </div>
-            <div class="spread-stage-q">“Why did Stresemann-era recovery reduce the Nazis to 2.6% in May 1928?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">Between 1924 and 1929, Stresemann's economic stabilization and American Dawes Plan loans brought Weimar prosperity, starving extremists of votes. In the May 1928 Reichstag election, the Nazis won barely 800,000 votes — just <strong>2.6%</strong> of the vote and <strong>12 seats</strong> — staying a tiny fringe party behind moderate democrats.
-
-Even so, these "lean years" built a strong national party structure. Hitler divided Germany into thirty-five electoral regions, each run by a loyal <strong>Gauleiter</strong>, and grew membership past 100,000 disciplined activists. When the Wall Street Crash struck in October 1929, the party stood ready to exploit national crisis.</p>
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">Despite energetic reorganisation, limited support for the <strong>Nazi Party</strong> persisted throughout Weimar’s Golden Years. Because Stresemann’s economic stabilisation and Dawes Plan loans brought Weimar prosperity, rising wages, and Locarno peace, ordinary voters ignored violent extremists. In the May 1928 Reichstag election, the Nazis won just <strong>2.6%</strong> of the national vote and <strong>12 seats</strong>.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">Even during those lean years, however, Hitler built a tight national election machine divided into thirty-five regional districts, each run by a loyal <strong>Gauleiter</strong>. Paid party membership climbed past 100,000 activists, especially among debt-hit northern farmers. When Wall Street crashed in October 1929, the NSDAP stood uniquely ready to exploit national despair.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did Stresemann-era recovery reduce the Nazis to 2.6% in May 1928?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 02 (Part II): The Munich Putsch and the Lean Years · Stages 3–5</span>
+      <span>The History Revision Hub · Enquiry 02: The Munich Putsch and the Lean Years</span>
       <span class="pg">Page 7 / 12</span>
     </footer>
   </section>
@@ -1606,7 +1612,7 @@ Even so, these "lean years" built a strong national party structure. Hitler divi
           <span>03</span>
         </div>
         <div class="hdr-tt">
-          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT2: HITLER’S RISE TO POWER (1919–1933) · PART I (STAGES 1–2)</div>
+          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT2: HITLER’S RISE TO POWER (1919–1933)</div>
           <h2 class="hdr-h2">The Growth of Nazi Support</h2>
         </div>
         <div class="hdr-dt">1929–1932</div>
@@ -1615,27 +1621,27 @@ Even so, these "lean years" built a strong national party structure. Hitler divi
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · Oct 1929</div>
+          <div class="flow-kicker">Oct 1929</div>
           <div class="flow-lbl">Black Thursday in New York: The Wall Street Crash and the Recall of American Loans</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · 1930–1932</div>
+          <div class="flow-kicker">1930–1932</div>
           <div class="flow-lbl">'Hunger Chancellor': Heinrich Brüning, Article 48 and Six Million Jobless</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · 1930–1932</div>
+          <div class="flow-kicker">1930–1932</div>
           <div class="flow-lbl">Street Warfare and the Red Threat: The KPD Surge and Middle-Class Panic</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · 1930–1932</div>
+          <div class="flow-kicker">1930–1932</div>
           <div class="flow-lbl">Propaganda by Air and Loudspeaker: Joseph Goebbels Packages the Hitler Cult</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · Jul 1932</div>
+          <div class="flow-kicker">Jul 1932</div>
           <div class="flow-lbl">Electoral Breakthrough: 230 Seats and the Largest Party in the Reichstag</div>
         </div>
       </div>
@@ -1650,18 +1656,18 @@ Even so, these "lean years" built a strong national party structure. Hitler divi
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
               <span class="block-title">Black Thursday in New York: The Wall Street Crash and the Recall of American Loans</span>
               <span class="block-date">Oct 1929</span>
             </div>
-            <div class="spread-stage-q">“How did the American stock crash shatter Germany’s banking system?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">On 29 <strong>October 1929</strong>, <strong>the Wall Street Crash</strong> in New York wrecked international financial markets and hit Germany harder than any other industrial nation. Because Weimar recovery rested on short-term American credit under the Dawes Plan, anxious US banks recalled their loans at once, freezing credit and trade.
-
-Recalled US loans wiped out German capital reserves and triggered a banking collapse. Major banks shut down, over 50,000 businesses went bankrupt, and factory output dropped by <strong>forty percent</strong>. Stresemann’s warning that Germany was "dancing on a volcano" came true as confidence in Weimar rule collapsed.</p>
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">In late <strong>October 1929</strong>, the <strong>Wall Street Crash</strong> on New York’s stock market sparked a global slump that hit Germany with devastating force. Weimar’s Golden Years boom had relied heavily on short-term American money. Suddenly, short-term US bank loans under the Dawes Plan were recalled by anxious American bankers needing cash at home.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Starved of credit and export orders, major German banks failed and over 50,000 German businesses went bankrupt. Between 1929 and 1932, German factory output dropped by <strong>forty percent</strong> and world trade shrivelled. Farmers lost mortgaged estates and city works locked their gates, turning Stresemann’s warning about ‘dancing on a volcano’ into everyday misery.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did the American stock crash shatter Germany’s banking system?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1670,18 +1676,18 @@ Recalled US loans wiped out German capital reserves and triggered a banking coll
               <span class="block-title">The 'Hunger Chancellor': Heinrich Brüning, Article 48 and Six Million Jobless</span>
               <span class="block-date">1930–1932</span>
             </div>
-            <div class="spread-stage-q">“Why did Brüning’s austerity policies deepen economic misery?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">By winter 1932, mass unemployment left <strong>six million registered unemployed workers</strong> (<strong>6 million</strong> jobless) without pay. Desperate crowds queued for hours outside municipal labour exchanges and soup kitchens while homelessness soared across industrial cities. When the Grand Coalition split over dole pay in March 1930, parliamentary rule broke down.
-
-President Hindenburg appointed Centre Party leader Heinrich Brüning, whose deflationary cuts to wages, pensions, and dole pay earned him the nickname "Hunger Chancellor". When MPs rejected his austerity cuts, Brüning dissolved parliament and governed through <strong>Article 48 emergency presidential decrees</strong>, sidelining Reichstag consent.</p>
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Industrial collapse caused a massive growth of unemployment across every German town. Jobless totals soared from 1.3 million in autumn 1929 to <strong>six million</strong> registered unemployed workers by winter 1932. Shivering breadwinners queued outside labour exchanges while Weimar’s Grand Coalition collapsed in March 1930 over funding unemployment pay.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">President Hindenburg appointed Centre Party economist <strong>Heinrich Brüning</strong> as Chancellor. Determined to balance budgets, Brüning cut government wages, raised taxes, and slashed jobless benefits, earning bitter hatred as the <strong>‘Hunger Chancellor’</strong>. When MPs rejected his harsh cuts, Brüning bypassed parliament and governed through <strong>Article 48</strong> emergency presidential decrees.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did Brüning’s harsh spending cuts deepen economic misery?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 03 (Part I): The Growth of Nazi Support · Stages 1–2</span>
+      <span>The History Revision Hub · Enquiry 03: The Growth of Nazi Support</span>
       <span class="pg">Page 8 / 12</span>
     </footer>
   </section>
@@ -1694,42 +1700,42 @@ President Hindenburg appointed Centre Party leader Heinrich Brüning, whose defl
           <span>03</span>
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
-          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT2: HITLER’S RISE TO POWER (1919–1933) · PART II (STAGES 3–5)</div>
+          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT2: HITLER’S RISE TO POWER (1919–1933)</div>
           <h2 class="hdr-h2">The Growth of Nazi Support — Escalation &amp; Consequences</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Stages 3–5</div>
+        <div class="hdr-dt" style="background: var(--navy);">1930–1932</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
               <span class="block-title">Street Warfare and the Red Threat: The KPD Surge and Middle-Class Panic</span>
               <span class="block-date">1930–1932</span>
             </div>
-            <div class="spread-stage-q">“How did fear of a Communist revolution drive middle-class voters toward the Nazis?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">As misery deepened, German politics polarised sharply between extreme left and right. Millions of jobless workers backed <strong>the Communist Party (KPD)</strong>, which passed 100 Reichstag seats. Daily street brawls between communist fighters and Nazi stormtroopers terrified property owners and sparked <strong>the terror of a violent communist revolution</strong> across middle-class Germany.
-
-Alongside <strong>the 'Hitler over Germany' campaign</strong>, Hitler appealed to frightened <em>Mittelstand</em> shopkeepers and farmers by promising protection against big department stores and Marxist seizure. Fearing a Bolshevik rising too, wealthy industrialists like steel magnate <strong>Fritz Thyssen</strong> poured substantial funds into Nazi coffers.</p>
+              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Worsening poverty drove rapid growth of support for the <strong>Communist Party</strong> (<strong>KPD</strong>). By 1932, KPD backing neared six million votes and 100 Reichstag seats as desperate city workers demanded a Soviet Germany. Bloody street brawls between Communist fighters and uniformed <strong>SA</strong> stormtroopers left dozens dead each month, while the street work of the SA made Weimar’s police look weak.</p>
+<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Seeing red banners fill factory districts sparked the terror of a violent communist revolution across middle-class Germany. Drawn by the personal appeal of Hitler and the Nazis—amplified by radio, mass posters, and <strong>Joseph Goebbels</strong>’ <strong>‘Hitler over Germany’</strong> campaign flights—shopkeepers, farmers, and clerks turned right. Wealthy industrialists like steel magnate <strong>Fritz Thyssen</strong> also donated generous funds.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did fear of a Communist revolution drive middle-class voters toward the Nazis?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
               <span class="block-title">Propaganda by Air and Loudspeaker: Joseph Goebbels Packages the Hitler Cult</span>
               <span class="block-date">1930–1932</span>
             </div>
-            <div class="spread-stage-q">“How did Goebbels’ posters, radio, and flights project Nazi momentum?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">Appointed Reich propaganda chief in 1930 while <strong>Heinrich Brüning</strong> offered only cuts, <strong>Joseph Goebbels</strong> transformed modern election campaigning. He flooded towns with striking posters, loudspeaker vans, and simple slogans promising jobless workers <strong>'Work and Bread'</strong> while appealing directly to hurt national pride.
-
-Embracing modern aviation in his "Hitler over Germany" flights, Goebbels chartered planes so Hitler could speak in <strong>four or five cities</strong> in a single day. Backed by radio campaigns and mass rallies, the <strong>Nazi</strong> movement projected youthful energy and unstoppable momentum, presenting Hitler as Germany's saviour.</p>
+              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">While Chancellor <strong>Heinrich Brüning</strong> offered only grim spending cuts, modern <strong>propaganda</strong> directed by <strong>Joseph Goebbels</strong> gave the Nazis unmatched national reach. Goebbels crafted targeted promises for every social group. Posters offered jobless workers ‘Work and Bread’, promised farmers food tariffs, and assured small shopkeepers—the anxious <em>Mittelstand</em>—that giant department stores would be curbed.</p>
+<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Using loudspeaker vans, torchlit marches, and passenger aircraft in 1932, Goebbels flew Hitler to speak in <strong>four or five cities</strong> in a single day. Meanwhile, 400,000 uniformed <strong>SA</strong> men ran soup kitchens for the jobless and intimidated Communist rivals. Exploiting middle-class fear of Communist revolution and industrialist backing, Nazi rallies projected disciplined order.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did Goebbels’ posters, radio, and flights project Nazi momentum?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1738,18 +1744,18 @@ Embracing modern aviation in his "Hitler over Germany" flights, Goebbels charter
               <span class="block-title">The Electoral Breakthrough: 230 Seats and the Largest Party in the Reichstag</span>
               <span class="block-date">Jul 1932</span>
             </div>
-            <div class="spread-stage-q">“Why did the Nazis become the largest party yet remain excluded from power?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">Public anger at <strong>the 'Hunger Chancellor'</strong> lifted Nazi strength from <strong>107 seats</strong> in 1930 to a huge electoral breakthrough in July 1932. Capturing <strong>13.4 million votes</strong> (<strong>37.3%</strong>) and <strong>230</strong> Reichstag seats, the Nazis more than doubled their tally and became the largest party in parliament.
-
-When Hitler demanded the Chancellorship, Hindenburg refused, privately dismissing him as a "vulgar corporal". Yet because Nazis and Communists held a combined anti-democratic majority, no workable democratic coalition could govern, leaving Weimar deadlocked and exposed to backroom conservative intrigue.</p>
+              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Public anger at the <strong>‘Hunger Chancellor’</strong> and Versailles fuelled surging support for the Nazi Party at elections. Jumping from 12 deputies to <strong>107 seats</strong> in September 1930, the Nazis hit their peacetime peak in July 1932. Capturing <strong>37.3%</strong> of the national vote and 230 seats, they became the Reichstag’s largest party.</p>
+<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Hitler had already won <strong>13.4 million votes</strong> against Hindenburg in the spring 1932 presidential race, yet Hindenburg still refused to make the ‘vulgar corporal’ Chancellor in July. Because Nazis and Communists together held over half of Reichstag seats, no democratic majority could govern—leaving Weimar’s survival to backroom intrigue.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did the Nazis become the largest party yet remain excluded from power?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 03 (Part II): The Growth of Nazi Support · Stages 3–5</span>
+      <span>The History Revision Hub · Enquiry 03: The Growth of Nazi Support</span>
       <span class="pg">Page 9 / 12</span>
     </footer>
   </section>
@@ -1762,7 +1768,7 @@ When Hitler demanded the Chancellorship, Hindenburg refused, privately dismissin
           <span>04</span>
         </div>
         <div class="hdr-tt">
-          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT2: HITLER’S RISE TO POWER (1919–1933) · PART I (STAGES 1–2)</div>
+          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT2: HITLER’S RISE TO POWER (1919–1933)</div>
           <h2 class="hdr-h2">Hitler’s Appointment as Chancellor</h2>
         </div>
         <div class="hdr-dt">1932–1933</div>
@@ -1771,27 +1777,27 @@ When Hitler demanded the Chancellorship, Hindenburg refused, privately dismissin
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · Nov 1932</div>
+          <div class="flow-kicker">Nov 1932</div>
           <div class="flow-lbl">Cracks in the Brown Front: Strasser's Mutiny, Lost Seats and Party Bankruptcy</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · Dec 1932</div>
+          <div class="flow-kicker">Dec 1932</div>
           <div class="flow-lbl">Failed Political General: Kurt von Schleicher’s Divisive Chancellor Gamble</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · 4 Jan 1933</div>
+          <div class="flow-kicker">4 Jan 1933</div>
           <div class="flow-lbl">A Secret Meeting at Banker Schröder's Villa: Franz von Papen Plots His Revenge</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · 20–28 Jan 1933</div>
+          <div class="flow-kicker">20–28 Jan 1933</div>
           <div class="flow-lbl">Backstairs Conspiracy: Tricking President Hindenburg into Squeezing Hitler into a Corner</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · 30 Jan 1933</div>
+          <div class="flow-kicker">30 Jan 1933</div>
           <div class="flow-lbl">Torches Through the Brandenburg Gate: Adolf Hitler Appointed Chancellor</div>
         </div>
       </div>
@@ -1806,18 +1812,18 @@ When Hitler demanded the Chancellorship, Hindenburg refused, privately dismissin
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
               <span class="block-title">Cracks in the Brown Front: Strasser's Mutiny, Lost Seats and Party Bankruptcy</span>
               <span class="block-date">Nov 1932</span>
             </div>
-            <div class="spread-stage-q">“Why did the November 1932 election suggest Nazi momentum was fading?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">Parliamentary rule unravelled when President Hindenburg sacked <strong>Brüning</strong> in May 1932 after endless Article 48 decrees failed to end the slump. Power shifted away from elected MPs to Hindenburg and his conservative palace circle. Although the Nazis won <strong>230 seats</strong> in July, fresh elections in November 1932 dealt Hitler a sharp setback.
-
-In November 1932, the Nazi Party <strong>lost two million votes and thirty-four seats</strong> as voters tired of street violence. Drained of campaign cash, the party faced internal crisis in <strong>December 1932</strong> when Gregor Strasser urged joining a coalition before Nazi support faded altogether.</p>
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">During the Presidential and Reichstag elections of 1932, parliamentary rule broke down after President <strong>Hindenburg</strong> dismissed <strong>Brüning</strong> in May 1932. Real power shifted to eighty-four-year-old Hindenburg and his conservative circle of generals, landowners, and businessmen. Holding <strong>230 seats</strong> in July, Hitler refused any post below Chancellor, forcing fresh elections in November 1932.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">In November 1932, Nazi momentum suddenly stalled at the polls. Weary of SA street violence, voters pulled back, and the party lost <strong>two million votes</strong> and <strong>thirty-four seats</strong>, dropping to 196 MPs. Drained of cash after four national campaigns, the NSDAP faced fierce internal division when <strong>Gregor Strasser</strong> urged entering a coalition before Hitler had become Chancellor.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did the November 1932 election suggest Nazi momentum was fading?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1826,18 +1832,18 @@ In November 1932, the Nazi Party <strong>lost two million votes and thirty-four 
               <span class="block-title">The Failed Political General: Kurt von Schleicher’s Divisive Chancellor Gamble</span>
               <span class="block-date">Dec 1932</span>
             </div>
-            <div class="spread-stage-q">“Why did Schleicher’s policies alienate powerful conservative barons?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">In June 1932, Hindenburg appointed conservative nobleman <strong>Franz von Papen</strong> Chancellor of an unelected "Cabinet of Barons" with almost zero Reichstag support. Hoping to win Nazi backing, Papen <strong>lifted the ban on the SA</strong> and deposed Prussia’s elected socialist state government.
-
-Opposed by ninety percent of MPs after November's vote, Papen resigned in December 1932 (soon plotting return as <strong>Vice-Chancellor</strong>) after <strong>General Kurt von Schleicher</strong> warned the army could not stop civil war. Yet Schleicher failed to split the Nazis and outraged Junker landowners by proposing to break up bankrupt Prussian estates.</p>
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Back in May and June 1932, Hindenburg had appointed aristocratic schemer <strong>Franz von Papen</strong> to lead an unelected ‘Cabinet of Barons’. Hoping to buy Nazi cooperation in parliament, Papen lifted the ban on the <strong>SA</strong>, unleashing deadly summer street brawls. He also used presidential decrees to dismiss Prussia’s elected socialist state government.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Opposed by nearly ninety percent of Reichstag MPs even after November’s vote, Papen urged Hindenburg to rule by military force. Instead, Defence Minister <strong>General Kurt von Schleicher</strong> warned that army rule would spark civil war and general strikes. Hindenburg replaced Papen with Schleicher in <strong>December 1932</strong>, leaving bitter Papen plotting his return as <strong>Vice-Chancellor</strong>.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did Schleicher’s policies alienate powerful conservative barons?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 04 (Part I): Hitler’s Appointment as Chancellor · Stages 1–2</span>
+      <span>The History Revision Hub · Enquiry 04: Hitler’s Appointment as Chancellor</span>
       <span class="pg">Page 10 / 12</span>
     </footer>
   </section>
@@ -1850,42 +1856,42 @@ Opposed by ninety percent of MPs after November's vote, Papen resigned in Decemb
           <span>04</span>
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
-          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT2: HITLER’S RISE TO POWER (1919–1933) · PART II (STAGES 3–5)</div>
+          <div class="hdr-kt">WEIMAR &amp; NAZI GERMANY · KT2: HITLER’S RISE TO POWER (1919–1933)</div>
           <h2 class="hdr-h2">Hitler’s Appointment as Chancellor — Escalation &amp; Consequences</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Stages 3–5</div>
+        <div class="hdr-dt" style="background: var(--navy);">4 Jan 1933</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
               <span class="block-title">A Secret Meeting at Banker Schröder's Villa: Franz von Papen Plots His Revenge</span>
               <span class="block-date">Jan 1933</span>
             </div>
-            <div class="spread-stage-q">“How did Papen’s personal rivalry with Schleicher lead to political collusion?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">Appointed Chancellor on 2 December 1932, <strong>Kurt von Schleicher</strong> tried to build a broad coalition by offering the Vice-Chancellorship to Gregor Strasser. Hitler swiftly forced Strasser to resign and reasserted strict party discipline, leaving Schleicher isolated without a Reichstag majority.
-
-Schleicher also lost Hindenburg's trust when Prussian landowners attacked his land plans for jobless workers. Seeking revenge through <strong>backstairs intrigue</strong>, <strong>Franz von Papen</strong> met Hitler secretly on 4 January 1933 at banker <strong>Kurt von Schröder</strong>’s Cologne villa. There Papen offered to make Hitler Chancellor with himself as Vice-Chancellor.</p>
+              <p class="prose-p" style="font-size: 12.85pt; line-height: 1.6; margin-bottom: 6.7px;">Named Chancellor on 2 December 1932, <strong>Kurt von Schleicher</strong> tried to split the Nazi Party by offering the Vice-Chancellorship to Gregor Strasser across a broad labour front. Furious, Hitler confronted Strasser before party bosses, accused him of betrayal, and forced him to resign. Schleicher’s gamble collapsed, leaving him isolated without Reichstag votes.</p>
+<p class="prose-p" style="font-size: 12.85pt; line-height: 1.6; margin-bottom: 0px;">Schleicher also angered Hindenburg’s aristocratic Prussian landowner friends by proposing to divide bankrupt Junker estates among jobless settlers. Driven by personal rivalry and <strong>backstairs intrigue</strong>, <strong>Franz von Papen</strong> met Hitler in secret on 4 January 1933 at Cologne banker <strong>Kurt von Schröder</strong>’s villa. Together they agreed to topple Schleicher and share power.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did Papen’s personal rivalry with Schleicher lead to political collusion?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
               <span class="block-title">The Backstairs Conspiracy: Tricking President Hindenburg into Squeezing Hitler into a Corner</span>
               <span class="block-date">Jan 1933</span>
             </div>
-            <div class="spread-stage-q">“Why did conservative elites believe they could control and manipulate Hitler?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">Having failed earlier with <strong>the 'Cabinet of Barons'</strong>, <strong>Franz von Papen</strong> worked behind closed doors in the presidential palace. Teaming up with Hindenburg’s son Oskar and Otto Meissner before <strong>30 January 1933</strong>, he argued a Hitler-Papen cabinet was the only way to avoid civil war.
-
-Papen calmed Hindenburg’s doubts by stressing that only <strong>three of eleven cabinet ministers</strong> were Nazis while conservative ministers held eight posts. Boasting that within two months they would push Hitler into a corner until he squeaked, conservative elites fatally misjudged him.</p>
+              <p class="prose-p" style="font-size: 12.85pt; line-height: 1.6; margin-bottom: 6.7px;">Having failed alone with his <strong>‘Cabinet of Barons’</strong>, <strong>Franz von Papen</strong> spent January 1933 lobbying Hindenburg’s trusted household circle. Working through Presidential Secretary Otto Meissner and the President’s son Oskar, Papen wore down the old Field Marshal’s resistance. When Schleicher resigned on 28 January, Papen presented a Hitler-Papen coalition as the sole remaining legal option.</p>
+<p class="prose-p" style="font-size: 12.85pt; line-height: 1.6; margin-bottom: 0px;">To calm Hindenburg’s distrust, Papen stressed that Nazis would fill only <strong>three of eleven</strong> cabinet ministers: Hitler, Wilhelm Frick, and Hermann Göring. By arguing that eight conservative cabinet ministers would outnumber and box in three Nazis, Papen won Hindenburg over. He boasted privately that conservatives would ‘push Hitler into a corner until he squeaks’.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why did conservative elites believe they could control and manipulate Hitler?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1894,18 +1900,18 @@ Papen calmed Hindenburg’s doubts by stressing that only <strong>three of eleve
               <span class="block-title">Torches Through the Brandenburg Gate: Adolf Hitler Appointed Chancellor</span>
               <span class="block-date">30 Jan 1933</span>
             </div>
-            <div class="spread-stage-q">“How did the appointment mark both legal transition and triumphant celebration?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.54; margin-bottom: 0px;">Backed by <strong>a formal petition urging him to appoint Hitler as Chancellor</strong> from leading bankers and industrialists, Hindenburg gave way. On <strong>30 January 1933</strong>, Hitler was sworn in at the Berlin Chancellery. He was <strong>appointed legally</strong> under <strong>the rules of the Weimar Constitution</strong> by Conservative elites who thought they could control him.
-
-That evening, 25,000 uniformed stormtroopers marched in torchlight parades through the Brandenburg Gate while cheering crowds watched Hitler at the Chancellery window. From Munich, General Ludendorff sent Hindenburg a grim telegram warning that this "accursed man" would cast Germany into national ruin.</p>
+              <p class="prose-p" style="font-size: 12.85pt; line-height: 1.6; margin-bottom: 6.7px;">As Schleicher’s cabinet faltered in January 1933, leading bankers and industrialists like <strong>Hjalmar Schacht</strong> feared Schleicher’s economic plans. In November 1932, several had sent <strong>Hindenburg</strong> a formal petition urging him to appoint Hitler as Chancellor to protect property from communism. Reassured by Papen’s conservative majority, Hindenburg gave way on <strong>30 January 1933</strong>, granting Hitler’s demand to be appointed Chancellor.</p>
+<p class="prose-p" style="font-size: 12.85pt; line-height: 1.6; margin-bottom: 0px;">Crucially, Hitler did not seize office by force: he was appointed legally under the rules of the <strong>Weimar Constitution</strong> by elites who fatally misjudged him. That night, 25,000 SA men marched with torches past the Berlin Chancellery, while <strong>General Ludendorff</strong> sent Hindenburg a grim telegram warning that Hitler would cast Germany into national ruin.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did the appointment mark both legal transition and triumphant celebration?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 04 (Part II): Hitler’s Appointment as Chancellor · Stages 3–5</span>
+      <span>The History Revision Hub · Enquiry 04: Hitler’s Appointment as Chancellor</span>
       <span class="pg">Page 11 / 12</span>
     </footer>
   </section>

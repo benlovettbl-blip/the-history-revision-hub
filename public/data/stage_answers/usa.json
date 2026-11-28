@@ -43,8 +43,8 @@
           }
         ],
         "watch_out": "De jure segregation in the South was enforced by explicit state statutes, unlike informal de facto segregation in northern cities.",
-        "prose_hash": "99927c4f6c",
-        "prose_fp": "9d030401",
+        "prose_hash": "76464e81b0",
+        "prose_fp": "0fb16b62",
         "question_hash": "99f6199635"
       },
       {
@@ -83,33 +83,31 @@
             "stem": "Stripped of the ____________, Black southerners were excluded from ____________ and could not hold local officials accountable."
           },
           {
-            "badge": "COERCIVE CONTROL",
+            "badge": "FORCED CONTROL",
             "stem": "Whenever Black residents challenged subordination, white landlords and vigilantes used ____________ alongside ____________ to silence them."
           }
         ],
         "watch_out": "Jim Crow was neither a real politician nor a single federal Act, but a dense network of state and city segregation laws.",
-        "prose_hash": "abe8351306",
-        "prose_fp": "d92bd7dc",
+        "prose_hash": "4010c391b1",
+        "prose_fp": "d422b9ee",
         "question_hash": "7edfebeb03"
       },
       {
         "stage": 3,
+        "prose_hash": "2febc5190d",
+        "question_hash": "fb3550a9a6",
         "passage": [
           {
-            "hint": "Financial hurdle",
-            "bullet": "Prohibitive poll taxes charged fees to register → priced impoverished Black sharecroppers out of voting"
+            "hint": "Poll taxes and literacy tests",
+            "bullet": "County registrars charged steep fees and rigged constitutional tests → disqualified poor Black sharecroppers while grandfather clauses excused poor whites"
           },
           {
-            "hint": "Rigged constitutional exams",
-            "bullet": "White registrars set arbitrary state literacy tests → failed educated and uneducated Black applicants alike"
+            "hint": "Courthouse intimidation and violence",
+            "bullet": "Officials and armed vigilantes used evictions, lost wages, burning crosses, and unpunished murder → terrified Black applicants away from registration"
           },
           {
-            "hint": "Poor white exemption",
-            "bullet": "Grandfather clauses shielded illiterate white voters from tests → kept disenfranchisement overwhelmingly racial"
-          },
-          {
-            "hint": "Vigilante reprisals",
-            "bullet": "Job sackings, mortgage foreclosures, cross-burnings, and murder → deterred Black citizens from approaching courthouses"
+            "hint": "Turn to federal courts",
+            "bullet": "Southern ballot boxes stayed firmly shut → pushed the NAACP toward federal lawsuits invoking the 14th and 15th Amendments"
           }
         ],
         "context": [
@@ -124,22 +122,20 @@
         ],
         "stems": [
           {
-            "badge": "REGISTRATION BARRIERS",
-            "stem": "Despite the Fifteenth Amendment, white registrars used ____________ and arbitrary ____________ while shielding poor whites through ____________."
+            "badge": "RIGGED BARRIERS",
+            "stem": "Although the 15th Amendment barred racial voting bans, white registrars used ____________ and ____________ to disqualify Black sharecroppers."
           },
           {
-            "badge": "INTIMIDATION TACTICS",
-            "stem": "Black citizens who attempted to register risked ____________ from employers and banks alongside violent ____________."
+            "badge": "VIOLENT REPRISALS",
+            "stem": "Black citizens who tried to register at county courthouses risked ____________, lost wages, and ____________ from local vigilantes."
           },
           {
-            "badge": "FEDERAL LITIGATION",
-            "stem": "Confronting state loopholes that bypassed constitutional guarantees, the ____________ launched federal lawsuits to challenge ____________."
+            "badge": "LEGAL PIVOT",
+            "stem": "With Southern ballot boxes blocked by state loopholes, the ____________ turned to ____________ to enforce constitutional voting rights."
           }
         ],
-        "watch_out": "The Fifteenth Amendment had already granted Black men voting rights in 1870—southern states used poll taxes and literacy tests to evade it without mentioning race.",
-        "prose_hash": "30be0c7be0",
-        "prose_fp": "196c0123",
-        "question_hash": "fb3550a9a6"
+        "watch_out": "Southern states did not ban Black voters openly by race—they used supposedly neutral tests and fees to dodge the 15th Amendment.",
+        "prose_fp": "d11e5963"
       },
       {
         "stage": 4,
@@ -182,8 +178,8 @@
           }
         ],
         "watch_out": "Distinguish clearly between organisations: the NAACP fought slow constitutional test cases in federal courts, whereas CORE pioneered non-violent direct action.",
-        "prose_hash": "145f6511b5",
-        "prose_fp": "b2b47509",
+        "prose_hash": "aedc5ce131",
+        "prose_fp": "d2b21829",
         "question_hash": "781e6fd879"
       },
       {
@@ -219,7 +215,7 @@
         "stems": [
           {
             "badge": "WARTIME CATALYST",
-            "stem": "Mobilised by the ____________, returning Black veterans refused pre-war subjugation after fighting ____________ overseas."
+            "stem": "Mobilised by the ____________, returning Black veterans refused pre-war oppression after fighting ____________ overseas."
           },
           {
             "badge": "EXECUTIVE ACTION",
@@ -231,8 +227,8 @@
           }
         ],
         "watch_out": "Executive Order 9981 desegregated only the US Armed Forces—it did not overturn civilian segregation in southern schools, transport, or housing.",
-        "prose_hash": "d6eecab2c2",
-        "prose_fp": "6a10b55e",
+        "prose_hash": "4c3b36fb9d",
+        "prose_fp": "f023da05",
         "question_hash": "a9fea6dd0a"
       }
     ],
@@ -278,8 +274,8 @@
           }
         ],
         "watch_out": "Brown v. Topeka overturned Plessy only in public education and set no deadline in 1954—it did not instantly integrate Deep South schools or buses.",
-        "prose_hash": "45be27d690",
-        "prose_fp": "573d0552",
+        "prose_hash": "1e4112479a",
+        "prose_fp": "387f9ff6",
         "question_hash": "e7e2a7b42f"
       },
       {
@@ -323,24 +319,26 @@
           }
         ],
         "watch_out": "Do not misread 'all deliberate speed' in Brown II as ordering rapid change—omitting a strict deadline allowed southern boards to stall for a decade.",
-        "prose_hash": "081e11596d",
-        "prose_fp": "14e87a6b",
+        "prose_hash": "d95a237ed9",
+        "prose_fp": "b3d4b40f",
         "question_hash": "ee8c196913"
       },
       {
         "stage": 3,
+        "prose_hash": "15402569cf",
+        "question_hash": "379eaaca19",
         "passage": [
           {
-            "hint": "Re-election calculation",
-            "bullet": "Facing a tough re-election fight, Governor Orval Faubus courted segregationists → defied federal court orders"
+            "hint": "Governor Faubus defies courts",
+            "bullet": "Facing a tough re-election, Governor Orval Faubus defied federal court orders → surrounded Central High with armed Arkansas National Guardsmen"
           },
           {
-            "hint": "Armed state blockade",
-            "bullet": "Faubus deployed the Arkansas National Guard around Central High → physically blocked the Little Rock Nine"
+            "hint": "Elizabeth Eckford arrives alone",
+            "bullet": "Fifteen-year-old Elizabeth Eckford missed the group meeting call on 4 September 1957 → faced screaming lynch mobs and raised bayonets alone"
           },
           {
-            "hint": "Televised mob abuse",
-            "bullet": "Cameras filmed screaming adults harassing solitary fifteen-year-old Elizabeth Eckford → damaged US Cold War standing"
+            "hint": "Global television shame",
+            "bullet": "Television cameras beamed Eckford’s calm courage and mob hatred worldwide → embarrassed Washington during the Cold War"
           }
         ],
         "context": [
@@ -355,22 +353,20 @@
         ],
         "stems": [
           {
-            "badge": "POLITICAL OPPORTUNISM",
-            "stem": "Motivated by a difficult ____________, Governor Faubus defied federal courts by ordering the ____________ to surround Central High."
+            "badge": "POLITICAL DEFIANCE",
+            "stem": "Seeking segregationist votes during a tough re-election campaign, Governor ____________ deployed the ____________ to block Central High."
           },
           {
-            "badge": "TELEVISED SPECTACLE",
-            "stem": "News broadcasts showing a white mob spitting at fifteen-year-old ____________ horrified viewers across ____________."
+            "badge": "LONE COURAGE",
+            "stem": "On 4 September 1957, fifteen-year-old ____________ arrived alone and walked past screaming white mobs and ____________."
           },
           {
-            "badge": "DIPLOMATIC DAMAGE",
-            "stem": "International revulsion over Little Rock undermined ____________ propaganda by exposing racial terror inside Western democracy."
+            "badge": "COLD WAR SHAME",
+            "stem": "Television footage of armed guards barring Black teenagers shamed America abroad and forced ____________ to respond."
           }
         ],
-        "watch_out": "Faubus used the Arkansas National Guard to keep the Little Rock Nine out—do not confuse state Guardsmen with the federal troops Eisenhower later sent.",
-        "prose_hash": "3a73470ca7",
-        "prose_fp": "9cf99cd6",
-        "question_hash": "379eaaca19"
+        "watch_out": "Faubus claimed he sent the Arkansas National Guard to keep the peace, but his troops blocked the Black pupils rather than the white mob.",
+        "prose_fp": "723f1cdf"
       },
       {
         "stage": 4,
@@ -401,7 +397,7 @@
         "stems": [
           {
             "badge": "PRESIDENTIAL DUTY",
-            "stem": "Confronted with state insurrection, ____________ intervened primarily to defend ____________ rather than out of enthusiasm for rapid integration."
+            "stem": "Confronted with state defiance, ____________ intervened primarily to defend ____________ rather than out of enthusiasm for rapid integration."
           },
           {
             "badge": "MILITARY DEPLOYMENT",
@@ -413,8 +409,8 @@
           }
         ],
         "watch_out": "Eisenhower sent the 101st Airborne to uphold presidential and Supreme Court authority against state defiance, not because he championed civil rights activism.",
-        "prose_hash": "c96222f401",
-        "prose_fp": "834a3f5a",
+        "prose_hash": "4251b8a4d7",
+        "prose_fp": "f977a8f5",
         "question_hash": "dd2e73bc09"
       },
       {
@@ -458,8 +454,8 @@
           }
         ],
         "watch_out": "Do not write that Little Rock was solved once paratroopers arrived in 1957—Faubus shut all city high schools for the entire 1958–59 'Lost Year'.",
-        "prose_hash": "9795162613",
-        "prose_fp": "6a3ee2a7",
+        "prose_hash": "cedbb5429e",
+        "prose_fp": "1cb68bba",
         "question_hash": "4973dbe0dd"
       }
     ],
@@ -505,8 +501,8 @@
           }
         ],
         "watch_out": "Rosa Parks was a seasoned NAACP activist, not an accidental commuter, and Jo Ann Robinson’s Women's Political Council had prepared boycott plans in advance.",
-        "prose_hash": "c6921439b0",
-        "prose_fp": "eb64e78f",
+        "prose_hash": "beb88ef0fa",
+        "prose_fp": "607bb931",
         "question_hash": "c0a67ec985"
       },
       {
@@ -550,24 +546,26 @@
           }
         ],
         "watch_out": "Martin Luther King Jr. did not initiate the bus boycott—Jo Ann Robinson’s WPC and E.D. Nixon launched it before electing King to lead the MIA.",
-        "prose_hash": "f33a95e292",
-        "prose_fp": "13d7599f",
+        "prose_hash": "417e0f686a",
+        "prose_fp": "5a6a6ac1",
         "question_hash": "7ab0b24c43"
       },
       {
         "stage": 3,
+        "prose_hash": "e218d00cfe",
+        "question_hash": "0aba47c67f",
         "passage": [
           {
-            "hint": "Coordinated carpool fleet",
-            "bullet": "MIA operated 300 private cars across 48 dispatch stations plus cheap Black cabs → kept boycotters employed"
+            "hint": "300-vehicle carpool network",
+            "bullet": "The MIA ran 300 cars from 48 pick-up stations and ten-cent Black taxis → kept 40,000 commuters off buses for 381 days"
           },
           {
-            "hint": "Church financial engine",
-            "bullet": "Black churches hosted mass rallies and raised weekly collections → funded fuel, repairs, and relief"
+            "hint": "Black church fundraising",
+            "bullet": "Local churches collected weekly donations for station wagons, tyres, and fuel → sustained the boycott financially for over a year"
           },
           {
-            "hint": "Severe revenue slump",
-            "bullet": "Bus company lost 65 percent of passenger income while downtown stores suffered → fractured white business unity"
+            "hint": "Severe economic pressure",
+            "bullet": "Black riders made up three-quarters of passengers → cut bus company revenue by 65 percent and hit downtown white shops"
           }
         ],
         "context": [
@@ -582,37 +580,37 @@
         ],
         "stems": [
           {
-            "badge": "LOGISTICAL SYSTEM",
-            "stem": "Operating forty-eight dispatch stations, a ____________ alongside discounted Black taxis sustained commuters across ____________ days."
+            "badge": "ORGANISED TRANSPORT",
+            "stem": "To keep forty thousand Black commuters moving for 381 days, the MIA ran a ____________ operating from ____________ pick-up points."
           },
           {
             "badge": "CHURCH BACKBONE",
-            "stem": "Southern ____________ supplied meeting halls and weekly relief funds, turning daily walking into civic pride."
+            "stem": "Montgomery’s Black churches kept the boycott alive by raising ____________ to pay for ____________, tyres, and petrol."
           },
           {
-            "badge": "ECONOMIC ATTRITION",
-            "stem": "Slashing transit revenue by ____________ and boycotting downtown shops exposed how white businesses depended on ____________."
+            "badge": "ECONOMIC LEVERAGE",
+            "stem": "Because Black passengers formed three-quarters of riders, the boycott slashed bus company income by ____________ and hurt ____________."
           }
         ],
-        "watch_out": "Walking alone could not sustain a 381-day boycott—high-scoring answers explain the logistics of the 300-car pool, 48 stations, and church funding.",
-        "prose_hash": "7c7114e7b1",
-        "prose_fp": "c96d72cb",
-        "question_hash": "0aba47c67f"
+        "watch_out": "The Montgomery boycott was not a brief protest—it lasted 381 days and paralysed the city bus company’s finances through disciplined organisation.",
+        "prose_fp": "2c260b1d"
       },
       {
         "stage": 4,
+        "prose_hash": "9fd96a96c4",
+        "question_hash": "cc0023f93b",
         "passage": [
           {
-            "hint": "Legal harassment wave",
-            "bullet": "City officials indicted boycott leaders and arrested carpool drivers → threatened to shut down the carpool"
+            "hint": "City leaders refuse compromise",
+            "bullet": "Mayor W. A. Gayle joined the White Citizens’ Council while police harassed drivers and arrested King → proved local talks were useless"
           },
           {
-            "hint": "Federal transit lawsuit",
-            "bullet": "NAACP attorneys filed Browder v. Gayle under the Fourteenth Amendment → bypassed hostile municipal courts"
+            "hint": "Supreme Court backs Browder",
+            "bullet": "On 13 November 1956, Browder v. Gayle ruled Alabama’s bus segregation broke the 14th Amendment → forced Montgomery to desegregate buses"
           },
           {
-            "hint": "November 1956 verdict",
-            "bullet": "Supreme Court ruled municipal bus segregation unconstitutional → converted economic protest into binding federal law"
+            "hint": "Founding of the SCLC",
+            "bullet": "Building on victory in January 1957, King and fellow pastors formed the SCLC → expanded non-violent protest across the South"
           }
         ],
         "context": [
@@ -627,22 +625,20 @@
         ],
         "stems": [
           {
-            "badge": "FEDERAL LAWSUIT",
-            "stem": "Once Montgomery officials used mass arrests and anti-conspiracy laws against the carpool, NAACP lawyers filed ____________ in federal court."
+            "badge": "LEGAL BREAKTHROUGH",
+            "stem": "When Mayor ____________ refused to compromise, NAACP lawyers filed ____________ arguing segregated buses broke the 14th Amendment."
           },
           {
             "badge": "SUPREME COURT VICTORY",
-            "stem": "Upheld in November 1956, the ruling struck down bus segregation under the ____________ Clause just as city injunctions threatened the carpool."
+            "stem": "On 13 November 1956, the Supreme Court declared Alabama’s bus laws ____________, extending the principle of ____________ beyond schools."
           },
           {
-            "badge": "MOVEMENT EXPANSION",
-            "stem": "Building on Montgomery’s triumph, King and fellow ministers founded the ____________ in January 1957 to spread non-violent campaigns."
+            "badge": "REGIONAL MOVEMENT",
+            "stem": "Using the momentum from Montgomery, King and Southern pastors founded the ____________ in January 1957 to coordinate ____________."
           }
         ],
-        "watch_out": "Financial losses alone did not make Montgomery’s mayor yield—it took the NAACP’s Supreme Court victory in Browder v. Gayle to outlaw bus segregation.",
-        "prose_hash": "d6743a7744",
-        "prose_fp": "abed4a3a",
-        "question_hash": "cc0023f93b"
+        "watch_out": "The bus boycott alone did not force Montgomery’s white leaders to surrender—the Supreme Court ruling in Browder v. Gayle made bus segregation illegal.",
+        "prose_fp": "0e8c83e7"
       },
       {
         "stage": 5,
@@ -685,8 +681,8 @@
           }
         ],
         "watch_out": "Montgomery integrated municipal buses only—avoid claiming that December 1956 ended wider segregation across Alabama schools, parks, or cafes.",
-        "prose_hash": "83f808fdaa",
-        "prose_fp": "52ee47c0",
+        "prose_hash": "4ce82c8c4c",
+        "prose_fp": "8853fafc",
         "question_hash": "eed1b0708d"
       }
     ],
@@ -704,7 +700,7 @@
           },
           {
             "hint": "Purging voter rolls",
-            "bullet": "Over 60,000 Mississippi members coerced local counties → stripped hundreds of registered Black voters from rolls"
+            "bullet": "Over 60,000 Mississippi members pressured local counties → stripped hundreds of registered Black voters from rolls"
           }
         ],
         "context": [
@@ -732,8 +728,8 @@
           }
         ],
         "watch_out": "Do not confuse White Citizens’ Councils with the Ku Klux Klan—Council leaders wore business suits and used economic ruin rather than hooded terror.",
-        "prose_hash": "7c1f191118",
-        "prose_fp": "1f6f2439",
+        "prose_hash": "2f57643bbe",
+        "prose_fp": "591536ab",
         "question_hash": "a39d46a21b"
       },
       {
@@ -777,8 +773,8 @@
           }
         ],
         "watch_out": "Emmett Till’s murder did not win immediate federal anti-lynching laws in 1955—its impact came through Jet magazine publicity and grassroots mobilisation.",
-        "prose_hash": "a8087decd0",
-        "prose_fp": "5d4fa692",
+        "prose_hash": "c216222e9b",
+        "prose_fp": "3ca1012c",
         "question_hash": "3a1f85cd7c"
       },
       {
@@ -822,24 +818,26 @@
           }
         ],
         "watch_out": "Link the trial directly to voting rights: southern juries were chosen from voter registration lists, so disenfranchising Black citizens guaranteed all-white juries.",
-        "prose_hash": "c41c4afd4c",
-        "prose_fp": "8fa80a08",
+        "prose_hash": "0fd5b7df62",
+        "prose_fp": "c34e5c14",
         "question_hash": "ead042d82b"
       },
       {
         "stage": 4,
+        "prose_hash": "b964b47df8",
+        "question_hash": "b1cbff1ada",
         "passage": [
           {
-            "hint": "Shift to dynamite terror",
-            "bullet": "Resurgent Ku Klux Klan cells bombed NAACP offices, churches, and homes → escalated beyond cross-burnings to murder"
+            "hint": "Violent Klan revival",
+            "bullet": "All-white juries and sympathetic sheriffs shielded suspects → emboldened Klansmen to beat activists, burn crosses, and bomb Black homes"
           },
           {
-            "hint": "Birmingham explosion wave",
-            "bullet": "Over fifty blasts struck Black Birmingham districts, including Fred Shuttlesworth’s home → earned the grim name 'Bombingham'"
+            "hint": "Birmingham becomes Bombingham",
+            "bullet": "Klansmen set off over fifty explosives in Black districts between 1947 and 1965 → earned Birmingham the grim nickname Bombingham"
           },
           {
-            "hint": "Shielded by local police",
-            "bullet": "Segregationist police officers protected Klan bombers from arrest → left Black neighbourhoods defenceless"
+            "hint": "Attack on Fred Shuttlesworth",
+            "bullet": "Christmas Day 1956 dynamite wrecked Pastor Fred Shuttlesworth’s home → exposed the urgent need for federal protection against Klan terror"
           }
         ],
         "context": [
@@ -854,37 +852,37 @@
         ],
         "stems": [
           {
-            "badge": "DYNAMITE CAMPAIGN",
-            "stem": "Triggered by mid-1950s desegregation rulings, a resurgent ____________ waged systematic ____________ against Black leaders and churches."
+            "badge": "SHIELDED TERROR",
+            "stem": "Emboldened by courtroom impunity and sympathetic ____________, revived Ku Klux Klan groups used beatings, ____________, and dynamite to terrorise Black families."
           },
           {
-            "badge": "ALABAMA EPICENTRE",
-            "stem": "Over fifty unpunished explosions—including the Christmas 1956 attack on ____________—earned Birmingham the nickname ____________."
+            "badge": "BOMBINGHAM NICKNAME",
+            "stem": "Between 1947 and 1965, more than ____________ Klan explosions in Black neighbourhoods earned Birmingham, Alabama the nickname ____________."
           },
           {
-            "badge": "OFFICIAL IMPUNITY",
-            "stem": "Klansmen bombed with impunity because local ____________ shielded perpetrators while Washington failed to intervene."
+            "badge": "TARGETING LEADERS",
+            "stem": "When dynamite destroyed the home of Pastor ____________ on Christmas Day 1956, it proved local police would not provide ____________."
           }
         ],
-        "watch_out": "Birmingham became known as 'Bombingham' from over fifty ongoing Klan house and church bombings between 1947 and 1965, starting long before the 1963 protests.",
-        "prose_hash": "e0502e2f65",
-        "prose_fp": "f81ce875",
-        "question_hash": "b1cbff1ada"
+        "watch_out": "Do not confuse the two resistance groups—White Citizens’ Councils used economic pressure and sacking, whereas the KKK relied on dynamite and violent terror.",
+        "prose_fp": "5ae7ac4e"
       },
       {
         "stage": 5,
+        "prose_hash": "da3e2e8834",
+        "question_hash": "6916b362fd",
         "passage": [
           {
-            "hint": "Dixiecrat filibuster",
-            "bullet": "Southern Democrats fought Eisenhower’s 1957 bill, capped by Strom Thurmond’s 24-hour filibuster → forced heavy compromises"
+            "hint": "Dixiecrat Senate blockade",
+            "bullet": "Southern Democrats fiercely opposed Eisenhower’s 1957 bill → Senator Strom Thurmond staged a record 24-hour filibuster speech"
           },
           {
-            "hint": "Watered-down enforcement",
-            "bullet": "Lyndon Johnson stripped strong federal clauses and mandated jury trials for voting contempt → blunted Justice Department prosecutions"
+            "hint": "Watered-down 1957 enforcement",
+            "bullet": "Lyndon B. Johnson rescued the Act by guaranteeing all-white jury trials for accused registrars → gutted its power to punish voting abuses"
           },
           {
-            "hint": "Tiny voter increase",
-            "bullet": "Biased southern white juries acquitted obstructive registrars → added under three percent of Black voters by 1960"
+            "hint": "Minimal voter registration gains",
+            "bullet": "Even after the 1960 Act allowed federal record inspections, Southern Black registration rose under three percent → pushed students toward direct action"
           }
         ],
         "context": [
@@ -899,39 +897,39 @@
         ],
         "stems": [
           {
-            "badge": "SOUTHERN OBSTRUCTION",
-            "stem": "Seeking the first civil rights law since Reconstruction, the ____________ faced fierce ____________ opposition and Strom Thurmond’s filibuster."
+            "badge": "SENATE OBSTRUCTION",
+            "stem": "Pro-segregation Southern Democrats known as ____________ fought Eisenhower’s 1957 bill, led by Strom Thurmond’s record ____________."
           },
           {
-            "badge": "SENATE COMPROMISE",
-            "stem": "To pass the bill, Lyndon Johnson accepted an amendment requiring ____________ in voting-rights contempt cases."
+            "badge": "WEAKENED COMPROMISE",
+            "stem": "To pass the Civil Rights Act of 1957, ____________ watered down enforcement by allowing accused registrars to face ____________."
           },
           {
-            "badge": "WEAK IMPACT",
-            "stem": "Because all-white juries refused to convict racist registrars, Black registration rose by less than ____________ by 1960."
+            "badge": "LIMITED IMPACT",
+            "stem": "Even after the ____________ added federal inspection of voter rolls, Southern Black registration grew by under ____________."
           }
         ],
-        "watch_out": "Never confuse the watered-down Civil Rights Act of 1957 with the landmark Civil Rights Act of 1964 or Voting Rights Act of 1965.",
-        "prose_hash": "156add7f61",
-        "prose_fp": "c2871253",
-        "question_hash": "6916b362fd"
+        "watch_out": "Do not mistake the weak 1957 and 1960 Civil Rights Acts for the landmark 1964 Civil Rights Act or the 1965 Voting Rights Act.",
+        "prose_fp": "9ce291e5"
       }
     ],
     "lesson_2_1": [
       {
         "stage": 1,
+        "prose_hash": "1eaec2e7d6",
+        "question_hash": "fcf305cfe8",
         "passage": [
           {
-            "hint": "Woolworth counter protest",
-            "bullet": "Four Black college freshmen sat politely at Greensboro’s white-only Woolworth counter → created an easily copied protest model"
+            "hint": "Greensboro Four take seats",
+            "bullet": "Four North Carolina A&T freshmen sat at Woolworth’s whites-only counter on 1 February 1960 → stayed until closing and returned with dozens more"
           },
           {
-            "hint": "Non-violent self-control",
-            "bullet": "Students endured insults, burning cigarettes, and thrown food without hitting back → won national television sympathy"
+            "hint": "Rapid Southern spread",
+            "bullet": "The sit-in movement spread to 55 cities in 13 states → disciplined students endured insults, ketchup, cigarette burns, and jail without fighting back"
           },
           {
-            "hint": "Rapid retail integration",
-            "bullet": "Combined sit-ins and consumer boycotts → desegregated lunch counters across more than 100 southern cities by August 1960"
+            "hint": "Commercial integration victory",
+            "bullet": "Over 70,000 protesters disrupted store profits by August 1960 → forced lunch counters in more than 100 Southern towns to desegregate"
           }
         ],
         "context": [
@@ -946,37 +944,37 @@
         ],
         "stems": [
           {
-            "badge": "YOUTH INITIATIVE",
-            "stem": "Started on 1 February 1960 by the ____________ at a ____________ lunch counter, sit-ins spread rapidly across college towns."
+            "badge": "QUIET DEFIANCE",
+            "stem": "On 1 February 1960, four Black students known as the ____________ sat politely at the whites-only lunch counter inside ____________."
           },
           {
-            "badge": "DISCIPLINED PROTEST",
-            "stem": "Maintaining strict ____________ despite physical abuse, demonstrators paired sit-ins with ____________ to squeeze store profits."
+            "badge": "NON-VIOLENT DISCIPLINE",
+            "stem": "As sit-ins spread to ____________ cities across thirteen states, trained students endured ____________ and arrests without retaliating."
           },
           {
-            "badge": "TANGIBLE SUCCESS",
-            "stem": "Integrating counters in over ____________ cities within months proved youth direct action worked faster than courtroom appeals."
+            "badge": "ECONOMIC RESULTS",
+            "stem": "By August 1960, over ____________ protesters had pressured chain stores in more than ____________ Southern towns to integrate lunch counters."
           }
         ],
-        "watch_out": "Greensboro succeeded through economic pressure as well as moral witness—retail chains desegregated counters because sit-ins and boycotts slashed profits.",
-        "prose_hash": "edabfc3724",
-        "prose_fp": "71982108",
-        "question_hash": "fcf305cfe8"
+        "watch_out": "The Greensboro sit-ins were started by ordinary college freshmen—not planned by Martin Luther King or the NAACP—and inspired new youth-led organisations.",
+        "prose_fp": "36a65fed"
       },
       {
         "stage": 2,
+        "prose_hash": "7e3e139977",
+        "question_hash": "127bc4c409",
         "passage": [
           {
-            "hint": "Autonomous youth organisation",
-            "bullet": "Ella Baker urged Shaw University sit-in leaders to stay independent of SCLC → preserved student radicalism"
+            "hint": "Ella Baker rallies students",
+            "bullet": "Veteran SCLC organiser Ella Baker gathered 200 sit-in leaders at Shaw University in April 1960 → urged them to stay independent of older groups"
           },
           {
-            "hint": "Grassroots democracy",
-            "bullet": "SNCC rejected top-down charismatic leadership for participatory democracy → empowered local rural communities"
+            "hint": "Shared grassroots leadership",
+            "bullet": "Delegates founded SNCC on collective teamwork rather than one famous preacher → empowered young activists and local people to organise together"
           },
           {
-            "hint": "Deep South fieldwork",
-            "bullet": "Full-time field secretaries braved beatings in rural Mississippi and Georgia → ran freedom schools and voter drives"
+            "hint": "Rural Deep South commitment",
+            "bullet": "SNCC field secretaries left college to live beside poor sharecroppers in Mississippi, Alabama, and Georgia → built a permanent rural movement"
           }
         ],
         "context": [
@@ -991,22 +989,20 @@
         ],
         "stems": [
           {
-            "badge": "STUDENT INDEPENDENCE",
-            "stem": "Convening student activists in April 1960, ____________ guided the founding of ____________ so youth would not become a cautious SCLC wing."
+            "badge": "INDEPENDENT YOUTH BODY",
+            "stem": "At Shaw University in April 1960, veteran organiser ____________ helped two hundred student leaders found the independent ____________."
           },
           {
-            "badge": "BOTTOM-UP MODEL",
-            "stem": "Rejecting single-leader hierarchy, SNCC practised ____________ to train ordinary rural residents as local leaders."
+            "badge": "GRASSROOTS STRUCTURE",
+            "stem": "Unlike minister-led groups centred on one leader, SNCC relied on ____________ and shared local leadership to organise ____________."
           },
           {
-            "badge": "DANGEROUS FIELDWORK",
-            "stem": "Entering Klan strongholds across Mississippi and Georgia, SNCC secretaries built ____________ and registered disenfranchised voters."
+            "badge": "RURAL COURAGE",
+            "stem": "Risking beatings and jail, SNCC field secretaries left university to work beside ____________ across dangerous rural counties in ____________."
           }
         ],
-        "watch_out": "SNCC began in 1960 as an interracial, strictly non-violent movement under Ella Baker—it only turned toward Black Power under Stokely Carmichael in 1966.",
-        "prose_hash": "dc2cc800bb",
-        "prose_fp": "21555bac",
-        "question_hash": "127bc4c409"
+        "watch_out": "SNCC was not a youth branch of the SCLC—Ella Baker deliberately helped students form an independent organisation with shared grassroots leadership.",
+        "prose_fp": "24356e73"
       },
       {
         "stage": 3,
@@ -1049,24 +1045,26 @@
           }
         ],
         "watch_out": "Keep bus rulings distinct: Browder v. Gayle in 1956 integrated local city buses in Montgomery, whereas Boynton v. Virginia covered interstate buses and terminals.",
-        "prose_hash": "c68bb9f92b",
-        "prose_fp": "182ff54b",
+        "prose_hash": "623ddcec94",
+        "prose_fp": "63f013af",
         "question_hash": "f8a0e47765"
       },
       {
         "stage": 4,
+        "prose_hash": "91ed1c2be2",
+        "question_hash": "801a56ef3e",
         "passage": [
           {
-            "hint": "Mother's Day firebombing",
-            "bullet": "Klansmen ambushed and firebombed a Greyhound bus outside Anniston, holding doors shut → nearly killed trapped riders"
+            "hint": "Anniston bus firebombing",
+            "bullet": "On Mother’s Day 1961 outside Anniston, a Klan mob slashed Greyhound tyres and hurled a firebomb inside → choking riders barely escaped"
           },
           {
-            "hint": "Montgomery terminal beating",
-            "bullet": "Bat-wielding Montgomery mob beat SNCC leader John Lewis and a federal observer → exposed open police collusion"
+            "hint": "Montgomery station ambush",
+            "bullet": "Klan mobs with iron bars beat SNCC activist John Lewis unconscious in Montgomery → local police deliberately stayed away"
           },
           {
-            "hint": "Six hundred federal marshals",
-            "bullet": "Shamed by global headlines, Attorney General Robert Kennedy sent 600 marshals → forced Governor Patterson to restore order"
+            "hint": "Federal marshals sent south",
+            "bullet": "Global photos shamed Washington before Kennedy’s Vienna summit → President Kennedy and Robert Kennedy rushed 600 armed federal marshals to Montgomery"
           }
         ],
         "context": [
@@ -1081,37 +1079,37 @@
         ],
         "stems": [
           {
-            "badge": "ALABAMA TERROR",
-            "stem": "Ambushed on Mother’s Day 1961, riders escaped an ____________ before mobs savagely beat ____________ in Montgomery."
+            "badge": "ANNISTON FIREBOMB",
+            "stem": "Outside ____________ on Mother’s Day 1961, Klansmen crippled a Greyhound bus and threw a ____________ inside while holding the doors shut."
           },
           {
-            "badge": "FEDERAL MARSHALS",
-            "stem": "Outraged by police complicity and global headlines, Attorney General ____________ dispatched ____________ to protect the riders."
+            "badge": "POLICE COLLUSION",
+            "stem": "When a second bus reached Montgomery, mobs armed with iron bars beat ____________ unconscious while local ____________ stayed away."
           },
           {
-            "badge": "COLD WAR EMBARRASSMENT",
-            "stem": "Ahead of superpower talks in Europe, televised mob rule forced the Kennedy brothers to override Governor ____________."
+            "badge": "FEDERAL INTERVENTION",
+            "stem": "Embarrassed ahead of a Cold War summit in ____________, President Kennedy and ____________ sent six hundred armed federal marshals."
           }
         ],
-        "watch_out": "After Anniston’s firebombing forced original CORE riders to recover, SNCC students led by Diane Nash and John Lewis kept the Freedom Rides moving.",
-        "prose_hash": "a86f479ff1",
-        "prose_fp": "43133556",
-        "question_hash": "801a56ef3e"
+        "watch_out": "President Kennedy did not send federal marshals to start the Freedom Rides—he intervened only after Klan violence at Anniston and Montgomery embarrassed America abroad.",
+        "prose_fp": "8612f6b0"
       },
       {
         "stage": 5,
+        "prose_hash": "002fc878a0",
+        "question_hash": "e64b379ae4",
         "passage": [
           {
-            "hint": "Mandatory ICC order",
-            "bullet": "Pressed by Robert Kennedy, the Interstate Commerce Commission banned transit segregation → enforced Boynton across every terminal"
+            "hint": "Jackson jail-in pressure",
+            "bullet": "Diane Nash led over 400 Freedom Riders into Jackson, filling Mississippi jails → proved Klan terror could not stop non-violent protest"
           },
           {
-            "hint": "Four hundred riders endure",
-            "bullet": "Over 400 Freedom Riders courted arrest until November 1961 → forced terminals to remove segregation signs"
+            "hint": "ICC bans transit signs",
+            "bullet": "Pressed by Robert Kennedy, the Interstate Commerce Commission ordered all interstate buses and rail terminals to remove Jim Crow signs from November 1961"
           },
           {
-            "hint": "University of Mississippi clash",
-            "bullet": "Kennedy sent marshals and troops for James Meredith in October 1962 → upheld university integration against riots"
+            "hint": "Troops back James Meredith",
+            "bullet": "When Governor Ross Barnett blocked Air Force veteran James Meredith from Ole Miss in October 1962 → Kennedy sent troops after deadly campus riots"
           }
         ],
         "context": [
@@ -1126,39 +1124,39 @@
         ],
         "stems": [
           {
-            "badge": "FEDERAL REGULATION",
-            "stem": "Pressured by Robert Kennedy and over four hundred riders, the ____________ ordered full desegregation of interstate terminals from November 1961."
+            "badge": "SUSTAINED DEFIANCE",
+            "stem": "Refusing to let violence win, SNCC volunteers led by ____________ sent over four hundred riders into ____________ jails."
           },
           {
-            "badge": "VISIBLE VICTORY",
-            "stem": "Sustained ____________ brought 'White Only' waiting-room signs down across the South, proving direct action could force federal enforcement."
+            "badge": "ICC ENFORCEMENT",
+            "stem": "In November 1961, the ____________ finally forced all interstate bus and rail terminals to remove ____________."
           },
           {
-            "badge": "OLE MISS STANDOFF",
-            "stem": "Kennedy had to deploy federal marshals and soldiers again in October 1962 when rioters tried to block ____________ from enrolling."
+            "badge": "OLE MISS SHOWDOWN",
+            "stem": "When Governor ____________ blocked ____________ from entering the University of Mississippi in 1962, federal troops had to restore order."
           }
         ],
-        "watch_out": "The Supreme Court had already outlawed terminal segregation in 1960—the 1961 Freedom Rides mattered because they forced actual ICC federal enforcement.",
-        "prose_hash": "37fe4acba6",
-        "prose_fp": "addbc40b",
-        "question_hash": "e64b379ae4"
+        "watch_out": "Supreme Court rulings had already banned interstate bus segregation before 1961, but it took the Freedom Rides and the ICC order to force actual enforcement.",
+        "prose_fp": "7353baa7"
       }
     ],
     "lesson_2_2": [
       {
         "stage": 1,
+        "prose_hash": "745dacc2bd",
+        "question_hash": "9d8f848917",
         "passage": [
           {
             "hint": "Targeting Bull Connor",
-            "bullet": "SCLC’s Project C deliberately confronted volatile Birmingham safety boss Bull Connor → provoked televised police brutality"
+            "bullet": "After polite Albany talks failed, King launched Project C in Birmingham → knew volatile police chief Bull Connor would expose Jim Crow brutality"
           },
           {
-            "hint": "Children's Crusade shockwave",
-            "bullet": "Connor set attack dogs and high-pressure fire hoses on marching schoolchildren → horrified national and global viewers"
+            "hint": "The Children’s Crusade",
+            "bullet": "With adult bail funds drained in May 1963, James Bevel trained thousands of pupils → Connor unleashed police dogs and high-pressure fire hoses on children"
           },
           {
-            "hint": "Federal and merchant concessions",
-            "bullet": "Outraged President Kennedy backed major civil rights legislation → Birmingham stores agreed to desegregate downtown facilities"
+            "hint": "Kennedy proposes federal bill",
+            "bullet": "Televised images of dogs attacking schoolchildren sparked global outrage → pushed President Kennedy to propose a sweeping Civil Rights Bill in June 1963"
           }
         ],
         "context": [
@@ -1173,22 +1171,20 @@
         ],
         "stems": [
           {
-            "badge": "STRATEGIC TARGET",
-            "stem": "Learning from earlier setbacks, SCLC launched ____________ in Birmingham knowing commissioner ____________ would react violently on camera."
+            "badge": "STRATEGIC CONFRONTATION",
+            "stem": "In April 1963, King and the SCLC launched ____________ in Birmingham, deliberately confronting violent police chief ____________."
           },
           {
-            "badge": "CHILDREN'S CRUSADE",
-            "stem": "When James Bevel mobilised thousands of pupils, televised images of ____________ and ____________ turned public opinion against segregation."
+            "badge": "CHILDREN’S CRUSADE",
+            "stem": "During the May 1963 ____________ organised by James Bevel, Bull Connor ordered ____________ and high-pressure fire hoses against young marchers."
           },
           {
             "badge": "PRESIDENTIAL SHIFT",
-            "stem": "Shocked by Birmingham’s brutality, ____________ called civil rights a moral crisis and drafted comprehensive federal legislation."
+            "stem": "Shocked by worldwide outrage over televised Birmingham footage, President ____________ went on television in June 1963 to propose ____________."
           }
         ],
-        "watch_out": "Birmingham succeeded because SCLC learned from Albany—King and James Bevel deliberately provoked Bull Connor’s temper before national television cameras.",
-        "prose_hash": "247ec53349",
-        "prose_fp": "822cb072",
-        "question_hash": "9d8f848917"
+        "watch_out": "Birmingham succeeded where Albany failed because Bull Connor’s televised brutality against children forced Washington and northern voters to act.",
+        "prose_fp": "c0bfa8cd"
       },
       {
         "stage": 2,
@@ -1231,24 +1227,26 @@
           }
         ],
         "watch_out": "Remember the full name—the March on Washington for Jobs and Freedom demanded fair employment and decent wages alongside legal desegregation.",
-        "prose_hash": "c883a13ca9",
-        "prose_fp": "25e1ba8a",
+        "prose_hash": "3b7334dedb",
+        "prose_fp": "ddfd26e7",
         "question_hash": "883ff8f0cd"
       },
       {
         "stage": 3,
+        "prose_hash": "fe220989a4",
+        "question_hash": "8d621552af",
         "passage": [
           {
-            "hint": "Breaking Senate obstruction",
-            "bullet": "President Lyndon Johnson used Kennedy’s legacy and political arm-twisting → defeated a 54-day southern filibuster"
+            "hint": "Johnson breaks Senate filibuster",
+            "bullet": "After Kennedy’s assassination, Lyndon B. Johnson rallied lobbyists and northern Republicans → broke a 54-day Southern Senate filibuster"
           },
           {
-            "hint": "Public facilities outlawed",
-            "bullet": "Banned racial segregation across all public accommodations including hotels, restaurants, and parks → abolished legal Jim Crow"
+            "hint": "Outlawing public segregation",
+            "bullet": "Signed on 2 July 1964, the Civil Rights Act banned Jim Crow in hotels, restaurants, and theatres → created the EEOC and backed school integration"
           },
           {
-            "hint": "Workplace and school teeth",
-            "bullet": "Authorised Justice Department school lawsuits and created the EEOC → outlawed racial and gender bias in hiring"
+            "hint": "Voting rights still blocked",
+            "bullet": "The 1964 Klan murders of three Freedom Summer volunteers in Mississippi → proved Southern ballot boxes still needed stronger federal voting law"
           }
         ],
         "context": [
@@ -1263,22 +1261,20 @@
         ],
         "stems": [
           {
-            "badge": "SENATE MASTERY",
-            "stem": "Harnessing national grief after November 1963, ____________ overcame a fifty-four-day filibuster to sign the ____________ in July 1964."
+            "badge": "SENATE VICTORY",
+            "stem": "Following Kennedy’s murder, President ____________ worked with moderate Republicans to break a ____________ Southern filibuster."
           },
           {
-            "badge": "END OF DE JURE JIM CROW",
-            "stem": "Outlawing segregation across ____________ such as hotels and theatres, the Act also empowered federal prosecutors to desegregate ____________."
+            "badge": "END OF JIM CROW",
+            "stem": "The Civil Rights Act of 1964 outlawed segregation in ____________, boosted school desegregation, and established the ____________."
           },
           {
-            "badge": "EMPLOYMENT & GAPS",
-            "stem": "While creating the ____________ to police hiring discrimination, the 1964 Act still left southern ____________ barriers standing."
+            "badge": "UNFINISHED BUSINESS",
+            "stem": "Although 1964 dismantled public Jim Crow laws, the Mississippi ____________ murders showed Black citizens still lacked protected ____________."
           }
         ],
-        "watch_out": "Keep the two landmark Johnson laws separate: the 1964 Civil Rights Act banned segregated public places and job bias, while the 1965 Act tackled voting.",
-        "prose_hash": "4b40454097",
-        "prose_fp": "f565bc98",
-        "question_hash": "8d621552af"
+        "watch_out": "The Civil Rights Act of 1964 ended legal segregation in public places and jobs, but it did NOT ban literacy tests or secure full Southern voting rights.",
+        "prose_fp": "2927f24e"
       },
       {
         "stage": 4,
@@ -1321,8 +1317,8 @@
           }
         ],
         "watch_out": "Martin Luther King Jr. was not on the Edmund Pettus Bridge during 7 March 'Bloody Sunday'—John Lewis and Hosea Williams led that march before King led later marches.",
-        "prose_hash": "381e7a385b",
-        "prose_fp": "ce2a352f",
+        "prose_hash": "7ac95fc8e1",
+        "prose_fp": "cb24a476",
         "question_hash": "ce8330e746"
       },
       {
@@ -1366,26 +1362,28 @@
           }
         ],
         "watch_out": "Explain why 1965 worked where 1957 failed: direct registration by federal voting examiners bypassed obstructive white registrars and juries entirely.",
-        "prose_hash": "3e915e66c5",
-        "prose_fp": "f810318d",
+        "prose_hash": "ddafca60b1",
+        "prose_fp": "898144a8",
         "question_hash": "32c7831d59"
       }
     ],
     "lesson_2_3": [
       {
         "stage": 1,
+        "prose_hash": "6ff596d86d",
+        "question_hash": "401561e3d9",
         "passage": [
           {
-            "hint": "Northern urban voice",
-            "bullet": "Articulated anger in northern ghettos → argued King’s southern integration ignored poverty and police brutality"
+            "hint": "Northern ghetto frustration",
+            "bullet": "Converting in prison to Elijah Muhammad’s Nation of Islam → Malcolm X voiced northern Black anger through nationalism, separatism, and racial pride"
           },
           {
-            "hint": "Black Muslim separatism",
-            "bullet": "Through Elijah Muhammad’s Black Muslims—the Nation of Islam—preached racial pride, separate institutions, and Black nationalism"
+            "hint": "Self-defence over non-violence",
+            "bullet": "Dismissing King’s peaceful marches as defenceless → Malcolm urged Black families to use self-defence by any means necessary when attacked"
           },
           {
-            "hint": "Armed self-protection",
-            "bullet": "Dismissed non-violence as leaving Black communities defenceless → urged self-defence 'by any means necessary'"
+            "hint": "Mecca shift and murder",
+            "bullet": "After breaking with the Nation of Islam and visiting Mecca in 1964 → softened toward interracial unity and founded the OAAU before his 1965 murder"
           }
         ],
         "context": [
@@ -1400,22 +1398,20 @@
         ],
         "stems": [
           {
-            "badge": "GHETTO RESONANCE",
-            "stem": "Voice of northern urban Black communities, ____________ preached nationalism and economic independence through the ____________."
+            "badge": "NATION OF ISLAM",
+            "stem": "Speaking to frustrated northern ghetto residents, ____________ joined the ____________ and preached Black pride and separatism."
           },
           {
-            "badge": "CRITIQUE OF NON-VIOLENCE",
-            "stem": "Condemning King’s approach as defenceless against racist attacks, Malcolm advocated ____________ 'by any means necessary'."
+            "badge": "SELF-DEFENCE STANCE",
+            "stem": "Criticising King’s peaceful tactics as ____________, Malcolm X argued Black Americans should practise ____________ by any means necessary."
           },
           {
-            "badge": "POST-1964 EVOLUTION",
-            "stem": "After breaking with ____________ and completing his pilgrimage to ____________, he softened his rejection of interracial allies."
+            "badge": "LATE TRANSFORMATION",
+            "stem": "After his 1964 pilgrimage to ____________, Malcolm X softened his separatism and founded the ____________ before his assassination in 1965."
           }
         ],
-        "watch_out": "Never treat Malcolm X’s ideology as static—after leaving the Black Muslims and visiting Mecca in 1964, he rejected strict racial separatism before his murder.",
-        "prose_hash": "7fdf6043c7",
-        "prose_fp": "43970caf",
-        "question_hash": "1e6352c4cd"
+        "watch_out": "Do not portray Malcolm X as permanently anti-white—after his 1964 Hajj pilgrimage to Mecca he rejected racial separatism and backed working with sincere white allies.",
+        "prose_fp": "9e00fb3c"
       },
       {
         "stage": 2,
@@ -1458,8 +1454,8 @@
           }
         ],
         "watch_out": "Black Power demanded political self-reliance, cultural pride, and community control—avoid equating Carmichael’s slogan simply with violent rioting.",
-        "prose_hash": "ea5b7591b9",
-        "prose_fp": "56ad85ab",
+        "prose_hash": "070436949f",
+        "prose_fp": "e70be0cd",
         "question_hash": "d0bd56ad2b"
       },
       {
@@ -1494,7 +1490,7 @@
             "stem": "Founded in Oakland in October 1966 by ____________, the Black Panthers wore black berets and monitored ____________."
           },
           {
-            "badge": "TEN-POINT PROGRAM",
+            "badge": "TEN-POINT PLAN",
             "stem": "Addressing inner-city poverty directly, their ____________ demanded full employment, ____________, and quality education."
           },
           {
@@ -1503,57 +1499,12 @@
           }
         ],
         "watch_out": "Unlike the Nation of Islam, the Black Panthers were revolutionary Marxists who formed cross-racial alliances rather than demanding racial separatism.",
-        "prose_hash": "54b5bcf170",
-        "prose_fp": "38093b0a",
+        "prose_hash": "7c32fad860",
+        "prose_fp": "0ac87e52",
         "question_hash": "c5ae35d77c"
       },
       {
         "stage": 4,
-        "passage": [
-          {
-            "hint": "Inner-city welfare aid",
-            "bullet": "Free Breakfast for Children, health clinics, and schools served thousands daily → highlighted municipal neglect of poverty"
-          },
-          {
-            "hint": "Branded top security threat",
-            "bullet": "Armed citizen patrols and revolutionary language → led FBI Director J. Edgar Hoover to label Panthers public enemy number one"
-          },
-          {
-            "hint": "Covert FBI destruction",
-            "bullet": "COINTELPRO deployed wiretaps, forged letters, and armed raids → killed Illinois Panther leader Fred Hampton in December 1969"
-          }
-        ],
-        "context": [
-          {
-            "hint": "Fear of community legitimacy",
-            "bullet": "Hoover feared Free Breakfasts won grassroots respect → targeted welfare survival programmes alongside armed chapters"
-          },
-          {
-            "hint": "Infiltrator-fuelled splits",
-            "bullet": "FBI informants stoked deadly paranoia and factional feuds → fatally weakened the Black Panther Party by the early 1970s"
-          }
-        ],
-        "stems": [
-          {
-            "badge": "MUTUAL AID",
-            "stem": "Across impoverished cities, Panthers built grassroots loyalty through survival programmes such as ____________ and free medical clinics."
-          },
-          {
-            "badge": "FEDERAL SURVEILLANCE",
-            "stem": "Alarmed by armed patrols and rising influence, FBI chief ____________ targeted the Party through covert ____________ operations."
-          },
-          {
-            "badge": "VIOLENT SUPPRESSION",
-            "stem": "Forged correspondence, infiltrators, and armed police raids—including the 1969 killing of ____________—dismantled key chapters."
-          }
-        ],
-        "watch_out": "Strong exam answers weigh both sides of the Panthers: genuine community welfare via Free Breakfasts alongside armed shootouts and lethal FBI COINTELPRO raids.",
-        "prose_hash": "6d1ebd2992",
-        "prose_fp": "4799608e",
-        "question_hash": "54a59835e5"
-      },
-      {
-        "stage": 5,
         "passage": [
           {
             "hint": "Barefoot podium symbols",
@@ -1593,26 +1544,73 @@
           }
         ],
         "watch_out": "Smith and Carlos staged a silent, disciplined human-rights demonstration—black socks for poverty, bowed heads—yet critics attacked it as unpatriotic militancy.",
-        "prose_hash": "83b7d69c43",
-        "prose_fp": "5e7ef7f1",
+        "prose_hash": "1baaeb58c7",
+        "prose_fp": "58527a8c",
         "question_hash": "06ffe7c041"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "f78698f4ee",
+        "question_hash": "c6ec12651c",
+        "passage": [
+          {
+            "hint": "Community survival programmes",
+            "bullet": "Across nearly fifty cities, Panthers ran the Free Breakfast for Children Program, free health clinics, and sickle-cell testing → fed 20,000 pupils daily"
+          },
+          {
+            "hint": "FBI COINTELPRO campaign",
+            "bullet": "J. Edgar Hoover branded the Panthers the top internal security threat → used COINTELPRO informants, forged letters, and raids to destroy them"
+          },
+          {
+            "hint": "Killing of Fred Hampton",
+            "bullet": "Chicago police shot 21-year-old Illinois Panther leader Fred Hampton dead in a December 1969 pre-dawn raid → marked the peak of state repression"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Fear of community legitimacy",
+            "bullet": "Hoover feared Free Breakfasts won grassroots respect → targeted welfare survival programmes alongside armed chapters"
+          },
+          {
+            "hint": "Infiltrator-fuelled splits",
+            "bullet": "FBI informants stoked deadly paranoia and factional feuds → fatally weakened the Black Panther Party by the early 1970s"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PRACTICAL WELFARE",
+            "stem": "Beyond armed patrols, the Black Panthers built grassroots support through their ____________, free medical clinics, and ____________ testing."
+          },
+          {
+            "badge": "SECRET FBI ATTACK",
+            "stem": "FBI Director ____________ targeted the Panthers under ____________, using informants, forged letters, and armed raids to break chapters apart."
+          },
+          {
+            "badge": "LETHAL REPRESSION",
+            "stem": "Police violence against the Panthers peaked in December 1969 when Chicago officers killed young Illinois leader ____________ in a ____________."
+          }
+        ],
+        "watch_out": "The Black Panthers were not just an armed street group—their Free Breakfasts and clinics won wide community respect, which is precisely why Hoover feared them.",
+        "prose_fp": "cd7f6c53"
       }
     ],
     "lesson_2_4": [
       {
         "stage": 1,
+        "prose_hash": "35cf6dbf31",
+        "question_hash": "d66d5a2902",
         "passage": [
           {
-            "hint": "Police arrest spark",
-            "bullet": "Aggressive traffic arrest of young Black motorist Marquette Frye → ignited deep fury over LAPD brutality"
+            "hint": "Marquette Frye arrest spark",
+            "bullet": "Five days after the 1965 Voting Rights Act, white officers roughly arrested motorist Marquette Frye in Watts → brutality rumours sparked six days of riots"
           },
           {
-            "hint": "De facto ghetto misery",
-            "bullet": "Dilapidated housing, high joblessness, and chronic police harassment in Watts → drove six days of urban rebellion"
+            "hint": "Heavy toll in Los Angeles",
+            "bullet": "14,000 National Guardsmen entered Los Angeles to restore order → left 34 dead, 4,000 arrested, and 40 million dollars in damage"
           },
           {
-            "hint": "Human and financial toll",
-            "bullet": "34 deaths, $40m property damage, and 14,000 National Guardsmen → shattered white assumptions that racism was purely southern"
+            "hint": "Limits of Southern laws",
+            "bullet": "California had no Jim Crow signs yet Watts erupted → proved voting laws had failed to fix northern unemployment, harsh policing, and slum housing"
           }
         ],
         "context": [
@@ -1627,22 +1625,20 @@
         ],
         "stems": [
           {
-            "badge": "CATALYST INCIDENT",
-            "stem": "Erupting days after the 1965 Voting Rights Act, six days of Watts rioting began with the police arrest of ____________."
+            "badge": "IMMEDIATE SPARK",
+            "stem": "On 11 August 1965, the rough arrest of ____________ in Los Angeles’s ____________ district triggered six days of arson and clashes."
           },
           {
-            "badge": "UNDERLYING GRIEVANCES",
-            "stem": "Beyond the traffic stop lay entrenched ____________ deprivation, including slum housing, unemployment, and ____________."
+            "badge": "SCALE OF UNREST",
+            "stem": "Restoring order required ____________ National Guardsmen after violence caused ____________ deaths and forty million dollars in property damage."
           },
           {
-            "badge": "NATIONAL WAKE-UP",
-            "stem": "Leaving ____________ dead and requiring 14,000 Guardsmen, Watts exposed problems that southern civil rights laws could not fix."
+            "badge": "DEEPER GRIEVANCES",
+            "stem": "Because California had no ____________ laws, the Watts rebellion exposed deep anger over ____________, harsh policing, and slum housing."
           }
         ],
-        "watch_out": "Marquette Frye’s arrest was the trigger, not the underlying cause—Californian Black citizens already had legal voting rights yet suffered severe economic exclusion.",
-        "prose_hash": "3156b7586d",
-        "prose_fp": "81d07e9d",
-        "question_hash": "d66d5a2902"
+        "watch_out": "Recognising that Watts exploded just five days after the Voting Rights Act is vital—it proves northern riots were driven by poverty and policing, not Jim Crow signs.",
+        "prose_fp": "b9c478ed"
       },
       {
         "stage": 2,
@@ -1685,24 +1681,26 @@
           }
         ],
         "watch_out": "Northern de facto segregation rested on private housing markets, mortgage redlining, and neighbourhood boundaries rather than single Jim Crow laws Congress could repeal.",
-        "prose_hash": "ef532c1024",
-        "prose_fp": "3e8b2e93",
+        "prose_hash": "bca37abc93",
+        "prose_fp": "9d349984",
         "question_hash": "f2c80e48e5"
       },
       {
         "stage": 3,
+        "prose_hash": "ba4ba1b9b1",
+        "question_hash": "0f81ef10a2",
         "passage": [
           {
-            "hint": "Police flashpoints",
-            "bullet": "Beating a Black cab driver in Newark and raiding an unlicensed Detroit club → sparked five-day urban uprisings"
+            "hint": "1967 Long Hot Summer",
+            "bullet": "Disorders swept over 150 US cities in summer 1967 → police beating rumours triggered five days of clashes and 26 deaths in Newark"
           },
           {
-            "hint": "Paratroopers and death toll",
-            "bullet": "26 died in Newark and 43 in Detroit → forced President Johnson to deploy federal airborne paratroopers and tanks"
+            "hint": "Devastation across Detroit",
+            "bullet": "A pre-dawn bar raid ignited five days of arson and sniper fire in Detroit → left 43 dead, 2,000 injured, and burnt-out blocks"
           },
           {
-            "hint": "Inner-city alienation",
-            "bullet": "Seven thousand arrests and widespread arson → showed inner-city Black Americans felt abandoned by mainstream politics"
+            "hint": "Combat troops patrol cities",
+            "bullet": "When local police and state guardsmen lost control → President Johnson sent federal airborne paratroopers and army tanks onto Detroit’s streets"
           }
         ],
         "context": [
@@ -1717,37 +1715,37 @@
         ],
         "stems": [
           {
-            "badge": "EXPLOSIVE SUMMER",
-            "stem": "Peaking during July 1967’s 'Long Hot Summer', police raids sparked devastating rebellions across ____________ and ____________."
+            "badge": "NATIONWIDE CRISIS",
+            "stem": "During the 1967 ____________, racial unrest struck over 150 cities, including five deadly days in ____________ after police beating rumours."
           },
           {
-            "badge": "FEDERAL TROOPS",
-            "stem": "With ____________ killed in Detroit alone, President Johnson dispatched ____________ and armoured tanks to restore control."
+            "badge": "DETROIT DESTRUCTION",
+            "stem": "Sparked by a police raid on an unlicensed bar, five days of rioting in ____________ left ____________ dead and two thousand injured."
           },
           {
-            "badge": "DESPERATE PROTEST",
-            "stem": "Repeated inner-city explosions proved that earlier southern laws had left northern ____________ and police relations unresolved."
+            "badge": "ARMY DEPLOYMENT",
+            "stem": "Unable to contain the violence locally, President Johnson ordered ____________ and army tanks to patrol ____________."
           }
         ],
-        "watch_out": "Contrast the two deployments carefully: in 1957 Little Rock federal paratroopers protected Black school pupils, whereas in 1967 Detroit paratroopers suppressed an urban uprising.",
-        "prose_hash": "10a0765e65",
-        "prose_fp": "ccd07f97",
-        "question_hash": "0f81ef10a2"
+        "watch_out": "The 1967 Newark and Detroit riots were not isolated southern clashes—they hit major northern industrial cities and forced federal combat troops onto US streets.",
+        "prose_fp": "9fd2b29d"
       },
       {
         "stage": 4,
+        "prose_hash": "890540df87",
+        "question_hash": "1daf5bf6c3",
         "passage": [
           {
-            "hint": "Two unequal societies",
-            "bullet": "Warned America was splitting into two separate, unequal societies → exposed deepening racial polarization"
+            "hint": "Two separate unequal societies",
+            "bullet": "Published in February 1968, Governor Otto Kerner’s inquiry rejected conspiracy theories → warned America was splitting into two separate, unequal societies"
           },
           {
-            "hint": "Naming institutional racism",
-            "bullet": "Explicitly blamed white institutional racism—rather than communist conspiracies—for ghetto poverty, bad housing, and riots"
+            "hint": "Blaming white institutional racism",
+            "bullet": "Commissioners blamed slum housing, underfunded ghetto schools, joblessness, and harsh white policing → identified white racism as the root cause"
           },
           {
-            "hint": "Ignored federal spending plan",
-            "bullet": "Urged massive federal investment in jobs, public housing, and integrated schools → shelved by Johnson over Vietnam costs"
+            "hint": "Shelved by Vietnam costs",
+            "bullet": "Kerner urged billions in federal spending on inner-city jobs and homes → President Johnson shelved the report because Vietnam drained federal funds"
           }
         ],
         "context": [
@@ -1763,36 +1761,36 @@
         "stems": [
           {
             "badge": "STARK WARNING",
-            "stem": "Investigating urban unrest, the February 1968 ____________ warned America was dividing into ____________."
+            "stem": "In February 1968, the ____________ dismissed conspiracy claims and warned America was dividing into two societies that were ____________."
           },
           {
-            "badge": "ROOT CAUSE",
-            "stem": "Rejecting claims of outside agitators, commissioners identified ____________ as the primary cause of ghetto conditions."
+            "badge": "ROOT CAUSES",
+            "stem": "Crucially, the report blamed ____________ — including slum housing, poor schools, and ____________ — for driving northern urban riots."
           },
           {
-            "badge": "SHELVED REFORMS",
-            "stem": "Although the report urged sweeping spending on jobs and housing, President Johnson ignored it due to ____________ costs."
+            "badge": "UNFUNDED REFORMS",
+            "stem": "Although Kerner demanded billions for urban jobs and housing, President ____________ shelved its proposals because federal money went to ____________."
           }
         ],
-        "watch_out": "The Kerner Report delivered a landmark diagnosis, not new funding—Johnson shelved its expensive urban proposals because the Vietnam War drained federal finances.",
-        "prose_hash": "d54d572443",
-        "prose_fp": "a0da85d7",
-        "question_hash": "1daf5bf6c3"
+        "watch_out": "The Kerner Report did NOT blame Black Power agitators for the 1967 riots—it directly blamed white institutional racism, poverty, and discriminatory policing.",
+        "prose_fp": "b1558a52"
       },
       {
         "stage": 5,
+        "prose_hash": "45a1ca36c5",
+        "question_hash": "0c4367f24d",
         "passage": [
           {
-            "hint": "Lorraine Motel murder",
-            "bullet": "James Earl Ray shot King in Memphis during a sanitation strike → ended unified national civil rights leadership"
+            "hint": "Memphis murder sparks riots",
+            "bullet": "While backing Memphis sanitation workers on 4 April 1968, James Earl Ray shot King dead → triggered violent riots in over 100 US cities"
           },
           {
-            "hint": "Hundred-city uprisings",
-            "bullet": "Outrage over King’s murder sparked rebellions across more than 100 cities → shattered remaining faith in non-violence"
+            "hint": "Fair Housing Act passed",
+            "bullet": "Shaken by national grief and urban unrest days later → Congress rushed through the Civil Rights Act of 1968 banning housing discrimination"
           },
           {
-            "hint": "Fair Housing breakthrough",
-            "bullet": "National grief broke Congressional deadlock within days → passed the 1968 Fair Housing Act banning housing discrimination"
+            "hint": "Mixed progress by 1975",
+            "bullet": "Legal Jim Crow vanished, affirmative action grew, and Black officials multiplied → yet busing protests, ghetto poverty, and high unemployment persisted"
           }
         ],
         "context": [
@@ -1808,21 +1806,19 @@
         "stems": [
           {
             "badge": "MEMPHIS ASSASSINATION",
-            "stem": "Assassinated on 4 April 1968 in ____________ while backing striking sanitation workers, King’s murder triggered riots in over ____________ cities."
+            "stem": "On 4 April 1968 in ____________, white racist ____________ assassinated Martin Luther King Jr, sparking riots in over one hundred cities."
           },
           {
-            "badge": "LEGISLATIVE PASSAGE",
-            "stem": "Breaking months of stalemate in Congress, lawmakers enacted the ____________ to outlaw racial bias in selling or renting homes."
+            "badge": "HOUSING LEGISLATION",
+            "stem": "Responding to the shock of King’s murder, Congress quickly passed the ____________, commonly known as the ____________."
           },
           {
-            "badge": "MIXED LEGACY BY 1975",
-            "stem": "While completing landmark federal statutes, King’s death ended ____________ leadership and left economic inequality entrenched."
+            "badge": "BALANCE SHEET 1975",
+            "stem": "By 1975, legal ____________ had ended and Black elected officials grew, yet ____________ and inner-city poverty proved economic equality remained incomplete."
           }
         ],
-        "watch_out": "Although the 1968 Civil Rights Act—the Fair Housing Act—outlawed housing discrimination in law, weak enforcement meant residential segregation persisted in 1975.",
-        "prose_hash": "68ec8de628",
-        "prose_fp": "e4ca28fa",
-        "question_hash": "0c4367f24d"
+        "watch_out": "Avoid claiming civil rights was fully won by 1975—while legal Jim Crow ended in the South, housing segregation, busing clashes, and Black unemployment remained severe.",
+        "prose_fp": "6dcf6615"
       }
     ],
     "lesson_3_1": [
@@ -1875,24 +1871,26 @@
           }
         ],
         "watch_out": "The 17th Parallel agreed at Geneva was meant only as a temporary ceasefire line pending 1956 elections—not a permanent state border.",
-        "prose_hash": "fe76c2df91",
-        "prose_fp": "fa269ca5",
+        "prose_hash": "38dcb464d0",
+        "prose_fp": "9951da46",
         "question_hash": "f23fec53c4"
       },
       {
         "stage": 2,
+        "prose_hash": "87c7668ef1",
+        "question_hash": "3c67291a35",
         "passage": [
           {
-            "hint": "Fraudulent 1955 vote",
-            "bullet": "Diem ousted Emperor Bao Dai via a rigged 1955 referendum → claimed 98.2 percent support"
+            "hint": "Rigged 1955 referendum",
+            "bullet": "Backed by Eisenhower and the CIA, Catholic politician Ngo Dinh Diem ousted Emperor Bao Dai → claimed 605,000 Saigon votes from 450,000 voters"
           },
           {
-            "hint": "Peasant nationalist appeal",
-            "bullet": "Ho Chi Minh's overwhelming popularity as an anti-colonial hero → guaranteed communist victory in elections"
+            "hint": "Cancelling 1956 elections",
+            "bullet": "Proclaiming himself South Vietnam’s president, Diem cancelled the 1956 reunification vote → knew Ho Chi Minh would win nationwide easily"
           },
           {
-            "hint": "Washington subsidies",
-            "bullet": "Eisenhower backed Diem's cancellation with CIA help and millions in subsidies → blocked communist reunification"
+            "hint": "US aid despite flaws",
+            "bullet": "Washington poured hundreds of millions into Saigon anyway → ignored Diem’s corrupt nepotism, landlord bias, and anti-Buddhist repression"
           }
         ],
         "context": [
@@ -1907,22 +1905,20 @@
         ],
         "stems": [
           {
-            "badge": "ELECTORAL ARITHMETIC",
-            "stem": "Realising that ____________ enjoyed overwhelming peasant support as a nationalist hero, Ngo Dinh Diem cancelled..."
+            "badge": "RIGGED TAKEOVER",
+            "stem": "With backing from ____________ and the CIA, Ngo Dinh Diem removed Emperor ____________ in a fraudulent October 1955 referendum."
           },
           {
-            "badge": "RIGGED MANDATE",
-            "stem": "Having deposed Emperor ____________ through a fraudulent October 1955 referendum, Diem proclaimed the ____________..."
+            "badge": "BLOCKED VOTE",
+            "stem": "Diem cancelled the ____________ agreed at Geneva because both Saigon and Washington knew ____________ would win easily."
           },
           {
-            "badge": "AMERICAN BACKING",
-            "stem": "Determined to prevent communist reunification, the ____________ administration endorsed Diem's refusal with ____________..."
+            "badge": "FLAWED ALLY",
+            "stem": "Despite Diem’s corrupt ____________, pro-landlord rules, and ____________ discrimination, Washington kept funding Saigon to stop communism."
           }
         ],
-        "watch_out": "Do not confuse Diem's rigged October 1955 Saigon referendum against Bao Dai with the cancelled July 1956 nationwide reunification elections.",
-        "prose_hash": "9dc97840f8",
-        "prose_fp": "838ce621",
-        "question_hash": "3c67291a35"
+        "watch_out": "Washington backed Diem because he was fiercely anti-communist, NOT because he was democratic—his rigged referendum and cancelled elections undermined US credibility.",
+        "prose_fp": "ae735045"
       },
       {
         "stage": 3,
@@ -1969,8 +1965,8 @@
           }
         ],
         "watch_out": "The Vietcong—the National Liberation Front—began primarily as South Vietnamese insurgents opposing Diem, not merely invading North Vietnamese regular troops.",
-        "prose_hash": "4ec88076da",
-        "prose_fp": "7202f222",
+        "prose_hash": "360a1f75f4",
+        "prose_fp": "88d07166",
         "question_hash": "e4a7800f6b"
       },
       {
@@ -2018,8 +2014,8 @@
           }
         ],
         "watch_out": "Strategic Hamlets aimed to isolate villagers from guerrillas, yet forced relocation and official corruption pushed rural peasants straight into Vietcong ranks.",
-        "prose_hash": "db36941993",
-        "prose_fp": "00a39ecb",
+        "prose_hash": "5f9428bd27",
+        "prose_fp": "8f5a7e98",
         "question_hash": "ce521f1a46"
       },
       {
@@ -2062,9 +2058,9 @@
             "stem": "Far from strengthening South Vietnam, Diem's murder unleashed years of ____________ that crippled..."
           }
         ],
-        "watch_out": "South Vietnamese ARVN generals carried out the November 1963 coup and killings—Washington gave covert approval rather than sending US troops.",
-        "prose_hash": "ab9e435f19",
-        "prose_fp": "76dec28e",
+        "watch_out": "South Vietnamese ARVN generals carried out the November 1963 coup and killings—Washington gave secret approval rather than sending US troops.",
+        "prose_hash": "c894a1fd33",
+        "prose_fp": "a2eca0de",
         "question_hash": "f186bafff3"
       }
     ],
@@ -2110,8 +2106,8 @@
           }
         ],
         "watch_out": "ARVN stands for the Army of the Republic of Vietnam—the US-backed South Vietnamese army—not communist North Vietnamese regulars.",
-        "prose_hash": "b0ef8f3af3",
-        "prose_fp": "6232035f",
+        "prose_hash": "65726ce5b7",
+        "prose_fp": "887ecb96",
         "question_hash": "f348e36e02"
       },
       {
@@ -2136,7 +2132,7 @@
             "bullet": "Campaigning against hawkish Republican Barry Goldwater in 1964 → Johnson refused to look weak abroad"
           },
           {
-            "hint": "Covert island raids",
+            "hint": "Secret island raids",
             "bullet": "US-backed South Vietnamese commandos were raiding northern coastal islands nearby → provoked Hanoi's boats"
           },
           {
@@ -2159,8 +2155,8 @@
           }
         ],
         "watch_out": "Separate the two August 1964 dates carefully: the 2 August skirmish genuinely happened, whereas the 4 August 'second attack' did not.",
-        "prose_hash": "8dbc37cf15",
-        "prose_fp": "af8402c7",
+        "prose_hash": "3f9ef13080",
+        "prose_fp": "26c471a0",
         "question_hash": "8aec43dd03"
       },
       {
@@ -2204,29 +2200,31 @@
           }
         ],
         "watch_out": "The Gulf of Tonkin Resolution was an open-ended congressional authorisation, NOT a formal declaration of war—America never formally declared war.",
-        "prose_hash": "fbeae85997",
-        "prose_fp": "8dd2216c",
-        "question_hash": "d690d0101f"
+        "prose_hash": "041ff42e3a",
+        "prose_fp": "6509bbb1",
+        "question_hash": "44a0dc624a"
       },
       {
         "stage": 4,
+        "prose_hash": "2143bf5c1c",
+        "question_hash": "09778a6e2b",
         "passage": [
           {
-            "hint": "February base attack",
-            "bullet": "Vietcong raid on Pleiku killed eight US soldiers in February 1965 → triggered sustained bombing"
+            "hint": "Pleiku raid triggers bombing",
+            "bullet": "Vietcong sappers mortared the US helicopter base at Pleiku on 7 February 1965, killing eight Americans → gave Johnson the trigger for sustained bombing"
           },
           {
-            "hint": "Bombing tonnage",
-            "bullet": "Three-year Operation Rolling Thunder dropped 864,000 tons of bombs → failed to shatter Hanoi's will"
+            "hint": "Three-year air offensive",
+            "bullet": "Launched on 2 March 1965, Operation Rolling Thunder dropped 864,000 tons of bombs over three years → far exceeded its planned eight weeks"
           },
           {
-            "hint": "Jungle trail flow",
-            "bullet": "Aerial bombardment failed to sever weapons and supplies moving south down the Ho Chi Minh Trail"
+            "hint": "North keeps supplies flowing",
+            "bullet": "Heavy strikes hit bridges, rail yards, fuel depots, and radar → yet North Vietnamese workers repaired routes and kept supplies moving south"
           }
         ],
         "context": [
           {
-            "hint": "Agrarian northern economy",
+            "hint": "Farming-based northern economy",
             "bullet": "North Vietnam had few major industrial factories → lacked concentrated targets decisive in World War Two"
           },
           {
@@ -2235,42 +2233,42 @@
           },
           {
             "hint": "Border target limits",
-            "bullet": "Johnson restricted strikes near China's border → feared provoking direct Chinese or Soviet military entry"
+            "bullet": "Johnson restricted strikes near China’s border → feared provoking direct Chinese or Soviet military entry"
           }
         ],
         "stems": [
           {
-            "badge": "PLEIKU PRETEXT",
-            "stem": "Triggered after a February 1965 Vietcong mortar raid on ____________ killed eight Americans, Johnson launched..."
+            "badge": "BOMBING TRIGGER",
+            "stem": "After Vietcong sappers attacked the US base at ____________ in February 1965, President Johnson approved continuous ____________."
           },
           {
-            "badge": "HEAVY BOMBARDMENT",
-            "stem": "Dropping over ____________ of explosives across three years still failed to break North Vietnam's resolve."
+            "badge": "MASSIVE SCALE",
+            "stem": "Expected to break Hanoi in eight weeks, ____________ lasted three years and dropped over ____________ tons of bombs."
           },
           {
-            "badge": "UNBROKEN SUPPLIES",
-            "stem": "Crucially, US bombers could not stop ammunition and fighters flowing south along the ____________."
+            "badge": "STRATEGIC FAILURE",
+            "stem": "Despite pounding bridges, fuel depots, and rail yards, Rolling Thunder failed because North Vietnamese workers ____________."
           }
         ],
-        "watch_out": "Operation Rolling Thunder ran from March 1965 to 1968 under Johnson—do not confuse it with Nixon's 1972 Linebacker bombing campaigns.",
-        "prose_hash": "34fa294d68",
-        "prose_fp": "fbbb11a7",
-        "question_hash": "09778a6e2b"
+        "watch_out": "Operation Rolling Thunder was NOT a brief retaliatory strike—it was a three-year bombing campaign from 1965 to 1968 that still failed to stop supplies moving south.",
+        "prose_fp": "fb16892b"
       },
       {
         "stage": 5,
+        "prose_hash": "1e77fe3843",
+        "question_hash": "f752e70851",
         "passage": [
           {
-            "hint": "Airfield protection",
-            "bullet": "3,500 US Marines landed at Da Nang on 8 March 1965 to guard vulnerable airbases"
+            "hint": "Marines land at Da Nang",
+            "bullet": "With Saigon’s guards unable to protect bomber airfields, 3,500 US Marines landed at Da Nang on 8 March 1965 → first official US combat troops"
           },
           {
-            "hint": "Shift to patrols",
-            "bullet": "Defensive perimeter security transformed within weeks into aggressive offensive search-and-destroy jungle combat"
+            "hint": "Shift to offensive sweeps",
+            "bullet": "Defensive perimeter duty lasted barely weeks → General William Westmoreland persuaded Johnson to approve offensive ground sweeps across southern provinces"
           },
           {
-            "hint": "Five-hundred-thousand surge",
-            "bullet": "Westmoreland's escalation drove US troop numbers from 184,000 in 1965 past 536,000 by 1968"
+            "hint": "Massive troop escalation",
+            "bullet": "American troop numbers surged past 184,000 in 1965 to over 536,000 by 1968 → locked Washington into a full-scale jungle war"
           }
         ],
         "context": [
@@ -2285,39 +2283,39 @@
         ],
         "stems": [
           {
-            "badge": "DA NANG LANDING",
-            "stem": "Initially deployed on 8 March 1965 to guard Rolling Thunder airfields at ____________, 3,500 Marines..."
+            "badge": "FIRST COMBAT TROOPS",
+            "stem": "On 8 March 1965, ____________ waded ashore to guard the ____________ air base against Vietcong raids."
           },
           {
             "badge": "MISSION CREEP",
-            "stem": "Championed by General ____________, US forces shifted rapidly from base security to offensive ____________."
+            "stem": "Urged on by General ____________, President Johnson quickly shifted US Marines from airfield defence to ____________."
           },
           {
-            "badge": "FULL ESCALATION",
-            "stem": "Expanding past ____________ troops by 1968 turned an advisory commitment into a full-scale American war."
+            "badge": "RAPID BUILD-UP",
+            "stem": "Once ground combat began, US forces escalated from ____________ in 1965 to over ____________ soldiers by 1968."
           }
         ],
-        "watch_out": "Before 8 March 1965 Americans in Vietnam served officially as military advisers—the Da Nang Marines were the first ground combat troops.",
-        "prose_hash": "0c0b1a8152",
-        "prose_fp": "a8a89688",
-        "question_hash": "f752e70851"
+        "watch_out": "The 3,500 Marines sent to Da Nang in March 1965 were sent to guard an airfield—yet within weeks, defence turned into offensive ground warfare.",
+        "prose_fp": "28ef3021"
       }
     ],
     "lesson_3_3": [
       {
         "stage": 1,
+        "prose_hash": "bec2ce6768",
+        "question_hash": "8ddc3ea00b",
         "passage": [
           {
-            "hint": "Avoiding open battle",
-            "bullet": "General Giap avoided pitched battles → denied superior US bombers and artillery massed targets"
+            "hint": "Peasant disguise and ambushes",
+            "bullet": "General Vo Nguyen Giap avoided set-piece battles → Vietcong wore plain peasant clothes, ambushed patrols, and melted back into villages"
           },
           {
-            "hint": "Close-quarters range",
-            "bullet": "Guerrillas 'hung onto US belt buckles' in ambushes → airstrikes risked killing American troops"
+            "hint": "Hanging on US belt buckles",
+            "bullet": "Guerrillas fought within metres of US infantrymen → stopped American pilots dropping bombs or napalm near their own troops"
           },
           {
-            "hint": "Civilian clothing cover",
-            "bullet": "Insurgents broke contact quickly and blended into peasant villages or jungle → frustrated US patrols"
+            "hint": "Winning rural peasant support",
+            "bullet": "Following Ho Chi Minh’s strict code to respect villagers and help with harvests → turned the jungle into an exhausting war without front lines"
           }
         ],
         "context": [
@@ -2332,37 +2330,37 @@
         ],
         "stems": [
           {
-            "badge": "ASYMMETRIC STRATEGY",
-            "stem": "Confronting overwhelming US firepower, General ____________ rejected open pitched battles in favour of concealed..."
+            "badge": "INVISIBLE ENEMY",
+            "stem": "Under General ____________, Vietcong fighters avoided open battles by wearing ____________ and blending back into villages after ambushes."
           },
           {
-            "badge": "CLOSE ENGAGEMENT",
-            "stem": "By 'hanging onto ____________', guerrillas fought so close to US soldiers that artillery or napalm..."
+            "badge": "BLUNTING AIRPOWER",
+            "stem": "By ____________ during close-quarters firefights, guerrillas stopped US jets from dropping ____________ near American infantry."
           },
           {
-            "badge": "ELUSIVE ENEMY",
-            "stem": "Lacking identifiable uniforms, insurgents struck suddenly before vanishing seamlessly into ____________ or dense jungle."
+            "badge": "VILLAGE CODE",
+            "stem": "Following Ho Chi Minh’s rule to ____________ and help with harvests gave the Vietcong vital shelter in a war without ____________."
           }
         ],
-        "watch_out": "General Vo Nguyen Giap directed North Vietnam's overall strategy—his doctrine used patient close-quarters ambushes to neutralise American air superiority.",
-        "prose_hash": "5a835e1d21",
-        "prose_fp": "e5a93ff9",
-        "question_hash": "8ddc3ea00b"
+        "watch_out": "Vietcong guerrilla tactics were not random hit-and-run raids—they were a disciplined strategy designed specifically to cancel out superior US airpower and artillery.",
+        "prose_fp": "2711ca9a"
       },
       {
         "stage": 2,
+        "prose_hash": "6b35aa45d7",
+        "question_hash": "dd41f8ac3e",
         "passage": [
           {
-            "hint": "Underground sanctuaries",
-            "bullet": "250km multi-tiered Cu Chi tunnels housed hospitals and supply rooms → sheltered fighters from bombing"
+            "hint": "Cu Chi underground network",
+            "bullet": "To survive B-52 raids, Vietcong dug 250 kilometres of multi-level tunnels at Cu Chi → hid kitchens, workshops, clinics, and command rooms"
           },
           {
-            "hint": "Hidden jungle traps",
-            "bullet": "Excrement-coated bamboo punji spikes and tripwire shells → caused over ten percent of US casualties"
+            "hint": "Deadly concealed booby traps",
+            "bullet": "Along jungle tracks, guerrillas planted tripwire grenades, mines, and waste-smeared bamboo punji traps → caused severe infection and maiming"
           },
           {
-            "hint": "Psychological strain",
-            "bullet": "Unseen attackers and lethal pitfalls bred relentless paranoia → drained young conscripts' combat morale"
+            "hint": "Crushing US troop morale",
+            "bullet": "Hidden mines and traps caused over ten percent of US casualties → left nineteen-year-old draftees terrified of every footstep on patrol"
           }
         ],
         "context": [
@@ -2377,22 +2375,20 @@
         ],
         "stems": [
           {
-            "badge": "SUBTERRANEAN BASE",
-            "stem": "Beneath ____________ outside Saigon, a 250km network of blast-proof tunnels hid Vietcong hospitals and supplies."
+            "badge": "UNDERGROUND SHELTER",
+            "stem": "Outside Saigon at ____________, Vietcong fighters built ____________ kilometres of hidden tunnels holding clinics, kitchens, and workshops."
           },
           {
-            "badge": "LETHAL TRAPS",
-            "stem": "Infected ____________ and rigged unexploded shells inflicted over ____________ of all American battlefield casualties."
+            "badge": "CONCEALED TRAPS",
+            "stem": "Guerrillas lined jungle paths with tripwire grenades, mines, and ____________ smeared with waste to cause ____________."
           },
           {
-            "badge": "PARANOIA IN CONSCRIPTS",
-            "stem": "Dreading every jungle step against an unseen enemy inflicted severe ____________ on young infantrymen."
+            "badge": "PSYCHOLOGICAL TOLL",
+            "stem": "Inflicting over ____________ of American casualties, hidden booby traps eroded morale among young ____________ on patrol."
           }
         ],
-        "watch_out": "Booby traps were designed to wound rather than simply kill—one maimed soldier tied down medics, helicopters, and the whole patrol.",
-        "prose_hash": "267a55e141",
-        "prose_fp": "c5627ec3",
-        "question_hash": "dd41f8ac3e"
+        "watch_out": "Cu Chi tunnels were far more than hiding holes—they were self-contained underground bases that let guerrillas survive B-52 bombing and launch surprise attacks.",
+        "prose_fp": "e7306006"
       },
       {
         "stage": 3,
@@ -2435,8 +2431,8 @@
           }
         ],
         "watch_out": "The Ho Chi Minh Trail was NOT one single road—it was a sprawling web of jungle paths, bridges, and truck routes.",
-        "prose_hash": "38247a47a8",
-        "prose_fp": "fca7ba5c",
+        "prose_hash": "1e70036ab7",
+        "prose_fp": "7915268c",
         "question_hash": "7086658414"
       },
       {
@@ -2480,24 +2476,26 @@
           }
         ],
         "watch_out": "Keep the two chemicals distinct in exams: Agent Orange was a dioxin herbicide defoliant, while napalm was petroleum incendiary jelly.",
-        "prose_hash": "35bb62243c",
-        "prose_fp": "9eb4fb0f",
+        "prose_hash": "c0bb645068",
+        "prose_fp": "550831f1",
         "question_hash": "44360dbc12"
       },
       {
         "stage": 5,
+        "prose_hash": "e6deb74961",
+        "question_hash": "ab0b097e74",
         "passage": [
           {
-            "hint": "Helicopter village raids",
-            "bullet": "Air-mobile platoons conducted 'Zippo' raids → burned thatched peasant huts and village rice caches"
+            "hint": "Helicopter Search and Destroy",
+            "bullet": "Westmoreland’s attrition strategy landed Huey platoons by suspected hamlets → frustrated troops burned thatched homes and rice on Zippo missions"
           },
           {
-            "hint": "Flawed attrition metric",
-            "bullet": "Measuring progress by enemy body counts rather than territory → encouraged fabricated tolls and civilian deaths"
+            "hint": "Flawed body-count metric",
+            "bullet": "Because remote hills were abandoned after raids, commanders judged success by enemy body counts → encouraged false figures and reckless civilian killing"
           },
           {
-            "hint": "Displaced peasant anger",
-            "bullet": "Aggressive sweeps failed to break communist resolve → drove angry homeless villagers into Vietcong ranks"
+            "hint": "Alienating rural villagers",
+            "bullet": "Herding displaced families into camps and burning ancestral homes → drove angry rural survivors directly into the arms of the Vietcong"
           }
         ],
         "context": [
@@ -2517,38 +2515,38 @@
         "stems": [
           {
             "badge": "ZIPPO RAIDS",
-            "stem": "Inserted deep into rural provinces by ____________, US patrols set thatched huts ablaze during..."
+            "stem": "Under General Westmoreland’s ____________ strategy, helicopter-borne platoons frequently burned suspected villages and rice stores during ____________."
           },
           {
-            "badge": "BODY-COUNT FLAW",
-            "stem": "Using ____________ as the primary measure of success incentivised officers to inflate figures and..."
+            "badge": "BODY-COUNT PRESSURE",
+            "stem": "Measuring success by the daily ____________ rather than held territory encouraged ____________ and reckless attacks on civilians."
           },
           {
-            "badge": "COUNTERPRODUCTIVE WAR",
-            "stem": "Destroying ancestral homes failed to crush the insurgency, instead driving ____________ directly toward the Vietcong."
+            "badge": "WINNING ENEMIES",
+            "stem": "Every burned hamlet produced a Pentagon statistic while pushing grieving ____________ to support ____________."
           }
         ],
-        "watch_out": "Search and Destroy sought attrition rather than permanent occupation—once US helicopters flew back to base, Vietcong fighters routinely retook the area.",
-        "prose_hash": "2b04b6cc7b",
-        "prose_fp": "21aa0f06",
-        "question_hash": "ab0b097e74"
+        "watch_out": "Search and Destroy missions killed many insurgents, but burning homes and chasing body counts destroyed US efforts to win rural Vietnamese support.",
+        "prose_fp": "353824dd"
       }
     ],
     "lesson_3_4": [
       {
         "stage": 1,
+        "prose_hash": "ffacb112b4",
+        "question_hash": "b83b561710",
         "passage": [
           {
-            "hint": "Holiday truce broken",
-            "bullet": "80,000 communist fighters broke the January 1968 Lunar New Year truce → shattered victory claims"
+            "hint": "Nationwide holiday surprise",
+            "bullet": "During the 30 January 1968 Tet truce, 80,000 communist troops struck over 100 cities and bases → caught US intelligence completely off guard"
           },
           {
-            "hint": "Nationwide urban targets",
-            "bullet": "Coordinated surprise attacks struck over one hundred South Vietnamese cities, towns, and military bases"
+            "hint": "US Embassy and Hue battles",
+            "bullet": "Nineteen commandos fought inside the US Embassy courtyard in Saigon → bitter street combat raged for nearly four weeks in imperial Hue"
           },
           {
-            "hint": "Saigon compound breach",
-            "bullet": "Nineteen commandos battled inside the US Embassy in Saigon for six hours → stunned TV viewers"
+            "hint": "Psychological shock in America",
+            "bullet": "Although US and ARVN troops retook all towns and crippled Southern Vietcong ranks → stunned Americans realised victory claims were hollow"
           }
         ],
         "context": [
@@ -2564,21 +2562,19 @@
         "stems": [
           {
             "badge": "SURPRISE OFFENSIVE",
-            "stem": "Launching surprise assaults during the ____________ truce, eighty thousand fighters attacked over ____________ across South Vietnam."
+            "stem": "On 30 January 1968, ____________ communist troops broke the Tet truce to strike more than ____________ South Vietnamese cities and bases."
           },
           {
-            "badge": "EMBASSY SIEGE",
-            "stem": "Colour television footage of commandos fighting inside the ____________ in Saigon shocked families nationwide."
+            "badge": "SYMBOLIC TARGETS",
+            "stem": "Televised fighting inside the ____________ courtyard and four weeks of street battles in ____________ shocked viewers back home."
           },
           {
-            "badge": "SHATTERED ILLUSIONS",
-            "stem": "Coming right after assurances that victory was close, Tet obliterated ____________ in official military briefings."
+            "badge": "POLITICAL DEFEAT",
+            "stem": "Even though the ____________ suffered heavy military losses, Tet shattered Washington’s claims that ____________ was within reach."
           }
         ],
-        "watch_out": "Always distinguish military outcome from political impact: Tet crippled Vietcong strength militarily, yet dealt a fatal blow to US domestic support.",
-        "prose_hash": "3184a165a0",
-        "prose_fp": "58d047c5",
-        "question_hash": "b83b561710"
+        "watch_out": "Separate military and political results carefully: Tet was a heavy military setback for the Vietcong, yet a decisive psychological defeat for Washington.",
+        "prose_fp": "a7f0511c"
       },
       {
         "stage": 2,
@@ -2621,24 +2617,26 @@
           }
         ],
         "watch_out": "The 'Credibility Gap' describes public distrust caused by the gulf between optimistic White House statements and grim television war reporting.",
-        "prose_hash": "05505255b9",
-        "prose_fp": "221710da",
+        "prose_hash": "0386480cc4",
+        "prose_fp": "a957dfdd",
         "question_hash": "c68b22da14"
       },
       {
         "stage": 3,
+        "prose_hash": "038d077e4a",
+        "question_hash": "dee7a279fe",
         "passage": [
           {
-            "hint": "March 1968 speech",
-            "bullet": "Broken by Tet's political fallout, Johnson left the 1968 presidential race and curbed northern bombing"
+            "hint": "Johnson quits 1968 race",
+            "bullet": "Shaken by Eugene McCarthy’s strong New Hampshire vote on 31 March 1968 → Johnson halted bombing above the 20th parallel and withdrew from re-election"
           },
           {
-            "hint": "Allied self-defence shift",
-            "bullet": "Elected promising 'peace with honour', Nixon's Doctrine required Asian allies to supply ground troops"
+            "hint": "Nixon Doctrine on Guam",
+            "bullet": "Winning in 1968 on Peace with Honour, Nixon unveiled the July 1969 Nixon Doctrine → told Asian allies to supply their own ground troops"
           },
           {
-            "hint": "Phased troop cuts",
-            "bullet": "Nixon cut US forces from 543,000 in early 1969 below 156,000 by late 1971"
+            "hint": "Phased US troop pullouts",
+            "bullet": "Backing Saigon with US weapons and airpower instead of infantry → cut American forces from 543,000 in early 1969 to under 156,000 by late 1971"
           }
         ],
         "context": [
@@ -2653,37 +2651,37 @@
         ],
         "stems": [
           {
-            "badge": "JOHNSON STEPS ASIDE",
-            "stem": "Stunned after Tet shattered his support, Lyndon Johnson announced on 31 March 1968 that ____________."
+            "badge": "PRESIDENTIAL EXIT",
+            "stem": "After anti-war rival ____________ polled strongly in New Hampshire, President Johnson announced a partial ____________ and quit the 1968 race."
           },
           {
             "badge": "NIXON DOCTRINE",
-            "stem": "Pledging '____________', President Nixon declared that Asian allies must provide their own ____________ for defence."
+            "stem": "Elected promising ____________, Richard Nixon declared on Guam in 1969 that Asian allies must provide their own ____________."
           },
           {
             "badge": "TROOP DRAWDOWN",
-            "stem": "To defuse domestic anti-war protests, Washington reduced US troops from ____________ in 1969 below 156,000."
+            "stem": "Through phased withdrawals, Nixon reduced US troop numbers from ____________ in early 1969 to fewer than ____________ by late 1971."
           }
         ],
-        "watch_out": "Johnson announced he would not seek re-election in March 1968—actual phased US troop withdrawals began under Nixon in 1969.",
-        "prose_hash": "c04f225d9d",
-        "prose_fp": "13774cd8",
-        "question_hash": "dee7a279fe"
+        "watch_out": "Nixon’s troop pullouts did NOT mean immediate surrender—he aimed for Peace with Honour by keeping Saigon alive with US weapons and airpower.",
+        "prose_fp": "a565f51c"
       },
       {
         "stage": 4,
+        "prose_hash": "7de24eede1",
+        "question_hash": "861f3bf3e8",
         "passage": [
           {
-            "hint": "Handing over combat",
-            "bullet": "Vietnamisation handed frontline ground fighting to the ARVN backed by US airpower, weapons, and training"
+            "hint": "Vietnamisation and ARVN flaws",
+            "bullet": "Vietnamisation expanded Saigon’s ARVN past one million troops → yet corrupt officers, ghost soldiers, and desertions crippled 1970 Cambodia and 1971 Laos raids"
           },
           {
-            "hint": "Covert border raids",
-            "bullet": "Operation Menu secretly bombed communist sanctuaries in neutral Cambodia from 1969 before ground incursions"
+            "hint": "Secret bombings in Cambodia",
+            "bullet": "From March 1969, Nixon and Kissinger secretly bombed communist sanctuaries inside neutral Cambodia → widened the air war while pulling out troops"
           },
           {
-            "hint": "Calculated volatility bluff",
-            "bullet": "Nixon's 'Madman Theory' used ferocious bombing to bluff Hanoi into fearing unpredictable US escalation"
+            "hint": "1972 Easter Offensive airpower",
+            "bullet": "When North Vietnam launched its spring 1972 Easter Offensive → Nixon unleashed heavy bombing on Hanoi and Haiphong to save Saigon from collapse"
           }
         ],
         "context": [
@@ -2698,37 +2696,37 @@
         ],
         "stems": [
           {
-            "badge": "HANDING OVER WAR",
-            "stem": "While ____________ shifted ground combat onto South Vietnam's army, enduring ARVN corruption undermined its success."
+            "badge": "ARVN WEAKNESS",
+            "stem": "Although ____________ grew Saigon’s army past one million men, corruption and ____________ exposed its weakness in Cambodia and ____________."
           },
           {
-            "badge": "SECRET ESCALATION",
-            "stem": "Launching ____________ in March 1969, Nixon covertly bombed communist bases inside neutral ____________ before invading."
+            "badge": "SECRET AIR WAR",
+            "stem": "At the same time as troop pullouts, Nixon and ____________ ordered secret bombings of communist bases inside neutral ____________ from March 1969."
           },
           {
-            "badge": "MADMAN COERCION",
-            "stem": "Through his calculated '____________', Nixon hoped heavy aerial attacks would intimidate Hanoi into negotiating."
+            "badge": "AIRPOWER RESCUE",
+            "stem": "When North Vietnam launched the 1972 ____________, Nixon relied on heavy bombing of ____________ and Haiphong to save Saigon."
           }
         ],
-        "watch_out": "Vietnamisation shrank US ground troop numbers inside South Vietnam, yet Nixon simultaneously widened the war geographically into Cambodia and Laos.",
-        "prose_hash": "57f5dbb892",
-        "prose_fp": "84610208",
-        "question_hash": "23f35bf9fd"
+        "watch_out": "Nixon did not simply wind down the war—as he withdrew US ground troops under Vietnamisation, he secretly expanded bombing into neutral Cambodia.",
+        "prose_fp": "84eba97b"
       },
       {
         "stage": 5,
+        "prose_hash": "44a96ab74e",
+        "question_hash": "5ef8418e50",
         "passage": [
           {
-            "hint": "Abandoned war purpose",
-            "bullet": "Conscripts knew America was leaving Vietnam → refused to die as the last casualties"
+            "hint": "Demoralised late-war conscripts",
+            "bullet": "After 30,000 troops invaded Cambodia in April 1970, steady pullouts wrecked morale → few nineteen-year-old draftees wanted to die last in a leaving war"
           },
           {
-            "hint": "Drug use and refusals",
-            "bullet": "Widespread drug abuse and racial tensions fuelled hundreds of documented combat refusals in field units"
+            "hint": "Heroin and combat refusals",
+            "bullet": "Cheap heroin spread through base camps alongside flaring racial tensions → rifle squads staged hundreds of open combat refusals on patrol"
           },
           {
-            "hint": "Attacks on officers",
-            "bullet": "Over 800 'fragging' grenade assaults targeted officers ordering risky patrols → destroyed army discipline"
+            "hint": "Fragging aggressive officers",
+            "bullet": "Bitter draftees rolled live grenades into officers’ tents → military police investigated over 800 fragging cases between 1969 and 1972"
           }
         ],
         "context": [
@@ -2743,22 +2741,20 @@
         ],
         "stems": [
           {
-            "badge": "LOST PURPOSE",
-            "stem": "Knowing Washington was withdrawing troops, young conscripts refused to risk death, triggering widespread ____________."
+            "badge": "MORALE COLLAPSE",
+            "stem": "Following the April 1970 ____________ invasion, steady US withdrawals left remaining draftees unwilling to be the ____________ killed."
           },
           {
-            "badge": "UNIT BREAKDOWN",
-            "stem": "Rampant ____________ abuse and racial tensions combined with hundreds of ____________ in dangerous combat zones."
+            "badge": "DISCIPLINE BREAKDOWN",
+            "stem": "Inside late-war base camps, cheap ____________, racial tensions, and hundreds of ____________ showed military discipline was crumbling."
           },
           {
             "badge": "FRAGGING CRISIS",
-            "stem": "Military investigators recorded over eight hundred ____________ cases where mutinous troops rolled grenades at..."
+            "stem": "Between 1969 and 1972, military police investigated over ____________ cases of ____________ against aggressive officers ordering risky patrols."
           }
         ],
-        "watch_out": "'Fragging' refers to mutinous US soldiers attacking their own officers with fragmentation grenades—never misdescribe it as a Vietcong tactic.",
-        "prose_hash": "5732e5959b",
-        "prose_fp": "5e47ee2d",
-        "question_hash": "5ef8418e50"
+        "watch_out": "America’s army in Vietnam did not collapse because of a single battlefield defeat—steady pullouts convinced draftees the war was pointless, wrecking discipline from within.",
+        "prose_fp": "48cf4d51"
       }
     ],
     "lesson_4_1": [
@@ -2803,28 +2799,26 @@
           }
         ],
         "watch_out": "Television did not oppose the war from day one—coverage grew sharply critical from 1968 after Tet shattered official victory claims.",
-        "prose_hash": "ad3bd7ad0f",
-        "prose_fp": "bb397c69",
+        "prose_hash": "987fee6fb8",
+        "prose_fp": "113e89d7",
         "question_hash": "9200ef4a9f"
       },
       {
         "stage": 2,
+        "prose_hash": "ce2b9b1025",
+        "question_hash": "446cf15752",
         "passage": [
           {
-            "hint": "Class and race skew",
-            "bullet": "College deferments shielded affluent youths → forced working-class Black and Hispanic conscripts into combat"
+            "hint": "Unfair college deferments",
+            "bullet": "Selective Service drafted over two million men from 1964 to 1973 → wealthy white students escaped through college deferments while working-class and Black youths fought"
           },
           {
-            "hint": "Campus card burnings",
-            "bullet": "Student movements staged defiant draft-card burnings across hundreds of universities as US deaths climbed"
+            "hint": "Campus movement and burnings",
+            "bullet": "Led by Students for a Democratic Society, campuses held teach-ins, Washington marches, and public draft card burnings outside federal courthouses"
           },
           {
-            "hint": "Exile abroad",
-            "bullet": "Over thirty thousand draft-age American men fled to Canada and Sweden to escape conscription"
-          },
-          {
-            "hint": "Champion's moral refusal",
-            "bullet": "Heavyweight champion Muhammad Ali refused military induction on religious and moral grounds → inspired youth"
+            "hint": "Fleeing conscription abroad",
+            "bullet": "Refusing to fight an unpopular jungle war → more than 30,000 draft-age men crossed into Canada and Sweden to escape conscription"
           }
         ],
         "context": [
@@ -2839,22 +2833,20 @@
         ],
         "stems": [
           {
-            "badge": "SELECTIVE SERVICE BIAS",
-            "stem": "Because affluent youths escaped conscription through ____________, jungle combat fell heavily on ____________ men."
+            "badge": "CLASS INEQUALITY",
+            "stem": "Because wealthy students escaped the ____________ through ____________, working-class and Black youths bore a heavy share of combat deaths."
           },
           {
-            "badge": "YOUTH RESISTANCE",
-            "stem": "Across university campuses, activists staged ____________ protests while thirty thousand draft-age men fled to..."
+            "badge": "STUDENT PROTESTS",
+            "stem": "Led by ____________, university protesters staged all-night teach-ins, marches on Washington, and public ____________ rallies."
           },
           {
-            "badge": "HIGH-PROFILE STAND",
-            "stem": "Risking prison and his heavyweight title, ____________ refused induction and inspired nationwide anti-draft defiance."
+            "badge": "DRAFT RESISTANCE",
+            "stem": "Rather than serve in Vietnam, more than ____________ young American men fled abroad to ____________ and Sweden."
           }
         ],
-        "watch_out": "Roughly two-thirds of US troops in Vietnam were volunteers, yet Selective Service deferments made conscription glaringly unequal across social classes.",
-        "prose_hash": "8f06a65f63",
-        "prose_fp": "dcee37ee",
-        "question_hash": "446cf15752"
+        "watch_out": "Most anti-war protest before 1968 was fuelled by unfairness in the draft system—working-class families resented that college deferments shielded middle-class students.",
+        "prose_fp": "ad13076f"
       },
       {
         "stage": 3,
@@ -2897,8 +2889,8 @@
           }
         ],
         "watch_out": "Keep the two dates clear: the My Lai massacre took place in March 1968, but voters only learned about it in November 1969.",
-        "prose_hash": "30734f4aae",
-        "prose_fp": "523a1d7c",
+        "prose_hash": "6f4d23c339",
+        "prose_fp": "1608f6fb",
         "question_hash": "0033ff9f1e"
       },
       {
@@ -2942,15 +2934,15 @@
           }
         ],
         "watch_out": "Kent State protesters were reacting specifically to Nixon's April 1970 invasion of Cambodia—having believed the war was winding down.",
-        "prose_hash": "7f0837fc01",
-        "prose_fp": "37d0e6ac",
+        "prose_hash": "ff23b7707b",
+        "prose_fp": "89075e0a",
         "question_hash": "c445396af1"
       },
       {
         "stage": 5,
         "passage": [
           {
-            "hint": "Leaked Defense study",
+            "hint": "Leaked Pentagon study",
             "bullet": "Analyst Daniel Ellsberg leaked the 7,000-page classified Pentagon Papers to The New York Times in 1971"
           },
           {
@@ -2969,7 +2961,7 @@
           },
           {
             "hint": "Illegal White House unit",
-            "bullet": "Obsessed with stopping leaks, Nixon created covert White House 'Plumbers' against Ellsberg → led to Watergate"
+            "bullet": "Obsessed with stopping leaks, Nixon created secret White House 'Plumbers' against Ellsberg → led to Watergate"
           }
         ],
         "stems": [
@@ -2979,7 +2971,7 @@
           },
           {
             "badge": "PRESIDENTIAL DECEPTION",
-            "stem": "Classified Defense files proved four administrations had covertly planned ____________ while publicly promising voters..."
+            "stem": "Classified Pentagon files proved four administrations had secretly planned ____________ while publicly promising voters..."
           },
           {
             "badge": "PRESS VICTORY",
@@ -2987,26 +2979,28 @@
           }
         ],
         "watch_out": "The Pentagon Papers exposed deception up to 1968 under Johnson and his predecessors—not Nixon's own secret Cambodian bombings.",
-        "prose_hash": "4ee5cb8aee",
-        "prose_fp": "1d9fc56b",
+        "prose_hash": "f4242ea5a2",
+        "prose_fp": "3e149658",
         "question_hash": "d67de91c8a"
       }
     ],
     "lesson_4_2": [
       {
         "stage": 1,
+        "prose_hash": "5b994b93c9",
+        "question_hash": "c73286843e",
         "passage": [
           {
-            "hint": "Post-1945 containment faith",
-            "bullet": "Shaped by World War Two and Korea, older and suburban citizens backed anti-communist containment"
+            "hint": "Cold War anti-communism",
+            "bullet": "Before 1968, opinion polls showed broad backing for containment → older voters remembered Munich appeasement, Pearl Harbor, and Korea"
           },
           {
-            "hint": "Veterans and duty",
-            "bullet": "Working-class families and veterans' groups such as the American Legion honoured military service as sacred duty"
+            "hint": "Patriotic pro-war groups",
+            "bullet": "Veterans in the American Legion and conservative students in Young Americans for Freedom held flag rallies supporting US troops overseas"
           },
           {
-            "hint": "Backlash against radicals",
-            "bullet": "Flag-burning campus demonstrators who praised Ho Chi Minh deeply insulted patriotic Middle America households"
+            "hint": "Nixon courts traditional voters",
+            "bullet": "Drawing on patriotic anti-communist values → President Nixon appealed to moderate Americans to back Vietnamisation against noisy campus protesters"
           }
         ],
         "context": [
@@ -3021,22 +3015,20 @@
         ],
         "stems": [
           {
-            "badge": "COLD WAR CONSENSUS",
-            "stem": "Steeped in memories of World War Two and Korea, ____________ believed stopping communism in Asia..."
+            "badge": "COLD WAR MEMORY",
+            "stem": "Rooted in fear of ____________, older voters who remembered ____________ and Korea backed stopping communist expansion in Southeast Asia."
           },
           {
-            "badge": "PATRIOTIC DUTY",
-            "stem": "Supported by veterans' organisations such as the ____________, working-class families viewed military service as..."
+            "badge": "PATRIOTIC GROUPS",
+            "stem": "Veterans’ organisations like ____________ and conservative campus groups such as ____________ held flag rallies to back US troops."
           },
           {
-            "badge": "ANGER AT DISSENT",
-            "stem": "Watching student radicals burn flags and praise ____________ outraged citizens whose sons were serving abroad."
+            "badge": "POLITICAL APPEAL",
+            "stem": "Once in the White House, President ____________ tapped traditional patriotism to win moderate support for ____________."
           }
         ],
-        "watch_out": "Never assume television protests represented everyone—millions of traditional voters despised student demonstrators even more than they disliked the war.",
-        "prose_hash": "0f755909a2",
-        "prose_fp": "303b352d",
-        "question_hash": "c73286843e"
+        "watch_out": "Do not assume all young people opposed the war or that most Americans backed student marchers—polls before 1968 showed strong anti-communist support.",
+        "prose_fp": "1c986193"
       },
       {
         "stage": 2,
@@ -3079,8 +3071,8 @@
           }
         ],
         "watch_out": "Nixon's 'Silent Majority' were NOT voting for endless war—they backed his promise of an orderly, honourable withdrawal rather than humiliating retreat.",
-        "prose_hash": "6d7829dcdc",
-        "prose_fp": "1bfc4e8a",
+        "prose_hash": "cdc47eb444",
+        "prose_fp": "b6a0e541",
         "question_hash": "d845758175"
       },
       {
@@ -3124,24 +3116,26 @@
           }
         ],
         "watch_out": "Notice the tight May 1970 timeline: just four days after Kent State shut campuses, Manhattan hard hats marched in support of Nixon.",
-        "prose_hash": "3a115efe84",
-        "prose_fp": "79909c71",
+        "prose_hash": "8eaf1badd3",
+        "prose_fp": "219381a4",
         "question_hash": "7653fc05e6"
       },
       {
         "stage": 4,
+        "prose_hash": "fb47a476bc",
+        "question_hash": "b51e9be65b",
         "passage": [
           {
-            "hint": "Global credibility fears",
-            "bullet": "Southern and midwestern congressional hawks warned sudden retreat would embolden Soviet and Chinese aggression"
+            "hint": "Hawks fear domino collapse",
+            "bullet": "Southern and Midwestern congressional hawks warned quitting Saigon would dishonour fallen troops → predicted Thailand, Malaysia, and the Philippines would fall next"
           },
           {
-            "hint": "Dread of first defeat",
-            "bullet": "Lawmakers feared national humiliation from presiding over the first lost war in American history"
+            "hint": "Blue-collar resentment of students",
+            "bullet": "Working-class parents resented privileged students dodging the draft while their sons fought → cheered the 200 construction workers on Wall Street"
           },
           {
-            "hint": "Honouring fallen sons",
-            "bullet": "Backed by working-class voters who felt premature withdrawal betrayed thousands of fallen US conscripts"
+            "hint": "Class divide over patriotism",
+            "bullet": "To millions of factory and trade households → campus protesters burning flags looked like ungrateful elites insulting ordinary American GIs"
           }
         ],
         "context": [
@@ -3156,22 +3150,20 @@
         ],
         "stems": [
           {
-            "badge": "DOMINO WARNINGS",
-            "stem": "Within Congress, conservative ____________ argued that premature retreat would embolden communist powers and topple..."
+            "badge": "CONGRESSIONAL HAWKS",
+            "stem": "Pro-war lawmakers known as ____________ warned that abandoning Saigon would dishonour dead soldiers and topple ____________ under the domino theory."
           },
           {
-            "badge": "PRESTIGE AT STAKE",
-            "stem": "Gripped by the fear of ____________, lawmakers refused to preside over America's first military defeat."
+            "badge": "BLUE-COLLAR ANGER",
+            "stem": "Working-class families backed the ____________ on Wall Street because their own sons were drafted while ____________ escaped combat."
           },
           {
-            "badge": "WORKING-CLASS ALIGNMENT",
-            "stem": "Echoing patriotic blue-collar voters, hawks insisted sudden withdrawal would betray ____________ while rewarding draft-dodgers."
+            "badge": "CULTURAL CLASH",
+            "stem": "For many factory and trade households, student protesters ____________ looked like privileged elites insulting ordinary ____________."
           }
         ],
-        "watch_out": "Use exact political terms in exams: 'hawks' backed firm military action in Vietnam, whereas 'doves' pressed for rapid negotiated withdrawal.",
-        "prose_hash": "3e7f795182",
-        "prose_fp": "4f3fa4c6",
-        "question_hash": "b51e9be65b"
+        "watch_out": "Working-class hostility toward campus protesters was often driven by class resentment over unfair college deferments, not simple love of the war itself.",
+        "prose_fp": "7aebf6f5"
       },
       {
         "stage": 5,
@@ -3214,26 +3206,28 @@
           }
         ],
         "watch_out": "Nixon's 49-state landslide endorsed his winding down of US combat under 'peace with honour'—not a mandate to re-escalate ground fighting.",
-        "prose_hash": "ed86285962",
-        "prose_fp": "f9e6f17d",
+        "prose_hash": "579b56f00c",
+        "prose_fp": "08ac3558",
         "question_hash": "5a39b6a0e2"
       }
     ],
     "lesson_4_3": [
       {
         "stage": 1,
+        "prose_hash": "aad150cca2",
+        "question_hash": "7f40c2a9e1",
         "passage": [
           {
-            "hint": "Covert suburban talks",
-            "bullet": "Kissinger met North Vietnam's Le Duc Tho secretly outside Paris from 1969 without telling Saigon"
+            "hint": "Secret Paris villa talks",
+            "bullet": "With public talks deadlocked over table shapes, Henry Kissinger met Le Duc Tho secretly outside Paris from August 1969 → cut Saigon out completely"
           },
           {
-            "hint": "Northern troops retained",
-            "bullet": "October 1972 concession allowed roughly 150,000 North Vietnamese troops to keep captured southern territories"
+            "hint": "October 1972 NVA concession",
+            "bullet": "Hanoi dropped its demand to oust Thieu, while Kissinger let 150,000 NVA soldiers stay inside South Vietnam → traded Saigon’s safety for a deal"
           },
           {
-            "hint": "One-sided US exit",
-            "bullet": "All US combat forces would depart while NVA divisions remained inside South Vietnam → doomed Saigon"
+            "hint": "Paving Saigon’s 1975 fall",
+            "bullet": "Leaving Northern regiments inside Southern territory after US departure → gave Hanoi ready-made staging bases for the 1975 Fall of Saigon"
           }
         ],
         "context": [
@@ -3248,22 +3242,20 @@
         ],
         "stems": [
           {
-            "badge": "BACK-CHANNEL TALKS",
-            "stem": "Meeting covertly in a Parisian suburb behind Saigon's back, ____________ and ____________ negotiated breakthrough terms."
+            "badge": "SECRET DIPLOMACY",
+            "stem": "Bypassing deadlocked public talks in August 1969, ____________ met North Vietnam’s ____________ secretly in Paris without informing Saigon."
           },
           {
-            "badge": "CRUCIAL CONCESSION",
-            "stem": "In October 1972 Kissinger agreed that roughly ____________ North Vietnamese troops could stay inside South Vietnam."
+            "badge": "FATAL CONCESSION",
+            "stem": "In October 1972, Kissinger agreed that ____________ North Vietnamese troops could stay inside ____________ after US forces withdrew."
           },
           {
-            "badge": "FATAL IMBALANCE",
-            "stem": "Withdrawing all American forces while leaving Northern divisions in place sealed ____________ long-term military fate."
+            "badge": "LONG-TERM COST",
+            "stem": "Allowing Northern regiments to remain in South Vietnam undermined Saigon’s survival and paved the way for the ____________ in 1975."
           }
         ],
-        "watch_out": "Previously Washington demanded mutual withdrawal—allowing 150,000 NVA troops to stay in the South broke the deadlock at Saigon's expense.",
-        "prose_hash": "beb95be7b3",
-        "prose_fp": "143d571e",
-        "question_hash": "7f40c2a9e1"
+        "watch_out": "The Paris talks did NOT force North Vietnamese troops out of South Vietnam—letting 150,000 NVA soldiers remain was the fatal flaw that doomed Saigon.",
+        "prose_fp": "466155fe"
       },
       {
         "stage": 2,
@@ -3301,13 +3293,13 @@
             "stem": "Unleashing Operation ____________ in December 1972, B-52 bombers dropped twenty thousand tons on ____________."
           },
           {
-            "badge": "COERCED SIGNATURES",
+            "badge": "FORCED SIGNATURES",
             "stem": "Eleven days of bombing drove Hanoi back to talks while demonstrating US firepower to ____________."
           }
         ],
         "watch_out": "Operation Linebacker II—the December 1972 Christmas Bombings—aimed to force signature of a withdrawal treaty, not conquer North Vietnam.",
-        "prose_hash": "c83156098f",
-        "prose_fp": "34078262",
+        "prose_hash": "c2a0557e19",
+        "prose_fp": "c74b03b3",
         "question_hash": "1a51c0d6fa"
       },
       {
@@ -3351,24 +3343,26 @@
           }
         ],
         "watch_out": "The January 1973 Paris Peace Accords ended direct US involvement, NOT the Vietnam War—Vietnamese forces fought on until April 1975.",
-        "prose_hash": "e81f646e81",
-        "prose_fp": "ded08f80",
+        "prose_hash": "ab6f9cc68a",
+        "prose_fp": "ad65595b",
         "question_hash": "a266adbd4a"
       },
       {
         "stage": 4,
+        "prose_hash": "4cd0b45935",
+        "question_hash": "9541e88e98",
         "passage": [
           {
-            "hint": "Saigon command closed",
-            "bullet": "Final US combat troops departed on 29 March 1973 → deactivated America's Saigon military command"
+            "hint": "Final US troops depart",
+            "bullet": "General Frederick Weyand folded the command colours on 29 March 1973 → ended combat service by over 2.7 million Americans in Vietnam"
           },
           {
-            "hint": "Blood and treasure toll",
-            "bullet": "2.7 million served with 58,220 dead, 300,000 wounded, and 168 billion dollars spent without victory"
+            "hint": "Immense human and financial cost",
+            "bullet": "The war cost 58,220 US dead, 300,000 wounded, and 168 billion dollars → fuelled stubborn 1970s inflation across the American economy"
           },
           {
-            "hint": "Face-saving time gap",
-            "bullet": "Nixon and Kissinger sought a cynical 'decent interval' before Saigon fell → left South Vietnam isolated"
+            "hint": "Decent interval leaves Saigon alone",
+            "bullet": "With Northern troops still in the South, White House tapes suggest Nixon accepted a decent interval → hoped Saigon would survive briefly to spare US blame"
           }
         ],
         "context": [
@@ -3383,37 +3377,37 @@
         ],
         "stems": [
           {
-            "badge": "WAR COST",
-            "stem": "Deactivating its Saigon command on 29 March 1973, America exited after ____________ deaths and $168 billion spent."
+            "badge": "FINAL DEPARTURE",
+            "stem": "On 29 March 1973, the last US combat troops left ____________, ending a war in which over ____________ Americans had served."
+          },
+          {
+            "badge": "STAGGERING COST",
+            "stem": "America paid a heavy price of ____________ dead, 300,000 wounded, and ____________ spent, worsening 1970s inflation."
           },
           {
             "badge": "DECENT INTERVAL",
-            "stem": "Declassified tapes confirm Nixon and Kissinger calculated a '____________' so Saigon's fall wouldn't look immediate."
-          },
-          {
-            "badge": "ISOLATED ALLY",
-            "stem": "Deprived of direct American bombers and ground troops, South Vietnam stood alone against ____________."
+            "stem": "Leaving Saigon exposed to Northern troops, Nixon and Kissinger privately hoped for a ____________ to avoid immediate ____________."
           }
         ],
-        "watch_out": "Declassified White House tapes show 'decent interval' meant buying a face-saving pause between US exit and Saigon's likely collapse.",
-        "prose_hash": "ab0a1a372d",
-        "prose_fp": "13d52e48",
-        "question_hash": "9541e88e98"
+        "watch_out": "US combat troops left in March 1973, two full years before Saigon fell in April 1975—do not merge the troop pullout and the Fall of Saigon into one year.",
+        "prose_fp": "bc7273fd"
       },
       {
         "stage": 5,
+        "prose_hash": "c8f768d8da",
+        "question_hash": "d9fbb0e7a1",
         "passage": [
           {
-            "hint": "Forty-eight-hour notice",
-            "bullet": "War Powers Act required presidents to notify Congress within forty-eight hours of deploying combat forces"
+            "hint": "Congress curbs war-making",
+            "bullet": "Watergate and secret Cambodia bombings spurred Congress to pass the November 1973 War Powers Act → required 48-hour notice of foreign troop deployments"
           },
           {
-            "hint": "Sixty-day pullout clock",
-            "bullet": "Mandated withdrawing US troops within sixty days unless Congress explicitly authorised continued hostilities"
+            "hint": "Strict sixty-day withdrawal cap",
+            "bullet": "Without formal congressional approval, all US combat troops had to withdraw within sixty days → ended open-ended undeclared presidential wars"
           },
           {
-            "hint": "Presidential veto overridden",
-            "bullet": "Congress overrode Nixon's veto on 7 November 1973 → curbed unchecked executive war-making power"
+            "hint": "Overriding Nixon’s veto",
+            "bullet": "Nixon vetoed the Act as an unconstitutional limit, yet lawmakers passed a veto override → locked the legal door against re-entering Vietnam"
           }
         ],
         "context": [
@@ -3428,22 +3422,20 @@
         ],
         "stems": [
           {
-            "badge": "REPORTING RULE",
-            "stem": "Determined to stop future undeclared wars, Congress required presidents to notify lawmakers within ____________."
+            "badge": "CONSTITUTIONAL CHECK",
+            "stem": "Passed in November 1973 after Watergate and Cambodia revelations, the ____________ forced presidents to notify Congress within ____________ of deploying troops."
           },
           {
-            "badge": "WITHDRAWAL LIMIT",
-            "stem": "Without formal congressional approval, the War Powers Act compelled troop withdrawal within ____________."
+            "badge": "SIXTY-DAY LIMIT",
+            "stem": "Unless Congress voted formal approval, the new law required all US combat forces to withdraw within ____________."
           },
           {
-            "badge": "REVERSING TONKIN",
-            "stem": "Overriding Nixon's veto in November 1973 directly reversed the 'blank check' handed over in ____________."
+            "badge": "VETO OVERRIDE",
+            "stem": "When President Nixon vetoed the measure, Congress passed a ____________, reversing the blank cheque granted at ____________."
           }
         ],
-        "watch_out": "Contrast 1964 and 1973 directly in essays: the Gulf of Tonkin Resolution surrendered war powers, while the War Powers Act reclaimed them.",
-        "prose_hash": "55eb60408b",
-        "prose_fp": "da2b9517",
-        "question_hash": "d9fbb0e7a1"
+        "watch_out": "The War Powers Act did NOT ban presidents from sending troops abroad completely—it required 48-hour notice and congressional approval within sixty days.",
+        "prose_fp": "912bb885"
       }
     ],
     "lesson_4_4": [
@@ -3488,24 +3480,26 @@
           }
         ],
         "watch_out": "Remember the presidential handover: Nixon resigned in August 1974 over Watergate, so Gerald Ford was president when Saigon collapsed in 1975.",
-        "prose_hash": "550ace956a",
-        "prose_fp": "dcc2da8b",
+        "prose_hash": "b860a05085",
+        "prose_fp": "f4a346e6",
         "question_hash": "bc4713cca3"
       },
       {
         "stage": 2,
+        "prose_hash": "fde3cd3d85",
+        "question_hash": "add3f3b373",
         "passage": [
           {
-            "hint": "Embassy rooftop airlift",
-            "bullet": "With Saigon airport shelled, Operation Frequent Wind lifted 7,000 Americans and allies from rooftops offshore"
+            "hint": "Operation Frequent Wind airlift",
+            "bullet": "With 18 Northern divisions shelling Saigon on 29–30 April 1975, US Marine helicopters flew 19 chaotic hours → lifted over 7,000 Americans and allies offshore"
           },
           {
-            "hint": "Palace gates breached",
-            "bullet": "North Vietnamese tanks smashed through Saigon's Independence Palace gates on 30 April 1975"
+            "hint": "Tank 390 breaches Palace",
+            "bullet": "Before noon on 30 April 1975, North Vietnamese Tank 390 smashed the Presidential Palace gates → forced unconditional surrender and communist reunification"
           },
           {
-            "hint": "Unconditional surrender",
-            "bullet": "President Duong Van Minh surrendered unconditionally → reunified Vietnam under communist rule"
+            "hint": "Defeat and Vietnam Syndrome",
+            "bullet": "Vietnam united as the Socialist Republic of Vietnam → ended two decades of US intervention in defeat and lasting Vietnam Syndrome"
           }
         ],
         "context": [
@@ -3520,41 +3514,37 @@
         ],
         "stems": [
           {
-            "badge": "FINAL EVACUATION",
-            "stem": "As eighteen Northern divisions encircled Saigon on 29 April 1975, Marine helicopters launched ____________ to..."
+            "badge": "ROOFTOP EVACUATION",
+            "stem": "On 29–30 April 1975, ____________ lifted over seven thousand Americans and Vietnamese allies by helicopter to ____________."
           },
           {
             "badge": "FALL OF SAIGON",
-            "stem": "Crashing through the gates of ____________ on 30 April, North Vietnamese tanks forced President Minh's surrender."
+            "stem": "On 30 April 1975, North Vietnamese ____________ crashed through the Presidential Palace gates, reuniting Vietnam as the ____________."
           },
           {
-            "badge": "REUNIFIED NATION",
-            "stem": "Ending two decades of US containment failure, the country was reunified as the ____________."
+            "badge": "LASTING LEGACY",
+            "stem": "Ending twenty years of intervention by an army averaging just ____________ years old, defeat left America scarred by ____________."
           }
         ],
-        "watch_out": "Distinguish March 1973 from April 1975: US combat troops left in 1973, whereas Frequent Wind evacuated embassy staff and vulnerable allies.",
-        "prose_hash": "b8510e842b",
-        "prose_fp": "8ddbee9d",
-        "question_hash": "add3f3b373"
+        "watch_out": "Saigon fell to conventional North Vietnamese army divisions and tanks in April 1975—not to a small Vietcong guerrilla uprising.",
+        "prose_fp": "3c184cc2"
       },
       {
         "stage": 3,
+        "prose_hash": "d20e583b11",
+        "question_hash": "4797bf8906",
         "passage": [
           {
-            "hint": "Sacrifice for reunification",
-            "bullet": "Vietnamese revolutionary nationalism framed fighting as anti-colonial liberation → absorbed over one million deaths unbroken"
+            "hint": "Generational will to endure",
+            "bullet": "Unlike US draftees counting twelve-month tours, Vietnamese communists fought for independence and reunification → absorbed over one million dead without surrendering"
           },
           {
-            "hint": "Jungle guerrilla skill",
-            "bullet": "Ho Chi Minh's vision paired with Vietcong ambushes, tunnels, and traps → blunted US technology"
+            "hint": "Guerrilla tactics blunt firepower",
+            "bullet": "Close-quarters ambushes, Cu Chi tunnels, and punji traps under dense jungle cover → repeatedly neutralised superior American jets and artillery"
           },
           {
-            "hint": "Communist arms lifeline",
-            "bullet": "Soviet and Chinese rifles, trucks, and artillery flowed steadily south down the Ho Chi Minh Trail"
-          },
-          {
-            "hint": "Short conscript tours",
-            "bullet": "Lifelong nationalist fighters outlasted twelve-month American conscripts sent thousands of miles from home"
+            "hint": "Ho Chi Minh Trail lifeline",
+            "bullet": "Soviet missiles, artillery, fuel, and Chinese trucks rolled south down the Ho Chi Minh Trail → kept communist forces supplied despite years of bombing"
           }
         ],
         "context": [
@@ -3569,37 +3559,37 @@
         ],
         "stems": [
           {
-            "badge": "REVOLUTIONARY WILL",
-            "stem": "Driven to win national independence and reunification, communist forces endured ____________ without surrendering."
+            "badge": "ASYMMETRIC WILL",
+            "stem": "While US draftees served ____________ tours, Vietnamese fighters waged a generational struggle for ____________ despite over one million deaths."
           },
           {
-            "badge": "ASYMMETRIC EDGE",
-            "stem": "Guerrilla tunnels and ambushes neutralised US firepower while ____________ aid flowed down the Ho Chi Minh Trail."
+            "badge": "JUNGLE TACTICS",
+            "stem": "Skilled Vietcong tactics such as ____________, Cu Chi tunnels, and ____________ blunted superior American airpower and artillery."
           },
           {
-            "badge": "ASYMMETRIC COMMITMENT",
-            "stem": "Unlike twelve-month ____________, Hanoi fought an unlimited war until American domestic patience ran out."
+            "badge": "OUTSIDE SUPPLIES",
+            "stem": "Steady ____________ and Chinese military aid flowed south down the ____________ despite years of heavy American bombing."
           }
         ],
-        "watch_out": "Top-band 16-mark essays never explain US defeat through American errors alone—always weigh communist nationalist determination, guerrilla tactics, and superpower supply.",
-        "prose_hash": "ad1e739742",
-        "prose_fp": "0a875ce2",
-        "question_hash": "4797bf8906"
+        "watch_out": "Do not explain US defeat solely through American mistakes—Vietnamese revolutionary nationalism and Soviet-Chinese supplies down the Ho Chi Minh Trail were decisive.",
+        "prose_fp": "e22755fd"
       },
       {
         "stage": 4,
+        "prose_hash": "a4c613bf1a",
+        "question_hash": "f15ca94304",
         "passage": [
           {
-            "hint": "Corrupt military juntas",
-            "bullet": "Unrepresentative Saigon regimes and rife ARVN corruption → never won genuine democratic loyalty from villagers"
+            "hint": "Flawed US rotations and morale",
+            "bullet": "Twelve-month rotations stripped squads of veterans while heroin, combat refusals, and fragging wrecked morale → weakened US ground performance"
           },
           {
-            "hint": "Conscript morale decay",
-            "bullet": "Short twelve-month tours, drug abuse, and fragging steadily eroded American combat effectiveness in Vietnam"
+            "hint": "Saigon corruption and weakness",
+            "bullet": "Illegitimate Saigon governments and corrupt ARVN generals stealing aid and selling fuel → crippled South Vietnam’s ability to hold peasant loyalty"
           },
           {
-            "hint": "Destructive rural sweeps",
-            "bullet": "Free-fire zones, Agent Orange, napalm, and Search and Destroy burns → drove millions into slums"
+            "hint": "Firepower alienates villagers",
+            "bullet": "Free-fire zones, Agent Orange, napalm, and Search and Destroy village burnings → drove grieving farming families to shelter and guide Vietcong fighters"
           }
         ],
         "context": [
@@ -3614,47 +3604,47 @@
         ],
         "stems": [
           {
-            "badge": "SAIGON ILLEGITIMACY",
-            "stem": "Plagued with unrepresentative juntas and ____________, South Vietnam's government lacked genuine peasant support."
+            "badge": "INTERNAL STRAIN",
+            "stem": "Twelve-month conscript rotations robbed US units of experience, while ____________, combat refusals, and ____________ crippled late-war morale."
           },
           {
-            "badge": "ALIENATING WARFARE",
-            "stem": "Indiscriminate ____________, napalm, and village burnings turned millions of rural farmers into bitter refugees."
+            "badge": "SAIGON CORRUPTION",
+            "stem": "Widespread ____________ — with officers stealing US aid and selling ____________ — undermined South Vietnam’s legitimacy."
           },
           {
-            "badge": "INTERNAL DECAY",
-            "stem": "Paired with US armed-forces weaknesses such as ____________ and drug use, firepower could not win loyalty."
+            "badge": "PEASANT ALIENATION",
+            "stem": "Heavy-handed tactics like ____________, napalm, and Search and Destroy village burnings pushed angry ____________ to help the Vietcong."
           }
         ],
-        "watch_out": "Firepower cannot rescue an illegitimate ally—even when US troops inflicted heavy Vietcong casualties, Saigon's corruption prevented lasting rural pacification.",
-        "prose_hash": "66c3322075",
-        "prose_fp": "03006078",
-        "question_hash": "f15ca94304"
+        "watch_out": "US military failure was not caused by lack of weapons—excessive firepower like napalm and village burnings actively alienated the rural population America needed to win over.",
+        "prose_fp": "066dc372"
       },
       {
         "stage": 5,
+        "prose_hash": "509192f0e9",
+        "question_hash": "9fd647602f",
         "passage": [
           {
-            "hint": "Casualties without victory",
-            "bullet": "58,220 US military deaths and 300,000 wounded in an endless war → broke domestic Cold War consensus"
+            "hint": "Home-front consensus shatters",
+            "bullet": "Living-room television, high inflation, deficits, and disgust over My Lai and Kent State → turned ordinary Americans decisively against the war"
           },
           {
-            "hint": "Reluctance abroad",
-            "bullet": "Produced 'Vietnam Syndrome' → deep reluctance to send US ground forces abroad without clear exit plans"
+            "hint": "Unbearable casualty toll",
+            "bullet": "Mounting losses of 58,220 American dead and over 300,000 wounded → destroyed political willingness in Washington to keep fighting"
           },
           {
-            "hint": "Shattered executive trust",
-            "bullet": "Presidential deception and bitter polarisation permanently reshaped relations between voters, journalists, and the White House"
+            "hint": "Funding cuts and Vietnam Syndrome",
+            "bullet": "Congress slashed Saigon’s military funds and barred US troops after 1973 → left a generation wary of presidential promises and foreign wars"
           }
         ],
         "context": [
           {
             "hint": "Drained welfare budgets",
-            "bullet": "Spending 168 billion dollars on Vietnam fuelled inflation and starved Johnson's domestic Great Society reforms"
+            "bullet": "Spending 168 billion dollars on Vietnam fuelled inflation and starved Johnson’s domestic Great Society reforms"
           },
           {
             "hint": "Cumulative home-front shocks",
-            "bullet": "Tet, unfair conscription, My Lai, Kent State, and the Pentagon Papers made endless commitment politically untenable"
+            "bullet": "Tet, unfair conscription, My Lai, Kent State, and the Pentagon Papers made endless commitment politically impossible to sustain"
           },
           {
             "hint": "End of peacetime draft",
@@ -3663,22 +3653,20 @@
         ],
         "stems": [
           {
-            "badge": "HOME-FRONT COLLAPSE",
-            "stem": "Mounting casualties totalling ____________ alongside a widening Credibility Gap shattered post-1945 faith in US invincibility."
+            "badge": "BROKEN CONSENSUS",
+            "stem": "Televised combat, rising ____________, and moral outrage over ____________ and Kent State shattered home-front support for the war."
+          },
+          {
+            "badge": "CASUALTY TOLL",
+            "stem": "With ____________ American soldiers killed and over 300,000 wounded, political backing for continued fighting collapsed."
           },
           {
             "badge": "VIETNAM SYNDROME",
-            "stem": "Haunted by the '____________', subsequent administrations avoided protracted foreign ground interventions without public backing."
-          },
-          {
-            "badge": "DISTRUST IN POWER",
-            "stem": "Years of executive secrecy and social division permanently damaged public trust in ____________."
+            "stem": "After Congress cut ____________ for Saigon, defeat left America scarred by ____________ and reluctant to send ground troops abroad."
           }
         ],
-        "watch_out": "'Vietnam Syndrome' refers to America's post-1975 foreign-policy reluctance to commit ground troops overseas—do not confuse it with individual veterans' trauma.",
-        "prose_hash": "c65f7d742b",
-        "prose_fp": "aba1558d",
-        "question_hash": "9fd647602f"
+        "watch_out": "US defeat was never caused by media or protesters alone—it resulted from combined home-front collapse, failed US tactics, Saigon corruption, and Vietnamese resilience.",
+        "prose_fp": "e590e44e"
       }
     ]
   }

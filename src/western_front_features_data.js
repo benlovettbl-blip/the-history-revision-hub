@@ -190,7 +190,7 @@ export const WESTERN_FRONT_FEATURES_DATABASE = [
     question: 'Describe one feature of the Battle of Cambrai (1917).',
     feature1: {
       heading: 'First Massed Tank Attack in History',
-      text: 'Saw the first large-scale massed deployment of nearly 500 tanks operating closely alongside infantry, successfully breaking through the formidable German Hindenburg Line defenses.',
+      text: 'Saw the first large-scale massed deployment of nearly 500 tanks operating closely alongside infantry, successfully breaking through the formidable German Hindenburg Line defences.',
     },
     feature2: {
       heading: 'Predicted Artillery Fire without Preliminary Barrage',
@@ -520,7 +520,7 @@ export const WESTERN_FRONT_FEATURES_DATABASE = [
     question: 'Describe one feature of the effects of gas attacks.',
     feature1: {
       heading: 'Chlorine Gas Causes Death by Internal Suffocation',
-      text: 'First deployed at 2nd Ypres in 1915, chlorine gas stripped the lining of the bronchial tubes and caused fluid to fill the lungs, leading to agonizing death by suffocation.',
+      text: 'First deployed at 2nd Ypres in 1915, chlorine gas stripped the lining of the bronchial tubes and caused fluid to fill the lungs, leading to agonising death by suffocation.',
     },
     feature2: {
       heading: 'Mustard Gas Causes External and Internal Blisters',
@@ -735,7 +735,7 @@ export const WESTERN_FRONT_FEATURES_DATABASE = [
     },
     feature2: {
       heading: 'Specialised Treatment Units and Rehabilitation',
-      text: 'Divided into dedicated specialist wards for gas poisoning, amputees, and head injuries, providing longer-term convalescent care or organizing transport to England.',
+      text: 'Divided into dedicated specialist wards for gas poisoning, amputees, and head injuries, providing longer-term convalescent care or organising transport to England.',
     },
     keywords: [
       'base hospitals',

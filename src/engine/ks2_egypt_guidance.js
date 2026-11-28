@@ -63,7 +63,7 @@ export const KS2_EGYPT_WORKSHEETS_MAP = {
 
 export const KS2_EGYPT_TEACHER_GUIDANCE = {
   lesson_1: {
-    curriculumLinks: 'DfE Key Stage 2 History: The achievements of the earliest civilizations — an overview of where and when the first civilizations appeared (Ancient Sumer, Indus Valley, Ancient Egypt, Shang Dynasty) and a depth study of Ancient Egypt.',
+    curriculumLinks: 'DfE Key Stage 2 History: The achievements of the earliest civilisations — an overview of where and when the first civilisations appeared (Ancient Sumer, Indus Valley, Ancient Egypt, Shang Dynasty) and a depth study of Ancient Egypt.',
     timeline: [
       { time: '00–10 mins', phase: 'Do Now Baseline', activity: '5-question starter checking rivers, deserts, BC timelines, and what makes a civilisation.' },
       { time: '10–25 mins', phase: '4 Cradles & The Nile', activity: 'Compare Sumer, Indus, Shang, and Egypt; contrast Black Land (Kemet) silt with Red Land (Deshret) desert.' },

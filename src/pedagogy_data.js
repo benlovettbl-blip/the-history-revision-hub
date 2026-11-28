@@ -27,7 +27,7 @@ export const PEDAGOGY_RESEARCH_BANK = [
       'When pupils encounter history as bullet points or disjointed comprehension worksheets, they cannot discern causation, consequence, or significance. Without a dramatic arc, substantive details place an unsustainable burden on working memory, resulting in rapid forgetting and superficial analysis during extended writing.',
     evidenceHeading: 'Disciplinary & Cognitive Grounding',
     evidenceText:
-      'Counsell’s research highlights the vital distinction between "fingertip knowledge" (immediate facts mobilized for today’s analytical debate) and "residual knowledge" (the enduring conceptual framework of change, power, and conflict). A carefully structured narrative acts as the carrier wave for disciplinary thinking, allowing pupils to anchor forensic primary evidence within a broader historical context.',
+      'Counsell’s research highlights the vital distinction between "fingertip knowledge" (immediate facts mobilised for today’s analytical debate) and "residual knowledge" (the enduring conceptual framework of change, power, and conflict). A carefully structured narrative acts as the carrier wave for disciplinary thinking, allowing pupils to anchor forensic primary evidence within a broader historical context.',
     applicationHeading: 'Departmental & Platform Implementation',
     implementation: [
       '3-Layer Digital Lesson Architecture & 5-Stage Narrative Spine: Each enquiry unfolds across Layer 1 (5 age-calibrated two-paragraph narrative blocks, Stage 1 to Stage 5), Layer 2 (2–3 alternating archival visual plates), and Layer 3 (5 rotated primary sources A–E with targeted Discussion Questions).',
@@ -38,7 +38,7 @@ export const PEDAGOGY_RESEARCH_BANK = [
     protocolHeading: 'Classroom Protocol for History Teachers',
     teacherProtocols: [
       'Frame the lesson around the central enquiry question before launching Stage 1 shared reading.',
-      'Direct pupils using Stage 1–Stage 5 ([X.1]–[X.5]) headings synchronized across screen, textbook, and workbook.',
+      'Direct pupils using Stage 1–Stage 5 ([X.1]–[X.5]) headings synchronised across screen, textbook, and workbook.',
       'Clarify which details serve as fingertip evidence for today’s argument versus residual milestones on the unit centrefold spine.',
     ],
     citations: [
@@ -172,13 +172,13 @@ export const PEDAGOGY_RESEARCH_BANK = [
     applicationHeading: 'Departmental & Platform Implementation',
     implementation: [
       'Pure 2-Column Reading Anthologies (Lora Serif): Classroom textbooks constrain line length to 50–65 characters across balanced columns (single wide-margin column at KS2) with zero sidebar boxes, vocab ribbons, or in-prose bracket clutter.',
-      'Slim 1-Row Stage Question Banners (<= 82 Characters): Synchronized Stage 1–Stage 5 headings replace legacy multi-row headers and margin line numbers for effortless whole-class navigation.',
+      'Slim 1-Row Stage Question Banners (<= 82 Characters): Synchronised Stage 1–Stage 5 headings replace legacy multi-row headers and margin line numbers for effortless whole-class navigation.',
       'Zero Split-Attention Double-Page Workbooks: Every lesson occupies a flat facing Verso (5-Stage Chronological Spine) + Recto (Extended Writing) spread on pure #000000 monochrome pages.',
-      'Automated Page-Budget Gate: Headless Chromium and pdf-parse checks enforce 0px overflow and >= 95% space utilization across all saddle-stitched multiples-of-4 booklets.',
+      'Automated Page-Budget Gate: Headless Chromium and pdf-parse checks enforce 0px overflow and >= 95% space utilisation across all saddle-stitched multiples-of-4 booklets.',
     ],
     protocolHeading: 'Classroom Protocol for History Teachers',
     teacherProtocols: [
-      'Signpost shared reading cleanly by Stage number (Stage 1 to Stage 5) so pupils stay synchronized across screen, textbook, and workbook.',
+      'Signpost shared reading cleanly by Stage number (Stage 1 to Stage 5) so pupils stay synchronised across screen, textbook, and workbook.',
       'Enable the top-bar Visual-Stress Reading Overlays (Irlen tints) on smartboards or individual devices to reduce glare and eye strain.',
       'Keep primary visual plates visible alongside narrative blocks during whole-class discussion rather than flicking between disconnected slides.',
     ],
@@ -209,7 +209,7 @@ export const PEDAGOGY_RESEARCH_BANK = [
     title: 'SEND in the History Classroom: High-Yield Pedagogical Strategies',
     subtitle: 'Evidence-Based Accommodations for Dyslexic, ADHD, and Low-Processing Students',
     overview:
-      'History is a language-dense, conceptually demanding discipline. Pupils with dyslexia, ADHD, processing speed delays, and working memory limitations can quickly become overwhelmed by unstructured walls of text and ambiguous essay prompts. Evidence synthesized by the EEF and the British Dyslexia Association proves that effective SEND practice does not dilute curriculum rigor; instead, it provides strong structural scaffolds that render demanding academic content accessible to all learners.',
+      'History is a language-dense, conceptually demanding discipline. Pupils with dyslexia, ADHD, processing speed delays, and working memory limitations can quickly become overwhelmed by unstructured walls of text and ambiguous essay prompts. Evidence synthesised by the EEF and the British Dyslexia Association proves that effective SEND practice does not dilute curriculum rigour; instead, it provides strong structural scaffolds that render demanding academic content accessible to all learners.',
     analysisHeading: 'Practices That Sabotage SEND Attainment',
     analysisText:
       'Full-width, unchunked text columns, sentence-level micro-indices ([1.1], [1.2], [1.3]) that clutter paragraph flow, vague essay prompts lacking evidence stems, and forcing pupils to consult sources printed pages away from questions create cognitive barriers that trigger learned helplessness and disengagement.',
@@ -226,7 +226,7 @@ export const PEDAGOGY_RESEARCH_BANK = [
     ],
     protocolHeading: 'Classroom Protocol for History Teachers',
     teacherProtocols: [
-      'Play or model the Studio Historian read-aloud with synchronized highlighting before independent Verso note-making.',
+      'Play or model the Studio Historian read-aloud with synchronised highlighting before independent Verso note-making.',
       'Offer the 1-Page Visual Story Sheet during pre-teaching or consolidation so SEND learners secure the 6-step narrative arc visually and aurally.',
       'Validate verbal historical insight first, then point pupils to the content-free Analytical Connectives strip to frame their written sentence.',
     ],
@@ -316,7 +316,7 @@ export const PEDAGOGY_RESEARCH_BANK = [
     implementation: [
       '6-Row Back-Cover Assessment Pathway Ledger: Tracks enquiry completion and designated assessment tasks against clear percentage/grade benchmarks (Em 35% to GD 90% at KS3; Edexcel grade boundaries at GCSE).',
       'Self-Marking Digital Quizzes & Weak Spots Tracker: Every lesson includes 15–20 specification-traceable MCQs that silently log missed concepts for targeted revision without teacher grading.',
-      'Synchronized Retrieval Companion Marking Banks: Printed Quiz Packs feature rear Department Marking Banks with [✓][✗] DIRT checkboxes and matching 3-tier difficulty pips.',
+      'Synchronised Retrieval Companion Marking Banks: Printed Quiz Packs feature rear Department Marking Banks with [✓][✗] DIRT checkboxes and matching 3-tier difficulty pips.',
       'Interactive Marking Bank & Exemplar Drawers: Instant digital model answers enable fast whole-class green-pen self-checking directly after independent writing.',
     ],
     protocolHeading: 'Classroom Protocol for History Teachers',
@@ -409,11 +409,11 @@ export const PEDAGOGY_RESEARCH_BANK = [
       'When workbooks exclusively assign causation essays, pupils arrive at GCSE completely unprepared for Edexcel Paper 1 (Dual-Source Utility) and Paper 3 (Historiographical Interpretations). Conversely, forcing un-scaffolded GCSE exam questions onto younger pupils creates cognitive overload and produces formulaic, copied answers. Disciplinary progression demands that pupils tackle the authentic mechanics of source utility and historical debate with structured scaffolds that fade across Years 7, 8, and 9.',
     evidenceHeading: 'Cognitive Science & The Gradual Release of Responsibility',
     evidenceText:
-      'Research from the Education Endowment Foundation (EEF) on Metacognition and Scaffolding demonstrates that "high challenge / low floor" is achieved through the Gradual Release of Responsibility ("I do, We do, You do"). Scaffolding must support the cognitive process without lowering academic rigor: providing 3-part utility matrices (Content ➔ Provenance ➔ Contextual Knowledge) and fading sentence stems year-by-year ensures that lower-attaining pupils access complex historical debates while higher attainers are pushed toward sophisticated evaluation.',
+      'Research from the Education Endowment Foundation (EEF) on Metacognition and Scaffolding demonstrates that "high challenge / low floor" is achieved through the Gradual Release of Responsibility ("I do, We do, You do"). Scaffolding must support the cognitive process without lowering academic rigour: providing 3-part utility matrices (Content ➔ Provenance ➔ Contextual Knowledge) and fading sentence stems year-by-year ensures that lower-attaining pupils access complex historical debates while higher attainers are pushed toward sophisticated evaluation.',
     applicationHeading: 'Departmental & Platform Implementation',
     implementation: [
       'The 4-Skill Disciplinary Rotation: Every unit rotates Task 4 through 4 distinct assessment genres: (1) Dual-Source Utility (Edexcel Papers 1 & 3), (2) Competing Interpretations (Paper 3), (3) Causation & Significance (Papers 1 & 2), and (4) Change & Continuity (Paper 1 Thematic).',
-      'Three Standardized Page Templates: Template A (Dual-Source Utility with side-by-side primary sources, provenance clues, and 3-column interrogation matrix); Template B (Dual-Historian Debate comparing orthodox vs revisionist scholarship); Template C (Causation & Analytical Narrative structure strips).',
+      'Three Standardised Page Templates: Template A (Dual-Source Utility with side-by-side primary sources, provenance clues, and 3-column interrogation matrix); Template B (Dual-Historian Debate comparing orthodox vs revisionist scholarship); Template C (Causation & Analytical Narrative structure strips).',
       '3-Tier Fading Scaffolding Ladder: Year 7 provides heavy scaffolding (word-for-word sentence stems, 2-question provenance prompts, 10–12 lines); Year 8 fades sentence stems to transitional connectives (14–16 lines); Year 9 delivers pre-GCSE mastery (criteria-led rubrics, authentic archival shelfmarks, 16–20 lines).',
       'Zero-Void Architectural Fit: All source boxes, planning matrices, and ruled writing lines are calibrated with sub-millimeter precision to ensure 0px overflow and optimal page budget across every print workbook.',
     ],
@@ -468,8 +468,8 @@ export const PEDAGOGY_RESEARCH_BANK = [
       'Hattie and Timperley demonstrate that immediate feedback on factual knowledge and misconceptions has a profound effect size (d=0.73) compared to delayed feedback. Self-auditing or peer-auditing factual recall against animated exemplar slides immediately following an assessment consolidates schema while memory traces are fresh. For extended disciplinary writing, Daisy Christodoulou proves that comparative, rubric-coded diagnostic scoring is vastly more reliable and time-efficient than narrative commenting.',
     applicationHeading: 'Departmental & Platform Implementation',
     implementation: [
-      'The Split Assessment Architecture: Page 1 (Substantive Knowledge & Chronology) is formatted for instant in-class peer/self-auditing using standardized margin response boxes, requiring 0 minutes of teacher marking outside of lessons.',
-      'The Single Focal Task Rule: The teacher marks only Page 2 (the Capstone Evaluative Enquiry Essay), standardizing reading time to 45–60 seconds per pupil.',
+      'The Split Assessment Architecture: Page 1 (Substantive Knowledge & Chronology) is formatted for instant in-class peer/self-auditing using standardised margin response boxes, requiring 0 minutes of teacher marking outside of lessons.',
+      'The Single Focal Task Rule: The teacher marks only Page 2 (the Capstone Evaluative Enquiry Essay), standardising reading time to 45–60 seconds per pupil.',
       'Pre-Printed Diagnostic Feedback Ledger: Eliminates handwritten teacher prose. Teachers assign marks by circling a 4-level mastery band and ticking pre-printed diagnostic WWW and EBI checkboxes in under 15 seconds.',
       'Dedicated Pupil DIRT Action: Page 2 includes a pre-printed 3-line pupil improvement space where students must rewrite or expand an argument in purple pen during the feedback lesson, ensuring pupils do the cognitive work.',
     ],
@@ -508,13 +508,13 @@ export const PEDAGOGY_RESEARCH_BANK = [
     subtitle:
       'Replacing Round-Robin Anxiety and Leveled "Dumbed-Down" Texts with Teacher-Modelled Prosody, Spotlight Micro-Turns, and Rehearsed Echo Reading',
     overview:
-      'Calling upon developing or struggling readers cold in secondary classrooms (popcorn or round-robin reading) induces acute social anxiety and halting, monotonic decoding that fractures comprehension for both the reader and the listening class. However, the common secondary instinct—clicking a "simplify" button to truncate and dumb down the text—is decisively rejected by cognitive research. Timothy Shanahan proves that leveled, simplified texts hold struggling readers back, locking them into a low-vocabulary cycle (the Matthew Effect). Doug Lemov demonstrates that all pupils achieve fluency when the teacher acts as the primary model of expressive prosody, utilizing "Control the Conversation" (frequent, unpredictable, micro-duration turns on authentic text) supported by pre-taught barrier vocabulary and pre-rehearsed oral echo reading.',
+      'Calling upon developing or struggling readers cold in secondary classrooms (popcorn or round-robin reading) induces acute social anxiety and halting, monotonic decoding that fractures comprehension for both the reader and the listening class. However, the common secondary instinct—clicking a "simplify" button to truncate and dumb down the text—is decisively rejected by cognitive research. Timothy Shanahan proves that levelled, simplified texts hold struggling readers back, locking them into a low-vocabulary cycle (the Matthew Effect). Doug Lemov demonstrates that all pupils achieve fluency when the teacher acts as the primary model of expressive prosody, utilising "Control the Conversation" (frequent, unpredictable, micro-duration turns on authentic text) supported by pre-taught barrier vocabulary and pre-rehearsed oral echo reading.',
     analysisHeading: 'The Simplification Fallacy & Cold Reading Anxiety',
     analysisText:
-      'When teachers ask struggling Year 7 pupils to read an entire complex paragraph aloud without preparation, 90% of working memory is consumed by phonemic decoding, leaving zero capacity for historical causal processing. Conversely, providing a "simplified" paragraph creates three fatal dilemmas: (1) Deficit Stigmatization: pupils are publicly labeled in front of peers as needing the "easy" version; (2) Semantic & Disciplinary Loss: simplifying strips out essential Tier-2 analytical connectives (consequently, despite, nevertheless) and Tier-3 historical concepts (contamination, cesspit, filtration), destroying the causal logic of the historical enquiry; and (3) The Double-Reading Logistical Mismatch: having a pupil read a simplified version followed by the teacher reading the complex version doubles reading time and disorients listening pupils.',
+      'When teachers ask struggling Year 7 pupils to read an entire complex paragraph aloud without preparation, 90% of working memory is consumed by phonemic decoding, leaving zero capacity for historical causal processing. Conversely, providing a "simplified" paragraph creates three fatal dilemmas: (1) Deficit Stigmatisation: pupils are publicly labelled in front of peers as needing the "easy" version; (2) Semantic & Disciplinary Loss: simplifying strips out essential Tier-2 analytical connectives (consequently, despite, nevertheless) and Tier-3 historical concepts (contamination, cesspit, filtration), destroying the causal logic of the historical enquiry; and (3) The Double-Reading Logistical Mismatch: having a pupil read a simplified version followed by the teacher reading the complex version doubles reading time and disorients listening pupils.',
     evidenceHeading: 'Cognitive Science on Text Complexity & Prosody Scaffolding',
     evidenceText:
-      'Shanahan (Leveled Reading, Leveled Lives, 2025) demonstrates that students make accelerated reading and comprehension gains when instructed on challenging, grade-level text with systematic scaffolding, rather than being protected from it. Quigley (Closing the Reading Gap, 2020) and the EEF Secondary Literacy Guidance establish that reading comprehension is directly anchored in prosody—the musicality, pacing, and syntactical phrasing modeled by an expert adult reader. When teachers model fluent prosody first, struggling pupils internalize where clauses begin and end. Lemov\'s FASE framework (Frequent, Accountable, Scaffolded, Expressive) shows that weak readers build authentic confidence not through reading dumbed-down paragraphs, but through successfully delivering bite-sized "Spotlight Sentences" (1–2 sentences) of authentic academic prose after hearing it modeled.',
+      'Shanahan (Leveled Reading, Leveled Lives, 2025) demonstrates that students make accelerated reading and comprehension gains when instructed on challenging, grade-level text with systematic scaffolding, rather than being protected from it. Quigley (Closing the Reading Gap, 2020) and the EEF Secondary Literacy Guidance establish that reading comprehension is directly anchored in prosody—the musicality, pacing, and syntactical phrasing modelled by an expert adult reader. When teachers model fluent prosody first, struggling pupils internalise where clauses begin and end. Lemov\'s FASE framework (Frequent, Accountable, Scaffolded, Expressive) shows that weak readers build authentic confidence not through reading dumbed-down paragraphs, but through successfully delivering bite-sized "Spotlight Sentences" (1–2 sentences) of authentic academic prose after hearing it modelled.',
     applicationHeading: 'Revision Hub Platform & Curriculum Architecture',
     implementation: [
       'Studio Historian & Living Voices Narration (0.85x / 1.0x / 1.15x): All lesson narrative blocks, Visual Story Sheets, KS2/KS3 Guided Reading companions, and Paper 3 Two-Historian Interpretation clashes feature studio-recorded UK narration with acoustic sentence-locked highlighting.',
@@ -576,7 +576,7 @@ export const PEDAGOGY_RESEARCH_BANK = [
       'In an effort to support weaker writers, worksheets and workbooks often embed specific historical evidence into the sentence starters themselves (e.g. "In particular, Article 231 and £6.6bn reparations caused..."). While this produces complete-looking student responses on paper, it short-circuits historical thinking. Pupils merely copy down the teacher\'s pre-chewed thoughts without retrieving facts or determining causation. In subsequent unassisted assessments, their retention collapses because they never practiced retrieving the knowledge.',
     evidenceHeading: 'Cognitive Architecture & Disciplinary Grounding',
     evidenceText:
-      'Bjork & Bjork (2011) demonstrate that making learning artificially easy impairs long-term retention ("desirable difficulties"). Coe et al. (2014) in the Great Teaching Toolkit emphasize that students learn what they attend to and think about. If the workbook provides the facts, the pupil only thinks about handwriting and sentence mechanics. Counsell (2011) further shows that disciplinary history requires pupils to actively select evidence to support claims. Isolating substantive retrieval in the student\'s mind while providing pure disciplinary signposting (e.g. "To a large extent, it can be argued that... • Furthermore, an alternative perspective is...") forces genuine causal synthesis.',
+      'Bjork & Bjork (2011) demonstrate that making learning artificially easy impairs long-term retention ("desirable difficulties"). Coe et al. (2014) in the Great Teaching Toolkit emphasise that students learn what they attend to and think about. If the workbook provides the facts, the pupil only thinks about handwriting and sentence mechanics. Counsell (2011) further shows that disciplinary history requires pupils to actively select evidence to support claims. Isolating substantive retrieval in the student\'s mind while providing pure disciplinary signposting (e.g. "To a large extent, it can be argued that... • Furthermore, an alternative perspective is...") forces genuine causal synthesis.',
     applicationHeading: 'Revision Hub Architecture: Workbook vs App Separation',
     implementation: [
       'Strict Separation of Print and Digital Scaffolds: Detailed model answers, step-by-step paragraph breakdowns, and interactive exemplar analyses live strictly in the Revision Hub web app, accessed after independent writing.',
@@ -636,14 +636,14 @@ export const PEDAGOGY_RESEARCH_BANK = [
     applicationHeading: 'Revision Hub Architecture: Quiz Pack 3-Tier Pip Standard',
     implementation: [
       'Universal 3-Tier Micro-Pip Architecture: Every 10-question enquiry in departmental Quiz Packs is strictly stratified into Tier 1 (Q1–4: Core Substantive Recall • 1 green pip ▸), Tier 2 (Q5–7: Causal Mechanism • 2 amber pips ▸▸), and Tier 3 (Q8–10: Synoptic Significance • 3 crimson pips ▸▸▸).',
-      'Discreet Header Legend: Each question page features an unobtrusive progression key so pupils recognize the cognitive demand of each question without consuming writing space.',
+      'Discreet Header Legend: Each question page features an unobtrusive progression key so pupils recognise the cognitive demand of each question without consuming writing space.',
       'Marking Bank Synchronisation: Model answers on pages 14–16 display identical colour-coded pips, allowing immediate diagnostic DIRT: pupils identify whether errors stem from foundational knowledge gaps (Tier 1) or disciplinary explanation (Tier 2/3).',
       'Handwriting Space Protection: Pips sit compactly alongside the question number in a dedicated .q-num-box, preserving a generous 22px ruled line height and 6px line gap.',
     ],
     protocolHeading: 'Practical Classroom Protocol for History Teachers',
     teacherProtocols: [
       '1. Low-Stakes Diagnostic Warm-Up: Allocate 4 minutes for all pupils to secure Tier 1 (Q1–4). SEND and lower-attaining pupils focus entirely on locking in these core facts.',
-      '2. Staged Challenge Extension: Instruct mid-attaining pupils to advance through Tier 2 (Q5–7), requiring them to substantiate "how" and "why". Direct high-attainers to prioritize Tier 3 (Q8–10) evaluative precision.',
+      '2. Staged Challenge Extension: Instruct mid-attaining pupils to advance through Tier 2 (Q5–7), requiring them to substantiate "how" and "why". Direct high-attainers to prioritise Tier 3 (Q8–10) evaluative precision.',
       '3. Targeted DIRT Triage: During green-pen marking with the Marking Bank, pupils tabulate their scores by tier: failing Tier 1 triggers targeted flashcard drill; failing Tier 3 triggers causal connective and evaluative scaffolding.',
     ],
     citations: [
@@ -674,7 +674,7 @@ export const PEDAGOGY_RESEARCH_BANK = [
     subtitle:
       'Empowering Pupil Autonomy & Accommodating Neurodiversity via Dual Representation Pathways',
     overview:
-      'When teachers compel all pupils to sketch historical events, neurodiverse pupils and those with fine-motor dysgraphia experience drawing anxiety and cognitive overload. Combining Paivio’s Dual Coding Theory (visual and verbal channels) with Joseph Novak’s Concept Mapping theory (causal schema webs) and Universal Design for Learning (UDL) principles, the Dual-Pathway Living Timeline offers pupils an autonomous cognitive choice: Pathway A (Visual Dual-Code Icon/Symbol) or Pathway B (3-Branch Causal Mind Map). Both pathways demand identical historical thinking without penalizing motor skills.',
+      'When teachers compel all pupils to sketch historical events, neurodiverse pupils and those with fine-motor dysgraphia experience drawing anxiety and cognitive overload. Combining Paivio’s Dual Coding Theory (visual and verbal channels) with Joseph Novak’s Concept Mapping theory (causal schema webs) and Universal Design for Learning (UDL) principles, the Dual-Pathway Living Timeline offers pupils an autonomous cognitive choice: Pathway A (Visual Dual-Code Icon/Symbol) or Pathway B (3-Branch Causal Mind Map). Both pathways demand identical historical thinking without penalising motor skills.',
     analysisHeading: 'The Classroom Dilemma (Drawing Fatigue & Motor Anxiety)',
     analysisText:
       'Traditional dual-coding tasks frequently force pupils to sketch historical figures or complex events (such as the storming of the Bastille or a trench raid). For pupils with developmental coordination disorder, dysgraphia, or a strong verbal-analytical bias, drawing is a source of acute anxiety and off-task avoidance. Valuable classroom time is wasted attempting to render realistic figures rather than processing historical causation, while lower-attaining pupils copy visual clichés without thinking about the historical mechanism.',
@@ -684,8 +684,8 @@ export const PEDAGOGY_RESEARCH_BANK = [
     applicationHeading: 'Revision Hub Architecture: Dual-Pathway Living Timeline Standard',
     implementation: [
       'Binary Choice Architecture: For every milestone across the centrefold Living Timeline, pupils explicitly select between Pathway A (Visual Dual-Code: non-graphic symbolic icon + date) or Pathway B (Concept Mind Map: central conceptual node branching to 3 concrete historical evidence stems).',
-      'Standardized Centrefold Footer Canvas: Each milestone drawing space is cleanly designated with an unobtrusive prompt "[ Choice A: Visual Dual-Code Icon • OR • Choice B: 3-Branch Concept Mind Map ]" to validate both representation modes.',
-      'Synchronized Right-Page Timeline Missions: Every right-hand writing spread features a bottom Timeline Mission offering both pathways explicitly (e.g. Choose: [A] Dual-Code: sketch fireship & sliced cable • OR • [B] Mind Map: node "Armada Rout" branching to Fireships, Gravelines & Storm).',
+      'Standardised Centrefold Footer Canvas: Each milestone drawing space is cleanly designated with an unobtrusive prompt "[ Choice A: Visual Dual-Code Icon • OR • Choice B: 3-Branch Concept Mind Map ]" to validate both representation modes.',
+      'Synchronised Right-Page Timeline Missions: Every right-hand writing spread features a bottom Timeline Mission offering both pathways explicitly (e.g. Choose: [A] Dual-Code: sketch fireship & sliced cable • OR • [B] Mind Map: node "Armada Rout" branching to Fireships, Gravelines & Storm).',
       'Zero-Clutter Gap-Free Ruled Lines: Writing lines attach directly under scaffolding with a 1mm margin inside a unified flex container, eliminating vertical dead space and maximizing writing headroom.',
     ],
     protocolHeading: 'Practical Classroom Protocol for History Teachers',
@@ -729,7 +729,7 @@ export const PEDAGOGY_RESEARCH_BANK = [
       'Traditional GCSE history homework creates an acute teacher workload crisis: teachers assign written comprehension or 12-mark exam questions, collect 30 booklets, and spend 3–4 hours grading them over weekends, only to return feedback days later when the memory trace has faded. Conversely, pupils reading dense GCSE texts silently at home stumble over unfamiliar terms, miss sentence rhythms, or skim superficially without retention. Parents simultaneously feel alienated from GCSE revision because they lack specialist syllabus knowledge.',
     evidenceHeading: 'What the Evidence Proves (Dual-Coding, Prosody & Working Memory)',
     evidenceText:
-      'Alex Quigley (2020) and Christopher Such (2021) demonstrate that hearing fluent expressive reading (prosody) while simultaneously tracking printed text reduces phonological decoding strain, freeing working memory for deep causal comprehension and semantic encoding. Dual-coding the auditory narration alongside the physical text allows pupils to internalize complex vocabulary without cognitive overload. Furthermore, Roediger and Karpicke (2006) prove that immediate retrieval practice (testing effect) cements long-term schema retention far more effectively than passive reading or delayed teacher marking.',
+      'Alex Quigley (2020) and Christopher Such (2021) demonstrate that hearing fluent expressive reading (prosody) while simultaneously tracking printed text reduces phonological decoding strain, freeing working memory for deep causal comprehension and semantic encoding. Dual-coding the auditory narration alongside the physical text allows pupils to internalise complex vocabulary without cognitive overload. Furthermore, Roediger and Karpicke (2006) prove that immediate retrieval practice (testing effect) cements long-term schema retention far more effectively than passive reading or delayed teacher marking.',
     applicationHeading: 'Revision Hub Architecture: Closed-Loop Homework Passport Standard',
     implementation: [
       'Permanent QR-Linked Narration: Each lesson row on the outside back cover embeds a 15.5mm permanent vector QR code linking directly to the interactive lesson, browser-narrated audio read-aloud, and 10-question self-marking quiz.',

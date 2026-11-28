@@ -56,7 +56,7 @@ export const terminologyData = [
     "terms": [
       {
         "term": "The Great Stink",
-        "definition": "An event in 1858 when the hot weather exacerbated the smell of untreated sewage in the River Thames."
+        "definition": "An event in 1858 when the hot weather worsened the smell of untreated sewage in the River Thames."
       },
       {
         "term": "Sewage System",

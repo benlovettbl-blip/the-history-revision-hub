@@ -1,0 +1,82 @@
+{
+  "unit_id": "usa",
+  "unit_videos": [],
+  "lesson_videos": {
+    "lesson_2_3": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=5gMuLGUU1Eg",
+        "title": "How Tommie Smith's 1968 Olympics protest shook the world - BBC News",
+        "channel": "BBC News",
+        "duration": "5 mins 2 secs",
+        "pathway": "Documentary",
+        "moment": "After Block 5",
+        "block_index": 5,
+        "teacher_guidance": "BBC News interview and archival report exploring Tommie Smith and John Carlos's 1968 Mexico City Olympics Black Power salute and the fierce domestic backlash they faced."
+      }
+    ],
+    "lesson_3_1": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=4a_bR9UDj6c",
+        "title": "GCSE History Rapid Revision: Dien Bien Phu, 1954",
+        "channel": "MrClokeHistory",
+        "duration": "8 mins 3 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Edexcel GCSE revision breakdown of the 1954 French defeat at Dien Bien Phu, the 17th Parallel Geneva partition, and growing US financial and military commitment to South Vietnam."
+      }
+    ],
+    "lesson_3_4": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=BPgWqgpgVRc",
+        "title": "How The Tet Offensive Changed The Vietnam War | History",
+        "channel": "HISTORY",
+        "duration": "5 mins 18 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Archival explainer showing why the January 1968 Tet Offensive was a tactical military defeat for communist forces yet a decisive political shock that shattered US public trust."
+      }
+    ],
+    "lesson_4_1": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=E_-efpukppE",
+        "title": "What Were the Pentagon Papers? | History",
+        "channel": "HISTORY",
+        "duration": "3 mins 57 secs",
+        "pathway": "Quick Summary",
+        "moment": "After Block 5",
+        "block_index": 5,
+        "teacher_guidance": "Focused overview of Daniel Ellsberg's 1971 leak of the classified Pentagon Papers and how revelations of government deception deepened anti-war opposition across America."
+      }
+    ],
+    "lesson_4_2": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=NSwtEUIGSSE",
+        "title": "GCSE History - Vietnam: Support for the Vietnam War",
+        "channel": "MrClokeHistory",
+        "duration": "23 mins 58 secs",
+        "pathway": "Core Overview",
+        "moment": "Lesson Recap",
+        "teacher_guidance": "Comprehensive GCSE lesson reviewing Cold War patriotism, Nixon's November 1969 'Silent Majority' appeal, the 1970 Hard Hat Riots, congressional hawks, and the 1972 election."
+      }
+    ],
+    "lesson_4_3": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=dsSXMQ306iU",
+        "title": "The Fall of Saigon (April 30th, 1975 - The End of the Vietnam War)",
+        "channel": "Simple History",
+        "duration": "12 mins 19 secs",
+        "pathway": "Core Overview",
+        "moment": "Lesson Recap",
+        "teacher_guidance": "Animated historical narrative tracing US troop withdrawal after the 1973 Paris Peace Accords, North Vietnam's 1975 offensive, Operation Frequent Wind, and the fall of Saigon."
+      }
+    ]
+  }
+}

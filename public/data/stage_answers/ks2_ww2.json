@@ -42,9 +42,9 @@
             "stem": "Fifteen minutes later, a wailing ____________ sent Londoners hurrying into cellars, showing that..."
           }
         ],
-        "watch_out": "That first London air raid siren on 3 September 1939 was a false alarm triggered by a friendly aircraft—heavy Blitz raids did not hit London until September 1940.",
-        "prose_hash": "9aafa1e667",
-        "prose_fp": "3afae282",
+        "watch_out": "That first air raid siren on 3 September 1939 was a false alarm. Heavy Blitz bombing did not hit London until September 1940.",
+        "prose_hash": "7b43dc0900",
+        "prose_fp": "18401a08",
         "question_hash": "941445ab3a"
       },
       {
@@ -87,9 +87,9 @@
             "stem": "To make safety kit less frightening for young children, toddlers wore ____________ while babies used..."
           }
         ],
-        "watch_out": "Although 38 million civilians carried gas masks everywhere in 1939, poison gas bombs were never actually dropped on British towns during World War II.",
-        "prose_hash": "622e05927e",
-        "prose_fp": "7ec50f88",
+        "watch_out": "Millions of people carried gas masks everywhere in 1939. Thankfully, poison gas bombs were never dropped on British towns.",
+        "prose_hash": "db72d9b956",
+        "prose_fp": "c44c2731",
         "question_hash": "cd1b2bd505"
       },
       {
@@ -132,9 +132,9 @@
             "stem": "Over 1.4 million volunteer ____________ wearing steel helmets marked with a white W patrolled streets to..."
           }
         ],
-        "watch_out": "The Blackout began on 1 September 1939—two nights before Britain declared war—and volunteer ARP wardens were ordinary civilian neighbours rather than armed soldiers.",
-        "prose_hash": "2fe8caab24",
-        "prose_fp": "1a732b5a",
+        "watch_out": "The Blackout began on 1 September 1939, two nights before war started. ARP wardens were local volunteers, not armed soldiers.",
+        "prose_hash": "2c2032d2e6",
+        "prose_fp": "f5fc3072",
         "question_hash": "337d42427f"
       }
     ],
@@ -180,24 +180,26 @@
           }
         ],
         "watch_out": "Operation Pied Piper was voluntary for parents rather than forced by law, and it moved teachers and mothers with infants alongside schoolchildren.",
-        "prose_hash": "14b35c8309",
-        "prose_fp": "576745fa",
+        "prose_hash": "24d87ce990",
+        "prose_fp": "76b9a2c4",
         "question_hash": "bcf3f9bb36"
       },
       {
         "stage": 2,
+        "prose_hash": "eeaf57a5b0",
+        "question_hash": "6fe84fbd41",
         "passage": [
           {
-            "hint": "Exhausting train ride",
-            "bullet": "Long steam-train rides ended in unfamiliar rural counties such as Devon, Cornwall, Norfolk, or Wales"
+            "hint": "Waiting in the hall",
+            "bullet": "Tired evacuees walked to a village hall or church → waited anxiously for strangers to choose them"
           },
           {
-            "hint": "Matching to homes",
-            "bullet": "A volunteer Billeting Officer assigned tired children to local strangers inside the village hall"
+            "hint": "Matched by an officer",
+            "bullet": "A volunteer Billeting Officer matched each child to a host family → householders with spare rooms had to help by law"
           },
           {
-            "hint": "Brothers and sisters",
-            "bullet": "Waiting to be picked felt frightening → siblings worried they would be split between different houses"
+            "hint": "Fear of splitting up",
+            "bullet": "Brothers and sisters worried most about being split up → moving into strangers’ homes felt scary"
           }
         ],
         "context": [
@@ -212,22 +214,20 @@
         ],
         "stems": [
           {
-            "badge": "UNFAMILIAR ARRIVAL",
-            "stem": "After hours on steam trains to rural counties such as ____________, tired evacuees walked to..."
+            "badge": "ARRIVING IN THE COUNTRY",
+            "stem": "After getting off the steam train, tired evacuees walked to ____________ for ____________."
           },
           {
-            "badge": "HALL MATCHING",
-            "stem": "Inside the hall, a volunteer ____________ matched children with local ____________ who had spare rooms."
+            "badge": "FINDING A HOST",
+            "stem": "A volunteer ____________ matched children to host families, while brothers and sisters feared ____________."
           },
           {
-            "badge": "SIBLING WORRIES",
-            "stem": "Waiting as strangers chose children felt scary, especially for ____________ hoping not to..."
+            "badge": "HOST FAMILY RULES",
+            "stem": "Country householders with spare rooms had to take evacuees by law and received ____________."
           }
         ],
-        "watch_out": "Sending children away was voluntary for city parents, whereas country householders with spare bedrooms were required by law to take in evacuees.",
-        "prose_hash": "69132dc99e",
-        "prose_fp": "0751d19d",
-        "question_hash": "6fe84fbd41"
+        "watch_out": "Not every host family volunteered freely. People with spare bedrooms had to take evacuees by law and got a small food payment.",
+        "prose_fp": "39ed76aa"
       },
       {
         "stage": 3,
@@ -269,9 +269,9 @@
             "stem": "When zero bombs fell during the ____________ of late 1939, thousands returned home until..."
           }
         ],
-        "watch_out": "Evacuation was never one single story—many evacuees thrived in warm country homes, while others suffered deep homesickness and returned home during the quiet Phoney War.",
-        "prose_hash": "4f3d6095ce",
-        "prose_fp": "b5cdf50f",
+        "watch_out": "Evacuation was never just one story. Many children loved warm country homes, while others felt homesick and went back early.",
+        "prose_hash": "cc0490642d",
+        "prose_fp": "750272ad",
         "question_hash": "f88b91f265"
       }
     ],
@@ -316,9 +316,9 @@
             "stem": "On their very first day of school, six-year-olds proudly carried a ____________ filled with..."
           }
         ],
-        "watch_out": "Jewish families in Germany were not outsiders—they made up less than one percent of the population and had lived as proud German citizens for centuries.",
-        "prose_hash": "bee8d12d84",
-        "prose_fp": "01680969",
+        "watch_out": "Jewish families in Germany were not outsiders. They made up under one percent of people and had lived as German citizens for centuries.",
+        "prose_hash": "4c0e22b479",
+        "prose_fp": "06cd31c5",
         "question_hash": "33c2de41e8"
       },
       {
@@ -361,9 +361,9 @@
             "stem": "Cruel rules shut children out of ____________ and even forced families to hand over..."
           }
         ],
-        "watch_out": "Nazi persecution did not begin overnight with camps—after 1933, over 400 government laws stripped away citizenship, livelihoods, and everyday freedoms step by step.",
-        "prose_hash": "51f79d8718",
-        "prose_fp": "76173524",
+        "watch_out": "Nazi persecution did not start overnight with camps. After 1933, over 400 laws took away jobs, rights, and freedoms step by step.",
+        "prose_hash": "77427b4887",
+        "prose_fp": "2d76fcbe",
         "question_hash": "a295cab502"
       },
       {
@@ -406,9 +406,9 @@
             "stem": "Days later on 15 November 1938, all Jewish children were barred from ____________, pushing terrified parents to..."
           }
         ],
-        "watch_out": "Remember that the November Pogrom—also called Kristallnacht—was organised by Nazi gangs across Germany and Austria, not a spontaneous riot, and led days later to a total school ban.",
-        "prose_hash": "f9aed84b10",
-        "prose_fp": "7cf38581",
+        "watch_out": "The November Pogrom, or Kristallnacht, was not an accidental riot. Nazi gangs organised attacks across Germany and Austria, followed by a school ban.",
+        "prose_hash": "28b5aef084",
+        "prose_fp": "7b02f47d",
         "question_hash": "22a902f60a"
       }
     ],
@@ -453,9 +453,9 @@
             "stem": "Although children under seventeen reached safety, ____________ could not travel with them and each child needed..."
           }
         ],
-        "watch_out": "Do not confuse the Kindertransport with British evacuation—Kindertransport children were refugees fleeing Nazi persecution in Europe without their parents, not British city children moving to the countryside.",
-        "prose_hash": "075b68afe1",
-        "prose_fp": "6909f4af",
+        "watch_out": "Do not mix up the Kindertransport with British evacuation. Kindertransport children were refugees fleeing Nazi danger in Europe without their parents.",
+        "prose_hash": "71233cd604",
+        "prose_fp": "56d9db6a",
         "question_hash": "ebc36efab3"
       },
       {
@@ -498,9 +498,9 @@
             "stem": "Alongside warm clothes, Vera packed ____________ and her ____________ before waving goodbye at Wilson Station."
           }
         ],
-        "watch_out": "Vera's parents did not send her away lightly—Nazi troops had occupied Prague in March 1939, and strict border rules forbade parents from boarding the rescue trains.",
-        "prose_hash": "cb0eafe904",
-        "prose_fp": "b059d756",
+        "watch_out": "Vera’s parents did not send her away easily. Nazi troops occupied Prague in March 1939, and strict rules stopped parents boarding rescue trains.",
+        "prose_hash": "f2456b2258",
+        "prose_fp": "09b48ff2",
         "question_hash": "9bd7dde6d7"
       },
       {
@@ -543,9 +543,9 @@
             "stem": "Waiting at ____________, British foster families gave them schooling and care, though war soon..."
           }
         ],
-        "watch_out": "Kindertransport children did not fly to Britain—they travelled two days by train across Germany to the Netherlands, sailed by ferry to Harwich, and steamed into Liverpool Street Station.",
-        "prose_hash": "ba06eb8493",
-        "prose_fp": "671862b9",
+        "watch_out": "Kindertransport children did not fly to Britain. They rode trains across Germany to the Netherlands, sailed to Harwich, and reached London by rail.",
+        "prose_hash": "7da7b115fb",
+        "prose_fp": "9fe31d62",
         "question_hash": "dc08132fae"
       }
     ],
@@ -590,9 +590,9 @@
             "stem": "Refusing to stay a bystander, Winton worked from ____________ to list the names and photos of..."
           }
         ],
-        "watch_out": "Nicholas Winton was not a government diplomat or soldier—he was a 29-year-old London stockbroker who gave up his Christmas skiing holiday after a friend's phone call.",
-        "prose_hash": "5982f58600",
-        "prose_fp": "a7b45bbb",
+        "watch_out": "Nicholas Winton was not a politician or soldier. He was a 29-year-old London stockbroker who gave up his skiing holiday to help.",
+        "prose_hash": "adf64bf310",
+        "prose_fp": "0b0f04eb",
         "question_hash": "fc6324f874"
       },
       {
@@ -635,9 +635,9 @@
             "stem": "By printing children's photographs in newspapers, the team matched refugees with ____________ and required..."
           }
         ],
-        "watch_out": "Nicholas Winton never claimed to have acted alone—brave colleagues in Prague like Doreen Warriner and Trevor Chadwick put the children onto trains under Nazi occupation.",
-        "prose_hash": "8a97b797a4",
-        "prose_fp": "690d938c",
+        "watch_out": "Nicholas Winton never claimed he worked alone. Brave teammates in Prague like Doreen Warriner and Trevor Chadwick put children onto trains.",
+        "prose_hash": "25decf862f",
+        "prose_fp": "7fe0f7bc",
         "question_hash": "cff3f71a15"
       },
       {
@@ -662,7 +662,7 @@
             "bullet": "Nine-year-old Vera travelled to London on one of those eight Prague trains in May 1939"
           },
           {
-            "hint": "Decades of modesty",
+            "hint": "Quiet for fifty years",
             "bullet": "Keeping the scrapbook quiet for nearly fifty years showed Winton sought to save lives, not fame"
           }
         ],
@@ -680,27 +680,29 @@
             "stem": "Sitting in the audience of ____________, dozens of adults stood up around Winton because..."
           }
         ],
-        "watch_out": "Eight trains rescued 669 children, yet the largest ninth train due to leave Prague on 1 September 1939 was stopped when Germany invaded Poland that very morning.",
-        "prose_hash": "ac76b690f0",
-        "prose_fp": "e9fd152c",
+        "watch_out": "Eight trains saved 669 children from Prague. The largest ninth train on 1 September 1939 was stopped when Germany invaded Poland.",
+        "prose_hash": "857101afc3",
+        "prose_fp": "7b02ce9f",
         "question_hash": "7776fbb5bc"
       }
     ],
     "lesson_6": [
       {
         "stage": 1,
+        "prose_hash": "4368f37496",
+        "question_hash": "88f58d3333",
         "passage": [
           {
-            "hint": "Aim of raids",
-            "bullet": "Starting on 7 September 1940, Luftwaffe bombers attacked London's East End docks to force British surrender"
+            "hint": "Black Saturday bombing",
+            "bullet": "On 7 September 1940, over 300 German bombers attacked London’s East End docks → began the Blitz"
           },
           {
-            "hint": "Autumn night raids",
-            "bullet": "London endured 57 consecutive nights of high-explosive and fire bombs, while volunteer firewatchers saved St Paul's"
+            "hint": "Cities bombed across Britain",
+            "bullet": "London was bombed for 57 nights in a row → raids also hit Coventry, Liverpool, Plymouth, Clydebank, and Belfast"
           },
           {
-            "hint": "Industrial port targets",
-            "bullet": "Heavy raids targeted ports and industrial cities including Coventry, Liverpool, Plymouth, Hull, Clydebank, and Belfast"
+            "hint": "Saving St Paul’s Cathedral",
+            "bullet": "Volunteer firewatchers guarded the dome of St Paul’s Cathedral → kept the famous landmark standing through smoke and fire"
           }
         ],
         "context": [
@@ -715,37 +717,33 @@
         ],
         "stems": [
           {
-            "badge": "BLACK SATURDAY",
-            "stem": "On 7 September 1940, over 300 Luftwaffe bombers struck ____________ because Hitler hoped to..."
+            "badge": "WHY HITLER BOMBED",
+            "stem": "Hitler launched the Blitz on ____________ to try to force ____________."
           },
           {
-            "badge": "NATIONWIDE TARGETS",
-            "stem": "Alongside ____________ nights of raids on London, bombers attacked vital ports and factory cities such as..."
+            "badge": "NOT JUST LONDON",
+            "stem": "Alongside London’s 57 nights of raids, German bombers also attacked ____________ and ____________."
           },
           {
-            "badge": "PROTECTED DOME",
-            "stem": "Amid thick smoke and incendiary flames, ____________ survived thanks to..."
+            "badge": "BRAVE FIREWATCHERS",
+            "stem": "Even through thick smoke and fire, volunteer firewatchers saved ____________."
           }
         ],
-        "watch_out": "The Blitz did not target London alone—German bombers heavily attacked vital ports and factory cities across the UK, including Coventry, Liverpool, Hull, Plymouth, Clydebank, and Belfast.",
-        "prose_hash": "b259040172",
-        "prose_fp": "7b899136",
-        "question_hash": "88f58d3333"
+        "watch_out": "The Blitz did not only hit London. Cities right across the UK, including Coventry, Liverpool, Clydebank, and Belfast, suffered heavy raids.",
+        "prose_fp": "c2d80820"
       },
       {
         "stage": 2,
+        "prose_hash": "d2cca5d287",
+        "question_hash": "908f03dfbd",
         "passage": [
           {
-            "hint": "Outdoor lawn design",
-            "bullet": "Over 2 million steel Anderson shelters sat three feet deep under fifteen inches of blast-absorbing soil"
+            "hint": "Garden steel shelter",
+            "bullet": "Over two million families dug a 3-foot pit for a steel Anderson shelter → piled 15 inches of soil on top"
           },
           {
-            "hint": "Homes without gardens",
-            "bullet": "Gardenless city homes used steel-mesh Morrison shelters to shield sleeping families if upper floors collapsed"
-          },
-          {
-            "hint": "Daytime practical uses",
-            "bullet": "Families grew vegetables atop outdoor shelters and ate daytime meals on indoor Morrison table tops"
+            "hint": "Indoor table shelter",
+            "bullet": "Homes without gardens got an indoor steel Morrison shelter → worked as a dining table by day and bed cage at night"
           }
         ],
         "context": [
@@ -760,22 +758,20 @@
         ],
         "stems": [
           {
-            "badge": "GARDEN SHELTERS",
-            "stem": "Digging three feet into the lawn, families bolted steel ____________ together and piled ____________ on top."
+            "badge": "BACK GARDEN SAFETY",
+            "stem": "Families with gardens built ____________ shelters buried ____________ deep under soil."
           },
           {
-            "badge": "INDOOR CAGES",
-            "stem": "Families with zero garden space slept inside ____________, which doubled as ____________ during daytime."
+            "badge": "NO GARDEN NEEDED",
+            "stem": "Families without gardens used an indoor ____________ shelter as a table by day and ____________ at night."
           },
           {
-            "badge": "STRENGTHS AND LIMITS",
-            "stem": "Although half-buried garden shelters felt ____________, curved steel and thick soil protected against..."
+            "badge": "FREE FOR POORER HOMES",
+            "stem": "Giving poorer families free Anderson shelters meant ____________."
           }
         ],
-        "watch_out": "Keep the two home shelters clear: Anderson shelters were curved steel huts half-buried in gardens, whereas Morrison shelters were steel-mesh table cages kept indoors for homes without gardens.",
-        "prose_hash": "2d16e7be4f",
-        "prose_fp": "2c4237ab",
-        "question_hash": "908f03dfbd"
+        "watch_out": "Do not mix up the two shelters. Anderson shelters went outside in back gardens, while Morrison shelters stood indoors like a steel table.",
+        "prose_fp": "92043ad5"
       },
       {
         "stage": 3,
@@ -817,9 +813,9 @@
             "stem": "Each morning after raids, ____________ mobile canteens arrived in bombed streets to provide..."
           }
         ],
-        "watch_out": "Home Anderson and Morrison shelters withstood nearby blasts and falling rubble, yet neither could survive a direct bomb hit—which led 150,000 Londoners to seek deeper Tube platforms.",
-        "prose_hash": "0f1fd281a5",
-        "prose_fp": "f50ca455",
+        "watch_out": "Home Anderson and Morrison shelters blocked flying shrapnel and rubble. Neither could stop a direct hit, so 150,000 Londoners slept in Tube stations.",
+        "prose_hash": "65fd4c1fbc",
+        "prose_fp": "40f894d7",
         "question_hash": "9401dfb927"
       }
     ],
@@ -828,7 +824,7 @@
         "stage": 1,
         "passage": [
           {
-            "hint": "Reliance on imports",
+            "hint": "Needing food by sea",
             "bullet": "Island Britain imported over seventy percent of its food across the Atlantic on merchant ships"
           },
           {
@@ -864,9 +860,9 @@
             "stem": "Beginning in January 1940 with ____________, rationing soon spread to everyday items such as..."
           }
         ],
-        "watch_out": "Rationing did not hand out free food—families still had to pay shopkeepers with money as well as handing over coupons from their ration books.",
-        "prose_hash": "e386542ec0",
-        "prose_fp": "84ebee67",
+        "watch_out": "Rationing did not give out free food. Families still paid shopkeepers with money and handed over coupons from their ration books.",
+        "prose_hash": "524e8251fb",
+        "prose_fp": "263aac74",
         "question_hash": "77dc647cbf"
       },
       {
@@ -909,9 +905,9 @@
             "stem": "Expectant mothers and under-fives carried ____________ for extra vitamins, while inspectors hunted..."
           }
         ],
-        "watch_out": "Not every ration book was identical—expectant mothers and children under five carried green ration books granting extra milk and vitamins so growing babies stayed healthy.",
-        "prose_hash": "90693dc8e4",
-        "prose_fp": "cf7be6ea",
+        "watch_out": "Not every ration book looked the same. Expectant mothers and young children got green books for extra milk and vitamins.",
+        "prose_hash": "e69189a154",
+        "prose_fp": "531180d8",
         "question_hash": "e5a422d746"
       },
       {
@@ -936,7 +932,7 @@
             "bullet": "Growing potatoes at home freed scarce Atlantic cargo ships to carry vital weapons and fuel"
           },
           {
-            "hint": "Post-war shortages",
+            "hint": "Food still short after war",
             "bullet": "Food shortages outlasted the fighting — British families kept using ration books until 1954"
           }
         ],
@@ -955,8 +951,8 @@
           }
         ],
         "watch_out": "Fresh home-grown fruit and vegetables were never rationed, and wartime rationing actually improved British children's health rather than making them weaker.",
-        "prose_hash": "adf7069d10",
-        "prose_fp": "89c725aa",
+        "prose_hash": "bb689eb1f8",
+        "prose_fp": "46e14972",
         "question_hash": "5eed9e4275"
       }
     ],
@@ -1001,9 +997,9 @@
             "stem": "Choosing between farming, factories, and uniformed branches, even eighteen-year-old ____________ trained as..."
           }
         ],
-        "watch_out": "The December 1941 National Service Act first conscripted unmarried women aged twenty to thirty into factories, farming, or non-combat armed services—not frontline infantry combat.",
-        "prose_hash": "2fa88dbd58",
-        "prose_fp": "8455e8dc",
+        "watch_out": "The 1941 National Service Act called up unmarried women aged twenty to thirty. They joined factories, farms, or support units, not frontline combat.",
+        "prose_hash": "9ddd052310",
+        "prose_fp": "e3e6d6ec",
         "question_hash": "170cca9726"
       },
       {
@@ -1046,9 +1042,9 @@
             "stem": "Cutting home-grown pine supplied ____________ for coal mines alongside telegraph poles and..."
           }
         ],
-        "watch_out": "Do not mix up the two rural forces: Land Girls grew food on farms, whereas Lumberjills worked in the Women's Timber Corps felling forest trees for pit props and crates.",
-        "prose_hash": "b4388ab848",
-        "prose_fp": "0e57f31b",
+        "watch_out": "Do not mix up the two countryside teams. Land Girls grew food on farms, while Lumberjills felled trees in forests for timber.",
+        "prose_hash": "a3361b441d",
+        "prose_fp": "7cdeba43",
         "question_hash": "d5e144d482"
       },
       {
@@ -1091,9 +1087,9 @@
             "stem": "Recognising identical flying skill and danger, from 1943 women ferry pilots earned ____________ alongside..."
           }
         ],
-        "watch_out": "Air Transport Auxiliary women pilots ferried Spitfires and heavy four-engine Lancaster bombers solo without radios from factories to airfields, rather than flying armed combat dogfights.",
-        "prose_hash": "5cc0efd261",
-        "prose_fp": "b0969e4c",
+        "watch_out": "ATA women pilots did not fly armed combat dogfights. They ferried Spitfires and Lancaster bombers solo from factories to airfields without radios.",
+        "prose_hash": "4e688492fe",
+        "prose_fp": "4b3d5303",
         "question_hash": "700987af32"
       }
     ],
@@ -1139,8 +1135,8 @@
           }
         ],
         "watch_out": "Breaking Enigma once did not solve it forever—German operators changed the rotor and plugboard settings every single night at midnight.",
-        "prose_hash": "7d84836288",
-        "prose_fp": "589bbaaf",
+        "prose_hash": "3ee804bc25",
+        "prose_fp": "5289694c",
         "question_hash": "b67cf10c75"
       },
       {
@@ -1183,9 +1179,9 @@
             "stem": "Later in 1944, Post Office engineer Tommy Flowers built ____________ as the world's first..."
           }
         ],
-        "watch_out": "Do not mix up the two Bletchley machines: Turing and Welchman built the electric Bombe for Enigma, while Tommy Flowers built Colossus—the first programmable electronic computer—in 1944.",
-        "prose_hash": "93648e3357",
-        "prose_fp": "fb374129",
+        "watch_out": "Do not mix up the two Bletchley machines. Turing and Welchman built the Bombe for Enigma, while Tommy Flowers built Colossus in 1944.",
+        "prose_hash": "8cba8d2f39",
+        "prose_fp": "42ed0584",
         "question_hash": "1667c2c6fc"
       },
       {
@@ -1228,27 +1224,25 @@
             "stem": "Codenamed ____________, Bletchley's intelligence guided food convoys past U-boats and shortened war by..."
           }
         ],
-        "watch_out": "Had even one worker boasted about Station X, Germany would have replaced Enigma immediately—strict silence under the Official Secrets Act was essential to saving lives.",
-        "prose_hash": "d049de4910",
-        "prose_fp": "d16827e9",
+        "watch_out": "If even one worker boasted about Station X, Germany would have changed Enigma. Strict silence under the Official Secrets Act saved lives.",
+        "prose_hash": "42a6db483d",
+        "prose_fp": "8849b520",
         "question_hash": "23ea92a32c"
       }
     ],
     "lesson_10": [
       {
         "stage": 1,
+        "prose_hash": "3f207d57fe",
+        "question_hash": "73ba017b4d",
         "passage": [
           {
-            "hint": "Afternoon broadcast",
-            "bullet": "At 3:00pm on 8 May 1945, Winston Churchill announced Nazi Germany's unconditional surrender over radio"
+            "hint": "Victory in Europe Day",
+            "bullet": "On 8 May 1945, Nazi Germany surrendered unconditionally → Winston Churchill announced the news on radio at 3:00pm"
           },
           {
-            "hint": "Ending wartime darkness",
-            "bullet": "Church bells rang out again as relieved families ripped down hated Blackout curtains"
-          },
-          {
-            "hint": "Outdoor neighbourhood joy",
-            "bullet": "Communities hung red, white, and blue bunting, shared street-party cakes, and danced round bonfires"
+            "hint": "Outdoor street parties",
+            "bullet": "Blackout curtains came down and crowds cheered → neighbours held street parties with bunting, cakes, and bonfires"
           }
         ],
         "context": [
@@ -1263,37 +1257,33 @@
         ],
         "stems": [
           {
-            "badge": "THREE O'CLOCK NEWS",
-            "stem": "At 3:00pm on 8 May 1945, Prime Minister ____________ announced Germany's surrender and waved beside..."
+            "badge": "HEARING THE NEWS",
+            "stem": "On 8 May 1945, Prime Minister ____________ told radio listeners that ____________."
           },
           {
-            "badge": "STREET PARTIES",
-            "stem": "Ripping down ____________ after nearly six years, neighbours carried tables into roads with ____________ and cakes."
+            "badge": "STREET CELEBRATIONS",
+            "stem": "As blackout curtains came down, neighbours celebrated with ____________ and ____________."
           },
           {
-            "badge": "UNFINISHED FIGHTING",
-            "stem": "Amid the bonfires, many families still worried for soldiers fighting Japan until ____________ in August 1945."
+            "badge": "WAR NOT OVER YET",
+            "stem": "Even while Britain celebrated VE Day, soldiers were still fighting in ____________ until ____________."
           }
         ],
-        "watch_out": "Victory in Europe Day on 8 May 1945 ended fighting in Europe only—World War II did not completely end until VJ Day against Japan on 15 August 1945.",
-        "prose_hash": "a769cbd188",
-        "prose_fp": "e3bf5f1c",
-        "question_hash": "73ba017b4d"
+        "watch_out": "VE Day did not end the whole Second World War. Fighting against Japan continued in Asia until VJ Day on 15 August 1945.",
+        "prose_fp": "e14a50f7"
       },
       {
         "stage": 2,
+        "prose_hash": "bb065b9d32",
+        "question_hash": "d0aa82a472",
         "passage": [
           {
-            "hint": "Mourning wartime losses",
-            "bullet": "Britain mourned 380,000 service personnel and 67,000 civilians alongside millions across Europe and the Commonwealth"
+            "hint": "Two million bombed homes",
+            "bullet": "Bombs had wrecked over 2 million homes and rationing lasted until 1954 → Britain built council and prefab houses"
           },
           {
-            "hint": "Urgent new housing",
-            "bullet": "With over two million homes bombed, communities built quick prefab bungalows and new council estates"
-          },
-          {
-            "hint": "1948 healthcare reform",
-            "bullet": "Shared wartime spirit inspired the free National Health Service in 1948 so everyone received medical care"
+            "hint": "Free healthcare in 1948",
+            "bullet": "In 1948, the government launched the National Health Service → everyone could see a doctor for free"
           }
         ],
         "context": [
@@ -1308,22 +1298,20 @@
         ],
         "stems": [
           {
-            "badge": "JOY AND SORROW",
-            "stem": "Alongside the celebrations, families mourned ____________ and 67,000 civilians, plus volunteers from..."
+            "badge": "REBUILDING HOMES",
+            "stem": "Because bombs had wrecked over ____________ homes, Britain built ____________ and ____________ houses."
           },
           {
-            "badge": "REPLACING RUBBLE",
-            "stem": "Because raids had damaged over ____________, communities built council and ____________ homes while rationing lasted until 1954."
+            "badge": "A FAIRER BRITAIN",
+            "stem": "In 1948, the government started the ____________ so everyone could ____________."
           },
           {
-            "badge": "FREE HEALTHCARE",
-            "stem": "Determined to build a fairer post-war society, Britain created the free ____________ in..."
+            "badge": "SLOW RECOVERY",
+            "stem": "Even after peace returned, British families still had to use food ration books until ____________."
           }
         ],
-        "watch_out": "Winning the war did not bring instant wealth—bombs had damaged two million homes, Britain owed huge debts, and food rationing lasted nine more years until 1954.",
-        "prose_hash": "529bc336c7",
-        "prose_fp": "0ef2ccfa",
-        "question_hash": "d0aa82a472"
+        "watch_out": "Hardship did not end on VE Day in 1945. Rebuilding two million damaged homes took years, and food rationing lasted until 1954.",
+        "prose_fp": "b742eec4"
       },
       {
         "stage": 3,
@@ -1365,9 +1353,9 @@
             "stem": "Honouring everyone who served and suffered teaches each generation about ____________ and our duty to..."
           }
         ],
-        "watch_out": "Although the red poppy symbol began after First World War battlefields in 1918, Remembrance Sunday honours everyone from Britain and the Commonwealth who served and suffered in World War II and later conflicts too.",
-        "prose_hash": "fedc91530d",
-        "prose_fp": "426dff5b",
+        "watch_out": "Red poppies began after the First World War in 1918. Today, Remembrance Sunday honours everyone from Britain and the Commonwealth who served.",
+        "prose_hash": "1f276dc016",
+        "prose_fp": "d674e1eb",
         "question_hash": "6524cabc4a"
       }
     ],
@@ -1412,9 +1400,9 @@
             "stem": "Touching down at ____________, the young survivors rode by coach to..."
           }
         ],
-        "watch_out": "Do not confuse the 1945 Windermere Children with the 1938–1939 Kindertransport—the Windermere group were older orphans flown by RAF bombers after surviving Nazi camps during the Holocaust.",
-        "prose_hash": "887b28815e",
-        "prose_fp": "251920ed",
+        "watch_out": "Do not confuse the 1945 Windermere Children with the earlier Kindertransport. The Windermere group were older orphans flown in after surviving Nazi camps.",
+        "prose_hash": "d33f818229",
+        "prose_fp": "2f24093a",
         "question_hash": "7d67081bee"
       },
       {
@@ -1457,9 +1445,9 @@
             "stem": "Generous local people donated ____________, letting the young survivors ride freely along..."
           }
         ],
-        "watch_out": "Hiding bread under pillows was not greed or bad behaviour—after years of near-starvation in concentration camps, survivors struggled to believe fresh food would still be there tomorrow.",
-        "prose_hash": "630f3d0a52",
-        "prose_fp": "794898cc",
+        "watch_out": "Hiding bread under pillows was not greed or bad behaviour. After years of starvation in camps, children feared food might vanish tomorrow.",
+        "prose_hash": "85ea9bc2fa",
+        "prose_fp": "bb71675c",
         "question_hash": "a4d3659661"
       },
       {
@@ -1484,7 +1472,7 @@
             "bullet": "Arriving in 1945 with zero money and little English made their adult achievements extraordinarily resilient"
           },
           {
-            "hint": "Preserving eyewitness truth",
+            "hint": "Keeping true stories alive",
             "bullet": "Recorded oral testimonies preserve firsthand truth now that wartime eyewitnesses are passing into history"
           }
         ],
@@ -1503,8 +1491,8 @@
           }
         ],
         "watch_out": "Although the Windermere survivors called their lifelong group The Boys, that affectionate nickname included the girls rescued alongside them in August 1945.",
-        "prose_hash": "c3078c3f05",
-        "prose_fp": "f91342bd",
+        "prose_hash": "2b04a64ea8",
+        "prose_fp": "86899623",
         "question_hash": "87dca801d1"
       }
     ]

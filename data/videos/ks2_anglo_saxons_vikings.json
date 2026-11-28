@@ -1,0 +1,136 @@
+{
+  "unit_id": "ks2_anglo_saxons_vikings",
+  "unit_videos": [],
+  "lesson_videos": {
+    "lesson_1": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=yDnf-ZS1FLs",
+        "title": "Kids Rule! TV | Episode 1: The Anglo Saxons",
+        "channel": "English Heritage",
+        "pathway": "Core Overview",
+        "moment": "Starter Hook",
+        "teacher_guidance": "Child-friendly English Heritage exploration of how Angles, Saxons, and Jutes settled across post-Roman Britain and formed early kingdoms."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=j4tsjDuULZQ",
+        "title": "English KS2 | Beowulf - Part 1 | BBC Teach",
+        "channel": "BBC Bitesize for Teachers",
+        "pathway": "Quick Summary",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "KS2 animated retelling of the Anglo-Saxon epic Beowulf, illustrating timber mead-hall feasting, warrior loyalty, and oral storytelling."
+      }
+    ],
+    "lesson_2": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=nb9vTu73xmE",
+        "title": "Hands on with the Sutton Hoo sword I Curator's Corner S5 Ep1 #CuratorsCorner #SuttonSue #TheDig",
+        "channel": "The British Museum",
+        "pathway": "Core Overview",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "British Museum curator Dr Sue Brunning examines the pattern-welded iron sword and gold-and-garnet fittings buried inside Mound 1 at Sutton Hoo."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=gMheH9F3ZmM",
+        "title": "Unlock history | Moments from Whitby Abbey",
+        "channel": "English Heritage",
+        "pathway": "Quick Summary",
+        "moment": "After Block 3",
+        "block_index": 3,
+        "teacher_guidance": "Visits the Northumbrian cliff-top monastery at Whitby where Abbess Hilda led monks and nuns and hosted the landmark Synod of AD 664."
+      }
+    ],
+    "lesson_3": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=7iKzHNkdYCU",
+        "title": "Lindisfarne Priory | 10 Places That Made England with Dan Snow",
+        "channel": "English Heritage",
+        "pathway": "Core Overview",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Dan Snow visits Holy Island in Northumberland to explain why Lindisfarne monastery was so sacred and how the sudden AD 793 Viking raid shocked Europe."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=GZOWhLOARSw",
+        "title": "Viking ships | History - The Vikings",
+        "channel": "BBC Bitesize for Teachers",
+        "pathway": "Core Overview",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Neil Oliver investigates overlapping clinker-built oak hulls, shallow draughts, and navigation techniques that enabled rapid Viking sea crossings and river raids."
+      }
+    ],
+    "lesson_4": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=BKvMgcXYKV0",
+        "title": "KS2 Music / History | The Anglo-Saxons: Alfred the Great | BBC Teach",
+        "channel": "BBC Bitesize for Teachers",
+        "pathway": "Quick Summary",
+        "moment": "Starter Hook",
+        "teacher_guidance": "KS2 curriculum song and animation introducing King Alfred's retreat to the Somerset marshes, victory over Guthrum, and revival of English learning."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=WAjFKzyunrc",
+        "title": "Viking invaders and settlers | History - The Vikings",
+        "channel": "BBC Bitesize for Teachers",
+        "pathway": "Core Overview",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Neil Oliver traces the Great Heathen Army's winter camp at Repton and explains how England was partitioned along the Danelaw frontier."
+      }
+    ],
+    "lesson_5": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=VlXouXikY-M",
+        "title": "The JORVIK Viking Centre Story - The Coppergate Dig",
+        "channel": "JORVIK Viking Centre",
+        "pathway": "Documentary",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Explores the 1976–1981 Coppergate excavation in York where waterlogged soil preserved Viking timber workshops, leather shoes, and 40,000 everyday artefacts."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=bquzqeKPT4s",
+        "title": "Viking trade | History - The Vikings",
+        "channel": "BBC Bitesize for Teachers",
+        "pathway": "Core Overview",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Neil Oliver examines archaeological evidence of long-distance Viking merchant networks linking northern Europe with Byzantium and silver markets in the Islamic world."
+      }
+    ],
+    "lesson_6": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=1sK4JX0co8I",
+        "title": "Who were the claimants to the throne in 1066? (1/6) | History – The Norman Conquest",
+        "channel": "BBC Bitesize for Teachers",
+        "pathway": "Core Overview",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Introduces Edward the Confessor's childless death in January 1066, the Witan council, and the rival claims of Harold Godwinson, Harald Hardrada, and Duke William."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=wiaCId6pANI",
+        "title": "Why William Won at the Battle of Hastings 1066 | Animated History",
+        "channel": "English Heritage",
+        "pathway": "Quick Summary",
+        "moment": "After Block 3",
+        "block_index": 3,
+        "teacher_guidance": "Concise animated summary explaining how Harold's forced march from Stamford Bridge and Norman feigned retreats broke the Anglo-Saxon shield wall."
+      }
+    ]
+  }
+}

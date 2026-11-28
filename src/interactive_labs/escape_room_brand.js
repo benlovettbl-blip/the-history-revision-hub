@@ -132,10 +132,27 @@ export function bindArchivalLoupeDelegation(rootEl, onSpotInspect = null) {
     const x = (pctX / 100) * sRect.width;
     const y = (pctY / 100) * sRect.height;
     const zoom = 2.4;
+    let drawW = sRect.width;
+    let drawH = sRect.height;
+    let offX = 0;
+    let offY = 0;
+    if (img.naturalWidth > 0 && img.naturalHeight > 0) {
+      const natRatio = img.naturalWidth / img.naturalHeight;
+      const boxRatio = sRect.width / sRect.height;
+      if (natRatio > boxRatio) {
+        drawW = sRect.width;
+        drawH = sRect.width / natRatio;
+        offY = (sRect.height - drawH) / 2;
+      } else {
+        drawH = sRect.height;
+        drawW = sRect.height * natRatio;
+        offX = (sRect.width - drawW) / 2;
+      }
+    }
     lens.style.left = `${x}px`;
     lens.style.top = `${y}px`;
-    lens.style.backgroundSize = `${sRect.width * zoom}px ${sRect.height * zoom}px`;
-    lens.style.backgroundPosition = `${-x * zoom + 79}px ${-y * zoom + 79}px`;
+    lens.style.backgroundSize = `${drawW * zoom}px ${drawH * zoom}px`;
+    lens.style.backgroundPosition = `${-(x - offX) * zoom + 79}px ${-(y - offY) * zoom + 79}px`;
     stage.classList.add('is-zooming');
   };
 
@@ -280,12 +297,12 @@ export function renderAtmosphericCinemaHTML({
 }
 
 export function renderWorkbookCodeCardHTML({
-  slotLabel = 'WORKBOOK BACK COVER • SLOT #2',
+  slotLabel = 'OFFICIAL ESCAPE VERIFICATION PHRASE',
   phrase = '',
-  instruction = 'Copy this exact unlocked phrase into your Printed Pupil Workbook Back Cover to build the full Unit Verdict Chain!',
+  instruction = 'Record this unlocked historical verdict in your planner, exercise book, or class assignment to verify completion!',
 } = {}) {
   return `
-    <div class="hh-er-workbook-code-card" aria-label="Workbook Homework Verification Code">
+    <div class="hh-er-workbook-code-card" aria-label="Homework Verification Phrase">
       <div class="hh-er-workbook-code-kicker">✍️ HOMEWORK VERIFICATION CODE • ${slotLabel}</div>
       <div class="hh-er-workbook-code-phrase">“${phrase}”</div>
       <div class="hh-er-workbook-code-note">${instruction}</div>
@@ -293,40 +310,116 @@ export function renderWorkbookCodeCardHTML({
   `;
 }
 
+const activeCinemaVoicePlayers = new Set();
+let cinemaDisconnectObserver = null;
+
+function ensureCinemaDisconnectWatcher() {
+  if (cinemaDisconnectObserver || typeof MutationObserver === 'undefined' || typeof document === 'undefined') {
+    return;
+  }
+  const root = document.body || document.documentElement;
+  if (!root) return;
+  cinemaDisconnectObserver = new MutationObserver(() => {
+    activeCinemaVoicePlayers.forEach((entry) => {
+      if (entry.isDisconnected()) {
+        entry.stop();
+      }
+    });
+    if ([...activeCinemaVoicePlayers].every((entry) => !entry.isPlaying())) {
+      cinemaDisconnectObserver?.disconnect();
+      cinemaDisconnectObserver = null;
+    }
+  });
+  cinemaDisconnectObserver.observe(root, { childList: true, subtree: true });
+}
+
+export function stopAllEscapeCinemaVoices() {
+  activeCinemaVoicePlayers.forEach((entry) => {
+    try {
+      entry.stop();
+    } catch (_) {}
+  });
+}
+
+if (typeof window !== 'undefined') {
+  window.__hhStopAllEscapeCinemaVoices = stopAllEscapeCinemaVoices;
+}
+
 /**
  * Shared Studio Cinema Voiceover Player (`/audio/labs/escape_cinema/<clipId>.mp3`)
  * Used across Domesday 1086, WW2 Home Front, Must Farm, Vindolanda, Tomb KV62, Weimar & Quacks!
+ * Tracks active instances in a Set and auto-stops on host DOM disconnect or new playback.
  */
-export function createEscapeCinemaVoicePlayer() {
+export function createEscapeCinemaVoicePlayer(initialHostEl = null) {
   let activeEl = null;
   let lastClipId = '';
   let muted = false;
+  let boundHostEl = initialHostEl || null;
+  let autoDetectedHostEl = null;
 
   const stop = () => {
     if (activeEl) {
       try {
         activeEl.onended = null;
+        activeEl.onerror = null;
         activeEl.pause();
         activeEl.currentTime = 0;
+        activeEl.removeAttribute('src');
       } catch (_) {}
       activeEl = null;
     }
+    autoDetectedHostEl = null;
+  };
+
+  const entry = {
+    stop,
+    isPlaying: () => Boolean(activeEl && !activeEl.paused),
+    isDisconnected: () => {
+      const host = boundHostEl || autoDetectedHostEl;
+      return Boolean(host && !host.isConnected);
+    },
+  };
+  activeCinemaVoicePlayers.add(entry);
+
+  const bindHost = (el) => {
+    boundHostEl = el || null;
   };
 
   const play = (clipId, onEnded = null) => {
+    // Stop all other cinema voice players so clips never overlap across views/instances
+    activeCinemaVoicePlayers.forEach((other) => {
+      if (other !== entry) {
+        try {
+          other.stop();
+        } catch (_) {}
+      }
+    });
     stop();
     if (!clipId) return;
     lastClipId = clipId;
     if (muted || typeof Audio === 'undefined') return;
+    if (boundHostEl && !boundHostEl.isConnected) return;
+
+    if (!boundHostEl && typeof document !== 'undefined') {
+      autoDetectedHostEl = document.querySelector('#arcade-active-stage, #hh-classroom-lab-modal');
+    }
+
     const el = new Audio(`/audio/labs/escape_cinema/${clipId}.mp3`);
     el.volume = 0.96;
-    if (typeof onEnded === 'function') {
-      el.onended = () => {
-        if (activeEl === el) onEnded();
-      };
-    }
+    el.onended = () => {
+      if (activeEl === el) {
+        activeEl = null;
+        if (typeof onEnded === 'function') onEnded();
+      }
+    };
+    el.onerror = () => {
+      if (activeEl === el) activeEl = null;
+    };
     activeEl = el;
-    el.play().catch(() => {});
+    ensureCinemaDisconnectWatcher();
+    el.play().catch(() => {
+      if (activeEl === el) activeEl = null;
+    });
   };
 
   const replay = () => {
@@ -338,5 +431,10 @@ export function createEscapeCinemaVoicePlayer() {
     if (muted) stop();
   };
 
-  return { play, replay, stop, setMuted, destroy: stop };
+  const destroy = () => {
+    stop();
+    activeCinemaVoicePlayers.delete(entry);
+  };
+
+  return { play, replay, stop, setMuted, bindHost, destroy };
 }

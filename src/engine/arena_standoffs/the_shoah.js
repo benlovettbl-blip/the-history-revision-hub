@@ -18,7 +18,7 @@ export const THE_SHOAH_STANDOFFS = {
     roleB: {
       name: "Historian of Enduring Anti-Semitic Marginalisation",
       title: "Interpretation 2: Deep-Rooted Prejudice & Structural Vulnerability",
-      objective: "Argue that centuries of deep-seated European religious, political, and racial anti-Semitism meant that legal emancipation was fragile and prejudice remained ubiquitous.",
+      objective: "Argue that centuries of deep-seated European religious, political, and racial anti-Semitism meant that legal emancipation was fragile and prejudice remained widespread.",
       starter: "&ldquo;That perspective overlooks the pervasive vulnerability of Jewish communities, because deep-rooted anti-Semitism...&rdquo;",
       keyTerms: ["Racial Anti-Semitism", "Pogroms in the East", "Fragile Emancipation", "Scapegoating"]
     }
@@ -26,12 +26,12 @@ export const THE_SHOAH_STANDOFFS = {
   lesson_2: {
     category: "historiographical",
     title: "Historical Enquiry: The Stripping of Rights (1933–1939)",
-    subtitle: "State Coercion vs. Societal Complicity & Aryanisation",
+    subtitle: "Police Terror vs. Societal Complicity & Aryanisation",
     roleA: {
-      name: "Historian of State Coercion & Totalitarian Terror",
-      title: "Interpretation 1: Police Terror, Gestapo & Legal Subjugation",
+      name: "Historian of Police Terror & Totalitarian Control",
+      title: "Interpretation 1: Police Terror, Gestapo & Legal Persecution",
       objective: "Argue that the systematic stripping of rights was driven top-down by totalitarian state terror, police decrees, and the crushing of democratic legal protections.",
-      starter: "&ldquo;The primary driver was the terrifying apparatus of the totalitarian police state, because ordinary citizens were intimidated by...&rdquo;",
+      starter: "&ldquo;The primary driver was the terrifying machinery of the totalitarian police state, because ordinary citizens were intimidated by...&rdquo;",
       keyTerms: ["Nuremberg Laws", "Reichstag Fire Decree", "Gestapo Surveillance", "Legal Disenfranchisement"]
     },
     roleB: {
@@ -86,7 +86,7 @@ export const THE_SHOAH_STANDOFFS = {
     subtitle: "Armed Partisan Defiance vs. Spiritual & Cultural Resistance",
     roleA: {
       name: "Historian of Armed & Physical Resistance",
-      title: "Interpretation 1: Armed Defiance & Camp Insurrections",
+      title: "Interpretation 1: Armed Defiance & Camp Revolts",
       objective: "Argue that armed uprisings (such as the Warsaw Ghetto Uprising, Sobibor revolt, and partisan warfare) were profound acts of military courage that shattered the myth of passivity.",
       starter: "&ldquo;Armed defiance in the ghettos and death camps proved that victims fought back with extraordinary heroism against impossible odds because...&rdquo;",
       keyTerms: ["Warsaw Ghetto Uprising", "Sobibor Revolt", "Partisan Warfare", "Physical Defiance"]
@@ -94,7 +94,7 @@ export const THE_SHOAH_STANDOFFS = {
     roleB: {
       name: "Historian of Spiritual, Cultural & Documented Resistance",
       title: "Interpretation 2: Moral Defiance, Archives & Human Dignity",
-      objective: "Argue that secret archives (Ringelblum's Oneg Shabbat), clandestine schools, religious observance, and mutual aid were equally decisive forms of resistance that defeated Nazi dehumanisation.",
+      objective: "Argue that secret archives (Ringelblum's Oneg Shabbat), secret schools, religious observance, and mutual aid were equally decisive forms of resistance that defeated Nazi dehumanisation.",
       starter: "&ldquo;Resistance cannot be measured by weapons alone; preserving human dignity and recording the truth was an equally powerful victory because...&rdquo;",
       keyTerms: ["Ringelblum Archive", "Oneg Shabbat", "Spiritual Resistance", "Preserving Human Dignity"]
     }
@@ -125,7 +125,7 @@ export const THE_SHOAH_STANDOFFS = {
     roleA: {
       name: "Historian of Post-War International Law & Nuremberg",
       title: "Interpretation 1: The Precedent of International Criminal Justice",
-      objective: "Argue that the Nuremberg Trials established the vital principle that 'following orders' is no defense and created the modern international legal framework against genocide.",
+      objective: "Argue that the Nuremberg Trials established the vital principle that 'following orders' is no defence and created the modern international legal framework against genocide.",
       starter: "&ldquo;The Nuremberg Trials fundamentally transformed human history by establishing that individual leaders can be held criminally accountable because...&rdquo;",
       keyTerms: ["Nuremberg Trials", "Crimes Against Humanity", "Genocide Convention", "Rule of Law"]
     },

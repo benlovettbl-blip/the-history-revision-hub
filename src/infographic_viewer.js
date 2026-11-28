@@ -1750,7 +1750,7 @@ function extractTopicExamQuestions(lesson, unitId, item) {
   const rawQuestions = ep && Array.isArray(ep.questions) ? ep.questions : [];
   const results = [];
 
-  if (unitId === 'cme_new' || unitId === 'gcse_cold_war') {
+  if (unitId === 'cme_new' || unitId === 'american_west' || unitId === 'gcse_cold_war') {
     // 1. Q1 Consequence [4m]
     const q1 = rawQuestions.find(
       (q) => q.type === '4-mark' || (q.tariff && q.tariff.toLowerCase().includes('4 mark'))
@@ -1868,7 +1868,7 @@ function extractTopicExamQuestions(lesson, unitId, item) {
           '2 stimulus points + 1 own-knowledge point. Explicitly link each factor back to why it caused the outcome.',
         tip:
           q2.examiner_tip ||
-          'Use analytical connectives bridging factors (e.g. "This directly catalyzed...").',
+          'Use analytical connectives bridging factors (e.g. "This directly catalysed...").',
         model: q2.model || q2.model_tiers?.tier_12m?.text || null,
       });
     }
@@ -2161,7 +2161,7 @@ function extractTopicExamQuestions(lesson, unitId, item) {
         '3 linked causal steps (Trigger -> Action -> Consequence). Write an analytical narrative showing chronological causation.',
       tip: 'Examiners reward explicit chronological sequencing and causal connectives bridging events.',
       model:
-        'The initial trigger destabilized existing agreements, forcing diplomatic intervention which directly led to the final outcome.',
+        'The initial trigger destabilised existing agreements, forcing diplomatic intervention which directly led to the final outcome.',
     });
   }
 
@@ -2500,7 +2500,7 @@ function renderDrawerTools(modal, item) {
 
       if (!modelAnswerText) {
         modelAnswerText =
-          'A high-level response establishes that while immediate tactical or individual actions catalyzed events, the decisive causal transformation stemmed from underlying ideological, institutional, and geopolitical dynamics.';
+          'A high-level response establishes that while immediate tactical or individual actions catalysed events, the decisive causal transformation stemmed from underlying ideological, institutional, and geopolitical dynamics.';
       }
     }
   }

@@ -24,7 +24,7 @@
           "correction": "While the Sarum Rite framed leprosy as outward moral taint from sin, exiling sufferers outside town walls with wooden clappers also reflected practical observation of contagion."
         }
       ],
-      "send_adaptation": "Pre-teach the five core stages using the Visual Story Sheet alongside Studio Audio read-aloud so pupils hear Latin terms like Purgatory, Lazar house, and scriptoria pronounced in context. Pair this with the Workbook Verso 5-Stage Chronological Spine so Grade 3–4 learners anchor one concrete example (pilgrimage to St Thomas Becket's shrine, Zodiac Man, Roger Bacon c1277) per stage before attempting the 4-mark similarity paragraph.",
+      "send_adaptation": "Pre-teach the five core stages using the Visual Story Sheet alongside Studio Audio read-aloud so pupils hear Latin terms like Purgatory, Lazar house, and scriptoria pronounced in context. Pair this with the Workbook Verso 5-Stage Enquiry Roadmap so Grade 3–4 learners anchor one concrete example (pilgrimage to St Thomas Becket's shrine, Zodiac Man, Roger Bacon c1277) per stage before attempting the 4-mark similarity paragraph.",
       "stretch_challenge": "Evaluate whether the medieval Catholic Church acted purely as a barrier to medical progress or simultaneously functioned as the sole institutional preserver of literate scholarship and charitable care across Western Europe between c1250 and c1500.",
       "safeguarding_impartiality": null
     },
@@ -46,7 +46,7 @@
           "correction": "Galen's errors—such as a two-piece lower jawbone and invisible pores in the heart's septum—stemmed from dissecting pigs, dogs, and apes under Roman law, and medieval lectures merely read Galen aloud to prove him right."
         }
       ],
-      "send_adaptation": "Display the Visual Story Sheet to map the four humours (blood, phlegm, yellow bile, black bile) to concrete seasonal symptoms like winter coughs and summer fevers while playing the Studio Audio read-aloud. Guide learners to complete the Workbook Verso 5-Stage Chronological Spine first so they have ready-made evidence for three distinct causal paragraphs on why medieval medicine stagnated.",
+      "send_adaptation": "Display the Visual Story Sheet to map the four humours (blood, phlegm, yellow bile, black bile) to concrete seasonal symptoms like winter coughs and summer fevers while playing the Studio Audio read-aloud. Guide learners to complete the Workbook Verso 5-Stage Enquiry Roadmap first so they have ready-made evidence for three distinct causal paragraphs on why medieval medicine stagnated.",
       "stretch_challenge": "Compare how institutional authority (Church backing of Galen), clinical plausibility (uroscopy via the glass matula), and lack of alternative technology interacted to lock European medicine into classical orthodoxy from c1250 to c1500.",
       "safeguarding_impartiality": null
     },
@@ -68,7 +68,7 @@
           "correction": "Although 70-ingredient theriac cost a fortune because of imported spices, opium, and snake flesh, neither wealthy compounds nor domestic herbs could cure systemic bacterial infections."
         }
       ],
-      "send_adaptation": "Use the Visual Story Sheet and Studio Audio read-aloud to group unfamiliar vocabulary (phlebotomy, fleam, emetic, clyster, theriac, pomander) into two simple classroom buckets: 'Taking Bad Fluids Out' versus 'Keeping Body & Air Clean'. Pupils then sequence those actions along the Workbook Verso 5-Stage Chronological Spine before drafting balanced paragraph points.",
+      "send_adaptation": "Use the Visual Story Sheet and Studio Audio read-aloud to group unfamiliar vocabulary (phlebotomy, fleam, emetic, clyster, theriac, pomander) into two simple classroom buckets: 'Taking Bad Fluids Out' versus 'Keeping Body & Air Clean'. Pupils then sequence those actions along the Workbook Verso 5-Stage Enquiry Roadmap before drafting balanced paragraph points.",
       "stretch_challenge": "Assess whether medieval treatments failed primarily because of flawed humoral theory, Church religious dominance, or the complete absence of scientific microbiology and controlled clinical testing.",
       "safeguarding_impartiality": null
     },
@@ -90,7 +90,7 @@
           "correction": "Mothers, grandmothers, and village wise women delivered the vast majority of everyday rural nursing, midwifery, and herbal remedies using household leechbooks."
         }
       ],
-      "send_adaptation": "Project Block 1's interactive Concept Diagram ('The Medieval Medical Marketplace: Comparing England's 4 Care Providers') alongside the Visual Story Sheet so learners visually contrast training, cost, and hands-on care before listening to the Studio Audio read-aloud. Anchor independent writing around the Workbook Verso 5-Stage Chronological Spine so Grade 3–4 learners separate physicians, apothecaries, barber-surgeons, monastic hospitals, and household women cleanly.",
+      "send_adaptation": "Project Block 1's interactive Concept Diagram ('The Medieval Medical Marketplace: Comparing England's 4 Care Providers') alongside the Visual Story Sheet so learners visually contrast training, cost, and hands-on care before listening to the Studio Audio read-aloud. Anchor independent writing around the Workbook Verso 5-Stage Enquiry Roadmap so Grade 3–4 learners separate physicians, apothecaries, barber-surgeons, monastic hospitals, and household women cleanly.",
       "stretch_challenge": "To what extent did wealth affect the cost and prestige of medieval medical practitioners far more than it improved a patient's actual chance of surviving serious illness or trauma?",
       "safeguarding_impartiality": null
     },
@@ -294,7 +294,7 @@
     },
     "lesson_3_4": {
       "curriculum_link": "KT3 Medicine in 18th- and 19th-Century Britain (c1700–c1900): The surgical revolution—James Simpson and chloroform (1847), the 'Black Period' of surgery, Joseph Lister and carbolic acid (1865), and aseptic theatres (1890s). Targets Paper 1 Section B Question 3 Similarity (4m) and Question 4 Causation 'Explain why' (12m).",
-      "hinge_question": "Why did surgical death rates actually rise during the 'Black Period of Surgery' (1846–1865) right after James Simpson's chloroform conquered operating-table pain?",
+      "hinge_question": "Why did surgical death rates actually rise during the 'Black Period of Surgery' (1847–1865) right after James Simpson's chloroform conquered operating-table pain?",
       "hinge_guidance": "Strong GCSE answers identify the causal paradox: once unconscious patients no longer suffered fatal pain shock, surgeons slowed down from 30-second surface amputations to attempt deep, prolonged internal operations—while still wearing blood-stiffened coats and probing wounds with unwashed hands before Lister introduced carbolic antisepsis in 1865. Catch pupils who confuse anaesthetics (pain relief: ether, chloroform) with antiseptics (killing germs in the wound: Lister's carbolic spray) and aseptic surgery (excluding germs entirely from the theatre via steam autoclaves, gloves, and masks by c1900).",
       "misconceptions": [
         {
@@ -372,11 +372,11 @@
           "correction": "Standard 2D X-rays imaged dense bone and metal shrapnel well, whereas soft organs remained hidden in shadow until Godfrey Hounsfield's computerised 3D CT scanner (1971) and radiation-free magnetic MRI scans (1980s)."
         },
         {
-          "misconception": "Thinking lifestyle factors only became recognized in the 2000s or were tackled purely through polite NHS posters.",
+          "misconception": "Thinking lifestyle factors only became recognised in the 2000s or were tackled purely through polite NHS posters.",
           "correction": "Epidemiological links grew from the 1950s–70s, and because chronic disease costs strained the NHS, governments escalated from education (Change4Life) to taxation (Soft Drinks Industry Levy) and legal compulsion (1983 seatbelts, 2007 indoor smoking ban)."
         }
       ],
-      "send_adaptation": "Display Block 3's Concept Diagram ('Modern Non-Invasive Diagnostics (1895–Present)') alongside the Visual Story Sheet and Studio Audio read-aloud so learners match each tool to what it sees inside the body (X-ray = bones; Endoscope = camera down throat/gut; CT/MRI = 3D soft organs/brain). Anchor 16-mark essay planning onto the Workbook Verso 5-Stage Chronological Spine, balancing high-tech diagnosis (Stages 1–3) against lifestyle prevention (Stages 4–5).",
+      "send_adaptation": "Display Block 3's Concept Diagram ('Modern Non-Invasive Diagnostics (1895–Present)') alongside the Visual Story Sheet and Studio Audio read-aloud so learners match each tool to what it sees inside the body (X-ray = bones; Endoscope = camera down throat/gut; CT/MRI = 3D soft organs/brain). Anchor 16-mark essay planning onto the Workbook Verso 5-Stage Enquiry Roadmap, balancing high-tech diagnosis (Stages 1–3) against lifestyle prevention (Stages 4–5).",
       "stretch_challenge": "Compare Victorian miasma/regimen anxieties with late-twentieth-century lifestyle epidemiology: in what ways do modern preventative campaigns echo the medieval Regimen Sanitatis, and how have statistical science and statutory compulsion transformed their effectiveness?",
       "safeguarding_impartiality": null
     },
@@ -442,7 +442,7 @@
           "correction": "Twenty-first-century oncology sequences tumour DNA (such as EGFR mutations) to prescribe targeted pharmacotherapy and immunotherapy alongside breathing-tracked CyberKnife beams that spare healthy lung tissue."
         }
       ],
-      "send_adaptation": "Project Block 5's Concept Diagram ('UK Government Action Against Lung Cancer: 1950s Hesitation ↔ Persuasion ↔ Legal Compulsion') alongside the Visual Story Sheet and Studio Audio read-aloud. Guide Grade 3–4 learners through the Workbook Verso 5-Stage Chronological Spine as three clear colour-coded steps for their 16-mark essay: Why It Hides (Stage 1), High-Tech Scans & Treatments (Stages 2–4), and Government Laws Stopping Smoking (Stage 5).",
+      "send_adaptation": "Project Block 5's Concept Diagram ('UK Government Action Against Lung Cancer: 1950s Hesitation ↔ Persuasion ↔ Legal Compulsion') alongside the Visual Story Sheet and Studio Audio read-aloud. Guide Grade 3–4 learners through the Workbook Verso 5-Stage Enquiry Roadmap as three clear colour-coded steps for their 16-mark essay: Why It Hides (Stage 1), High-Tech Scans & Treatments (Stages 2–4), and Government Laws Stopping Smoking (Stage 5).",
       "stretch_challenge": "Compare the Victorian government's transition from laissez-faire to the compulsory 1875 Public Health Act against the post-1950 UK government's transition from hesitation to the compulsory 2007 indoor smoking ban: how similar were the economic and ideological barriers to state intervention?",
       "safeguarding_impartiality": null
     },
@@ -464,7 +464,7 @@
           "correction": "GCSE Exam Tip: in 8-mark Source Utility answers, treat specific date and sector provenance (such as Ypres in October 1917 during Third Ypres) as a strength that gives authentic frontline testimony of peak mud bottlenecks, while using own knowledge of Arras or Cambrai to show wider sector context."
         }
       ],
-      "send_adaptation": "Display Block 2's Concept Diagram ('The Four-Line Western Front Trench System (1914–1918)') alongside the Visual Story Sheet and Studio Audio read-aloud so learners trace a casualty's slow route from Frontline -> Support -> Reserve via zig-zag communication trenches. Pair this with the Workbook Verso 5-Stage Chronological Spine to rehearse crisp two-sentence 'Identify + Support' answers for Question 1 (4 marks).",
+      "send_adaptation": "Display Block 2's Concept Diagram ('The Four-Line Western Front Trench System (1914–1918)') alongside the Visual Story Sheet and Studio Audio read-aloud so learners trace a casualty's slow route from Frontline -> Support -> Reserve via zig-zag communication trenches. Pair this with the Workbook Verso 5-Stage Enquiry Roadmap to rehearse crisp two-sentence 'Identify + Support' answers for Question 1 (4 marks).",
       "stretch_challenge": "When evaluating Western Front photographs and RAMC war diaries for Question 2(a) (8 marks), how should a historian weigh the immediacy of a single battalion officer's October 1917 Ypres diary against official War Office medical summaries compiled across the whole sector?",
       "safeguarding_impartiality": null
     },
@@ -486,7 +486,7 @@
           "correction": "GCSE Exam Tip: always specify an exact Western Front archival source—for example, 'RAMC Casualty Clearing Station statistical returns for the Ypres sector in winter 1915–16'—and match your follow-up question directly to the detail quoted from the source."
         }
       ],
-      "send_adaptation": "Use the Visual Story Sheet and Studio Audio read-aloud to anchor each trench illness to a clear 'Cause -> Prevention' pair: Freezing Mud -> Whale Oil & Dry Socks (Trench Foot); Body Lice -> Steam Delousing Baths (Trench Fever); Dirty Latrines -> Chloride of Lime & Water Tablets (Dysentery). Consolidate on the Workbook Verso 5-Stage Chronological Spine before practising the four-box Question 2(b) Follow-Up table.",
+      "send_adaptation": "Use the Visual Story Sheet and Studio Audio read-aloud to anchor each trench illness to a clear 'Cause -> Prevention' pair: Freezing Mud -> Whale Oil & Dry Socks (Trench Foot); Body Lice -> Steam Delousing Baths (Trench Fever); Dirty Latrines -> Chloride of Lime & Water Tablets (Dysentery). Consolidate on the Workbook Verso 5-Stage Enquiry Roadmap before practising the four-box Question 2(b) Follow-Up table.",
       "stretch_challenge": "Design a full-mark Question 2(b) archival follow-up enquiry investigating how British Army classification of shell shock ('NYDN') shifted between 1915 and 1917, explaining why War Office Courts-Martial records and RAMC NYDN specialist centre registers reveal different halves of the story.",
       "safeguarding_impartiality": "Frame shell shock, mutism, and wartime accusations of cowardice with calm clinical sensitivity, noting that over 80,000 British soldiers experienced acute psychological trauma under prolonged artillery bombardment before post-traumatic stress was medically understood. Avoid graphic shock imagery when discussing gangrenous trench foot amputations, keeping focus on RAMC preventative care."
     },
@@ -508,7 +508,7 @@
           "correction": "Troops went to war in 1914 wearing soft cloth caps with zero gas protection; the manganese-steel Brodie helmet arrived in late 1915 (cutting fatal penetrating head wounds by ~80%), and respirators evolved after Second Ypres (April 1915)."
         }
       ],
-      "send_adaptation": "Project Block 4's Concept Diagram ('Poison Gas & Anti-Gas Evolution on the Western Front (1915–1918)') alongside the Visual Story Sheet and Studio Audio read-aloud so learners track Chlorine (April 1915) -> Phosgene (Dec 1915) -> Mustard Gas (July 1917) beside their matching British defences. Reinforce the distinction between 'Gas Gangrene (Soil Bacteria)' and 'Poison Gas (Chemical Weapon)' using Stages 2 and 4–5 of the Workbook Verso 5-Stage Chronological Spine.",
+      "send_adaptation": "Project Block 3's Concept Diagram ('Poison Gas & Anti-Gas Evolution on the Western Front (1915–1918)') alongside the Visual Story Sheet and Studio Audio read-aloud so learners track Chlorine (April 1915) -> Phosgene (Dec 1915) -> Mustard Gas (July 1917) beside their matching British defences. Reinforce the distinction between 'Gas Gangrene (Soil Bacteria)' and 'Poison Gas (Chemical Weapon)' using Stages 2, 3, and 5 of the Workbook Verso 5-Stage Chronological Spine.",
       "stretch_challenge": "In an 8-mark Source Utility answer comparing an April 1915 eyewitness diary of the first chlorine attack at Second Ypres with a 1918 War Office statistical table on gas mortality, explain why both sources are simultaneously accurate yet give starkly contrasting impressions of chemical warfare.",
       "safeguarding_impartiality": "Approach descriptions of chlorine/phosgene asphyxiation, mustard gas burns, and catastrophic shrapnel trauma in a matter-of-fact historical and medical register rather than sensationalising battlefield horror. Emphasise how swiftly RAMC researchers and protective innovations (the Brodie steel helmet and Small Box Respirator) saved tens of thousands of soldiers' lives."
     },
@@ -530,7 +530,7 @@
           "correction": "Motor ambulances transformed road speed from 1915, but deep Passchendaele shell-crater mud still required six-horse ambulance wagons where engines bogged down, while smooth hospital canal barges carried severe head and abdominal casualties without jarring road vibration."
         }
       ],
-      "send_adaptation": "Use the Visual Story Sheet and Studio Audio read-aloud to rehearse the mnemonic chain in order—Stretcher Bearers -> RAP -> Dressing Station (ADS) -> Casualty Clearing Station (CCS) -> Base Hospital—exactly matching Stages 1 to 5 of the Workbook Verso 5-Stage Chronological Spine. Have Grade 3–4 learners annotate 'Who worked here?' and 'What treatment happened?' on each stage before writing Question 1 and Question 2(b).",
+      "send_adaptation": "Use the Visual Story Sheet and Studio Audio read-aloud to rehearse the mnemonic chain in order—Stretcher Bearers -> RAP -> Dressing Station (ADS) -> Casualty Clearing Station (CCS) -> Base Hospital—exactly matching Stages 1 to 5 of the Workbook Verso 5-Stage Enquiry Roadmap. Have Grade 3–4 learners annotate 'Who worked here?' and 'What treatment happened?' on each stage before writing Question 1 and Question 2(b).",
       "stretch_challenge": "Evaluate how triage at Casualty Clearing Stations like Remy Siding near Poperinghe during Third Ypres (1917) balanced humanitarian care against ruthless military necessity when tens of thousands of casualties arrived simultaneously.",
       "safeguarding_impartiality": null
     },
@@ -552,7 +552,7 @@
           "correction": "Hugh Owen Thomas designed the traction splint in the late nineteenth century; his nephew Sir Robert Jones mandated and trained stretcher bearers and orderlies to apply it on the Western Front from December 1915, slashing femur death rates from 80% to 18%."
         }
       ],
-      "send_adaptation": "Pair the Visual Story Sheet and Studio Audio read-aloud to anchor each breakthrough to the exact killer it solved: Debridement & Carrel-Dakin Tubes -> Deep Gas Gangrene; Thomas Splint -> Broken Thigh Arterial Bleeding (20% to 82% survival); Mobile X-Rays -> Hidden Metal Shrapnel. Learners then use Stages 1 to 5 of the Workbook Verso 5-Stage Chronological Spine to check both strengths and technical limits (Stage 5) for 8-mark Source Utility.",
+      "send_adaptation": "Pair the Visual Story Sheet and Studio Audio read-aloud to anchor each breakthrough to the exact killer it solved: Debridement & Carrel-Dakin Tubes -> Deep Gas Gangrene; Thomas Splint -> Broken Thigh Arterial Bleeding (20% to 82% survival); Mobile X-Rays -> Hidden Metal Shrapnel. Learners then use Stages 1 to 5 of the Workbook Verso 5-Stage Enquiry Roadmap to check both strengths and technical limits (Stage 5) for 8-mark Source Utility.",
       "stretch_challenge": "When assessing Sir Robert Jones's 1917 official report on the Thomas splint alongside a frontline CCS surgeon's 1917 Poperinghe memoir in Question 2(a) (8 marks), how do purpose and frontline context shape what each source emphasises about surgical success versus operational strain?",
       "safeguarding_impartiality": null
     },

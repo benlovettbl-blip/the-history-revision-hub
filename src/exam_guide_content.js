@@ -182,7 +182,7 @@ export const sectionBGuide = `
     'The Grade 9 Judgment Arc',
     '<div style="display: flex; justify-content: space-between; align-items: center; background: rgba(255,255,255,0.05); padding: 20px; border-radius: 8px; flex-wrap: wrap; gap: 15px;"><div style="text-align: center;"><div style="background: #3b82f6; width: 30px; height: 30px; border-radius: 50%; display: inline-flex; justify-content: center; align-items: center; margin-bottom: 8px; font-weight: bold;">1</div><br>Intro<br><small style="color:#94a3b8">(Thesis & Criteria)</small></div><i class="fa-solid fa-chevron-right" style="color: #475569;"></i><div style="text-align: center;"><div style="background: #3b82f6; width: 30px; height: 30px; border-radius: 50%; display: inline-flex; justify-content: center; align-items: center; margin-bottom: 8px; font-weight: bold;">2</div><br>FOR<br><small style="color:#94a3b8">(Given Factor)</small></div><i class="fa-solid fa-chevron-right" style="color: #475569;"></i><div style="text-align: center;"><div style="background: #10b981; width: 30px; height: 30px; border-radius: 50%; display: inline-flex; justify-content: center; align-items: center; margin-bottom: 8px; font-weight: bold;">3</div><br>AGAINST<br><small style="color:#94a3b8">(Own Knowledge)</small></div><i class="fa-solid fa-chevron-right" style="color: #475569;"></i><div style="text-align: center;"><div style="background: #8b5cf6; width: 30px; height: 30px; border-radius: 50%; display: inline-flex; justify-content: center; align-items: center; margin-bottom: 8px; font-weight: bold;">4</div><br>Conclusion<br><small style="color:#94a3b8">(Apply Criteria)</small></div></div>',
     [
-      '<strong>The One-Sided Argument:</strong> Failing to analyze alternative factors traps your essay at Level 2 (8 marks).',
+      '<strong>The One-Sided Argument:</strong> Failing to analyse alternative factors traps your essay at Level 2 (8 marks).',
       '<strong>"Fencing" Conclusions:</strong> Reaching a conclusion that simply states both sides were equally important.',
       '<strong>Concept Slippage:</strong> Treating "care" and "treatment" as identical.'
     ],
@@ -190,7 +190,7 @@ export const sectionBGuide = `
       '<strong>Explicit Evaluation Criteria:</strong> Have I defined the historical criteria I will use to measure the statement?',
       '<strong>The Argument AGAINST:</strong> Have I evaluated alternative factors using my own knowledge?',
       '<strong>Substantiated Verdict:</strong> Have I explicitly applied the criteria established in my intro to justify which factor was most significant?',
-      '<strong>SPaG:</strong> Have I capitalized proper nouns and correctly spelled specialist terms?'
+      '<strong>SPaG:</strong> Have I capitalised proper nouns and correctly spelled specialist terms?'
     ]
   )}
 </div>
@@ -257,7 +257,7 @@ export const middleEastGuide = `
   <div class="exam-guide-topic" style="background: #f8fafc; border: 2px dashed #94a3b8; border-radius: 12px; padding: 30px; margin-bottom: 35px;">
     <h3 style="color: #334155; font-family: \'Outfit\', sans-serif; font-size: 1.5rem; font-weight: 700; margin-top: 0; margin-bottom: 20px;"><i class="fa-solid fa-lightbulb" style="color: #eab308; margin-right: 10px;"></i> Top Tips & Common Pitfalls for the Middle East</h3>
     <ul style="list-style: none; padding: 0; margin: 0; font-size: 1rem; color: #475569; line-height: 1.8;">
-      <li style="margin-bottom: 15px;"><strong style="color: #0f172a;">Own the Timeline:</strong> Memorize the exact years of key conflicts to ensure you stay within the precise date range of narrative or importance questions.</li>
+      <li style="margin-bottom: 15px;"><strong style="color: #0f172a;">Own the Timeline:</strong> Memorise the exact years of key conflicts to ensure you stay within the precise date range of narrative or importance questions.</li>
       <li style="margin-bottom: 15px;"><strong style="color: #0f172a;">Master the Cold War Proxy Context:</strong> Show the examiner you understand the international dimension. Explain how the US and Soviet Union provided weapons, funding, or diplomatic pressure to advance their interests.</li>
       <li style="margin-bottom: 15px;"><strong style="color: #0f172a;">Use Precise Tier-3 Terminology:</strong> Weave specific historical terms into your explanations (e.g., Mandate, Fedayeen, Intifada, Shuttle Diplomacy, Sovereignty).</li>
       <li style="margin-bottom: 15px;"><strong style="color: #b91c1c;">The "Nasser vs. Sadat" Confusion:</strong> Do not confuse these two Egyptian presidents. Nasser (1954-1970) is key to Suez and the Six-Day War. Sadat (1970-1981) is key to the Yom Kippur War and Camp David.</li>

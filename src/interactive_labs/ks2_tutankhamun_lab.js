@@ -174,7 +174,7 @@ const PEEPHOLE_SPOTS = [
     label: 'Disassembled Golden Chariots',
     icon: '🛞',
     cx: 48,
-    cy: 68,
+    cy: 75,
     plate: ASSETS.chariotChest,
     plateCaption:
       'Painted wooden chest from tomb KV62 depicting young Pharaoh Tutankhamun riding swiftly in his two-horse chariot.',
@@ -187,8 +187,8 @@ const PEEPHOLE_SPOTS = [
     id: 'throne',
     label: 'Alabaster Cups and Golden Throne',
     icon: '👑',
-    cx: 45,
-    cy: 36,
+    cx: 49,
+    cy: 35,
     plate: ASSETS.goldenThrone,
     plateCaption:
       'Backrest of Tutankhamun’s gilded wooden throne from KV62 showing Queen Ankhesenamun anointing the young king’s shoulder under sunbeams.',
@@ -509,6 +509,7 @@ export function mountKs2TutankhamunLab(container, opts = {}, legacyCtx = {}) {
 
   const mountCfg = normalizeMountOpts(opts, legacyCtx);
   const sound = createSoundAndSpeechController();
+  const cinemaVoice = createEscapeCinemaVoicePlayer();
   const persistence = createSessionPersistence(SESSION_KEY);
 
   let shellEl = null;
@@ -614,7 +615,10 @@ export function mountKs2TutankhamunLab(container, opts = {}, legacyCtx = {}) {
     state.speakerIcon = icon;
     state.speakerName = speaker;
     state.speechText = quote;
-    if (autoRead) sound.speak(quote);
+    if (autoRead) {
+      cinemaVoice.stop();
+      sound.speak(quote);
+    }
   }
 
   function isStageComplete(stepId) {
@@ -632,10 +636,36 @@ export function mountKs2TutankhamunLab(container, opts = {}, legacyCtx = {}) {
     return false;
   }
 
+  function renderTaskCalloutHTML(stepId, instructionText, nextStepId, nextLabel) {
+    if (isStageComplete(stepId)) {
+      return `
+        <div class="ks2lab-unlock-ready">
+          <span>✅ <strong>Stage Complete!</strong> You unlocked the next chamber of KV62.</span>
+          ${
+            nextStepId
+              ? `<button type="button" class="ks2lab-unlock-btn" data-step-go="${nextStepId}">${nextLabel} →</button>`
+              : ''
+          }
+        </div>
+      `;
+    }
+    return `<div class="ks2lab-task-callout">🎯 <strong>Your Task:</strong> ${instructionText}</div>`;
+  }
+
   function goToStep(nextStep) {
     if (!STEPS.some((s) => s.id === nextStep)) return;
+    cinemaVoice.stop();
+    sound.stopSpeech();
     state.step = nextStep;
     state.resetArmed = false;
+
+    if (nextStep === 'prologue' || nextStep === 'epilogue') {
+      const idx = state.cinemaIdx || 0;
+      save();
+      render(true);
+      cinemaVoice.play(`${nextStep === 'epilogue' ? 'kv62_end' : 'kv62_pro'}_${idx + 1}`);
+      return;
+    }
 
     if (nextStep === 'cover') {
       say(
@@ -683,6 +713,8 @@ export function mountKs2TutankhamunLab(container, opts = {}, legacyCtx = {}) {
   }
 
   function resetLab() {
+    cinemaVoice.stop();
+    sound.stopSpeech();
     persistence.clear();
     state.step = 'cover';
     state.resetArmed = false;
@@ -776,7 +808,8 @@ export function mountKs2TutankhamunLab(container, opts = {}, legacyCtx = {}) {
           <path d="M90 160 Q220 116 355 160 Z" fill="#a87943" stroke="${borderCol('rubble')}" stroke-width="3" />
           <rect x="176" y="122" width="44" height="26" fill="#785228" stroke="#fde68a" stroke-width="1.5" />
           <rect x="232" y="126" width="44" height="22" fill="#785228" stroke="#fde68a" stroke-width="1.5" />
-          <text x="225" y="112" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="900">1. Ancient Rubble and Huts</text>
+          <rect x="136" y="84" width="178" height="22" rx="6" fill="rgba(15,23,42,0.88)" stroke="#fde68a" stroke-width="1.2" />
+          <text x="225" y="99" text-anchor="middle" fill="#fef08a" font-size="11" font-weight="900">1. Ancient Rubble and Huts</text>
         </g>
 
         <!-- Clue 2: First Sunken Step (4 Nov 1922) -->
@@ -785,12 +818,13 @@ export function mountKs2TutankhamunLab(container, opts = {}, legacyCtx = {}) {
           <text x="166" y="186" text-anchor="middle" fill="#78350f" font-size="10.5" font-weight="900">2. First Step</text>
         </g>
 
-        <!-- Clue 3: Sixteen Descending Rock-Cut Steps -->
+        <!-- Clue 3: Sixteen Descending Rock-Cut Steps (pill label positioned cleanly below staircase) -->
         <g class="ks2lab-svg-hit" data-step-clue="stairs16">
           <polygon points="168,200 412,332 412,364 168,236" fill="#e7cba0" stroke="${borderCol('stairs16')}" stroke-width="3" />
           <polyline points="175,202 205,202 205,220 235,220 235,238 265,238 265,256 295,256 295,274 325,274 325,292 355,292 355,310 385,310 385,328 412,328"
                     fill="none" stroke="#78350f" stroke-width="3" />
-          <text x="285" y="242" text-anchor="middle" fill="#fef08a" font-size="11.5" font-weight="900">3. Sixteen Buried Steps</text>
+          <rect x="140" y="314" width="166" height="23" rx="6" fill="rgba(15,23,42,0.9)" stroke="${borderCol('stairs16')}" stroke-width="1.4" />
+          <text x="223" y="329" text-anchor="middle" fill="#fef08a" font-size="11" font-weight="900">3. Sixteen Buried Steps</text>
         </g>
 
         <!-- Clue 4: Sealed Plaster Doorway & Jackal-and-Captives Seal -->
@@ -841,11 +875,11 @@ export function mountKs2TutankhamunLab(container, opts = {}, legacyCtx = {}) {
 
           <!-- 2. Disassembled Golden Chariots (Center-Bottom) -->
           <g class="ks2lab-svg-hit" data-peep-spot="chariots">
-            <circle cx="282" cy="296" r="36" fill="none" stroke="#facc15" stroke-width="6" />
-            <circle cx="332" cy="304" r="36" fill="none" stroke="#eab308" stroke-width="6" />
-            <line x1="246" y1="296" x2="318" y2="296" stroke="#fde047" stroke-width="3" />
-            <line x1="282" y1="260" x2="282" y2="332" stroke="#fde047" stroke-width="3" />
-            <text x="310" y="362" text-anchor="middle" fill="#fde047" font-size="11" font-weight="800">Disassembled Golden Chariots</text>
+            <rect x="278" y="276" width="64" height="22" rx="6" fill="#ca8a04" stroke="#fef08a" stroke-width="2" />
+            <line x1="266" y1="304" x2="354" y2="304" stroke="#fde047" stroke-width="4" />
+            <circle cx="266" cy="304" r="24" fill="none" stroke="#facc15" stroke-width="5" />
+            <circle cx="354" cy="304" r="24" fill="none" stroke="#eab308" stroke-width="5" />
+            <text x="310" y="352" text-anchor="middle" fill="#fde047" font-size="11" font-weight="800">Disassembled Golden Chariots</text>
           </g>
 
           <!-- 4. Twin Black-and-Gold Guardian Statues Flanking Sealed Burial Wall (Right) -->
@@ -862,6 +896,18 @@ export function mountKs2TutankhamunLab(container, opts = {}, legacyCtx = {}) {
           </g>
         </svg>
         <div class="ks2lab-peephole-mask"></div>
+        ${PEEPHOLE_SPOTS.filter((s) => !state.peepholeFound.has(s.id))
+          .map(
+            (s) => `
+          <button type="button"
+                  class="ks2lab-peep-glint"
+                  data-peep-spot="${s.id}"
+                  style="left:${s.cx}%;top:${s.cy}%;"
+                  aria-label="Shine candle on ${s.label}"
+                  title="Shine candle on ${s.label}"></button>
+        `,
+          )
+          .join('')}
       </div>
     `;
   }
@@ -1138,6 +1184,12 @@ export function mountKs2TutankhamunLab(container, opts = {}, legacyCtx = {}) {
           </div>
 
           <div class="ks2lab-panel-col">
+            ${renderTaskCalloutHTML(
+              'stage1',
+              'Click all 4 numbered excavation clues (1 to 4) on the Valley trench to uncover the sealed doorway and unlock Stage 2.',
+              'stage2',
+              'Next: Candle Peephole',
+            )}
             <div class="ks2lab-card">
               <span class="ks2lab-card-kicker">Stage 1 of 5 • Valley Excavation (${state.stepsCluesFound.size}/4 Clues Uncovered)</span>
               <h3 class="ks2lab-card-title">Sixteen Buried Steps in the Valley of the Kings</h3>
@@ -1184,6 +1236,12 @@ export function mountKs2TutankhamunLab(container, opts = {}, legacyCtx = {}) {
           </div>
 
           <div class="ks2lab-panel-col">
+            ${renderTaskCalloutHTML(
+              'stage2',
+              'Move your candle across the dark peephole and click all 4 golden glints (or buttons below) to log every Antechamber treasure and unlock Stage 3.',
+              'stage3',
+              'Next: Conservation Lab',
+            )}
             <div class="ks2lab-card">
               <span class="ks2lab-card-kicker">Stage 2 of 5 • 26 November 1922 (${state.peepholeFound.size}/4 Treasures Illuminated)</span>
               <h3 class="ks2lab-card-title">“Can You See Anything?” — “Yes, Wonderful Things!”</h3>
@@ -1220,6 +1278,12 @@ export function mountKs2TutankhamunLab(container, opts = {}, legacyCtx = {}) {
           </div>
 
           <div class="ks2lab-panel-col">
+            ${renderTaskCalloutHTML(
+              'stage3',
+              'Tap the 4 scientific conservation steps IN EXACT ORDER (Step 1 → Step 2 → Step 3 → Step 4) so nothing crumbles and unlock Stage 4.',
+              'stage4',
+              'Next: Shrines & Name',
+            )}
             <div class="ks2lab-card">
               <span class="ks2lab-card-kicker">Stage 3 of 5 • Scientific Conservation (${state.conservedCount}/4 Steps Completed)</span>
               <h3 class="ks2lab-card-title">Ten Years of Careful Conservation — Not Treasure-Grabbing!</h3>
@@ -1283,6 +1347,12 @@ export function mountKs2TutankhamunLab(container, opts = {}, legacyCtx = {}) {
           </div>
 
           <div class="ks2lab-panel-col">
+            ${renderTaskCalloutHTML(
+              'stage4',
+              'Open all 5 nested shrine and coffin layers in Part A AND decode both royal cartouches in Part B to unlock Stage 5.',
+              'stage5',
+              'Next: Field Journal',
+            )}
             <div class="ks2lab-card">
               <span class="ks2lab-card-kicker">Part A • Nested Burial Explorer (Layer ${state.maxLayerOpened + 1}/5 Reached)</span>
               <h3 class="ks2lab-card-title">Peel Back Four Shrines and Three Coffins</h3>
@@ -1377,10 +1447,10 @@ export function mountKs2TutankhamunLab(container, opts = {}, legacyCtx = {}) {
         </div>
 
         ${renderWorkbookCodeCardHTML({
-          slotLabel: 'ENQUIRY 6 BACK-COVER LEDGER',
+          slotLabel: 'OFFICIAL HISTORICAL VERDICT PHRASE • ANCIENT EGYPT',
           phrase: 'TEN YEARS OF SCIENCE CONSERVED TUTANKHAMUN’S TOMB',
           instruction:
-            'Copy this unlocked phrase into the Escape Room Ledger on the Back Cover of your Ancient Egypt Pupil Workbook!',
+            'Record this unlocked Historical Verdict Phrase in your planner, exercise book, or digital class assignment (Teams / Google Classroom) to verify completion!',
         })}
 
         <div style="margin:10px 0;display:flex;gap:8px;flex-wrap:wrap;">
@@ -1459,8 +1529,6 @@ export function mountKs2TutankhamunLab(container, opts = {}, legacyCtx = {}) {
       }
     `;
   }
-
-  const cinemaVoice = createEscapeCinemaVoicePlayer();
 
   function renderBrandBarHTML() {
     const locks = ['stage1', 'stage2', 'stage3', 'stage4'].filter((id) => isStageComplete(id)).length;
@@ -1560,9 +1628,7 @@ export function mountKs2TutankhamunLab(container, opts = {}, legacyCtx = {}) {
     if (cStart) {
       const mode = cStart.getAttribute('data-cinema-start');
       state.cinemaIdx = 0;
-      sound.stopSpeech();
       goToStep(mode);
-      cinemaVoice.play(mode === 'epilogue' ? 'kv62_end_1' : 'kv62_pro_1');
       return;
     }
 
@@ -1605,10 +1671,14 @@ export function mountKs2TutankhamunLab(container, opts = {}, legacyCtx = {}) {
     if (actionEl) {
       const act = actionEl.getAttribute('data-action');
       if (act === 'toggle-sound') {
-        sound.toggleMute(state.speechText);
+        const isStage = !['cover', 'prologue', 'epilogue'].includes(state.step);
+        const nowMuted = sound.toggleMute(isStage ? state.speechText : '');
+        cinemaVoice.setMuted(nowMuted);
         render(false);
       } else if (act === 'speak-current') {
+        cinemaVoice.stop();
         sound.speak(state.speechText, true);
+        cinemaVoice.setMuted(false);
         render(false);
       } else if (act === 'reset-lab') {
         if (!state.resetArmed) {
@@ -1632,8 +1702,7 @@ export function mountKs2TutankhamunLab(container, opts = {}, legacyCtx = {}) {
         mountCfg.onToggleWindowMode?.(state.isFullscreen);
         render(false);
       } else if (act === 'close-lab') {
-        sound.stopSpeech();
-        if (state.isFullscreen) fsSync.exitFs();
+        teardown();
         mountCfg.onClose?.();
       } else if (act === 'print-cert') {
         openCertificateWindow();
@@ -1786,18 +1855,36 @@ export function mountKs2TutankhamunLab(container, opts = {}, legacyCtx = {}) {
     }
   });
 
-  preloadStageAssets(state.step);
-  render(false);
-
-  return () => {
+  let disconnectObserver = null;
+  function teardown() {
+    if (unmounted) return;
     unmounted = true;
+    if (disconnectObserver) {
+      disconnectObserver.disconnect();
+      disconnectObserver = null;
+    }
     if (resetArmTimer) clearTimeout(resetArmTimer);
     if (torchRafId && typeof cancelAnimationFrame === 'function') {
       cancelAnimationFrame(torchRafId);
     }
+    if (state.isFullscreen) fsSync.exitFs();
     scrollLock.dispose();
     fsSync.dispose();
     cinemaVoice.destroy();
     sound.destroy();
-  };
+  }
+
+  if (typeof MutationObserver !== 'undefined' && typeof document !== 'undefined' && document.body) {
+    disconnectObserver = new MutationObserver(() => {
+      if (!container?.isConnected || (shellEl && !shellEl.isConnected)) {
+        teardown();
+      }
+    });
+    disconnectObserver.observe(document.body, { childList: true, subtree: true });
+  }
+
+  preloadStageAssets(state.step);
+  render(false);
+
+  return teardown;
 }

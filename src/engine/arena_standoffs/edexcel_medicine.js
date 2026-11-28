@@ -294,7 +294,7 @@ export const EDEXCEL_MEDICINE_STANDOFFS = {
     roleA: {
       name: "Rosalind Franklin, Francis Crick & James Watson",
       title: "The DNA Double Helix & Genetic Blueprint of Disease",
-      objective: "Argue that discovering DNA's structure and mapping the Human Genome reveals the genetic root causes of hereditary illnesses, paving the way for gene therapy and personalized medicine.",
+      objective: "Argue that discovering DNA's structure and mapping the Human Genome reveals the genetic root causes of hereditary illnesses, paving the way for gene therapy and personalised medicine.",
       starter: "&ldquo;Deciphering the double helix revealed the fundamental code of human life; understanding genetic mutations enables targeted screening and cures rather than guessing symptoms because...&rdquo;",
       keyTerms: ["Photograph 51 (Franklin)", "Double Helix (1953)", "Human Genome Project (1990–2003)", "Gene Therapy"]
     },
@@ -313,7 +313,7 @@ export const EDEXCEL_MEDICINE_STANDOFFS = {
       name: "Wilhelm Röntgen & Godfrey Hounsfield",
       title: "Precision Imaging: X-Rays, CT Scans & MRI Technology",
       objective: "Argue that medical imaging peers inside the living body non-invasively, eliminating exploratory surgery and diagnosing tumours, fractures, and blood clots before they kill.",
-      starter: "&ldquo;Non-invasive diagnostic imaging allows doctors to pinpoint internal tumours, aneurysms, and fractures with millimeter precision before cutting the patient because...&rdquo;",
+      starter: "&ldquo;Non-invasive diagnostic imaging allows doctors to pinpoint internal tumours, aneurysms, and fractures with millimetre precision before cutting the patient because...&rdquo;",
       keyTerms: ["Röntgen's X-Rays (1895)", "Godfrey Hounsfield (CT Scan 1972)", "MRI Imaging", "Non-Invasive Diagnosis"]
     },
     roleB: {

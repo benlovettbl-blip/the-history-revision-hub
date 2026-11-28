@@ -20,6 +20,7 @@ const GCSE_UNIT_IDS = new Set([
   'cme_new',
   'gcse_middle_east_1945_1995',
   'eee',
+  'american_west',
   'gcse_cold_war',
   'edexcel_medicine',
   'usa',
@@ -247,11 +248,11 @@ function renderSafeguardingCalloutHTML(tn) {
   `;
 }
 
-function renderDeliveryPlanCardsHTML(dp) {
+function renderDeliveryPlanCardsHTML(dp, isThematic = false) {
   if (!dp) {
     return `
       <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 14px 18px; margin-bottom: 22px; font-size: 0.85rem; color: #475569;">
-        <strong>2-Lesson Sequence (2 &times; 50 mins):</strong> Lesson 1 covers Do Now retrieval, Narrative Stages 1–3, and Verso Chronological Spine notes; Lesson 2 completes Stages 4–5, Primary Sources A–E, and the Recto Extended Writing / Exam Practice task.
+        <strong>2-Lesson Sequence (2 &times; 50 mins):</strong> Lesson 1 covers Do Now retrieval, Narrative Stages 1–3, and Verso ${isThematic ? 'Enquiry Roadmap' : 'Chronological Spine'} notes; Lesson 2 completes Stages 4–5, Primary Sources A–E, and the Recto Extended Writing / Exam Practice task.
       </div>
     `;
   }
@@ -462,6 +463,7 @@ function renderModelTiersHTML(modelTiers) {
 }
 
 function renderWorkbookAndExamKeyHTML(lesson, isGcse) {
+  const isThematic = lesson?.spine_mode === 'thematic';
   const wbStages = Array.isArray(lesson?.workbook_stages) ? lesson.workbook_stages : [];
   const spineStages = Array.isArray(lesson?.causal_domino_spine?.stages)
     ? lesson.causal_domino_spine.stages
@@ -475,7 +477,9 @@ function renderWorkbookAndExamKeyHTML(lesson, isGcse) {
     const sp = spineStages[i] || {};
     const blk = blocks[i] || {};
     const stepNum = wb.stage || wb.step || sp.step || i + 1;
-    const dateBadge = wb.dates || wb.date || sp.date || '';
+    const dateBadge = isThematic
+      ? wb.theme || sp.theme || wb.dates || wb.date || sp.date || ''
+      : wb.dates || wb.date || sp.date || '';
     const paraRef = wb.para_ref || wb.paraRef || sp.para_ref || sp.paraRef || `[${stepNum}.1]`;
     const title = wb.title || sp.title || blk.title || blk.heading || `Stage ${stepNum}`;
     const stageQuestion =
@@ -493,7 +497,13 @@ function renderWorkbookAndExamKeyHTML(lesson, isGcse) {
         <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 6px;">
           <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
             <span style="background: #ccfbf1; color: #115e59; font-size: 0.72rem; font-weight: 800; padding: 2px 8px; border-radius: 4px; text-transform: uppercase;">Stage ${escHtml(stepNum)}</span>
-            ${dateBadge ? `<span style="background: #f1f5f9; color: #334155; font-size: 0.73rem; font-weight: 700; padding: 2px 7px; border-radius: 4px;">${escHtml(dateBadge)}</span>` : ''}
+            ${
+              dateBadge
+                ? isThematic
+                  ? `<span style="background: #f0fdfa; color: #0f766e; border: 1px solid #99f6e4; font-size: 0.73rem; font-weight: 800; padding: 2px 7px; border-radius: 4px; display: inline-flex; align-items: center; gap: 4px;"><i class="fa-solid fa-layer-group" style="font-size: 0.65rem;"></i>${escHtml(dateBadge)}</span>`
+                  : `<span style="background: #f1f5f9; color: #334155; font-size: 0.73rem; font-weight: 700; padding: 2px 7px; border-radius: 4px;">${escHtml(dateBadge)}</span>`
+                : ''
+            }
             <strong style="font-size: 0.88rem; color: #0f172a;">${formatRichText(title)}</strong>
           </div>
           <span style="font-size: 0.72rem; font-weight: 700; color: #64748b; font-family: monospace;"> Narrative ${escHtml(paraRef)}</span>
@@ -580,14 +590,18 @@ function renderWorkbookAndExamKeyHTML(lesson, isGcse) {
         .join('')
     : `<div style="background: #f8fafc; border: 1px dashed #cbd5e1; border-radius: 8px; padding: 16px; font-size: 0.85rem; color: #475569;">See the Pupil Workbook &amp; Mastery Exam Pack links on Tab 1 for summative assessment papers and mark schemes.</div>`;
 
+  const spineHeadingLabel = isThematic
+    ? `${spineRows.length}-Stage Enquiry Roadmap`
+    : `${spineRows.length}-Stage Chronological Spine`;
+
   return `
     <div style="background: #f0fdf4; border: 1.5px solid #bbf7d0; border-left: 5px solid #16a34a; border-radius: 6px; padding: 13px 18px; margin-bottom: 18px; font-size: 0.85rem; color: #14532d;">
-      <strong>Pupil Workbook &amp; Written Assessment Crib:</strong> Marks both the <strong>Verso 5-Stage Chronological Spine</strong> (left-hand page) and the <strong>Recto ${isGcse ? 'Edexcel GCSE Exam Practice' : 'Extended Historical Writing'}</strong> tasks (right-hand page).
+      <strong>Pupil Workbook &amp; Written Assessment Crib:</strong> Marks both the <strong>Verso ${spineHeadingLabel}</strong> (left-hand page) and the <strong>Recto ${isGcse ? 'Edexcel GCSE Exam Practice' : 'Extended Historical Writing'}</strong> tasks (right-hand page).
     </div>
 
     <h3 style="font-size: 0.96rem; font-weight: 800; color: #0f172a; margin: 0 0 10px 0; display: flex; align-items: center; gap: 8px;">
-      <i class="fa-solid fa-timeline" style="color: #0f766e;"></i>
-      Verso Page: 5-Stage Chronological Spine Key (${spineRows.length} Stages)
+      <i class="fa-solid ${isThematic ? 'fa-layer-group' : 'fa-timeline'}" style="color: #0f766e;"></i>
+      Verso Page: ${spineHeadingLabel} Key (${spineRows.length} Stages)
     </h3>
     <div style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 24px;">
       ${spineRows.join('')}
@@ -810,7 +824,7 @@ function printSecondaryTeacherGuide({ unitId, unitData, lesson, meta, tn, isGcse
   const paperBadge = isGcse ? getCanonicalGcsePaperCode(unitId) : 'Key Stage 3 History';
   const unitTitle = unitData?.title || 'Curriculum Unit';
   const safeguardingHtml = renderSafeguardingCalloutHTML(tn);
-  const deliveryHtml = renderDeliveryPlanCardsHTML(tn.delivery_plan);
+  const deliveryHtml = renderDeliveryPlanCardsHTML(tn.delivery_plan, lesson?.spine_mode === 'thematic');
   const objectivesHtml = Array.isArray(tn.objectives) && tn.objectives.length
     ? tn.objectives
         .map(
@@ -939,9 +953,10 @@ export async function openUnifiedTeacherGuidance(lessonId, lessonIndex, unitId, 
         .filter(Boolean)
         .join(', ')
     : '';
+  const isThematicLesson = lesson?.spine_mode === 'thematic';
   const sendText =
     tn.send_adaptation ||
-    `Pre-teach core vocabulary (${vocabPreview || 'key tier-3 terms'}), enable Studio Read-Aloud audio or SEN warm-cream mode in the top bar, and chunk the Verso Chronological Spine one stage at a time alongside the Dual-Coding Visual Story Sheet.`;
+    `Pre-teach core vocabulary (${vocabPreview || 'key tier-3 terms'}), enable Studio Read-Aloud audio or SEN warm-cream mode in the top bar, and chunk the Verso ${isThematicLesson ? 'Enquiry Roadmap' : 'Chronological Spine'} one stage at a time alongside the Dual-Coding Visual Story Sheet.`;
   const stretchText =
     tn.stretch_challenge ||
     `Challenge higher-attaining pupils to weigh relative causal importance across Stages 1–5 and connect this enquiry directly to the overarching unit question: "${stripTags(unitData?.enquiry_question || unitData?.enquiry || meta.enquiryQuestion)}".`;
@@ -1066,7 +1081,7 @@ export async function openUnifiedTeacherGuidance(lessonId, lessonIndex, unitId, 
             </div>
           </div>
 
-          ${renderDeliveryPlanCardsHTML(tn.delivery_plan)}
+          ${renderDeliveryPlanCardsHTML(tn.delivery_plan, isThematicLesson)}
           ${renderPrintableLinksBarHTML(canonicalId)}
         </div>
 

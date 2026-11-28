@@ -1,0 +1,2249 @@
+{
+  "unit_id": "ocr_foundations_of_rome",
+  "lessons": {
+    "lesson_1_1": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Aeneas, Lavinium and Alba Longa",
+            "bullet": "Together, the Aeneas and Romulus foundation myths gave Rome noble Greek-world pedigree and fierce Italian roots → shaped aeneas, lavinium and alba longa"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "After Greek armies burned Troy around 1184 BC, Trojan prince Aeneas escaped carrying his elderly father Anchises → landing in central Italy's plain of Latium, his exhausted refugees raided crops until King Latinus made peace and married his daughter Lavinia"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Trojan refugee Aeneas married Latinus' daughter Lavinia to found Lavinium, while his son Ascanius founded Alba Longa to bridge the 400-year gap → that royal list bridged the four-hundred-year gap between Troy's fall and Rome's traditional birth in 753 BC"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on early settlement on the Palatine Hill → trojan refugee Aeneas married Latinus' daughter Lavinia to found Lavinium, while his son Ascanius founded Alba Longa to bridge the 400-year gap"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE TRIGGER",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Separate Augustan myth from archaic reality on Aeneas, Lavinium and Alba Longa. Compare Livy and Dionysius writing 700 years later against physical Roman archaeology.",
+        "prose_hash": "066c42427d",
+        "prose_fp": "340d3e5c",
+        "question_hash": "ae6ea01a42"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "346e684be6",
+        "question_hash": "493a58db6d",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "She nevertheless bore twin sons, Romulus and Remus, naming war-god Mars as their father"
+          },
+          {
+            "hint": "Key point 2",
+            "bullet": "Rivalry split them, so they used augury—reading gods' wills from birds"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on early settlement on the Palatine Hill → born to Rhea Silvia and Mars and nursed by a she-wolf, the twins quarrelled over six Aventine versus twelve Palatine vultures, ending"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "REGIONAL OR SOCIAL DIVIDE",
+            "stem": "While ____________ favoured ____________, rival groups demanded..."
+          },
+          {
+            "badge": "AVOIDING CRISIS",
+            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Combined with earlier challenges over ____________, this meant..."
+          }
+        ],
+        "watch_out": "Do not confuse Romulus on the Palatine Hill with Remus choosing the Aventine Hill during their augury contest.",
+        "prose_fp": "7809293c"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Livy, Dionysius and the Source Gap",
+            "bullet": "Assessing the nature and origin of the historical evidence for this period, including archaeological and geographical issues, begins with a vast time → shaped livy, dionysius and the source gap"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Neither Livy nor Greek scholar Dionysius of Halicarnassus witnessed early Rome → both wrote under Emperor Augustus after 30 BC, seven centuries after 753 BC"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Both wrote ~700 years later under Augustus using Fabius Pictor and oral lore; Livy flagged poetic tales for moral teaching while Dionysius → even Remus' murder raised awkward questions about why Rome's story began with brother killing brother"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on early settlement on the Palatine Hill → both wrote ~700 years later under Augustus using Fabius Pictor and oral lore; Livy flagged poetic tales for moral teaching while Dionysius"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ANCIENT EVIDENCE",
+            "stem": "Driven by ____________ alongside ____________, Roman actors responded by..."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "Without ____________, tensions over ____________ would have..."
+          }
+        ],
+        "watch_out": "Spell Roman constitutional terms accurately on Livy, Dionysius and the Source Gap. Explain how warfare and military need shaped political concessions at home.",
+        "prose_hash": "2807c65e35",
+        "prose_fp": "04bfd729",
+        "question_hash": "8caf435373"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Palatine Huts and Village Merging",
+            "bullet": "Spades in Roman soil tell a far slower story than Romulus' single founding day on 21 April 753 BC → shaped palatine huts and village merging"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Pottery shards in the Forum valley show small Bronze Age farming communities lived on Rome's hills by 1200–1000 BC → across central Italy, Villanovan Iron Age villagers cremated their dead and buried ashes inside bronze or clay hut urns shaped like thatched"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Villanovan hut urns, Palatine eighth-century rock-cut post-holes, and earlier 1000 BC pottery prove Rome formed gradually as hilltop villages merged around the → rome grew by gradual synoecism—villages merging together—not one brother's plough"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on early settlement on the Palatine Hill → villanovan hut urns, Palatine eighth-century rock-cut post-holes, and earlier 1000 BC pottery prove Rome formed gradually as hilltop villages merged around the"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CIVIC REFORM",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Test literary accounts of Palatine Huts and Village Merging against stone inscriptions, temple foundations, and borrowed Greek tyrant motifs.",
+        "prose_hash": "b7cafb69fc",
+        "prose_fp": "a4d0df0a",
+        "question_hash": "91ce0e99c7"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Tiber Ford and Via Salaria",
+            "bullet": "If Romulus himself was mythical, geography explains why those merged hilltop villages grew rich and powerful → shaped tiber ford and via salaria"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Steep volcanic tufa bluffs—especially the Palatine and Capitoline hills—offered dry, defensible refuges above marshland while fresh springs watered flocks → just beneath those hills lay Tiber Island, creating the lowest shallow ford across the River Tiber"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Defensible volcanic hills overlooked the Tiber Island ford on the Etruria-Latium route and the Via Salaria salt road, sheltered fifteen miles upriver → sitting fifteen miles inland also kept Rome safe from sudden sea pirates, as Cicero later praised"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on early settlement on the Palatine Hill → defensible volcanic hills overlooked the Tiber Island ford on the Etruria-Latium route and the Via Salaria salt road, sheltered fifteen miles upriver"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "In 8th Century BC, ____________ occurred when ____________, which meant that..."
+          },
+          {
+            "badge": "LASTING SHIFT",
+            "stem": "As a result of ____________, Rome ____________ and reshaped..."
+          }
+        ],
+        "watch_out": "Separate Augustan myth from archaic reality on Tiber Ford and Via Salaria. Compare Livy and Dionysius writing 700 years later against physical Roman archaeology.",
+        "prose_hash": "09ee76b5a0",
+        "prose_fp": "0287182c",
+        "question_hash": "13bc319384"
+      }
+    ],
+    "lesson_1_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Asylum, Lictors and the Hundred Patres",
+            "bullet": "Romulus' political initiatives tackled a blunt survival problem: his Palatine settlement lacked manpower → shaped asylum, lictors and the hundred patres"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Opening a sacred Asylum between two groves on the Capitoline Hill, Romulus welcomed landless men, debtors, and runaways as free citizens → while Livy frankly admitted these newcomers included rough outcasts, Dionysius claimed they were noble Greek exiles"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "He welcomed outsiders into the Capitoline Asylum, adopted twelve Etruscan lictors, and appointed 100 patres as Rome's advisory Senate. → dionysius also credited Romulus with an idealised patron-client system tying wealthy patricians to poorer plebeian clients, though that harmonious blueprint was invented"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Aeneas, Romulus and Archaeological Origins, c. → he welcomed outsiders into the Capitoline Asylum, adopted twelve Etruscan lictors, and appointed 100 patres as Rome's advisory Senate."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE TRIGGER",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Keep your chronology sharp on Asylum, Lictors and the Hundred Patres. Remember Q5* requires evaluating change or significance across at least two distinct eras of Rome.",
+        "prose_hash": "1464c7e7b7",
+        "prose_fp": "e62ab1b9",
+        "question_hash": "e6fde3272b"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Sabine Abduction and Hersilia's Peace",
+            "bullet": "With few women in Rome, greatness could last barely one generation, yet neighbours refused marriage treaties → shaped sabine abduction and hersilia's peace"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Shaping Rome's relationship with the Sabines, Romulus invited nearby families to the Consualia harvest games → on a signal, young Romans seized unmarried Sabine women and promised them honourable citizen marriage"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Hersilia and the abducted Sabine mothers stepped with their babies between Romulus and Titus Tatius in the Forum, uniting Romans and Sabines → moved by their plea, Romulus and Tatius shared kingship and merged Sabines into Rome as Quirites"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Aeneas, Romulus and Archaeological Origins, c. → hersilia and the abducted Sabine mothers stepped with their babies between Romulus and Titus Tatius in the Forum, uniting Romans and Sabines"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "POLITICAL IMPACT",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Spell Roman constitutional terms accurately on Sabine Abduction and Hersilia's Peace. Explain how warfare and military need shaped political concessions at home.",
+        "prose_hash": "a83798ae3a",
+        "prose_fp": "df4b78af",
+        "question_hash": "dcdf7aa090"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Three Tribes, Thirty Curiae and Celeres",
+            "bullet": "Following the Sabine union, Romulus' organisation of the Roman army mirrored his civic divisions → shaped three tribes, thirty curiae and celeres"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Tradition held that Romulus split citizens into three tribes—Ramnes, Tities, and Luceres—each subdivided into ten wards to make thirty curiae → meeting as the Comitia Curiata, those thirty curiae voted by ward and supplied soldiers whenever war was declared"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Three tribes and thirty curiae raised a 3,000-man legion and 300 horsemen alongside Romulus' 300 Celeres bodyguards. → archaeologists caution that real eighth-century warbands were far smaller clan raids"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Aeneas, Romulus and Archaeological Origins, c. → three tribes and thirty curiae raised a 3,000-man legion and 300 horsemen alongside Romulus' 300 Celeres bodyguards."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ANCIENT EVIDENCE",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Test literary accounts of Three Tribes, Thirty Curiae and Celeres against stone inscriptions, temple foundations, and borrowed Greek tyrant motifs.",
+        "prose_hash": "041cdedfd0",
+        "prose_fp": "cd09b76a",
+        "question_hash": "a8e26a2ce7"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Spolia Opima and Etruscan Border Wars",
+            "bullet": "Romulus' religious initiatives bound worship tightly to war and royal legitimacy → shaped spolia opima and etruscan border wars"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "After slaying King Acron of Caenina in single combat, Romulus carried Acron's armour up the Capitol to found Rome's oldest shrine, Jupiter → there he dedicated the first spolia opima"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "He dedicated Acron's spolia opima to Jupiter Feretrius, vowed Jupiter Stator, worshipped Hercules, ambushed Fidenae, and forced Veii into a 100-year truce. → defeating Veii next, Romulus took frontier farmland, salt-works, and a hundred-year truce"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Aeneas, Romulus and Archaeological Origins, c. → he dedicated Acron's spolia opima to Jupiter Feretrius, vowed Jupiter Stator, worshipped Hercules, ambushed Fidenae, and forced Veii into a 100-year truce."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CIVIC REFORM",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Separate Augustan myth from archaic reality on Spolia Opima and Etruscan Border Wars. Compare Livy and Dionysius writing 700 years later against physical Roman archaeology.",
+        "prose_hash": "6216672f53",
+        "prose_fp": "612e5089",
+        "question_hash": "98a64fb220"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Apotheosis as Quirinus and Interregnum",
+            "bullet": "After thirty-seven years, Romulus' death around 716 BC exposed deep tension over royal power → shaped apotheosis as quirinus and interregnum"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "While Romulus reviewed troops near the Goat's Marsh on the Campus Martius, a violent thunderstorm hid his throne, and the king vanished → as crowds feared foul play, patrician Proculus Julius swore Romulus descended from heaven as the god Quirinus, urging Romans to conquer"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Official cult hailed him as the god Quirinus via Proculus Julius, while dark rumours accused angry senators of murdering him before the → ordinary plebeians soon grumbled that one master had become a hundred"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Aeneas, Romulus and Archaeological Origins, c. → official cult hailed him as the god Quirinus via Proculus Julius, while dark rumours accused angry senators of murdering him before the"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "In Trad. 716–715 BC, ____________ occurred when ____________, which meant that..."
+          },
+          {
+            "badge": "LASTING SHIFT",
+            "stem": "As a result of ____________, Rome ____________ and reshaped..."
+          }
+        ],
+        "watch_out": "Keep your chronology sharp on Apotheosis as Quirinus and Interregnum. Remember Q5* requires evaluating change or significance across at least two distinct eras of Rome.",
+        "prose_hash": "808cb1fdc2",
+        "prose_fp": "374e12f2",
+        "question_hash": "0cbfc6341b"
+      }
+    ],
+    "lesson_1_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Numa's Priesthoods and Closed Janus",
+            "bullet": "The succession of Numa ended the unpopular *interregnum* when Roman senators agreed to nominate a Sabine king → shaped numa's priesthoods and closed janus"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "They chose Numa Pompilius of Cures, famed for justice, who insisted on taking bird augury before accepting power → seeing war-hardened Romans needed restraint, Numa's diplomacy and religious policies instilled awe of the gods and shared Romulus' spare farmland among poor"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Elected from Sabine Cures, Numa created the Pontifex Maximus, Vestals, flamines, Salii, and 12-month calendar while keeping the Temple of Janus shut → numa also introduced a twelve-month lunar calendar and shut the doors of his Temple of Janus across forty-three peaceful years"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Romulus' Institutions, Sabines, Senate and Army → elected from Sabine Cures, Numa created the Pontifex Maximus, Vestals, flamines, Salii, and 12-month calendar while keeping the Temple of Janus shut"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE TRIGGER",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Spell Roman constitutional terms accurately on Numa's Priesthoods and Closed Janus. Explain how warfare and military need shaped political concessions at home.",
+        "prose_hash": "16acd27937",
+        "prose_fp": "9c6d79c2",
+        "question_hash": "12bf74b1f3"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Horatii Triplets and Fall of Alba",
+            "bullet": "Fearing peace had made Rome soft, third king Tullus Hostilius welcomed cattle raids to launch Tullus Hostilius' conflict with Alba Longa → shaped horatii triplets and fall of alba"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Because Etruscan Veii watched eagerly, Tullus and Alban dictator Mettius Fufetius staked supremacy on triplet brothers: Rome's Horatii against Alba's Curiatii → two Romans died quickly, yet unhurt Publius Horatius fled to separate the wounded Albans and slew all three"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Publius Horatius defeated Alba's Curiatii triplets, and after Mettius Fufetius' betrayal at Fidenae, Tullus razed Alba Longa, resettled Albans on the Caelian → tullus settled Albans on the Caelian Hill, enrolled Alban nobles into the Senate, and built the Curia Hostilia"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Romulus' Institutions, Sabines, Senate and Army → publius Horatius defeated Alba's Curiatii triplets, and after Mettius Fufetius' betrayal at Fidenae, Tullus razed Alba Longa, resettled Albans on the Caelian"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "POLITICAL IMPACT",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Test literary accounts of Horatii Triplets and Fall of Alba against stone inscriptions, temple foundations, and borrowed Greek tyrant motifs.",
+        "prose_hash": "5b7a334711",
+        "prose_fp": "c3a46326",
+        "question_hash": "b4910851d4"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Horatia's Murder and Provocatio Appeal",
+            "bullet": "Victory over the Curiatii sparked a crisis that shaped the legal system in the reign of Tullus Hostilius → shaped horatia's murder and provocatio appeal"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Carrying triple spoils home, Publius Horatius met his sister Horatia weeping outside the Capena Gate → she had recognised a cloak she wove herself on the shoulders of her slain Alban fiancé"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Found guilty by duumviri judges for killing his sister Horatia, Horatius used provocatio to appeal directly to the citizen assembly, which spared → moved by his father's tears and valour, the citizen assembly acquitted him after ritual purification, though Tullus later died when lightning burned"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Romulus' Institutions, Sabines, Senate and Army → found guilty by duumviri judges for killing his sister Horatia, Horatius used provocatio to appeal directly to the citizen assembly, which spared"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ANCIENT EVIDENCE",
+            "stem": "In Trad. c. 670 BC, ____________ occurred when ____________, which meant that..."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As a result of ____________, Rome ____________ and reshaped..."
+          }
+        ],
+        "watch_out": "Separate Augustan myth from archaic reality on Horatia's Murder and Provocatio Appeal. Compare Livy and Dionysius writing 700 years later against physical Roman archaeology.",
+        "prose_hash": "4d4b7d47cc",
+        "prose_fp": "81ceec14",
+        "question_hash": "9825dd04a9"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Ancus' Fetial Rites and Aventine Latins",
+            "bullet": "Elected in 642 BC, fourth king Ancus Marcius—grandson of Sabine Numa—blended Numa's piety with Tullus' resolve → shaped ancus' fetial rites and aventine latins"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "First, Ancus ordered the Pontifex Maximus to post Numa's neglected state rituals on whitewashed oak boards in the Forum → when Latin towns raided Roman farms mistaking piety for weakness, Ancus adopted fetial rites so every Roman war began as a 'just"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "He published Numa's rites on oak boards, instituted 33-day fetial 'just war' ceremonies, stormed Politorium, and resettled conquered Latins on the Aventine → launching Ancus Marcius' expansion of Rome, Ancus stormed Politorium, Tellenae, Ficana, and Medullia, settling thousands of conquered Latins on the Aventine Hill"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Romulus' Institutions, Sabines, Senate and Army → he published Numa's rites on oak boards, instituted 33-day fetial 'just war' ceremonies, stormed Politorium, and resettled conquered Latins on the Aventine"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CIVIC REFORM",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Keep your chronology sharp on Ancus' Fetial Rites and Aventine Latins. Remember Q5* requires evaluating change or significance across at least two distinct eras of Rome.",
+        "prose_hash": "ea47b80cfa",
+        "prose_fp": "f46b6b8d",
+        "question_hash": "7d57137b35"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Janiculum, Pons Sublicius and Ostia",
+            "bullet": "Completing Ancus Marcius' expansion of Rome, the fourth king pushed westward across the Tiber and downriver to the sea → shaped janiculum, pons sublicius and ostia"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "To block northern Etruscans from seizing high ground opposite Rome, Ancus fortified the west-bank Janiculum Hill → he linked it to Rome via the city's first bridge—the wooden pile Pons Sublicius, built without iron nails so defenders could pull"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "He walled the Janiculum across the wooden Pons Sublicius bridge, dug the Mamertine prison, and founded Ostia's port and salt-works at the → there Ancus founded the port of Ostia and laid out coastal salt pans, leaving Rome ready for wealthy Etruscan newcomers"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Romulus' Institutions, Sabines, Senate and Army → he walled the Janiculum across the wooden Pons Sublicius bridge, dug the Mamertine prison, and founded Ostia's port and salt-works at the"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "LASTING SHIFT",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Spell Roman constitutional terms accurately on Janiculum, Pons Sublicius and Ostia. Explain how warfare and military need shaped political concessions at home.",
+        "prose_hash": "dfdd8b9f7f",
+        "prose_fp": "d15c960f",
+        "question_hash": "57de954323"
+      }
+    ],
+    "lesson_2_1": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Lucumo, Tanaquil and the Eagle Omen",
+            "bullet": "Examining the manner in which each monarch gained power starts in 616 BC with migrants from Etruscan Tarquinii → shaped lucumo, tanaquil and the eagle omen"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Wealthy Lucumo inherited a fortune from his father Demaratus of Corinth, an exiled Greek merchant → barred from office in Tarquinii as a foreigner's son, Lucumo followed his proud Etruscan wife Tanaquil to Rome, where Sabine Numa had"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Backed by Tanaquil's eagle prophecy and Demaratus' Corinthian fortune, Priscus won popular support, sent Ancus' sons hunting, and campaigned via ambitus. → he funded Ancus' wars, aided plebeians, sent Ancus' sons away hunting, and canvassed openly to win election"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Numa Pompilius, Tullus Hostilius and Ancus → backed by Tanaquil's eagle prophecy and Demaratus' Corinthian fortune, Priscus won popular support, sent Ancus' sons hunting, and campaigned via ambitus."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE TRIGGER",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Test literary accounts of Lucumo, Tanaquil and the Eagle Omen against stone inscriptions, temple foundations, and borrowed Greek tyrant motifs.",
+        "prose_hash": "04062ba853",
+        "prose_fp": "9e93657f",
+        "question_hash": "aeaebee1b1"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Patres Minores and Etruscan Regalia",
+            "bullet": "Once elected, the methods adopted by the Etruscan Kings to secure their power reshaped Roman politics immediately → shaped patres minores and etruscan regalia"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Because old patrician clans resented an outsider bypassing Ancus' sons, Priscus enlarged the Senate with one hundred loyal new members → known as the patres minores, this royal bloc doubled the Senate to two hundred and passed royal measures smoothly"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "He added 100 loyal patres minores to create a 200-seat Senate, wore Etruscan purple-and-gold regalia behind twelve fasces, and lavished gifts on → livy criticised Priscus' handouts as populist bribery, whereas Dionysius praised his generosity for uniting soldiers and plebeians behind the crown"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Numa Pompilius, Tullus Hostilius and Ancus → he added 100 loyal patres minores to create a 200-seat Senate, wore Etruscan purple-and-gold regalia behind twelve fasces, and lavished gifts on"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "In Trad. c. 615 BC, ____________ occurred when ____________, which meant that..."
+          },
+          {
+            "badge": "POLITICAL IMPACT",
+            "stem": "As a result of ____________, Rome ____________ and reshaped..."
+          }
+        ],
+        "watch_out": "Separate Augustan myth from archaic reality on Patres Minores and Etruscan Regalia. Compare Livy and Dionysius writing 700 years later against physical Roman archaeology.",
+        "prose_hash": "e3df3eb00a",
+        "prose_fp": "0a71ea09",
+        "question_hash": "1af8f43a6f"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "dc238ac0e3",
+        "question_hash": "dc9634a5a7",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Previously, winter Tiber floods turned the hollow between the Palatine and Capitoline hills into a swamp"
+          },
+          {
+            "hint": "Key point 2",
+            "bullet": "Between the Palatine and Aventine hills, he marked out the Circus Maximus with raised wooden stands for senators and knights"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Numa Pompilius, Tullus Hostilius and Ancus → he drained the swampy Forum into the Tiber via the early Cloaca Maxima, built Forum porticoes, and laid out the Circus Maximus"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Do not say the Cloaca Maxima began as a covered sewer; Tarquinius Priscus first dug an open drainage canal.",
+        "prose_fp": "844ebcc0"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Apiolae Plunder, Collatia and Sabines",
+            "bullet": "The political and economic significance of Tarquinius Priscus' victories lay in turning war plunder into urban jobs, spectacles, and prestige → shaped apiolae plunder, collatia and sabines"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "When Latin towns tested him, Priscus stormed wealthy Apiolae and used its rich booty to fund the Circus Maximus and Roman Games → capturing Corniculum, Crustumerium, and Nomentum expanded Roman farmland across Latium without needless slaughter"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Apiolae plunder financed the Roman Games, burning rafts routed the Sabines, Collatia's deditio expanded land, and victories funded stone city walls. → dionysius adds that defeated Etruscan cities sent royal insignia recognising Rome's supremacy, while plunder paid for stone wall foundations"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Numa Pompilius, Tullus Hostilius and Ancus → apiolae plunder financed the Roman Games, burning rafts routed the Sabines, Collatia's deditio expanded land, and victories funded stone city walls."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CIVIC REFORM",
+            "stem": "Driven by ____________ alongside ____________, Roman actors responded by..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Without ____________, tensions over ____________ would have..."
+          }
+        ],
+        "watch_out": "Spell Roman constitutional terms accurately on Apiolae Plunder, Collatia and Sabines. Explain how warfare and military need shaped political concessions at home.",
+        "prose_hash": "1010432e8d",
+        "prose_fp": "9c7b097d",
+        "question_hash": "acb7ac8524"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Attus Navius, Equites and Axe Murder",
+            "bullet": "Even a wealthy conqueror met Roman religious checks → shaped attus navius, equites and axe murder"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Needing stronger horsemen against Sabines, Priscus planned three new cavalry centuries named after himself → venerated augur Attus Navius blocked him, insisting Romulus' bird-blessed tribes could not change without fresh auspices"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "After augur Attus Navius' razor-and-whetstone miracle, Priscus doubled existing equites centuries to 1,800 before Ancus' jealous sons had shepherds axe him in → in 579 BC, the bitter sons of Ancus resented a foreigner favouring Servius Tullius, so they hired two axe-wielding shepherds to split"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Numa Pompilius, Tullus Hostilius and Ancus → after augur Attus Navius' razor-and-whetstone miracle, Priscus doubled existing equites centuries to 1,800 before Ancus' jealous sons had shepherds axe him in"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "LASTING SHIFT",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Test literary accounts of Attus Navius, Equites and Axe Murder against stone inscriptions, temple foundations, and borrowed Greek tyrant motifs.",
+        "prose_hash": "aaf06ddffa",
+        "prose_fp": "b7548c5c",
+        "question_hash": "728f96c2e8"
+      }
+    ],
+    "lesson_2_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Cradle Flames and Tanaquil's Coup",
+            "bullet": "The influence of omens ascribed to Servius Tullius helped explain how a boy raised inside the palace household became king → shaped cradle flames and tanaquil's coup"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Rumour called him slave-born, though Livy preferred calling his mother captured noble Ocresia of Corniculum → while young Servius slept, harmless flames blazed round his head, convincing Tanaquil he was divinely chosen to guard the royal house"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Miraculous flames round sleeping Servius convinced Tanaquil of his destiny; hiding Priscus' death after the axe attack, she installed Servius without a → judging cases behind royal lictors until Priscus' death emerged, Servius became Rome's first king to rule without a popular vote"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Tarquinius Priscus, Urban Rome and Etruscan → miraculous flames round sleeping Servius convinced Tanaquil of his destiny; hiding Priscus' death after the axe attack, she installed Servius without a"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE TRIGGER",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Separate Augustan myth from archaic reality on Cradle Flames and Tanaquil's Coup. Compare Livy and Dionysius writing 700 years later against physical Roman archaeology.",
+        "prose_hash": "060656b8e6",
+        "prose_fp": "f5154c54",
+        "question_hash": "f2f17ae9b8"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "46ec55f602",
+        "question_hash": "8e993b77b3",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Driving reorganisation of the army along Greek and Etruscan lines, Servius replaced clan warbands with a hoplite phalanx"
+          },
+          {
+            "hint": "Key point 2",
+            "bullet": "Class I bought full bronze helmet, round shield, greaves, breastplate, spear, and sword"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Tarquinius Priscus, Urban Rome and Etruscan → the Census assessed citizen property into five classes plus 18 equites centuries, equipping wealthy citizens as a bronze-armoured Greek-style hoplite phalanx."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Do not claim the Roman state supplied armour; each citizen-soldier had to fund his own bronze panoply.",
+        "prose_fp": "1e979337"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Comitia Centuriata's Rich Majority",
+            "bullet": "To reward wealthy men bearing heavy war costs, Servius created a new 193-century assembly, the Comitia Centuriata, to vote on wars and → shaped comitia centuriata's rich majority"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Unlike Romulus' old head-count curiae, each century cast one block vote—whether it held a few dozen rich landowners or thousands of poor → voting strictly from richest down, the eighteen cavalry centuries and eighty Class I centuries cast the first 98 votes—already an absolute majority"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Eighteen cavalry and eighty Class I centuries held 98 of 193 votes, deciding outcomes before poorer classes or the single capite censi → livy praised this graded wealth order as wise statesmanship, whereas Dionysius argued Servius quietly outwitted the poor without their noticing"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Tarquinius Priscus, Urban Rome and Etruscan → eighteen cavalry and eighty Class I centuries held 98 of 193 votes, deciding outcomes before poorer classes or the single capite censi"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ANCIENT EVIDENCE",
+            "stem": "Driven by ____________ alongside ____________, Roman actors responded by..."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "Without ____________, tensions over ____________ would have..."
+          }
+        ],
+        "watch_out": "Spell Roman constitutional terms accurately on Comitia Centuriata's Rich Majority. Explain how warfare and military need shaped political concessions at home.",
+        "prose_hash": "b2ff8c5c2d",
+        "prose_fp": "16dde457",
+        "question_hash": "5662fd1c04"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Urban Tribes, Agger and Diana's Shrine",
+            "bullet": "Completing Servius Tullius' reforms across the city, he replaced Romulus' kinship tribes for tax rolls with four urban tribes based on residence → shaped urban tribes, agger and diana's shrine"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Adding the Quirinal, Viminal, and Esquiline hills, Servius fortified eastern flatland with a ditch and earth rampart → surviving stone blocks of the Servian Wall date later to the fourth century BC"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "He organised four residential urban tribes, fortified eastern hills with an earth agger, and built the federal Aventine Temple of Diana backed → rome's priest cunningly sent the Sabine owner to wash in the Tiber and sacrificed the cow himself"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Tarquinius Priscus, Urban Rome and Etruscan → he organised four residential urban tribes, fortified eastern hills with an earth agger, and built the federal Aventine Temple of Diana backed"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CIVIC REFORM",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Test literary accounts of Urban Tribes, Agger and Diana's Shrine against stone inscriptions, temple foundations, and borrowed Greek tyrant motifs.",
+        "prose_hash": "f182f8f535",
+        "prose_fp": "fb09d43c",
+        "question_hash": "38a71363c5"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Veii Land Grants and Vulci's Mastarna",
+            "bullet": "Once the hundred-year truce expired, the political and economic significance of Servius Tullius' victories shone out against Veii and other Etruscans → shaped veii land grants and vulci's mastarna"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Battlefield triumph swiftly silenced aristocratic doubts over his unvoted palace accession → he confiscated fertile Veientine land for landless new Roman citizens, relieved plebeian debts, and won overwhelming ratification in the Comitia Centuriata"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Defeating Veii supplied confiscated farmland for poor citizens and won overwhelming popular ratification, while Vulci's François Tomb links Servius to Etruscan warlord → confirming Claudius, a fourth-century BC fresco inside Vulci's François Tomb depicts *Macstrna* freeing Caelius Vibenna while ambushing 'Gnaeus Tarquinius of Rome'"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Tarquinius Priscus, Urban Rome and Etruscan → defeating Veii supplied confiscated farmland for poor citizens and won overwhelming popular ratification, while Vulci's François Tomb links Servius to Etruscan warlord"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "In Trad. 550–535 BC, ____________ occurred when ____________, which meant that..."
+          },
+          {
+            "badge": "LASTING SHIFT",
+            "stem": "As a result of ____________, Rome ____________ and reshaped..."
+          }
+        ],
+        "watch_out": "Separate Augustan myth from archaic reality on Veii Land Grants and Vulci's Mastarna. Compare Livy and Dionysius writing 700 years later against physical Roman archaeology.",
+        "prose_hash": "2769b6330c",
+        "prose_fp": "c341a411",
+        "question_hash": "253a7b4247"
+      }
+    ],
+    "lesson_2_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Vicus Sceleratus and Unchecked Terror",
+            "bullet": "The tyranny of Tarquinius Superbus began in 534 BC with open murder → shaped vicus sceleratus and unchecked terror"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Egged on by his ruthless wife Tullia—who poisoned her sister and first spouse to wed him—Lucius Tarquinius courted senators angry over Servius' → storming the Curia, Tarquin hurled aged Servius down the steps and sent assassins to kill him"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Hurling Servius down the Curia steps while Tullia drove over his body, Superbus refused him burial, skipped election, kept armed bodyguards, and → surrounded by armed bodyguards, he judged capital trials alone without *provocatio*, executing rich senators for their estates and letting the unconsulted Senate"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Servius Tullius: Omens, Reforms and Army → hurling Servius down the Curia steps while Tullia drove over his body, Superbus refused him burial, skipped election, kept armed bodyguards, and"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE TRIGGER",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Keep your chronology sharp on Vicus Sceleratus and Unchecked Terror. Remember Q5* requires evaluating change or significance across at least two distinct eras of Rome.",
+        "prose_hash": "928223e8bf",
+        "prose_fp": "228b048a",
+        "question_hash": "d725865de0"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Turnus Herdonius and Forced Plebeian Toil",
+            "bullet": "Abroad across Latium, Superbus married his daughter to Octavius Mamilius of Tusculum and crushed critics by terror → shaped turnus herdonius and forced plebeian toil"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Arriving late at the Grove of Ferentina, he heard Turnus Herdonius of Aricia denounce his arrogance → superbus bribed slaves to hide swords in Turnus' lodging overnight, drowned him under rocks, and merged Latin troops into mixed Roman-Latin maniples"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "He framed and drowned Turnus Herdonius at Ferentina to absorb Latin troops, drove plebeians into gruelling quarry and sewer labour, and bought → religiously, after an aged prophetess burned six of nine scrolls, Superbus paid full price for the surviving three Sibylline Books and locked"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Servius Tullius: Omens, Reforms and Army → he framed and drowned Turnus Herdonius at Ferentina to absorb Latin troops, drove plebeians into gruelling quarry and sewer labour, and bought"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "POLITICAL IMPACT",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Spell Roman constitutional terms accurately on Turnus Herdonius and Forced Plebeian Toil. Explain how warfare and military need shaped political concessions at home.",
+        "prose_hash": "02ebca4438",
+        "prose_fp": "9898327d",
+        "question_hash": "485baa48a9"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Capitoline Jupiter and Cloaca Vaulting",
+            "bullet": "Even hostile historians admitted Superbus' harsh rule left Rome architecturally magnificent → shaped capitoline jupiter and cloaca vaulting"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Using forty talents of plunder from Volscian Suessa Pometia, he hired skilled Etruscan artisans—including sculptor Vulca of Veii for Jupiter's terracotta statue → driven forward by forced plebeian toil, Rome raised the colossal Temple of Jupiter Optimus Maximus atop the Capitoline Hill"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Using Suessa Pometia booty, Etruscan sculptor Vulca of Veii, and conscripted plebeian labour, he built the vast Capitoline Temple and vaulted the → pliny later claimed Superbus even crucified shirkers in public to drive exhausted survivors back to the ditches"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Servius Tullius: Omens, Reforms and Army → using Suessa Pometia booty, Etruscan sculptor Vulca of Veii, and conscripted plebeian labour, he built the vast Capitoline Temple and vaulted the"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ANCIENT EVIDENCE",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Test literary accounts of Capitoline Jupiter and Cloaca Vaulting against stone inscriptions, temple foundations, and borrowed Greek tyrant motifs.",
+        "prose_hash": "5831b1cf85",
+        "prose_fp": "0df0dadf",
+        "question_hash": "b11101d9d7"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Suessa Pometia, Gabii and Colonies",
+            "bullet": "Assessing the impact of Tarquinius Superbus' military record reveals a formidable commander who opened two centuries of war against the Volsci at → shaped suessa pometia, gabii and colonies"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "When fortified Gabii resisted siege, prince Sextus Tarquinius feigned bloody flight to become Gabii's general → superbus silently struck off his garden's tallest poppy-heads, signalling Sextus to purge Gabii's nobles and hand the town over"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "He stormed Suessa Pometia, took Gabii via Sextus' infiltration and the poppy-head stratagem, founded colonies at Signia and Circeii, and marched on → in 509 BC he besieged wealthy Rutulian Ardea for plunder—the exact camp from which royal princes rode to Lucretia's house and doomed"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Servius Tullius: Omens, Reforms and Army → he stormed Suessa Pometia, took Gabii via Sextus' infiltration and the poppy-head stratagem, founded colonies at Signia and Circeii, and marched on"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CIVIC REFORM",
+            "stem": "In Trad. 525–509 BC, ____________ occurred when ____________, which meant that..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "As a result of ____________, Rome ____________ and reshaped..."
+          }
+        ],
+        "watch_out": "Separate Augustan myth from archaic reality on Suessa Pometia, Gabii and Colonies. Compare Livy and Dionysius writing 700 years later against physical Roman archaeology.",
+        "prose_hash": "8579a6096e",
+        "prose_fp": "bd8bcc83",
+        "question_hash": "a9eb8b98fc"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Greek Tropes vs Stones and Inscriptions",
+            "bullet": "Evaluating the nature and origin of the historical evidence for this period, including both the literary and archaeological sources, reveals a sharp → shaped greek tropes vs stones and inscriptions"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Writing five centuries later, Livy and Dionysius borrowed Greek tyrant tropes: Gabii's tallest poppies copy Herodotus' corn-ears story → yet Dionysius personally inspected Superbus' genuine Gabii treaty written on an oxhide-covered wooden shield in Sancus' temple"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Literary narratives borrow Greek tyrant folklore, yet the 62m × 53m Capitoline podium, Sant'Omobono, Lapis Niger, Gabii shield, and Pyrgi Gold Tablets → meanwhile, the Forum's sixth-century Lapis Niger stone naming a sacred king and Caere's bilingual Pyrgi Gold Tablets confirm real monarchs and Carthaginian"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Servius Tullius: Omens, Reforms and Army → literary narratives borrow Greek tyrant folklore, yet the 62m × 53m Capitoline podium, Sant'Omobono, Lapis Niger, Gabii shield, and Pyrgi Gold Tablets"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "LASTING SHIFT",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Keep your chronology sharp on Greek Tropes vs Stones and Inscriptions. Remember Q5* requires evaluating change or significance across at least two distinct eras of Rome.",
+        "prose_hash": "01105fa64d",
+        "prose_fp": "3092cc7a",
+        "question_hash": "809c9452ab"
+      }
+    ],
+    "lesson_3_1": [
+      {
+        "stage": 1,
+        "prose_hash": "0a5efe5e16",
+        "question_hash": "59fd890d3a",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Riding unannounced to Collatia, they found Lucretia, wife of cousin Tarquinius Collatinus, spinning wool late by lamplight while royal princesses feasted in Rome"
+          },
+          {
+            "hint": "Key point 2",
+            "bullet": "Declaring that no unchaste woman would cite her example, she drove a hidden knife into her heart"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Tyranny of Tarquinius Superbus and Evidence → sextus Tarquinius’ swordpoint assault and Lucretia’s suicide prompted Lucius Junius Brutus to swear vengeance against kingship."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE PROBLEM",
+            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+          },
+          {
+            "badge": "CHAIN OF CONSEQUENCE",
+            "stem": "Allowing ____________ to continue threatened to spark ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+          }
+        ],
+        "watch_out": "Do not confuse attacker Sextus Tarquinius, the king’s son, with Lucretia’s husband Lucius Tarquinius Collatinus.",
+        "prose_fp": "be2aeb97"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Forum Vote and Expulsion at Ardea",
+            "bullet": "Carrying Lucretia’s body into Collatia’s square, Brutus rallied armed townsmen and marched straight to Rome → shaped forum vote and expulsion at ardea"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Because Brutus already held legal office as Tribune of the Celeres, the king’s cavalry guard, he could summon citizens lawfully to the → standing before the crowd, he condemned Sextus’ assault alongside Superbus’ executions of senators and forced labour in the foul sewer trenches"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Summoning the Forum as Tribune of the Celeres, Brutus barred Rome’s gates and won over the camp at Ardea, exiling Superbus to → while Rome barred its gates in Superbus’ face, the soldiers welcomed Brutus and drove the Tarquins into Etruscan exile at Caere"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Tyranny of Tarquinius Superbus and Evidence → summoning the Forum as Tribune of the Celeres, Brutus barred Rome’s gates and won over the camp at Ardea, exiling Superbus to"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "POLITICAL IMPACT",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Test literary accounts of Forum Vote and Expulsion at Ardea against stone inscriptions, temple foundations, and borrowed Greek tyrant motifs.",
+        "prose_hash": "92e81a4ddc",
+        "prose_fp": "60fa3f23",
+        "question_hash": "ff6c6e656c"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Dual Consuls, Rex Sacrorum, and 300",
+            "bullet": "Fear of one-man tyranny drove the creation of the early Republic including the development of the Consulship and the Senate → shaped dual consuls, rex sacrorum, and 300"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Brutus bound all citizens by sacred oath never again to allow any man to hold regnum in Rome → through the Comitia Centuriata, citizens elected two equal consuls—beginning with Brutus and Tarquinius Collatinus—for strictly one-year terms"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Two annual consuls shared mutual veto power, a Rex Sacrorum handled royal rites, and newly enrolled conscripti restored a 300-strong Senate. → meanwhile, the consuls enrolled leading horsemen called conscripti alongside surviving patrician *patres* to rebuild the Senate back to 300 lifelong advisers"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Tyranny of Tarquinius Superbus and Evidence → two annual consuls shared mutual veto power, a Rex Sacrorum handled royal rites, and newly enrolled conscripti restored a 300-strong Senate."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ANCIENT EVIDENCE",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Separate Augustan myth from archaic reality on Dual Consuls, Rex Sacrorum, and 300. Compare Livy and Dionysius writing 700 years later against physical Roman archaeology.",
+        "prose_hash": "153c6a3195",
+        "prose_fp": "0ab3cb60",
+        "question_hash": "36e8762e2c"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "0498c6b276",
+        "question_hash": "d153b93931",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Citizens grew uneasy that consul Tarquinius Collatinus still bore the hated royal family name"
+          },
+          {
+            "hint": "Key point 2",
+            "bullet": "Enslaved witness Vindicius overheard Brutus’ own teenage sons, Titus and Tiberius, writing treasonous letters"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Tyranny of Tarquinius Superbus and Evidence → collatinus stepped down peacefully, enslaved Vindicius exposed royalist plotters, and Brutus executed his own sons Titus and Tiberius."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of collatinus’ exile and the execution of brutus’ sons was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Do not mix up Collatinus’ peaceful exile over his royal name with Brutus executing his own sons for treason.",
+        "prose_fp": "a1886afb"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Valerius Publicola and Provocatio Appeal",
+            "bullet": "Later in 509 BC, surviving consul Publius Valerius sparked kingly rumours by building a stone house high on the Velian ridge → shaped valerius publicola and provocatio appeal"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Overnight he hired workmen to tear it down and rebuilt humbly at the foot of the slope → entering the citizen assembly, he ordered his lictors to lower their fasces and remove execution axes inside Rome"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Publicola moved his Velian house downhill, lowered fasces before the people, and enacted provocatio right of appeal inside Rome. → alongside suffect consul Marcus Horatius and a public treasury at the Temple of Saturn, Rome anchored shared rule just as Tarquin marshalled"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Tyranny of Tarquinius Superbus and Evidence → publicola moved his Velian house downhill, lowered fasces before the people, and enacted provocatio right of appeal inside Rome."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "LASTING SHIFT",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Spell Roman constitutional terms accurately on Valerius Publicola and Provocatio Appeal. Explain how warfare and military need shaped political concessions at home.",
+        "prose_hash": "1c68f7087f",
+        "prose_fp": "e0c5ecab",
+        "question_hash": "0cc48237a3"
+      }
+    ],
+    "lesson_3_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Battle of Silva Arsia and Brutus’",
+            "bullet": "Once the royalist plot inside Rome failed, exiled Tarquin sought foreign armies → shaped battle of silva arsia and brutus’"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Military challenges to the early Republic and the Roman response, including the Battle of Silva Arsia, the invasion of Lars Porsena and → persuading Veii and Tarquinii not to leave an Etruscan monarch exiled, Superbus marched toward Roman territory in 509 BC"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Brutus and Arruns Tarquinius killed each other in single combat before Etruscan troops retreated from the Arsian Forest. → terrified Etruscans fled before dawn while Consul Publius Valerius celebrated a triumph and mourned Brutus"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Expulsion of Superbus, Consulship and Senate → brutus and Arruns Tarquinius killed each other in single combat before Etruscan troops retreated from the Arsian Forest."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE TRIGGER",
+            "stem": "In 509 BC, ____________ occurred when ____________, which meant that..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "As a result of ____________, Rome ____________ and reshaped..."
+          }
+        ],
+        "watch_out": "Test literary accounts of Battle of Silva Arsia and Brutus’ against stone inscriptions, temple foundations, and borrowed Greek tyrant motifs.",
+        "prose_hash": "a3e04f2c27",
+        "prose_fp": "fd967ffb",
+        "question_hash": "085d72982b"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "09ce0dd6ee",
+        "question_hash": "f9642cac00",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "While axes felled the wooden Pons Sublicius, Horatius Cocles held the bridgehead with Larcius and Herminius before leaping armed into the Tiber"
+          },
+          {
+            "hint": "Key point 2",
+            "bullet": "Immediately, young hostage Cloelia swam the River Tiber under javelin fire to lead Rome’s hostage girls home"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Expulsion of Superbus, Consulship and Senate → cocles held the Tiber bridge, Scaevola burned his hand in fire, and Cloelia swam the Tiber leading hostage girls home."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+          },
+          {
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+          }
+        ],
+        "watch_out": "Do not treat Lars Porsena’s peaceful withdrawal in Livy as uncontested; later Roman writers admitted Porsena briefly forced Rome’s surrender.",
+        "prose_fp": "2c1bdf87"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Tacitus, Pliny, and the Battle of",
+            "bullet": "Modern historians suspect Livy’s inspiring tales disguised a humiliating Roman defeat → shaped tacitus, pliny, and the battle of"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Earlier Greek historian Polybius wrote that Horatius drowned in the Tiber in full armour → more tellingly, Roman senator Tacitus admitted that Rome surrendered to Lars Porsena"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Tacitus and Pliny reveal Rome surrendered and lost iron weapons until Latins and Cumaeans beat Arruns at Aricia. → allied Latin cities backed by Greek general Aristodemus of Cumae routed Clusium’s army, breaking Etruscan control and leaving Rome an independent Republic"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Expulsion of Superbus, Consulship and Senate → tacitus and Pliny reveal Rome surrendered and lost iron weapons until Latins and Cumaeans beat Arruns at Aricia."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ANCIENT EVIDENCE",
+            "stem": "Driven by ____________ alongside ____________, Roman actors responded by..."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "Without ____________, tensions over ____________ would have..."
+          }
+        ],
+        "watch_out": "Keep your chronology sharp on Tacitus, Pliny, and the Battle of. Remember Q5* requires evaluating change or significance across at least two distinct eras of Rome.",
+        "prose_hash": "988aba59c6",
+        "prose_fp": "d2d97549",
+        "question_hash": "241a410907"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "6a5984bdcd",
+        "question_hash": "2b1a45b039",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Around 501–496 BC, the Senate created an emergency sole magistrate: the Dictator, appointed for at most six months above citizen appeal"
+          },
+          {
+            "hint": "Key point 2",
+            "bullet": "Dictator Aulus Postumius ordered his elite horsemen to dismount and bolster the exhausted infantry on foot"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Expulsion of Superbus, Consulship and Senate → six-month Dictator Aulus Postumius dismounted his cavalry, vowed Castor and Pollux’s temple, and crushed the Latin League."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________, control over ____________ transformed daily life by..."
+          },
+          {
+            "badge": "LIMITS & REACH",
+            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Linking this to earlier developments in ____________ shows how..."
+          }
+        ],
+        "watch_out": "Do not confuse the six-month emergency Dictator with Rome’s permanent kingship; a Dictator held temporary constitutional authority.",
+        "prose_fp": "42162df4"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Cumae and the 493 BC Foedus",
+            "bullet": "Routed at Regillus, aged Tarquinius Superbus fled south to Greek Cumae under tyrant Aristodemus, dying there in 495 BC → shaped cumae and the 493 bc foedus"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Meanwhile, Volscian and Aequian hill-tribes threatened the Latin plain → rather than humiliating defeated neighbours, Consul Spurius Cassius forged the Foedus Cassianum treaty with the Latin League in 493 BC"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Superbus died at Cumae and Spurius Cassius allied with the Latins, ending royal threats and freeing noble creditors. → yet the day news of Superbus’ death arrived from Cumae, patrician creditors stopped courting plebeian soldiers and sparked conflict at home"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Expulsion of Superbus, Consulship and Senate → superbus died at Cumae and Spurius Cassius allied with the Latins, ending royal threats and freeing noble creditors."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "LASTING SHIFT",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Test literary accounts of Cumae and the 493 BC Foedus against stone inscriptions, temple foundations, and borrowed Greek tyrant motifs.",
+        "prose_hash": "99025e1e71",
+        "prose_fp": "1e563283",
+        "question_hash": "84b2e4c0df"
+      }
+    ],
+    "lesson_3_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Patrician Monopoly of Office and Auspices",
+            "bullet": "The impact of the foundation of the Republic upon the plebeian and patrician class, in particular the tensions developing between the two → shaped patrician monopoly of office and auspices"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Under the monarchy, kings like Servius Tullius and Superbus had occasionally curbed noble clans → removing kingship handed unchecked power to hereditary patricians claiming descent from Romulus’ original senatorial fathers"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Patrician clans closed ranks to monopolise consulships, the Senate, sacred auspices, and unwritten creditor courts. → both poor farmers and rich non-noble plebeians stood barred from high office and unwritten law"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Silva Arsia, Lars Porsena and Lake → patrician clans closed ranks to monopolise consulships, the Senate, sacred auspices, and unwritten creditor courts."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE TRIGGER",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Separate Augustan myth from archaic reality on Patrician Monopoly of Office and Auspices. Compare Livy and Dionysius writing 700 years later against physical Roman archaeology.",
+        "prose_hash": "601cd177fd",
+        "prose_fp": "5480a01e",
+        "question_hash": "39bcdf0baf"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Unpaid War, Tributum, and Nexum Bondage",
+            "bullet": "So long as exiled Tarquinius Superbus lived, patricians treated commoners gently with cheap grain and salt lest angry soldiers welcome him back → shaped unpaid war, tributum, and nexum bondage"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Once Superbus died at Cumae in 495 BC, noble restraint vanished just as Sabine, Volscian, and Aequian raids ravaged rural Latium → patrician lenders immediately enforced strict debt contracts across the countryside without fear of royal return"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Unpaid campaigns, raided farms, and wartime tributum taxes trapped borrowing farmers in chained nexum debt bondage. → borrowing at high interest to buy seed and pay wartime tributum property tax, ruined farmers fell into nexum debt bondage—labouring in chains"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Silva Arsia, Lars Porsena and Lake → unpaid campaigns, raided farms, and wartime tributum taxes trapped borrowing farmers in chained nexum debt bondage."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Driven by ____________ alongside ____________, Roman actors responded by..."
+          },
+          {
+            "badge": "POLITICAL IMPACT",
+            "stem": "Without ____________, tensions over ____________ would have..."
+          }
+        ],
+        "watch_out": "Keep your chronology sharp on Unpaid War, Tributum, and Nexum Bondage. Remember Q5* requires evaluating change or significance across at least two distinct eras of Rome.",
+        "prose_hash": "8ac6c1a126",
+        "prose_fp": "bff23544",
+        "question_hash": "be4fac70a6"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Scarred Centurion: Servilius vs Appius Claudius",
+            "bullet": "Tensions boiled over in the Roman Forum in 495 BC when a gaunt old man burst into the square crying for help → shaped scarred centurion: servilius vs appius claudius"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Bystanders recognised a brave former centurion showing twenty-eight chest battle scars alongside fresh whip-marks across his back → sabine raiders had burned his farm, wartime tributum forced loans, and nexum enslaved him"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Servilius paused debt arrests so veterans beat the Volsci, but Appius Claudius Sabinus chained them again upon return. → yet upon their return, hardline colleague Appius Claudius Sabinus clapped victorious veterans straight back into chains, shattering trust in the Senate"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Silva Arsia, Lars Porsena and Lake → servilius paused debt arrests so veterans beat the Volsci, but Appius Claudius Sabinus chained them again upon return."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ANCIENT EVIDENCE",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Spell Roman constitutional terms accurately on Scarred Centurion: Servilius vs Appius Claudius. Explain how warfare and military need shaped political concessions at home.",
+        "prose_hash": "cd0100fc33",
+        "prose_fp": "d64f5040",
+        "question_hash": "94d925ac08"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Late Annalists, Family Bias, and Gracchi",
+            "bullet": "Examining the nature and origin of the historical evidence for this period shows why modern historians read these stories cautiously → shaped late annalists, family bias, and gracchi"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Livy and Dionysius wrote under Augustus nearly five centuries after 509 BC, using histories begun by Fabius Pictor around 200 BC → livy admits early consul lists conflict and blames the c"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Late annalists wrote centuries after 509 BC, colouring lost records with Valerian/Claudian family pride and Gracchan politics. → writing after Tiberius and Gaius Gracchus, they also projected second-century veteran homelessness and public land battles back onto fifth-century Rome"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Silva Arsia, Lars Porsena and Lake → late annalists wrote centuries after 509 BC, colouring lost records with Valerian/Claudian family pride and Gracchan politics."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CIVIC REFORM",
+            "stem": "Driven by ____________ alongside ____________, Roman actors responded by..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Without ____________, tensions over ____________ would have..."
+          }
+        ],
+        "watch_out": "Test literary accounts of Late Annalists, Family Bias, and Gracchi against stone inscriptions, temple foundations, and borrowed Greek tyrant motifs.",
+        "prose_hash": "67fbaacf48",
+        "prose_fp": "44a9b808",
+        "question_hash": "485e2baa7c"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "0e8f949e96",
+        "question_hash": "354069fc90",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Early Fasti Consulares lists include non-patrician plebeian names before 485 BC, proving the patriciate closed its monopoly gradually"
+          },
+          {
+            "hint": "Key point 2",
+            "bullet": "500 BC Lapis Satricanus stone"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Silva Arsia, Lars Porsena and Lake → early Fasti names, Saturn/Ceres temple foundations, pottery decline, and the Lapis Satricanus naming Poplios Valesios prove real change."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of hard anchors: fasti, forum temples, and the lapis satricanus was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Do not assume patricians monopolised every early consulship from 509 BC; non-patrician names appear in the Fasti before 485 BC.",
+        "prose_fp": "63b322be"
+      }
+    ],
+    "lesson_4_1": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Valerius’ Resignation and Hoplite Leverage",
+            "bullet": "Secret assemblies met across the Aventine and Esquiline hills in 494 BC → shaped valerius’ resignation and hoplite leverage"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Levy boycotts showed the military implications of the plebeian revolts and the role of soldiers in those revolts → surrounded by Sabine, Volscian, and Aequian armies, Rome felt the direct impact of war upon Roman politics and appointed Publicola’s popular brother"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Hardline senators blocked his promised debt relief after ten plebeian legions beat the Sabines, Volsci, and Aequi. → aged Valerius resigned in disgust, while the consuls kept the legions outside Rome under military oath to prevent protests"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Patrician-Plebeian Tensions and Early Republican Evidence → hardline senators blocked his promised debt relief after ten plebeian legions beat the Sabines, Volsci, and Aequi."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE TRIGGER",
+            "stem": "Driven by ____________ alongside ____________, Roman actors responded by..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "Without ____________, tensions over ____________ would have..."
+          }
+        ],
+        "watch_out": "Keep your chronology sharp on Valerius’ Resignation and Hoplite Leverage. Remember Q5* requires evaluating change or significance across at least two distinct eras of Rome.",
+        "prose_hash": "a12e382424",
+        "prose_fp": "551594af",
+        "question_hash": "8b6f2bc692"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Sicinius Leads the First Secession",
+            "bullet": "Keeping armed, angry citizens in camp backfired, sparking Sicinius and the First Secession of the Plebeians → shaped sicinius leads the first secession"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Bound by their military oath to obey the consuls, hotheads briefly debated murdering the commanders → veteran soldier Lucius Sicinius Vellutus warned them that no sacred liberty could ever begin with a crime"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Sicinius marched the armed legions peacefully across the River Anio to Mons Sacer, leaving Rome unguarded. → urban artisans soon slipped out of Rome’s gates to join them, leaving terrified patricians inside an unguarded city"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Patrician-Plebeian Tensions and Early Republican Evidence → sicinius marched the armed legions peacefully across the River Anio to Mons Sacer, leaving Rome unguarded."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "POLITICAL IMPACT",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Spell Roman constitutional terms accurately on Sicinius Leads the First Secession. Explain how warfare and military need shaped political concessions at home.",
+        "prose_hash": "6a61208c24",
+        "prose_fp": "186801ae",
+        "question_hash": "ef865047b0"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "d8d317ca4e",
+        "question_hash": "938a7947ff",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Moderate senators overruled Appius Claudius’ call to starve the camp out"
+          },
+          {
+            "hint": "Key point 2",
+            "bullet": "Resenting the idle stomach, hands refused to lift food and teeth refused to chew"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Patrician-Plebeian Tensions and Early Republican Evidence → his Belly-and-Limbs fable showed Senate and soldiers needed each other, opening talks for permanent plebeian guardians."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+          },
+          {
+            "badge": "CHANGE & CONTINUITY",
+            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+          }
+        ],
+        "watch_out": "Do not mistake Menenius Agrippa’s Fable of the Belly for immediate debt cancellation; plebeians won Tribunes, not full land reform.",
+        "prose_fp": "aebd2cda"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Sacrosanct Tribunes and Lex Sacrata",
+            "bullet": "This compromise launched the development of Plebeian influence on government → shaped sacrosanct tribunes and lex sacrata"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Plebeians elected their own annual officers—two at first, soon five, including Sicinius—titled Tribunes of the Plebs and closed to patricians → holding no royal *fasces*, tribunes wielded auxilium to rescue threatened citizens from lictors alongside intercessio veto power over magistrates and Senate bills"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Tribunes gained auxilium rescue and intercessio veto power, protected from violence by the sworn lex sacrata. → two Plebeian Aediles also guarded plebeian archives and grain stores at Ceres’ Aventine temple"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Patrician-Plebeian Tensions and Early Republican Evidence → tribunes gained auxilium rescue and intercessio veto power, protected from violence by the sworn lex sacrata."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CIVIC REFORM",
+            "stem": "In 494 BC, ____________ occurred when ____________, which meant that..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "As a result of ____________, Rome ____________ and reshaped..."
+          }
+        ],
+        "watch_out": "Separate Augustan myth from archaic reality on Sacrosanct Tribunes and Lex Sacrata. Compare Livy and Dionysius writing 700 years later against physical Roman archaeology.",
+        "prose_hash": "0c2bf7a07b",
+        "prose_fp": "e5546698",
+        "question_hash": "03d5fc2607"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Famine, Coriolanus, and Ongoing Limits",
+            "bullet": "After 494 BC, change and continuity in patrician and plebeian lives ran side by side → shaped famine, coriolanus, and ongoing limits"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Because the power of the patricians relative to the plebeians stayed dominant, severe problems facing the plebeian class endured across debt and → unploughed fields during the secession soon triggered terrible famine in 492 BC"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Tribunes shielded citizens and exiled Coriolanus, yet patricians kept consulships, unwritten law, nexum, and ager publicus. → plebeians now held a sacred shield, yet patricians still kept every consulship, unwritten law, and conquered acre"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Patrician-Plebeian Tensions and Early Republican Evidence → tribunes shielded citizens and exiled Coriolanus, yet patricians kept consulships, unwritten law, nexum, and ager publicus."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "In 493–491 BC, ____________ occurred when ____________, which meant that..."
+          },
+          {
+            "badge": "LASTING SHIFT",
+            "stem": "As a result of ____________, Rome ____________ and reshaped..."
+          }
+        ],
+        "watch_out": "Keep your chronology sharp on Famine, Coriolanus, and Ongoing Limits. Remember Q5* requires evaluating change or significance across at least two distinct eras of Rome.",
+        "prose_hash": "ef7f0c8b6c",
+        "prose_fp": "1719e16d",
+        "question_hash": "890a1c2003"
+      }
+    ],
+    "lesson_4_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Spurius Cassius and Tribune Genucius",
+            "bullet": "For twenty years after Mons Sacer, rich nobles fenced off conquered ager publicus farmland → shaped spurius cassius and tribune genucius"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Defeating the Hernici in 486 BC, three-time consul Spurius Cassius proposed Rome’s first agrarian law sharing land with plebeians and Latins → stoking jealousy toward Latin allies, senators accused Cassius of plotting regnum and executed him in 485 BC"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Spurius Cassius was executed over ager publicus, noble clientes elected tame tribunes, and Genucius died mysteriously. → zero outward marks appeared on his body, terrifying surviving tribunes as consuls launched a harsh levy"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Sicinius, First Secession and Plebeian Soldier → spurius Cassius was executed over ager publicus, noble clientes elected tame tribunes, and Genucius died mysteriously."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE TRIGGER",
+            "stem": "Driven by ____________ alongside ____________, Roman actors responded by..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "Without ____________, tensions over ____________ would have..."
+          }
+        ],
+        "watch_out": "Spell Roman constitutional terms accurately on Spurius Cassius and Tribune Genucius. Explain how warfare and military need shaped political concessions at home.",
+        "prose_hash": "cb0ea43301",
+        "prose_fp": "dfa705b9",
+        "question_hash": "c223791d0d"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Volero Publilius Resists the Lictors",
+            "bullet": "Cowed by Genucius’ death, silent tribunes triggered the Volero Publilius uprising and the reforms of 471 → shaped volero publilius resists the lictors"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Ordered to enlist as a common ranker despite prior service as a centurion, Volero Publilius refused demotion in 473 BC → when a lictor tried to strip and flog him, athletic Volero hurled the lictor back and appealed to the people"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Defying unjust demotion and lictors’ rods in the Forum, Volero won election as Tribune and targeted electoral law. → wise senior senators blocked armed reprisals, and grateful voters elected Volero Tribune of the Plebs for 472 BC, where he pursued voting"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Sicinius, First Secession and Plebeian Soldier → defying unjust demotion and lictors’ rods in the Forum, Volero won election as Tribune and targeted electoral law."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "POLITICAL IMPACT",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Test literary accounts of Volero Publilius Resists the Lictors against stone inscriptions, temple foundations, and borrowed Greek tyrant motifs.",
+        "prose_hash": "05f79fa41b",
+        "prose_fp": "f6546c78",
+        "question_hash": "10f656cf3e"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "2697e26475",
+        "question_hash": "ec939c8200",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "He proposed moving tribune elections out of the clan-packed *Comitia Curiata* into the Concilium Plebis, organised by geographic residential tribes"
+          },
+          {
+            "hint": "Key point 2",
+            "bullet": "Together they added Plebeian Aedile elections and *plebiscita* debates while raising the college to five Tribunes"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Sicinius, First Secession and Plebeian Soldier → it transferred tribune elections from clan-packed curiae to the geographic Concilium Plebis."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+          },
+          {
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+          }
+        ],
+        "watch_out": "Do not confuse the clan-controlled Comitia Curiata with the new Concilium Plebis organised by geographic residential tribes.",
+        "prose_fp": "cbf5fa67"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Appius Claudius vs Laetorius and Quinctius",
+            "bullet": "Across decades, the impact of Appius Claudius and his family upon patrician and plebeian relations inflamed bitter confrontations → shaped appius claudius vs laetorius and quinctius"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Just as Appius Claudius Sabinus had re-chained veterans in 495 BC and opposed Mons Sacer, his son entered 471 BC determined to → in the Forum he insulted plebeians and mocked blunt-spoken tribune Gaius Laetorius"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Appius tried to arrest Tribune Laetorius until moderate co-consul Titus Quinctius calmed the Senate and passed the law. → as plebeians occupied the Capitol, calm co-consul Titus Quinctius Capitolinus led Appius into the Curia and persuaded senators to pass the Lex"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Sicinius, First Secession and Plebeian Soldier → appius tried to arrest Tribune Laetorius until moderate co-consul Titus Quinctius calmed the Senate and passed the law."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CIVIC REFORM",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Keep your chronology sharp on Appius Claudius vs Laetorius and Quinctius. Remember Q5* requires evaluating change or significance across at least two distinct eras of Rome.",
+        "prose_hash": "1eb312a992",
+        "prose_fp": "350a9831",
+        "question_hash": "f85ef573ef"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Passive Mutiny, Decimation, and 470 BC",
+            "bullet": "Humiliated in the Forum, Appius Claudius lashed out at his troops against the Volsci, whereas Titus Quinctius’ affectionate army beat the Aequi → shaped passive mutiny, decimation, and 470 bc"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Refusing to hand hated Appius a triumph, his soldiers staged a passive mutiny → marched into line, they dropped standards, threw away weapons, and retreated to camp, fighting back only at the rampart"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Soldiers threw away battle against the Volsci, Appius decimated every tenth man, and died before his 470 BC trial ended. → refusing mourning rags or softer words, proud Appius fell fatally ill before judgment day"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Sicinius, First Secession and Plebeian Soldier → soldiers threw away battle against the Volsci, Appius decimated every tenth man, and died before his 470 BC trial ended."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "LASTING SHIFT",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Spell Roman constitutional terms accurately on Passive Mutiny, Decimation, and 470 BC. Explain how warfare and military need shaped political concessions at home.",
+        "prose_hash": "6e2abe2f20",
+        "prose_fp": "f5d1dfd9",
+        "question_hash": "a7aab5cfc5"
+      }
+    ],
+    "lesson_4_3": [
+      {
+        "stage": 1,
+        "prose_hash": "45f4e0364c",
+        "question_hash": "88c885c4ae",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Tired of arbitrary consular courts, Tribune Gaius Terentilius Harsa demanded written laws in 462 BC"
+          },
+          {
+            "hint": "Key point 2",
+            "bullet": "Sharing twelve *fasces* by rotation, they governed fairly and published Ten Tables covering summons, theft, family, and debt"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Volero Publilius and the Appius Claudius → terentilius’ 462 BC push and the 454 BC Athens embassy produced the fair 451 BC First Decemvirate and Ten Tables."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMPETING PRESSURES",
+            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+          },
+          {
+            "badge": "DECISIVE FACTOR",
+            "stem": "The crucial reason was ____________, which meant that ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Alongside wider pressures such as ____________, this forced..."
+          }
+        ],
+        "watch_out": "Do not blend the fair First Decemvirate of 451 BC with Appius Claudius’ tyrannical Second Decemvirate of 450 BC.",
+        "prose_fp": "f2e8d8fd"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Second Decemvirate, Table XI, and Verginia",
+            "bullet": "Presiding over the 450 BC vote, Appius Claudius Crassus dropped his mask and packed the Second Decemvirate with loyalists → shaped second decemvirate, table xi, and verginia"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "All ten men paraded behind 120 lictors carrying execution axes like \"ten Tarquins\" → private trials crushed plebeians without appeal, and after adding Table XI to outlaw intermarriage, they refused to resign in May 449 BC"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Appius ruled with 120 lictors, banned intermarriage in Table XI, murdered Siccius, and drove Verginius to stab Verginia. → snatching a butcher’s knife to save her freedom, centurion father Lucius Verginius stabbed Verginia and rode to Mount Algidus"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Volero Publilius and the Appius Claudius → appius ruled with 120 lictors, banned intermarriage in Table XI, murdered Siccius, and drove Verginius to stab Verginia."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "POLITICAL IMPACT",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Separate Augustan myth from archaic reality on Second Decemvirate, Table XI, and Verginia. Compare Livy and Dionysius writing 700 years later against physical Roman archaeology.",
+        "prose_hash": "fe796b99b0",
+        "prose_fp": "fea51f72",
+        "question_hash": "63f5d2379a"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "9281ea2961",
+        "question_hash": "346d0f3933",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Plucking up their standards, the legions marched home to occupy Rome’s Aventine Hill, soon joined by the Sabine-front army roused by Lucius Icilius and Numitorius"
+          },
+          {
+            "hint": "Key point 2",
+            "bullet": "When stubborn Decemvirs still delayed resigning, both armies marched with civilian families across the Anio to Mons Sacer"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Volero Publilius and the Appius Claudius → both frontier armies occupied the Aventine and marched with families to Mons Sacer until the Decemvirs stepped down."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of the second secession to the aventine and mons sacer was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Do not confuse the First Secession of 494 BC with the Second Secession of 449 BC that toppled the Decemvirs.",
+        "prose_fp": "c0876911"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Valerio-Horatian Laws and 440s Reforms",
+            "bullet": "Restoring ten tribunes, new consuls passed the Valerio-Horatian laws and the other reforms of the 440s reshaped Rome → shaped valerio-horatian laws and 440s reforms"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Elected for 449 BC, Valerius and Horatius made *plebiscita* binding, outlawed creating any office exempt from provocatio appeal, and gave statutory sacrosanctity → they archived Senate decrees at Ceres’ shrine and mounted the bronze Twelve Tables as Appius died in prison"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "449 BC restored appeal, sacrosanctity, and Twelve Tables, followed by 445 BC intermarriage and 444 BC Consular Tribunes. → during the 440 BC famine, Servilius Ahala slew grain-giver Spurius Maelius in 439 BC for alleged *regnum*"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Volero Publilius and the Appius Claudius → 449 BC restored appeal, sacrosanctity, and Twelve Tables, followed by 445 BC intermarriage and 444 BC Consular Tribunes."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CIVIC REFORM",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Spell Roman constitutional terms accurately on Valerio-Horatian Laws and 440s Reforms. Explain how warfare and military need shaped political concessions at home.",
+        "prose_hash": "6dd28a19f9",
+        "prose_fp": "57d13561",
+        "question_hash": "9a76aadc3e"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Twelve Tables Fragments vs Literary Mirrors",
+            "bullet": "Assessing the nature and origin of the historical evidence for this period separates authentic law from Augustan drama → shaped twelve tables fragments vs literary mirrors"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Even if the 390 BC Gallic fire destroyed the original bronzes, schoolboys like Cicero memorised the Twelve Tables by heart → terse fifth-century Latin clauses on thirty-day debt grace, 15-pound fetters, and *paterfamilias* rights prove real codification"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Authentic archaic Twelve Tables Latin confirms real codification, even as Verginia echoes 509 BC Lucretia. → yet from 753 to 440 BC, Rome had evolved from royal huts into a Republic governed by written laws and compromise"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider Roman link",
+            "bullet": "Building on Volero Publilius and the Appius Claudius → authentic archaic Twelve Tables Latin confirms real codification, even as Verginia echoes 509 BC Lucretia."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "By combining ____________ with ____________, Roman leaders were able to..."
+          },
+          {
+            "badge": "LASTING SHIFT",
+            "stem": "Once ____________ took effect, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Test literary accounts of Twelve Tables Fragments vs Literary Mirrors against stone inscriptions, temple foundations, and borrowed Greek tyrant motifs.",
+        "prose_hash": "4e5704c2de",
+        "prose_fp": "4e4cc45f",
+        "question_hash": "b8e7fa1204"
+      }
+    ]
+  }
+}

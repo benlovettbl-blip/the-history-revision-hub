@@ -1467,9 +1467,11 @@ export function renderActiveSpotlightStage() {
           Stage ${stage.stageNum} of ${total}
         </span>
         ${
-          stage.date
-            ? `<span style="background: rgba(245, 158, 11, 0.18); border: 1px solid rgba(245, 158, 11, 0.4); color: #fbbf24; font-size: 0.72rem; font-weight: 800; padding: 3px 7px; border-radius: 5px; white-space: nowrap; flex-shrink: 0;"><i class="fa-regular fa-clock"></i> ${escHtml(stage.date)}</span>`
-            : ''
+          stage.spineMode === 'thematic' && stage.theme
+            ? `<span style="background: rgba(20, 184, 166, 0.20); border: 1px solid rgba(45, 212, 191, 0.45); color: #5eead4; font-size: 0.72rem; font-weight: 800; padding: 3px 7px; border-radius: 5px; white-space: nowrap; flex-shrink: 0; display: inline-flex; align-items: center; gap: 4px;"><i class="fa-solid fa-layer-group" style="font-size: 0.66rem;"></i> ${escHtml(stage.theme)}</span>`
+            : stage.date
+              ? `<span style="background: rgba(245, 158, 11, 0.18); border: 1px solid rgba(245, 158, 11, 0.4); color: #fbbf24; font-size: 0.72rem; font-weight: 800; padding: 3px 7px; border-radius: 5px; white-space: nowrap; flex-shrink: 0;"><i class="fa-regular fa-clock"></i> ${escHtml(stage.date)}</span>`
+              : ''
         }
         ${
           meta.textbookLabel

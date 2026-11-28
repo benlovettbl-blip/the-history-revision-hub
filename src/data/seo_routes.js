@@ -54,6 +54,19 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.9',
   },
   {
+    unitId: 'american_west',
+    slug: 'gcse-american-west-1835-1895',
+    aliases: ['edexcel-american-west', 'the-american-west-c1835-c1895'],
+    keyStage: 'GCSE (9–1)',
+    examBoard: 'Pearson Edexcel GCSE History (Paper 2 • Option P3)',
+    heading: 'The American West, c1835–c1895',
+    seoTitle:
+      'The American West (c1835–c1895) | Edexcel GCSE History Paper 2 | The History Revision Hub',
+    metaDescription:
+      'Complete Pearson Edexcel GCSE (9–1) History Paper 2 Option P3 revision and classroom lessons for The American West, c1835–c1895: Indigenous peoples of the Plains, Oregon Trail, Mormons, Homestead Act, cattle ranching, Little Bighorn, Johnson County War, Dawes Act, and Wounded Knee.',
+    priority: '0.9',
+  },
+  {
     unitId: 'gcse_cold_war',
     slug: 'gcse-cold-war-1941-1991',
     aliases: ['edexcel-cold-war', 'superpower-relations-1941-1991'],

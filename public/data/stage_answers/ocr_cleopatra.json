@@ -1,0 +1,2489 @@
+{
+  "unit_id": "ocr_cleopatra",
+  "lessons": {
+    "lesson_1_1": [
+      {
+        "stage": 1,
+        "prose_hash": "9bc347b325",
+        "prose_fp": "6a1e9da9",
+        "question_hash": "7aba6c3e03",
+        "passage": [
+          {
+            "hint": "Ptolemy I",
+            "bullet": "Ptolemy I → macedonian general who seized Egypt in 305 BC and founded Cleopatra’s Greek-speaking dynasty"
+          },
+          {
+            "hint": "diadem",
+            "bullet": "diadem → broad white Hellenistic royal headband symbolising Macedonian kingship"
+          },
+          {
+            "hint": "Ptolemy XII Auletes",
+            "bullet": "Ptolemy XII Auletes → cleopatra’s father who ruled alongside sibling rivalry while financing sacred Nile temples"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Hellenistic Mediterranean world",
+            "bullet": "Since Alexander the Great founded Alexandria in 331 BC, Greek-speaking Ptolemies ruled wealthy Nile farmland while Republican Rome expanded eastward"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Grounded in the passage, ____________ mattered because ____________."
+          },
+          {
+            "badge": "CAUSAL MECHANISM",
+            "stem": "By combining ____________ with ____________, this directly enabled..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Within the wider context of ____________, this proved decisive because..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Ptolemy XII’s children inherited both Hellenistic diadem rule and Egyptian pharaonic duties."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "c298909484",
+        "prose_fp": "cd1bc1c2",
+        "question_hash": "30e0f33c79",
+        "passage": [
+          {
+            "hint": "Mouseion",
+            "bullet": "Mouseion → royal scholarly academy beside the Great Library in Alexandria that shaped royal education"
+          },
+          {
+            "hint": "nine languages",
+            "bullet": "nine languages → plutarch Antony 27 records Cleopatra answering foreign ambassadors without an interpreter"
+          },
+          {
+            "hint": "Egyptian language",
+            "bullet": "Egyptian language → cleopatra was the first Ptolemaic ruler in nearly three centuries to learn native Egyptian"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Ptolemaic Family and Macedonian Heritage",
+            "bullet": "Ptolemaic Family and Macedonian Heritage → Ptolemy XII’s children inherited both Hellenistic diadem rule and Egyptian pharaonic duties"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "POLITICAL DRIVER",
+            "stem": "Faced with pressure over ____________, ____________ responded by..."
+          },
+          {
+            "badge": "STRATEGIC CONSEQUENCE",
+            "stem": "Once ____________ took place, ____________ shifted sharply toward..."
+          },
+          {
+            "badge": "ANCIENT WITNESS",
+            "stem": "Prescribed evidence shows ____________, demonstrating how..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Cleopatra mastered nine languages including native Egyptian, winning priestly loyalty."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "64d950406f",
+        "prose_fp": "40e5c812",
+        "question_hash": "4358607c5c",
+        "passage": [
+          {
+            "hint": "charm",
+            "bullet": "charm → plutarch stresses her captivating wit and conversation mattered far more than physical beauty alone"
+          },
+          {
+            "hint": "humour",
+            "bullet": "humour → playful dice games and attaching a salted fish to Mark Antony’s fishing hook in Alexandria"
+          },
+          {
+            "hint": "courage",
+            "bullet": "courage → fearless resolve shown both when sneaking in to meet Caesar and when facing death in Horace"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Alexandrian Education and Nine Languages",
+            "bullet": "Alexandrian Education and Nine Languages → Cleopatra mastered nine languages including native Egyptian, winning priestly loyalty"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DUAL PERSPECTIVE",
+            "stem": "Whereas ____________ sought ____________, ____________ calculated that..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "As a direct result of ____________, ____________ secured..."
+          },
+          {
+            "badge": "LONGER-TERM LINK",
+            "stem": "Connecting this to ____________ highlights why..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Plutarch and Horace highlight her intellectual charm, playful humour, and royal courage."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "e91a44606a",
+        "prose_fp": "0173aca7",
+        "question_hash": "81e08dc160",
+        "passage": [
+          {
+            "hint": "client",
+            "bullet": "client → dependent friendly monarch supplying cash and obedience in exchange for Roman Senate protection"
+          },
+          {
+            "hint": "Nile floods",
+            "bullet": "Nile floods → produced enormous wheat harvests and Red Sea trade revenue coveted by Rome"
+          },
+          {
+            "hint": "senators",
+            "bullet": "senators → blocked direct annexation of Egypt lest one ambitious Roman governor seize its treasury"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Charm, Humour and Courage in Sources",
+            "bullet": "Charm, Humour and Courage in Sources → Plutarch and Horace highlight her intellectual charm, playful humour, and royal courage"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DYNASTIC LEVERAGE",
+            "stem": "Drawing upon ____________ alongside ____________, Cleopatra ensured..."
+          },
+          {
+            "badge": "ROMAN REACTION",
+            "stem": "In Roman eyes, ____________ provoked tension because ____________."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "Ultimately, ____________ reshaped relations between Rome and Egypt by..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Senators kept Egypt as a dependent client kingdom rather than letting one Roman rival annex it."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "8de84315f7",
+        "prose_fp": "9ff56a4b",
+        "question_hash": "943616a335",
+        "passage": [
+          {
+            "hint": "6,000-talent bribe",
+            "bullet": "6,000-talent bribe → huge borrowed sum paid by Ptolemy XII to Caesar and Pompey in 59 BC for Roman recognition"
+          },
+          {
+            "hint": "Berenice IV",
+            "bullet": "Berenice IV → cleopatra’s elder sister crowned by angry Alexandrians during Auletes’ 58–55 BC exile and executed on his return"
+          },
+          {
+            "hint": "Gabinians",
+            "bullet": "Gabinians → roman troops left in Alexandria after Aulus Gabinius’ 10,000-talent intervention in 55 BC"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Roman Clientage and Egypt’s Grain Wealth",
+            "bullet": "Roman Clientage and Egypt’s Grain Wealth → Senators kept Egypt as a dependent client kingdom rather than letting one Roman rival annex it"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Grounded in the passage, ____________ mattered because ____________."
+          },
+          {
+            "badge": "CAUSAL MECHANISM",
+            "stem": "By combining ____________ with ____________, this directly enabled..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Within the wider context of ____________, this proved decisive because..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Egypt entered 51 BC burdened by Roman debt and stationed Gabinian legionaries."
+      }
+    ],
+    "lesson_1_2": [
+      {
+        "stage": 1,
+        "prose_hash": "a2a3d1462a",
+        "prose_fp": "1ea493df",
+        "question_hash": "c584f914fc",
+        "passage": [
+          {
+            "hint": "Thea Philopator",
+            "bullet": "Thea Philopator → father-Loving Goddess title adopted by eighteen-year-old Cleopatra while dropping Ptolemy XIII from documents"
+          },
+          {
+            "hint": "royal will",
+            "bullet": "royal will → deposited by Ptolemy XII in Rome naming the Roman people guardians of his children’s co-rule"
+          },
+          {
+            "hint": "Buchis bull",
+            "bullet": "Buchis bull → sacred bull installation at Thebes attended by Cleopatra in 51 BC to win Upper Egyptian priestly loyalty"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Auletes’ Bribes, Exile and the Gabinians",
+            "bullet": "Auletes’ Bribes, Exile and the Gabinians → Egypt entered 51 BC burdened by Roman debt and stationed Gabinian legionaries"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "POLITICAL DRIVER",
+            "stem": "Faced with pressure over ____________, ____________ responded by..."
+          },
+          {
+            "badge": "STRATEGIC CONSEQUENCE",
+            "stem": "Once ____________ took place, ____________ shifted sharply toward..."
+          },
+          {
+            "badge": "ANCIENT WITNESS",
+            "stem": "Prescribed evidence shows ____________, demonstrating how..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Cleopatra ruled solo as Thea Philopator and courted Upper Egyptian priests at Thebes."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "44380d984d",
+        "prose_fp": "4b0b4520",
+        "question_hash": "87b56c8ac4",
+        "passage": [
+          {
+            "hint": "Marcus Calpurnius Bibulus",
+            "bullet": "Marcus Calpurnius Bibulus → roman governor of Syria whose two sons were murdered by mutinous Gabinians in Alexandria in 50 BC"
+          },
+          {
+            "hint": "Gabinians",
+            "bullet": "Gabinians → turned bitterly against Cleopatra after she arrested their ringleaders to avoid Roman retaliation"
+          },
+          {
+            "hint": "Nile flood",
+            "bullet": "Nile flood → failed in 50 BC causing severe crop shortages and forcing emergency grain shipments to Alexandria"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Auletes’ Will and First Years as Queen",
+            "bullet": "Auletes’ Will and First Years as Queen → Cleopatra ruled solo as Thea Philopator and courted Upper Egyptian priests at Thebes"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DUAL PERSPECTIVE",
+            "stem": "Whereas ____________ sought ____________, ____________ calculated that..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "As a direct result of ____________, ____________ secured..."
+          },
+          {
+            "badge": "LONGER-TERM LINK",
+            "stem": "Connecting this to ____________ highlights why..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Handing the killers to Bibulus preserved peace with Rome but turned Alexandria’s army against Cleopatra."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "b85b7884d8",
+        "prose_fp": "13d6af23",
+        "question_hash": "d3b77d2ff5",
+        "passage": [
+          {
+            "hint": "Pothinus",
+            "bullet": "Pothinus → eunuch royal treasurer who teamed up with commander Achillas and tutor Theodotus behind boy-king Ptolemy XIII"
+          },
+          {
+            "hint": "Ascalon",
+            "bullet": "Ascalon → levantine coastal region toward Syria where exiled Cleopatra raised an army to reclaim her throne"
+          },
+          {
+            "hint": "Pelusium",
+            "bullet": "Pelusium → eastern Nile Delta frontier fortress where Cleopatra’s returning army faced Achillas and Ptolemy XIII in 48 BC"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bibulus’ Sons and the 50 BC Famine",
+            "bullet": "Bibulus’ Sons and the 50 BC Famine → Handing the killers to Bibulus preserved peace with Rome but turned Alexandria’s army against Cleopatra"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DYNASTIC LEVERAGE",
+            "stem": "Drawing upon ____________ alongside ____________, Cleopatra ensured..."
+          },
+          {
+            "badge": "ROMAN REACTION",
+            "stem": "In Roman eyes, ____________ provoked tension because ____________."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "Ultimately, ____________ reshaped relations between Rome and Egypt by..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Cleopatra raised an eastern mercenary army and marched back to confront Ptolemy XIII at Pelusium."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "098585dfd0",
+        "prose_fp": "561c8d90",
+        "question_hash": "3abb3f2a60",
+        "passage": [
+          {
+            "hint": "Pompey the Great",
+            "bullet": "Pompey the Great → defeated at Pharsalus and murdered in a boat off Pelusium on Theodotus and Pothinus’ advice"
+          },
+          {
+            "hint": "17.5 million drachmas",
+            "bullet": "17.5 million drachmas → debt payment demanded by Julius Caesar in Alexandria from Ptolemy XII’s old Roman loan"
+          },
+          {
+            "hint": "mouldy grain",
+            "bullet": "mouldy grain → served by Pothinus alongside wooden cups in Plutarch Caesar 48 to stir Roman anger against Caesar"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Regents’ Coup and Civil War at Pelusium",
+            "bullet": "Regents’ Coup and Civil War at Pelusium → Cleopatra raised an eastern mercenary army and marched back to confront Ptolemy XIII at Pelusium"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Grounded in the passage, ____________ mattered because ____________."
+          },
+          {
+            "badge": "CAUSAL MECHANISM",
+            "stem": "By combining ____________ with ____________, this directly enabled..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Within the wider context of ____________, this proved decisive because..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Disgusted by the murder and Pothinus’ debt stalling, Caesar occupied the palace and summoned Cleopatra."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "127f9cfd60",
+        "prose_fp": "b1f88c48",
+        "question_hash": "5d34193dd0",
+        "passage": [
+          {
+            "hint": "Ptolemy XIII",
+            "bullet": "Ptolemy XIII → elder brother manipulated by regents against Cleopatra until drowning in the Nile in 47 BC"
+          },
+          {
+            "hint": "Arsinoe IV",
+            "bullet": "Arsinoe IV → younger sister hailed rival queen by the Egyptian army in 48 BC and later executed at Ephesus in 41 BC"
+          },
+          {
+            "hint": "Ptolemy XIV",
+            "bullet": "Ptolemy XIV → youngest brother married to Cleopatra as boy co-ruler in 47 BC before dying in 44 BC"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Pompey’s Murder and Caesar in Alexandria",
+            "bullet": "Pompey’s Murder and Caesar in Alexandria → Disgusted by the murder and Pothinus’ debt stalling, Caesar occupied the palace and summoned Cleopatra"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "POLITICAL DRIVER",
+            "stem": "Faced with pressure over ____________, ____________ responded by..."
+          },
+          {
+            "badge": "STRATEGIC CONSEQUENCE",
+            "stem": "Once ____________ took place, ____________ shifted sharply toward..."
+          },
+          {
+            "badge": "ANCIENT WITNESS",
+            "stem": "Prescribed evidence shows ____________, demonstrating how..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Ptolemy XIII drowned in 47 BC, Arsinoe IV was exiled then executed in 41 BC, and Ptolemy XIV died in 44 BC."
+      }
+    ],
+    "lesson_1_3": [
+      {
+        "stage": 1,
+        "prose_hash": "2eb547004a",
+        "prose_fp": "db7edeab",
+        "question_hash": "06e45d5841",
+        "passage": [
+          {
+            "hint": "Apollodorus of Sicily",
+            "bullet": "Apollodorus of Sicily → loyal Sicilian friend who rowed Cleopatra to the palace at dusk and carried her indoors"
+          },
+          {
+            "hint": "bed-sack",
+            "bullet": "bed-sack → linen bedding bundle recorded in Plutarch Caesar 49 that concealed Cleopatra past Pothinus’ guards"
+          },
+          {
+            "hint": "suppliant",
+            "bullet": "suppliant → cassius Dio notes Cleopatra dressed dramatically to appeal to Caesar as guardian of Auletes’ will"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Rivalry with Brothers and Arsinoe IV",
+            "bullet": "Rivalry with Brothers and Arsinoe IV → Ptolemy XIII drowned in 47 BC, Arsinoe IV was exiled then executed in 41 BC, and Ptolemy XIV died in 44 BC"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DUAL PERSPECTIVE",
+            "stem": "Whereas ____________ sought ____________, ____________ calculated that..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "As a direct result of ____________, ____________ secured..."
+          },
+          {
+            "badge": "LONGER-TERM LINK",
+            "stem": "Connecting this to ____________ highlights why..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Apollodorus carried Cleopatra into the palace inside a linen bed-sack, captivating Caesar."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "6d2053bcbc",
+        "prose_fp": "c144b32a",
+        "question_hash": "dd3a496971",
+        "passage": [
+          {
+            "hint": "Ptolemy XII’s will",
+            "bullet": "Ptolemy XII’s will → read aloud by Caesar to confirm Cleopatra and Ptolemy XIII as joint rulers of Egypt"
+          },
+          {
+            "hint": "Cyprus",
+            "bullet": "Cyprus → eastern Mediterranean island returned by Caesar to Arsinoe IV and Ptolemy XIV to calm Alexandrians"
+          },
+          {
+            "hint": "Achillas",
+            "bullet": "Achillas → summoned secretly from Pelusium with 20,000 troops by Pothinus to besiege Caesar’s 4,000 Romans"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Apollodorus and the Linen Bed-Sack",
+            "bullet": "Apollodorus and the Linen Bed-Sack → Apollodorus carried Cleopatra into the palace inside a linen bed-sack, captivating Caesar"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DYNASTIC LEVERAGE",
+            "stem": "Drawing upon ____________ alongside ____________, Cleopatra ensured..."
+          },
+          {
+            "badge": "ROMAN REACTION",
+            "stem": "In Roman eyes, ____________ provoked tension because ____________."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "Ultimately, ____________ reshaped relations between Rome and Egypt by..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Pothinus secretly summoned Achillas’ 20,000 soldiers from Pelusium, starting the Alexandrian War."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "290090e23e",
+        "prose_fp": "e056530d",
+        "question_hash": "5cf86c4322",
+        "passage": [
+          {
+            "hint": "Great Library",
+            "bullet": "Great Library → caught fire when Caesar burned docked Egyptian ships in the harbour during the siege"
+          },
+          {
+            "hint": "Mithridates of Pergamum",
+            "bullet": "Mithridates of Pergamum → allied commander who marched reinforcements from Syria in early 47 BC to relieve Caesar"
+          },
+          {
+            "hint": "Battle of the Nile",
+            "bullet": "Battle of the Nile → decisive 47 BC victory where Egyptian forces were crushed and Ptolemy XIII drowned"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Caesar’s Decision and Outbreak of War",
+            "bullet": "Caesar’s Decision and Outbreak of War → Pothinus secretly summoned Achillas’ 20,000 soldiers from Pelusium, starting the Alexandrian War"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Grounded in the passage, ____________ mattered because ____________."
+          },
+          {
+            "badge": "CAUSAL MECHANISM",
+            "stem": "By combining ____________ with ____________, this directly enabled..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Within the wider context of ____________, this proved decisive because..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Reinforcements under Mithridates of Pergamum helped crush the Egyptian army on the Nile, where Ptolemy XIII drowned."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "205d2c4451",
+        "prose_fp": "0afa76b2",
+        "question_hash": "e0d55e00ce",
+        "passage": [
+          {
+            "hint": "three Roman legions",
+            "bullet": "three Roman legions → left behind by Caesar in Egypt to protect Cleopatra’s restored throne against unrest"
+          },
+          {
+            "hint": "Thalamegos",
+            "bullet": "Thalamegos → grand two-storey Ptolemaic state barge in which Caesar and Cleopatra sailed up the Nile in Suetonius 52"
+          },
+          {
+            "hint": "Ptolemy XIV",
+            "bullet": "Ptolemy XIV → boy brother married formally to Cleopatra while she exercised real power alone"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Harbour Fire and Battle of the Nile",
+            "bullet": "Harbour Fire and Battle of the Nile → Reinforcements under Mithridates of Pergamum helped crush the Egyptian army on the Nile, where Ptolemy XIII drowned"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "POLITICAL DRIVER",
+            "stem": "Faced with pressure over ____________, ____________ responded by..."
+          },
+          {
+            "badge": "STRATEGIC CONSEQUENCE",
+            "stem": "Once ____________ took place, ____________ shifted sharply toward..."
+          },
+          {
+            "badge": "ANCIENT WITNESS",
+            "stem": "Prescribed evidence shows ____________, demonstrating how..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Cleopatra secured Egypt and Cyprus while Romans criticised Caesar for lingering in the East."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "59ed5db398",
+        "prose_fp": "347e9f1d",
+        "question_hash": "9dda514540",
+        "passage": [
+          {
+            "hint": "Caesarion",
+            "bullet": "Caesarion → alexandrian nickname meaning Little Caesar given to Cleopatra’s son born in summer 47 BC"
+          },
+          {
+            "hint": "Mark Antony",
+            "bullet": "Mark Antony → told the Roman Senate in Suetonius 52 that Julius Caesar had privately acknowledged Caesarion"
+          },
+          {
+            "hint": "Gaius Oppius",
+            "bullet": "Gaius Oppius → caesar’s Roman friend who published a pamphlet denying Caesarion was Caesar’s biological son"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Co-Rule, Three Legions and Nile Barge",
+            "bullet": "Co-Rule, Three Legions and Nile Barge → Cleopatra secured Egypt and Cyprus while Romans criticised Caesar for lingering in the East"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DUAL PERSPECTIVE",
+            "stem": "Whereas ____________ sought ____________, ____________ calculated that..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "As a direct result of ____________, ____________ secured..."
+          },
+          {
+            "badge": "LONGER-TERM LINK",
+            "stem": "Connecting this to ____________ highlights why..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Egypt gained a male Ptolemaic heir while Antony and Gaius Oppius clashed in Rome over his paternity."
+      }
+    ],
+    "lesson_2_1": [
+      {
+        "stage": 1,
+        "prose_hash": "e4fe3bc1ee",
+        "prose_fp": "55574f58",
+        "question_hash": "84df0e7639",
+        "passage": [
+          {
+            "hint": "Graeco-Egyptian public persona",
+            "bullet": "Graeco-Egyptian public persona → dual royal image addressing Greek citizens and native Egyptian subjects in their own visual traditions"
+          },
+          {
+            "hint": "uraeus",
+            "bullet": "uraeus → sacred rearing Egyptian cobra paired on hybrid statues with the Greek cornucopia horn of plenty"
+          },
+          {
+            "hint": "diadem",
+            "bullet": "diadem → broad Macedonian cloth headband worn by Cleopatra in Greek civic coins and marble busts"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Birth of Caesarion and Paternity Debate",
+            "bullet": "Birth of Caesarion and Paternity Debate → Egypt gained a male Ptolemaic heir while Antony and Gaius Oppius clashed in Rome over his paternity"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DYNASTIC LEVERAGE",
+            "stem": "Drawing upon ____________ alongside ____________, Cleopatra ensured..."
+          },
+          {
+            "badge": "ROMAN REACTION",
+            "stem": "In Roman eyes, ____________ provoked tension because ____________."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "Ultimately, ____________ reshaped relations between Rome and Egypt by..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Cleopatra tailored diademed Greek portraits and uraeus-crowned Egyptian reliefs to unite both."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "b050d0645a",
+        "prose_fp": "14aedf0a",
+        "question_hash": "4d3a7174b1",
+        "passage": [
+          {
+            "hint": "Ascalon",
+            "bullet": "Ascalon → mint of the prescribed silver tetradrachm showing Cleopatra with melon hairstyle and hooked nose"
+          },
+          {
+            "hint": "hooked nose",
+            "bullet": "hooked nose → deliberately echoed her father Ptolemy XII Auletes’ profile to broadcast rightful succession"
+          },
+          {
+            "hint": "melon hairstyle",
+            "bullet": "melon hairstyle → ribbed Hellenistic waves drawn into a neat braided bun beneath her broad royal diadem"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Dual Graeco-Egyptian Public Persona",
+            "bullet": "Dual Graeco-Egyptian Public Persona → Cleopatra tailored diademed Greek portraits and uraeus-crowned Egyptian reliefs to unite both"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Grounded in the passage, ____________ mattered because ____________."
+          },
+          {
+            "badge": "CAUSAL MECHANISM",
+            "stem": "By combining ____________ with ____________, this directly enabled..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Within the wider context of ____________, this proved decisive because..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Ascalon silver coins stamped Cleopatra with a royal diadem, melon bun, and Auletes’ hooked nose."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "0a4564a9d8",
+        "prose_fp": "91872b25",
+        "question_hash": "6ed9566831",
+        "passage": [
+          {
+            "hint": "Nea Isis",
+            "bullet": "Nea Isis → new Isis title adopted by Cleopatra at public ceremonies to claim living divine status"
+          },
+          {
+            "hint": "Osiris and Horus",
+            "bullet": "Osiris and Horus → mythic murdered consort and divine infant son mirrored by assassinated Caesar and young Caesarion"
+          },
+          {
+            "hint": "Aphrodite",
+            "bullet": "Aphrodite → greek goddess blended with Hellenised Isis across Mediterranean ports to broaden Cleopatra’s appeal"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Ascalon Coinage and Dynastic Realism",
+            "bullet": "Ascalon Coinage and Dynastic Realism → Ascalon silver coins stamped Cleopatra with a royal diadem, melon bun, and Auletes’ hooked nose"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "POLITICAL DRIVER",
+            "stem": "Faced with pressure over ____________, ____________ responded by..."
+          },
+          {
+            "badge": "STRATEGIC CONSEQUENCE",
+            "stem": "Once ____________ took place, ____________ shifted sharply toward..."
+          },
+          {
+            "badge": "ANCIENT WITNESS",
+            "stem": "Prescribed evidence shows ____________, demonstrating how..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Styling herself Nea Isis cast Cleopatra and Caesarion as divine Isis guarding young Horus."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "701187f65e",
+        "prose_fp": "a52e45e5",
+        "question_hash": "fd0488aa8f",
+        "passage": [
+          {
+            "hint": "Cyprus",
+            "bullet": "Cyprus → sacred island of Aphrodite returned by Julius Caesar where Cleopatra minted mother-and-child bronze coins"
+          },
+          {
+            "hint": "Caesarion",
+            "bullet": "Caesarion → shown cradled at Cleopatra’s breast on the obverse like infant Horus or Eros"
+          },
+          {
+            "hint": "cornucopiae",
+            "bullet": "cornucopiae → twin bound horns of plenty on the reverse alongside Of Queen Cleopatra promising abundance"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Promoting Isis as Patron Goddess",
+            "bullet": "Promoting Isis as Patron Goddess → Styling herself Nea Isis cast Cleopatra and Caesarion as divine Isis guarding young Horus"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DUAL PERSPECTIVE",
+            "stem": "Whereas ____________ sought ____________, ____________ calculated that..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "As a direct result of ____________, ____________ secured..."
+          },
+          {
+            "badge": "LONGER-TERM LINK",
+            "stem": "Connecting this to ____________ highlights why..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Cleopatra minted Cyprus coins showing Isis-Aphrodite nursing Caesarion and twin cornucopiae."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "7ac327cec6",
+        "prose_fp": "9ab7e5fb",
+        "question_hash": "0f22915e31",
+        "passage": [
+          {
+            "hint": "Dendera",
+            "bullet": "Dendera → upper Egyptian Temple of Hathor bearing monumental wall reliefs of Cleopatra VII and Caesarion"
+          },
+          {
+            "hint": "Double Crown",
+            "bullet": "Double Crown → worn by larger foreground figure Ptolemy XV Caesarion to satisfy Egyptian need for a male pharaoh"
+          },
+          {
+            "hint": "sistrum",
+            "bullet": "sistrum → sacred Isis-Hathor rattle raised by Cleopatra wearing cow-horns and solar disc behind her son"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Cyprus Bronze Coin of Mother and Son",
+            "bullet": "Cyprus Bronze Coin of Mother and Son → Cleopatra minted Cyprus coins showing Isis-Aphrodite nursing Caesarion and twin cornucopiae"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DYNASTIC LEVERAGE",
+            "stem": "Drawing upon ____________ alongside ____________, Cleopatra ensured..."
+          },
+          {
+            "badge": "ROMAN REACTION",
+            "stem": "In Roman eyes, ____________ provoked tension because ____________."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "Ultimately, ____________ reshaped relations between Rome and Egypt by..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: At Dendera, Cleopatra placed Double-Crowned Caesarion ahead while standing behind as Isis with a sistrum."
+      }
+    ],
+    "lesson_2_2": [
+      {
+        "stage": 1,
+        "prose_hash": "dc6e07a44d",
+        "prose_fp": "37f9a8de",
+        "question_hash": "67e1da1377",
+        "passage": [
+          {
+            "hint": "chora",
+            "bullet": "chora → native Egyptian Nile countryside outside Alexandria that stayed loyal without a single revolt"
+          },
+          {
+            "hint": "Egyptian language",
+            "bullet": "Egyptian language → spoken fluently by Cleopatra in Plutarch Antony 27 unlike all earlier Ptolemaic monarchs"
+          },
+          {
+            "hint": "Hermonthis",
+            "bullet": "Hermonthis → upper Egyptian sanctuary near Thebes where Cleopatra built a divine birth-shrine for Caesarion"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Temple of Hathor Reliefs at Dendera",
+            "bullet": "Temple of Hathor Reliefs at Dendera → At Dendera, Cleopatra placed Double-Crowned Caesarion ahead while standing behind as Isis with a sistrum"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Grounded in the passage, ____________ mattered because ____________."
+          },
+          {
+            "badge": "CAUSAL MECHANISM",
+            "stem": "By combining ____________ with ____________, this directly enabled..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Within the wider context of ____________, this proved decisive because..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Learning Egyptian and funding temples at Thebes, Hermonthis, and Dendera kept Upper Egypt loyal."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "81999b1be0",
+        "prose_fp": "007e80ee",
+        "question_hash": "e2202eb4ce",
+        "passage": [
+          {
+            "hint": "Ptolemy XIV",
+            "bullet": "Ptolemy XIV → kept formally as boy co-ruler from 47 to 44 BC to respect Alexandrian Greek custom"
+          },
+          {
+            "hint": "three legions",
+            "bullet": "three legions → roman garrison left by Julius Caesar that deterred fresh palace coups in Alexandria"
+          },
+          {
+            "hint": "Mouseion",
+            "bullet": "Mouseion → scholarly academy patronised alongside religious festivals to foster Alexandrian civic pride"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Speaking Egyptian and Winning the Chora",
+            "bullet": "Speaking Egyptian and Winning the Chora → Learning Egyptian and funding temples at Thebes, Hermonthis, and Dendera kept Upper Egypt loyal"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "POLITICAL DRIVER",
+            "stem": "Faced with pressure over ____________, ____________ responded by..."
+          },
+          {
+            "badge": "STRATEGIC CONSEQUENCE",
+            "stem": "Once ____________ took place, ____________ shifted sharply toward..."
+          },
+          {
+            "badge": "ANCIENT WITNESS",
+            "stem": "Prescribed evidence shows ____________, demonstrating how..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Formal co-rule with Ptolemy XIV, trade revival, and Isis festivals won civic loyalty."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "b3866c6c5b",
+        "prose_fp": "41c98054",
+        "question_hash": "0cd7e2d742",
+        "passage": [
+          {
+            "hint": "royal granaries",
+            "bullet": "royal granaries → state wheat storehouses opened by Cleopatra to feed citizens when Nile floods failed in 43–41 BC"
+          },
+          {
+            "hint": "44 BC",
+            "bullet": "44 BC → year teenaged brother Ptolemy XIV died suddenly after returning from Rome"
+          },
+          {
+            "hint": "Ptolemy XV Caesarion",
+            "bullet": "Ptolemy XV Caesarion → elevated aged three as male co-pharaoh in 44 BC ending rival sibling figureheads"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Stabilising Greek Alexandria",
+            "bullet": "Stabilising Greek Alexandria → Formal co-rule with Ptolemy XIV, trade revival, and Isis festivals won civic loyalty"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DUAL PERSPECTIVE",
+            "stem": "Whereas ____________ sought ____________, ____________ calculated that..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "As a direct result of ____________, ____________ secured..."
+          },
+          {
+            "badge": "LONGER-TERM LINK",
+            "stem": "Connecting this to ____________ highlights why..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Cleopatra crowned three-year-old Caesarion co-pharaoh and opened royal granaries to feed citizens."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "5fecf7100b",
+        "prose_fp": "a7881c76",
+        "question_hash": "1a6aa972a3",
+        "passage": [
+          {
+            "hint": "Cyprus",
+            "bullet": "Cyprus → first lost Ptolemaic island recovered by Cleopatra through Julius Caesar in 48–47 BC"
+          },
+          {
+            "hint": "Coele-Syria",
+            "bullet": "Coele-Syria → fertile Levantine territory granted alongside Phoenician ports by Mark Antony in 37 BC"
+          },
+          {
+            "hint": "Rough Cilicia",
+            "bullet": "Rough Cilicia → southern Asia Minor coast granted in 37 BC before wider ceremonial titles in 34 BC"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Famine Relief and Elevating Caesarion",
+            "bullet": "Famine Relief and Elevating Caesarion → Cleopatra crowned three-year-old Caesarion co-pharaoh and opened royal granaries to feed citizens"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DYNASTIC LEVERAGE",
+            "stem": "Drawing upon ____________ alongside ____________, Cleopatra ensured..."
+          },
+          {
+            "badge": "ROMAN REACTION",
+            "stem": "In Roman eyes, ____________ provoked tension because ____________."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "Ultimately, ____________ reshaped relations between Rome and Egypt by..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Egypt recovered Cyprus, Phoenician ports, Coele-Syria, Rough Cilicia, and Jericho groves."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "609ea43261",
+        "prose_fp": "9af77a89",
+        "question_hash": "979b20838f",
+        "passage": [
+          {
+            "hint": "ship-timber",
+            "bullet": "ship-timber → cedar and pine forests in Rough Cilicia needed by treeless Egypt to build 200 warships"
+          },
+          {
+            "hint": "Jericho balsam",
+            "bullet": "Jericho balsam → rare perfume and medicinal groves leased back to King Herod for 200 talents a year"
+          },
+          {
+            "hint": "Phoenician ports",
+            "bullet": "Phoenician ports → provided skilled shipwrights and eastern Mediterranean maritime trade revenue"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Reclaiming Ptolemaic Lands Abroad",
+            "bullet": "Reclaiming Ptolemaic Lands Abroad → Egypt recovered Cyprus, Phoenician ports, Coele-Syria, Rough Cilicia, and Jericho groves"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Grounded in the passage, ____________ mattered because ____________."
+          },
+          {
+            "badge": "CAUSAL MECHANISM",
+            "stem": "By combining ____________ with ____________, this directly enabled..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Within the wider context of ____________, this proved decisive because..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Cilician forests built 200 warships while Jericho balsam leases brought 200 talents yearly from Herod."
+      }
+    ],
+    "lesson_2_3": [
+      {
+        "stage": 1,
+        "prose_hash": "394b5cb900",
+        "prose_fp": "22ca2e15",
+        "question_hash": "a4951959ab",
+        "passage": [
+          {
+            "hint": "friends and allies",
+            "bullet": "friends and allies → official Roman Senate treaty recognition sought by Cleopatra so her crown did not depend on Caesar alone"
+          },
+          {
+            "hint": "Quadruple Triumph",
+            "bullet": "Quadruple Triumph → caesar’s 46 BC victory parade through Rome where crowds pitied chained Princess Arsinoe IV"
+          },
+          {
+            "hint": "Ephesus",
+            "bullet": "Ephesus → sanctuary city where spared Arsinoe IV was exiled after Caesar’s Roman triumph"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Timber, Balsam and Naval Strength",
+            "bullet": "Timber, Balsam and Naval Strength → Cilician forests built 200 warships while Jericho balsam leases brought 200 talents yearly from Herod"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "POLITICAL DRIVER",
+            "stem": "Faced with pressure over ____________, ____________ responded by..."
+          },
+          {
+            "badge": "STRATEGIC CONSEQUENCE",
+            "stem": "Once ____________ took place, ____________ shifted sharply toward..."
+          },
+          {
+            "badge": "ANCIENT WITNESS",
+            "stem": "Prescribed evidence shows ____________, demonstrating how..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Watching crowds pity chained Arsinoe IV taught Cleopatra never to march in a Roman triumph."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "da1d64e24b",
+        "prose_fp": "7c886438",
+        "question_hash": "21efe5ac95",
+        "passage": [
+          {
+            "hint": "Horti Caesaris",
+            "bullet": "Horti Caesaris → caesar’s suburban villa gardens across the River Tiber where Cleopatra held royal court"
+          },
+          {
+            "hint": "Calpurnia",
+            "bullet": "Calpurnia → caesar’s Roman wife openly overshadowed while Cleopatra resided across the Tiber"
+          },
+          {
+            "hint": "Temple of Venus Genetrix",
+            "bullet": "Temple of Venus Genetrix → julian family temple in Caesar’s Forum where he placed a gilded statue of Cleopatra"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Arrival in Rome and Arsinoe’s Chains",
+            "bullet": "Arrival in Rome and Arsinoe’s Chains → Watching crowds pity chained Arsinoe IV taught Cleopatra never to march in a Roman triumph"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DUAL PERSPECTIVE",
+            "stem": "Whereas ____________ sought ____________, ____________ calculated that..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "As a direct result of ____________, ____________ secured..."
+          },
+          {
+            "badge": "LONGER-TERM LINK",
+            "stem": "Connecting this to ____________ highlights why..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Traditional senators resented Caesar honouring a foreign queen beside divine Venus while married to Calpurnia."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "5373ee7c4b",
+        "prose_fp": "8498557f",
+        "question_hash": "942a0a5724",
+        "passage": [
+          {
+            "hint": "Cicero",
+            "bullet": "Cicero → republican senator whose June 44 BC letter Ad Atticum 15.15 is our sole contemporary eyewitness to Cleopatra"
+          },
+          {
+            "hint": "Ammonius",
+            "bullet": "Ammonius → cleopatra’s court envoy in Rome blamed by Cicero over undelivered scholarly gifts"
+          },
+          {
+            "hint": "arrogance",
+            "bullet": "arrogance → how status-conscious Cicero interpreted Cleopatra’s normal Hellenistic royal majesty in Horti Caesaris"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Horti Caesaris and Venus Genetrix Statue",
+            "bullet": "Horti Caesaris and Venus Genetrix Statue → Traditional senators resented Caesar honouring a foreign queen beside divine Venus while married to Calpurnia"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DYNASTIC LEVERAGE",
+            "stem": "Drawing upon ____________ alongside ____________, Cleopatra ensured..."
+          },
+          {
+            "badge": "ROMAN REACTION",
+            "stem": "In Roman eyes, ____________ provoked tension because ____________."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "Ultimately, ____________ reshaped relations between Rome and Egypt by..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Offended by royal formality and broken promises, Cicero wrote 'I detest the Queen'."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "fe49a89f8d",
+        "prose_fp": "a66e36cd",
+        "question_hash": "17931aa2d8",
+        "passage": [
+          {
+            "hint": "Dictator Perpetuo",
+            "bullet": "Dictator Perpetuo → life dictatorship taken by Caesar in early 44 BC that triggered Republican senatorial assassination"
+          },
+          {
+            "hint": "Ides of March",
+            "bullet": "Ides of March → 15 March 44 BC when Brutus and Cassius murdered Caesar at the Theatre of Pompey"
+          },
+          {
+            "hint": "Octavian",
+            "bullet": "Octavian → eighteen-year-old great-nephew named Caesar’s adopted Roman son and heir instead of Caesarion"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Cicero’s Letter: 'I Detest the Queen'",
+            "bullet": "Cicero’s Letter: 'I Detest the Queen' → Offended by royal formality and broken promises, Cicero wrote 'I detest the Queen'"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Grounded in the passage, ____________ mattered because ____________."
+          },
+          {
+            "badge": "CAUSAL MECHANISM",
+            "stem": "By combining ____________ with ____________, this directly enabled..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Within the wider context of ____________, this proved decisive because..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Cleopatra lost her protector overnight while Caesar’s will adopted eighteen-year-old Octavian."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "93fbc1ff61",
+        "prose_fp": "6606ee44",
+        "question_hash": "09a3d709b9",
+        "passage": [
+          {
+            "hint": "April 44 BC",
+            "bullet": "April 44 BC → month Cleopatra sailed home from dangerous post-assassination Rome to Alexandria"
+          },
+          {
+            "hint": "Senate recognition",
+            "bullet": "Senate recognition → formal treaty status as friend and ally of Rome that survived Julius Caesar’s murder"
+          },
+          {
+            "hint": "Alexandria",
+            "bullet": "Alexandria → capital to which Cleopatra returned to elevate Caesarion and watch Rome’s new civil war"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Dictator for Life and Ides of March",
+            "bullet": "Dictator for Life and Ides of March → Cleopatra lost her protector overnight while Caesar’s will adopted eighteen-year-old Octavian"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "POLITICAL DRIVER",
+            "stem": "Faced with pressure over ____________, ____________ responded by..."
+          },
+          {
+            "badge": "STRATEGIC CONSEQUENCE",
+            "stem": "Once ____________ took place, ____________ shifted sharply toward..."
+          },
+          {
+            "badge": "ANCIENT WITNESS",
+            "stem": "Prescribed evidence shows ____________, demonstrating how..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Sailing home in April 44 BC, Cleopatra kept her official Senate treaty and soon crowned Caesarion in Egypt."
+      }
+    ],
+    "lesson_3_1": [
+      {
+        "stage": 1,
+        "prose_hash": "969fdc59c0",
+        "prose_fp": "6c031710",
+        "question_hash": "d0bd183744",
+        "passage": [
+          {
+            "hint": "Second Triumvirate",
+            "bullet": "Second Triumvirate → official five-year three-man dictatorship formed in 43 BC by Antony, Octavian, and Lepidus"
+          },
+          {
+            "hint": "Philippi",
+            "bullet": "Philippi → october 42 BC Macedonian battle where Antony and Octavian defeated assassins Brutus and Cassius"
+          },
+          {
+            "hint": "Eastern provinces",
+            "bullet": "Eastern provinces → wealthy Greek and Near Eastern territories taken by Antony to prepare a Parthian campaign"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Return to Egypt and Mixed Verdict",
+            "bullet": "Return to Egypt and Mixed Verdict → Sailing home in April 44 BC, Cleopatra kept her official Senate treaty and soon crowned Caesarion in Egypt"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DUAL PERSPECTIVE",
+            "stem": "Whereas ____________ sought ____________, ____________ calculated that..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "As a direct result of ____________, ____________ secured..."
+          },
+          {
+            "badge": "LONGER-TERM LINK",
+            "stem": "Connecting this to ____________ highlights why..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Antony took charge of reorganising the rich Roman East and preparing war against Parthia."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "56d84b9403",
+        "prose_fp": "b25873c4",
+        "question_hash": "10dffae1ea",
+        "passage": [
+          {
+            "hint": "Dionysus",
+            "bullet": "Dionysus → god of wine and eastern conquest as whom Ephesians hailed Mark Antony in spring 41 BC"
+          },
+          {
+            "hint": "Serapion",
+            "bullet": "Serapion → cleopatra’s rogue Cyprus governor who sent ships to Cassius without royal permission"
+          },
+          {
+            "hint": "Quintus Dellius",
+            "bullet": "Quintus Dellius → antony’s envoy who summoned Cleopatra to Tarsus and spotted her persuasive wit at once"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Triumvirate, Philippi and Eastern Command",
+            "bullet": "Triumvirate, Philippi and Eastern Command → Antony took charge of reorganising the rich Roman East and preparing war against Parthia"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DYNASTIC LEVERAGE",
+            "stem": "Drawing upon ____________ alongside ____________, Cleopatra ensured..."
+          },
+          {
+            "badge": "ROMAN REACTION",
+            "stem": "In Roman eyes, ____________ provoked tension because ____________."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "Ultimately, ____________ reshaped relations between Rome and Egypt by..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: He sent Quintus Dellius to summon Cleopatra to Tarsus over Serapion’s aid to Cassius."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "dbaf654688",
+        "prose_fp": "fb0cdf87",
+        "question_hash": "8e55a9fc7d",
+        "passage": [
+          {
+            "hint": "River Cydnus",
+            "bullet": "River Cydnus → waterway into Tarsus sailed by Cleopatra’s gilded barge with purple sails and silver oars"
+          },
+          {
+            "hint": "Aphrodite",
+            "bullet": "Aphrodite → goddess linked with Isis worn by Cleopatra to match Antony’s Dionysus-Osiris persona as equals"
+          },
+          {
+            "hint": "marketplace",
+            "bullet": "marketplace → left completely empty around Antony as Tarsus crowds rushed down to watch Cleopatra’s barge"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Ephesus Dionysus and Dellius’ Summons",
+            "bullet": "Ephesus Dionysus and Dellius’ Summons → He sent Quintus Dellius to summon Cleopatra to Tarsus over Serapion’s aid to Cassius"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Grounded in the passage, ____________ mattered because ____________."
+          },
+          {
+            "badge": "CAUSAL MECHANISM",
+            "stem": "By combining ____________ with ____________, this directly enabled..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Within the wider context of ____________, this proved decisive because..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Matching Antony’s Ephesus Dionysus-Osiris role let her negotiate aboard her own ship as a divine equal."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "f56431b3dc",
+        "prose_fp": "53a6dd99",
+        "question_hash": "5bd544af36",
+        "passage": [
+          {
+            "hint": "Arsinoe IV",
+            "bullet": "Arsinoe IV → cleopatra’s rival sister executed at Ephesus’ Temple of Artemis on Antony’s orders in 41 BC"
+          },
+          {
+            "hint": "Parthia",
+            "bullet": "Parthia → eastern empire against which Cleopatra promised Egyptian money, ships, and grain to aid Antony"
+          },
+          {
+            "hint": "Temple of Artemis",
+            "bullet": "Temple of Artemis → sacred sanctuary at Ephesus from which Roman troops dragged Arsinoe IV to eliminate dynastic rivalry"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Aphrodite Barge on the River Cydnus",
+            "bullet": "Aphrodite Barge on the River Cydnus → Matching Antony’s Ephesus Dionysus-Osiris role let her negotiate aboard her own ship as a divine equal"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "POLITICAL DRIVER",
+            "stem": "Faced with pressure over ____________, ____________ responded by..."
+          },
+          {
+            "badge": "STRATEGIC CONSEQUENCE",
+            "stem": "Once ____________ took place, ____________ shifted sharply toward..."
+          },
+          {
+            "badge": "ANCIENT WITNESS",
+            "stem": "Prescribed evidence shows ____________, demonstrating how..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Antony had rival Arsinoe IV executed at Ephesus while Cleopatra promised money and ships for Parthia."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "35bc632ae7",
+        "prose_fp": "a7b21128",
+        "question_hash": "e69677413d",
+        "passage": [
+          {
+            "hint": "Inimitable Livers",
+            "bullet": "Inimitable Livers → lavish dining society formed by Antony and Cleopatra in Alexandria during winter 41–40 BC"
+          },
+          {
+            "hint": "Philotas",
+            "bullet": "Philotas → medical student in Alexandria who told Plutarch’s grandfather about eight wild boars roasting for twelve guests"
+          },
+          {
+            "hint": "Fulvia",
+            "bullet": "Fulvia → antony’s Roman wife whose war with Lucius Antonius against Octavian in Italy coincided with Parthian invasion"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Arsinoe’s Execution and Parthian Pact",
+            "bullet": "Arsinoe’s Execution and Parthian Pact → Antony had rival Arsinoe IV executed at Ephesus while Cleopatra promised money and ships for Parthia"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DUAL PERSPECTIVE",
+            "stem": "Whereas ____________ sought ____________, ____________ calculated that..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "As a direct result of ____________, ____________ secured..."
+          },
+          {
+            "badge": "LONGER-TERM LINK",
+            "stem": "Connecting this to ____________ highlights why..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Antony sailed hastily away in spring 40 BC just before Cleopatra gave birth to twins."
+      }
+    ],
+    "lesson_3_2": [
+      {
+        "stage": 1,
+        "prose_hash": "00614d6a12",
+        "prose_fp": "c5b1c7d7",
+        "question_hash": "78864eddcb",
+        "passage": [
+          {
+            "hint": "Pact of Brundisium",
+            "bullet": "Pact of Brundisium → autumn 40 BC treaty dividing the Roman Empire at the Ionian Sea between Octavian and Antony"
+          },
+          {
+            "hint": "Octavia Minor",
+            "bullet": "Octavia Minor → octavian’s respected sister wed to Antony in 40 BC, making any personal snub a political crisis"
+          },
+          {
+            "hint": "three years",
+            "bullet": "three years → length of time Antony stayed away from Cleopatra in Italy and Athens between 40 and 37 BC"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Alexandria Winter and Twin Crises",
+            "bullet": "Alexandria Winter and Twin Crises → Antony sailed hastily away in spring 40 BC just before Cleopatra gave birth to twins"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DYNASTIC LEVERAGE",
+            "stem": "Drawing upon ____________ alongside ____________, Cleopatra ensured..."
+          },
+          {
+            "badge": "ROMAN REACTION",
+            "stem": "In Roman eyes, ____________ provoked tension because ____________."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "Ultimately, ____________ reshaped relations between Rome and Egypt by..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Antony wed Octavia and spent over three years away from Cleopatra in Italy and Athens."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "eb7a6962bc",
+        "prose_fp": "424c7f7b",
+        "question_hash": "4a22325c4c",
+        "passage": [
+          {
+            "hint": "Treaty of Tarentum",
+            "bullet": "Treaty of Tarentum → 37 BC pact where Antony gave Octavian 120 ships but never received 20,000 promised troops"
+          },
+          {
+            "hint": "Antioch",
+            "bullet": "Antioch → syrian city where Antony reunited with Cleopatra in 37 BC to fund his Parthian campaign"
+          },
+          {
+            "hint": "Alexander Helios",
+            "bullet": "Alexander Helios → twin son acknowledged alongside sister Cleopatra Selene as Sun and Moon in 37 BC"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Brundisium and Marriage to Octavia",
+            "bullet": "Brundisium and Marriage to Octavia → Antony wed Octavia and spent over three years away from Cleopatra in Italy and Athens"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Grounded in the passage, ____________ mattered because ____________."
+          },
+          {
+            "badge": "CAUSAL MECHANISM",
+            "stem": "By combining ____________ with ____________, this directly enabled..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Within the wider context of ____________, this proved decisive because..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Needing funds for Parthia, Antony reunited with Cleopatra at Antioch, granting rich Levantine lands."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "ef09e09f64",
+        "prose_fp": "6cf68fd6",
+        "question_hash": "ab3dae306f",
+        "passage": [
+          {
+            "hint": "20,000 soldiers",
+            "bullet": "20,000 soldiers → heavy Roman losses suffered during Antony’s failed 36 BC Parthian campaign after losing his siege train"
+          },
+          {
+            "hint": "Leucocome",
+            "bullet": "Leucocome → phoenician White Village where battered Antony waited anxiously for Cleopatra’s silver and clothes"
+          },
+          {
+            "hint": "Ptolemy Philadelphus",
+            "bullet": "Ptolemy Philadelphus → third child born to Cleopatra and Mark Antony around 36 BC"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Tarentum and Reunion at Antioch",
+            "bullet": "Tarentum and Reunion at Antioch → Needing funds for Parthia, Antony reunited with Cleopatra at Antioch, granting rich Levantine lands"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "POLITICAL DRIVER",
+            "stem": "Faced with pressure over ____________, ____________ responded by..."
+          },
+          {
+            "badge": "STRATEGIC CONSEQUENCE",
+            "stem": "Once ____________ took place, ____________ shifted sharply toward..."
+          },
+          {
+            "badge": "ANCIENT WITNESS",
+            "stem": "Prescribed evidence shows ____________, demonstrating how..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Cleopatra rescued his battered army with silver and winter clothes at Leucocome."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "1effaed92b",
+        "prose_fp": "1badb9e3",
+        "question_hash": "7eae89db4d",
+        "passage": [
+          {
+            "hint": "Athens",
+            "bullet": "Athens → greek city reached by Octavia in 35 BC with 2,000 troops before Antony ordered her home"
+          },
+          {
+            "hint": "2,000 elite soldiers",
+            "bullet": "2,000 elite soldiers → token force sent with Octavia instead of the 20,000 legionaries promised at Tarentum"
+          },
+          {
+            "hint": "pretext for war",
+            "bullet": "pretext for war → plutarch Antony 53 notes Octavian hoped Antony would mistreat Octavia to justify future war"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Parthian Disaster and Leucocome",
+            "bullet": "Parthian Disaster and Leucocome → Cleopatra rescued his battered army with silver and winter clothes at Leucocome"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DUAL PERSPECTIVE",
+            "stem": "Whereas ____________ sought ____________, ____________ calculated that..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "As a direct result of ____________, ____________ secured..."
+          },
+          {
+            "badge": "LONGER-TERM LINK",
+            "stem": "Connecting this to ____________ highlights why..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Antony took the supplies but ordered Octavia home, returning with Cleopatra to Alexandria."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "ae23cb9220",
+        "prose_fp": "7a7196ec",
+        "question_hash": "853666edc3",
+        "passage": [
+          {
+            "hint": "dynastic safety",
+            "bullet": "dynastic safety → ten years of Egyptian stability, revived Levantine empire, and three children with Antony"
+          },
+          {
+            "hint": "foreign-born children",
+            "bullet": "foreign-born children → antony’s open recognition of Helios, Selene, and Philadelphus offended traditional Romans"
+          },
+          {
+            "hint": "moral leverage",
+            "bullet": "moral leverage → gained by Octavian in Italy as loyal Octavia stayed nobly in Antony’s Roman house"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Rejecting Octavia at Athens",
+            "bullet": "Rejecting Octavia at Athens → Antony took the supplies but ordered Octavia home, returning with Cleopatra to Alexandria"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DYNASTIC LEVERAGE",
+            "stem": "Drawing upon ____________ alongside ____________, Cleopatra ensured..."
+          },
+          {
+            "badge": "ROMAN REACTION",
+            "stem": "In Roman eyes, ____________ provoked tension because ____________."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "Ultimately, ____________ reshaped relations between Rome and Egypt by..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Egypt prospered securely while Octavian turned Italian public opinion against Antony."
+      }
+    ],
+    "lesson_3_3": [
+      {
+        "stage": 1,
+        "prose_hash": "345c665b5b",
+        "prose_fp": "d3e0a8d1",
+        "question_hash": "a004ce8a4b",
+        "passage": [
+          {
+            "hint": "Artavasdes",
+            "bullet": "Artavasdes → armenian king captured by Antony in 34 BC and led in chains through Alexandria before Cleopatra"
+          },
+          {
+            "hint": "Capitol",
+            "bullet": "Capitol → sacred hill of Jupiter in Rome where all legitimate Roman military triumphs traditionally belonged"
+          },
+          {
+            "hint": "golden throne",
+            "bullet": "golden throne → seat atop a silver platform in Alexandria from which Cleopatra received Antony’s victory parade"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Significance for Egypt and Rome",
+            "bullet": "Significance for Egypt and Rome → Egypt prospered securely while Octavian turned Italian public opinion against Antony"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Grounded in the passage, ____________ mattered because ____________."
+          },
+          {
+            "badge": "CAUSAL MECHANISM",
+            "stem": "By combining ____________ with ____________, this directly enabled..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Within the wider context of ____________, this proved decisive because..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Staging a victory parade through Alexandria before Cleopatra’s throne offended Roman tradition."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "4ab6721d9f",
+        "prose_fp": "cf0c5bad",
+        "question_hash": "0cd682815f",
+        "passage": [
+          {
+            "hint": "Donations of Alexandria",
+            "bullet": "Donations of Alexandria → 34 BC gymnasium ceremony awarding eastern royal titles to Cleopatra, Caesarion, and Antony’s three children"
+          },
+          {
+            "hint": "Queen of Kings",
+            "bullet": "Queen of Kings → title granted to Isis-robed Cleopatra over Egypt, Cyprus, Libya, and Coele-Syria"
+          },
+          {
+            "hint": "Caesarion",
+            "bullet": "Caesarion → crowned King of Kings and publicly declared Julius Caesar’s legitimate biological son"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Armenian Conquest and Alexandrian Parade",
+            "bullet": "Armenian Conquest and Alexandrian Parade → Staging a victory parade through Alexandria before Cleopatra’s throne offended Roman tradition"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "POLITICAL DRIVER",
+            "stem": "Faced with pressure over ____________, ____________ responded by..."
+          },
+          {
+            "badge": "STRATEGIC CONSEQUENCE",
+            "stem": "Once ____________ took place, ____________ shifted sharply toward..."
+          },
+          {
+            "badge": "ANCIENT WITNESS",
+            "stem": "Prescribed evidence shows ____________, demonstrating how..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Declaring Caesarion Julius Caesar’s legitimate son directly threatened Octavian’s adoptive claim."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "71541a9bc5",
+        "prose_fp": "5c39a888",
+        "question_hash": "e3ad984f6a",
+        "passage": [
+          {
+            "hint": "denarii",
+            "bullet": "denarii → 32 BC Roman silver coins pairing Antony’s Armenian victory with Cleopatra as Queen of Kings"
+          },
+          {
+            "hint": "CLEOPATRAE REGINAE REGUM",
+            "bullet": "CLEOPATRAE REGINAE REGUM → latin legend meaning Of Cleopatra Queen of Kings stamped onto Roman legionary silver"
+          },
+          {
+            "hint": "divorce Octavia",
+            "bullet": "divorce Octavia → spring 32 BC eviction of virtuous Octavia and Antony’s children that outraged Roman moderates"
+          }
+        ],
+        "context": [
+          {
+            "hint": "The Donations of Alexandria",
+            "bullet": "The Donations of Alexandria → Declaring Caesarion Julius Caesar’s legitimate son directly threatened Octavian’s adoptive claim"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DUAL PERSPECTIVE",
+            "stem": "Whereas ____________ sought ____________, ____________ calculated that..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "As a direct result of ____________, ____________ secured..."
+          },
+          {
+            "badge": "LONGER-TERM LINK",
+            "stem": "Connecting this to ____________ highlights why..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Evicting virtuous Octavia and putting a foreign queen on Roman silver alienated moderate Italians."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "13fbbd3998",
+        "prose_fp": "7662e59f",
+        "question_hash": "42fdd8c82b",
+        "passage": [
+          {
+            "hint": "300 senators",
+            "bullet": "300 senators → fled Rome with both 32 BC consuls to Antony at Ephesus before Cleopatra’s presence split the camp"
+          },
+          {
+            "hint": "Munatius Plancus",
+            "bullet": "Munatius Plancus → defected with nephew Titius in 32 BC and revealed Antony’s secret will to Octavian"
+          },
+          {
+            "hint": "Vestal Virgins",
+            "bullet": "Vestal Virgins → sacred priestesses from whom Octavian illegally seized Antony’s will requesting burial beside Cleopatra"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Joint Denarius and Divorce of Octavia",
+            "bullet": "Joint Denarius and Divorce of Octavia → Evicting virtuous Octavia and putting a foreign queen on Roman silver alienated moderate Italians"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DYNASTIC LEVERAGE",
+            "stem": "Drawing upon ____________ alongside ____________, Cleopatra ensured..."
+          },
+          {
+            "badge": "ROMAN REACTION",
+            "stem": "In Roman eyes, ____________ provoked tension because ____________."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "Ultimately, ____________ reshaped relations between Rome and Egypt by..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Octavian illegally seized Antony’s will from the Vestal Virgins and read out his Alexandrian burial wish."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "899604a6a0",
+        "prose_fp": "746d100f",
+        "question_hash": "c6e0ecc56f",
+        "passage": [
+          {
+            "hint": "Calvisius",
+            "bullet": "Calvisius → octavian’s ally whose exaggerated witchcraft and foot-rubbing slanders were doubted even in Plutarch 59"
+          },
+          {
+            "hint": "foreign enemy",
+            "bullet": "foreign enemy → octavian declared war formally on Cleopatra rather than Roman citizens backing Antony"
+          },
+          {
+            "hint": "catalyst",
+            "bullet": "catalyst → cleopatra accelerated and legitimised a power struggle rooted in two Triumvirs’ rival ambition"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Plancus’ Defection and Antony’s Will",
+            "bullet": "Plancus’ Defection and Antony’s Will → Octavian illegally seized Antony’s will from the Vestal Virgins and read out his Alexandrian burial wish"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Grounded in the passage, ____________ mattered because ____________."
+          },
+          {
+            "badge": "CAUSAL MECHANISM",
+            "stem": "By combining ____________ with ____________, this directly enabled..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Within the wider context of ____________, this proved decisive because..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Cleopatra acted as the decisive propaganda catalyst inside an inevitable Triumviral power struggle."
+      }
+    ],
+    "lesson_4_1": [
+      {
+        "stage": 1,
+        "prose_hash": "83eea00b8d",
+        "prose_fp": "7af72146",
+        "question_hash": "dca972a76b",
+        "passage": [
+          {
+            "hint": "Oath of Italy",
+            "bullet": "Oath of Italy → personal loyalty oath sworn by Italian towns in 32 BC backing Octavian as war leader"
+          },
+          {
+            "hint": "Cleopatra alone",
+            "bullet": "Cleopatra alone → named as Rome’s formal foreign enemy so Octavian avoided calling the conflict a Roman civil war"
+          },
+          {
+            "hint": "Vestal will",
+            "bullet": "Vestal will → seized document requesting burial in Alexandria that convinced Italians Antony served Egypt"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Cleopatra’s Role in the Breakdown",
+            "bullet": "Cleopatra’s Role in the Breakdown → Cleopatra acted as the decisive propaganda catalyst inside an inevitable Triumviral power struggle"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "POLITICAL DRIVER",
+            "stem": "Faced with pressure over ____________, ____________ responded by..."
+          },
+          {
+            "badge": "STRATEGIC CONSEQUENCE",
+            "stem": "Once ____________ took place, ____________ shifted sharply toward..."
+          },
+          {
+            "badge": "ANCIENT WITNESS",
+            "stem": "Prescribed evidence shows ____________, demonstrating how..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Declaring war formally on Queen Cleopatra disguised a Roman civil war as patriotic defence."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "c8073ca45f",
+        "prose_fp": "754f3c83",
+        "question_hash": "dc691d9c7b",
+        "passage": [
+          {
+            "hint": "200 Egyptian warships",
+            "bullet": "200 Egyptian warships → contributed alongside 20,000 talents by Cleopatra within Antony’s 500-ship eastern fleet"
+          },
+          {
+            "hint": "Nicarchus",
+            "bullet": "Nicarchus → plutarch’s own great-grandfather forced to carry grain across Greece for Antony’s short-handed fleet"
+          },
+          {
+            "hint": "Liburnians",
+            "bullet": "Liburnians → octavian and Agrippa’s 250 fast, veteran-crewed warships blooded against Sextus Pompeius"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Oath of Italy and War on Cleopatra",
+            "bullet": "Oath of Italy and War on Cleopatra → Declaring war formally on Queen Cleopatra disguised a Roman civil war as patriotic defence"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DUAL PERSPECTIVE",
+            "stem": "Whereas ____________ sought ____________, ____________ calculated that..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "As a direct result of ____________, ____________ secured..."
+          },
+          {
+            "badge": "LONGER-TERM LINK",
+            "stem": "Connecting this to ____________ highlights why..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Short of trained oarsmen, Antony’s sluggish giant galleys press-ganged Greek civilians."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "6a5b3dc4af",
+        "prose_fp": "3b2d8dd6",
+        "question_hash": "67513bad78",
+        "passage": [
+          {
+            "hint": "Domitius Ahenobarbus",
+            "bullet": "Domitius Ahenobarbus → senior Roman ex-consul who demanded Cleopatra return to Egypt to save Republican support"
+          },
+          {
+            "hint": "20,000 talents",
+            "bullet": "20,000 talents → massive war-chest contribution giving Cleopatra strong leverage through Canidius to stay in camp"
+          },
+          {
+            "hint": "nineteen veteran legions",
+            "bullet": "nineteen veteran legions → antony’s powerful land army sidelined when he chose to fight at sea beside Cleopatra’s ships"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Comparing Forces and Undercrewed Hulks",
+            "bullet": "Comparing Forces and Undercrewed Hulks → Short of trained oarsmen, Antony’s sluggish giant galleys press-ganged Greek civilians"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DYNASTIC LEVERAGE",
+            "stem": "Drawing upon ____________ alongside ____________, Cleopatra ensured..."
+          },
+          {
+            "badge": "ROMAN REACTION",
+            "stem": "In Roman eyes, ____________ provoked tension because ____________."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "Ultimately, ____________ reshaped relations between Rome and Egypt by..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Cleopatra stayed in camp to protect Egypt’s interests, steering Antony toward a sea battle."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "abc5730d25",
+        "prose_fp": "99aa9581",
+        "question_hash": "e9ee998df3",
+        "passage": [
+          {
+            "hint": "Methone",
+            "bullet": "Methone → peloponnesian port stormed by Agrippa in early 31 BC to sever grain convoys from Egypt"
+          },
+          {
+            "hint": "Leucas and Corinth",
+            "bullet": "Leucas and Corinth → key Greek coastal bases seized by Agrippa in Velleius 2.84 to tighten the naval blockade"
+          },
+          {
+            "hint": "Ambracian Gulf",
+            "bullet": "Ambracian Gulf → bay behind Actium where Antony’s main fleet sat bottled up across summer 31 BC"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Divided Command and Sea Strategy",
+            "bullet": "Divided Command and Sea Strategy → Cleopatra stayed in camp to protect Egypt’s interests, steering Antony toward a sea battle"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Grounded in the passage, ____________ mattered because ____________."
+          },
+          {
+            "badge": "CAUSAL MECHANISM",
+            "stem": "By combining ____________ with ____________, this directly enabled..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Within the wider context of ____________, this proved decisive because..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Seizing Leucas, Patrae, and Corinth cut Egyptian grain ships and bottled Antony inside Actium."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "874d59946e",
+        "prose_fp": "02aaad9e",
+        "question_hash": "268224484d",
+        "passage": [
+          {
+            "hint": "malaria",
+            "bullet": "malaria → swamp disease alongside famine that killed thousands of Antony’s trapped rowers at Actium"
+          },
+          {
+            "hint": "Quintus Dellius",
+            "bullet": "Quintus Dellius → defected alongside kings Amyntas and Deiotarus and senator Domitius carrying Antony’s plans to Octavian"
+          },
+          {
+            "hint": "Canidius",
+            "bullet": "Canidius → changed his mind at Actium and begged Antony to retreat overland into Macedonia"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Agrippa Captures Methone and Corinth",
+            "bullet": "Agrippa Captures Methone and Corinth → Seizing Leucas, Patrae, and Corinth cut Egyptian grain ships and bottled Antony inside Actium"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "POLITICAL DRIVER",
+            "stem": "Faced with pressure over ____________, ____________ responded by..."
+          },
+          {
+            "badge": "STRATEGIC CONSEQUENCE",
+            "stem": "Once ____________ took place, ____________ shifted sharply toward..."
+          },
+          {
+            "badge": "ANCIENT WITNESS",
+            "stem": "Prescribed evidence shows ____________, demonstrating how..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Ignoring Canidius’ plea to march inland into Macedonia, Antony backed Cleopatra’s sea breakout."
+      }
+    ],
+    "lesson_4_2": [
+      {
+        "stage": 1,
+        "prose_hash": "c770a1bd02",
+        "prose_fp": "ba486ee3",
+        "question_hash": "2171be46b2",
+        "passage": [
+          {
+            "hint": "60 Egyptian ships",
+            "bullet": "60 Egyptian ships → cleopatra’s fast royal squadron kept intact behind the battle line carrying her war chest"
+          },
+          {
+            "hint": "full sails",
+            "bullet": "full sails → normally left ashore during oar battles; loading them in Plutarch 64 points to a planned breakout"
+          },
+          {
+            "hint": "170 best Roman galleys",
+            "bullet": "170 best Roman galleys → fitted with wooden catapult towers after Antony burned surplus hulls lacking healthy rowers"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Malaria, Defections and Canidius’ Plea",
+            "bullet": "Malaria, Defections and Canidius’ Plea → Ignoring Canidius’ plea to march inland into Macedonia, Antony backed Cleopatra’s sea breakout"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DUAL PERSPECTIVE",
+            "stem": "Whereas ____________ sought ____________, ____________ calculated that..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "As a direct result of ____________, ____________ secured..."
+          },
+          {
+            "badge": "LONGER-TERM LINK",
+            "stem": "Connecting this to ____________ highlights why..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Ordering heavy ocean sails loaded aboard proved a naval breakout was planned beforehand."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "7dd24c03ed",
+        "prose_fp": "b376e905",
+        "question_hash": "94862d3517",
+        "passage": [
+          {
+            "hint": "Publicola",
+            "bullet": "Publicola → co-commander with Mark Antony on the right wing outside the Ambracian Gulf"
+          },
+          {
+            "hint": "Octavian",
+            "bullet": "Octavian → commanded the seaward right wing, backing water at midday to lure Antony’s left into open sea"
+          },
+          {
+            "hint": "Marcus Agrippa",
+            "bullet": "Marcus Agrippa → commanded the decisive seaward left wing aiming to outflank and surround Antony’s heavy ships"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Burning Hulls and Loading Sails",
+            "bullet": "Burning Hulls and Loading Sails → Ordering heavy ocean sails loaded aboard proved a naval breakout was planned beforehand"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DYNASTIC LEVERAGE",
+            "stem": "Drawing upon ____________ alongside ____________, Cleopatra ensured..."
+          },
+          {
+            "badge": "ROMAN REACTION",
+            "stem": "In Roman eyes, ____________ provoked tension because ____________."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "Ultimately, ____________ reshaped relations between Rome and Egypt by..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Octavian backed water on the right and Agrippa extended left to lure them into open sea."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "1a35283b2e",
+        "prose_fp": "3975b6bc",
+        "question_hash": "7eb7077b19",
+        "passage": [
+          {
+            "hint": "centre gap",
+            "bullet": "centre gap → opened in Antony’s line when Publicola moved outward to counter Agrippa’s flanking Liburnians"
+          },
+          {
+            "hint": "purple sails",
+            "bullet": "purple sails → hoisted by Cleopatra’s 60 treasury ships catching the afternoon breeze toward Egypt"
+          },
+          {
+            "hint": "Antonias",
+            "bullet": "Antonias → cleopatra’s flagship boarded by Mark Antony, where he sat silent on the prow for three days"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Four Leaders’ Roles on 2 September",
+            "bullet": "Four Leaders’ Roles on 2 September → Octavian backed water on the right and Agrippa extended left to lure them into open sea"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Grounded in the passage, ____________ mattered because ____________."
+          },
+          {
+            "badge": "CAUSAL MECHANISM",
+            "stem": "By combining ____________ with ____________, this directly enabled..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Within the wider context of ____________, this proved decisive because..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Cleopatra’s 60 ships hoisted purple sails through the gap with the war chest, and Antony followed."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "db485a906a",
+        "prose_fp": "fd73b5c7",
+        "question_hash": "e77c5fd174",
+        "passage": [
+          {
+            "hint": "300 ships captured",
+            "bullet": "300 ships captured → recorded alongside no more than 5,000 dead in Plutarch Antony 68 when the fleet yielded at 4 p.m"
+          },
+          {
+            "hint": "seven days",
+            "bullet": "seven days → time Antony’s loyal nineteen land legions held out waiting for him before Canidius fled"
+          },
+          {
+            "hint": "Velleius Paterculus",
+            "bullet": "Velleius Paterculus → condemned Antony in 2.85 for abandoning brave soldiers to follow a fleeing queen"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Agrippa’s Flanking Move and Purple Sails",
+            "bullet": "Agrippa’s Flanking Move and Purple Sails → Cleopatra’s 60 ships hoisted purple sails through the gap with the war chest, and Antony followed"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "POLITICAL DRIVER",
+            "stem": "Faced with pressure over ____________, ____________ responded by..."
+          },
+          {
+            "badge": "STRATEGIC CONSEQUENCE",
+            "stem": "Once ____________ took place, ____________ shifted sharply toward..."
+          },
+          {
+            "badge": "ANCIENT WITNESS",
+            "stem": "Prescribed evidence shows ____________, demonstrating how..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: 300 ships surrendered by 4 p.m. and nineteen legions yielded to Octavian seven days later."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "6d703a7cb6",
+        "prose_fp": "dee8cede",
+        "question_hash": "7a3ac715e7",
+        "passage": [
+          {
+            "hint": "Shield of Aeneas",
+            "bullet": "Shield of Aeneas → centrepiece in Virgil Aeneid 8 framing Actium as Western gods and Senate defeating Eastern monsters"
+          },
+          {
+            "hint": "Actian Apollo",
+            "bullet": "Actian Apollo → patron god bending his bow above Augustus beneath the Julian star to scatter Cleopatra"
+          },
+          {
+            "hint": "barking Anubis",
+            "bullet": "barking Anubis → jackal-headed Egyptian deity mocked by Virgil alongside Cleopatra’sunnamed Egyptian wife label"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Surrender of Fleet and Nineteen Legions",
+            "bullet": "Surrender of Fleet and Nineteen Legions → 300 ships surrendered by 4 p.m. and nineteen legions yielded to Octavian seven days later"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DUAL PERSPECTIVE",
+            "stem": "Whereas ____________ sought ____________, ____________ calculated that..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "As a direct result of ____________, ____________ secured..."
+          },
+          {
+            "badge": "LONGER-TERM LINK",
+            "stem": "Connecting this to ____________ highlights why..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Virgil’s Shield of Aeneas cast Actium as Apollo and Augustus defeating barking Anubis and Egypt."
+      }
+    ],
+    "lesson_4_3": [
+      {
+        "stage": 1,
+        "prose_hash": "621d711e8f",
+        "prose_fp": "6aeb5d5b",
+        "question_hash": "bdf75ca0a4",
+        "passage": [
+          {
+            "hint": "Herod of Judaea",
+            "bullet": "Herod of Judaea → eastern client king who switched loyalty to Octavian after Actium shattered Antony’s power"
+          },
+          {
+            "hint": "Companions in Death",
+            "bullet": "Companions in Death → grim new society replacing the Inimitable Livers in Alexandria in 31–30 BC"
+          },
+          {
+            "hint": "mausoleum",
+            "bullet": "mausoleum → cleopatra’s stone tomb beside Isis’ temple packed with royal treasure and dry torchwood"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Virgil’s Shield vs Plutarch and Velleius",
+            "bullet": "Virgil’s Shield vs Plutarch and Velleius → Virgil’s Shield of Aeneas cast Actium as Apollo and Augustus defeating barking Anubis and Egypt"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DYNASTIC LEVERAGE",
+            "stem": "Drawing upon ____________ alongside ____________, Cleopatra ensured..."
+          },
+          {
+            "badge": "ROMAN REACTION",
+            "stem": "In Roman eyes, ____________ provoked tension because ____________."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "Ultimately, ____________ reshaped relations between Rome and Egypt by..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Octavian rejected Antony’s plea while Cleopatra fortified her treasure-filled mausoleum."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "cc3c6f2358",
+        "prose_fp": "dc177ccf",
+        "question_hash": "de6d632eaa",
+        "passage": [
+          {
+            "hint": "raised oars",
+            "bullet": "raised oars → salute given by Antony’s defecting warships as they joined Octavian off Alexandria on 1 August 30 BC"
+          },
+          {
+            "hint": "Eros",
+            "bullet": "Eros → loyal freedman who killed himself rather than stab Mark Antony after Cleopatra’s false death rumour"
+          },
+          {
+            "hint": "ropes",
+            "bullet": "ropes → used by Cleopatra, Charmion, and Iras to hoist bleeding Antony through an upper mausoleum window"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Broken Careers and Companions in Death",
+            "bullet": "Broken Careers and Companions in Death → Octavian rejected Antony’s plea while Cleopatra fortified her treasure-filled mausoleum"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Grounded in the passage, ____________ mattered because ____________."
+          },
+          {
+            "badge": "CAUSAL MECHANISM",
+            "stem": "By combining ____________ with ____________, this directly enabled..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Within the wider context of ____________, this proved decisive because..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Antony fell on his sword and was hoisted by ropes to die inside Cleopatra’s mausoleum."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "f187165d2a",
+        "prose_fp": "4ea21c99",
+        "question_hash": "30c4875d1a",
+        "passage": [
+          {
+            "hint": "Gaius Proculeius",
+            "bullet": "Gaius Proculeius → climbed a ladder through the mausoleum window to disarm Cleopatra and save Egypt’s treasure"
+          },
+          {
+            "hint": "Cornelius Dolabella",
+            "bullet": "Cornelius Dolabella → secretly warned Cleopatra that Octavian planned to ship her to Rome in three days for his triumph"
+          },
+          {
+            "hint": "asp or hairpin poison",
+            "bullet": "asp or hairpin poison → two rival suicide methods recorded by Plutarch 85–86, who admits no one knows the truth"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Fleet Defection and Antony’s Suicide",
+            "bullet": "Fleet Defection and Antony’s Suicide → Antony fell on his sword and was hoisted by ropes to die inside Cleopatra’s mausoleum"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "POLITICAL DRIVER",
+            "stem": "Faced with pressure over ____________, ____________ responded by..."
+          },
+          {
+            "badge": "STRATEGIC CONSEQUENCE",
+            "stem": "Once ____________ took place, ____________ shifted sharply toward..."
+          },
+          {
+            "badge": "ANCIENT WITNESS",
+            "stem": "Prescribed evidence shows ____________, demonstrating how..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Refusing Roman chains, Cleopatra died crowned in royal robes via asp or hairpin poison."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "7b398ce1de",
+        "prose_fp": "fd9a1d72",
+        "question_hash": "fa875c5b75",
+        "passage": [
+          {
+            "hint": "Areius",
+            "bullet": "Areius → advised Octavian to execute seventeen-year-old Caesarion saying it was bad to have many Caesars"
+          },
+          {
+            "hint": "Octavia",
+            "bullet": "Octavia → nobly raised Alexander Helios, Cleopatra Selene, and Ptolemy Philadelphus in Rome"
+          },
+          {
+            "hint": "AEGYPTO CAPTA",
+            "bullet": "AEGYPTO CAPTA → egypt Captured slogan stamped with a Nile crocodile onto Octavian’s 28 BC silver denarii"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Proculeius, Dolabella and Cleopatra’s Suicide",
+            "bullet": "Proculeius, Dolabella and Cleopatra’s Suicide → Refusing Roman chains, Cleopatra died crowned in royal robes via asp or hairpin poison"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DUAL PERSPECTIVE",
+            "stem": "Whereas ____________ sought ____________, ____________ calculated that..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "As a direct result of ____________, ____________ secured..."
+          },
+          {
+            "badge": "LONGER-TERM LINK",
+            "stem": "Connecting this to ____________ highlights why..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Octavian executed Caesarion, gave Antony’s children to Octavia, and annexed Egypt."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "769a29605c",
+        "prose_fp": "2611eff0",
+        "question_hash": "9a665bc010",
+        "passage": [
+          {
+            "hint": "crowd pity",
+            "bullet": "crowd pity → avoided by Octavian in his 29 BC Triple Triumph where he paraded an effigy of Cleopatra instead"
+          },
+          {
+            "hint": "fatal monster",
+            "bullet": "fatal monster → hostile Augustan curse at the start of Horace Odes 1.37 before pivoting to admire her courage"
+          },
+          {
+            "hint": "no humble woman",
+            "bullet": "no humble woman → horace’s closing tribute to Cleopatra scorning Liburnian ships and facing death like a queen"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Execution of Caesarion and Annexation",
+            "bullet": "Execution of Caesarion and Annexation → Octavian executed Caesarion, gave Antony’s children to Octavia, and annexed Egypt"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DYNASTIC LEVERAGE",
+            "stem": "Drawing upon ____________ alongside ____________, Cleopatra ensured..."
+          },
+          {
+            "badge": "ROMAN REACTION",
+            "stem": "In Roman eyes, ____________ provoked tension because ____________."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "Ultimately, ____________ reshaped relations between Rome and Egypt by..."
+          }
+        ],
+        "watch_out": "Anchor every claim in specific names and dates: Octavian seized Egypt’s gold to become Augustus while Horace 1.37 praised his fearless foe."
+      }
+    ]
+  }
+}

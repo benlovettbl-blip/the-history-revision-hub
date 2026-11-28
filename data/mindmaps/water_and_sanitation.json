@@ -321,7 +321,7 @@
                     "label": "Proved Clean Water Needs State",
                     "lessonIndex": 0,
                     "stageIndex": 4,
-                    "searchTerm": "centralized",
+                    "searchTerm": "aqueducts",
                     "gloss": "Relied on central tax revenue; Britain returned to cesspits.",
                     "children": [
                       {
@@ -330,7 +330,7 @@
                         "label": "Relied on central tax revenue",
                         "lessonIndex": 0,
                         "stageIndex": 4,
-                        "searchTerm": "centralized",
+                        "searchTerm": "aqueducts",
                         "gloss": "Relied on central tax revenue"
                       },
                       {
@@ -339,7 +339,7 @@
                         "label": "Britain returned to cesspits",
                         "lessonIndex": 0,
                         "stageIndex": 4,
-                        "searchTerm": "centralized",
+                        "searchTerm": "aqueducts",
                         "gloss": "Britain returned to cesspits"
                       }
                     ]
@@ -438,7 +438,7 @@
                     "lessonIndex": 1,
                     "stageIndex": 0,
                     "searchTerm": "cesspits",
-                    "gloss": "Crowds outgrew small town funds; Lacked pressurized water pumps.",
+                    "gloss": "Crowds outgrew small town funds; Lacked pressurised water pumps.",
                     "children": [
                       {
                         "id": "kt1_2_s1_c3_t1",
@@ -452,11 +452,11 @@
                       {
                         "id": "kt1_2_s1_c3_t2",
                         "tier": 5,
-                        "label": "Lacked pressurized water pumps",
+                        "label": "Lacked pressurised water pumps",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "cesspits",
-                        "gloss": "Lacked pressurized water pumps"
+                        "gloss": "Lacked pressurised water pumps"
                       }
                     ]
                   }
@@ -637,12 +637,12 @@
                   {
                     "id": "kt1_2_s3_c3",
                     "tier": 4,
-                    "tag": "Debate",
-                    "label": "Carole Rawcliffe vs Dirty Myth",
+                    "tag": "Action",
+                    "label": "Coventry & Civic Clean-Ups",
                     "lessonIndex": 1,
                     "stageIndex": 4,
-                    "searchTerm": "Carole Rawcliffe",
-                    "gloss": "Coventry banned river dumping; Councils lacked cash, not care.",
+                    "searchTerm": "Coventry",
+                    "gloss": "Coventry banned river dumping; Councils lacked pumps and inspectors.",
                     "children": [
                       {
                         "id": "kt1_2_s3_c3_t1",
@@ -650,17 +650,17 @@
                         "label": "Coventry banned river dumping",
                         "lessonIndex": 1,
                         "stageIndex": 4,
-                        "searchTerm": "Carole Rawcliffe",
+                        "searchTerm": "Coventry",
                         "gloss": "Coventry banned river dumping"
                       },
                       {
                         "id": "kt1_2_s3_c3_t2",
                         "tier": 5,
-                        "label": "Councils lacked cash, not care",
+                        "label": "Councils lacked pumps and inspectors",
                         "lessonIndex": 1,
                         "stageIndex": 4,
-                        "searchTerm": "Carole Rawcliffe",
-                        "gloss": "Councils lacked cash, not care"
+                        "searchTerm": "inspectors",
+                        "gloss": "Councils lacked pumps and inspectors"
                       }
                     ]
                   }
@@ -773,16 +773,16 @@
                     "lessonIndex": 2,
                     "stageIndex": 1,
                     "searchTerm": "chamber pots",
-                    "gloss": "No pressurized street water mains; Used chamber pots 200 years.",
+                    "gloss": "No pressurised street water mains; Used chamber pots 200 years.",
                     "children": [
                       {
                         "id": "kt2_3_s1_c3_t1",
                         "tier": 5,
-                        "label": "No pressurized street water mains",
+                        "label": "No pressurised street water mains",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "chamber pots",
-                        "gloss": "No pressurized street water mains"
+                        "gloss": "No pressurised street water mains"
                       },
                       {
                         "id": "kt2_3_s1_c3_t2",
@@ -1780,16 +1780,16 @@
                 "lessonIndex": 5,
                 "stageIndex": 3,
                 "searchTerm": "Germ Theory",
-                "gloss": "Pasteur’s 1861 sterilized broth flasks and Koch’s 1884 cholera isolation gave reformers indisputable scientific authority.",
+                "gloss": "Pasteur’s 1861 sterilised broth flasks and Koch’s 1884 cholera isolation gave reformers indisputable scientific authority.",
                 "children": [
                   {
                     "id": "kt3_6_s2_c1",
                     "tier": 4,
                     "tag": "Event",
-                    "label": "1861 Pasteur Sterilized Flasks",
+                    "label": "1861 Pasteur Sterilised Flasks",
                     "lessonIndex": 5,
                     "stageIndex": 3,
-                    "searchTerm": "sterilized broth",
+                    "searchTerm": "sterilised broth",
                     "gloss": "Broth stayed pure without air; Killed spontaneous generation.",
                     "children": [
                       {
@@ -1798,7 +1798,7 @@
                         "label": "Broth stayed pure without air",
                         "lessonIndex": 5,
                         "stageIndex": 3,
-                        "searchTerm": "sterilized broth",
+                        "searchTerm": "sterilised broth",
                         "gloss": "Broth stayed pure without air"
                       },
                       {
@@ -1807,7 +1807,7 @@
                         "label": "Killed spontaneous generation",
                         "lessonIndex": 5,
                         "stageIndex": 3,
-                        "searchTerm": "sterilized broth",
+                        "searchTerm": "sterilised broth",
                         "gloss": "Killed spontaneous generation"
                       }
                     ]

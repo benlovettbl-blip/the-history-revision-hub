@@ -91,7 +91,7 @@ export const GCSE_COLD_WAR_CORNERS = {
         "badgeBg": "#fef3c7",
         "label": "MARSHALL AID",
         "title": "The Marshall Plan & Dollar Imperialism",
-        "detail": "Secretary of State George Marshall launches the European Recovery Program (June 1947), delivering over $13 billion ($17bn total) to 16 Western European states after the Feb 1948 Czech coup. Stalin denounced \"dollar imperialism\" and forbade Poland and Czechoslovakia from accepting American funds.",
+        "detail": "Secretary of State George Marshall launches the European Recovery Programme (June 1947), delivering over $13 billion ($17bn total) to 16 Western European states after the Feb 1948 Czech coup. Stalin denounced \"dollar imperialism\" and forbade Poland and Czechoslovakia from accepting American funds.",
         "starter": "&ldquo;Our corner (The Marshall Plan & Dollar Imperialism) was the decisive factor because washington aimed to eliminate the hunger and unemployment on which Communist parties thrived while reviving export markets.&rdquo;"
       },
       {

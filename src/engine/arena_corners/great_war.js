@@ -17,8 +17,8 @@ export const GREAT_WAR_CORNERS = {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
         label: "GERMAN ECONOMIC POWER",
         title: "Rapid Industrial Superpower Threatening Britain",
-        detail: "Unified Germany surpassed Britain in steel and chemical production by 1900, creating existential economic anxiety and destabilizing the European balance of power.",
-        starter: "&ldquo;Our corner was decisive because Germany's explosive industrial and steel output directly threatened Britain's global economic hegemony...&rdquo;"
+        detail: "Unified Germany surpassed Britain in steel and chemical production by 1900, creating existential economic anxiety and destabilising the European balance of power.",
+        starter: "&ldquo;Our corner was decisive because Germany's explosive industrial and steel output directly threatened Britain's global economic dominance...&rdquo;"
       },
       {
         corner: "Corner 3", location: "Back Left", color: "#d97706", bg: "#fffbeb", border: "#fcd34d", badgeBg: "#fef3c7",
@@ -110,7 +110,7 @@ export const GREAT_WAR_CORNERS = {
         label: "COLLAPSE OF OTTOMANS",
         title: "The Power Vacuum Left by the 'Sick Man of Europe'",
         detail: "The rapid retreat of the crumbling Ottoman Empire created an unstable territorial vacuum that rival Balkan states and European empires fought to fill.",
-        starter: "&ldquo;Our corner was decisive because the collapse of Ottoman rule left an ungoverned power vacuum that neighboring empires rushed to conquer...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because the collapse of Ottoman rule left an ungoverned power vacuum that neighbouring empires rushed to conquer...&rdquo;"
       },
       {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
@@ -123,7 +123,7 @@ export const GREAT_WAR_CORNERS = {
         corner: "Corner 3", location: "Back Left", color: "#d97706", bg: "#fffbeb", border: "#fcd34d", badgeBg: "#fef3c7",
         label: "MILITANT SERBIAN NATIONALISM",
         title: "'Greater Serbia' Ambitions & The Black Hand",
-        detail: "Doubling its territory in the Balkan Wars (1912–13), Serbia backed terrorist networks like the Black Hand to destabilize Austria-Hungary and unite all South Slavs.",
+        detail: "Doubling its territory in the Balkan Wars (1912–13), Serbia backed terrorist networks like the Black Hand to destabilise Austria-Hungary and unite all South Slavs.",
         starter: "&ldquo;Our corner was decisive because aggressive Serbian nationalism and state-backed terror cells directly targeted the Austro-Hungarian state...&rdquo;"
       },
       {
@@ -149,20 +149,20 @@ export const GREAT_WAR_CORNERS = {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
         label: "RUSSIAN MOBILISATION",
         title: "Tsar Nicholas II Ordering Full Mobilisation (30 July)",
-        detail: "Russian generals convinced the Tsar to mobilize fully along both Austrian and German borders; under German military plans, Russian mobilization meant war.",
-        starter: "&ldquo;Our corner was decisive because full Russian mobilization triggered Germany's railway timetables and made a military clash inevitable...&rdquo;"
+        detail: "Russian generals convinced the Tsar to mobilise fully along both Austrian and German borders; under German military plans, Russian mobilisation meant war.",
+        starter: "&ldquo;Our corner was decisive because full Russian mobilisation triggered Germany's railway timetables and made a military clash inevitable...&rdquo;"
       },
       {
         corner: "Corner 3", location: "Back Left", color: "#d97706", bg: "#fffbeb", border: "#fcd34d", badgeBg: "#fef3c7",
         label: "THE SCHLIEFFEN PLAN",
         title: "Inflexible Railway Timetables & Belgian Invasion",
-        detail: "Germany's rigid war plan required invading neutral Belgium within hours to knock out France before Russia mobilized, leaving zero room for diplomacy.",
-        starter: "&ldquo;Our corner was decisive because the rigid Schlieffen Plan meant German generals had no plan for peace once mobilization was declared...&rdquo;"
+        detail: "Germany's rigid war plan required invading neutral Belgium within hours to knock out France before Russia mobilised, leaving zero room for diplomacy.",
+        starter: "&ldquo;Our corner was decisive because the rigid Schlieffen Plan meant German generals had no plan for peace once mobilisation was declared...&rdquo;"
       },
       {
         corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
         label: "BRITISH INTERVENTION",
-        title: "Defense of Belgian Neutrality & Treaty of London",
+        title: "Defence of Belgian Neutrality & Treaty of London",
         detail: "Germany's violation of Belgian neutrality united a divided British Cabinet, bringing the world's greatest naval and financial empire into the war.",
         starter: "&ldquo;Our corner was decisive because Germany's invasion of neutral Belgium brought the British Empire into the war, making it truly global...&rdquo;"
       }

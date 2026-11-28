@@ -157,9 +157,9 @@ const QUIZ_DATA = [
         exp: 'When the week-long bombardment ended, German soldiers emerged from deep dugouts to set up machine guns before the British arrived.',
       },
       {
-        q: 'Why is Field Marshal Sir Douglas Haig remembered both as a callous "Butcher" and the architect of victory?',
-        a: 'Critics condemn his costly attrition tactics, while defenders argue he adapted modern technology to defeat Germany in 1918',
-        exp: 'Haig presided over 57,000 casualties on 1 July 1916, but later mastered combined-arms warfare in the decisive Hundred Days Offensive.',
+        q: 'Which new armoured weapon first rolled across Somme craters at Flers-Courcelette in September 1916 to crush German barbed wire?',
+        a: 'British Mark I tanks',
+        exp: 'Working alongside sound-ranging artillery, creeping barrages, and spotter aircraft, tanks helped break the Hindenburg Line in 1918.',
       },
       {
         q: 'How did the development of tanks and combined-arms tactics eventually break the trench deadlock in 1918?',
@@ -269,11 +269,11 @@ const QUIZ_DATA = [
     ],
   },
 
-  // ENQUIRY 5: The End of the War, The Paris Peace Settlement & The Middle East (1918–1919)
+  // ENQUIRY 5: The End of the War & The 1919 Paris Peace Settlement (1918–1919)
   {
     lesson: 5,
-    lessonTitle: '5. The End of the War, The Paris Peace Settlement & The Middle East (1918–1919)',
-    shortTitle: 'Versailles & The Middle East',
+    lessonTitle: '5. The End of the War & The 1919 Paris Peace Settlement (1918–1919)',
+    shortTitle: 'Versailles & 1919 Peace',
     enquiry:
       'Did the Treaty of Versailles solve the problems of 1914, or create the nightmares of 1939?',
     items: [
@@ -303,19 +303,19 @@ const QUIZ_DATA = [
         exp: "The Allies aimed to dismantle Germany's offensive capability so it could never launch another European invasion.",
       },
       {
-        q: 'What secret 1916 agreement between Britain and France planned to carve up Ottoman Middle East territories?',
-        a: 'The Sykes-Picot Agreement',
-        exp: 'Diplomat Mark Sykes and François Georges-Picot drew arbitrary lines in the sand, dividing Syria, Lebanon, Iraq, and Palestine.',
+        q: 'Why did British economist John Maynard Keynes resign from the Paris peace delegation in 1919?',
+        a: 'He condemned Versailles as a destructive "Carthaginian peace" that would wreck European trade and breed extremism',
+        exp: 'Keynes warned that impoverishing German workers and demanding unpayable sums would destabilise Central Europe politically and economically.',
       },
       {
-        q: 'What was the 1917 Balfour Declaration, and why did it create enduring conflict in the Middle East?',
-        a: 'A British pledge supporting a "national home for the Jewish people" in Palestine while promising not to prejudice existing Arab rights',
-        exp: 'Contradictory British promises to both Arab leaders and Zionist movements created decades of bitter territorial and national struggle.',
+        q: 'What grim warning did Will Dyson’s May 1919 "1940 Class" cartoon make about the Treaty of Versailles?',
+        a: 'It depicted a weeping toddler labelled "1940 Class", predicting a second European conflict twenty years later',
+        exp: 'Dyson drew Allied statesmen leaving Versailles past a crying child to warn that the treaty had sown future conflict.',
       },
       {
-        q: 'Did the Treaty of Versailles fail because it was too harsh, or because the Allies failed to enforce it?',
-        a: 'It humiliated and economically enraged Germany while leaving its industrial core strong enough to rearm twenty years later',
-        exp: 'Condemned by Germans as an unjust "Diktat", Versailles fostered deep political resentment that Adolf Hitler exploited to destroy the Weimar Republic.',
+        q: 'How did French Marshal Ferdinand Foch and the US Senate react to the Treaty of Versailles in 1919?',
+        a: 'Foch dismissed it as "an armistice for twenty years", while the US Senate rejected both Versailles and the League of Nations in November 1919',
+        exp: 'Allied unity fractured rapidly as Britain and America pulled apart, while angry crowds protested outside Berlin’s Reichstag in summer 1919.',
       },
     ],
   },
@@ -1133,7 +1133,7 @@ async function compileQuizBookletHtml() {
         )
         .join('')}
 
-      <div class="mb-section-title">Enquiry 5: Versailles & The Middle East (Q33–Q40)</div>
+      <div class="mb-section-title">Enquiry 5: Versailles & 1919 Peace (Q33–Q40)</div>
       ${QUIZ_DATA[4].items
         .map(
           (item, i) => `

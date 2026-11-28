@@ -35,20 +35,26 @@ Every lesson Verso page pairs 1-to-1 with the 5 `narrative_blocks` (`[X.1]`–`[
 - **Top Compact Reference Card:** *5 Core Inquiry Questions • Chronological Roadmap* (Questions 1–5; zero printed trigger-word boxes—triggers remain naturally embedded in lesson prose).
 - **Main Writing Canvas:** Authentic British Exercise Book Canvas (`25` uninterrupted ruled lines at `~8.0mm` pitch) with a clean **`26mm` vertical left margin rule**, placing stage badges (`[1]`–`[5]`) and dates inside the margin every 5th line.
 
+### Template C: Next-Gen KS3 Streamlined Cornell Verso (`35mm` Cue Margin + Fixed `8.5mm` Pitch)
+- **Top Enquiry Header & Scannable QR:** Large SEND-friendly `Inter` lesson title (`>= 9.6pt`) and bold Big Enquiry Question (`>= 10.8pt`), paired with a crisp, scannable **`13.5mm` lesson QR badge** at the top-right.
+- **5-Stage Chronological Roadmap (`[X.1]`–`[X.5]`):** Printed in clean `>= 8.1pt` `Inter` sans-serif directly beneath the header.
+- **Streamlined `35mm` Cue Margin:** Vertical Cornell rule set at **`35mm`** (leaving `~163mm` wide continuous right-hand note lines) with `17–19` rows locked to an **exact fixed `8.5mm` height** (`flex: none`—never `flex: 1` stretchy lines).
+- **Mandatory Enquiry 1 (Page 2) Worked Cornell Example ("I Do" Training Wheel):** Automatically pre-populate **Stage 1 ONLY (the top 3 ruled lines)** on **Enquiry 1 Verso (`Page 2`)** across every Cornell workbook to model genuine note-making ratio: print 2–3 trigger words/micro-questions in the left `35mm` Cue cells (e.g. `1600 Charter` / `Monopoly?`) and concise telegraphic historian shorthand (`→`, `=`, abbreviations—never full copied sentences) in slate-grey italic (`#334155`) on the right `163mm` lines with a `[MODELLED STAGE 1 EXAMPLE]` tag, leaving Lines 4–19 on Page 2 and 100% of Enquiries 2+ blank for pupil notes.
+- **Bottom 4-Line Verbatim Enquiry Box:** Print the **actual Big Enquiry Question verbatim in bold** at the top of the bottom box (not a generic `"Big Enquiry Summary"` label), followed by a 1-line instruction, **`4` ruled lines** at the **same `8.5mm` pitch**, and the 6-word **Tier-3 Vocabulary to Use** strip.
+
 ---
 
-## 3. Recto (Right Page): Disciplinary Writing & Zero-Giveaway Scaffolding
-1. **Strict Separation (Workbook vs Web App):**
-   - **ZERO In-Workbook "Do Now" Starters** and **ZERO Standalone Vocab Drills** (cloze, match-ups, Frayer models).
-   - **ZERO Adult Specification Strips** on pupil interior pages.
-   - **ZERO Duplicate Stems:** Never stack both `Sentence Stems:` and `Analytical Connectives:`. Render ONE clean `Analytical Connectives:` row alongside `Key Terms:`.
-2. **Zero Knowledge Giveaways:**
-   - Connectives must be 100% content-free structural transitions (KS3 11–14 friendly: `One key consequence was that... • For example, this meant that... • As a result...`; GCSE: `A decisive factor was... • Furthermore, this led directly to... • Ultimately...`). Never embed factual answers, dates, or treaty clauses in stems.
-3. **Gap-Free Ruled Lines & Whole-Page Extended Question Sizing:**
-   - Group Exam Header, Question Prompt, Scaffolding Strip, and Ruled Lines inside a unified vertical flex container (`gap: 2px`, `1mm` margin above lines—never `justify-content: space-between` across sparse siblings).
-   - Calibrate handwriting pitch to **`~7.8mm–8.2mm`** (never exceeding `10.5mm`):
-     * Extended single questions (`8m` narrative/importance, `12m` explain why, `16m` essay) MUST occupy the **entire Recto page alone** (`21–23` lines).
-     * Short split drills (`4m + 4m` or `2m + 2m + 4m`) share a page (`8 + 14` lines).
+## 3. Recto (Right Page): Pedagogy-First Thinking Labs & Zero-Giveaway Scaffolding
+1. **Multi-Perspective Cover Balance (Anti-Triumphalism Rule):**
+   - Imperial, colonial, and conflict workbook covers MUST NEVER feature a lone British general/colonial governor that reinforces a single imperial viewpoint. Pair perspectives in a **Dual-Perspective Archival Diptych** (e.g. corporate imperial power alongside an enslaved/colonised eyewitness or resistance leader) so subaltern and unheard voices frame the unit from Page 1.
+2. **Pedagogy-First Open-Ended Recto Toolkit (100% Self-Contained in Print):**
+   - Never force heavy extended essays onto every KS3 Recto page, and never cap tasks to a rigid menu: choose the exact visual/disciplinary task each lesson's historical thinking demands (Causal Pie Charts with outside non-overlapping `%` labels and wide `%` boxes; genuine `d3-geo` Natural Earth projected cartographic maps—**strictly zero hand-coded stick-polygon maps**; self-contained primary extracts; two real historian interpretations + spectrum bars; `90°` clockwise full-page landscape Living Graphs with writing lines **above** the graph when 5 X-axis stages need horizontal width; 6-card Priority Pyramids; Myth vs Reality grids with `>= 9.2pt` bold myth column; and Milestone Essays saved for capstone lessons).
+3. **SEND-Friendly Typography & Millimetre-Consistent Handwriting Pitch:**
+   - Use clean, upright **SEND-friendly `Inter` sans-serif** across prompts, primary source extracts (`>= 9.2–9.5pt`, `line-height >= 1.4`), historian interpretations, and tables—avoiding small italic serif blocks that strain dyslexic and lower-attaining readers.
+   - **Strict Uniform `8.5mm` Line Spacing Across Verso & Recto:** Every handwriting line on both left and right pages (`.cornell-row`, `.wb-ruled-line`) MUST lock to an identical fixed height (`height: 8.5mm; flex: none;`). Never use `flex: 1; justify-content: space-between;` on line stacks, which stretches fewer lines into uneven giant gaps.
+4. **Zero Answer Giveaways in Print vs Rich Scaffolding in App:**
+   - **In Print (Recto):** Include an explicit `Bridge From Left Page` line and **ONLY 3 short, 100% content-neutral `Analytical Connectives:`** (zero dates, names, or pre-written arguments that push pupils down a set route, and **zero duplicate `Key Terms:` lists** on Recto when Tier-3 vocabulary already sits on the facing Verso page).
+   - **In the Digital App (`lesson.tasks` + `lesson.essay_planning`):** Provide rich teacher-projectable and home-revision support (`structure_strip`, `evaluative_criteria`, `sentence_starters`, tap-to-hear `word_bank`, `2×2` Agree/Disagree Milestone Essay Planning Matrix, and Greater Depth WAGOLL `model_answer`).
 
 ---
 
@@ -82,7 +88,8 @@ Every lesson Verso page pairs 1-to-1 with the 5 `narrative_blocks` (`[X.1]`–`[
 
 ---
 
-## 6. Automated Audit & Single Canonical PDF Output
+## 6. Automated Audit, Mandatory Visual Screenshot Gate & Single Canonical PDF Output
+- **Mandatory Post-Render Visual Inspection (Eyes-First Gate):** DOM `0px overflow` and `pdf-parse` page-count checks are necessary but **never sufficient**—before reporting any new or redesigned workbook complete, you MUST render PNG screenshots of the Cover, a Verso page, and **every bespoke Recto page** via Puppeteer and inspect them literally with `read_file` to verify: (a) zero overlapping SVG labels/axes, (b) authentic `d3-geo` cartography, (c) identical handwriting line pitch across Verso and Recto, (d) SEND-legible font sizes, and (e) balanced visual hierarchy.
 - Run `scripts/auto_calibrate_engine.cjs` in Puppeteer before `node scripts/audit_page_budget.cjs` (`0px` overflow, `>= 95%` fill) and verify physical page count via `pdf-parse`.
 - Output strictly ONE canonical PDF (`public/pdfs/<unit_id>_pupil_workbook.pdf` or approved KT/master volume in `src/verified_pdf_manifest.js`—zero untracked alias clones).
 

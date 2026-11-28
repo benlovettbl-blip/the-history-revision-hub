@@ -47,7 +47,7 @@ export const COLD_WAR_CORNERS = {
       },
       {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
-        label: "ATOMIC COERCION",
+        label: "ATOMIC THREATS",
         title: "The Trinity Test & Atomic Monopoly at Potsdam",
         detail: "Truman learning of the successful atomic bomb test at Potsdam emboldened him to bully Stalin and adopt an uncompromising diplomatic stance.",
         starter: "&ldquo;Our corner was decisive because the American atomic monopoly transformed diplomacy into intimidation and sparked the nuclear arms race...&rdquo;"
@@ -89,7 +89,7 @@ export const COLD_WAR_CORNERS = {
         corner: "Corner 3", location: "Back Left", color: "#d97706", bg: "#fffbeb", border: "#fcd34d", badgeBg: "#fef3c7",
         label: "MILITARY DETERRENCE",
         title: "B-29 Bombers in Britain & The Birth of NATO",
-        detail: "Truman deploying nuclear-capable B-29 bombers to British bases and signing the NATO pact signaled that any attack on Allied planes meant World War III.",
+        detail: "Truman deploying nuclear-capable B-29 bombers to British bases and signing the NATO pact signalled that any attack on Allied planes meant World War III.",
         starter: "&ldquo;Our corner was decisive because the threat of American nuclear retaliation deterred Stalin from shooting down cargo transports...&rdquo;"
       },
       {
@@ -116,7 +116,7 @@ export const COLD_WAR_CORNERS = {
         label: "SECRET COMPROMISE",
         title: "The Secret Jupiter Missile Trade in Turkey",
         detail: "Robert Kennedy secretly agreed with Ambassador Dobrynin to remove obsolete US nuclear Jupiter missiles from Turkey in exchange for Soviet withdrawal from Cuba.",
-        starter: "&ldquo;Our corner was decisive because trading the Turkish missiles allowed Khrushchev to retreat with his honor and strategic parity intact...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because trading the Turkish missiles allowed Khrushchev to retreat with his honour and strategic parity intact...&rdquo;"
       },
       {
         corner: "Corner 3", location: "Back Left", color: "#d97706", bg: "#fffbeb", border: "#fcd34d", badgeBg: "#fef3c7",
@@ -141,8 +141,8 @@ export const COLD_WAR_CORNERS = {
         corner: "Corner 1", location: "Front Left", color: "#dc2626", bg: "#fef2f2", border: "#fca5a5", badgeBg: "#fee2e2",
         label: "GUERRILLA ASYMMETRY",
         title: "The Cu Chi Tunnels & The Ho Chi Minh Trail",
-        detail: "Vietcong and NVA fighters neutralized US air supremacy by operating through underground tunnel networks, booby traps, and blending into the peasant population.",
-        starter: "&ldquo;Our corner was decisive because guerrilla tactics and underground resilience negated the greatest mechanized military in world history...&rdquo;"
+        detail: "Vietcong and NVA fighters neutralised US air supremacy by operating through underground tunnel networks, booby traps, and blending into the peasant population.",
+        starter: "&ldquo;Our corner was decisive because guerrilla tactics and underground resilience negated the greatest mechanised military in world history...&rdquo;"
       },
       {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
@@ -222,7 +222,7 @@ export const COLD_WAR_CORNERS = {
         label: "GLOBAL SOUTH COUPS",
         title: "Covert Interventions in Latin America & Africa",
         detail: "CIA and KGB operations overthrew democratic governments in Iran, Guatemala, and Chile, funding brutal civil wars in Angola and Nicaragua.",
-        starter: "&ldquo;Our corner was decisive because covert superpower destabilization destroyed democracy and ignited decades of civil carnage across the developing world...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because covert superpower destabilisation destroyed democracy and ignited decades of civil carnage across the developing world...&rdquo;"
       },
       {
         corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",

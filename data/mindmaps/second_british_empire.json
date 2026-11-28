@@ -13,7 +13,7 @@
     "label": "Second British Empire",
     "subLabel": "KS3 History",
     "dateChip": "1783–1914",
-    "gloss": "How naval hegemony, Indian de-industrialisation, the 1857 Rebellion, Scramble for Africa, and Drain of Wealth shaped empire.",
+    "gloss": "How naval supremacy, Indian de-industrialisation, the 1857 Rebellion, Scramble for Africa, and Drain of Wealth shaped empire.",
     "children": [
       {
         "id": "kt1",
@@ -393,7 +393,7 @@
                     "lessonIndex": 1,
                     "stageIndex": 0,
                     "searchTerm": "Dhaka",
-                    "gloss": "Wove fine muslins and calicoes; Earned European silver bullion.",
+                    "gloss": "Wove fine muslins and calicoes; Earned European silver treasure.",
                     "children": [
                       {
                         "id": "kt2_2_s1_c1_t1",
@@ -407,11 +407,11 @@
                       {
                         "id": "kt2_2_s1_c1_t2",
                         "tier": 5,
-                        "label": "Earned European silver bullion",
+                        "label": "Earned European silver treasure",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "Dhaka",
-                        "gloss": "Earned European silver bullion"
+                        "gloss": "Earned European silver treasure"
                       }
                     ]
                   },
@@ -449,7 +449,7 @@
                     "id": "kt2_2_s1_c3",
                     "tier": 4,
                     "tag": "Conseq",
-                    "label": "→ 1765 Diwani Stopped Bullion",
+                    "label": "→ 1765 Diwani Stopped Silver",
                     "lessonIndex": 1,
                     "stageIndex": 2,
                     "searchTerm": "Diwani",
@@ -1011,7 +1011,7 @@
         "tier": 1,
         "side": "left",
         "color": "#059669",
-        "label": "Part 3: Africa & Empire Verdict",
+        "label": "Part 3: Africa & Age of Extraction",
         "dateChip": "1851–1914",
         "lessonIndex": 3,
         "stageIndex": 0,
@@ -1342,13 +1342,13 @@
             "id": "kt3_5",
             "code": "5",
             "tier": 2,
-            "label": "5. The Imperial Verdict",
-            "dateChip": "1851–1901",
+            "label": "5. Workshop or Age of Extraction",
+            "dateChip": "1851–1914",
             "lessonIndex": 4,
             "stageIndex": 0,
             "searchTerm": "Dadabhai Naoroji",
-            "q2Chain": "1851 Exhibition & Rail Network → 1876 Famines & Naoroji’s Drain → Ferguson vs Tharoor Verdict",
-            "gloss": "Causal Chain: 1851 Exhibition & Rail Network → 1876 Famines & Naoroji’s Drain → Ferguson vs Tharoor Verdict.",
+            "q2Chain": "1851 Exhibition & Rail Network → 1876 Famines & Naoroji’s Drain → 1911 Durbar & Swadeshi",
+            "gloss": "Causal Chain: 1851 Exhibition & Rail Network → 1876 Famines & Naoroji’s Drain → 1911 Durbar & Swadeshi.",
             "children": [
               {
                 "id": "kt3_5_s1",
@@ -1526,7 +1526,7 @@
                     "id": "kt3_5_s2_c3",
                     "tier": 4,
                     "tag": "Conseq",
-                    "label": "→ Galvanized Self-Rule Critique",
+                    "label": "→ Galvanised Self-Rule Critique",
                     "lessonIndex": 4,
                     "stageIndex": 3,
                     "searchTerm": "self-determination",
@@ -1557,70 +1557,70 @@
               {
                 "id": "kt3_5_s3",
                 "tier": 3,
-                "label": "Ferguson vs Tharoor Verdict",
-                "dateChip": "Historiography",
+                "label": "Delhi Durbar & Swadeshi Protest",
+                "dateChip": "1905–1914",
                 "lessonIndex": 4,
                 "stageIndex": 4,
-                "searchTerm": "Shashi Tharoor",
-                "gloss": "Niall Ferguson highlights common law and railways, whereas Shashi Tharoor condemns de-industrialisation, tax drain, and famine.",
+                "searchTerm": "Swadeshi",
+                "gloss": "King George V’s 1911 Delhi Durbar proclaimed imperial permanence even as Swadeshi boycotts and Tilak’s Congress demanded Swaraj by 1914.",
                 "children": [
                   {
                     "id": "kt3_5_s3_c1",
                     "tier": 4,
-                    "tag": "Debate",
-                    "label": "Optimist Case (Niall Ferguson)",
+                    "tag": "Event",
+                    "label": "1911 Delhi Durbar Pageantry",
                     "lessonIndex": 4,
                     "stageIndex": 4,
-                    "searchTerm": "Niall Ferguson",
-                    "gloss": "Spread common law and trade; Built railways and telegraphs.",
+                    "searchTerm": "Delhi Durbar",
+                    "gloss": "King George V enthroned in Delhi; Proclaimed British permanence.",
                     "children": [
                       {
                         "id": "kt3_5_s3_c1_t1",
                         "tier": 5,
-                        "label": "Spread common law and trade",
+                        "label": "King George V enthroned in Delhi",
                         "lessonIndex": 4,
                         "stageIndex": 4,
-                        "searchTerm": "Niall Ferguson",
-                        "gloss": "Spread common law and trade"
+                        "searchTerm": "King George V",
+                        "gloss": "King George V enthroned in Delhi"
                       },
                       {
                         "id": "kt3_5_s3_c1_t2",
                         "tier": 5,
-                        "label": "Built railways and telegraphs",
+                        "label": "Proclaimed British permanence",
                         "lessonIndex": 4,
                         "stageIndex": 4,
-                        "searchTerm": "Niall Ferguson",
-                        "gloss": "Built railways and telegraphs"
+                        "searchTerm": "Delhi Durbar",
+                        "gloss": "Proclaimed British permanence"
                       }
                     ]
                   },
                   {
                     "id": "kt3_5_s3_c2",
                     "tier": 4,
-                    "tag": "Debate",
-                    "label": "Pessimist Case (Shashi Tharoor)",
+                    "tag": "Resistance",
+                    "label": "1905 Swadeshi Cotton Boycotts",
                     "lessonIndex": 4,
                     "stageIndex": 4,
-                    "searchTerm": "Shashi Tharoor",
-                    "gloss": "Crushed weavers; drained taxes; Caused preventable mass famines.",
+                    "searchTerm": "Swadeshi",
+                    "gloss": "Burned British-woven cotton; Wore homespun Indian khadi.",
                     "children": [
                       {
                         "id": "kt3_5_s3_c2_t1",
                         "tier": 5,
-                        "label": "Crushed weavers; drained taxes",
+                        "label": "Burned British-woven cotton",
                         "lessonIndex": 4,
                         "stageIndex": 4,
-                        "searchTerm": "Shashi Tharoor",
-                        "gloss": "Crushed weavers; drained taxes"
+                        "searchTerm": "Lancashire",
+                        "gloss": "Burned British-woven cotton"
                       },
                       {
                         "id": "kt3_5_s3_c2_t2",
                         "tier": 5,
-                        "label": "Caused preventable mass famines",
+                        "label": "Wore homespun Indian khadi",
                         "lessonIndex": 4,
                         "stageIndex": 4,
-                        "searchTerm": "Shashi Tharoor",
-                        "gloss": "Caused preventable mass famines"
+                        "searchTerm": "khadi",
+                        "gloss": "Wore homespun Indian khadi"
                       }
                     ]
                   },
@@ -1628,29 +1628,29 @@
                     "id": "kt3_5_s3_c3",
                     "tier": 4,
                     "tag": "Significance",
-                    "label": "Weighing Modernisation vs Cost",
+                    "label": "Tilak & Congress Demand Swaraj",
                     "lessonIndex": 4,
                     "stageIndex": 4,
-                    "searchTerm": "legacy",
-                    "gloss": "Contrasts rail lines with famine; Drives ongoing empire debate.",
+                    "searchTerm": "Swaraj",
+                    "gloss": "Turned boycotts political; Organised self-rule push by 1914.",
                     "children": [
                       {
                         "id": "kt3_5_s3_c3_t1",
                         "tier": 5,
-                        "label": "Contrasts rail lines with famine",
+                        "label": "Turned boycotts political",
                         "lessonIndex": 4,
                         "stageIndex": 4,
-                        "searchTerm": "legacy",
-                        "gloss": "Contrasts rail lines with famine"
+                        "searchTerm": "Tilak",
+                        "gloss": "Turned boycotts political"
                       },
                       {
                         "id": "kt3_5_s3_c3_t2",
                         "tier": 5,
-                        "label": "Drives ongoing empire debate",
+                        "label": "Organised self-rule push by 1914",
                         "lessonIndex": 4,
                         "stageIndex": 4,
-                        "searchTerm": "legacy",
-                        "gloss": "Drives ongoing empire debate"
+                        "searchTerm": "Swaraj",
+                        "gloss": "Organised self-rule push by 1914"
                       }
                     ]
                   }

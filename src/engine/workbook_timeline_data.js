@@ -44,7 +44,7 @@ export const WORKBOOK_TIMELINE_DATA = {
       "lessonId": "lesson_2",
       "milestoneBadge": "Milestones 2 & 3 (1069–1086)",
       "date": "1069–1086",
-      "title": "Norman Subjugation & Domesday Survey",
+      "title": "Norman Control & Domesday Survey",
       "pageRef": "Workbook Centrefold • pp. 8–9",
       "desc": "William crushes Anglo-Saxon resistance by systematically burning crops, salting fields, and slaughtering livestock across Yorkshire, starving over 100,000 people while erecting 500 timber motte castles and commissioning the exhaustive Domesday tax audit.",
       "sketchPrompt": "Motte castle overlooking salted Yorkshire fields, or Domesday ledger before Portchester keep",
@@ -53,7 +53,7 @@ export const WORKBOOK_TIMELINE_DATA = {
         "🔥 Harrying famine",
         "📖 Domesday ledger"
       ],
-      "conceptTitle": "Norman Subjugation",
+      "conceptTitle": "Norman Control",
       "branches": [
         {
           "label": "",
@@ -68,7 +68,7 @@ export const WORKBOOK_TIMELINE_DATA = {
           "value": "1086 Domesday tax audit"
         }
       ],
-      "fullMissionText": "Milestones 2 & 3 (1069–1086): Choose (A) Creative Sketch: Motte castle overlooking salted Yorkshire fields, or Domesday ledger before Portchester keep [🏰 motte castle • 🔥 Harrying famine • 📖 Domesday ledger] • OR • (B) Mind Map: \"Norman Subjugation\" (Harrying of the North, 500 motte castles blitz, 1086 Domesday tax audit)"
+      "fullMissionText": "Milestones 2 & 3 (1069–1086): Choose (A) Creative Sketch: Motte castle overlooking salted Yorkshire fields, or Domesday ledger before Portchester keep [🏰 motte castle • 🔥 Harrying famine • 📖 Domesday ledger] • OR • (B) Mind Map: \"Norman Control\" (Harrying of the North, 500 motte castles blitz, 1086 Domesday tax audit)"
     },
     {
       "lessonIndex": 2,
@@ -455,7 +455,7 @@ export const WORKBOOK_TIMELINE_DATA = {
       "date": "1918 & 1919",
       "title": "The Hundred Days, Armistice & Versailles",
       "pageRef": "Workbook Centrefold • pp. 8–9",
-      "desc": "Allied combined-arms tactics breach the Hindenburg Line in the Hundred Days Offensive, forcing Germany to sign the Armistice in Foch’s railway carriage on 11 November 1918 before signing the punitive Treaty of Versailles.",
+      "desc": "Allied combined-arms tactics breach the Hindenburg Line in the Hundred Days Offensive, forcing Germany to sign the Armistice in Foch’s railway carriage on 11 November 1918 before signing the harsh Treaty of Versailles.",
       "sketchPrompt": "Foch’s railway carriage at 11:00 am, or signing the treaty under arched mirrors in the Hall of Mirrors",
       "sketchIdeas": [
         "🚂 railway carriage",
@@ -688,7 +688,7 @@ export const WORKBOOK_TIMELINE_DATA = {
       "date": "1857–1858",
       "title": "The 1857 Indian Rebellion & British Raj",
       "pageRef": "Workbook Centrefold • pp. 8–9",
-      "desc": "Enfield rifle cartridges greased with cow and pig fat trigger a massive military insurrection across northern India; Rani Lakshmibai leads the defense of Jhansi before Britain dissolves the East India Company to establish direct Crown rule.",
+      "desc": "Enfield rifle cartridges greased with cow and pig fat trigger a massive military uprising across northern India; Rani Lakshmibai leads the defence of Jhansi before Britain dissolves the East India Company to establish direct Crown rule.",
       "sketchPrompt": "Sepoy refusing to bite the greased cartridge, or Rani Lakshmibai on horseback with curved talwar sword",
       "sketchIdeas": [
         "🔫 Enfield cartridge",
@@ -835,7 +835,7 @@ export const WORKBOOK_TIMELINE_DATA = {
       "lessonId": "lesson_3",
       "milestoneBadge": "Milestones 4 & 5 (1939–1942)",
       "date": "1939–1942",
-      "title": "Ghettos, Starvation & Clandestine Defiance",
+      "title": "Ghettos, Starvation & Secret Defiance",
       "pageRef": "Workbook Centrefold • pp. 10–11",
       "desc": "Nazi authorities force hundreds of thousands of Jews into walled, overcrowded urban ghettos like Warsaw, where victims endure deliberate starvation while maintaining secret archives like Emanuel Ringelblum’s Oneg Shabbat.",
       "sketchPrompt": "Illustrate life and defiance behind the walls — e.g. a child smuggling a loaf of bread through a hole in a 10ft brick wall, or a sealed metal milk can buried beneath cobblestones hiding secret diaries",
@@ -891,7 +891,7 @@ export const WORKBOOK_TIMELINE_DATA = {
       "date": "1942–1944",
       "title": "Industrial Annihilation & Camp Resistance",
       "pageRef": "Workbook Centrefold • pp. 10–11",
-      "desc": "At the 1942 Wannsee Conference, the Nazi regime coordinates the industrial transport of millions to dedicated extermination camps; victims maintain clandestine resistance, culminating in the 1943 Warsaw Ghetto Uprising and camp revolts.",
+      "desc": "At the 1942 Wannsee Conference, the Nazi regime coordinates the industrial transport of millions to dedicated extermination camps; victims maintain secret underground resistance, culminating in the 1943 Warsaw Ghetto Uprising and camp revolts.",
       "sketchPrompt": "Capture industrial terror or defiant resistance — e.g. railway tracks narrowing into the ominous archway of Birkenau, or a raised fist breaking through barbed wire clutching a secret resistance leaflet",
       "sketchIdeas": [],
       "conceptTitle": "Death Camps & Resistance",
@@ -973,7 +973,7 @@ export const WORKBOOK_TIMELINE_DATA = {
       "milestoneBadge": "Milestones 1 & 4 (1600 & 1757)",
       "date": "1600 & 1757",
       "title": "The East India Company & The Diwani of Bengal",
-      "pageRef": "Workbook Centrefold • pp. 8–9",
+      "pageRef": "Workbook Centrefold • pp. 10–11",
       "desc": "Queen Elizabeth I charters the East India Company in 1600; following Robert Clive’s victory at Plassey in 1757, Emperor Shah Alam II grants the Company the Diwani, transforming a commercial merchant enterprise into a territorial tax-collecting empire.",
       "sketchPrompt": "East Indiaman merchant ship laden with spices, or Clive receiving the Diwani tax scroll from Shah Alam II",
       "sketchIdeas": [
@@ -1005,7 +1005,7 @@ export const WORKBOOK_TIMELINE_DATA = {
       "milestoneBadge": "Milestone 2 (1672)",
       "date": "1672",
       "title": "The Royal African Company & The Middle Passage",
-      "pageRef": "Workbook Centrefold • pp. 8–9",
+      "pageRef": "Workbook Centrefold • pp. 10–11",
       "desc": "King Charles II establishes the Royal African Company with a royal monopoly over the transatlantic trade in enslaved human beings, brutally forcibly transporting millions across the Middle Passage aboard horrific slave ships.",
       "sketchPrompt": "Royal African Company branding iron 'RAC' and slave ship Brookes deck cross-section",
       "sketchIdeas": [
@@ -1036,7 +1036,7 @@ export const WORKBOOK_TIMELINE_DATA = {
       "milestoneBadge": "Milestone 3 (1739)",
       "date": "1739",
       "title": "Plantation Slavery & Queen Nanny’s Maroon Resistance",
-      "pageRef": "Workbook Centrefold • pp. 8–9",
+      "pageRef": "Workbook Centrefold • pp. 10–11",
       "desc": "Enslaved Africans labour under terror on Caribbean sugar plantations; in the rugged Blue Mountains of Jamaica, Queen Nanny leads the Windward Maroons in a brilliant guerrilla campaign, forcing the British Crown to sign a 1739 sovereignty peace treaty.",
       "sketchPrompt": "Queen Nanny on a mountain ridge sounding the abeng horn with camouflaged warriors ambushing redcoats",
       "sketchIdeas": [
@@ -1067,7 +1067,7 @@ export const WORKBOOK_TIMELINE_DATA = {
       "milestoneBadge": "Milestones 5 & 6 (1765 & 1773)",
       "date": "1765 & 1773",
       "title": "Taxation Without Representation & The Boston Tea Party",
-      "pageRef": "Workbook Centrefold • pp. 8–9",
+      "pageRef": "Workbook Centrefold • pp. 10–11",
       "desc": "Parliament’s Stamp Act and tea duties spark fierce resistance among American colonists shouting \"No taxation without representation!\", culminating in the 1773 Boston Tea Party when the Sons of Liberty dump 342 chests of tea into the harbour.",
       "sketchPrompt": "Bostonians hanging a stamp tax collector effigy from the Liberty Tree, or Sons of Liberty dumping 342 tea chests into Boston harbour",
       "sketchIdeas": [
@@ -1100,7 +1100,7 @@ export const WORKBOOK_TIMELINE_DATA = {
       "milestoneBadge": "Milestones 7 & 8 (1776 & 1783)",
       "date": "1776 & 1783",
       "title": "The American Declaration of Independence & Black Loyalists",
-      "pageRef": "Workbook Centrefold • pp. 8–9",
+      "pageRef": "Workbook Centrefold • pp. 10–11",
       "desc": "Thomas Jefferson pens the 1776 Declaration of Independence proclaiming equality while owning enslaved labourers; thousands of enslaved people escape to British lines under Lord Dunmore’s proclamation, earning freedom as Black Loyalists.",
       "sketchPrompt": "Thomas Jefferson writing the Declaration of Independence while attended by an enslaved servant, or Black Loyalists boarding ships with Book of Negroes certificates",
       "sketchIdeas": [
@@ -1125,6 +1125,70 @@ export const WORKBOOK_TIMELINE_DATA = {
         }
       ],
       "fullMissionText": "Milestones 7 & 8 (1776 & 1783): Choose (A) Creative Sketch: Thomas Jefferson writing the Declaration of Independence while attended by an enslaved servant, or Black Loyalists boarding ships with Book of Negroes certificates [🪶 eagle quill • 📜 Declaration • 🚢 evacuation frigate • 📖 Book of Negroes] • OR • (B) Mind Map: \"American Independence & Black Loyalists\" (1776 Declaration moral paradox, 1781 Yorktown surrender, 1783 evacuation of 3,000 Black Loyalists to Nova Scotia)"
+    },
+    {
+      "lessonIndex": 5,
+      "lessonId": "lesson_6",
+      "milestoneBadge": "Milestone 9 (1791–1807)",
+      "date": "1791–1807",
+      "title": "Haitian Revolution, Sugar Boycott & 1807 Trade Ban",
+      "pageRef": "Workbook Centrefold • pp. 10–11",
+      "desc": "Toussaint Louverture’s Haitian Revolution (inflicting 40,000 British casualties), Olaudah Equiano’s 1789 memoir, and 300,000 sugar-boycotting British homes compel Parliament to ban slave ships in March 1807.",
+      "sketchPrompt": "Wedgwood medallion / broken ship chain beside Toussaint Louverture’s plumed bicorne",
+      "sketchIdeas": [
+        "⛓️ broken chain",
+        "🎩 Louverture bicorne",
+        "🍵 boycotted sugar bowl",
+        "📜 1807 Act"
+      ],
+      "conceptTitle": "Haiti, Boycotts & 1807 Ban",
+      "branches": [
+        {
+          "label": "",
+          "value": "1789 Equiano memoir & 300k sugar boycott"
+        },
+        {
+          "label": "",
+          "value": "1791–1804 Haitian Revolution"
+        },
+        {
+          "label": "",
+          "value": "1807 Slave Trade Act (700k still enslaved)"
+        }
+      ],
+      "fullMissionText": "Milestone 9 (1791–1807): Choose (A) Creative Sketch: Wedgwood medallion / broken ship chain beside Toussaint Louverture’s plumed bicorne [⛓️ broken chain • 🎩 Louverture bicorne • 🍵 boycotted sugar bowl • 📜 1807 Act] • OR • (B) Mind Map: \"Haiti, Boycotts & 1807 Ban\" (1789 Equiano memoir & 300k sugar boycott, 1791–1804 Haitian Revolution, 1807 Slave Trade Act)"
+    },
+    {
+      "lessonIndex": 6,
+      "lessonId": "lesson_7",
+      "milestoneBadge": "Milestone 10 (1831–1838)",
+      "date": "1831–1838",
+      "title": "Sam Sharpe’s Baptist War, £20m Payout & 1838 Freedom",
+      "pageRef": "Workbook Centrefold • pp. 10–11",
+      "desc": "Following Deacon Sam Sharpe’s 60,000-strong Jamaican Baptist War and 1.3m British petition signatures, the 1833 Act pays £20m to slaveholders and imposes Apprenticeship until full freedom on 1 August 1838.",
+      "sketchPrompt": "Jamaican chapel bell ringing at midnight on 1 August 1838 above buried shackles",
+      "sketchIdeas": [
+        "🔔 midnight chapel bell",
+        "📜 1.3m women's petition",
+        "⚖️ £20m ledger",
+        "🌅 1 August 1838 freedom"
+      ],
+      "conceptTitle": "Baptist War, £20m & 1838 Freedom",
+      "branches": [
+        {
+          "label": "",
+          "value": "1831–32 Sam Sharpe's 60,000 strike"
+        },
+        {
+          "label": "",
+          "value": "1833 £20m payout to 46,000 slaveholders"
+        },
+        {
+          "label": "",
+          "value": "1 August 1838 end of Apprenticeship"
+        }
+      ],
+      "fullMissionText": "Milestone 10 (1831–1838): Choose (A) Creative Sketch: Jamaican chapel bell ringing at midnight on 1 August 1838 above buried shackles [🔔 midnight chapel bell • 📜 1.3m women's petition • ⚖️ £20m ledger • 🌅 1 August 1838 freedom] • OR • (B) Mind Map: \"Baptist War, £20m & 1838 Freedom\" (1831–32 Sam Sharpe's 60,000 strike, 1833 £20m payout to 46,000 slaveholders, 1 August 1838 end of Apprenticeship)"
     }
   ],
   "industrialisation_and_empire": [
@@ -1662,7 +1726,7 @@ export const WORKBOOK_TIMELINE_DATA = {
         },
         {
           "label": "Palace Infrastructure",
-          "value": "Fishbourne Palace pressurized lead conduits"
+          "value": "Fishbourne Palace pressurised lead conduits"
         },
         {
           "label": "Public Hygiene",
@@ -1828,6 +1892,380 @@ export const WORKBOOK_TIMELINE_DATA = {
       "fullMissionText": "Turn to Centrefold • Pages 8–9. Complete the synoptic causal synthesis linking Science, Engineering, and Government Reform across 1800–1900."
     }
   ],
+  "american_west": [
+    {
+        "lessonIndex": 0,
+        "lessonId": "lesson_1",
+        "milestoneBadge": "KT 1.1 (c1835 – Honour & Raids)",
+        "date": "c1835 – Honour & Raids",
+        "title": "Indigenous Peoples of the Plains — Beliefs & Ways of Life",
+        "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+        "desc": "How did buffalo hunting, social structures, and spiritual beliefs sustain Indigenous nations on the Plains?",
+        "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Indigenous Peoples of the Plains — Beliefs & Ways of Life on your Centrefold Mind-Map Canvas",
+        "sketchIdeas": [
+            "📌 Nations, Bands & Council Leadership on the Plains",
+            "📌 Nomadic Mobility: The Tipi & the Travois",
+            "📌 Horses, Counting Coup & Attitudes to War and Property"
+        ],
+        "conceptTitle": "Indigenous Peoples of the Plains",
+        "branches": [
+            {
+                "label": "Catalyst",
+                "value": "Nations, Bands & Council Leadership on the Plains"
+            },
+            {
+                "label": "Turning Point",
+                "value": "Nomadic Mobility: The Tipi & the Travois"
+            },
+            {
+                "label": "Consequence",
+                "value": "Horses, Counting Coup & Attitudes to War and Property"
+            }
+        ],
+        "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Indigenous Peoples of the Plains — Beliefs & Ways of Life."
+    },
+    {
+        "lessonIndex": 1,
+        "lessonId": "lesson_2",
+        "milestoneBadge": "KT 1.2 (1836–45 – c1836–60)",
+        "date": "1836–45 – c1836–60",
+        "title": "Migration & Early Settlement, 1836–50",
+        "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+        "desc": "Why did pioneers risk the Oregon Trail, and why did Brigham Young’s Mormons succeed?",
+        "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Migration & Early Settlement, 1836–50 on your Centrefold Mind-Map Canvas",
+        "sketchIdeas": [
+            "📌 Push-Pull Factors, Manifest Destiny & the Oregon Trail",
+            "📌 Brigham Young & the Mormon Migration of 1846–47",
+            "📌 Development & Problems of Early Settlement on the Plains"
+        ],
+        "conceptTitle": "Migration & Early Settlement, 18",
+        "branches": [
+            {
+                "label": "Catalyst",
+                "value": "Push-Pull Factors, Manifest Destiny & the Oregon Trail"
+            },
+            {
+                "label": "Turning Point",
+                "value": "Brigham Young & the Mormon Migration of 1846–47"
+            },
+            {
+                "label": "Consequence",
+                "value": "Development & Problems of Early Settlement on the Plains"
+            }
+        ],
+        "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Migration & Early Settlement, 1836–50."
+    },
+    {
+        "lessonIndex": 2,
+        "lessonId": "lesson_3",
+        "milestoneBadge": "KT 1.3 (1849–52 – By 1861–62)",
+        "date": "1849–52 – By 1861–62",
+        "title": "Early Settlement Problems & Frontier Lawlessness",
+        "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+        "desc": "Why was early Plains farming so hard, and why were mining camps so lawless?",
+        "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Early Settlement Problems & Frontier Lawlessness on your Centrefold Mind-Map Canvas",
+        "sketchIdeas": [
+            "📌 Boomtown Growth, Claim Jumping & Camp Violence",
+            "📌 Road Agents, Express Gold Shipments & Miners’ Courts",
+            "📌 Telegraph Links & the Limits of Early Frontier Justice"
+        ],
+        "conceptTitle": "Early Settlement Problems & Fron",
+        "branches": [
+            {
+                "label": "Catalyst",
+                "value": "Boomtown Growth, Claim Jumping & Camp Violence"
+            },
+            {
+                "label": "Turning Point",
+                "value": "Road Agents, Express Gold Shipments & Miners’ Courts"
+            },
+            {
+                "label": "Consequence",
+                "value": "Telegraph Links & the Limits of Early Frontier Justice"
+            }
+        ],
+        "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Early Settlement Problems & Frontier Lawlessness."
+    },
+    {
+        "lessonIndex": 3,
+        "lessonId": "lesson_4",
+        "milestoneBadge": "KT 1.4 (1834–48 – 1851–59)",
+        "date": "1834–48 – 1851–59",
+        "title": "US Policy, the Permanent Indian Frontier & the 1851 Treaties",
+        "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+        "desc": "Why did mass migration break the Permanent Indian Frontier and destabilise the 1851 treaties?",
+        "sketchPrompt": "Branch out Causes, Key Actors & Consequences for US Policy, the Permanent Indian Frontier & the 1851 Treaties on your Centrefold Mind-Map Canvas",
+        "sketchIdeas": [
+            "📌 The 1834 Permanent Indian Frontier & Contradictory US Policy",
+            "📌 The Indian Appropriations Act (February 1851)",
+            "📌 Broken Promises & Why the 1851 Settlement Unravelled"
+        ],
+        "conceptTitle": "US Policy, the Permanent Indian ",
+        "branches": [
+            {
+                "label": "Catalyst",
+                "value": "The 1834 Permanent Indian Frontier & Contradictory US Policy"
+            },
+            {
+                "label": "Turning Point",
+                "value": "The Indian Appropriations Act (February 1851)"
+            },
+            {
+                "label": "Consequence",
+                "value": "Broken Promises & Why the 1851 Settlement Unravelled"
+            }
+        ],
+        "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for US Policy, the Permanent Indian Frontier & the 1851 Treaties."
+    },
+    {
+        "lessonIndex": 4,
+        "lessonId": "lesson_5",
+        "milestoneBadge": "KT 2.1 (1862–69 – By 1876)",
+        "date": "1862–69 – By 1876",
+        "title": "Railroads, the 1862 Homestead Act & Farming Solutions",
+        "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+        "desc": "How far did the 1862 Acts, railroads, and new technology solve homesteaders’ problems?",
+        "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Railroads, the 1862 Homestead Act & Farming Solutions on your Centrefold Mind-Map Canvas",
+        "sketchIdeas": [
+            "📌 The Pacific Railroad Act (1862) & Promontory Summit (1869)",
+            "📌 Living on the Plains & the Timber Culture Act (1873)",
+            "📌 How Railroads & Homesteads Reshaped the Plains by 1876"
+        ],
+        "conceptTitle": "Railroads, the 1862 Homestead Ac",
+        "branches": [
+            {
+                "label": "Catalyst",
+                "value": "The Pacific Railroad Act (1862) & Promontory Summit (1869)"
+            },
+            {
+                "label": "Turning Point",
+                "value": "Living on the Plains & the Timber Culture Act (1873)"
+            },
+            {
+                "label": "Consequence",
+                "value": "How Railroads & Homesteads Reshaped the Plains by 1876"
+            }
+        ],
+        "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Railroads, the 1862 Homestead Act & Farming Solutions."
+    },
+    {
+        "lessonIndex": 5,
+        "lessonId": "lesson_6",
+        "milestoneBadge": "KT 2.2 (1865–66 – 1870–76)",
+        "date": "1865–66 – 1870–76",
+        "title": "Growth of Ranching, Cowboys & Cattle Barons",
+        "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+        "desc": "How did railroads, Abilene, and open-range ranching transform cowboys and the cattle industry?",
+        "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Growth of Ranching, Cowboys & Cattle Barons on your Centrefold Mind-Map Canvas",
+        "sketchIdeas": [
+            "📌 Post-Civil War Texas Longhorns & the Texas Fever Quarantine",
+            "📌 John Iliff & Open-Range Ranching on the Great Plains",
+            "📌 Growing Friction: Relations Between Ranchers and Homesteaders"
+        ],
+        "conceptTitle": "Growth of Ranching, Cowboys & Ca",
+        "branches": [
+            {
+                "label": "Catalyst",
+                "value": "Post-Civil War Texas Longhorns & the Texas Fever Quarantine"
+            },
+            {
+                "label": "Turning Point",
+                "value": "John Iliff & Open-Range Ranching on the Great Plains"
+            },
+            {
+                "label": "Consequence",
+                "value": "Growing Friction: Relations Between Ranchers and Homesteaders"
+            }
+        ],
+        "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Growth of Ranching, Cowboys & Cattle Barons."
+    },
+    {
+        "lessonIndex": 6,
+        "lessonId": "lesson_7",
+        "milestoneBadge": "KT 2.3 (1866–72 – By 1876)",
+        "date": "1866–72 – By 1876",
+        "title": "Law & Order in Cow Towns & Railroad Settlements",
+        "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+        "desc": "How effectively did marshals, gun bans, and federal courts tame cow towns by 1876?",
+        "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Law & Order in Cow Towns & Railroad Settlements on your Centrefold Mind-Map Canvas",
+        "sketchIdeas": [
+            "📌 \"Hell on Wheels\" Railroad Camps & Booming Kansas Cow Towns",
+            "📌 Train Robbers & the Rise of the Pinkerton Detective Agency",
+            "📌 Settled Families, Voter Pressure & Why Violence Still Flared"
+        ],
+        "conceptTitle": "Law & Order in Cow Towns & Railr",
+        "branches": [
+            {
+                "label": "Catalyst",
+                "value": "\"Hell on Wheels\" Railroad Camps & Booming Kansas Cow Towns"
+            },
+            {
+                "label": "Turning Point",
+                "value": "Train Robbers & the Rise of the Pinkerton Detective Agency"
+            },
+            {
+                "label": "Consequence",
+                "value": "Settled Families, Voter Pressure & Why Violence Still Flared"
+            }
+        ],
+        "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Law & Order in Cow Towns & Railroad Settlements."
+    },
+    {
+        "lessonIndex": 7,
+        "lessonId": "lesson_8",
+        "milestoneBadge": "KT 2.4 (1862–75 – 1869–75)",
+        "date": "1862–75 – 1869–75",
+        "title": "Plains Wars & Changing Indigenous Lives, 1862–75",
+        "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+        "desc": "Why did broken treaties and gold rushes trigger Plains wars between 1862 and 1875?",
+        "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Plains Wars & Changing Indigenous Lives, 1862–75 on your Centrefold Mind-Map Canvas",
+        "sketchIdeas": [
+            "📌 Railroads, Cattle & Gold Prospecting Disrupt Plains Life",
+            "📌 Colorado Gold & the Sand Creek Massacre (29 November 1864)",
+            "📌 Grant’s Peace Policy (1869) & the 1874 Black Hills Gold Breach"
+        ],
+        "conceptTitle": "Plains Wars & Changing Indigenou",
+        "branches": [
+            {
+                "label": "Catalyst",
+                "value": "Railroads, Cattle & Gold Prospecting Disrupt Plains Life"
+            },
+            {
+                "label": "Turning Point",
+                "value": "Colorado Gold & the Sand Creek Massacre (29 November 1864)"
+            },
+            {
+                "label": "Consequence",
+                "value": "Grant’s Peace Policy (1869) & the 1874 Black Hills Gold Breach"
+            }
+        ],
+        "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Plains Wars & Changing Indigenous Lives, 1862–75."
+    },
+    {
+        "lessonIndex": 8,
+        "lessonId": "lesson_9",
+        "milestoneBadge": "KT 3.1 (1876–90 – 1889–93)",
+        "date": "1876–90 – 1889–93",
+        "title": "Farming Technology, the 1886–87 Winter & Exodusters",
+        "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+        "desc": "Why did the open range end while dry farming, Exodusters, and Oklahoma closed the frontier?",
+        "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Farming Technology, the 1886–87 Winter & Exodusters on your Centrefold Mind-Map Canvas",
+        "sketchIdeas": [
+            "📌 Mass-Produced Farm Technology & New Methods After 1876",
+            "📌 Smaller Fenced Ranches & Changing Ranching Practices",
+            "📌 The Oklahoma Land Rush (1889–93) & Closure of the Frontier"
+        ],
+        "conceptTitle": "Farming Technology, the 1886–87 ",
+        "branches": [
+            {
+                "label": "Catalyst",
+                "value": "Mass-Produced Farm Technology & New Methods After 1876"
+            },
+            {
+                "label": "Turning Point",
+                "value": "Smaller Fenced Ranches & Changing Ranching Practices"
+            },
+            {
+                "label": "Consequence",
+                "value": "The Oklahoma Land Rush (1889–93) & Closure of the Frontier"
+            }
+        ],
+        "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Farming Technology, the 1886–87 Winter & Exodusters."
+    },
+    {
+        "lessonIndex": 9,
+        "lessonId": "lesson_10",
+        "milestoneBadge": "KT 3.2 (1878–81 – 1892–95)",
+        "date": "1878–81 – 1892–95",
+        "title": "Sheriffs, Billy the Kid, OK Corral & the Johnson County War",
+        "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+        "desc": "Why did rivalries between cattle barons and small settlers spark Tombstone and Johnson County violence?",
+        "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Sheriffs, Billy the Kid, OK Corral & the Johnson County War on your Centrefold Mind-Map Canvas",
+        "sketchIdeas": [
+            "📌 Billy the Kid & the Lincoln County War (1878–81)",
+            "📌 Causes of the Johnson County War in Wyoming (1889–92)",
+            "📌 Bought Acquittals & Public Turning Against Vigilante Violence"
+        ],
+        "conceptTitle": "Sheriffs, Billy the Kid, OK Corr",
+        "branches": [
+            {
+                "label": "Catalyst",
+                "value": "Billy the Kid & the Lincoln County War (1878–81)"
+            },
+            {
+                "label": "Turning Point",
+                "value": "Causes of the Johnson County War in Wyoming (1889–92)"
+            },
+            {
+                "label": "Consequence",
+                "value": "Bought Acquittals & Public Turning Against Vigilante Violence"
+            }
+        ],
+        "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Sheriffs, Billy the Kid, OK Corral & the Johnson County War."
+    },
+    {
+        "lessonIndex": 10,
+        "lessonId": "lesson_11",
+        "milestoneBadge": "KT 3.3 (Jan–June 1876 – 29 Dec 1890)",
+        "date": "Jan–June 1876 – 29 Dec 1890",
+        "title": "Little Bighorn (1876), the Ghost Dance & Wounded Knee (1890)",
+        "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+        "desc": "How did victory at the Little Bighorn in 1876 lead to Wounded Knee by 1890?",
+        "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Little Bighorn (1876), the Ghost Dance & Wounded Knee (1890) on your Centrefold Mind-Map Canvas",
+        "sketchIdeas": [
+            "📌 The 1876 Campaign & Battle of the Rosebud (17 June 1876)",
+            "📌 The Impact of Little Bighorn: Winter War & Seizure of Pahá Sápa",
+            "📌 Čhaŋkpé Ópi: The Wounded Knee Massacre (29 December 1890)"
+        ],
+        "conceptTitle": "Little Bighorn (1876), the Ghost",
+        "branches": [
+            {
+                "label": "Catalyst",
+                "value": "The 1876 Campaign & Battle of the Rosebud (17 June 1876)"
+            },
+            {
+                "label": "Turning Point",
+                "value": "The Impact of Little Bighorn: Winter War & Seizure of Pahá Sápa"
+            },
+            {
+                "label": "Consequence",
+                "value": "Čhaŋkpé Ópi: The Wounded Knee Massacre (29 December 1890)"
+            }
+        ],
+        "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Little Bighorn (1876), the Ghost Dance & Wounded Knee (1890)."
+    },
+    {
+        "lessonIndex": 11,
+        "lessonId": "lesson_12",
+        "milestoneBadge": "KT 3.4 (1871–83 – By 1895)",
+        "date": "1871–83 – By 1895",
+        "title": "Extermination of the Buffalo, Reservations & the Dawes Act (1887)",
+        "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+        "desc": "How did buffalo extermination, reservations, and the 1887 Dawes Act destroy Plains independence?",
+        "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Extermination of the Buffalo, Reservations & the Dawes Act (1887) on your Centrefold Mind-Map Canvas",
+        "sketchIdeas": [
+            "📌 Industrial Hunting & Extermination of the Buffalo (1871–83)",
+            "📌 Banning Spiritual Ceremonies & Off-Reservation Boarding Schools",
+            "📌 By 1895: Dispossession, Survival & Cultural Resilience"
+        ],
+        "conceptTitle": "Extermination of the Buffalo, Re",
+        "branches": [
+            {
+                "label": "Catalyst",
+                "value": "Industrial Hunting & Extermination of the Buffalo (1871–83)"
+            },
+            {
+                "label": "Turning Point",
+                "value": "Banning Spiritual Ceremonies & Off-Reservation Boarding Schools"
+            },
+            {
+                "label": "Consequence",
+                "value": "By 1895: Dispossession, Survival & Cultural Resilience"
+            }
+        ],
+        "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Extermination of the Buffalo, Reservations & the Dawes Act (1887)."
+    }
+],
   "gcse_cold_war": [
       {
           "lessonIndex": 0,
@@ -2524,7 +2962,7 @@ export const WORKBOOK_TIMELINE_DATA = {
       "desc": "Israel’s 1982 invasion of Lebanon expels the PLO to Tunis amid the Sabra and Shatila massacre; in December 1987 the grassroots First Intifada erupts, leading to Arafat’s 1988 Geneva renunciation of terrorism.",
       "sketchPrompt": "Sketch Palestinian youth facing an Israeli tank and Arafat Geneva speech",
       "sketchIdeas": [
-        "🪨 Palestinian stone-thrower facing armored vehicle",
+        "🪨 Palestinian stone-thrower facing armoured vehicle",
         "🎙️ Arafat at UN General Assembly in Geneva",
         "📜 Renunciation of terrorism charter"
       ],
@@ -2927,7 +3365,7 @@ export const WORKBOOK_TIMELINE_DATA = {
       "title": "KT2.2: The Munich Putsch and the Lean Years, 1923–1929",
       "pageRef": "Workbook Pages 2–3 • Living Timeline",
       "desc": "Hitler hijacks Kahr's meeting and marches on Munich; police fire kills 16 Nazis and the coup collapses.",
-      "sketchPrompt": "2). In the drawing box, sketch Hitler in his Landsberg cell dictating Mein Kampf alongside a ballot box. Annotate why Hitler abandoned violent armed coups in favor of democratic elections.",
+      "sketchPrompt": "2). In the drawing box, sketch Hitler in his Landsberg cell dictating Mein Kampf alongside a ballot box. Annotate why Hitler abandoned violent armed coups in favour of democratic elections.",
       "sketchIdeas": [
         "2). In the drawing box, sketch Hitler in his Landsberg cell dictating Mein Kampf",
         "a ballot box.",
@@ -2948,7 +3386,7 @@ export const WORKBOOK_TIMELINE_DATA = {
           "value": "The Munich Beer Hall Putsch"
         }
       ],
-      "fullMissionText": "Turn to Pages 2–3 (Key Topic 2.2). In the drawing box, sketch Hitler in his Landsberg cell dictating Mein Kampf alongside a ballot box. Annotate why Hitler abandoned violent armed coups in favor of democratic elections."
+      "fullMissionText": "Turn to Pages 2–3 (Key Topic 2.2). In the drawing box, sketch Hitler in his Landsberg cell dictating Mein Kampf alongside a ballot box. Annotate why Hitler abandoned violent armed coups in favour of democratic elections."
     },
     {
       "lessonIndex": 6,
@@ -3158,7 +3596,7 @@ export const WORKBOOK_TIMELINE_DATA = {
         },
         {
           "label": "Core Mechanism",
-          "value": "Policies Towards Women: views on women and family; marriage laws and loans (1933); Mother’s Cross; Lebensborn; changes in employment (1933–37) and rearmament labor reversal (1937–39)."
+          "value": "Policies Towards Women: views on women and family; marriage laws and loans (1933); Mother’s Cross; Lebensborn; changes in employment (1933–37) and rearmament labour reversal (1937–39)."
         },
         {
           "label": "Key Consequence",
@@ -3175,9 +3613,9 @@ export const WORKBOOK_TIMELINE_DATA = {
       "title": "KT4.2: Nazi Policies Towards the Young",
       "pageRef": "Workbook Pages 2–3 • Living Timeline",
       "desc": "Jewish and anti-Nazi teachers sacked; all educators join the National Socialist Teachers' League (*NSLB*).",
-      "sketchPrompt": "2). In the drawing box, sketch a Hitler Youth boy practicing rifle shooting alongside a school mathematics textbook showing bombing trajectory calculations. Annotate how education was completely militarized.",
+      "sketchPrompt": "2). In the drawing box, sketch a Hitler Youth boy practising rifle shooting alongside a school mathematics textbook showing bombing trajectory calculations. Annotate how education was completely militarised.",
       "sketchIdeas": [
-        "2). In the drawing box, sketch a Hitler Youth boy practicing rifle shooting",
+        "2). In the drawing box, sketch a Hitler Youth boy practising rifle shooting",
         "a school mathematics textbook showing bombing traject",
         "y calculations."
       ],
@@ -3196,7 +3634,7 @@ export const WORKBOOK_TIMELINE_DATA = {
           "value": "Civil Service Law Purges Staff"
         }
       ],
-      "fullMissionText": "Turn to Pages 2–3 (Key Topic 4.2). In the drawing box, sketch a Hitler Youth boy practicing rifle shooting alongside a school mathematics textbook showing bombing trajectory calculations. Annotate how education was completely militarized."
+      "fullMissionText": "Turn to Pages 2–3 (Key Topic 4.2). In the drawing box, sketch a Hitler Youth boy practising rifle shooting alongside a school mathematics textbook showing bombing trajectory calculations. Annotate how education was completely militarised."
     },
     {
       "lessonIndex": 14,
@@ -3983,7 +4421,7 @@ export const WORKBOOK_TIMELINE_DATA = {
       "date": "1854",
       "title": "KT3.3: Improvements in Hospital Care: Florence Nightingale, Mary Seacole & The Sanitary Revolution (1854–1863)",
       "pageRef": "Workbook Pages 2–3 • Living Timeline",
-      "desc": "In the first half of the nineteenth century, British hospitals were squalid, dangerous institutions. Rather than centers of cure, municipal voluntary hospitals and poor law infirmaries were regarded by the working classes as \"death houses\" ...",
+      "desc": "In the first half of the nineteenth century, British hospitals were squalid, dangerous institutions. Rather than centres of cure, municipal voluntary hospitals and poor law infirmaries were regarded by the working classes as \"death houses\" ...",
       "sketchPrompt": "In the sketchpad frame, sketch Nightingale’s pavilion ward with facing cross-ventilation windows and her famous 1858 Polar Area Coxcomb chart proving sanitary reform saved lives!",
       "sketchIdeas": [
         "Nightingale’s pavilion ward with facing cross-ventilation windows and her famous 1858 Polar Area Coxcomb chart proving sanitary reform saved lives!"
@@ -4041,7 +4479,7 @@ export const WORKBOOK_TIMELINE_DATA = {
       "date": "1875",
       "title": "KT3.5: Public Health & Cholera: John Snow, The Broad Street Pump & The 1875 Public Health Act (1854–1875)",
       "pageRef": "Workbook Pages 2–3 • Living Timeline",
-      "desc": "During the rapid industrialization of the early nineteenth century, British cities expanded at terrifying speed. Millions of rural laborers migrated into factory towns like Manchester, Leeds, and London, crammed into unpaved, back-to-back s...",
+      "desc": "During the rapid industrialisation of the early nineteenth century, British cities expanded at terrifying speed. Millions of rural labourers migrated into factory towns like Manchester, Leeds, and London, crammed into unpaved, back-to-back s...",
       "sketchPrompt": "In the sketchpad frame, sketch the removed Broad Street pump handle and Bazalgette’s massive underground sewer arches. Annotate the death of laissez-faire with the compulsory 1875 Public Health Act!",
       "sketchIdeas": [
         "the removed Broad Street pump handle and Bazalgette’s massive underground sewer arches. Annotate the death of laissez-faire with the compulsory 1875 Public Health Act!"
@@ -4099,7 +4537,7 @@ export const WORKBOOK_TIMELINE_DATA = {
       "date": "1900",
       "title": "KT4.2: Lifestyle Factors & The Technological Revolution in Diagnosis (c.1900–present)",
       "pageRef": "Workbook Pages 2–3 • Living Timeline",
-      "desc": "In 1895, physician diagnostics remained trapped on the exterior of the living body: doctors tapped chests, smelled urine, and took pulses, but could only discover internal fractures, bullets, or tumors through agonizing exploratory knife su...",
+      "desc": "In 1895, physician diagnostics remained trapped on the exterior of the living body: doctors tapped chests, smelled urine, and took pulses, but could only discover internal fractures, bullets, or tumours through agonising exploratory knife su...",
       "sketchPrompt": "2). In the drawing box, sketch Bertha Röntgen’s hand X-ray and Godfrey Hounsfield’s circular CT scanner. Annotate how scanning permanently ended blind exploratory surgery!",
       "sketchIdeas": [
         "Turn to Pages 2–3 (Key Topic 4.2). In the drawing box, sketch Bertha Röntgen’s hand X-ray and Godfrey Hounsfield’s circular CT scanner. Annotate how scanning permanently ended blind exploratory surgery!"
@@ -4128,7 +4566,7 @@ export const WORKBOOK_TIMELINE_DATA = {
       "date": "1909",
       "title": "KT4.3: The Search for Magic Bullets, High-Tech Treatments & The Birth of the NHS (1909–1948)",
       "pageRef": "Workbook Pages 2–3 • Living Timeline",
-      "desc": "By the opening decade of the twentieth century, bacteriology had successfully unmasked the microbial culprits behind tuberculosis, cholera, and diphtheria. Yet physicians found themselves crippled by an agonizing limitation known as the *Di...",
+      "desc": "By the opening decade of the twentieth century, bacteriology had successfully unmasked the microbial culprits behind tuberculosis, cholera, and diphtheria. Yet physicians found themselves crippled by an agonising limitation known as the *Di...",
       "sketchPrompt": "3). In the drawing box, sketch Ehrlich’s test tube of Salvarsan 606 and the 1948 NHS information leaflet. Annotate how free healthcare abolished medical poverty!",
       "sketchIdeas": [
         "Turn to Pages 2–3 (Key Topic 4.3). In the drawing box, sketch Ehrlich’s test tube of Salvarsan 606",
@@ -4158,7 +4596,7 @@ export const WORKBOOK_TIMELINE_DATA = {
       "date": "1928",
       "title": "KT4.4: Case Study 1: The Antibiotic Revolution: Fleming, Florey & Chain and Penicillin (1928–1945)",
       "pageRef": "Workbook Pages 2–3 • Living Timeline",
-      "desc": "During the First World War, Scottish bacteriologist Alexander Fleming witnessed thousands of soldiers die from wound sepsis in French military hospitals. Fleming recognized that standard chemical antiseptics like carbolic acid did more harm...",
+      "desc": "During the First World War, Scottish bacteriologist Alexander Fleming witnessed thousands of soldiers die from wound sepsis in French military hospitals. Fleming recognised that standard chemical antiseptics like carbolic acid did more harm...",
       "sketchPrompt": "4). In the drawing box, sketch Fleming’s contaminated petri dish and an American 10,000-gallon deep-tank vat. Annotate how penicillin saved Allied troops on D-Day!",
       "sketchIdeas": [
         "Turn to Pages 2–3 (Key Topic 4.4). In the drawing box, sketch Fleming’s contaminated petri dish and an American 10,000-gallon deep-tank vat. Annotate how penicillin saved Allied troops on D-Day!"
@@ -4216,7 +4654,7 @@ export const WORKBOOK_TIMELINE_DATA = {
       "date": "1914",
       "title": "KT5.1: The Theatre of War: The British Sector, Trench Geography & Battles (1914–1918)",
       "pageRef": "Workbook Pages 2–3 • Living Timeline",
-      "desc": "In August 1914, the British Expeditionary Force (BEF) deployed to France expecting a war of rapid movement, sweeping cavalry maneuvers, and decisive open-field engagements. However, the lethal reality of modern industrialized firepower imme...",
+      "desc": "In August 1914, the British Expeditionary Force (BEF) deployed to France expecting a war of rapid movement, sweeping cavalry manoeuvres, and decisive open-field engagements. However, the lethal reality of modern industrialised firepower imme...",
       "sketchPrompt": "Sketch and annotate the zig-zag traverse pattern and low-lying Ypres water table.",
       "sketchIdeas": [
         "🩺 Diagnostic symbol",

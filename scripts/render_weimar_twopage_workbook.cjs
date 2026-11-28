@@ -44,6 +44,15 @@ const { WEIMAR_SECTION_B } = require('./components/weimar_section_b_data.cjs');
 
 const ROOT_DIR = path.join(__dirname, '..');
 
+function esc(s) {
+  return String(s ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
 function generateQrSvg(url) {
   const qr = QRCode.create(url, { margin: 1 });
   const size = qr.modules.size;
@@ -114,15 +123,23 @@ function renderFooterStrip(pageNum, text, totalPages = 20) {
 function renderSpinePage(cfg, pageNum, quip) {
   const isEven = pageNum % 2 === 0;
   const pageClass = isEven ? 'verso-page' : 'recto-page';
-  const { keyTopicBadge, enquiryQuestion, stages } = cfg;
+  const { keyTopicBadge, enquiryQuestion, stages, spineMode } = cfg;
+  const isThematic = spineMode === 'thematic';
 
   const stagesHtml = stages
     .map((st, sIdx) => {
       const stageNum = st.step || sIdx + 1;
       const questionText = (st.questionHeading || st.focusClue || st.title || '').replace(/^\[[\d\.]+\]\s*/, '').trim();
-      const stageDate = st.dates || st.date || '';
+      const stageDate = isThematic
+        ? st.theme || st.dates || st.date || ''
+        : st.dates || st.date || '';
       const combinedLen = questionText.length + String(stageDate).length;
       const qFontSize = combinedLen > 105 ? '7.8pt' : combinedLen > 95 ? '8.2pt' : combinedLen > 85 ? '8.5pt' : '8.8pt';
+      const badgeHtml = stageDate
+        ? isThematic
+          ? `<span style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 800; color: #000000; background: #f4f4f5; border: 1.2px solid #000000; padding: 0.5px 5px; border-radius: 2px; text-transform: uppercase; white-space: nowrap; flex-shrink: 0;">${esc(stageDate)}</span><span style="color: #000000; font-size: 8.5pt; font-weight: 900; flex-shrink: 0;">&bull;</span>`
+          : `<span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">${esc(stageDate)}</span><span style="color: #000000; font-size: 8.5pt; font-weight: 900; flex-shrink: 0;">&bull;</span>`
+        : '';
 
       return `
         <!-- STAGE ${stageNum} CONTAINER -->
@@ -134,7 +151,7 @@ function renderSpinePage(cfg, pageNum, quip) {
               <span style="background: #ffffff; color: #000000; border: 1.4px solid #000000; font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; padding: 0.5px 5.5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">
                 ${stageNum}
               </span>
-              ${stageDate ? `<span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">${stageDate}</span><span style="color: #000000; font-size: 8.5pt; font-weight: 900; flex-shrink: 0;">&bull;</span>` : ''}
+              ${badgeHtml}
               <span class="stage-question-text" data-base-size="${qFontSize}" style="font-family: 'Playfair Display', serif; font-size: ${qFontSize}; font-weight: 900; color: #000000; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
                 ${questionText}
               </span>
@@ -165,7 +182,7 @@ function renderSpinePage(cfg, pageNum, quip) {
         <div style="flex: 1; min-width: 0;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1px;">
             <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; background: #ffffff; color: #000000; border: 1.5px solid #000000; padding: 1.5px 7px; border-radius: 2px;">
-              ${keyTopicBadge} &bull; LESSON NOTEBOOK
+              ${keyTopicBadge} &bull; ${isThematic ? `${stages.length}-STAGE ENQUIRY ROADMAP` : 'LESSON NOTEBOOK'}
             </span>
             <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; color: #000000;">
               EDEXCEL GCSE (9–1) HISTORY &bull; PAPER 3 (1HI0/31)
@@ -1636,17 +1653,17 @@ function buildWeimarKeyTopicWorkbook(ktId) {
           rightCue: 'KdF Leisure &amp; VW Car Scheme ▸',
         },
         {
-          date: '1933–39',
-          title: 'Minorities &amp; Forced Sterilisation',
+          date: '1933',
+          title: 'Shop Boycott &amp; Forced Sterilisation',
           kt: 'KT 4.4',
-          leftCue: '◂ Eugenics &amp; Sterilisation',
-          rightCue: 'Roma, Gay Men &amp; Disabled ▸',
+          leftCue: '◂ April 1933 Boycott &amp; Purges',
+          rightCue: '1933 Sterilisation Law ▸',
         },
         {
           date: '1933–35',
-          title: 'Shop Boycott &amp; Nuremberg Laws',
+          title: 'Minorities &amp; Nuremberg Race Laws',
           kt: 'KT 4.4',
-          leftCue: '◂ April 1933 Boycott &amp; Bans',
+          leftCue: '◂ Roma, Gay Men &amp; Disabled',
           rightCue: 'Citizenship &amp; Marriage Ban ▸',
         },
         {

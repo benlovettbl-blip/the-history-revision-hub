@@ -46,7 +46,7 @@ export const MONARCHY_RELIGION_POWER_STANDOFFS = {
       name: "Sir Francis Drake & Lord Howard of Effingham",
       title: "English Sea Dogs: Long-Range Guns & Fireship Tactics",
       objective: "Argue that English naval superiority (nimble race-built galleons, long-range culverin cannon, and the Calais fireships) completely defeated the Spanish invasion plan.",
-      starter: "&ldquo;Our race-built galleons and devastating broadsides smashed your rigid crescent formation at Gravelines, proving God favors our Protestant navy because...&rdquo;",
+      starter: "&ldquo;Our race-built galleons and devastating broadsides smashed your rigid crescent formation at Gravelines, proving God favours our Protestant navy because...&rdquo;",
       keyTerms: ["Race-Built Galleons", "Long-Range Culverins", "Calais Fireships", "Battle of Gravelines"]
     },
     roleB: {
@@ -70,7 +70,7 @@ export const MONARCHY_RELIGION_POWER_STANDOFFS = {
     roleB: {
       name: "King Charles I (The King in White)",
       title: "The Divine Right of Kings & Lawful Monarchy",
-      objective: "Refuse to recognize the court's authority, arguing an anointed king holds power directly from God and that an illegal military tribunal destroys all English law and liberty.",
+      objective: "Refuse to recognise the court's authority, arguing an anointed king holds power directly from God and that an illegal military tribunal destroys all English law and liberty.",
       starter: "&ldquo;I am your lawful king; by what power am I called hither? No court on earth has divine authority to judge God's anointed monarch because...&rdquo;",
       keyTerms: ["Divine Right of Kings", "Refusal to Plead", "Illegal Court", "Martyr for English Liberty"]
     }

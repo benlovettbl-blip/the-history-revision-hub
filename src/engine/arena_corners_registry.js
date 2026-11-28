@@ -15,6 +15,7 @@
 
 import { CME_NEW_CORNERS } from './arena_corners/cme_new.js';
 import { GCSE_COLD_WAR_CORNERS } from './arena_corners/gcse_cold_war.js';
+import { AMERICAN_WEST_CORNERS } from './arena_corners/american_west.js';
 import { THE_SHOAH_CORNERS } from './arena_corners/the_shoah.js';
 import { COLD_WAR_CORNERS } from './arena_corners/cold_war.js';
 import { WEIMAR_NAZI_GERMANY_CORNERS } from './arena_corners/weimar_nazi_germany.js';
@@ -43,10 +44,15 @@ import { KS2_CRIME_AND_PUNISHMENT_CORNERS } from './arena_corners/ks2_crime_and_
 import { KS2_KINGDOM_OF_BENIN_CORNERS } from './arena_corners/ks2_kingdom_of_benin.js';
 import { KS2_VICTORIAN_BRITAIN_CORNERS } from './arena_corners/ks2_victorian_britain.js';
 import { KS2_LOCAL_HISTORY_DETECTIVE_CORNERS } from './arena_corners/ks2_local_history_detective.js';
+import { OCR_PERSIAN_EMPIRE_CORNERS } from './arena_corners/ocr_persian_empire.js';
+import { OCR_ALEXANDER_CORNERS } from './arena_corners/ocr_alexander.js';
+import { OCR_FOUNDATIONS_OF_ROME_CORNERS } from './arena_corners/ocr_foundations_of_rome.js';
+import { OCR_CLEOPATRA_CORNERS } from './arena_corners/ocr_cleopatra.js';
 
 export const ARENA_CORNERS_REGISTRY = {
   cme_new: CME_NEW_CORNERS,
   gcse_cold_war: GCSE_COLD_WAR_CORNERS,
+  american_west: AMERICAN_WEST_CORNERS,
   the_shoah: THE_SHOAH_CORNERS,
   cold_war: COLD_WAR_CORNERS,
   weimar_nazi_germany: WEIMAR_NAZI_GERMANY_CORNERS,
@@ -75,6 +81,10 @@ export const ARENA_CORNERS_REGISTRY = {
   ks2_kingdom_of_benin: KS2_KINGDOM_OF_BENIN_CORNERS,
   ks2_victorian_britain: KS2_VICTORIAN_BRITAIN_CORNERS,
   ks2_local_history_detective: KS2_LOCAL_HISTORY_DETECTIVE_CORNERS,
+  ocr_persian_empire: OCR_PERSIAN_EMPIRE_CORNERS,
+  ocr_alexander: OCR_ALEXANDER_CORNERS,
+  ocr_foundations_of_rome: OCR_FOUNDATIONS_OF_ROME_CORNERS,
+  ocr_cleopatra: OCR_CLEOPATRA_CORNERS,
 };
 
 /**

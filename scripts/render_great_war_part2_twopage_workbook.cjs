@@ -11,6 +11,15 @@ const { renderKs2Ks3BackCover } = require('./components/render_ks2_ks3_back_cove
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 
+function esc(s) {
+  return String(s ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
 function getBase64Image(relPath) {
   if (!relPath) return null;
   const clean = relPath.replace(/^\//, '');
@@ -146,11 +155,11 @@ const enquiryConfigs = [
   {
     lessonNum: 2,
     id: 'lesson_2_trenches_haig',
-    title: 'Enquiry 2: Trench Warfare & The Haig Controversy (1915–1916)',
+    title: 'Enquiry 2: Trench Warfare, the Somme & Combined Arms (1914–1918)',
     enquiryQuestion:
-      'Did British military generals make trench slaughter worse, or was Haig trapped in an industrial learning curve?',
+      'Why was the Somme so costly—and does General Haig deserve the blame?',
     specAnchor:
-      'Stalemate on the Western Front; trench system architecture; machine guns & artillery dominance; Battle of the Somme (1 July 1916); General Sir Douglas Haig debate ("Butcher of the Somme" vs modernising general).',
+      'Stalemate on the Western Front; trench system architecture; machine guns & artillery dominance; Battle of the Somme (1 July 1916); 1916–1918 combined-arms tactical evolution (Mark I tanks, sound-ranging, creeping barrages, spotter aircraft, Hundred Days Offensive).',
     stages: [
       {
         step: 1,
@@ -197,10 +206,10 @@ const enquiryConfigs = [
         date: '1916–1918',
         paraRef: '[2.5]',
         questionHeading:
-          'Was Sir Douglas Haig a callous "butcher" or a commander learning total war?',
-        bullets: ['Frontal Attacks in Mud', 'Hard War Lessons Learnt', 'Tanks & Combined Arms'],
+          'How did British tactics evolve from the Somme mud to win in 1918?',
+        bullets: ['Mark I Tanks (Sept 1916)', 'Sound-Ranging & Creeping Barrages', '1918 Hindenburg Line Breakthrough'],
         focusClue:
-          'Did Haig needlessly slaughter a generation of young men, or did he systematically master combined-arms warfare to win in 1918?',
+          'How did British armies combine Mark I tanks, sound-ranging artillery, creeping barrages, and spotter aircraft to break the Hindenburg Line in 1918?',
       },
     ],
     rightPage: {
@@ -234,7 +243,7 @@ const enquiryConfigs = [
     leftPageQuip:
       'On 1 July 1916, the British Army suffered 57,470 casualties—including 19,240 dead—the bloodiest single day in British military history.',
     rightPageQuip:
-      'Historians remain divided over Douglas Haig: 1960s critics labelled him a "butcher", while modern scholars view him as a commander mastering an unprecedented technological revolution.',
+      'From September 1916 at Flers-Courcelette to the 1918 Hundred Days Offensive, British armies paired Mark I tanks, creeping barrages, sound-ranging artillery, and spotter aircraft to break the Hindenburg Line.',
   },
   {
     lessonNum: 3,
@@ -275,7 +284,7 @@ const enquiryConfigs = [
       },
       {
         step: 3,
-        date: '1915',
+        date: '1915–1916',
         paraRef: '[3.3]',
         questionHeading:
           'Why did the catastrophe of Gallipoli forge national identity for Australia and New Zealand?',
@@ -353,7 +362,7 @@ const enquiryConfigs = [
       },
       {
         step: 2,
-        date: '1915–1916',
+        date: 'May 1915',
         paraRef: '[4.2]',
         questionHeading:
           'What forced David Lloyd George to nationalise munitions factories in 1915?',
@@ -446,7 +455,7 @@ const enquiryConfigs = [
     enquiryQuestion:
       'Did the Treaty of Versailles solve the problems of 1914, or create the nightmares of 1939?',
     specAnchor:
-      'Armistice of 11 November 1918; Paris Peace Conference; Big Three conflicting aims (Clemenceau, Lloyd George, Wilson); terms of the Treaty of Versailles (GARGLE: Article 231 War Guilt, £6.6bn reparations, military caps, Polish Corridor, Rhineland demilitarisation); Keynes’ "Carthaginian Peace" warning; Will Dyson’s "1940 Class" cartoon; League of Nations creation; modern revisionist debate on Allied enforcement.',
+      'Armistice of 11 November 1918; Paris Peace Conference; Big Three conflicting aims (Clemenceau, Lloyd George, Wilson); terms of the Treaty of Versailles (GARGLE: Article 231 War Guilt, £6.6bn reparations, military caps, Polish Corridor, Rhineland demilitarisation); Keynes’ "Carthaginian Peace" warning; Will Dyson’s "1940 Class" cartoon; summer 1919 Berlin protests, Marshal Foch’s 1919 warning, and November 1919 US Senate rejection of Versailles and the League of Nations.',
     stages: [
       {
         step: 1,
@@ -488,7 +497,7 @@ const enquiryConfigs = [
       },
       {
         step: 4,
-        date: 'June–Dec 1919',
+        date: 'July–Oct 1919',
         paraRef: '[5.4]',
         questionHeading:
           'How did Article 231, Keynes’ warning, and Will Dyson’s cartoon predict future catastrophe?',
@@ -502,17 +511,17 @@ const enquiryConfigs = [
       },
       {
         step: 5,
-        date: '1920–1939',
+        date: 'July–Nov 1919',
         paraRef: '[5.5]',
         questionHeading:
-          'The Historical Verdict: Was Versailles an impossibly harsh peace or an unenforced compromise?',
+          'Why did the 1919 peace spark German fury and Allied doubts?',
         bullets: [
-          'German Industrial Core Intact',
-          'Bitterness Exploited by Nazis',
-          'Allied Will to Enforce Fails',
+          'Berlin Reichstag Protests',
+          'Foch’s Twenty-Year Warning',
+          'US Senate Rejects Treaty',
         ],
         focusClue:
-          'Did the Treaty of Versailles directly cause World War II, or did the fatal flaw lie in the Allies’ failure to enforce its terms?',
+          'Why did German crowds protest the treaty outside the Reichstag in 1919, while Marshal Foch and the US Senate doubted it would bring lasting peace?',
       },
     ],
     rightPage: {
@@ -579,13 +588,22 @@ function renderFooterStrip(pageNum, quip, totalPages = 16) {
 // LEFT PAGE RENDERER: 5-STAGE CHRONOLOGICAL INQUIRY SPINE (PURE MONOCHROME)
 // ============================================================================
 function renderSpinePage(cfg, pageNum) {
+  const isThematic = cfg.spineMode === 'thematic';
   const stagesHtml = cfg.stages
     .map((st, sIdx) => {
       const rawQ = (st.questionHeading || st.question || '').replace(/^\[[\d\.]+\]\s*/, '').trim();
       const stageNum = st.step || sIdx + 1;
       const questionText = rawQ;
-      const combinedLen = questionText.length + (st.date ? String(st.date).length : 0);
+      const pillText = isThematic
+        ? st.theme || st.date || st.dates || ''
+        : st.date || st.dates || '';
+      const combinedLen = questionText.length + (pillText ? String(pillText).length : 0);
       const qFontSize = combinedLen > 105 ? '7.0pt' : combinedLen > 95 ? '7.3pt' : combinedLen > 85 ? '7.7pt' : combinedLen > 75 ? '8.1pt' : '8.6pt';
+      const badgeHtml = pillText
+        ? isThematic
+          ? `<span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800; color: #000000; background: #ffffff; border: 1.2px solid #000000; padding: 0.4px 5px; border-radius: 2px; text-transform: uppercase; white-space: nowrap; flex-shrink: 0;">${esc(pillText)}</span>`
+          : `<span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">${esc(pillText)}</span>`
+        : '';
 
       return `
         <!-- STAGE ${stageNum} CONTAINER (FULL-WIDTH CME/EEE GOLDEN STANDARD — ZERO TRIGGER COLUMN) -->
@@ -595,10 +613,8 @@ function renderSpinePage(cfg, pageNum) {
               <span style="background: #000000; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; padding: 0.8px 5.5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">
                 Stage ${stageNum}
               </span>
-              <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">
-                ${st.date ? `${st.date}` : ''}
-              </span>
-              <span style="color: #000000; font-size: 8.2pt; font-weight: 900; flex-shrink: 0;">&bull;</span>
+              ${badgeHtml}
+              ${pillText ? '<span style="color: #000000; font-size: 8.2pt; font-weight: 900; flex-shrink: 0;">&bull;</span>' : ''}
               <span class="stage-question-text" data-base-size="${qFontSize}" style="font-family: 'Playfair Display', Georgia, serif; font-size: ${qFontSize}; font-weight: 800; color: #000000; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
                 ${questionText}
               </span>
@@ -626,7 +642,7 @@ function renderSpinePage(cfg, pageNum) {
         <div style="flex: 1; min-width: 0;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1px;">
             <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; background: #000000; color: #ffffff; border: 1.2px solid #000000; padding: 1.5px 7px; border-radius: 2px;">
-              ENQUIRY ${cfg.lessonNum} &bull; LESSON NOTEBOOK
+              ENQUIRY ${cfg.lessonNum} &bull; ${isThematic ? `${cfg.stages.length}-STAGE ENQUIRY ROADMAP` : 'LESSON NOTEBOOK'}
             </span>
             <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; color: #000000;">
               YEAR 9 &bull; THE GREAT WAR: WESTERN FRONT &amp; AFTERMATH (1914–1919)
@@ -1417,10 +1433,10 @@ function compileGreatWarPart2Workbook() {
             <tr style="border-bottom: 1px solid #e2e8f0;">
               <td style="padding: 7.8px 8px; border-right: 1.2px solid #cbd5e1;">
                 <div style="font-size: 8.2pt; font-weight: 800; color: #0f284e; line-height: 1.25;">
-                  Enquiry 2: Trench Warfare &amp; The Haig Controversy (1915–1916)
+                  Enquiry 2: Trench Warfare, the Somme &amp; Combined Arms (1914–1918)
                 </div>
                 <div style="font-family: 'Georgia', serif; font-size: 7.2pt; font-style: italic; color: #334155; margin-top: 1px; line-height: 1.15;">
-                  Did British military generals make trench slaughter worse, or was Haig trapped in an industrial learning curve?
+                  Why was the Somme so costly—and does General Haig deserve the blame?
                 </div>
               </td>
               <td style="text-align: center; vertical-align: middle; border-right: 1.2px solid #cbd5e1;">
@@ -1468,7 +1484,7 @@ function compileGreatWarPart2Workbook() {
                   Enquiry 5: The Treaty of Versailles &amp; The Flawed Peace (1918–1919)
                 </div>
                 <div style="font-family: 'Georgia', serif; font-size: 7.2pt; font-style: italic; color: #334155; margin-top: 1px; line-height: 1.15;">
-                  Was the Treaty of Versailles an impossibly harsh peace that made another war inevitable, or an unenforced compromise?
+                  Did the Treaty of Versailles solve the problems of 1914, or create the nightmares of 1939?
                 </div>
               </td>
               <td style="text-align: center; vertical-align: middle; border-right: 1.2px solid #cbd5e1;">

@@ -83,8 +83,54 @@ for (const unitId of targetUnits) {
   const data = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
   const canonNorm = JSON.stringify(data);
 
+  // Build expected post-build_database.cjs representation (with edition + merged data/videos/<unit>.json sidecar)
+  const dataWithSidecar = JSON.parse(canonNorm);
+  dataWithSidecar.edition = dataWithSidecar.edition || '2026.1';
+  const sidecarPath = path.join(ROOT, 'data/videos', `${unitId}.json`);
+  if (fs.existsSync(sidecarPath)) {
+    const sidecar = JSON.parse(fs.readFileSync(sidecarPath, 'utf8'));
+    const normUrl = (v) => {
+      const url = String((v && v.url) || '').trim();
+      const m = url.match(/(?:youtu\.be\/|youtube(?:-nocookie)?\.com\/(?:embed\/|v\/|watch\?v=|watch\?.+&v=))([\w-]{11})/i);
+      return m ? `yt:${m[1]}` : url.toLowerCase();
+    };
+    if (Array.isArray(sidecar.unit_videos) && sidecar.unit_videos.length > 0) {
+      const existing = Array.isArray(dataWithSidecar.unit_videos) ? dataWithSidecar.unit_videos : [];
+      const seen = new Set(existing.map(normUrl));
+      const merged = [...existing];
+      for (const vid of sidecar.unit_videos) {
+        if (!vid || !vid.url) continue;
+        const key = normUrl(vid);
+        if (!seen.has(key)) { seen.add(key); merged.push(vid); }
+      }
+      dataWithSidecar.unit_videos = merged;
+    }
+    if (sidecar.lesson_videos && typeof sidecar.lesson_videos === 'object' && Array.isArray(dataWithSidecar.lessons)) {
+      dataWithSidecar.lessons.forEach((lesson, lIdx) => {
+        const candidates = [lesson.id, lesson.slug, String(lIdx + 1), `lesson_${lIdx + 1}`].filter(Boolean);
+        const sidecarList = [];
+        for (const k of candidates) {
+          if (Array.isArray(sidecar.lesson_videos[k])) sidecarList.push(...sidecar.lesson_videos[k]);
+        }
+        if (sidecarList.length === 0) return;
+        const existingPrimary = lesson.video ? (Array.isArray(lesson.video) ? lesson.video : [lesson.video]) : [];
+        const existingExtra = Array.isArray(lesson.extra_videos) ? lesson.extra_videos : [];
+        const seen = new Set([...existingPrimary, ...existingExtra].filter(Boolean).map(normUrl));
+        const mergedExtra = [...existingExtra];
+        for (const vid of sidecarList) {
+          if (!vid || !vid.url) continue;
+          const key = normUrl(vid);
+          if (!seen.has(key)) { seen.add(key); mergedExtra.push(vid); }
+        }
+        lesson.extra_videos = mergedExtra;
+      });
+    }
+  }
+  const canonSidecarNorm = JSON.stringify(dataWithSidecar);
+
   // 1. Structural JSON sync parity across JSON & data.js files
-  if (!fs.existsSync(pubJsonPath) || JSON.stringify(JSON.parse(fs.readFileSync(pubJsonPath, 'utf8'))) !== canonNorm) {
+  const pubNorm = fs.existsSync(pubJsonPath) ? JSON.stringify(JSON.parse(fs.readFileSync(pubJsonPath, 'utf8'))) : null;
+  if (!pubNorm || (pubNorm !== canonNorm && pubNorm !== canonSidecarNorm)) {
     fail(unitId, `public/data/${unitId}.json is out of sync with data/${unitId}.json`);
   }
   for (const [lbl, p] of [['units/data.js', unitDataJsPath], ['public/units/data.js', pubDataJsPath]]) {

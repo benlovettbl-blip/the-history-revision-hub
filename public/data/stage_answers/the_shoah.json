@@ -4,1590 +4,1590 @@
     "lesson_1": [
       {
         "stage": 1,
+        "prose_hash": "04fc50501d",
+        "prose_fp": "5a3ca694",
+        "question_hash": "0d54c8e229",
         "passage": [
           {
-            "hint": "Population share",
-            "bullet": "Around 9.5 million Jews lived across Europe → made up under two percent of Europeans"
+            "hint": "Small share of Europe",
+            "bullet": "Around 9.5 million Jews lived across Europe → made up under two percent of Europe's people"
           },
           {
-            "hint": "Eastern heartland",
-            "bullet": "Over sixty percent lived in Poland, Hungary, Romania, and the USSR → spoke Yiddish daily"
+            "hint": "Eastern European majority",
+            "bullet": "Over sixty percent lived in Poland, Hungary, Romania, and the USSR → millions spoke Yiddish daily"
           },
           {
-            "hint": "Western communities",
-            "bullet": "Smaller communities thrived in Germany, Britain, and France → enriched science, arts, and civic life"
+            "hint": "Western European communities",
+            "bullet": "Smaller communities lived in Germany, Britain, and France → enriched science, literature, and public life"
           }
         ],
         "context": [
           {
-            "hint": "Polish community size",
-            "bullet": "Poland alone was home to over three million Jews → formed Europe's largest Jewish community"
+            "hint": "Largest community in Poland",
+            "bullet": "Poland alone was home to over three million Jews → Europe's largest Jewish community"
           },
           {
-            "hint": "German minority",
-            "bullet": "Fewer than 525,000 Jews lived in Germany in 1933 → under one percent of Germans"
+            "hint": "Tiny German minority",
+            "bullet": "Fewer than 525,000 Jews lived in Germany in 1933 → under one percent of Germany's population"
           }
         ],
         "stems": [
           {
-            "badge": "CONTINENTAL SCALE",
-            "stem": "Across 1930s Europe, roughly ____________ Jewish people made up less than ____________ of the total population."
+            "badge": "EUROPEAN SCALE",
+            "stem": "In the early 1930s, roughly ____________ Jewish people lived in Europe, making up under ____________ of the population."
           },
           {
-            "badge": "MAJORITY HEARTLAND",
-            "stem": "Over ____________ percent lived in Central and Eastern nations such as ____________ and the Soviet Union."
+            "badge": "EASTERN HEARTLAND",
+            "stem": "Over ____________ percent lived in Central and Eastern countries like ____________ and the Soviet Union, speaking Yiddish."
           },
           {
-            "badge": "WESTERN DIVERSITY",
-            "stem": "Smaller communities in ____________, ____________, and France contributed deeply to science, arts, and civic life."
+            "badge": "WESTERN LIFE",
+            "stem": "Smaller communities in ____________, Britain, and ____________ played major roles in science, literature, and civic life."
           }
         ],
-        "watch_out": "Jews were less than one percent of Germany's population—most European Jews lived further east in Poland and the USSR.",
-        "prose_hash": "88ab867914",
-        "prose_fp": "343d546d",
-        "question_hash": "0d54c8e229"
+        "watch_out": "Jews made up under one percent of Germany's people—most European Jews lived further east in Poland and the Soviet Union."
       },
       {
         "stage": 2,
+        "prose_hash": "54d7002a2f",
+        "prose_fp": "8c66b677",
+        "question_hash": "9b2104b0ef",
         "passage": [
           {
-            "hint": "Shtetls and cities",
-            "bullet": "Millions in rural shtetls and cities like Warsaw → built rich Yiddish theatre, press, and literature"
+            "hint": "Towns and busy cities",
+            "bullet": "Millions in country shtetls and cities like Warsaw → built lively Yiddish newspapers, theatres, and unions"
           },
           {
-            "hint": "Vilna's nickname",
-            "bullet": "Vilna earned fame as the Jerusalem of the North → anchored world-renowned talmudic academies"
+            "hint": "Vilna's famous nickname",
+            "bullet": "Vilna was known as the Jerusalem of the North → home to world-famous talmudic study academies"
           },
           {
-            "hint": "Modern movements",
-            "bullet": "Socialist parties, Zionist youth groups, and avant-garde artists → created a diverse modern civilisation"
+            "hint": "Old and modern together",
+            "bullet": "Traditional study stood beside modern Hebrew schools, socialist parties, and Zionist youth clubs"
           }
         ],
         "context": [
           {
-            "hint": "Shared mother tongue",
-            "bullet": "Yiddish blended Hebrew script with medieval German roots → united millions across Eastern European borders"
+            "hint": "Shared everyday language",
+            "bullet": "Yiddish blended Hebrew letters with older German roots → linked millions across Eastern European borders"
           },
           {
-            "hint": "Interwar urban growth",
-            "bullet": "Rapid growth in Warsaw and Kraków → made Jewish citizens roughly a third of Warsaw's population"
+            "hint": "Large city populations",
+            "bullet": "Jewish families made up about a third of Warsaw's people → shaped everyday city life"
           }
         ],
         "stems": [
           {
             "badge": "YIDDISH CULTURE",
-            "stem": "Throughout rural ____________ and cities like Warsaw, Yiddish ____________, theatre, and newspapers thrived."
+            "stem": "Across rural ____________ and cities like Warsaw, daily Yiddish ____________, theatres, and trade unions thrived."
           },
           {
-            "badge": "SACRED LEARNING",
-            "stem": "Celebrated as the ____________, Vilna was home to world-famous ____________ academies."
+            "badge": "CENTRE OF LEARNING",
+            "stem": "Known as the ____________, the city of Vilna was famous for its ____________ academies."
           },
           {
-            "badge": "MODERN ENERGY",
-            "stem": "Traditional scholarship sat alongside modern ____________ parties, ____________ youth groups, and avant-garde art."
+            "badge": "MIXED MODERN LIFE",
+            "stem": "Religious study sat alongside modern ____________ schools, socialist parties, and ____________ youth clubs."
           }
         ],
-        "watch_out": "Eastern European Jewish life was not purely rural or traditional—cities like Vilna buzzed with secular politics, theatre, and modern art.",
-        "prose_hash": "2fcbd5931c",
-        "prose_fp": "b3446204",
-        "question_hash": "9b2104b0ef"
+        "watch_out": "Eastern European Jewish life was not all rural or old-fashioned—cities like Vilna and Warsaw buzzed with modern schools, theatre, and politics."
       },
       {
         "stage": 3,
+        "prose_hash": "88aacc376d",
+        "prose_fp": "26d93242",
+        "question_hash": "c673bdbedb",
         "passage": [
           {
-            "hint": "Civic integration",
-            "bullet": "Full legal emancipation in 1871 → German Jews attended universities and entered top professions"
+            "hint": "Equal rights after 1871",
+            "bullet": "After winning equal citizen rights in 1871 → German Jews studied at universities and entered top professions"
           },
           {
-            "hint": "Wartime service",
-            "bullet": "Over 100,000 served in Germany's WWI army and 12,000 died → proved fierce battlefield patriotism"
+            "hint": "First World War service",
+            "bullet": "Over 100,000 German Jews fought in the First World War and 12,000 died → veterans like Richard Stern won Iron Crosses"
           },
           {
-            "hint": "National identity",
-            "bullet": "Viewed themselves as proud German citizens → drove major breakthroughs in science, industry, and arts"
+            "hint": "Proud German citizens",
+            "bullet": "German Jews spoke German at home and saw themselves as loyal, patriotic citizens"
           }
         ],
         "context": [
           {
             "hint": "Stab-in-the-back lie",
-            "bullet": "Far-right nationalists spread the 1918 stab-in-the-back myth → falsely blamed patriotic German Jews for WWI defeat"
+            "bullet": "Far-right groups spread a false 1918 stab-in-the-back myth → blamed loyal German Jews for losing the war"
           },
           {
-            "hint": "Weimar democracy",
-            "bullet": "Weimar Germany's 1919 constitution guaranteed equal rights → enabled Jewish figures like Walther Rathenau to serve"
+            "hint": "Weimar equal rights",
+            "bullet": "Germany's 1919 Weimar constitution promised equal rights → let Jewish leaders like Walther Rathenau serve"
           }
         ],
         "stems": [
           {
-            "badge": "POST-1871 INTEGRATION",
-            "stem": "Following legal ____________ in 1871, German Jews spoke German and integrated into ____________ and professions."
+            "badge": "EQUAL CITIZENS",
+            "stem": "After winning legal ____________ in 1871, German Jews spoke German at home and worked as ____________, judges, and teachers."
           },
           {
-            "badge": "BATTLEFIELD SACRIFICE",
-            "stem": "During the First World War, over ____________ German Jewish soldiers served and ____________ died fighting."
+            "badge": "WARTIME LOYALTY",
+            "stem": "In the First World War, over ____________ German Jewish soldiers fought for Germany and ____________ died in battle."
           },
           {
-            "badge": "PATRIOTIC CITIZENS",
-            "stem": "Seeing themselves as ____________ German citizens, they led major achievements in ____________, industry, and arts."
+            "badge": "MEDALS FOR BRAVERY",
+            "stem": "Veterans such as Cologne shopkeeper ____________ returned home wearing the ____________ medal for courage."
           }
         ],
-        "watch_out": "Nazi propaganda falsely claimed Jews betrayed Germany in 1918—in reality, 100,000 German Jews fought for the Kaiser and 12,000 fell.",
-        "prose_hash": "2db38c3014",
-        "prose_fp": "26ee564f",
-        "question_hash": "c673bdbedb"
+        "watch_out": "Nazi lies claimed Jews betrayed Germany in 1918—in truth, over 100,000 German Jews fought for Germany and 12,000 died."
       },
       {
         "stage": 4,
+        "prose_hash": "0d211ba8bd",
+        "prose_fp": "580606b2",
+        "question_hash": "c60fa7afe7",
         "passage": [
           {
-            "hint": "Spanish roots",
-            "bullet": "Descendants of Jews expelled from Spain in 1492 → preserved Ladino language and Mediterranean traditions"
+            "hint": "Spanish exiles and Ladino",
+            "bullet": "Sephardic families driven from Spain in 1492 → kept alive Ladino, their Judeo-Spanish language, for four centuries"
           },
           {
-            "hint": "Majority port city",
-            "bullet": "Jews formed over half of Thessaloniki's population → earned the city title Mother of Israel"
+            "hint": "Mother of Israel port",
+            "bullet": "Over half of Thessaloniki's people were Jewish → earned the Greek port city the name Mother of Israel"
           },
           {
-            "hint": "Sabbath port shutdown",
-            "bullet": "Jewish dockers, merchants, and officials ran port trade → the entire harbour closed every Saturday"
+            "hint": "Saturday Sabbath port closure",
+            "bullet": "Jewish dockworkers and merchants ran the busy harbour → the whole port closed every Saturday for the Sabbath"
           }
         ],
         "context": [
           {
-            "hint": "Ottoman refuge",
-            "bullet": "Ottoman sultans welcomed Spanish exiles after 1492 → fostered centuries of peaceful coexistence in Salonica"
+            "hint": "Ottoman welcome after 1492",
+            "bullet": "Ottoman rulers welcomed Jewish exiles from Spain → built centuries of shared life in Thessaloniki"
           },
           {
-            "hint": "Linguistic diversity",
-            "bullet": "Southern Sephardic Jews spoke Judeo-Spanish Ladino → differed sharply from Yiddish-speaking Ashkenazi communities northwards"
+            "hint": "Different from northern Yiddish",
+            "bullet": "Southern Sephardic Jews spoke Ladino → showed how diverse European Jewish languages and customs were"
           }
         ],
         "stems": [
           {
-            "badge": "SEPHARDIC HERITAGE",
-            "stem": "Descended from families expelled from ____________ in 1492, Sephardic Jews spoke ____________ across markets and homes."
+            "badge": "SEPHARDIC ROOTS",
+            "stem": "Descended from families driven out of ____________ in 1492, Sephardic Jews spoke ____________ across southern Europe."
           },
           {
-            "badge": "DEMOGRAPHIC MAJORITY",
-            "stem": "Known as the ____________, Thessaloniki was unique because over ____________ its population was Jewish."
+            "badge": "JEWISH MAJORITY PORT",
+            "stem": "Called the ____________, the Greek port of ____________ had a population that was over half Jewish."
           },
           {
-            "badge": "WORKING HARBOUR",
-            "stem": "Because Jewish ____________ and merchants powered harbour trade, the entire port shut on ____________."
+            "badge": "WATERFRONT LIFE",
+            "stem": "Because Jewish ____________ and merchants observed the Sabbath, the entire harbour closed every ____________."
           }
         ],
-        "watch_out": "Not all European Jews were Yiddish-speaking Ashkenazim—Southern Europe's Sephardic communities spoke Ladino and traced their roots to Spain.",
-        "prose_hash": "8d0106fdda",
-        "prose_fp": "6fec648a",
-        "question_hash": "c60fa7afe7"
+        "watch_out": "Not all European Jews spoke Yiddish or lived in Poland—southern Sephardic communities spoke Ladino and shaped Mediterranean ports like Thessaloniki."
       },
       {
         "stage": 5,
+        "prose_hash": "aab7c5dd59",
+        "prose_fp": "b5d33996",
+        "question_hash": "836b16e16b",
         "passage": [
           {
-            "hint": "Medieval hatred",
-            "bullet": "Medieval Christian anti-Judaism attacked religious belief → baptism or conversion could theoretically end persecution"
+            "hint": "Older religious prejudice",
+            "bullet": "Medieval Christian anti-Judaism targeted religious belief → baptism or conversion could in theory end persecution"
           },
           {
-            "hint": "Biological myth",
-            "bullet": "Late nineteenth-century theorists invented pseudo-scientific racial antisemitism → falsely claimed Jewishness lived permanently in blood"
+            "hint": "Fake blood-race theory",
+            "bullet": "Nineteenth-century writers like Wilhelm Marr invented racial antisemitism → falsely claimed Jewishness stayed in the blood"
           },
           {
-            "hint": "No escape route",
-            "bullet": "Hitler made biological racism core Nazi ideology → conversion could never save anyone from persecution"
+            "hint": "Zero escape under Nazis",
+            "bullet": "Hitler put this racial lie at the core of Nazi beliefs → neither conversion nor loyalty could save anyone"
           }
         ],
         "context": [
           {
-            "hint": "Social Darwinist distortion",
-            "bullet": "Pseudo-scientists twisted Darwin's evolutionary ideas → ranked human groups into fake superior and inferior races"
+            "hint": "Twisted science",
+            "bullet": "Racist writers twisted Darwin's ideas → invented fake rankings of superior and inferior human races"
           },
           {
-            "hint": "Economic scapegoating",
-            "bullet": "The 1929 Great Depression shattered Weimar Germany → Nazis exploited mass unemployment to peddle racial scapegoating"
+            "hint": "Blaming a minority",
+            "bullet": "After the 1929 Great Depression hit Germany → Nazis used mass unemployment to spread racial scapegoating"
           }
         ],
         "stems": [
           {
-            "badge": "RELIGIOUS VS RACIAL",
-            "stem": "Whereas medieval anti-Judaism targeted religious ____________, nineteenth-century racial theorists falsely claimed identity was fixed in ____________."
+            "badge": "OLD RELIGIOUS HATRED",
+            "stem": "Medieval anti-Judaism attacked religious ____________, meaning that Christian ____________ could in theory end persecution."
           },
           {
-            "badge": "CONVERSION BARRED",
-            "stem": "Under biological racism, even Christian ____________ offered zero escape from ____________ persecution."
+            "badge": "NEW RACIAL LIE",
+            "stem": "Late nineteenth-century writers like ____________ used fake biological racism to claim Jewishness was fixed in the ____________."
           },
           {
-            "badge": "TOTALITARIAN CORE",
-            "stem": "Adolf Hitler placed this ____________ racial theory at the centre of the Nazi ____________ worldview."
+            "badge": "NO WAY OUT",
+            "stem": "Because Hitler placed this ____________ lie at the centre of Nazi rule, neither conversion nor ____________ could protect families."
           }
         ],
-        "watch_out": "Do not say Hitler invented antisemitism—he fused centuries-old anti-Jewish prejudice with nineteenth-century pseudo-scientific racial theory.",
-        "prose_hash": "6553b19c5d",
-        "prose_fp": "30bd36fa",
-        "question_hash": "836b16e16b"
+        "watch_out": "Hitler did not invent anti-Jewish hatred—he combined centuries-old prejudice with nineteenth-century fake racial science that allowed no escape."
       }
     ],
     "lesson_2": [
       {
         "stage": 1,
+        "prose_hash": "ea01f96d93",
+        "prose_fp": "585bfd79",
+        "question_hash": "958649a6be",
         "passage": [
           {
-            "hint": "Storefront intimidation",
-            "bullet": "On 1 April 1933, uniformed SA picketed Jewish shops → painted Jude across display windows"
+            "hint": "April shop boycott",
+            "bullet": "On 1 April 1933, SA stormtroopers picketed Jewish shops → smeared Jude on windows to scare away customers"
           },
           {
-            "hint": "Professional boycott",
-            "bullet": "SA placards warned Germans away from Jewish doctors, lawyers, and stores → crippled independent livelihoods"
+            "hint": "Targeting doctors and lawyers",
+            "bullet": "Boycott guards warned Germans away from Jewish shops, doctors, and lawyers → veteran Richard Stern stood wearing his Iron Cross"
           },
           {
-            "hint": "State job purge",
-            "bullet": "7 April Civil Service Law → sacked Jewish judges, teachers, and civil servants from state posts"
+            "hint": "Sacking state workers",
+            "bullet": "On 7 April 1933, the Civil Service Law → sacked Jewish judges, teachers, and civil servants overnight"
           }
         ],
         "context": [
           {
-            "hint": "Dictatorial powers",
-            "bullet": "March 1933 Enabling Act gave Hitler decree power → let Nazis pass discriminatory laws without parliament"
+            "hint": "Hitler's decree powers",
+            "bullet": "The March 1933 Enabling Act gave Hitler full power to make laws → bypassed parliament completely"
           },
           {
-            "hint": "Patriotic veterans betrayed",
-            "bullet": "Integrated German Jewish professionals and WWI families → saw decades of loyal civic service erased overnight"
+            "hint": "Betraying loyal veterans",
+            "bullet": "Integrated German Jewish professionals and war veterans → saw decades of loyal service erased in days"
           }
         ],
         "stems": [
           {
-            "badge": "NATIONWIDE BOYCOTT",
-            "stem": "On 1 April 1933, uniformed ____________ troopers picketed Jewish shops and smeared ____________ across storefront glass."
+            "badge": "1 APRIL BOYCOTT",
+            "stem": "On 1 April 1933, uniformed ____________ troopers stood outside Jewish shops smearing ____________ on the glass."
           },
           {
-            "badge": "TARGETED PROFESSIONS",
-            "stem": "Boycott placards also warned German citizens not to visit Jewish ____________ or ____________."
+            "badge": "COURAGEOUS PROTEST",
+            "stem": "Trying to cut off Jewish shops, doctors, and ____________, bullies met veteran ____________ standing calmly in his Iron Cross."
           },
           {
-            "badge": "LEGAL PURGE",
-            "stem": "Days later, the ____________ Service Law dismissed Jewish ____________, teachers, and officials from state posts."
+            "badge": "7 APRIL JOB BAN",
+            "stem": "Six days later, the ____________ Law sacked Jewish ____________, teachers, and civil servants from state jobs."
           }
         ],
-        "watch_out": "Persecution began immediately in spring 1933 through street intimidation and laws—not suddenly with death camps during the war.",
-        "prose_hash": "5b689e9199",
-        "prose_fp": "54e8bba8",
-        "question_hash": "958649a6be"
+        "watch_out": "Nazi persecution began right away in spring 1933 with street bullying and job bans—long before wartime camps existed."
       },
       {
         "stage": 2,
+        "prose_hash": "3a2ea73a3c",
+        "prose_fp": "622d7d1e",
+        "question_hash": "9ccf61fc71",
         "passage": [
           {
-            "hint": "Loss of rights",
-            "bullet": "Reich Citizenship Law revoked full citizenship → downgraded German Jews to powerless subjects of the state"
+            "hint": "Stripping German citizenship",
+            "bullet": "The Reich Citizenship Law took away voting and equal rights → turned German Jews into second-class subjects"
           },
           {
-            "hint": "Marriage ban",
-            "bullet": "Blood and Honour Law banned intermarriage and relationships → criminalised family ties between Jews and Germans"
+            "hint": "Banning mixed marriages",
+            "bullet": "The Blood and Honour Law → banned marriage and relationships between Jews and non-Jewish Germans"
           },
           {
-            "hint": "Ancestry chart",
-            "bullet": "Three or four Jewish grandparents meant racial classification as Jewish → ignored personal faith or conversion"
+            "hint": "Grandparent ancestry charts",
+            "bullet": "Anyone with three or four Jewish grandparents was classed as Jewish → ignored personal faith or church membership"
           }
         ],
         "context": [
           {
-            "hint": "Biological race theory",
-            "bullet": "Turned nineteenth-century racial antisemitism into criminal law → defined identity strictly by grandparental bloodline"
+            "hint": "Racism made law",
+            "bullet": "The Nuremberg Laws turned fake blood-race ideas into law → judged people strictly by family tree"
           },
           {
-            "hint": "Olympic facade",
-            "bullet": "Nazis hid anti-Jewish signs for the 1936 Berlin Olympics → masked legal racism from foreigners"
+            "hint": "1936 Olympic cover-up",
+            "bullet": "Nazis briefly hid anti-Jewish street signs for the 1936 Berlin Olympics → masked racism from foreign visitors"
           }
         ],
         "stems": [
           {
-            "badge": "CITIZENSHIP REVOKED",
-            "stem": "Under the Reich ____________ Law, German Jews lost voting rights and became mere ____________ of the state."
+            "badge": "LOST CITIZENSHIP",
+            "stem": "Under the Reich ____________ Law, German Jews lost the right to vote and became second-class ____________ of the state."
           },
           {
-            "badge": "BLOOD AND HONOUR",
-            "stem": "A second decree criminalised ____________ and relationships between Jews and ____________ citizens."
+            "badge": "MARRIAGE BAN",
+            "stem": "The Law for German ____________ and Honour banned marriage and relationships between Jews and ____________ Germans."
           },
           {
-            "badge": "GRANDPARENT RULE",
-            "stem": "State charts classified anyone with ____________ or four Jewish ____________ as Jewish regardless of religion."
+            "badge": "ANCESTRY CHARTS",
+            "stem": "Official charts classed anyone with ____________ or four Jewish ____________ as Jewish, regardless of religion."
           }
         ],
-        "watch_out": "The Nuremberg Laws judged ancestry rather than religion—Christian converts with three Jewish grandparents were still legally classified as Jews.",
-        "prose_hash": "ef061cd278",
-        "prose_fp": "c01b72eb",
-        "question_hash": "9ccf61fc71"
+        "watch_out": "The Nuremberg Laws judged family ancestry rather than faith—even Christian converts with three Jewish grandparents were legally classed as Jews."
       },
       {
         "stage": 3,
+        "prose_hash": "9d1ab0c2cc",
+        "prose_fp": "e0982240",
+        "question_hash": "a32be7d067",
         "passage": [
           {
             "hint": "Forced business sales",
-            "bullet": "Systematic Aryanization forced Jewish owners to sell shops cheaply → transferred wealth to non-Jewish buyers"
+            "bullet": "Under forced Aryanisation, Jewish owners had to sell shops and factories for tiny sums → family savings vanished"
           },
           {
-            "hint": "Public segregation",
-            "bullet": "Over 400 decrees barred Jews from schools, parks, and cinemas → enforced humiliating daily segregation"
+            "hint": "Daily public bans",
+            "bullet": "Over 400 decrees barred Jews from parks, cinemas, and state schools → even banned radios and family pets"
           },
           {
-            "hint": "Private isolation",
-            "bullet": "Bans on radios and pets alongside neighbours shunning them → isolated Jewish families in social death"
+            "hint": "Klemperer's social death",
+            "bullet": "Professor Victor Klemperer called this gradual social death → old friends crossed the road in silence"
           }
         ],
         "context": [
           {
-            "hint": "Economic impoverishment",
-            "bullet": "Stripping livelihoods and savings → left families too poor to afford steep foreign emigration fees"
+            "hint": "Trapped by poverty",
+            "bullet": "Losing jobs and family savings → left many families too poor to pay steep foreign emigration fees"
           },
           {
-            "hint": "Ordinary profiteers",
-            "bullet": "German competitors bought Jewish firms at rock-bottom prices → gave ordinary citizens a stake in persecution"
+            "hint": "Ordinary German profiteers",
+            "bullet": "Non-Jewish rivals bought Jewish businesses at bargain prices → gave ordinary citizens a stake in persecution"
           }
         ],
         "stems": [
           {
-            "badge": "ECONOMIC SEIZURE",
-            "stem": "Through forced ____________, Jewish owners had to sell businesses and factories at ____________ prices."
+            "badge": "FORCED SALES",
+            "stem": "Through forced ____________, Jewish owners had to sell family shops and ____________ to non-Jews for tiny sums."
           },
           {
-            "badge": "PUBLIC BANISHMENT",
-            "stem": "More than ____________ decrees excluded Jews from state schools, cinemas, parks, and ordinary ____________."
+            "badge": "EVERYDAY BANS",
+            "stem": "Over ____________ Nazi decrees barred Jewish families from parks, cinemas, state ____________, and even owning pets."
           },
           {
             "badge": "SOCIAL DEATH",
-            "stem": "Forbidden from owning ____________ or pets and shunned by ____________, families suffered total civic isolation."
+            "stem": "In his Dresden diary, ____________ described how endless bans caused ____________ as old friends looked away."
           }
         ],
-        "watch_out": "Social death happened before physical ghetto walls—hundreds of everyday council and state rules cut Jews off from neighbours.",
-        "prose_hash": "05f53fbf26",
-        "prose_fp": "c1d12018",
-        "question_hash": "a32be7d067"
+        "watch_out": "Social death meant cutting Jewish families off from everyday community life—long before walls or ghettos existed."
       },
       {
         "stage": 4,
+        "prose_hash": "6b5d858631",
+        "prose_fp": "13e6c922",
+        "question_hash": "9ebc6493a3",
         "passage": [
           {
-            "hint": "Coordinated terror",
-            "bullet": "Goebbels unleashed SA, SS, and Hitler Youth → burned 1,400 synagogues and smashed 7,500 Jewish businesses"
+            "hint": "Planned street terror",
+            "bullet": "Joseph Goebbels sent SA, SS, and Hitler Youth onto the streets → burned 1,400 synagogues and smashed 7,500 shops"
           },
           {
-            "hint": "Murders and arrests",
-            "bullet": "At least 91 Jews were murdered and 30,000 men arrested → deported to brutal concentration camps"
+            "hint": "Murders and camp arrests",
+            "bullet": "At least 91 Jews were murdered and 30,000 Jewish men arrested → sent to brutal concentration camps"
           },
           {
-            "hint": "Blaming the victims",
-            "bullet": "Nazis fined the Jewish community one billion marks → forced victims to pay for state-ordered damage"
+            "hint": "Cruel one-billion-mark fine",
+            "bullet": "The regime fined Germany's Jews one billion marks → forced victims to pay for state-ordered damage"
           }
         ],
         "context": [
           {
-            "hint": "Expanded Reich",
-            "bullet": "Germany's March 1938 Anschluss with Austria → exposed Vienna's large Jewish population to November pogrom terror"
+            "hint": "Austria hit too",
+            "bullet": "Germany's March 1938 takeover of Austria → exposed Vienna's large Jewish community to November pogrom terror"
           },
           {
-            "hint": "Escalating turning point",
-            "bullet": "Shifted persecution from legal discrimination to nationwide lethal violence → convinced families they had to flee"
+            "hint": "Violent turning point",
+            "bullet": "Kristallnacht shifted persecution from laws to open nationwide terror → convinced families they had to flee"
           }
         ],
         "stems": [
           {
-            "badge": "COORDINATED POGROM",
-            "stem": "Unleashed by ____________ across 9–10 November 1938, squads burned over ____________ synagogues and trashed 7,500 shops."
+            "badge": "ORGANISED VIOLENCE",
+            "stem": "Ordered by ____________ on 9–10 November 1938, mobs burned over ____________ synagogues and smashed 7,500 shops."
           },
           {
             "badge": "MASS ARRESTS",
-            "stem": "Alongside ninety-one murders, the Gestapo rounded up ____________ Jewish men for ____________ camps."
+            "stem": "At least ninety-one Jews were murdered, while the ____________ arrested ____________ Jewish men for concentration camps."
           },
           {
-            "badge": "CYNICAL EXTORTION",
-            "stem": "Adding insult to terror, Berlin imposed a ____________-mark fine on ____________ victims for the damage."
+            "badge": "PUNISHING VICTIMS",
+            "stem": "Adding cruelty to terror, the Nazi state imposed a ____________-mark fine forcing ____________ to pay for the damage."
           }
         ],
-        "watch_out": "Nazis claimed Kristallnacht was spontaneous public anger—in reality, Goebbels, the SA, and the SS centrally coordinated the attacks.",
-        "prose_hash": "e64f90d49d",
-        "prose_fp": "4b6195ec",
-        "question_hash": "9ebc6493a3"
+        "watch_out": "Nazis pretended Kristallnacht was sudden public anger—in reality, Goebbels, the SA, and the SS planned and ordered the attacks."
       },
       {
         "stage": 5,
+        "prose_hash": "45b5ab21b9",
+        "prose_fp": "6748214b",
+        "question_hash": "30b1bdc24d",
         "passage": [
           {
-            "hint": "Évian failure",
-            "bullet": "Thirty-two nations met at Évian in July 1938 → offered sympathy while keeping immigration borders closed"
+            "hint": "Évian border refusal",
+            "bullet": "At the July 1938 Évian Conference, 32 nations offered sympathy → still kept borders closed to Jewish refugees"
           },
           {
-            "hint": "Visa barriers",
-            "bullet": "Strict foreign quotas blocked tens of thousands at consulates → trapped families inside Nazi territory"
+            "hint": "Strict foreign entry limits",
+            "bullet": "Desperate families queued outside embassies for visas → tight foreign quotas trapped them inside Nazi rule"
           },
           {
-            "hint": "British child rescue",
-            "bullet": "Britain's Kindertransport saved nearly 10,000 unaccompanied children → parents were barred and most perished"
+            "hint": "Kindertransport child rescue",
+            "bullet": "Britain's Kindertransport saved nearly 10,000 unaccompanied children → parents were barred and most were later murdered"
           }
         ],
         "context": [
           {
-            "hint": "Depression-era fears",
-            "bullet": "High 1930s unemployment and domestic antisemitism → made Western governments reluctant to admit adult refugees"
+            "hint": "1930s job fears",
+            "bullet": "High unemployment and home-grown prejudice in the 1930s → made Western states unwilling to take adult refugees"
           },
           {
-            "hint": "Stripped of wealth",
-            "bullet": "Nazi flight taxes and Aryanization → left desperate refugees penniless when foreign states demanded financial guarantees"
+            "hint": "Penniless refugees",
+            "bullet": "Nazi flight taxes and forced sales → left fleeing families without the money foreign embassies demanded"
           }
         ],
         "stems": [
           {
-            "badge": "GLOBAL INACTION",
-            "stem": "At the July 1938 ____________ Conference, delegates from ____________ nations refused to open their borders."
+            "badge": "CLOSED BORDERS",
+            "stem": "At the July 1938 ____________ Conference, delegates from ____________ countries gave sympathy but kept borders shut."
           },
           {
-            "badge": "RARE LIFELINE",
+            "badge": "SAVING CHILDREN",
             "stem": "Between December 1938 and August 1939, Britain's ____________ rescued nearly ____________ unaccompanied refugee children."
           },
           {
-            "badge": "PAINFUL SEPARATION",
-            "stem": "Because British visas excluded ____________, most rescued children never saw their ____________ again."
+            "badge": "HEARTBREAKING SPLIT",
+            "stem": "Because British entry rules excluded their ____________, thousands of children never saw their ____________ again."
           }
         ],
-        "watch_out": "German Jews did not simply fail to leave in time—Nazi wealth seizures and closed foreign borders trapped families.",
-        "prose_hash": "417d8adfc9",
-        "prose_fp": "732c6572",
-        "question_hash": "30b1bdc24d"
+        "watch_out": "German Jews did not simply wait too long to leave—Nazi wealth seizures and closed foreign borders trapped most families."
       }
     ],
     "lesson_3": [
       {
         "stage": 1,
+        "prose_hash": "63198d61b1",
+        "prose_fp": "93222f01",
+        "question_hash": "892d493a77",
         "passage": [
           {
-            "hint": "September conquest",
+            "hint": "September 1939 conquest",
             "bullet": "Invading western Poland in September 1939 → placed over two million Polish Jews under Nazi control"
           },
           {
-            "hint": "Scale jump",
-            "bullet": "Captured ten times Germany's remaining Jewish population → made pre-war forced emigration plans unworkable"
+            "hint": "Ten times larger",
+            "bullet": "Captured ten times Germany's remaining Jewish population → ended pre-war talk of forced emigration"
           },
           {
-            "hint": "Heydrich's Schnellbrief",
-            "bullet": "Heydrich's 21 September express letter → ordered rural Jews concentrated into cities near railway junctions"
+            "hint": "Heydrich's railway order",
+            "bullet": "Heydrich's 21 September Schnellbrief → forced rural Jews into big cities near direct railway junctions"
           }
         ],
         "context": [
           {
-            "hint": "Eastern Yiddish heartland",
-            "bullet": "Poland held Europe's largest Yiddish-speaking community → Nazi conquest trapped vibrant historic centres like Warsaw"
+            "hint": "Polish Yiddish heartland",
+            "bullet": "Poland held Europe's largest Jewish community → conquest trapped major historic centres like Warsaw and Kraków"
           },
           {
-            "hint": "Railway groundwork",
-            "bullet": "Concentrating families beside major rail hubs in 1939 → later enabled rapid mass deportations to camps"
+            "hint": "Setup for later trains",
+            "bullet": "Crowding families near main rail hubs in 1939 → later made mass deportations to camps fast and deadly"
           }
         ],
         "stems": [
           {
-            "badge": "TERRITORIAL SHOCK",
-            "stem": "Germany's September 1939 invasion of ____________ placed over ____________ Polish Jews under Nazi occupation."
+            "badge": "INVADING POLAND",
+            "stem": "Germany's September 1939 invasion of ____________ placed over ____________ Polish Jews under Nazi rule."
           },
           {
-            "badge": "DEMOGRAPHIC MULTIPLIER",
-            "stem": "This captured population was ____________ times larger than the Jewish community still left inside ____________."
+            "badge": "MASSIVE SCALE JUMP",
+            "stem": "This newly trapped community was ____________ times larger than the Jewish population still living inside ____________."
           },
           {
-            "badge": "HEYDRICH'S DIRECTIVE",
-            "stem": "In his secret ____________, Reinhard Heydrich ordered rural communities moved into cities with ____________ junctions."
+            "badge": "HEYDRICH'S ORDER",
+            "stem": "In his 21 September ____________, Reinhard Heydrich ordered rural Jews moved into cities with ____________ junctions."
           }
         ],
-        "watch_out": "Heydrich's September 1939 Schnellbrief did not yet build gas chambers—it concentrated Jews near rail hubs for future deportation.",
-        "prose_hash": "7852a3d428",
-        "prose_fp": "d9f31fea",
-        "question_hash": "892d493a77"
+        "watch_out": "Heydrich's 1939 order did not build gas chambers yet—it moved rural Jews near railway hubs for future mass deportations."
       },
       {
         "stage": 2,
+        "prose_hash": "da583ac0ce",
+        "prose_fp": "69694770",
+        "question_hash": "8229584931",
         "passage": [
           {
-            "hint": "Visible marking",
-            "bullet": "Compulsory Star of David armbands from age ten → marked Polish Jews for street abuse"
+            "hint": "Star of David armbands",
+            "bullet": "From November 1939, Polish Jews aged ten and up wore blue Star of David armbands → visibly marked for abuse"
           },
           {
-            "hint": "Brutal street labour",
-            "bullet": "Mass roundups forced Jewish men into labour gangs → cleared rubble under humiliating guard"
+            "hint": "Judenräte and labour gangs",
+            "bullet": "Nazis set up Jewish councils and seized men for forced labour gangs → cleared rubble under armed guard"
           },
           {
-            "hint": "Stripping community defences",
-            "bullet": "Frozen bank accounts, seized firms, and executed leaders → left communities impoverished and defenceless"
+            "hint": "Seized money and shops",
+            "bullet": "Officials froze bank accounts and took businesses without pay → left whole communities penniless and hungry"
           }
         ],
         "context": [
           {
             "hint": "Faster than Germany",
-            "bullet": "Six years of gradual German decrees → escalated into immediate violent plunder across occupied Poland"
+            "bullet": "Measures that took six years inside Germany → hit occupied Poland with immediate violence in weeks"
           },
           {
-            "hint": "Slavic occupation rule",
-            "bullet": "Nazi racial rule treated occupied Poland brutally → stripped Polish courts and police of any protection"
+            "hint": "No legal protection",
+            "bullet": "Brutal German rule in Poland → stripped Polish courts and police of any power to protect Jewish citizens"
           }
         ],
         "stems": [
           {
-            "badge": "PUBLIC MARKING",
-            "stem": "Ordered from November 1939, white armbands bearing a blue ____________ marked everyone aged ____________ and older."
+            "badge": "VISIBLE MARKING",
+            "stem": "From November 1939, Polish Jews aged ____________ and older had to wear white armbands bearing a blue ____________."
           },
           {
             "badge": "FORCED LABOUR",
-            "stem": "Occupation police seized Jewish men to clear ____________ and dig ditches in brutal ____________ gangs."
+            "stem": "German police seized Jewish men into exhausting ____________ gangs to clear ____________ under armed guard."
           },
           {
-            "badge": "ECONOMIC PLUNDER",
-            "stem": "Authorities froze ____________ accounts, confiscated businesses without pay, and shot ____________ leaders."
+            "badge": "STRIPPED OF WEALTH",
+            "stem": "Occupation rulers froze ____________ accounts, seized businesses without pay, and forced ____________ councils to obey orders."
           }
         ],
-        "watch_out": "Compulsory Jewish badges began in occupied Poland in late 1939—nearly two years before the yellow star was enforced inside Germany.",
-        "prose_hash": "ce897eef5b",
-        "prose_fp": "1c503880",
-        "question_hash": "8229584931"
+        "watch_out": "Compulsory Jewish armbands started in occupied Poland in late 1939—nearly two years before the yellow star was ordered inside Germany."
       },
       {
         "stage": 3,
+        "prose_hash": "b54b017bfc",
+        "prose_fp": "251e2c7f",
+        "question_hash": "ba52ff0fd5",
         "passage": [
           {
-            "hint": "Physical barrier",
-            "bullet": "Three-metre brick walls topped with barbed wire → sealed Warsaw's ghetto completely off from the city"
+            "hint": "Sealed Polish ghettos",
+            "bullet": "In 1940, Nazis locked Jews into sealed ghettos in Łódź, Kraków, Lublin, and Warsaw → Dawid Sierakowiak recorded winter hunger"
+          },
+          {
+            "hint": "Warsaw's 3-metre wall",
+            "bullet": "A 3-metre brick wall topped with wire and broken glass → sealed Warsaw's ghetto in November 1940"
           },
           {
             "hint": "Extreme overcrowding",
-            "bullet": "Over 450,000 people packed into 1.3 square miles → jammed seven to nine per room"
-          },
-          {
-            "hint": "Lethal isolation",
-            "bullet": "Cut phone and postal links plus shoot-to-kill gate guards → trapped families without outside contact"
+            "bullet": "Over 450,000 people crammed into 1.3 square miles → seven to nine people per room under shoot-to-kill guards"
           }
         ],
         "context": [
           {
-            "hint": "Wider ghetto network",
-            "bullet": "Hundreds of ghettos opened across Łódź, Kraków, and Lublin → imprisoned Polish Jewry ahead of deportations"
+            "hint": "Holding zones before camps",
+            "bullet": "Hundreds of ghettos trapped Polish Jews in closed zones → held families ahead of later camp deportations"
           },
           {
-            "hint": "Manufactured health excuse",
-            "bullet": "Nazis falsely claimed ghettos quarantined disease → overcrowding itself triggered the deadly epidemics that followed"
+            "hint": "Fake health excuse",
+            "bullet": "Nazis falsely claimed ghettos stopped disease → crowding people together actually caused deadly typhus outbreaks"
           }
         ],
         "stems": [
           {
-            "badge": "BRICK ENCLOSURE",
-            "stem": "Behind a ____________-metre brick wall topped with barbed wire, Warsaw became Europe's ____________ ghetto."
+            "badge": "SEALED DISTRICTS",
+            "stem": "In 1940, Nazi officials locked Jews into ghettos like ____________, where schoolboy ____________ kept a diary of winter hunger."
           },
           {
-            "badge": "CRUSHING DENSITY",
-            "stem": "Cramming ____________ people into just 1.3 square miles meant ____________ to nine shared each room."
+            "badge": "WARSAW'S WALL",
+            "stem": "Sealed in November 1940, the Warsaw Ghetto was boxed in by a ____________-metre brick wall topped with ____________."
           },
           {
-            "badge": "TOTAL CUT-OFF",
-            "stem": "Disconnected phone lines and armed guards under ____________ orders isolated prisoners from outside ____________."
+            "badge": "CRUSHING CROWDS",
+            "stem": "Over ____________ people were packed into just 1.3 square miles, crowding ____________ to nine people into each room."
           }
         ],
-        "watch_out": "Ghettos were not death camps with gas chambers—they were sealed urban prison districts where starvation and disease killed tens of thousands.",
-        "prose_hash": "364db03493",
-        "prose_fp": "5008ae18",
-        "question_hash": "ba52ff0fd5"
+        "watch_out": "The Warsaw Ghetto was not a normal neighbourhood—armed guards held orders to shoot anyone trying to slip past its brick walls."
       },
       {
         "stage": 4,
+        "prose_hash": "be1ba981eb",
+        "prose_fp": "6e40a7a1",
+        "question_hash": "b6465356da",
         "passage": [
           {
-            "hint": "Starvation rations",
-            "bullet": "Official rations gave just 180 to 220 calories daily → deliberately starved Warsaw's imprisoned families"
+            "hint": "Deliberate starvation rations",
+            "bullet": "Official Warsaw rations gave just 180 to 220 calories a day → about eight percent of adult food needs"
           },
           {
-            "hint": "Mass mortality",
-            "bullet": "Hunger and typhus killed over 80,000 Warsaw residents by 1942 → corpses lined morning pavements"
+            "hint": "80,000 deaths in Warsaw",
+            "bullet": "Hunger and typhus fever killed over 80,000 people inside Warsaw between 1940 and 1942"
           },
           {
-            "hint": "Lifeline through walls",
-            "bullet": "Small children squeezed through drains and wall gaps → smuggled vital flour, potatoes, and medicine inside"
+            "hint": "Brave child smugglers",
+            "bullet": "Children as young as six crawled through drains and wall gaps → smuggled flour and potatoes despite shoot-on-sight guards"
           }
         ],
         "context": [
           {
-            "hint": "Deadly shoot-on-sight risk",
-            "bullet": "German guards held orders to shoot smugglers at the wall → young children risked execution daily"
+            "hint": "Deadly wall patrols",
+            "bullet": "German sentries had orders to shoot smugglers on sight → young children risked death every night for bread"
           },
           {
-            "hint": "Indirect mass murder",
-            "bullet": "Cutting food and sanitation turned ghettos into death traps → killed tens of thousands before deportations"
+            "hint": "Killing by hunger",
+            "bullet": "Cutting food and clean water turned ghettos into death traps → killed tens of thousands before deportations began"
           }
         ],
         "stems": [
           {
-            "badge": "WEAPONIZED HUNGER",
-            "stem": "Allotting barely ____________ to 220 calories a day caused over ____________ deaths in Warsaw by 1942."
+            "badge": "STARVATION RATIONS",
+            "stem": "Setting official rations at just ____________ to 220 calories a day killed over ____________ people in Warsaw by 1942."
           },
           {
-            "badge": "CHILD LIFELINE",
-            "stem": "Tiny child smugglers crawled through ____________ grates and wall gaps to bring in ____________ and medicine."
+            "badge": "CHILD SMUGGLERS",
+            "stem": "Children barely ____________ years old squeezed through drainpipes and wall gaps to bring back ____________ and potatoes."
           },
           {
-            "badge": "LETHAL RISK",
-            "stem": "Every smuggling run defied instant ____________ if caught by ____________ police patrolling the wall."
+            "badge": "CONSTANT DANGER",
+            "stem": "Every secret food run risked instant death because German ____________ shot caught children on ____________."
           }
         ],
-        "watch_out": "Ghetto starvation was not an accidental wartime shortage—Nazi officials deliberately calculated 180-calorie rations below human survival levels.",
-        "prose_hash": "2d178b8a8f",
-        "prose_fp": "99e93785",
-        "question_hash": "b6465356da"
+        "watch_out": "Ghetto hunger was not an accidental wartime food shortage—Nazi officials deliberately set rations far below what humans needed to live."
       },
       {
         "stage": 5,
+        "prose_hash": "cb3cde0d0c",
+        "prose_fp": "9e8b0620",
+        "question_hash": "179000ccb7",
         "passage": [
           {
-            "hint": "Underground historians",
-            "bullet": "Historian Emanuel Ringelblum founded the secret Oyneg Shabes team → gathered diaries, decrees, and testimonies"
+            "hint": "Keeping humanity alive",
+            "bullet": "Warsaw families ran soup kitchens, secret schools, prayers, and concerts → refused to let hunger erase their humanity"
           },
           {
-            "hint": "Hidden metal caches",
-            "bullet": "Sealed thousands of pages inside metal milk cans → buried them deep beneath Warsaw ghetto cellars"
+            "hint": "Ringelblum's secret team",
+            "bullet": "Historian Emanuel Ringelblum led Oyneg Shabes → collected diaries, ration cards, drawings, and reports of Nazi crimes"
           },
           {
-            "hint": "Defeating Nazi erasure",
-            "bullet": "Ensured authentic Jewish voices survived ghetto destruction → proved Nazi crimes from the victims' own perspective"
+            "hint": "Buried milk cans",
+            "bullet": "In August 1942, teenager David Graber and volunteers buried pages in milk cans → dug up after the war as proof"
           }
         ],
         "context": [
           {
-            "hint": "Wider spiritual defiance",
-            "bullet": "Secret schools, soup kitchens, and concerts inside Warsaw → defended human dignity before armed revolt began"
+            "hint": "Spiritual resistance",
+            "bullet": "Secret lessons, music, and writing inside Warsaw → proved resistance began long before armed fighting"
           },
           {
-            "hint": "Post-war historical proof",
-            "bullet": "Milk cans unearthed from Warsaw's ruins after 1945 → remain UNESCO-listed primary evidence of ghetto life"
+            "hint": "Voices saved forever",
+            "bullet": "Two caches of milk cans and metal boxes were found after 1945 → preserve firsthand voices of murdered families"
           }
         ],
         "stems": [
           {
+            "badge": "DAILY DEFIANCE",
+            "stem": "Inside Warsaw, families kept their humanity alive through soup kitchens, secret ____________, and cultural ____________."
+          },
+          {
             "badge": "SECRET ARCHIVE",
-            "stem": "Led by historian ____________, the underground ____________ archive collected diaries, decrees, and eyewitness reports."
+            "stem": "Historian ____________ gathered the secret ____________ team to collect diaries, drawings, and proof of Nazi crimes."
           },
           {
-            "badge": "BURIED CACHES",
-            "stem": "Before the ghetto's destruction, researchers sealed records inside metal ____________ beneath Warsaw ____________."
-          },
-          {
-            "badge": "TRUTH OVER TERROR",
-            "stem": "Unearthed after 1945, these records ensured ____________ voices outlived Nazi attempts to erase the ____________."
+            "badge": "BURIED PROOF",
+            "stem": "In August 1942, teenager ____________ helped pack thousands of pages into metal boxes and ____________ buried under cellars."
           }
         ],
-        "watch_out": "Resistance was not only armed fighting—secret schools, soup kitchens, and Ringelblum's archive were vital acts of spiritual resistance.",
-        "prose_hash": "2e43cf0826",
-        "prose_fp": "116e88f0",
-        "question_hash": "179000ccb7"
+        "watch_out": "Resistance did not only mean fighting with guns—secret schools, prayers, and Ringelblum's buried milk cans were vital acts of defiance."
       }
     ],
     "lesson_4": [
       {
         "stage": 1,
+        "prose_hash": "01790ccdb8",
+        "prose_fp": "d72bf6d3",
+        "question_hash": "9fba6a22f2",
         "passage": [
           {
-            "hint": "Ideological crusade",
-            "bullet": "Hitler designed June 1941's invasion as a Vernichtungskrieg → waged racial extermination rather than normal warfare"
+            "hint": "War of extermination",
+            "bullet": "On 22 June 1941, Hitler launched Operation Barbarossa → planned a racial war of extermination, or Vernichtungskrieg"
           },
           {
             "hint": "Judeo-Bolshevism lie",
-            "bullet": "Conspiracy propaganda falsely linked Soviet communism to Jews → cast every Soviet Jew as an enemy"
+            "bullet": "Nazi propaganda fed troops the false Judeo-Bolshevism myth → falsely claimed Jews secretly ran Soviet communism"
           },
           {
-            "hint": "Illegal execution orders",
-            "bullet": "Pre-invasion Commissar Order scrapped military law → ordered troops to shoot Soviet political officers without trial"
+            "hint": "Criminal Commissar Order",
+            "bullet": "Germany's regular army issued the Commissar Order → told soldiers to shoot captured Soviet political officers without trial"
           }
         ],
         "context": [
           {
-            "hint": "Vast eastern population",
-            "bullet": "Invading Soviet territory trapped millions more Eastern European Jews → escalated Nazi policy into mass murder"
+            "hint": "Millions more trapped",
+            "bullet": "Invading the Soviet Union brought millions more Jews under Nazi control → pushed policy into open mass murder"
           },
           {
-            "hint": "Lebensraum ambition",
-            "bullet": "Hitler sought eastern living space for German settlers → planned starvation and enslavement across Soviet lands"
+            "hint": "Eastern land grab",
+            "bullet": "Hitler wanted eastern living space for German settlers → planned starvation and slavery across Soviet lands"
           }
         ],
         "stems": [
           {
-            "badge": "RACIAL ANNIHILATION",
-            "stem": "Launched on 22 June 1941, Operation ____________ was planned as an ideological war of ____________."
+            "badge": "JUNE 1941 INVASION",
+            "stem": "Launching ____________ on 22 June 1941, Hitler fought a racial war of ____________ rather than an ordinary military campaign."
           },
           {
-            "badge": "CONSPIRACY MYTH",
-            "stem": "Nazi propaganda pushed the ____________ myth, falsely claiming Jews secretly controlled Soviet ____________."
+            "badge": "DEADLY PROPAGANDA",
+            "stem": "Nazi leaders soaked soldiers in the antisemitic ____________ myth, falsely claiming Jews ran Soviet ____________."
           },
           {
-            "badge": "ILLEGAL DIRECTIVE",
-            "stem": "Breaking the laws of war, the ____________ Order instructed soldiers to execute political officers without ____________."
+            "badge": "ARMY CRIMES",
+            "stem": "Before marching east, the regular ____________ issued the criminal ____________ Order to shoot Soviet political officers on sight."
           }
         ],
-        "watch_out": "The regular German army—the Wehrmacht—was not clean of war crimes; generals issued the illegal Commissar Order alongside the SS.",
-        "prose_hash": "9631ef5c20",
-        "prose_fp": "a7f985f7",
-        "question_hash": "9fba6a22f2"
+        "watch_out": "The regular German army was not innocent in the east—the Wehrmacht issued the criminal Commissar Order and backed mass killings."
       },
       {
         "stage": 2,
+        "prose_hash": "377dcda215",
+        "prose_fp": "7d089d8b",
+        "question_hash": "8a655f2bbe",
         "passage": [
           {
-            "hint": "Mobile death squads",
-            "bullet": "Four SS Einsatzgruppen squads followed advancing army lines → hunted Jewish communities town by town"
+            "hint": "Four mobile squads",
+            "bullet": "Four SS Einsatzgruppen squads followed the advancing army → hunted Jewish communities town by town"
           },
           {
-            "hint": "Order Police backup",
-            "bullet": "Militarized Order Police battalions reinforced small SS squads → supplied manpower to cordon and shoot civilians"
+            "hint": "Order Police helpers",
+            "bullet": "Militarised Order Police units like Reserve Police Battalion 101 → gave manpower to guard and shoot civilians"
           },
           {
-            "hint": "Total family executions",
-            "bullet": "Escalated in August 1941 to murdering women and children → shot 1.5 million beside open ravines"
+            "hint": "Shooting entire families",
+            "bullet": "From August 1941, squads murdered women and children too → shot over 1.5 million Jews beside open pits"
           }
         ],
         "context": [
           {
-            "hint": "Reversed transport logic",
-            "bullet": "Instead of deporting victims to camps → mobile killers marched straight to Eastern European hometowns"
+            "hint": "Killers came to towns",
+            "bullet": "Instead of taking victims away by train → mobile squads marched straight to Eastern European hometowns"
           },
           {
-            "hint": "Wehrmacht logistics",
-            "bullet": "Front-line German army units supplied trucks, ammunition, and cordons → enabled rapid behind-the-lines massacres"
+            "hint": "Army backup",
+            "bullet": "Regular German army units supplied trucks, bullets, and guards → helped squads carry out massacres"
           }
         ],
         "stems": [
           {
-            "badge": "MOBILE SQUADS",
-            "stem": "Trailing directly behind Wehrmacht combat divisions, four mobile SS ____________ and ____________ Police rounded up townsfolk."
+            "badge": "MOBILE KILLING SQUADS",
+            "stem": "Marching behind the German army, four mobile SS ____________ worked with militarised ____________ Police battalions."
           },
           {
-            "badge": "AUGUST ESCALATION",
-            "stem": "From August 1941, killings expanded to entire communities, executing ____________ and ____________ beside open pits."
+            "badge": "AUGUST 1941 SHIFT",
+            "stem": "After first targeting adult men, Nazi orders widened in August 1941 to murder ____________ and small ____________ too."
           },
           {
             "badge": "HOLOCAUST BY BULLETS",
-            "stem": "Across Soviet territory, face-to-face mass shootings murdered more than ____________ Jewish civilians."
+            "stem": "Marching families to forest ravines and ditches, face-to-face shootings murdered over ____________ Jewish civilians."
           }
         ],
-        "watch_out": "Roughly a quarter of all Shoah victims died not in gas chambers, but in open-air mass shootings across Eastern Europe.",
-        "prose_hash": "885cff40b2",
-        "prose_fp": "d01d747f",
-        "question_hash": "8a655f2bbe"
+        "watch_out": "About a quarter of all Shoah victims were not killed in gas chambers—they were shot beside open pits near their own towns."
       },
       {
         "stage": 3,
+        "prose_hash": "3516e523be",
+        "prose_fp": "0999b8da",
+        "question_hash": "d1d1470583",
         "passage": [
           {
-            "hint": "Forced march",
-            "bullet": "Sonderkommando 4a and Order Police marched Kyiv's Jews out → stripped their valuables and clothing"
+            "hint": "Deceptive Kyiv posters",
+            "bullet": "On 29 September 1941, Kyiv posters tricked Jews into gathering with warm clothes → claimed they were being resettled"
           },
           {
-            "hint": "Ravine slaughter",
-            "bullet": "Victims were forced into Babyn Yar gorge in layers → 33,771 murdered inside thirty-six hours"
+            "hint": "Marched to the ravine",
+            "bullet": "SS Sonderkommando 4a and Order Police marched families to Babyn Yar → forced them to undress and enter the gorge"
           },
           {
-            "hint": "Chilling paperwork",
-            "bullet": "Commanders tallied every murder in exact reports to Berlin → proved systematic state-directed genocide"
+            "hint": "33,771 murdered in 36 hours",
+            "bullet": "Non-stop shooting killed 33,771 Jewish men, women, and children in 36 hours → clerks typed the tally for Berlin"
           }
         ],
         "context": [
           {
-            "hint": "Deceptive wall posters",
-            "bullet": "Posters ordered Kyiv's Jews to assemble with luggage for resettlement → tricked families into compliance"
+            "hint": "Lies prevented panic",
+            "bullet": "False promises of resettlement stopped mass panic → trapped unsuspecting families at the railway yards"
           },
           {
-            "hint": "Wider ravine killings",
-            "bullet": "Nazis continued using Babyn Yar for two years → also murdered Soviet prisoners, Roma, and partisans"
+            "hint": "Two years of killings",
+            "bullet": "Nazis kept using Babyn Yar for two years → also murdered Soviet prisoners, Roma people, and resistance fighters"
           }
         ],
         "stems": [
           {
-            "badge": "KYIV DECEPTION",
-            "stem": "Outside Kyiv on 29 September 1941, ____________ 4a and Order Police forced victims to undress at ____________."
+            "badge": "DEADLY DECEPTION",
+            "stem": "On 29 September 1941, posters in ____________ tricked Jewish families into gathering by claiming they were being ____________."
           },
           {
-            "badge": "THIRTY-SIX HOURS",
-            "stem": "Driven down into the ravine in layers, ____________ Jewish residents were shot dead within ____________ hours."
+            "badge": "AT THE RAVINE",
+            "stem": "SS unit Sonderkommando 4a and ____________ marched crowds to the wooded ____________ ravine outside the city."
           },
           {
-            "badge": "BUREAUCRATIC RECORD",
-            "stem": "Squad officers filed exact numerical ____________ to Berlin, proving the massacre was centrally ____________."
+            "badge": "TERRIFYING SPEED",
+            "stem": "In just ____________ hours of non-stop shooting, German forces murdered ____________ Jewish men, women, and children."
           }
         ],
-        "watch_out": "Babyn Yar was not chaotic battlefield violence—commanders logged the exact figure of 33,771 victims in official reports to Berlin.",
-        "prose_hash": "f1a8da99b7",
-        "prose_fp": "7d30cd29",
-        "question_hash": "d1d1470583"
+        "watch_out": "Babyn Yar was not a hidden secret inside Berlin—SS clerks calmly typed the exact figure of 33,771 murdered people into routine reports."
       },
       {
         "stage": 4,
+        "prose_hash": "9c1ea316aa",
+        "prose_fp": "89c7ab7a",
+        "question_hash": "de57bb1e97",
         "passage": [
           {
-            "hint": "Local volunteer units",
-            "bullet": "Lithuanian and Latvian auxiliary police volunteered alongside Germans → identified, guarded, and shot Jewish neighbours"
+            "hint": "Local police volunteers",
+            "bullet": "Lithuanian and Latvian auxiliary police volunteered to help Germans → identified, guarded, and shot Jewish neighbours"
           },
           {
             "hint": "Ponary Forest pits",
-            "bullet": "Killers executed over 70,000 victims in Ponary Forest → devastated historic Vilnius within months"
+            "bullet": "Killers shot over 70,000 Jewish victims in Ponary Forest → destroyed historic Vilna within months"
           },
           {
-            "hint": "Baltic death toll",
-            "bullet": "Local manpower multiplied small SS squads → enabled Einsatzgruppe A to murder 250,000 inside six months"
+            "hint": "250,000 killed in six months",
+            "bullet": "Local helpers multiplied small SS squads → let Einsatzgruppe A murder nearly 250,000 people in half a year"
           }
         ],
         "context": [
           {
-            "hint": "Jerusalem of North",
-            "bullet": "Vilna's centuries-old Yiddish academies and libraries → were virtually wiped out at nearby Ponary Forest"
+            "hint": "Loss of Vilna",
+            "bullet": "Vilna's centuries-old Yiddish academies and libraries → were almost wiped out at nearby Ponary Forest"
           },
           {
-            "hint": "Anti-Soviet scapegoating",
-            "bullet": "Local nationalists blamed Jews for earlier 1940 Soviet occupation → fuelled deadly collaboration with Nazi invaders"
+            "hint": "Local anger exploited",
+            "bullet": "Local nationalists unfairly blamed Jews for the 1940 Soviet takeover → fuelled deadly help for Nazi invaders"
           }
         ],
         "stems": [
           {
-            "badge": "LOCAL AUXILIARIES",
-            "stem": "Volunteer auxiliary police from ____________ and ____________ helped German squads identify, guard, and shoot neighbours."
+            "badge": "LOCAL HELPERS",
+            "stem": "Volunteer auxiliary police in ____________ and ____________ helped German squads identify, guard, and shoot Jewish neighbours."
           },
           {
             "badge": "PONARY FOREST",
-            "stem": "In wooded pits outside Vilnius at ____________ Forest, killers murdered more than ____________ Jewish victims."
+            "stem": "In the wooded pits of ____________ Forest outside Vilnius, killers shot more than ____________ Jewish victims."
           },
           {
-            "badge": "RAPID DESTRUCTION",
-            "stem": "Backed by local collaborators, ____________ A slaughtered nearly ____________ people across the Baltics in six months."
+            "badge": "BALTIC TOLL",
+            "stem": "Because the SS squads had only 3,000 men, local helpers enabled ____________ A to murder nearly ____________ people."
           }
         ],
-        "watch_out": "The Einsatzgruppen numbered only around 3,000 men—they relied heavily on tens of thousands of Order Police and local auxiliaries.",
-        "prose_hash": "ce6fe5043f",
-        "prose_fp": "1163d4c1",
-        "question_hash": "de57bb1e97"
+        "watch_out": "The four Einsatzgruppen had only about 3,000 men—they relied heavily on tens of thousands of Order Police and local Baltic helpers."
       },
       {
         "stage": 5,
+        "prose_hash": "c409bcac64",
+        "prose_fp": "04a061f8",
+        "question_hash": "78e5be893e",
         "passage": [
           {
-            "hint": "Minsk inspection shock",
-            "bullet": "Himmler grew physically sick watching a Minsk shooting → feared open-air executions damaged SS morale"
+            "hint": "Himmler shaken at Minsk",
+            "bullet": "SS chief Heinrich Himmler grew physically sick watching a Minsk shooting → worried about his killers' morale"
           },
           {
-            "hint": "Perpetrator psychological strain",
-            "bullet": "Executioners suffered nervous breakdowns and heavy drinking → pushed commanders to distance killers from victims"
+            "hint": "Breakdown among shooters",
+            "bullet": "Executioners suffered nervous breakdowns and heavy drinking → Himmler ordered ways to distance killers from murder"
           },
           {
-            "hint": "Chełmno exhaust trucks",
-            "bullet": "Chełmno introduced sealed vans pumping carbon monoxide exhaust → bridged shootings and stationary death camps"
+            "hint": "Chełmno exhaust vans",
+            "bullet": "In December 1941 at Chełmno, guards suffocated victims in sealed exhaust vans → stepped toward death camps"
           }
         ],
         "context": [
           {
-            "hint": "Prior T4 gassing",
-            "bullet": "Nazi technicians had already tested carbon monoxide murdering disabled patients → transferred killing methods eastwards"
+            "hint": "Earlier T4 gas killings",
+            "bullet": "Nazi technicians had already used carbon monoxide to murder disabled patients → moved those methods east"
           },
           {
-            "hint": "Secrecy problem",
-            "bullet": "Open ravine shootings left public witnesses and slow logistics → drove the shift to enclosed camps"
+            "hint": "Faster and more hidden",
+            "bullet": "Open pit shootings were public and slow → pushed Nazis toward enclosed killing centres"
           }
         ],
         "stems": [
           {
-            "badge": "PERPETRATOR STRAIN",
-            "stem": "Shaken during an August 1941 shooting in ____________, Himmler worried about ____________ breakdowns and heavy drinking."
+            "badge": "MINSK INSPECTION",
+            "stem": "After growing sick watching a shooting near ____________ in August 1941, ____________ worried about his shooters."
           },
           {
-            "badge": "KILLERS' PERSPECTIVE",
-            "stem": "Seeking methods easier on the ____________, Nazi leaders shifted away from face-to-face ____________ executions."
+            "badge": "SPARING THE KILLERS",
+            "stem": "Worried by shooter nervous ____________ and heavy drinking, Nazi chiefs sought ways to ____________ killers from murder."
           },
           {
-            "badge": "EXHAUST VANS",
-            "stem": "At ____________ in occupied Poland, victims were asphyxiated inside sealed trucks using ____________ exhaust."
+            "badge": "CHEŁMNO GAS VANS",
+            "stem": "In December 1941 at ____________ in Poland, SS guards suffocated victims inside sealed vans using engine ____________."
           }
         ],
-        "watch_out": "Nazis sought 'more humane' killing purely to spare SS shooters psychological stress—never out of mercy toward Jewish victims.",
-        "prose_hash": "68441b6d0d",
-        "prose_fp": "81ff460a",
-        "question_hash": "78e5be893e"
+        "watch_out": "Himmler switched to gas vans only to protect his SS shooters from stress—never out of mercy for Jewish victims."
       }
     ],
     "lesson_5": [
       {
         "stage": 1,
+        "prose_hash": "d5f5a1e5bf",
+        "prose_fp": "e79ab7c5",
+        "question_hash": "2b7e28818f",
         "passage": [
           {
-            "hint": "State ministry alignment",
-            "bullet": "Heydrich united fifteen SS officers and ministry civil servants → aligned government departments behind continental murder"
+            "hint": "Educated Nazi officials",
+            "bullet": "Fifteen senior Nazis and civil servants met at Wannsee on 20 January 1942 → over half held university doctorates"
           },
           {
-            "hint": "Railway transport deals",
-            "bullet": "Secured full transport and legal coordination → turned deportations into a smooth bureaucratic state operation"
+            "hint": "Planning Europe-wide logistics",
+            "bullet": "Chaired by Reinhard Heydrich, they coordinated ministries and railways → carried out the Final Solution"
           },
           {
-            "hint": "Eichmann's continental list",
-            "bullet": "Adolf Eichmann tabulated eleven million European Jews → targeted communities across occupied, allied, and neutral states"
+            "hint": "Eichmann's eleven-million list",
+            "bullet": "Adolf Eichmann drew up European population tables → targeted eleven million Jews, even in Britain and neutral states"
           }
         ],
         "context": [
           {
-            "hint": "Killings already underway",
-            "bullet": "Mass shootings and Chełmno gassings had already begun → Wannsee coordinated continent-wide bureaucracy, not the decision"
+            "hint": "Murder already underway",
+            "bullet": "Mass shootings and Chełmno gas vans had already started → Wannsee organised Europe-wide cooperation, not the first decision"
           },
           {
-            "hint": "Educated bureaucrats",
-            "bullet": "Over half the Wannsee attendees held university doctorates → showed educated civil servants driving genocide"
+            "hint": "Ninety-minute meeting",
+            "bullet": "Nobody debated whether to kill during the ninety-minute meeting → treated genocide as a routine paperwork task"
           }
         ],
         "stems": [
           {
-            "badge": "NINETY-MINUTE SUMMIT",
-            "stem": "Chaired by ____________ on 20 January 1942, fifteen officials aligned civil ministries and ____________ logistics."
+            "badge": "WANNSEE SUMMIT",
+            "stem": "On 20 January 1942, fifteen senior officials—over half holding university ____________—met at ____________ under Reinhard Heydrich."
           },
           {
-            "badge": "CONTINENTAL TARGET",
-            "stem": "Recording the minutes, ____________ presented a list marking ____________ million European Jews for destruction."
+            "badge": "STATE COOPERATION",
+            "stem": "Since mass murder had already begun, the meeting coordinated government ____________ and ____________ for the Final Solution."
           },
           {
-            "badge": "STATE MACHINERY",
-            "stem": "Rather than debating whether to kill, Wannsee ensured smooth ____________ cooperation for the ____________ Solution."
+            "badge": "CONTINENT-WIDE TARGET",
+            "stem": "SS organiser ____________ took the minutes and listed ____________ million European Jews for destruction."
           }
         ],
-        "watch_out": "Hitler did not attend Wannsee, nor did Wannsee start the killing—mass shootings and Chełmno gassings were already underway.",
-        "prose_hash": "eb35152591",
-        "prose_fp": "37ca3a7c",
-        "question_hash": "2b7e28818f"
+        "watch_out": "The Wannsee Conference did not start the killing—mass shootings were already happening, and Wannsee coordinated ministries and trains across Europe."
       },
       {
         "stage": 2,
+        "prose_hash": "fc8cba3494",
+        "prose_fp": "40dea3dd",
+        "question_hash": "f81fc56933",
         "passage": [
           {
-            "hint": "Zero labour selection",
-            "bullet": "Built with no barracks for slave workers → existed solely to murder deportees immediately upon arrival"
+            "hint": "Built solely for murder",
+            "bullet": "Bełżec, Sobibór, and Treblinka had zero work selection → existed only to murder Poland's 2.2 million Jews"
           },
           {
-            "hint": "Fake station deception",
-            "bullet": "Disguised ramps and shower lies calmed crowds → carbon monoxide killed victims within two hours"
+            "hint": "Fake signs and exhaust gas",
+            "bullet": "Fake station signs and lies about showers tricked arrivals → engine exhaust killed almost everyone within two hours"
           },
           {
-            "hint": "Staggering Polish toll",
-            "bullet": "Murdered roughly 1.7 million Jews across 1942–1943 → destroyed Poland's ancient ghettos before dismantling"
+            "hint": "1.7 million murdered",
+            "bullet": "These three Operation Reinhard camps murdered roughly 1.7 million Jews → SS later planted trees to hide crimes"
           }
         ],
         "context": [
           {
             "hint": "Emptying Polish ghettos",
-            "bullet": "Ghettos in Warsaw, Lublin, and Kraków were liquidated → rail cattle cars fed Operation Reinhard ramps"
+            "bullet": "Ghettos in Warsaw, Lublin, and Kraków were emptied → packed cattle trains carried families straight to these camps"
           },
           {
-            "hint": "Erasing physical evidence",
-            "bullet": "SS demolished Treblinka, Sobibór, and Bełżec in 1943 → planted trees over ground to hide crimes"
+            "hint": "Hiding the evidence",
+            "bullet": "In 1943, the SS tore down all three camps and ploughed the soil → tried to erase proof of mass murder"
           }
         ],
         "stems": [
           {
-            "badge": "SOLE PURPOSE",
-            "stem": "Under Operation ____________, Bełżec, Sobibór, and Treblinka held zero ____________ selection and existed solely for murder."
+            "badge": "OPERATION REINHARD",
+            "stem": "Unlike prison camps, Bełżec, ____________, and ____________ had no slave-labour selection and existed solely for murder."
           },
           {
-            "badge": "TWO-HOUR DECEPTION",
-            "stem": "Deceived by fake transit stations and ____________ claims, deportees died from ____________ within two hours."
+            "badge": "CRUEL TRICKS",
+            "stem": "Fake ____________ signs and lies about showers deceived arrivals before engine ____________ killed them within two hours."
           },
           {
-            "badge": "MASSIVE DEATH TOLL",
-            "stem": "Before being dismantled in 1943, these three Polish death camps murdered roughly ____________ Jewish people."
+            "badge": "MASSIVE TOLL",
+            "stem": "Together, these three camps murdered roughly ____________ Jewish people before the SS planted ____________ to hide them."
           }
         ],
-        "watch_out": "Do not confuse concentration camps with Operation Reinhard death camps—Treblinka, Bełżec, and Sobibór murdered almost everyone within hours.",
-        "prose_hash": "bd8eb5ea79",
-        "prose_fp": "d31b0368",
-        "question_hash": "f81fc56933"
+        "watch_out": "Do not confuse Operation Reinhard camps with Auschwitz—Bełżec, Sobibór, and Treblinka had no work camps and murdered almost everyone on arrival."
       },
       {
         "stage": 3,
+        "prose_hash": "de41157218",
+        "prose_fp": "e7cc7b9d",
+        "question_hash": "ea40b48353",
         "passage": [
           {
-            "hint": "Dual camp system",
-            "bullet": "Combined giant slave-labour factories with Birkenau gas chambers → exploited strength before murdering the weak"
+            "hint": "Dual-purpose camp complex",
+            "bullet": "Auschwitz-Birkenau was both a slave-labour prison and a killing centre → trains came from Greece, Italy, and across Europe"
           },
           {
-            "hint": "Ramp doctor selection",
-            "bullet": "SS doctors sorted arriving cattle-train crowds → tattooed healthy adults while sending children straight to death"
+            "hint": "Ramp life-or-death selection",
+            "bullet": "SS doctors selected stronger adults for tattooed slave work → sent mothers, children, and older people straight to gas"
           },
           {
-            "hint": "Cyanide gas chambers",
-            "bullet": "Zyklon B pellets dropped into underground chambers → murdered 1.1 million victims, including one million Jews"
+            "hint": "Zyklon B and 1.1 million dead",
+            "bullet": "Underground chambers used poisonous Zyklon B pellets → murdered at least 1.1 million people, about one million Jewish"
           }
         ],
         "context": [
           {
-            "hint": "Continental rail hub",
-            "bullet": "Direct rail spurs linked southern Poland across Europe → brought deportees from France, Greece, and Hungary"
+            "hint": "European rail hub",
+            "bullet": "Direct rail tracks linked Auschwitz across Europe → brought deportees such as Heinz Kounio and Primo Levi"
           },
           {
-            "hint": "Industrial corporate profit",
-            "bullet": "German corporations like IG Farben used prisoner slave labour → profited directly from starving camp inmates"
+            "hint": "Company war profits",
+            "bullet": "German firms like IG Farben used starving Auschwitz inmates as slave workers → profited from camp cruelty"
           }
         ],
         "stems": [
           {
-            "badge": "DUAL FUNCTION",
-            "stem": "Unlike pure Reinhard camps, ____________ functioned as both a ____________ camp and an extermination centre."
+            "badge": "DUAL PURPOSE",
+            "stem": "In southern Poland, ____________ served as both a slave-labour prison and the largest Nazi ____________ centre."
           },
           {
             "badge": "RAMP SELECTION",
-            "stem": "Upon arrival, SS doctors tattooed adults fit for ____________ while directing children and elderly to ____________."
+            "stem": "On the railway ramp, SS ____________ sent stronger adults to tattooed ____________ and mothers, children, and elders to death."
           },
           {
-            "badge": "INDUSTRIAL POISON",
-            "stem": "Dropping ____________ pellets through ceiling vents, perpetrators murdered at least ____________ people at Auschwitz."
+            "badge": "ZYKLON B MURDER",
+            "stem": "Using poisonous ____________ pellets in underground chambers, Auschwitz murdered at least ____________ people."
           }
         ],
-        "watch_out": "Not every camp used gas chambers—Dachau and Bergen-Belsen were concentration camps inside Germany, whereas Auschwitz-Birkenau operated industrial gas chambers.",
-        "prose_hash": "044f397a6f",
-        "prose_fp": "8722786c",
-        "question_hash": "ea40b48353"
+        "watch_out": "Auschwitz was different from Treblinka because SS doctors selected some adults for brutal slave labour while gassing most arrivals immediately."
       },
       {
         "stage": 4,
+        "prose_hash": "7a35760a22",
+        "prose_fp": "684d3f5c",
+        "question_hash": "c6d44222ed",
         "passage": [
           {
-            "hint": "Youth combat groups",
-            "bullet": "Mordechai Anielewicz's ŻOB and the ŻZW ambushed SS troops → chose armed defiance over Treblinka deportation"
+            "hint": "Young ghetto fighters",
+            "bullet": "In April 1943, Mordechai Anielewicz's ŻOB and the ŻZW ambushed SS troops → chose fighting over Treblinka trains"
           },
           {
-            "hint": "Improvised street weapons",
-            "bullet": "Fought German tanks using smuggled pistols, grenades, and petrol bombs → held out twenty-seven days"
+            "hint": "27 days of defiance",
+            "bullet": "Armed with smuggled pistols and homemade petrol bombs → several hundred civilians held off German tanks for 27 days"
           },
           {
-            "hint": "Scorched-earth suppression",
-            "bullet": "General Jürgen Stroop burned apartments block by block → proved poorly armed civilians stalled SS forces"
+            "hint": "Burning Warsaw down",
+            "bullet": "SS General Jürgen Stroop crushed the revolt → only by burning Warsaw's apartment blocks to the ground"
           }
         ],
         "context": [
           {
-            "hint": "Prior summer deportations",
-            "bullet": "Summer 1942 deportations had already emptied most of Warsaw → remaining youths knew trains meant Treblinka"
+            "hint": "Knowing the trains' destination",
+            "bullet": "Summer 1942 deportations had emptied most of Warsaw → remaining young people knew the trains meant Treblinka"
           },
           {
-            "hint": "Shattering passivity myths",
-            "bullet": "Warsaw's ghetto held out longer than Poland or France in battle → inspired uprisings elsewhere"
+            "hint": "Proving Jewish courage",
+            "bullet": "Warsaw's poorly armed fighters held out longer than some European armies → inspired revolts elsewhere"
           }
         ],
         "stems": [
           {
-            "badge": "ARMED DEFIANCE",
-            "stem": "When SS units entered Warsaw in April 1943, ____________ fighters led by ____________ ambushed them."
+            "badge": "ARMED RESISTANCE",
+            "stem": "In April 1943, young ____________ fighters led by ____________ ambushed German troops entering the Warsaw Ghetto."
           },
           {
-            "badge": "UNEQUAL ARMS",
-            "stem": "Wielding smuggled ____________ and petrol bombs against German tanks, fighters resisted for ____________ days."
+            "badge": "OUTGUNNED COURAGE",
+            "stem": "Using smuggled ____________ and homemade petrol bombs against tanks, fighters held out for ____________ days."
           },
           {
-            "badge": "BRUTAL REPRISAL",
-            "stem": "General Jürgen ____________ only crushed the revolt by burning the entire ghetto ____________ by block."
+            "badge": "BRUTAL DESTRUCTION",
+            "stem": "SS General ____________ only defeated the uprising by burning Warsaw's ____________ blocks to the ground."
           }
         ],
-        "watch_out": "Warsaw's fighters knew they could not militarily defeat the German army—they fought to die with dignity on their own terms.",
-        "prose_hash": "2012b923c7",
-        "prose_fp": "c1c0cf48",
-        "question_hash": "c6d44222ed"
+        "watch_out": "Warsaw's fighters knew they could not beat the German army—they fought to stand up with dignity and choose how they died."
       },
       {
         "stage": 5,
+        "prose_hash": "9cbc459542",
+        "prose_fp": "1b60d443",
+        "question_hash": "fbd90387a1",
         "passage": [
           {
             "hint": "Treblinka armoury raid",
-            "bullet": "August 1943 Treblinka prisoners raided the SS armoury → torched camp buildings and helped 300 escape"
+            "bullet": "In August 1943, Treblinka inmates seized armoury guns and burned buildings → helped 300 prisoners break out"
           },
           {
-            "hint": "Sobibór mass breakout",
-            "bullet": "October 1943 underground fighters ambushed SS officers at Sobibór → enabled 300 inmates to break free"
+            "hint": "Sobibór mass escape",
+            "bullet": "In October 1943 at Sobibór, an underground committee ambushed SS guards → helped 300 prisoners escape"
           },
           {
-            "hint": "Auschwitz crematorium blast",
-            "bullet": "October 1944 Sonderkommando prisoners used smuggled explosives → blew up Crematorium IV inside Birkenau"
+            "hint": "Auschwitz Crematorium IV blast",
+            "bullet": "Roza Robota's women smuggled gunpowder to the Sonderkommando → blew up Crematorium IV in October 1944"
           }
         ],
         "context": [
           {
-            "hint": "Female gunpowder couriers",
-            "bullet": "Young Jewish women in munitions factories smuggled gunpowder in pockets → supplied the Birkenau revolt"
+            "hint": "Smuggling tiny pinches",
+            "bullet": "Young Jewish women in a munitions factory hid pinches of gunpowder in their clothes → risked execution daily"
           },
           {
-            "hint": "Forced camp closures",
-            "bullet": "Uprisings at Treblinka and Sobibór accelerated SS demolitions → shut both killing centres permanently in 1943"
+            "hint": "Closing killing centres",
+            "bullet": "Revolts at Treblinka and Sobibór sped up SS shutdowns → both killing centres closed for good in 1943"
           }
         ],
         "stems": [
           {
-            "badge": "TREBLINKA RAID",
-            "stem": "In August 1943, prisoners raided the ____________ armoury, set buildings ablaze, and enabled ____________ to escape."
+            "badge": "TREBLINKA ESCAPE",
+            "stem": "In August 1943, inmates raided the ____________ armoury, burned camp buildings, and helped ____________ prisoners break out."
           },
           {
-            "badge": "SOBIBÓR BREAKOUT",
-            "stem": "Two months later at ____________, an underground committee led another mass breakout of ____________ inmates."
+            "badge": "SOBIBÓR REVOLT",
+            "stem": "In October 1943 at ____________, an underground prisoner committee ambushed SS guards so ____________ inmates could escape."
           },
           {
-            "badge": "BIRKENAU SABOTAGE",
-            "stem": "Using smuggled explosives in October 1944, Jewish ____________ prisoners blew up ____________ IV at Auschwitz."
+            "badge": "AUSCHWITZ SABOTAGE",
+            "stem": "Using gunpowder smuggled by ____________ and her friends, the Jewish ____________ blew up Crematorium IV in October 1944."
           }
         ],
-        "watch_out": "Prisoners resisted even inside heavily guarded death camps—uprisings occurred in all three major killing centres of Treblinka, Sobibór, and Auschwitz.",
-        "prose_hash": "9eb9ec148b",
-        "prose_fp": "dd38e49d",
-        "question_hash": "fbd90387a1"
+        "watch_out": "Prisoners fought back even inside heavily guarded death camps—armed revolts broke out at Treblinka, Sobibór, and Auschwitz."
       }
     ],
     "lesson_6": [
       {
         "stage": 1,
+        "prose_hash": "7b3947438d",
+        "prose_fp": "2712a005",
+        "question_hash": "61bac510a8",
         "passage": [
           {
-            "hint": "Paperwork perpetrators",
-            "bullet": "Civil servants and lawyers acted as desk murderers → drafted citizenship bans and confiscation decrees"
+            "hint": "Office desk murderers",
+            "bullet": "Civil servants and lawyers acted as desk murderers → wrote citizenship bans and property seizures without firing guns"
           },
           {
             "hint": "State railway timetables",
-            "bullet": "Deutsche Reichsbahn clerks scheduled deportation cattle trains → kept death-camp transports running alongside military traffic"
+            "bullet": "Deutsche Reichsbahn clerks scheduled deportation cattle trains → ran death-camp transports alongside normal passenger traffic"
           },
           {
-            "hint": "Per-kilometre billing",
-            "bullet": "Railway accountants billed the SS per passenger kilometre → treated human murder like routine freight"
+            "hint": "Charging child half-fares",
+            "bullet": "Railway accountants billed the SS per kilometre → even charged half-price fares for children under ten"
           }
         ],
         "context": [
           {
-            "hint": "Wannsee coordination",
-            "bullet": "Following the 1942 Wannsee summit → ordinary German ministries worked seamlessly with Eichmann's transport office"
+            "hint": "Wannsee teamwork",
+            "bullet": "After the 1942 Wannsee meeting → ordinary German ministries worked smoothly with Eichmann's transport office"
           },
           {
-            "hint": "Hilberg's insight",
-            "bullet": "Historian Raul Hilberg proved genocide needed ordinary professionals → accountants and timetable clerks never fired guns"
+            "hint": "Hilberg's key finding",
+            "bullet": "Historian Raul Hilberg proved genocide relied on ordinary office staff → clerks and lawyers never fired a shot"
           }
         ],
         "stems": [
           {
             "badge": "DESK MURDERERS",
-            "stem": "Historian Raul ____________ showed that civil servants and ____________ enabled genocide from behind office desks."
+            "stem": "Historian Raul ____________ showed that civil servants and ____________ enabled genocide by writing bans from quiet offices."
           },
           {
-            "badge": "RAILWAY LOGISTICS",
-            "stem": "Clerks at the Deutsche ____________ scheduled deportation trains to death camps alongside wartime ____________ traffic."
+            "badge": "RAILWAY TIMETABLES",
+            "stem": "Clerks at Germany's state railway, the ____________, scheduled cattle trains to death camps alongside normal ____________ traffic."
           },
           {
-            "badge": "COLD ACCOUNTING",
-            "stem": "Treating victims like ordinary passengers, railway staff billed the SS per ____________ travelled."
+            "badge": "COLD BILLING",
+            "stem": "Treating murder like routine travel, railway accountants billed the SS per ____________ and charged half-price for ____________."
           }
         ],
-        "watch_out": "Perpetrators were not only sadistic SS camp guards—unarmed railway clerks, lawyers, and tax officials made continental deportation possible.",
-        "prose_hash": "3bfaa519b4",
-        "prose_fp": "3cb27db3",
-        "question_hash": "61bac510a8"
+        "watch_out": "Genocide did not rely only on armed SS guards—unarmed lawyers, tax clerks, and railway staff made continent-wide deportation work."
       },
       {
         "stage": 2,
+        "prose_hash": "7fdd209e19",
+        "prose_fp": "a47ea4b0",
+        "question_hash": "ea3bd3edd3",
         "passage": [
           {
             "hint": "Paris stadium roundup",
-            "bullet": "French police under Vichy carried out July 1942 Vel' d'Hiv arrests → seized over 13,000 Jews"
+            "bullet": "In July 1942, French police under Vichy carried out the Vel' d'Hiv roundup → arrested over 13,000 Jews, including 4,000 children"
           },
           {
-            "hint": "Rapid Hungarian deportations",
-            "bullet": "Hungarian officials and gendarmes assisted Eichmann in 1944 → deported 437,000 Jews inside fifty-four days"
+            "hint": "Fast Hungarian deportations",
+            "bullet": "In spring 1944, Hungarian officials and police helped Eichmann → deported 437,000 Jews to Auschwitz in 54 days"
           },
           {
-            "hint": "Continental manpower",
-            "bullet": "Local police and railway crews enforced roundups → allowed small SS teams to murder across Europe"
+            "hint": "Local European help",
+            "bullet": "Local police and railway crews ran roundups → let small German SS teams empty whole communities fast"
           }
         ],
         "context": [
           {
-            "hint": "Eastern auxiliary pattern",
-            "bullet": "Matched earlier Baltic collaboration in 1941 → proved local regimes across West and East aided Nazis"
+            "hint": "West and East alike",
+            "bullet": "Matched earlier Baltic police help in 1941 → showed local governments in both Western and Eastern Europe helped Nazis"
           },
           {
-            "hint": "Late-war Auschwitz surge",
-            "bullet": "Spring 1944 Hungarian transports overwhelmed Birkenau → produced the deadliest two months in Auschwitz's history"
+            "hint": "Deadliest Auschwitz months",
+            "bullet": "Spring 1944 Hungarian trains flooded Birkenau → caused the deadliest two months in Auschwitz's history"
           }
         ],
         "stems": [
           {
-            "badge": "VICHY ROUNDUP",
-            "stem": "In July 1942, ____________ police under the collaborationist Vichy regime arrested over ____________ Jews in Paris."
+            "badge": "PARIS ROUNDUP",
+            "stem": "In July 1942, ____________ police under the Vichy regime arrested over ____________ Jews in the Vel' d'Hiv roundup."
           },
           {
-            "badge": "HUNGARIAN SPEED",
-            "stem": "Working alongside Adolf Eichmann in 1944, ____________ authorities deported ____________ people to Auschwitz in fifty-four days."
+            "badge": "HUNGARY IN 54 DAYS",
+            "stem": "Working with Adolf Eichmann in 1944, ____________ officials deported ____________ Jews to Auschwitz in just 54 days."
           },
           {
-            "badge": "CONTINENTAL CRIME",
-            "stem": "Without foreign ____________ forces and local railway staff, small SS units could not have deported whole ____________."
+            "badge": "WHY HELP MATTERED",
+            "stem": "Without local ____________ and railway crews across Europe, small ____________ teams could never have deported families so fast."
           }
         ],
-        "watch_out": "German SS troops did not carry out the Paris Vel' d'Hiv roundup—uniformed French police arrested Jewish families themselves.",
-        "prose_hash": "9592db3651",
-        "prose_fp": "8c59c7d9",
-        "question_hash": "ea3bd3edd3"
+        "watch_out": "German troops did not carry out the Paris Vel' d'Hiv roundup—uniformed French police arrested Jewish families and children themselves."
       },
       {
         "stage": 3,
+        "prose_hash": "a6d8790b05",
+        "prose_fp": "17af7ebd",
+        "question_hash": "11c9e843f9",
         "passage": [
           {
-            "hint": "Public street silence",
-            "bullet": "Millions watched neighbours marched to train stations → fear and indifference stopped public protest"
+            "hint": "Watching in silence",
+            "bullet": "Millions watched Jewish neighbours marched to stations → fear and everyday indifference let daytime roundups run smoothly"
           },
           {
-            "hint": "Municipal auction bargains",
-            "bullet": "Townspeople bid at public auctions for stolen furniture and clothing → profited directly from deportations"
+            "hint": "Buying stolen belongings",
+            "bullet": "Local residents bid at public auctions for stolen furniture and coats → profited directly from deportations"
           },
           {
-            "hint": "Seized family homes",
-            "bullet": "Neighbours moved into emptied Jewish apartments → gained material interest in victims never returning"
+            "hint": "Taking emptied homes",
+            "bullet": "Neighbours moved into emptied Jewish flats → historian Ian Kershaw wrote indifference paved the road to Auschwitz"
           }
         ],
         "context": [
           {
-            "hint": "Kershaw's verdict",
-            "bullet": "Historian Ian Kershaw noted hatred built the road to Auschwitz → everyday indifference paved it"
+            "hint": "Kershaw's famous line",
+            "bullet": "Ian Kershaw explained that hatred built the road to Auschwitz → everyday indifference paved it"
           },
           {
-            "hint": "Post-war homecoming hostility",
-            "bullet": "Wartime seizure of Jewish homes → fuelled bitter hostility when rare survivors returned in 1945"
+            "hint": "Hostility after 1945",
+            "bullet": "Neighbours keeping stolen Jewish homes → caused bitter hostility when rare survivors returned after the war"
           }
         ],
         "stems": [
           {
-            "badge": "SILENT MAJORITY",
-            "stem": "Intimidated by terror or indifferent, millions of ____________ stood watching neighbours marched toward ____________ stations."
+            "badge": "SILENT BYSTANDERS",
+            "stem": "Held back by fear or everyday ____________, millions watched Jewish neighbours marched toward ____________ stations."
           },
           {
-            "badge": "MATERIAL GREED",
-            "stem": "Ordinary citizens bought stolen furniture at public ____________ and moved into ____________ stripped from deportees."
+            "badge": "PROFITING FROM THEFT",
+            "stem": "Ordinary townspeople bought stolen furniture at public ____________ and moved into ____________ left behind by deportees."
           },
           {
-            "badge": "KERSHAW'S INSIGHT",
-            "stem": "Historian Ian Kershaw argued the road to Auschwitz was built by ____________, yet paved with ____________."
+            "badge": "KERSHAW'S SUMMARY",
+            "stem": "Historian Ian Kershaw wrote that the road to Auschwitz was built by ____________, but paved with ____________."
           }
         ],
-        "watch_out": "Bystanders were not always neutral—buying auctioned Jewish possessions or claiming empty flats made ordinary neighbours complicit beneficiaries.",
-        "prose_hash": "97ce5cf203",
-        "prose_fp": "6ff35a44",
-        "question_hash": "11c9e843f9"
+        "watch_out": "Bystanders were not always neutral—buying auctioned Jewish possessions or taking empty flats made ordinary neighbours profit from persecution."
       },
       {
         "stage": 4,
+        "prose_hash": "d3a27243cd",
+        "prose_fp": "4c5a867c",
+        "question_hash": "780197ff5c",
         "passage": [
           {
-            "hint": "Danish nationwide mobilisation",
-            "bullet": "After October 1943 roundup plans leaked → hospitals, neighbours, and fishermen hid Denmark's Jewish citizens"
+            "hint": "Danish community rescue",
+            "bullet": "When Gestapo plans leaked in October 1943 → Danish neighbours, doctors, and students hid Jewish families"
           },
           {
-            "hint": "Sea crossing to Sweden",
-            "bullet": "Fishing boats ferried 7,200 Jews across the Øresund → saved ninety-nine percent in neutral Sweden"
+            "hint": "Night boats to Sweden",
+            "bullet": "Danish fishing boats carried over 7,200 Jews to neutral Sweden → saved over 99% of Denmark's Jews"
           },
           {
-            "hint": "French mountain sanctuary",
-            "bullet": "Pastor André Trocmé's village of Le Chambon-sur-Lignon → sheltered roughly 3,500 refugees from Vichy police"
+            "hint": "French mountain village",
+            "bullet": "Pastor André Trocmé's village of Le Chambon-sur-Lignon → hid around 3,500 Jewish refugees without one betrayal"
           }
         ],
         "context": [
           {
-            "hint": "Yad Vashem honour",
-            "bullet": "Non-Jews who risked execution to save Jewish lives → are honoured as Righteous Among the Nations"
+            "hint": "Righteous Among the Nations",
+            "bullet": "Non-Jews who risked death to save Jewish lives → are honoured as Righteous Among the Nations"
           },
           {
-            "hint": "Proof of choice",
-            "bullet": "Collective rescue in Denmark and Le Chambon → proved ordinary communities still retained moral agency"
+            "hint": "Proof of real choice",
+            "bullet": "Rescue in Denmark and Le Chambon → proved ordinary people still had moral choices under Nazi rule"
           }
         ],
         "stems": [
           {
-            "badge": "DANISH SEA RESCUE",
-            "stem": "Warned of Gestapo roundups in October 1943, Danish fishermen ferried ____________ Jews across to neutral ____________."
+            "badge": "DANISH BOAT RESCUE",
+            "stem": "Warned of Gestapo raids in October 1943, Danish fishing boats ferried over ____________ Jews across to neutral ____________."
           },
           {
-            "badge": "NEAR-TOTAL SURVIVAL",
-            "stem": "Collective civic action meant over ____________ percent of Denmark's Jewish community survived Nazi ____________."
+            "badge": "NEARLY ALL SAVED",
+            "stem": "Thanks to neighbours, doctors, and students acting together, over ____________ of Denmark's Jewish community survived."
           },
           {
-            "badge": "VILLAGE REFUGE",
-            "stem": "Led by Pastor André ____________, villagers in ____________ sheltered around 3,500 Jewish refugees in France."
+            "badge": "MOUNTAIN SANCTUARY",
+            "stem": "Inspired by Pastor ____________, villagers in ____________ forged papers and hid around 3,500 refugees in France."
           }
         ],
-        "watch_out": "Rescue remained tragically rare across Europe—Denmark succeeded uniquely through nationwide unity and proximity to neutral Sweden.",
-        "prose_hash": "723b486d76",
-        "prose_fp": "df878964",
-        "question_hash": "780197ff5c"
+        "watch_out": "Rescue was heartbreakingly rare across Europe—Denmark succeeded because citizens acted together and neutral Sweden lay just across the water."
       },
       {
         "stage": 5,
+        "prose_hash": "ad0845f441",
+        "prose_fp": "a8b3c180",
+        "question_hash": "0a8af53f15",
         "passage": [
           {
-            "hint": "Underground eyewitness",
-            "bullet": "Polish courier Jan Karski infiltrated Warsaw's ghetto → delivered eyewitness reports to Eden and Roosevelt"
+            "hint": "Karski's eyewitness report",
+            "bullet": "Polish courier Jan Karski slipped into Warsaw's ghetto in 1942 → carried microfilmed proof to Eden and Roosevelt"
           },
           {
-            "hint": "Public diplomatic warning",
-            "bullet": "Allied governments issued a December 1942 declaration → publicly condemned Nazi cold-blooded extermination across Europe"
+            "hint": "December 1942 warning",
+            "bullet": "Allied governments issued a December 1942 declaration → publicly condemned Nazi cold-blooded extermination"
           },
           {
-            "hint": "No military intervention",
-            "bullet": "Britain and America prioritised winning the war first → refused requests to bomb Auschwitz rail tracks"
+            "hint": "No bombing of rail lines",
+            "bullet": "Commanders prioritised beating Germany's army first → refused 1944 pleas to bomb Auschwitz rail lines"
           }
         ],
         "context": [
           {
-            "hint": "Earlier closed borders",
-            "bullet": "Echoed pre-war reluctance at the 1938 Évian Conference → Western powers expressed sympathy without bold rescue"
+            "hint": "Echo of 1938 Évian",
+            "bullet": "Matched pre-war caution at the 1938 Évian Conference → Western powers expressed sympathy without bold rescue"
           },
           {
-            "hint": "1944 bombing debate",
-            "bullet": "Allied bombers struck IG Farben factories near Auschwitz in 1944 → left Birkenau gas chambers untouched"
+            "hint": "1944 factory bombing",
+            "bullet": "Allied planes bombed IG Farben factories near Auschwitz in 1944 → never bombed the gas chambers or tracks"
           }
         ],
         "stems": [
           {
-            "badge": "EYEWITNESS COURIER",
-            "stem": "Smuggled inside Warsaw's ghetto in 1942, Polish courier ____________ carried direct testimony to London and ____________."
+            "badge": "BRAVE COURIER",
+            "stem": "Entering the Warsaw Ghetto in disguise in 1942, Polish courier ____________ brought eyewitness proof to Anthony Eden and ____________."
           },
           {
-            "badge": "VERBAL CONDEMNATION",
-            "stem": "In December 1942, Allied leaders publicly condemned Germany's policy of cold-blooded ____________."
+            "badge": "ALLIED STATEMENT",
+            "stem": "In December 1942, Allied governments publicly condemned Nazi Germany's ____________ of Europe's Jewish people."
           },
           {
-            "badge": "MILITARY PRIORITY",
-            "stem": "Insisting total ____________ was the fastest rescue, Allied commanders declined requests to bomb ____________ rail lines."
+            "badge": "UNANSWERED PLEAS",
+            "stem": "Arguing that winning the war came first, Britain and America declined 1944 pleas to bomb ____________ railway lines."
           }
         ],
-        "watch_out": "Allied governments did not discover the Holocaust only at 1945 camp liberations—Karski and intelligence reports proved mass murder by late 1942.",
-        "prose_hash": "b0283ee788",
-        "prose_fp": "b66cab26",
-        "question_hash": "0a8af53f15"
+        "watch_out": "Allied leaders did not learn about the Shoah only in 1945—Jan Karski and intelligence reports proved mass murder by late 1942."
       }
     ],
     "lesson_7": [
       {
         "stage": 1,
+        "prose_hash": "0bdd9ee30b",
+        "prose_fp": "0ab0ccae",
+        "question_hash": "1f23f4bbf9",
         "passage": [
           {
-            "hint": "Preventing Allied liberation",
-            "bullet": "As Soviet and Western armies closed in → Himmler evacuated eastern camps to hide living witnesses"
+            "hint": "Hiding crimes from Allies",
+            "bullet": "As Allied armies closed in during winter 1944–1945 → Himmler emptied eastern camps to hide crimes and keep slave labour"
           },
           {
-            "hint": "Lethal winter exposure",
-            "bullet": "Starving prisoners marched in thin cotton uniforms and clogs → froze across sub-zero winter roads"
+            "hint": "Freezing snow marches",
+            "bullet": "Starving inmates marched in thin cotton clothes and wooden clogs → walked through snow with almost no food or water"
           },
           {
-            "hint": "Roadside executions",
-            "bullet": "SS guards shot anyone collapsing behind → killed up to 250,000 inmates before war's end"
+            "hint": "Roadside shootings",
+            "bullet": "SS guards shot anyone who fell behind → 200,000 to 250,000 prisoners died before Germany surrendered"
           }
         ],
         "context": [
           {
-            "hint": "Crammed interior camps",
-            "bullet": "Evacuees from Auschwitz flooded western camps like Bergen-Belsen → triggered catastrophic typhus and starvation"
+            "hint": "Overcrowded western camps",
+            "bullet": "Survivors marched west into camps like Bergen-Belsen → caused terrible crowding, starvation, and typhus"
           },
           {
-            "hint": "Fanatical ideology",
-            "bullet": "Diverted guards and trains during military collapse → showed Nazi obsession with terror until defeat"
+            "hint": "Cruelty until defeat",
+            "bullet": "Guards marched dying prisoners even as Germany lost the war → showed Nazi hatred lasted to the very end"
           }
         ],
         "stems": [
           {
-            "badge": "DESPERATE EVACUATION",
-            "stem": "As Allied armies closed in during winter 1944–1945, ____________ ordered inmates marched into interior ____________."
+            "badge": "EMPTYING THE CAMPS",
+            "stem": "As Allied armies advanced in winter 1944–1945, ____________ emptied eastern camps to hide crimes and keep ____________."
           },
           {
-            "badge": "SUB-ZERO ORDEAL",
-            "stem": "Dressed only in thin cotton uniforms and wooden ____________, starving prisoners marched without ____________ or water."
+            "badge": "FREEZING MARCHES",
+            "stem": "Wearing thin cotton uniforms and wooden ____________, starving prisoners marched through snow without ____________ or water."
           },
           {
-            "badge": "FINAL DEATH TOLL",
-            "stem": "Shot in ditches or frozen, up to ____________ prisoners perished during the war's final ____________."
+            "badge": "HUGE DEATH TOLL",
+            "stem": "Guards shot stragglers into roadside ditches, killing between ____________ and 250,000 prisoners before Germany ____________."
           }
         ],
-        "watch_out": "Camp terror did not fade as Germany lost the war—roughly a quarter-million prisoners died on death marches in 1944–1945.",
-        "prose_hash": "61ea1e3200",
-        "prose_fp": "7465689e",
-        "question_hash": "1f23f4bbf9"
+        "watch_out": "Nazi camp cruelty did not fade as Germany lost—around a quarter-million prisoners died on freezing death marches in 1944–1945."
       },
       {
         "stage": 2,
+        "prose_hash": "ff1ad0e0fc",
+        "prose_fp": "3c9b4a98",
+        "question_hash": "2d17a9323e",
         "passage": [
           {
-            "hint": "Shattered expectations",
-            "bullet": "British troops entered Belsen on 15 April 1945 → found 60,000 starving inmates and 13,000 corpses"
+            "hint": "British reach Bergen-Belsen",
+            "bullet": "On 15 April 1945, British troops entered Bergen-Belsen → found 60,000 starving inmates and 13,000 unburied corpses"
           },
           {
-            "hint": "Emergency mass burials",
-            "bullet": "Rampant typhus threatened tens of thousands more → forced army bulldozers to clear decaying corpses"
+            "hint": "Dimbleby's radio broadcast",
+            "bullet": "BBC reporter Richard Dimbleby wept on air → described Bergen-Belsen to listeners as a world of a nightmare"
           },
           {
-            "hint": "Shocking radio witness",
-            "bullet": "Weeping BBC reporter Richard Dimbleby broadcast eyewitness horror → confronted British listeners with undeniable Nazi crimes"
+            "hint": "Too weak to survive",
+            "bullet": "Typhus and extreme starvation had ruined bodies → thousands of freed inmates died in those first spring weeks"
           }
         ],
         "context": [
           {
-            "hint": "Earlier eastern liberations",
-            "bullet": "Soviet troops had liberated Majdanek and Auschwitz on 27 January 1945 → marked Holocaust Memorial Day"
+            "hint": "Auschwitz freed earlier",
+            "bullet": "Soviet troops freed about 7,000 survivors at Auschwitz on 27 January 1945 → now marked as Holocaust Memorial Day"
           },
           {
-            "hint": "Post-liberation deaths",
-            "bullet": "Starvation had damaged bodies beyond recovery → thousands of Belsen inmates died even after British rescue"
+            "hint": "Shocked British soldiers",
+            "bullet": "Advancing Allied troops expected ordinary prisoner-of-war camps → were stunned by the horror inside Nazi camps"
           }
         ],
         "stems": [
           {
-            "badge": "APRIL DISCOVERY",
+            "badge": "BERGEN-BELSEN",
             "stem": "Entering Bergen-Belsen on 15 April 1945, British troops found ____________ starving prisoners beside ____________ unburied corpses."
           },
           {
-            "badge": "RADIO TESTIMONY",
-            "stem": "BBC correspondent Richard ____________ wept while broadcasting scenes from what he called a world of ____________."
+            "badge": "BBC BROADCAST",
+            "stem": "BBC radio reporter ____________ broke down weeping while describing scenes from what he called a world of a ____________."
           },
           {
-            "badge": "EMERGENCY RESPONSE",
-            "stem": "To halt deadly typhus epidemics, British soldiers had to use ____________ to bury thousands in ____________ graves."
+            "badge": "TRAGIC AFTERMATH",
+            "stem": "Despite army doctors' efforts, ____________ and starvation left thousands of freed prisoners too ____________ to survive."
           }
         ],
-        "watch_out": "Bergen-Belsen had no gas chambers—its catastrophic corpses resulted from overcrowding, typhus, and starvation after eastern death marches arrived.",
-        "prose_hash": "85bf9087e7",
-        "prose_fp": "262280ab",
-        "question_hash": "2d17a9323e"
+        "watch_out": "Bergen-Belsen had no gas chambers—its horror came from deadly crowding, typhus, and starvation after eastern death marches arrived."
       },
       {
         "stage": 3,
+        "prose_hash": "020ffc8697",
+        "prose_fp": "23515ecc",
+        "question_hash": "d5559616c6",
         "passage": [
           {
-            "hint": "Hostile homecomings",
-            "bullet": "Returning survivors found families murdered and neighbours occupying homes → met violent post-war hostility"
+            "hint": "Homeless in DP camps",
+            "bullet": "With borders still tight, over 250,000 homeless survivors lived in Displaced Persons camps → started schools and new families"
           },
           {
-            "hint": "Years in camps",
-            "bullet": "Over 250,000 lived inside German and Austrian DP camps → waited years while borders stayed restricted"
+            "hint": "Windermere Children",
+            "bullet": "In August 1945, Britain welcomed 300 orphaned young survivors → recovered beside England's Lake District lakes"
           },
           {
-            "hint": "Exodus and homeland",
-            "bullet": "Turning back the SS Exodus in 1947 shocked world opinion → accelerated Israel's founding in 1948"
+            "hint": "SS Exodus and Israel",
+            "bullet": "Turning back the survivor ship SS Exodus in 1947 shocked the world → sped up Israel's founding in 1948"
           }
         ],
         "context": [
           {
-            "hint": "Lake District sanctuary",
-            "bullet": "Three hundred orphaned survivors reached Britain's Lake District in 1945 → healed together as Windermere Children"
+            "hint": "Grief after liberation",
+            "bullet": "Freedom brought deep sorrow → survivors searched in vain for murdered relatives and lost family homes"
           },
           {
-            "hint": "Kielce post-war violence",
-            "bullet": "Deadly post-war attacks in Poland during 1946 → convinced survivors they could not rebuild there"
+            "hint": "Post-war violence in Poland",
+            "bullet": "Deadly attacks on returning Jews in Poland in 1946 → convinced many survivors they could not rebuild there"
           }
         ],
         "stems": [
           {
-            "badge": "PAINFUL AFTERMATH",
-            "stem": "Finding families murdered and homes seized by ____________, over ____________ survivors lived in Displaced Persons camps."
+            "badge": "DISPLACED PERSONS",
+            "stem": "Because foreign borders stayed tight, over ____________ homeless survivors lived in ____________ camps across Germany and Austria."
           },
           {
-            "badge": "EXODUS CRISIS",
-            "stem": "When British warships turned the ____________ away from Palestine in 1947, global sympathy backed ____________ statehood."
+            "badge": "WINDERMERE RECOVERY",
+            "stem": "In August 1945, Britain welcomed ____________ orphaned young survivors, known as the ____________, to England's Lake District."
           },
           {
-            "badge": "WINDERMERE HEALING",
-            "stem": "In August 1945, Britain welcomed ____________ child survivors to recover in the ____________ District."
+            "badge": "EXODUS AND 1948",
+            "stem": "British warships turning back the ____________ in 1947 shocked world opinion and boosted backing for ____________ in 1948."
           }
         ],
-        "watch_out": "Liberation in 1945 did not end survivors' trauma—hundreds of thousands spent years stateless behind wire in Displaced Persons camps.",
-        "prose_hash": "53fd83f210",
-        "prose_fp": "88999d62",
-        "question_hash": "d5559616c6"
+        "watch_out": "Liberation in 1945 did not end survivors' struggles—hundreds of thousands spent years stateless inside Displaced Persons camps."
       },
       {
         "stage": 4,
+        "prose_hash": "a041c68989",
+        "prose_fp": "e88c7977",
+        "question_hash": "c6278a6fcd",
         "passage": [
           {
-            "hint": "Superior orders rejected",
-            "bullet": "Nuremberg's 1945 tribunal scrapped the following-orders excuse → held leaders personally guilty for state crimes"
+            "hint": "Nuremberg rejects excuses",
+            "bullet": "At Nuremberg in November 1945, Allied judges rejected following orders → held leaders personally guilty for crimes against humanity"
           },
           {
-            "hint": "Crimes against humanity",
-            "bullet": "Judges prosecuted crimes against humanity across borders → sentenced twelve senior Nazi defendants to death"
+            "hint": "Twelve death sentences",
+            "bullet": "Four Allied nations tried top Nazi leaders together → sentenced twelve senior defendants to death"
           },
           {
-            "hint": "Naming genocide",
-            "bullet": "Jurist Raphael Lemkin coined the legal term genocide → secured the 1948 UN Genocide Convention"
+            "hint": "Lemkin coins genocide",
+            "bullet": "Scholar Raphael Lemkin coined the word genocide → led to the 1948 United Nations Genocide Convention"
           }
         ],
         "context": [
           {
-            "hint": "Lemkin's personal loss",
-            "bullet": "Lemkin lost forty-nine family members in the Shoah → drove his lifelong campaign for international law"
+            "hint": "Lemkin's family loss",
+            "bullet": "Raphael Lemkin lost forty-nine relatives in the Shoah → drove his lifelong fight for world law"
           },
           {
-            "hint": "Vast perpetrator gap",
-            "bullet": "Only twenty-two top Nazis stood in Nuremberg's main dock → thousands of lower-level killers escaped justice"
+            "hint": "Many escaped trial",
+            "bullet": "Only twenty-two top Nazis stood in Nuremberg's main trial → thousands of lower-level killers escaped justice"
           }
         ],
         "stems": [
           {
-            "badge": "NUREMBERG PRECEDENT",
-            "stem": "Convened in November 1945, the ____________ tribunal ruled that obeying superior ____________ was no legal defence."
+            "badge": "NUREMBERG TRIALS",
+            "stem": "Opening in November 1945, the ____________ court ruled that following superior ____________ was no excuse for crimes against humanity."
           },
           {
-            "badge": "DEFINING THE CRIME",
-            "stem": "Polish-Jewish scholar Raphael ____________ coined the word ____________ after losing forty-nine relatives."
+            "badge": "NAMING THE CRIME",
+            "stem": "After losing forty-nine relatives, legal scholar ____________ combined Greek and Latin roots to coin the word ____________."
           },
           {
-            "badge": "GLOBAL TREATY",
-            "stem": "His campaign produced the 1948 United Nations ____________ Convention, outlawing group destruction under ____________ law."
+            "badge": "1948 WORLD LAW",
+            "stem": "Lemkin's tireless work secured the 1948 United Nations ____________ Convention to outlaw group destruction under ____________ law."
           }
         ],
-        "watch_out": "Nuremberg tried only a handful of top Nazi leaders—thousands of SS guards, police, and bureaucrats returned quietly to post-war jobs.",
-        "prose_hash": "1f33d46470",
-        "prose_fp": "9d14ea68",
-        "question_hash": "c6278a6fcd"
+        "watch_out": "Nuremberg put only a small group of top Nazi leaders on trial—thousands of guards, police, and clerks returned quietly to post-war jobs."
       },
       {
         "stage": 5,
+        "prose_hash": "21f38863de",
+        "prose_fp": "b4a8762b",
+        "question_hash": "8611cb2617",
         "passage": [
           {
-            "hint": "Human catastrophe",
-            "bullet": "Murdered six million Jews including 1.5 million children → wiped out two-thirds of European Jewry"
+            "hint": "Six million murdered",
+            "bullet": "Nazi Germany and its helpers murdered six million Jews, including 1.5 million children → two-thirds of European Jews"
           },
           {
-            "hint": "Erased cultural world",
-            "bullet": "Extinguished a thousand-year Yiddish and Sephardic heritage → silenced shtetls, academies, and vibrant port communities"
+            "hint": "Thousand-year world lost",
+            "bullet": "The Shoah destroyed a thousand-year world of Yiddish market towns, Vilna's academies, Warsaw's theatres, and Ladino songs"
           },
           {
-            "hint": "Living moral duty",
-            "bullet": "Survivor testimonies from voices like Primo Levi and Elie Wiesel → challenge every generation against antisemitism"
+            "hint": "Survivor memories live on",
+            "bullet": "Writers like Elie Wiesel and Primo Levi shared their memories → gave meaning to Never Again for future generations"
           }
         ],
         "context": [
           {
-            "hint": "Remembering whole lives",
-            "bullet": "Recalling pre-war Vilna, Warsaw, and Thessaloniki → honours victims as rich communities rather than mere statistics"
+            "hint": "People, not numbers",
+            "bullet": "Remembering pre-war Vilna, Warsaw, and Thessaloniki → honours victims as real families rather than bare numbers"
           },
           {
-            "hint": "Warning on escalation",
-            "bullet": "The Shoah began with words, boycotts, and indifference → proves hatred must be confronted early"
+            "hint": "Warning against hatred",
+            "bullet": "The Shoah started with words, boycotts, and silence → shows why antisemitism must be challenged early"
           }
         ],
         "stems": [
           {
-            "badge": "IRREPLACEABLE LOSS",
-            "stem": "Alongside six million lives—including ____________ million children—a thousand-year ____________ civilisation was destroyed."
+            "badge": "HUMAN LOSS",
+            "stem": "By May 1945, Nazi Germany and its helpers had murdered ____________ Jewish people, including ____________ million children."
           },
           {
-            "badge": "SURVIVOR VOICES",
-            "stem": "Testimonies from witnesses such as ____________ Levi and Elie ____________ preserve truth as survivors pass away."
+            "badge": "DESTROYED CULTURE",
+            "stem": "The Shoah erased a thousand-year world of ____________ market towns, Vilna's academies, and Thessaloniki's ____________ songs."
           },
           {
-            "badge": "CIVIC PLEDGE",
-            "stem": "Honouring the pledge of ____________ Again means confronting ____________ and defending human rights today."
+            "badge": "SHARED DUTY",
+            "stem": "Memories written by survivors like ____________ and Primo Levi give lasting meaning to the promise of ____________."
           }
         ],
-        "watch_out": "Never reduce the six million to an abstract statistic—remember the diverse Yiddish and Sephardic families, languages, and cultures destroyed.",
-        "prose_hash": "3b9e6a6fed",
-        "prose_fp": "fa973586",
-        "question_hash": "8611cb2617"
+        "watch_out": "Never reduce the six million to a bare number—remember the real families, languages, and communities destroyed across Europe."
       }
     ]
   }

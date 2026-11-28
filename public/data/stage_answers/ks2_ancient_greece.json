@@ -43,8 +43,8 @@
           }
         ],
         "watch_out": "Ancient Greece was never one single united country under one king—it was a patchwork of rival independent city-states called poleis.",
-        "prose_hash": "086f5dec88",
-        "prose_fp": "e23414ec",
+        "prose_hash": "cfc78050ad",
+        "prose_fp": "abe67c87",
         "question_hash": "81f285754f"
       },
       {
@@ -87,7 +87,7 @@
             "stem": "Together, the high city gave a polis ____________ and worship, while the busy marketplace handled ____________ and political debate."
           }
         ],
-        "watch_out": "Do not mix up the two Greek names—the Acropolis was the high fortified temple hill, whereas the Agora was the flat open marketplace below.",
+        "watch_out": "Do not mix up the two Greek names. The Acropolis was the high temple hill, while the Agora was the open marketplace below.",
         "prose_hash": "420076ac8e",
         "prose_fp": "34a99283",
         "question_hash": "421c29c07b"
@@ -179,9 +179,9 @@
             "stem": "Despite calling their system people-power, Athens excluded ____________, ____________, and foreign-born ____________."
           }
         ],
-        "watch_out": "Athenian direct democracy was very different from modern voting—citizens voted on every law in person, yet women, enslaved people, and metics were completely excluded.",
-        "prose_hash": "0ffa702383",
-        "prose_fp": "fb4c74b4",
+        "watch_out": "Athenian democracy was very different from modern voting. Citizens voted on laws in person, but women, enslaved people, and foreigners could not vote.",
+        "prose_hash": "6b387f1533",
+        "prose_fp": "70077ce1",
         "question_hash": "bbd94d8d68"
       },
       {
@@ -224,7 +224,7 @@
             "stem": "Inside the barracks, boys walked ____________ in winter, slept on ____________, and ate thin dark broth."
           }
         ],
-        "watch_out": "Sparta did not have one single all-powerful king—two kings ruled side by side with a council of older nobles so neither king held total control.",
+        "watch_out": "Sparta did not have just one all-powerful king. Two kings ruled side by side with a council of older nobles.",
         "prose_hash": "02c1aafe78",
         "prose_fp": "fbc619a8",
         "question_hash": "285a2b1d21"
@@ -269,7 +269,7 @@
             "stem": "Because Spartan husbands lived away in ____________, Spartan women could own ____________ and manage farms themselves."
           }
         ],
-        "watch_out": "Do not assume Athens gave women more freedom because it was a democracy—Spartan women actually owned land and exercised outdoors far more freely than Athenian women.",
+        "watch_out": "Do not assume Athens gave women more freedom. Spartan women could own land and exercise outdoors, unlike Athenian women.",
         "prose_hash": "7d66379424",
         "prose_fp": "77278cb5",
         "question_hash": "41b4057826"
@@ -316,7 +316,7 @@
             "stem": "Rather than praying quietly inside, crowds stood outdoors at stone ____________ to pour ____________ and roast meat."
           }
         ],
-        "watch_out": "Greek temples like the Parthenon were not churches where crowds sat inside—temples housed the god’s statue, while citizens worshipped outdoors around smoky stone altars.",
+        "watch_out": "Greek temples like the Parthenon were not churches for big crowds. They held the god’s statue, while people worshipped at outdoor altars.",
         "prose_hash": "cbce605e10",
         "prose_fp": "c04c72bf",
         "question_hash": "7e188b9cca"
@@ -388,7 +388,7 @@
             "bullet": "Sunny Olympia lay in southern Greece → far away from snowy Mount Olympus"
           },
           {
-            "hint": "Pan-Greek pride",
+            "hint": "All-Greek pride",
             "bullet": "Only Greek-speaking Hellenes competed together at Olympia → strengthened shared identity across rival city-states"
           }
         ],
@@ -406,7 +406,7 @@
             "stem": "Instead of gold or silver medals, Olympic champions wore a wild-olive ____________ to bring glory to their ____________."
           }
         ],
-        "watch_out": "Do not confuse Olympia with Mount Olympus—the Olympic Games took place at the valley shrine of Olympia in southern Greece, not on top of snowy Mount Olympus—and winners wore olive wreaths, never gold medals.",
+        "watch_out": "Do not confuse Olympia with Mount Olympus. The Olympic Games happened in a valley in southern Greece, and winners wore olive wreaths.",
         "prose_hash": "ed8b5880f9",
         "prose_fp": "aba82aa2",
         "question_hash": "d946d999c9"
@@ -454,8 +454,8 @@
           }
         ],
         "watch_out": "Spartan soldiers did not win the Battle of Marathon in 490 BC—Athenian citizen hoplites defeated Darius’s Persians before Sparta’s army arrived.",
-        "prose_hash": "ba5f481fc5",
-        "prose_fp": "0978ba4c",
+        "prose_hash": "31b8e4de53",
+        "prose_fp": "235c0d5d",
         "question_hash": "c57381b912"
       },
       {
@@ -498,7 +498,7 @@
             "stem": "Once a traitor revealed a secret ____________, Leonidas stayed fighting to buy time for ____________ to retreat."
           }
         ],
-        "watch_out": "Thermopylae was a heroic Persian victory rather than a Greek win, and the three hundred Spartans did not fight completely alone—thousands of other Greek allies guarded the pass beside them.",
+        "watch_out": "Thermopylae was a Persian victory, not a Greek win. The 300 Spartans did not fight alone; thousands of Greek allies guarded the pass too.",
         "prose_hash": "56cd78902b",
         "prose_fp": "ce969086",
         "question_hash": "cf5d229bed"
@@ -521,7 +521,7 @@
         ],
         "context": [
           {
-            "hint": "Evacuated polis",
+            "hint": "Empty city of Athens",
             "bullet": "Families evacuated Athens before Persians burned it → saved lives while warships fought offshore"
           },
           {
@@ -543,7 +543,7 @@
             "stem": "Jammed inside tight waters, big Persian ships ____________ together while nimble Greek warships rammed them to save ____________."
           }
         ],
-        "watch_out": "Greek triremes did not sink enemy ships with cannons or gunpowder—three tiers of oarsmen rowed fast to smash enemy hulls with a heavy bronze ram at the waterline.",
+        "watch_out": "Greek triremes did not have cannons or gunpowder. Three rows of oarsmen rowed fast to smash enemy ships with a bronze ram.",
         "prose_hash": "990114e319",
         "prose_fp": "818eb35b",
         "question_hash": "f1228ebc59"
@@ -568,7 +568,7 @@
         ],
         "context": [
           {
-            "hint": "Civic training",
+            "hint": "Learning to be citizens",
             "bullet": "Tragedies explored pride, duty, and tough moral choices → sharpened citizens’ judgement for Pnyx votes"
           },
           {
@@ -590,9 +590,9 @@
             "stem": "Giving coin tokens to ____________ meant theatre united citizens to reflect on justice and human choices."
           }
         ],
-        "watch_out": "Ancient Greek theatres had no electric lights, roofs, or female actors—performances happened in bright daylight, and male actors switched painted masks to play every male and female character.",
-        "prose_hash": "bd292b6006",
-        "prose_fp": "710f7ac3",
+        "watch_out": "Ancient Greek theatres had no roofs, electric lights, or women actors. Men wore painted masks in daylight to play every role.",
+        "prose_hash": "b0028cd2d7",
+        "prose_fp": "c6853294",
         "question_hash": "bebbe6c2fe"
       },
       {
@@ -635,7 +635,7 @@
             "stem": "At his ____________ school, Aristotle advanced science by ____________, measuring, and grouping real plants and animals."
           }
         ],
-        "watch_out": "Socrates never wrote a single book himself—we know his famous questioning method because his devoted pupil Plato wrote down their conversations afterward.",
+        "watch_out": "Socrates never wrote a single book himself. We know his questioning style because his pupil Plato wrote down their talks.",
         "prose_hash": "c062a85ef5",
         "prose_fp": "fd113bf2",
         "question_hash": "703102bbd6"
@@ -680,9 +680,9 @@
             "stem": "While ____________ studied triangles and ____________ wrote a geometry guide, ____________ mastered levers and shouted Eureka!"
           }
         ],
-        "watch_out": "Hippocrates did not discover modern germs or antibiotics—his breakthrough was observing natural bodily symptoms and patient care instead of blaming angry gods.",
-        "prose_hash": "39a4fd5a67",
-        "prose_fp": "18c9a2f9",
+        "watch_out": "Hippocrates did not know about modern germs. His breakthrough was studying real body symptoms instead of blaming angry gods.",
+        "prose_hash": "a79417e9db",
+        "prose_fp": "37b9b2f2",
         "question_hash": "9729f05f03"
       }
     ],
@@ -727,7 +727,7 @@
             "stem": "By founding cities named ____________ that mixed Greek speech with local customs, he shaped the ____________ era."
           }
         ],
-        "watch_out": "Alexander the Great was not born in Athens or Sparta—he ruled the northern kingdom of Macedon before uniting the Greek city-states under his command.",
+        "watch_out": "Alexander the Great was not born in Athens or Sparta. He ruled the northern kingdom of Macedon before uniting Greece.",
         "prose_hash": "8363927256",
         "prose_fp": "8588a579",
         "question_hash": "bb3dc81d89"
@@ -750,7 +750,7 @@
         ],
         "context": [
           {
-            "hint": "Shared scholarly tongue",
+            "hint": "Shared Greek language",
             "bullet": "Alexander’s conquests made Greek an international language → let distant scholars share scrolls in Egypt"
           },
           {
@@ -772,7 +772,7 @@
             "stem": "Wealthy Romans copied Greek ____________, hired ____________ for their children, and matched Roman gods to Mount Olympus."
           }
         ],
-        "watch_out": "Alexandria’s famous Great Library and Pharos Lighthouse stood in Egypt on the North African coast, not on the Greek mainland—and Roman conquest spread Greek ideas rather than erasing them.",
+        "watch_out": "Alexandria’s Great Library and Lighthouse stood in Egypt, not mainland Greece. Roman conquest spread Greek ideas instead of wiping them out.",
         "prose_hash": "b290c91a0a",
         "prose_fp": "51c7f6d5",
         "question_hash": "4db1b4a7f9"
@@ -817,7 +817,7 @@
             "stem": "In ____________, athletes from fourteen nations met inside Athens’s marble stadium to launch the ____________."
           }
         ],
-        "watch_out": "Modern democracy improved on ancient Athens rather than copying it identically—today adults elect representatives and women have equal voting rights, unlike the male-only Pnyx.",
+        "watch_out": "Modern democracy improved on ancient Athens instead of copying it. Today all adults can vote for leaders, not just free men.",
         "prose_hash": "8e5fdde8f3",
         "prose_fp": "0f512797",
         "question_hash": "12c2591471"

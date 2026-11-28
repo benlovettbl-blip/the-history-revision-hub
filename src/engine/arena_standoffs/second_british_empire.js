@@ -89,9 +89,9 @@ export const SECOND_BRITISH_EMPIRE_STANDOFFS = {
     roleB: {
       name: "The Pessimist School & Dadabhai Naoroji ('Drain Theory')",
       title: "Interpretation 2: Drain of Wealth, De-industrialisation & Famine",
-      objective: "Argue using Dadabhai Naoroji's statistical Drain Theory and Subaltern scholarship that Britain extracted hundreds of millions in unreturned Indian wealth, ruined weavers, and exported grain during the 1876–78 famine.",
+      objective: "Argue using Dadabhai Naoroji's statistical Drain Theory and Indian nationalist historians that Britain extracted hundreds of millions in unreturned Indian wealth, ruined weavers, and exported grain during the 1876–78 famine.",
       starter: "&ldquo;Dadabhai Naoroji's Drain Theory and Pessimist historians prove that colonial rule extracted India's tax wealth to London while laissez-faire dogma worsened deadly famines because...&rdquo;",
-      keyTerms: ["Dadabhai Naoroji", "Drain of Wealth Theory", "1876–1878 Great Famine", "Pessimist School & Subaltern Studies"]
+      keyTerms: ["Dadabhai Naoroji", "Drain of Wealth Theory", "1876–1878 Great Famine", "Pessimist School & Indian Historians"]
     }
   }
 };

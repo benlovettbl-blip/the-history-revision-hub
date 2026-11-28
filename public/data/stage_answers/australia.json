@@ -6,11 +6,11 @@
         "stage": 1,
         "passage": [
           {
-            "hint": "Public scientific cover",
+            "hint": "Official science trip",
             "bullet": "Royal Society voyage officially carried Joseph Banks to Tahiti → observed Venus crossing the Sun"
           },
           {
-            "hint": "Locked naval directive",
+            "hint": "Secret navy orders",
             "bullet": "Sealed Admiralty orders commanded Cook south into uncharted waters → searched for Terra Australis"
           },
           {
@@ -20,11 +20,11 @@
         ],
         "context": [
           {
-            "hint": "Global Anglo-French rivalry",
+            "hint": "British-French rivalry",
             "bullet": "Britain and France competed globally after 1763 → Pacific exploration served imperial expansion"
           },
           {
-            "hint": "Native consent clause",
+            "hint": "Rule on local consent",
             "bullet": "Admiralty instructions required local consent before claiming inhabited land → Cook later ignored this"
           }
         ],
@@ -34,24 +34,24 @@
             "stem": "Officially, HMS Endeavour sailed to Tahiti so ____________ could record the ____________."
           },
           {
-            "badge": "SEALED DIRECTIVE",
-            "stem": "Once that astronomical task ended, locked ____________ ordered Cook south to find ____________."
+            "badge": "SECRET ORDERS",
+            "stem": "Once that science task ended, secret ____________ ordered Cook south to find ____________."
           },
           {
             "badge": "IMPERIAL RIVALRY",
             "stem": "The British Crown wanted this territory claimed for ____________ before ____________ could seize it."
           }
         ],
-        "watch_out": "HMS Endeavour was not purely a peaceful science mission—Cook carried sealed naval orders for imperial annexation.",
-        "prose_hash": "f6ef141e0b",
-        "prose_fp": "3c1610bd",
+        "watch_out": "HMS Endeavour was not purely a peaceful science mission—Cook carried secret navy orders to claim new land for Britain.",
+        "prose_hash": "f9d95e8313",
+        "prose_fp": "728973e6",
         "question_hash": "a542666d2d"
       },
       {
         "stage": 2,
         "passage": [
           {
-            "hint": "Natural ocean signs",
+            "hint": "Reading ocean signs",
             "bullet": "Tahitian high priest Tupaia read stars, swells, birds, and clouds → guided Endeavour without instruments"
           },
           {
@@ -59,17 +59,17 @@
             "bullet": "Drafted a sweeping Pacific chart plotting over 130 islands → filled vast gaps in European maps"
           },
           {
-            "hint": "Cultural diplomacy",
-            "bullet": "Shared Polynesian linguistic roots with Māori communities → acted as vital translator in New Zealand"
+            "hint": "Shared language link",
+            "bullet": "Shared Polynesian language roots with Māori people → acted as vital translator in New Zealand"
           }
         ],
         "context": [
           {
-            "hint": "European map limits",
+            "hint": "Blank European maps",
             "bullet": "Eighteenth-century British naval charts left most of the South Pacific blank → Indigenous expertise proved essential"
           },
           {
-            "hint": "Ancestral voyaging",
+            "hint": "Pacific sailing skill",
             "bullet": "Polynesian navigators had crossed open Pacific oceans for centuries → passed wayfinding down orally"
           }
         ],
@@ -79,17 +79,17 @@
             "stem": "Without reliable European maps, Cook relied on ____________, who navigated using ____________ rather than instruments."
           },
           {
-            "badge": "CARTOGRAPHIC RECORD",
-            "stem": "Drawing on ancestral Pacific knowledge, this Arioi priest charted over ____________ across thousands of miles."
+            "badge": "PACIFIC ISLAND MAP",
+            "stem": "Using traditional Pacific knowledge, Tupaia drew a map of over ____________ across thousands of miles."
           },
           {
-            "badge": "CULTURAL MEDIATION",
+            "badge": "TRANSLATOR ROLE",
             "stem": "When the expedition reached New Zealand, his shared language roots allowed him to ____________ with ____________."
           }
         ],
-        "watch_out": "Cook did not navigate the South Pacific unaided—Tahitian master navigator Tupaia provided crucial wayfinding and diplomacy.",
-        "prose_hash": "9ece3436be",
-        "prose_fp": "2dfb62e1",
+        "watch_out": "Cook did not navigate the South Pacific unaided—Tahitian master navigator Tupaia guided the ship and helped translate.",
+        "prose_hash": "19d21d7925",
+        "prose_fp": "fd255394",
         "question_hash": "245eef9320"
       },
       {
@@ -97,11 +97,11 @@
         "passage": [
           {
             "hint": "Shoreline warning",
-            "bullet": "Two Gweagal warriors of the Dharawal nation brandished spears → followed defensive protocol to forbid landing"
+            "bullet": "Two Gweagal warriors of the Dharawal nation brandished spears → followed local rules to warn the British away"
           },
           {
             "hint": "Armed British response",
-            "bullet": "Cook treated territorial defence as hostility and fired muskets → wounded one warrior in the leg"
+            "bullet": "Cook saw their warning as an attack and fired muskets → wounded one warrior in the leg"
           },
           {
             "hint": "Forced landing",
@@ -110,8 +110,8 @@
         ],
         "context": [
           {
-            "hint": "Ancient sovereignty",
-            "bullet": "First Nations clans had governed coastal country for 65,000 years → entry required customary permission"
+            "hint": "Ancient land rights",
+            "bullet": "First Nations clans had governed coastal country for 65,000 years → visitors needed local permission to land"
           },
           {
             "hint": "Taken Gweagal artefacts",
@@ -120,21 +120,21 @@
         ],
         "stems": [
           {
-            "badge": "DEFENSIVE PROTOCOL",
+            "badge": "SHORELINE WARNING",
             "stem": "As British rowing boats neared the shore in April 1770, two ____________ shouted warnings to ____________."
           },
           {
             "badge": "MUSKET VIOLENCE",
-            "stem": "Misreading customary boundary defence as aggression, Cook ordered ____________, leaving one defender ____________."
+            "stem": "Misreading their boundary warning as an attack, Cook ordered ____________, leaving one warrior ____________."
           },
           {
-            "badge": "COERCED LANDING",
+            "badge": "FORCED LANDING",
             "stem": "Once the defenders pulled back behind the dunes, the British stepped ashore under ____________ rather than welcome."
           }
         ],
-        "watch_out": "Gweagal warriors were not launching an unprovoked attack—they were enforcing ancient legal protocols protecting Dharawal country.",
-        "prose_hash": "4a91c7a229",
-        "prose_fp": "e445bc91",
+        "watch_out": "Gweagal warriors were not launching an unprovoked attack—they were following ancient rules to protect Dharawal land.",
+        "prose_hash": "0ad08715fc",
+        "prose_fp": "e3459e09",
         "question_hash": "dd96d1595f"
       },
       {
@@ -159,48 +159,48 @@
             "bullet": "Gweagal warriors had already resisted Cook’s landing in April → directly disproved any willing consent"
           },
           {
-            "hint": "Unilateral seizure",
+            "hint": "Claimed without treaties",
             "bullet": "Unlike British treaties signed later in New Zealand → eastern Australia was claimed without Indigenous negotiation"
           }
         ],
         "stems": [
           {
-            "badge": "UNILATERAL CLAIM",
+            "badge": "CLAIMING THE COAST",
             "stem": "In August 1770, Cook landed off Cape York, raised ____________, and claimed the eastern coast for ____________."
           },
           {
-            "badge": "BREACHED INSTRUCTIONS",
+            "badge": "BROKEN ORDERS",
             "stem": "This ceremony directly broke his Admiralty orders, which stated inhabited land required ____________."
           },
           {
-            "badge": "WITNESSED OCCUPATION",
+            "badge": "SIGNS OF PEOPLE",
             "stem": "Having encountered warriors at ____________ and sighted peoples along the coast, Cook knew the land was ____________."
           }
         ],
         "watch_out": "Cook never claimed the entire continent at Botany Bay—he claimed the eastern coast months later on Possession Island.",
-        "prose_hash": "9f1e2a749c",
-        "prose_fp": "62ea42b7",
+        "prose_hash": "d3672406fe",
+        "prose_fp": "f3ca007c",
         "question_hash": "00ceef18e7"
       },
       {
         "stage": 5,
         "passage": [
           {
-            "hint": "Eurocentric property test",
+            "hint": "British view of ownership",
             "bullet": "British law equated land ownership with fences, iron ploughs, and towns → dismissed Indigenous custodianship"
           },
           {
             "hint": "Empty land myth",
-            "bullet": "Jurists declared the continent terra nullius, land belonging to nobody → erased First Nations legal sovereignty"
+            "bullet": "British lawyers declared the land terra nullius, land belonging to nobody → erased First Nations legal sovereignty"
           },
           {
-            "hint": "Treatyless seizure",
-            "bullet": "Crown refused to sign treaties with clan elders → triggered two centuries of uncompensated dispossession"
+            "hint": "No treaties signed",
+            "bullet": "Crown refused to sign treaties with clan elders → triggered two centuries of losing land without payment"
           }
         ],
         "context": [
           {
-            "hint": "Sophisticated land care",
+            "hint": "Skilled land care",
             "bullet": "Over 250 Indigenous nations actively managed country through fire-stick farming → contradicted Cook’s nomad myth"
           },
           {
@@ -210,8 +210,8 @@
         ],
         "stems": [
           {
-            "badge": "EUROCENTRIC LAW",
-            "stem": "Relying on flawed accounts, British jurists judged ownership by European markers such as ____________ and ____________."
+            "badge": "BRITISH PROPERTY LAW",
+            "stem": "Relying on flawed accounts, British lawyers judged ownership by European markers such as ____________ and ____________."
           },
           {
             "badge": "LEGAL ERASURE",
@@ -223,8 +223,8 @@
           }
         ],
         "watch_out": "Terra nullius did not mean the British saw zero people—it meant European law refused to recognise Indigenous land ownership.",
-        "prose_hash": "f81bcbb75c",
-        "prose_fp": "e0607ece",
+        "prose_hash": "82d9ae6d55",
+        "prose_fp": "4bc06ef5",
         "question_hash": "ea07264ed8"
       }
     ],
@@ -270,8 +270,8 @@
           }
         ],
         "watch_out": "Most transported convicts were petty urban thieves convicted under the Bloody Code, not hardened violent murderers.",
-        "prose_hash": "75f3274abd",
-        "prose_fp": "34d86010",
+        "prose_hash": "6eb1cbfefc",
+        "prose_fp": "2afedb55",
         "question_hash": "c557e95c85"
       },
       {
@@ -315,8 +315,8 @@
           }
         ],
         "watch_out": "Do not confuse the carefully managed First Fleet with later private convict fleets—Phillip’s strict naval care kept deaths unusually low.",
-        "prose_hash": "33606b601a",
-        "prose_fp": "b3f8bf0b",
+        "prose_hash": "971582c69e",
+        "prose_fp": "ee17f7e7",
         "question_hash": "bebcc48ecb"
       },
       {
@@ -360,8 +360,8 @@
           }
         ],
         "watch_out": "The First Fleet anchored first at Botany Bay, not Sydney Harbour—Phillip relocated north after finding Botany Bay unsuitable.",
-        "prose_hash": "124489eb32",
-        "prose_fp": "4cceffcd",
+        "prose_hash": "38dd4fb1b8",
+        "prose_fp": "1034afa9",
         "question_hash": "1a50ebab33"
       },
       {
@@ -405,24 +405,24 @@
           }
         ],
         "watch_out": "Sydney’s soil was not completely barren everywhere—British settlers tried using European crops and weak tools unsuited to Australian conditions.",
-        "prose_hash": "a85940f7b9",
-        "prose_fp": "110d6a82",
+        "prose_hash": "3791728f22",
+        "prose_fp": "d60dd6e7",
         "question_hash": "1c3beab872"
       },
       {
         "stage": 5,
         "passage": [
           {
-            "hint": "Coerced infrastructure work",
+            "hint": "Forced building work",
             "bullet": "Convicts quarried stone and cleared bush all day → built Sydney’s early roads and storehouses"
           },
           {
-            "hint": "Corporal discipline",
-            "bullet": "Guards flogged offenders with the cat-o'-nine-tails for drunkenness or insolence → enforced strict penal order"
+            "hint": "Harsh flogging",
+            "bullet": "Guards flogged offenders with the cat-o'-nine-tails for drunkenness or disobedience → enforced strict penal order"
           },
           {
             "hint": "Emancipist land grants",
-            "bullet": "Freed emancipists like James Ruse received 30-acre Rose Hill farms → achieved vital grain self-sufficiency"
+            "bullet": "Freed emancipists like James Ruse received 30-acre Rose Hill farms → grew enough grain to feed himself"
           }
         ],
         "context": [
@@ -432,16 +432,16 @@
           },
           {
             "hint": "Parramatta expansion",
-            "bullet": "Fertile emancipist farms around Rose Hill pushed inland → encroached directly onto Dharug hunting country"
+            "bullet": "Fertile emancipist farms around Rose Hill pushed inland → pushed straight onto Dharug hunting land"
           }
         ],
         "stems": [
           {
-            "badge": "HARSH COERCION",
+            "badge": "HARSH PUNISHMENT",
             "stem": "To maintain penal order, guards enforced dawn-to-dusk labour and punished misconduct with the ____________."
           },
           {
-            "badge": "REWARDING INDUSTRY",
+            "badge": "REWARDING HARD WORK",
             "stem": "Alongside punishment, Phillip offered ____________ to hardworking ____________ once their sentences expired."
           },
           {
@@ -450,8 +450,8 @@
           }
         ],
         "watch_out": "Emancipists were pardoned or time-served former convicts—unlike free settlers, they earned land after enduring transportation.",
-        "prose_hash": "6d9217d0e1",
-        "prose_fp": "c962a069",
+        "prose_hash": "ceb78fe629",
+        "prose_fp": "0d4818f2",
         "question_hash": "b39fbdbb1a"
       }
     ],
@@ -460,12 +460,12 @@
         "stage": 1,
         "passage": [
           {
-            "hint": "Controlled mosaic burning",
+            "hint": "Careful fire-stick farming",
             "bullet": "Practised deliberate fire-stick farming across dry grasslands → prevented destructive bushfires and regenerated wallaby grazing"
           },
           {
-            "hint": "Distinct sovereign territories",
-            "bullet": "Over 250 language nations stewarded defined ancestral lands → sustained ecosystems from Eora coast to desert"
+            "hint": "250 First Nations lands",
+            "bullet": "Over 250 language nations cared for their own ancestral lands → sustained ecosystems from Eora coast to desert"
           },
           {
             "hint": "Sacred legal tracks",
@@ -478,13 +478,13 @@
             "bullet": "Park-like pastures admired by British arrivals were human-made → directly refuted the myth of untouched wilderness"
           },
           {
-            "hint": "Custodianship versus ownership",
+            "hint": "Care versus private land",
             "bullet": "Clans belonged to sacred country rather than owning private plots → clashed with British enclosures"
           }
         ],
         "stems": [
           {
-            "badge": "ECOLOGICAL MANAGEMENT",
+            "badge": "CARING FOR THE LAND",
             "stem": "Across more than 250 language nations, communities used ____________ to clear dry scrub and encourage fresh ____________."
           },
           {
@@ -492,25 +492,25 @@
             "stem": "Spiritual tracks known as ____________ linked Dreaming stories, navigational routes, and ____________ across the continent."
           },
           {
-            "badge": "CONTINUOUS SOVEREIGNTY",
+            "badge": "ANCIENT CULTURE",
             "stem": "Through these custodial practices, First Nations peoples sustained the world’s oldest ____________ for over ____________."
           }
         ],
-        "watch_out": "Fire-stick farming was careful, seasonal ecological engineering—never confuse it with random or uncontrolled bushfires.",
-        "prose_hash": "f9d4ab0c74",
-        "prose_fp": "04d824a6",
+        "watch_out": "Fire-stick farming was careful, planned seasonal land care—never confuse it with random or uncontrolled bushfires.",
+        "prose_hash": "359f166225",
+        "prose_fp": "169b2d65",
         "question_hash": "528181342b"
       },
       {
         "stage": 2,
         "passage": [
           {
-            "hint": "Virgin-soil mortality",
-            "bullet": "Lacking biological immunity to gal-galla smallpox → 50 to 70 percent of Eora people died"
+            "hint": "No immunity to smallpox",
+            "bullet": "Having no immunity to gal-galla smallpox → 50 to 70 percent of Eora people died"
           },
           {
-            "hint": "Shattered oral archive",
-            "bullet": "Mass deaths of senior elders destroyed oral law and sacred stories → fractured clan governance"
+            "hint": "Loss of elders",
+            "bullet": "Mass deaths of senior elders destroyed oral law and sacred stories → shattered clan leadership"
           },
           {
             "hint": "Weakened coastal defence",
@@ -523,18 +523,18 @@
             "bullet": "British netting and tree-felling had already depleted Eora food sources → worsened vulnerability before April 1789"
           },
           {
-            "hint": "First Fleet vials",
-            "bullet": "First Fleet surgeons carried variolous smallpox matter in glass bottles → origin remains fiercely debated"
+            "hint": "Smallpox on First Fleet",
+            "bullet": "First Fleet surgeons carried smallpox scabs in glass bottles → origin remains fiercely debated"
           }
         ],
         "stems": [
           {
-            "badge": "DEMOGRAPHIC COLLAPSE",
+            "badge": "MASS DEATHS",
             "stem": "Because First Nations communities possessed zero prior immunity, the April 1789 ____________ outbreak killed ____________ of Eora people."
           },
           {
             "badge": "CULTURAL FRACTURE",
-            "stem": "Losing senior ____________ proved devastating because sacred law, history, and ecological knowledge were preserved orally."
+            "stem": "Losing senior ____________ proved devastating because sacred law, history, and knowledge of the land were preserved orally."
           },
           {
             "badge": "STRATEGIC IMPACT",
@@ -542,8 +542,8 @@
           }
         ],
         "watch_out": "Smallpox did not merely reduce population numbers—losing elders destroyed living libraries of oral law and ceremony.",
-        "prose_hash": "73c3e2a003",
-        "prose_fp": "562f4fff",
+        "prose_hash": "8877501616",
+        "prose_fp": "61011db4",
         "question_hash": "cb18c43294"
       },
       {
@@ -587,8 +587,8 @@
           }
         ],
         "watch_out": "Bennelong was not a passive collaborator—initially kidnapped by force, he used diplomacy strategically to navigate invasion.",
-        "prose_hash": "93a5645cae",
-        "prose_fp": "7fd75946",
+        "prose_hash": "531548cc56",
+        "prose_fp": "5253b9ea",
         "question_hash": "113d6ecf61"
       },
       {
@@ -632,8 +632,8 @@
           }
         ],
         "watch_out": "Frontier resistance was organised economic warfare—Pemulwuy deliberately targeted crops and cattle to halt farm expansion.",
-        "prose_hash": "be6e2d0467",
-        "prose_fp": "0de39caa",
+        "prose_hash": "e5aa8fa717",
+        "prose_fp": "5068b88d",
         "question_hash": "3565c24a58"
       },
       {
@@ -677,8 +677,8 @@
           }
         ],
         "watch_out": "Early Australian colonisation was never peaceful settlement—governors deployed redcoats and shoot-on-sight decrees in open frontier war.",
-        "prose_hash": "886c2c23e1",
-        "prose_fp": "4a1ddbd3",
+        "prose_hash": "38bdfed701",
+        "prose_fp": "5038afc2",
         "question_hash": "5d89d72063"
       }
     ],
@@ -724,8 +724,8 @@
           }
         ],
         "watch_out": "The 1804 Risdon Cove killings were unprovoked—the Palawa group included women and children conducting a seasonal kangaroo drive.",
-        "prose_hash": "374f3c8f38",
-        "prose_fp": "5c6a6f5d",
+        "prose_hash": "347ca787ac",
+        "prose_fp": "54efad68",
         "question_hash": "709074a29b"
       },
       {
@@ -769,8 +769,8 @@
           }
         ],
         "watch_out": "Martial law in 1828 meant Palawa people—nominally claimed as British subjects—were legally treated as an enemy army to be shot.",
-        "prose_hash": "12b0e94383",
-        "prose_fp": "5cf0c19e",
+        "prose_hash": "718d532084",
+        "prose_fp": "ee06040a",
         "question_hash": "888a1d94d3"
       },
       {
@@ -814,8 +814,8 @@
           }
         ],
         "watch_out": "Never repeat the nineteenth-century colonial myth that Truganini’s death meant Palawa extinction—Tasmanian Aboriginal communities endure today.",
-        "prose_hash": "c8e424f2e9",
-        "prose_fp": "b4b0ab8a",
+        "prose_hash": "b089865a6e",
+        "prose_fp": "faf597a4",
         "question_hash": "0bc9c17a9c"
       },
       {
@@ -859,8 +859,8 @@
           }
         ],
         "watch_out": "In colonial Australia, squatters were not poor homeless settlers—they were wealthy wool barons seizing vast inland estates.",
-        "prose_hash": "a31920d0b0",
-        "prose_fp": "e72e4072",
+        "prose_hash": "bf13dd932c",
+        "prose_fp": "95e2561f",
         "question_hash": "a757b9985e"
       },
       {
@@ -904,8 +904,8 @@
           }
         ],
         "watch_out": "Myall Creek did not end frontier massacres—instead, settler outrage taught perpetrators to conceal killings using poison and silence.",
-        "prose_hash": "98b477b5bd",
-        "prose_fp": "396555ec",
+        "prose_hash": "61b452fdc0",
+        "prose_fp": "343aaef1",
         "question_hash": "d2179eaaf9"
       }
     ],
@@ -922,8 +922,8 @@
             "bullet": "Free fortune-seekers from Europe, America, and China outnumbered convicts → reshaped colonial society"
           },
           {
-            "hint": "Boomtown infrastructure",
-            "bullet": "Vast gold exports funded railways, banks, and grand architecture → turned Melbourne into an imperial metropolis"
+            "hint": "Booming gold wealth",
+            "bullet": "Vast gold exports funded railways, banks, and grand architecture → turned Melbourne into a rich imperial city"
           }
         ],
         "context": [
@@ -933,12 +933,12 @@
           },
           {
             "hint": "Second land shock",
-            "bullet": "Alluvial mining tore up Victorian creeks and sacred woodlands → devastated Indigenous lands a second time"
+            "bullet": "Surface gold mining tore up Victorian creeks and sacred woodlands → devastated Indigenous lands a second time"
           }
         ],
         "stems": [
           {
-            "badge": "DEMOGRAPHIC SURGE",
+            "badge": "POPULATION BOOM",
             "stem": "Following Edward Hargraves’s 1851 find and huge strikes at ____________ and ____________, Australia’s population tripled to ____________."
           },
           {
@@ -947,12 +947,12 @@
           },
           {
             "badge": "URBAN PROSPERITY",
-            "stem": "Surging bullion exports paid for railways and grand public buildings, making ____________ one of the Empire’s richest cities."
+            "stem": "Surging gold exports paid for railways and grand public buildings, making ____________ one of the Empire’s richest cities."
           }
         ],
-        "watch_out": "Alluvial surface gold initially allowed ordinary diggers with pans and cradles to strike wealth, before deep-lead company mining took over.",
-        "prose_hash": "8db59c6e9c",
-        "prose_fp": "3c9dff83",
+        "watch_out": "Surface gold initially allowed ordinary diggers with pans and cradles to strike wealth, before deep-lead company mining took over.",
+        "prose_hash": "88e2d5f43a",
+        "prose_fp": "245105c9",
         "question_hash": "cad351a033"
       },
       {
@@ -996,8 +996,8 @@
           }
         ],
         "watch_out": "Diggers were not simply dodging taxes—they protested corrupt police brutality and being denied parliamentary representation.",
-        "prose_hash": "8eb819f547",
-        "prose_fp": "a9f143cc",
+        "prose_hash": "76dbb0aaa7",
+        "prose_fp": "32ca5dea",
         "question_hash": "7dc5a04a1a"
       },
       {
@@ -1041,8 +1041,8 @@
           }
         ],
         "watch_out": "Eureka was a swift military defeat for the miners, yet overwhelming public sympathy turned it into a political victory.",
-        "prose_hash": "2d228ae13c",
-        "prose_fp": "03777315",
+        "prose_hash": "ed077eaf0d",
+        "prose_fp": "6622d1c0",
         "question_hash": "e165da8ce3"
       },
       {
@@ -1086,8 +1086,8 @@
           }
         ],
         "watch_out": "The 1901 dictation test was deliberately rigged—officials switched to obscure European languages so non-white migrants would fail.",
-        "prose_hash": "faa625493d",
-        "prose_fp": "8f395205",
+        "prose_hash": "6a29846979",
+        "prose_fp": "31e58207",
         "question_hash": "22bce5cc64"
       },
       {
@@ -1131,8 +1131,8 @@
           }
         ],
         "watch_out": "Mabo did not grant new land from the Crown—the High Court recognised pre-existing Native Title that predated 1788.",
-        "prose_hash": "d1ed701571",
-        "prose_fp": "eeca6e3d",
+        "prose_hash": "92795c78bd",
+        "prose_fp": "7b5ca5f5",
         "question_hash": "06575fbb78"
       }
     ]

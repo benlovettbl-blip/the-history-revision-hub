@@ -6,225 +6,225 @@
         "stage": 1,
         "passage": [
           {
-            "hint": "Papal pardon sales",
-            "bullet": "Luther’s 95 arguments attacked friars selling indulgences for Purgatory → challenged papal spiritual authority"
+            "hint": "Selling church pardons",
+            "bullet": "Luther's 95 arguments attacked friars selling indulgences for Purgatory → challenged the Pope's spiritual power"
           },
           {
-            "hint": "New print technology",
-            "bullet": "Printed copies spread rapidly from Wittenberg across Europe → turned local protest into the Reformation"
+            "hint": "Fast printing presses",
+            "bullet": "Printed copies spread rapidly from Wittenberg across Europe → turned one local protest into the Reformation"
           },
           {
-            "hint": "Tudor royal reaction",
-            "bullet": "Henry VIII wrote defending Catholic sacraments → Pope Leo X named him Defender of the Faith"
+            "hint": "Henry VIII's early loyalty",
+            "bullet": "Henry VIII wrote a book defending Catholic beliefs → Pope Leo X named him Defender of the Faith"
           }
         ],
         "context": [
           {
-            "hint": "Medieval Church grip",
-            "bullet": "Latin Bibles kept ordinary Christians reliant on priests → Luther’s challenge broke Rome’s monopoly"
+            "hint": "Latin church services",
+            "bullet": "Latin Bibles kept ordinary people reliant on priests → Luther's protest broke Rome's control over faith"
           },
           {
-            "hint": "Gutenberg’s printing press",
-            "bullet": "Moveable-type presses mass-produced cheap pamphlets → prevented Church authorities silencing Luther like earlier critics"
+            "hint": "Cheap printed pamphlets",
+            "bullet": "Printing presses made thousands of cheap leaflets → stopped Church leaders from silencing Luther"
           }
         ],
         "stems": [
           {
-            "badge": "INDULGENCE PROTEST",
-            "stem": "In October 1517, German monk ____________ challenged Rome by attacking corrupt friars who sold ____________."
+            "badge": "LUTHER'S PROTEST",
+            "stem": "In October 1517, German monk ____________ challenged Rome by attacking friars who sold ____________."
           },
           {
-            "badge": "EUROPEAN SPREAD",
-            "stem": "Because ____________ carried Luther’s ideas rapidly across Europe, a single protest in ____________ triggered the Reformation."
+            "badge": "SPREAD ACROSS EUROPE",
+            "stem": "Because ____________ carried Luther's ideas rapidly across Europe, one protest in ____________ sparked the Reformation."
           },
           {
-            "badge": "EARLY ROYAL LOYALTY",
-            "stem": "Initially, King Henry VIII opposed the Reformation by defending ____________, winning the papal title ____________."
+            "badge": "HENRY'S LOYALTY",
+            "stem": "At first, King Henry VIII backed the Pope by defending ____________, winning the title ____________."
           }
         ],
-        "watch_out": "In 1521 Henry VIII was a devout Catholic defending the Pope against Luther—do not assume Henry backed Protestantism from 1517.",
-        "prose_hash": "92d0ceec2f",
-        "prose_fp": "a2121c4a",
+        "watch_out": "In 1521 Henry VIII was a loyal Catholic who defended the Pope against Luther. Do not assume he backed Protestantism from 1517.",
+        "prose_hash": "1d6098720b",
+        "prose_fp": "1086955b",
         "question_hash": "5474ac679a"
       },
       {
         "stage": 2,
         "passage": [
           {
-            "hint": "Ageing royal marriage",
-            "bullet": "Catherine of Aragon passed forty with only Princess Mary surviving → left Henry without a son"
+            "hint": "No baby boy",
+            "bullet": "Catherine of Aragon was past forty with only Princess Mary surviving → left Henry without a son"
           },
           {
             "hint": "Fear of civil war",
-            "bullet": "Lacking a male heir threatened Tudor succession → risked rival nobles plunging England into civil war"
+            "bullet": "Having no male heir put Tudor rule at risk → rival nobles could plunge England into civil war"
           },
           {
-            "hint": "Biblical marriage claim",
-            "bullet": "Infatuated with Anne Boleyn, Henry cited Leviticus → claimed marrying Catherine was cursed before God"
+            "hint": "Henry's Bible argument",
+            "bullet": "In love with Anne Boleyn, Henry read Leviticus → claimed marrying Catherine was cursed by God"
           }
         ],
         "context": [
           {
             "hint": "Wars of the Roses",
-            "bullet": "Henry VII won the crown in 1485 after bloody wars → Tudor rule still felt fragile"
+            "bullet": "Henry VII won the throne in 1485 after bloody civil wars → Tudor rule still felt fragile"
           },
           {
-            "hint": "Prince Arthur’s widow",
-            "bullet": "Catherine had first married Henry’s dead brother Arthur → gave Henry scriptural grounds to challenge validity"
+            "hint": "Dead brother's widow",
+            "bullet": "Catherine had first married Henry's older brother Arthur → gave Henry a Bible excuse to end the marriage"
           }
         ],
         "stems": [
           {
-            "badge": "SUCCESSION ANXIETY",
-            "stem": "Driven by fear of ____________, Henry desperately wanted a ____________ because Catherine had borne only Princess Mary."
+            "badge": "NEED FOR A SON",
+            "stem": "Fearing a return to ____________, Henry desperately wanted a ____________ because Catherine had only Princess Mary."
           },
           {
-            "badge": "COURT AMBITION",
-            "stem": "Falling deeply in love with ____________ gave Henry an urgent personal motive to replace ____________ as Queen."
+            "badge": "NEW ROYAL LOVE",
+            "stem": "Falling deeply in love with ____________ gave Henry a strong personal reason to replace ____________ as Queen."
           },
           {
-            "badge": "SCRIPTURAL ARGUMENT",
-            "stem": "Citing a strict warning from the Book of ____________, Henry argued his marriage was cursed and demanded an ____________."
+            "badge": "HENRY'S BIBLE ARGUMENT",
+            "stem": "Using a warning from the Bible book of ____________, Henry claimed his marriage was cursed and asked for an ____________."
           }
         ],
-        "watch_out": "Henry sought an annulment declaring his marriage had never legally existed—do not call it a modern divorce.",
-        "prose_hash": "dbff36dec7",
-        "prose_fp": "ed937270",
+        "watch_out": "Henry wanted an annulment saying his marriage was never valid in the first place. Do not call it a modern divorce.",
+        "prose_hash": "e7d222ab40",
+        "prose_fp": "148fa053",
         "question_hash": "d8985f1611"
       },
       {
         "stage": 3,
         "passage": [
           {
-            "hint": "Sack of Rome",
-            "bullet": "Imperial troops ransacked Rome in May 1527 → trapped Pope Clement VII inside Castel Sant’Angelo"
+            "hint": "Pope held prisoner",
+            "bullet": "Emperor Charles V's troops looted Rome in May 1527 → trapped Pope Clement VII inside a fortress"
           },
           {
-            "hint": "Habsburg family ties",
-            "bullet": "Emperor Charles V was Catherine of Aragon’s nephew → forbade the captive Pope from humiliating her"
+            "hint": "Catherine's powerful nephew",
+            "bullet": "Emperor Charles V was Catherine of Aragon's nephew → warned the captive Pope never to shame his aunt"
           },
           {
-            "hint": "London court collapse",
-            "bullet": "Clement VII revoked Cardinal Wolsey’s London trial to Rome → stalled Henry’s case and ruined Wolsey"
+            "hint": "Wolsey's failed trial",
+            "bullet": "Clement VII cancelled Cardinal Wolsey's London church trial → ruined Wolsey and blocked Henry's plans"
           }
         ],
         "context": [
           {
-            "hint": "Earlier papal precedent",
-            "bullet": "Pope Julius II had approved Henry’s marriage → cancelling it meant admitting earlier papal error"
+            "hint": "Earlier Pope's choice",
+            "bullet": "An earlier Pope had allowed Henry's marriage → cancelling it meant admitting the Church had made a mistake"
           },
           {
-            "hint": "Habsburg superpower dominance",
-            "bullet": "Charles V ruled Spain and the Holy Roman Empire → far outweighed Tudor England’s military power"
+            "hint": "Spain's military power",
+            "bullet": "Charles V ruled Spain and a huge European empire → far stronger than Tudor England"
           }
         ],
         "stems": [
           {
-            "badge": "CAPTIVE PAPACY",
-            "stem": "Although popes usually helped monarchs, Clement VII was held prisoner after imperial troops ransacked ____________ in 1527."
+            "badge": "TRAPPED POPE",
+            "stem": "Although popes had ended royal marriages before, Clement VII was trapped after troops attacked ____________ in 1527."
           },
           {
-            "badge": "DYNASTIC PRESSURE",
-            "stem": "Because Catherine’s powerful nephew ____________ controlled Italy, granting Henry’s annulment risked devastating retaliation."
+            "badge": "FAMILY PRESSURE",
+            "stem": "Because Catherine's powerful nephew ____________ controlled Rome, ending the marriage risked harsh revenge."
           },
           {
-            "badge": "WOLSEY’S DOWNFALL",
-            "stem": "When the Pope cancelled ____________’s London legatine court, Henry’s legal route through Rome collapsed."
+            "badge": "WOLSEY'S DOWNFALL",
+            "stem": "When the Pope cancelled ____________'s church trial in London, Henry arrested him for failing."
           }
         ],
-        "watch_out": "Pope Clement VII refused primarily out of fear of Catherine’s nephew Emperor Charles V—not merely strict religious principle.",
-        "prose_hash": "dcabea1cd2",
-        "prose_fp": "ae6cb4a8",
+        "watch_out": "Pope Clement VII refused mostly because he feared Catherine's nephew, Emperor Charles V, not just for religious reasons.",
+        "prose_hash": "1c5431e527",
+        "prose_fp": "0b0209ee",
         "question_hash": "ccfb4f4529"
       },
       {
         "stage": 4,
         "passage": [
           {
-            "hint": "Intimidating English bishops",
-            "bullet": "Henry threatened heavy fines under ancient treason laws → forced English clergy into complete royal submission"
+            "hint": "Frightening English bishops",
+            "bullet": "Henry threatened English bishops with heavy fines → forced the clergy to bow to royal control"
           },
           {
-            "hint": "Cutting papal revenue",
-            "bullet": "Cromwell’s Reformation Parliament halted annates taxes to Rome → starved the papacy of English church income"
+            "hint": "Stopping Rome's taxes",
+            "bullet": "Cromwell's Reformation Parliament halted annates church taxes → cut off English money going to the Pope"
           },
           {
-            "hint": "Blocking foreign appeals",
-            "bullet": "1533 Act in Restraint of Appeals banned papal courts → let Archbishop Cranmer crown Anne Boleyn"
+            "hint": "Banning papal appeals",
+            "bullet": "The 1533 Act in Restraint of Appeals banned papal courts → let Archbishop Cranmer crown Anne Boleyn"
           }
         ],
         "context": [
           {
-            "hint": "Power of statute",
-            "bullet": "Binding MPs into passing statute laws gave Henry’s break stronger legal legitimacy than solo royal decrees"
+            "hint": "Strength of Parliament's laws",
+            "bullet": "Getting MPs to pass statute laws made Henry's break with Rome much harder to challenge"
           },
           {
-            "hint": "Anti-clerical MP mood",
-            "bullet": "Wealthy Tudor MPs already resented Church courts and clerical fees → eagerly backed Cromwell’s anti-papal bills"
+            "hint": "MPs angry at priests",
+            "bullet": "Many Tudor MPs already disliked Church courts and fees → gladly backed Cromwell's new laws"
           }
         ],
         "stems": [
           {
-            "badge": "CLERICAL SUBMISSION",
-            "stem": "Guided by lawyer ____________, the Crown threatened ancient treason fines until English bishops accepted royal control."
+            "badge": "BISHOPS GIVE IN",
+            "stem": "Advised by lawyer ____________, Henry threatened heavy fines until English bishops accepted royal control."
           },
           {
-            "badge": "STATUTORY SIEGE",
-            "stem": "Through the Reformation Parliament, MPs cut ____________ taxes to Rome and passed the 1533 ____________."
+            "badge": "CUTTING ROME'S POWER",
+            "stem": "In the Reformation Parliament, MPs halted ____________ taxes to Rome and passed the 1533 ____________."
           },
           {
-            "badge": "ENGLISH VERDICT",
-            "stem": "Once appeals to the Pope were outlawed, Archbishop ____________ annulled Henry’s marriage and crowned ____________."
+            "badge": "ENGLISH RULING",
+            "stem": "Once appeals to the Pope were banned, Archbishop ____________ ended Henry's marriage and crowned ____________."
           }
         ],
-        "watch_out": "Do not confuse Tudor Chief Minister Thomas Cromwell with his distant relative Oliver Cromwell from the 1640s Civil War.",
-        "prose_hash": "da7c0d614f",
-        "prose_fp": "b139fc93",
+        "watch_out": "Do not mix up Tudor minister Thomas Cromwell with Oliver Cromwell from the 1640s Civil War.",
+        "prose_hash": "fd22953456",
+        "prose_fp": "6f7527f5",
         "question_hash": "a6f58a3ec0"
       },
       {
         "stage": 5,
         "passage": [
           {
-            "hint": "Spiritual headship law",
-            "bullet": "1534 Act of Supremacy named Henry Supreme Head → gave him absolute spiritual rule over England"
+            "hint": "Supreme Head law",
+            "bullet": "The November 1534 Act of Supremacy made Henry VIII Supreme Head of the Church of England → ended papal rule"
           },
           {
-            "hint": "Treason oath terror",
-            "bullet": "Compulsory loyalty oaths criminalized dissent → objectors such as Sir Thomas More were executed for treason"
+            "hint": "Oath and executions",
+            "bullet": "Subjects had to swear the Oath of Supremacy → loyal Catholics like Sir Thomas More were executed for treason"
           },
           {
-            "hint": "Monastic land seizure",
-            "bullet": "Dissolving over 800 monasteries between 1536 and 1540 → flooded Henry’s treasury with vast land wealth"
+            "hint": "Closing 800 monasteries",
+            "bullet": "Between 1536 and 1540, Cromwell closed over 800 monasteries → Crown sold their lands to local gentry for huge wealth"
           }
         ],
         "context": [
           {
-            "hint": "Northern Catholic uprising",
-            "bullet": "1536 Pilgrimage of Grace protested monastery closures → Henry crushed 30,000 northern rebels to enforce supremacy"
+            "hint": "Northern Catholic protest",
+            "bullet": "In 1536, 30,000 northern rebels protested monastery closures in the Pilgrimage of Grace → Henry crushed them"
           },
           {
-            "hint": "Catholic doctrine kept",
-            "bullet": "Despite seizing papal power and abbeys, Henry stayed traditional in worship → burned outspoken Protestant reformers"
+            "hint": "Traditional church worship",
+            "bullet": "Even after breaking with Rome, Henry kept many Catholic beliefs → he still burned outspoken Protestants"
           }
         ],
         "stems": [
           {
-            "badge": "SPIRITUAL SUPREMACY",
-            "stem": "Under the November 1534 ____________, Henry replaced the Pope as ____________ of the Church of England."
+            "badge": "NEW CHURCH LEADER",
+            "stem": "In November 1534, Parliament passed the ____________, making Henry VIII ____________ of the Church of England."
           },
           {
-            "badge": "ENFORCING OBEDIENCE",
-            "stem": "Subjects who refused compulsory treason oaths, including ____________, were executed to crush opposition."
+            "badge": "PUNISHING OPPONENTS",
+            "stem": "Anyone who refused the ____________ faced death for treason, including former Chancellor ____________ in 1535."
           },
           {
-            "badge": "MONASTIC PLUNDER",
-            "stem": "Between 1536 and 1540, Cromwell dissolved over ____________ monasteries and sold their estates to ____________."
+            "badge": "CROWN WEALTH",
+            "stem": "By closing over 800 Catholic ____________, Henry gained huge wealth and sold church lands to local ____________."
           }
         ],
-        "watch_out": "Breaking with Rome made Henry head of the Church, not a strict Protestant—he kept Latin Mass for most of his reign.",
-        "prose_hash": "e8b06ffbab",
-        "prose_fp": "e37590d4",
+        "watch_out": "Henry VIII broke with the Pope for power, a son, and monastery wealth, not because he suddenly became a full Protestant.",
+        "prose_hash": "8cad3cc58a",
+        "prose_fp": "231cf7e0",
         "question_hash": "62db0e60a6"
       }
     ],
@@ -233,45 +233,45 @@
         "stage": 1,
         "passage": [
           {
-            "hint": "Marian heresy burnings",
-            "bullet": "Catholic Queen Mary I burned nearly 300 Protestants → martyrs left deep anti-Catholic hatred across England"
+            "hint": "Queen Mary I's burnings",
+            "bullet": "Catholic Queen Mary I burned nearly 300 Protestants as heretics → left bitter religious anger across England"
           },
           {
-            "hint": "Returning Calvinist exiles",
-            "bullet": "Strict Puritans returned from European exile → demanded purging bishops, Latin prayers, and Catholic ritual"
+            "hint": "Puritans returning home",
+            "bullet": "Strict Puritans returned from Europe → demanded Elizabeth strip out Catholic rituals, Latin prayers, and bishops"
           },
           {
-            "hint": "Torn parish loyalties",
-            "bullet": "Rival Catholic traditionalists and militant reformers pulled opposite ways → threatened religious civil war in 1558"
+            "hint": "Catholic rival cousin",
+            "bullet": "Devout Catholics looked toward Elizabeth's cousin Mary, Queen of Scots → threatened Elizabeth's grip on the throne"
           }
         ],
         "context": [
           {
-            "hint": "Tudor rollercoaster swings",
-            "bullet": "Edward VI’s radical Protestantism followed by Mary’s Counter-Reformation → exhausted parishes swung repeatedly between faiths"
+            "hint": "Rapid religious changes",
+            "bullet": "England swung from Protestant Edward VI to Catholic Mary I → ordinary parishes were exhausted by constant change"
           },
           {
-            "hint": "Foreign Catholic powers",
-            "bullet": "Catholic France and Spain watched closely → harsh anti-Catholic laws risked provoking a foreign crusade"
+            "hint": "Strong Catholic neighbours",
+            "bullet": "Powerful Catholic France and Spain watched closely → harsh anti-Catholic laws risked foreign invasion"
           }
         ],
         "stems": [
           {
-            "badge": "MARIAN SCARS",
-            "stem": "Inheriting the throne in 1558, Elizabeth faced bitter anger after Mary I burned almost ____________ Protestants as ____________."
+            "badge": "MARY I'S BURNINGS",
+            "stem": "Becoming Queen in 1558, Elizabeth faced bitter anger after Queen Mary I burned almost ____________ Protestants as ____________."
           },
           {
             "badge": "PURITAN DEMANDS",
-            "stem": "Simultaneously, strict ____________ returning from European exile pressured Elizabeth to strip away ____________ and bishops."
+            "stem": "At the same time, strict ____________ returning from Europe wanted Elizabeth to remove ____________ and bishops."
           },
           {
-            "badge": "DANGER OF EXTREMES",
-            "stem": "Caught between loyal Catholics and militant Calvinists, England risked descending into ____________ if Elizabeth chose extremes."
+            "badge": "CATHOLIC RIVAL",
+            "stem": "Many devout English Catholics hoped to replace Elizabeth with her Catholic cousin, ____________."
           }
         ],
-        "watch_out": "Puritans were strict Calvinist Protestants returning from European exile—do not confuse them with Catholic rebels.",
-        "prose_hash": "963542677b",
-        "prose_fp": "bf3fcc70",
+        "watch_out": "Puritans were strict Protestants who wanted plainer churches. Do not confuse them with Catholic opponents.",
+        "prose_hash": "a897ef12d7",
+        "prose_fp": "be229b6f",
         "question_hash": "bedc623e82"
       },
       {
@@ -279,179 +279,179 @@
         "passage": [
           {
             "hint": "Careful royal title",
-            "bullet": "Elizabeth chose Supreme Governor over Supreme Head → calmed moderates uneasy about female spiritual rule"
+            "bullet": "Elizabeth chose Supreme Governor instead of Supreme Head → calmed Catholics uneasy about a woman leading the Church"
           },
           {
-            "hint": "Clerical loyalty oath",
-            "bullet": "Priests and state officials swore royal allegiance → secured outward obedience across parishes and government"
+            "hint": "Church loyalty oath",
+            "bullet": "Priests and royal officials swore loyalty to Elizabeth → secured outward obedience across England"
           },
           {
-            "hint": "Replacing Marian bishops",
-            "bullet": "Sacking Catholic bishops who refused the oath → let Elizabeth install loyal moderate Protestant leaders"
+            "hint": "Sacking Mary I's bishops",
+            "bullet": "When Mary I's Catholic bishops refused the oath → Elizabeth sacked them and appointed moderate Protestants"
           }
         ],
         "context": [
           {
-            "hint": "Henry’s harsher precedent",
-            "bullet": "Unlike Henry VIII’s 1534 treason executions, Elizabeth avoided early martyrdoms → lowered tensions among Catholic gentry"
+            "hint": "Calmer than Henry VIII",
+            "bullet": "Unlike Henry VIII's 1534 executions, Elizabeth sacked bishops instead of killing them → kept tensions lower"
           },
           {
-            "hint": "Parish priest continuity",
-            "bullet": "Most ordinary parish clergy swore the 1559 oath → prevented chaotic church closures across rural England"
+            "hint": "Ordinary priests stayed",
+            "bullet": "Most local parish priests swore the 1559 oath → kept village churches running smoothly"
           }
         ],
         "stems": [
           {
-            "badge": "CLEVER COMPROMISE",
-            "stem": "To soothe subjects who believed only Christ or the Pope led the Church, Elizabeth took the title ____________."
+            "badge": "CALMER TITLE",
+            "stem": "To calm Catholics who believed only Christ or the Pope led the Church, Elizabeth took the title ____________."
           },
           {
-            "badge": "OATH OF ALLEGIANCE",
-            "stem": "Under the 1559 ____________, every priest and public official had to swear loyalty to the Crown."
+            "badge": "LOYALTY OATH",
+            "stem": "Under the 1559 ____________, every priest and royal official had to swear a strict oath to the Queen."
           },
           {
-            "badge": "FIRM LEADERSHIP",
-            "stem": "When Marian bishops refused the oath, Elizabeth replaced them with ____________ without triggering bloody executions."
+            "badge": "FIRM ACTION",
+            "stem": "When Queen Mary I's Catholic bishops refused the oath, Elizabeth sacked them and chose ____________ instead."
           }
         ],
-        "watch_out": "Henry VIII claimed the title Supreme Head in 1534, whereas Elizabeth deliberately chose Supreme Governor in 1559.",
-        "prose_hash": "b29d6d8df8",
-        "prose_fp": "b31c6d70",
+        "watch_out": "Henry VIII took the title Supreme Head in 1534, while Elizabeth chose the calmer title Supreme Governor in 1559.",
+        "prose_hash": "e7ba51ee00",
+        "prose_fp": "50102422",
         "question_hash": "99b64f70cb"
       },
       {
         "stage": 3,
         "passage": [
           {
-            "hint": "Shared English liturgy",
-            "bullet": "One English Prayer Book governed every parish → replaced Latin services while keeping familiar ceremonial order"
+            "hint": "One shared prayer book",
+            "bullet": "The 1559 Act of Uniformity brought one English prayer book → kept traditional robes and ornaments for a Middle Way"
           },
           {
-            "hint": "Blended communion words",
-            "bullet": "Compromise communion wording blended Protestant and Catholic phrasing → allowed moderate believers to worship together"
+            "hint": "Careful communion words",
+            "bullet": "Careful communion wording suited both sides → let Protestants and moderate Catholics worship together"
           },
           {
-            "hint": "Modest recusancy fines",
-            "bullet": "Twelve-pence Sunday fines punished absent recusants without probing private beliefs → preserved peace over persecution"
+            "hint": "Sunday church fines",
+            "bullet": "Missing Sunday church cost a 12d recusant fine → enforced outward obedience without policing secret thoughts"
           }
         ],
         "context": [
           {
-            "hint": "Church visual ornaments",
-            "bullet": "Retaining traditional vestments and church decorations → reassured conservative rural congregations outside Protestant London"
+            "hint": "Familiar church look",
+            "bullet": "Keeping traditional robes and church ornaments reassured traditional villagers outside Protestant London"
           },
           {
-            "hint": "Contrast with Inquisition",
-            "bullet": "Rejecting heresy trials contrasted sharply with Mary I’s burnings → encouraged quiet Catholic conformity"
+            "hint": "No heresy burnings",
+            "bullet": "Refusing to police secret beliefs differed sharply from Mary I's burnings → encouraged peaceful obedience"
           }
         ],
         "stems": [
           {
+            "badge": "THE MIDDLE WAY",
+            "stem": "Through the 1559 ____________, Elizabeth created her Via Media by introducing an English ____________ while keeping traditional robes."
+          },
+          {
             "badge": "SHARED WORSHIP",
-            "stem": "Through the 1559 ____________, every parish used one English Prayer Book with blended ____________ wording."
+            "stem": "Careful wording during ____________ allowed both Protestants and moderate ____________ to kneel side by side."
           },
           {
-            "badge": "RECUSANCY FINES",
-            "stem": "Catholics known as ____________ who skipped Sunday services paid modest fines rather than facing heresy trials."
-          },
-          {
-            "badge": "PRIVATE CONSCIENCE",
-            "stem": "Refusing to make ____________ into men’s souls, Elizabeth demanded outward obedience while tolerating quiet private faith."
+            "badge": "OUTWARD OBEDIENCE",
+            "stem": "Any Catholic ____________ who missed Sunday church paid a ____________ fine, yet Elizabeth avoided policing secret beliefs."
           }
         ],
-        "watch_out": "Elizabeth’s Via Media was still an officially Protestant Church—it blended elements for peace, not equal Catholic legal status.",
-        "prose_hash": "0d4217b30e",
-        "prose_fp": "a7236efe",
+        "watch_out": "Elizabeth's Middle Way was still Protestant at its core. It kept familiar robes and ornaments so moderate Catholics would attend.",
+        "prose_hash": "fbc5b25552",
+        "prose_fp": "2166bb88",
         "question_hash": "002b85a2b1"
       },
       {
         "stage": 4,
         "passage": [
           {
-            "hint": "Durham Cathedral revolt",
-            "bullet": "Northern Earls seized Durham Cathedral in 1569 and restored Catholic Mass → defied Elizabeth’s Settlement"
+            "hint": "Northern Earls revolt",
+            "bullet": "In 1569, northern Catholic lords seized Durham Cathedral and held Mass → tried to crown Mary, Queen of Scots"
           },
           {
-            "hint": "Papal bull decree",
-            "bullet": "Pope Pius V’s 1570 Regnans in Excelsis excommunicated Elizabeth → commanded Catholics to depose her"
+            "hint": "Pope's 1570 order",
+            "bullet": "Pope Pius V excommunicated Elizabeth in Regnans in Excelsis → ordered English Catholics to overthrow her"
           },
           {
-            "hint": "Loyalty dilemma created",
-            "bullet": "Papal absolution freed Catholics from royal oaths → turned peaceful English Catholics into suspected traitors"
+            "hint": "Walsingham's spy network",
+            "bullet": "Spymaster Sir Francis Walsingham built a spy network → intercepted secret coded letters from Catholic plotters"
           }
         ],
         "context": [
           {
-            "hint": "Rival Scottish claimant",
-            "bullet": "Mary, Queen of Scots arrived in England in 1568 → gave Catholic rebels a royal figurehead"
+            "hint": "Mary's arrival in 1568",
+            "bullet": "Mary, Queen of Scots fled to England in 1568 → gave Catholic rebels a royal rival to rally around"
           },
           {
-            "hint": "Poor timing mistake",
-            "bullet": "Regnans in Excelsis arrived after the revolt collapsed → failed to rescue the Northern Earls"
+            "hint": "Papal order came late",
+            "bullet": "The Pope's 1570 order arrived after the 1569 revolt failed → still made Elizabeth distrust all Catholics"
           }
         ],
         "stems": [
           {
-            "badge": "NORTHERN REBELLION",
-            "stem": "Violent resistance erupted in 1569 when traditionalist ____________ marched into Durham Cathedral to restore ____________."
+            "badge": "NORTHERN REVOLT",
+            "stem": "In 1569, northern Catholic lords seized ____________ to restore Catholic Mass and put ____________ on the throne."
           },
           {
-            "badge": "PAPAL EXCOMMUNICATION",
-            "stem": "In 1570, Pope Pius V issued ____________, branding Elizabeth a heretic and ordering Catholics to ____________ her."
+            "badge": "POPE'S ORDER",
+            "stem": "In 1570, Pope Pius V issued ____________, excommunicating Elizabeth and ordering English Catholics to ____________ her."
           },
           {
-            "badge": "SUSPECTED TRAITORS",
-            "stem": "Because Rome released Catholics from royal allegiance, Elizabeth’s government increasingly viewed every Catholic as a ____________."
+            "badge": "ROYAL SPIES",
+            "stem": "To stop Catholic plots, spymaster ____________ built a network that intercepted letters written in secret ____________."
           }
         ],
-        "watch_out": "Pope Pius V’s 1570 bull came too late to help the 1569 Northern Earls—Elizabeth had already crushed their revolt.",
-        "prose_hash": "6a0d9667c7",
-        "prose_fp": "df41eeb7",
+        "watch_out": "Pope Pius V's 1570 order arrived too late to help the 1569 Northern Earls. Royal troops had already crushed their revolt.",
+        "prose_hash": "31803c08dd",
+        "prose_fp": "adfe24d3",
         "question_hash": "5c5fa2b6fa"
       },
       {
         "stage": 5,
         "passage": [
           {
-            "hint": "Beer barrel trap",
-            "bullet": "Walsingham’s double agents monitored letters smuggled inside beer barrels → caught Anthony Babington’s assassination plot"
+            "hint": "1586 Babington Plot",
+            "bullet": "Anthony Babington planned to murder Elizabeth → smuggled coded letters to Mary inside wooden beer barrels"
           },
           {
-            "hint": "Codebreaking hard proof",
-            "bullet": "Expert cryptographers deciphered Mary Stuart’s secret code → proved she personally endorsed murdering Queen Elizabeth"
+            "hint": "Cracking Mary's code",
+            "bullet": "Walsingham's spies intercepted every beer barrel → codebreakers proved Mary agreed to the murder plot"
           },
           {
-            "hint": "Fotheringhay scaffold outcome",
-            "bullet": "Armed with undeniable treason evidence, Parliament pressured reluctant Elizabeth → Mary was executed in February 1587"
+            "hint": "1587 execution",
+            "bullet": "Faced with clear proof of treason, Elizabeth signed the warrant → Mary was beheaded at Fotheringhay Castle"
           }
         ],
         "context": [
           {
-            "hint": "Earlier Catholic plots",
-            "bullet": "Repeated Ridolfi and Throckmorton plots backed by Spain → convinced councillors Mary was a mortal threat"
+            "hint": "Nineteen-year delay",
+            "bullet": "Elizabeth feared executing a crowned queen would shock Europe → waited nineteen years for solid proof"
           },
           {
-            "hint": "Anointed monarch taboo",
-            "bullet": "Executing a crowned queen risked dangerous precedent and foreign outrage → explained Elizabeth’s nineteen-year hesitation"
+            "hint": "Spain's war excuse",
+            "bullet": "Executing Catholic Mary in February 1587 → gave King Philip II of Spain his excuse to invade"
           }
         ],
         "stems": [
           {
-            "badge": "ESPIONAGE TRAP",
-            "stem": "Spymaster Sir Francis ____________ intercepted secret letters smuggled inside ____________ during the 1586 Babington Plot."
+            "badge": "BEER BARREL LETTERS",
+            "stem": "In the 1586 ____________, plotters smuggled coded letters to Mary, Queen of Scots hidden inside ____________."
           },
           {
-            "badge": "BROKEN CIPHERS",
-            "stem": "Once royal cryptographers cracked her coded reply, ____________ stood convicted of endorsing Elizabeth’s assassination."
+            "badge": "PROOF OF TREASON",
+            "stem": "Spymaster ____________ intercepted the barrels, and his ____________ proved Mary backed the plan to murder Elizabeth."
           },
           {
-            "badge": "RELUCTANT EXECUTION",
-            "stem": "Pushed by Parliament, Elizabeth signed the death warrant and Mary was beheaded at ____________ in 1587."
+            "badge": "EXECUTION AND WAR",
+            "stem": "Mary Stuart was beheaded at ____________ in February 1587, giving Catholic ____________ its excuse for open war."
           }
         ],
-        "watch_out": "Mary, Queen of Scots was Elizabeth’s Catholic cousin Mary Stuart—never confuse her with Elizabeth’s half-sister Queen Mary I.",
-        "prose_hash": "a53bd2cd16",
-        "prose_fp": "553d00ec",
+        "watch_out": "Walsingham did not arrest Babington straight away. He let the beer-barrel letters continue until Mary wrote proof of her own guilt.",
+        "prose_hash": "51b6f9ecf3",
+        "prose_fp": "2256877d",
         "question_hash": "9bae8b3da6"
       }
     ],
@@ -460,225 +460,225 @@
         "stage": 1,
         "passage": [
           {
-            "hint": "Dutch rebel aid",
-            "bullet": "Elizabeth sent troops to aid Protestant Dutch rebels → directly undermined Philip II’s rule in Flanders"
+            "hint": "Helping Dutch rebels",
+            "bullet": "Elizabeth sent soldiers to help Protestant Dutch rebels → angered Philip II by attacking Spanish rule in the Netherlands"
           },
           {
-            "hint": "Caribbean treasure raids",
-            "bullet": "English privateer Francis Drake plundered Spanish silver ships → crippled Philip’s imperial wealth and pride"
+            "hint": "Drake's treasure raids",
+            "bullet": "English privateers led by Sir Francis Drake raided Spanish treasure ships → damaged Spain's wealth and pride"
           },
           {
-            "hint": "Holy crusade trigger",
-            "bullet": "Mary Stuart’s 1587 execution won papal blessing → Philip planned ferrying Parma’s army to depose Elizabeth"
+            "hint": "Invasion plan blessed",
+            "bullet": "Mary Stuart's 1587 execution won the Pope's blessing → Philip gathered the Armada to ferry Parma's army from Flanders"
           }
         ],
         "context": [
           {
-            "hint": "Rejected marriage alliance",
-            "bullet": "Once married to Mary I, Philip II lost English influence when Elizabeth rejected his marriage offer"
+            "hint": "Rejected marriage offer",
+            "bullet": "Philip II had once been married to Mary I → lost his influence in England when Elizabeth refused him"
           },
           {
-            "hint": "Papal crusade promise",
-            "bullet": "Pope Sixtus V promised financial subsidies once Spanish troops landed → framed invasion as holy war"
+            "hint": "Trade and religion",
+            "bullet": "Spain fought to protect its empire and Dutch lands as well as the Catholic faith"
           }
         ],
         "stems": [
           {
-            "badge": "IMPERIAL GRIEVANCES",
-            "stem": "Outraged by English support for ____________ in the Netherlands and ____________’s raids on Spanish treasure, Philip II prepared war."
+            "badge": "SPANISH ANGER",
+            "stem": "King Philip II grew furious when Elizabeth helped ____________ in the Netherlands and ____________ raided Spanish treasure ships."
           },
           {
             "badge": "RELIGIOUS TRIGGER",
-            "stem": "Following the 1587 execution of ____________, Philip secured papal blessing for a Catholic crusade against Elizabeth."
+            "stem": "After the 1587 execution of ____________, the Pope blessed Philip's plan for a Catholic crusade."
           },
           {
-            "badge": "INVASION STRATEGY",
-            "stem": "Spain’s Armada aimed to command the Channel and escort the ____________’s veteran army across from Flanders."
+            "badge": "INVASION PLAN",
+            "stem": "Philip's giant Armada planned to sail up the Channel and ferry the ____________'s army across from Flanders."
           }
         ],
-        "watch_out": "Philip II fought for empire, trade, and Dutch control alongside religion—the Armada was never purely a religious war.",
-        "prose_hash": "82ac71c07b",
-        "prose_fp": "10771384",
+        "watch_out": "The Armada was not just about religion. Philip II also fought to stop English raids on Spanish silver and Dutch rebels.",
+        "prose_hash": "58940d0750",
+        "prose_fp": "feee395c",
         "question_hash": "8e38bb09b0"
       },
       {
         "stage": 2,
         "passage": [
           {
-            "hint": "Harbour warship losses",
-            "bullet": "Drake raided Cadiz harbour in April 1587 and destroyed thirty warships → crippled Spain’s frontline preparations"
+            "hint": "Raid on Cadiz harbour",
+            "bullet": "In April 1587, Sir Francis Drake raided Cadiz → destroyed thirty Spanish warships before the fleet could sail"
           },
           {
-            "hint": "Seasoned barrel staves",
-            "bullet": "Burning seasoned barrel wood forced hasty green-wood casks → rotted the Armada’s food and drinking water"
+            "hint": "Burning barrel wood",
+            "bullet": "Drake burned seasoned oak barrel staves → forced Spain to use damp green wood that rotted food and water"
           },
           {
-            "hint": "Crucial year’s delay",
-            "bullet": "Postponing Philip’s invasion until 1588 → gave England twelve vital months to fortify southern coasts"
+            "hint": "One-year delay",
+            "bullet": "The raid delayed the Armada by a full year → gave England extra time to strengthen coastal defences"
           }
         ],
         "context": [
           {
-            "hint": "Spanish naval commander",
-            "bullet": "Veteran Admiral Santa Cruz died during the delay → inexperienced nobleman Medina Sidonia inherited command"
+            "hint": "New Spanish commander",
+            "bullet": "Spain's veteran admiral died during the year's delay → inexperienced Duke of Medina Sidonia took over"
           },
           {
-            "hint": "Beacon warning chain",
-            "bullet": "Extra preparation time let Elizabeth organize hilltop fire beacons and muster county militias across southern England"
+            "hint": "Time to prepare",
+            "bullet": "The extra year let Elizabeth set up hilltop warning beacons and train English militias"
           }
         ],
         "stems": [
           {
-            "badge": "PRE-EMPTIVE STRIKE",
-            "stem": "Sailing boldly into ____________ in April 1587, Francis Drake destroyed thirty warships and delayed Spain’s invasion."
+            "badge": "DARING RAID",
+            "stem": "In April 1587, Sir Francis Drake raided the Spanish port of ____________ and destroyed thirty ____________."
           },
           {
-            "badge": "SPOILED SUPPLIES",
-            "stem": "Because Drake burned seasoned ____________, Spanish crews stored provisions in green wood that turned water and bread rotten."
+            "badge": "ROTTING SUPPLIES",
+            "stem": "Because Drake burned seasoned ____________, Spain used damp green wood that made food and ____________ rot at sea."
           },
           {
-            "badge": "DEFENSIVE BREATHING SPACE",
-            "stem": "Holding back the Armada for ____________ gave Elizabeth vital time to strengthen English coastal defenses."
+            "badge": "VITAL DELAY",
+            "stem": "Nicknamed singeing the King of Spain's beard, the raid delayed the Armada by a ____________ to boost English ____________."
           }
         ],
-        "watch_out": "Burning wooden barrel staves mattered just as much as sinking ships—spoiled water sickened thousands of Spanish sailors in 1588.",
-        "prose_hash": "1032995d28",
-        "prose_fp": "021dd84b",
+        "watch_out": "Burning the dry barrel wood mattered almost as much as sinking ships, because leaky barrels spoiled Spanish food and drinking water.",
+        "prose_hash": "cb5abe22a7",
+        "prose_fp": "a8cf031c",
         "question_hash": "f3b2cd3866"
       },
       {
         "stage": 3,
         "passage": [
           {
-            "hint": "Hawkins ship design",
-            "bullet": "John Hawkins’s sleek race-built galleons outsailed towering Spanish castles → kept English crews beyond grappling range"
+            "hint": "Faster English ships",
+            "bullet": "John Hawkins's sleek race-built galleons sailed faster than tall Spanish warships → stayed out of boarding reach"
           },
           {
-            "hint": "Long-range brass guns",
-            "bullet": "English ships fired rapid broadsides with long-range brass culverins → battered hulls from safe distance"
+            "hint": "Long-range brass cannons",
+            "bullet": "English crews fired rapid broadsides with brass culverins → battered tall Spanish hulls from a safe distance"
           },
           {
-            "hint": "Spanish boarding limits",
-            "bullet": "Medina Sidonia’s tight crescent protected slow transports → prevented heavy Spanish soldiers boarding nimble attackers"
+            "hint": "Spain's crescent formation",
+            "bullet": "Medina Sidonia's tight crescent protected slow supply ships → yet stopped Spanish soldiers boarding nimble English ships"
           }
         ],
         "context": [
           {
-            "hint": "Gunpowder loading speed",
-            "bullet": "Compact four-wheeled English gun carriages reloaded far faster than cumbersome two-wheeled Spanish land mounts"
+            "hint": "Faster cannon reloading",
+            "bullet": "Four-wheeled English gun carriages reloaded far quicker than bulky two-wheeled Spanish land cannons"
           },
           {
-            "hint": "Windward weather gauge",
-            "bullet": "Holding the westerly wind behind them at Plymouth → let Howard and Drake dictate combat distance"
+            "hint": "Wind behind England",
+            "bullet": "Sailing with the wind behind them let Howard and Drake choose when and where to attack"
           }
         ],
         "stems": [
           {
-            "badge": "CLASH OF DESIGNS",
-            "stem": "While Medina Sidonia’s 130 ships sailed in a defensive ____________, English captains used faster ____________ galleons."
+            "badge": "DIFFERENT SHIPS",
+            "stem": "While Medina Sidonia's 130 ships sailed in a tight ____________, English captains used faster ____________ galleons."
           },
           {
-            "badge": "STANDOFF GUNNERY",
-            "stem": "Rather than grappling to board, Howard and Drake fired rapid broadsides from afar using long-range ____________."
+            "badge": "LONG-RANGE FIRE",
+            "stem": "Instead of boarding, Lord Howard and Drake fired rapid broadsides from afar using brass ____________."
           },
           {
-            "badge": "TACTICAL FRUSTRATION",
-            "stem": "Staying deliberately out of reach neutralized Spain’s advantage in heavy ____________ packed aboard floating castles."
+            "badge": "BOARDING BLOCKED",
+            "stem": "Staying safely out of reach stopped heavy Spanish ____________ from climbing onto nimble English ships."
           }
         ],
-        "watch_out": "Channel skirmishes alone did not sink the Armada—Spain’s disciplined crescent formation held firm all the way to Calais.",
-        "prose_hash": "e363484e71",
-        "prose_fp": "b821cd20",
+        "watch_out": "Channel battles alone did not sink the Armada. Spain's tight crescent shape held together all the way to Calais.",
+        "prose_hash": "5384e85dea",
+        "prose_fp": "fd3f77cf",
         "question_hash": "cd2d51a120"
       },
       {
         "stage": 4,
         "passage": [
           {
-            "hint": "Exposed Calais anchorage",
-            "bullet": "Waiting at Calais for Parma’s delayed troops → left Spanish ships crowded in an exposed anchorage"
+            "hint": "Trapped off Calais",
+            "bullet": "Waiting off Calais for Parma's delayed army → left Spanish warships crowded in open water"
           },
           {
-            "hint": "Midnight pitch fireships",
-            "bullet": "Eight blazing fireships coated in pitch and gunpowder → drifted at midnight into Spain’s anchored fleet"
+            "hint": "Eight burning fireships",
+            "bullet": "At midnight, English captains steered eight fireships packed with pitch and gunpowder → drifted straight toward Spain's fleet"
           },
           {
-            "hint": "Severed anchor cables",
-            "bullet": "Panicked captains hacked anchor cables to flee → shattered Spain’s protective crescent formation forever"
+            "hint": "Cutting anchor ropes",
+            "bullet": "Terrified Spanish captains cut their anchor ropes in panic → broke their protective crescent shape forever"
           }
         ],
         "context": [
           {
-            "hint": "Dutch shallow blockade",
-            "bullet": "Shallow-water Dutch flyboats blockaded Dunkirk → stopped Parma’s barges ever joining Medina Sidonia’s deep-draught warships"
+            "hint": "Dutch ships blockaded Parma",
+            "bullet": "Shallow Dutch boats blockaded Dunkirk → stopped Parma's army barges reaching the Spanish fleet"
           },
           {
-            "hint": "Antwerp hellburner memory",
-            "bullet": "Spanish sailors feared floating gunpowder bombs used earlier at Antwerp → intensified midnight panic at Calais"
+            "hint": "Fear of floating bombs",
+            "bullet": "Spanish sailors remembered explosive bomb-ships used earlier in the Netherlands → made midnight panic worse"
           }
         ],
         "stems": [
           {
-            "badge": "MIDNIGHT TERROR",
-            "stem": "Anchored off Calais awaiting Parma’s troops, the Spanish panicked when England sent eight blazing ____________ at midnight."
+            "badge": "MIDNIGHT ATTACK",
+            "stem": "Anchored off ____________ waiting for Parma's army, Spanish crews panicked when England sent eight blazing ____________."
           },
           {
-            "badge": "LOST ANCHORS",
-            "stem": "Desperate to escape explosion, Spanish captains ordered crews to cut their ____________ and scatter into the dark."
+            "badge": "CUTTING ANCHORS",
+            "stem": "Terrified of floating bombs, Spanish captains ordered crews to cut their ____________ and scatter into the dark."
           },
           {
-            "badge": "SHATTERED FORMATION",
-            "stem": "Breaking their tight ____________ left isolated Spanish galleons vulnerable to close-range English attack."
+            "badge": "BROKEN SHAPE",
+            "stem": "Scattering into the North Sea broke Spain's protective ____________ forever and left ships open to attack."
           }
         ],
-        "watch_out": "The eight Calais fireships did not burn a single Spanish ship directly—their triumph was panicking captains into breaking formation.",
-        "prose_hash": "4a72cda1c6",
-        "prose_fp": "43c4c955",
+        "watch_out": "The eight fireships did not burn a single Spanish ship directly. Their success was panicking captains into breaking formation.",
+        "prose_hash": "74092d6e06",
+        "prose_fp": "223b8d9f",
         "question_hash": "3ab46da1f3"
       },
       {
         "stage": 5,
         "passage": [
           {
-            "hint": "Point-blank hull damage",
-            "bullet": "English warships closed to point-blank range at Gravelines → smashed isolated Spanish hulls and killed hundreds"
+            "hint": "Close-range Gravelines fight",
+            "bullet": "English warships attacked scattered Spanish ships at Gravelines → blasted wooden hulls at close range"
           },
           {
-            "hint": "Forced northern detour",
-            "bullet": "Fierce gales blocked the Channel return → forced Medina Sidonia’s battered fleet north around Scotland"
+            "hint": "Forced around Scotland",
+            "bullet": "Strong winds blocked the Channel → forced Medina Sidonia's damaged fleet north around Scotland and Ireland"
           },
           {
-            "hint": "Atlantic Irish shipwrecks",
-            "bullet": "Ferocious Atlantic storms wrecked anchorless galleons on Irish rocks → barely half the fleet reached Spain"
+            "hint": "Wrecked by Atlantic storms",
+            "bullet": "Fierce storms smashed leaking, anchorless ships onto rocky cliffs → only 67 damaged ships reached Spain"
           }
         ],
         "context": [
           {
-            "hint": "Missing Calais anchors",
-            "bullet": "Having cut anchors at Calais → battered Spanish galleons could not hold off jagged Irish cliffs"
+            "hint": "No anchors left",
+            "bullet": "Because captains had cut their anchors at Calais → battered galleons could not stop drifting onto Irish rocks"
           },
           {
-            "hint": "Tilbury royal propaganda",
-            "bullet": "Elizabeth’s Tilbury speech and Protestant Wind medal → turned survival into lasting proof of God’s favour"
+            "hint": "Elizabeth's victory medal",
+            "bullet": "Elizabeth's medal declared God blew and scattered her enemies → boosted Protestant English pride"
           }
         ],
         "stems": [
           {
-            "badge": "GRAVELINES BROADSIDE",
-            "stem": "Closing to point-blank range at ____________, English guns battered scattered Spanish hulls and drove them into the North Sea."
+            "badge": "BATTLE OF GRAVELINES",
+            "stem": "Attacking scattered ships at ____________, English guns battered Spanish hulls and drove them into the ____________."
           },
           {
-            "badge": "FATAL NORTHERN ROUTE",
-            "stem": "Forced to sail home around Scotland and ____________, dozens of storm-tossed galleons smashed onto jagged rocks."
+            "badge": "DEADLY ROUTE HOME",
+            "stem": "Forced to sail around Scotland and ____________, dozens of leaking Spanish ships smashed onto rocky ____________."
           },
           {
-            "badge": "PROTESTANT MYTH",
-            "stem": "After only ____________ damaged ships reached Spain, Elizabeth struck medals proclaiming that God blew and scattered her foes."
+            "badge": "VICTORY MEDAL",
+            "stem": "When only ____________ damaged ships limped back to Spain, Elizabeth struck a medal claiming God had scattered her foes."
           }
         ],
-        "watch_out": "Weather did not defeat Spain single-handedly—English fireships and gunnery at Gravelines trapped anchorless galleons in the northern storms.",
-        "prose_hash": "3b58fc5636",
-        "prose_fp": "987d5a2d",
+        "watch_out": "Storms did not beat Spain alone. English fireships and gunfire at Gravelines drove anchorless ships into those northern gales.",
+        "prose_hash": "1a3542f12b",
+        "prose_fp": "b493e8c6",
         "question_hash": "5ba53df511"
       }
     ],
@@ -687,225 +687,225 @@
         "stage": 1,
         "passage": [
           {
-            "hint": "Divine Right claim",
-            "bullet": "Claiming Divine Right under God alone, Charles ruled eleven years without MPs → silenced parliamentary criticism"
+            "hint": "Eleven years without MPs",
+            "bullet": "Believing in the Divine Right of Kings, Charles I dismissed MPs in 1629 → ruled alone for eleven years"
           },
           {
-            "hint": "Inland naval tax",
-            "bullet": "Extending coastal Ship Money to inland counties → let Charles raise permanent revenue without parliamentary consent"
+            "hint": "Inland Ship Money tax",
+            "bullet": "Charles charged coastal Ship Money to inland towns → raised money without asking Parliament"
           },
           {
-            "hint": "Gentry tax boycott",
-            "bullet": "John Hampden’s 1637 refusal to pay Ship Money → sparked widespread tax boycotts among propertied gentry"
+            "hint": "John Hampden's protest",
+            "bullet": "MP John Hampden refused to pay inland Ship Money in 1637 → his court case stirred angry tax protests"
           }
         ],
         "context": [
           {
-            "hint": "Laudian Church reforms",
-            "bullet": "Archbishop Laud imposed ornate altars and ceremonies → convinced Puritan MPs Charles favoured secret popery"
+            "hint": "Worries over church changes",
+            "bullet": "Ornate altars and ceremonies under Charles's archbishop made Puritan MPs fear a secret return to Catholicism"
           },
           {
-            "hint": "Petition of Right",
-            "bullet": "Unvoted taxes defied the 1628 Petition of Right → convinced MPs Charles trampled ancient liberties"
+            "hint": "Tradition of voted taxes",
+            "bullet": "English kings normally needed Parliament's agreement to collect taxes → inland Ship Money felt unlawful"
           }
         ],
         "stems": [
           {
             "badge": "PERSONAL RULE",
-            "stem": "Convinced by the ____________ of Kings, Charles I dismissed MPs in 1629 and ruled alone for ____________."
+            "stem": "Believing in the ____________ of Kings, Charles I dismissed MPs in 1629 and ruled alone for ____________."
           },
           {
-            "badge": "UNVOTED TAXATION",
-            "stem": "Charging ____________ to inland counties outraged landowners because kings traditionally needed Parliament’s vote for taxes."
+            "badge": "UNVOTED TAX",
+            "stem": "Forcing inland towns to pay ____________ angered landowners because kings normally needed Parliament to vote taxes."
           },
           {
-            "badge": "PUBLIC RESISTANCE",
-            "stem": "When ____________ challenged Ship Money in 1637, widespread tax boycotts exposed deep anger toward royal rule."
+            "badge": "COURT PROTEST",
+            "stem": "When MP ____________ refused to pay Ship Money in 1637, his trial sparked angry ____________ across England."
           }
         ],
-        "watch_out": "Ruling without calling Parliament was technically legal—MPs called it tyranny because Charles stretched emergency taxes like Ship Money permanently.",
-        "prose_hash": "5daa09eaa8",
-        "prose_fp": "5201da0c",
+        "watch_out": "Ruling without calling Parliament was legal at the time, but stretching emergency taxes like Ship Money permanently outraged MPs.",
+        "prose_hash": "afd2894e7e",
+        "prose_fp": "663fe492",
         "question_hash": "201d62b718"
       },
       {
         "stage": 2,
         "passage": [
           {
-            "hint": "Commons chamber breach",
-            "bullet": "Charles entered the Commons with armed soldiers in January 1642 → shattered parliamentary privilege by force"
+            "hint": "Armed raid on MPs",
+            "bullet": "On 4 January 1642, Charles marched armed guards into the Commons → tried to arrest Five MPs by force"
           },
           {
-            "hint": "River escape humiliation",
-            "bullet": "Warned Five MPs fled by boat into London’s protection → left Charles humiliated before furious citizens"
+            "hint": "River boat escape",
+            "bullet": "Warned minutes earlier, the Five MPs fled by boat into London → left Charles humiliated by angry crowds"
           },
           {
-            "hint": "Nottingham war banner",
-            "bullet": "Charles fled London and raised his banner at Nottingham in August 1642 → triggered civil war"
+            "hint": "Raising the war banner",
+            "bullet": "Charles fled north and raised his Royal Standard at Nottingham in August 1642 → started the Civil War"
           }
         ],
         "context": [
           {
-            "hint": "Scottish Prayer Book",
-            "bullet": "Scottish rebellion against Charles’s Prayer Book → bankrupted the Crown and forced Parliament’s recall in 1640"
+            "hint": "Scottish war costs",
+            "bullet": "A Scottish rebellion against royal prayer books bankrupted Charles → forced him to recall angry MPs in 1640"
           },
           {
-            "hint": "Control of militia",
-            "bullet": "After the Commons raid, MPs distrusted Charles with troops → seized control of England’s militia"
+            "hint": "Fight over the army",
+            "bullet": "After the armed raid, MPs no longer trusted Charles with soldiers → both sides raced to control the army"
           }
         ],
         "stems": [
           {
-            "badge": "ARMED COUP",
-            "stem": "Recalled after Scottish rebellion, Parliament broke with Charles when royal guards raided the Commons to arrest ____________."
+            "badge": "COMMONS RAID",
+            "stem": "After a Scottish rebellion forced him to recall Parliament, Charles marched armed guards in to arrest ____________."
           },
           {
-            "badge": "LONDON DEFIANCE",
-            "stem": "After his targets escaped by river into the ____________, a humiliated King fled his own capital."
+            "badge": "ESCAPE BY BOAT",
+            "stem": "After his targets escaped by river into the ____________, angry London crowds drove the King north."
           },
           {
-            "badge": "OUTBREAK OF WAR",
-            "stem": "Raising the royal war standard at ____________ in August 1642 turned constitutional deadlock into civil war."
+            "badge": "WAR BEGINS",
+            "stem": "Raising his Royal Standard at ____________ in August 1642 plunged England into ____________."
           }
         ],
-        "watch_out": "No reigning monarch had ever marched armed troops into the House of Commons—that coup destroyed all remaining trust in Charles.",
-        "prose_hash": "8bae39e277",
-        "prose_fp": "5eee1de2",
+        "watch_out": "No reigning English king had ever marched armed guards into the House of Commons. That raid shattered all trust in Charles.",
+        "prose_hash": "01d92b3e47",
+        "prose_fp": "14125c0d",
         "question_hash": "c2edbfa1cf"
       },
       {
         "stage": 3,
         "passage": [
           {
-            "hint": "Merit-based professional force",
-            "bullet": "Parliament’s 1645 New Model Army paid full-time redcoats promoted on merit → outclassed amateur regional militias"
+            "hint": "Full-time national army",
+            "bullet": "In 1645, Cromwell and Fairfax formed the New Model Army → replaced local militias that hated marching far"
           },
           {
-            "hint": "Disciplined cavalry charge",
-            "bullet": "Cromwell’s disciplined cavalry crushed royalist flanks at Naseby in June 1645 → routed Charles’s main army"
+            "hint": "Promoted on skill",
+            "bullet": "Soldiers and officers were promoted on merit rather than noble birth → created strict battlefield discipline"
           },
           {
-            "hint": "Captured royal baggage",
-            "bullet": "Parliamentary troops seized royal artillery and secret letters → destroyed Charles’s military power and credibility"
+            "hint": "Victory at Naseby",
+            "bullet": "At Naseby in June 1645, Cromwell's cavalry smashed Royalist forces → captured Charles's cannons and secret letters"
           }
         ],
         "context": [
           {
-            "hint": "Royalist cavalry flaw",
-            "bullet": "Unlike Rupert’s Cavaliers chasing plunder, Cromwell’s Ironsides regrouped mid-battle → overwhelmed exposed royalist infantry"
+            "hint": "Disciplined cavalry charges",
+            "bullet": "Unlike Royalist riders who chased loot, Cromwell's horsemen regrouped mid-battle → overwhelmed Royalist foot soldiers"
           },
           {
-            "hint": "Godly Puritan morale",
-            "bullet": "Fervent Puritan soldiers sang psalms into battle → believed God backed their fight against royal tyranny"
+            "hint": "Strong Puritan belief",
+            "bullet": "Many New Model soldiers were devout Puritans → believed God was on their side in battle"
           }
         ],
         "stems": [
           {
-            "badge": "PROFESSIONAL REDCOATS",
-            "stem": "Replacing weak regional militias in 1645, the ____________ promoted full-time soldiers on ____________ rather than noble birth."
+            "badge": "NEW ARMY",
+            "stem": "To end early deadlock, MPs formed the full-time ____________ in 1645, led by Sir Thomas Fairfax and ____________."
           },
           {
-            "badge": "NASEBY BREAKTHROUGH",
-            "stem": "Under Fairfax and ____________, disciplined cavalry charges smashed the King’s flanks at the Battle of ____________."
+            "badge": "STRICT DISCIPLINE",
+            "stem": "Officers won promotion through ____________ rather than noble birth, giving Parliament's troops tight battlefield ____________."
           },
           {
-            "badge": "TOTAL ROUT",
-            "stem": "Capturing royal artillery alongside Charles’s private ____________ shattered both his army and his political reputation."
+            "badge": "NASEBY VICTORY",
+            "stem": "At the Battle of ____________ in June 1645, Cromwell's cavalry crushed the Royalists and seized Charles's ____________."
           }
         ],
-        "watch_out": "Sir Thomas Fairfax was overall Commander-in-Chief of the New Model Army in 1645, while Oliver Cromwell led its cavalry.",
-        "prose_hash": "9aecbe3e7f",
-        "prose_fp": "bbb5860f",
+        "watch_out": "The New Model Army did not win just by having more men. Better pay, strict discipline, and skill-based promotion made the difference.",
+        "prose_hash": "09303efd86",
+        "prose_fp": "f0abf312",
         "question_hash": "bb4f3ac1ea"
       },
       {
         "stage": 4,
         "passage": [
           {
-            "hint": "Second war betrayal",
-            "bullet": "Charles plotted with Scots to restart war → Army leaders branded him a man of blood"
+            "hint": "Second Civil War",
+            "bullet": "Even after defeat, Charles plotted with Scots to start a Second Civil War in 1648 → army leaders called him a man of blood"
           },
           {
-            "hint": "Pride’s military purge",
-            "bullet": "Colonel Pride’s troops expelled moderate MPs → left a radical Rump determined to try Charles"
+            "hint": "Pride's Purge",
+            "bullet": "In December 1648, Colonel Pride arrested moderate MPs → left only the radical Rump Parliament"
           },
           {
-            "hint": "Whitehall regicide verdict",
-            "bullet": "Found guilty of treason against his people, Charles was beheaded in 1649 → abolished England’s monarchy"
+            "hint": "Trial and execution",
+            "bullet": "A High Court convicted Charles of high treason → he was beheaded at Whitehall on 30 January 1649"
           }
         ],
         "context": [
           {
-            "hint": "King’s courtroom defiance",
-            "bullet": "Charles refused to plead at trial → argued no earthly court held lawful power over kings"
+            "hint": "King's courtroom refusal",
+            "bullet": "Charles refused to plead at his trial → claimed no earthly court had the right to judge a king"
           },
           {
-            "hint": "Redefined treason law",
-            "bullet": "Treason once meant attacking the King → 1649 judged a monarch guilty of betraying his people"
+            "hint": "New meaning of treason",
+            "bullet": "Treason used to mean betraying the king → in 1649, judges ruled a king could betray his own people"
           }
         ],
         "stems": [
           {
             "badge": "MAN OF BLOOD",
-            "stem": "Furious after Charles plotted with Scottish allies to ignite a second war, Army leaders condemned the ____________."
+            "stem": "When Charles secretly plotted with ____________ to spark a Second Civil War in 1648, army leaders lost all trust."
           },
           {
-            "badge": "PRIDE’S PURGE",
-            "stem": "In December 1648, ____________ expelled moderate MPs so a radical ____________ Parliament could create a High Court."
+            "badge": "PURGING PARLIAMENT",
+            "stem": "In December 1648, ____________ removed moderate MPs, leaving the radical ____________ to put the King on trial."
           },
           {
-            "badge": "REGICIDE AND REPUBLIC",
-            "stem": "Beheaded outside ____________ on 30 January 1649 for treason against his people, Charles’s death turned England into a ____________."
+            "badge": "KING BEHEADED",
+            "stem": "Convicted of ____________ against his own people, Charles I was beheaded at ____________ on 30 January 1649."
           }
         ],
-        "watch_out": "Most elected MPs actually wanted peace talks—regicide happened only after Colonel Pride’s soldiers purged moderates from Parliament.",
-        "prose_hash": "68b54d2074",
-        "prose_fp": "ba67d9d1",
+        "watch_out": "Most MPs did not want to execute the King. Army soldiers had to remove moderate MPs in Pride's Purge first.",
+        "prose_hash": "45a4486189",
+        "prose_fp": "f7af52f1",
         "question_hash": "b33966f2ab"
       },
       {
         "stage": 5,
         "passage": [
           {
-            "hint": "Invited Dutch intervention",
-            "bullet": "William of Orange landed at Torbay in 1688 → Catholic King James II fled to France"
+            "hint": "Dutch prince invited",
+            "bullet": "Fearing Catholic King James II, seven nobles invited William of Orange → James fled to France in 1688"
           },
           {
-            "hint": "Conditional royal crown",
-            "bullet": "Parliament crowned William and Mary on strict terms → ended Stuart claims to unconditional Divine Right"
+            "hint": "Crown with strict rules",
+            "bullet": "William and Mary accepted the 1689 Bill of Rights → banned kings from taxing without Parliament"
           },
           {
-            "hint": "Statutory legal limits",
-            "bullet": "1689 Bill of Rights outlawed unvoted taxes and suspending laws → bound monarchs under Parliament"
+            "hint": "End of absolute rule",
+            "bullet": "Parliament's new limits ended Stuart claims to total power → absolute monarchy in England was dead"
           }
         ],
         "context": [
           {
-            "hint": "Catholic heir panic",
-            "bullet": "Birth of James II’s Catholic son in 1688 → raised fears of a permanent Catholic dynasty"
+            "hint": "Fear of Catholic kings",
+            "bullet": "After the 1660 Restoration under Charles II, James II's Catholic rule alarmed Protestant nobles"
           },
           {
-            "hint": "Frequent Parliaments rule",
-            "bullet": "Guaranteeing regular Parliaments and free Commons speech → prevented another Eleven Years’ Personal Rule"
+            "hint": "Regular Parliament meetings",
+            "bullet": "Requiring regular Parliaments stopped future kings from ever copying Charles I's eleven years of Personal Rule"
           }
         ],
         "stems": [
           {
             "badge": "GLORIOUS REVOLUTION",
-            "stem": "Alarmed by Catholic King ____________, Protestant nobles invited ____________ to land at Torbay in 1688."
+            "stem": "Alarmed by Catholic King ____________, seven nobles invited Dutch ruler ____________ to land at Torbay in 1688."
           },
           {
-            "badge": "CONDITIONAL MONARCHY",
-            "stem": "Before crowning William and Mary, MPs required acceptance of the ____________ to bind royal authority."
+            "badge": "STRICT NEW RULES",
+            "stem": "In February 1689, William and Mary accepted the ____________, which put clear legal limits on royal power."
           },
           {
-            "badge": "CONSTITUTIONAL LIMITS",
-            "stem": "Henceforth, monarchs could neither cancel ____________ nor collect ____________ without explicit parliamentary consent."
+            "badge": "PARLIAMENT'S POWER",
+            "stem": "Under the new settlement, monarchs could no longer collect ____________ without Parliament, ending ____________ in England."
           }
         ],
-        "watch_out": "The 1689 Bill of Rights limited monarchs rather than creating modern democracy—only wealthy property-owning men could vote for MPs.",
-        "prose_hash": "d68f50c32a",
-        "prose_fp": "8b11c48c",
+        "watch_out": "The 1689 Bill of Rights limited the king, not everyone got the vote. Only wealthy male landowners could vote for MPs.",
+        "prose_hash": "43cbd9bb11",
+        "prose_fp": "c2170035",
         "question_hash": "61b63b316f"
       }
     ],
@@ -914,225 +914,225 @@
         "stage": 1,
         "passage": [
           {
-            "hint": "Statute over decree",
-            "bullet": "Enacting the Break with Rome via parliamentary statutes → turned MPs into essential lawmaking partners"
+            "hint": "Laws passed with MPs",
+            "bullet": "Henry VIII used statute laws from the Reformation Parliament to break with Rome → did not rule by royal orders alone"
           },
           {
-            "hint": "National Church control",
-            "bullet": "Ending papal jurisdiction by Act of Parliament → proved King-in-Parliament could reshape even spiritual authority"
+            "hint": "Vital governing partner",
+            "bullet": "Inviting MPs to change religion and royal succession → turned Parliament into a vital partner in governing England"
           },
           {
-            "hint": "Gentry land stake",
-            "bullet": "Selling dissolved monastic estates to local gentry → gave wealthy MPs a permanent stake in reform"
+            "hint": "Selling monastery lands",
+            "bullet": "Selling dissolved monastery estates to local gentry → tied wealthy landowners to parliamentary power"
           }
         ],
         "context": [
           {
-            "hint": "Medieval parliamentary limits",
-            "bullet": "Medieval kings mainly summoned MPs for temporary war taxes → Tudor Reformation expanded Parliament’s permanent reach"
+            "hint": "Before the Tudors",
+            "bullet": "Medieval kings mostly called MPs for short-term war taxes → the 1530s gave Parliament a much bigger role"
           },
           {
-            "hint": "Seven-year sitting length",
-            "bullet": "Meeting across seven years from 1529 → gave the Commons unprecedented confidence and lawmaking experience"
+            "hint": "Seven years of sittings",
+            "bullet": "Sitting for seven years from 1529 gave MPs fresh confidence and real experience in making national laws"
           }
         ],
         "stems": [
           {
-            "badge": "STATUTE PARTNERSHIP",
-            "stem": "Rather than ruling by solo royal decree, Henry VIII used ____________ passed by the Reformation Parliament to break with Rome."
+            "badge": "USING PARLIAMENT",
+            "stem": "To carry out the ____________ in the 1530s, Henry VIII used ____________ laws passed by the Reformation Parliament."
           },
           {
-            "badge": "LANDED INTEREST",
-            "stem": "Buying former ____________ estates gave England’s gentry a powerful financial reason to defend ____________."
+            "badge": "GROWING ROLE",
+            "stem": "Asking MPs to change ____________ and royal succession turned Parliament into a vital ____________ in governing England."
           },
           {
-            "badge": "LONG-TERM LEGACY",
-            "stem": "Using MPs to remake the national Church accidentally laid foundations for future ____________ sovereignty."
+            "badge": "GENTRY BACKING",
+            "stem": "Selling dissolved ____________ lands to local gentry tied wealthy landowners firmly to parliamentary ____________."
           }
         ],
-        "watch_out": "Henry VIII intended to boost royal power, yet relying on Acts of Parliament inadvertently elevated MPs’ constitutional authority.",
-        "prose_hash": "df131c4103",
-        "prose_fp": "449422c2",
+        "watch_out": "Henry VIII wanted stronger royal power, yet using Parliament to make his religious laws actually made Parliament stronger too.",
+        "prose_hash": "e78c824c38",
+        "prose_fp": "4df7127d",
         "question_hash": "57e1c2de70"
       },
       {
         "stage": 2,
         "passage": [
           {
-            "hint": "Pragmatic church settlement",
-            "bullet": "Elizabeth’s 1559 Settlement blended Protestant doctrine with moderate ritual → won broad conformity without heresy trials"
+            "hint": "Moderate national church",
+            "bullet": "Elizabeth's 1559 Settlement built a moderate Protestant church → kept peace without harsh heresy trials"
           },
           {
-            "hint": "Measured recusant penalties",
-            "bullet": "Modest Sunday church fines penalized Catholic recusants → maintained parish order while avoiding domestic civil war"
+            "hint": "Modest Sunday fines",
+            "bullet": "Small Sunday fines penalised stubborn Catholic recusants → kept parish order while avoiding civil war"
           },
           {
-            "hint": "Armada patriotic myth",
-            "bullet": "Defeating Spain’s 1588 Armada fused patriotism with Protestantism → convinced subjects God protected Elizabeth’s realm"
+            "hint": "1588 Armada pride",
+            "bullet": "Defeating Spain's Armada convinced English people God protected them → united Protestantism with national pride"
           }
         ],
         "context": [
           {
-            "hint": "Foxe’s Book impact",
-            "bullet": "Chains of English Bibles and Protestant martyr stories in parish churches → deepened popular anti-papal identity"
+            "hint": "Shared lawmaking",
+            "bullet": "Under Elizabeth, monarch, Lords, and Commons worked together as King-in-Parliament to pass national laws"
           },
           {
-            "hint": "Crown-Commons war unity",
-            "bullet": "Shared dread of Spanish invasion → rallied Elizabethan MPs to fund and defend the Crown"
+            "hint": "Shared fear of Spain",
+            "bullet": "The threat of Spanish invasion rallied Elizabethan MPs and ordinary subjects behind their Protestant Queen"
           }
         ],
         "stems": [
           {
-            "badge": "OUTWARD CONFORMITY",
-            "stem": "Blending Protestant worship with moderate ceremonies, the 1559 ____________ secured peace through modest ____________ rather than inquisitions."
+            "badge": "PEACEFUL SETTLEMENT",
+            "stem": "Elizabeth's 1559 ____________ created a moderate Protestant church, using modest ____________ instead of harsh trials."
           },
           {
-            "badge": "PROVIDENTIAL VICTORY",
-            "stem": "Crushing the 1588 ____________ forged a powerful patriotic belief that God specially favoured ____________ England."
+            "badge": "ARMADA PRIDE",
+            "stem": "Defeating the 1588 ____________ convinced generations of English people that God protected their ____________ island."
           },
           {
-            "badge": "NATIONAL SOLIDARITY",
-            "stem": "Shared pride in survival rallied subjects and ____________ closely behind Elizabeth’s Protestant Crown."
+            "badge": "SHARED IDENTITY",
+            "stem": "Working through the ____________ alongside Protestant pride built a strong, united English ____________."
           }
         ],
-        "watch_out": "Anti-Catholic unity forged in 1588 later backfired on Stuart kings whenever MPs suspected the royal court of Catholic sympathies.",
-        "prose_hash": "7bc972f6e4",
-        "prose_fp": "76b47e43",
+        "watch_out": "The anti-Catholic pride built in 1588 later caused trouble for Stuart kings whenever MPs feared the royal court favoured Catholics.",
+        "prose_hash": "b7573ed630",
+        "prose_fp": "ac93449e",
         "question_hash": "811873ff7c"
       },
       {
         "stage": 3,
         "passage": [
           {
-            "hint": "Absolutist royal theory",
-            "bullet": "Stuart kings preached Divine Right → claimed monarchs answered only to God, bypassing parliamentary consent"
+            "hint": "Divine Right claims",
+            "bullet": "Stuart kings James I and Charles I preached Divine Right → claimed kings answered only to God"
           },
           {
-            "hint": "Eleven-year fiscal rule",
-            "bullet": "Charles governed eleven years without MPs using unvoted Ship Money → alienated England’s taxpaying gentry"
+            "hint": "Eleven years of Personal Rule",
+            "bullet": "Charles ruled eleven years without MPs and collected inland Ship Money → broke Tudor habits of partnership"
           },
           {
-            "hint": "Scottish rebellion bankruptcy",
-            "bullet": "Scots rebelled against forced prayer books → bankrupted Charles into recalling furious MPs in 1640"
+            "hint": "Scottish prayer book revolt",
+            "bullet": "Scottish Protestants rebelled against new prayer books → bankrupted Charles into recalling angry MPs in 1640"
           }
         ],
         "context": [
           {
-            "hint": "Tudor parliamentary habit",
-            "bullet": "Decades of Tudor lawmaking had accustomed MPs to partnership → made Stuart absolutism feel unlawful"
+            "hint": "Tudor teamwork broken",
+            "bullet": "Decades of Tudor lawmaking made MPs expect partnership → Stuart claims to total power felt unlawful"
           },
           {
-            "hint": "Three-kingdom religious strain",
-            "bullet": "Ruling England, Presbyterian Scotland, and Catholic Ireland simultaneously → magnified every Stuart religious misstep into crisis"
+            "hint": "Three kingdoms strain",
+            "bullet": "Ruling England, Scotland, and Ireland together meant religious mistakes in Scotland quickly sparked crisis in London"
           }
         ],
         "stems": [
           {
-            "badge": "DIVINE RIGHT CLASH",
-            "stem": "Shattering Tudor partnership, James I and Charles I claimed ____________, insisting monarchs answered to God alone."
+            "badge": "STUART BELIEFS",
+            "stem": "After 1603, James I and Charles I broke Tudor harmony by claiming the ____________, answering only to God."
           },
           {
-            "badge": "FISCAL GRIEVANCES",
-            "stem": "During eleven years without MPs, collecting unvoted ____________ convinced landowners that royal power threatened property rights."
+            "badge": "RULING ALONE",
+            "stem": "From 1629, Charles ruled eleven years without MPs and collected inland ____________ without Parliament's consent."
           },
           {
             "badge": "FORCED RECALL",
-            "stem": "Bankrupted when ____________ rebelled against English prayer books, Charles had to summon a hostile Parliament in 1640."
+            "stem": "Bankrupted when Scottish ____________ rebelled against new prayer books, Charles had to recall angry ____________ in 1640."
           }
         ],
-        "watch_out": "Tudor monarchs could also act autocratically, but unlike Charles I they skillfully worked through Parliament instead of lecturing MPs on absolutism.",
-        "prose_hash": "9646f8563d",
-        "prose_fp": "b2c05cf5",
+        "watch_out": "Tudor monarchs were powerful too, but unlike Charles I they worked smoothly with Parliament instead of lecturing MPs on total power.",
+        "prose_hash": "23bf279ce9",
+        "prose_fp": "3feb5c92",
         "question_hash": "f8cf36530a"
       },
       {
         "stage": 4,
         "passage": [
           {
-            "hint": "Battlefield royal defeat",
-            "bullet": "Parliament’s citizen army crushed royalist forces at Naseby → shattered the myth of invincible royal authority"
+            "hint": "Naseby and Pride's Purge",
+            "bullet": "After winning at Naseby, Pride's Purge removed moderate MPs → left the Rump Parliament in charge"
           },
           {
-            "hint": "Commonwealth republic born",
-            "bullet": "Following Pride’s Purge, MPs abolished both monarchy and House of Lords → created a republican Commonwealth"
+            "hint": "Monarchy abolished",
+            "bullet": "The Rump abolished both the monarchy and House of Lords → created a Commonwealth republic"
           },
           {
-            "hint": "Monarchs under law",
-            "bullet": "Publicly trying and executing Charles I → proved even anointed monarchs answered to the law"
+            "hint": "Kings under the law",
+            "bullet": "Trying and executing Charles I publicly in 1649 → proved even a king had to obey the law"
           }
         ],
         "context": [
           {
-            "hint": "Short-lived republic",
-            "bullet": "Although monarchy returned in 1660, memory of Whitehall’s scaffold → warned future kings against absolutism"
+            "hint": "Lasting warning",
+            "bullet": "Even after monarchy returned in 1660, remembering Charles's execution warned future kings against absolute rule"
           },
           {
-            "hint": "Public trial choice",
-            "bullet": "Unlike medieval kings murdered in secret castles, Charles I faced open courtroom prosecution in Westminster Hall"
+            "hint": "Open public trial",
+            "bullet": "Unlike medieval kings murdered in secret, Charles I faced an open courtroom trial in Westminster Hall"
           }
         ],
         "stems": [
           {
-            "badge": "REPUBLICAN EXPERIMENT",
-            "stem": "Defeating royalist forces at ____________ and purging Parliament led radicals to abolish monarchy for a ____________."
+            "badge": "REPUBLIC CREATED",
+            "stem": "After victory at ____________ and Pride's Purge, the Rump abolished monarchy to form a ____________ republic."
           },
           {
-            "badge": "LEGAL ACCOUNTABILITY",
-            "stem": "Putting Charles I on public trial established the revolutionary principle that even an anointed king stood beneath ____________."
+            "badge": "UNDER THE LAW",
+            "stem": "Putting Charles I on public trial in 1649 stunned Europe and proved monarchs must answer to the ____________."
           },
           {
-            "badge": "BROKEN TRUST",
-            "stem": "Executing a sovereign for ____________ against his own people permanently shattered unquestioned Divine Right."
+            "badge": "TURNING POINT",
+            "stem": "Executing a reigning king for betraying his ____________ permanently broke the idea of unquestioned royal power."
           }
         ],
-        "watch_out": "Even though the monarchy was restored in 1660, the 1649 regicide permanently destroyed the idea that kings were untouchable above the law.",
-        "prose_hash": "f38b880779",
-        "prose_fp": "15b09e91",
+        "watch_out": "Even though kings returned in 1660, the 1649 execution ended the belief that monarchs stood untouched above the law.",
+        "prose_hash": "fd19eb1764",
+        "prose_fp": "4e3a6221",
         "question_hash": "adbb3411fb"
       },
       {
         "stage": 5,
         "passage": [
           {
-            "hint": "Binding royal contract",
-            "bullet": "William III and Mary II accepted Parliament’s statutory terms → legally ended absolute Divine Right monarchy"
+            "hint": "1689 Bill of Rights",
+            "bullet": "William III and Mary II accepted the 1689 Bill of Rights → created a constitutional monarchy in Britain"
           },
           {
-            "hint": "Tax and law limits",
-            "bullet": "Outlawing unvoted royal taxes and suspending statutes → stripped monarchs of power to govern without MPs"
+            "hint": "Royal powers removed",
+            "bullet": "The settlement ended the royal veto and unapproved taxes → shifted supreme power from Crown to Parliament"
           },
           {
-            "hint": "Supreme sovereign shift",
-            "bullet": "Sovereignty moved from personal royal will to King-in-Parliament → established permanent constitutional monarchy across England"
+            "hint": "King-in-Parliament wins",
+            "bullet": "After 170 years of conflict since 1517 → Britain was ruled by King-in-Parliament rather than one king's will"
           }
         ],
         "context": [
           {
-            "hint": "172-year power arc",
-            "bullet": "From 1517 papal authority through Tudor supremacy → supreme power finally settled in elected parliamentary statutes"
+            "hint": "170-year power shift",
+            "bullet": "Henry VIII's 1530s statute laws started Parliament's rise → the 1689 Bill of Rights locked it in forever"
           },
           {
-            "hint": "Annual army budgets",
-            "bullet": "Banning peacetime standing armies without parliamentary consent → forced monarchs to summon MPs every single year"
+            "hint": "Regular Parliaments needed",
+            "bullet": "Needing MPs to approve taxes and armies forced every future monarch to work with Parliament"
           }
         ],
         "stems": [
           {
-            "badge": "STATUTORY CONTRACT",
-            "stem": "Drafted as a binding legal contract with ____________, the 1689 Bill of Rights ended claims to absolute power."
+            "badge": "LIMITED MONARCHY",
+            "stem": "After the 1688 ____________, William III and Mary II signed the 1689 ____________ to establish constitutional monarchy."
           },
           {
-            "badge": "CURBED PREROGATIVE",
-            "stem": "Monarchs were legally barred from cancelling ____________ or levying ____________ without votes in the Commons."
+            "badge": "POWERS LOST",
+            "stem": "The 1689 settlement shifted power to ____________ by ending the royal ____________ and unapproved taxes."
           },
           {
-            "badge": "PARLIAMENTARY SUPREMACY",
-            "stem": "By 1689, ultimate sovereignty had shifted from the personal will of the Crown to ____________."
+            "badge": "LONG-TERM RESULT",
+            "stem": "After 170 years of struggle since 1517, Britain was governed by ____________ rather than one king's personal will."
           }
         ],
-        "watch_out": "England became a constitutional monarchy in 1689 rather than a republic—the monarch still reigned, but only through laws passed with Parliament.",
-        "prose_hash": "5e70054c4a",
-        "prose_fp": "b4c523ab",
+        "watch_out": "The 1689 Bill of Rights did not abolish the monarchy. It kept a king and queen, but placed Parliament firmly in charge of laws and taxes.",
+        "prose_hash": "559e8609a5",
+        "prose_fp": "96f24cc2",
         "question_hash": "1fc7ed59cb"
       }
     ]

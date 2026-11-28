@@ -1,0 +1,186 @@
+{
+  "unit_id": "ocr_foundations_of_rome",
+  "unit_overview": {
+    "curriculum_focus": "Cambridge OCR GCSE (9–1) Ancient History J198/02 Section A: The foundations of Rome: from kingship to republic, 753–440 BC (Compulsory Longer Period Study).",
+    "disciplinary_threads": "Discrete Recall Q1(a)–(c) (4m AO1), Continuous-Prose Outline Q2 (6m AO1), Unseen Passage Accuracy Q3 (10m: 5 AO1 + 5 AO3), Unseen Passage + Own Knowledge Second-Order Q4 (15m: 5 AO1 + 5 AO2 + 5 AO3), and Two-Era Evaluative Essay Q5* (20m + 5 SPaG = 25m: 10 AO1 + 10 AO2 + 5 SPaG).",
+    "non_specialist_summary": "Traces Rome across three centuries from Trojan/Romulean foundation myths and Iron Age Palatine huts through Sabine integration, Numa’s priesthoods, Etruscan urbanisation under Priscus, Servius Tullius’ Census, and Superbus’ tyranny to the 509 BC birth of the Republic, Lars Porsena, Lake Regillus, the Conflict of the Orders, Mons Sacer secessions, Volero Publilius, and the Twelve Tables down to 440 BC."
+  },
+  "lessons": {
+    "lesson_1_1": {
+      "curriculum_link": "OCR J198/02 Section A (1.1): The Aeneas and Romulus foundation myths; the nature and origin of the historical evidence for this period, including archaeological and geographical issues.",
+      "hinge_question": "Why did Romans want BOTH peaceful Greek-world Trojan ancestry AND a fierce wolf-nursed son of Mars?",
+      "hinge_guidance": "Show how Fabius Pictor and Livy used Ascanius and Alba Longa's kings to bridge ~400 years between Troy (c. 1184 BC) and 753 BC.",
+      "misconceptions": [
+        {
+          "misconception": "Treating Aeneas and Romulus as competing foreign myths rather than complementary halves of Roman identity.",
+          "correction": "Show how Alba Longa’s Silvian kings bridged the ~400-year gap from Troy (c. 1184 BC) to 753 BC, pairing Trojan pietas (Venus) with Romulean martial ferocia (Mars)."
+        },
+        {
+          "misconception": "Claiming Palatine hut post-holes ‘prove Romulus existed in 753 BC’.",
+          "correction": "9th–8th century BC Iron Age huts and Villanovan burial urns prove people inhabited the hills early, yet point to gradual village synoecism rather than a single-day plough furrow."
+        }
+      ],
+      "send_adaptation": "Use the Tap-to-Hear Classical Pronunciation Studio, 3-card Stepper Widgets, and Hotspot Inscription/Artefact Explorers before drafting continuous prose on Q2–Q5*.",
+      "stretch_challenge": "If archaeology disproves a one-day founding in 753 BC, why did Palatine post-holes still excite historians so much?",
+      "safeguarding_impartiality": "Contextualise ancient foundation myths, Lucretia/Verginia moral narratives, and archaic debt-bondage laws sensitively and analytically as literary/legal constructs of Roman antiquity."
+    },
+    "lesson_1_2": {
+      "curriculum_link": "OCR J198/02 Section A (1.2): Romulus' political initiatives; Rome's relationship with the Sabines; the role of the Senate; Romulus' death; Romulus' religious initiatives; Romulus' organisation of the Roman army; Romulus' conflicts with neighbouring communities.",
+      "hinge_question": "Why did later patricians love tracing the Senate and patron-client loyalty back to day one of Rome?",
+      "hinge_guidance": "Compare Livy 1.8 (runaways, slaves, 12 Etruscan lictors) with Dionysius 2.9–10 (harmonious patron-client order) and eighth-century warband reality.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing the hereditary patrician/plebeian Orders with Servius Tullius’ later wealth-based Census classes.",
+          "correction": "Hammer home Bloomsbury’s Golden Rule: Orders (patrician vs plebeian) depended on birth from Romulus’ patres; Servius’ five Census classes ranked citizens by property wealth."
+        }
+      ],
+      "send_adaptation": "Use the Tap-to-Hear Classical Pronunciation Studio, 3-card Stepper Widgets, and Hotspot Inscription/Artefact Explorers before drafting continuous prose on Q2–Q5*.",
+      "stretch_challenge": "Why was sharing citizenship with former Sabine enemies far smarter than enslaving them?",
+      "safeguarding_impartiality": "Contextualise ancient foundation myths, Lucretia/Verginia moral narratives, and archaic debt-bondage laws sensitively and analytically as literary/legal constructs of Roman antiquity."
+    },
+    "lesson_1_3": {
+      "curriculum_link": "OCR J198/02 Section A (1.3): The succession of Numa; Numa's diplomacy and religious policies; Numa's religious reforms; the legal system in the reign of Tullus Hostilius; Tullus Hostilius' conflict with Alba Longa; Ancus Marcius' expansion of Rome.",
+      "hinge_question": "Why is it suspiciously neat that each early king 'invented' one tidy slice of Rome's later Republic?",
+      "hinge_guidance": "Contrast Numa (peace & priesthoods) vs Tullus (fierce war & legal appeal) vs Ancus (Numa's piety + Romulus/Tullus' expansion).",
+      "misconceptions": [
+        {
+          "misconception": "Viewing Numa Pompilius, Tullus Hostilius, and Ancus Marcius as dry biographical lists rather than schematic archetypes.",
+          "correction": "Highlight how priest-king Numa (religion/peace) and warrior Tullus (Alba Longa/provocatio) act as deliberate literary foils before grandson Ancus synthesises fetial religion with war and Ostia."
+        }
+      ],
+      "send_adaptation": "Use the Tap-to-Hear Classical Pronunciation Studio, 3-card Stepper Widgets, and Hotspot Inscription/Artefact Explorers before drafting continuous prose on Q2–Q5*.",
+      "stretch_challenge": "Why did Tullus pass Horatius' case to duumviri and the citizen assembly instead of judging it himself?",
+      "safeguarding_impartiality": "Contextualise ancient foundation myths, Lucretia/Verginia moral narratives, and archaic debt-bondage laws sensitively and analytically as literary/legal constructs of Roman antiquity."
+    },
+    "lesson_2_1": {
+      "curriculum_link": "OCR J198/02 Section A (2.1): The manner in which each monarch gained power; the methods adopted by the Etruscan Kings to secure their power; the development of the city of Rome; the importance of the Tarquin's personal wealth in gaining popularity; the political and economic significance of Tarquinius Priscus' victories.",
+      "hinge_question": "Why did old patrician senators resent a rich newcomer spending generously on ordinary plebeians?",
+      "hinge_guidance": "Trace how Demaratus' Corinthian fortune and Apiolae war booty funded Forum shops, the Cloaca Maxima, and Circus Maximus spectacles.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Rome was ‘conquered by an Etruscan Empire’ in 616 BC.",
+          "correction": "Rome remained a Latin-speaking city whose elective monarchy absorbed mobile Mediterranean elites like Corinthian-Etruscan Tarquinius Priscus through personal wealth, ambitus, and war spoils."
+        }
+      ],
+      "send_adaptation": "Use the Tap-to-Hear Classical Pronunciation Studio, 3-card Stepper Widgets, and Hotspot Inscription/Artefact Explorers before drafting continuous prose on Q2–Q5*.",
+      "stretch_challenge": "Why can archaeologists verify sixth-century urban Rome far more confidently than Romulus' hut village?",
+      "safeguarding_impartiality": "Contextualise ancient foundation myths, Lucretia/Verginia moral narratives, and archaic debt-bondage laws sensitively and analytically as literary/legal constructs of Roman antiquity."
+    },
+    "lesson_2_2": {
+      "curriculum_link": "OCR J198/02 Section A (2.2): Servius Tullius' reforms; the influence of omens ascribed to Servius Tullius; reorganisation of the army; the political and economic significance of Servius Tullius' victories.",
+      "hinge_question": "How could every citizen possess a vote on paper while 98 rich centuries decided everything in practice?",
+      "hinge_guidance": "Walk through 18 equites + 80 Class I = 98/193 (>50%), comparing Livy's conservative admiration against Dionysius 4.21's sharp critique.",
+      "misconceptions": [
+        {
+          "misconception": "Thinking Servius Tullius’ Comitia Centuriata gave every Roman citizen an equal democratic vote.",
+          "correction": "Cite Dionysius 4.21 and Livy 1.43: voting went by wealth-ranked centuries—18 equestrian + 80 First Class centuries (98/193) reached a majority before poorer classes or landless capite censi voted!"
+        },
+        {
+          "misconception": "Dating the standing Grotta Oscura tufa ‘Servian Wall’ in Rome directly to sixth-century Servius Tullius.",
+          "correction": "Archaeologists date the surviving Grotta Oscura tufa wall blocks to the fourth-century BC Republic (after Veii’s capture and the 390 BC Gallic Sack), though sixth-century earth ramparts (agger) may have existed."
+        }
+      ],
+      "send_adaptation": "Use the Tap-to-Hear Classical Pronunciation Studio, 3-card Stepper Widgets, and Hotspot Inscription/Artefact Explorers before drafting continuous prose on Q2–Q5*.",
+      "stretch_challenge": "Does Vulci's Mastarna fresco prove Servius Tullius was real—just remembered differently in Rome and Etruria?",
+      "safeguarding_impartiality": "Contextualise ancient foundation myths, Lucretia/Verginia moral narratives, and archaic debt-bondage laws sensitively and analytically as literary/legal constructs of Roman antiquity."
+    },
+    "lesson_2_3": {
+      "curriculum_link": "OCR J198/02 Section A (2.3): The tyranny of Tarquinius Superbus; the impact of Tarquinius Superbus' military record; the nature and origin of the historical evidence for this period, including both the literary and archaeological sources.",
+      "hinge_question": "How can a story's plotline be borrowed from Greek folklore while its underlying political outcome (taking Gabii) is 100% real?",
+      "hinge_guidance": "Pair Livy 1.54's Herodotean poppy-heads directly against Dionysius 4.58's eyewitness Gabii oxhide shield treaty.",
+      "misconceptions": [
+        {
+          "misconception": "Writing off Tarquinius Superbus as an incompetent failure because Livy calls him a tyrant.",
+          "correction": "Balance his domestic terror (murdering Servius, bypassing the Senate, forced sewer/temple labour) against formidable diplomatic and military success (Gabii, Latin League, Signia/Circeii, Capitoline Jupiter Temple)."
+        }
+      ],
+      "send_adaptation": "Use the Tap-to-Hear Classical Pronunciation Studio, 3-card Stepper Widgets, and Hotspot Inscription/Artefact Explorers before drafting continuous prose on Q2–Q5*.",
+      "stretch_challenge": "Why did Superbus' success in building monumental Rome simultaneously unite patricians and exhausted plebeians against him at Ardea?",
+      "safeguarding_impartiality": "Contextualise ancient foundation myths, Lucretia/Verginia moral narratives, and archaic debt-bondage laws sensitively and analytically as literary/legal constructs of Roman antiquity."
+    },
+    "lesson_3_1": {
+      "curriculum_link": "OCR J198/02 Section A (3.1): The removal of Tarquinius Superbus; the creation of the early Republic including the development of the Consulship and the Senate.",
+      "hinge_question": "Did 509 BC genuinely create ‘liberty’ for ordinary Romans—or did it simply share royal power among wealthy patrician nobles?",
+      "hinge_guidance": "Ensure pupils distinguish clearly between the moral trigger (Lucretia’s suicide) and the institutional safeguards (two annual consuls, mutual veto, *Rex Sacrorum*, 300 senators).",
+      "misconceptions": [
+        {
+          "misconception": "Assuming 509 BC stripped Roman magistrates of royal military power.",
+          "correction": "Quote Livy 2.1: earliest consuls kept full royal imperium—liberty began through annual one-year limits, two mutual-veto colleagues, a non-political Rex Sacrorum, and Publicola’s domestic provocatio appeal."
+        }
+      ],
+      "send_adaptation": "Use the Tap-to-Hear Classical Pronunciation Studio, 3-card Stepper Widgets, and Hotspot Inscription/Artefact Explorers before drafting continuous prose on Q2–Q5*.",
+      "stretch_challenge": "Why did Augustan writers like Livy place family tragedies—Lucretia and Brutus’ sons—at the heart of Rome’s constitutional birth?",
+      "safeguarding_impartiality": "Contextualise ancient foundation myths, Lucretia/Verginia moral narratives, and archaic debt-bondage laws sensitively and analytically as literary/legal constructs of Roman antiquity."
+    },
+    "lesson_3_2": {
+      "curriculum_link": "OCR J198/02 Section A (3.2): Military challenges to the early Republic and the Roman response, including the Battle of Silva Arsia, the invasion of Lars Porsena and the Battle of Lake Regillus.",
+      "hinge_question": "If Lars Porsena actually forced Rome to surrender around 508 BC, why didn’t he put Tarquinius Superbus back on the throne?",
+      "hinge_guidance": "Teach the ‘criterion of embarrassment’: Tacitus (*dedita urbe*) and Pliny (no iron except farming) preserve awkward realities that Livy’s sources masked with heroic tales.",
+      "misconceptions": [
+        {
+          "misconception": "Retelling Horatius Cocles, Mucius Scaevola, and Cloelia uncritically as straight battlefield reportage.",
+          "correction": "Contrast Livy 2.10–13 against Polybius 6.55 (Horatius drowned), Tacitus Histories 3.72 (Rome surrendered to Porsena), Pliny 34.139 (iron banned except for farming), and Latin-Cumaean victory at Aricia (c. 504 BC)."
+        }
+      ],
+      "send_adaptation": "Use the Tap-to-Hear Classical Pronunciation Studio, 3-card Stepper Widgets, and Hotspot Inscription/Artefact Explorers before drafting continuous prose on Q2–Q5*.",
+      "stretch_challenge": "Why did ending the external Tarquin threat in 495 BC immediately trigger internal class conflict inside Rome?",
+      "safeguarding_impartiality": "Contextualise ancient foundation myths, Lucretia/Verginia moral narratives, and archaic debt-bondage laws sensitively and analytically as literary/legal constructs of Roman antiquity."
+    },
+    "lesson_3_3": {
+      "curriculum_link": "OCR J198/02 Section A (3.3): Impact of the foundation of the Republic upon the plebeian and patrician class, in particular the tensions developing between the two groups; The nature and origin of the historical evidence for this period.",
+      "hinge_question": "Why did plebeian soldiers possess far greater bargaining power than enslaved labourers once they realised they could withhold military service?",
+      "hinge_guidance": "Connect external security (Superbus dying at Cumae) directly to domestic harshness: unpaid farmers ruined by raids + *tributum* + *nexum* + Appius Claudius overriding Servilius.",
+      "misconceptions": [
+        {
+          "misconception": "Wasting exam time on Q3 writing generic ‘Livy lived 500 years later so he is biased’ paragraphs.",
+          "correction": "On Period Study Q3/Q4, evaluate the historical plausibility of specific claims in the unseen passage using concrete anchors: Lapis Satricanus (Poplios Valesios), Aventine Ceres (493 BC), Fasti names, and Gracchan retrojection!"
+        }
+      ],
+      "send_adaptation": "Use the Tap-to-Hear Classical Pronunciation Studio, 3-card Stepper Widgets, and Hotspot Inscription/Artefact Explorers before drafting continuous prose on Q2–Q5*.",
+      "stretch_challenge": "How does the *Lapis Satricanus* simultaneously prove Publius Valerius was real AND challenge Livy’s picture of tidy early Republican institutions?",
+      "safeguarding_impartiality": "Contextualise ancient foundation myths, Lucretia/Verginia moral narratives, and archaic debt-bondage laws sensitively and analytically as literary/legal constructs of Roman antiquity."
+    },
+    "lesson_4_1": {
+      "curriculum_link": "OCR J198/02 Section A (4.1): The development of Plebeian influence on government; Sicinius and the First Secession of the Plebeians; Change and continuity in patrician and plebeian lives; the power of the patricians relative to the plebeians; problems facing the plebeian class; The military implications of the plebeian revolts and the role of soldiers in those revolts; impact of war upon Roman politics.",
+      "hinge_question": "Why was marching out quietly to Mons Sacer infinitely more dangerous to the patrician Senate than rioting in the Forum?",
+      "hinge_guidance": "Emphasise why *secessio* worked: patricians monopolised office, yet plebeian citizen-farmers supplied the bronze-armoured infantry phalanx.",
+      "misconceptions": [
+        {
+          "misconception": "Describing the 494 BC First Secession as a violent riot inside Rome that cancelled all plebeian debts.",
+          "correction": "Sicinius led a disciplined, non-violent military walkout to Mons Sacer that won sacrosanct Tribunes of the Plebs (lex sacrata)—yet left nexum, patrician consulships, and ager publicus untouched."
+        }
+      ],
+      "send_adaptation": "Use the Tap-to-Hear Classical Pronunciation Studio, 3-card Stepper Widgets, and Hotspot Inscription/Artefact Explorers before drafting continuous prose on Q2–Q5*.",
+      "stretch_challenge": "Did Menenius Agrippa’s Belly-and-Limbs fable promote genuine partnership—or trick starving veterans into going back to war without debt cancellation?",
+      "safeguarding_impartiality": "Contextualise ancient foundation myths, Lucretia/Verginia moral narratives, and archaic debt-bondage laws sensitively and analytically as literary/legal constructs of Roman antiquity."
+    },
+    "lesson_4_2": {
+      "curriculum_link": "OCR J198/02 Section A (4.2): The Volero Publilius uprising and the reforms of 471; The impact of Appius Claudius and his family upon patrician and plebeian relations.",
+      "hinge_question": "Why did moving tribune elections to residential tribes frighten senators far more than an ordinary street riot?",
+      "hinge_guidance": "Clarify the difference between the clan-based *Comitia Curiata* (packed with patrician *clientes*) and the geographic *Concilium Plebis* (independent landholding smallholders).",
+      "misconceptions": [
+        {
+          "misconception": "Missing WHY Volero Publilius’ 471 BC move from Comitia Curiata to Concilium Plebis mattered.",
+          "correction": "Explain patron-client mechanics: patrician clans marched thousands of dependent clientes into the curiae to elect tame tribunes, whereas the geographic Concilium Plebis empowered independent rural smallholders and excluded patricians."
+        }
+      ],
+      "send_adaptation": "Use the Tap-to-Hear Classical Pronunciation Studio, 3-card Stepper Widgets, and Hotspot Inscription/Artefact Explorers before drafting continuous prose on Q2–Q5*.",
+      "stretch_challenge": "Did Claudian stubbornness strengthen patrician power—or accidentally unite plebeians behind stronger reforms every time?",
+      "safeguarding_impartiality": "Contextualise ancient foundation myths, Lucretia/Verginia moral narratives, and archaic debt-bondage laws sensitively and analytically as literary/legal constructs of Roman antiquity."
+    },
+    "lesson_4_3": {
+      "curriculum_link": "OCR J198/02 Section A (4.3): The Decemvirates, Second Secession and Twelve Tables; The Valerio-Horatian laws and the other reforms of the 440s; The nature and origin of the historical evidence for this period.",
+      "hinge_question": "Did the Twelve Tables liberate ordinary Romans—or simply carve harsh patrician creditor rules onto bronze?",
+      "hinge_guidance": "Distinguish between gains for wealthy plebeians (*conubium* in 445 BC, Consular Tribunes in 444 BC) and ongoing hardships for poor debtors (15lb fetters in Table III, murder of grain-giver Spurius Maelius in 439 BC).",
+      "misconceptions": [
+        {
+          "misconception": "Claiming the Twelve Tables made patricians and plebeians completely equal, or that plebeians became consuls in 444 BC.",
+          "correction": "The Twelve Tables fixed public court rules yet kept 15lb debt fetters and banned intermarriage in Table XI (repealed by Canuleius in 445 BC); 444 BC created Military Tribunes with Consular Power while keeping the consulship and 443 BC Censorship patrician!"
+        }
+      ],
+      "send_adaptation": "Use the Tap-to-Hear Classical Pronunciation Studio, 3-card Stepper Widgets, and Hotspot Inscription/Artefact Explorers before drafting continuous prose on Q2–Q5*.",
+      "stretch_challenge": "Why do historians trust the Twelve Tables’ clauses on pack-animals and 15-pound fetters, yet doubt the speeches surrounding Verginia’s death?",
+      "safeguarding_impartiality": "Contextualise ancient foundation myths, Lucretia/Verginia moral narratives, and archaic debt-bondage laws sensitively and analytically as literary/legal constructs of Roman antiquity."
+    }
+  }
+}

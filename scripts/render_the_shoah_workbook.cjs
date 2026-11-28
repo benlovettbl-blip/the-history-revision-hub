@@ -10,6 +10,15 @@ const ROOT_DIR = path.resolve(__dirname, '..');
 const SHOAH_DATA_PATH = path.join(ROOT_DIR, 'data', 'the_shoah.json');
 const SHOAH_DATA = fs.existsSync(SHOAH_DATA_PATH) ? JSON.parse(fs.readFileSync(SHOAH_DATA_PATH, 'utf8')) : null;
 
+function esc(s) {
+  return String(s ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
 function getBase64Image(relPath) {
   if (!relPath) return null;
   const clean = relPath.replace(/^\//, '');
@@ -67,6 +76,7 @@ const enquiryConfigs = [
   {
     lessonNum: 1,
     id: 'lesson_1',
+    spineMode: 'thematic',
     title: 'Pre-War Diversity & Antisemitism',
     enquiryQuestion: 'Who were the Jews of Europe before the Second World War?',
     specAnchor:
@@ -74,27 +84,32 @@ const enquiryConfigs = [
     stages: [
         {
                     "step": 1,
-                    "date": "c. 1930s",
+                    "theme": "9.5 Million Lives",
+                    "date": "9.5 Million Lives",
                     "questionHeading": "Where did most of Europe's 9.5 million Jewish people live before 1939?"
             },
             {
                     "step": 2,
-                    "date": "c. 1930s",
+                    "theme": "Eastern Europe",
+                    "date": "Eastern Europe",
                     "questionHeading": "What was daily life and culture like in the Jewish towns (shtetls) of Eastern Europe?"
             },
             {
                     "step": 3,
-                    "date": "1871–1933",
+                    "theme": "Western & Central Europe",
+                    "date": "Western & Central Europe",
                     "questionHeading": "How did German Jews show their loyalty to Germany during the First World War?"
             },
             {
                     "step": 4,
-                    "date": "c. 1930s",
+                    "theme": "Southern Europe",
+                    "date": "Southern Europe",
                     "questionHeading": "What made the Sephardic Jewish community in Thessaloniki unique?"
             },
             {
                     "step": 5,
-                    "date": "19th–20th C.",
+                    "theme": "Roots of Antisemitism",
+                    "date": "Roots of Antisemitism",
                     "questionHeading": "Why was Nazi hatred based on 'blood' and race far deadlier than older religious hatred?"
             }
       ],
@@ -142,12 +157,12 @@ const enquiryConfigs = [
     stages: [
         {
                     "step": 1,
-                    "date": "1933–1934",
+                    "date": "April 1933",
                     "questionHeading": "Why did the Nazis start their persecution by boycotting Jewish shops and firing workers?"
             },
             {
                     "step": 2,
-                    "date": "1935–1936",
+                    "date": "Sept 1935",
                     "questionHeading": "How did the 1935 Nuremberg Laws take away German citizenship from Jewish people?"
             },
             {
@@ -369,6 +384,7 @@ const enquiryConfigs = [
   {
     lessonNum: 6,
     id: 'lesson_6',
+    spineMode: 'thematic',
     title: 'Responsibility, Complicity & Rescue across Europe',
     enquiryQuestion: 'Who was responsible, who collaborated, and who tried to save?',
     specAnchor:
@@ -376,27 +392,32 @@ const enquiryConfigs = [
     stages: [
         {
                     "step": 1,
-                    "date": "1941–1945",
+                    "theme": "Perpetrators",
+                    "date": "Perpetrators",
                     "questionHeading": "How did railway planners, clerks, and civil servants help make the Holocaust happen?"
             },
             {
                     "step": 2,
-                    "date": "1940–1944",
+                    "theme": "Collaborators",
+                    "date": "Collaborators",
                     "questionHeading": "How did foreign police and governments (like Vichy France and Hungary) help the Nazis?"
             },
             {
                     "step": 3,
-                    "date": "1940–1945",
+                    "theme": "Bystanders",
+                    "date": "Bystanders",
                     "questionHeading": "Why did so many ordinary people across Europe remain silent bystanders?"
             },
             {
                     "step": 4,
-                    "date": "1940–1945",
+                    "theme": "Rescuers",
+                    "date": "Rescuers",
                     "questionHeading": "How did rescuers in Denmark and the village of Le Chambon risk their lives to save Jewish people?"
             },
             {
                     "step": 5,
-                    "date": "1942–1944",
+                    "theme": "Allied Dilemmas",
+                    "date": "Allied Dilemmas",
                     "questionHeading": "What did Allied leaders know about the death camps, and why did they not bomb the railway tracks?"
             }
       ],
@@ -435,7 +456,7 @@ const enquiryConfigs = [
             },
             {
                     "step": 2,
-                    "date": "Spring 1945",
+                    "date": "Jan–May 1945",
                     "questionHeading": "What terrible conditions did British and Allied soldiers find when liberating Bergen-Belsen?"
             },
             {
@@ -496,12 +517,15 @@ if (SHOAH_DATA && Array.isArray(SHOAH_DATA.lessons)) {
     if (lesson) {
       if (lesson.title) cfg.title = lesson.title;
       if (lesson.enquiry || lesson.enquiryQuestion) cfg.enquiryQuestion = lesson.enquiry || lesson.enquiryQuestion;
+      cfg.spineMode = lesson.spine_mode || 'chronological';
       if (Array.isArray(lesson.workbook_stages) && lesson.workbook_stages.length > 0) {
         cfg.stages = lesson.workbook_stages;
       }
     }
   });
 }
+const { applyCanonicalStageOverrides } = require('./components/canonical_stage_loader.cjs');
+applyCanonicalStageOverrides('the_shoah', enquiryConfigs);
 
 // ============================================================================
 // HELPER RENDERERS
@@ -744,30 +768,38 @@ function renderFooterStrip(pageNum, quip, totalPages = 20) {
 // LEFT PAGE RENDERER: 4-SECTION CHRONOLOGICAL & EVALUATIVE SPINE (OPTION A)
 // ============================================================================
 function renderSpinePage(cfg, pageNum, totalPages = 20) {
+  const isThematic = cfg.spineMode === 'thematic';
   // 1. Build Top 5-Question Reference Roadmap Block (under title)
   const questionRowsHtml = cfg.stages.slice(0, 5).map((st, sIdx) => {
     const stageNum = st.step || sIdx + 1;
     const qText = (st.questionHeading || st.focusClue || st.title || '').replace(/^\[[\d\.]+\]\s*/, '').trim();
-    const rawDate = (st.date || '').trim();
+    const rawDate = (isThematic ? st.theme || st.date || st.dates || '' : st.date || st.dates || '').trim();
     const isVerdictWord = /verdict|evaluation|judgment/i.test(rawDate);
     const dateStr = !isVerdictWord ? rawDate : '';
+
+    const badgeHtml = dateStr
+      ? isThematic
+        ? `<span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 800; color: #000000; background: #f4f4f5; border: 1.1px solid #000000; padding: 0.2px 4.5px; border-radius: 2px; text-transform: uppercase; white-space: nowrap; flex-shrink: 0;">${esc(dateStr)}</span><span style="color: #000000; font-weight: 900; font-size: 7.5pt;">&bull;</span>`
+        : `<span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; color: #000000; text-transform: uppercase; white-space: nowrap; flex-shrink: 0;">${esc(dateStr)}</span><span style="color: #000000; font-weight: 900; font-size: 7.5pt;">&bull;</span>`
+      : '';
 
     return `
           <div style="display: flex; align-items: baseline; gap: 6px; line-height: 1.35;">
             <span style="background: #000000; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; padding: 0.5px 4.5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">${stageNum}</span>
-            ${dateStr ? `<span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; color: #000000; text-transform: uppercase; white-space: nowrap; flex-shrink: 0;">${dateStr}</span><span style="color: #000000; font-weight: 900; font-size: 7.5pt;">&bull;</span>` : ''}
+            ${badgeHtml}
             <span style="font-family: 'Inter', sans-serif; font-size: 8.5pt; font-weight: 700; color: #000000; flex: 1; letter-spacing: -0.1px; line-height: 1.25;">${qText}</span>
           </div>`;
   }).join('');
 
   // 2. Generate 24 Full-Width A4 Ruled Exercise Book Lines with Stage Badges in the 26mm Left Margin
   const totalRuledLines = 20;
+  const stageBadgeVal = (st) => (isThematic ? st?.theme || st?.date || '' : st?.date || '');
   const stageBadgesByLine = {
-    0: { num: 1, date: cfg.stages[0]?.date || '' },
-    4: { num: 2, date: cfg.stages[1]?.date || '' },
-    8: { num: 3, date: cfg.stages[2]?.date || '' },
-    12: { num: 4, date: cfg.stages[3]?.date || '' },
-    16: { num: 5, date: cfg.stages[4]?.date || '' }
+    0: { num: 1, date: stageBadgeVal(cfg.stages[0]) },
+    4: { num: 2, date: stageBadgeVal(cfg.stages[1]) },
+    8: { num: 3, date: stageBadgeVal(cfg.stages[2]) },
+    12: { num: 4, date: stageBadgeVal(cfg.stages[3]) },
+    16: { num: 5, date: stageBadgeVal(cfg.stages[4]) }
   };
 
   let ruledLinesHtml = '';
@@ -777,7 +809,7 @@ function renderSpinePage(cfg, pageNum, totalPages = 20) {
     if (badgeInfo) {
       const isVerdict = /verdict|evaluation|judgment/i.test(badgeInfo.date || '');
       const cleanDate = !isVerdict ? (badgeInfo.date || '') : '';
-      marginContent = `<span style="background: #000000; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; padding: 0.5px 4px; border-radius: 2px; white-space: nowrap;">${badgeInfo.num}</span>${cleanDate ? ` <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 800; color: #000000; text-transform: uppercase;">${cleanDate}</span>` : ''}`;
+      marginContent = `<span style="background: #000000; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; padding: 0.5px 4px; border-radius: 2px; white-space: nowrap;">${badgeInfo.num}</span>${cleanDate ? ` <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 800; color: #000000; text-transform: uppercase;">${esc(cleanDate)}</span>` : ''}`;
     }
 
     ruledLinesHtml += `
@@ -804,7 +836,7 @@ function renderSpinePage(cfg, pageNum, totalPages = 20) {
         <div style="flex: 1; min-width: 0;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
             <span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; background: #ffffff; color: #000000; border: 1.4px solid #000000; padding: 1.5px 7px; border-radius: 2px;">
-              ENQUIRY ${cfg.lessonNum} &bull; LESSON NOTEBOOK
+              ENQUIRY ${cfg.lessonNum} &bull; ${isThematic ? `${Math.min(cfg.stages.length, 5)}-STAGE ENQUIRY ROADMAP` : 'LESSON NOTEBOOK'}
             </span>
             <span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 800; text-transform: uppercase; color: #000000; white-space: nowrap;">
               YEAR 9 &bull; THE SHOAH: 1933–1945
@@ -823,7 +855,7 @@ function renderSpinePage(cfg, pageNum, totalPages = 20) {
       <!-- 5 Core Inquiry Questions Reference Roadmap (Under Title) -->
       <div style="border: 1.2px solid #000000; border-radius: 2px; padding: 2.5px 5px; margin-bottom: 2.5mm; background: #ffffff; flex-shrink: 0;">
         <div style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; color: #000000; border-bottom: 1.2px solid #000000; padding-bottom: 1.5px; margin-bottom: 2px; display: flex; justify-content: space-between;">
-          <span style="font-size: 7.8pt;">5 Core Inquiry Questions &bull; Chronological Roadmap</span>
+          <span style="font-size: 7.8pt;">5 Core Inquiry Questions &bull; ${isThematic ? 'Enquiry Roadmap' : 'Chronological Roadmap'}</span>
           <span>Questions 1–5</span>
         </div>
         <div style="display: flex; flex-direction: column; gap: 1.5px;">

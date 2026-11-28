@@ -25,6 +25,7 @@ import {
 } from './keyword_search.js';
 import { initCmeMapHotkeys, renderFloatingCmeMapButton } from './cme_theater_map.js';
 import { initFbeEmpireAtlasHotkeys } from './fbe_empire_atlas.js';
+import { initAwFrontierAtlasHotkeys } from './aw_frontier_atlas.js';
 import { isStaffModeActive } from './data/unit_resources_catalog.js';
 import {
   resolveUnitIdFromPathname,
@@ -487,6 +488,7 @@ const bootHistoryHubApp = async () => {
   // Initialize Middle East Strategic Theater Map & First British Empire Atlas shortcuts
   initCmeMapHotkeys();
   initFbeEmpireAtlasHotkeys();
+  initAwFrontierAtlasHotkeys();
   renderFloatingCmeMapButton();
 
   bindEvents();

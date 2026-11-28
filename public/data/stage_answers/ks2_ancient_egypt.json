@@ -43,8 +43,8 @@
           }
         ],
         "watch_out": "Kemet meant fertile Black Land from dark river mud, whereas Deshret meant the scorching Red Land desert.",
-        "prose_hash": "6ab6c3b2fd",
-        "prose_fp": "adcce027",
+        "prose_hash": "2709df651f",
+        "prose_fp": "99a7426b",
         "question_hash": "1eb643d2bd"
       },
       {
@@ -270,8 +270,8 @@
           }
         ],
         "watch_out": "Paid farmers and skilled craftworkers built the Giza pyramids—evidence of beef rations and medical care disproved the slave myth.",
-        "prose_hash": "99f5f455dc",
-        "prose_fp": "9539604a",
+        "prose_hash": "6ee3b28385",
+        "prose_fp": "a57e55c1",
         "question_hash": "69066d5258"
       }
     ],
@@ -388,7 +388,7 @@
             "bullet": "Papyrus scrolls took skill to make → student scribes practised first on broken pottery pieces"
           },
           {
-            "hint": "Bilingual royal decrees",
+            "hint": "Three-script royal stone",
             "bullet": "Greek-speaking rulers governed Egypt in 196 BC → carved decrees in both Greek and Egyptian"
           }
         ],
@@ -406,9 +406,9 @@
             "stem": "Scholar ____________ matched Greek royal names to oval ____________ rings to decipher hieroglyphs in 1822."
           }
         ],
-        "watch_out": "The Rosetta Stone was carved in 196 BC, dug up in 1799, and finally deciphered by Champollion in 1822—do not mix up those three dates.",
-        "prose_hash": "f70e85c42f",
-        "prose_fp": "fce67038",
+        "watch_out": "Do not mix up these three dates. The Rosetta Stone was carved in 196 BC, found in 1799, and decoded in 1822.",
+        "prose_hash": "9fb3df2a10",
+        "prose_fp": "2bbf6f1f",
         "question_hash": "6af9661cb6"
       }
     ],
@@ -543,7 +543,7 @@
             "stem": "Kind people with light hearts were welcomed by ____________ into the peaceful ____________."
           }
         ],
-        "watch_out": "The Book of the Dead was not one single bound book—it was a custom papyrus scroll of spells placed inside a coffin.",
+        "watch_out": "The Book of the Dead was not one bound book. It was a painted papyrus scroll of spells placed inside a coffin.",
         "prose_hash": "68074b7f74",
         "prose_fp": "6a4c1584",
         "question_hash": "8ea04db74f"
@@ -591,8 +591,8 @@
           }
         ],
         "watch_out": "Hatshepsut ruled as a full crowned pharaoh in her own right rather than merely serving as a king's wife.",
-        "prose_hash": "60929608e8",
-        "prose_fp": "05cc91c4",
+        "prose_hash": "92b2989aeb",
+        "prose_fp": "d377ebfd",
         "question_hash": "18622db1b1"
       },
       {
@@ -648,7 +648,7 @@
             "bullet": "Clashed with Hittite chariots at Kadesh → sealed the world's oldest written peace treaty"
           },
           {
-            "hint": "Long stable reign",
+            "hint": "Long peaceful rule",
             "bullet": "Ruled Egypt for sixty-six years → brought long stability after years of border warfare"
           },
           {
@@ -681,8 +681,8 @@
           }
         ],
         "watch_out": "Ramesses II did not crush the Hittites outright at Kadesh—neither army won clearly, leading to their 1259 BC peace treaty.",
-        "prose_hash": "90b2f93fe9",
-        "prose_fp": "1669c547",
+        "prose_hash": "91b45a546c",
+        "prose_fp": "b2fed617",
         "question_hash": "b260b79320"
       }
     ],
@@ -728,64 +728,19 @@
           }
         ],
         "watch_out": "Tutankhamun was buried in a small underground cliff tomb in the Valley of the Kings rather than inside a pyramid.",
-        "prose_hash": "5a34643a88",
-        "prose_fp": "02b0fba4",
+        "prose_hash": "0d13e36c67",
+        "prose_fp": "07cf191e",
         "question_hash": "8d21afe774"
       },
       {
         "stage": 2,
         "passage": [
           {
-            "hint": "Shared team discovery",
-            "bullet": "Water-boy Hussein Abdel Rassoul found the top step → Howard Carter and Egyptian excavators cleared KV62"
-          },
-          {
-            "hint": "Unlooted royal hoard",
-            "bullet": "Intact tomb held over 5,000 objects → included gilded chariots, thrones, and Senet boards"
-          },
-          {
-            "hint": "Golden burial centrepiece",
-            "bullet": "Stone sarcophagus protected an eleven-kilogram gold death mask → required ten years of careful cataloguing"
-          }
-        ],
-        "context": [
-          {
-            "hint": "Afterlife tomb goods",
-            "bullet": "Chariots, thrones, and Senet games packed inside KV62 → equipped Tutankhamun's spirit for eternity"
-          },
-          {
-            "hint": "Rare intact burial",
-            "bullet": "Nearly all other royal tombs had been stripped → KV62 revealed complete New Kingdom craftsmanship"
-          }
-        ],
-        "stems": [
-          {
-            "badge": "UNCOVERING THE STEPS",
-            "stem": "In November 1922, water-boy ____________ spotted a buried stone step for ____________ and his Egyptian excavation team."
-          },
-          {
-            "badge": "FIVE THOUSAND TREASURES",
-            "stem": "Peering inside by candlelight, the team found over ____________ intact artefacts including gilded chariots and ____________ boards."
-          },
-          {
-            "badge": "PAINSTAKING ARCHAEOLOGY",
-            "stem": "Protected inside a stone ____________ shone an eleven-kilogram gold ____________, and cataloguing everything took ten years."
-          }
-        ],
-        "watch_out": "Howard Carter did not dig alone—skilled Egyptian excavators and water-boy Hussein Abdel Rassoul were vital to finding KV62.",
-        "prose_hash": "fcf924618a",
-        "prose_fp": "07530bc2",
-        "question_hash": "9473ad2950"
-      },
-      {
-        "stage": 3,
-        "passage": [
-          {
             "hint": "Greek royal dynasty",
             "bullet": "Alexander the Great founded Alexandria in 332 BC → general Ptolemy started Greek-speaking Ptolemaic rule"
           },
           {
-            "hint": "Multilingual wise queen",
+            "hint": "Queen of many languages",
             "bullet": "Cleopatra VII ruled wisely from 51 BC → spoke Egyptian alongside eight other languages"
           },
           {
@@ -818,9 +773,54 @@
           }
         ],
         "watch_out": "Cleopatra VII lived closer in time to us today than to Khufu's Great Pyramid—and came from the Greek Ptolemaic dynasty.",
-        "prose_hash": "615cc3a60a",
-        "prose_fp": "c04816c2",
+        "prose_hash": "843cae5a3c",
+        "prose_fp": "c582fe03",
         "question_hash": "5be4043b2a"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "b8a4643bb4",
+        "question_hash": "9473ad2950",
+        "passage": [
+          {
+            "hint": "Hidden steps in 1922",
+            "bullet": "Water-boy Hussein Abdel Rassoul found a hidden step in November 1922 → led to sixteen buried stairs and sealed doors"
+          },
+          {
+            "hint": "Wonderful things inside",
+            "bullet": "Howard Carter peered inside and gasped \"Wonderful things!\" → over 5,000 treasures filled the small tomb"
+          },
+          {
+            "hint": "Solid gold death mask",
+            "bullet": "Inside the stone sarcophagus shone an 11-kilogram gold death mask → cataloguing the tomb took ten years"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Afterlife tomb goods",
+            "bullet": "Chariots, thrones, and Senet games packed inside KV62 → equipped Tutankhamun's spirit for eternity"
+          },
+          {
+            "hint": "Rare intact burial",
+            "bullet": "Nearly all other royal tombs had been stripped → KV62 revealed complete New Kingdom craftsmanship"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "BIG FIND",
+            "stem": "In November 1922, water-boy ____________ helped Howard Carter uncover ____________."
+          },
+          {
+            "badge": "PACKED TREASURES",
+            "stem": "Inside the sealed rooms, archaeologists recorded over ____________ treasures, including ____________."
+          },
+          {
+            "badge": "WHY IT MATTERED",
+            "stem": "Because most other royal tombs had been robbed, KV62 showed historians ____________."
+          }
+        ],
+        "watch_out": "Howard Carter did not dig alone. Egyptian workers and water-boy Hussein Abdel Rassoul helped uncover Tutankhamun’s tomb.",
+        "prose_fp": "0e098644"
       }
     ]
   }

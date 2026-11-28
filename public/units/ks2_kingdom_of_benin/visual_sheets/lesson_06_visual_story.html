@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/icon-192.svg" />
   <title>KS2 • Enquiry 6: Why did Britain invade Benin in 1897, and should looted bronzes return? | The History Revision Hub</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -288,7 +289,7 @@
             <span>1,200 Troops in Feb 1897</span>
           </div>
           <div class="card-body">
-            <p class="story-text">Clashing with <strong>Oba Ovonramwen</strong> over <strong>palm oil and rubber</strong>, Britain launched the <strong>1897 Punitive Expedition</strong>.</p>
+            <p class="story-text">Clashing with <strong>Oba Ovonramwen</strong> over <strong>palm oil and rubber</strong>, Britain launched the <strong>February 1897 invasion</strong>.</p>
           </div>
         </article>
         <div class="arrow-col" aria-hidden="true">
@@ -391,8 +392,8 @@
           Oba who defended Benin’s independence before exile in 1897.
         </div>
         <div class="vocab-item">
-          <strong>2. Punitive Expedition</strong>
-          February 1897 British invasion that burned and looted the palace.
+          <strong>2. British Invasion</strong>
+          February 1897 British attack that burned and looted the palace.
         </div>
         <div class="vocab-item">
           <strong>3. Looting</strong>
@@ -422,16 +423,17 @@
     fitSheetToViewport();
 
     const AUDIO_STEPS = [
-      { src: '/audio/visual_sheets/ks2_kingdom_of_benin/l06_s1.mp3', cardId: 'card-0', bridgeId: null, bridgeHoldMs: 0 },
-      { src: '/audio/visual_sheets/ks2_kingdom_of_benin/l06_s2.mp3', cardId: 'card-1', bridgeId: 'bridge-1', bridgeHoldMs: 1900 },
-      { src: '/audio/visual_sheets/ks2_kingdom_of_benin/l06_s3.mp3', cardId: 'card-2', bridgeId: 'bridge-2', bridgeHoldMs: 2200 },
-      { src: '/audio/visual_sheets/ks2_kingdom_of_benin/l06_s4.mp3', cardId: 'card-3', bridgeId: 'bridge-3', bridgeHoldMs: 1900 },
-      { src: '/audio/visual_sheets/ks2_kingdom_of_benin/l06_takeaway.mp3', cardId: 'takeaway-box', bridgeId: null, bridgeHoldMs: 0 },
+      { src: '/audio/visual_sheets/ks2_kingdom_of_benin/l06_s1.mp3', text: "Why did Britain invade Benin in 1897, and should looted bronzes return? Clashing with Oba Ovonramwen over palm oil and rubber, Britain launched the February 1897 invasion.", cardId: 'card-0', bridgeId: null, bridgeHoldMs: 0 },
+      { src: '/audio/visual_sheets/ks2_kingdom_of_benin/l06_s2.mp3', text: "Soldiers stripped Benin’s sacred visual history archive from the burned palace. Over four thousand artworks from palace storehouses were shipped to London and sold worldwide.", cardId: 'card-1', bridgeId: 'bridge-1', bridgeHoldMs: 1900 },
+      { src: '/audio/visual_sheets/ks2_kingdom_of_benin/l06_s3.mp3', text: "More than a century later, treasures are returning to a thriving royal city. Modern restitution returns bronzes to Nigeria, where Oba Ewuare II and Igun casters thrive today!", cardId: 'card-2', bridgeId: 'bridge-2', bridgeHoldMs: 2200 },
+      { src: '/audio/visual_sheets/ks2_kingdom_of_benin/l06_s4.mp3', text: "From AD 900 Ogiso moats to today’s Igun Street, Edo heritage endures. The Kingdom of Benin shines on through giant Iya walls, lost-wax bronzes, restitution, and living Edo pride.", cardId: 'card-3', bridgeId: 'bridge-3', bridgeHoldMs: 1900 },
+      { src: '/audio/visual_sheets/ks2_kingdom_of_benin/l06_takeaway.mp3', text: "Here is the big story in one sentence. After British forces invaded over palm-oil trade in February 1897 and looted 4,000+ bronzes, modern restitution is returning treasures to Nigeria where Oba Ewuare II and Igun Street casters thrive today.", cardId: 'takeaway-box', bridgeId: null, bridgeHoldMs: 0 },
     ];
 
     const player = new Audio();
     player.preload = 'none';
     let mode = 'idle';
+    let usingSynth = false;
     let currentStepIdx = 0;
     let bridgeTimer = null;
 
@@ -490,29 +492,58 @@
       }
     }
 
+    function speakFallbackStep(idx) {
+      const step = AUDIO_STEPS[idx];
+      if (!step || !('speechSynthesis' in window) || !step.text) {
+        stopAllAudio();
+        return;
+      }
+      usingSynth = true;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(step.text);
+      utter.lang = 'en-GB';
+      utter.rate = 0.97;
+      utter.onend = () => {
+        if (mode === 'playing' && currentStepIdx === idx) {
+          playStepAt(idx + 1, false);
+        }
+      };
+      utter.onerror = () => stopAllAudio();
+      window.speechSynthesis.speak(utter);
+    }
+
     function playStepAt(idx, jumpedDirectly) {
       if (idx < 0 || idx >= AUDIO_STEPS.length) {
         stopAllAudio();
         return;
       }
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      player.pause();
       currentStepIdx = idx;
       mode = 'playing';
+      usingSynth = false;
       updateHeaderButtons();
       applyStepHighlight(idx, Boolean(jumpedDirectly));
 
+      const step = AUDIO_STEPS[idx];
+      if (!step.src) {
+        speakFallbackStep(idx);
+        return;
+      }
       player.onended = () => {
         if (mode === 'playing') {
           playStepAt(idx + 1, false);
         }
       };
-      player.onerror = () => stopAllAudio();
-      player.src = AUDIO_STEPS[idx].src;
-      player.play().catch(() => stopAllAudio());
+      player.onerror = () => speakFallbackStep(idx);
+      player.src = step.src;
+      player.play().catch(() => speakFallbackStep(idx));
     }
 
     function jumpToStage(targetIdx) {
       if (mode === 'playing' && currentStepIdx === targetIdx) {
-        player.pause();
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.pause();
+        else player.pause();
         mode = 'paused';
         updateHeaderButtons();
         return;
@@ -520,7 +551,8 @@
       if (mode === 'paused' && currentStepIdx === targetIdx) {
         mode = 'playing';
         updateHeaderButtons();
-        player.play().catch(() => stopAllAudio());
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.resume();
+        else player.play().catch(() => speakFallbackStep(targetIdx));
         return;
       }
       playStepAt(targetIdx, true);
@@ -528,22 +560,26 @@
 
     function toggleFullStoryAudio() {
       if (mode === 'playing') {
-        player.pause();
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.pause();
+        else player.pause();
         mode = 'paused';
         updateHeaderButtons();
       } else if (mode === 'paused') {
         mode = 'playing';
         updateHeaderButtons();
-        player.play().catch(() => stopAllAudio());
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.resume();
+        else player.play().catch(() => speakFallbackStep(currentStepIdx));
       } else {
         playStepAt(0, false);
       }
     }
 
     function stopAllAudio() {
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
       player.pause();
       player.currentTime = 0;
       player.onended = null;
+      usingSynth = false;
       mode = 'idle';
       currentStepIdx = 0;
       clearVisualHighlights();

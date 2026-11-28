@@ -68,6 +68,12 @@ const UNIT_SPEC_MAP = {
     titlePrefix: 'Hub GCSE Topic Checklist • Aligned to Edexcel Option P4',
     defaultCols: 3,
   },
+  american_west: {
+    file: 'paper2_p3_american_west.json',
+    code: '1HI0/P3',
+    titlePrefix: 'Hub GCSE Topic Checklist • Aligned to Edexcel Option P3',
+    defaultCols: 3,
+  },
 };
 
 /**
@@ -146,7 +152,17 @@ const KEY_TERMS_TO_BOLD = [
   'Soviet invasion of Afghanistan', 'Carter Doctrine', 'Olympic boycotts',
   '‘Second Cold War’', 'Strategic Defence Initiative (SDI)', 'Reagan and Gorbachev',
   'Gorbachev’s ‘new thinking’', 'fall of the Berlin Wall', 'collapse of the Soviet Union',
-  'end of the Warsaw Pact'
+  'end of the Warsaw Pact',
+  // The American West (Option P3)
+  'Indigenous peoples of the Plains', 'Oregon Trail', 'Manifest Destiny', 'California Gold Rush',
+  'Donner Party', 'Mormon migration', 'Permanent Indian Frontier', 'Fort Laramie Treaty (1851)',
+  'Indian Appropriations Act (1851)', 'Pacific Railroad Act (1862)', 'First Transcontinental Railroad (1869)',
+  'Homestead Act (1862)', 'Timber Culture Act (1873)', 'Iliff', 'McCoy', 'Goodnight', 'Abilene',
+  'second Fort Laramie Treaty (1868)', 'Little Crow’s War (1862)', 'Sand Creek Massacre (1864)',
+  'Red Cloud’s War (1866–68)', 'winter of 1886–87', 'end of the open range', 'Exoduster movement',
+  'Oklahoma Land Rush of 1893', 'Billy the Kid', 'Wyatt Earp', 'OK Corral (1881)',
+  'Johnson County War of 1892', 'Battle of the Little Bighorn (1876)', 'Wounded Knee Massacre (1890)',
+  'extermination of the buffalo', 'Dawes Act (1887)'
 ];
 
 function highlightKeyTerms(text) {

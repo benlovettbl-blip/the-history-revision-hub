@@ -206,33 +206,33 @@ window.UNIT_DATA = {
       "narrative_blocks": [
         {
           "act": 1,
-          "title": "The Sunday Morning Radio Broadcast (3 September 1939)",
-          "text": "<span class=\"para-ref\">[1.1]</span> On Sunday morning, 3 September 1939, millions of British families gathered quietly around wooden wireless radios. Two days earlier, on 1 September, Adolf Hitler's German army had invaded Poland. At 11:15am, Prime Minister **Neville Chamberlain** spoke from 10 Downing Street: <em>\"This country is at war with Germany.\"</em><br><br><span class=\"para-ref\">[1.2]</span> Just fifteen minutes later, a loud wailing **air raid siren** echoed across London. Families hurried into cellars and streets while staring nervously at the sky. That first warning turned out to be a false alarm caused by a friendly aircraft. Even so, everyone now knew that modern war would reach ordinary homes.",
+          "title": "The Sunday Morning Radio Broadcast",
+          "text": "<span class=\"para-ref\">[1.1]</span> On Sunday morning, **3 September 1939**, British families gathered quietly around wooden wireless radios. Two days earlier, German dictator Adolf Hitler's army had invaded Poland. At 11:15am, Prime Minister **Neville Chamberlain** spoke from **10 Downing Street**: <em>\"This country is at war with Germany.\"</em><br><br><span class=\"para-ref\">[1.2]</span> Fifteen minutes later, a wailing **air raid siren** echoed across London. Families hurried into cellars while staring up at the sky. That first warning was a false alarm, yet everyone knew war had reached ordinary homes.",
           "image": "/units/ks2_ww2/assets/neville_chamberlain_1939.jpg",
           "image_alt": "British Prime Minister Neville Chamberlain in September 1939",
           "caption": "Prime Minister Neville Chamberlain in September 1939. At 11:15am on Sunday 3 September, he announced over the radio that Britain was at war with Germany.",
           "isReversed": false,
-          "content": "<span class=\"para-ref\">[1.1]</span> On Sunday morning, 3 September 1939, millions of British families gathered quietly around wooden wireless radios. Two days earlier, on 1 September, Adolf Hitler's German army had invaded Poland. At 11:15am, Prime Minister **Neville Chamberlain** spoke from 10 Downing Street: <em>\"This country is at war with Germany.\"</em><br><br><span class=\"para-ref\">[1.2]</span> Just fifteen minutes later, a loud wailing **air raid siren** echoed across London. Families hurried into cellars and streets while staring nervously at the sky. That first warning turned out to be a false alarm caused by a friendly aircraft. Even so, everyone now knew that modern war would reach ordinary homes."
+          "content": "<span class=\"para-ref\">[1.1]</span> On Sunday morning, **3 September 1939**, British families gathered quietly around wooden wireless radios. Two days earlier, German dictator Adolf Hitler's army had invaded Poland. At 11:15am, Prime Minister **Neville Chamberlain** spoke from **10 Downing Street**: <em>\"This country is at war with Germany.\"</em><br><br><span class=\"para-ref\">[1.2]</span> Fifteen minutes later, a wailing **air raid siren** echoed across London. Families hurried into cellars while staring up at the sky. That first warning was a false alarm, yet everyone knew war had reached ordinary homes."
         },
         {
           "act": 2,
           "title": "38 Million Gas Masks on Shoulder Strings",
-          "text": "<span class=\"para-ref\">[1.3]</span> People still remembered the deadly poison gas used during the First World War. The British government feared enemy aircraft might drop gas bombs on crowded towns. Before war was even declared, officials handed out **38 million free gas masks** to protect every civilian.<br><br><span class=\"para-ref\">[1.4]</span> Adults and schoolchildren carried black rubber respirators inside square cardboard boxes on shoulder strings. Toddlers were given bright red-and-blue **\"Mickey Mouse\" gas masks** so they looked less scary. Babies were placed inside enclosed protective gas helmets fitted with a hand pump. At school, children practised putting on their masks in seconds despite the hot rubber smell.",
+          "text": "<span class=\"para-ref\">[1.3]</span> People still remembered poison gas from the First World War. Officials feared enemy aircraft might drop gas bombs on crowded towns. Before war began, the government handed out **38 million** free **gas masks** to civilians.<br><br><span class=\"para-ref\">[1.4]</span> Adults and schoolchildren carried black rubber respirators inside square cardboard boxes on shoulder strings. Toddlers received bright red-and-blue **\"Mickey Mouse\" gas masks** so they looked less scary. Babies lay inside enclosed protective gas helmets with a hand pump, while pupils practised mask drills in seconds.",
           "image": "/images/upgraded/ks2-ww2/l01_blk1_hitler_no_warning_poster_iwmpst13861.jpg",
           "image_alt": "Ministry of Home Security poster reading 'Hitler will send no warning — so always carry your gas mask' (1939)",
           "caption": "Ministry of Home Security poster ('Hitler will send no warning — so always carry your gas mask', 1939), reminding children and adults to carry their cardboard gas mask box everywhere.",
           "isReversed": true,
-          "content": "<span class=\"para-ref\">[1.3]</span> People still remembered the deadly poison gas used during the First World War. The British government feared enemy aircraft might drop gas bombs on crowded towns. Before war was even declared, officials handed out **38 million free gas masks** to protect every civilian.<br><br><span class=\"para-ref\">[1.4]</span> Adults and schoolchildren carried black rubber respirators inside square cardboard boxes on shoulder strings. Toddlers were given bright red-and-blue **\"Mickey Mouse\" gas masks** so they looked less scary. Babies were placed inside enclosed protective gas helmets fitted with a hand pump. At school, children practised putting on their masks in seconds despite the hot rubber smell."
+          "content": "<span class=\"para-ref\">[1.3]</span> People still remembered poison gas from the First World War. Officials feared enemy aircraft might drop gas bombs on crowded towns. Before war began, the government handed out **38 million** free **gas masks** to civilians.<br><br><span class=\"para-ref\">[1.4]</span> Adults and schoolchildren carried black rubber respirators inside square cardboard boxes on shoulder strings. Toddlers received bright red-and-blue **\"Mickey Mouse\" gas masks** so they looked less scary. Babies lay inside enclosed protective gas helmets with a hand pump, while pupils practised mask drills in seconds."
         },
         {
           "act": 3,
           "title": "The Blackout & Volunteer ARP Wardens",
-          "text": "<span class=\"para-ref\">[1.5]</span> Two nights before war was declared — on **1 September 1939** — Britain switched off its lights. Under strict **Blackout** rules, every streetlight went dark and car headlamps wore narrow slotted hoods. Families hung thick black curtains over every window so German night bombers could not spot cities below.<br><br><span class=\"para-ref\">[1.6]</span> Pitch-dark streets soon caused bumps and road accidents. Councils painted **white stripes along kerbs, tree trunks, lampposts, and gateposts** to guide pedestrians safely. Over **1.4 million** volunteer **Air Raid Precautions (ARP) wardens** patrolled streets in **black steel helmets painted with a white \"W\"**. Whenever light shone through a curtain, they shouted, <em>\"Put that light out!\"</em>",
+          "text": "<span class=\"para-ref\">[1.5]</span> On **1 September 1939**, Britain switched off its lights under strict **Blackout** rules. Streetlights went dark, and car headlamps wore narrow slotted hoods. Families hung thick black curtains so German night bombers could not spot cities below.<br><br><span class=\"para-ref\">[1.6]</span> Councils painted white stripes along kerbs, trees, and lampposts to guide pedestrians in pitch-dark streets. Over 1.4 million volunteer **ARP wardens** patrolled in black steel helmets painted with a white \"W\". Whenever light shone out, they called, <em>\"Put that light out!\"</em>",
           "image": "/units/ks2_ww2/assets/blackout_kerb_precautions_london_1941.jpg",
           "image_alt": "Workmen painting white blackout stripes along a London kerb",
           "caption": "Workmen painting bright white stripes along street kerbs so pedestrians could find their way safely during the pitch-dark Blackout.",
           "isReversed": false,
-          "content": "<span class=\"para-ref\">[1.5]</span> Two nights before war was declared — on **1 September 1939** — Britain switched off its lights. Under strict **Blackout** rules, every streetlight went dark and car headlamps wore narrow slotted hoods. Families hung thick black curtains over every window so German night bombers could not spot cities below.<br><br><span class=\"para-ref\">[1.6]</span> Pitch-dark streets soon caused bumps and road accidents. Councils painted **white stripes along kerbs, tree trunks, lampposts, and gateposts** to guide pedestrians safely. Over **1.4 million** volunteer **Air Raid Precautions (ARP) wardens** patrolled streets in **black steel helmets painted with a white \"W\"**. Whenever light shone through a curtain, they shouted, <em>\"Put that light out!\"</em>",
+          "content": "<span class=\"para-ref\">[1.5]</span> On **1 September 1939**, Britain switched off its lights under strict **Blackout** rules. Streetlights went dark, and car headlamps wore narrow slotted hoods. Families hung thick black curtains so German night bombers could not spot cities below.<br><br><span class=\"para-ref\">[1.6]</span> Councils painted white stripes along kerbs, trees, and lampposts to guide pedestrians in pitch-dark streets. Over 1.4 million volunteer **ARP wardens** patrolled in black steel helmets painted with a white \"W\". Whenever light shone out, they called, <em>\"Put that light out!\"</em>",
           "concept_widget": {
             "type": "spectrum_slider",
             "eyebrow": "KS2 Interactive Home Front Inspector",
@@ -647,44 +647,47 @@ window.UNIT_DATA = {
         }
       ],
       "causal_domino_spine": {
-        "title": "Home Front Mobilisation Spine",
+        "title": "3-Stage Enquiry Roadmap",
         "subtitle": "From Chamberlain's Radio Broadcast to Blackout Curtains and Gas Masks",
         "stages": [
           {
             "step": 1,
             "para_ref": "[1.1]",
-            "date": "3 September 1939",
+            "date": "3 Sept Radio Broadcast",
             "title": "War Declared: Chamberlain's 11:15am Broadcast",
             "actor": "Neville Chamberlain & British Families",
             "tag": "📻 OUTBREAK",
             "trigger": "At 11:15am on Sunday 3 September 1939, Prime Minister Neville Chamberlain announced over the radio that Britain was at war with Germany, followed minutes later by London's first air raid siren.",
             "connective": "Proved immediately that this conflict would reach ordinary families on the Home Front.",
             "question": "How did British families hear that war had begun on 3 September 1939?",
-            "prose_hash": "4c0d3ddd73"
+            "prose_hash": "f65fe527e1",
+            "theme": "3 Sept Radio Broadcast"
           },
           {
             "step": 2,
             "para_ref": "[1.3]",
-            "date": "September 1939",
+            "date": "38 Million Gas Masks",
             "title": "38 Million Gas Masks on Shoulder Strings",
             "actor": "Schoolchildren & Civilians",
             "tag": "📦 GAS MASKS",
             "trigger": "Fearing poison gas bombs, the government issued 38 million free gas masks — including red-and-blue toddler masks and baby helmets — carried everywhere in cardboard boxes.",
             "connective": "Made emergency drills part of everyday school and street life across Britain.",
             "question": "Why did the government give out 38 million gas masks before bombs fell?",
-            "prose_hash": "fc78bad18a"
+            "prose_hash": "66cb9fafd0",
+            "theme": "38 Million Gas Masks"
           },
           {
             "step": 3,
             "para_ref": "[1.5]",
-            "date": "From 1 September 1939",
+            "date": "Blackout & ARP Wardens",
             "title": "Pitch-Dark Blackout Streets & ARP Wardens",
             "actor": "1.4 Million ARP Wardens",
             "tag": "🚨 BLACKOUT",
             "trigger": "Every window was covered after dark, kerbs were painted with white stripes, and 1.4 million volunteer ARP wardens in black helmets with a white \"W\" patrolled the streets.",
             "connective": "Hid British towns and factories from enemy night bombers flying overhead.",
             "question": "How did families and ARP wardens keep streets dark in the Blackout?",
-            "prose_hash": "0d54311667"
+            "prose_hash": "a208f6cf44",
+            "theme": "Blackout & ARP Wardens"
           }
         ]
       },
@@ -771,15 +774,16 @@ window.UNIT_DATA = {
             }
           ],
           "model_sentence": "When Prime Minister <strong>Neville Chamberlain</strong> announced the outbreak of war during his <strong>wireless radio broadcast</strong>, the sudden wail of the <strong>air raid siren</strong> signaled that civilian life would change forever.",
-          "title": "The Sunday Morning Radio Broadcast (3 September 1939)",
+          "title": "The Sunday Morning Radio Broadcast",
           "question": "How did British families hear that war had begun on 3 September 1939?",
           "questionHeading": "How did British families hear that war had begun on 3 September 1939?",
           "focusClue": "How did British families hear that war had begun on 3 September 1939?",
-          "date": "3 September 1939",
-          "dates": "3 September 1939",
+          "date": "3 Sept Radio Broadcast",
+          "dates": "3 Sept Radio Broadcast",
           "para_ref": "[1.1]",
           "paraRef": "[1.1]",
-          "prose_hash": "4c0d3ddd73"
+          "prose_hash": "f65fe527e1",
+          "theme": "3 Sept Radio Broadcast"
         },
         {
           "step": 2,
@@ -804,11 +808,12 @@ window.UNIT_DATA = {
           "question": "Why did the government give out 38 million gas masks before bombs fell?",
           "questionHeading": "Why did the government give out 38 million gas masks before bombs fell?",
           "focusClue": "Why did the government give out 38 million gas masks before bombs fell?",
-          "date": "September 1939",
-          "dates": "September 1939",
+          "date": "38 Million Gas Masks",
+          "dates": "38 Million Gas Masks",
           "para_ref": "[1.3]",
           "paraRef": "[1.3]",
-          "prose_hash": "fc78bad18a"
+          "prose_hash": "66cb9fafd0",
+          "theme": "38 Million Gas Masks"
         },
         {
           "step": 3,
@@ -833,11 +838,12 @@ window.UNIT_DATA = {
           "question": "How did families and ARP wardens keep streets dark in the Blackout?",
           "questionHeading": "How did families and ARP wardens keep streets dark in the Blackout?",
           "focusClue": "How did families and ARP wardens keep streets dark in the Blackout?",
-          "date": "From 1 September 1939",
-          "dates": "From 1 September 1939",
+          "date": "Blackout & ARP Wardens",
+          "dates": "Blackout & ARP Wardens",
           "para_ref": "[1.5]",
           "paraRef": "[1.5]",
-          "prose_hash": "0d54311667"
+          "prose_hash": "a208f6cf44",
+          "theme": "Blackout & ARP Wardens"
         }
       ],
       "hero_image": "/images/upgraded/ks2-ww2/l01_banner_chelsea_searchlight_h1291.jpg",
@@ -937,7 +943,8 @@ window.UNIT_DATA = {
       },
       "banner_image": "/images/upgraded/ks2-ww2/l01_banner_chelsea_searchlight_h1291.jpg",
       "enquiry": "Why did British families carry gas masks and black out windows in 1939?",
-      "banner_caption": "Anti-Aircraft Searchlight and Sandbagged Emplacement at Royal Hospital Chelsea, London (17 April 1940)"
+      "banner_caption": "Anti-Aircraft Searchlight and Sandbagged Emplacement at Royal Hospital Chelsea, London (17 April 1940)",
+      "spine_mode": "thematic"
     },
     {
       "id": "lesson_2",
@@ -956,7 +963,7 @@ window.UNIT_DATA = {
           {
             "objective": "Analyse the evacuation experience through primary luggage labels and railway station photographs.",
             "primer": "Investigate Source A and Source B to understand how children were labelled and tracked.",
-            "question": "What does a cardboard luggage tag reveal about the organization of mass evacuation?"
+            "question": "What does a cardboard luggage tag reveal about the organisation of mass evacuation?"
           },
           {
             "objective": "Contrast the lives of city children with the rural reality of their host families.",
@@ -1123,32 +1130,32 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "Operation Pied Piper Begins (1 September 1939)",
-          "text": "<span class=\"para-ref\">[2.1]</span> Two days before Britain declared war, the government launched **Operation Pied Piper**. It was the biggest movement of people in British history. Starting on **1 September 1939**, around **1.5 million** schoolchildren, teachers, and mothers with infants left crowded cities.<br><br><span class=\"para-ref\">[2.2]</span> Children walked in school lines to railway stations. Each child carried a gas mask box, sandwiches, and one small bag of spare clothes. An official **cardboard luggage label** was pinned to every coat showing their name, school, and address. To stop dangerous overcrowding and panic on the platforms, **parents had to kiss their children goodbye outside the station barriers**.",
+          "text": "<span class=\"para-ref\">[2.1]</span> Two days before war began, Britain launched **Operation Pied Piper**. It was the biggest movement of people in British history. Starting on 1 September 1939, around **1.5 million** schoolchildren, teachers, and mothers with infants left crowded cities.<br><br><span class=\"para-ref\">[2.2]</span> Children walked in school lines to stations with a **gas mask box** and one small bag. An official **cardboard luggage label** was pinned to every coat. To prevent dangerous overcrowding and panic on the platforms, parents kissed children goodbye outside the barriers.",
           "image": "/units/ks2_ww2/assets/evacuation_map_ks2_pupil.png",
           "image_alt": "Map of British evacuation danger zones and safe country reception areas in 1939",
           "caption": "Map of Operation Pied Piper (1–3 September 1939), showing main rail and bus evacuation routes carrying 1.5 million children and mothers from industrial and port cities to safer countryside reception areas.",
           "isReversed": false,
-          "content": "<span class=\"para-ref\">[2.1]</span> Two days before Britain declared war, the government launched **Operation Pied Piper**. It was the biggest movement of people in British history. Starting on **1 September 1939**, around **1.5 million** schoolchildren, teachers, and mothers with infants left crowded cities.<br><br><span class=\"para-ref\">[2.2]</span> Children walked in school lines to railway stations. Each child carried a gas mask box, sandwiches, and one small bag of spare clothes. An official **cardboard luggage label** was pinned to every coat showing their name, school, and address. To stop dangerous overcrowding and panic on the platforms, **parents had to kiss their children goodbye outside the station barriers**."
+          "content": "<span class=\"para-ref\">[2.1]</span> Two days before war began, Britain launched **Operation Pied Piper**. It was the biggest movement of people in British history. Starting on 1 September 1939, around **1.5 million** schoolchildren, teachers, and mothers with infants left crowded cities.<br><br><span class=\"para-ref\">[2.2]</span> Children walked in school lines to stations with a **gas mask box** and one small bag. An official **cardboard luggage label** was pinned to every coat. To prevent dangerous overcrowding and panic on the platforms, parents kissed children goodbye outside the barriers."
         },
         {
           "act": 2,
           "title": "The Village Hall & The Billeting Officer",
-          "text": "<span class=\"para-ref\">[2.3]</span> Steam trains carried tired children for hours toward unknown stops. At last they reached quieter country counties such as Devon, Cornwall, Norfolk, or Wales. From country stations, evacuees walked to the local church or village hall for drinks and biscuits.<br><br><span class=\"para-ref\">[2.4]</span> There, a volunteer called the **Billeting Officer** matched every child to a **host family**. Country householders with spare bedrooms had to take in evacuees by law. In return, hosts received a small weekly government payment for food. Many children felt nervous waiting as strangers chose them, especially brothers and sisters hoping not to be split up.",
+          "text": "<span class=\"para-ref\">[2.3]</span> Steam trains carried tired children to quieter counties such as Devon, Cornwall, Norfolk, or Wales. Evacuees walked to the local church or village hall for drinks and biscuits.<br><br><span class=\"para-ref\">[2.4]</span> There, a volunteer **Billeting Officer** matched every child to a **host family**. Householders with spare rooms took evacuees by law and received a small weekly government payment for food. Waiting children felt nervous as strangers chose them. Brothers and sisters especially feared being split up.",
           "image": "/units/ks2_ww2/assets/evacuation_poster_inf3_87_1939.jpg",
           "image_alt": "Evacuee children arriving at Brent railway station in Devon in 1939",
           "caption": "Ministry of Health poster ('Leave Hitler to Me, Sonny — You Ought to Be Out of London', 1939), persuading city parents to send schoolchildren to safer rural billets.",
           "isReversed": true,
-          "content": "<span class=\"para-ref\">[2.3]</span> Steam trains carried tired children for hours toward unknown stops. At last they reached quieter country counties such as Devon, Cornwall, Norfolk, or Wales. From country stations, evacuees walked to the local church or village hall for drinks and biscuits.<br><br><span class=\"para-ref\">[2.4]</span> There, a volunteer called the **Billeting Officer** matched every child to a **host family**. Country householders with spare bedrooms had to take in evacuees by law. In return, hosts received a small weekly government payment for food. Many children felt nervous waiting as strangers chose them, especially brothers and sisters hoping not to be split up."
+          "content": "<span class=\"para-ref\">[2.3]</span> Steam trains carried tired children to quieter counties such as Devon, Cornwall, Norfolk, or Wales. Evacuees walked to the local church or village hall for drinks and biscuits.<br><br><span class=\"para-ref\">[2.4]</span> There, a volunteer **Billeting Officer** matched every child to a **host family**. Householders with spare rooms took evacuees by law and received a small weekly government payment for food. Waiting children felt nervous as strangers chose them. Brothers and sisters especially feared being split up."
         },
         {
           "act": 3,
           "title": "Countryside Shocks & Mixed Experiences",
-          "text": "<span class=\"para-ref\">[2.5]</span> Country life brought big surprises for both city children and rural hosts. Many children from smoky city streets had never seen live cows being milked or pigs in muddy pens. Some had never seen apples growing on trees instead of stacked in shop crates. Meanwhile, some hosts were shocked by how thin poorer inner-city children looked.<br><br><span class=\"para-ref\">[2.6]</span> Evacuees had very different experiences. Thousands were treated like family, enjoyed warm beds and fresh air, and stayed friends for life. Others felt lonely, missed their parents badly, or lived in strict homes. When no bombs fell during the quiet **\"Phoney War\"** of late 1939, thousands went home — until heavy bombing began in 1940.",
+          "text": "<span class=\"para-ref\">[2.5]</span> Country life brought big surprises for city children and rural hosts alike. Many children from smoky streets had never seen live cows being milked or apples growing on trees. Meanwhile, rural hosts were shocked by how thin poorer **inner-city** children looked.<br><br><span class=\"para-ref\">[2.6]</span> Evacuees had mixed lives: some were treated like family, while others felt lonely or lived in strict homes. When no bombs fell during the quiet **\"Phoney War\"** of late 1939, thousands returned home — until heavy bombing began in 1940.",
           "image": "/units/ks2_ww2/assets/evacuee_feeding_farm_pigs_devon_1941.jpg",
           "image_alt": "A young city evacuee helping feed pigs on a Devon farm in 1941",
           "caption": "A young city evacuee helping feed farm pigs in Devon (1941). For many city children, evacuation was their first experience of farm animals and open fields.",
           "isReversed": false,
-          "content": "<span class=\"para-ref\">[2.5]</span> Country life brought big surprises for both city children and rural hosts. Many children from smoky city streets had never seen live cows being milked or pigs in muddy pens. Some had never seen apples growing on trees instead of stacked in shop crates. Meanwhile, some hosts were shocked by how thin poorer inner-city children looked.<br><br><span class=\"para-ref\">[2.6]</span> Evacuees had very different experiences. Thousands were treated like family, enjoyed warm beds and fresh air, and stayed friends for life. Others felt lonely, missed their parents badly, or lived in strict homes. When no bombs fell during the quiet **\"Phoney War\"** of late 1939, thousands went home — until heavy bombing began in 1940."
+          "content": "<span class=\"para-ref\">[2.5]</span> Country life brought big surprises for city children and rural hosts alike. Many children from smoky streets had never seen live cows being milked or apples growing on trees. Meanwhile, rural hosts were shocked by how thin poorer **inner-city** children looked.<br><br><span class=\"para-ref\">[2.6]</span> Evacuees had mixed lives: some were treated like family, while others felt lonely or lived in strict homes. When no bombs fell during the quiet **\"Phoney War\"** of late 1939, thousands returned home — until heavy bombing began in 1940."
         }
       ],
       "tasks": [
@@ -1510,7 +1517,7 @@ window.UNIT_DATA = {
             "trigger": "Over 1.5 million children and mothers with luggage tags pinned to their coats boarded steam trains from crowded city stations to escape feared bombing.",
             "connective": "Carried urban working-class children into remote countryside villages they had never imagined or visited before.",
             "question": "Why did Operation Pied Piper move 1.5 million people out of cities?",
-            "prose_hash": "077871d58e"
+            "prose_hash": "ec4d54535f"
           },
           {
             "step": 2,
@@ -1522,7 +1529,7 @@ window.UNIT_DATA = {
             "trigger": "Tired evacuees lined up in rural village halls where local householders inspected them and chose which children they would take home.",
             "connective": "Determined children’s living conditions, separating brothers and sisters and creating profound emotional anxiety.",
             "question": "Why did many evacuees feel nervous waiting in the village hall?",
-            "prose_hash": "2cd3d03c9c"
+            "prose_hash": "0cc8ac9e2e"
           },
           {
             "step": 3,
@@ -1534,7 +1541,7 @@ window.UNIT_DATA = {
             "trigger": "Countryside evacuation brought surprises as city children saw farm cows, pigs, and apple trees for the first time, with some treated like family while others felt lonely.",
             "connective": "Thousands returned home during the quiet Phoney War of late 1939, only to be evacuated again when heavy bombing began in 1940.",
             "question": "Why did city children have such different lives on country farms?",
-            "prose_hash": "492439d928"
+            "prose_hash": "75d2fc1521"
           }
         ]
       },
@@ -1629,7 +1636,7 @@ window.UNIT_DATA = {
           "dates": "1 September 1939",
           "para_ref": "[2.1]",
           "paraRef": "[2.1]",
-          "prose_hash": "077871d58e"
+          "prose_hash": "ec4d54535f"
         },
         {
           "step": 2,
@@ -1658,7 +1665,7 @@ window.UNIT_DATA = {
           "dates": "Autumn 1939",
           "para_ref": "[2.3]",
           "paraRef": "[2.3]",
-          "prose_hash": "2cd3d03c9c"
+          "prose_hash": "0cc8ac9e2e"
         },
         {
           "step": 3,
@@ -1687,7 +1694,7 @@ window.UNIT_DATA = {
           "dates": "1940 Onwards",
           "para_ref": "[2.5]",
           "paraRef": "[2.5]",
-          "prose_hash": "492439d928"
+          "prose_hash": "75d2fc1521"
         }
       ],
       "hero_image": "/images/upgraded/ks2-ww2/l02_banner_evacuees_gas_masks_d824.jpg",
@@ -1975,32 +1982,32 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "Ordinary Childhoods Across Europe Before 1933",
-          "text": "<span class=\"para-ref\">[3.1]</span> Before the Second World War, over **9 million** Jewish people lived across Europe. In Germany, Jewish families made up less than one percent of the population. Many had lived there as proud citizens for centuries. They worked as shopkeepers, doctors, teachers, musicians, and factory workers.<br><br><span class=\"para-ref\">[3.2]</span> Jewish children enjoyed the same everyday childhoods as their classmates. They played in local **football teams**, rode bicycles, joined scout groups, and went on family holidays. On their first day of school, six-year-olds proudly carried a **Schultüte**. This tall, brightly decorated cardboard cone was filled with sweets, fruit, and new pencils.",
+          "text": "<span class=\"para-ref\">[3.1]</span> Before the Second World War, over **9 million** Jewish people lived across Europe. In Germany, Jewish citizens made up less than one percent of the population. Families had lived there for centuries as shopkeepers, doctors, teachers, musicians, and factory workers.<br><br><span class=\"para-ref\">[3.2]</span> Jewish children enjoyed the same childhoods as their classmates. They played in local **football teams**, rode bicycles, and joined scout groups. On their first day of school, six-year-olds proudly carried a **Schultüte**, a decorated cardboard cone filled with sweets and pencils.",
           "image": "/units/ks2_ww2/assets/kracowski_family_bialystok_1935.jpg",
           "image_alt": "Three generations of the Jewish Kracowski family gathered outdoors in Białystok, Poland, September 1935",
           "caption": "Three generations of Dr Samuel and Esther Kracowski’s Jewish family gathered outdoors in Białystok, Poland (September 1935), showing warm everyday family life before the war.",
           "isReversed": false,
-          "content": "<span class=\"para-ref\">[3.1]</span> Before the Second World War, over **9 million** Jewish people lived across Europe. In Germany, Jewish families made up less than one percent of the population. Many had lived there as proud citizens for centuries. They worked as shopkeepers, doctors, teachers, musicians, and factory workers.<br><br><span class=\"para-ref\">[3.2]</span> Jewish children enjoyed the same everyday childhoods as their classmates. They played in local **football teams**, rode bicycles, joined scout groups, and went on family holidays. On their first day of school, six-year-olds proudly carried a **Schultüte**. This tall, brightly decorated cardboard cone was filled with sweets, fruit, and new pencils."
+          "content": "<span class=\"para-ref\">[3.1]</span> Before the Second World War, over **9 million** Jewish people lived across Europe. In Germany, Jewish citizens made up less than one percent of the population. Families had lived there for centuries as shopkeepers, doctors, teachers, musicians, and factory workers.<br><br><span class=\"para-ref\">[3.2]</span> Jewish children enjoyed the same childhoods as their classmates. They played in local **football teams**, rode bicycles, and joined scout groups. On their first day of school, six-year-olds proudly carried a **Schultüte**, a decorated cardboard cone filled with sweets and pencils."
         },
         {
           "act": 2,
           "title": "Unfair Laws Step by Step (1933–1937)",
-          "text": "<span class=\"para-ref\">[3.3]</span> Everything changed in **January 1933**, when **Adolf Hitler** and the **Nazi Party** took power in Germany. They spread racist lies blaming Jewish people for Germany's problems. Step by step, the Nazi government passed **over 400 anti-Jewish laws** that stripped away basic **civil rights**.<br><br><span class=\"para-ref\">[3.4]</span> In April 1933, Nazi stormtroopers stood outside Jewish shops and ordered customers away. In **1935**, the **Nuremberg Laws** took away German Jews' citizenship. Cruel rules soon crept into children's daily lives. Jewish families were banned from public parks, swimming pools, and cinemas. They also had to hand over **bicycles** and radios, and could not even keep family **pets**.",
+          "text": "<span class=\"para-ref\">[3.3]</span> Everything changed in **January 1933**, when Adolf Hitler and the **Nazi Party** took power in Germany. Spreading racist lies, the Nazi government passed over 400 anti-Jewish laws that stripped away basic civil rights.<br><br><span class=\"para-ref\">[3.4]</span> Nazi stormtroopers blocked Jewish shops, and in 1935 the **Nuremberg Laws** took away German Jews' citizenship. Soon cruel rules entered children's daily lives. Jewish families were banned from public parks, swimming pools, and cinemas. They also had to hand over bicycles and radios, and could not keep pets.",
           "image": "/units/ks2_ww2/assets/nazi_boycott_jewish_shops_berlin_1933.jpg",
           "image_alt": "Uniformed Nazi stormtroopers blocking a Jewish-owned shop in Berlin in April 1933",
           "caption": "Nazi stormtroopers pasting unfair boycott posters onto shop windows in Berlin in April 1933 to intimidate Jewish shopkeepers and their neighbours.",
           "isReversed": true,
-          "content": "<span class=\"para-ref\">[3.3]</span> Everything changed in **January 1933**, when **Adolf Hitler** and the **Nazi Party** took power in Germany. They spread racist lies blaming Jewish people for Germany's problems. Step by step, the Nazi government passed **over 400 anti-Jewish laws** that stripped away basic **civil rights**.<br><br><span class=\"para-ref\">[3.4]</span> In April 1933, Nazi stormtroopers stood outside Jewish shops and ordered customers away. In **1935**, the **Nuremberg Laws** took away German Jews' citizenship. Cruel rules soon crept into children's daily lives. Jewish families were banned from public parks, swimming pools, and cinemas. They also had to hand over **bicycles** and radios, and could not even keep family **pets**."
+          "content": "<span class=\"para-ref\">[3.3]</span> Everything changed in **January 1933**, when Adolf Hitler and the **Nazi Party** took power in Germany. Spreading racist lies, the Nazi government passed over 400 anti-Jewish laws that stripped away basic civil rights.<br><br><span class=\"para-ref\">[3.4]</span> Nazi stormtroopers blocked Jewish shops, and in 1935 the **Nuremberg Laws** took away German Jews' citizenship. Soon cruel rules entered children's daily lives. Jewish families were banned from public parks, swimming pools, and cinemas. They also had to hand over bicycles and radios, and could not keep pets."
         },
         {
           "act": 3,
           "title": "Banned from School & November 1938",
-          "text": "<span class=\"para-ref\">[3.5]</span> **Discrimination** reached inside classrooms too. Jewish teachers were sacked from state schools. Frightened by Nazi propaganda, some former friends stopped speaking to Jewish classmates. Jewish pupils were forced onto separate benches and left out of school sports.<br><br><span class=\"para-ref\">[3.6]</span> In **November 1938**, Nazi gangs launched the violent **November Pogrom (Kristallnacht)** across Germany and Austria. Rioters burned synagogues, smashed thousands of shop windows, and arrested 30,000 Jewish men. On **15 November 1938**, the Nazi Education Minister **completely banned all Jewish children from attending German state schools**. Terrified parents knew they had to get their children out of danger.",
+          "text": "<span class=\"para-ref\">[3.5]</span> **Discrimination** reached inside classrooms too. Jewish teachers were sacked from state schools, and frightened classmates stopped speaking to Jewish friends. Jewish pupils were forced onto separate benches.<br><br><span class=\"para-ref\">[3.6]</span> In November 1938, Nazi gangs launched the violent **November Pogrom**, also called **Kristallnacht**, across Germany and Austria. Rioters burned **synagogues**, smashed shop windows, and arrested 30,000 Jewish men. On 15 November 1938, Jewish children were completely banned from attending German state schools. Terrified parents knew they had to get their children to safety.",
           "image": "/units/ks2_ww2/assets/kristallnacht_berlin_shopfront_1938.jpg",
           "image_alt": "Archive summary card showing anti-Jewish laws restricting pets, bicycles, and public spaces",
           "caption": "Passers-by looking at a shattered Jewish-owned shopfront in Berlin on 10 November 1938, the morning after the nationwide attacks of Kristallnacht.",
           "isReversed": false,
-          "content": "<span class=\"para-ref\">[3.5]</span> **Discrimination** reached inside classrooms too. Jewish teachers were sacked from state schools. Frightened by Nazi propaganda, some former friends stopped speaking to Jewish classmates. Jewish pupils were forced onto separate benches and left out of school sports.<br><br><span class=\"para-ref\">[3.6]</span> In **November 1938**, Nazi gangs launched the violent **November Pogrom (Kristallnacht)** across Germany and Austria. Rioters burned synagogues, smashed thousands of shop windows, and arrested 30,000 Jewish men. On **15 November 1938**, the Nazi Education Minister **completely banned all Jewish children from attending German state schools**. Terrified parents knew they had to get their children out of danger."
+          "content": "<span class=\"para-ref\">[3.5]</span> **Discrimination** reached inside classrooms too. Jewish teachers were sacked from state schools, and frightened classmates stopped speaking to Jewish friends. Jewish pupils were forced onto separate benches.<br><br><span class=\"para-ref\">[3.6]</span> In November 1938, Nazi gangs launched the violent **November Pogrom**, also called **Kristallnacht**, across Germany and Austria. Rioters burned **synagogues**, smashed shop windows, and arrested 30,000 Jewish men. On 15 November 1938, Jewish children were completely banned from attending German state schools. Terrified parents knew they had to get their children to safety."
         }
       ],
       "tasks": [
@@ -2321,7 +2328,7 @@ window.UNIT_DATA = {
           "title": "What Was the Holocaust? | BBC Newsround",
           "duration": "2 mins 59 secs",
           "pathway": "Starter Hook",
-          "teacher_guidance": "Recommended Watch Window: 00:15–02:50 | Lesson Phase: Starter / Sensitive Historical Context | Tone Alert: Highly sensitive Holocaust education for KS2. Emphasizes persecution, loss of rights, and combating prejudice.",
+          "teacher_guidance": "Recommended Watch Window: 00:15–02:50 | Lesson Phase: Starter / Sensitive Historical Context | Tone Alert: Highly sensitive Holocaust education for KS2. Emphasises persecution, loss of rights, and combating prejudice.",
           "viewing_task": "[00:45] Quick Check: Who did the Nazi party target for persecution, and how many Jewish men, women, and children were murdered?\n[01:50] Hinge Question: Why is it vital that we remember the steps of prejudice and discrimination that led to the Holocaust, rather than just the final outcome?",
           "model_answer": "Quick Check: The Nazi regime targeted Jewish people, Romani people, disabled people, and political opponents; six million Jewish people were systematically murdered.\nHinge Question: The Holocaust did not begin with gas chambers; it began with hateful words, schoolyard bullying, unjust laws, and ordinary people looking the other way. By remembering each step, we learn to speak out against prejudice, discrimination, and bullying in our own communities today."
         },
@@ -2345,7 +2352,7 @@ window.UNIT_DATA = {
           "pathway": "Documentary Depth",
           "teacher_guidance": "Recommended Watch Window: 00:40–05:25 | Lesson Phase: Deeper Empathy & Evidence | Tone Alert: Survivor testimony; discusses hiding in cupboards and surviving persecution.",
           "viewing_task": "[01:30] Recall: What badge were Martin and all Jewish citizens forced to sew onto their coats by Nazi decree?\n[03:15] Explain: How did non-Jewish neighbours risk their own lives to hide Martin and his family from Nazi patrols?\n[04:45] Challenge: What central lesson about human kindness and courage does Martin want modern schoolchildren to remember?",
-          "model_answer": "Recall: A yellow Star of David badge inscribed with the word 'Jude'.\nExplain: Brave neighbours hid Martin in secret false wall cupboards and beneath floorboards, sharing their scarce food rations even though helping a Jewish person was punishable by execution.\nChallenge: Martin emphasizes that even in the darkest times of tyranny and hatred, individual human beings have the power to make moral choices. A few brave, compassionate individuals can stand up for what is right and save human lives."
+          "model_answer": "Recall: A yellow Star of David badge inscribed with the word 'Jude'.\nExplain: Brave neighbours hid Martin in secret false wall cupboards and beneath floorboards, sharing their scarce food rations even though helping a Jewish person was punishable by execution.\nChallenge: Martin emphasises that even in the darkest times of tyranny and hatred, individual human beings have the power to make moral choices. A few brave, compassionate individuals can stand up for what is right and save human lives."
         },
         {
           "type": "youtube",
@@ -2373,7 +2380,7 @@ window.UNIT_DATA = {
             "trigger": "Before Nazi rule, over nine million Jewish people lived across Europe as doctors, shopkeepers, teachers, and schoolchildren deeply rooted in their communities.",
             "connective": "Demonstrated the rich cultural, educational, and civic fabric of Jewish European life before totalitarian destruction.",
             "question": "What were everyday childhoods like for Jewish children before the war?",
-            "prose_hash": "7b5ae3137c"
+            "prose_hash": "329eb42991"
           },
           {
             "step": 2,
@@ -2385,7 +2392,7 @@ window.UNIT_DATA = {
             "trigger": "Step-by-step Nazi laws banned Jewish families from parks, swimming pools, owning radios, and carrying out professional jobs.",
             "connective": "Gradually isolated Jewish families from their neighbours, normalising discrimination long before physical deportations began.",
             "question": "How did Nazi laws take away Jewish rights step by step after 1933?",
-            "prose_hash": "071292abe8"
+            "prose_hash": "6cc393ff2b"
           },
           {
             "step": 3,
@@ -2397,7 +2404,7 @@ window.UNIT_DATA = {
             "trigger": "On 15 November 1938, a brutal decree banned all Jewish children from attending state schools, cutting them off from their classmates and teachers.",
             "connective": "Shattered children’s friendships and daily security, signalling the total expulsion of Jewish people from German public life.",
             "question": "What happened to Jewish families and schoolchildren in November 1938?",
-            "prose_hash": "1a48251c01"
+            "prose_hash": "06ebd6dc5f"
           }
         ]
       },
@@ -2486,7 +2493,7 @@ window.UNIT_DATA = {
           "dates": "Pre-1933",
           "para_ref": "[3.1]",
           "paraRef": "[3.1]",
-          "prose_hash": "7b5ae3137c"
+          "prose_hash": "329eb42991"
         },
         {
           "step": 2,
@@ -2503,7 +2510,7 @@ window.UNIT_DATA = {
             },
             {
               "term": "loss of citizenship",
-              "clue": "With the abrupt loss of citizenship, Jewish doctors and lawyers were forbidden from practicing and families lost their legal protection."
+              "clue": "With the abrupt loss of citizenship, Jewish doctors and lawyers were forbidden from practising and families lost their legal protection."
             }
           ],
           "model_sentence": "Through the cruel provisions of the <strong>Nuremberg Laws</strong> and state-sponsored <strong>anti-Jewish boycotts</strong>, families faced the sudden <strong>loss of citizenship</strong> and basic human rights.",
@@ -2515,7 +2522,7 @@ window.UNIT_DATA = {
           "dates": "1935–1938",
           "para_ref": "[3.3]",
           "paraRef": "[3.3]",
-          "prose_hash": "071292abe8"
+          "prose_hash": "6cc393ff2b"
         },
         {
           "step": 3,
@@ -2544,7 +2551,7 @@ window.UNIT_DATA = {
           "dates": "November 1938",
           "para_ref": "[3.5]",
           "paraRef": "[3.5]",
-          "prose_hash": "1a48251c01"
+          "prose_hash": "06ebd6dc5f"
         }
       ],
       "hero_image": "/images/upgraded/ks2-ww2/l03_banner_prewar_jewish_warsaw_1934.jpg",
@@ -2659,7 +2666,7 @@ window.UNIT_DATA = {
         "primer": "Grounded in age-appropriate primary history safeguarding principles. Focuses on the Kindertransport rescue mission (1938–1939) that brought nearly 10,000 Jewish and refugee children from Nazi Germany, Austria, and Czechoslovakia to Britain. Pupils follow the personal journey of 9-year-old Vera Schaufeld leaving Prague, examining parental love, the sacrifice of sending children away alone, and arrival at Liverpool Street Station with numbered neck tags.",
         "objectives": [
           {
-            "objective": "Understand what the Kindertransport was and why parents were forced to make the agonizing decision to send their children alone.",
+            "objective": "Understand what the Kindertransport was and why parents were forced to make the agonising decision to send their children alone.",
             "primer": "Examine the November 1938 pogroms and the British parliamentary debate that permitted unaccompanied child refugees.",
             "question": "Why did parents send their children to a foreign country on their own?"
           },
@@ -2833,32 +2840,32 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "Britain Agrees to a Rescue (November 1938)",
-          "text": "<span class=\"para-ref\">[4.1]</span> British newspapers and radio news reported shocking stories of the **November Pogrom (Kristallnacht)** in November 1938. Jewish, Quaker, and Christian charities begged Britain to help. Deeply moved, the British Parliament sped up travel permits so refugee children under seventeen could enter Britain.<br><br><span class=\"para-ref\">[4.2]</span> Between **December 1938 and September 1939**, this rescue became known as the **Kindertransport** (German for <em>\"Children's Transport\"</em>). It brought nearly **10,000** mostly Jewish children to safety from Germany, Austria, Czechoslovakia, and Poland. Heartbreakingly, **parents were not allowed to come with them**. Every child also needed a British **sponsor** or charity to promise **£50** for their care.",
+          "text": "<span class=\"para-ref\">[4.1]</span> British newspapers reported shocking accounts of the **November Pogrom** (Kristallnacht) in November 1938. Jewish, Quaker, and Christian charities begged Britain to help. Deeply moved, Parliament sped up travel permits for refugee children under seventeen.<br><br><span class=\"para-ref\">[4.2]</span> Between December 1938 and September 1939, the **Kindertransport** — German for <em>\"Children's Transport\"</em> — brought nearly **10,000** mostly Jewish children to Britain. Heartbreakingly, parents were not allowed to come with them. Every child needed a British **sponsor** or charity to promise £50 for their care.",
           "image": "/units/ks2_ww2/assets/kindertransport_route_map.jpg",
           "image_alt": "Map showing Kindertransport train routes across Europe to the Hook of Holland and ferry crossing to Harwich and London",
           "caption": "Map of Kindertransport rescue routes (December 1938 – August 1939), tracing sealed trains from Prague, Vienna, Berlin, and Frankfurt across the Dutch border to Hook of Holland and by night ferry to Harwich and London.",
           "isReversed": false,
-          "content": "<span class=\"para-ref\">[4.1]</span> British newspapers and radio news reported shocking stories of the **November Pogrom (Kristallnacht)** in November 1938. Jewish, Quaker, and Christian charities begged Britain to help. Deeply moved, the British Parliament sped up travel permits so refugee children under seventeen could enter Britain.<br><br><span class=\"para-ref\">[4.2]</span> Between **December 1938 and September 1939**, this rescue became known as the **Kindertransport** (German for <em>\"Children's Transport\"</em>). It brought nearly **10,000** mostly Jewish children to safety from Germany, Austria, Czechoslovakia, and Poland. Heartbreakingly, **parents were not allowed to come with them**. Every child also needed a British **sponsor** or charity to promise **£50** for their care."
+          "content": "<span class=\"para-ref\">[4.1]</span> British newspapers reported shocking accounts of the **November Pogrom** (Kristallnacht) in November 1938. Jewish, Quaker, and Christian charities begged Britain to help. Deeply moved, Parliament sped up travel permits for refugee children under seventeen.<br><br><span class=\"para-ref\">[4.2]</span> Between December 1938 and September 1939, the **Kindertransport** — German for <em>\"Children's Transport\"</em> — brought nearly **10,000** mostly Jewish children to Britain. Heartbreakingly, parents were not allowed to come with them. Every child needed a British **sponsor** or charity to promise £50 for their care."
         },
         {
           "act": 2,
           "title": "Nine-Year-Old Vera's One Small Suitcase",
-          "text": "<span class=\"para-ref\">[4.3]</span> One of those children was **nine-year-old Vera Löwyová** (later **Vera Schaufeld**) from Czechoslovakia. In March 1939, Nazi soldiers marched into **Prague**. Vera's loving parents made the painful choice to put her name on a rescue train to England.<br><br><span class=\"para-ref\">[4.4]</span> Each child could take only **one small suitcase** and ten Reichsmarks, with no jewellery or valuables. Vera packed warm clothes, her **autograph diary** signed by her parents, and her **English porcelain doll**. In **May 1939**, she wore a numbered identity card around her neck at Prague's Wilson Station. Waving through the carriage window, Vera bravely promised her parents not to cry.",
+          "text": "<span class=\"para-ref\">[4.3]</span> Among those nearly 10,000 children was nine-year-old **Vera Löwyová** (later Vera Schaufeld) from Czechoslovakia. After Nazi soldiers marched into **Prague** in March 1939, her parents put her name on a rescue train to England.<br><br><span class=\"para-ref\">[4.4]</span> Each child could pack only **one small suitcase** and ten Reichsmarks. Vera packed warm clothes, her **autograph diary**, and her English porcelain doll. At Prague station in May 1939, Vera wore a numbered card around her neck. Waving through the window, she promised not to cry.",
           "image": "/units/ks2_ww2/assets/kindertransport_harwich_dec1938.jpg",
           "image_alt": "Three young Jewish refugee girls wearing numbered Kindertransport tags around their necks carry rolled blankets past a British police constable at Harwich in December 1938",
           "caption": "Three young Jewish refugee girls wearing numbered Kindertransport identity tags around their necks carry rolled blankets past a British police constable on the quayside at Harwich on 2 December 1938.",
           "isReversed": true,
-          "content": "<span class=\"para-ref\">[4.3]</span> One of those children was **nine-year-old Vera Löwyová** (later **Vera Schaufeld**) from Czechoslovakia. In March 1939, Nazi soldiers marched into **Prague**. Vera's loving parents made the painful choice to put her name on a rescue train to England.<br><br><span class=\"para-ref\">[4.4]</span> Each child could take only **one small suitcase** and ten Reichsmarks, with no jewellery or valuables. Vera packed warm clothes, her **autograph diary** signed by her parents, and her **English porcelain doll**. In **May 1939**, she wore a numbered identity card around her neck at Prague's Wilson Station. Waving through the carriage window, Vera bravely promised her parents not to cry."
+          "content": "<span class=\"para-ref\">[4.3]</span> Among those nearly 10,000 children was nine-year-old **Vera Löwyová** (later Vera Schaufeld) from Czechoslovakia. After Nazi soldiers marched into **Prague** in March 1939, her parents put her name on a rescue train to England.<br><br><span class=\"para-ref\">[4.4]</span> Each child could pack only **one small suitcase** and ten Reichsmarks. Vera packed warm clothes, her **autograph diary**, and her English porcelain doll. At Prague station in May 1939, Vera wore a numbered card around her neck. Waving through the window, she promised not to cry."
         },
         {
           "act": 3,
           "title": "Across the Sea to Liverpool Street Station",
-          "text": "<span class=\"para-ref\">[4.5]</span> For two days, Vera's train rolled across Germany. At last it crossed the border into the **Netherlands**. Kind Dutch women met the children with trays of **hot chocolate, white bread, and smiles**. For the first time, the children felt safe from Nazi guards. From the **Hook of Holland**, they sailed overnight by ferry to **Harwich** in Essex.<br><br><span class=\"para-ref\">[4.6]</span> Steam trains carried Kindertransport children into London's **Liverpool Street Station**, where kind British foster families waited to welcome them. Britain gave them safety, schooling, and care, until war slammed borders shut in September 1939. Sadly, like many Kindertransport refugees, Vera never saw her parents again.",
+          "text": "<span class=\"para-ref\">[4.5]</span> For two days, Vera's train rolled across Germany into the **Netherlands**. Kind Dutch volunteers met the children with hot chocolate and white bread. From the **Hook of Holland**, they sailed overnight by ferry to **Harwich** in Essex.<br><br><span class=\"para-ref\">[4.6]</span> Steam trains carried Kindertransport children into London's **Liverpool Street Station**, where foster families waited to welcome them. Britain gave them safety and schooling until September 1939, when war slammed borders shut. Like many Kindertransport refugees, Vera never saw her parents again.",
           "image": "/units/ks2_ww2/assets/kindertransport_liverpool_street_memorial.jpg",
           "image_alt": "Kindertransport refugee children wearing numbered tags arriving at Harwich port in December 1938",
           "caption": "Frank Meisler's bronze Kindertransport memorial outside London's Liverpool Street Station, honouring the nearly 10,000 unaccompanied children who arrived there by train with one small suitcase.",
           "isReversed": false,
-          "content": "<span class=\"para-ref\">[4.5]</span> For two days, Vera's train rolled across Germany. At last it crossed the border into the **Netherlands**. Kind Dutch women met the children with trays of **hot chocolate, white bread, and smiles**. For the first time, the children felt safe from Nazi guards. From the **Hook of Holland**, they sailed overnight by ferry to **Harwich** in Essex.<br><br><span class=\"para-ref\">[4.6]</span> Steam trains carried Kindertransport children into London's **Liverpool Street Station**, where kind British foster families waited to welcome them. Britain gave them safety, schooling, and care, until war slammed borders shut in September 1939. Sadly, like many Kindertransport refugees, Vera never saw her parents again."
+          "content": "<span class=\"para-ref\">[4.5]</span> For two days, Vera's train rolled across Germany into the **Netherlands**. Kind Dutch volunteers met the children with hot chocolate and white bread. From the **Hook of Holland**, they sailed overnight by ferry to **Harwich** in Essex.<br><br><span class=\"para-ref\">[4.6]</span> Steam trains carried Kindertransport children into London's **Liverpool Street Station**, where foster families waited to welcome them. Britain gave them safety and schooling until September 1939, when war slammed borders shut. Like many Kindertransport refugees, Vera never saw her parents again."
         }
       ],
       "tasks": [
@@ -3191,7 +3198,7 @@ window.UNIT_DATA = {
           "duration": "5 mins 32 secs",
           "pathway": "Primary Archive",
           "teacher_guidance": "Recommended Watch Window: 00:15–03:25 | Lesson Phase: Individual Case Study | Tone Alert: Animated survivor testimony. Extremely moving account of Nicholas Winton's rescue trains.",
-          "viewing_task": "[01:00] Recall: What precious possession did Trude's mother pack for her before she boarded the rescue train in Prague?\n[02:15] Explain: How did Nicholas Winton organize foster families and travel permits in Britain to rescue children from Prague?\n[03:00] Challenge: What did Trude discover about her parents after the war ended in 1945?",
+          "viewing_task": "[01:00] Recall: What precious possession did Trude's mother pack for her before she boarded the rescue train in Prague?\n[02:15] Explain: How did Nicholas Winton organise foster families and travel permits in Britain to rescue children from Prague?\n[03:00] Challenge: What did Trude discover about her parents after the war ended in 1945?",
           "model_answer": "Recall: Trude's mother packed a warm coat, a small bag of personal keepsakes, and photographs of her family.\nExplain: Nicholas Winton set up an office in a Prague hotel, catalogued lists of endangered children, travelled back to London to find British families willing to guarantee £50 and provide a home, and secured official travel permits for each train.\nChallenge: After the war ended, Trude discovered that both her parents and most of her relatives had been murdered in Nazi concentration camps; the Kindertransport had been their only surviving family legacy."
         },
         {
@@ -3214,7 +3221,7 @@ window.UNIT_DATA = {
           "pathway": "Cinematic",
           "teacher_guidance": "Recommended Watch Window: 00:00–03:15 | Lesson Phase: Visual & Cultural Impact | Tone Alert: Acclaimed drama depicting London evacuee William Beech arriving in the Dorset countryside.",
           "viewing_task": "[01:10] Cinematic Discussion Focus: How does the film portray the cultural shock experienced by inner-city evacuee children sent to rural villages?",
-          "model_answer": "Cinematic Discussion Focus: The extract visualizes the vast divide: poor city children with gas mask boxes and labels arriving in an alien countryside with fresh air, farm animals, and unfamiliar silence."
+          "model_answer": "Cinematic Discussion Focus: The extract visualises the vast divide: poor city children with gas mask boxes and labels arriving in an alien countryside with fresh air, farm animals, and unfamiliar silence."
         }
       ],
       "causal_domino_spine": {
@@ -3231,7 +3238,7 @@ window.UNIT_DATA = {
             "trigger": "Following the violence of Kristallnacht, the British Parliament agreed to permit 10,000 unaccompanied refugee children to seek sanctuary in Britain.",
             "connective": "Enabled rescue networks to organise special charter trains before Nazi borders sealed completely.",
             "question": "Why did Parliament allow 10,000 Kindertransport children into Britain?",
-            "prose_hash": "4270c1da49"
+            "prose_hash": "c1bbc5abfa"
           },
           {
             "step": 2,
@@ -3243,7 +3250,7 @@ window.UNIT_DATA = {
             "trigger": "Nine-year-old Vera Löwyová (later Vera Schaufeld) packed a single small suitcase, said goodbye to her parents at Prague station, and boarded the rescue train.",
             "connective": "Preserved her life while representing the final, heartbreaking parting from parents she would never see again.",
             "question": "Why did Vera’s parents send her to England with one small suitcase?",
-            "prose_hash": "37963663e5"
+            "prose_hash": "c3063626a8"
           },
           {
             "step": 3,
@@ -3255,7 +3262,7 @@ window.UNIT_DATA = {
             "trigger": "Exhausted children arrived at London Liverpool Street Station, wearing luggage tags around their necks to meet their foster families.",
             "connective": "Secured the survival of nearly 10,000 children while leaving them to rebuild their identities in a foreign land.",
             "question": "How did Kindertransport trains and ferries bring children to London?",
-            "prose_hash": "ea586cbdcc"
+            "prose_hash": "e3e9a274f3"
           }
         ]
       },
@@ -3350,7 +3357,7 @@ window.UNIT_DATA = {
           "dates": "November 1938",
           "para_ref": "[4.1]",
           "paraRef": "[4.1]",
-          "prose_hash": "4270c1da49"
+          "prose_hash": "c1bbc5abfa"
         },
         {
           "step": 2,
@@ -3379,7 +3386,7 @@ window.UNIT_DATA = {
           "dates": "May 1939",
           "para_ref": "[4.3]",
           "paraRef": "[4.3]",
-          "prose_hash": "37963663e5"
+          "prose_hash": "c3063626a8"
         },
         {
           "step": 3,
@@ -3408,7 +3415,7 @@ window.UNIT_DATA = {
           "dates": "Summer 1939",
           "para_ref": "[4.5]",
           "paraRef": "[4.5]",
-          "prose_hash": "ea586cbdcc"
+          "prose_hash": "e3e9a274f3"
         }
       ],
       "hero_image": "/images/upgraded/ks2-ww2/l04_banner_channel_crossing_to_life_hoek.jpg",
@@ -3518,7 +3525,7 @@ window.UNIT_DATA = {
       "subtitle": "Nicholas Winton, Doreen Warriner, Trevor Chadwick, and the Secret Scrapbook of 669 Children",
       "enquiryQuestion": "How did ordinary volunteers rescue 669 children from Prague before war began?",
       "teacher_notes": {
-        "primer": "Centered directly on the HET Primary Guidelines regarding rescuers and upstanders. Explores the Prague rescue operation organised in 1939 by a small collaborative team: Nicholas Winton (a 29-year-old London stockbroker who gave up a skiing holiday), Trevor Chadwick (a headmaster from Swanage, Dorset who stayed in Prague facing the Gestapo), and Doreen Warriner. They organised 8 trains carrying 669 predominantly Jewish children to safety in Britain. Features Nicky's Scrapbook, hidden in an attic for 50 years until discovered by his wife Grete.",
+        "primer": "Centred directly on the HET Primary Guidelines regarding rescuers and upstanders. Explores the Prague rescue operation organised in 1939 by a small collaborative team: Nicholas Winton (a 29-year-old London stockbroker who gave up a skiing holiday), Trevor Chadwick (a headmaster from Swanage, Dorset who stayed in Prague facing the Gestapo), and Doreen Warriner. They organised 8 trains carrying 669 predominantly Jewish children to safety in Britain. Features Nicky's Scrapbook, hidden in an attic for 50 years until discovered by his wife Grete.",
         "objectives": [
           {
             "objective": "Identify the key individuals who organised the rescue of 669 children from Prague in 1939.",
@@ -3695,32 +3702,32 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "A Cancelled Skiing Holiday (December 1938)",
-          "text": "<span class=\"para-ref\">[5.1]</span> In December 1938, 29-year-old London stockbroker **Nicholas Winton** packed for a **skiing holiday in Switzerland**. Just before leaving, his friend **Martin Blake** phoned urgently from **Prague, Czechoslovakia**. Blake asked Winton to cancel his holiday and come to see a growing refugee crisis instead.<br><br><span class=\"para-ref\">[5.2]</span> Tens of thousands of Jewish and anti-Nazi families had fled into Prague after Germany seized the borderlands. Many were trapped in freezing camps as winter set in. Refusing to be a **bystander**, Winton chose to become an **upstander**. At his dining table in a Prague hotel, he listed the names and photos of children needing rescue.",
+          "text": "<span class=\"para-ref\">[5.1]</span> In December 1938, 29-year-old London stockbroker **Nicholas Winton** packed to go skiing in Switzerland. Just before leaving, his friend **Martin Blake** phoned urgently from **Prague**, asking Winton to cancel his holiday and witness a refugee crisis.<br><br><span class=\"para-ref\">[5.2]</span> Thousands of Jewish and anti-Nazi families had fled into freezing camps around Prague. Refusing to be a bystander, Winton chose to become an **upstander**. At his dining table in a Prague hotel, he listed the names and photos of children needing rescue.",
           "image": "/units/ks2_ww2/assets/nicholas_winton_memorial_prague_station.jpg",
           "image_alt": "Bronze memorial statue of Nicholas Winton and rescued children with a suitcase on Platform 1 of Prague Main Station",
           "caption": "Flor Kent's bronze memorial statue on Platform 1 of Prague's main railway station, honouring Nicholas Winton and the Czech refugee children who departed from these platforms in 1939.",
           "isReversed": false,
-          "content": "<span class=\"para-ref\">[5.1]</span> In December 1938, 29-year-old London stockbroker **Nicholas Winton** packed for a **skiing holiday in Switzerland**. Just before leaving, his friend **Martin Blake** phoned urgently from **Prague, Czechoslovakia**. Blake asked Winton to cancel his holiday and come to see a growing refugee crisis instead.<br><br><span class=\"para-ref\">[5.2]</span> Tens of thousands of Jewish and anti-Nazi families had fled into Prague after Germany seized the borderlands. Many were trapped in freezing camps as winter set in. Refusing to be a **bystander**, Winton chose to become an **upstander**. At his dining table in a Prague hotel, he listed the names and photos of children needing rescue."
+          "content": "<span class=\"para-ref\">[5.1]</span> In December 1938, 29-year-old London stockbroker **Nicholas Winton** packed to go skiing in Switzerland. Just before leaving, his friend **Martin Blake** phoned urgently from **Prague**, asking Winton to cancel his holiday and witness a refugee crisis.<br><br><span class=\"para-ref\">[5.2]</span> Thousands of Jewish and anti-Nazi families had fled into freezing camps around Prague. Refusing to be a bystander, Winton chose to become an **upstander**. At his dining table in a Prague hotel, he listed the names and photos of children needing rescue."
         },
         {
           "act": 2,
           "title": "The Rescue Chain in Prague & London",
-          "text": "<span class=\"para-ref\">[5.3]</span> Saving hundreds of children took a brave team from the **British Committee for Refugees from Czechoslovakia**. British economist **Doreen Warriner** organised dangerous relief work across Prague. Meanwhile, Dorset Latin schoolteacher **Trevor Chadwick** stayed on after Nazi troops occupied the city. He calmly led frightened children past armed guards onto the trains.<br><br><span class=\"para-ref\">[5.4]</span> Back in London, Winton worked at the Stock Exchange by day. Every evening, he ran the rescue campaign with his determined mother **Babi**. Together they pressed the Home Office for **visas** and printed children's photos in newspapers. Soon they found hundreds of kind foster families and **£50 sponsors**.",
+          "text": "<span class=\"para-ref\">[5.3]</span> Saving the children took brave volunteers from the British Committee for Refugees from Czechoslovakia. Economist **Doreen Warriner** organised relief work across Prague. Meanwhile, Dorset Latin schoolteacher **Trevor Chadwick** stayed on after Nazi troops arrived and led children past armed guards onto trains.<br><br><span class=\"para-ref\">[5.4]</span> Back in London, Winton worked at the Stock Exchange by day. Every evening, he ran the rescue with his mother Babi, pressing for **visas** and finding hundreds of foster homes and £50 sponsors.",
           "image": "/units/ks2_ww2/assets/kindertransport_hilfsverein_tag_pd.jpg",
           "image_alt": "Original printed Kindertransport cardboard identity tag issued by the Hilfsverein der Juden in Deutschland in Berlin",
           "caption": "An original printed Kindertransport identity necklace card issued in Berlin (issued in Berlin, 1938–1939), worn on string so volunteer helpers at stations, borders, and ferries could guide every child safely to their foster sponsor.",
           "isReversed": true,
-          "content": "<span class=\"para-ref\">[5.3]</span> Saving hundreds of children took a brave team from the **British Committee for Refugees from Czechoslovakia**. British economist **Doreen Warriner** organised dangerous relief work across Prague. Meanwhile, Dorset Latin schoolteacher **Trevor Chadwick** stayed on after Nazi troops occupied the city. He calmly led frightened children past armed guards onto the trains.<br><br><span class=\"para-ref\">[5.4]</span> Back in London, Winton worked at the Stock Exchange by day. Every evening, he ran the rescue campaign with his determined mother **Babi**. Together they pressed the Home Office for **visas** and printed children's photos in newspapers. Soon they found hundreds of kind foster families and **£50 sponsors**."
+          "content": "<span class=\"para-ref\">[5.3]</span> Saving the children took brave volunteers from the British Committee for Refugees from Czechoslovakia. Economist **Doreen Warriner** organised relief work across Prague. Meanwhile, Dorset Latin schoolteacher **Trevor Chadwick** stayed on after Nazi troops arrived and led children past armed guards onto trains.<br><br><span class=\"para-ref\">[5.4]</span> Back in London, Winton worked at the Stock Exchange by day. Every evening, he ran the rescue with his mother Babi, pressing for **visas** and finding hundreds of foster homes and £50 sponsors."
         },
         {
           "act": 3,
           "title": "669 Children Saved & The Attic Scrapbook",
-          "text": "<span class=\"para-ref\">[5.5]</span> Between March and August 1939, eight rescue trains from Prague brought **669 children** to Liverpool Street Station in London. One of them was Vera's May 1939 train. A ninth train was due to carry 250 children on **1 September 1939**, when Germany invaded Poland and borders slammed shut.<br><br><span class=\"para-ref\">[5.6]</span> For nearly fifty years, Winton kept his rescue work secret. In **1988**, his wife **Grete** found his dusty **1939 scrapbook** of all 669 children's names in their attic. On the BBC television show <em>That's Life!</em>, dozens of saved adults stood up around him — alive thanks to his team's courage.",
+          "text": "<span class=\"para-ref\">[5.5]</span> Between March and August 1939, eight rescue trains from Prague brought **669 children** to Liverpool Street Station, including Vera. A ninth train was stopped on **1 September 1939**, when Germany invaded Poland and borders slammed shut.<br><br><span class=\"para-ref\">[5.6]</span> For nearly fifty years, Winton kept his work secret. In 1988, Winton's wife Grete found his **1939 scrapbook** of all 669 names in their attic. On the BBC show <em>That's Life!</em>, dozens of saved adults stood up quietly around him.",
           "image": "/units/ks2_ww2/assets/sir_nicholas_winton_portrait_2007.jpg",
           "image_alt": "Sir Nicholas Winton photographed on a return visit to Prague in October 2007",
           "caption": "Sir Nicholas Winton (1909–2015) photographed on a return visit to Prague in October 2007. For fifty years he kept his rescue of 669 children quiet until his wife Grete found his 1939 scrapbook in their attic in 1988.",
           "isReversed": false,
-          "content": "<span class=\"para-ref\">[5.5]</span> Between March and August 1939, eight rescue trains from Prague brought **669 children** to Liverpool Street Station in London. One of them was Vera's May 1939 train. A ninth train was due to carry 250 children on **1 September 1939**, when Germany invaded Poland and borders slammed shut.<br><br><span class=\"para-ref\">[5.6]</span> For nearly fifty years, Winton kept his rescue work secret. In **1988**, his wife **Grete** found his dusty **1939 scrapbook** of all 669 children's names in their attic. On the BBC television show <em>That's Life!</em>, dozens of saved adults stood up around him — alive thanks to his team's courage."
+          "content": "<span class=\"para-ref\">[5.5]</span> Between March and August 1939, eight rescue trains from Prague brought **669 children** to Liverpool Street Station, including Vera. A ninth train was stopped on **1 September 1939**, when Germany invaded Poland and borders slammed shut.<br><br><span class=\"para-ref\">[5.6]</span> For nearly fifty years, Winton kept his work secret. In 1988, Winton's wife Grete found his **1939 scrapbook** of all 669 names in their attic. On the BBC show <em>That's Life!</em>, dozens of saved adults stood up quietly around him."
         }
       ],
       "tasks": [
@@ -4082,7 +4089,7 @@ window.UNIT_DATA = {
             "trigger": "Young British stockbroker Nicholas Winton cancelled his Swiss skiing holiday to travel to refugee camps in Prague after seeing the danger facing children.",
             "connective": "Turned a vacation into an urgent rescue mission to save innocent lives from oncoming Nazi occupation.",
             "question": "Why did Nicholas Winton cancel his holiday to visit Prague in 1938?",
-            "prose_hash": "ae3e649243"
+            "prose_hash": "d40e0673b1"
           },
           {
             "step": 2,
@@ -4094,7 +4101,7 @@ window.UNIT_DATA = {
             "trigger": "Winton and volunteers organised eight trains, finding £50 guarantees and British foster families to rescue 669 predominantly Jewish children.",
             "connective": "Snatched 669 children from mortal peril just months before European borders snapped shut on 1 September 1939.",
             "question": "How did volunteers in Prague and London get the children to safety?",
-            "prose_hash": "bc20d2c311"
+            "prose_hash": "dc6d5560e2"
           },
           {
             "step": 3,
@@ -4106,7 +4113,7 @@ window.UNIT_DATA = {
             "trigger": "After keeping his rescue work secret for 50 years, Winton's wife found his notebook, leading to an emotional reunion on BBC television with the children he saved.",
             "connective": "Inspired global audiences with the power of individual moral courage and restored the forgotten history of child survivors.",
             "question": "How did the world discover Winton’s 1939 rescue scrapbook in 1988?",
-            "prose_hash": "8776abbf21"
+            "prose_hash": "10c59abace"
           }
         ]
       },
@@ -4201,7 +4208,7 @@ window.UNIT_DATA = {
           "dates": "December 1938",
           "para_ref": "[5.1]",
           "paraRef": "[5.1]",
-          "prose_hash": "ae3e649243"
+          "prose_hash": "d40e0673b1"
         },
         {
           "step": 2,
@@ -4230,7 +4237,7 @@ window.UNIT_DATA = {
           "dates": "Spring 1939",
           "para_ref": "[5.3]",
           "paraRef": "[5.3]",
-          "prose_hash": "bc20d2c311"
+          "prose_hash": "dc6d5560e2"
         },
         {
           "step": 3,
@@ -4259,7 +4266,7 @@ window.UNIT_DATA = {
           "dates": "1988",
           "para_ref": "[5.5]",
           "paraRef": "[5.5]",
-          "prose_hash": "8776abbf21"
+          "prose_hash": "10c59abace"
         }
       ],
       "hero_image": "/images/upgraded/ks2-ww2/l05_banner_winton_train_locomotive_cc0.jpg",
@@ -4371,7 +4378,7 @@ window.UNIT_DATA = {
         "objectives": [
           {
             "objective": "Explain why the German Luftwaffe targeted London and other major industrial port cities.",
-            "primer": "Discuss the switch from attacking RAF airfields to terrorizing civilian populations and destroying docks.",
+            "primer": "Discuss the switch from attacking RAF airfields to terrorising civilian populations and destroying docks.",
             "question": "Why did Hitler switch from attacking airfields to bombing cities during the Blitz?"
           },
           {
@@ -4544,22 +4551,22 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "Black Saturday & 57 Nights of Bombing (September 1940)",
-          "text": "<span class=\"para-ref\">[6.1]</span> On **Saturday 7 September 1940 (\"Black Saturday\")**, over 300 German Luftwaffe bombers roared up the River Thames. They dropped high-explosive and **incendiary bombs** onto **London's East End docks**. This began **The Blitz** (from the German word <em>Blitzkrieg</em>, meaning \"lightning war\"), as Hitler tried to force Britain to surrender.<br><br><span class=\"para-ref\">[6.2]</span> London was bombed for **57 nights in a row**. Heavy raids also hit UK ports and factory cities, including **Coventry, Liverpool, Plymouth, Birmingham, Manchester, Bristol, Hull, Clydebank, and Belfast**. Through thick smoke and flames, **St Paul's Cathedral** survived thanks to brave volunteer firewatchers guarding its dome.",
+          "text": "<span class=\"para-ref\">[6.1]</span> On Saturday **7 September 1940** — nicknamed \"Black Saturday\" — over 300 German Luftwaffe bombers attacked **London's East End docks**. Thus began **The Blitz**, from <em>Blitzkrieg</em> meaning \"lightning war\", as Hitler tried to force Britain to surrender.<br><br><span class=\"para-ref\">[6.2]</span> London was bombed for 57 nights in a row. Heavy raids also hit cities across the UK, including Coventry, Liverpool, Plymouth, Clydebank, and Belfast. Through thick smoke and fire, **St Paul's Cathedral** survived thanks to brave volunteer firewatchers guarding its dome.",
           "image": "/units/ks2_ww2/assets/uk_blitz_cities_map_1940.png",
           "image_alt": "Famous December 1940 photograph of St Paul's Cathedral dome rising unbroken through smoke during the London Blitz",
           "caption": "Map of the Blitz across Britain (September 1940 – May 1941), showing why Luftwaffe night bombers targeted London alongside docks, shipyards, and factory hubs from Plymouth and Coventry to Liverpool, Hull, Clydebank, and Belfast.",
           "isReversed": false,
-          "content": "<span class=\"para-ref\">[6.1]</span> On **Saturday 7 September 1940 (\"Black Saturday\")**, over 300 German Luftwaffe bombers roared up the River Thames. They dropped high-explosive and **incendiary bombs** onto **London's East End docks**. This began **The Blitz** (from the German word <em>Blitzkrieg</em>, meaning \"lightning war\"), as Hitler tried to force Britain to surrender.<br><br><span class=\"para-ref\">[6.2]</span> London was bombed for **57 nights in a row**. Heavy raids also hit UK ports and factory cities, including **Coventry, Liverpool, Plymouth, Birmingham, Manchester, Bristol, Hull, Clydebank, and Belfast**. Through thick smoke and flames, **St Paul's Cathedral** survived thanks to brave volunteer firewatchers guarding its dome."
+          "content": "<span class=\"para-ref\">[6.1]</span> On Saturday **7 September 1940** — nicknamed \"Black Saturday\" — over 300 German Luftwaffe bombers attacked **London's East End docks**. Thus began **The Blitz**, from <em>Blitzkrieg</em> meaning \"lightning war\", as Hitler tried to force Britain to surrender.<br><br><span class=\"para-ref\">[6.2]</span> London was bombed for 57 nights in a row. Heavy raids also hit cities across the UK, including Coventry, Liverpool, Plymouth, Clydebank, and Belfast. Through thick smoke and fire, **St Paul's Cathedral** survived thanks to brave volunteer firewatchers guarding its dome."
         },
         {
           "act": 2,
           "title": "Anderson & Morrison Shelters at Home",
-          "text": "<span class=\"para-ref\">[6.3]</span> As raids lasted 57 nights in a row, the government gave over **2 million corrugated steel Anderson shelters** free to poorer families with gardens. Families dug a pit **3 feet deep** in the lawn and bolted six curved steel sheets together. Then they piled **15 inches of soil** on top and grew vegetables and flowers on the roof! Though cold and damp, Anderson shelters stood firm against bomb blasts.<br><br><span class=\"para-ref\">[6.4]</span> Millions of city families had no garden. From early 1941, they received indoor **Morrison shelters** — strong steel-mesh cages shaped like dining tables. Families ate meals on top by day and slept safely inside the cage at night.",
+          "text": "<span class=\"para-ref\">[6.3]</span> Across Britain, officials gave out **over 2 million** corrugated steel **Anderson shelters**. Poorer families with gardens received them free. Families dug a pit **3 feet deep** and piled 15 inches of soil on top to block blasts.<br><br><span class=\"para-ref\">[6.4]</span> Millions of city families had no garden. From 1941, families without gardens received an indoor **Morrison shelter** — a strong steel-mesh indoor table cage. Families ate meals on top of it like a dining table by day and slept inside at night.",
           "image": "/units/ks2_ww2/assets/morrison_shelter_indoor_1941.jpg",
           "image_alt": "British family resting inside a steel-mesh indoor Morrison table shelter in 1941",
           "caption": "Ministry of Information cutaway illustration of an indoor steel-topped Morrison table shelter (c. 1941), showing a father lifting the wire-mesh side panel as a young boy in pyjamas climbs onto the mattress inside.",
           "isReversed": true,
-          "content": "<span class=\"para-ref\">[6.3]</span> As raids lasted 57 nights in a row, the government gave over **2 million corrugated steel Anderson shelters** free to poorer families with gardens. Families dug a pit **3 feet deep** in the lawn and bolted six curved steel sheets together. Then they piled **15 inches of soil** on top and grew vegetables and flowers on the roof! Though cold and damp, Anderson shelters stood firm against bomb blasts.<br><br><span class=\"para-ref\">[6.4]</span> Millions of city families had no garden. From early 1941, they received indoor **Morrison shelters** — strong steel-mesh cages shaped like dining tables. Families ate meals on top by day and slept safely inside the cage at night.",
+          "content": "<span class=\"para-ref\">[6.3]</span> Across Britain, officials gave out **over 2 million** corrugated steel **Anderson shelters**. Poorer families with gardens received them free. Families dug a pit **3 feet deep** and piled 15 inches of soil on top to block blasts.<br><br><span class=\"para-ref\">[6.4]</span> Millions of city families had no garden. From 1941, families without gardens received an indoor **Morrison shelter** — a strong steel-mesh indoor table cage. Families ate meals on top of it like a dining table by day and slept inside at night.",
           "concept_widget": {
             "type": "spectrum_slider",
             "eyebrow": "KS2 Shelter Engineering Explorer",
@@ -4630,12 +4637,12 @@ window.UNIT_DATA = {
         {
           "act": 3,
           "title": "Tube Station Platforms & Rooftop Volunteers",
-          "text": "<span class=\"para-ref\">[6.5]</span> In London, over **150,000 people** sheltered deep underground each night on **Tube station platforms**. Families queued with blankets, pillows, and flasks of tea. Curved platforms became busy dormitories fitted with triple bunk beds, first-aid posts, and even lending libraries.<br><br><span class=\"para-ref\">[6.6]</span> Above ground, ordinary volunteers worked through the raids. The **Auxiliary Fire Service (AFS)** battled dockland fires, while **rooftop firewatchers** put out incendiary bombs with **sandbags and hand-pumped stirrup pumps**. Each morning, the **Women's Voluntary Services (WVS)** drove mobile canteens into bombed streets to serve hot sweet tea and rehouse families.",
+          "text": "<span class=\"para-ref\">[6.5]</span> In London, over 150,000 people sheltered underground each night on **Tube station platforms**. Curved platforms became busy dormitories fitted with triple bunk beds, first-aid posts, and lending libraries.<br><br><span class=\"para-ref\">[6.6]</span> Above ground, volunteers worked through the raids. The **Auxiliary Fire Service** (AFS) fought dockland blazes, while rooftop firewatchers put out firebombs with sandbags and hand-pumped stirrup pumps. Each morning, the **Women's Voluntary Services** (WVS) served hot sweet tea from mobile canteens and rehoused bombed-out families.",
           "image": "/units/ks2_ww2/assets/st_pauls_survives_blitz_1940.jpg",
           "image_alt": "Families sleeping side by side along the curved platform of a London Underground station in 1940",
           "caption": "St Paul's Cathedral standing unbroken amidst thick smoke during the ferocious fire-raid on London on 29 December 1940, protected all night by volunteer rooftop fire watchers.",
           "isReversed": false,
-          "content": "<span class=\"para-ref\">[6.5]</span> In London, over **150,000 people** sheltered deep underground each night on **Tube station platforms**. Families queued with blankets, pillows, and flasks of tea. Curved platforms became busy dormitories fitted with triple bunk beds, first-aid posts, and even lending libraries.<br><br><span class=\"para-ref\">[6.6]</span> Above ground, ordinary volunteers worked through the raids. The **Auxiliary Fire Service (AFS)** battled dockland fires, while **rooftop firewatchers** put out incendiary bombs with **sandbags and hand-pumped stirrup pumps**. Each morning, the **Women's Voluntary Services (WVS)** drove mobile canteens into bombed streets to serve hot sweet tea and rehouse families."
+          "content": "<span class=\"para-ref\">[6.5]</span> In London, over 150,000 people sheltered underground each night on **Tube station platforms**. Curved platforms became busy dormitories fitted with triple bunk beds, first-aid posts, and lending libraries.<br><br><span class=\"para-ref\">[6.6]</span> Above ground, volunteers worked through the raids. The **Auxiliary Fire Service** (AFS) fought dockland blazes, while rooftop firewatchers put out firebombs with sandbags and hand-pumped stirrup pumps. Each morning, the **Women's Voluntary Services** (WVS) served hot sweet tea from mobile canteens and rehoused bombed-out families."
         }
       ],
       "tasks": [
@@ -4798,7 +4805,7 @@ window.UNIT_DATA = {
           "explanation": "More than 300 German bombers flew up the Thames on Saturday 7 September 1940 to launch the Blitz."
         },
         {
-          "stage": 2,
+          "stage": 1,
           "question": "For how many nights in a row was London bombed at the start of the Blitz?",
           "q": "For how many nights in a row was London bombed at the start of the Blitz?",
           "options": [
@@ -5008,19 +5015,19 @@ window.UNIT_DATA = {
             "trigger": "On 7 September 1940 ('Black Saturday'), hundreds of German bombers attacked London docks, starting 57 straight nights of relentless air raids.",
             "connective": "Tested civilian endurance to its limit and destroyed over a million homes across British industrial cities.",
             "question": "Why did Hitler launch The Blitz against London and UK cities in 1940?",
-            "prose_hash": "c3d94f0bed"
+            "prose_hash": "705642800d"
           },
           {
             "step": 2,
             "para_ref": "[6.3]",
-            "date": "1939–1940",
+            "date": "Autumn 1940–1941",
             "title": "Backyard Anderson & Indoor Morrison Shelters",
             "actor": "British Householders & Municipal Engineers",
             "tag": "🛠️ SHELTER",
             "trigger": "The government distributed over 1.5 million corrugated steel Anderson shelters, which families dug into garden soil and covered with earth for protection.",
             "connective": "Provided immediate protection against flying shrapnel and blast waves right in family back gardens.",
             "question": "How did Anderson and Morrison shelters protect families during raids?",
-            "prose_hash": "1c1f529131"
+            "prose_hash": "ce47ad45af"
           },
           {
             "step": 3,
@@ -5032,7 +5039,7 @@ window.UNIT_DATA = {
             "trigger": "Over 150,000 Londoners slept on tube station platforms every night, while brave fire watchers patrolled rooftops with sandbags to put out incendiary bombs.",
             "connective": "Forged the iconic Blitz Spirit, proving that civilian solidarity could overcome industrial air warfare.",
             "question": "How did families shelter in London Tube stations while teams fought fires?",
-            "prose_hash": "dfd2b0a86f"
+            "prose_hash": "dbb468c81a"
           }
         ]
       },
@@ -5123,7 +5130,7 @@ window.UNIT_DATA = {
           "dates": "September 1940",
           "para_ref": "[6.1]",
           "paraRef": "[6.1]",
-          "prose_hash": "c3d94f0bed"
+          "prose_hash": "705642800d"
         },
         {
           "step": 2,
@@ -5148,11 +5155,11 @@ window.UNIT_DATA = {
           "question": "How did Anderson and Morrison shelters protect families during raids?",
           "questionHeading": "How did Anderson and Morrison shelters protect families during raids?",
           "focusClue": "How did Anderson and Morrison shelters protect families during raids?",
-          "date": "1939–1940",
-          "dates": "1939–1940",
+          "date": "Autumn 1940–1941",
+          "dates": "Autumn 1940–1941",
           "para_ref": "[6.3]",
           "paraRef": "[6.3]",
-          "prose_hash": "1c1f529131"
+          "prose_hash": "ce47ad45af"
         },
         {
           "step": 3,
@@ -5181,7 +5188,7 @@ window.UNIT_DATA = {
           "dates": "Winter 1940–1941",
           "para_ref": "[6.5]",
           "paraRef": "[6.5]",
-          "prose_hash": "dfd2b0a86f"
+          "prose_hash": "dbb468c81a"
         }
       ],
       "hero_image": "/images/upgraded/ks2-ww2/l06_banner_london_blitz_thames_7sep1940.jpg",
@@ -5379,9 +5386,9 @@ window.UNIT_DATA = {
           },
           {
             "stage": 2,
-            "question": "For how many nights in a row was London bombed at the start of the Blitz?",
-            "answer": "57 nights in a row",
-            "explanation": "From 7 September 1940, Luftwaffe bombers raided London for 57 consecutive nights as well as bombing industrial cities nationwide."
+            "question": "How deep was a garden Anderson shelter dug into the soil, and how much earth covered its roof?",
+            "answer": "3 feet deep with 15 inches of soil on top",
+            "explanation": "Sinking an Anderson shelter 3 feet into garden soil and piling 15 inches of earth on top absorbed bomb blasts and shrapnel."
           },
           {
             "stage": 3,
@@ -5397,9 +5404,9 @@ window.UNIT_DATA = {
           },
           {
             "stage": 2,
-            "question": "How deep was a garden Anderson shelter dug into the soil, and how much earth covered its roof?",
-            "answer": "3 feet deep with 15 inches of soil on top",
-            "explanation": "Sinking an Anderson shelter 3 feet into garden soil and piling 15 inches of earth on top absorbed bomb blasts and shrapnel."
+            "question": "What was a Morrison shelter designed for?",
+            "answer": "A strong steel-mesh indoor table cage for families without gardens",
+            "explanation": "Named after Home Secretary Herbert Morrison, the steel-topped indoor cage table protected families who had no garden."
           },
           {
             "stage": 3,
@@ -5415,9 +5422,9 @@ window.UNIT_DATA = {
           },
           {
             "stage": 2,
-            "question": "What was a Morrison shelter designed for?",
-            "answer": "A strong steel-mesh indoor table cage for families without gardens",
-            "explanation": "Named after Home Secretary Herbert Morrison, the steel-topped indoor cage table protected families who had no garden."
+            "question": "Roughly how many free corrugated steel Anderson shelters did the government supply to lower-income families with gardens?",
+            "answer": "Over 2 million",
+            "explanation": "Over 2 million garden Anderson shelters were issued free to lower-income households across Britain."
           },
           {
             "stage": 3,
@@ -5467,22 +5474,22 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "The Atlantic Lifeline & Why Rationing Started",
-          "text": "<span class=\"para-ref\">[7.1]</span> In 1939, island Britain imported **over 70% (more than two-thirds)** of its food across the **Atlantic Ocean**. Merchant ships carried wheat, sugar, butter, bacon, tea, and fruit. As soon as war began, German **U-boat submarines** hunted Allied convoys and sank hundreds of ships to starve Britain.<br><br><span class=\"para-ref\">[7.2]</span> If scarce food had simply grown more expensive, wealthy shoppers could buy everything while poorer families went hungry. Instead, in **January 1940**, the **Ministry of Food** began **rationing** under the motto <em>\"Fair Shares for All\"</em>. It started with bacon, butter, and sugar, and soon covered meat, tea, jam, cheese, sweets, soap, and clothes.",
+          "text": "<span class=\"para-ref\">[7.1]</span> In 1939, island Britain imported over 70% (more than two-thirds) of its food across the Atlantic. Merchant ships brought wheat, sugar, butter, bacon, and tea. German **U-boat submarines** soon hunted convoys and sank ships to starve Britain.<br><br><span class=\"para-ref\">[7.2]</span> Officials made sure wealthy shoppers could not buy everything while poorer families went hungry. In **January 1940**, the Ministry of Food began **rationing** under the motto \"Fair Shares for All\". Rules limited bacon, butter, sugar, meat, tea, cheese, sweets, and clothes.",
           "image": "/units/ks2_ww2/assets/atlantic_lifeline_map.jpg",
           "image_alt": "Map of Allied merchant ship convoys crossing the Atlantic Ocean to Britain",
           "caption": "Map of the Battle of the Atlantic (1939–1945), showing Allied food convoys from Canada and the USA crossing the dangerous Mid-Atlantic 'Air Gap' to Liverpool and the Clyde.",
           "isReversed": false,
-          "content": "<span class=\"para-ref\">[7.1]</span> In 1939, island Britain imported **over 70% (more than two-thirds)** of its food across the **Atlantic Ocean**. Merchant ships carried wheat, sugar, butter, bacon, tea, and fruit. As soon as war began, German **U-boat submarines** hunted Allied convoys and sank hundreds of ships to starve Britain.<br><br><span class=\"para-ref\">[7.2]</span> If scarce food had simply grown more expensive, wealthy shoppers could buy everything while poorer families went hungry. Instead, in **January 1940**, the **Ministry of Food** began **rationing** under the motto <em>\"Fair Shares for All\"</em>. It started with bacon, butter, and sugar, and soon covered meat, tea, jam, cheese, sweets, soap, and clothes."
+          "content": "<span class=\"para-ref\">[7.1]</span> In 1939, island Britain imported over 70% (more than two-thirds) of its food across the Atlantic. Merchant ships brought wheat, sugar, butter, bacon, and tea. German **U-boat submarines** soon hunted convoys and sank ships to starve Britain.<br><br><span class=\"para-ref\">[7.2]</span> Officials made sure wealthy shoppers could not buy everything while poorer families went hungry. In **January 1940**, the Ministry of Food began **rationing** under the motto \"Fair Shares for All\". Rules limited bacon, butter, sugar, meat, tea, cheese, sweets, and clothes."
         },
         {
           "act": 2,
           "title": "Ration Books, Weekly Allowances & Fair Shares",
-          "text": "<span class=\"para-ref\">[7.3]</span> Everyone received a paper **ration book** filled with **coupons** and registered with local shops. Shopkeepers snipped or stamped a coupon whenever a family paid. One adult's weekly ration allowed just **one fresh egg**, **50g of butter**, **50g of cheese**, and **two rashers of bacon**. Families eked out meals with dried egg powder and tinned **Spam**.<br><br><span class=\"para-ref\">[7.4]</span> Expectant mothers and children under five were given green ration books. These provided extra milk, **free cod liver oil**, and **concentrated orange juice** for vitamins. **Wasting edible food** became a crime, and inspectors hunted cheats trading without coupons on the illegal **Black Market**.",
+          "text": "<span class=\"para-ref\">[7.3]</span> Everyone received a paper **ration book** filled with **coupons** for local shops. Shopkeepers snipped a coupon each week. One adult's weekly ration allowed one fresh egg, 50g of butter, and two rashers of bacon. Families also received 50g of cheese and tinned Spam.<br><br><span class=\"para-ref\">[7.4]</span> Expectant mothers and young children received green books for extra free milk, cod liver oil, and concentrated orange juice. Wasting food became a crime, and inspectors caught cheats trading illegally on the **Black Market**.",
           "image": "/units/ks2_ww2/assets/housewife_ration_book_grocer_1941.jpg",
           "image_alt": "A British shopper handing her ration book to a grocer in 1941",
           "caption": "A wartime shopper at a British grocer's counter examining packets of dried egg-substitute mix while weekly rations of sugar, fats, and tea were carefully measured.",
           "isReversed": true,
-          "content": "<span class=\"para-ref\">[7.3]</span> Everyone received a paper **ration book** filled with **coupons** and registered with local shops. Shopkeepers snipped or stamped a coupon whenever a family paid. One adult's weekly ration allowed just **one fresh egg**, **50g of butter**, **50g of cheese**, and **two rashers of bacon**. Families eked out meals with dried egg powder and tinned **Spam**.<br><br><span class=\"para-ref\">[7.4]</span> Expectant mothers and children under five were given green ration books. These provided extra milk, **free cod liver oil**, and **concentrated orange juice** for vitamins. **Wasting edible food** became a crime, and inspectors hunted cheats trading without coupons on the illegal **Black Market**.",
+          "content": "<span class=\"para-ref\">[7.3]</span> Everyone received a paper **ration book** filled with **coupons** for local shops. Shopkeepers snipped a coupon each week. One adult's weekly ration allowed one fresh egg, 50g of butter, and two rashers of bacon. Families also received 50g of cheese and tinned Spam.<br><br><span class=\"para-ref\">[7.4]</span> Expectant mothers and young children received green books for extra free milk, cod liver oil, and concentrated orange juice. Wasting food became a crime, and inspectors caught cheats trading illegally on the **Black Market**.",
           "concept_widget": {
             "type": "spectrum_slider",
             "eyebrow": "KS2 Wartime Kitchen Explorer",
@@ -5553,12 +5560,12 @@ window.UNIT_DATA = {
         {
           "act": 3,
           "title": "Dig for Victory, Potato Pete & Healthier Children",
-          "text": "<span class=\"para-ref\">[7.5]</span> Home-grown fruit and vegetables were never rationed, so the government launched **\"Dig for Victory\"**. Families dug up rose beds, village greens, railway banks, and school fields. Even the dry moat at the **Tower of London** was planted, creating **1.4 million allotments** by 1943.<br><br><span class=\"para-ref\">[7.6]</span> Cartoon characters **Potato Pete** and **Doctor Carrot** urged children to eat British potatoes and carrots instead of imported wheat. Children even ate carrot fudge on sticks instead of sweets! Families baked meat-free **Lord Woolton Pie**, named after Food Minister Lord Woolton, from root vegetables and oatmeal pastry. Eating less sugar and more fresh vegetables meant **British children grew taller and healthier** than ever before!",
+          "text": "<span class=\"para-ref\">[7.5]</span> Home-grown vegetables were never rationed, so Britain launched **\"Dig for Victory\"**. Families dug up gardens, parks, and even the Tower of London moat, creating 1.4 million allotments by 1943.<br><br><span class=\"para-ref\">[7.6]</span> Posters of **Potato Pete** and **Doctor Carrot** urged children to eat home-grown crops instead of sweets. Families baked meat-free **Lord Woolton Pie** from root vegetables and oatmeal pastry. Eating less sugar and more fresh vegetables meant British children grew taller and healthier than before the war.",
           "image": "/units/ks2_ww2/assets/dig_for_victory_allotment_london_1942.jpg",
           "image_alt": "Families tending vegetable allotments in a London park during the Dig for Victory campaign in 1942",
           "caption": "London families tending rows of cabbages and potatoes in a public park turned into a \"Dig for Victory\" vegetable allotment (1942).",
           "isReversed": false,
-          "content": "<span class=\"para-ref\">[7.5]</span> Home-grown fruit and vegetables were never rationed, so the government launched **\"Dig for Victory\"**. Families dug up rose beds, village greens, railway banks, and school fields. Even the dry moat at the **Tower of London** was planted, creating **1.4 million allotments** by 1943.<br><br><span class=\"para-ref\">[7.6]</span> Cartoon characters **Potato Pete** and **Doctor Carrot** urged children to eat British potatoes and carrots instead of imported wheat. Children even ate carrot fudge on sticks instead of sweets! Families baked meat-free **Lord Woolton Pie**, named after Food Minister Lord Woolton, from root vegetables and oatmeal pastry. Eating less sugar and more fresh vegetables meant **British children grew taller and healthier** than ever before!"
+          "content": "<span class=\"para-ref\">[7.5]</span> Home-grown vegetables were never rationed, so Britain launched **\"Dig for Victory\"**. Families dug up gardens, parks, and even the Tower of London moat, creating 1.4 million allotments by 1943.<br><br><span class=\"para-ref\">[7.6]</span> Posters of **Potato Pete** and **Doctor Carrot** urged children to eat home-grown crops instead of sweets. Families baked meat-free **Lord Woolton Pie** from root vegetables and oatmeal pastry. Eating less sugar and more fresh vegetables meant British children grew taller and healthier than before the war."
         }
       ],
       "tasks": [
@@ -5931,7 +5938,7 @@ window.UNIT_DATA = {
             "trigger": "German submarines attacked merchant shipping crossing the Atlantic, threatening Britain with starvation because the country imported over two-thirds of its food.",
             "connective": "Forced the government to take total control over domestic food distribution, agriculture, and civilian diets.",
             "question": "Why did U-boat attacks in the Atlantic force Britain to ration food?",
-            "prose_hash": "ddd36e219d"
+            "prose_hash": "a4b799e6b3"
           },
           {
             "step": 2,
@@ -5943,7 +5950,7 @@ window.UNIT_DATA = {
             "trigger": "The government introduced food rationing coupon books, strictly limiting bacon, butter, and sugar so every family received an equal fair share.",
             "connective": "Prevented wealthy families from hoarding food, dramatically improving baseline nutrition among Britain’s poorest children.",
             "question": "How did ration books and coupons make sure food was shared fairly?",
-            "prose_hash": "9ec7420ef7"
+            "prose_hash": "266509f237"
           },
           {
             "step": 3,
@@ -5955,7 +5962,7 @@ window.UNIT_DATA = {
             "trigger": "Millions of families dug up flowerbeds, lawns, and sports pitches to grow carrots, potatoes, and cabbages to feed the nation.",
             "connective": "Turned every garden into an agricultural weapon and made civilians active participants in winning the war.",
             "question": "How did \"Dig for Victory\" help British children grow up healthier?",
-            "prose_hash": "60f9b47f77"
+            "prose_hash": "ee8ba97c28"
           }
         ]
       },
@@ -6047,7 +6054,7 @@ window.UNIT_DATA = {
           "dates": "Autumn 1939",
           "para_ref": "[7.1]",
           "paraRef": "[7.1]",
-          "prose_hash": "ddd36e219d"
+          "prose_hash": "a4b799e6b3"
         },
         {
           "step": 2,
@@ -6076,7 +6083,7 @@ window.UNIT_DATA = {
           "dates": "January 1940",
           "para_ref": "[7.3]",
           "paraRef": "[7.3]",
-          "prose_hash": "9ec7420ef7"
+          "prose_hash": "266509f237"
         },
         {
           "step": 3,
@@ -6105,7 +6112,7 @@ window.UNIT_DATA = {
           "dates": "1941–1945",
           "para_ref": "[7.5]",
           "paraRef": "[7.5]",
-          "prose_hash": "60f9b47f77"
+          "prose_hash": "ee8ba97c28"
         }
       ],
       "hero_image": "/images/upgraded/ks2-ww2/l07_banner_dig_for_victory_acton_d477.jpg",
@@ -6214,7 +6221,7 @@ window.UNIT_DATA = {
       "subtitle": "Conscription, 80,000 Land Girls, Lumberjills, Canary Girls, and Female Spitfire Pilots",
       "enquiryQuestion": "How did women’s work on farms and in factories keep Britain fighting?",
       "teacher_notes": {
-        "primer": "Examines the total mobilization of British society and the revolutionary transformation of women's roles. As millions of men were conscripted into the Armed Forces, Britain faced a severe labour shortage. In December 1941, Britain became the first country to conscript women for war work. Pupils explore the Women's Land Army (80,000 Land Girls), munitions factory workers (\"Canary Girls\"), and the daring female pilots of the Air Transport Auxiliary (ATA).",
+        "primer": "Examines the total mobilisation of British society and the revolutionary transformation of women's roles. As millions of men were conscripted into the Armed Forces, Britain faced a severe labour shortage. In December 1941, Britain became the first country to conscript women for war work. Pupils explore the Women's Land Army (80,000 Land Girls), munitions factory workers (\"Canary Girls\"), and the daring female pilots of the Air Transport Auxiliary (ATA).",
         "objectives": [
           {
             "objective": "Identify the diverse roles women undertook on the wartime home front.",
@@ -6390,33 +6397,33 @@ window.UNIT_DATA = {
       "narrative_blocks": [
         {
           "act": 1,
-          "title": "Calling Up Women for War Work (December 1941)",
-          "text": "<span class=\"para-ref\">[8.1]</span> Before 1939, most married women in Britain were expected to leave paid jobs to care for the home. Yet when millions of men went overseas to fight, farms, railways, shipyards, and factories ran short of workers.<br><br><span class=\"para-ref\">[8.2]</span> In **December 1941**, Parliament passed the **National Service Act**. It introduced compulsory **conscription** for unmarried women aged **20 to 30** — the first time British women were called up by law. Women chose between farming, factory engineering, or uniformed branches of the armed forces. In 1945, even 18-year-old **Princess Elizabeth** (later Queen Elizabeth II) trained in overalls as an **ATS** driver and lorry mechanic.",
+          "title": "Calling Up Women for War Work",
+          "text": "<span class=\"para-ref\">[8.1]</span> Before 1939, most married women were expected to leave paid jobs to care for the home. When millions of men went overseas to fight, farms, railways, and factories ran short of workers.<br><br><span class=\"para-ref\">[8.2]</span> In **December 1941**, Parliament passed the **National Service Act**, calling up unmarried women aged 20 to 30. Women chose farming, factory engineering, or uniformed branches of the armed forces. In 1945, 18-year-old **Princess Elizabeth** trained in overalls as an ATS army driver and mechanic.",
           "image": "/units/ks2_ww2/assets/women_aircraft_workers_ww2.jpg",
           "image_alt": "Skilled female aircraft engineers assembling a military bomber fuselage in a British wartime factory",
           "caption": "A woman war worker in a British factory cutting bundles of shiny aluminium-coated paper strips codenamed 'Window', which RAF bombers dropped to confuse enemy radar screens.",
           "isReversed": false,
-          "content": "<span class=\"para-ref\">[8.1]</span> Before 1939, most married women in Britain were expected to leave paid jobs to care for the home. Yet when millions of men went overseas to fight, farms, railways, shipyards, and factories ran short of workers.<br><br><span class=\"para-ref\">[8.2]</span> In **December 1941**, Parliament passed the **National Service Act**. It introduced compulsory **conscription** for unmarried women aged **20 to 30** — the first time British women were called up by law. Women chose between farming, factory engineering, or uniformed branches of the armed forces. In 1945, even 18-year-old **Princess Elizabeth** (later Queen Elizabeth II) trained in overalls as an **ATS** driver and lorry mechanic."
+          "content": "<span class=\"para-ref\">[8.1]</span> Before 1939, most married women were expected to leave paid jobs to care for the home. When millions of men went overseas to fight, farms, railways, and factories ran short of workers.<br><br><span class=\"para-ref\">[8.2]</span> In **December 1941**, Parliament passed the **National Service Act**, calling up unmarried women aged 20 to 30. Women chose farming, factory engineering, or uniformed branches of the armed forces. In 1945, 18-year-old **Princess Elizabeth** trained in overalls as an ATS army driver and mechanic."
         },
         {
           "act": 2,
           "title": "Land Girls & Lumberjills in Fields and Forests",
-          "text": "<span class=\"para-ref\">[8.3]</span> To keep Britain fed while U-boats prowled the seas, over **80,000** women joined the **Women's Land Army (WLA)**. **\"Land Girls\"** wore green jumpers, brown **corduroy breeches**, and heavy Wellington boots. From dawn to dusk in all weathers, they drove tractors, ploughed fields, milked cows, dug ditches, harvested wheat, and caught barn rats.<br><br><span class=\"para-ref\">[8.4]</span> Thousands more joined the **Women's Timber Corps**, nicknamed the **\"Lumberjills\"**. Working in Scottish, Welsh, and English forests, they swung heavy axes and two-person saws. Lumberjills felled tall pine trees for coal-mine pit props, telegraph poles, and military crates.",
+          "text": "<span class=\"para-ref\">[8.3]</span> To keep Britain fed, over 80,000 women joined the Women's Land Army as **\"Land Girls\"**. Wearing green jumpers, brown corduroy breeches, and heavy Wellington boots, they ploughed fields, milked cows, harvested wheat, and caught rats.<br><br><span class=\"para-ref\">[8.4]</span> Thousands more joined the **Women's Timber Corps**, nicknamed the **\"Lumberjills\"**. Working in British forests, they swung heavy axes and saws. Lumberjills felled pine trees for coal-mine pit props, telegraph poles, and military crates.",
           "image": "/units/ks2_ww2/assets/land_girl_tractor_ww2.jpg",
           "image_alt": "Women's Land Army recruitment poster from 1941 showing a smiling Land Girl",
           "caption": "Original wartime colour photograph of a Women's Land Army 'Land Girl' in green jersey and breeches driving a farm tractor to plough fields and grow food for rationed Britain.",
           "isReversed": true,
-          "content": "<span class=\"para-ref\">[8.3]</span> To keep Britain fed while U-boats prowled the seas, over **80,000** women joined the **Women's Land Army (WLA)**. **\"Land Girls\"** wore green jumpers, brown **corduroy breeches**, and heavy Wellington boots. From dawn to dusk in all weathers, they drove tractors, ploughed fields, milked cows, dug ditches, harvested wheat, and caught barn rats.<br><br><span class=\"para-ref\">[8.4]</span> Thousands more joined the **Women's Timber Corps**, nicknamed the **\"Lumberjills\"**. Working in Scottish, Welsh, and English forests, they swung heavy axes and two-person saws. Lumberjills felled tall pine trees for coal-mine pit props, telegraph poles, and military crates."
+          "content": "<span class=\"para-ref\">[8.3]</span> To keep Britain fed, over 80,000 women joined the Women's Land Army as **\"Land Girls\"**. Wearing green jumpers, brown corduroy breeches, and heavy Wellington boots, they ploughed fields, milked cows, harvested wheat, and caught rats.<br><br><span class=\"para-ref\">[8.4]</span> Thousands more joined the **Women's Timber Corps**, nicknamed the **\"Lumberjills\"**. Working in British forests, they swung heavy axes and saws. Lumberjills felled pine trees for coal-mine pit props, telegraph poles, and military crates."
         },
         {
           "act": 3,
           "title": "Canary Girls & Spitfire Ferry Pilots",
-          "text": "<span class=\"para-ref\">[8.5]</span> Nearly a million women worked in noisy **munitions factories** making bullets, bombs, and shells. Workers packing toxic **TNT and cordite** powder were nicknamed **\"Canary Girls\"** because chemicals stained their skin and hair bright yellow! Every shift was dangerous: a single metal spark could trigger an explosion, so workers wore wooden-soled shoes and no hairpins.<br><br><span class=\"para-ref\">[8.6]</span> High in the sky, **168 women pilots** flew for the **Air Transport Auxiliary (ATA)**, including **Maureen Dunlop**. Using only paper maps and landmarks without radios, they ferried new **Spitfires, Hurricanes, and four-engine Lancaster bombers** from factories to RAF airfields. From 1943, ATA women earned the **same pay as male ATA pilots**.",
+          "text": "<span class=\"para-ref\">[8.5]</span> Nearly a million women made shells in munitions factories. Workers packing toxic powder were called **\"Canary Girls\"** because chemicals stained their skin and hair bright yellow. Because a single metal spark could trigger an explosion, they wore wooden-soled shoes and no hairpins.<br><br><span class=\"para-ref\">[8.6]</span> Overhead, **168 women pilots** flew for the **Air Transport Auxiliary** (ATA). Using maps without radios, they ferried new Spitfires, Hurricanes, and Lancaster bombers from factories to RAF airfields. From 1943, they earned the same pay as male ATA pilots.",
           "image": "/units/ks2_ww2/assets/women_munitions_workers_inspecting_shells_1942.jpg",
           "image_alt": "Female munitions workers inspecting rows of brass artillery shells in a British ordnance factory in 1942",
           "caption": "Women munitions workers carefully inspecting artillery shells in a British factory (1942) before they were packed with explosives.",
           "isReversed": false,
-          "content": "<span class=\"para-ref\">[8.5]</span> Nearly a million women worked in noisy **munitions factories** making bullets, bombs, and shells. Workers packing toxic **TNT and cordite** powder were nicknamed **\"Canary Girls\"** because chemicals stained their skin and hair bright yellow! Every shift was dangerous: a single metal spark could trigger an explosion, so workers wore wooden-soled shoes and no hairpins.<br><br><span class=\"para-ref\">[8.6]</span> High in the sky, **168 women pilots** flew for the **Air Transport Auxiliary (ATA)**, including **Maureen Dunlop**. Using only paper maps and landmarks without radios, they ferried new **Spitfires, Hurricanes, and four-engine Lancaster bombers** from factories to RAF airfields. From 1943, ATA women earned the **same pay as male ATA pilots**."
+          "content": "<span class=\"para-ref\">[8.5]</span> Nearly a million women made shells in munitions factories. Workers packing toxic powder were called **\"Canary Girls\"** because chemicals stained their skin and hair bright yellow. Because a single metal spark could trigger an explosion, they wore wooden-soled shoes and no hairpins.<br><br><span class=\"para-ref\">[8.6]</span> Overhead, **168 women pilots** flew for the **Air Transport Auxiliary** (ATA). Using maps without radios, they ferried new Spitfires, Hurricanes, and Lancaster bombers from factories to RAF airfields. From 1943, they earned the same pay as male ATA pilots."
         }
       ],
       "tasks": [
@@ -6761,7 +6768,7 @@ window.UNIT_DATA = {
           "pathway": "Documentary Depth",
           "teacher_guidance": "Recommended Watch Window: 00:45–07:30 | Lesson Phase: Monarchy & Service Case Study | Tone Alert: Explores Princess Elizabeth's military training in the Auxiliary Territorial Service (ATS).",
           "viewing_task": "[01:45] Recall: What auxiliary military unit did the teenage Princess Elizabeth join when she turned 18 in 1945?\n[03:50] Explain: What practical mechanical skills did Princess Elizabeth learn while training alongside other recruits in Camberley?\n[06:30] Challenge: Why was it so important for the Royal Family to share the same wartime dangers and duties as ordinary British citizens?",
-          "model_answer": "Recall: The Auxiliary Territorial Service (ATS), where she registered as Subaltern No. 230873 Elizabeth Windsor.\nExplain: She learned to deconstruct, repair, and rebuild internal combustion engines, change heavy truck tyres, navigate military convoys, and drive heavy Red Cross ambulances.\nChallenge: King George VI and Queen Elizabeth refused to send the princesses to safety in Canada, remaining in Buckingham Palace even when it was bombed during the Blitz. The Princess serving as an ordinary mechanic sent a powerful message that the monarchy stood shoulder-to-shoulder with all citizens in sacrifice."
+          "model_answer": "Recall: The Auxiliary Territorial Service (ATS), where she registered as Junior Officer No. 230873 Elizabeth Windsor.\nExplain: She learned to deconstruct, repair, and rebuild internal combustion engines, change heavy truck tyres, navigate military convoys, and drive heavy Red Cross ambulances.\nChallenge: King George VI and Queen Elizabeth refused to send the princesses to safety in Canada, remaining in Buckingham Palace even when it was bombed during the Blitz. The Princess serving as an ordinary mechanic sent a powerful message that the monarchy stood shoulder-to-shoulder with all citizens in sacrifice."
         },
         {
           "type": "youtube",
@@ -6776,44 +6783,47 @@ window.UNIT_DATA = {
         }
       ],
       "causal_domino_spine": {
-        "title": "Women's Wartime Mobilisation Spine",
+        "title": "3-Stage Enquiry Roadmap",
         "subtitle": "From Land Army Volunteers to Aircraft Production and Conscription",
         "stages": [
           {
             "step": 1,
             "para_ref": "[8.1]",
-            "date": "December 1941",
+            "date": "1941 Call-Up Law",
             "title": "The National Service Act Calls Up Women",
             "actor": "Unmarried Women Aged 20–30",
             "tag": "📜 CALL-UP",
             "trigger": "With millions of men fighting overseas, Parliament passed the December 1941 National Service Act calling up unmarried women aged 20 to 30 for vital war work.",
             "connective": "Brought millions of women into farms, forests, factories, and uniformed services.",
             "question": "Why did Parliament call up unmarried women for war work in 1941?",
-            "prose_hash": "d52a8976e6"
+            "prose_hash": "ef5b6fc48a",
+            "theme": "1941 Call-Up Law"
           },
           {
             "step": 2,
             "para_ref": "[8.3]",
-            "date": "1939–1945",
+            "date": "Land Girls & Lumberjills",
             "title": "80,000 Land Girls & Lumberjills Feed and Supply Britain",
             "actor": "Women's Land Army & Timber Corps",
             "tag": "🌾 FARMS & FORESTS",
             "trigger": "Over 80,000 Land Girls ploughed fields and harvested crops while Lumberjills felled heavy forest timber for coal mines and railways.",
             "connective": "Kept food on British tables and pit props in mines despite the U-boat blockade.",
             "question": "How did Land Girls and Lumberjills keep Britain supplied in the war?",
-            "prose_hash": "f4a73f037c"
+            "prose_hash": "dca6d3e949",
+            "theme": "Land Girls & Lumberjills"
           },
           {
             "step": 3,
             "para_ref": "[8.5]",
-            "date": "1940–1945",
+            "date": "Canary Girls & ATA Pilots",
             "title": "Canary Girls & ATA Spitfire Ferry Pilots",
             "actor": "Munitions Workers & 168 Female Pilots",
             "tag": "✈️ SHELLS & SPITFIRES",
             "trigger": "Nearly a million women packed explosive shells in dangerous munitions factories, while 168 female ATA pilots flew new Spitfires and Lancaster bombers to RAF airfields.",
             "connective": "Proved women could master skilled engineering and high-speed aviation.",
             "question": "What brave wartime jobs did Canary Girls and ATA women pilots do?",
-            "prose_hash": "b3361d8957"
+            "prose_hash": "907293568d",
+            "theme": "Canary Girls & ATA Pilots"
           }
         ]
       },
@@ -6900,15 +6910,16 @@ window.UNIT_DATA = {
             }
           ],
           "model_sentence": "Following the historic <strong>conscription of women</strong>, thousands worked dangerous 12-hour shifts inside <strong>munitions factories</strong>, with many known affectionately as <strong>Canary Girls</strong> due to yellow cordite dust.",
-          "title": "Calling Up Women for War Work (December 1941)",
+          "title": "Calling Up Women for War Work",
           "question": "Why did Parliament call up unmarried women for war work in 1941?",
           "questionHeading": "Why did Parliament call up unmarried women for war work in 1941?",
           "focusClue": "Why did Parliament call up unmarried women for war work in 1941?",
-          "date": "December 1941",
-          "dates": "December 1941",
+          "date": "1941 Call-Up Law",
+          "dates": "1941 Call-Up Law",
           "para_ref": "[8.1]",
           "paraRef": "[8.1]",
-          "prose_hash": "d52a8976e6"
+          "prose_hash": "ef5b6fc48a",
+          "theme": "1941 Call-Up Law"
         },
         {
           "step": 2,
@@ -6933,11 +6944,12 @@ window.UNIT_DATA = {
           "question": "How did Land Girls and Lumberjills keep Britain supplied in the war?",
           "questionHeading": "How did Land Girls and Lumberjills keep Britain supplied in the war?",
           "focusClue": "How did Land Girls and Lumberjills keep Britain supplied in the war?",
-          "date": "1939–1945",
-          "dates": "1939–1945",
+          "date": "Land Girls & Lumberjills",
+          "dates": "Land Girls & Lumberjills",
           "para_ref": "[8.3]",
           "paraRef": "[8.3]",
-          "prose_hash": "f4a73f037c"
+          "prose_hash": "dca6d3e949",
+          "theme": "Land Girls & Lumberjills"
         },
         {
           "step": 3,
@@ -6962,11 +6974,12 @@ window.UNIT_DATA = {
           "question": "What brave wartime jobs did Canary Girls and ATA women pilots do?",
           "questionHeading": "What brave wartime jobs did Canary Girls and ATA women pilots do?",
           "focusClue": "What brave wartime jobs did Canary Girls and ATA women pilots do?",
-          "date": "1940–1945",
-          "dates": "1940–1945",
+          "date": "Canary Girls & ATA Pilots",
+          "dates": "Canary Girls & ATA Pilots",
           "para_ref": "[8.5]",
           "paraRef": "[8.5]",
-          "prose_hash": "b3361d8957"
+          "prose_hash": "907293568d",
+          "theme": "Canary Girls & ATA Pilots"
         }
       ],
       "hero_image": "/images/upgraded/ks2-ww2/l08_banner_land_girls_flax_harvest_d9617.jpg",
@@ -7068,7 +7081,8 @@ window.UNIT_DATA = {
       },
       "banner_image": "/images/upgraded/ks2-ww2/l08_banner_land_girls_flax_harvest_d9617.jpg",
       "enquiry": "How did women’s work on farms and in factories keep Britain fighting?",
-      "banner_caption": "Three Women's Land Army 'Land Girls' Harvesting Flax by Tractor in Huntingdonshire (1942)"
+      "banner_caption": "Three Women's Land Army 'Land Girls' Harvesting Flax by Tractor in Huntingdonshire (1942)",
+      "spine_mode": "thematic"
     },
     {
       "id": "lesson_9",
@@ -7077,7 +7091,7 @@ window.UNIT_DATA = {
       "subtitle": "The Enigma Cipher Machine, Alan Turing's Bombe, and 7,500 Women Keeping Station X Secret",
       "enquiryQuestion": "How did secret codebreakers at Bletchley Park help win the war?",
       "teacher_notes": {
-        "primer": "Uncovers the secret wartime codebreaking station at Bletchley Park (Station X) in Buckinghamshire. Explores the German Enigma cipher machine—an electro-mechanical device with billions of combinations—and how mathematicians like Alan Turing, alongside thousands of women from the WRNS (Wrens), built the Turing-Welchman Bombe machine to decipher intercepted military messages. Highlights the paramount importance of wartime secrecy (\"Careless talk costs lives\").",
+        "primer": "Uncovers the secret wartime codebreaking station at Bletchley Park (Station X) in Buckinghamshire. Explores the German Enigma cipher machine—an electro-mechanical device with billions of combinations—and how mathematicians like Alan Turing, alongside thousands of women from the WRNS (Wrens), built the Turing-Welchman Bombe machine to decipher intercepted military messages. Highlights the vital importance of wartime secrecy (\"Careless talk costs lives\").",
         "objectives": [
           {
             "objective": "Understand why the German military believed their Enigma cipher machine was mathematically unbreakable.",
@@ -7090,7 +7104,7 @@ window.UNIT_DATA = {
             "question": "Why could human codebreakers not break Enigma without Alan Turing's Bombe machine?"
           },
           {
-            "objective": "Recognize the indispensable contribution of the thousands of women (Wrens) working at Bletchley Park.",
+            "objective": "Recognise the indispensable contribution of the thousands of women (Wrens) working at Bletchley Park.",
             "primer": "Discuss how 75% of Bletchley Park's staff were women operating deafening machines and cataloguing intercepts.",
             "question": "Why was the vital work of women at Bletchley Park kept secret for over thirty years?"
           }
@@ -7254,12 +7268,12 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "The \"Unbreakable\" German Enigma Machine",
-          "text": "<span class=\"para-ref\">[9.1]</span> During World War II, German generals and U-boat captains sent secret battle orders as Morse code beeps over radio waves. British listeners could hear every beep, yet the letters looked like nonsense. A portable German cipher machine called the **Enigma machine** had scrambled every message.<br><br><span class=\"para-ref\">[9.2]</span> Inside each Enigma box sat spinning **wired wheels (rotors)** and an electrical **plugboard** at the front. Pressing \"A\" might light up \"Q\" first, then \"M\" next! Altogether, Enigma had **over 158 million million million** possible settings, and German operators changed the settings at **midnight every night**.",
+          "text": "<span class=\"para-ref\">[9.1]</span> German commanders and U-boat captains sent secret orders as Morse code beeps over radio waves. British listeners heard every beep, yet the portable German **Enigma machine** scrambled every message into nonsense.<br><br><span class=\"para-ref\">[9.2]</span> Inside each Enigma sat spinning wired wheels (**rotors**) and an electrical plugboard. Pressing one letter lit up a completely different letter each time. Spinning rotors and a plugboard created over 158 million million million settings, changed at **midnight every night**.",
           "image": "/units/ks2_ww2/assets/bletchley_park_mansion.jpg",
           "image_alt": "Authentic German Enigma cipher machine on display at Bletchley Park",
           "caption": "The Victorian mansion at Bletchley Park in Buckinghamshire ('Station X'), which looked like an ordinary country house from outside while hiding Britain's top-secret codebreaking headquarters.",
           "isReversed": false,
-          "content": "<span class=\"para-ref\">[9.1]</span> During World War II, German generals and U-boat captains sent secret battle orders as Morse code beeps over radio waves. British listeners could hear every beep, yet the letters looked like nonsense. A portable German cipher machine called the **Enigma machine** had scrambled every message.<br><br><span class=\"para-ref\">[9.2]</span> Inside each Enigma box sat spinning **wired wheels (rotors)** and an electrical **plugboard** at the front. Pressing \"A\" might light up \"Q\" first, then \"M\" next! Altogether, Enigma had **over 158 million million million** possible settings, and German operators changed the settings at **midnight every night**.",
+          "content": "<span class=\"para-ref\">[9.1]</span> German commanders and U-boat captains sent secret orders as Morse code beeps over radio waves. British listeners heard every beep, yet the portable German **Enigma machine** scrambled every message into nonsense.<br><br><span class=\"para-ref\">[9.2]</span> Inside each Enigma sat spinning wired wheels (**rotors**) and an electrical plugboard. Pressing one letter lit up a completely different letter each time. Spinning rotors and a plugboard created over 158 million million million settings, changed at **midnight every night**.",
           "concept_widget": {
             "type": "spectrum_slider",
             "eyebrow": "KS2 Station X Codebreaker Explorer",
@@ -7330,22 +7344,22 @@ window.UNIT_DATA = {
         {
           "act": 2,
           "title": "Station X, Alan Turing & The Bombe Machine",
-          "text": "<span class=\"para-ref\">[9.3]</span> Just before war began in 1939, clever **Polish mathematicians** secretly shared their early Enigma breakthroughs with Britain. British intelligence gathered puzzle experts, chess champions, language scholars, and mathematicians at a country house in Buckinghamshire. This secret headquarters was **Bletchley Park**, codenamed **\"Station X\"**.<br><br><span class=\"para-ref\">[9.4]</span> Checking millions of settings by hand before midnight was impossible. Mathematician **Alan Turing** and **Gordon Welchman** designed a giant electric machine called the **Bombe**. Using clues such as daily German weather forecasts, spinning Bombe drums ruled out wrong settings in minutes! In 1944, Post Office engineer **Tommy Flowers** also built **Colossus** at Bletchley — the world's first programmable electronic computer.",
+          "text": "<span class=\"para-ref\">[9.3]</span> Before war began, Polish mathematicians shared vital Enigma clues with Britain. Codebreakers gathered in Buckinghamshire at secret **Bletchley Park**, codenamed **\"Station X\"**.<br><br><span class=\"para-ref\">[9.4]</span> Testing millions of settings by hand was impossible. Mathematician **Alan Turing** and Gordon Welchman built an electric machine called the Bombe. Using daily German weather forecasts, spinning Bombe drums ruled out wrong settings in minutes. In 1944, engineer Tommy Flowers also built **Colossus**, the first programmable electronic computer.",
           "image": "/units/ks2_ww2/assets/alan_turing_portrait.jpg",
           "image_alt": "Portrait photograph of British mathematician and codebreaker Alan Turing",
           "caption": "Mathematician Alan Turing (1912–1954), whose Hut 8 team cracked German naval U-boat Enigma ciphers and helped launch modern computing.",
           "isReversed": true,
-          "content": "<span class=\"para-ref\">[9.3]</span> Just before war began in 1939, clever **Polish mathematicians** secretly shared their early Enigma breakthroughs with Britain. British intelligence gathered puzzle experts, chess champions, language scholars, and mathematicians at a country house in Buckinghamshire. This secret headquarters was **Bletchley Park**, codenamed **\"Station X\"**.<br><br><span class=\"para-ref\">[9.4]</span> Checking millions of settings by hand before midnight was impossible. Mathematician **Alan Turing** and **Gordon Welchman** designed a giant electric machine called the **Bombe**. Using clues such as daily German weather forecasts, spinning Bombe drums ruled out wrong settings in minutes! In 1944, Post Office engineer **Tommy Flowers** also built **Colossus** at Bletchley — the world's first programmable electronic computer."
+          "content": "<span class=\"para-ref\">[9.3]</span> Before war began, Polish mathematicians shared vital Enigma clues with Britain. Codebreakers gathered in Buckinghamshire at secret **Bletchley Park**, codenamed **\"Station X\"**.<br><br><span class=\"para-ref\">[9.4]</span> Testing millions of settings by hand was impossible. Mathematician **Alan Turing** and Gordon Welchman built an electric machine called the Bombe. Using daily German weather forecasts, spinning Bombe drums ruled out wrong settings in minutes. In 1944, engineer Tommy Flowers also built **Colossus**, the first programmable electronic computer."
         },
         {
           "act": 3,
           "title": "7,500 Women & A Thirty-Year Secret",
-          "text": "<span class=\"para-ref\">[9.5]</span> By 1945, around **10,000 staff** worked day and night in huts at Bletchley Park. **Around 75% (three-quarters, or 7,500 workers) were women**, including thousands of naval **Wrens** from the Women's Royal Naval Service. Over noisy eight-hour shifts, they wired Bombe drums, wrote down radio signals, and translated German messages.<br><br><span class=\"para-ref\">[9.6]</span> Everyone signed the **Official Secrets Act** and told not even their parents about their work until the 1970s! Bletchley's secret intelligence, codenamed **Ultra**, steered food ships past U-boats and helped plan D-Day. Historians estimate it **shortened World War II by at least two years**, saving millions of lives.",
+          "text": "<span class=\"para-ref\">[9.5]</span> By 1945, 10,000 staff worked at Bletchley Park, and around 75% (about 7,500 women) were female Wrens and civilians. Across eight-hour shifts, they wired **the Bombe**, logged radio signals, and translated German codes.<br><br><span class=\"para-ref\">[9.6]</span> Everyone signed the **Official Secrets Act** and kept silent until the 1970s. Bletchley's intelligence, codenamed **Ultra**, steered ships past U-boats and helped plan D-Day. Their quiet work shortened World War II by at least two years, saving millions of lives.",
           "image": "/units/ks2_ww2/assets/bletchley_park_hut_8_office.jpg",
           "image_alt": "Interior of a wartime codebreaking office in Hut 8 at Bletchley Park",
           "caption": "Inside Hut 8 at Bletchley Park, where men and women worked around the clock in total secrecy to decode German naval messages.",
           "isReversed": false,
-          "content": "<span class=\"para-ref\">[9.5]</span> By 1945, around **10,000 staff** worked day and night in huts at Bletchley Park. **Around 75% (three-quarters, or 7,500 workers) were women**, including thousands of naval **Wrens** from the Women's Royal Naval Service. Over noisy eight-hour shifts, they wired Bombe drums, wrote down radio signals, and translated German messages.<br><br><span class=\"para-ref\">[9.6]</span> Everyone signed the **Official Secrets Act** and told not even their parents about their work until the 1970s! Bletchley's secret intelligence, codenamed **Ultra**, steered food ships past U-boats and helped plan D-Day. Historians estimate it **shortened World War II by at least two years**, saving millions of lives."
+          "content": "<span class=\"para-ref\">[9.5]</span> By 1945, 10,000 staff worked at Bletchley Park, and around 75% (about 7,500 women) were female Wrens and civilians. Across eight-hour shifts, they wired **the Bombe**, logged radio signals, and translated German codes.<br><br><span class=\"para-ref\">[9.6]</span> Everyone signed the **Official Secrets Act** and kept silent until the 1970s. Bletchley's intelligence, codenamed **Ultra**, steered ships past U-boats and helped plan D-Day. Their quiet work shortened World War II by at least two years, saving millions of lives."
         }
       ],
       "tasks": [
@@ -7701,13 +7715,13 @@ window.UNIT_DATA = {
             "step": 1,
             "para_ref": "[9.1]",
             "date": "1939",
-            "title": "The German Enigma Machine: 158 Million Million Settings",
+            "title": "The German Enigma Machine: 158 Million Million Million Settings",
             "actor": "German Military Command",
             "tag": "🔐 CIPHER",
-            "trigger": "The German military used typewriter-like Enigma machines to scramble secret battle orders with 158 million million possible daily settings.",
+            "trigger": "The German military used typewriter-like Enigma machines to scramble secret battle orders with 158 Million Million Million possible daily settings.",
             "connective": "Convinced German commanders their battle plans were mathematically unbreakable, creating a false sense of security.",
             "question": "Why was the German Enigma code machine almost impossible to crack?",
-            "prose_hash": "eb92d9daee"
+            "prose_hash": "6b2a30d8bd"
           },
           {
             "step": 2,
@@ -7719,7 +7733,7 @@ window.UNIT_DATA = {
             "trigger": "Mathematician Alan Turing and Gordon Welchman built the electro-mechanical Bombe machine at Bletchley Park, cracking the naval code.",
             "connective": "Allowed British intelligence to intercept secret U-boat coordinates, transforming the course of the Battle of the Atlantic.",
             "question": "How did Alan Turing’s Bombe machine help break Enigma at Station X?",
-            "prose_hash": "b5d4485d72"
+            "prose_hash": "01ccd45667"
           },
           {
             "step": 3,
@@ -7731,7 +7745,7 @@ window.UNIT_DATA = {
             "trigger": "Around 7,500 women (Wrens, WAAFs, and civilians) worked in secret huts day and night operating machines and sorting intercepts, shortening the war by at least two years.",
             "connective": "Saved hundreds of thousands of lives while strictly keeping their top-secret contribution concealed for over thirty years.",
             "question": "How did 7,500 women and strict secrecy at Bletchley shorten the war?",
-            "prose_hash": "dfaef4c97c"
+            "prose_hash": "d9570ca11a"
           }
         ]
       },
@@ -7826,7 +7840,7 @@ window.UNIT_DATA = {
           "dates": "1939",
           "para_ref": "[9.1]",
           "paraRef": "[9.1]",
-          "prose_hash": "eb92d9daee"
+          "prose_hash": "6b2a30d8bd"
         },
         {
           "step": 2,
@@ -7839,7 +7853,7 @@ window.UNIT_DATA = {
             },
             {
               "term": "Alan Turing",
-              "clue": "Genius Cambridge mathematician Alan Turing designed pioneering electromechanical machines that revolutionized modern codebreaking."
+              "clue": "Genius Cambridge mathematician Alan Turing designed pioneering electromechanical machines that revolutionised modern codebreaking."
             },
             {
               "term": "The Bombe machine",
@@ -7855,7 +7869,7 @@ window.UNIT_DATA = {
           "dates": "1940",
           "para_ref": "[9.3]",
           "paraRef": "[9.3]",
-          "prose_hash": "b5d4485d72"
+          "prose_hash": "01ccd45667"
         },
         {
           "step": 3,
@@ -7884,7 +7898,7 @@ window.UNIT_DATA = {
           "dates": "1941–1945",
           "para_ref": "[9.5]",
           "paraRef": "[9.5]",
-          "prose_hash": "dfaef4c97c"
+          "prose_hash": "d9570ca11a"
         }
       ],
       "hero_image": "/images/upgraded/ks2-ww2/l09_banner_bletchley_hut8_exterior.jpg",
@@ -7994,7 +8008,7 @@ window.UNIT_DATA = {
       "subtitle": "Street Parties on 8 May 1945, Founding the NHS, and Why We Wear Red Poppies Today",
       "enquiryQuestion": "Why did VE Day bring both street parties and sadness across Britain?",
       "teacher_notes": {
-        "primer": "Concludes the unit by examining Victory in Europe (VE) Day on 8 May 1945. Explores the ecstatic relief of street parties with red, white, and blue bunting alongside the profound sadness for lives lost across Britain, Europe, and the Commonwealth. Examines post-war reconstruction (the founding of the NHS, rebuilding bombed cities) and the lasting moral duty of remembrance symbolized by the red poppy and the Cenotaph.",
+        "primer": "Concludes the unit by examining Victory in Europe (VE) Day on 8 May 1945. Explores the ecstatic relief of street parties with red, white, and blue bunting alongside the profound sadness for lives lost across Britain, Europe, and the Commonwealth. Examines post-war reconstruction (the founding of the NHS, rebuilding bombed cities) and the lasting moral duty of remembrance symbolised by the red poppy and the Cenotaph.",
         "objectives": [
           {
             "objective": "Describe how British civilians celebrated the end of the war in Europe on VE Day (8 May 1945).",
@@ -8014,7 +8028,7 @@ window.UNIT_DATA = {
         ],
         "source_context": {
           "Source A": "On Tuesday 8 May 1945, Victory in Europe (VE Day) was declared following Nazi Germany's unconditional surrender. Millions celebrated in streets draped with Union Jacks and bunting, dancing, singing, and pooling ration coupons to bake cakes for children. **Hinge Question:** Why were VE Day street party celebrations both joyous and deeply bittersweet for families who had lost loved ones?",
-          "Source B": "Even amidst the joy of VE Day, the landscape of Britain was scarred by ruins, and thousands of fathers, brothers, and sons were still fighting in the Far East or would never return. Children celebrated peace surrounded by the physical reminders of the Blitz. **Hinge Question:** How does the contrast between cheerful party flags and shattered brick rubble symbolize Britain's wartime experience?",
+          "Source B": "Even amidst the joy of VE Day, the landscape of Britain was scarred by ruins, and thousands of fathers, brothers, and sons were still fighting in the Far East or would never return. Children celebrated peace surrounded by the physical reminders of the Blitz. **Hinge Question:** How does the contrast between cheerful party flags and shattered brick rubble symbolise Britain's wartime experience?",
           "Source C": "Designed by architect Sir Edwin Lutyens and unveiled in Whitehall on Armistice Day 1920 after the First World War, the stone Cenotaph (\"empty tomb\") gave grieving families a national place to remember loved ones buried far away. In 1946, the dates MCMXXXIX–MCMXLV (1939–1945) were added to its stone sides, uniting remembrance of both World Wars and the Commonwealth every November. **Hinge Question:** Why did Britain add the dates 1939–1945 onto the Cenotaph so that one shared monument honours those lost in both World Wars?"
         },
         "delivery_plan": {
@@ -8171,32 +8185,32 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "Victory in Europe (VE) Day (8 May 1945)",
-          "text": "<span class=\"para-ref\">[10.1]</span> After nearly six years of fighting in Europe, Nazi Germany surrendered unconditionally. **Tuesday 8 May 1945** became **Victory in Europe (VE) Day**. At **3:00pm**, Prime Minister **Winston Churchill** announced over the radio that war in Europe was over. Soon he waved beside King George VI and Queen Elizabeth to cheering crowds in Whitehall and **Trafalgar Square**.<br><br><span class=\"para-ref\">[10.2]</span> Church bells rang out again, and families tore down hated blackout curtains. Neighbours carried tables into roads, hung red, white, and blue **bunting**, baked cakes for **street parties**, and danced round bonfires. Yet many still worried for soldiers fighting Japan in Asia until **VJ Day on 15 August 1945**.",
+          "text": "<span class=\"para-ref\">[10.1]</span> After nearly six years of war in Europe, Nazi Germany surrendered unconditionally, giving up completely. Tuesday **8 May 1945** became **Victory in Europe Day** (VE Day). At **3:00pm**, Prime Minister **Winston Churchill** told radio listeners that war in Europe was over.<br><br><span class=\"para-ref\">[10.2]</span> Crowds cheered outside Whitehall and Trafalgar Square as blackout curtains came down. Neighbours celebrated with street parties, red, white, and blue bunting, cakes, and bonfires. Yet soldiers were still fighting Japan in Asia until VJ Day on 15 August 1945.",
           "image": "/units/ks2_ww2/assets/churchill_ve_day_whitehall_1945.jpg",
           "image_alt": "Prime Minister Winston Churchill waving to cheering crowds in Whitehall on VE Day, 8 May 1945",
           "caption": "Prime Minister Winston Churchill waving to vast cheering crowds along Whitehall in London on Victory in Europe (VE) Day, 8 May 1945.",
           "isReversed": false,
-          "content": "<span class=\"para-ref\">[10.1]</span> After nearly six years of fighting in Europe, Nazi Germany surrendered unconditionally. **Tuesday 8 May 1945** became **Victory in Europe (VE) Day**. At **3:00pm**, Prime Minister **Winston Churchill** announced over the radio that war in Europe was over. Soon he waved beside King George VI and Queen Elizabeth to cheering crowds in Whitehall and **Trafalgar Square**.<br><br><span class=\"para-ref\">[10.2]</span> Church bells rang out again, and families tore down hated blackout curtains. Neighbours carried tables into roads, hung red, white, and blue **bunting**, baked cakes for **street parties**, and danced round bonfires. Yet many still worried for soldiers fighting Japan in Asia until **VJ Day on 15 August 1945**."
+          "content": "<span class=\"para-ref\">[10.1]</span> After nearly six years of war in Europe, Nazi Germany surrendered unconditionally, giving up completely. Tuesday **8 May 1945** became **Victory in Europe Day** (VE Day). At **3:00pm**, Prime Minister **Winston Churchill** told radio listeners that war in Europe was over.<br><br><span class=\"para-ref\">[10.2]</span> Crowds cheered outside Whitehall and Trafalgar Square as blackout curtains came down. Neighbours celebrated with street parties, red, white, and blue bunting, cakes, and bonfires. Yet soldiers were still fighting Japan in Asia until VJ Day on 15 August 1945."
         },
         {
           "act": 2,
           "title": "Joy Mixed with Sorrow & Rebuilding Britain",
-          "text": "<span class=\"para-ref\">[10.3]</span> Amidst the cheering, families mourned lost loved ones. Over **380,000 British service personnel** and **67,000 British civilians** had been killed. Millions more died across Europe, alongside volunteers from the **British Commonwealth** — including India, the Caribbean, Africa, Canada, Australia, and New Zealand.<br><br><span class=\"para-ref\">[10.4]</span> Clearing rubble and rebuilding shattered cities took years. Bombs had damaged or destroyed over **2 million British homes**, Britain owed huge debts, and **food rationing lasted until 1954**. Determined to build a fairer society, communities built council and prefab homes, laying the foundation for the free **National Health Service (NHS)** in **1948**.",
+          "text": "<span class=\"para-ref\">[10.3]</span> Amidst the cheering, grieving families mourned over 380,000 service personnel and 67,000 civilians killed across Britain. Millions more died across Europe and the British Commonwealth.<br><br><span class=\"para-ref\">[10.4]</span> Rebuilding shattered towns took years. Bombs had wrecked over 2 million homes, and food **rationing** lasted until **1954**. Determined to build a fairer country, Britain built council and prefab houses. In **1948**, the government launched the **National Health Service** (NHS) so everyone could see a doctor free.",
           "image": "/units/ks2_ww2/assets/bevan_first_day_nhs_1948.jpg",
           "image_alt": "Two young girls waving Union Flags while standing on bomb rubble in Battersea, London in May 1945",
           "caption": "Health Minister Aneurin Bevan talking with 13-year-old patient Sylvia Diggory on 5 July 1948, the very first day of Britain's free National Health Service (NHS), built as peacetime Britain recovered from war.",
           "isReversed": true,
-          "content": "<span class=\"para-ref\">[10.3]</span> Amidst the cheering, families mourned lost loved ones. Over **380,000 British service personnel** and **67,000 British civilians** had been killed. Millions more died across Europe, alongside volunteers from the **British Commonwealth** — including India, the Caribbean, Africa, Canada, Australia, and New Zealand.<br><br><span class=\"para-ref\">[10.4]</span> Clearing rubble and rebuilding shattered cities took years. Bombs had damaged or destroyed over **2 million British homes**, Britain owed huge debts, and **food rationing lasted until 1954**. Determined to build a fairer society, communities built council and prefab homes, laying the foundation for the free **National Health Service (NHS)** in **1948**."
+          "content": "<span class=\"para-ref\">[10.3]</span> Amidst the cheering, grieving families mourned over 380,000 service personnel and 67,000 civilians killed across Britain. Millions more died across Europe and the British Commonwealth.<br><br><span class=\"para-ref\">[10.4]</span> Rebuilding shattered towns took years. Bombs had wrecked over 2 million homes, and food **rationing** lasted until **1954**. Determined to build a fairer country, Britain built council and prefab houses. In **1948**, the government launched the **National Health Service** (NHS) so everyone could see a doctor free."
         },
         {
           "act": 3,
           "title": "The Cenotaph & Why We Remember Today",
-          "text": "<span class=\"para-ref\">[10.5]</span> Every autumn on **11 November (Armistice Day)** and **Remembrance Sunday**, people gather at war memorials across the United Kingdom. In London, crowds stand before **The Cenotaph on Whitehall** — a tall white stone monument whose name means <em>\"empty tomb\"</em>.<br><br><span class=\"para-ref\">[10.6]</span> At **11:00am**, the nation keeps a **two-minute silence** and wears the **red poppy**. Wild poppies first bloomed across muddy First World War battlefields, and today they honour everyone who served and suffered in war. Remembering World War II teaches each generation about ordinary courage and our duty to protect peace.",
+          "text": "<span class=\"para-ref\">[10.5]</span> Every autumn on **11 November** and Remembrance Sunday, people gather at memorials across the United Kingdom. Crowds stand on Whitehall in London before **The Cenotaph**, a white stone monument meaning <em>\"empty tomb\"</em>.<br><br><span class=\"para-ref\">[10.6]</span> At 11:00am, the nation keeps a two-minute silence and wears **the red poppy**. Wild poppies first bloomed on First World War battlefields and now honour all who served. Remembering the war teaches each generation about ordinary courage and our duty to protect peace.",
           "image": "/units/ks2_ww2/assets/ve_day_celebrations_london_1945.jpg",
           "image_alt": "The Cenotaph war memorial on Whitehall in London surrounded by red poppy wreaths",
           "caption": "Vast crowds of civilians, soldiers, sailors, and nurses gathered in central London in May 1945, celebrating peace in Europe while remembering those who never returned.",
           "isReversed": false,
-          "content": "<span class=\"para-ref\">[10.5]</span> Every autumn on **11 November (Armistice Day)** and **Remembrance Sunday**, people gather at war memorials across the United Kingdom. In London, crowds stand before **The Cenotaph on Whitehall** — a tall white stone monument whose name means <em>\"empty tomb\"</em>.<br><br><span class=\"para-ref\">[10.6]</span> At **11:00am**, the nation keeps a **two-minute silence** and wears the **red poppy**. Wild poppies first bloomed across muddy First World War battlefields, and today they honour everyone who served and suffered in war. Remembering World War II teaches each generation about ordinary courage and our duty to protect peace."
+          "content": "<span class=\"para-ref\">[10.5]</span> Every autumn on **11 November** and Remembrance Sunday, people gather at memorials across the United Kingdom. Crowds stand on Whitehall in London before **The Cenotaph**, a white stone monument meaning <em>\"empty tomb\"</em>.<br><br><span class=\"para-ref\">[10.6]</span> At 11:00am, the nation keeps a two-minute silence and wears **the red poppy**. Wild poppies first bloomed on First World War battlefields and now honour all who served. Remembering the war teaches each generation about ordinary courage and our duty to protect peace."
         }
       ],
       "tasks": [
@@ -8359,7 +8373,7 @@ window.UNIT_DATA = {
           "explanation": "Even though the war in Europe was over on VE Day, many families still worried for loved ones fighting against Japan in Asia until VJ Day."
         },
         {
-          "stage": 2,
+          "stage": 1,
           "question": "At what time on 8 May 1945 did Prime Minister Winston Churchill broadcast that the war in Europe was over?",
           "q": "At what time on 8 May 1945 did Prime Minister Winston Churchill broadcast that the war in Europe was over?",
           "options": [
@@ -8541,7 +8555,7 @@ window.UNIT_DATA = {
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Recommended Watch Window: 00:20–03:15 | Lesson Phase: Synthesis & Legacy | Tone Alert: Explores the rebuilding of post-war Britain and international peace.",
           "viewing_task": "[00:50] Recall: What does 'VE Day' stand for, and on what exact date was it declared across Britain and Europe?\n[01:45] Explain: What major rebuilding tasks did Britain face after six years of total war (e.g. destroyed cities, rebuilding the NHS)?\n[02:50] Challenge: How did the shared hardships of the war convince the British people to build a fairer society, leading to the creation of the National Health Service in 1948?",
-          "model_answer": "Recall: Victory in Europe Day, celebrated on 8 May 1945 following Nazi Germany's unconditional military surrender.\nExplain: Millions of homes had been pulverized by bombing, requiring prefabricated 'prefabs' to be constructed; industries had to switch from weapons back to civilian goods, food rationing continued for another nine years, and war debt was staggering.\nChallenge: Having pulled together through the Blitz, evacuation, and rationing, British citizens believed that if the nation could mobilize resources to defeat tyranny in war, it could and must organize healthcare, education, and social safety nets for every citizen in peace, inspiring the historic landslide election of Clement Attlee's Labour government and the birth of the NHS."
+          "model_answer": "Recall: Victory in Europe Day, celebrated on 8 May 1945 following Nazi Germany's unconditional military surrender.\nExplain: Millions of homes had been pulverised by bombing, requiring prefabricated 'prefabs' to be constructed; industries had to switch from weapons back to civilian goods, food rationing continued for another nine years, and war debt was staggering.\nChallenge: Having pulled together through the Blitz, evacuation, and rationing, British citizens believed that if the nation could mobilise resources to defeat tyranny in war, it could and must organise healthcare, education, and social safety nets for every citizen in peace, inspiring the historic landslide election of Clement Attlee's Labour government and the birth of the NHS."
         },
         {
           "type": "youtube",
@@ -8569,7 +8583,7 @@ window.UNIT_DATA = {
             "trigger": "Prime Minister Winston Churchill announced Germany's surrender, sparking joyful street parties, singing, and dancing across Britain.",
             "connective": "Ended nearly six years of catastrophic conflict, fear, blackout, and nightly air bombardment.",
             "question": "How did families celebrate Victory in Europe Day on 8 May 1945?",
-            "prose_hash": "f8657e3631"
+            "prose_hash": "559f3ce11a"
           },
           {
             "step": 2,
@@ -8578,10 +8592,10 @@ window.UNIT_DATA = {
             "title": "Clearing the Rubble & Rebuilding Communities",
             "actor": "British Post-War Communities",
             "tag": "🧱 REBUILDING",
-            "trigger": "Families faced the sad realization of lost loved ones while clearing millions of tons of bomb rubble and rebuilding shattered cities.",
+            "trigger": "Families faced the sad realisation of lost loved ones while clearing millions of tons of bomb rubble and rebuilding shattered cities.",
             "connective": "Led directly to the foundation of the National Health Service and post-war welfare state to create a fairer society.",
             "question": "How did Britain rebuild bombed homes and care for families by 1948?",
-            "prose_hash": "3d5988604d"
+            "prose_hash": "38c8d73b22"
           },
           {
             "step": 3,
@@ -8593,7 +8607,7 @@ window.UNIT_DATA = {
             "trigger": "Every November, wearing red poppies and observing a two-minute silence ensures future generations never forget the sacrifices made for peace.",
             "connective": "Transforms historical memory into an active moral commitment to oppose tyranny and protect human dignity.",
             "question": "How do people across the United Kingdom remember war dead each autumn?",
-            "prose_hash": "354a452f3c"
+            "prose_hash": "523fff48d4"
           }
         ]
       },
@@ -8628,11 +8642,11 @@ window.UNIT_DATA = {
           "caption": "Two young girls waving Union Flags while standing atop the brick rubble of a bombed house in Battersea, London, in May 1945.",
           "author": "Daily Mirror / Press Association Photographer",
           "date": "8 May 1945",
-          "context": "Even amidst the joy of VE Day, the landscape of Britain was scarred by ruins, and thousands of fathers, brothers, and sons were still fighting in the Far East or would never return. Children celebrated peace surrounded by the physical reminders of the Blitz. **Hinge Question:** How does the contrast between cheerful party flags and shattered brick rubble symbolize Britain's wartime experience?",
+          "context": "Even amidst the joy of VE Day, the landscape of Britain was scarred by ruins, and thousands of fathers, brothers, and sons were still fighting in the Far East or would never return. Children celebrated peace surrounded by the physical reminders of the Blitz. **Hinge Question:** How does the contrast between cheerful party flags and shattered brick rubble symbolise Britain's wartime experience?",
           "question_badge": "WAVING FLAGS IN THE RUBBLE",
           "question": "How does Source B show both the joy of victory and the damage caused by the war?",
           "model_answer": "The photograph shows two young girls in clean dresses smiling and waving flags, but they are surrounded by piles of shattered brick rubble. It shows that while people were happy for peace, they had to rebuild their lives in ruined cities.",
-          "source_context": "Even amidst the joy of VE Day, the landscape of Britain was scarred by ruins, and thousands of fathers, brothers, and sons were still fighting in the Far East or would never return. Children celebrated peace surrounded by the physical reminders of the Blitz. **Hinge Question:** How does the contrast between cheerful party flags and shattered brick rubble symbolize Britain's wartime experience?"
+          "source_context": "Even amidst the joy of VE Day, the landscape of Britain was scarred by ruins, and thousands of fathers, brothers, and sons were still fighting in the Far East or would never return. Children celebrated peace surrounded by the physical reminders of the Blitz. **Hinge Question:** How does the contrast between cheerful party flags and shattered brick rubble symbolise Britain's wartime experience?"
         },
         {
           "id": "ks2_ww2_l10_src_c",
@@ -8684,7 +8698,7 @@ window.UNIT_DATA = {
           "dates": "8 May 1945",
           "para_ref": "[10.1]",
           "paraRef": "[10.1]",
-          "prose_hash": "f8657e3631"
+          "prose_hash": "559f3ce11a"
         },
         {
           "step": 2,
@@ -8713,7 +8727,7 @@ window.UNIT_DATA = {
           "dates": "1945–1950",
           "para_ref": "[10.3]",
           "paraRef": "[10.3]",
-          "prose_hash": "3d5988604d"
+          "prose_hash": "38c8d73b22"
         },
         {
           "step": 3,
@@ -8742,7 +8756,7 @@ window.UNIT_DATA = {
           "dates": "Present Day",
           "para_ref": "[10.5]",
           "paraRef": "[10.5]",
-          "prose_hash": "354a452f3c"
+          "prose_hash": "523fff48d4"
         }
       ],
       "hero_image": "/images/upgraded/ks2-ww2/l10_banner_ve_day_whitehall_colour_tr2876.jpg",
@@ -8860,7 +8874,7 @@ window.UNIT_DATA = {
           {
             "objective": "Compare the pre-war Kindertransport (1938–39) with the experience of Jewish children trapped in occupied Europe and explain why the 1945 Windermere airlift was organised.",
             "primer": "Contrast the pre-war rescue of 10,000 children with the reality of 1.5 million children trapped behind closed borders after 1 September 1939.",
-            "question": "Why did the British government organize an emergency airlift for child survivors in August 1945?"
+            "question": "Why did the British government organise an emergency airlift for child survivors in August 1945?"
           },
           {
             "objective": "Describe daily life, care, and recovery at the Calgarth Estate by Lake Windermere, explaining how carers helped traumatised children begin to heal.",
@@ -8948,9 +8962,9 @@ window.UNIT_DATA = {
           },
           {
             "stage": 2,
-            "question": "At what time on 8 May 1945 did Prime Minister Winston Churchill broadcast that the war in Europe was over?",
-            "answer": "3:00pm",
-            "explanation": "At 3:00pm on 8 May 1945, Prime Minister Winston Churchill broadcast to the nation over BBC radio that war in Europe had ended."
+            "question": "Roughly how many British homes had been damaged or destroyed by bombing by 1945?",
+            "answer": "Over 2 million homes",
+            "explanation": "Wartime air raids had destroyed or damaged more than two million homes across Britain, leaving huge post-war rebuilding work."
           },
           {
             "stage": 3,
@@ -8966,9 +8980,9 @@ window.UNIT_DATA = {
           },
           {
             "stage": 2,
-            "question": "Roughly how many British homes had been damaged or destroyed by bombing by 1945?",
-            "answer": "Over 2 million homes",
-            "explanation": "Wartime air raids had destroyed or damaged more than two million homes across Britain, leaving huge post-war rebuilding work."
+            "question": "Which free healthcare service was founded in Britain in 1948 during post-war rebuilding?",
+            "answer": "The National Health Service (NHS)",
+            "explanation": "Founded on 5 July 1948, the National Health Service (NHS) gave every citizen free medical care paid through shared taxes."
           },
           {
             "stage": 3,
@@ -8984,9 +8998,9 @@ window.UNIT_DATA = {
           },
           {
             "stage": 2,
-            "question": "Which free healthcare service was founded in Britain in 1948 during post-war rebuilding?",
-            "answer": "The National Health Service (NHS)",
-            "explanation": "Founded on 5 July 1948, the National Health Service (NHS) gave every citizen free medical care paid through shared taxes."
+            "question": "Roughly how many British service personnel and British civilians had been killed in World War II?",
+            "answer": "Over 380,000 service personnel and 67,000 civilians",
+            "explanation": "Amidst VE Day joy, families mourned over 380,000 British service personnel and 67,000 civilians killed during the war."
           },
           {
             "stage": 3,
@@ -9036,32 +9050,32 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "The RAF Mercy Airlift from Prague (August 1945)",
-          "text": "<span class=\"para-ref\">[11.1]</span> When war in Europe ended in May 1945, Allied soldiers freed prisoners from Nazi concentration camps. Inside, they found thousands of starving, orphaned Jewish children and teenagers whose families had been murdered in the Holocaust. With their old homes gone, these young survivors had nowhere safe to live.<br><br><span class=\"para-ref\">[11.2]</span> Funded by the **Central British Fund** for Jewish Relief, Britain offered them a safe home. On **14 August 1945**, **10 converted Royal Air Force Short Stirling bombers** took off from **Prague** carrying **300 child survivors**. They landed at **RAF Crosby-on-Eden** in Cumbria and rode by coach to the peaceful hills around **Lake Windermere**.",
+          "text": "<span class=\"para-ref\">[11.1]</span> In May 1945, Allied troops freed Nazi camps and found starving Jewish child survivors. Their families had been murdered and their old homes were gone, leaving them nowhere safe to live.<br><br><span class=\"para-ref\">[11.2]</span> Funded by the **Central British Fund**, Britain offered them shelter. On 14 August 1945, 10 RAF Short Stirling bombers flew **300 children** out of Prague. They landed at **RAF Crosby-on-Eden** in Cumbria and rode by coach to **Lake Windermere**.",
           "image": "/units/ks2_ww2/assets/windermere_rescue_flight_map_1945.png",
           "image_alt": "Royal Air Force Short Stirling aircraft at Prague Airport preparing to fly child survivors to Britain in August 1945",
           "caption": "Map of the August 1945 Windermere airlift, tracing how ten converted RAF Short Stirling heavy bombers flew 300 child survivors 750 miles from Prague to Carlisle before coaches carried them to Lake Windermere.",
           "isReversed": false,
-          "content": "<span class=\"para-ref\">[11.1]</span> When war in Europe ended in May 1945, Allied soldiers freed prisoners from Nazi concentration camps. Inside, they found thousands of starving, orphaned Jewish children and teenagers whose families had been murdered in the Holocaust. With their old homes gone, these young survivors had nowhere safe to live.<br><br><span class=\"para-ref\">[11.2]</span> Funded by the **Central British Fund** for Jewish Relief, Britain offered them a safe home. On **14 August 1945**, **10 converted Royal Air Force Short Stirling bombers** took off from **Prague** carrying **300 child survivors**. They landed at **RAF Crosby-on-Eden** in Cumbria and rode by coach to the peaceful hills around **Lake Windermere**."
+          "content": "<span class=\"para-ref\">[11.1]</span> In May 1945, Allied troops freed Nazi camps and found starving Jewish child survivors. Their families had been murdered and their old homes were gone, leaving them nowhere safe to live.<br><br><span class=\"para-ref\">[11.2]</span> Funded by the **Central British Fund**, Britain offered them shelter. On 14 August 1945, 10 RAF Short Stirling bombers flew **300 children** out of Prague. They landed at **RAF Crosby-on-Eden** in Cumbria and rode by coach to **Lake Windermere**."
         },
         {
           "act": 2,
           "title": "Healing at Calgarth Estate: Bread Under Pillows & Red Bicycles",
-          "text": "<span class=\"para-ref\">[11.3]</span> The children moved into wooden chalets on the **Calgarth Estate** near Troutbeck Bridge, built for wartime flying-boat factory workers. Doctor **Oscar Friedman** (known as **Dr Oscar Friedman**) and art teacher **Marie Paneth** never forced anyone to speak before they felt ready. After years of hunger, many children **secretly hid slices of bread under their pillows** because they could not believe food would still be there tomorrow.<br><br><span class=\"para-ref\">[11.4]</span> Gentle kindness slowly helped them heal. The children enjoyed hot baths, clean clothes, medical care, **English lessons**, art rooms, football, and swims in Lake Windermere. Best of all, local people donated **shiny red bicycles**, letting them ride freely down country lanes.",
+          "text": "<span class=\"para-ref\">[11.3]</span> The children stayed in wooden chalets on the **Calgarth Estate**. Those huts had been built for wartime flying-boat factory workers. Child specialist **Dr Oscar Friedman** and art teacher **Marie Paneth** never rushed anyone to talk. Many children hid bread under pillows because they could not believe food would still be there tomorrow.<br><br><span class=\"para-ref\">[11.4]</span> Kind care, hot meals, English lessons, art, and football slowly helped them heal. Local people even donated **shiny red bicycles**, letting the children ride freely down Cumbrian lanes.",
           "image": "/units/ks2_ww2/assets/raf_short_stirling_in_flight_1942.jpg",
           "image_alt": "Child survivors smiling and raising hands during an English lesson at Calgarth Estate in Windermere in 1945",
           "caption": "A four-engine Royal Air Force Short S.29 Stirling aircraft on an airfield — the type of heavy RAF aircraft converted into transports of peace to fly 300 orphaned child survivors from Prague to Cumbria in August 1945.",
           "isReversed": true,
-          "content": "<span class=\"para-ref\">[11.3]</span> The children moved into wooden chalets on the **Calgarth Estate** near Troutbeck Bridge, built for wartime flying-boat factory workers. Doctor **Oscar Friedman** (known as **Dr Oscar Friedman**) and art teacher **Marie Paneth** never forced anyone to speak before they felt ready. After years of hunger, many children **secretly hid slices of bread under their pillows** because they could not believe food would still be there tomorrow.<br><br><span class=\"para-ref\">[11.4]</span> Gentle kindness slowly helped them heal. The children enjoyed hot baths, clean clothes, medical care, **English lessons**, art rooms, football, and swims in Lake Windermere. Best of all, local people donated **shiny red bicycles**, letting them ride freely down country lanes."
+          "content": "<span class=\"para-ref\">[11.3]</span> The children stayed in wooden chalets on the **Calgarth Estate**. Those huts had been built for wartime flying-boat factory workers. Child specialist **Dr Oscar Friedman** and art teacher **Marie Paneth** never rushed anyone to talk. Many children hid bread under pillows because they could not believe food would still be there tomorrow.<br><br><span class=\"para-ref\">[11.4]</span> Kind care, hot meals, English lessons, art, and football slowly helped them heal. Local people even donated **shiny red bicycles**, letting the children ride freely down Cumbrian lanes."
         },
         {
           "act": 3,
           "title": "The '45 Aid Society & Keeping Real Voices Alive",
-          "text": "<span class=\"para-ref\">[11.5]</span> Calling themselves **\"The Boys\"** (a nickname shared by both boys and girls), the **Windermere Children** stayed lifelong friends like one big family. Though they arrived with nothing and spoke little English, they rebuilt proud lives. They became doctors, teachers, engineers, parents, and even British Olympic weightlifter **Sir Ben Helfgott**.<br><br><span class=\"para-ref\">[11.6]</span> In **1963**, they started **The '45 Aid Society** to raise money for charities and thank Britain. Later, survivors such as **Arek Hersh MBE** and **Sam Laskier** shared **oral history** memories in schools. They also helped author **Tom Palmer** write <em>After the War: From Auschwitz to Ambleside</em>, keeping their real voices alive.",
+          "text": "<span class=\"para-ref\">[11.5]</span> Calling themselves **\"The Boys\"** (a nickname shared by boys and girls), the Windermere Children stayed lifelong friends. Arriving with nothing, they became doctors, teachers, parents, and British Olympic weightlifter **Sir Ben Helfgott**.<br><br><span class=\"para-ref\">[11.6]</span> In 1963, they founded **The '45 Aid Society** to thank Britain. Later, Arek Hersh MBE and Sam Laskier shared oral history memories in schools. They also helped author **Tom Palmer** write <em>After the War</em>, keeping their voices alive.",
           "image": "/units/ks2_ww2/assets/lake_windermere_cumbria.jpg",
           "image_alt": "Child survivors gathered outdoors beside the wooden chalets at Calgarth Estate near Lake Windermere in 1945",
           "caption": "The peaceful waters and wooded hills of Lake Windermere in Cumbria, where the Calgarth Estate gave 300 young camp survivors safety, gentle care, and lifelong friendship.",
           "isReversed": false,
-          "content": "<span class=\"para-ref\">[11.5]</span> Calling themselves **\"The Boys\"** (a nickname shared by both boys and girls), the **Windermere Children** stayed lifelong friends like one big family. Though they arrived with nothing and spoke little English, they rebuilt proud lives. They became doctors, teachers, engineers, parents, and even British Olympic weightlifter **Sir Ben Helfgott**.<br><br><span class=\"para-ref\">[11.6]</span> In **1963**, they started **The '45 Aid Society** to raise money for charities and thank Britain. Later, survivors such as **Arek Hersh MBE** and **Sam Laskier** shared **oral history** memories in schools. They also helped author **Tom Palmer** write <em>After the War: From Auschwitz to Ambleside</em>, keeping their real voices alive."
+          "content": "<span class=\"para-ref\">[11.5]</span> Calling themselves **\"The Boys\"** (a nickname shared by boys and girls), the Windermere Children stayed lifelong friends. Arriving with nothing, they became doctors, teachers, parents, and British Olympic weightlifter **Sir Ben Helfgott**.<br><br><span class=\"para-ref\">[11.6]</span> In 1963, they founded **The '45 Aid Society** to thank Britain. Later, Arek Hersh MBE and Sam Laskier shared oral history memories in schools. They also helped author **Tom Palmer** write <em>After the War</em>, keeping their voices alive."
         }
       ],
       "tasks": [
@@ -9417,7 +9431,7 @@ window.UNIT_DATA = {
           "pathway": "Primary Archive",
           "teacher_guidance": "Recommended Watch Window: 00:00–02:01 | Lesson Phase: Primary Eyewitness Testimony | Tone Alert: Authentic survivor testimony from Mayer Hersh MBE. Listen with deep respect.",
           "viewing_task": "[00:30] Recall: What did Mayer Hersh think when the RAF aircraft landed in England and he saw the lush green countryside?\n[01:00] Explain: How did Mayer describe the feeling of sleeping between clean white sheets and having a room of his own for the first time in six years?\n[01:30] Challenge: Why did Mayer Hersh dedicate his entire retirement to speaking in British schools about tolerance and combating hatred?",
-          "model_answer": "Recall: Mayer remembered looking out of the aircraft windows at the rolling green English hills, thinking he had arrived in paradise after the smoke and ash of the camps.\nExplain: He described weeping tears of disbelief at the clean white bed linen, the soft mattress, and having his own towel, contrasting it with sleeping crammed five to a wooden bunk on lice-ridden straw in Auschwitz.\nChallenge: Mayer spoke to tens of thousands of school pupils because he believed that education is the ultimate antidote to prejudice. Having lost his entire family except his brother Arek, he wanted every child to recognize that all human beings bleed the same blood and that hatred must never be allowed to divide people."
+          "model_answer": "Recall: Mayer remembered looking out of the aircraft windows at the rolling green English hills, thinking he had arrived in paradise after the smoke and ash of the camps.\nExplain: He described weeping tears of disbelief at the clean white bed linen, the soft mattress, and having his own towel, contrasting it with sleeping crammed five to a wooden bunk on lice-ridden straw in Auschwitz.\nChallenge: Mayer spoke to tens of thousands of school pupils because he believed that education is the ultimate antidote to prejudice. Having lost his entire family except his brother Arek, he wanted every child to recognise that all human beings bleed the same blood and that hatred must never be allowed to divide people."
         }
       ],
       "causal_domino_spine": {
@@ -9434,7 +9448,7 @@ window.UNIT_DATA = {
             "trigger": "Ten converted Royal Air Force Short Stirling bombers airlifted 300 orphaned Jewish child survivors from Prague to Crosby-on-Eden and onward to Lake Windermere.",
             "connective": "Carried exhausted children out of devastated post-war Europe into peaceful Cumbrian hills.",
             "question": "How did 300 orphaned child survivors reach Lake Windermere in 1945?",
-            "prose_hash": "630d554309"
+            "prose_hash": "4901d600d1"
           },
           {
             "step": 2,
@@ -9446,7 +9460,7 @@ window.UNIT_DATA = {
             "trigger": "At wooden chalets beside Lake Windermere, patient staff understood why starved children hid bread under pillows and gave them English lessons, art, and shiny red bicycles.",
             "connective": "Helped deeply traumatised children rebuild trust, confidence, and childhood joy.",
             "question": "How did gentle care and red bicycles help the children heal?",
-            "prose_hash": "753564f3e4"
+            "prose_hash": "ac24d7f39f"
           },
           {
             "step": 3,
@@ -9458,7 +9472,7 @@ window.UNIT_DATA = {
             "trigger": "The Windermere survivors founded The '45 Aid Society in 1963 to thank Britain and shared their real oral history memories with schools and author Tom Palmer.",
             "connective": "Ensured future generations remember both the horrors of persecution and the power of compassion.",
             "question": "How did the Windermere survivors thank Britain in the decades after?",
-            "prose_hash": "efc88914e7"
+            "prose_hash": "149d116cbd"
           }
         ]
       },
@@ -9553,7 +9567,7 @@ window.UNIT_DATA = {
           "dates": "14 August 1945",
           "para_ref": "[11.1]",
           "paraRef": "[11.1]",
-          "prose_hash": "630d554309"
+          "prose_hash": "4901d600d1"
         },
         {
           "step": 2,
@@ -9582,7 +9596,7 @@ window.UNIT_DATA = {
           "dates": "Autumn 1945",
           "para_ref": "[11.3]",
           "paraRef": "[11.3]",
-          "prose_hash": "753564f3e4"
+          "prose_hash": "ac24d7f39f"
         },
         {
           "step": 3,
@@ -9611,7 +9625,7 @@ window.UNIT_DATA = {
           "dates": "1963 to Today",
           "para_ref": "[11.5]",
           "paraRef": "[11.5]",
-          "prose_hash": "efc88914e7"
+          "prose_hash": "149d116cbd"
         }
       ],
       "card_image": "/images/upgraded/ks2-ww2/l11_banner_lake_windermere_fells_panorama.jpg",
@@ -9829,7 +9843,7 @@ window.UNIT_DATA = {
       "image": "/units/ks2_ww2/assets/princess_elizabeth_ats_1945.jpg",
       "image_position": "center 18%",
       "origins": "Elder daughter of King George VI and Queen Elizabeth (and future Queen Elizabeth II), who insisted on joining the wartime armed services upon turning eighteen.",
-      "significance": "Symbolised shared national service in 1945 by training in khaki overalls as a Second Subaltern lorry driver and mechanic in the Auxiliary Territorial Service (ATS).",
+      "significance": "Symbolised shared national service in 1945 by training in khaki overalls as a junior officer, lorry driver, and mechanic in the Auxiliary Territorial Service (ATS).",
       "achievements": [
         "Trained in April 1945 to change heavy wheels, strip and rebuild engines, and drive military trucks and ambulances.",
         "Celebrated peace alongside Prime Minister Winston Churchill and her parents before cheering crowds on VE Day (8 May 1945)."

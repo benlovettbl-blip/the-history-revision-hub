@@ -1101,7 +1101,7 @@ function assignQuestionNumbers(lesson, targetUnitId) {
     (typeof window !== 'undefined' && window.currentUnitId);
 
   let globalQNum = 1;
-  const isGCSE = ['cme_new', 'gcse_cold_war', 'edexcel_medicine', 'eee', 'weimar_nazi_germany', 'usa'].includes(
+  const isGCSE = ['cme_new', 'american_west', 'gcse_cold_war', 'edexcel_medicine', 'eee', 'weimar_nazi_germany', 'usa'].includes(
     unit,
   );
   const isGreatWar = unit === 'great_war' || unit === 'great_war_part2';
@@ -2228,7 +2228,7 @@ window.finishQuizModal = function () {
     descriptor = 'Good Work! Solid grasp of core lesson knowledge.';
     descriptorColor = '#2563eb';
   } else {
-    descriptor = 'Keep Practicing! Review key terms and chronology before your next assessment.';
+    descriptor = 'Keep Practising! Review key terms and chronology before your next assessment.';
     descriptorColor = '#d97706';
   }
 
@@ -3434,7 +3434,7 @@ window.unlockMission = function (btnElement, siteId) {
           <p style="color: #b91c1c; font-weight: bold; margin-bottom: 5px;"><i class="fa-solid fa-brain"></i> Learn these 3 facts by heart before getting back on the coach:</p>
           <ul style="margin: 0; padding-left: 20px; color: #475569; line-height: 1.5;">
             <li>Chlorine gas severely damaged the respiratory system, causing victims to suffocate.</li>
-            <li>The earliest defense was holding cotton pads soaked in urine over the mouth (ammonia neutralized chlorine).</li>
+            <li>The earliest defence was holding cotton pads soaked in urine over the mouth (ammonia neutralised chlorine).</li>
             <li>The memorial shows a soldier in a 'reverse arms' position, signifying mourning, not victory.</li>
           </ul>
         </div>

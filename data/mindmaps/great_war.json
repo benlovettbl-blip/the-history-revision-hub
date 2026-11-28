@@ -113,7 +113,7 @@
                     "id": "kt1_l1_s1_c3",
                     "tier": 4,
                     "tag": "Conseq",
-                    "label": "→ Imposed Punitive Frankfurt Peace",
+                    "label": "→ Imposed Harsh Frankfurt Peace",
                     "lessonIndex": 0,
                     "stageIndex": 2,
                     "searchTerm": "Treaty of Frankfurt",
@@ -1431,7 +1431,7 @@
                     "lessonIndex": 3,
                     "stageIndex": 2,
                     "searchTerm": "powder keg",
-                    "gloss": "Crumbling Turkish rule freed Balkans; Austria and Russia sought hegemony.",
+                    "gloss": "Crumbling Turkish rule freed Balkans; Austria and Russia sought dominance.",
                     "children": [
                       {
                         "id": "kt2_l4_s2_c1_t1",
@@ -1445,11 +1445,11 @@
                       {
                         "id": "kt2_l4_s2_c1_t2",
                         "tier": 5,
-                        "label": "Austria and Russia sought hegemony",
+                        "label": "Austria and Russia sought control",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "powder keg",
-                        "gloss": "Austria and Russia sought hegemony"
+                        "gloss": "Austria and Russia sought control"
                       }
                     ]
                   },

@@ -1652,9 +1652,9 @@ export function readAloudText(btnElement) {
     return;
   }
 
-  // Enable click-any-sentence-to-seek inside active container (leaving Dossier Chips free to open their popover)
+  // Enable click-any-sentence-to-seek inside active container (leaving Dossier Chips & Vocab Terms free to open/speak)
   spans.forEach((span) => {
-    if (span.el.closest('.key-individual-inline-link')) return;
+    if (span.el.closest('.key-individual-inline-link, .hub-proto-vocab-term')) return;
     span.el.classList.add('speech-interactive-sentence');
     span.el.title = 'Click to jump narration to this sentence';
     span.el.addEventListener('click', (e) => {

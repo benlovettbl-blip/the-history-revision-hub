@@ -675,6 +675,12 @@
       margin-bottom: 4.5px;
       line-height: 1.28;
     }
+    .spread-stage-q-bottom {
+      break-before: avoid;
+      page-break-before: avoid;
+      break-after: auto;
+      break-inside: avoid;
+    }
     .page-lesson:not(.page-spread):not(.page-lesson-ks2) .spread-stage-q {
       font-size: 8.15pt;
       line-height: 1.22;
@@ -695,7 +701,7 @@
       hyphens: auto;
     }
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
-    .block-prose .prose-p:last-child { margin-bottom: 0; }
+    .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
     .block-prose strong { font-weight: 700; color: #0b1324; }
 
     /* ================= REFERENCE DOSSIER & VOCAB PAGES ================= */
@@ -908,9 +914,9 @@
         </div>
       </div>
 
-      <div class="cover-synopsis-card">
+      <div class="cover-synopsis-card" style="">
         <div class="syn-head">
-          <span class="syn-kicker">HISTORICAL OVERVIEW · 1750–1872</span>
+          <span class="syn-kicker">THE BIG STORY · 1750–1872</span>
           <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
         </div>
         <p class="syn-body" style="font-size: 11.16pt;">Between 1750 and 1872, coal-fired steam engines, wrought-iron puddling furnaces, and mechanised cotton mills transformed Britain from a rural society into the "Workshop of the World". Yet vast industrial wealth came alongside child labour, cholera-ridden tenements, and political exclusion—driving Luddites, Peterloo reformers, Chartists, and trade unions to fight for factory reform, clean water, and the secret ballot.</p>
@@ -1228,27 +1234,27 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · 1750–1770</div>
+          <div class="flow-kicker">1750–1770</div>
           <div class="flow-lbl">Charcoal Bottleneck &amp; Pig Iron Crisis</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · 1769–1781</div>
+          <div class="flow-kicker">1769–1781</div>
           <div class="flow-lbl">James Watt &amp; The Rotary Steam Revolution</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · 1775–1784</div>
+          <div class="flow-kicker">1775–1784</div>
           <div class="flow-lbl">Henry Cort’s Puddling Breakthrough at Funtley</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · 1783–1784</div>
+          <div class="flow-kicker">1783–1784</div>
           <div class="flow-lbl">Grooved Rollers &amp; The Hampshire Archaeology</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · 1787</div>
+          <div class="flow-kicker">1787</div>
           <div class="flow-lbl">Portsmouth Dockyard Trials &amp; Naval Supremacy</div>
         </div>
       </div>
@@ -1263,56 +1269,60 @@
     <div class="prose-wrap">
       <div class="prose-columns">
         
-        <div class="block-section" style="margin-bottom: 6.6px;">
+        <div class="block-section" style="margin-bottom: 5.9px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 1</span>
             <span class="block-title">The Charcoal Bottleneck &amp; Pig Iron Crisis</span>
             <span class="block-date">1750–1770</span>
           </div>
-          <div class="spread-stage-q">“Why did wood shortages and brittle pig iron hold back British industry?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.8pt; line-height: 1.45; margin-bottom: 4.5px;">Across English river valleys in 1750, mile after mile of blackened tree stumps marked where ancient oak woods had once stood. Ironmasters burned mountains of timber charcoal to smelt ore, causing severe deforestation of English oak woodlands just when Royal Navy shipbuilders needed timber most.</p>
-<p class="prose-p" style="font-size: 10.8pt; line-height: 1.45; margin-bottom: 0px;">Switching to cheap coal seemed obvious, yet coal-fired blast furnaces poured out brittle impure pig iron poisoned with carbon and sulphur that fractured under a blacksmith’s hammer. Embarrassingly for a proud maritime power, Britain relied on expensive Swedish imports of bar iron to forge Royal Navy anchors and cannon.</p>
+            <p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 4.3px;">Across English river valleys in 1750, blackened tree stumps marked where ancient oak woods had once stood. Ironmakers burned huge heaps of timber charcoal—roasted oak wood—to melt iron ore in hot furnaces. That hunger caused severe deforestation of English oak woodlands just when Royal Navy shipbuilders needed timber most.</p>
+<p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 0px;">Burning cheap pit coal seemed an obvious fix, yet coal-fired furnaces poured out brittle impure pig iron. Poisoned by carbon and sulphur from coal smoke, those crude bars shattered under a blacksmith’s hammer. Britain therefore relied on 50,000 tons of costly Swedish imports each year for warship anchors and cannons.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did wood shortages and brittle pig iron hold back British industry?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 6.6px;">
+        <div class="block-section" style="margin-bottom: 5.9px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 2</span>
             <span class="block-title">James Watt &amp; The Rotary Steam Revolution</span>
             <span class="block-date">1769–1781</span>
           </div>
-          <div class="spread-stage-q">“How did James Watt’s rotary steam engine free factories from rivers?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.8pt; line-height: 1.45; margin-bottom: 4.5px;">While repairing a model of Thomas Newcomen’s wheezing atmospheric pump, Scottish instrument-maker James Watt spotted why it gulped whole boatloads of coal: the cylinder had to be cooled after every single stroke. In 1769, Watt patented a separate condenser that kept the main cylinder piping hot and slashed fuel bills.</p>
-<p class="prose-p" style="font-size: 10.8pt; line-height: 1.45; margin-bottom: 0px;">Teaming up with Birmingham entrepreneur Matthew Boulton at the Soho Manufactory, Watt adapted his engine by 1781 to turn smooth rotary shaft motion. Mills no longer froze in winter or stalled in summer droughts beside remote streams, winning complete freedom from river valleys.</p>
+            <p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 4.3px;">At Glasgow University, Scottish instrument-maker James Watt repaired a model of an early mine pump built by English ironmonger Thomas Newcomen. Watt spotted why Newcomen’s pump burned boatloads of coal: its cylinder was cooled after every stroke. In 1769, Watt patented a separate condenser that kept the cylinder hot and slashed fuel bills.</p>
+<p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 0px;">Watt then partnered with wealthy Birmingham manufacturer Matthew Boulton at the Soho Manufactory. By 1781, Watt adapted his steam engine to turn smooth rotary shaft motion, spinning factory wheels in steady circles. Textile mills and ironworks won complete liberation from river valleys, running anywhere coal could be carted.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did James Watt’s rotary steam engine free factories from rivers?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 6.6px;">
+        <div class="block-section" style="margin-bottom: 5.9px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 3</span>
             <span class="block-title">Henry Cort’s Puddling Breakthrough at Funtley</span>
             <span class="block-date">1775–1784</span>
           </div>
-          <div class="spread-stage-q">“How did Henry Cort’s puddling furnace at Funtley purify British iron?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.8pt; line-height: 1.45; margin-bottom: 4.5px;">Down by a quiet Hampshire millpond in 1775, Fareham naval agent Henry Cort leased a small forge at Funtley determined to crack Britain’s iron riddle. Cort built a clever reverberatory furnace chamber whose arched brick roof bounced fierce coal heat onto the molten pig iron without poisonous coal smoke ever touching the metal.</p>
-<p class="prose-p" style="font-size: 10.8pt; line-height: 1.45; margin-bottom: 0px;">Sweating half-blind beside the glowing doorway, skilled puddlers stirred the bubbling bath with long iron bars until oxygen burned away excess carbon and sulphur. Out came tough, bendable wrought iron smelted entirely with cheap British coal.</p>
+            <p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 4.3px;">In 1775, former Royal Navy pay agent Henry Cort of Fareham leased a quiet watermill forge at Funtley in southern Hampshire. Determined to purify coal-smelted metal, Cort built a reverberatory furnace chamber. Its arched brick roof bounced fierce coal heat onto molten pig iron without dirty coal smoke touching the metal.</p>
+<p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 0px;">Standing beside the glowing furnace door, skilled ironworkers called puddlers stirred the bubbling bath with long iron bars. Fresh air swirled through the liquid metal and burned away excess carbon and sulphur. Out came tough, malleable wrought iron refined entirely with cheap British coal.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did Henry Cort’s puddling furnace at Funtley purify British iron?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 6.6px;">
+        <div class="block-section" style="margin-bottom: 5.9px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 4</span>
             <span class="block-title">Grooved Rollers &amp; The Hampshire Archaeology</span>
             <span class="block-date">1783–1784</span>
           </div>
-          <div class="spread-stage-q">“Why were Cort’s 1783 grooved rollers fifteen times faster than hammers?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.8pt; line-height: 1.45; margin-bottom: 4.5px;">Melting clean iron was only half the battle, because old-fashioned water-driven trip-hammers took hours of deafening pounding to beat out a single bar. In 1783, Cort patented heavy steam- and water-driven grooved cylinders that gripped white-hot metal like a giant mangle and drew out bars fifteen-fold faster than forge hammering.</p>
-<p class="prose-p" style="font-size: 10.8pt; line-height: 1.45; margin-bottom: 0px;">Crushing pressure squeezed out glowing slag impurities—still visible today built into Funtley’s dark roadside wall—while shaping bars to exact measurements. Within miles, wagons carried uniform Hampshire iron straight to the shipwrights of Portsmouth Dockyard.</p>
+            <p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 4.3px;">Shaping clean iron remained slow because heavy water-powered trip-hammers took hours of loud pounding to beat out one bar. In 1783, Cort patented steam- and water-driven grooved cylinders beside the River Meon. Like a giant mangle, his grooved rollers gripped white-hot metal and shaped uniform bars fifteen-fold faster than forge hammering.</p>
+<p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 0px;">Crushing roller pressure squeezed out slag impurities—glassy waste rock later stacked into Funtley’s dark roadside wall. Every rolled iron bar emerged at an exact naval thickness and strength. Wagons carried those Hampshire bars a few miles south to the shipwrights of Portsmouth Dockyard.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why were Cort’s 1783 grooved rollers fifteen times faster than hammers?</div>
         </div>
 
         <div class="block-section" style="margin-bottom: 0px;">
@@ -1321,11 +1331,12 @@
             <span class="block-title">The Portsmouth Dockyard Trials &amp; Naval Supremacy</span>
             <span class="block-date">1787–1800</span>
           </div>
-          <div class="spread-stage-q">“What did the 1787 Portsmouth Dockyard trials prove about Cort’s iron?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.8pt; line-height: 1.45; margin-bottom: 4.5px;">Royal Navy officers trusted nothing until they tried to break it themselves. In 1787, Admiralty officials hauled Cort’s Funtley bars into the great smithies at Portsmouth Dockyard, where master naval blacksmiths twisted, bent, and battered the metal cold under heavy sledgehammers.</p>
-<p class="prose-p" style="font-size: 10.8pt; line-height: 1.45; margin-bottom: 0px;">To the astonishment of sceptics, Hampshire wrought iron proved tougher and more resilient than expensive Swedish imports. Smiths immediately forged shatter-resistant anchors and hull fittings able to ride out Atlantic gales—though by a cruel twist of government debt lawsuits, Cort died almost penniless while his invention armed Nelson’s fleet.</p>
+            <p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 4.3px;">Admiralty officials running the Royal Navy trusted no new metal until they tried to break it themselves. In 1787, officers hauled Cort’s Funtley bars into the great smithies at Portsmouth Dockyard. There, master naval blacksmiths twisted, bent, and hammered the cold Hampshire bars under heavy sledgehammers.</p>
+<p class="prose-p" style="font-size: 10.5pt; line-height: 1.43; margin-bottom: 0px;">To the surprise of doubters, Cort’s wrought iron proved tougher and more resilient than expensive Swedish imports. Dockyard smiths forged shatter-resistant anchors and hull fittings built to withstand fierce Atlantic gales. Partner debt lawsuits soon ruined Cort into poverty, yet his Funtley furnaces armed Britain’s fleets for a century of naval independence.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> What did the 1787 Portsmouth Dockyard trials prove about Cort’s iron?</div>
         </div>
       </div>
     </div>
@@ -1353,27 +1364,27 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · 1780–1820</div>
+          <div class="flow-kicker">1780–1820</div>
           <div class="flow-lbl">Death of Domestic Crafts &amp; Rise of the Mill</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · 1800–1830</div>
+          <div class="flow-kicker">1800–1830</div>
           <div class="flow-lbl">Tyranny of the Factory Clock &amp; Draconian Fines</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · 1810–1832</div>
+          <div class="flow-kicker">1810–1832</div>
           <div class="flow-lbl">Pauper Apprentices &amp; Northern Textile Exploitation</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · 1832</div>
+          <div class="flow-kicker">1832</div>
           <div class="flow-lbl">Sadler Committee &amp; Matthew Crabtree’s Testimony</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · 1833</div>
+          <div class="flow-kicker">1833</div>
           <div class="flow-lbl">Lord Shaftesbury &amp; The 1833 Factory Act</div>
         </div>
       </div>
@@ -1388,56 +1399,60 @@
     <div class="prose-wrap">
       <div class="prose-columns">
         
-        <div class="block-section" style="margin-bottom: 6.7px;">
+        <div class="block-section" style="margin-bottom: 5.7px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 1</span>
             <span class="block-title">The Death of Domestic Crafts &amp; Rise of the Mill</span>
             <span class="block-date">1780–1820</span>
           </div>
-          <div class="spread-stage-q">“How did steam factories change daily work for rural weaving families?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.85pt; line-height: 1.46; margin-bottom: 4.5px;">Before steam arrived, a Lancashire weaver could pause his cottage loom at noon to dig potatoes, chat at the doorstep, and make up the cloth by candlelight. For generations, rural weaving families worked on domestic home handlooms, controlling their own daily hours and working rhythms under their own roofs.</p>
-<p class="prose-p" style="font-size: 10.85pt; line-height: 1.46; margin-bottom: 0px;">Multi-storey steam factories ended that independence within a single lifetime, packing hundreds of roaring powerlooms under one slate roof. Cottage weavers could not match factory prices and had to bow to the relentless machine speed of steam engines from dawn until dark.</p>
+            <p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 4.2px;">Before steam arrived, a rural Lancashire weaver could pause at noon to dig potatoes and finish cloth by candlelight. Country weaving families crafted cloth inside their domestic cottages on wooden home handlooms. Working under their own roofs meant controlling their own daily hours and working rhythms.</p>
+<p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 0px;">Multi-storey centralised steam factories ended that independence within one lifetime by packing hundreds of iron powerlooms into single buildings. Cottage weavers could never match cheap mill prices and sought wage work in booming Manchester and Leeds. There, workers bowed to the relentless machine speed of steam engines from sunrise to sunset.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did steam factories change daily work for rural weaving families?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 6.7px;">
+        <div class="block-section" style="margin-bottom: 5.7px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 2</span>
             <span class="block-title">The Tyranny of the Factory Clock &amp; Draconian Fines</span>
             <span class="block-date">1800–1830</span>
           </div>
-          <div class="spread-stage-q">“How did strict clocks, fines, and cotton dust harm textile mill hands?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.85pt; line-height: 1.46; margin-bottom: 4.5px;">At five in the morning, the mill bell rang across dark terraced streets, and woe betide anyone whose boots crossed the threshold two minutes late. Every operative’s day was ruled by the factory clock across gruelling fourteen-hour shifts in rooms heated past eighty degrees Fahrenheit so damp cotton threads would not snap.</p>
-<p class="prose-p" style="font-size: 10.85pt; line-height: 1.46; margin-bottom: 0px;">Overlookers guarded the profits with pence-deduction lateness fines for whistling, sitting down, or cracking open a window. Trapped behind locked workroom doors in clouds of choking cotton lint, thousands developed chronic coughing and fatal lung disease known as byssinosis.</p>
+            <p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 4.2px;">At five each morning, the mill bell rang across dark streets to summon tired textile operatives. Every worker’s day was ruled by the factory clock across rigid fourteen-hour shifts. Spinning rooms were heated past eighty degrees Fahrenheit so damp cotton threads would not snap on the frames.</p>
+<p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 0px;">Strict supervisors called overlookers guarded profits with harsh lateness fines, deducting pence from wages for talking, sitting down, or opening a window. Behind locked workroom doors, workers inhaled thick clouds of choking dust all day. Thousands suffered chronic bronchitis and a deadly cotton-dust lung illness called byssinosis.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did strict clocks, fines, and cotton dust harm textile mill hands?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 6.7px;">
+        <div class="block-section" style="margin-bottom: 5.7px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 3</span>
             <span class="block-title">Pauper Apprentices &amp; Northern Textile Exploitation</span>
             <span class="block-date">1810–1832</span>
           </div>
-          <div class="spread-stage-q">“Why were orphan apprentices put in such danger inside northern mills?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.85pt; line-height: 1.46; margin-bottom: 4.5px;">Whenever northern mill masters ran short of cheap nimble fingers, carts rolled northward packed with terrified parish orphans who had nobody left to complain on their behalf. Poor Law guardians cleared their ratepayers’ bills by sending destitute children from southern workhouses into indentured textile apprenticeships.</p>
-<p class="prose-p" style="font-size: 10.85pt; line-height: 1.46; margin-bottom: 0px;">Put to work as scavengers from age six, tiny children dropped to their hands and knees beneath clattering spinning mules to sweep loose cotton before the heavy carriage slammed back. A single blink beside unguarded gears meant crushed fingers and hair scalpings.</p>
+            <p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 4.2px;">Northern mill owners eager for cheap labour turned to parish poorhouses across southern England. Under the Poor Law, parish officials cut local tax bills by sending destitute orphans from southern workhouses into indentured northern mill apprenticeships. Bound by legal contracts without pay, these lonely children had nobody left to protect them.</p>
+<p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 0px;">Put to work from age six as piecers and scavengers, tiny children crawled beneath moving spinning mules at full speed. They swept loose cotton scraps before the heavy wheeled carriage slammed back into place. One exhausted slip beside unguarded iron gears caused crushed fingers and hair scalpings.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why were orphan apprentices put in such danger inside northern mills?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 6.7px;">
+        <div class="block-section" style="margin-bottom: 5.7px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 4</span>
             <span class="block-title">The Sadler Committee &amp; Matthew Crabtree’s Testimony</span>
             <span class="block-date">1832</span>
           </div>
-          <div class="spread-stage-q">“What abuses did Matthew Crabtree describe to Parliament in 1832?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.85pt; line-height: 1.46; margin-bottom: 4.5px;">When twenty-two-year-old Matthew Crabtree limped into a Westminster committee room in 1832, MPs heard what Britain’s cheap cotton actually cost a child’s bones. Questioned by Tory reformer Michael Sadler, Crabtree recalled stumbling two miles to a Yorkshire mill at age eight to work sixteen-hour shifts.</p>
-<p class="prose-p" style="font-size: 10.85pt; line-height: 1.46; margin-bottom: 0px;">Whenever exhausted children nodded off toward evening, overlookers woke them with heavy leather strap beatings across their shoulders. Years of standing in steaming rooms left youngsters with permanent spinal stunting and bowed legs before they even reached adulthood.</p>
+            <p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 4.2px;">In 1832, Tory MP Michael Sadler chaired a parliamentary committee investigating child labour inside Britain’s textile mills. Twenty-two-year-old former mill operative Matthew Crabtree limped into Westminster to tell MPs what cheap cotton cost a child’s bones. Crabtree recalled walking two miles to a Yorkshire mill at age eight for sixteen-hour days.</p>
+<p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 0px;">Whenever tired children nodded off toward evening, overlookers gave them heavy beatings across the shoulders with a leather strap to keep pace. Exhausted youngsters often fell asleep with supper unchewed in their mouths. Years of standing crookedly at tall frames caused permanent spinal stunting and bowed legs before adulthood.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> What abuses did Matthew Crabtree describe to Parliament in 1832?</div>
         </div>
 
         <div class="block-section" style="margin-bottom: 0px;">
@@ -1446,11 +1461,12 @@
             <span class="block-title">Lord Shaftesbury &amp; The 1833 Factory Act</span>
             <span class="block-date">1833</span>
           </div>
-          <div class="spread-stage-q">“How did the 1833 Factory Act begin protecting young mill children?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.85pt; line-height: 1.46; margin-bottom: 4.5px;">Even MPs fond of preaching that Parliament should never meddle in private business struggled to defend strapping sleepy eight-year-olds. Armed with Sadler’s evidence, humanitarian nobleman Lord Ashley, Earl of Shaftesbury, steered the landmark 1833 Factory Act through Westminster.</p>
-<p class="prose-p" style="font-size: 10.85pt; line-height: 1.46; margin-bottom: 0px;">The new law banned children under nine from textile mills, capped nine-to-thirteen-year-olds at eight-hour workday limits, and ordered two hours of daily schooling. Best of all—at least on paper—Parliament appointed four statutory factory inspectors to police four thousand British mills, planting the seed of modern workplace law.</p>
+            <p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 4.2px;">Sadler’s shocking testimony shamed MPs who usually argued that Parliament should never meddle in private business. Humanitarian nobleman Lord Ashley, Earl of Shaftesbury, led the Westminster campaign and steered the landmark 1833 Factory Act into law. For the first time, Parliament banned children under nine from working in textile mills.</p>
+<p class="prose-p" style="font-size: 10.4pt; line-height: 1.42; margin-bottom: 0px;">Children aged nine to thirteen gained eight-hour workday limits alongside two hours of mandatory daily schooling. Crucially, Westminster appointed four statutory factory inspectors with legal power to enter and police British mills. Four inspectors could scarcely watch four thousand factories, yet the law broke the mill owners’ unchecked rule.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did the 1833 Factory Act begin protecting young mill children?</div>
         </div>
       </div>
     </div>
@@ -1478,27 +1494,27 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · 1800–1830</div>
+          <div class="flow-kicker">1800–1830</div>
           <div class="flow-lbl">Slum Explosion: Back-to-Back Courts &amp; Cellars</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · 1830–1840</div>
+          <div class="flow-kicker">1830–1840</div>
           <div class="flow-lbl">Cesspools, Privies &amp; Contaminated Pumps</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · 1831–1848</div>
+          <div class="flow-kicker">1831–1848</div>
           <div class="flow-lbl">Blue Terror: Cholera &amp; The Collapse of Laissez-Faire</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · 1842</div>
+          <div class="flow-kicker">1842</div>
           <div class="flow-lbl">Edwin Chadwick &amp; The 1842 Sanitary Report</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · 1858–1865</div>
+          <div class="flow-kicker">1858–1865</div>
           <div class="flow-lbl">Great Stink &amp; Bazalgette’s Sewer Triumph</div>
         </div>
       </div>
@@ -1513,56 +1529,60 @@
     <div class="prose-wrap">
       <div class="prose-columns">
         
-        <div class="block-section" style="margin-bottom: 6.9px;">
+        <div class="block-section" style="margin-bottom: 5.4px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 1</span>
             <span class="block-title">The Slum Explosion: Back-to-Back Courts &amp; Cellars</span>
             <span class="block-date">1800–1830</span>
           </div>
-          <div class="spread-stage-q">“How did fast factory migration create damp back-to-back slums?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.95pt; line-height: 1.46; margin-bottom: 4.7px;">Nobody planned early industrial cities; landlords simply wedged brick boxes into every spare yard of mud within walking distance of the mill gates. Between 1800 and 1850, rural migrants poured into Manchester, Leeds, and Sheffield faster than roads, drains, or water pipes could ever be laid.</p>
-<p class="prose-p" style="font-size: 10.95pt; line-height: 1.46; margin-bottom: 0px;">Speculative builders threw up cheap back-to-back dwellings down sunless courts, built with windowless shared party walls on three sides so fresh air could never blow through. Down below street level, the poorest families slept on straw in flooded earthen cellars oozing with filthy damp.</p>
+            <p class="prose-p" style="font-size: 10.25pt; line-height: 1.41; margin-bottom: 3.9px;">Between 1800 and 1850, rural migrants seeking factory wages poured into booming northern towns like Manchester, Leeds, and Sheffield. Newcomers arrived far faster than town councils could lay paved roads, drains, or clean water pipes. Private landlords simply crammed cheap brick terraces into every spare yard near the mill gates.</p>
+<p class="prose-p" style="font-size: 10.25pt; line-height: 1.41; margin-bottom: 0px;">Unregulated builders threw up cramped back-to-back dwellings down narrow, sunless courts for quick rent. Built with windowless shared party walls on three brick sides, these houses blocked fresh air and daylight. Below street level, the poorest families rented flooded earthen cellars where raw sewage seeped through porous bricks.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did fast factory migration create damp back-to-back slums?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 6.9px;">
+        <div class="block-section" style="margin-bottom: 5.4px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 2</span>
             <span class="block-title">Cesspools, Privies &amp; Contaminated Pumps</span>
             <span class="block-date">1830–1840</span>
           </div>
-          <div class="spread-stage-q">“How did overflowing privies poison drinking wells in factory towns?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.95pt; line-height: 1.46; margin-bottom: 4.7px;">In crowded Manchester and Leeds slum courts on washday, thirty families routinely queued outside one wooden privy built over an unlined pit. Dozens of neighbours shared a single outdoor earth closet that spilled raw sewage across communal alleyways and public courtyards where barefoot toddlers played.</p>
-<p class="prose-p" style="font-size: 10.95pt; line-height: 1.46; margin-bottom: 0px;">Because nightsoil collectors charged money to cart waste away, landlords let human filth pile into towering nightsoil dunghills beside front doors until farmers bought it as manure. Every downpour washed that poison downward, seeping into groundwater wells that fed the neighbourhood drinking pump.</p>
+            <p class="prose-p" style="font-size: 10.25pt; line-height: 1.41; margin-bottom: 3.9px;">In crowded slum courts, dozens of households queued to share one wooden privy built over an unlined pit. That single overflowing outdoor earth closet spilled raw sewage across communal alleyways and public courtyards where barefoot children played. No underground sewer drains carried the waste away.</p>
+<p class="prose-p" style="font-size: 10.25pt; line-height: 1.41; margin-bottom: 0px;">Waste carters charged money to empty pits, so stingy landlords let human filth pile into rotting nightsoil dunghills beside cottage doorways for months. Every heavy rainstorm washed that waste downward through loose soil, seeping into groundwater wells below. Families unknowingly pumped contaminated water straight into their drinking jugs.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did overflowing privies poison drinking wells in factory towns?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 6.9px;">
+        <div class="block-section" style="margin-bottom: 5.4px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 3</span>
             <span class="block-title">The Blue Terror: Cholera &amp; The Collapse of Laissez-Faire</span>
             <span class="block-date">1831–1848</span>
           </div>
-          <div class="spread-stage-q">“Why did the 1831 cholera epidemic frighten rich districts into action?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.95pt; line-height: 1.46; margin-bottom: 4.7px;">In October 1831, a ship docked at Sunderland carrying a passenger no town council could fine or arrest: Asiatic cholera. Spread invisibly through sewage-tainted water pumps while baffled doctors blamed bad smells called miasma, the bacterium wrenched water from the body with terrifying speed.</p>
-<p class="prose-p" style="font-size: 10.95pt; line-height: 1.46; margin-bottom: 0px;">Healthy parents woke at breakfast with violent cramps and died in blue-skinned twelve-hour collapse before supper. Because the infection struck affluent districts as well as slums, frightened ratepayers rapidly lost faith in laissez-faire neglect and begged government to clean the streets.</p>
+            <p class="prose-p" style="font-size: 10.25pt; line-height: 1.41; margin-bottom: 3.9px;">In October 1831, a ship docking at Sunderland harbour brought a deadly waterborne bacterial disease to Britain: Asiatic cholera. Baffled doctors blamed foul air called miasma while bacteria spread invisibly through contaminated water pumps. Violent vomiting and dehydration drained victims so fast that healthy adults turned blue-skinned and suffered fatal collapse within twelve hours.</p>
+<p class="prose-p" style="font-size: 10.25pt; line-height: 1.41; margin-bottom: 0px;">Previously, rich ratepayers had trusted laissez-faire—the hands-off doctrine that government should not tax citizens to clean poor slums. Yet cholera crossed class lines, as the infection struck affluent districts as well as slums. Terrified wealthy elites finally recognised that slum squalor threatened rich suburbs too, and demanded government sanitary reform.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did the 1831 cholera epidemic frighten rich districts into action?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 6.9px;">
+        <div class="block-section" style="margin-bottom: 5.4px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 4</span>
             <span class="block-title">Edwin Chadwick &amp; The 1842 Sanitary Report</span>
             <span class="block-date">1842</span>
           </div>
-          <div class="spread-stage-q">“What did Edwin Chadwick’s 1842 Report prove about Manchester life spans?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.95pt; line-height: 1.46; margin-bottom: 4.7px;">Civil servant Edwin Chadwick possessed very little bedside charm, yet he wielded rows of cold arithmetic like a battering ram. In his bestselling 1842 Sanitary Report, Chadwick mapped graves street by street to prove that epidemic disease came from uncollected filth rather than personal laziness.</p>
-<p class="prose-p" style="font-size: 10.95pt; line-height: 1.46; margin-bottom: 0px;">His tables revealed a shocking nineteen-year Manchester average life expectancy for labourers, compared with thirty-eight years in rural Rutland. Shrewdly appealing to stingy taxpayers’ wallets, Chadwick proved that clean municipal water would save national wealth and prevent poverty by keeping breadwinners alive.</p>
+            <p class="prose-p" style="font-size: 10.25pt; line-height: 1.41; margin-bottom: 3.9px;">Tireless London civil servant Edwin Chadwick used pioneering statistical data to prove that uncollected street filth caused epidemic disease. In his landmark 1842 Sanitary Report on the labouring population, Chadwick mapped graves street by street across industrial towns. He proved sickness came from open waste rather than personal laziness.</p>
+<p class="prose-p" style="font-size: 10.25pt; line-height: 1.41; margin-bottom: 0px;">His lifespan figures revealed that working-class average life expectancy in Manchester stood at nineteen years, compared with thirty-eight years in rural Rutland. Appealing shrewdly to ratepayers’ wallets, Chadwick calculated the heavy cost of epidemics on Poor Law taxes. Investing in covered sewers and clean municipal water would save national wealth and prevent poverty.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> What did Edwin Chadwick’s 1842 Report prove about Manchester life spans?</div>
         </div>
 
         <div class="block-section" style="margin-bottom: 0px;">
@@ -1571,11 +1591,12 @@
             <span class="block-title">The Great Stink &amp; Bazalgette’s Sewer Triumph</span>
             <span class="block-date">1858–1865</span>
           </div>
-          <div class="spread-stage-q">“How did the 1858 Great Stink push MPs to back Bazalgette’s sewers?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.95pt; line-height: 1.46; margin-bottom: 4.7px;">Reports and statistics failed to hurry MPs half so briskly as having their own noses assaulted in July 1858. A ferocious summer heatwave baked London’s sewage-choked river into the "Great Stink", sending such nauseating fumes through Westminster Palace that clerks soaked Commons chloride curtains in disinfectant just to breathe.</p>
-<p class="prose-p" style="font-size: 10.95pt; line-height: 1.46; margin-bottom: 0px;">Miraculously, politicians who had argued over money for ten years passed a sewer bill in eighteen days. Chief engineer Joseph Bazalgette constructed eighty-two miles of giant brick interceptor tunnels beneath London, sweeping waste downstream and banishing cholera from the capital.</p>
+            <p class="prose-p" style="font-size: 10.25pt; line-height: 1.41; margin-bottom: 3.9px;">Reports alone failed to hurry Westminster until a July 1858 heatwave fermented untreated raw sewage in the River Thames. Baking filth created the "Great Stink", filling riverside Westminster Palace with suffocating fumes. Clerks soaked Commons curtains in disinfectant chloride of lime, yet MPs still fled the chamber clutching their handkerchiefs.</p>
+<p class="prose-p" style="font-size: 10.25pt; line-height: 1.41; margin-bottom: 0px;">Terrified politicians who had argued over money for ten years voted a £3 million grant within eighteen days. London’s chief civil engineer Joseph Bazalgette constructed eighty-two miles of brick-lined interceptor tunnels alongside 1,100 miles of street sewers. Carrying waste far downstream, Bazalgette’s underground tunnels banished epidemic cholera from London.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did the 1858 Great Stink push MPs to back Bazalgette’s sewers?</div>
         </div>
       </div>
     </div>
@@ -1603,27 +1624,27 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · 1811–1816</div>
+          <div class="flow-kicker">1811–1816</div>
           <div class="flow-lbl">Sledgehammer of General Ludd</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · Aug 1819</div>
+          <div class="flow-kicker">Aug 1819</div>
           <div class="flow-lbl">Peterloo Massacre: Sabres at St Peter’s Field</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · Nov 1830</div>
+          <div class="flow-kicker">Nov 1830</div>
           <div class="flow-lbl">Captain Swing &amp; The Hampshire Harvest Riots</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · Dec 1830</div>
+          <div class="flow-kicker">Dec 1830</div>
           <div class="flow-lbl">Winchester Special Assizes &amp; State Vengeance</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · 1834</div>
+          <div class="flow-kicker">1834</div>
           <div class="flow-lbl">Tolpuddle Martyrs &amp; The Right to Combine</div>
         </div>
       </div>
@@ -1638,56 +1659,60 @@
     <div class="prose-wrap">
       <div class="prose-columns">
         
-        <div class="block-section" style="margin-bottom: 6.4px;">
+        <div class="block-section" style="margin-bottom: 5.3px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 1</span>
             <span class="block-title">The Sledgehammer of General Ludd</span>
             <span class="block-date">1811–1816</span>
           </div>
-          <div class="spread-stage-q">“Why did northern weavers smash steam looms under "General Ned Ludd"?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.7pt; line-height: 1.45; margin-bottom: 4.3px;">At midnight in Nottinghamshire and Yorkshire between 1811 and 1816, blackened faces gathered on moonlit moors carrying a giant iron hammer nicknamed "Enoch". Skilled weavers and croppers watched mechanised frames slash wages to starvation levels and struck back in the name of mythical commander General Ned Ludd.</p>
-<p class="prose-p" style="font-size: 10.7pt; line-height: 1.45; margin-bottom: 0px;">Raiders targeted only masters who undercut fair pay, shattering wide frames with disciplined sledgehammer blows before vanishing into the dark. Panicked ministers passed the 1812 Frame-Breaking Act making machine-smashing a hanging crime and marched twelve thousand soldiers north—more British troops than Wellington commanded in Spain.</p>
+            <p class="prose-p" style="font-size: 10.2pt; line-height: 1.41; margin-bottom: 3.8px;">Between 1811 and 1816, new powerlooms triggered steep wage cuts from twenty-five to five shillings weekly for weavers in Nottinghamshire and Yorkshire. Banned from forming legal trade unions, desperate craftsmen organised secret night bands called Luddites. They sent warning letters signed by a mythical commander, General Ned Ludd.</p>
+<p class="prose-p" style="font-size: 10.2pt; line-height: 1.41; margin-bottom: 0px;">Wielding a heavy iron sledgehammer in midnight raids, masked Luddites smashed only the mechanised frames of masters who undercut fair pay. Panicked ministers passed the capital 1812 Frame-Breaking Act, making machine-breaking a hanging offence. Westminster deployed twelve thousand soldiers across northern towns—more troops than Wellington commanded in Spain.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did northern weavers smash steam looms under "General Ned Ludd"?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 6.4px;">
+        <div class="block-section" style="margin-bottom: 5.3px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 2</span>
             <span class="block-title">The Peterloo Massacre: Sabres at St Peter’s Field</span>
             <span class="block-date">August 1819</span>
           </div>
-          <div class="spread-stage-q">“What happened when 60,000 peaceful protesters met in Manchester in 1819?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.7pt; line-height: 1.45; margin-bottom: 4.3px;">Seven years later, northern reformers set out to prove they were respectable citizens rather than midnight rioters by polishing their shoes and bringing their children. On 16 August 1819, sixty thousand peaceful men, women, and weavers in Sunday best filled St Peter’s Field in Manchester to hear Henry Hunt demand the vote.</p>
-<p class="prose-p" style="font-size: 10.7pt; line-height: 1.45; margin-bottom: 0px;">Local magistrates panicked at the sheer size of the disciplined crowd and ordered the amateur mounted Manchester Yeomanry in with drawn sabres, killing eighteen people and slashing hundreds. Instead of apologising after "Peterloo", ministers passed the Tory Six Acts gagging reform meetings and cheap newspapers.</p>
+            <p class="prose-p" style="font-size: 10.2pt; line-height: 1.41; margin-bottom: 3.8px;">By 1819, northern reformers sought parliamentary votes peacefully in broad daylight rather than raiding mills by night. On 16 August 1819, sixty thousand unarmed men, women, and children in Sunday best gathered on St Peter’s Field in Manchester. They rallied peacefully for votes and cheaper bread under radical speaker Henry Hunt.</p>
+<p class="prose-p" style="font-size: 10.2pt; line-height: 1.41; margin-bottom: 0px;">Panicked local magistrates ordered the Manchester Yeomanry—amateur mounted volunteer cavalry—to ride in and arrest Hunt. Troopers charged with drawn sabres, killing eighteen people and injuring over six hundred in the "Peterloo" Massacre. Defending the magistrates, ministers passed the repressive Tory Six Acts banning mass rallies and taxing radical papers.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> What happened when 60,000 peaceful protesters met in Manchester in 1819?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 6.4px;">
+        <div class="block-section" style="margin-bottom: 5.3px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 3</span>
             <span class="block-title">Captain Swing &amp; The Hampshire Harvest Riots</span>
             <span class="block-date">November 1830</span>
           </div>
-          <div class="spread-stage-q">“Why did "Captain Swing" farmworkers burn hayricks and smash machines?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.7pt; line-height: 1.45; margin-bottom: 4.3px;">By the freezing autumn of 1830, hunger spread south from smoky mill towns into the quiet chalk valleys of Hampshire and Wiltshire. Hand-flail threshing had always kept farm families fed through winter, until landowners bought horse-powered threshing machines that threw labourers onto parish relief.</p>
-<p class="prose-p" style="font-size: 10.7pt; line-height: 1.45; margin-bottom: 0px;">Warning notes signed by the mysterious Captain Swing appeared on manor gates before crowds marched from village to village smashing threshing machines. Night skies glowed orange with nocturnal hayrick arson as desperate labourers demanded a living wage of two shillings a day to buy bread.</p>
+            <p class="prose-p" style="font-size: 10.2pt; line-height: 1.41; margin-bottom: 3.8px;">In the starvation winter and autumn of 1830, hunger spread south into the farming villages of Hampshire, Berkshire, and Wiltshire. Hand-flail threshing had long kept farmworkers paid through winter, until landowners bought mechanical threshing machines. Thrown onto meagre parish relief by wage cuts, rural families faced destitution.</p>
+<p class="prose-p" style="font-size: 10.2pt; line-height: 1.41; margin-bottom: 0px;">Warning letters signed under the name Captain Swing appeared on landlords’ gates across southern England. By night, disguised farmhands used sledgehammers to smash threshing machines and set nocturnal arson fires to landlords’ hayricks across manor estates. Rather than plotting revolution, impoverished labourers demanded a living wage of two shillings a day.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did "Captain Swing" farmworkers burn hayricks and smash machines?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 6.4px;">
+        <div class="block-section" style="margin-bottom: 5.3px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 4</span>
             <span class="block-title">The Winchester Special Assizes &amp; State Vengeance</span>
             <span class="block-date">December 1830</span>
           </div>
-          <div class="spread-stage-q">“How harshly did the 1830 Winchester trials punish Hampshire rioters?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.7pt; line-height: 1.45; margin-bottom: 4.3px;">Not a single landlord or magistrate had been killed during the entire Swing uprising, yet Westminster answered broken farm machinery with the gallows. In December 1830, scarlet-robed Special Assize judges filled Winchester Great Hall to try three hundred Hampshire agricultural workers for riot and machine-breaking.</p>
-<p class="prose-p" style="font-size: 10.7pt; line-height: 1.45; margin-bottom: 0px;">Nineteen-year-old Micheldever ploughboy Henry Cook was publicly hanged at Winchester simply for knocking a magistrate’s hat off with a blow during an argument. Across southern England, over four hundred convicted farm hands were chained below decks for penal transportation to Australia, silencing village protest through judicial terror.</p>
+            <p class="prose-p" style="font-size: 10.2pt; line-height: 1.41; margin-bottom: 3.8px;">Not one landlord or magistrate died during the Swing riots, yet Westminster answered smashed farm machinery with the gallows. In December 1830, Special Assize judges sat inside Winchester Great Hall to try three hundred Hampshire agricultural workers. Scarlet-robed judges turned the ancient courtroom into a stage for state retribution.</p>
+<p class="prose-p" style="font-size: 10.2pt; line-height: 1.41; margin-bottom: 0px;">Nineteen-year-old Micheldever ploughboy Henry Cook was publicly hanged at Winchester for striking magistrate Bingham Baring during an argument. Across southern England, courts sentenced over four hundred convicted farm hands to Australian penal transportation in chains. Families wept at Portsmouth quaysides while courtroom terror silenced rural protest across southern counties.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How harshly did the 1830 Winchester trials punish Hampshire rioters?</div>
         </div>
 
         <div class="block-section" style="margin-bottom: 0px;">
@@ -1696,11 +1721,12 @@
             <span class="block-title">The Tolpuddle Martyrs &amp; The Right to Combine</span>
             <span class="block-date">1834</span>
           </div>
-          <div class="spread-stage-q">“Why did sentencing six Tolpuddle union men spark giant London marches?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.7pt; line-height: 1.45; margin-bottom: 4.3px;">Four years after Swing, six peaceful Methodist farmhands in Tolpuddle, Dorset, tried obeying the law instead—forming a friendly society union when wages dropped to seven shillings a week. Led by lay preacher George Loveless, they asked for one extra shilling without smashing a single barn or machine.</p>
-<p class="prose-p" style="font-size: 10.7pt; line-height: 1.45; margin-bottom: 0px;">Dorset squires dug up a dusty 1797 naval mutiny secret oaths law to sentence all six men to seven years’ penal exile in Australia. Outraged Britons answered with giant petitions and a hundred-thousand-strong London march, shaming the Crown into granting full pardons in 1836.</p>
+            <p class="prose-p" style="font-size: 10.2pt; line-height: 1.41; margin-bottom: 3.8px;">Four years later in 1834, six peaceful farmworkers in Tolpuddle, Dorset, tried lawful mutual aid when wages fell to seven shillings a week. Led by Methodist preacher George Loveless, they formed a friendly society union to resist further cuts. Nobody smashed a barn or threatened a single landowner.</p>
+<p class="prose-p" style="font-size: 10.2pt; line-height: 1.41; margin-bottom: 0px;">Alarmed magistrates dug up an obscure 1797 naval secret oaths law to condemn all six men to seven years’ penal exile in Australia. National outrage sparked massive London protest marches by over one hundred thousand trade unionists carrying an 800,000-signature petition. Forced to relent in 1836, the Crown granted the Tolpuddle Martyrs full royal pardons.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did sentencing six Tolpuddle union men spark giant London marches?</div>
         </div>
       </div>
     </div>
@@ -1728,28 +1754,28 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · 1800–1830</div>
+          <div class="flow-kicker">1800–1830</div>
           <div class="flow-lbl">Rotten Oligarchy: Old Sarum &amp; The Unrepresented Cities</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · 1831–1832</div>
+          <div class="flow-kicker">1831–1832</div>
           <div class="flow-lbl">Bristol in Flames &amp; The Days of May</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · 1832</div>
+          <div class="flow-kicker">1832</div>
           <div class="flow-lbl">1832 Great Reform Act: Triumph or "Great Betrayal"?</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · 1838–1848</div>
+          <div class="flow-kicker">1838–1848</div>
           <div class="flow-lbl">People’s Charter: Six Points for Working-Class Power</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · 1872</div>
-          <div class="flow-lbl">Secret Ballot Act: The Death of Landlord Coercion</div>
+          <div class="flow-kicker">1872</div>
+          <div class="flow-lbl">Secret Ballot Act: The End of Landlord Intimidation</div>
         </div>
       </div>
 
@@ -1763,69 +1789,74 @@
     <div class="prose-wrap">
       <div class="prose-columns">
         
-        <div class="block-section" style="margin-bottom: 6.5px;">
+        <div class="block-section" style="margin-bottom: 5.1px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 1</span>
             <span class="block-title">The Rotten Oligarchy: Old Sarum &amp; The Unrepresented Cities</span>
             <span class="block-date">1800–1830</span>
           </div>
-          <div class="spread-stage-q">“Why was Britain’s 1830 voting system unfair to big industrial cities?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.75pt; line-height: 1.45; margin-bottom: 4.4px;">On a windswept Wiltshire hilltop stood Old Sarum: zero houses, a handful of grazing sheep, and two seats in the House of Commons. Across Britain in 1830, under five percent of adults could vote, allowing landed aristocrats to treat Old Sarum and Newtown on the Isle of Wight as private pocket and rotten boroughs returning two MPs apiece.</p>
-<p class="prose-p" style="font-size: 10.75pt; line-height: 1.45; margin-bottom: 0px;">Meanwhile, roaring industrial giants like Manchester, Birmingham, and Leeds possessed not a single MP between them. Sheep pastures enjoyed louder representation at Westminster than a million northern factory workers and mill owners combined.</p>
+            <p class="prose-p" style="font-size: 10.1pt; line-height: 1.4; margin-bottom: 3.7px;">Across Britain in 1830, elections followed an outdated medieval map, leaving under five percent of adults able to vote. Wealthy landed aristocrats monopolised Westminster through deserted medieval mounds called rotten boroughs that still returned two MPs each. Empty Old Sarum in Wiltshire and Newtown on the Isle of Wight sent two MPs apiece with virtually zero voters.</p>
+<p class="prose-p" style="font-size: 10.1pt; line-height: 1.4; margin-bottom: 0px;">Meanwhile, booming industrial giants Manchester, Birmingham, and Leeds had zero MPs in the House of Commons. Millions of urban residents—both mill owners and manual workers—were denied parliamentary representation. Quiet sheep pastures carried louder political weight at Westminster than Britain’s greatest manufacturing cities.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why was Britain’s 1830 voting system unfair to big industrial cities?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 6.5px;">
+        <div class="block-section" style="margin-bottom: 5.1px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 2</span>
             <span class="block-title">Bristol in Flames &amp; The Days of May</span>
             <span class="block-date">1831–1832</span>
           </div>
-          <div class="spread-stage-q">“How did the Bristol riots and 1832 bank run force the Lords to yield?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.75pt; line-height: 1.45; margin-bottom: 4.4px;">When Prime Minister Earl Grey tried to tidy up this medieval map in October 1831, the unelected Tory House of Lords airily voted his Reform Bill down. Within days, furious crowds in Bristol burned down the Bishop’s Palace, Mansion House, and city jail across three nights of rioting.</p>
-<p class="prose-p" style="font-size: 10.75pt; line-height: 1.45; margin-bottom: 0px;">When Tory peers stalled again in May 1832, radical placards urged savers to "Stop the Duke, go for gold" by emptying Bank of England vaults. Faced with a crippling bank run gold panic and King William IV’s threat to create Whig peers, the Lords backed down.</p>
+            <p class="prose-p" style="font-size: 10.1pt; line-height: 1.4; margin-bottom: 3.7px;">In October 1831, Whig Prime Minister Earl Grey introduced a Reform Bill, but the unelected Tory House of Lords rejected it. Nationwide fury erupted in the Bristol Reform riots and fires, where crowds burned the Bishop’s Palace and Queen Square while freeing imprisoned radicals. Aristocratic estates braced for open revolution.</p>
+<p class="prose-p" style="font-size: 10.1pt; line-height: 1.4; margin-bottom: 0px;">When the Duke of Wellington blocked reform again in the May 1832 "Days of May" crisis, Francis Place targeted the banks. Placards reading "Stop the Duke, go for gold" urged savers to drain Bank of England vaults. Faced with a panic bank run for gold and King William IV’s threat to create pro-reform peers, the Tory House of Lords surrendered.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did the Bristol riots and 1832 bank run force the Lords to yield?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 6.5px;">
+        <div class="block-section" style="margin-bottom: 5.1px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 3</span>
             <span class="block-title">The 1832 Great Reform Act: Triumph or "Great Betrayal"?</span>
             <span class="block-date">1832</span>
           </div>
-          <div class="spread-stage-q">“Why did working-class labourers feel betrayed by the 1832 Reform Act?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.75pt; line-height: 1.45; margin-bottom: 4.4px;">Crowds rang church bells for the 1832 Great Reform Act until working men read the fine print and realised they had marched for their bosses’ votes. Parliament swept away fifty-six corrupt rotten boroughs and handed shiny new Commons seats to industrial cities led by Manchester, Birmingham, and Leeds.</p>
-<p class="prose-p" style="font-size: 10.75pt; line-height: 1.45; margin-bottom: 0px;">Yet the borough vote was locked behind a strict ten-pound property qualification that welcomed prosperous middle-class factory masters inside the constitution while shutting labourers out. Radicals bitterly dubbed this deliberate working-class exclusion the "Great Betrayal", since the men who built the mills still could not vote.</p>
+            <p class="prose-p" style="font-size: 10.1pt; line-height: 1.4; margin-bottom: 3.7px;">Crowds rang church bells for the 1832 Great Reform Act until manual workers read its strict voting rules. Parliament abolished fifty-six corrupt rotten boroughs and granted long-overdue MPs to industrial cities including Manchester, Birmingham, and Leeds. Britain’s medieval parliamentary map had finally shifted toward the industrial north.</p>
+<p class="prose-p" style="font-size: 10.1pt; line-height: 1.4; margin-bottom: 0px;">Yet borough voting stayed locked behind a strict ten-pound property qualification—a householder property rule barring low-paid workers. Middle-class factory masters gained the vote, while manual labourers suffered deliberate working-class exclusion. Radicals bitterly denounced this broken class alliance as the "Great Betrayal", since the men who built the mills still could not vote.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did working-class labourers feel betrayed by the 1832 Reform Act?</div>
         </div>
 
-        <div class="block-section" style="margin-bottom: 6.5px;">
+        <div class="block-section" style="margin-bottom: 5.1px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 4</span>
             <span class="block-title">The People’s Charter: Six Points for Working-Class Power</span>
             <span class="block-date">1838–1848</span>
           </div>
-          <div class="spread-stage-q">“What six democratic changes did the 1838 People’s Charter demand?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.75pt; line-height: 1.45; margin-bottom: 4.4px;">London cabinetmaker William Lovett decided working people needed their own democratic bill, publishing the People’s Charter in May 1838. Millions rallied behind its six radical democratic demands: votes for every adult man, secret ballots, annual parliaments, equal electoral districts, salaries for MPs, and ending property rules so ordinary working men could stand for election.</p>
-<p class="prose-p" style="font-size: 10.75pt; line-height: 1.45; margin-bottom: 0px;">Between 1839 and 1848, Chartists rolled three mammoth rejected petitions into Westminster on giant wooden frames—only for MPs to laugh out forged signatures like "Queen Victoria" and "Pug Nose". Even in defeat, Chartism schooled a generation in mass democracy.</p>
+            <p class="prose-p" style="font-size: 10.1pt; line-height: 1.4; margin-bottom: 3.7px;">Outraged by exclusion, London cabinetmaker William Lovett drafted the People’s Charter in May 1838 to win working-class democracy. Millions backed its six radical democratic demands: universal male suffrage, the secret ballot, annual parliaments, and equal electoral districts. It also demanded salaries for MPs and the abolition of property requirements so ordinary working men could stand for election.</p>
+<p class="prose-p" style="font-size: 10.1pt; line-height: 1.4; margin-bottom: 0px;">Supporters known as Chartists gathered at huge torchlit rallies across northern moors and mill towns. In 1839, 1842, and 1848, Chartists carried three mammoth petitions bearing millions of signatures to Parliament, though MPs rejected every one. MPs dismissed all three rolls, yet Britain’s first mass working-class movement proved ordinary people could organise nationally.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> What six democratic changes did the 1838 People’s Charter demand?</div>
         </div>
 
         <div class="block-section" style="margin-bottom: 0px;">
           <div class="block-hdr">
             <span class="stage-pill">STAGE 5</span>
-            <span class="block-title">The Secret Ballot Act: The Death of Landlord Coercion</span>
+            <span class="block-title">The Secret Ballot Act: The End of Landlord Intimidation</span>
             <span class="block-date">1872</span>
           </div>
-          <div class="spread-stage-q">“How did the 1872 Ballot Act protect voters from bullying by landlords?”</div>
+          
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.75pt; line-height: 1.45; margin-bottom: 4.4px;">Winning the right to vote meant precious little so long as factory bosses and landlords stood watching every man cast his ballot. Until 1872, elections took place on noisy open wooden platforms called public hustings, where voters shouted their choice aloud before estate stewards holding rent books and tavern keepers pouring free beer.</p>
-<p class="prose-p" style="font-size: 10.75pt; line-height: 1.45; margin-bottom: 0px;">Prime Minister William Gladstone’s government finally ended the circus with the 1872 Ballot Act, introducing private booths and liquorice wax seals first tested at Pontefract. Shielded at last from landlord eviction and dismissal, working voters could mark a quiet cross with their own conscience.</p>
+            <p class="prose-p" style="font-size: 10.1pt; line-height: 1.4; margin-bottom: 3.7px;">Winning the vote meant little while bosses and landowners watched every worker declare his choice aloud. Until 1872, elections took place on open wooden platforms called public hustings. Voters had to shout their choice publicly before estate agents holding rent books and tavern keepers pouring free beer.</p>
+<p class="prose-p" style="font-size: 10.1pt; line-height: 1.4; margin-bottom: 0px;">Liberal Prime Minister William Gladstone’s government completed the abolition of public hustings through the 1872 Ballot Act. Tested first at the 1872 Pontefract by-election in Yorkshire, voters marked confidential paper ballots using private booths and liquorice wax seals. Guaranteed freedom from landlord eviction and dismissal, working voters could finally cast a quiet cross in secret.</p>
           </div>
+          <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did the 1872 Ballot Act protect voters from bullying by landlords?</div>
         </div>
       </div>
     </div>
@@ -1872,7 +1903,7 @@
             <span class="quiz-card-loc">Page 4 · Stages 1–5</span>
           </div>
           <ol class="quiz-ol" start="6" style="font-size: 9.85pt; line-height: 1.4;">
-            <li style="margin-bottom: 3.4px;">On what cottage equipment did rural weaving families produce cloth before centralized steam mills?</li><li style="margin-bottom: 3.4px;">What machines housed in centralized steam factories replaced rural cottage weaving?</li><li style="margin-bottom: 3.4px;">What customary workplace freedom did weavers lose when forced into centralized steam factories?</li><li style="margin-bottom: 3.4px;">To what relentless force were factory operatives forced to subordinate their bodies from sunrise to sunset?</li><li style="margin-bottom: 0px;">What strict timekeeping device governed fourteen-hour shifts inside Victorian textile mills?</li>
+            <li style="margin-bottom: 3.4px;">On what cottage equipment did rural weaving families produce cloth before centralised steam mills?</li><li style="margin-bottom: 3.4px;">What machines housed in centralised steam factories replaced rural cottage weaving?</li><li style="margin-bottom: 3.4px;">What customary workplace freedom did weavers lose when forced into centralised steam factories?</li><li style="margin-bottom: 3.4px;">To what relentless force were factory operatives forced to subordinate their bodies from sunrise to sunset?</li><li style="margin-bottom: 0px;">What strict timekeeping device governed fourteen-hour shifts inside Victorian textile mills?</li>
           </ol>
         </div>
 

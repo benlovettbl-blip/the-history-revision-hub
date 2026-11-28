@@ -73,6 +73,44 @@ const PAPER_BLUEPRINTS = {
       },
     ],
   },
+  american_west: {
+    code: '1HI0/P3',
+    paperTitle: 'Paper 2 (Booklet P): The American West, c1835–c1895',
+    duration: '55 Mins',
+    marks: '32 Marks (0 SPaG · 20% of GCSE)',
+    sittingAlert:
+      'Combined Sitting (1h 50m total): You sit Booklet B (British Depth, 55m) + Booklet P (American West, 55m) back-to-back. Stop strictly at 55 mins!',
+    pairedUnitId: 'eee',
+    pairedLabel: 'Flip to Elizabeth (Booklet B) ↗',
+    choiceAlert:
+      'Q3 Choice Rule: Pick ONLY 2 out of the 3 options on Question 3 — never answer all 3!',
+    slots: [
+      {
+        id: 'aw_q1',
+        qNum: 'Q1',
+        marksLabel: '8m (2 × 4m) · 12 mins',
+        stem: 'Explain two consequences of…',
+        formula: '2 separate 4m paragraphs: state consequence + specific Plains / frontier impact.',
+        families: ['consequence_4', 'consequence_8'],
+      },
+      {
+        id: 'aw_q2',
+        qNum: 'Q2',
+        marksLabel: '8m · 15 mins',
+        stem: 'Write a narrative account analysing…',
+        formula: '3 linked stages (Beginning → Catalyst → Outcome) using causal connectives + own knowledge.',
+        families: ['narrative'],
+      },
+      {
+        id: 'aw_q3',
+        qNum: 'Q3 (Pick 2 of 3)',
+        marksLabel: '16m (2 × 8m) · 28 mins',
+        stem: 'Explain two: the importance of X for Y…',
+        formula: 'Choose 2 of 3! Link every paragraph directly to the second half ("for Y").',
+        families: ['importance'],
+      },
+    ],
+  },
   gcse_cold_war: {
     code: '1HI0/P4',
     paperTitle: 'Paper 2 (Booklet P): Superpower Relations & the Cold War, 1941–91',

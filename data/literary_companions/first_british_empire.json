@@ -513,5 +513,211 @@
     "audio_file": "/audio/reading/first_british_empire/r4.mp3",
     "studio_audio": "/audio/reading/first_british_empire/r4.mp3",
     "studio_voice_label": "Studio Male Historian · Archival Reading"
+  },
+  {
+    "lesson_index": 5,
+    "lesson_id": "lesson_6",
+    "lesson_label": "Enquiry 6",
+    "short_tab_title": "6. Cowper’s Verse (1788)",
+    "literary_mode": "verbatim_literature",
+    "provenance_tier": "verbatim_literature",
+    "source_type": "classic_verse",
+    "source_type_label": "Public-Domain Abolitionist Ballad (1788)",
+    "is_primary": true,
+    "is_adapted": false,
+    "book_title": "The Negro’s Complaint (1788)",
+    "author": "William Cowper (London Committee for Abolition Broadside, 1788)",
+    "provenance_note": "Verbatim stanzas from English poet William Cowper’s March 1788 ballad written at the request of John Newton and Thomas Clarkson’s Abolition Committee (Public Domain).",
+    "author_context": "In 1788, Thomas Clarkson’s Abolition Committee asked poet William Cowper (1731–1800) to write ballads ordinary Britons could sing to popular street tunes. Printed on thousands of folded sheets titled \"A Subject for Conversation at the Tea-Table\", Cowper’s verses directly challenged families stirring slave-grown sugar into their evening tea.",
+    "cover_image": "/images/ks3_fbe/fbe_l6_b2_gillray_sugar_boycott_1792.jpg",
+    "cover_caption": "James Gillray, \"Anti-Saccharrites\" (1792, British Museum 1851,0901.592) — British tea-tables debating the boycott of slave-grown West Indian sugar.",
+    "vocabVault": [
+      {
+        "term": "Fleece",
+        "pronunciation": "FLEES",
+        "def": "A sheep’s woollen coat; used here as a metaphor for outward skin covering."
+      },
+      {
+        "term": "Sinewy",
+        "pronunciation": "SIN-yoo-ee",
+        "def": "Strong and muscular from exhausting physical plantation labour."
+      },
+      {
+        "term": "Tornadoes",
+        "pronunciation": "tor-NAY-dohz",
+        "def": "Violent Caribbean hurricanes that flattened sugar cane fields and estates."
+      },
+      {
+        "term": "Humanity",
+        "pronunciation": "hyoo-MAN-ih-tee",
+        "def": "Compassion, moral conscience, and shared human dignity."
+      }
+    ],
+    "extract": "<div class=\"reading-stanza\">Forc’d from home and all its pleasures,<br>Afric’s coast I left forlorn;<br>To increase a stranger’s treasures,<br>O’er the raging billows borne.<br>Men from England bought and sold me,<br>Paid my price in paltry gold;<br>But, though slave they have enroll’d me,<br>Minds are never to be sold.</div>\n\n<div class=\"reading-stanza\">Still in thought as free as ever,<br>What are England’s rights, I ask,<br>Me from my delights to sever,<br>Me to torture, me to task?<br>Fleecy locks and black complexion<br>Cannot forfeit nature’s claim;<br>Skin may differ, but affection<br>Dwells in white and black the same.</div>\n\n<div class=\"reading-stanza\">Why did all-creating nature<br>Make the plant for which we toil?<br>Sighs must fan it, tears must water,<br>Sweat of ours must dress the soil.<br>Think, ye masters, iron-hearted,<br>Lolling at your jovial boards,<br>Think how many backs have smarted<br>For the sweets your cane affords!</div>\n\n<div class=\"reading-stanza\">Is there, as ye sometimes tell us,<br>Is there One who reigns on high?<br>Has He bid you buy and sell us,<br>Speaking from His throne, the sky?<br>Hark! He answers!—Wild tornadoes<br>Strewing yonder sea with wrecks,<br>Wasting towns, plantations, meadows,<br>Are the voice with which He speaks.</div>\n\n<div class=\"reading-stanza\">Deem our nation brutes no longer,<br>Till some reason ye shall find<br>Worthier of regard, and stronger,<br>Than the colour of our kind.<br>Slaves of gold, whose sordid dealings<br>Tarnish all your boasted pow’rs,<br>Prove that you have human feelings,<br>Ere you proudly question ours!</div>",
+    "parent_discussion": [
+      {
+        "question": "What does the speaker mean in stanza one by declaring: \"Minds are never to be sold\"?",
+        "answer": "Even when English merchants chained his body and wrote his name in a plantation ledger for gold, they could never buy or conquer his inner thoughts, intelligence, or desire for freedom."
+      },
+      {
+        "question": "How does stanza three connect a British family’s sweet cup of tea directly to Caribbean plantations?",
+        "answer": "Cowper reminds tea-drinkers at \"jovial boards\" that sugar cane is watered with enslaved people’s tears and sweat, and that human backs were whipped (\"smarted\") for every spoonful of sugar."
+      },
+      {
+        "question": "Why does the final stanza flip the accusation back onto slave-traders as \"Slaves of gold\"?",
+        "answer": "Slaveholders claimed Africans lacked finer human feelings, so Cowper turns that insult upside down—arguing that greedy merchants who torture human beings for profit must first prove they possess human feelings themselves."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "In stanza three, what does Cowper ask \"iron-hearted\" masters at their tables to remember about sugar cane?",
+        "options": [
+          "How many human backs were whipped amid tears and sweat to grow their sweet cane",
+          "How cheap porcelain teapots were shipped from Staffordshire",
+          "How the East India Company held a tea monopoly in Boston",
+          "How sailors mapped hurricane winds across Jamaica"
+        ],
+        "correctIndex": 0,
+        "feedback": "Correct! Stanza three reminds masters at jovial boards how many backs have smarted for the sweets their cane affords."
+      },
+      {
+        "question": "Which line in the first stanza insists that enslavement can never capture a person’s inner freedom?",
+        "options": [
+          "\"Minds are never to be sold\"",
+          "\"Paid my price in paltry gold\"",
+          "\"O’er the raging billows borne\"",
+          "\"Afric’s coast I left forlorn\""
+        ],
+        "correctIndex": 0,
+        "feedback": "Spot on. Cowper contrasts physical bondage with unbroken mental dignity: \"Minds are never to be sold.\""
+      },
+      {
+        "question": "Who does the final stanza call \"Slaves of gold\"?",
+        "options": [
+          "Greedy British slave-traders and plantation masters ruled by profit",
+          "Miners working in Spanish silver mines",
+          "Bank clerks at the Bank of England",
+          "Pirates in Port Royal"
+        ],
+        "correctIndex": 0,
+        "feedback": "Exactly right. Cowper flips the word \"slave\" onto greedy masters enslaved to gold who must prove they have human feelings."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "Quote or summarise how William Cowper’s 1788 poem challenged families sitting around British tea-tables.",
+      "answer": "He asked masters at jovial tables to think how many backs were whipped for the sweet sugar cane in their tea, declaring \"Minds are never to be sold.\""
+    },
+    "hinge_question": "<strong>Think:</strong> Why did abolitionists print ballads to popular street tunes in 1788?<br><br><strong>Pair:</strong> Pick the single sharpest line in Cowper’s poem.<br><br><strong>Share:</strong> How did poems like this help drive 300,000 households to join the 1791 Sugar Boycott?",
+    "questions": [
+      "What does the speaker say can never be sold even when his body is bought for gold?",
+      "How does stanza three describe the human cost of growing sugar cane?",
+      "Why does the final stanza call slave-traders \"Slaves of gold\"?"
+    ],
+    "audio_file": "/audio/reading/first_british_empire/r5.mp3",
+    "studio_audio": "/audio/reading/first_british_empire/r5.mp3",
+    "studio_voice_label": "Studio Female Historian · Classic Literature"
+  },
+  {
+    "lesson_index": 6,
+    "lesson_id": "lesson_7",
+    "lesson_label": "Enquiry 7",
+    "short_tab_title": "7. James Williams (1837)",
+    "literary_mode": "intimate_eyewitness",
+    "provenance_tier": "adapted_primary",
+    "source_type": "primary_memoir",
+    "source_type_label": "Sworn Jamaican Apprentice Testimony (1837)",
+    "is_primary": true,
+    "is_adapted": true,
+    "book_title": "A Narrative of Events Since the First of August, 1834: The Treadmill at St Ann’s Bay (1837)",
+    "author": "James Williams of Penshurst Estate, Jamaica (London, 1837 • Calibrated for Aloud Reading)",
+    "provenance_note": "Sentence-calibrated for Year 8 aloud reading from eighteen-year-old Jamaican apprentice James Williams’s sworn June 1837 narrative recorded by Joseph Sturge and verified by a British Royal Commission.",
+    "author_context": "When the Slavery Abolition Act took effect on 1 August 1834, sixteen-year-old Jamaican youth James Williams discovered he was not truly free, but bound as an unpaid \"apprentice\" to his bitter former master. In 1837 Quaker campaigner Joseph Sturge helped Williams sail to Britain; his fearless testimony shocked the nation and helped end Apprenticeship two years early on 1 August 1838.",
+    "cover_image": "/images/ks3_fbe/fbe_l7_s3_jamaica_penal_treadmill_1837.jpg",
+    "cover_caption": "An Interior View of a Jamaica House of Correction (London, 1837) — depicting the revolving wooden penal treadmill exposed by James Williams.",
+    "vocabVault": [
+      {
+        "term": "Apprentice",
+        "pronunciation": "uh-PREN-tiss",
+        "def": "Under the 1833 Act, an enslaved person over age six forced to keep working unpaid for their former owner."
+      },
+      {
+        "term": "Magistrate",
+        "pronunciation": "MAJ-iss-trayt",
+        "def": "A colonial judge supposed to protect apprentices, though many dined with planters and ordered harsh punishments."
+      },
+      {
+        "term": "House of Correction",
+        "pronunciation": "howss ov kuh-REK-shun",
+        "def": "A colonial Jamaican prison where apprentices were sent to be flogged and worked on the treadmill."
+      },
+      {
+        "term": "Treadmill",
+        "pronunciation": "TRED-mil",
+        "def": "A giant revolving wooden cylinder of steps prisoners had to climb while strapped by both wrists to an overhead bar."
+      }
+    ],
+    "extract": "When the First of August 1834 came, we thought the King had made us free, yet our master at Penshurst grew ten times more cruel than before. He swore he would make us wish we were slaves again. Because he had received compensation money from London, he no longer cared whether we lived or died, dragging us before his friend the magistrate for the smallest fault.\n\nSeven times in two years they marched me down to the St Ann’s Bay House of Correction. Inside stood the great wooden treadmill. Guards strapped both my wrists tightly to a high rail above the cylinder so my feet barely reached the turning boards. As the heavy wheel spun round, every slip tore the skin from my shins and knees while the driver lashed my bare legs with a cat-o’-nine-tails.\n\nBeside me hung exhausted mothers and grey-haired men who could not keep step with the wheel. When people in England boasted they had paid twenty million pounds to end slavery, they never saw that wheel. Yet when Quaker friends brought me to London to speak the truth in 1837, the planters could not silence an eyewitness. On 1 August 1838, the church bells of Jamaica finally rang out true freedom.",
+    "parent_discussion": [
+      {
+        "question": "Why did James Williams say his master grew even more cruel after 1 August 1834 than under slavery?",
+        "answer": "Having already pocketed government compensation money and knowing apprentices would go free in a few years, cruel masters no longer worried about preserving workers’ lives and used friendly magistrates to punish them."
+      },
+      {
+        "question": "How did the penal treadmill at St Ann’s Bay work, and why was it so dangerous?",
+        "answer": "Prisoners had both wrists strapped high to a bar above a heavy spinning wooden wheel of steps; if an exhausted prisoner slipped, the boards battered their shins and knees while guards whipped them."
+      },
+      {
+        "question": "Why was eighteen-year-old James Williams’s journey to Britain in 1837 such a decisive turning point?",
+        "answer": "British citizens who believed £20 million had ended slavery in 1834 were horrified by his sworn eyewitness proof—Verified by a Royal Commission, his story helped force an end to Apprenticeship on 1 August 1838."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "How many times was teenage apprentice James Williams sent to the St Ann’s Bay House of Correction in two years?",
+        "options": [
+          "Seven times",
+          "Once",
+          "Twenty-five times",
+          "Never—he escaped to Haiti"
+        ],
+        "correctIndex": 0,
+        "feedback": "Correct! Magistrates allied with his master sentenced Williams to the House of Correction seven times in just two years."
+      },
+      {
+        "question": "What happened if an exhausted prisoner strapped to the overhead rail slipped on the Jamaican penal treadmill?",
+        "options": [
+          "The spinning wooden boards battered their shins while the driver lashed them",
+          "The wheel stopped automatically for safety",
+          "They were given water and five minutes of rest",
+          "Their unpaid hours were reduced"
+        ],
+        "correctIndex": 0,
+        "feedback": "Spot on. Hanging by strapped wrists above revolving wooden steps tore prisoners’ shins and exposed the brutality of Apprenticeship."
+      },
+      {
+        "question": "What happened within a year of James Williams publishing his sworn narrative in Britain in 1837?",
+        "options": [
+          "Apprenticeship was ended two years early on 1 August 1838",
+          "Parliament doubled compensation payments to planters",
+          "Treadmills were built in every British school",
+          "The 1807 Slave Trade Act was repealed"
+        ],
+        "correctIndex": 0,
+        "feedback": "Exactly right. Verified by a government inquiry, Williams’s courageous testimony helped bring full emancipation on 1 August 1838."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "Who was James Williams, and what did his 1837 testimony prove to people in Britain about \"Apprenticeship\"?",
+      "answer": "An eighteen-year-old Jamaican apprentice whose sworn account of St Ann’s Bay prison treadmills proved Apprenticeship was slavery under a new name, helping end it early in 1838."
+    },
+    "hinge_question": "<strong>Think:</strong> Why did Britons at home assume slavery had ended in August 1834?<br><br><strong>Pair:</strong> Explain why planters handed punishment over to prison treadmills.<br><br><strong>Share:</strong> Compare Olaudah Equiano (1789) and James Williams (1837)—why was survivor testimony indispensable at both ends of the abolition struggle?",
+    "questions": [
+      "Why did James Williams say his master cared less if workers died after 1834?",
+      "Describe what happened to prisoners strapped onto the St Ann’s Bay treadmill.",
+      "How did Williams’s 1837 journey to London change the law across the Caribbean?"
+    ],
+    "audio_file": "/audio/reading/first_british_empire/r6.mp3",
+    "studio_audio": "/audio/reading/first_british_empire/r6.mp3",
+    "studio_voice_label": "Studio Female Historian · Archival Reading"
   }
 ]

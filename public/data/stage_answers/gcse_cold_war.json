@@ -51,8 +51,8 @@
           }
         ],
         "watch_out": "Do not confuse the August 1939 Nazi-Soviet Pact with the 1941 Grand Alliance—Hitler broke that pact by invading the USSR, pushing Stalin alongside Britain and America.",
-        "prose_hash": "383cfff036",
-        "prose_fp": "c290b53a",
+        "prose_hash": "bc768242eb",
+        "prose_fp": "dee5ec82",
         "question_hash": "b059b6e1dc"
       },
       {
@@ -99,9 +99,9 @@
             "stem": "Territorially, the Big Three redrew Poland by letting the USSR retain ____________ while compensating Warsaw with..."
           }
         ],
-        "watch_out": "Churchill was isolated at Tehran rather than leading a united Western bloc—Roosevelt prioritized winning Stalin’s trust and rejected Churchill’s Balkan strategy.",
-        "prose_hash": "83dcab55e9",
-        "prose_fp": "cc0cc903",
+        "watch_out": "Churchill was isolated at Tehran rather than leading a united Western bloc—Roosevelt prioritised winning Stalin’s trust and rejected Churchill’s Balkan strategy.",
+        "prose_hash": "3672039b04",
+        "prose_fp": "7ca7652d",
         "question_hash": "32f6b45319"
       },
       {
@@ -149,8 +149,8 @@
           }
         ],
         "watch_out": "Berlin did not sit on the border between East and West zones—Yalta placed four-power Berlin deep inside the Soviet occupation zone.",
-        "prose_hash": "c3da3683b5",
-        "prose_fp": "3673e967",
+        "prose_hash": "92abffbd31",
+        "prose_fp": "b5900ffb",
         "question_hash": "aca274c75d"
       },
       {
@@ -202,8 +202,8 @@
           }
         ],
         "watch_out": "Roosevelt never attended Potsdam—he died in April 1945, meaning anti-communist Harry S. Truman led US negotiations alongside Attlee and Stalin.",
-        "prose_hash": "d1ac786b3c",
-        "prose_fp": "7b32791a",
+        "prose_hash": "b99c6deba9",
+        "prose_fp": "d697025c",
         "question_hash": "0f8b77cece"
       },
       {
@@ -251,8 +251,8 @@
           }
         ],
         "watch_out": "Stalin was not caught off guard when Truman mentioned a powerful new weapon at Potsdam—Soviet spies inside the Manhattan Project had already informed him.",
-        "prose_hash": "658f1288ff",
-        "prose_fp": "0f2c6244",
+        "prose_hash": "6aa586cc1c",
+        "prose_fp": "05558870",
         "question_hash": "e8a5f54ed3"
       }
     ],
@@ -302,58 +302,54 @@
           }
         ],
         "watch_out": "Keep the two authors straight—George Kennan was the American diplomat in Moscow urging containment, while Nikolai Novikov was the Soviet ambassador in Washington.",
-        "prose_hash": "0d1d019936",
-        "prose_fp": "1034b53d",
+        "prose_hash": "060b214d27",
+        "prose_fp": "f90e9687",
         "question_hash": "1663b19761"
       },
       {
         "stage": 2,
         "passage": [
           {
-            "hint": "Fulton speech warning",
-            "bullet": "Churchill’s March 1946 speech beside Truman warned an Iron Curtain divided Europe under Moscow’s grip"
+            "hint": "Churchill’s Fulton warning",
+            "bullet": "Churchill’s March 1946 Iron Curtain speech warned that Moscow controlled Warsaw, Budapest, and Prague → Stalin called him a warmonger"
           },
           {
-            "hint": "Step-by-step takeover",
-            "bullet": "Salami tactics used coalition cabinets to seize interior police, rig ballots, and arrest opposition leaders"
+            "hint": "Salami tactics purge",
+            "bullet": "Local Communists joined coalitions, seized police ministries, rigged elections, and arrested rivals → sliced away opposition step by step"
           },
           {
-            "hint": "Rigged 1947 ballots",
-            "bullet": "Manipulated elections installed loyal one-party Communist regimes across Poland, Romania, Bulgaria, and Hungary"
-          },
-          {
-            "hint": "Prague February coup",
-            "bullet": "Communists seized sole power in Czechoslovakia in February 1948 amid Jan Masaryk’s suspicious death"
+            "hint": "Soviet satellite belt",
+            "bullet": "By 1947, one-party Communist governments ruled Poland, Romania, Bulgaria, and Hungary under tight Kremlin control"
           }
         ],
         "context": [
           {
-            "hint": "Occupying garrisons",
-            "bullet": "Red Army troops stationed across liberated states → intimidated non-communists and backed local secret police"
+            "hint": "Occupying Red Army",
+            "bullet": "Soviet troops stationed across liberated nations → intimidated non-communists and backed local secret police"
           },
           {
             "hint": "Invasion memories",
-            "bullet": "Twice invaded across Poland in thirty years, Stalin demanded obedient buffer regimes shielding Soviet borders"
+            "bullet": "Twice invaded across Poland in thirty years, Stalin demanded obedient buffer states shielding Soviet borders"
           }
         ],
         "stems": [
           {
+            "badge": "IRON CURTAIN WARNING",
+            "stem": "Speaking at Fulton in March 1946, ____________ warned that an ____________ had fallen across Eastern Europe."
+          },
+          {
             "badge": "SALAMI TACTICS",
-            "stem": "Systematically between 1945 and 1948, Moscow-backed Communists joined coalitions before seizing ____________ and rigging..."
+            "stem": "Backed by Red Army garrisons, local Communists used ____________ by joining coalitions, seizing ____________, and rigging elections."
           },
           {
-            "badge": "SATELLITE BELT",
-            "stem": "One-party regimes consolidated power across ____________ by 1947, culminating in the February 1948 coup in..."
-          },
-          {
-            "badge": "FULTON WARNING",
-            "stem": "Speaking in Missouri in March 1946, Churchill condemned Soviet control by declaring an ____________ had descended from..."
+            "badge": "SATELLITE STATES",
+            "stem": "By 1947, Moscow had turned neighbours including ____________ and ____________ into loyal one-party satellite states."
           }
         ],
-        "watch_out": "Churchill was no longer British Prime Minister when he gave his March 1946 Iron Curtain speech—he spoke as opposition leader alongside President Truman.",
-        "prose_hash": "efe836bf0b",
-        "prose_fp": "e68b85ab",
-        "question_hash": "e8c2367778"
+        "watch_out": "Do not confuse the Iron Curtain with the Berlin Wall—the Iron Curtain was Churchill’s 1946 metaphor for Europe’s political divide, built fifteen years before the Wall.",
+        "prose_hash": "85759345e8",
+        "prose_fp": "5dca6074",
+        "question_hash": "2271ffdcc0"
       },
       {
         "stage": 3,
@@ -368,7 +364,7 @@
           },
           {
             "hint": "Stark ideological choice",
-            "bullet": "Truman’s 12 March 1947 speech contrasted democratic majority rule against totalitarian terror and coercion"
+            "bullet": "Truman’s 12 March 1947 speech contrasted democratic majority rule against totalitarian terror and force"
           },
           {
             "hint": "Aid and containment",
@@ -400,8 +396,8 @@
           }
         ],
         "watch_out": "Containment aimed to stop communism spreading into new nations—it did not pledge US military force to overturn existing regimes inside Stalin’s Eastern Bloc.",
-        "prose_hash": "03353689ea",
-        "prose_fp": "d099880b",
+        "prose_hash": "85e5319f23",
+        "prose_fp": "12dee981",
         "question_hash": "1576b2b3eb"
       },
       {
@@ -412,8 +408,8 @@
             "bullet": "George Marshall targeted post-war hunger and ruin so desperate Europeans would reject Communist parties"
           },
           {
-            "hint": "Massive dollar recovery",
-            "bullet": "After the February 1948 Czech coup, Congress sent over $13 billion across 16 Western states"
+            "hint": "Feb 1948 Prague coup",
+            "bullet": "Czechoslovak coup and Jan Masaryk’s death shocked Congress into approving over $13 billion in aid"
           },
           {
             "hint": "Open-book conditions",
@@ -449,8 +445,8 @@
           }
         ],
         "watch_out": "Distinguish the two halves of containment—the March 1947 Truman Doctrine set the political commitment, while the June 1947 Marshall Plan supplied the economic recovery billions.",
-        "prose_hash": "057862ca98",
-        "prose_fp": "e7107d7f",
+        "prose_hash": "f1511667fa",
+        "prose_fp": "9993cac1",
         "question_hash": "59fdecdf1d"
       },
       {
@@ -498,8 +494,8 @@
           }
         ],
         "watch_out": "Never confuse Cominform and Comecon—Cominform enforced political and ideological obedience from 1947, whereas Comecon coordinated Eastern Bloc state economies from 1949.",
-        "prose_hash": "352840734a",
-        "prose_fp": "dbaf4cb4",
+        "prose_hash": "e3945bb8c7",
+        "prose_fp": "0528b4fb",
         "question_hash": "90299f4091"
       }
     ],
@@ -549,8 +545,8 @@
           }
         ],
         "watch_out": "Stalin did not build a wall in June 1948—the 1948–49 crisis was a road, rail, and canal blockade of West Berlin, thirteen years before the 1961 Wall.",
-        "prose_hash": "8a025a59cb",
-        "prose_fp": "5d58202f",
+        "prose_hash": "c4b4599f29",
+        "prose_fp": "43d4dc2b",
         "question_hash": "22c986a91a"
       },
       {
@@ -580,7 +576,7 @@
           },
           {
             "hint": "Moral victory",
-            "bullet": "Allied aircrews and West Berliners’ resilience turned international opinion sharply against Soviet coercion"
+            "bullet": "Allied aircrews and West Berliners’ resilience turned international opinion sharply against Soviet bullying"
           }
         ],
         "stems": [
@@ -598,61 +594,12 @@
           }
         ],
         "watch_out": "Operation Vittles was the American codename and Operation Plainfare was the British codename for the same 1948–49 Berlin Airlift.",
-        "prose_hash": "10fec0fb61",
-        "prose_fp": "74bd7032",
+        "prose_hash": "ea983731e5",
+        "prose_fp": "e9c7f18a",
         "question_hash": "7175033f1a"
       },
       {
         "stage": 3,
-        "passage": [
-          {
-            "hint": "Reunification hopes dead",
-            "bullet": "Eleven months of confrontation destroyed any four-power prospect of reuniting Germany as one state"
-          },
-          {
-            "hint": "Western German state",
-            "bullet": "Western Allies merged Trizonia on 23 May 1949 into the Federal Republic under Konrad Adenauer"
-          },
-          {
-            "hint": "Eastern German state",
-            "bullet": "Stalin turned the Soviet zone in October 1949 into the Communist German Democratic Republic under Ulbricht"
-          },
-          {
-            "hint": "Surviving Berlin enclave",
-            "bullet": "West Berlin endured as a capitalist outpost deep inside East Germany → triggered future refugee exodus"
-          }
-        ],
-        "context": [
-          {
-            "hint": "Rival legitimacy claims",
-            "bullet": "Bonn refused to recognise East Germany officially → entrenched Europe’s central territorial divide for decades"
-          },
-          {
-            "hint": "Diverging living standards",
-            "bullet": "West Germany’s Marshall-fuelled industrial miracle soon outpaced East Germany’s reparations-drained command economy"
-          }
-        ],
-        "stems": [
-          {
-            "badge": "WEST GERMANY",
-            "stem": "Eleven days after the blockade ended, Western powers united Trizonia into the ____________ governed from ____________ under..."
-          },
-          {
-            "badge": "EAST GERMANY",
-            "stem": "Five months later in October 1949, Stalin established the one-party ____________ in the east led by..."
-          },
-          {
-            "badge": "FUTURE FLASHPOINT",
-            "stem": "Deep inside Communist territory, ____________ remained an open capitalist enclave that soon attracted millions of..."
-          }
-        ],
-        "watch_out": "Keep the German initials distinct—the FRG was democratic West Germany with its capital at Bonn, whereas the GDR was Communist East Germany.",
-        "prose_hash": "eb5be59fbd",
-        "prose_fp": "d772a1c0",
-        "question_hash": "50bfd70958"
-      },
-      {
-        "stage": 4,
         "passage": [
           {
             "hint": "European vulnerability",
@@ -692,9 +639,58 @@
           }
         ],
         "watch_out": "Moscow did not create the Warsaw Pact immediately in 1949—the rival Soviet military alliance formed six years later in May 1955.",
-        "prose_hash": "65fdc85d06",
-        "prose_fp": "961dda60",
+        "prose_hash": "b0a44ac42a",
+        "prose_fp": "bd534a1d",
         "question_hash": "4be373c5d2"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Reunification hopes dead",
+            "bullet": "Eleven months of confrontation destroyed any four-power prospect of reuniting Germany as one state"
+          },
+          {
+            "hint": "Western German state",
+            "bullet": "Western Allies merged Trizonia on 23 May 1949 into the Federal Republic under Konrad Adenauer"
+          },
+          {
+            "hint": "Eastern German state",
+            "bullet": "Stalin turned the Soviet zone in October 1949 into the Communist German Democratic Republic under Ulbricht"
+          },
+          {
+            "hint": "Surviving Berlin outpost",
+            "bullet": "West Berlin endured as a capitalist outpost deep inside East Germany → triggered future refugee exodus"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Rival legitimacy claims",
+            "bullet": "Bonn refused to recognise East Germany officially → entrenched Europe’s central territorial divide for decades"
+          },
+          {
+            "hint": "Diverging living standards",
+            "bullet": "West Germany’s Marshall-fuelled industrial miracle soon outpaced East Germany’s reparations-drained command economy"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "WEST GERMANY",
+            "stem": "Eleven days after the blockade ended, Western powers united Trizonia into the ____________ governed from ____________ under..."
+          },
+          {
+            "badge": "EAST GERMANY",
+            "stem": "Five months later in October 1949, Stalin established the one-party ____________ in the east led by..."
+          },
+          {
+            "badge": "FUTURE FLASHPOINT",
+            "stem": "Deep inside Communist territory, ____________ remained an open capitalist outpost that soon attracted millions of..."
+          }
+        ],
+        "watch_out": "Keep the German initials distinct—the FRG was democratic West Germany with its capital at Bonn, whereas the GDR was Communist East Germany.",
+        "prose_hash": "cfcf8c40eb",
+        "prose_fp": "09cd8bc5",
+        "question_hash": "50bfd70958"
       },
       {
         "stage": 5,
@@ -741,8 +737,8 @@
           }
         ],
         "watch_out": "West Germany joining NATO in May 1955—not the original April 1949 founding of NATO—was the direct trigger for Khrushchev launching the Warsaw Pact.",
-        "prose_hash": "a260f73515",
-        "prose_fp": "88cdf650",
+        "prose_hash": "9777552c5f",
+        "prose_fp": "b842feff",
         "question_hash": "1613692d5f"
       }
     ],
@@ -792,8 +788,8 @@
           }
         ],
         "watch_out": "Khrushchev’s February 1956 Secret Speech attacked Stalin’s personal crimes rather than one-party Communism—Hungarians misread de-Stalinisation as licence for full democracy.",
-        "prose_hash": "2017333fc8",
-        "prose_fp": "f7af8795",
+        "prose_hash": "8600e3ffed",
+        "prose_fp": "4bcb35ad",
         "question_hash": "4344822a2f"
       },
       {
@@ -841,8 +837,8 @@
           }
         ],
         "watch_out": "Imre Nagy was a reformist Communist initially appointed by Khrushchev—Moscow turned against him only when he ended one-party rule and quit the Warsaw Pact.",
-        "prose_hash": "06ba9416da",
-        "prose_fp": "c74c769b",
+        "prose_hash": "deffdde716",
+        "prose_fp": "e5f392ae",
         "question_hash": "3ea9bb2313"
       },
       {
@@ -886,12 +882,61 @@
           }
         ],
         "watch_out": "Early domestic reforms did not trigger Operation Whirlwind—Nagy’s 1 November withdrawal from the Warsaw Pact crossed Khrushchev’s non-negotiable red line.",
-        "prose_hash": "91d1d87278",
-        "prose_fp": "48405c4f",
+        "prose_hash": "ea05ba1335",
+        "prose_fp": "db3d80d5",
         "question_hash": "00dbcaad39"
       },
       {
         "stage": 4,
+        "passage": [
+          {
+            "hint": "Nuclear war fear",
+            "bullet": "Eisenhower refused to fight inside a Warsaw Pact state → intervening militarily risked nuclear World War Three"
+          },
+          {
+            "hint": "Suez Crisis split",
+            "bullet": "The Anglo-French and Israeli invasion of Egypt in autumn 1956 distracted the UN and split NATO"
+          },
+          {
+            "hint": "Aid without troops",
+            "bullet": "Western reaction stopped at UN condemnation, $20 million in aid, resettling 200,000 refugees, and Olympic boycotts"
+          },
+          {
+            "hint": "Peaceful coexistence exposed",
+            "bullet": "Soviet brutality disgusted thousands of Western Communists → exposed the hollowness of Khrushchev’s peaceful coexistence"
+          }
+        ],
+        "context": [
+          {
+            "hint": "False rollback hopes",
+            "bullet": "US-funded Radio Free Europe broadcasts had talked of rolling back communism → misled Hungarian fighters into expecting rescue"
+          },
+          {
+            "hint": "Security Council veto",
+            "bullet": "Moscow’s permanent veto at the United Nations blocked any binding UN military action"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "NUCLEAR DETERRENCE",
+            "stem": "Despite ____________ broadcasts promising rollback, Eisenhower refused military rescue because fighting inside the Warsaw Pact risked ____________."
+          },
+          {
+            "badge": "SUEZ DISTRACTION",
+            "stem": "Simultaneously, the Anglo-French invasion of Egypt during the ____________ split ____________ and diverted UN attention."
+          },
+          {
+            "badge": "LIMITED RESPONSE",
+            "stem": "Western action stopped at UN condemnation, ____________ in US aid, and resettling ____________ Hungarian refugees."
+          }
+        ],
+        "watch_out": "Do not write that the West did nothing for Hungary—it sent $20 million in aid and took 200,000 refugees, but refused military action to avoid nuclear war.",
+        "prose_hash": "5f98b4b55a",
+        "prose_fp": "2c8af55f",
+        "question_hash": "ec2a3dc4cb"
+      },
+      {
+        "stage": 5,
         "passage": [
           {
             "hint": "New loyalist leader",
@@ -935,58 +980,9 @@
           }
         ],
         "watch_out": "Imre Nagy did not die during the November 1956 street battles—he was seized outside the Yugoslav Embassy and hanged after a secret trial in June 1958.",
-        "prose_hash": "d7eed380e0",
-        "prose_fp": "586429f2",
+        "prose_hash": "da893803de",
+        "prose_fp": "9776cfc2",
         "question_hash": "cefe1266b6"
-      },
-      {
-        "stage": 5,
-        "passage": [
-          {
-            "hint": "Thermonuclear war risk",
-            "bullet": "Mutual hydrogen-bomb arsenals meant US troop intervention inside the Warsaw Pact risked World War Three"
-          },
-          {
-            "hint": "Middle East split",
-            "bullet": "Anglo-French invasion of Egypt during the Suez Crisis divided NATO and blunted Western condemnation"
-          },
-          {
-            "hint": "Humanitarian limits",
-            "bullet": "Reaction stayed non-military—UN resolutions, $20 million US relief, refugee resettlement, and Melbourne Olympic boycotts"
-          },
-          {
-            "hint": "Ideological disillusionment",
-            "bullet": "Tightened Soviet bloc obedience while exposing peaceful coexistence as hollow to Western European Communists"
-          }
-        ],
-        "context": [
-          {
-            "hint": "Misleading radio broadcasts",
-            "bullet": "US-funded Radio Free Europe rollback rhetoric → falsely led Hungarian fighters to expect American military rescue"
-          },
-          {
-            "hint": "Security Council veto",
-            "bullet": "Permanent Soviet veto power at the United Nations blocked any binding military enforcement action"
-          }
-        ],
-        "stems": [
-          {
-            "badge": "NUCLEAR DETERRENCE",
-            "stem": "Despite rollback talk on ____________, President Eisenhower refused military intervention because both superpowers held ____________ and..."
-          },
-          {
-            "badge": "SUEZ DISTRACTION",
-            "stem": "Simultaneously, Britain and France’s military action in ____________ divided NATO and undermined Western moral..."
-          },
-          {
-            "badge": "NON-MILITARY RESPONSE",
-            "stem": "Instead of troops, Western states offered ____________ in aid, resettled ____________ refugees, and boycotted the..."
-          }
-        ],
-        "watch_out": "Eisenhower upheld containment rather than rollback—Washington never intended to fight a nuclear war over states already inside Moscow’s sphere of influence.",
-        "prose_hash": "b8a7dbb698",
-        "prose_fp": "b74b7b09",
-        "question_hash": "ec2a3dc4cb"
       }
     ],
     "lesson_5": [
@@ -1035,8 +1031,8 @@
           }
         ],
         "watch_out": "Do not confuse the 1948 and 1958 Berlin crises—Stalin blockaded land routes in 1948, whereas Khrushchev issued a six-month diplomatic ultimatum in 1958 over the refugee brain drain.",
-        "prose_hash": "18e9482217",
-        "prose_fp": "4038c4ae",
+        "prose_hash": "143d2b4090",
+        "prose_fp": "820651b7",
         "question_hash": "9d7b8f7c0f"
       },
       {
@@ -1084,8 +1080,8 @@
           }
         ],
         "watch_out": "Camp David in September 1959 actually improved relations temporarily—it was the May 1960 Paris Summit that collapsed following the U-2 spy-plane incident.",
-        "prose_hash": "795c483bdf",
-        "prose_fp": "3a68416e",
+        "prose_hash": "64f57d1e27",
+        "prose_fp": "8ac6c722",
         "question_hash": "65427f09a0"
       },
       {
@@ -1133,8 +1129,8 @@
           }
         ],
         "watch_out": "Vienna in June 1961 produced deadlock rather than agreement—Khrushchev’s renewed ultimatum and Kennedy’s military buildup accelerated the refugee rush that triggered the Wall.",
-        "prose_hash": "a2c4ce95ec",
-        "prose_fp": "6f2dc007",
+        "prose_hash": "d8fa2ba5a7",
+        "prose_fp": "e1fce7cf",
         "question_hash": "e213b6a53b"
       },
       {
@@ -1164,7 +1160,7 @@
           },
           {
             "hint": "Trapped skilled workforce",
-            "bullet": "Halting emigration overnight stabilized East Germany’s factories, hospitals, and planned economy through the 1960s"
+            "bullet": "Halting emigration overnight stabilised East Germany’s factories, hospitals, and planned economy through the 1960s"
           }
         ],
         "stems": [
@@ -1182,8 +1178,8 @@
           }
         ],
         "watch_out": "The Berlin Wall did not run along the central frontier between East and West Germany—it encircled West Berlin deep inside Communist East Germany.",
-        "prose_hash": "039c0fb6db",
-        "prose_fp": "ae6b0b2e",
+        "prose_hash": "93e0c9cb93",
+        "prose_fp": "9646a632",
         "question_hash": "977c351888"
       },
       {
@@ -1231,8 +1227,8 @@
           }
         ],
         "watch_out": "Strong answers explain both sides of the Berlin Wall paradox—it inflicted human tragedy and Soviet propaganda shame, yet removed Berlin as an immediate nuclear trigger.",
-        "prose_hash": "d6a7528ce1",
-        "prose_fp": "e9c9949f",
+        "prose_hash": "f8c3f49e13",
+        "prose_fp": "0966be56",
         "question_hash": "ad3ecb8e56"
       }
     ],
@@ -1282,8 +1278,8 @@
           }
         ],
         "watch_out": "Castro did not seize power in January 1959 as a Kremlin puppet—hostile US sanctions and non-recognition pushed his nationalist government into Khrushchev’s arms.",
-        "prose_hash": "95e52a7332",
-        "prose_fp": "9905da84",
+        "prose_hash": "e50d181697",
+        "prose_fp": "26d0adcc",
         "question_hash": "b495394af2"
       },
       {
@@ -1318,7 +1314,7 @@
         ],
         "stems": [
           {
-            "badge": "COVERT FAILURE",
+            "badge": "SECRET LANDING FAILURE",
             "stem": "Intended to spark an uprising, the ____________ landing collapsed in 72 hours because Kennedy withheld ____________ and..."
           },
           {
@@ -1331,8 +1327,8 @@
           }
         ],
         "watch_out": "US Army troops did not land at the Bay of Pigs—Brigade 2506 comprised CIA-trained Cuban exiles, though Castro and Moscow knew Washington directed the plot.",
-        "prose_hash": "de5a2fb18b",
-        "prose_fp": "679a7bde",
+        "prose_hash": "63490e1a24",
+        "prose_fp": "4a4049a1",
         "question_hash": "be963eb93f"
       },
       {
@@ -1380,8 +1376,8 @@
           }
         ],
         "watch_out": "Kennedy deliberately chose the word quarantine rather than blockade because under international law a peacetime blockade counted as an act of war.",
-        "prose_hash": "008d13889e",
-        "prose_fp": "aa5d283d",
+        "prose_hash": "ec6ef79d85",
+        "prose_fp": "06627ee7",
         "question_hash": "f27c5c293f"
       },
       {
@@ -1429,8 +1425,8 @@
           }
         ],
         "watch_out": "Do not portray 28 October as a one-sided Soviet surrender—ending the crisis depended on Kennedy’s secret promise to withdraw US Jupiter missiles from Turkey.",
-        "prose_hash": "462afc5e5f",
-        "prose_fp": "cd9a04f1",
+        "prose_hash": "ea1fdf2219",
+        "prose_fp": "1cc51332",
         "question_hash": "aa2559859b"
       },
       {
@@ -1478,8 +1474,8 @@
           }
         ],
         "watch_out": "The 1963 Limited Test Ban Treaty did not abolish nuclear arsenals or underground blasts—it prohibited nuclear testing only in the atmosphere, outer space, and underwater.",
-        "prose_hash": "d5c185afe1",
-        "prose_fp": "4de69f0a",
+        "prose_hash": "11a6988c21",
+        "prose_fp": "7f270247",
         "question_hash": "31dbbaee0d"
       }
     ],
@@ -1533,8 +1529,8 @@
           }
         ],
         "watch_out": "Czechoslovakia’s crisis grew from internal economic stagnation and StB repression under Novotný—do not confuse its origins with an anti-Soviet street uprising like Hungary in 1956.",
-        "prose_hash": "540696e81d",
-        "prose_fp": "05ff3d67",
+        "prose_hash": "e10327d481",
+        "prose_fp": "aaf02b19",
         "question_hash": "43f4d1270b"
       },
       {
@@ -1582,8 +1578,8 @@
           }
         ],
         "watch_out": "Dubček was a devout Communist who wanted to popularise socialism—never claim he tried to introduce Western capitalism or overthrow Communist rule.",
-        "prose_hash": "246fec017c",
-        "prose_fp": "8efe4738",
+        "prose_hash": "88df9f5884",
+        "prose_fp": "397c1875",
         "question_hash": "913a542a64"
       },
       {
@@ -1631,8 +1627,8 @@
           }
         ],
         "watch_out": "Unlike Imre Nagy in Hungary in 1956, Dubček never threatened to leave the Warsaw Pact—this crucial difference is a favourite Edexcel comparison point.",
-        "prose_hash": "d20d3d2ca6",
-        "prose_fp": "da2d68d2",
+        "prose_hash": "d3e242e5b9",
+        "prose_fp": "ac4818e9",
         "question_hash": "5ceefd3eea"
       },
       {
@@ -1680,8 +1676,8 @@
           }
         ],
         "watch_out": "Pressure to crush the Prague Spring came heavily from East German and Polish leaders Ulbricht and Gomułka, not solely from Brezhnev in Moscow.",
-        "prose_hash": "1cf0e9e741",
-        "prose_fp": "6b19a595",
+        "prose_hash": "b51d701d2b",
+        "prose_fp": "d1886987",
         "question_hash": "29b71e52e5"
       },
       {
@@ -1729,8 +1725,8 @@
           }
         ],
         "watch_out": "Do not skip straight from April’s Action Programme to August’s tanks—Moscow spent months using exercises, the Warsaw Letter, and two summits to coerce Dubček first.",
-        "prose_hash": "e97a8e1642",
-        "prose_fp": "2f55e05c",
+        "prose_hash": "32dd907f3b",
+        "prose_fp": "cbaa259e",
         "question_hash": "7c2fc5986e"
       }
     ],
@@ -1780,8 +1776,8 @@
           }
         ],
         "watch_out": "It was a joint Warsaw Pact invasion involving Soviet, Polish, Hungarian, and Bulgarian troops—not a unilateral Red Army invasion alone.",
-        "prose_hash": "4bb617a625",
-        "prose_fp": "e451f40b",
+        "prose_hash": "4424e7e5d5",
+        "prose_fp": "c40a2af9",
         "question_hash": "dced5afa43"
       },
       {
@@ -1798,10 +1794,6 @@
           {
             "hint": "Street-level tactics",
             "bullet": "Citizens altered road signs and argued with Soviet conscripts → exposed Kremlin lies about Western invaders"
-          },
-          {
-            "hint": "Casualties & Wenceslas Square",
-            "bullet": "Passive defiance kept August deaths below 100, though student Jan Palach burned himself in January 1969"
           }
         ],
         "context": [
@@ -1829,61 +1821,12 @@
           }
         ],
         "watch_out": "Fewer than 100 people died during the August 1968 Prague invasion compared with thousands in Budapest in 1956—passive resistance explains the sharp contrast.",
-        "prose_hash": "a591c54032",
-        "prose_fp": "b3ce31ed",
+        "prose_hash": "5eadfda80f",
+        "prose_fp": "592df12d",
         "question_hash": "b7519cbc55"
       },
       {
         "stage": 3,
-        "passage": [
-          {
-            "hint": "August Moscow terms",
-            "bullet": "Handcuffed in Moscow, Dubček signed the Moscow Protocol → reinstated censorship and accepted Soviet garrisons"
-          },
-          {
-            "hint": "Leadership replacement",
-            "bullet": "Moscow removed Dubček in April 1969, demoting him to forestry clerk while installing hardliner Gustáv Husák"
-          },
-          {
-            "hint": "Party membership purges",
-            "bullet": "Husák’s normalisation purged nearly 500,000 reformist members from the Czechoslovak Communist Party"
-          },
-          {
-            "hint": "Jobs & secret police",
-            "bullet": "Thousands of teachers, journalists, and academics were forced into manual labour under restored StB police surveillance"
-          }
-        ],
-        "context": [
-          {
-            "hint": "Avoiding martyrdom",
-            "bullet": "Unlike Imre Nagy’s execution after 1956, Dubček was humiliated and sidelined → avoided creating a martyr"
-          },
-          {
-            "hint": "Quietism bargain",
-            "bullet": "Normalisation traded steady consumer supplies for total political obedience → froze Czech reform until 1989"
-          }
-        ],
-        "stems": [
-          {
-            "badge": "MOSCOW PROTOCOL",
-            "stem": "Following his arrest, Dubček was forced to sign the ____________, restoring censorship and accepting Red Army..."
-          },
-          {
-            "badge": "NORMALISATION PURGES",
-            "stem": "Replaced by hardliner ____________ in April 1969, Czechoslovakia endured ____________ that expelled nearly 500,000 party members."
-          },
-          {
-            "badge": "SILENCING INTELLECTUALS",
-            "stem": "Reform-minded journalists and academics were pushed into ____________ while the ____________ resumed strict surveillance."
-          }
-        ],
-        "watch_out": "Dubček was NOT executed like Imre Nagy in 1958—Moscow demoted him to Ambassador to Turkey and then a forestry clerk to avoid creating a martyr.",
-        "prose_hash": "73c9ab46e1",
-        "prose_fp": "10631b2d",
-        "question_hash": "a64d744fcd"
-      },
-      {
-        "stage": 4,
         "passage": [
           {
             "hint": "Need for justification",
@@ -1927,9 +1870,58 @@
           }
         ],
         "watch_out": "Know the two non-negotiable pillars of the Brezhnev Doctrine: every satellite had to remain a one-party Communist state AND stay inside the Warsaw Pact.",
-        "prose_hash": "634b51cbf4",
-        "prose_fp": "19990d01",
+        "prose_hash": "fce18415d6",
+        "prose_fp": "895d42af",
         "question_hash": "9a64523e62"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "August Moscow terms",
+            "bullet": "Handcuffed in Moscow, Dubček signed the Moscow Protocol → reinstated censorship and accepted Soviet garrisons"
+          },
+          {
+            "hint": "Leadership replacement",
+            "bullet": "Moscow removed Dubček in April 1969, demoting him to forestry clerk while installing hardliner Gustáv Husák"
+          },
+          {
+            "hint": "Party membership purges",
+            "bullet": "Husák’s normalisation purged nearly 500,000 reformist members from the Czechoslovak Communist Party"
+          },
+          {
+            "hint": "Jobs & secret police",
+            "bullet": "Thousands of teachers, journalists, and academics were forced into manual labour under restored StB police surveillance"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Avoiding martyrdom",
+            "bullet": "Unlike Imre Nagy’s execution after 1956, Dubček was humiliated and sidelined → avoided creating a martyr"
+          },
+          {
+            "hint": "Quietism bargain",
+            "bullet": "Normalisation traded steady consumer supplies for total political obedience → froze Czech reform until 1989"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MOSCOW PROTOCOL",
+            "stem": "Following his arrest, Dubček was forced to sign the ____________, restoring censorship and accepting Red Army..."
+          },
+          {
+            "badge": "NORMALISATION PURGES",
+            "stem": "Replaced by hardliner ____________ in April 1969, Czechoslovakia endured ____________ that expelled nearly 500,000 party members."
+          },
+          {
+            "badge": "SILENCING INTELLECTUALS",
+            "stem": "Reform-minded journalists and academics were pushed into ____________ while the ____________ resumed strict surveillance."
+          }
+        ],
+        "watch_out": "Dubček was NOT executed like Imre Nagy in 1958—Moscow demoted him to Ambassador to Turkey and then a forestry clerk to avoid creating a martyr.",
+        "prose_hash": "3032897123",
+        "prose_fp": "6b3e9fa3",
+        "question_hash": "a64d744fcd"
       },
       {
         "stage": 5,
@@ -1972,12 +1964,12 @@
           },
           {
             "badge": "WESTERN EUROPEAN PARTIES",
-            "stem": "Outraged French and Italian Communists distanced themselves from Kremlin control, fueling the growth of ____________."
+            "stem": "Outraged French and Italian Communists distanced themselves from Kremlin control, fuelling the growth of ____________."
           }
         ],
         "watch_out": "The 1968 invasion damaged Soviet authority inside world Communism far more permanently than it damaged superpower relations, as Détente still followed within four years.",
-        "prose_hash": "493cdce44b",
-        "prose_fp": "9a98266c",
+        "prose_hash": "211a47006e",
+        "prose_fp": "24403b45",
         "question_hash": "2bda87d8b6"
       }
     ],
@@ -2027,8 +2019,8 @@
           }
         ],
         "watch_out": "Détente meant a pragmatic relaxation of tension driven by economic exhaustion and nuclear fear—it did NOT mean the end of ideological Cold War rivalry.",
-        "prose_hash": "b7b3331a5c",
-        "prose_fp": "118241f6",
+        "prose_hash": "2c6c0e8153",
+        "prose_fp": "4025a577",
         "question_hash": "3ee0960f4f"
       },
       {
@@ -2076,8 +2068,8 @@
           }
         ],
         "watch_out": "SALT 1 stands for Strategic Arms Limitation Talks, not reduction—it froze launcher totals while leaving multi-warhead MIRVs completely unrestricted.",
-        "prose_hash": "2c3d182fb4",
-        "prose_fp": "7c8f7793",
+        "prose_hash": "07da68a308",
+        "prose_fp": "ceb02068",
         "question_hash": "dbc2f70f33"
       },
       {
@@ -2097,7 +2089,7 @@
           },
           {
             "hint": "Underlying proxy limits",
-            "bullet": "Beneath televised warmth, covert superpower competition persisted across the Middle East and developing nations"
+            "bullet": "Beneath televised warmth, secret superpower rivalry persisted across the Middle East and developing nations"
           }
         ],
         "context": [
@@ -2121,12 +2113,12 @@
           },
           {
             "badge": "PERSISTENT RIVALRY",
-            "stem": "Even at this high watermark, covert superpower competition continued across the ____________ and Third World."
+            "stem": "Even at this high watermark, secret superpower competition continued across the ____________ and developing world."
           }
         ],
         "watch_out": "Apollo–Soyuz in July 1975 was primarily a symbolic propaganda triumph—do not exaggerate its military impact while proxy rivalries continued in the Middle East.",
-        "prose_hash": "0ec1a90b45",
-        "prose_fp": "6b024193",
+        "prose_hash": "94c5a05003",
+        "prose_fp": "281c0ac2",
         "question_hash": "626e3fceca"
       },
       {
@@ -2174,8 +2166,8 @@
           }
         ],
         "watch_out": "Students often confuse the three Helsinki Baskets: Basket 1 covered European borders, Basket 2 covered economic and scientific cooperation, and Basket 3 covered human rights.",
-        "prose_hash": "31d32aa685",
-        "prose_fp": "d16d0535",
+        "prose_hash": "afad8b90b4",
+        "prose_fp": "19bd1641",
         "question_hash": "2b26370468"
       },
       {
@@ -2223,8 +2215,8 @@
           }
         ],
         "watch_out": "SALT 2 was signed by Carter and Brezhnev in June 1979, NOT rejected at Vienna—it failed because Carter withdrew it from the US Senate after Afghanistan.",
-        "prose_hash": "ef2b327be2",
-        "prose_fp": "f527f77c",
+        "prose_hash": "01e0a9007a",
+        "prose_fp": "c022fe1d",
         "question_hash": "65572fc224"
       }
     ],
@@ -2274,8 +2266,8 @@
           }
         ],
         "watch_out": "Afghanistan already had a Communist government since April 1978—Soviet troops invaded to replace unreliable Communist leader Hafizullah Amin with Babrak Karmal, not to overthrow a Western democracy.",
-        "prose_hash": "d7e5e06cbb",
-        "prose_fp": "17a4f926",
+        "prose_hash": "505ad44609",
+        "prose_fp": "a625ffe0",
         "question_hash": "9a784e84b7"
       },
       {
@@ -2318,13 +2310,13 @@
             "stem": "Alongside shelving SALT 2, Washington imposed a punishing ____________ embargo and banned exports of ____________ technology."
           },
           {
-            "badge": "COVERT AID",
+            "badge": "SECRET CIA AID",
             "stem": "Through CIA ____________, the USA secretly channelled money and arms via Pakistan to supply the ____________."
           }
         ],
         "watch_out": "Do not credit Ronald Reagan alone with ending Détente or arming the Mujahideen—Jimmy Carter killed Détente, raised military spending, and launched Operation Cyclone in January 1980.",
-        "prose_hash": "3552178a81",
-        "prose_fp": "03f0d042",
+        "prose_hash": "252b811f6e",
+        "prose_fp": "95f604ef",
         "question_hash": "ff3daca910"
       },
       {
@@ -2372,8 +2364,8 @@
           }
         ],
         "watch_out": "Remember the exact sequence and locations: the USA led over 60 countries out of Moscow in 1980, and the USSR led 14 allies out of Los Angeles in 1984.",
-        "prose_hash": "ca73149126",
-        "prose_fp": "183e18af",
+        "prose_hash": "ba59434fd7",
+        "prose_fp": "1463f784",
         "question_hash": "788ebf5ba3"
       },
       {
@@ -2421,8 +2413,8 @@
           }
         ],
         "watch_out": "Distinguish the Carter Doctrine from the Reagan Doctrine: Carter vowed to defend the Persian Gulf, whereas Reagan funded anti-communist insurgents worldwide to roll back Soviet influence.",
-        "prose_hash": "fddf692046",
-        "prose_fp": "4d823ed4",
+        "prose_hash": "3023766adc",
+        "prose_fp": "4db0801e",
         "question_hash": "6c5f9fbb53"
       },
       {
@@ -2470,8 +2462,8 @@
           }
         ],
         "watch_out": "Star Wars did NOT deploy working space lasers in 1983—it was an unbuilt research programme, yet the mere threat of technological bankruptcy terrified the Kremlin.",
-        "prose_hash": "5cfb358fa5",
-        "prose_fp": "0ae9cf20",
+        "prose_hash": "09feabf6c0",
+        "prose_fp": "2df6b710",
         "question_hash": "5ef8696947"
       }
     ],
@@ -2490,10 +2482,6 @@
           {
             "hint": "Costly foreign war",
             "bullet": "Unwinnable fighting in Afghanistan drained $8 billion annually and cost 15,000 Soviet soldiers’ lives"
-          },
-          {
-            "hint": "April 1986 catastrophe",
-            "bullet": "April 1986 Chernobyl explosion spread radiation across Europe → exposed Soviet technological decay and state cover-ups"
           }
         ],
         "context": [
@@ -2521,8 +2509,8 @@
           }
         ],
         "watch_out": "Compare superpower economies carefully: military spending absorbed roughly 25 per cent of a much smaller Soviet GDP compared with around 6–7 per cent in the wealthier USA.",
-        "prose_hash": "0c895e57ec",
-        "prose_fp": "e972ff95",
+        "prose_hash": "47c87c3525",
+        "prose_fp": "0f91c381",
         "question_hash": "385b90c347"
       },
       {
@@ -2543,6 +2531,10 @@
           {
             "hint": "Prisoners & ballot boxes",
             "bullet": "Freed exiled dissident Andrei Sakharov in December 1986 and introduced 1989 multi-candidate Congress elections"
+          },
+          {
+            "hint": "Chernobyl catalyst",
+            "bullet": "April 1986 Chernobyl disaster exposed cover-ups and accelerated Glasnost media openness"
           }
         ],
         "context": [
@@ -2570,8 +2562,8 @@
           }
         ],
         "watch_out": "Never mix up the two Russian terms: Perestroika meant economic restructuring of industry and markets, whereas Glasnost meant political openness and reduced censorship.",
-        "prose_hash": "29a6b88ce2",
-        "prose_fp": "7a3dbccf",
+        "prose_hash": "c188221018",
+        "prose_fp": "4650a858",
         "question_hash": "ea86aa67e1"
       },
       {
@@ -2619,8 +2611,8 @@
           }
         ],
         "watch_out": "Although Reykjavik ended without a formal treaty over Star Wars, examiners reward explaining why it still succeeded by proving massive nuclear cuts were negotiable.",
-        "prose_hash": "4a3c76860b",
-        "prose_fp": "24443693",
+        "prose_hash": "5b8d8b60ba",
+        "prose_fp": "3720e0d1",
         "question_hash": "c07cf530ab"
       },
       {
@@ -2668,8 +2660,8 @@
           }
         ],
         "watch_out": "Highlight WHY the December 1987 INF Treaty differed from SALT 1: SALT merely limited future growth, whereas INF physically destroyed an entire class of missiles.",
-        "prose_hash": "afc32ba1ed",
-        "prose_fp": "4b2a03b2",
+        "prose_hash": "74b1dcf4a6",
+        "prose_fp": "2e577095",
         "question_hash": "5ef147b5ab"
       },
       {
@@ -2717,8 +2709,8 @@
           }
         ],
         "watch_out": "Watch presidential chronology: Gorbachev negotiated Geneva, Reykjavik, INF, and Moscow with Ronald Reagan, but declared the Cold War over at Malta in December 1989 with George H. W. Bush.",
-        "prose_hash": "a5081bc48c",
-        "prose_fp": "85d5b3f0",
+        "prose_hash": "c499f0efff",
+        "prose_fp": "b119f875",
         "question_hash": "b5c4ec1726"
       }
     ],
@@ -2768,8 +2760,8 @@
           }
         ],
         "watch_out": "Poland and Hungary broke Communist monopoly BEFORE the Berlin Wall fell in November 1989—Hungary’s open Austrian border actually triggered the East German exodus.",
-        "prose_hash": "2a94dbc38c",
-        "prose_fp": "1a5ed706",
+        "prose_hash": "26eb92a9c8",
+        "prose_fp": "9b88bfa8",
         "question_hash": "38adcea622"
       },
       {
@@ -2817,107 +2809,103 @@
           }
         ],
         "watch_out": "Egon Krenz’s government did NOT deliberately demolish the Berlin Wall—spokesman Günter Schabowski accidentally announced orderly visa rules as taking effect immediately.",
-        "prose_hash": "ecada189f0",
-        "prose_fp": "19ae6c57",
+        "prose_hash": "92dcf9e792",
+        "prose_fp": "b8f5bbd6",
         "question_hash": "a9e3b4a397"
       },
       {
         "stage": 3,
         "passage": [
           {
-            "hint": "1989 satellite upheavals",
-            "bullet": "Czechoslovakia’s peaceful Velvet Revolution elected Václav Havel, Bulgaria ousted Zhivkov, and Romanians violently executed Nicolae Ceaușescu"
+            "hint": "Velvet Revolution & Romania",
+            "bullet": "Czechoslovakia’s peaceful Velvet Revolution made Václav Havel president, while a violent uprising in Romania executed Nicolae Ceaușescu"
           },
           {
-            "hint": "October 1990 settlement",
-            "bullet": "Helmut Kohl used Western loans to secure Gorbachev’s consent for October 1990 German reunification inside NATO"
+            "hint": "Kohl wins Soviet consent",
+            "bullet": "West German Chancellor Helmut Kohl offered generous Western loans to the struggling USSR → won Gorbachev’s consent for unity"
           },
           {
-            "hint": "Red Army troop exits",
-            "bullet": "Newly elected democratic governments in Poland, Hungary, and Czechoslovakia demanded the removal of Red Army garrisons"
-          },
-          {
-            "hint": "Fate of military bloc",
-            "bullet": "Stripped of satellite members, the Warsaw Pact dissolved militarily in March 1991 and ended in July"
+            "hint": "3 October 1990 unity",
+            "bullet": "East and West Germany reunited peacefully as one democratic NATO member → ended four decades of Cold War division"
           }
         ],
         "context": [
           {
             "hint": "End of 1949 split",
-            "bullet": "Reunification ended the forty-one-year split between West and East Germany established after the 1948–49 Berlin Blockade"
+            "bullet": "Reunification ended the forty-one-year split between West and East Germany created after the 1948–49 Berlin Blockade"
           },
           {
-            "hint": "Soviet military resentment",
-            "bullet": "Losing the 1945 buffer zone and accepting united Germany inside NATO enraged Kremlin military hardliners"
+            "hint": "Soviet hardliner anger",
+            "bullet": "Losing Eastern Europe and accepting a united Germany inside NATO enraged Kremlin military hardliners"
           }
         ],
         "stems": [
           {
-            "badge": "DOMINO REVOLUTIONS",
-            "stem": "Before 1989 ended, peaceful strikes brought ____________ to power in Prague while Romania’s bloody uprising executed ____________."
+            "badge": "1989 REVOLUTIONS",
+            "stem": "While Czechoslovakia’s peaceful ____________ carried Václav Havel to power, a violent uprising in ____________ overthrew Ceaușescu."
           },
           {
-            "badge": "UNITED GERMANY",
-            "stem": "In October 1990, Chancellor ____________ secured Gorbachev’s agreement for formal ____________ with the nation remaining in NATO."
+            "badge": "KOHL’S DIPLOMACY",
+            "stem": "West German Chancellor ____________ secured Gorbachev’s agreement to German unity by offering generous ____________."
           },
           {
-            "badge": "END OF THE PACT",
-            "stem": "Once newly elected states expelled Soviet garrisons, the ____________ formally dissolved on 1 July 1991."
+            "badge": "OCTOBER 1990 REUNIFICATION",
+            "stem": "On 3 October 1990, Germany reunited peacefully as a single democratic member of ____________, ending the 1949 divide."
           }
         ],
-        "watch_out": "Romania was the violent exception in 1989 where dictator Nicolae Ceaușescu was overthrown and shot—whereas Czechoslovakia’s Velvet Revolution was entirely peaceful.",
-        "prose_hash": "82f6b8e6c7",
-        "prose_fp": "228f94e1",
-        "question_hash": "a89545ebb8"
+        "watch_out": "Do not confuse the fall of the Berlin Wall on 9 November 1989 with formal German reunification—the two German states officially united eleven months later on 3 October 1990.",
+        "prose_hash": "f86bad4795",
+        "prose_fp": "52b24e2c",
+        "question_hash": "186c812368"
       },
       {
         "stage": 4,
         "passage": [
           {
-            "hint": "Republic independence bids",
-            "bullet": "Inflation and Glasnost spurred Lithuania, Latvia, and Estonia to declare full independence starting in March 1990"
+            "hint": "Warsaw Pact dissolved",
+            "bullet": "Elected Eastern European governments demanded Soviet troop withdrawals → ended the Warsaw Pact formally on 1 July 1991"
           },
           {
-            "hint": "Hardliners’ August plot",
-            "bullet": "Hardliners detained Gorbachev in Crimea on 19 August 1991 to block the decentralised New Union Treaty"
+            "hint": "Baltic independence push",
+            "bullet": "Lithuania, Latvia, and Estonia declared independence in 1990 → pushed Gorbachev to draft a looser New Union Treaty"
           },
           {
-            "hint": "Opposition outside parliament",
-            "bullet": "Russian President Boris Yeltsin climbed a Moscow tank → rallied vast crowds against martial law"
+            "hint": "August 1991 hardliner coup",
+            "bullet": "Communist hardliners in the Gang of Eight detained Gorbachev in Crimea on 19 August 1991 to save one-party rule"
           },
           {
-            "hint": "Soldiers’ crucial choice",
-            "bullet": "Elite Soviet army units refused orders to storm parliament → collapsed the coup within seventy-two hours"
+            "hint": "Yeltsin defeats the coup",
+            "bullet": "Russian President Boris Yeltsin climbed a tank outside parliament → rallied citizens and troops to collapse the coup in 72 hours"
           }
         ],
         "context": [
           {
-            "hint": "Electoral legitimacy",
-            "bullet": "Yeltsin possessed direct democratic authority from Russian voters, whereas unelected coup plotters lacked public legitimacy"
+            "hint": "Democratic authority",
+            "bullet": "Yeltsin held direct legitimacy from Russian voters, whereas unelected coup plotters lacked public backing"
           },
           {
-            "hint": "Backlash on Party",
-            "bullet": "Rather than saving the USSR, the failed plot discredited Communist rule and empowered republic presidents"
+            "hint": "Fatal blow to USSR",
+            "bullet": "Instead of saving the Soviet Union, the failed coup discredited Communist rule and empowered republic presidents"
           }
         ],
         "stems": [
           {
-            "badge": "COUP MOTIVE",
-            "stem": "Alarmed by Baltic independence in ____________ and Gorbachev’s proposed ____________, the Gang of Eight detained him in Crimea."
+            "badge": "ALLIANCE COLLAPSE",
+            "stem": "Once newly elected Eastern European governments demanded Soviet troop withdrawals, the ____________ formally ended on ____________."
           },
           {
-            "badge": "MOSCOW RESISTANCE",
-            "stem": "Plotters miscalculated when Russian President ____________ climbed a tank outside parliament to rally citizens against martial law."
+            "badge": "GANG OF EIGHT COUP",
+            "stem": "Seeking to block Gorbachev’s ____________, Communist hardliners known as the ____________ detained him in Crimea."
           },
           {
-            "badge": "RAPID COLLAPSE",
-            "stem": "When elite ____________ units refused to attack protesters, the hardline takeover collapsed within ____________ hours."
+            "badge": "YELTSIN’S DEFIANCE",
+            "stem": "Climbing atop a tank in Moscow, elected Russian President ____________ rallied crowds and troops to defeat the coup in ____________."
           }
         ],
-        "watch_out": "The August 1991 coup was launched by hardline Communists trying to SAVE the USSR from breaking up, NOT by anti-communist democrats—yet its failure accelerated Soviet collapse.",
-        "prose_hash": "0203f51452",
-        "prose_fp": "3211ff9d",
-        "question_hash": "c92e9943c3"
+        "watch_out": "The August 1991 coup was aimed at saving the Soviet Union, not destroying it—yet its 72-hour collapse fatally weakened Gorbachev and sped up the USSR’s breakup.",
+        "prose_hash": "c175b0f498",
+        "prose_fp": "5c3d4cb3",
+        "question_hash": "16eaa6b8e6"
       },
       {
         "stage": 5,
@@ -2964,8 +2952,8 @@
           }
         ],
         "watch_out": "Do not confuse the fall of the Berlin Wall in November 1989 with the dissolution of the USSR—the Soviet Union itself survived two more years until 25 December 1991.",
-        "prose_hash": "75299d9836",
-        "prose_fp": "1aa74084",
+        "prose_hash": "ffe00b5105",
+        "prose_fp": "3cd58c18",
         "question_hash": "4ed8b2296c"
       }
     ]

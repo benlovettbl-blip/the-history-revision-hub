@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/icon-192.svg" />
   <title>Key Topic 1.4 • Lesson 4: Why Did Soviet Tanks Crush Hungary — and Why Did the West Stand Back? | The History Revision Hub</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -346,7 +347,7 @@
           <path d="M 930 0 L 930 11 L 156 11 L 156 20" fill="none" stroke="#d97706" stroke-width="2.5" stroke-dasharray="6 4" />
           <polygon points="156,22 150,15 162,15" fill="#d97706" />
         </svg>
-        <span class="row-turn-badge" id="bridge-3">2,500 Killed</span>
+        <span class="row-turn-badge" id="bridge-3">Suez &amp; H-Bombs</span>
       </div>
 
       <div class="story-row">
@@ -355,35 +356,8 @@
             <div class="card-meta-row">
               <span class="step-badge">Stage 4</span>
               <div class="card-top-right">
-                <span class="step-date">Nov 1956–June 1958</span>
-                <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(3);" title="Listen from Stage 4">🔊</button>
-              </div>
-            </div>
-            <h2 class="step-heading">Street Fighting &amp; Kádár</h2>
-          </div>
-          <div class="card-visual">
-            <img class="bg-blur" src="/images/gcse_cold_war/budapest_damaged_tank_1956.jpg" alt="" aria-hidden="true" />
-            <img class="archival-contain" src="/images/gcse_cold_war/budapest_damaged_tank_1956.jpg" alt="Street Fighting &amp; Kádár" />
-          </div>
-          <div class="stat-strip">
-            <span class="stat-dot"></span>
-            <span>~2,500 Killed • 200,000 Refugees</span>
-          </div>
-          <div class="card-body">
-            <p class="story-text">Around <strong>2,500 Hungarians</strong> died and <strong>200,000 fled</strong>. Moscow installed <strong>János Kádár</strong> and hanged Nagy in <strong>1958</strong> as a warning to satellites.</p>
-          </div>
-        </article>
-        <div class="arrow-col" aria-hidden="true">
-          <span class="arrow-pill" id="bridge-4">Suez &amp;<br/>H-Bombs</span>
-          <svg class="arrow-svg" viewBox="0 0 28 18" fill="none"><path d="M2 9h22m0 0l-6-6m6 6l-6 6" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-        <article class="story-card card-c5" id="card-4" onclick="jumpToStage(4)">
-          <div class="card-top">
-            <div class="card-meta-row">
-              <span class="step-badge">Stage 5</span>
-              <div class="card-top-right">
                 <span class="step-date">Nov 1956</span>
-                <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(4);" title="Listen from Stage 5">🔊</button>
+                <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(3);" title="Listen from Stage 4">🔊</button>
               </div>
             </div>
             <h2 class="step-heading">Eisenhower &amp; Suez Restraint</h2>
@@ -398,6 +372,33 @@
           </div>
           <div class="card-body">
             <p class="story-text">Distracted by the <strong>Suez Crisis</strong> and unwilling to risk <strong>nuclear war</strong> inside the Soviet sphere, <strong>Eisenhower</strong> sent $20m aid and UN protests—not troops.</p>
+          </div>
+        </article>
+        <div class="arrow-col" aria-hidden="true">
+          <span class="arrow-pill" id="bridge-4">Kádár &amp;<br/>Nagy</span>
+          <svg class="arrow-svg" viewBox="0 0 28 18" fill="none"><path d="M2 9h22m0 0l-6-6m6 6l-6 6" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <article class="story-card card-c5" id="card-4" onclick="jumpToStage(4)">
+          <div class="card-top">
+            <div class="card-meta-row">
+              <span class="step-badge">Stage 5</span>
+              <div class="card-top-right">
+                <span class="step-date">Nov 1956–June 1958</span>
+                <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(4);" title="Listen from Stage 5">🔊</button>
+              </div>
+            </div>
+            <h2 class="step-heading">Street Fighting &amp; Kádár</h2>
+          </div>
+          <div class="card-visual">
+            <img class="bg-blur" src="/images/gcse_cold_war/budapest_damaged_tank_1956.jpg" alt="" aria-hidden="true" />
+            <img class="archival-contain" src="/images/gcse_cold_war/budapest_damaged_tank_1956.jpg" alt="Street Fighting &amp; Kádár" />
+          </div>
+          <div class="stat-strip">
+            <span class="stat-dot"></span>
+            <span>~2,500 Killed • 200,000 Refugees</span>
+          </div>
+          <div class="card-body">
+            <p class="story-text">Around <strong>2,500 Hungarians</strong> died and <strong>200,000 fled</strong>. Moscow installed <strong>János Kádár</strong> and hanged Nagy in <strong>1958</strong> as a warning to satellites.</p>
           </div>
         </article>
         <div class="arrow-col" aria-hidden="true">
@@ -476,18 +477,19 @@
     fitSheetToViewport();
 
     const AUDIO_STEPS = [
-      { src: '/audio/visual_sheets/gcse_cold_war/l04_s1.mp3', cardId: 'card-0', bridgeId: null, bridgeHoldMs: 0 },
-      { src: '/audio/visual_sheets/gcse_cold_war/l04_s2.mp3', cardId: 'card-1', bridgeId: 'bridge-1', bridgeHoldMs: 1900 },
-      { src: '/audio/visual_sheets/gcse_cold_war/l04_s3.mp3', cardId: 'card-2', bridgeId: 'bridge-2', bridgeHoldMs: 1900 },
-      { src: '/audio/visual_sheets/gcse_cold_war/l04_s4.mp3', cardId: 'card-3', bridgeId: 'bridge-3', bridgeHoldMs: 2300 },
-      { src: '/audio/visual_sheets/gcse_cold_war/l04_s5.mp3', cardId: 'card-4', bridgeId: 'bridge-4', bridgeHoldMs: 2100 },
-      { src: '/audio/visual_sheets/gcse_cold_war/l04_s6.mp3', cardId: 'card-5', bridgeId: 'bridge-5', bridgeHoldMs: 2100 },
-      { src: '/audio/visual_sheets/gcse_cold_war/l04_takeaway.mp3', cardId: 'takeaway-box', bridgeId: null, bridgeHoldMs: 0 },
+      { src: '/audio/visual_sheets/gcse_cold_war/l04_s1.mp3', text: "Why did Soviet tanks crush Hungary, and why did the West stand back? After brutal rule under Rákosi, Khrushchev’s February 1956 Secret Speech inspired Budapest students to march on the twenty-third of October 1956.", cardId: 'card-0', bridgeId: null, bridgeHoldMs: 0 },
+      { src: '/audio/visual_sheets/gcse_cold_war/l04_s2.mp3', text: "New Prime Minister Imre Nagy ended one-party rule, promised free elections, and declared on the first of November that Hungary was leaving the Warsaw Pact.", cardId: 'card-1', bridgeId: 'bridge-1', bridgeHoldMs: 1900 },
+      { src: '/audio/visual_sheets/gcse_cold_war/l04_s3.mp3', text: "Refusing to let his Eastern Bloc buffer fracture, Khrushchev sent over a thousand tanks into Budapest at dawn on the fourth of November 1956.", cardId: 'card-2', bridgeId: 'bridge-2', bridgeHoldMs: 1900 },
+      { src: '/audio/visual_sheets/gcse_cold_war/l04_s4.mp3', text: "Distracted by the Suez Crisis and unwilling to risk nuclear war inside the Soviet sphere, President Eisenhower sent relief aid and UN protests rather than troops.", cardId: 'card-3', bridgeId: 'bridge-3', bridgeHoldMs: 2300 },
+      { src: '/audio/visual_sheets/gcse_cold_war/l04_s5.mp3', text: "Around 2,500 Hungarians died and 200,000 fled to Austria. Moscow installed János Kádár and hanged Nagy in June 1958 as a warning to all satellites.", cardId: 'card-4', bridgeId: 'bridge-4', bridgeHoldMs: 2100 },
+      { src: '/audio/visual_sheets/gcse_cold_war/l04_s6.mp3', text: "With Eastern Europe locked down and Sputnik 1 proving Soviet missile reach in October 1957, an emboldened Khrushchev turned back to Berlin in 1958.", cardId: 'card-5', bridgeId: 'bridge-5', bridgeHoldMs: 2100 },
+      { src: '/audio/visual_sheets/gcse_cold_war/l04_takeaway.mp3', text: "Nagy’s bid to leave the Warsaw Pact triggered brutal Soviet invasion, while hydrogen-bomb deterrence and the Suez Crisis ensured the West stood back, cementing Moscow’s grip.", cardId: 'takeaway-box', bridgeId: null, bridgeHoldMs: 0 },
     ];
 
     const player = new Audio();
     player.preload = 'none';
     let mode = 'idle';
+    let usingSynth = false;
     let currentStepIdx = 0;
     let bridgeTimer = null;
 
@@ -546,29 +548,58 @@
       }
     }
 
+    function speakFallbackStep(idx) {
+      const step = AUDIO_STEPS[idx];
+      if (!step || !('speechSynthesis' in window) || !step.text) {
+        stopAllAudio();
+        return;
+      }
+      usingSynth = true;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(step.text);
+      utter.lang = 'en-GB';
+      utter.rate = 0.97;
+      utter.onend = () => {
+        if (mode === 'playing' && currentStepIdx === idx) {
+          playStepAt(idx + 1, false);
+        }
+      };
+      utter.onerror = () => stopAllAudio();
+      window.speechSynthesis.speak(utter);
+    }
+
     function playStepAt(idx, jumpedDirectly) {
       if (idx < 0 || idx >= AUDIO_STEPS.length) {
         stopAllAudio();
         return;
       }
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      player.pause();
       currentStepIdx = idx;
       mode = 'playing';
+      usingSynth = false;
       updateHeaderButtons();
       applyStepHighlight(idx, Boolean(jumpedDirectly));
 
+      const step = AUDIO_STEPS[idx];
+      if (!step.src) {
+        speakFallbackStep(idx);
+        return;
+      }
       player.onended = () => {
         if (mode === 'playing') {
           playStepAt(idx + 1, false);
         }
       };
-      player.onerror = () => stopAllAudio();
-      player.src = AUDIO_STEPS[idx].src;
-      player.play().catch(() => stopAllAudio());
+      player.onerror = () => speakFallbackStep(idx);
+      player.src = step.src;
+      player.play().catch(() => speakFallbackStep(idx));
     }
 
     function jumpToStage(targetIdx) {
       if (mode === 'playing' && currentStepIdx === targetIdx) {
-        player.pause();
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.pause();
+        else player.pause();
         mode = 'paused';
         updateHeaderButtons();
         return;
@@ -576,7 +607,8 @@
       if (mode === 'paused' && currentStepIdx === targetIdx) {
         mode = 'playing';
         updateHeaderButtons();
-        player.play().catch(() => stopAllAudio());
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.resume();
+        else player.play().catch(() => speakFallbackStep(targetIdx));
         return;
       }
       playStepAt(targetIdx, true);
@@ -584,22 +616,26 @@
 
     function toggleFullStoryAudio() {
       if (mode === 'playing') {
-        player.pause();
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.pause();
+        else player.pause();
         mode = 'paused';
         updateHeaderButtons();
       } else if (mode === 'paused') {
         mode = 'playing';
         updateHeaderButtons();
-        player.play().catch(() => stopAllAudio());
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.resume();
+        else player.play().catch(() => speakFallbackStep(currentStepIdx));
       } else {
         playStepAt(0, false);
       }
     }
 
     function stopAllAudio() {
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
       player.pause();
       player.currentTime = 0;
       player.onended = null;
+      usingSynth = false;
       mode = 'idle';
       currentStepIdx = 0;
       clearVisualHighlights();

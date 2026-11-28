@@ -65,6 +65,7 @@ export const KS3_CANONICAL_UNITS = [
 ];
 export const GCSE_CANONICAL_UNITS = [
   'cme_new',
+  'american_west',
   'gcse_cold_war',
   'edexcel_medicine',
   'eee',
@@ -1715,7 +1716,7 @@ export function getOddOneOutExemplars(lesson, vocabTermsList = [], isKs2 = false
       title: 'Structural Entity vs Broader Concept / Event',
       trio: [t0, t1, last],
       odd: last,
-      reason: `${t0} and ${t1} represent concrete institutions or organized polities of this era, whereas ${last} represents a broader concept, event, or overarching historical perspective.`,
+      reason: `${t0} and ${t1} represent concrete institutions or organised polities of this era, whereas ${last} represents a broader concept, event, or overarching historical perspective.`,
     },
     {
       title: 'Regional / Operational Scope',
@@ -2094,9 +2095,19 @@ export function resolveVideoPathway(vid) {
   return { pathway, guidance, icon };
 }
 
-export function renderCausalDominoSpine(spine) {
+export function renderCausalDominoSpine(spine, lesson = null) {
   if (!spine || !Array.isArray(spine.stages) || spine.stages.length === 0) return '';
   const stages = spine.stages;
+  const isThematic = Boolean(
+    (spine && spine.mode === 'thematic') || (lesson && lesson.spine_mode === 'thematic'),
+  );
+  const escSpineAttr = (v) =>
+    String(v ?? '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
 
   const connectives = [
     'In direct reaction to this...',
@@ -2110,14 +2121,20 @@ export function renderCausalDominoSpine(spine) {
       const isLast = idx === stages.length - 1;
       const connective = !isLast ? s.connective || connectives[idx] || 'Consequently...' : null;
 
+      const stageBadge = isThematic ? s.theme || s.date || '' : s.date || '';
+
       return `
       <div class="causal-domino-card" data-stage="${s.step}" style="background: #ffffff; border: 1.5px solid #cbd5e1; border-top: 4px solid ${idx === 4 ? '#10b981' : '#0284c7'}; border-radius: 8px; padding: 12px 10px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 2px 6px rgba(0,0,0,0.04); min-width: 0; box-sizing: border-box; position: relative;">
         <div>
           <!-- Header -->
           <div style="display: flex; align-items: center; justify-content: flex-end; gap: 4px; margin-bottom: 6px;">
-            <span style="font-family: 'Inter', sans-serif; font-size: 0.68rem; font-weight: 800; color: #0284c7; text-align: right; line-height: 1.25;" title="${s.date}">${s.date}</span>
+            ${
+              isThematic && stageBadge
+                ? `<span style="font-family: 'Inter', sans-serif; font-size: 0.68rem; font-weight: 800; color: #0f766e; background: #f0fdfa; border: 1px solid #99f6e4; padding: 1px 6px; border-radius: 4px; text-align: right; line-height: 1.25;" title="${escSpineAttr(stageBadge)}">${escSpineAttr(stageBadge)}</span>`
+                : `<span style="font-family: 'Inter', sans-serif; font-size: 0.68rem; font-weight: 800; color: #0284c7; text-align: right; line-height: 1.25;" title="${escSpineAttr(stageBadge)}">${escSpineAttr(stageBadge)}</span>`
+            }
           </div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 0.63rem; font-weight: 700; color: #64748b; text-transform: uppercase; letter-spacing: 0.3px; margin-bottom: 5px; line-height: 1.35;" title="${s.tag} • ${s.actor}">
+          <div style="font-family: 'Inter', sans-serif; font-size: 0.63rem; font-weight: 700; color: #64748b; text-transform: uppercase; letter-spacing: 0.3px; margin-bottom: 5px; line-height: 1.35;" title="${escSpineAttr(s.tag)} &bull; ${escSpineAttr(s.actor)}">
             ${s.tag} &bull; <strong style="color: #334155;">${s.actor}</strong>
           </div>
           <h4 style="font-family: 'Playfair Display', Georgia, serif; font-size: 0.98rem; font-weight: 800; color: #0f172a; margin: 0 0 10px 0; line-height: 1.25; min-height: 2.4em;">
@@ -2370,7 +2387,15 @@ if (typeof window !== 'undefined') {
     const titleEl = document.querySelector(
       '#causal-domino-scaffold h3, #lesson-chronology-spine summary span',
     );
-    const rawTitle = titleEl ? titleEl.textContent.trim() : '5-Stage Causal Domino Chain';
+    const spineEl = document.querySelector('#lesson-chronology-spine');
+    const isThematicDomino = Boolean(
+      spineEl && /Enquiry Roadmap/i.test(spineEl.textContent || ''),
+    );
+    const rawTitle = titleEl
+      ? titleEl.textContent.trim()
+      : isThematicDomino
+        ? `${cards.length}-Stage Enquiry Roadmap`
+        : `${cards.length}-Stage Causal Domino Chain`;
     const pageTitle = rawTitle.replace(/\s+/g, ' ');
     let out =
       `${pageTitle} (Edexcel Paper 2)\n` +
@@ -3017,7 +3042,7 @@ export function renderLessonVideos(videos, lesson, unitId) {
     let thumbHtml = '';
     if (ytId) {
       thumbHtml = `
-        <div class="video-shelf-thumb-wrap" data-action="open-video-modal" data-youtube="${ytId}" data-video-key="${videoKey}" title="Click to Launch Theater Mode: ${cleanTitle}">
+        <div class="video-shelf-thumb-wrap" data-action="open-video-modal" data-youtube="${ytId}" data-video-key="${videoKey}" title="Click to Launch Theatre Mode: ${cleanTitle}">
           <img src="https://img.youtube.com/vi/${ytId}/mqdefault.jpg" alt="${cleanTitle}" class="video-shelf-thumb-img" loading="lazy" />
           <div class="video-shelf-play-overlay">
             <i class="fa-solid fa-play"></i>
@@ -6054,7 +6079,7 @@ export function assignQuestionNumbers(lesson, targetUnitId) {
       : null);
 
   let globalQNum = 1;
-  const isGCSE = ['cme_new', 'gcse_cold_war', 'edexcel_medicine', 'eee', 'weimar_nazi_germany', 'usa'].includes(
+  const isGCSE = ['cme_new', 'american_west', 'gcse_cold_war', 'edexcel_medicine', 'eee', 'weimar_nazi_germany', 'usa'].includes(
     unit,
   );
   const isGreatWar = unit === 'great_war' || unit === 'great_war_part2';
@@ -7379,7 +7404,7 @@ export const WEIMAR_WORKBOOK_INTERPRETATIONS = {
           {
             title: 'Interpretation 1 (The Democratic Collapse View):',
             content:
-              'Hitler’s rise to power was the inevitable result of the collapse of the Weimar democratic system. The Great Depression permanently paralyzed the Reichstag, forcing a reliance on Article 48 presidential emergency decrees that destroyed democratic legitimacy. By 1932, democracy was already dead, and the conservative elites had to hand power to Hitler because his party was the largest in the parliament.',
+              'Hitler’s rise to power was the inevitable result of the collapse of the Weimar democratic system. The Great Depression permanently paralysed the Reichstag, forcing a reliance on Article 48 presidential emergency decrees that destroyed democratic legitimacy. By 1932, democracy was already dead, and the conservative elites had to hand power to Hitler because his party was the largest in the parliament.',
           },
           {
             title: 'Interpretation 2 (The Political Intrigue View):',

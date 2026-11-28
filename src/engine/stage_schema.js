@@ -11,7 +11,7 @@
  * @param {number} stageIndex
  * @returns {{ valid: boolean, errors: string[] }}
  */
-export function validateStageObject(stage, lessonId = '', stageIndex = 0) {
+export function validateStageObject(stage, lessonId = '', stageIndex = 0, spineMode = 'chronological') {
   const errors = [];
   if (!stage || typeof stage !== 'object') {
     return { valid: false, errors: ['Stage is not an object'] };
@@ -25,8 +25,15 @@ export function validateStageObject(stage, lessonId = '', stageIndex = 0) {
     errors.push(`Stage step mismatch: got ${stage.step}, expected ${expectedStep}`);
   }
 
-  // 2. Date validation
-  if (!stage.date || typeof stage.date !== 'string' || stage.date.trim().length === 0) {
+  // 2. Date / Theme validation
+  const isThematic = spineMode === 'thematic';
+  const hasTheme = typeof stage.theme === 'string' && stage.theme.trim().length > 0;
+  const hasDate = typeof stage.date === 'string' && stage.date.trim().length > 0;
+  if (isThematic) {
+    if (!hasTheme && !hasDate) {
+      errors.push('Stage theme or date is missing or empty');
+    }
+  } else if (!hasDate) {
     errors.push('Stage date is missing or empty');
   }
 
@@ -80,8 +87,9 @@ export function validateLessonStages(lesson) {
     );
   }
 
+  const spineMode = lesson.spine_mode || 'chronological';
   spine.stages.forEach((st, idx) => {
-    const res = validateStageObject(st, lessonId, idx);
+    const res = validateStageObject(st, lessonId, idx, spineMode);
     if (!res.valid) {
       res.errors.forEach((e) => errors.push(`${lessonId} [Stage ${idx + 1}]: ${e}`));
     }

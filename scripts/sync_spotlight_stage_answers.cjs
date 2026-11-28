@@ -33,6 +33,7 @@ const ROOT_DIR = path.resolve(__dirname, '..');
 const STAGE_ANSWERS_DIR = path.join(ROOT_DIR, 'public', 'data', 'stage_answers');
 
 const CANONICAL_UNITS = [
+  'american_west',
   'australia',
   'cme_new',
   'cold_war',
@@ -65,6 +66,8 @@ const CANONICAL_UNITS = [
   'weimar_nazi_germany',
   'ocr_persian_empire',
   'ocr_alexander',
+  'ocr_cleopatra',
+  'ocr_foundations_of_rome',
 ];
 
 function stripHtmlNormalized(html) {

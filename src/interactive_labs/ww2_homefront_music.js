@@ -214,7 +214,9 @@ const VEDAY_MELODY = [
 const VEDAY_BELLS = [P.E5, P.C5, P.D5, P.G4];
 
 export class Ww2HomeFrontAudioDirector {
-  constructor() {
+  constructor(hostEl = null) {
+    this.hostEl = hostEl || null;
+    this._destroyed = false;
     this.ctx = null;
     this.masterGain = null;
     this.musicBus = null;
@@ -227,6 +229,7 @@ export class Ww2HomeFrontAudioDirector {
     this.mode = 'platform';
     this.isPlaying = false;
     this.isDucked = false;
+    this.isCinemaDucked = false;
     this.step = 0;
     this.loopTimer = null;
     this.unduckTimer = null;
@@ -243,6 +246,19 @@ export class Ww2HomeFrontAudioDirector {
     if (typeof document !== 'undefined') {
       document.addEventListener('visibilitychange', this._onVis);
     }
+  }
+
+  bindHost(el) {
+    this.hostEl = el || null;
+  }
+
+  isHostDisconnected() {
+    return Boolean(this.hostEl && !this.hostEl.isConnected);
+  }
+
+  setCinemaDuck(flag) {
+    this.isCinemaDucked = Boolean(flag);
+    this.syncGains();
   }
 
   getActiveTrackTitle() {
@@ -336,7 +352,8 @@ export class Ww2HomeFrontAudioDirector {
     else if (this.mode === 'shelter_cosy') base = 0.22;
     else if (this.mode === 'veday') base = 0.26;
     else if (this.mode === 'wireless_swing') base = 0.25;
-    return this.isDucked ? base * 0.3 : base;
+    if (this.isDucked || this.isCinemaDucked) return base * 0.26;
+    return base;
   }
 
   syncGains() {
@@ -352,6 +369,10 @@ export class Ww2HomeFrontAudioDirector {
    * Unlocks WebAudio on any user gesture and guarantees background music is running.
    */
   wake(preferredMode = null) {
+    if (this._destroyed || this.isHostDisconnected()) {
+      this.destroy();
+      return;
+    }
     if (preferredMode && preferredMode !== this.mode) {
       this.mode = preferredMode;
       this.step = 0;
@@ -395,7 +416,10 @@ export class Ww2HomeFrontAudioDirector {
   }
 
   setMode(nextMode) {
-    if (!nextMode) return;
+    if (!nextMode || this._destroyed || this.isHostDisconnected()) {
+      if (this.isHostDisconnected()) this.destroy();
+      return;
+    }
     const changed = this.mode !== nextMode;
     this.mode = nextMode;
     if (changed) {
@@ -406,7 +430,7 @@ export class Ww2HomeFrontAudioDirector {
     }
     this.syncAmbience();
     this.syncGains();
-    if (!this.isPlaying && !this.muted) {
+    if (!this.isPlaying && !this.muted && this.ctx) {
       this.startMusic(nextMode);
     }
   }
@@ -448,7 +472,11 @@ export class Ww2HomeFrontAudioDirector {
   }
 
   scheduleNextStep() {
-    if (!this.isPlaying) return;
+    if (!this.isPlaying || this._destroyed) return;
+    if (this.isHostDisconnected()) {
+      this.destroy();
+      return;
+    }
     const idx = this.step;
     if (
       typeof document !== 'undefined' &&
@@ -902,6 +930,10 @@ export class Ww2HomeFrontAudioDirector {
   }
 
   playVoice(clipId) {
+    if (this._destroyed || this.isHostDisconnected()) {
+      this.destroy();
+      return;
+    }
     this.wake();
     if (this.muted || !clipId || !WW2_HOMEFRONT_VO_CLIPS.has(clipId)) return;
 
@@ -1098,31 +1130,65 @@ export class Ww2HomeFrontAudioDirector {
     osc.stop(now + 0.22);
   }
 
-  destroy() {
-    if (typeof document !== 'undefined' && this._onVis) {
-      document.removeEventListener('visibilitychange', this._onVis);
-    }
+  buzzerWrong() {
+    this.softWarn();
+  }
+
+  stopAll() {
     if (this.unduckTimer) {
       clearTimeout(this.unduckTimer);
       this.unduckTimer = null;
     }
-    if (this.activeVoAudio) {
+    [this.activeVoAudio, this.sharedVoEl].forEach((el) => {
+      if (!el) return;
       try {
-        this.activeVoAudio.pause();
+        el.onended = null;
+        el.onerror = null;
+        el.pause();
+        el.currentTime = 0;
+        el.removeAttribute('src');
+        el.load?.();
       } catch (_) {}
-      this.activeVoAudio = null;
-    }
+    });
+    this.activeVoAudio = null;
+    this.sharedVoEl = null;
+    this._voPausedByVisibility = false;
+    this.isDucked = false;
+    this.isCinemaDucked = false;
+
     if (this.loopTimer) {
       clearTimeout(this.loopTimer);
       this.loopTimer = null;
     }
     this.stopAmbience();
     this.isPlaying = false;
-    if (this.ctx) {
+    if (this.masterGain) {
       try {
-        this.ctx.close();
+        this.masterGain.gain.value = 0;
+        this.masterGain.disconnect();
       } catch (_) {}
-      this.ctx = null;
+      this.masterGain = null;
     }
+    if (this.ctx) {
+      const ctxToClose = this.ctx;
+      this.ctx = null;
+      try {
+        if (ctxToClose.state === 'running') {
+          ctxToClose.suspend().catch(() => {});
+        }
+      } catch (_) {}
+      try {
+        ctxToClose.close().catch(() => {});
+      } catch (_) {}
+    }
+  }
+
+  destroy() {
+    this._destroyed = true;
+    if (typeof document !== 'undefined' && this._onVis) {
+      document.removeEventListener('visibilitychange', this._onVis);
+      this._onVis = null;
+    }
+    this.stopAll();
   }
 }

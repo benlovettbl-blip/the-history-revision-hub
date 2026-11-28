@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/icon-192.svg" />
   <title>Year 8 • Enquiry 1: How Was the Second British Empire Built and Sustained Through Naval and Industrial Power? | The History Revision Hub</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -300,7 +301,7 @@
             <h2 class="step-heading">Nelson Wins at Trafalgar</h2>
           </div>
           <div class="card-visual">
-            <img class="archival-landscape" src="/images/battle_of_trafalgar_turner.jpg" style="object-position: center 55%;" alt="Nelson Wins at Trafalgar" />
+            <img class="archival-landscape" src="/images/battle_of_trafalgar_turner.jpg" style="object-position: centre 55%;" alt="Nelson Wins at Trafalgar" />
           </div>
           <div class="stat-strip">
             <span class="stat-dot"></span>
@@ -359,7 +360,7 @@
             <h2 class="step-heading">HMS Warrior Changes Warfare</h2>
           </div>
           <div class="card-visual">
-            <img class="archival-landscape" src="/images/ks3_sbe/sbe_l1_s1_hms_warrior_portsmouth.jpg" style="object-position: center 70%;" alt="HMS Warrior Changes Warfare" />
+            <img class="archival-landscape" src="/images/ks3_sbe/sbe_l1_s1_hms_warrior_portsmouth.jpg" style="object-position: centre 70%;" alt="HMS Warrior Changes Warfare" />
           </div>
           <div class="stat-strip">
             <span class="stat-dot"></span>
@@ -467,18 +468,19 @@
     fitSheetToViewport();
 
     const AUDIO_STEPS = [
-      { src: '/audio/visual_sheets/second_british_empire/l01_s1.mp3', cardId: 'card-0', bridgeId: null, bridgeHoldMs: 0 },
-      { src: '/audio/visual_sheets/second_british_empire/l01_s2.mp3', cardId: 'card-1', bridgeId: 'bridge-1', bridgeHoldMs: 1900 },
-      { src: '/audio/visual_sheets/second_british_empire/l01_s3.mp3', cardId: 'card-2', bridgeId: 'bridge-2', bridgeHoldMs: 1900 },
-      { src: '/audio/visual_sheets/second_british_empire/l01_s4.mp3', cardId: 'card-3', bridgeId: 'bridge-3', bridgeHoldMs: 2300 },
-      { src: '/audio/visual_sheets/second_british_empire/l01_s5.mp3', cardId: 'card-4', bridgeId: 'bridge-4', bridgeHoldMs: 2100 },
-      { src: '/audio/visual_sheets/second_british_empire/l01_s6.mp3', cardId: 'card-5', bridgeId: 'bridge-5', bridgeHoldMs: 2100 },
-      { src: '/audio/visual_sheets/second_british_empire/l01_takeaway.mp3', cardId: 'takeaway-box', bridgeId: null, bridgeHoldMs: 0 },
+      { src: '/audio/visual_sheets/second_british_empire/l01_s1.mp3', text: "How was the Second British Empire built and sustained through naval and industrial power? Under mercantilism , strict Navigation Acts forced colonies to ship raw sugar and cotton only to British ports, enriching London merchants with gold profits .", cardId: 'card-0', bridgeId: null, bridgeHoldMs: 0 },
+      { src: '/audio/visual_sheets/second_british_empire/l01_s2.mp3', text: "Victory at sea soon locked down every ocean route. At Trafalgar in 1805 , Admiral Nelson split 27 warships into two columns to smash 33 French and Spanish ships, winning 100 years of sea control .", cardId: 'card-1', bridgeId: 'bridge-1', bridgeHoldMs: 1900 },
+      { src: '/audio/visual_sheets/second_british_empire/l01_s3.mp3', text: "Keeping that fleet afloat required a giant industrial dockyard. Over 10,000 workers built and repaired fleets at Portsmouth Royal Dockyard . In 1803 , Marc Brunel’s steam block mills pioneered factory mass production.", cardId: 'card-2', bridgeId: 'bridge-2', bridgeHoldMs: 1900 },
+      { src: '/audio/visual_sheets/second_british_empire/l01_s4.mp3', text: "Industrial iron and steam soon revolutionised the warships themselves. Launched in 1860 , steam-powered HMS Warrior carried thick wrought-iron armour over solid teak. Enemy cannonballs bounced off, making wooden warships outdated overnight.", cardId: 'card-3', bridgeId: 'bridge-3', bridgeHoldMs: 2300 },
+      { src: '/audio/visual_sheets/second_british_empire/l01_s5.mp3', text: "Rival European navies soon forced Parliament to expand again. As Germany, France, and Russia grew, the 1889 Naval Defence Act funded 21 pounds.5 million so Britain’s fleet matched the next two biggest navies combined.", cardId: 'card-4', bridgeId: 'bridge-4', bridgeHoldMs: 2100 },
+      { src: '/audio/visual_sheets/second_british_empire/l01_s6.mp3', text: "Together, dockyard factories and iron warships sustained a worldwide empire. Portsmouth factories , steam ironclads, and Royal Navy sea lanes locked together. Maritime industrial muscle let a small island rule global trade until 1914.", cardId: 'card-5', bridgeId: 'bridge-5', bridgeHoldMs: 2100 },
+      { src: '/audio/visual_sheets/second_british_empire/l01_takeaway.mp3', text: "Here is the big story in one sentence. Mercantilist trade laws, Nelson’s 1805 Trafalgar triumph, Portsmouth Dockyard’s mass production, and ironclads like HMS Warrior powered Britain’s global sea empire.", cardId: 'takeaway-box', bridgeId: null, bridgeHoldMs: 0 },
     ];
 
     const player = new Audio();
     player.preload = 'none';
     let mode = 'idle';
+    let usingSynth = false;
     let currentStepIdx = 0;
     let bridgeTimer = null;
 
@@ -537,29 +539,58 @@
       }
     }
 
+    function speakFallbackStep(idx) {
+      const step = AUDIO_STEPS[idx];
+      if (!step || !('speechSynthesis' in window) || !step.text) {
+        stopAllAudio();
+        return;
+      }
+      usingSynth = true;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(step.text);
+      utter.lang = 'en-GB';
+      utter.rate = 0.97;
+      utter.onend = () => {
+        if (mode === 'playing' && currentStepIdx === idx) {
+          playStepAt(idx + 1, false);
+        }
+      };
+      utter.onerror = () => stopAllAudio();
+      window.speechSynthesis.speak(utter);
+    }
+
     function playStepAt(idx, jumpedDirectly) {
       if (idx < 0 || idx >= AUDIO_STEPS.length) {
         stopAllAudio();
         return;
       }
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      player.pause();
       currentStepIdx = idx;
       mode = 'playing';
+      usingSynth = false;
       updateHeaderButtons();
       applyStepHighlight(idx, Boolean(jumpedDirectly));
 
+      const step = AUDIO_STEPS[idx];
+      if (!step.src) {
+        speakFallbackStep(idx);
+        return;
+      }
       player.onended = () => {
         if (mode === 'playing') {
           playStepAt(idx + 1, false);
         }
       };
-      player.onerror = () => stopAllAudio();
-      player.src = AUDIO_STEPS[idx].src;
-      player.play().catch(() => stopAllAudio());
+      player.onerror = () => speakFallbackStep(idx);
+      player.src = step.src;
+      player.play().catch(() => speakFallbackStep(idx));
     }
 
     function jumpToStage(targetIdx) {
       if (mode === 'playing' && currentStepIdx === targetIdx) {
-        player.pause();
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.pause();
+        else player.pause();
         mode = 'paused';
         updateHeaderButtons();
         return;
@@ -567,7 +598,8 @@
       if (mode === 'paused' && currentStepIdx === targetIdx) {
         mode = 'playing';
         updateHeaderButtons();
-        player.play().catch(() => stopAllAudio());
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.resume();
+        else player.play().catch(() => speakFallbackStep(targetIdx));
         return;
       }
       playStepAt(targetIdx, true);
@@ -575,22 +607,26 @@
 
     function toggleFullStoryAudio() {
       if (mode === 'playing') {
-        player.pause();
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.pause();
+        else player.pause();
         mode = 'paused';
         updateHeaderButtons();
       } else if (mode === 'paused') {
         mode = 'playing';
         updateHeaderButtons();
-        player.play().catch(() => stopAllAudio());
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.resume();
+        else player.play().catch(() => speakFallbackStep(currentStepIdx));
       } else {
         playStepAt(0, false);
       }
     }
 
     function stopAllAudio() {
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
       player.pause();
       player.currentTime = 0;
       player.onended = null;
+      usingSynth = false;
       mode = 'idle';
       currentStepIdx = 0;
       clearVisualHighlights();

@@ -104,8 +104,14 @@ export function openPrescribedSourcesVaultModal(unitId, unitData, initialTab = '
             : [];
         const scenes = rawScenes.length > 0 ? rawScenes : null;
         const bodyText = s.extract || s.text || '';
+        const obvImg = s.obverse_image || s.image;
+        const isLysimachus = String(obvImg || '').includes('lysimachus');
+        const obvLabel =
+          s.obverse_label || (isLysimachus ? 'Obverse (Front — Deified Alexander)' : 'Obverse (Front)');
+        const revLabel =
+          s.reverse_label || (isLysimachus ? 'Reverse (Back — Athena Nikephoros)' : 'Reverse (Back)');
         const mediumBadge =
-          s.medium === 'coin' || s.medium === 'archaeology' || s.image
+          s.medium === 'coin' || s.medium === 'archaeology' || obvImg
             ? '<span style="background:#fef3c7;color:#92400e;border:1px solid #fde68a;font-size:0.72rem;font-weight:800;padding:3px 9px;border-radius:999px;text-transform:uppercase;">Archaeological / Material</span>'
             : '<span style="background:#ecfdf5;color:#065f46;border:1px solid #a7f3d0;font-size:0.72rem;font-weight:800;padding:3px 9px;border-radius:999px;text-transform:uppercase;">Literary Text</span>';
 
@@ -114,7 +120,7 @@ export function openPrescribedSourcesVaultModal(unitId, unitData, initialTab = '
             <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
               <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
                 <span style="background:${isDepth ? '#9a3412' : '#0f766e'};color:#ffffff;font-size:0.72rem;font-weight:800;padding:3px 10px;border-radius:6px;letter-spacing:0.03em;text-transform:uppercase;">
-                  ${isDepth ? '★ Prescribed Exam Source' : s.image ? 'Archaeological Evidence' : 'Ancient Evidence'}
+                  ${isDepth ? '★ Prescribed Exam Source' : obvImg ? 'Archaeological Evidence' : 'Ancient Evidence'}
                 </span>
                 ${mediumBadge}
                 <span style="font-size:0.8rem;font-weight:700;color:#64748b;">${escHtml(s.lessonTitle)}</span>
@@ -123,7 +129,16 @@ export function openPrescribedSourcesVaultModal(unitId, unitData, initialTab = '
             </div>
             <h4 style="margin:0 0 6px 0;font-family:'Playfair Display',serif;font-size:1.18rem;color:#0f172a;">${escHtml(s.citation || s.title || 'Ancient Source')}</h4>
             ${s.provenance ? `<div style="font-size:0.86rem;color:#64748b;font-style:italic;margin-bottom:10px;">${escHtml(s.provenance)}</div>` : ''}
-            ${s.image ? `<div style="background:#0f172a;border-radius:10px;padding:10px;margin-bottom:10px;display:flex;justify-content:center;"><img src="${escHtml(s.image)}" alt="${escHtml(s.title || '')}" style="max-height:240px;object-fit:contain;display:block;" /></div>` : ''}
+            ${
+              obvImg && s.reverse_image
+                ? `<div style="background:#0f172a;border-radius:10px;padding:12px;margin-bottom:10px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;align-items:center;">
+                    <div style="text-align:center;"><img src="${escHtml(obvImg)}" alt="${escHtml(s.title || '')} Obverse" style="max-height:220px;width:100%;object-fit:contain;display:block;margin:0 auto;" /><div style="color:#cbd5e1;font-size:0.75rem;font-weight:700;margin-top:5px;">${escHtml(obvLabel)}</div></div>
+                    <div style="text-align:center;"><img src="${escHtml(s.reverse_image)}" alt="${escHtml(s.title || '')} Reverse" style="max-height:220px;width:100%;object-fit:contain;display:block;margin:0 auto;" /><div style="color:#cbd5e1;font-size:0.75rem;font-weight:700;margin-top:5px;">${escHtml(revLabel)}</div></div>
+                  </div>`
+                : obvImg
+                  ? `<div style="background:#0f172a;border-radius:10px;padding:10px;margin-bottom:10px;display:flex;justify-content:center;"><img src="${escHtml(obvImg)}" alt="${escHtml(s.title || '')}" style="max-height:240px;object-fit:contain;display:block;" /></div>`
+                  : ''
+            }
             ${s.plain_gist ? `<div style="background:#fff7ed;border-left:3.5px solid #ea580c;padding:9px 13px;border-radius:0 8px 8px 0;font-size:0.9rem;color:#7c2d12;margin-bottom:10px;"><strong>In plain English:</strong> ${escHtml(s.plain_gist)}</div>` : ''}
             ${
               scenes

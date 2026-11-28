@@ -62,6 +62,10 @@ const CANONICAL_UNITS = [
   'usa',
   'water_and_sanitation',
   'weimar_nazi_germany',
+  'ocr_persian_empire',
+  'ocr_alexander',
+  'ocr_cleopatra',
+  'ocr_foundations_of_rome',
 ];
 
 function stripHtmlNormalized(html) {
@@ -225,6 +229,11 @@ function normalizeUnitStagesInPlace(unitObj) {
           ws.date = cs.date;
           ws.dates = cs.date;
         }
+        if (cs && cs.theme && !ws.theme) {
+          ws.theme = cs.theme;
+        } else if (ws && ws.theme && cs && !cs.theme) {
+          cs.theme = ws.theme;
+        }
         if (cs && (cs.para_ref || cs.paraRef) && !ws.para_ref && !ws.paraRef) {
           ws.para_ref = cs.para_ref || cs.paraRef;
           ws.paraRef = cs.para_ref || cs.paraRef;
@@ -284,6 +293,8 @@ function syncUnitStageMirrors(unitId) {
         if (sl.workbook_stages) obj.lessons[idx].workbook_stages = sl.workbook_stages;
         if (sl.causal_domino_spine) obj.lessons[idx].causal_domino_spine = sl.causal_domino_spine;
         if (sl.visual_story_sheet) obj.lessons[idx].visual_story_sheet = sl.visual_story_sheet;
+        if ('spine_mode' in sl) obj.lessons[idx].spine_mode = sl.spine_mode;
+        else if ('spine_mode' in obj.lessons[idx]) delete obj.lessons[idx].spine_mode;
       }
     });
     const serializedJs = prefix + JSON.stringify(obj, null, 2) + suffix;
@@ -321,6 +332,8 @@ function updateDatabaseJsonFiles(targets) {
             if (sl.visual_story_sheet) {
               dbUnit.lessons[idx].visual_story_sheet = sl.visual_story_sheet;
             }
+            if ('spine_mode' in sl) dbUnit.lessons[idx].spine_mode = sl.spine_mode;
+            else if ('spine_mode' in dbUnit.lessons[idx]) delete dbUnit.lessons[idx].spine_mode;
           }
         });
       }

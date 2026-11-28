@@ -17,7 +17,7 @@ export const INDUSTRIALISATION_AND_EMPIRE_STANDOFFS = {
       name: "Traditional Forge Masters & Swedish Iron Importers",
       title: "Defending Traditional Charcoal Forging & Craft Quality",
       objective: "Argue that coal-fired iron is impure, brittle, and inferior to Swedish charcoal-smelted iron, and that rapid mechanisation bankrupts traditional forges and leaves ironmasters ruined by debt.",
-      starter: "&ldquo;Coal fires introduce sulfur and impurities that weaken wrought iron; rushing production through mechanical rollers destroys the artisan craft because...&rdquo;",
+      starter: "&ldquo;Coal fires introduce sulphur and impurities that weaken wrought iron; rushing production through mechanical rollers destroys the artisan craft because...&rdquo;",
       keyTerms: ["Charcoal Smelting", "Swedish Iron Superiority", "Artisan Forging", "Patent Lawsuits & Bankruptcy"]
     }
   },
@@ -45,12 +45,12 @@ export const INDUSTRIALISATION_AND_EMPIRE_STANDOFFS = {
     roleA: {
       name: "Edwin Chadwick & Sir Joseph Bazalgette",
       title: "Sanitary Engineering & State Public Health Infrastructure",
-      objective: "Argue that filthy cesspools and cholera pandemics cost Britain more in lost labor and poor relief than building modern sewers; state investment in clean water is an economic and moral necessity.",
+      objective: "Argue that filthy cesspools and cholera pandemics cost Britain more in lost labour and poor relief than building modern sewers; state investment in clean water is an economic and moral necessity.",
       starter: "&ldquo;Investing municipal taxes in subterranean sewers and clean water systems saves thousands of lives and eliminates the economic burden of disease because...&rdquo;",
       keyTerms: ["1842 Sanitary Report", "1848 Public Health Act", "The Great Stink (1858)", "Bazalgette's London Sewers"]
     },
     roleB: {
-      name: "Metropolitan Ratepayers & Vestry Politicians",
+      name: "London Ratepayers & Vestry Politicians",
       title: "The Anti-Centralisation League & Laissez-Faire Liberty",
       objective: "Argue that government sanitary commissioners are tyrannical bureaucrats intent on raising local property taxes to fund extravagant underground pipes that violate property rights.",
       starter: "&ldquo;We would rather take our chances with cholera than be bullied into paying crippling municipal rates by unelected sanitary dictators in London because...&rdquo;",

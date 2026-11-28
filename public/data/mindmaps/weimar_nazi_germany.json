@@ -734,7 +734,7 @@
                 "lessonIndex": 2,
                 "stageIndex": 0,
                 "searchTerm": "Rentenmark",
-                "gloss": "Economic recovery began when Gustav Stresemann ended passive resistance and stabilized currency with the new Rentenmark.",
+                "gloss": "Economic recovery began when Gustav Stresemann ended passive resistance and stabilised currency with the new Rentenmark.",
                 "children": [
                   {
                     "id": "kt1_3_s1_w1",
@@ -5830,7 +5830,7 @@
                 "label": "Slavs, Roma, Sinti & Disabled",
                 "dateChip": "1933–39",
                 "lessonIndex": 15,
-                "stageIndex": 2,
+                "stageIndex": 1,
                 "searchTerm": "Roma",
                 "gloss": "Nazi racial beliefs shaped harsh treatment of minority groups: Slavs, Roma and Sinti, homosexuals, and people with disabilities.",
                 "children": [
@@ -5840,7 +5840,7 @@
                     "tag": "Why",
                     "label": "Eugenics & Master Race Ideology",
                     "lessonIndex": 15,
-                    "stageIndex": 2,
+                    "stageIndex": 1,
                     "searchTerm": "Social Darwinism",
                     "gloss": "Social Darwinism prized pure Aryan blood; Branded minorities racial threats.",
                     "children": [
@@ -5849,7 +5849,7 @@
                         "tier": 5,
                         "label": "Social Darwinism prized pure Aryan blood",
                         "lessonIndex": 15,
-                        "stageIndex": 2,
+                        "stageIndex": 1,
                         "searchTerm": "Social Darwinism",
                         "gloss": "Social Darwinism prized pure Aryan blood"
                       },
@@ -5858,7 +5858,7 @@
                         "tier": 5,
                         "label": "Branded minorities racial threats",
                         "lessonIndex": 15,
-                        "stageIndex": 2,
+                        "stageIndex": 1,
                         "searchTerm": "Social Darwinism",
                         "gloss": "Branded minorities racial threats"
                       }
@@ -5870,7 +5870,7 @@
                     "tag": "Evidence",
                     "label": "400,000 Sterilised & Paragraph 175",
                     "lessonIndex": 15,
-                    "stageIndex": 2,
+                    "stageIndex": 1,
                     "searchTerm": "Paragraph 175",
                     "gloss": "1933 courts sterilised disabled people; Interned 30k Roma/Sinti; 15k gay men.",
                     "children": [
@@ -5879,7 +5879,7 @@
                         "tier": 5,
                         "label": "1933 courts sterilised disabled people",
                         "lessonIndex": 15,
-                        "stageIndex": 2,
+                        "stageIndex": 1,
                         "searchTerm": "Paragraph 175",
                         "gloss": "1933 courts sterilised disabled people"
                       },
@@ -5888,7 +5888,7 @@
                         "tier": 5,
                         "label": "Interned 30k Roma/Sinti; 15k gay men",
                         "lessonIndex": 15,
-                        "stageIndex": 2,
+                        "stageIndex": 1,
                         "searchTerm": "Paragraph 175",
                         "gloss": "Interned 30k Roma/Sinti; 15k gay men"
                       }
@@ -5900,7 +5900,7 @@
                     "tag": "View 1",
                     "label": "State Laws Targeted Minority Groups",
                     "lessonIndex": 15,
-                    "stageIndex": 2,
+                    "stageIndex": 1,
                     "searchTerm": "Slavs",
                     "gloss": "Registered Roma; banned mixed marriage; Taught Slavs were 'subhuman' Untermenschen.",
                     "children": [
@@ -5909,7 +5909,7 @@
                         "tier": 5,
                         "label": "Registered Roma; banned mixed marriage",
                         "lessonIndex": 15,
-                        "stageIndex": 2,
+                        "stageIndex": 1,
                         "searchTerm": "Slavs",
                         "gloss": "Registered Roma; banned mixed marriage"
                       },
@@ -5918,7 +5918,7 @@
                         "tier": 5,
                         "label": "Taught Slavs were 'subhuman' Untermenschen",
                         "lessonIndex": 15,
-                        "stageIndex": 2,
+                        "stageIndex": 1,
                         "searchTerm": "Slavs",
                         "gloss": "Taught Slavs were 'subhuman' Untermenschen"
                       }
@@ -5930,7 +5930,7 @@
                     "tag": "View 2",
                     "label": "Doctors & Police Enforced Prejudices",
                     "lessonIndex": 15,
-                    "stageIndex": 2,
+                    "stageIndex": 0,
                     "searchTerm": "Hereditary",
                     "gloss": "Medics & clerks reported neighbours; Staffed Hereditary Health Courts.",
                     "children": [
@@ -5939,7 +5939,7 @@
                         "tier": 5,
                         "label": "Medics & clerks reported neighbours",
                         "lessonIndex": 15,
-                        "stageIndex": 2,
+                        "stageIndex": 0,
                         "searchTerm": "Hereditary",
                         "gloss": "Medics & clerks reported neighbours"
                       },
@@ -5948,7 +5948,7 @@
                         "tier": 5,
                         "label": "Staffed Hereditary Health Courts",
                         "lessonIndex": 15,
-                        "stageIndex": 2,
+                        "stageIndex": 0,
                         "searchTerm": "Hereditary",
                         "gloss": "Staffed Hereditary Health Courts"
                       }
@@ -5962,7 +5962,7 @@
                 "label": "1933 Boycott & Nuremberg Laws",
                 "dateChip": "1933–35",
                 "lessonIndex": 15,
-                "stageIndex": 1,
+                "stageIndex": 2,
                 "searchTerm": "Nuremberg Laws",
                 "gloss": "Persecution of Jewish people escalated from the 1933 boycott of Jewish shops and businesses to the 1935 Nuremberg Laws.",
                 "children": [
@@ -6002,7 +6002,7 @@
                     "tag": "Evidence",
                     "label": "1935 Citizenship & Blood Protection",
                     "lessonIndex": 15,
-                    "stageIndex": 1,
+                    "stageIndex": 2,
                     "searchTerm": "Nuremberg Laws",
                     "gloss": "Stripped Jews of Reich citizenship; Outlawed marriage with German Aryans.",
                     "children": [
@@ -6011,7 +6011,7 @@
                         "tier": 5,
                         "label": "Stripped Jews of Reich citizenship",
                         "lessonIndex": 15,
-                        "stageIndex": 1,
+                        "stageIndex": 2,
                         "searchTerm": "Nuremberg Laws",
                         "gloss": "Stripped Jews of Reich citizenship"
                       },
@@ -6020,7 +6020,7 @@
                         "tier": 5,
                         "label": "Outlawed marriage with German Aryans",
                         "lessonIndex": 15,
-                        "stageIndex": 1,
+                        "stageIndex": 2,
                         "searchTerm": "Nuremberg Laws",
                         "gloss": "Outlawed marriage with German Aryans"
                       }
@@ -6032,7 +6032,7 @@
                     "tag": "View 1",
                     "label": "→ Legal Exclusion Led to 1938 Pogrom",
                     "lessonIndex": 15,
-                    "stageIndex": 1,
+                    "stageIndex": 2,
                     "searchTerm": "Nuremberg",
                     "gloss": "400+ decrees barred doctors & pupils; Isolated Jews before Nov 1938 pogrom.",
                     "children": [
@@ -6041,7 +6041,7 @@
                         "tier": 5,
                         "label": "400+ decrees barred doctors & pupils",
                         "lessonIndex": 15,
-                        "stageIndex": 1,
+                        "stageIndex": 2,
                         "searchTerm": "Nuremberg",
                         "gloss": "400+ decrees barred doctors & pupils"
                       },
@@ -6050,7 +6050,7 @@
                         "tier": 5,
                         "label": "Isolated Jews before Nov 1938 pogrom",
                         "lessonIndex": 15,
-                        "stageIndex": 1,
+                        "stageIndex": 2,
                         "searchTerm": "Nuremberg",
                         "gloss": "Isolated Jews before Nov 1938 pogrom"
                       }

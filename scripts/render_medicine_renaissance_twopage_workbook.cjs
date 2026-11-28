@@ -5,6 +5,15 @@ const { renderStandardFrontCover, renderStandardBackCover, renderVersoLessonQr }
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 
+function esc(s) {
+  return String(s ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
 function getBase64Image(relPath) {
   if (!relPath) return null;
   const clean = relPath.replace(/^\//, '');
@@ -253,23 +262,10 @@ const renaissanceConfigs = [
       },
       {
         step: 2,
-        dates: '1676',
-        title: 'Observationes Medicae & Disease Classification',
-        questionHeading:
-          'How did classifying diseases challenge traditional individual humoral theory?',
-        paraBadge: '[2.2]',
-        bullets: [
-          'Medical botany taxonomy',
-          'Differential disease diagnosis',
-          'Observationes Medicae (1676)',
-        ],
-      },
-      {
-        step: 3,
-        dates: 'c1670s',
+        dates: '1666–1670s',
         title: 'Quinine & Cinchona Bark for Malaria',
-        questionHeading: 'Why was the success of Peruvian bark a mortal blow to humoral balance?',
-        paraBadge: '[2.3]',
+        questionHeading: 'Why did cinchona bark for malaria challenge traditional humoral balance?',
+        paraBadge: '[2.2]',
         bullets: [
           'Cinchona bark (quinine)',
           'Specific cures ague',
@@ -277,15 +273,28 @@ const renaissanceConfigs = [
         ],
       },
       {
-        step: 4,
+        step: 3,
         dates: 'c1670s',
         title: 'Cool Therapy for Smallpox Fevers',
         questionHeading: 'Why did Sydenham’s cool treatment drastically cut smallpox deaths?',
-        paraBadge: '[2.4]',
+        paraBadge: '[2.3]',
         bullets: [
           'Cool therapy treatment',
           'Fresh bedroom ventilation',
           'Discarding heavy blankets',
+        ],
+      },
+      {
+        step: 4,
+        dates: '1676',
+        title: 'Observationes Medicae & Disease Classification',
+        questionHeading:
+          'How did classifying diseases challenge traditional individual humoral theory?',
+        paraBadge: '[2.4]',
+        bullets: [
+          'Medical botany taxonomy',
+          'Differential disease diagnosis',
+          'Observationes Medicae (1676)',
         ],
       },
       {
@@ -614,12 +623,21 @@ const { applyCanonicalStageOverrides } = require('./components/canonical_stage_l
 applyCanonicalStageOverrides('edexcel_medicine', renaissanceConfigs);
 
 function renderSpinePage(cfg) {
-  const { pageNum, lessonNum, keyTopicBadge, enquiryQuestion, specAnchor, stages, leftPageQuip } =
+  const { pageNum, lessonNum, keyTopicBadge, enquiryQuestion, specAnchor, stages, leftPageQuip, spineMode } =
     cfg;
+  const isThematic = spineMode === 'thematic';
 
   const stagesHtml = stages
     .map((st, sIdx) => {
       const questionText = st.questionHeading || st.focusClue || st.title;
+      const stageDate = isThematic
+        ? st.theme || st.dates || st.date || ''
+        : st.dates || st.date || '';
+      const badgeHtml = stageDate
+        ? isThematic
+          ? `<span style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 800; color: #000000; background: #f4f4f5; border: 1.2px solid #000000; padding: 0.5px 5px; border-radius: 2px; text-transform: uppercase; white-space: nowrap; flex-shrink: 0;">${esc(stageDate)}</span><span style="color: #000000; font-size: 8.5pt; font-weight: 900; flex-shrink: 0;">&bull;</span>`
+          : `<span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">${esc(stageDate)}</span><span style="color: #000000; font-size: 8.5pt; font-weight: 900; flex-shrink: 0;">&bull;</span>`
+        : '';
 
       return `
         <div class="spine-stage-block" style="display: flex; flex-direction: column; flex: 1; min-height: 0; margin-bottom: 2.5px; border: 1.2px solid #000000; border-radius: 2px; overflow: hidden; background: #ffffff;">
@@ -630,7 +648,7 @@ function renderSpinePage(cfg) {
               <span style="background: #ffffff; color: #000000; border: 1.4px solid #000000; font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; padding: 0.5px 5.5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">
                 ${st.step || sIdx + 1}
               </span>
-              ${(st.dates || st.date) ? `<span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">${st.dates || st.date}</span><span style="color: #000000; font-size: 8.5pt; font-weight: 900; flex-shrink: 0;">&bull;</span>` : ''}
+              ${badgeHtml}
               <span class="stage-question-text" style="font-family: 'Playfair Display', serif; font-size: 8.8pt; font-weight: 900; color: #000000; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
                 ${questionText}
               </span>
@@ -663,7 +681,7 @@ function renderSpinePage(cfg) {
         <div style="flex: 1; min-width: 0;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1px;">
             <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; background: #000000; color: #ffffff; border: 1.2px solid #000000; padding: 1.5px 7px; border-radius: 2px;">
-              ${keyTopicBadge} &bull; LESSON NOTEBOOK
+              ${keyTopicBadge} &bull; ${isThematic ? `${stages.length}-STAGE ENQUIRY ROADMAP` : 'LESSON NOTEBOOK'}
             </span>
             <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; color: #000000;">
               EDEXCEL GCSE (9–1) HISTORY &bull; PAPER 1 (1HI0/11)

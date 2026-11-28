@@ -4,1136 +4,1136 @@
     "lesson_1": [
       {
         "stage": 1,
+        "prose_hash": "d27037cc10",
+        "question_hash": "77e736cdd2",
         "passage": [
           {
-            "hint": "Exclusive shipping rules",
-            "bullet": "Navigation Acts forced colonies to use British-built ships → monopolised raw sugar and cotton imports"
+            "hint": "British-only shipping rules",
+            "bullet": "Navigation Acts forced colonies to use British-built ships → kept raw sugar and cotton trade in British hands"
           },
           {
-            "hint": "Domestic factory processing",
+            "hint": "Turning crops into goods",
             "bullet": "Cheap colonial sugar and cotton fed home workshops → turned into high-value manufactured exports"
           },
           {
-            "hint": "Bullion & finance",
-            "bullet": "Closed colonial trade locked out foreign rivals → merchants amassed gold reserves and commercial dominance"
+            "hint": "Gold and trade wealth",
+            "bullet": "Locking out Dutch and French rivals → let British merchants and bankers build huge gold reserves"
           }
         ],
         "context": [
           {
-            "hint": "American loss",
-            "bullet": "Losing Thirteen Colonies in 1783 → pivoted British trade priorities toward Caribbean and Asian markets"
+            "hint": "After losing America",
+            "bullet": "Losing the Thirteen Colonies in 1783 → shifted British trade focus toward Caribbean and Asian markets"
           },
           {
-            "hint": "Atlantic plantation labour",
-            "bullet": "Enslaved Caribbean plantation labour harvested cheap sugar and cotton → underpinned Britain's early mercantile wealth"
+            "hint": "Enslaved plantation labour",
+            "bullet": "Enslaved Caribbean workers grew cheap sugar and cotton → powered Britain’s early mercantile wealth"
           }
         ],
         "stems": [
           {
             "badge": "CLOSED TRADE LOOP",
-            "stem": "Under Britain’s ____________ system, colonial producers had to ship ____________ exclusively aboard ____________..."
+            "stem": "Under Britain’s ____________ system, colonies had to ship ____________ only to British ports aboard..."
           },
           {
-            "badge": "INDUSTRIAL VALUE",
-            "stem": "Once cheap raw materials reached British ports, domestic manufacturers turned them into ____________, allowing financiers to..."
+            "badge": "FACTORY VALUE",
+            "stem": "Once cheap raw crops reached British ports, home workshops turned them into ____________, letting merchants..."
           },
           {
-            "badge": "PROTECTED COMMERCE",
-            "stem": "Guarded across the oceans by ____________, this closed trading network enriched port cities because..."
+            "badge": "GUARDED SEAS",
+            "stem": "Backed by Royal Navy seizure of rival ships, this closed trading network enriched British ports because..."
           }
         ],
-        "watch_out": "Mercantilism was strict state protectionism—do not confuse it with the free-trade policies Britain adopted later in the nineteenth century.",
-        "prose_hash": "fde390e83b",
-        "prose_fp": "623d66c9",
-        "question_hash": "77e736cdd2"
+        "watch_out": "Mercantilism used strict trade bans to protect British ports—do not mix it up with the free-trade policies Britain pushed later.",
+        "prose_fp": "b128ba33"
       },
       {
         "stage": 2,
-        "prose_hash": "a75d4165b0",
+        "prose_hash": "2acf35c60b",
         "question_hash": "7f42424eb0",
         "passage": [
           {
-            "hint": "Twenty-Seven Battleships",
-            "bullet": "Twenty-Seven Battleships → admiral Lord Nelson commanded twenty-seven battleships into two daring columns, cutting straight through the Franco-Spanish line and smashing enemy flagships with devastating broadsides"
+            "hint": "Breaking old battle lines",
+            "bullet": "Outnumbered 27 ships to 33 at Trafalgar in 1805 → Nelson steered straight through the enemy fleet in two columns"
           },
           {
-            "hint": "Smashing Enemy Flagships",
-            "bullet": "Smashing Enemy Flagships → admiral Lord Nelson commanded twenty-seven battleships into two daring columns, cutting straight through the Franco-Spanish line and smashing enemy flagships with devastating broadsides"
+            "hint": "Close-range broadsides",
+            "bullet": "British gunners smashed enemy flagships and captured nineteen vessels → lost zero British ships"
           },
           {
-            "hint": "Controlling Global Sea Lanes",
-            "bullet": "Controlling Global Sea Lanes → nelson's triumph eliminated French naval competition for a century, controlling global sea lanes and allowing Britain to enforce the Pax Britannica across world shipping corridors"
+            "hint": "Century of sea control",
+            "bullet": "Nelson died on deck from a musket ball → yet victory gave Britain century-long sea control called Pax Britannica"
           }
         ],
         "context": [
           {
-            "hint": "Napoleonic invasion threat",
-            "bullet": "Crushing Napoleon's combined battle fleet → ended French hopes of invading Britain across the Channel"
+            "hint": "Ending invasion fear",
+            "bullet": "Smashing Napoleon’s joint French and Spanish fleet → ended French hopes of invading Britain"
           },
           {
-            "hint": "Mercantile sea lanes",
-            "bullet": "Unchallenged Royal Navy patrols after 1805 → protected colonial sugar, cotton, and Asian trade routes"
+            "hint": "Protecting empire trade",
+            "bullet": "Unchallenged Royal Navy patrols after 1805 → guarded British sugar, cotton, and Asian shipping lanes"
           }
         ],
         "stems": [
           {
-            "badge": "STRATEGIC BALANCE",
-            "stem": "Combining ____________ with ____________ made it possible to..."
+            "badge": "DARING TWO COLUMNS",
+            "stem": "Instead of fighting in parallel lines at ____________, Nelson steered his twenty-seven ships straight through..."
           },
           {
-            "badge": "OVERCOMING OBSTACLES",
-            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+            "badge": "DECISIVE VICTORY",
+            "stem": "Firing close-range broadsides, British gunners captured ____________ enemy ships while losing..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+            "badge": "PAX BRITANNICA",
+            "stem": "Although Nelson was killed on deck, Trafalgar ended European naval rivalry for a century and let Britain..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Established the Pax Britannica, allowing the Royal Navy to police global sea lanes and enforce gunboat diplomacy unhindered.",
-        "prose_fp": "5a5bda1b"
+        "watch_out": "Nelson’s victory at Trafalgar did not end the war with Napoleon on land—it secured British control of the oceans for the next hundred years.",
+        "prose_fp": "634c555b"
       },
       {
         "stage": 3,
+        "prose_hash": "9f0d3615a2",
+        "question_hash": "59bcf7b069",
         "passage": [
           {
-            "hint": "Skilled dockyard workforce",
-            "bullet": "Over 10,000 shipwrights, smiths, and caulkers worked continuously → built and repaired Britain's battle fleets"
+            "hint": "Ten thousand dock workers",
+            "bullet": "Over 10,000 shipwrights, smiths, and caulkers worked at Portsmouth → built and repaired Britain’s battle fleets"
           },
           {
-            "hint": "1803 assembly line",
-            "bullet": "Marc Brunel installed steam block mills in 1803 → pioneered the world's first mass-production assembly line"
+            "hint": "1803 steam block mills",
+            "bullet": "Marc Brunel installed steam block mills in 1803 → pioneered the world’s first mass-production assembly line"
           },
           {
-            "hint": "Heavy naval forges",
-            "bullet": "Industrial forges cast iron anchors, cannons, and copper sheathing → kept warships battle-ready across distant seas"
+            "hint": "Anchors, cannons, and copper",
+            "bullet": "Nearby forges cast iron anchors, cannons, and copper hull sheets → kept wooden ships ready across distant seas"
           }
         ],
         "context": [
           {
-            "hint": "Rigging scale",
-            "bullet": "Single wooden warships needed over a thousand pulley blocks → steam automation replaced slow hand-carving"
+            "hint": "Thousands of pulley blocks",
+            "bullet": "One wooden warship needed over a thousand rigging pulleys → steam machines let ten workers match a hundred carvers"
           },
           {
-            "hint": "Sustaining Trafalgar's fleet",
-            "bullet": "Naval victories like Trafalgar depended on industrial dockyards → rapid hull repairs kept fleets at sea"
+            "hint": "Backing up Trafalgar",
+            "bullet": "Victories like Trafalgar relied on industrial dockyards → fast hull repairs kept fleets at sea"
           }
         ],
         "stems": [
           {
-            "badge": "INDUSTRIAL SCALE",
-            "stem": "Employing more than ____________ skilled workers, Portsmouth Royal Dockyard sustained the Royal Navy by..."
+            "badge": "GIANT DOCKYARD",
+            "stem": "Employing more than ____________ skilled workers, Portsmouth Royal Dockyard kept the Royal Navy strong by..."
           },
           {
             "badge": "MASS PRODUCTION",
-            "stem": "In 1803, engineer ____________ transformed naval supply by installing steam-powered ____________, creating the first..."
+            "stem": "In 1803, engineer ____________ installed steam-powered ____________, creating the world’s first..."
           },
           {
-            "badge": "FLEET READINESS",
-            "stem": "Alongside hull repairs, dockyard forges produced ____________ and ____________, ensuring British warships could..."
+            "badge": "HEAVY FORGES",
+            "stem": "Alongside hull repairs, dockyard forges made ____________ and ____________ so wooden warships could..."
           }
         ],
         "watch_out": "Do not confuse Marc Brunel, who built the 1803 Portsmouth block mills, with his son Isambard Kingdom Brunel, who built railways and steamships.",
-        "prose_hash": "1852343eb2",
-        "prose_fp": "f352318b",
-        "question_hash": "59bcf7b069"
+        "prose_fp": "6c2d6cf2"
       },
       {
         "stage": 4,
-        "prose_hash": "011d2de5b4",
+        "prose_hash": "3065ab4347",
         "question_hash": "3021f35c76",
         "passage": [
           {
-            "hint": "Four-Inch Iron Armour Plates",
-            "bullet": "Four-Inch Iron Armour Plates → fitted with massive four-inch iron armour plates over eighteen inches of teak, Warrior was completely invulnerable, bouncing cannon shells off her ironclad hull during firing tests"
+            "hint": "Iron plates over teak",
+            "bullet": "Launched in 1860 to beat France’s ironclad → HMS Warrior bolted four-inch iron plates over eighteen inches of teak"
           },
           {
-            "hint": "Twin Steam Engines",
-            "bullet": "Twin Steam Engines → powered by twin steam engines producing 5,200 horsepower alongside a full rig of sails, Warrior gave Britain unmatched maritime speed and firepower"
+            "hint": "Sails and twin steam engines",
+            "bullet": "Combined tall sailing masts with powerful twin steam engines → faster than any wooden warship afloat"
           },
           {
-            "hint": "Bouncing Cannon Shells",
-            "bullet": "Bouncing Cannon Shells → fitted with massive four-inch iron armour plates over eighteen inches of teak, Warrior was completely invulnerable, bouncing cannon shells off her ironclad hull during firing tests"
+            "hint": "Bouncing cannon shells",
+            "bullet": "Gunnery tests bounced shells harmlessly off her black hull → made Nelson’s wooden fleet outdated overnight"
           }
         ],
         "context": [
           {
-            "hint": "French naval trigger",
-            "bullet": "France launched ironclad La Gloire in 1859 → forced Britain to build a superior ocean-going warship"
+            "hint": "French ironclad rival",
+            "bullet": "France launched iron-plated La Gloire in 1859 → pushed Britain to build a stronger ocean warship"
           },
           {
-            "hint": "Coal & ironworks",
-            "bullet": "Britain's unrivalled coal mines and ironworks → enabled naval engineers to outbuild European competitors"
+            "hint": "Coal and iron edge",
+            "bullet": "Britain’s huge coal mines and ironworks → let naval builders outpace European rivals"
           }
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+            "badge": "IRONCLAD ARMOUR",
+            "stem": "Built in 1860 to answer France, HMS Warrior bolted ____________ iron plates over eighteen inches of..."
           },
           {
-            "badge": "CHANGE & CONTINUITY",
-            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+            "badge": "STEAM AND SAIL",
+            "stem": "Combining sailing masts with ____________ made Warrior so fast that she could outrun..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+            "badge": "WOOD MADE OUTDATED",
+            "stem": "When firing tests proved cannon shells ____________ her hull, wooden battleships instantly became..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Rendered every traditional wooden warship on Earth instantly obsolete overnight, maintaining Britain’s maritime technological supremacy.",
-        "prose_fp": "474c321c"
+        "watch_out": "HMS Warrior never actually fired a shot in battle—her sheer speed and armour were enough to scare rivals and make wooden fleets outdated.",
+        "prose_fp": "7fdc3e27"
       },
       {
         "stage": 5,
-        "prose_hash": "521561d3bc",
+        "prose_hash": "68c5a58c82",
         "question_hash": "eb25145cd8",
         "passage": [
           {
-            "hint": "Naval Defence Act Law",
-            "bullet": "Naval Defence Act Law → in 1889, Parliament formalized British naval supremacy into statutory law through the landmark Naval Defence Act law"
+            "hint": "1889 Naval Defence Act",
+            "bullet": "Worried by steel fleets in Germany, France, and Russia → MPs passed the 1889 Naval Defence Act"
           },
           {
-            "hint": "Matching Two Foreign Fleets",
-            "bullet": "Matching Two Foreign Fleets → the Act established the strict Two-Power Standard, requiring the Royal Navy to maintain a capital battlefleet matching two foreign fleets combined"
+            "hint": "Matching two rival fleets",
+            "bullet": "Made the Two-Power Standard British law → Royal Navy had to match the next two foreign fleets combined"
           },
           {
-            "hint": "Dozens of New Battleships",
-            "bullet": "Dozens of New Battleships → backed by £21"
+            "hint": "Huge battleship building spree",
+            "bullet": "Backed by £21.5 million, shipyards built dozens of new battleships → sparked a dangerous naval arms race"
           }
         ],
         "context": [
           {
-            "hint": "Food & raw imports",
-            "bullet": "Industrial Britain depended on imported grain and colonial raw materials → naval blockade meant national starvation"
+            "hint": "Island food lifeline",
+            "bullet": "Industrial Britain relied on imported grain and colonial goods → a naval blockade risked starvation"
           },
           {
-            "hint": "Global empire defence",
-            "bullet": "Scramble for Africa and rule over India → stretched Royal Navy squadrons across every ocean"
+            "hint": "Guarding a global empire",
+            "bullet": "Ruling India and new African colonies → stretched Royal Navy squadrons across every ocean"
           }
         ],
         "stems": [
           {
-            "badge": "DEFINING FEATURE",
-            "stem": "A central feature of the two-power standard & victorian naval deterrence was ____________, which led to..."
+            "badge": "NEW STEEL RIVALS",
+            "stem": "Alarmed as ____________, France, and Russia built modern steel warships, Parliament passed the..."
           },
           {
-            "badge": "HISTORICAL IMPACT",
-            "stem": "As a consequence of ____________, ____________ changed markedly."
+            "badge": "TWO-POWER STANDARD",
+            "stem": "The 1889 law forced the Royal Navy to keep a battlefleet big enough to match..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+            "badge": "NAVAL ARMS RACE",
+            "stem": "Spending ____________ on dozens of new battleships protected Britain’s sea lanes, yet also started..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Institutionalised British naval supremacy into British law and triggered a massive late-Victorian naval building program.",
-        "prose_fp": "3d1b5c42"
+        "watch_out": "The Two-Power Standard did not mean fighting just one rival—it required Britain’s fleet to equal the next two biggest navies combined.",
+        "prose_fp": "247d0f48"
       }
     ],
     "lesson_2": [
       {
         "stage": 1,
-        "prose_hash": "5f5be8bea0",
+        "prose_hash": "88adb20800",
         "question_hash": "18490e33a4",
         "passage": [
           {
-            "hint": "Quarter of World Output",
-            "bullet": "Quarter of World Output → in 1700, Mughal India was the unmatched economic powerhouse of Asia, manufacturing nearly a quarter of world output"
+            "hint": "Quarter of world cloth",
+            "bullet": "In the 1600s, Mughal India led global manufacturing → made over a quarter of the world’s finished textiles"
           },
           {
-            "hint": "Fine Village Handloom Silk",
-            "bullet": "Fine Village Handloom Silk → in villages across Bengal, Gujarat, and the Coromandel coast, millions of artisan families crafted fine village handloom silk and exquisite woven muslins"
+            "hint": "Skilled village weavers",
+            "bullet": "Millions of families in Bengal and Gujarat worked wooden handlooms → crafted silk, bright calicoes, and light muslin"
           },
           {
-            "hint": "Paying in Silver Ingots",
-            "bullet": "Paying in Silver Ingots → european trading companies competed fiercely for these luxury calicoes, paying in silver ingots because Indian artisans required no European manufactured goods in return"
+            "hint": "Paid in silver and gold",
+            "bullet": "Indian buyers wanted few rough European woollens → European traders had to pay in silver bars and gold coins"
           }
         ],
         "context": [
           {
-            "hint": "Pre-colonial prosperity",
-            "bullet": "Mughal India was a rich manufacturing powerhouse before British rule → refutes myths of pre-colonial backwardness"
+            "hint": "Rich before British rule",
+            "bullet": "Mughal India was a major workshop long before British rule → disproves myths of backwardness"
           },
           {
-            "hint": "Early Company status",
-            "bullet": "Before 1757, British merchants operated only at coastal posts → traded strictly by Mughal imperial permission"
+            "hint": "Early coastal traders",
+            "bullet": "Before 1757, British merchants held only small coastal posts → traded strictly by Mughal permission"
           }
         ],
         "stems": [
           {
-            "badge": "STRATEGIC BALANCE",
-            "stem": "Combining ____________ with ____________ made it possible to..."
+            "badge": "WORLD CLOTH LEADER",
+            "stem": "Long before British factories smoked, ____________ India produced over a ____________ of the world’s finished cloth."
           },
           {
-            "badge": "OVERCOMING OBSTACLES",
-            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+            "badge": "WOVEN AIR",
+            "stem": "Across weaving villages in ____________ and ____________, skilled families made silk, bright calicoes, and..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+            "badge": "SILVER FLOWED EAST",
+            "stem": "Because Indian shoppers wanted few rough European woollens, European companies had to pay in..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Established Indian finished cottons as the world's most desired commodity, forcing European nations into massive trade deficits.",
-        "prose_fp": "1df49eca"
+        "watch_out": "Before the late 1700s, Britain was not ahead of India in making cloth—Mughal India was the world’s leading textile producer.",
+        "prose_fp": "c0635344"
       },
       {
         "stage": 2,
+        "prose_hash": "91d34ed58c",
+        "question_hash": "3767034969",
         "passage": [
           {
-            "hint": "Cheap Asian imports",
-            "bullet": "Washable, colourful Indian cottons flooded English shops → undercut heavier domestic wool and silk weavers"
+            "hint": "Popular Asian cottons",
+            "bullet": "Washable, colourful Indian cottons flooded London shops → undercut heavier English wool and silk weavers"
           },
           {
-            "hint": "London weaver riots",
-            "bullet": "Riotous London weavers lobbied Parliament and threw acid on calico dresses → forced government intervention"
+            "hint": "Angry London weaver riots",
+            "bullet": "Protesting English weavers marched on Westminster in 1719 → even threw acid on women wearing calico dresses"
           },
           {
-            "hint": "Statutory import ban",
-            "bullet": "1700 and 1721 Calico Acts outlawed wearing or selling printed Indian cottons → shielded British wool"
+            "hint": "Parliament bans calico",
+            "bullet": "1700 and 1721 Calico Acts outlawed selling or wearing printed Indian cottons → shielded British workshops"
           }
         ],
         "context": [
           {
-            "hint": "Mercantilist double standard",
-            "bullet": "Britain shielded home weavers behind strict import bans → later imposed one-way free trade on India"
+            "hint": "One-sided trade rules",
+            "bullet": "Britain shielded home weavers behind strict import bans → later forced one-way free trade onto India"
           },
           {
-            "hint": "Spur to mechanisation",
-            "bullet": "Shutting out finished Indian calicoes → spurred British inventors to build spinning machines copying Asian cottons"
+            "hint": "Push to invent machines",
+            "bullet": "Blocking finished Indian cloth → spurred English inventors to build spinning machines copying Asian cottons"
           }
         ],
         "stems": [
           {
-            "badge": "DOMESTIC BACKLASH",
-            "stem": "Alarmed as popular Indian ____________ undercut home sales, angry London weavers rioted and even..."
+            "badge": "ANGRY WEAVERS",
+            "stem": "Threatened as colourful Indian ____________ undercut English wool, angry London weavers marched on Westminster and..."
           },
           {
-            "badge": "STATUTORY BAN",
-            "stem": "Yielding to domestic pressure, Parliament passed the ____________ of 1700 and 1721, outlawing..."
+            "badge": "PARLIAMENT BANS CALICO",
+            "stem": "To protect home workshops, MPs passed the ____________ of 1700 and 1721, outlawing..."
           },
           {
-            "badge": "SHELTERED INDUSTRY",
-            "stem": "Blocking Asian cotton imports protected British ____________ producers, proving Britain relied on ____________ before..."
+            "badge": "SHELTERED INVENTORS",
+            "stem": "Hiding behind that protective legal wall, English inventors spent decades trying to copy..."
           }
         ],
-        "watch_out": "Britain’s textile rise began behind strict state protectionism—the Calico Acts banned rival Indian cloth long before British mills preached free trade.",
-        "prose_hash": "cc8d40228e",
-        "prose_fp": "8d0b88e3",
-        "question_hash": "3767034969"
+        "watch_out": "Britain’s textile rise began behind strict government bans—the Calico Acts blocked Indian cloth long before British mills praised free trade.",
+        "prose_fp": "84cdd6b5"
       },
       {
         "stage": 3,
+        "prose_hash": "6352b63d3f",
+        "question_hash": "abf758932d",
         "passage": [
           {
-            "hint": "1765 imperial grant",
-            "bullet": "1765 Diwani of Bengal → gave the Company sovereign power to tax twenty million local inhabitants"
+            "hint": "Taxing Bengal in 1765",
+            "bullet": "Under the 1765 Treaty of Allahabad, Robert Clive won the Diwani → gave the Company tax power over twenty million people"
           },
           {
-            "hint": "Tax-funded purchases",
-            "bullet": "Company agents bought Indian silk and cotton using Bengali peasant taxes → halted European silver imports"
+            "hint": "No more silver shipped",
+            "bullet": "Company agents bought Indian silk and cotton with Bengali land taxes → ended the need to ship silver from London"
           },
           {
-            "hint": "Inverted wealth flow",
-            "bullet": "Bengali tax revenues financed Company exports to Europe → began draining wealth straight to London"
+            "hint": "One-way wealth drain",
+            "bullet": "Bengali farming families paid the taxes used to buy their own country’s cloth → drained wealth straight to London"
           }
         ],
         "context": [
           {
-            "hint": "Corporate army rule",
-            "bullet": "Military victories in Bengal → transformed a London trading corporation into a territorial tax-collecting ruler"
+            "hint": "Traders become rulers",
+            "bullet": "Battlefield wins in Bengal → turned a private London trading company into a tax-collecting ruler"
           },
           {
             "hint": "1770 Bengal famine",
-            "bullet": "Relentless Company land-tax collection during crop failure → worsened the catastrophic 1770 Bengal famine"
+            "bullet": "Relentless Company tax demands during crop failure → worsened the deadly 1770 Bengal famine"
           }
         ],
         "stems": [
           {
-            "badge": "SOVEREIGN REVENUE",
-            "stem": "Under the 1765 Treaty of ____________, Emperor Shah Alam II granted the ____________, handing the Company..."
+            "badge": "TAXING BENGAL",
+            "stem": "Under the 1765 Treaty of ____________, Emperor Shah Alam II granted the ____________, letting the Company tax..."
           },
           {
-            "badge": "HALTING BULLION",
-            "stem": "Instead of shipping ____________ from Europe, Company factors used ____________ wrung from Bengali peasants to..."
+            "badge": "NO MORE SILVER SHIPPED",
+            "stem": "Instead of sending ____________ from London, Company agents now paid for Indian silk and cotton using..."
           },
           {
-            "badge": "WEALTH DRAIN",
-            "stem": "Financing Indian exports out of ____________ inverted historic trade flows and triggered a one-way ____________ to..."
+            "badge": "REVERSED WEALTH FLOW",
+            "stem": "Buying Indian goods with local taxes meant Bengali farming families were really paying for..."
           }
         ],
-        "watch_out": "The Diwani was granted to the private East India Company in 1765, not the British Crown—direct royal rule only began in 1858.",
-        "prose_hash": "bccde1e928",
-        "prose_fp": "7350781a",
-        "question_hash": "abf758932d"
+        "watch_out": "The Diwani was granted to the private East India Company in 1765, not the British Crown—direct royal rule did not start until 1858.",
+        "prose_fp": "ab96a275"
       },
       {
         "stage": 4,
+        "prose_hash": "536140f4b1",
+        "question_hash": "a83ede3255",
         "passage": [
           {
-            "hint": "Factory mass output",
-            "bullet": "Steam-powered Lancashire mills spun millions of yards rapidly → slashed production costs below handloom prices"
+            "hint": "Cheap Lancashire mill cloth",
+            "bullet": "Steam-powered Lancashire mills spun millions of yards cheaply → undercut handloom weavers’ prices"
           },
           {
-            "hint": "Unequal import duty",
-            "bullet": "Seventy percent British import tariffs on Indian cottons → locked Asian weavers out of European markets"
+            "hint": "Crushing 70% border tax",
+            "bullet": "Britain placed a seventy percent import tax on Indian cottons → priced Indian weavers out of European markets"
           },
           {
-            "hint": "Duty-free bazaar flood",
-            "bullet": "Lancashire cottons entered Indian ports almost tax-free → flooded local bazaars and ruined village artisans"
+            "hint": "Tax-free bazaar flood",
+            "bullet": "British machine-made cloth entered Indian ports almost tax-free → flooded local bazaars and ruined village weavers"
           }
         ],
         "context": [
           {
-            "hint": "Raw cotton reversal",
-            "bullet": "India shifted from exporting fine cloth to shipping raw cotton → supplied Lancashire's steam-powered mills"
+            "hint": "From cloth to raw cotton",
+            "bullet": "India shifted from exporting fine cloth to shipping raw cotton → fed Lancashire’s steam-powered mills"
           },
           {
-            "hint": "Colonial tariff control",
-            "bullet": "Company-ruled India lacked tariff autonomy → could not pass protective laws like Britain's earlier Calico Acts"
+            "hint": "No power to protect trade",
+            "bullet": "Company-ruled India could not set its own border taxes → could not pass protective laws like Britain’s Calico Acts"
           }
         ],
         "stems": [
           {
-            "badge": "STEAM MECHANISATION",
-            "stem": "Powered by steam machinery, factories in ____________ mass-produced cheap cloth that undercut..."
+            "badge": "CHEAP FACTORY CLOTH",
+            "stem": "By 1800, steam-powered mills in ____________ were spinning millions of yards of cheap cloth that..."
           },
           {
-            "badge": "ONE-WAY TARIFFS",
-            "stem": "While Britain slapped a ____________ border tax on Indian cloth, British textiles entered Indian ports..."
+            "badge": "ONE-WAY TAXES",
+            "stem": "While Britain put a ____________ border tax on Indian cottons, British cloth entered Indian ports..."
           },
           {
-            "badge": "ARTISANAL COLLAPSE",
-            "stem": "Flooded with duty-free factory imports, traditional Indian ____________ and ____________ could no longer..."
+            "badge": "RUINED VILLAGE WEAVERS",
+            "stem": "Flooded with cheap factory imports, traditional Indian spinners and ____________ watched centuries of craft..."
           }
         ],
-        "watch_out": "Indian handlooms did not lose out through fair competition alone—one-sided 70 percent British tariffs and near-zero Indian import duties rigged the market.",
-        "prose_hash": "5e12f83089",
-        "prose_fp": "b3b4ea9e",
-        "question_hash": "a83ede3255"
+        "watch_out": "Indian handlooms did not lose out through fair competition alone—one-sided 70 percent British taxes and near-zero Indian duties rigged the market.",
+        "prose_fp": "444a9ac5"
       },
       {
         "stage": 5,
-        "prose_hash": "7047381074",
+        "prose_hash": "5599a051be",
         "question_hash": "8eb678674f",
         "passage": [
           {
-            "hint": "Dhaka Loom City Deserted",
-            "bullet": "Dhaka Loom City Deserted → historic textile capitals like the Dhaka loom city deserted and shrank from 150,000 residents to under 30,000 as weaving communities collapsed"
+            "hint": "Famous weaving city emptied",
+            "bullet": "Unequal taxes caused de-industrialisation → Dhaka shrank from 150,000 residents to under 30,000 as weavers sold looms"
           },
           {
-            "hint": "Starving Handloom Families",
-            "bullet": "Starving Handloom Families → hundreds of thousands of starving handloom families were forced into farm labour and rural poverty"
+            "hint": "Forced into farm work",
+            "bullet": "Hundreds of thousands of ruined weavers became landless farm workers → many grew raw cotton for British mills"
           },
           {
-            "hint": "Forced into Farm Labour",
-            "bullet": "Forced into Farm Labour → hundreds of thousands of starving handloom families were forced into farm labour and rural poverty"
+            "hint": "Bentinck’s stark admission",
+            "bullet": "Even Governor-General William Bentinck admitted in 1834 → weavers’ bones were bleaching the plains of India"
           }
         ],
         "context": [
           {
-            "hint": "Agrarian vulnerability",
-            "bullet": "Cramming former artisans into low-paid peasant farming → left millions fatally exposed when monsoons later failed"
+            "hint": "Farming vulnerability",
+            "bullet": "Pushing ruined weavers into low-paid peasant farming → left millions exposed when monsoon rains failed"
           },
           {
-            "hint": "Economic grievances",
-            "bullet": "Widespread rural poverty and ruined urban crafts → deepened popular anger ahead of the 1857 rebellion"
+            "hint": "Growing anger before 1857",
+            "bullet": "Rural poverty and ruined craft towns → deepened widespread anger ahead of the 1857 uprising"
           }
         ],
         "stems": [
           {
-            "badge": "STRATEGIC BALANCE",
-            "stem": "Combining ____________ with ____________ made it possible to..."
+            "badge": "DHAKA EMPTIED",
+            "stem": "Sweeping de-industrialisation shrank the famous weaving city of ____________ from 150,000 people to under..."
           },
           {
-            "badge": "OVERCOMING OBSTACLES",
-            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+            "badge": "FORCED ONTO FARMS",
+            "stem": "Hundreds of thousands of ruined weavers became landless ____________, often growing ____________ for British mills."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+            "badge": "BRITISH ADMISSION",
+            "stem": "Even Governor-General ____________ admitted in 1834 that the collapse of Indian weaving left..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Drove hundreds of thousands into landless agricultural peasant labour, prompting Governor-General William Bentinck to lament that weavers’ bones were bleaching the plains of India.",
-        "prose_fp": "ed0d6e1c"
+        "watch_out": "De-industrialisation did not mean India had never had industry—it meant colonial trade rules destroyed India’s thriving handloom industry.",
+        "prose_fp": "042fbe38"
       }
     ],
     "lesson_3": [
       {
         "stage": 1,
-        "prose_hash": "c613e2d697",
+        "prose_hash": "e54fcd6738",
         "question_hash": "ea53cc4571",
         "passage": [
           {
-            "hint": "Seizing Heirless Kingdoms",
-            "bullet": "Seizing Heirless Kingdoms → under this regulation, the Company denied adopted heirs their traditional right to inherit crowns, seizing heirless kingdoms including Satara, Nagpur, Jhansi"
+            "hint": "Banning adopted heirs",
+            "bullet": "Lord Dalhousie’s Doctrine of Lapse broke Hindu custom → seized heirless kingdoms like Jhansi, Satara, and Nagpur"
           },
           {
-            "hint": "Satara, Nagpur, Jhansi",
-            "bullet": "Satara, Nagpur, Jhansi → under this regulation, the Company denied adopted heirs their traditional right to inherit crowns, seizing heirless kingdoms including Satara, Nagpur, Jhansi"
+            "hint": "Seizing wealthy Awadh",
+            "bullet": "In 1856, Dalhousie annexed wealthy Awadh → claimed its Indian ruler governed badly"
           },
           {
-            "hint": "Annexing Wealthy Awadh",
-            "bullet": "Annexing Wealthy Awadh → in 1856, Dalhousie went further by annexing wealthy Awadh, the ancestral homeland of 75,000 Company sepoys, alienating both the landed nobility and the sepoy army"
+            "hint": "Outraging 75,000 sepoys",
+            "bullet": "Awadh was home to 75,000 Indian Company soldiers called sepoys → angered both royal courts and army ranks"
           }
         ],
         "context": [
           {
-            "hint": "Economic exhaustion",
-            "bullet": "Decades of heavy Company land taxes and ruined textile towns → primed northern India for revolt"
+            "hint": "Years of heavy taxes",
+            "bullet": "Decades of heavy Company land taxes and ruined cloth towns → primed northern India for revolt"
           },
           {
-            "hint": "Cultural arrogance",
-            "bullet": "Aggressive Westernizing reforms under Dalhousie → convinced Indian rulers no treaty with the Company was safe"
+            "hint": "Broken trust in treaties",
+            "bullet": "Aggressive British takeovers under Dalhousie → convinced Indian rulers no Company treaty was safe"
           }
         ],
         "stems": [
           {
-            "badge": "CORE PROBLEM",
-            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+            "badge": "DOCTRINE OF LAPSE",
+            "stem": "Breaking Hindu custom after 1848, Lord Dalhousie used the ____________ to seize kingdoms like..."
           },
           {
-            "badge": "CHAIN OF CONSEQUENCE",
-            "stem": "Allowing ____________ to continue threatened to spark ____________."
+            "badge": "ANNEXING AWADH",
+            "stem": "In 1856, Dalhousie went even further by taking wealthy ____________, claiming its ruler..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+            "badge": "ANGRY SEPOYS",
+            "stem": "Losing Awadh was explosive because its villages supplied ____________ Indian Company soldiers called..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Inflamed widespread resentment among high-caste Hindu and Muslim sepoys who viewed corporate expansion as a direct attack on their sovereignty and status.",
-        "prose_fp": "221537d8"
+        "watch_out": "The 1857 uprising did not start out of nowhere over rifle grease—Dalhousie’s land seizures had already angered princes and sepoys for years.",
+        "prose_fp": "20a8d351"
       },
       {
         "stage": 2,
-        "prose_hash": "1492529aac",
+        "prose_hash": "67721d27c1",
         "question_hash": "4f41818d40",
         "passage": [
           {
-            "hint": "Greased Paper Tubes",
-            "bullet": "Greased Paper Tubes → in early 1857, the British Army introduced the Pattern 1853 Enfield rifle, which required soldiers to tear open greased paper tubes with their teeth before pouring gunpowder down the barrel"
+            "hint": "Biting paper cartridges",
+            "bullet": "New 1853 Enfield rifle forced sepoys to bite open greased paper tubes → kept gunpowder dry"
           },
           {
-            "hint": "Biting Cow and Pig Fat",
-            "bullet": "Biting Cow and Pig Fat → word swept the regiments that the grease consisted of animal tallow, forcing biting cow and pig fat onto sacred lips"
+            "hint": "Cow and pig fat",
+            "bullet": "Word spread that the grease mixed cow fat and pig fat → offended sacred Hindu cows and forbidden Muslim pork"
           },
           {
-            "hint": "Fear of Forced Conversion",
-            "bullet": "Fear of Forced Conversion → this defiled both Hindu soldiers and Muslim soldiers, inflaming a widespread fear of forced conversion to Christianity"
+            "hint": "Fear of forced conversion",
+            "bullet": "Angry regiments feared British officers defiled their faiths on purpose → suspected a plot to force Christianity"
           }
         ],
         "context": [
           {
-            "hint": "Missionary anxieties",
-            "bullet": "Growing Christian missionary preaching in military cantonments → made rumours of forced conversion believable"
+            "hint": "Missionary preaching",
+            "bullet": "Growing Christian missionary preaching near army camps → made rumours of forced conversion seem real"
           },
           {
-            "hint": "Spark vs fuel",
-            "bullet": "Greased cartridges acted as the immediate trigger → ignited deeper anger over Awadh and Company taxes"
+            "hint": "Spark on dry fuel",
+            "bullet": "Greased cartridges were the final spark → lit deeper anger over Awadh and Company taxes"
           }
         ],
         "stems": [
           {
-            "badge": "COMPETING PRESSURES",
-            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+            "badge": "NEW ENFIELD RIFLE",
+            "stem": "Issued in early 1857, the Pattern 1853 ____________ forced sepoys to use their teeth to..."
           },
           {
-            "badge": "DECISIVE FACTOR",
-            "stem": "The crucial reason was ____________, which meant that ____________."
+            "badge": "RELIGIOUS OFFENCE",
+            "stem": "Rumours of ____________ and ____________ in the grease outraged both Hindu and Muslim soldiers because..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Alongside wider pressures such as ____________, this forced..."
+            "badge": "CONVERSION FEARS",
+            "stem": "Furious regiments suspected British officers were breaking their religious laws to plot..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Violated sacred religious laws for both Hindu and Muslim soldiers and sparked widespread fear of forced conversion to Christianity.",
-        "prose_fp": "a576e862"
+        "watch_out": "The greased cartridges were the immediate trigger of 1857, not the only cause—deep anger over land seizures and taxes was already boiling.",
+        "prose_fp": "c10810f3"
       },
       {
         "stage": 3,
-        "prose_hash": "5720d4d43c",
+        "prose_hash": "7ceab7eba6",
         "question_hash": "69020243bb",
         "passage": [
           {
-            "hint": "Breaking Open Jail Cells",
-            "bullet": "Breaking Open Jail Cells → after eighty-five sepoys were shackled in irons for refusing the cartridges, their comrades rose in revolt, breaking open jail cells, liberating their brethren, and marching toward Delhi"
+            "hint": "Breaking open Meerut jail",
+            "bullet": "After officers jailed 85 sepoys in heavy leg-irons at Meerut → comrades rose up on 10 May 1857 and freed them"
           },
           {
-            "hint": "Aged Emperor Bahadur Shah",
-            "bullet": "Aged Emperor Bahadur Shah → entering the Red Fort, they proclaimed the aged Emperor Bahadur Shah Zafar as sovereign ruler of India, forging a powerful symbol of Hindu and Muslim unity against British foreign rule"
+            "hint": "Overnight ride to Delhi",
+            "bullet": "Shooting British officers, Meerut regiments rode forty miles overnight → captured old Mughal capital Delhi"
           },
           {
-            "hint": "Hindu and Muslim Unity",
-            "bullet": "Hindu and Muslim Unity → entering the Red Fort, they proclaimed the aged Emperor Bahadur Shah Zafar as sovereign ruler of India, forging a powerful symbol of Hindu and Muslim unity against British foreign rule"
+            "hint": "Uniting behind the Emperor",
+            "bullet": "Soldiers hailed aged Emperor Bahadur Shah Zafar inside the Red Fort → forged Hindu and Muslim unity"
           }
         ],
         "context": [
           {
-            "hint": "Symbolic capital",
-            "bullet": "Seizing historic Mughal Delhi → turned a local barrack mutiny into a wider war against Britain"
+            "hint": "Symbolic imperial capital",
+            "bullet": "Taking historic Mughal Delhi → turned a local army mutiny into a wider war against Company rule"
           },
           {
-            "hint": "Dispossessed elites",
-            "bullet": "Landowners and princes hurt by Dalhousie's annexations → joined rebel sepoys across northern India"
+            "hint": "Princes join the fight",
+            "bullet": "Landowners and rulers hurt by Dalhousie’s land grabs → joined rebel sepoys across northern India"
           }
         ],
         "stems": [
           {
-            "badge": "PRACTICAL ENFORCEMENT",
-            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+            "badge": "MEERUT OUTBREAK",
+            "stem": "After British officers put ____________ sepoys in leg-irons at Meerut, fellow soldiers rose up on 10 May 1857 to..."
           },
           {
-            "badge": "SCALE OF IMPACT",
-            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+            "badge": "MARCH TO DELHI",
+            "stem": "Riding forty miles overnight to ____________, the Meerut regiments entered the Red Fort and hailed..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+            "badge": "SHARED CAUSE",
+            "stem": "Rallying behind Emperor Bahadur Shah Zafar turned a barracks mutiny into ____________ against..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Transformed a military mutiny into a widespread civil war across the northern plains, culminating in the siege of Cawnpore.",
-        "prose_fp": "486bbd73"
+        "watch_out": "The 1857 rebellion was more than a soldiers’ mutiny—by crowning Bahadur Shah Zafar in Delhi, rebels united princes, farmers, Hindus, and Muslims.",
+        "prose_fp": "13158512"
       },
       {
         "stage": 4,
-        "prose_hash": "e420459573",
+        "prose_hash": "2f1cef7003",
         "question_hash": "c3489152b5",
         "passage": [
           {
-            "hint": "Riding Battle Horseback",
-            "bullet": "Riding Battle Horseback → refusing to surrender her disinherited state, she led her troops into battle, riding battle horseback with her young adopted son bound to her back and swinging curved talwar sword in hand"
+            "hint": "Defending besieged Jhansi",
+            "bullet": "After Dalhousie rejected her adopted heir → Rani Lakshmibai directed cannon fire from Jhansi’s fort walls"
           },
           {
-            "hint": "Swinging Curved Talwar Sword",
-            "bullet": "Swinging Curved Talwar Sword → refusing to surrender her disinherited state, she led her troops into battle, riding battle horseback with her young adopted son bound to her back and swinging curved talwar sword in hand"
+            "hint": "Midnight escape on horseback",
+            "bullet": "When British troops breached the gates at midnight → she escaped on horseback with her young son strapped to her back"
           },
           {
-            "hint": "Killed in Action at Gwalior",
-            "bullet": "Killed in Action at Gwalior → lakshmibai fought with ferocious brilliance until she was killed in action at Gwalior in June 1858, with her British opponent Sir Hugh Rose calling her the best military leader of the rebels"
+            "hint": "Leading charges to Gwalior",
+            "bullet": "She led front-line cavalry charges with a curved talwar sword → killed at Gwalior in June 1858, praised by General Rose"
           }
         ],
         "context": [
           {
-            "hint": "Denied succession link",
-            "bullet": "Dalhousie had refused to recognise her adopted son in Jhansi → drove Lakshmibai into armed resistance"
+            "hint": "Doctrine of Lapse link",
+            "bullet": "Dalhousie’s refusal to accept her adopted son in Jhansi → drove Lakshmibai into armed resistance"
           },
           {
-            "hint": "Nationalist memory",
-            "bullet": "Lakshmibai's defiance at Jhansi and Gwalior → made her an enduring hero of Indian independence"
+            "hint": "Lasting independence hero",
+            "bullet": "Lakshmibai’s bravery at Jhansi and Gwalior → made her an enduring hero of Indian independence"
           }
         ],
         "stems": [
           {
-            "badge": "STRATEGIC BALANCE",
-            "stem": "Combining ____________ with ____________ made it possible to..."
+            "badge": "SIEGE OF JHANSI",
+            "stem": "Angered when Dalhousie rejected her ____________, twenty-two-year-old ____________ defended Jhansi’s walls by..."
           },
           {
-            "badge": "OVERCOMING OBSTACLES",
-            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+            "badge": "DARING ESCAPE",
+            "stem": "As British soldiers broke through the gates at midnight, she escaped on ____________ with..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+            "badge": "BATTLEFIELD LEADER",
+            "stem": "Leading cavalry charges with a curved ____________ until her death at ____________, she even won praise from..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Provided the uprising with an inspiring military leader praised even by British generals for unmatched bravery.",
-        "prose_fp": "372b3960"
+        "watch_out": "Rani Lakshmibai was not just a symbolic figurehead—she commanded artillery, led front-line cavalry charges, and died fighting in battle.",
+        "prose_fp": "862c957d"
       },
       {
         "stage": 5,
-        "prose_hash": "71ae445969",
+        "prose_hash": "f615067c04",
         "question_hash": "146a31bafe",
         "passage": [
           {
-            "hint": "Dissolving Company Rule",
-            "bullet": "Dissolving Company Rule → shocked by the ferocity of the uprising and the slaughter on both sides, the British Parliament passed the Government of India Act 1858, dissolving Company rule permanently after 258 years"
+            "hint": "Ending Company rule",
+            "bullet": "Shocked by how nearly Britain lost India → the 1858 Government of India Act dissolved East India Company rule"
           },
           {
-            "hint": "Viceroy Direct Crown Command",
-            "bullet": "Viceroy Direct Crown Command → india was brought under direct Crown rule, governed on the ground by a Viceroy direct Crown command"
+            "hint": "Start of the British Raj",
+            "bullet": "Power passed to direct Crown rule called the British Raj → led on the ground by a royal Viceroy"
           },
           {
-            "hint": "Queen Victoria Proclamation",
-            "bullet": "Queen Victoria Proclamation → on 1 November 1858, the Queen Victoria proclamation pledged religious tolerance and respect for princely treaties, ushering in ninety years of the formal British Raj"
+            "hint": "Queen Victoria’s promises",
+            "bullet": "Her November 1858 proclamation pledged no more land grabs and religious tolerance → yet deep distrust stayed"
           }
         ],
         "context": [
           {
-            "hint": "Princely state policy",
-            "bullet": "Britain abandoned Dalhousie's Doctrine of Lapse after 1858 → courted loyal Indian princes as conservative allies"
+            "hint": "Keeping loyal princes",
+            "bullet": "Britain dropped Dalhousie’s Doctrine of Lapse after 1858 → treated loyal Indian princes as useful allies"
           },
           {
-            "hint": "Army reorganisation",
-            "bullet": "Raj commanders placed artillery strictly in European hands → prevented any repeat of the Meerut uprising"
+            "hint": "Tighter army control",
+            "bullet": "Raj commanders kept artillery strictly in British hands → tried to stop any repeat of Meerut"
           }
         ],
         "stems": [
           {
-            "badge": "TURNING POINT",
-            "stem": "Through ____________, control over ____________ transformed daily life by..."
+            "badge": "COMPANY DISSOLVED",
+            "stem": "Shocked by the 1857 uprising, Parliament passed the ____________, ending ____________ rule permanently."
           },
           {
-            "badge": "LIMITS & REACH",
-            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+            "badge": "DIRECT CROWN RULE",
+            "stem": "Under the new ____________, India was governed directly for the Crown by a royal ____________."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Linking this to earlier developments in ____________ shows how..."
+            "badge": "CAUTIOUS PROMISES",
+            "stem": "Queen Victoria’s 1858 proclamation promised ____________ and ____________, though British officials still ruled..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Inaugurated the British Raj, replacing corporate mercenary rule with direct imperial governance and racial segregation.",
-        "prose_fp": "eb35b8ee"
+        "watch_out": "The 1858 Act did not give India independence—it replaced private East India Company rule with direct control by the British Crown.",
+        "prose_fp": "0f5fe0cb"
       }
     ],
     "lesson_4": [
       {
         "stage": 1,
+        "prose_hash": "e06c4a006d",
+        "question_hash": "a5c7cc9064",
         "passage": [
           {
-            "hint": "Avoiding European war",
-            "bullet": "Otto von Bismarck convened fourteen Western powers in 1884 → agreed rules to partition Africa peacefully"
+            "hint": "Stopping European war",
+            "bullet": "German Chancellor Otto von Bismarck invited fourteen Western powers in 1884 → agreed rules to divide Africa peacefully"
           },
           {
-            "hint": "Map-room borders",
-            "bullet": "Diplomats drew geometric lines across African maps → sliced through ancient kingdoms, languages, and trade routes"
+            "hint": "Straight lines on maps",
+            "bullet": "Diplomats drew geometric borders with rulers → sliced straight through ancient kingdoms, trade routes, and languages"
           },
           {
-            "hint": "Total African exclusion",
-            "bullet": "Zero African rulers or envoys were invited → denied indigenous peoples any voice over their homelands"
+            "hint": "Zero Africans invited",
+            "bullet": "Not one African king, elder, or envoy sat at the table → gave Africans no voice over their own lands"
           }
         ],
         "context": [
           {
-            "hint": "Industrial raw materials",
-            "bullet": "Industrial Europe hungered for rubber, copper, and palm oil → fuelled rival claims across Africa"
+            "hint": "Hunger for raw materials",
+            "bullet": "Industrial Europe wanted rubber, copper, and palm oil → fuelled rival claims across Africa"
           },
           {
-            "hint": "Naval & imperial rivalry",
-            "bullet": "Rising German and French ambitions in the 1880s → pressured Britain to secure strategic African territories"
+            "hint": "Rival European empires",
+            "bullet": "Growing German and French ambitions in the 1880s → pushed Britain to grab strategic African lands"
           }
         ],
         "stems": [
           {
-            "badge": "DIPLOMATIC BARGAIN",
-            "stem": "Convened by Chancellor ____________ in November 1884, fourteen Western powers met in Berlin so they could..."
+            "badge": "SHARING OUT AFRICA",
+            "stem": "Invited by Chancellor ____________ in November 1884, fourteen Western powers met in Berlin so they could..."
           },
           {
-            "badge": "ARTIFICIAL BORDERS",
-            "stem": "By drawing geometric lines across maps, European diplomats split ____________ and ____________ without regard for..."
+            "badge": "STRAIGHT-LINE BORDERS",
+            "stem": "Using straight rulers on a giant wall map, European diplomats sliced through ____________ and..."
           },
           {
-            "badge": "SILENCED SOVEREIGNTY",
-            "stem": "Revealing deep imperial arrogance, ____________ were invited to decide the future of their own continent."
+            "badge": "NO AFRICAN VOICE",
+            "stem": "Most revealingly, ____________ sat around the Berlin conference table to speak for the continent being divided."
           }
         ],
-        "watch_out": "The Berlin Conference was held to stop European empires fighting each other over colonial spoils—not out of any concern for African welfare.",
-        "prose_hash": "059fb16cc8",
-        "prose_fp": "d10a2de7",
-        "question_hash": "a5c7cc9064"
+        "watch_out": "The Berlin Conference was held to stop European empires fighting each other over colonies—not out of any concern for African people.",
+        "prose_fp": "72c55b43"
       },
       {
         "stage": 2,
-        "prose_hash": "51e897eef9",
+        "prose_hash": "c468cbc3da",
         "question_hash": "e012b8480c",
         "passage": [
           {
-            "hint": "Building Coastal Forts",
-            "bullet": "Building Coastal Forts → to claim legal ownership over an African territory, European powers could not merely claim it on paper"
+            "hint": "No more paper claims",
+            "bullet": "Berlin’s Effective Occupation rule banned paper claims → coastal forts alone no longer counted as ownership"
           },
           {
-            "hint": "Marching Troops into Interior",
-            "bullet": "Marching Troops into Interior → to claim legal ownership over an African territory, European powers could not merely claim it on paper"
+            "hint": "Proving control inland",
+            "bullet": "Empires had to plant flags, march troops inland, and build tax posts → proved physical control on the ground"
           },
           {
-            "hint": "Planting National Flags",
-            "bullet": "Planting National Flags → to claim legal ownership over an African territory, European powers could not merely claim it on paper"
+            "hint": "Fast armed land grab",
+            "bullet": "Between 1885 and 1914, this rule sparked a ruthless race → European armies rushed to conquer inland Africa"
           }
         ],
         "context": [
           {
-            "hint": "Earlier coastal pattern",
-            "bullet": "Before 1880, European presence stayed mostly on Africa's coasts → inland kingdoms remained sovereign"
+            "hint": "Free inland kingdoms before",
+            "bullet": "Before 1885, Europeans stayed mostly on African beaches → vast inland kingdoms stayed independent"
           },
           {
-            "hint": "Coerced treaties",
-            "bullet": "Colonial agents backed uneven treaties with armed force → overrode African leaders who resisted inland takeover"
+            "hint": "Forced uneven treaties",
+            "bullet": "Colonial agents backed one-sided treaties with guns → overrode African leaders who resisted takeover"
           }
         ],
         "stems": [
           {
-            "badge": "PRACTICAL ENFORCEMENT",
-            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+            "badge": "NO PAPER CLAIMS",
+            "stem": "Under Berlin’s Principle of ____________, European empires could no longer claim inland Africa just by building..."
           },
           {
-            "badge": "SCALE OF IMPACT",
-            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+            "badge": "TROOPS AND TAX POSTS",
+            "stem": "To prove physical control on the ground, rival powers had to plant flags, march ____________, and set up..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+            "badge": "ARMED SCRAMBLE",
+            "stem": "Between 1885 and 1914, this treaty rule speeded up conquest by triggering..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Accelerated an armed stampede of military columns into the interior to establish forts and claim rubber, mineral, and palm oil territories.",
-        "prose_fp": "b219f70c"
+        "watch_out": "Effective Occupation did not slow down conquest—it forced rival European armies to race inland quickly before another empire got there first.",
+        "prose_fp": "c6617a93"
       },
       {
         "stage": 3,
-        "prose_hash": "25180706dd",
+        "prose_hash": "e71c6475aa",
         "question_hash": "47b0c34453",
         "passage": [
           {
-            "hint": "Six Hundred Rounds per Minute",
-            "bullet": "Six Hundred Rounds per Minute → hiram Maxim’s 1884 machine gun fired six hundred rounds per minute, giving small European regiments terrifying firepower over African warriors"
+            "hint": "Quinine beat malaria",
+            "bullet": "Daily quinine medicine from bitter tree bark protected troops from malaria → removed Africa’s natural disease barrier"
           },
           {
-            "hint": "Bitter Bark Fever Medicine",
-            "bullet": "Bitter Bark Fever Medicine → meanwhile, regular doses of bitter bark fever medicine protected soldiers against malaria"
+            "hint": "Maxim’s automatic gun",
+            "bullet": "Hiram Maxim’s water-cooled machine gun fired 600 rounds a minute → gave small columns deadly firepower"
           },
           {
-            "hint": "Ten Thousand Dead at Omdurman",
-            "bullet": "Ten Thousand Dead at Omdurman → the brutal disparity was demonstrated at the 1898 Battle of Omdurman in Sudan, leaving over ten thousand dead at Omdurman Sudanese warriors against fewer than fifty British soldiers"
+            "hint": "Slaughter at Omdurman",
+            "bullet": "At Omdurman in 1898, Kitchener’s Maxim guns killed over 10,000 Sudanese warriors → against just 48 British dead"
           }
         ],
         "context": [
           {
-            "hint": "Disease barrier broken",
-            "bullet": "Malaria had previously made West Africa deadly for Europeans → quinine removed Africa's natural disease shield"
+            "hint": "Malaria once stopped armies",
+            "bullet": "For centuries, mosquito-borne malaria made tropical Africa deadly for European soldiers"
           },
           {
-            "hint": "Steamships & telegraphs",
-            "bullet": "River steamboats and telegraph cables worked alongside Maxim guns → sped troops into inland battlegrounds"
+            "hint": "Steamboats and telegraphs",
+            "bullet": "River steamboats and telegraph wires worked alongside Maxim guns → rushed troops into inland battles"
           }
         ],
         "stems": [
           {
-            "badge": "STRATEGIC BALANCE",
-            "stem": "Combining ____________ with ____________ made it possible to..."
+            "badge": "BEATING MALARIA",
+            "stem": "Daily doses of ____________, a bitter bark medicine, let European armies march inland without dying from..."
           },
           {
-            "badge": "OVERCOMING OBSTACLES",
-            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+            "badge": "SIX HUNDRED ROUNDS",
+            "stem": "Invented by ____________, the water-cooled ____________ fired six hundred rounds a minute from one trigger pull."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+            "badge": "BATTLE OF OMDURMAN",
+            "stem": "In September 1898 at ____________, Maxim gunfire killed over ____________ Sudanese warriors while Britain lost just..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Gave small European forces overwhelming technological superiority over brave African resistance armies, culminating in the 1898 Battle of Omdurman.",
-        "prose_fp": "d88ae470"
+        "watch_out": "European conquest was not won by greater bravery—quinine medicine and the Maxim machine gun created a massive technology gap.",
+        "prose_fp": "38561b4b"
       },
       {
         "stage": 4,
-        "prose_hash": "e5a7e67266",
+        "prose_hash": "66c94b62b2",
         "question_hash": "e877408847",
         "passage": [
           {
-            "hint": "Poem in The Times",
-            "bullet": "Poem in The Times → in 1899, imperial poet Rudyard Kipling published an influential poem in The Times titled The White Man’s Burden"
+            "hint": "Kipling’s 1899 poem",
+            "bullet": "In February 1899, Rudyard Kipling published The White Man’s Burden in The Times → urged Britain and the US to rule"
           },
           {
-            "hint": "Claiming Selfless Duty",
-            "bullet": "Claiming Selfless Duty → kipling depicted imperial conquest as a thankless, claiming selfless duty to uplift non-European populations, whom he described with the degrading racist slur half-devil and half-child, masking brutal economic exploitation behind a facade of Christian charity"
+            "hint": "Claiming selfless duty",
+            "bullet": "Kipling painted armed conquerors as patient teachers → tried to sell empire to voters as Christian kindness"
           },
           {
-            "hint": "Racist Slur Half-Devil",
-            "bullet": "Racist Slur Half-Devil → kipling depicted imperial conquest as a thankless, claiming selfless duty to uplift non-European populations, whom he described with the degrading racist slur half-devil and half-child, masking brutal economic exploitation behind a facade of Christian charity"
+            "hint": "Degrading racist slur",
+            "bullet": "Called colonised peoples half-devil and half-child → hid violent land grabs and diamond monopolies behind moral excuses"
           }
         ],
         "context": [
           {
-            "hint": "Philippine war context",
-            "bullet": "Written during the 1899 US seizure of the Philippines → encouraged Washington to copy British imperialism"
+            "hint": "US war in Philippines",
+            "bullet": "Written during the 1899 US takeover of the Philippines → encouraged America to copy British empire-building"
           },
           {
-            "hint": "Post-1857 racial shift",
-            "bullet": "Hardened racial hierarchy seen in the post-1857 Raj → echoed across late-Victorian propaganda toward Africa"
+            "hint": "Hardened racial attitudes",
+            "bullet": "Strict racial divisions seen in India after 1857 → echoed across late-Victorian writing about Africa"
           }
         ],
         "stems": [
           {
-            "badge": "TURNING POINT",
-            "stem": "Through ____________, control over ____________ transformed daily life by..."
+            "badge": "MORAL EXCUSE",
+            "stem": "In February 1899, poet ____________ published ____________ in The Times to justify overseas conquest."
           },
           {
-            "badge": "LIMITS & REACH",
-            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+            "badge": "SELFLESS DUTY MYTH",
+            "stem": "Claiming selfless duty, Kipling portrayed armed conquerors as ____________ bringing order to..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Linking this to earlier developments in ____________ shows how..."
+            "badge": "HIDING EXPLOITATION",
+            "stem": "Using the racist slur ____________, the poem dressed up violent ____________ and diamond monopolies as..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Constructed a self-righteous moral facade that masked violent commercial exploitation under the guise of an enlightened civilising mission.",
-        "prose_fp": "87779154"
+        "watch_out": "Kipling’s poem was not neutral reporting—it was imperial propaganda designed to make violent conquest sound like noble charity.",
+        "prose_fp": "1b067962"
       },
       {
         "stage": 5,
-        "prose_hash": "98abe40cc4",
+        "prose_hash": "410d73cffc",
         "question_hash": "f670880cdd",
         "passage": [
           {
-            "hint": "Stealing Rubber and Palm Oil",
-            "bullet": "Stealing Rubber and Palm Oil → european charter companies pillaged the continent, stealing rubber and palm oil, ivory, copper, and gold"
+            "hint": "Morel’s dockside clue",
+            "bullet": "Clerk E. D. Morel checked Antwerp cargo lists → Congo ships unloaded rubber and ivory yet returned only guns and chains"
           },
           {
-            "hint": "Severed Hands in Congo",
-            "bullet": "Severed Hands in Congo → the extreme horror was exposed in King Leopold II’s Congo Free State, where private rubber mercenaries enforced quotas through torture and burning villages, taking thousands of severed hands in Congo to prove bullets had not been wasted, while enriching European tycoons on the London and Brussels stock exchanges"
+            "hint": "Terror for rubber quotas",
+            "bullet": "King Leopold II’s armed guards burned villages and took hostages → forced impossible wild-rubber quotas"
           },
           {
-            "hint": "Enriching European Tycoons",
-            "bullet": "Enriching European Tycoons → the extreme horror was exposed in King Leopold II’s Congo Free State, where private rubber mercenaries enforced quotas through torture and burning villages, taking thousands of severed hands in Congo to prove bullets had not been wasted, while enriching European tycoons on the London and Brussels stock exchanges"
+            "hint": "Severed hands and ten million dead",
+            "bullet": "Guards collected severed hands to prove bullets were not wasted → terror killed around ten million Congolese people"
           }
         ],
         "context": [
           {
-            "hint": "Hypocrisy of Berlin",
+            "hint": "Broken Berlin promises",
             "bullet": "Leopold won Congo at Berlin by promising humanitarian rule → exposed the lie of civilising missions"
           },
           {
-            "hint": "Industrial tyre boom",
-            "bullet": "Surging European demand for bicycle and motor tyres → drove ruthless rubber extraction across central Africa"
+            "hint": "Booming tyre demand",
+            "bullet": "Rising European demand for bicycle and car tyres → drove ruthless wild-rubber collection across central Africa"
           }
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+            "badge": "ANTWERP CARGO CLUE",
+            "stem": "Checking dock ledgers in Antwerp, clerk ____________ noticed Congo ships brought ____________ yet sailed back carrying..."
           },
           {
-            "badge": "CHANGE & CONTINUITY",
-            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+            "badge": "BRUTAL RUBBER QUOTAS",
+            "stem": "Inside King Leopold II’s ____________, armed guards enforced wild-rubber quotas by ____________ and..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+            "badge": "EXPOSED TERROR",
+            "stem": "Soldiers collected ____________ to prove bullets were not wasted, while forced labour killed an estimated..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Exposed the hypocrisy of the civilising mission, enriching European tycoons while causing the premature deaths of an estimated ten million Congolese people.",
-        "prose_fp": "4aa06e84"
+        "watch_out": "The Congo Free State was not run by the Belgian parliament at first—King Leopold II owned and exploited it as his personal private estate.",
+        "prose_fp": "230c0cd1"
       }
     ],
     "lesson_5": [
       {
         "stage": 1,
-        "prose_hash": "a8da1d1732",
+        "prose_hash": "f682e57931",
         "question_hash": "99ae0960a8",
         "passage": [
           {
-            "hint": "Glass and Iron Crystal Palace",
-            "bullet": "Glass and Iron Crystal Palace → in May 1851, Queen Victoria opened the Great Exhibition in London’s Hyde Park, housed in Joseph Paxton’s magnificent glass and iron Crystal Palace"
+            "hint": "Glass-and-iron Crystal Palace",
+            "bullet": "In May 1851, Queen Victoria opened the Great Exhibition → Joseph Paxton’s Crystal Palace held 100,000 exhibits"
           },
           {
-            "hint": "Six Million Ticket Holders",
-            "bullet": "Six Million Ticket Holders → over six million ticket holders marveled at 100,000 industrial exhibits, celebrating Britain’s title as the \"Workshop of the World"
+            "hint": "Workshop of the World",
+            "bullet": "Over six million ticket holders admired roaring steam engines and powerlooms → celebrated British factory leadership"
           },
           {
-            "hint": "Looted Koh-i-Noor Diamond",
-            "bullet": "Looted Koh-i-Noor Diamond → over six million ticket holders marveled at 100,000 industrial exhibits, celebrating Britain’s title as the \"Workshop of the World"
+            "hint": "Looted Koh-i-Noor diamond",
+            "bullet": "Diamond taken from twelve-year-old Maharaja Duleep Singh sat in a gilded cage → showed factory pride beside plunder"
           }
         ],
         "context": [
           {
-            "hint": "Built on de-industrialisation",
-            "bullet": "Britain's industrial dominance rested on colonial raw materials → came after crushing India's rival handloom exports"
+            "hint": "Built on colonial trade",
+            "bullet": "Britain’s factory lead rested on colonial raw materials → followed the collapse of India’s rival handlooms"
           },
           {
-            "hint": "Naval & trade backbone",
-            "bullet": "Royal Navy mastery of sea lanes → protected the global trade networks displayed at Hyde Park"
+            "hint": "Protected by the Navy",
+            "bullet": "Royal Navy control of global sea lanes → guarded the trade networks celebrated at Hyde Park"
           }
         ],
         "stems": [
           {
-            "badge": "DEFINING FEATURE",
-            "stem": "A central feature of the 1851 great exhibition: workshop of the world was ____________, which led to..."
+            "badge": "CRYSTAL PALACE SHOW",
+            "stem": "Opened in May 1851 inside ____________, the Great Exhibition drew over ____________ visitors to see..."
           },
           {
-            "badge": "HISTORICAL IMPACT",
-            "stem": "As a consequence of ____________, ____________ changed markedly."
+            "badge": "FACTORY PRIDE",
+            "stem": "Displaying roaring steam engines and Lancashire ____________ celebrated Britain as the..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+            "badge": "LOOTED TREASURE",
+            "stem": "Beside British machines sat the ____________ diamond taken from young ____________, showing that empire mixed..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Proclaimed Britain as the undisputed \"Workshop of the World\", showcasing steam engines, textiles, and colonial wealth as emblems of providential progress.",
-        "prose_fp": "1337590e"
+        "watch_out": "The Great Exhibition did not just display peaceful British inventions—its prized Koh-i-Noor diamond was taken by force after conquering Punjab.",
+        "prose_fp": "f27c812e"
       },
       {
         "stage": 2,
+        "prose_hash": "a9d480df7e",
+        "question_hash": "d461bcacde",
         "passage": [
           {
-            "hint": "Scale of construction",
-            "bullet": "Engineers laid 25,000 miles of Indian track alongside canals and telegraphs → linked distant provinces"
+            "hint": "25,000 miles of track",
+            "bullet": "Engineers and Indian labourers laid 25,000 rail miles plus canals and telegraphs → linked distant Indian provinces"
           },
           {
-            "hint": "Commodity extraction",
-            "bullet": "Rail lines linked inland farms to coastal ports → sped raw cotton and grain to Britain"
+            "hint": "Moving raw crops",
+            "bullet": "Tracks ran straight from inland farms to coastal ports → carried raw cotton and grain to Britain"
           },
           {
-            "hint": "Rapid troop movement",
-            "bullet": "Tracks and telegraphs moved regiments swiftly across India → designed to crush rebellions after 1857"
+            "hint": "Fast troop movement",
+            "bullet": "Railways and telegraphs linked army bases → let the Raj rush soldiers swiftly to crush unrest after 1857"
           }
         ],
         "context": [
           {
-            "hint": "Indian taxpayer funding",
-            "bullet": "Indian peasant taxes guaranteed profits for British railway investors → locals paid for imperial infrastructure"
+            "hint": "Paid by Indian taxes",
+            "bullet": "Indian peasant taxes guaranteed profits for British railway investors → locals paid for imperial tracks"
           },
           {
-            "hint": "Memory of rebellion",
-            "bullet": "Memory of the 1857 rebellion → drove the Raj to link military garrisons by rail and telegraph"
+            "hint": "Lesson of 1857",
+            "bullet": "Fear of another 1857 rebellion → pushed the Raj to connect military garrisons by rail and telegraph"
           }
         ],
         "stems": [
           {
-            "badge": "NETWORK EXPANSION",
-            "stem": "Across colonial India, British engineers built over ____________ of railway alongside ____________ and telegraph lines."
+            "badge": "HUGE RAIL NETWORK",
+            "stem": "Between 1853 and 1900, British engineers and Indian labourers built over ____________ of railway alongside..."
           },
           {
-            "badge": "RESOURCE PIPELINE",
-            "stem": "Economically, these tracks served Britain by hauling ____________ from inland regions straight to..."
+            "badge": "EXPORT PIPELINE",
+            "stem": "Economically, railway maps served Britain first by hauling ____________ and ____________ from farms straight to..."
           },
           {
             "badge": "MILITARY CONTROL",
-            "stem": "Strategically, railways and telegraphs enabled the Raj to rush ____________ anywhere in India to..."
+            "stem": "Strategically, connecting army bases by rail and telegraph let the Raj rush ____________ quickly to..."
           }
         ],
-        "watch_out": "Colonial railways were not built as charitable gifts—they were funded out of Indian taxes primarily to extract export crops and move British troops.",
-        "prose_hash": "5dcd36e8a4",
-        "prose_fp": "449ef125",
-        "question_hash": "d461bcacde"
+        "watch_out": "Colonial railways were not built as free gifts—Indian taxpayers funded them mainly to export raw crops and move British troops.",
+        "prose_fp": "f10ecc0a"
       },
       {
         "stage": 3,
-        "prose_hash": "31e96a3056",
+        "prose_hash": "c1a00d06e8",
         "question_hash": "e22cd69930",
         "passage": [
           {
-            "hint": "Viceroy Lytton Market Dogma",
-            "bullet": "Viceroy Lytton Market Dogma → during the catastrophic 1876–1878 famine, Viceroy Lytton market dogma refused to halt grain exports or provide free food, arguing interference would violate Adam Smith's economic laws"
+            "hint": "Wheat shipped past hunger",
+            "bullet": "When monsoons failed in 1876–1878 → colonial railways carried Indian wheat straight past starving villages to export ships"
           },
           {
-            "hint": "Hard Labour Relief Camps",
-            "bullet": "Hard Labour Relief Camps → starving peasants were forced into punitive hard labour relief camps, and over ten million starved to death across British India while grain departed for European markets"
+            "hint": "Viceroy Lytton’s market rules",
+            "bullet": "Following strict free-market ideas while hosting a grand Delhi feast → Viceroy Lytton refused to cap prices or halt exports"
           },
           {
-            "hint": "Ten Million Starved to Death",
-            "bullet": "Ten Million Starved to Death → starving peasants were forced into punitive hard labour relief camps, and over ten million starved to death across British India while grain departed for European markets"
+            "hint": "Harsh camps and ten million dead",
+            "bullet": "Starving families broke stones in harsh relief camps for tiny bowls of grain → around ten million starved to death"
           }
         ],
         "context": [
           {
-            "hint": "Railways sped exports",
-            "bullet": "Colonial railways moved grain toward wealthy export ports → priced local food beyond starving peasants' reach"
+            "hint": "Railways raised food prices",
+            "bullet": "Trains moved grain toward richer export ports → pushed local food prices beyond starving peasants’ reach"
           },
           {
-            "hint": "Lost craft cushion",
-            "bullet": "De-industrialisation had pushed millions into landless farm work → left rural families penniless when monsoons failed"
+            "hint": "No craft income left",
+            "bullet": "Ruined weaving towns had forced millions into landless farm work → left families penniless when rains failed"
           }
         ],
         "stems": [
           {
-            "badge": "CORE PROBLEM",
-            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+            "badge": "EXPORTS DURING FAMINE",
+            "stem": "When monsoon rains failed in 1876–1878, colonial railways carried Indian ____________ straight past starving villages to..."
           },
           {
-            "badge": "CHAIN OF CONSEQUENCE",
-            "stem": "Allowing ____________ to continue threatened to spark ____________."
+            "badge": "FREE-MARKET REFUSAL",
+            "stem": "Following strict ____________ theory, Viceroy ____________ refused to cap soaring food prices or..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+            "badge": "HARSH RELIEF CAMPS",
+            "stem": "Forced to break stones in harsh ____________ for tiny bowls of grain, around ____________ Indians died."
           }
         ],
-        "watch_out": "Link facts directly to the question: Resulted in the preventable deaths of over 10 million Indians and proved the callous brutality of rigid free-trade policies during humanitarian crises.",
-        "prose_fp": "54231b40"
+        "watch_out": "India did not run out of food during the 1876–1878 famine—British policy kept exporting Indian wheat to Europe while millions starved.",
+        "prose_fp": "65d76f48"
       },
       {
         "stage": 4,
+        "prose_hash": "a54449968e",
+        "question_hash": "d7521b1bf8",
         "passage": [
           {
-            "hint": "Unrequited tax transfers",
-            "bullet": "Naoroji proved Britain siphoned millions in Indian tax revenue → transferred wealth to London without return"
+            "hint": "One-way tax drain",
+            "bullet": "Starting in 1867, Dadabhai Naoroji’s Drain of Wealth proved Britain sent millions in Indian taxes to London without return"
           },
           {
-            "hint": "Pensions & war bills",
-            "bullet": "Indian revenues paid British officials' pensions and imperial wars → starved India of capital for development"
+            "hint": "Pensions and empire wars",
+            "bullet": "Indian peasant taxes paid for British imperial wars and retired officials’ pensions → starved India of money for schools"
           },
           {
-            "hint": "Voice inside Westminster",
-            "bullet": "Elected first Indian Westminster MP in 1892 → used Parliament to demand self-rule and equality"
+            "hint": "First Indian Westminster MP",
+            "bullet": "Elected MP for Finsbury in 1892 → Naoroji used Parliament itself to demand Indian self-rule"
           }
         ],
         "context": [
           {
-            "hint": "Origin in 1765",
-            "bullet": "Traced wealth extraction back to the 1765 Diwani → explained why prosperous Bengal grew impoverished"
+            "hint": "Traced back to 1765",
+            "bullet": "Naoroji traced wealth extraction back to the 1765 Diwani → explained why once-rich Bengal grew poor"
           },
           {
-            "hint": "Early nationalist foundation",
-            "bullet": "Naoroji's statistical critique armed the early Indian National Congress → gave anti-colonial politics hard economic proof"
+            "hint": "Proof for early nationalists",
+            "bullet": "His figures armed the early Indian National Congress → gave independence campaigners hard economic proof"
           }
         ],
         "stems": [
           {
-            "badge": "ECONOMIC CRITIQUE",
-            "stem": "Pioneering his ____________ theory in 1867, scholar ____________ calculated how British rule systematically impoverished India."
+            "badge": "DRAIN OF WEALTH",
+            "stem": "Using Britain’s own reports from 1867, scholar ____________ set out his ____________ theory showing how..."
           },
           {
-            "badge": "SIPHONED REVENUE",
-            "stem": "Millions raised from Indian taxpayers flowed straight to Britain to pay for ____________ and ____________ without..."
+            "badge": "TAXES SENT TO LONDON",
+            "stem": "Millions collected from Indian taxpayers flowed to Britain to pay for ____________ and ____________ instead of..."
           },
           {
-            "badge": "PARLIAMENTARY VOICE",
-            "stem": "After winning election as the first Indian ____________ in 1892, Naoroji pressed Westminster for..."
+            "badge": "VOICE IN WESTMINSTER",
+            "stem": "Elected in 1892 as the first Indian ____________, Naoroji stood inside Parliament to demand..."
           }
         ],
-        "watch_out": "Naoroji did not merely assert that Britain was unfair—he used official British trade and tax statistics to prove an unreturned financial transfer.",
-        "prose_hash": "b6075737a2",
-        "prose_fp": "37afd652",
-        "question_hash": "d7521b1bf8"
+        "watch_out": "Naoroji did not just guess that British rule was unfair—he used Britain’s own official tax and trade reports to prove the yearly drain.",
+        "prose_fp": "11c96954"
       },
       {
         "stage": 5,
+        "prose_hash": "752614ffc0",
+        "question_hash": "194cd0a029",
         "passage": [
           {
-            "hint": "Modernisation argument",
-            "bullet": "Niall Ferguson credits Empire with spreading common law, free trade, railways, and parliamentary institutions"
+            "hint": "1911 Delhi Durbar show",
+            "bullet": "King George V sat enthroned beneath white marble pavilions before Indian princes → proclaimed lasting British rule"
           },
           {
-            "hint": "Exploitation argument",
-            "bullet": "Shashi Tharoor argues British rule crushed Indian textiles, drained taxes, and caused preventable mass famines"
+            "hint": "Swadeshi cloth boycotts",
+            "bullet": "Angered by Bengal’s 1905 split, Swadeshi campaigners burned Lancashire cotton → spun and wore homespun khadi cloth"
           },
           {
-            "hint": "Core historical tension",
-            "bullet": "Historians weigh infrastructure and legal legacies against coerced labour, racial rule, and millions of colonial deaths"
+            "hint": "Demanding Swaraj self-rule",
+            "bullet": "By 1914, Bal Gangadhar Tilak and Indian National Congress demanded Swaraj → turned cloth boycotts into self-rule protest"
           }
         ],
         "context": [
           {
-            "hint": "Evidence for defenders",
-            "bullet": "Defenders point to 25,000 miles of Indian track, telegraph cables, and global maritime commerce"
+            "hint": "Economic roots of protest",
+            "bullet": "Naoroji’s Drain of Wealth and ruined Bengal weavers → fuelled Swadeshi’s boycott of British cloth"
           },
           {
-            "hint": "Evidence for critics",
-            "bullet": "Critics cite ruined Dhaka weavers, 1857 repression, Omdurman Maxim guns, and Lytton's famine policies"
+            "hint": "Grand shows hid dissent",
+            "bullet": "Spectacles from the 1851 Crystal Palace to the 1911 Delhi Durbar → masked growing opposition to empire"
           }
         ],
         "stems": [
           {
-            "badge": "THE MODERNISING VIEW",
-            "stem": "Defending the Empire’s global impact, historian ____________ argues British rule spread ____________, common law, and..."
+            "badge": "GRAND ROYAL SHOW",
+            "stem": "Although King George V staged the ____________ in 1911, protest bonfires were already burning across..."
           },
           {
-            "badge": "THE EXPLOITATION VIEW",
-            "stem": "By contrast, ____________ contends colonial policy ruined ____________, drained tax wealth, and worsened..."
+            "badge": "CLOTH BOYCOTTS",
+            "stem": "Sparked by the 1905 ____________ of Bengal, the ____________ movement burned Lancashire cotton and wore..."
           },
           {
-            "badge": "BALANCED VERDICT",
-            "stem": "Ultimately, judging the Second British Empire requires weighing infrastructure such as ____________ against..."
+            "badge": "CALL FOR SELF-RULE",
+            "stem": "By 1914, ____________ and the Indian National Congress were demanding ____________, turning boycotts into..."
           }
         ],
-        "watch_out": "Strong KS3 essays never treat historians’ views as mere opinions—always test Ferguson’s and Tharoor’s claims against specific evidence like railways, tariffs, and famines.",
-        "prose_hash": "1bb59530e0",
-        "prose_fp": "8dfec9cf",
-        "question_hash": "6191eb1d3e"
+        "watch_out": "The 1911 Delhi Durbar looked like total British triumph, yet Swadeshi boycotts and calls for Swaraj showed opposition was rapidly growing.",
+        "prose_fp": "a52d506f"
       }
     ]
   }

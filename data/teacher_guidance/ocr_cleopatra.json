@@ -1,0 +1,226 @@
+{
+  "unit_id": "ocr_cleopatra",
+  "unit_overview": {
+    "curriculum_focus": "Cambridge OCR GCSE (9–1) Ancient History J198/02 Section C: Cleopatra: Rome and Egypt, 69–30 BC (Roman Depth Study).",
+    "disciplinary_threads": "Discrete Recall Q11a–c (5m AO1), Prescribed Source Comprehension Q12 (5m AO3), Prescribed Source Accuracy Evaluation Q13 (5m AO3), Second-Order Concept Explanation Q14 (10m: 5 AO1 + 5 AO2 — zero AO3 provenance), and Evaluative Depth Essay Q15* (20m: 5 AO1 + 5 AO2 + 10 AO3, 0 SPaG marks).",
+    "non_specialist_summary": "Examines Cleopatra VII Philopator as an educated Graeco-Egyptian monarch navigating late-Republican Roman imperialism across 69–30 BC, systematically testing hostile Roman literary portraits (Cicero, Virgil, Horace, Velleius, Suetonius, Cassius Dio) and Plutarch’s moral biographies against contemporary Ptolemaic and Antonian coins, portraits, and Egyptian temple reliefs."
+  },
+  "lessons": {
+    "lesson_1_1": {
+      "curriculum_link": "KT 1.1: Cleopatra’s family, Macedonian heritage, likely education, and character (charm, humour, courage); Rome’s client states, attitude to foreigners, Egypt’s economic/political importance, and involvement in the 60s–50s BC.",
+      "hinge_question": "Did Ptolemy XII Auletes’ huge bribes to Caesar and Gabinius prove he was a hopeless ruler—or the only realistic way to stop Rome annexing Egypt?",
+      "hinge_guidance": "Reward answers balancing his 6,000-talent (59 BC) and 10,000-talent (55 BC) debt crisis and loss of Cyprus against Crassus’ 65 BC annexation threat and Auletes’ successful Upper Egyptian temple-building at Edfu and Dendera.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cleopatra was ethnically Egyptian or that all Ptolemies spoke Egyptian.",
+          "correction": "The Ptolemies were a Macedonian Greek dynasty founded by Ptolemy I in 305 BC; Plutarch Antony 27 highlights that Cleopatra was the FIRST Ptolemy in nearly three centuries to learn the native Egyptian language."
+        },
+        {
+          "misconception": "Treating ancient client states as formal Roman provinces governed by Roman magistrates.",
+          "correction": "Egypt remained nominally independent under its own monarch as \"friend and ally of the Roman people\" until 30 BC, precisely because jealous senators feared any Roman governor seizing Nile wealth."
+        }
+      ],
+      "send_adaptation": "Use the 3-hotspot British Museum Ptolemy XII Tetradrachm and Vatican Young Cleopatra Portrait cards alongside Tap-to-Hear pronunciations before drafting Q12/Q13 source answers.",
+      "stretch_challenge": "Evaluate why Plutarch places his famous praise of Cleopatra’s nine languages and wit inside Life of Antony 27 rather than at her birth: how does his moral-biography structure shape our evidence?",
+      "safeguarding_impartiality": "Discuss Ptolemaic dynastic sibling marriage and Roman xenophobia objectively within their Hellenistic and late-Republican historical contexts."
+    },
+    "lesson_1_2": {
+      "curriculum_link": "KT 1.2: Death of Ptolemy XII and Cleopatra’s first years as queen; civil war with Ptolemy XIII; relationship with her brothers and Arsinoe (51–48 BC).",
+      "hinge_question": "Why did murdering fugitive Pompey off Pelusium backfire so badly on Pothinus and Ptolemy XIII when Julius Caesar landed at Alexandria?",
+      "hinge_guidance": "Connect Pothinus’ hope of winning Caesar’s gratitude (Plutarch Caesar 48) to Caesar’s public revulsion at the murder of a Roman ex-consul, his occupation of the royal palace with lictors, and his demand for 17.5 million drachmas.",
+      "misconceptions": [
+        {
+          "misconception": "Claiming Cleopatra fled Egypt passively in 49–48 BC and waited helplessly for Julius Caesar to rescue her.",
+          "correction": "Cleopatra first ruled solo for eighteen months, attended the Buchis bull installation at Hermonthis, surrendered the Gabinian killers of Bibulus’ sons, and raised her own mercenary army on the Sinai frontier at Pelusium."
+        },
+        {
+          "misconception": "Writing AO3 source-bias paragraphs inside Q14 (10-mark Explain questions).",
+          "correction": "OCR J198 Depth Study Q14 assesses strictly AO1 (5m) and AO2 (5m)—save source provenance analysis exclusively for Q13 and Q15*!"
+        }
+      ],
+      "send_adaptation": "Use the 5-card Regency Faction & Sibling Rivalry stepper and Plutarch Caesar 48 scene cards to track Pothinus, Achillas, Theodotus, Ptolemy XIII, and Arsinoe IV cleanly.",
+      "stretch_challenge": "Compare Cleopatra’s handling of the Gabinian killers of Bibulus’ sons in 50 BC with her father’s reliance on Gabinius in 55 BC—what dilemma did Roman garrison troops create for Alexandria?",
+      "safeguarding_impartiality": "Contextualise ancient dynastic civil war and Pompey’s assassination analytically using Plutarch Life of Caesar 48."
+    },
+    "lesson_1_3": {
+      "curriculum_link": "KT 1.3: Cleopatra’s initial meeting with Caesar and his decision to support her; personal and political relationship and impact on Rome and Egypt; birth of Caesarion (48–47 BC).",
+      "hinge_question": "Did Julius Caesar back Cleopatra in 48–47 BC mainly because of personal charm in the bed-sack—or hard Roman strategic calculation?",
+      "hinge_guidance": "Reward answers integrating both: Plutarch Caesar 49 and Dio 42.44 stress her daring charm, yet Caesar urgently needed Auletes’ will enforced, his 17.5-million-drachma debt paid, Pothinus crushed, and Nile wheat secured under a loyal ruler.",
+      "misconceptions": [
+        {
+          "misconception": "Calling Ptolemy XV Caesarion \"heir to the Roman throne\" or Caesar’s legal Roman heir.",
+          "correction": "CRITICAL EXAMINER GUARDRAIL: Republican Rome had no throne and forbade Roman citizens from marrying foreign queens; Caesarion was Egypt’s Ptolemaic co-ruler, whereas Caesar’s 45 BC will adopted great-nephew Octavian!"
+        },
+        {
+          "misconception": "Repeating the myth that Julius Caesar deliberately burned the entire Great Library of Alexandria to ashes in 48 BC.",
+          "correction": "Plutarch Caesar 49 records dockyard fleet flames spreading into harbourside book warehouses, yet Alexandria remained a thriving scholarly centre where Antony later promised parchment scrolls."
+        }
+      ],
+      "send_adaptation": "Use the 3-step Alexandrian War tactical stepper and green-highlighted quotes in Plutarch Caesar 49, Cassius Dio 42.44–45, and Suetonius Julius Caesar 52.",
+      "stretch_challenge": "Why did Caesar’s close friend Gaius Oppius publish a whole pamphlet arguing Caesarion was NOT Caesar’s son (Suetonius 52)? What does that reveal about Caesarion’s political danger after 44 BC?",
+      "safeguarding_impartiality": "Teach Roman citizenship marriage laws and Ptolemaic co-regency conventions accurately without modern sensationalism."
+    },
+    "lesson_2_1": {
+      "curriculum_link": "KT 2.1: Cleopatra’s Graeco-Egyptian public persona and representation in the archaeological sources; promotion of Isis as patron goddess and rationale.",
+      "hinge_question": "Why did Cleopatra mint stern, hook-nosed Greek coins at Ascalon while carving herself as traditional Egyptian goddess Isis-Hathor beside Caesarion at Dendera?",
+      "hinge_guidance": "Guide pupils to distinguish dual audiences: Greek soldiers and merchants expected arecognizable Macedonian Ptolemy matching her father Auletes, whereas Egyptian priests and villagers revered Isis protecting boy-pharaoh Horus (Caesarion).",
+      "misconceptions": [
+        {
+          "misconception": "Judging Cleopatra’s Ascalon/British Museum coin as an \"unflattering portrait\" made by enemies.",
+          "correction": "Royal mints stamped portraits approved by the ruler: emphasising Ptolemy XII’s prominent nose and royal diadem deliberately broadcast legitimate dynastic bloodline and authority."
+        },
+        {
+          "misconception": "Treating Cleopatra’s identification with Isis as unprecedented personal vanity.",
+          "correction": "Ptolemaic queens since Arsinoe II and Cleopatra III had linked themselves with Isis and Hathor; after Caesar’s murder, Isis-and-Horus theology uniquely legitimised mother Cleopatra and fatherless son Caesarion."
+        }
+      ],
+      "send_adaptation": "Flip the 3D Cyprus Coin Lab (obverse Isis-motherhood vs reverse double cornucopia) and tap the 4 Dendera Temple hotspots before comparing archaeological and literary sources.",
+      "stretch_challenge": "Evaluate how the three prescribed archaeological sources in KT 2.1 dismantle Cassius Dio’s claim that Cleopatra ruled purely through seduction.",
+      "safeguarding_impartiality": "Explore Graeco-Egyptian syncretism (Isis, Hathor, Aphrodite) with historical precision and respect for ancient religious traditions."
+    },
+    "lesson_2_2": {
+      "curriculum_link": "KT 2.2: Cleopatra’s relationship with her subjects; the expansion of Egyptian territory under Cleopatra.",
+      "hinge_question": "Was Cleopatra’s expansion into Cyprus, Cilicia, and Jericho driven by nostalgic Ptolemaic pride—or hard economic and naval survival?",
+      "hinge_guidance": "Connect Ptolemaic dynastic restoration with vital resources: treeless Egypt needed Cypriot copper and Cilician cedar timber to build warships, plus Jericho balsam/bitumen revenue to pay Roman allies.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming native Egyptians hated Cleopatra because Alexandria’s elite was Greek.",
+          "correction": "Unlike earlier Ptolemies who faced Upper Egyptian revolts, Cleopatra learned Egyptian (Plutarch Antony 27), patronised Thebes, Hermonthis, Dendera, and Memphis, opened royal granaries in 43–42 BC famine years, and faced zero native rebellions."
+        },
+        {
+          "misconception": "Thinking Cleopatra gained all her eastern territories in 34 BC at the Donations of Alexandria.",
+          "correction": "Expansion happened in stages: Julius Caesar restored Cyprus (c. 47 BC), Mark Antony granted Cilician/Phoenician coastal lands and Jericho estates at Antioch (37 BC), and the 34 BC Donations added wider titles for her children."
+        }
+      ],
+      "send_adaptation": "Use the 3-step Territorial Resource Map Stepper (Cyprus copper/grain, Cilician cedar ship-timber, Jericho balsam) before writing the Q14 explanation.",
+      "stretch_challenge": "Why did Cleopatra lease Jericho’s balsam groves back to King Herod of Judaea rather than governing Judaea directly? What does this reveal about her pragmatism?",
+      "safeguarding_impartiality": "Present ancient Near Eastern border diplomacy across Egypt, Cyprus, Syria, and Judaea analytically."
+    },
+    "lesson_2_3": {
+      "curriculum_link": "KT 2.3: Cleopatra’s visit to Rome and her reception (46–44 BC).",
+      "hinge_question": "Why is Cicero’s short private complaint (\"I detest the Queen\", Ad Atticum 15.15) arguably our most valuable literary witness in the entire course?",
+      "hinge_guidance": "Highlight that Cicero wrote in June 44 BC with ZERO hindsight of Actium or Augustan propaganda—proving first-hand that conservative senators already resented Cleopatra’s court style before Mark Antony ever met her at Tarsus.",
+      "misconceptions": [
+        {
+          "misconception": "Taking Cicero’s \"I detest the Queen\" as neutral proof that all ordinary Romans hated Cleopatra in 46–44 BC.",
+          "correction": "Cicero was a staunch Republican ex-consul nursing wounded scholarly pride over unfulfilled book promises from Sara and Ammonius inside Caesar’s Horti Caesaris—he speaks for senator peers, not Rome’s plebs."
+        },
+        {
+          "misconception": "Claiming Cleopatra marched as a captive in Julius Caesar’s 46 BC Egyptian triumph.",
+          "correction": "Her captive sister Arsinoe IV walked in golden chains (moving Roman crowds to pity), whereas Cleopatra resided across the Tiber as an allied guest monarch enrolled as friend and ally (Dio 43.27)."
+        }
+      ],
+      "send_adaptation": "Use the 3-card Roman Reception Stepper (Horti Caesaris court, Venus Genetrix golden statue, Ides of March aftermath) alongside highlighted quotes from Cicero 15.15, Suetonius 52, and Dio 43.27.",
+      "stretch_challenge": "Compare Caesar placing Cleopatra’s gilded statue inside the Temple of Venus Genetrix with his refusal of a royal diadem at the Lupercalia: why did Cleopatra’s presence amplify senatorial fears of monarchy?",
+      "safeguarding_impartiality": "Examine elite Roman attitudes toward foreign rulers and Caesar’s assassination through contemporary epistolary and senatorial evidence."
+    },
+    "lesson_3_1": {
+      "curriculum_link": "KT 3.1: Mark Antony’s position in Roman politics after Caesar’s death; Cleopatra’s meeting with Mark Antony at Tarsus (44–41 BC).",
+      "hinge_question": "When Cleopatra sailed up the Cydnus to Tarsus dressed as Aphrodite, who actually held the stronger bargaining hand—Antony or Cleopatra?",
+      "hinge_guidance": "Balance Antony’s supreme military power after Philippi (42 BC) against his desperate need for cash and grain to invade Parthia and pay veteran legions—which Cleopatra exploited by delaying her arrival and hosting him aboard her barge.",
+      "misconceptions": [
+        {
+          "misconception": "Using modern relationship slang (\"love-bombing\", \"gaslighter\", \"simp\") when analysing Plutarch Life of Antony 25–29.",
+          "correction": "2025 OCR Examiner Report Guardrail: Ban informal slang! Frame Tarsus as calculated Hellenistic royal theatre (\"Aphrodite coming to Dionysus for the good of Asia\") matching Antony’s own 41 BC Dionysus entry at Ephesus (Antony 24)."
+        },
+        {
+          "misconception": "Assuming Cleopatra had enthusiastically backed Brutus and Cassius against Antony and Octavian in 43–42 BC.",
+          "correction": "Cleopatra refused Cassius aid during Egypt’s Nile famine, expelled rogue governor Serapion in Cyprus, and personally led a fleet for the triumvirs that was wrecked by storms."
+        }
+      ],
+      "send_adaptation": "Unpack Plutarch Antony 24–29 through the 3-scene Tarsus & Alexandria visual cards (Ephesus Dionysus, Cydnus golden barge, Philotas’ eight boars) before attempting Q13.",
+      "stretch_challenge": "Evaluate doctor Philotas of Amphissa’s eyewitness kitchen story of eight roasting boars (Plutarch Antony 28): does it prove mindless Ptolemaic waste, or disciplined court readiness to host a Roman triumvir at any moment?",
+      "safeguarding_impartiality": "Analyse Hellenistic religious pageantry and dynastic executions (Arsinoe IV at Ephesus) with sober historical objectivity."
+    },
+    "lesson_3_2": {
+      "curriculum_link": "KT 3.2: Development of the political and personal relationship between Cleopatra and Mark Antony and its significance for both Egypt and Rome (40–35 BC).",
+      "hinge_question": "Does Antony’s 3.5-year absence from Cleopatra between 40 and 37 BC—while married to Octavia—disprove Plutarch’s claim that he was helplessly enslaved by passion?",
+      "hinge_guidance": "Yes—highlight how Antony prioritised the Pact of Brundisium (40 BC), marriage to Octavia Minor, and the Treaty of Tarentum (37 BC), returning to Cleopatra at Antioch in autumn 37 BC only when preparing his giant Parthian campaign.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Antony gave Roman provinces away to Egypt in 37 BC for nothing in return.",
+          "correction": "Antony relied on loyal client monarchs (Herod in Judaea, Amyntas in Galatia, Polemon in Pontus, Cleopatra in Egypt/Chalcis/Cilicia) to govern the East cheaply, build ships, and fund his 100,000-strong Parthian expedition."
+        },
+        {
+          "misconception": "Overlooking Octavian’s broken Tarentum promise when explaining why Antony turned decisively to Cleopatra in 36–35 BC.",
+          "correction": "At Tarentum (37 BC), Antony gave Octavian 120 warships in return for 20,000 Italian legionaries—yet Octavian sent only 2,000 troops with Octavia to Athens in 35 BC, forcing Antony to rely on Cleopatra’s Leucocome cash and supplies!"
+        }
+      ],
+      "send_adaptation": "Use the 3-step 40–35 BC Triumviral Timeline Stepper (Brundisium & Octavia -> Antioch & Parthia -> Leucocome & Athens snub) alongside the Berlin Octavia Minor portrait.",
+      "stretch_challenge": "Compare Plutarch Antony 53’s emotional duel between Octavia and Cleopatra at Athens (35 BC) with Octavian’s political trap: how did Octavian win whether Antony accepted or rejected Octavia’s 2,000 soldiers?",
+      "safeguarding_impartiality": "Contrast Roman ideals of the univira matron (Octavia) and Hellenistic queenship (Cleopatra) analytically."
+    },
+    "lesson_3_3": {
+      "curriculum_link": "KT 3.3: Role played by Cleopatra in the breakdown of Mark Antony and Octavian’s relationship, including the Donations of Alexandria (34–32 BC).",
+      "hinge_question": "Were the 34 BC Donations of Alexandria a reckless gift that doomed Mark Antony in Rome—or a deliberate challenge to Octavian’s sole claim as Julius Caesar’s heir?",
+      "hinge_guidance": "Connect both sides: publicly hailing Caesarion as Julius Caesar’s legitimate biological son (\"King of Kings\") directly undercut Octavian’s adopted status as Divi filius, while staging an Alexandrian triumph and minting joint silver denarii alienated Roman senators.",
+      "misconceptions": [
+        {
+          "misconception": "Blaming Cleopatra alone for the 32 BC breakdown between Antony and Octavian.",
+          "correction": "Weigh Cleopatra’s role (Donations, Caesarion, 32 BC denarius, Octavia’s divorce) against structural triumviral rivalry, Octavian’s refusal to share western legionary recruitment, and Octavian’s illegal seizure of Antony’s Vestal will."
+        },
+        {
+          "misconception": "Treating every rumour in Plutarch Antony 58–59 as proven historical fact.",
+          "correction": "Plutarch Antony 59 explicitly warns that Antony’s friends accused Calvisius Sabinus of inventing many charges (such as giving away the Pergamum library or rubbing Cleopatra’s feet at banquets)!"
+        }
+      ],
+      "send_adaptation": "Use the interactive 3D 32 BC Silver Denarius Coin Flip Lab (Antony/Armenian tiara obverse vs Cleopatra/prow \"REGINAE REGUM\" reverse) before planning the Q15* essay.",
+      "stretch_challenge": "Why did hundreds of senators and both consuls of 32 BC (Gnaeus Domitius Ahenobarbus and Gaius Sosius) still flee Rome to join Antony at Ephesus even AFTER the Donations of Alexandria?",
+      "safeguarding_impartiality": "Evaluate Roman propaganda invective and illegal constitutional manoeuvres (seizing a Vestal will) with critical precision."
+    },
+    "lesson_4_1": {
+      "curriculum_link": "KT 4.1: Causes of the war between Octavian and Antony/Cleopatra; preparations for the battle (32–31 BC).",
+      "hinge_question": "Was Mark Antony and Cleopatra’s campaign at Actium already lost BEFORE a single ship fought on 2 September 31 BC?",
+      "hinge_guidance": "Strong case for yes: Marcus Agrippa’s spring 31 BC capture of Methone, Leucas, Patrae, and Corinth severed Egyptian grain convoys, spread malaria through Antony’s camp, forced local Greeks to haul grain overland, and triggered high-profile defections (Domitius, Dellius, Amyntas).",
+      "misconceptions": [
+        {
+          "misconception": "Saying Octavian formally declared war on Mark Antony in 32 BC.",
+          "correction": "Octavian stripped Antony of promised consulship/triumviral powers, swore the Oath of Italy, and declared formal fetial war ONLY on Queen Cleopatra—brilliantly framing civil war against fellow Romans as patriotic defence against a foreign queen."
+        },
+        {
+          "misconception": "Assuming Cleopatra insisted on keeping her camp with Antony in Greece purely out of romantic jealousy.",
+          "correction": "Cleopatra had supplied 200 warships, 20,000 talents, and grain for the entire war effort: if Antony reconciled with Octavian via Octavia or fought inland in Macedon as Canidius urged, Egypt risked abandonment or Roman annexation."
+        }
+      ],
+      "send_adaptation": "Use the 3-step Agrippa Blockade Stepper and British Museum Antonian Legionary Denarius hotspots to visualise why 500 heavy hulls lost mobility without healthy rowers.",
+      "stretch_challenge": "Compare Plutarch Antony 56 & 62 with Velleius Paterculus 2.84: how do Roman senators like Domitius Ahenobarbus resenting Cleopatra in camp explain Antony’s fractured command?",
+      "safeguarding_impartiality": "Contextualise ancient naval impressment and civilian requisitioning in Greece (Plutarch’s family witness Nicarchus) historically."
+    },
+    "lesson_4_2": {
+      "curriculum_link": "KT 4.2: Key events of the Battle of Actium (roles of Octavian, Agrippa, Mark Antony, Cleopatra); outcome and reasons in sources; different views in sources.",
+      "hinge_question": "Did Cleopatra betray Mark Antony by fleeing mid-battle at Actium—or execute a pre-agreed breakout to save Egypt’s treasury from Agrippa’s trap?",
+      "hinge_guidance": "Anchor directly on Plutarch Antony 64: Antony ordered ocean sails loaded aboard BEFORE leaving harbour (normally left ashore in ancient sea battles), proving escape to Egypt was planned once Agrippa opened a gap in the line!",
+      "misconceptions": [
+        {
+          "misconception": "Crediting Octavian personally with out-generalling Antony at sea on 2 September 31 BC.",
+          "correction": "Seasoned admiral Marcus Vipsanius Agrippa commanded the left wing, executed the decisive outflanking manoeuvre with agile Liburnian warships, and had already choked Antony’s supply lines across western Greece."
+        },
+        {
+          "misconception": "Reading Virgil’s Aeneid 8.675–731 as a literal eyewitness battle report.",
+          "correction": "Composed 29–19 BC as national epic on the mythical Shield of Aeneas, Virgil deliberately omits Cleopatra’s royal name (\"Egyptian wife\"), pits Roman Olympian gods/Actian Apollo against \"barking Anubis\", and turns civil war into Rome’s destiny."
+        }
+      ],
+      "send_adaptation": "Use the 3-view Source Comparison Matrix (Plutarch 63–69 vs Velleius 2.84–86 vs Virgil Aeneid 8) and Louvre Agrippa bust before drafting the Q15* essay.",
+      "stretch_challenge": "Why does Plutarch Antony 68 note that no more than 5,000 men died at Actium while 300 ships and 19 legions surrendered intact—and how does that contrast with Augustan poetry portraying Actium as an apocalyptic sea slaughter?",
+      "safeguarding_impartiality": "Critically interrogate Orientalist and gendered imagery (\"Egyptian wife\", monstrous eastern gods) inside Virgil’s Augustan epic."
+    },
+    "lesson_4_3": {
+      "curriculum_link": "KT 4.3: Impact of Actium on Cleopatra’s and Antony’s careers; Mark Antony’s suicide; method and reasons for Cleopatra’s suicide; significance of the suicides for Octavian.",
+      "hinge_question": "Why did Augustan court poet Horace open Odes 1.37 calling Cleopatra a \"fatal monster\"—yet end by praising her as \"no humble woman\" for killing herself?",
+      "hinge_guidance": "Explain the propaganda paradox: Roman triumphs were meant for foreign enemies, not fellow citizens, and Caesar’s 46 BC display of chained Arsinoe IV had sparked crowd pity; praising Cleopatra’s fierce royal death magnified Octavian’s victory without legitimising her rule!",
+      "misconceptions": [
+        {
+          "misconception": "Stating as proven certainty that Cleopatra died from the bite of an Egyptian cobra (asp).",
+          "correction": "Plutarch Antony 86 explicitly states \"no one knows the truth\", recording rival contemporary theories—an asp smuggled in a basket of figs versus deadly poison kept inside a hollow hairpin—alongside two faint pricks on her arm and physician Olympus’ memoir."
+        },
+        {
+          "misconception": "Thinking Octavian wished Cleopatra had died immediately when he entered Alexandria.",
+          "correction": "Octavian sent Gaius Proculeius up a ladder into her mausoleum window specifically to capture Cleopatra alive for his triple triumph in Rome AND stop her burning the Ptolemaic royal treasury; Dolabella’s secret warning let her outwit him."
+        }
+      ],
+      "send_adaptation": "Use the 3-step Final Days in Alexandria Stepper and 28 BC AEGYPTO CAPTA Crocodile Denarius hotspots alongside green-highlighted lines from Plutarch 76–86, Velleius 2.87, and Horace Odes 1.37.",
+      "stretch_challenge": "Evaluate Philosopher Areius’ Homeric advice to Octavian (\"Not a good thing is a multitude of Caesars\", Plutarch 81): why could Octavian spare Antony and Cleopatra’s three children by Antony yet execute seventeen-year-old Caesarion?",
+      "safeguarding_impartiality": "Handle ancient aristocratic/royal suicide narratives (Antony, Eros, Cleopatra, Iras, Charmion) with calm, non-graphic academic sobriety strictly aligned to OCR J198 set texts."
+    }
+  }
+}

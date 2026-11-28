@@ -53,7 +53,7 @@ export const SCHEMES_OF_WORK_DATA = {
           "Castellan",
           "Harrying of the North",
           "Domesday Book",
-          "Subjugation",
+          "Norman Control",
           "Feudal Tenure"
         ]
       },
@@ -325,7 +325,7 @@ export const SCHEMES_OF_WORK_DATA = {
     "unitId": "first_british_empire",
     "yearGroup": "Key Stage 3",
     "keyStage": "KS3",
-    "title": "The First British Empire (1600–1783)",
+    "title": "The First British Empire (1600–1838)",
     "subtitle": "Chartered Monopolies, Mughal Bengal, The Transatlantic Slave Trade, Maroon Resistance & The American Revolution",
     "overarchingEnquiry": "How did trade, slavery, and rebellion shape the First British Empire?",
     "textbookPdf": "/pdfs/first_british_empire_textbook.pdf",
@@ -350,10 +350,10 @@ export const SCHEMES_OF_WORK_DATA = {
       },
       {
         "num": 2,
-        "title": "The Transatlantic Slave Trade & The Middle Passage (1619–1807)",
+        "title": "The Transatlantic Slave Trade, Middle Passage & The Zong Trial (1619–1783)",
         "enquiryQuestion": "What were the economic mechanics and human horrors of the Triangular Trade?",
         "disciplinaryFocus": "Source Utility & Forensic Evidence",
-        "sources": "Alexander Falconbridge Account (1788); Stowage Plan of the Brookes (1788); Bristol Port Merchant Manifests",
+        "sources": "Alexander Falconbridge Account (1788); Royal African Company Guinea (1686); Surf-Canoes off Elmina (1747, after Jean Barbot); Charleston Slave Auction Broadside (1769); Lord Mansfield Zong Ruling (1783)",
         "keyFigure": "Alexander Falconbridge",
         "figureRole": "Slave Ship Surgeon & Eyewitness Abolitionist",
         "vocabulary": [
@@ -362,7 +362,7 @@ export const SCHEMES_OF_WORK_DATA = {
           "Chattel Slavery",
           "Barracoon",
           "Asiento",
-          "Commodification"
+          "Triangular Trade"
         ]
       },
       {
@@ -370,7 +370,7 @@ export const SCHEMES_OF_WORK_DATA = {
         "title": "Plantation Reality, Queen Nanny & Maroon Resistance (1655–1740)",
         "enquiryQuestion": "How did enslaved Africans actively resist colonial bondage in the Caribbean?",
         "disciplinaryFocus": "Historical Interpretations & Agency",
-        "sources": "1739 British-Maroon Peace Treaty; Olaudah Equiano Autobiography (1789); Jamaican Plantation Punitive Codes",
+        "sources": "1739 British-Maroon Peace Treaty; Olaudah Equiano Autobiography (1789); Jamaican Plantation Slave Codes",
         "keyFigure": "Queen Nanny of the Maroons",
         "figureRole": "Leader of the Jamaican Windward Maroons & Guerrilla Strategist",
         "vocabulary": [
@@ -415,6 +415,32 @@ export const SCHEMES_OF_WORK_DATA = {
           "Treaty of Paris 1783",
           "Imperial Fracture"
         ]
+      },
+      {
+        "num": 6,
+        "title": "The Haitian Revolution & The 1807 Abolition Act (1787–1807)",
+        "enquiryQuestion": "Was the 1807 Abolition Act won in Westminster, British homes, or revolutionary Haiti?",
+        "disciplinarySkill": "Multi-Causal Weighing & Historical Agency",
+        "keyKnowledge": [
+          "1787 Abolition Committee, Thomas Clarkson’s 35,000-mile dockside chest & 8,000 Brookes posters",
+          "Olaudah Equiano’s 1789 memoir, Sons of Africa, 300,000-household Sugar Boycott & 519 petitions",
+          "Toussaint Louverture, Britain’s 40,000 casualties in Saint-Domingue & Haiti’s 1804 independence",
+          "James Stephen’s 1806 bill, Wilberforce & the March 1807 Slave Trade Ban (700,000 still enslaved)"
+        ],
+        "assessmentTask": "Workbook Thinking Lab: 6-Card Multi-Causal Priority Pyramid & 3-Sentence Verdict"
+      },
+      {
+        "num": 7,
+        "title": "From 1807 to Emancipation: Resistance, 1833 & The £20m Price Tag (1807–1838)",
+        "enquiryQuestion": "Was emancipation in 1833–1838 granted by Parliament, or forced from below at a £20m price?",
+        "disciplinarySkill": "Change, Continuity & Synoptic Judgement",
+        "keyKnowledge": [
+          "West Africa Squadron patrols (HMS Black Joke) & the 10,000-strong 1823 Demerara uprising",
+          "Deacon Samuel Sharpe’s 1831–32 Jamaican Baptist War (60,000 strikers across 200 estates)",
+          "Elizabeth Heyrick’s women’s societies (1.3m petition signatures) & the 1832 Great Reform Act",
+          "£20m compensation to 46,000 slaveholders, unpaid Apprenticeship, James Williams (1837) & 1 August 1838"
+        ],
+        "assessmentTask": "Workbook Capstone Lab: 3-Row Myth vs Reality Refutation Grid & Final Unit Verdict"
       }
     ]
   },
@@ -469,7 +495,7 @@ export const SCHEMES_OF_WORK_DATA = {
         "disciplinaryFocus": "Causation & Consequence / Public Health Policy",
         "sources": "Doré (Over London by Rail, 1872); John Leech (A Court for King Cholera, 1852); Dr John Snow Broad Street Pump Map (1854); Punch (The Silent Highwayman, 1858)",
         "keyFigure": "Sir Edwin Chadwick & Joseph Bazalgette",
-        "figureRole": "Public Health Reformer & Chief Metropolitan Sewer Engineer",
+        "figureRole": "Public Health Reformer & Chief London Sewer Engineer",
         "vocabulary": [
           "Miasma Theory",
           "Back-to-Back Housing",
@@ -499,7 +525,7 @@ export const SCHEMES_OF_WORK_DATA = {
       {
         "num": 5,
         "title": "How did the road to democracy expand?",
-        "enquiryQuestion": "How did Britain transition from corrupt rotten boroughs to a secret ballot and an organised labor movement?",
+        "enquiryQuestion": "How did Britain transition from corrupt rotten boroughs to a secret ballot and an organised labour movement?",
         "disciplinaryFocus": "Change & Continuity / Political Transformation",
         "sources": "1832 Rotten Boroughs Map (Old Sarum); Cruikshank (The Reform Tree, 1832); 1872 Secret Ballot Act Ballot Box; 1888 Bryant & May Matchgirls Strike Records",
         "keyFigure": "Charles Grey, 2nd Earl Grey & Annie Besant",
@@ -527,7 +553,7 @@ export const SCHEMES_OF_WORK_DATA = {
     "enquiries": [
       {
         "num": 1,
-        "title": "Engines of Empire: Mercantilism, Naval Hegemony & Portsmouth Dockyard",
+        "title": "Engines of Empire: Mercantilism, Naval Supremacy & Portsmouth Dockyard",
         "enquiryQuestion": "How did mercantilism, Portsmouth Royal Dockyard, and ironclad warships sustain Britain’s global maritime empire?",
         "disciplinaryFocus": "Causation & Strategic Infrastructure",
         "sources": "Walter Crane (Imperial Federation Map, 1886); HMS Warrior at Portsmouth (1860); Navigation Act (1660); Collingwood Trafalgar Dispatch (1805); 1889 Naval Defence Act",
@@ -595,19 +621,19 @@ export const SCHEMES_OF_WORK_DATA = {
       },
       {
         "num": 5,
-        "title": "The Imperial Verdict: Workshop of the World or Age of Exploitation?",
-        "enquiryQuestion": "Did the Victorian British Empire bring global modernisation and trade, or systematic economic drain and preventable famine?",
+        "title": "Workshop of the World or Age of Extraction (1851–1914)",
+        "enquiryQuestion": "How and why do historians disagree fiercely over the legacy of the British Empire?",
         "disciplinaryFocus": "Synoptic Evaluation & Historiographical Debate",
-        "sources": "British Real Wage Data (1815–1880); Friedrich Engels (1845); Punch (Capital and Labour, 1843); Dadabhai Naoroji (Poverty and Un-British Rule in India, 1901); Lord Curzon (1901)",
+        "sources": "British Real Wage Data (1815–1880); Friedrich Engels (1845); Punch (Capital and Labour, 1843); Dadabhai Naoroji (Poverty and Un-British Rule in India, 1901); Lord Curzon (1901); 1911 Delhi Durbar & Swadeshi Protests (1905–1914)",
         "keyFigure": "Dadabhai Naoroji",
         "figureRole": "First Indian MP in Westminster & Author of the Drain of Wealth Theory",
         "vocabulary": [
-          "Historiography",
+          "Historical Interpretations",
           "Optimist School",
           "Pessimist School",
           "Drain Theory",
-          "Subaltern Studies",
-          "Synthesis"
+          "Swadeshi",
+          "Delhi Durbar"
         ]
       }
     ]
@@ -692,7 +718,7 @@ export const SCHEMES_OF_WORK_DATA = {
       },
       {
         "num": 5,
-        "title": "The Gold Rush, Eureka Stockade & The Legacy of Colonisation (1851–1901)",
+        "title": "The Gold Rush, Eureka Stockade & The Legacy of Colonisation (1851–Present)",
         "enquiryQuestion": "How did the 1851 Gold Rush and the Eureka Stockade transform Australian society and democracy?",
         "disciplinaryFocus": "Historical Significance & Democratic Transformation",
         "sources": "Eureka Southern Cross Flag (1854); Peter Lalor Eureka Oath Testimony; 1901 Immigration Restriction Act (White Australia Policy)",
@@ -715,7 +741,7 @@ export const SCHEMES_OF_WORK_DATA = {
     "keyStage": "KS3",
     "title": "Causes of the Great War (1871–1914)",
     "subtitle": "German Unification, Imperial Rivalry, Naval Arms Race, Alliance Systems & The July Crisis",
-    "overarchingEnquiry": "Why did a localized assassination in Sarajevo plunge Europe into the industrialized slaughter of the Great War?",
+    "overarchingEnquiry": "Why did a localised assassination in Sarajevo plunge Europe into the industrialised slaughter of the Great War?",
     "textbookPdf": "/pdfs/great_war_textbook.pdf",
     "workbookPdf": "/pdfs/great_war_pupil_workbook.pdf",
     "enquiries": [
@@ -784,7 +810,7 @@ export const SCHEMES_OF_WORK_DATA = {
           "Slavic Nationalism",
           "Powder Keg",
           "Annexation Crisis",
-          "Mutual Defense"
+          "Mutual Defence"
         ]
       },
       {
@@ -808,7 +834,7 @@ export const SCHEMES_OF_WORK_DATA = {
         "num": 6,
         "title": "Summative Assessment Masterclass: Why Did War Break Out in 1914?",
         "enquiryQuestion": "Were long-term structural rivalries (M.A.I.N.) or short-term July 1914 miscalculations most responsible for World War One?",
-        "disciplinaryFocus": "Synoptic Causal Evaluation & Historiography",
+        "disciplinaryFocus": "Synoptic Causal Evaluation & Historical Interpretations",
         "sources": "Chain of Friendship Cartoon (1914); Bethmann-Hollweg Blank Cheque Dispatch; Grey’s Lamps Going Out Speech (3 August 1914)",
         "keyFigure": "Sir Edward Grey & Theobald von Bethmann-Hollweg",
         "figureRole": "British Foreign Secretary & German Imperial Chancellor",
@@ -828,7 +854,7 @@ export const SCHEMES_OF_WORK_DATA = {
     "yearGroup": "Key Stage 3",
     "keyStage": "KS3",
     "title": "The Great War (1914–1919)",
-    "subtitle": "Industrialized Slaughter, Trench Warfare, The Global Front, Home Front Mobilization & The Versailles Settlement",
+    "subtitle": "Industrialised Slaughter, Trench Warfare, The Global Front, Home Front Mobilisation & The Versailles Settlement",
     "overarchingEnquiry": "How did total industrial warfare transform the human experience of soldiers, civilians, and the global order between 1914 and 1919?",
     "textbookPdf": "/pdfs/great_war_part2_textbook.pdf",
     "workbookPdf": "/pdfs/great_war_part2_pupil_workbook.pdf",
@@ -853,10 +879,10 @@ export const SCHEMES_OF_WORK_DATA = {
       },
       {
         "num": 2,
-        "title": "Trench Warfare & The Haig Controversy (1915–1916)",
-        "enquiryQuestion": "Did British generals make the horror of trench warfare worse, or was Haig trapped in an industrial learning curve?",
-        "disciplinaryFocus": "Historiographical Debate & Strategic Evaluation",
-        "sources": "Haig Battle of the Somme Despatches; John Nash (Over the Top, 1918); Somme first-day casualty returns (1 July 1916)",
+        "title": "Trench Warfare, the Somme & Combined Arms (1914–1918)",
+        "enquiryQuestion": "Why was the Somme so costly—and does General Haig deserve the blame?",
+        "disciplinaryFocus": "Causal Complexity & Tactical Evolution",
+        "sources": "British War Office Standard Fire Trench Manual (1914); RAMC Trench Foot & Shell Shock Inspection (1916); Fourth Army Somme Offensive Plan (June 1916); Private George Coppard Memoir (1 July 1916)",
         "keyFigure": "Field Marshal Sir Douglas Haig",
         "figureRole": "Commander-in-Chief of the British Expeditionary Force",
         "vocabulary": [
@@ -864,15 +890,16 @@ export const SCHEMES_OF_WORK_DATA = {
           "Creeping Barrage",
           "No Man’s Land",
           "Somme",
-          "Lions Led by Donkeys",
-          "Passchendaele"
+          "Trench Foot",
+          "Shell Shock",
+          "Hindenburg Line"
         ]
       },
       {
         "num": 3,
         "title": "Global Empire & The Forgotten Fronts (1914–1918)",
         "enquiryQuestion": "Why were over four million colonial and dominion troops erased from popular memory?",
-        "disciplinaryFocus": "Historical Diversity & Center-Periphery Balance",
+        "disciplinaryFocus": "Historical Diversity & Centre-Periphery Balance",
         "sources": "Indian Corps letters from France (1915); ANZAC Gallipoli diaries; West India Regiment photographic logs",
         "keyFigure": "Sepoy Khudadad Khan VC",
         "figureRole": "First South Asian Recipient of the Victoria Cross",
@@ -888,7 +915,7 @@ export const SCHEMES_OF_WORK_DATA = {
       {
         "num": 4,
         "title": "The Home Front & Women’s Total War (1914–1918)",
-        "enquiryQuestion": "How far did the First World War transform the British state and daily life on the Home Front?",
+        "enquiryQuestion": "How far did the First World War transform life on Britain’s Home Front?",
         "disciplinaryFocus": "Change & Continuity / State Intervention",
         "sources": "Defence of the Realm Act (DORA) 1914 Text; Munitionettes factory registers; Rationing coupons (1918)",
         "keyFigure": "David Lloyd George",
@@ -927,7 +954,7 @@ export const SCHEMES_OF_WORK_DATA = {
     "keyStage": "KS3",
     "title": "The Shoah: Systematic Persecution & The Holocaust (1933–1945)",
     "subtitle": "Pre-War Life, Racial Antisemitism, Ghettos, Einsatzgruppen, Extermination Camps & Resistance",
-    "overarchingEnquiry": "How did a modern, civilized European state conceive and execute the industrialized murder of six million Jewish people?",
+    "overarchingEnquiry": "How did a modern, civilised European state conceive and execute the industrialised murder of six million Jewish people?",
     "textbookPdf": "/pdfs/the_shoah_textbook.pdf",
     "workbookPdf": "/pdfs/the_shoah_pupil_workbook.pdf",
     "enquiries": [
@@ -969,7 +996,7 @@ export const SCHEMES_OF_WORK_DATA = {
         "num": 3,
         "title": "WWII Outbreak & Ghettoisation (1939–1941)",
         "enquiryQuestion": "How did the Nazi invasion of Poland trap Jewish communities inside sealed urban ghettos, and how did inhabitants fight to preserve human dignity?",
-        "disciplinaryFocus": "Causation & Clandestine Documentary Evidence",
+        "disciplinaryFocus": "Causation & Secret Underground Evidence",
         "sources": "Heydrich Schnellbrief (Sept 1939); Warsaw Ghetto Wall Ordinances; Emanuel Ringelblum Oyneg Shabes Milk-Can Archive",
         "keyFigure": "Emanuel Ringelblum & Janusz Korczak",
         "figureRole": "Founder of the Oyneg Shabes Archive & Warsaw Orphanage Director",
@@ -1178,7 +1205,7 @@ export const SCHEMES_OF_WORK_DATA = {
           "Mutually Assured Destruction",
           "Proxy Conflict",
           "Brinkmanship",
-          "Historiography"
+          "Historical Interpretations"
         ]
       }
     ]
@@ -1323,7 +1350,7 @@ export const SCHEMES_OF_WORK_DATA = {
       },
       {
         "num": 3,
-        "title": "Pre-War Life & Rights Lost (1933–1938)",
+        "title": "Pre-War Jewish Life & Rights Lost (1933–1938)",
         "enquiryQuestion": "What was everyday life like for Jewish children in Europe before 1933, and how were their rights taken away step by step?",
         "disciplinaryFocus": "Change & Continuity / Humanising the Past",
         "sources": "1935 Jewish Boys’ Football Team Photo; c. 1935–1937 Anti-Jewish Exclusion Sign (\"Jews are not served here\") & Nov 1938 School Ban",
@@ -1353,7 +1380,7 @@ export const SCHEMES_OF_WORK_DATA = {
       },
       {
         "num": 5,
-        "title": "Who Were the Rescuers? (1938–1939)",
+        "title": "Rescuing 669 Children from Prague (1938–1939)",
         "enquiryQuestion": "How did ordinary volunteers like Nicholas Winton and Trevor Chadwick rescue 669 children from Prague before war broke out?",
         "disciplinaryFocus": "Moral Courage & Individual Agency",
         "sources": "Nicholas Winton's Prague Scrapbook & Foster Cards; Prague Station Photos",
@@ -1368,7 +1395,7 @@ export const SCHEMES_OF_WORK_DATA = {
       },
       {
         "num": 6,
-        "title": "The Blitz & Air Raids (1940–1941)",
+        "title": "The Blitz & Air Raid Shelters (1940–1941)",
         "enquiryQuestion": "How did ordinary families protect themselves when bombs fell night after night during the Blitz?",
         "disciplinaryFocus": "Cause & Consequence / Community Resilience",
         "sources": "Garden Anderson Shelter Photo; Underground Tube Shelterers & Blitz Map",
@@ -1504,9 +1531,9 @@ export const SCHEMES_OF_WORK_DATA = {
         "title": "Hadrian's Wall & Diverse Soldiers on the Frontier (AD 122–400)",
         "enquiryQuestion": "Why did Emperor Hadrian build a 73-mile stone wall across northern Britain, and who guarded it?",
         "disciplinaryFocus": "Similarity, Difference & Diverse Frontier Voices",
-        "sources": "Milecastle 39 & Housesteads Fort; Claudia Severa Vindolanda Tablet 291; Tombstone of Regina (Arbeia)",
+        "sources": "Claudia Severa Vindolanda Tablet 291; Milecastle 39 & Housesteads Fort; Tombstone of Regina (Arbeia)",
         "keyFigure": "Emperor Hadrian, Claudia Severa, Regina & Barates",
-        "figureRole": "Frontier Builders, Officer's Wife at Vindolanda & Multicultural Couple at South Shields",
+        "figureRole": "Officer's Wife at Vindolanda, Frontier Builders & Multicultural Couple at South Shields",
         "vocabulary": ["Frontier", "Milecastle", "Garrison", "Vindolanda Tablets", "Moorish", "Aramaic"]
       },
       {
@@ -1557,9 +1584,9 @@ export const SCHEMES_OF_WORK_DATA = {
         "title": "The First Farmers & Skara Brae (c. 4000–2500 BC)",
         "enquiryQuestion": "How did farming change everyday life in Britain, and what did the storm uncover at Skara Brae?",
         "disciplinaryFocus": "Change & Continuity (Settled Village Life)",
-        "sources": "Skara Brae Stone Dresser, Beds & Village; Polished Stone Axe; Flint Sickle; West Kennet Pottery",
+        "sources": "Polished Stone Axe; Flint Sickle; West Kennet Long Barrow; Skara Brae Stone Dresser, Beds & Village",
         "keyFigure": "Villagers of Skara Brae",
-        "figureRole": "Neolithic Orkney Farmers & Stone House Builders (c. 3100–2500 BC)",
+        "figureRole": "Neolithic West Kennet Builders & Orkney Stone House Villagers (c. 3650–2500 BC)",
         "vocabulary": ["Neolithic", "Agriculture", "Domesticate", "Polished Stone Axe", "Skara Brae", "Long Barrow"]
       },
       {
@@ -1773,7 +1800,7 @@ export const SCHEMES_OF_WORK_DATA = {
               "title": "Tutankhamun's Tomb & Cleopatra VII — How Did Ancient Egypt End & Live On? (1332–30 BC & AD 1922)",
               "enquiryQuestion": "Why did Tutankhamun's hidden tomb survive until 1922, and how did Cleopatra VII's reign end pharaonic Egypt?",
               "disciplinaryFocus": "Archaeological Discovery & Change Over Time",
-              "sources": "1923 Photograph of Howard Carter Inspecting Tutankhamun’s Golden Shrine; Tutankhamun’s Gilded Wooden Throne from Tomb KV62; Ancient Marble Portrait Bust of Queen Cleopatra VII; Silver Coin Stamped with Queen Cleopatra VII’s Portrait & Greek Title",
+              "sources": "Tutankhamun’s Gilded Wooden Throne from Tomb KV62; Ancient Marble Portrait Bust of Queen Cleopatra VII; Silver Coin Stamped with Queen Cleopatra VII’s Portrait & Greek Title; 1923 Photograph of Howard Carter Inspecting Tutankhamun’s Golden Shrine",
               "keyFigure": "Queen Cleopatra VII",
               "figureRole": "Multi-Lingual Scholar-Queen of Alexandria & Final Active Ruler of Pharaonic Egypt",
               "vocabulary": [
@@ -2287,7 +2314,7 @@ export const SCHEMES_OF_WORK_DATA = {
               "figureRole": "Fortieth Oba of Benin Leading Living Edo Culture and Welcoming Returned Bronzes",
               "vocabulary": [
                   "Oba Ovonramwen",
-                  "Punitive Expedition",
+                  "1897 Benin Raid",
                   "Looting",
                   "Restitution",
                   "Oba Ewuare II"
@@ -2520,8 +2547,8 @@ export const SCHEMES_OF_WORK_DATA = {
     "title": "OCR Paper 1: The Persian Empire (559–465 BC)",
     "subtitle": "Cyrus the Great, Cambyses II, Darius I & Xerxes I — Expansion, Satrapies, Tolerance & Greece (J198/01 Sec A)",
     "overarchingEnquiry": "How did four Achaemenid kings build, govern, and defend the ancient world’s first multi-continental superpower between 559 and 465 BC?",
-    "textbookPdf": "/pdfs/ocr_persian_empire_revision_guide.pdf",
-    "workbookPdf": "/pdfs/ocr_persian_empire_mastery_pack.pdf",
+    "textbookPdf": "/pdfs/ocr_persian_empire_textbook.pdf",
+    "workbookPdf": "/pdfs/ocr_persian_empire_pupil_workbook_master.pdf",
     "enquiries": [
       {
         "num": 1,
@@ -2552,6 +2579,144 @@ export const SCHEMES_OF_WORK_DATA = {
         "keyFigure": "Cyrus II & Queen Tomyris",
         "figureRole": "Builder of Pasargadae & Ruler of the Massagetae",
         "vocabulary": ["Pasargadae", "Pairidaeza", "Winged Genius (Gate R)", "Ashlar Masonry", "Massagetae", "Queen Tomyris", "Cambyses II"]
+      },
+      {
+        "num": 4,
+        "title": "KT 2.1: Cambyses’ Conquest of Egypt — Ships, Camels & Pelusium (530–525 BC)",
+        "enquiryQuestion": "How did Cambyses II cross a waterless desert and turn a landlocked Persian army into a Mediterranean sea power to conquer Egypt?",
+        "disciplinaryFocus": "Campaign Logistics, Naval Diplomacy & Unseen Passage Analysis (Q3/Q4)",
+        "sources": "Herodotus 3.1–2, 3.4–9 & 3.11–15; Phoenician Warship Relief (BM 124772); Memphis Alabaster Sphinx",
+        "keyFigure": "Cambyses II, Phanes of Halicarnassus & Psammetichus III",
+        "figureRole": "Great King of Persia, Greek Defector & Last Saite Pharaoh",
+        "vocabulary": ["Amasis II", "Psammetichus III", "Phanes of Halicarnassus", "Polycrates of Samos", "Pelusium", "Memphis", "Sinai Desert"]
+      },
+      {
+        "num": 5,
+        "title": "KT 2.2: Madman or Pharaoh? Cambyses & Egyptian Culture (525–522 BC)",
+        "enquiryQuestion": "Did Cambyses II really stab Egypt’s sacred Apis bull in a fit of madness—or did Egyptian stones catch Herodotus’ informants lying?",
+        "disciplinaryFocus": "Testing Hostile Greek Prose Against Contemporary Egyptian Epigraphy",
+        "sources": "Herodotus 3.27–29; Serapeum Year 6 Apis Epitaph Stele (Louvre IM 4133); Green Basalt Statue of Udjahorresnet (Vatican Inv. 22690)",
+        "keyFigure": "Cambyses II (\"Mesuti-Re\") & Admiral Udjahorresnet",
+        "figureRole": "Persian Pharaoh & Chief Physician / Priest of Sais",
+        "vocabulary": ["Apis Bull", "Serapeum of Saqqara", "Udjahorresnet", "Mesuti-Re", "Sais", "Siwa Oasis", "Kush (Ethiopia)"]
+      },
+      {
+        "num": 6,
+        "title": "KT 2.3: Cambyses’ Death & Darius’ Overthrow of Bardiya/Gaumata (522 BC)",
+        "enquiryQuestion": "Did Darius the Great save Cyrus’ throne from an earless Magian impostor in 522 BC—or assassinate Cyrus’ real son and carve the cover-up into a mountain?",
+        "disciplinaryFocus": "Forensic Evaluation of Royal Coup Propaganda (Bisitun vs Herodotus 3)",
+        "sources": "Herodotus 3.64–78; Darius I’s Bisitun Rock Relief & Trilingual Inscription (§10–14); Seal of Darius (BM 89132)",
+        "keyFigure": "Darius I, Cambyses II & Bardiya / Smerdis / Gaumata",
+        "figureRole": "Rival Claimants in the Dynastic Crisis of 522 BC",
+        "vocabulary": ["Bardiya (Smerdis)", "Gaumata the Magian", "Bisitun Inscription", "Seven Persian Conspirators", "Otanes", "Ahuramazda", "Achaemenes"]
+      },
+      {
+        "num": 7,
+        "title": "KT 3.1: Pacification, Royal Palaces & Imperial Administration (522–c.500 BC)",
+        "enquiryQuestion": "How did Darius crush nine rebellions in one year and turn a fragile conquest empire into an organised tax-paying superpower?",
+        "disciplinaryFocus": "Unseen Royal Charter Accuracy (Q3) & Administrative Evaluation (Q5*)",
+        "sources": "Bisitun §18–20 & §52 vs Herodotus 3.153–158; Susa Charter (DSf) & Apadana Relief; Gold Daric & Herodotus 3.89, 5.52",
+        "keyFigure": "Darius I (\"Darius the Great\")",
+        "figureRole": "Third Great King & Administrative Architect of Achaemenid Persia",
+        "vocabulary": [
+          "Nidintu-Bel",
+          "Susa",
+          "Persepolis",
+          "Egyptian Canal",
+          "Satrapy",
+          "Daric",
+          "Royal Road"
+        ]
+      },
+      {
+        "num": 8,
+        "title": "KT 3.2: Aegean, India, Scythia & the Ionian Revolt (c. 518–493 BC)",
+        "enquiryQuestion": "Why did Darius’ frontiers reach from the Indus to the Danube—and why did Ionian Greeks set Sardis on fire in 498 BC?",
+        "disciplinaryFocus": "Multi-Causal Rebellion Analysis & Imperial Settlement (Q3/Q4)",
+        "sources": "Herodotus 4.44, 4.88 & 4.131–137; Herodotus 5.35–38, 5.97–105; Attic Hoplite-vs-Persian Kylix & Herodotus 6.18–21, 6.42",
+        "keyFigure": "Darius I, Aristagoras of Miletus & Satrap Artaphernes",
+        "figureRole": "Great King, Milesian Rebel Leader & Satrap of Sardis",
+        "vocabulary": [
+          "Samos",
+          "Scythians",
+          "Earth and Water",
+          "Hippias",
+          "Aristagoras",
+          "Miletus",
+          "Battle of Lade"
+        ]
+      },
+      {
+        "num": 9,
+        "title": "KT 3.3: Mardonius’ Expedition, Marathon & Its Aftermath (493–486 BC)",
+        "enquiryQuestion": "How did Darius turn Ionian tyrants into democracies in 492 BC—only for citizen hoplites to shock his fleet on the beach of Marathon?",
+        "disciplinaryFocus": "Tactical Analysis & Dual Greek-Persian Perspective Evaluation (Q3/Q4/Q5*)",
+        "sources": "Herodotus 6.43–48; Corinthian Bronze Helmet (BM 2838) & Herodotus 6.102–106; Soros Mound & Herodotus 6.111–117, 7.1",
+        "keyFigure": "Mardonius, Datis & Miltiades the Younger",
+        "figureRole": "Persian Commanders & Athenian Strategos at Marathon",
+        "vocabulary": [
+          "Mardonius",
+          "Mount Athos",
+          "Datis",
+          "Eretria",
+          "Marathon",
+          "Miltiades",
+          "Soros"
+        ]
+      },
+      {
+        "num": 10,
+        "title": "KT 4.1: Accession of Xerxes, Crushing Revolts & the Persian Army (486–481 BC)",
+        "enquiryQuestion": "How did Xerxes win the crown, crush Egypt and Babylon, and organise the largest multi-national army the ancient world had ever seen?",
+        "disciplinaryFocus": "Corroborating Royal Inscriptions (XPf/XPh) & Comparative Military Tactics",
+        "sources": "Xerxes’ Harem Inscription (XPf) vs Herodotus 7.2–3; Daiva Inscription (XPh) & Herodotus 7.7; Herodotus 7.41, 7.61 & 7.83",
+        "keyFigure": "Xerxes I, Queen Atossa & Exiled King Demaratus",
+        "figureRole": "Fourth Great King, Daughter of Cyrus & Royal Adviser",
+        "vocabulary": [
+          "Xerxes I",
+          "Artobazanes",
+          "Demaratus",
+          "Daiva Inscription",
+          "Immortals",
+          "Spara",
+          "Megabyzus"
+        ]
+      },
+      {
+        "num": 11,
+        "title": "KT 4.2: Preparation, Journey, Battle of Thermopylae & Sack of Athens (481–480 BC)",
+        "enquiryQuestion": "How did Xerxes march an empire across two pontoon bridges, break King Leonidas at Thermopylae, and burn the Athenian Acropolis?",
+        "disciplinaryFocus": "Imperial Logistics, Battlefield Archaeology & Strategic Assessment (Q3/Q4)",
+        "sources": "Herodotus 7.22–24, 7.35–36; Kolonos Hill Arrowheads & Herodotus 7.211–226; Herodotus 8.51–54 (Acropolis & Courier to Susa)",
+        "keyFigure": "Xerxes I, King Leonidas of Sparta & Themistocles",
+        "figureRole": "Great King, Spartan Commander at Thermopylae & Athenian Strategist",
+        "vocabulary": [
+          "Mount Athos Canal",
+          "Hellespont",
+          "Medising",
+          "Thermopylae",
+          "Leonidas",
+          "Ephialtes",
+          "Artemisium"
+        ]
+      },
+      {
+        "num": 12,
+        "title": "KT 4.3: Battle of Salamis, Completing Persepolis & Eurymedon (480–465 BC)",
+        "enquiryQuestion": "Did defeat in the narrow Straits of Salamis break Xerxes—or did Persepolis’ Gate of All Nations prove the Persian Empire still stood supreme?",
+        "disciplinaryFocus": "Eyewitness Drama vs Near Eastern Architecture & Whole-Period Synthesis (Q5*)",
+        "sources": "Lenormant Trireme Relief & Aeschylus Persians 402–426; Gate of All Nations (XPa) & Hall of 100 Columns; Plutarch Cimon 12–13",
+        "keyFigure": "Xerxes I, Queen Artemisia, Themistocles & Cimon",
+        "figureRole": "Rulers and Naval Commanders Across the Aegean and Persepolis",
+        "vocabulary": [
+          "Salamis",
+          "Themistocles",
+          "Artemisia",
+          "Aeschylus",
+          "Gate of All Nations",
+          "Battle of Eurymedon",
+          "Cimon"
+        ]
       }
     ]
   },
@@ -2562,18 +2727,553 @@ export const SCHEMES_OF_WORK_DATA = {
     "title": "OCR Paper 1: Alexander the Great (356–323 BC)",
     "subtitle": "Pella, Olympias, Philip II, Persian Conquest, Divine Kingship & Prescribed Set Sources (J198/01 Sec D)",
     "overarchingEnquiry": "Visionary king, son of Zeus Ammon, or ruthless conqueror — how far do our prescribed ancient sources agree on Alexander?",
-    "textbookPdf": "/pdfs/ocr_alexander_revision_guide.pdf",
-    "workbookPdf": "/pdfs/ocr_alexander_mastery_pack.pdf",
+    "textbookPdf": "/pdfs/ocr_alexander_textbook.pdf",
+    "workbookPdf": "/pdfs/ocr_alexander_pupil_workbook_master.pdf",
     "enquiries": [
       {
         "num": 1,
-        "title": "KT 1.1: Alexander’s Youth, Olympias, Philip II & Divine Lineage (356–337 BC)",
+        "title": "KT 1.1: Alexander’s Youth, Olympias, Philip II & Accession (356–336 BC)",
         "enquiryQuestion": "How far did rival parents, divine myths, and Macedonian court ambition forge Alexander before he ever wore the crown?",
         "disciplinaryFocus": "AO3 Prescribed Set-Source Accuracy & 20-Mark Set-Source Evaluation",
         "sources": "Plutarch, Life of Alexander 2–3 & 6–9; Silver Tetradrachm of Lysimachus (BM 1919,0820.1)",
         "keyFigure": "Alexander III, Olympias & Philip II",
         "figureRole": "Macedonian Royal Dynasty at Pella",
         "vocabulary": ["Pella", "Olympias", "Zeus Ammon", "Bucephalas", "Mieza", "Attalus", "Lysimachus"]
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: Murder of Philip II & Reasons for the Persian Expedition (336–334 BC)",
+        "enquiryQuestion": "Was Philip II’s assassination a lone bodyguard’s revenge or a palace conspiracy—and why did Alexander immediately march against Persia?",
+        "disciplinaryFocus": "Comparing Competing Ancient Accounts (Diodorus 16.91–94 vs Plutarch 9–10)",
+        "sources": "Diodorus Siculus, Library of History 16.91–94; Plutarch, Life of Alexander 9–10",
+        "keyFigure": "Pausanias, Antipater & Parmenio",
+        "figureRole": "Royal Bodyguard & Senior Macedonian Generals",
+        "vocabulary": ["Aegae", "Pausanias", "Cleopatra Eurydice", "Antipater", "League of Corinth", "Thebes", "Panhellenic"]
+      },
+      {
+        "num": 3,
+        "title": "KT 1.3: Character, Religious Beliefs & Macedonian Warfare (336–334 BC)",
+        "enquiryQuestion": "Was Alexander’s conquering success driven more by his Homeric religious devotion or by Philip II’s combined-arms army?",
+        "disciplinaryFocus": "Second-Order Causation & Military Mechanism Analysis (Q19 & Q20*)",
+        "sources": "Arrian, Campaigns of Alexander 1.11–12 & 7.28–30",
+        "keyFigure": "Alexander III, Parmenio & Aristander",
+        "figureRole": "Commander-in-Chief, Veteran General & Royal Seer",
+        "vocabulary": ["Sarissa", "Phalanx", "Companion Cavalry", "Hypaspists", "Agrianian", "Pothos", "Troy"]
+      },
+      {
+        "num": 4,
+        "title": "KT 2.1: Battle of the Granicus & the Gordian Knot (334–333 BC)",
+        "enquiryQuestion": "Did Alexander win at the River Granicus through brilliant tactical speed or reckless Homeric risk-taking?",
+        "disciplinaryFocus": "Evaluating Arrian’s Eyewitness Military Sources (Ptolemy & Aristobulus)",
+        "sources": "Arrian, Campaigns of Alexander 1.11–16 & 2.3",
+        "keyFigure": "Alexander III, Cleitus the Black & Memnon of Rhodes",
+        "figureRole": "Macedonian King, Royal Squadron Commander & Greek Mercenary Strategist",
+        "vocabulary": ["Granicus", "Memnon", "Spithridates", "Cleitus", "Greek Mercenaries", "Gordium", "Gordian Knot"]
+      },
+      {
+        "num": 5,
+        "title": "KT 2.2: Siege of Tyre, Issus Artefacts & Foundation Cities (333–331 BC)",
+        "enquiryQuestion": "What do the seven-month Siege of Tyre, the Issus artworks, and Alexandria reveal about Alexander as builder and destroyer?",
+        "disciplinaryFocus": "Cross-Referencing Literary Siege Accounts with Prescribed Visual Artefacts",
+        "sources": "Arrian 2.24; House of the Faun Pompeii Mosaic; Alexander Sarcophagus from Sidon",
+        "keyFigure": "Alexander III, Darius III & Abdalonymus of Sidon",
+        "figureRole": "Rival Monarchs & Phoenician Client King",
+        "vocabulary": ["Issus", "Tyre", "Mole", "Torsion Catapult", "Heracles-Melqart", "Alexandria", "Siwah"]
+      },
+      {
+        "num": 6,
+        "title": "KT 2.3: Gaugamela, Persian Gates & the Burning of Persepolis (331–330 BC)",
+        "enquiryQuestion": "Why did Darius III’s vast army collapse at Gaugamela—and why did Alexander burn Persepolis once Persia was already his?",
+        "disciplinaryFocus": "Triangulating Greek Texts (Plutarch & Arrian) with Near Eastern Cuneiform",
+        "sources": "Plutarch 31–33 & 38; Arrian 3.9–15 & 3.18; Babylonian Astronomical Diary (BM 36761)",
+        "keyFigure": "Alexander III, Darius III, Ariobarzanes & Thais",
+        "figureRole": "Commanders at Gaugamela & Persian Gates; Athenian Courtesan at Persepolis",
+        "vocabulary": ["Gaugamela", "Scythed Chariots", "Astronomical Diary", "Babylon", "Persian Gates", "Persepolis", "Thais"]
+      },
+      {
+        "num": 7,
+        "title": "KT 3.1: Pursuits of Darius & Bessus, Parmenio & Murder of Cleitus (330–328 BC)",
+        "enquiryQuestion": "How did hunting Bessus across Central Asia turn Alexander against his oldest Macedonian veterans, Parmenio and Cleitus?",
+        "disciplinaryFocus": "Analysing Deteriorating Companion Relationships in Plutarch 50–51 & Arrian 4.8–9",
+        "sources": "Plutarch, Life of Alexander 50–51; Arrian, Campaigns of Alexander 4.8–9",
+        "keyFigure": "Bessus (Artaxerxes V), Philotas, Parmenio & Cleitus the Black",
+        "figureRole": "Bactrian Regicide & Executed/Slain Macedonian Commanders",
+        "vocabulary": ["Bessus", "Bactria", "Philotas", "Parmenio", "Maracanda", "Cleitus", "Dionysus"]
+      },
+      {
+        "num": 8,
+        "title": "KT 3.2: Persian Dress, Proskynesis & Callisthenes (330–327 BC)",
+        "enquiryQuestion": "Was adopting Persian court dress and proskynesis shrewd imperial statesmanship or eastern autocracy?",
+        "disciplinaryFocus": "Ideological Clash Between Macedonian Primus Inter Pares & Persian Kingship",
+        "sources": "Arrian, Campaigns of Alexander 4.9–12",
+        "keyFigure": "Alexander III, Roxane, Anaxarchus & Callisthenes",
+        "figureRole": "King of Asia, Bactrian Noble Bride & Rival Court Philosophers",
+        "vocabulary": ["Diadem", "Proskynesis", "Callisthenes", "Anaxarchus", "Royal Pages", "Hermolaus", "Roxane"]
+      },
+      {
+        "num": 9,
+        "title": "KT 3.3: Siege of Aornus Rock, Indus Campaign & Mutiny at the Hyphasis (327–326 BC)",
+        "enquiryQuestion": "How did Alexander conquer Aornus Rock and King Porus, yet suffer defeat at the hands of his own exhausted soldiers at the Hyphasis?",
+        "disciplinaryFocus": "Siege Warfare, Heroic Emulation & Prescribed Coin Iconography (Ptolemy I Tetradrachm)",
+        "sources": "Arrian 4.28–30; Silver Tetradrachm of Ptolemy I (Elephant-Scalp Headdress, BM 1987,0649.508)",
+        "keyFigure": "Alexander III, King Porus & Coenus",
+        "figureRole": "Conqueror of Aornus, Indian Monarch at the Hydaspes & Spokesman at the Hyphasis",
+        "vocabulary": ["Aornus Rock", "Heracles", "Hydaspes", "Porus", "War Elephants", "Hyphasis", "Coenus"]
+      },
+      {
+        "num": 10,
+        "title": "KT 4.1: Gedrosian Return, Mass Marriages at Susa & Army Relations (325–324 BC)",
+        "enquiryQuestion": "Did the Gedrosian desert disaster, Susa mass weddings, and Opis mutiny heal or deepen the rift between Alexander and his army?",
+        "disciplinaryFocus": "Evaluating Imperial Integration vs Macedonian Army Grievance (Arrian 7.4)",
+        "sources": "Arrian, Campaigns of Alexander 7.4",
+        "keyFigure": "Alexander III, Nearchus, Stateira & Craterus",
+        "figureRole": "Fleet Admiral, Achaemenid Royal Bride & Veteran Commander",
+        "vocabulary": ["Gedrosian Desert", "Nearchus", "Susa", "Stateira", "Epigoni", "Opis Mutiny", "Banquet of Reconciliation"]
+      },
+      {
+        "num": 11,
+        "title": "KT 4.2: Hephaestion’s Death at Ecbatana & Royal Grief (324–323 BC)",
+        "enquiryQuestion": "What does Alexander’s extreme reaction to Hephaestion’s death reveal about his character, companions, and Homeric self-image?",
+        "disciplinaryFocus": "Assessing Variant Traditions Inside Arrian 7.14",
+        "sources": "Arrian, Campaigns of Alexander 7.14",
+        "keyFigure": "Hephaestion & Alexander III",
+        "figureRole": "Chiliarch (Grand Vizier), Closest Companion & Grieving Monarch",
+        "vocabulary": ["Ecbatana", "Hephaestion", "Chiliarch", "Patroclus", "Sacred Fire", "Asclepius", "Hero Cult"]
+      },
+      {
+        "num": 12,
+        "title": "KT 4.3: Alexander’s Death in Babylon & Differing Explanations (323 BC)",
+        "enquiryQuestion": "Fever, heavy wine, or Macedonian poison — why do ancient writers disagree over Alexander’s death and legacy in Babylon?",
+        "disciplinaryFocus": "Whole-Course Synthesis & AO3 Comparison (Plutarch 73–77 vs Arrian 7.24–30)",
+        "sources": "Plutarch, Life of Alexander 73–77; Arrian, Campaigns of Alexander 7.24–26 & 7.28–30",
+        "keyFigure": "Alexander III, Medius, Antipater, Cassander & Perdiccas",
+        "figureRole": "Dying King in Babylon & Rival Successor Factions",
+        "vocabulary": ["Babylon", "Chaldeans", "Royal Journals", "Medius", "Iolaus", "Cassander", "Successors"]
+      }
+    ]
+  },
+  "ocr_foundations_of_rome": {
+    "unitId": "ocr_foundations_of_rome",
+    "yearGroup": "GCSE (9–1)",
+    "keyStage": "GCSE",
+    "title": "OCR Paper 2: The Foundations of Rome — From Kingship to Republic (753–440 BC)",
+    "subtitle": "Legendary & Etruscan Kings, Palatine Archaeology, the 509 BC Republic & Struggle of the Orders (J198/02 Sec A)",
+    "overarchingEnquiry": "How far does Roman archaeology confirm or contradict Livy and Dionysius’ stories of Rome’s seven kings, the 509 BC revolution, and the Struggle of the Orders?",
+    "textbookPdf": "/pdfs/ocr_foundations_of_rome_textbook.pdf",
+    "workbookPdf": "/pdfs/ocr_foundations_of_rome_pupil_workbook_master.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: Aeneas, Romulus & Archaeological Origins of Rome (753 BC)",
+        "enquiryQuestion": "How do Livy and Dionysius’ foundation myths of Aeneas and Romulus compare with Iron Age archaeology on the Palatine Hill?",
+        "disciplinaryFocus": "Separating Myth from Reality: Augustan Literature vs 8th-Century BC Archaeology",
+        "sources": "Livy Preface & 1.4–7; Dionysius 1.72–79; Palatine Hut Post-Holes, Villanovan Hut Urn & Capitoline Wolf",
+        "keyFigure": "Aeneas, Romulus, Remus & Titus Livius (Livy)",
+        "figureRole": "Legendary Founders & Augustan Historian",
+        "vocabulary": ["Aeneas", "Alba Longa", "Romulus", "Palatine Hill", "Auspices", "Villanovan", "Pomerium"]
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: Romulus’ Institutions, the Sabines, Senate & Roman Army (753–716 BC)",
+        "enquiryQuestion": "How did Romulus turn a hilltop refuge into an organised city-state through the Senate, Sabine union, and citizen army?",
+        "disciplinaryFocus": "Political, Social & Military Foundation Institutions (Q2 & Q4)",
+        "sources": "Livy 1.8–13 & 1.16; Dionysius 2.9–14; Silver Denarius of L. Titurius Sabinus (89 BC)",
+        "keyFigure": "Romulus, Hersilia & King Titus Tatius",
+        "figureRole": "First Roman King, Sabine Mediator & Sabine Co-Ruler",
+        "vocabulary": ["Asylum", "Senate", "Patres", "Patronage", "Sabines", "Celeres", "Quirinus"]
+      },
+      {
+        "num": 3,
+        "title": "KT 1.3: Numa Pompilius, Tullus Hostilius & Ancus Marcius (715–616 BC)",
+        "enquiryQuestion": "How did Numa’s priesthoods, Tullus’ destruction of Alba Longa, and Ancus’ Tiber expansion shape early royal Rome?",
+        "disciplinaryFocus": "Change & Continuity Across Legendary Monarchs",
+        "sources": "Livy 1.19–21, 1.24–29 & 1.32–33; Temple of Vesta & Lapis Niger",
+        "keyFigure": "Numa Pompilius, Tullus Hostilius (Horatii) & Ancus Marcius",
+        "figureRole": "Second, Third & Fourth Legendary Kings of Rome",
+        "vocabulary": ["Numa Pompilius", "Vestal Virgins", "Pontifex Maximus", "Temple of Janus", "Horatii", "Provocatio", "Ostia"]
+      },
+      {
+        "num": 4,
+        "title": "KT 2.1: Tarquinius Priscus, Urban Rome & Etruscan Power (616–579 BC)",
+        "enquiryQuestion": "How did Tarquinius Priscus gain the throne and use personal wealth, victories, and grand building projects to secure Etruscan power?",
+        "disciplinaryFocus": "Political Legitimacy, Urbanisation & Economic Significance",
+        "sources": "Livy 1.34–38; Dionysius 3.67–68; Cloaca Maxima & Sarcophagus of the Spouses",
+        "keyFigure": "Lucius Tarquinius Priscus (Lucumo) & Queen Tanaquil",
+        "figureRole": "Fifth King of Rome & Etruscan Kingmaker Queen",
+        "vocabulary": ["Etruscans", "Tarquinius Priscus", "Tanaquil", "Cloaca Maxima", "Circus Maximus", "Fasces", "Equites"]
+      },
+      {
+        "num": 5,
+        "title": "KT 2.2: Servius Tullius — Omens, Census Reforms & Army Reorganisation (578–535 BC)",
+        "enquiryQuestion": "Why do Roman writers and Etruscan tomb paintings remember Servius Tullius as archaic Rome’s greatest constitutional reformer?",
+        "disciplinaryFocus": "Constitutional & Hoplite Military Reform + François Tomb Archaeology",
+        "sources": "Livy 1.39 & 1.42–45; François Tomb Fresco at Vulci (Macstrna / Mastarna); Servian Wall",
+        "keyFigure": "Servius Tullius (Mastarna) & Tanaquil",
+        "figureRole": "Sixth Reformer King of Rome",
+        "vocabulary": ["Servius Tullius", "Mastarna", "Census", "Centuriate Assembly", "Hoplite", "Servian Wall", "Temple of Diana"]
+      },
+      {
+        "num": 6,
+        "title": "KT 2.3: Tyranny of Tarquinius Superbus & Evidence for the Etruscan Era (534–509 BC)",
+        "enquiryQuestion": "Was Tarquinius Superbus a bloodstained tyrant or a powerful state-builder—and what does Etruscan archaeology prove?",
+        "disciplinaryFocus": "Evaluating Literary Tyranny Tropes vs Capitoline & Pyrgi Archaeology",
+        "sources": "Livy 1.47–56; Temple of Jupiter Optimus Maximus Foundations; Pyrgi Gold Tablets",
+        "keyFigure": "Lucius Tarquinius Superbus, Tullia & Sextus Tarquinius",
+        "figureRole": "Seventh and Final King of Rome & Royal Family",
+        "vocabulary": ["Tarquinius Superbus", "Tullia", "Turnus Herdonius", "Gabii", "Jupiter Optimus Maximus", "Sibylline Books", "Pyrgi Tablets"]
+      },
+      {
+        "num": 7,
+        "title": "KT 3.1: Expulsion of Superbus, Creation of the Consulship & Senate (509 BC)",
+        "enquiryQuestion": "How did the outrage against Lucretia overthrow the monarchy in 509 BC, and how did the new consulship prevent one-man rule?",
+        "disciplinaryFocus": "Political Revolution: Monarchy to Dual Annual Magistracy",
+        "sources": "Livy 1.57–60 & 2.1–5; Capitoline Brutus Bronze",
+        "keyFigure": "Lucretia, Lucius Junius Brutus & Publius Valerius Publicola",
+        "figureRole": "Roman Matron & Founding Consuls of the Republic",
+        "vocabulary": ["Lucretia", "Regnum", "Lucius Junius Brutus", "Consulship", "Collegiality", "Rex Sacrorum", "Publicola"]
+      },
+      {
+        "num": 8,
+        "title": "KT 3.2: Silva Arsia, Lars Porsena & the Battle of Lake Regillus (509–496 BC)",
+        "enquiryQuestion": "How did the infant Roman Republic survive royalist counter-attacks at Silva Arsia, Lars Porsena’s siege, and Lake Regillus?",
+        "disciplinaryFocus": "Military Survival & Patriotic Heroic Legends vs Contradictory Traditions",
+        "sources": "Livy 2.6–7, 2.9–13 & 2.19–20; Temple of Castor and Pollux",
+        "keyFigure": "Lars Porsena, Horatius Cocles, Cloelia & Dictator Aulus Postumius",
+        "figureRole": "Etruscan King of Clusium, Roman Defenders & Republican Dictator",
+        "vocabulary": ["Silva Arsia", "Lars Porsena", "Horatius Cocles", "Mucius Scaevola", "Dictator", "Lake Regillus", "Foedus Cassianum"]
+      },
+      {
+        "num": 9,
+        "title": "KT 3.3: Patrician-Plebeian Tensions & Early Republican Evidence (509–494 BC)",
+        "enquiryQuestion": "Why did replacing kings with patrician consuls plunge ordinary plebeian citizen-soldiers into a bitter debt crisis?",
+        "disciplinaryFocus": "Social & Economic Class Friction + Epigraphic Evidence (Lapis Satricanus)",
+        "sources": "Livy 2.21–27; Lapis Satricanus Inscription (Satricum)",
+        "keyFigure": "Publius Servilius, Appius Claudius Sabinus & Plebeian Veteran Centurion",
+        "figureRole": "Rival Moderate and Hardline Consuls of 495 BC",
+        "vocabulary": ["Patricians", "Plebeians", "Nexum", "Debt Bondage", "Ager Publicus", "Appius Claudius", "Lapis Satricanus"]
+      },
+      {
+        "num": 10,
+        "title": "KT 4.1: Sicinius, the First Secession & Plebeian Soldier Leverage (494 BC)",
+        "enquiryQuestion": "How did Lucius Sicinius and Rome’s plebeian soldiers use a peaceful military strike at Mons Sacer to win political power?",
+        "disciplinaryFocus": "Impact of Warfare on Domestic Roman Politics",
+        "sources": "Livy 2.31–33; Dionysius of Halicarnassus 6.83–89",
+        "keyFigure": "Lucius Sicinius Vellutus, Manius Valerius & Menenius Agrippa",
+        "figureRole": "Plebeian Secession Leader, Dictator & Senatorial Envoy",
+        "vocabulary": ["First Secession", "Mons Sacer", "Sicinius", "Menenius Agrippa", "Tribunes of the Plebs", "Sacrosanctity", "Intercessio"]
+      },
+      {
+        "num": 11,
+        "title": "KT 4.2: Volero Publilius’ Uprising (471 BC) & the Appius Claudius Family (486–470 BC)",
+        "enquiryQuestion": "How did Volero Publilius free plebeian elections from patrician patrons in 471 BC despite fierce Claudian opposition?",
+        "disciplinaryFocus": "Institutional Reform & Factional Aristocratic Obstruction",
+        "sources": "Livy 2.41 & 2.55–58",
+        "keyFigure": "Volero Publilius, Gaius Laetorius & Appius Claudius Sabinus",
+        "figureRole": "Plebeian Reformers (472–471 BC) & Patrician Opponent",
+        "vocabulary": ["Spurius Cassius", "Volero Publilius", "Lex Publilia", "Concilium Plebis", "Tribal Assembly", "Claudii", "Volsci"]
+      },
+      {
+        "num": 12,
+        "title": "KT 4.3: Decemvirates, Twelve Tables, Second Secession & Valerio-Horatian Laws (451–440 BC)",
+        "enquiryQuestion": "Did the Twelve Tables, Second Secession, and Valerio-Horatian Laws secure plebeian liberty or preserve patrician dominance by 440 BC?",
+        "disciplinaryFocus": "Two-Era Whole-Period Evaluation (Q5* 20m + 5 SPaG)",
+        "sources": "Twelve Tables Clauses; Livy 3.33–55 & 4.1–6",
+        "keyFigure": "Appius Claudius (Decemvir), Verginia, Lucius Valerius & Marcus Horatius",
+        "figureRole": "Tyrannical Decemvir, Plebeian Victim & Reformer Consuls of 449 BC",
+        "vocabulary": ["Decemvirate", "Twelve Tables", "Verginia", "Second Secession", "Valerio-Horatian Laws", "Plebiscita", "Lex Canuleia"]
+      }
+    ]
+  },
+  "ocr_cleopatra": {
+    "unitId": "ocr_cleopatra",
+    "yearGroup": "GCSE (9–1)",
+    "keyStage": "GCSE",
+    "title": "OCR Paper 2: Cleopatra — Rome and Egypt (69–30 BC)",
+    "subtitle": "Ptolemaic Alexandria, Isis Kingship, Julius Caesar, Mark Antony, Actium & Prescribed Set Sources (J198/02 Sec C)",
+    "overarchingEnquiry": "Astute multilingual pharaoh or Augustan propaganda monster — how accurately do our prescribed Roman texts and Egyptian coins portray Cleopatra VII?",
+    "textbookPdf": "/pdfs/ocr_cleopatra_textbook.pdf",
+    "workbookPdf": "/pdfs/ocr_cleopatra_pupil_workbook_master.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: Family, Education, Character & Roman Clientage (69–51 BC)",
+        "enquiryQuestion": "How did Macedonian dynastic rivalry, Alexandrian scholarship, and Roman client-debt shape young Cleopatra VII before 51 BC?",
+        "disciplinaryFocus": "Ptolemaic Heritage, Roman Attitudes to Foreigners & Prescribed Portraits",
+        "sources": "Coin of Ptolemy XII Auletes (BM); Marble Head of Young Cleopatra; Plutarch, Life of Antony 27",
+        "keyFigure": "Cleopatra VII, Ptolemy XII Auletes & Aulus Gabinius",
+        "figureRole": "Princess of Egypt, Debt-Ridden Father Pharaoh & Roman Proconsul",
+        "vocabulary": ["Ptolemaic", "Alexandria", "Ptolemy XII Auletes", "Client State", "Gabiniani", "Berenice IV", "Philopator"]
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: Accession, Civil War with Ptolemy XIII & Sibling Rivalry (51–48 BC)",
+        "enquiryQuestion": "Why did Cleopatra’s early joint reign collapse into civil war against Ptolemy XIII’s regents on the eve of Caesar’s arrival?",
+        "disciplinaryFocus": "Dynastic Factional Politics & Roman Intervention (Plutarch, Caesar 48)",
+        "sources": "Plutarch, Life of Caesar 48",
+        "keyFigure": "Cleopatra VII, Ptolemy XIII, Pothinus, Achillas & Arsinoe IV",
+        "figureRole": "Rival Royal Siblings & Alexandrian Court Regents",
+        "vocabulary": ["Co-Regency", "Buchis Bull", "Ptolemy XIII", "Pothinus", "Pelusium", "Pompey the Great", "Arsinoe IV"]
+      },
+      {
+        "num": 3,
+        "title": "KT 1.3: Meeting Julius Caesar, the Alexandrian War & Birth of Caesarion (48–47 BC)",
+        "enquiryQuestion": "Why did Julius Caesar risk his small Roman force to enthrone Cleopatra, and what did their alliance achieve for both Egypt and Rome?",
+        "disciplinaryFocus": "Comparing Plutarch, Cassius Dio & Suetonius on Political vs Personal Motives",
+        "sources": "Plutarch, Caesar 48–49; Cassius Dio 42.44–45; Suetonius, Julius Caesar 52",
+        "keyFigure": "Cleopatra VII, Julius Caesar, Apollodorus & Ptolemy XV Caesarion",
+        "figureRole": "Allied Rulers in the Alexandrian War & Infant Co-Ruler",
+        "vocabulary": ["Apollodorus", "Alexandrian War", "Pharos", "Ptolemy XIV", "Nile Cruise", "Caesarion", "Grain Supply"]
+      },
+      {
+        "num": 4,
+        "title": "KT 2.1: Graeco-Egyptian Persona, Promotion of Isis & Archaeology (47–30 BC)",
+        "enquiryQuestion": "How did Cleopatra fuse Hellenistic Greek queenship with Egyptian Isis-Hathor divinity across temples and coins?",
+        "disciplinaryFocus": "AO3 Archaeological Set-Source Analysis (Dendera Relief & Cyprus/Ascalon Coins)",
+        "sources": "Dendera Relief of Cleopatra & Caesarion; Cyprus Bronze Coin; Ascalon Portrait Coin",
+        "keyFigure": "Cleopatra VII (Thea Philopator / New Isis) & Ptolemy XV Caesarion",
+        "figureRole": "Graeco-Egyptian Co-Monarchs",
+        "vocabulary": ["Graeco-Egyptian", "Isis", "Hathor", "Dendera", "Diadem", "Cornucopia", "Ascalon"]
+      },
+      {
+        "num": 5,
+        "title": "KT 2.2: Domestic Rule, Egyptian Subjects & Territorial Ambition (47–44 BC)",
+        "enquiryQuestion": "How successfully did Cleopatra govern her Egyptian subjects, manage Nile famine, and rebuild Ptolemaic territory?",
+        "disciplinaryFocus": "Domestic Statecraft Beyond Hostile Roman Propaganda",
+        "sources": "Plutarch, Life of Antony 27; Cyprus & Eastern Mediterranean Context",
+        "keyFigure": "Cleopatra VII & Priests of Memphis/Upper Egypt",
+        "figureRole": "First Egyptian-Speaking Ptolemaic Monarch & Native Priesthood",
+        "vocabulary": ["Koine Greek", "Demotic Egyptian", "Inundation", "Granaries", "Cyprus", "Monopolies", "Priesthood"]
+      },
+      {
+        "num": 6,
+        "title": "KT 2.3: Cleopatra’s Visit to Rome & Julius Caesar’s Assassination (46–44 BC)",
+        "enquiryQuestion": "Why did Cleopatra’s stay at Caesar’s villa in Rome and her golden statue in Venus Genetrix’s temple scandalise Roman senators?",
+        "disciplinaryFocus": "Evaluating Eyewitness Hostility in Cicero’s Letters vs Suetonius & Dio",
+        "sources": "Cicero, Letter to Atticus 15.15; Suetonius, Julius Caesar 52; Cassius Dio 43.27",
+        "keyFigure": "Cleopatra VII, Julius Caesar & Marcus Tullius Cicero",
+        "figureRole": "Visiting Friend and Ally of Rome, Dictator & Senatorial Critic",
+        "vocabulary": ["Horti Caesaris", "Friend and Ally", "Venus Genetrix", "Cicero", "Helvius Cinna", "Ides of March", "Regnum"]
+      },
+      {
+        "num": 7,
+        "title": "KT 3.1: Mark Antony’s Position & the Meeting at Tarsus (44–41 BC)",
+        "enquiryQuestion": "How did Cleopatra turn Mark Antony’s stern summons to Tarsus in 41 BC into a dazzling diplomatic triumph for Egypt?",
+        "disciplinaryFocus": "Analysing Theatrical Hellenistic Diplomacy in Plutarch, Antony 24–29",
+        "sources": "Plutarch, Life of Antony 24–29",
+        "keyFigure": "Mark Antony, Cleopatra VII & Quintus Dellius",
+        "figureRole": "Eastern Triumvir, Queen of Egypt & Roman Envoy",
+        "vocabulary": ["Second Triumvirate", "Philippi", "Ephesus", "Dionysus", "Tarsus", "River Cydnus", "Inimitable Livers"]
+      },
+      {
+        "num": 8,
+        "title": "KT 3.2: Alliance, Eastern Territories, Parthia & Octavia (40–35 BC)",
+        "enquiryQuestion": "Was Mark Antony’s partnership with Cleopatra driven by blind passion or hard military need for ships, cash, and Eastern stability?",
+        "disciplinaryFocus": "Strategic vs Moral Explanations (Plutarch, Antony 30–37, 51, 53 & Velleius 2.82)",
+        "sources": "Plutarch, Life of Antony 30–33, 36–37, 51, 53; Velleius Paterculus 2.82",
+        "keyFigure": "Mark Antony, Cleopatra VII & Octavia Minor",
+        "figureRole": "Triumvir, Eastern Queen & Roman Wife/Mediator",
+        "vocabulary": ["Pact of Brundisium", "Octavia", "Antioch", "Coele-Syria", "Jericho Balsam", "Parthia", "Leucocome"]
+      },
+      {
+        "num": 9,
+        "title": "KT 3.3: Donations of Alexandria & Breakdown with Octavian (34–32 BC)",
+        "enquiryQuestion": "How far were Cleopatra and the 34 BC Donations of Alexandria responsible for the final rupture between Antony and Octavian?",
+        "disciplinaryFocus": "Cross-Referencing Plutarch 55–59 with the Prescribed 32 BC Silver Denarius",
+        "sources": "Plutarch, Life of Antony 55–59; Silver Denarius of Antony & Cleopatra (32 BC, RRC 543/1)",
+        "keyFigure": "Cleopatra VII, Mark Antony & Octavian",
+        "figureRole": "Queen of Kings, Eastern Triumvir & Master of Rome",
+        "vocabulary": ["Artavasdes", "Donations of Alexandria", "Queen of Kings", "Alexander Helios", "Cleopatra Selene", "Vestal Virgins", "Armenia Devicta"]
+      },
+      {
+        "num": 10,
+        "title": "KT 4.1: Causes of War & Preparations for Actium (32–31 BC)",
+        "enquiryQuestion": "Why did Octavian declare war formally on Cleopatra rather than Antony, and why did Cleopatra’s presence split Antony’s war council?",
+        "disciplinaryFocus": "Propaganda Framing, Defections & Supply Logistics (Plutarch 56–62 & Velleius 2.82–84)",
+        "sources": "Plutarch, Life of Antony 56–62; Velleius Paterculus 2.82–84",
+        "keyFigure": "Octavian, Marcus Vipsanius Agrippa, Cleopatra VII & Canidius",
+        "figureRole": "Rival Commanders & Strategists in the Ionian Campaign",
+        "vocabulary": ["Fetial Rite", "Tota Italia", "Ephesus", "Samos", "Canidius", "Domitius Ahenobarbus", "Methone"]
+      },
+      {
+        "num": 11,
+        "title": "KT 4.2: The Battle of Actium — Roles, Outcome & Competing Views (2 Sept 31 BC)",
+        "enquiryQuestion": "Panicked betrayal or pre-planned breakout — why did Antony and Cleopatra lose the Battle of Actium, and how do ancient writers disagree?",
+        "disciplinaryFocus": "Comparing Military History vs Augustan Epic (Plutarch, Velleius & Virgil Aeneid 8)",
+        "sources": "Plutarch, Antony 63–69; Velleius Paterculus 2.84–86; Virgil, Aeneid 8.675–731",
+        "keyFigure": "Agrippa, Octavian, Mark Antony & Cleopatra VII",
+        "figureRole": "Commanders in the Gulf of Actium (2 September 31 BC)",
+        "vocabulary": ["Actium", "Agrippa", "Liburnians", "Quinqueremes", "Sistrum", "Anubis", "Breakout"]
+      },
+      {
+        "num": 12,
+        "title": "KT 4.3: Fall of Alexandria, the Suicides & Significance for Octavian (31–30 BC)",
+        "enquiryQuestion": "Why did Cleopatra choose royal suicide in August 30 BC, and how did her death cement Octavian’s sole rule yet deny him his ultimate prize?",
+        "disciplinaryFocus": "Whole-Course Synthesis & Poetic Ambivalence (Plutarch 72–86, Velleius 2.87 & Horace Odes 1.37)",
+        "sources": "Plutarch, Antony 72–79 & 81–86; Velleius Paterculus 2.87; Horace, Odes 1.37",
+        "keyFigure": "Cleopatra VII, Mark Antony, Octavian, Olympus & Charmion",
+        "figureRole": "Final Ptolemaic Monarch, Roman Conqueror, Royal Physician & Attendant",
+        "vocabulary": ["Mausoleum", "Proculeius", "Dolabella", "Roman Triumph", "Asp", "Fatale Monstrum", "Aegypto Capta"]
+      }
+    ]
+  },
+  "american_west": {
+    "unitId": "american_west",
+    "yearGroup": "GCSE (9–1)",
+    "keyStage": "GCSE",
+    "title": "Edexcel Paper 2 (Option P3): The American West, c1835–c1895",
+    "subtitle": "Indigenous Nations, Pioneer Migration, Ranching, Frontier Lawlessness & Federal Conquest (1HI0/P3)",
+    "overarchingEnquiry": "How and why did federal expansion, railroads, ranching, and homesteading transform the Great Plains and destroy the independent way of life of Indigenous nations between c1835 and c1895?",
+    "textbookPdf": "/pdfs/american_west_textbook.pdf",
+    "workbookPdf": "/pdfs/american_west_pupil_workbook.pdf",
+    "deliveryRoutes": {
+      "routeA": {
+        "label": "Route A: Chronological Specification Spine (KT1 → KT2 → KT3)",
+        "sequence": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+        "rationale": "Recommended default for Paper 2 Q2 8-mark Analytical Narrative coherence across c1835–62, c1862–76, and c1876–95."
+      },
+      "routeB": {
+        "label": "Route B: 4-Strand Thematic Delivery Sequence",
+        "strands": [
+          { "strand": "Strand 1: Indigenous Peoples & US Policy", "lessons": [1, 4, 8, 11, 12] },
+          { "strand": "Strand 2: Migration, Railroads & Homesteading", "lessons": [2, 5, 9] },
+          { "strand": "Strand 3: Ranching, Cowboys & the Open Range", "lessons": [6, 9] },
+          { "strand": "Strand 4: Frontier Lawlessness, Lawmen & Range Wars", "lessons": [3, 7, 10] }
+        ],
+        "rationale": "Ideal for departments teaching long-run thematic change first before consolidating chronological KT date-fences."
+      }
+    },
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: Indigenous Peoples of the Plains — Beliefs & Way of Life",
+        "enquiryQuestion": "How did buffalo hunting, social structures, and spiritual beliefs sustain Indigenous nations on the Plains?",
+        "disciplinaryFocus": "Consequence & Cultural Worldview Analysis (Q1 8m & Q3 8m)",
+        "sources": "George Catlin Comanche Horsemanship (1834); Karl Bodmer Assiniboine Tipi Camp (1833); Luther Standing Bear & Chief Joseph Speeches",
+        "keyFigure": "Chief Luther Standing Bear & Chief Joseph",
+        "figureRole": "Oglala Lakota Educator & Nez Perce Leader",
+        "thematicStrand": "Indigenous Peoples & US Policy",
+        "vocabulary": ["Indigenous peoples of the Plains", "Tipi", "Travois", "Wakan Tanka", "Counting coup", "Warrior brotherhoods", "Nomadic"]
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: Migration & Early Settlement, 1836–50",
+        "enquiryQuestion": "Why did pioneers risk the Oregon Trail, and why did Brigham Young’s Mormons succeed?",
+        "disciplinaryFocus": "Analytical Narrative & Leadership Importance (Q2 8m & Q3 8m)",
+        "sources": "John O’Sullivan Manifest Destiny (1845); Narcissa Whitman Oregon Letters (1836); Virginia Reed Donner Testimony (1847); Brigham Young Pioneer Instructions (1847)",
+        "keyFigure": "Brigham Young & Narcissa Whitman",
+        "figureRole": "Mormon Pioneer Leader & Early Oregon Trail Traveller",
+        "thematicStrand": "Migration, Railroads & Homesteading",
+        "vocabulary": ["Manifest Destiny", "Oregon Trail", "Pre-emption Bill", "Forty-Niners", "Donner Party", "Mormon migration", "Perpetual Emigrating Fund"]
+      },
+      {
+        "num": 3,
+        "title": "KT 1.3: Early Settlement Problems & Frontier Lawlessness",
+        "enquiryQuestion": "Why was early Plains farming so hard, and why were mining camps so lawless?",
+        "disciplinaryFocus": "Consequence & Institutional Weakness Analysis (Q1 8m & Q3 8m)",
+        "sources": "Luzena Stanley Wilson Forty-Niner Memoir (1849); San Francisco Committee of Vigilance Constitution (1851); Norman Assing Chinese Miners’ Letter (1852)",
+        "keyFigure": "Luzena Stanley Wilson & Norman Assing",
+        "figureRole": "California Camp Entrepreneur & Chinese Community Leader",
+        "thematicStrand": "Frontier Lawlessness, Lawmen & Range Wars",
+        "vocabulary": ["Great American Desert", "Sod house", "Claim-jumping", "US Marshals", "Vigilantes", "Lynch law", "Foreign Miners’ Tax"]
+      },
+      {
+        "num": 4,
+        "title": "KT 1.4: US Policy, the Permanent Indian Frontier & the 1851 Treaties",
+        "enquiryQuestion": "Why did mass migration break the Permanent Indian Frontier and destabilise the 1851 treaties?",
+        "disciplinaryFocus": "Analytical Narrative & Treaty Importance (Q2 8m & Q3 8m)",
+        "sources": "Trade and Intercourse Act (1834); Fort Laramie Treaty Articles (1851); Indian Appropriations Act (1851); Mitchell Council Report",
+        "keyFigure": "Conquering Bear & Thomas Fitzpatrick",
+        "figureRole": "Brulé Lakota Chief & US Treaty Commissioner",
+        "thematicStrand": "Indigenous Peoples & US Policy",
+        "vocabulary": ["Permanent Indian Frontier", "Fort Laramie Treaty (1851)", "Annuities", "Indian Appropriations Act (1851)", "Reservations", "Safe corridor"]
+      },
+      {
+        "num": 5,
+        "title": "KT 2.1: Railroads, the 1862 Homestead Act & Farming Solutions",
+        "enquiryQuestion": "How far did the 1862 Acts, railroads, and new technology solve homesteaders’ problems?",
+        "disciplinaryFocus": "Consequence & Technological Importance (Q1 8m & Q3 8m)",
+        "sources": "Homestead Act (1862); Pacific Railroad Act (1862); Promontory Point Photograph (1869); Mattie Oblinger Nebraska Letters (1873–76)",
+        "keyFigure": "Mattie Oblinger & Chinese Central Pacific Crews",
+        "figureRole": "Nebraska Homesteader & Sierra Nevada Railroad Builders",
+        "thematicStrand": "Migration, Railroads & Homesteading",
+        "vocabulary": ["Homestead Act (1862)", "Pacific Railroad Act (1862)", "Land grants", "Timber Culture Act (1873)", "Sod-buster plough", "Wind pump", "Barbed wire"]
+      },
+      {
+        "num": 6,
+        "title": "KT 2.2: Growth of Ranching, Cowboys & Cattle Barons",
+        "enquiryQuestion": "How did railroads, Abilene, and open-range ranching transform cowboys and the cattle industry?",
+        "disciplinaryFocus": "Analytical Narrative & Economic Importance (Q2 8m & Q3 8m)",
+        "sources": "Joseph McCoy Historic Sketches of the Cattle Trade (1874); Nat Love Autobiography (1907); Charles Goodnight Trail Rules; Iliff Ranch Records",
+        "keyFigure": "Joseph McCoy, Charles Goodnight, John Iliff & Nat Love",
+        "figureRole": "Abilene Promoter, Cattle Ranchers & Formerly Enslaved Cowboy",
+        "thematicStrand": "Ranching, Cowboys & the Open Range",
+        "vocabulary": ["Texas Longhorn", "Texas fever", "Goodnight-Loving Trail", "Chisholm Trail", "Abilene", "Open range", "Cattle barons"]
+      },
+      {
+        "num": 7,
+        "title": "KT 2.3: Law & Order in Cow Towns & Railroad Settlements",
+        "enquiryQuestion": "How effectively did marshals, gun bans, and federal courts tame cow towns by 1876?",
+        "disciplinaryFocus": "Consequence & Federal/Municipal Policing Analysis (Q1 8m)",
+        "sources": "Abilene Gun Ordinance (1870); Pinkerton Express Robbery Poster (1868); Judge Isaac Parker Fort Smith Records (1875); Bass Reeves Service Record",
+        "keyFigure": "Bass Reeves, Thomas 'Bear River' Smith & Wild Bill Hickok",
+        "figureRole": "Deputy US Marshal in Indian Territory & Abilene Town Marshals",
+        "thematicStrand": "Frontier Lawlessness, Lawmen & Range Wars",
+        "vocabulary": ["Hell on Wheels", "Cow towns", "Gun ordinances", "Pinkerton Detective Agency", "Reno Gang", "Town Marshal", "Federal Territory"]
+      },
+      {
+        "num": 8,
+        "title": "KT 2.4: Plains Wars & Changing Indigenous Lives, 1862–75",
+        "enquiryQuestion": "Why did broken treaties and gold rushes trigger Plains wars between 1862 and 1875?",
+        "disciplinaryFocus": "Analytical Narrative & Second Fort Laramie Importance (Q2 8m & Q3 8m)",
+        "sources": "Little Crow Speech (1862); Captain Silas Soules Sand Creek Letter (1864); Red Cloud Cooper Union Speech (1870); Second Fort Laramie Treaty (1868)",
+        "keyFigure": "Red Cloud, Black Kettle, Little Crow & Captain Silas Soules",
+        "figureRole": "Oglala Lakota, Cheyenne & Dakota Leaders; US Army Whistleblower",
+        "thematicStrand": "Indigenous Peoples & US Policy",
+        "vocabulary": ["Little Crow’s War (1862)", "Treaty of Fort Wise (1861)", "Sand Creek Massacre (1864)", "Bozeman Trail", "Red Cloud’s War (1866–68)", "Second Fort Laramie Treaty (1868)", "Great Sioux Reservation"]
+      },
+      {
+        "num": 9,
+        "title": "KT 3.1: Farming Technology, the 1886–87 Winter & Exoduster / Oklahoma Settlement",
+        "enquiryQuestion": "Why did the open range end while dry farming, Exodusters, and Oklahoma closed the frontier?",
+        "disciplinaryFocus": "Consequence, End of Open Range & Exoduster Importance (Q1 8m & Q3 8m)",
+        "sources": "Benjamin 'Pap' Singleton Senate Testimony (1880); Williston H. Cox Nicodemus Report; Charles Russell 'Waiting for a Chinook' (1887); Frederick Jackson Turner Frontier Thesis (1893)",
+        "keyFigure": "Benjamin 'Pap' Singleton & Hardy Webster Campbell",
+        "figureRole": "Exoduster Movement Leader & Dry-Farming Pioneer",
+        "thematicStrand": "Migration, Railroads & Homesteading",
+        "vocabulary": ["Dry farming", "Turkey Red wheat", "Great Die-Up (1886–87)", "End of the open range", "Exoduster movement (1879)", "Oklahoma Land Rush (1893)", "Closure of the frontier"]
+      },
+      {
+        "num": 10,
+        "title": "KT 3.2: Sheriffs, Billy the Kid, OK Corral & the Johnson County War",
+        "enquiryQuestion": "Why did rivalries between cattle barons and small settlers spark Tombstone and Johnson County violence?",
+        "disciplinaryFocus": "Analytical Narrative on Johnson County (1892) & Lawlessness Importance (Q2 8m & Q3 8m)",
+        "sources": "Governor Lew Wallace Amnesty Letter to Billy the Kid (1879); Tombstone Epitaph OK Corral Report (1881); Wyoming Stock Growers Association Blacklist; Asa Mercer 'Banditti of the Plains' (1894)",
+        "keyFigure": "Billy the Kid, Wyatt Earp, Ella Watson & Nate Champion",
+        "figureRole": "Lincoln County Outlaw, Tombstone Lawman & Johnson County Homesteaders",
+        "thematicStrand": "Frontier Lawlessness, Lawmen & Range Wars",
+        "vocabulary": ["Lincoln County War", "OK Corral (1881)", "Vendetta Ride", "Wyoming Stock Growers Association", "Maverick Law", "Johnson County War (1892)", "KC Ranch"]
+      },
+      {
+        "num": 11,
+        "title": "KT 3.3: Little Bighorn (1876), the Ghost Dance & Wounded Knee (1890)",
+        "enquiryQuestion": "How did victory at the Little Bighorn in 1876 lead to Wounded Knee by 1890?",
+        "disciplinaryFocus": "Analytical Narrative & Turning-Point Importance (Q2 8m & Q3 8m)",
+        "sources": "Moving Robe Woman (Tȟašína Máni) Lakota Account (1876); Wooden Leg Cheyenne Account; Wovoka Ghost Dance Message (1889); Black Elk & Louise Weasel Bear Wounded Knee Testimonies (1890)",
+        "keyFigure": "Sitting Bull, Crazy Horse, Moving Robe Woman & Wovoka",
+        "figureRole": "Lakota & Cheyenne Leaders/Warriors & Paiute Ghost Dance Prophet",
+        "thematicStrand": "Indigenous Peoples & US Policy",
+        "vocabulary": ["Pahá Sápa (Black Hills)", "Battle of the Little Bighorn (1876)", "Winter campaigns", "Wovoka", "Ghost Dance", "Spotted Elk (Big Foot)", "Wounded Knee Massacre (1890)"]
+      },
+      {
+        "num": 12,
+        "title": "KT 3.4: Extermination of the Buffalo, Reservations & the Dawes Act (1887)",
+        "enquiryQuestion": "How did buffalo extermination, reservations, and the 1887 Dawes Act destroy Plains independence?",
+        "disciplinaryFocus": "Consequence & Whole-Period Significance of Dawes Act (Q1 8m & Q3 8m)",
+        "sources": "Rath & Wright Dodge City Hide Yard Photo (1878); Captain Richard Henry Pratt Carlisle Speech; Zitkála-Šá (Gertrude Simmons Bonnin) Boarding School Memoir; Dawes General Allotment Act (1887)",
+        "keyFigure": "Zitkála-Šá (Gertrude Simmons Bonnin) & Chief Sitting Bull",
+        "figureRole": "Yankton Dakota Writer/Activist & Hunkpapa Lakota Leader",
+        "thematicStrand": "Indigenous Peoples & US Policy",
+        "vocabulary": ["Northern & Southern herds", "Hide tanning (1871)", "Indian Agency rations", "Indian Police", "Off-reservation boarding schools", "Dawes Act (1887)", "Allotment"]
       }
     ]
   }

@@ -141,10 +141,10 @@ const SPEC = {
       },
       {
         date: 'c. 4000–2500 BC',
-        title: 'First Farmers &amp; Skara Brae',
+        title: 'First Farmers, West Kennet &amp; Skara Brae',
         enq: 'Enq 2',
         leftCue: '◂ Crops, Herds &amp; Sickles',
-        rightCue: 'Skara Brae &amp; Long Barrows ▸',
+        rightCue: 'West Kennet &amp; Skara Brae ▸',
       },
       {
         date: 'c. 3000–2200 BC',

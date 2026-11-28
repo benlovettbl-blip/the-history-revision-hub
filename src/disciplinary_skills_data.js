@@ -100,7 +100,7 @@ export const DISCIPLINARY_STRANDS = [
         progression:
           'Pupils evaluate overarching historical factors across centuries: Government, Science & Technology, Individuals, War, Religion, and Chance. They judge which factor was most decisive across medieval, renaissance, industrial, and modern eras, sustaining a coherent thesis throughout.',
         scaffold:
-          'Factor Matrix: "Although individual genius (Fleming, Florey, Chain) was essential to isolating penicillin, government funding and wartime urgency were the decisive factors, as state mobilization was required for mass production."',
+          'Factor Matrix: "Although individual genius (Fleming, Florey, Chain) was essential to isolating penicillin, government funding and wartime urgency were the decisive factors, as state mobilisation was required for mass production."',
         assessmentFormat:
           '16-mark (+4 SPaG) thematic judgment essay spanning 1250 to the present day.',
         modelQuestion:
@@ -160,7 +160,7 @@ export const DISCIPLINARY_STRANDS = [
         progression:
           'Pupils evaluate whether technological transformation matched human reality. In studying Industrialisation and Empire, pupils contrast revolutionary changes in steam manufacturing with the continuity of working-class exploitation, disease, and political disenfranchisement.',
         scaffold:
-          'Extent Spectrum: "While the mechanization of textiles represented revolutionary technological change, the everyday living conditions and health of factory workers remained fundamentally unchanged until the Public Health Act of 1848."',
+          'Extent Spectrum: "While the mechanisation of textiles represented revolutionary technological change, the everyday living conditions and health of factory workers remained fundamentally unchanged until the Public Health Act of 1848."',
         assessmentFormat:
           'Thematic extended response weighing industrial progress against working-class hardship.',
         modelQuestion:
@@ -268,7 +268,7 @@ export const DISCIPLINARY_STRANDS = [
         progression:
           'Pupils move beyond the trap of "it is biased, therefore it is useless". Pupils analyse British and German Great War recruitment posters, trench newspapers, and censorship reports, using their own historical knowledge to explain what the source reveals about morale and state control.',
         scaffold:
-          'Utility Formula: "Source A is useful for understanding British home front morale because, although it presents an idealized depiction of trench life, this deliberate distortion reveals the government\'s anxiety over maintaining voluntary enlistment in late 1914."',
+          'Utility Formula: "Source A is useful for understanding British home front morale because, although it presents an idealised depiction of trench life, this deliberate distortion reveals the government\'s anxiety over maintaining voluntary enlistment in late 1914."',
         assessmentFormat:
           'Structured 10–12 mark utility response testing content and provenance against own knowledge.',
         modelQuestion:
@@ -364,7 +364,7 @@ export const DISCIPLINARY_STRANDS = [
         progression:
           'Pupils engage with authentic historiographical arguments. In studying the Somme, pupils contrast the orthodox critique of British generalship (Alan Clark) with modern revisionist scholarship (Gary Sheffield, Richard Holmes), evaluating which interpretation is more persuasive using statistical and tactical evidence.',
         scaffold:
-          'Evaluative Balance: "While Interpretation 1 persuasively highlights the catastrophic casualties on 1 July 1916, Interpretation 2 is ultimately more convincing because it recognizes the tactical and technological learning curve that the British Army underwent by late 1916."',
+          'Evaluative Balance: "While Interpretation 1 persuasively highlights the catastrophic casualties on 1 July 1916, Interpretation 2 is ultimately more convincing because it recognises the tactical and technological learning curve that the British Army underwent by late 1916."',
         assessmentFormat:
           '16-mark structured interpretations essay weighing competing historical arguments.',
         modelQuestion:
@@ -385,9 +385,9 @@ export const DISCIPLINARY_STRANDS = [
         stage: 'GCSE Synoptic Mastery (Paper 2 & 3)',
         skillHeadline: 'Nuanced historiographical critique & Grade 8/9 synthesis',
         progression:
-          'Pupils achieve mastery by identifying nuanced assumptions and historiographical traditions. In Early Elizabethan England and Weimar Germany, pupils synthesize conflicting viewpoints under strict time constraints, reaching balanced, criteria-driven conclusions.',
+          'Pupils achieve mastery by identifying nuanced assumptions and historiographical traditions. In Early Elizabethan England and Weimar Germany, pupils synthesise conflicting viewpoints under strict time constraints, reaching balanced, criteria-driven conclusions.',
         scaffold:
-          'Synthesis Frame: "Although Interpretation 1 rightly identifies the coercive impact of the Gestapo, it overlooks the degree of voluntary denunciation and widespread social consent demonstrated by Interpretation 2. Therefore, a nuanced judgment must recognize that control operated through a combination of fear and popular consensus."',
+          'Synthesis Frame: "Although Interpretation 1 rightly identifies the coercive impact of the Gestapo, it overlooks the degree of voluntary denunciation and widespread social consent demonstrated by Interpretation 2. Therefore, a nuanced judgement must recognise that control operated through a combination of fear and popular consensus."',
         assessmentFormat:
           'Timed mock evaluations demonstrating high-level academic synthesis and evaluative flair.',
         modelQuestion:

@@ -1,19 +1,19 @@
 {
   "unit_id": "second_british_empire",
   "unit_overview": {
-    "curriculum_focus": "KS3 National Curriculum: Ideas, political power, industry and empire: Britain, 1745–1901 (Naval hegemony, Indian de-industrialisation, the 1857 Indian Rebellion and British Raj, the Scramble for Africa, and contested legacies of empire).",
-    "disciplinary_threads": "Multi-Causal Explanation, Economic & Military Interdependence, Evidential & Ideological Critique, and Historiographical Debate.",
-    "non_specialist_summary": "This Year 8 unit explores how industrial Britain forged the largest empire in world history between 1783 and 1914—and how colonized peoples experienced, resisted, and critiqued it. Starting locally at Portsmouth Royal Dockyard and HMS Warrior, pupils examine how British tariffs and Lancashire steam mills ruined Bengal's handloom weavers, why the 1857 Rebellion ended East India Company rule to create the Crown's Raj, how Maxim guns and the 1884 Berlin Conference partitioned Africa, and why historians from Dadabhai Naoroji to Niall Ferguson and Shashi Tharoor debate the Empire's legacy today."
+    "curriculum_focus": "KS3 National Curriculum: Ideas, political power, industry and empire: Britain, 1745–1901 (Naval supremacy, Indian de-industrialisation, the 1857 Indian Rebellion and British Raj, the Scramble for Africa, and contested legacies of empire).",
+    "disciplinary_threads": "Multi-Causal Explanation, Economic & Military Interdependence, Evidential & Ideological Critique, and Historical Debate.",
+    "non_specialist_summary": "This Year 8 unit explores how industrial Britain forged the largest empire in world history between 1783 and 1914—and how colonised peoples experienced, resisted, and critiqued it. Starting locally at Portsmouth Royal Dockyard and HMS Warrior, pupils examine how British tariffs and Lancashire steam mills ruined Bengal's handloom weavers, why the 1857 Rebellion ended East India Company rule to create the Crown's Raj, how Maxim guns and the 1884 Berlin Conference partitioned Africa, and why historians from Dadabhai Naoroji to Niall Ferguson and Shashi Tharoor debate the Empire's legacy today."
   },
   "lessons": {
     "lesson_1": {
-      "curriculum_link": "KS3 Industry & Empire (1783–1914): Naval hegemony and local history — linking mercantilist trade, Trafalgar (1805), Portsmouth Dockyard mass production, HMS Warrior, and the 1889 Two-Power Standard.",
+      "curriculum_link": "KS3 Industry & Empire (1783–1914): Naval supremacy and local history — linking mercantilist trade, Trafalgar (1805), Portsmouth Dockyard mass production, HMS Warrior, and the 1889 Two-Power Standard.",
       "hinge_question": "Why couldn't Britain maintain a global trading empire after 1805 with wooden sailing ships alone—and how did Portsmouth Royal Dockyard keep the Royal Navy ahead of every rival?",
       "hinge_guidance": "Look for pupils connecting industrial manufacturing directly to sea control: after Nelson's 1805 Trafalgar victory (Source D) secured ocean trade lanes, Marc Brunel's 1803 steam block mills at Portsmouth pioneered factory mass production for 10,000+ dockyard workers, 1860 ironclad HMS Warrior (Source B) rendered wooden fleets obsolete overnight, and the £21.5m 1889 Naval Defence Act (Source E) locked in the Two-Power Standard against France, Russia, and Germany.",
       "misconceptions": [
         {
           "misconception": "The British Empire expanded solely through peaceful free-market shopping and exploration.",
-          "correction": "Imperial trade rested on legal coercion under the Navigation Acts (Source C) and overwhelming Royal Navy gunboat power—secured at Trafalgar in 1805 and maintained by a £21.5 million battleship budget in 1889 (Source E)."
+          "correction": "Imperial trade rested on legal force under the Navigation Acts (Source C) and overwhelming Royal Navy gunboat power—secured at Trafalgar in 1805 and maintained by a £21.5 million battleship budget in 1889 (Source E)."
         },
         {
           "misconception": "Factory assembly-line mass production was invented by Henry Ford's car plants in twentieth-century America.",
@@ -30,11 +30,11 @@
     "lesson_2": {
       "curriculum_link": "KS3 Global Economic History & Empire (1700–1850): Analysing how protectionist tariffs, the 1765 Diwani, and Lancashire steam mills de-industrialised Mughal India's textile economy.",
       "hinge_question": "In 1700 India produced over a quarter of the world's textiles—so how did British laws and Lancashire steam mills turn Bengal from the world's cloth workshop into a raw-cotton supplier by 1840?",
-      "hinge_guidance": "Strong answers reject the myth that British steam mills simply won a 'fair free-market race': first, Parliament passed the 1700/1721 Calico Acts (Source C) and 70% import tariffs to lock Indian cloth out of Britain; second, the 1765 Bengal Diwani (Source A) let the Company buy goods using Bengali peasant taxes rather than silver bullion; third, cheap Lancashire factory cloth flooded India virtually tariff-free—devastating Dhaka handloom weavers as admitted by Charles Trevelyan and Governor-General Bentinck (Sources D–E).",
+      "hinge_guidance": "Strong answers reject the myth that British steam mills simply won a 'fair free-market race': first, Parliament passed the 1700/1721 Calico Acts (Source C) and 70% import tariffs to lock Indian cloth out of Britain; second, the 1765 Bengal Diwani (Source A) let the Company buy goods using Bengali peasant taxes rather than silver treasure; third, cheap Lancashire factory cloth flooded India virtually tariff-free—devastating Dhaka handloom weavers as admitted by Charles Trevelyan and Governor-General Bentinck (Sources D–E).",
       "misconceptions": [
         {
           "misconception": "India was always a purely rural farming country before British factories introduced modern manufacturing.",
-          "correction": "Before colonial rule, Mughal Bengal and Gujarat were the textile workshop of the world—weaving exquisite Dhaka muslins and calicoes that drew silver and gold bullion from across Europe."
+          "correction": "Before colonial rule, Mughal Bengal and Gujarat were the textile workshop of the world—weaving exquisite Dhaka muslins and calicoes that drew silver and gold coins from across Europe."
         },
         {
           "misconception": "Lancashire cotton mills outcompeted Indian handloom weavers through fair, equal free trade.",
@@ -93,9 +93,9 @@
       "safeguarding_impartiality": "Never ask pupils to read colonial racial slurs in Kipling's 'The White Man's Burden' ('half-devil and half-child', Source C) aloud uncontextualised; frame Source C explicitly as nineteenth-century racial propaganda immediately dismantled by African ruler King Lobengula (Source E) and campaigner E. D. Morel (Source D), and teach King Leopold II's Congo atrocities with sober historical dignity rather than graphic shock."
     },
     "lesson_5": {
-      "curriculum_link": "KS3 Synoptic Historiography Capstone (1851–Present): Evaluating competing historical interpretations of the British Empire (Dadabhai Naoroji, Lord Curzon, Niall Ferguson, and Shashi Tharoor).",
-      "hinge_question": "British engineers built 25,000 miles of railways across India—why do historians like Niall Ferguson and Shashi Tharoor look at those exact same railway tracks and reach completely opposite verdicts?",
-      "hinge_guidance": "Look for genuine historiographical maturity: Ferguson cites railways, telegraph networks, common law, and global trade as modernising foundations, whereas Dadabhai Naoroji's 'Drain of Wealth' critique (Source D) and Tharoor point out those railways were paid for out of Indian peasant taxes primarily to rush raw cotton to ports, carry British troops to crush unrest, and export grain to Britain even while ten million Indians starved in the 1876–78 Great Famine under Viceroy Lytton. Also highlight Engels and Punch (Sources B–C) showing imperial wealth bypassed Britain's own slum workers.",
+      "curriculum_link": "KS3 Synoptic Enquiry (1851–1914): Evaluating British imperial infrastructure (1851 Crystal Palace, railways), famine policy, Dadabhai Naoroji's Drain of Wealth, the 1911 Delhi Durbar & Swadeshi protest, and Workbook/Source historical debate (Curzon, Naoroji, Ferguson, Tharoor).",
+      "hinge_question": "British engineers built 25,000 miles of railways across India while King George V staged the 1911 Delhi Durbar—why did Swadeshi protesters still boycott Lancashire cloth and demand Swaraj by 1914?",
+      "hinge_guidance": "Connect the concrete 1851–1914 narrative (Block [5.1]–[5.5]) to the Source & Workbook Recto historical debate: while Lord Curzon (Source E) and Niall Ferguson cite railways, telegraphs, and common law as modernising foundations, Dadabhai Naoroji's 'Drain of Wealth' critique (Source D) and Shashi Tharoor point out those railways were paid for out of Indian peasant taxes primarily to rush raw cotton to ports, carry British troops, and export grain during the 1876–78 Great Famine under Viceroy Lytton—explaining why the 1905 partition of Bengal ignited Swadeshi cotton boycotts and Congress demands for Swaraj beneath the pomp of the 1911 Delhi Durbar. Also highlight Engels and Punch (Sources B–C) showing imperial wealth bypassed Britain's own slum workers.",
       "misconceptions": [
         {
           "misconception": "Imperial wealth made every ordinary person living in Victorian Britain rich and comfortable.",
@@ -107,10 +107,10 @@
         },
         {
           "misconception": "Late-Victorian Indian famines (1876–1878) killed millions purely because Britain had no food or transport left to help.",
-          "correction": "Railways and grain existed, but Viceroy Lord Lytton enforced rigid laissez-faire free-market dogma—refusing to halt record wheat exports to Britain while forcing starving peasants into punitive hard-labour camps."
+          "correction": "Railways and grain existed, but Viceroy Lord Lytton enforced rigid laissez-faire free-market dogma—refusing to halt record wheat exports to Britain while forcing starving peasants into harsh hard-labour camps."
         }
       ],
-      "send_adaptation": "Pre-teach Drain of Wealth (Dadabhai Naoroji's proof that Britain siphoned millions in Indian tax money to London without fair return) and historiography (why historians reach different verdicts on the past). Use a two-column 'Balance Sheet' organiser pairing Lord Curzon/Ferguson against Dadabhai Naoroji/Tharoor before drafting the balanced 3-paragraph essay.",
+      "send_adaptation": "Pre-teach Drain of Wealth (Dadabhai Naoroji's proof that Britain siphoned millions in Indian tax money to London without fair return) and historical debate (why historians reach different verdicts on the past). Use a two-column 'Balance Sheet' organiser pairing Lord Curzon/Ferguson against Dadabhai Naoroji/Tharoor before drafting the balanced 3-paragraph essay.",
       "stretch_challenge": "Challenge higher-attaining pupils to evaluate Dadabhai Naoroji's career (elected in 1892 by working-class London voters in Finsbury Central as Britain's first Indian MP, Source D): how did Naoroji turn Britain's own parliamentary institutions and colonial statistics into the sharpest weapon against imperial rule?",
       "safeguarding_impartiality": "In line with DfE statutory political impartiality guidance, present contested interpretations of the British Empire (Lord Curzon and Niall Ferguson alongside Dadabhai Naoroji and Shashi Tharoor) as an evidence-grounded disciplinary debate—equipping pupils of all backgrounds to weigh infrastructure, law, economic extraction, and famine mortality rigorously without partisan assertion or present-day collective blame."
     }

@@ -37,7 +37,7 @@
       "id": "part_3",
       "code": "Part 3",
       "badge": "PART 3 • 1879–1914",
-      "pillLabel": "Part 3: Africa & Drain Verdict",
+      "pillLabel": "Part 3: Africa & Extraction",
       "title": "Part 3: The Scramble for Africa, Naval Deterrence & Anti-Colonial Critique (1879–1914)",
       "color": "#0f766e",
       "accent": "#0d9488",
@@ -54,7 +54,7 @@
       "shortDate": "Aug 1765",
       "shortTitle": "The 1765 Diwani of Bengal",
       "title": "Mughal Textiles, Calico Tariffs & The 1765 Diwani of Bengal",
-      "specTag": "Fiscal Tribute Inverts Global Trade",
+      "specTag": "Tax Tribute Reverses Global Trade",
       "enquiryQuestion": "How did the 1765 Diwani let the Company buy Indian silk without silver?",
       "lessonIndex": 1,
       "stageNum": 3,
@@ -64,7 +64,7 @@
       "mapCaption": "Reference Map: East India Company Rule in Bengal, Textile De-industrialisation, Annexations & The 1857 Indian Rebellion (1765–1858).",
       "catalyst": "Mughal India produced **over a quarter of world textiles**, prompting Britain to shield domestic wool behind the **1700 and 1721 Calico Acts** banning printed Indian cotton imports.",
       "turningPoint": "Under the **August 1765 Treaty of Allahabad**, defeated Emperor **Shah Alam II** granted the **East India Company** the **Diwani**—sovereign power to collect taxes from **20 million people** across Bengal.",
-      "impact": "Halted British silver bullion shipments overnight: Company merchants bought Indian silk and muslin using **extracted Bengali peasant taxes**, initiating a vast drain of wealth to London.",
+      "impact": "Halted British silver treasure shipments overnight: Company merchants bought Indian silk and muslin using **extracted Bengali peasant taxes**, initiating a vast drain of wealth to London.",
       "bridgeToNext": "Protecting global Company trade and closed **Navigation Act** sea lanes required unchallenged Royal Navy ocean mastery—tested off **Cape Trafalgar in 1805**.",
       "keyAgents": [
         "East India Company"
@@ -76,7 +76,7 @@
         },
         {
           "term": "Treaty of Allahabad",
-          "definition": "The August 1765 settlement transferring fiscal control over Bengal, Bihar, and Orissa from Emperor Shah Alam II to the East India Company."
+          "definition": "The August 1765 settlement transferring tax and financial control over Bengal, Bihar, and Orissa from Emperor Shah Alam II to the East India Company."
         },
         {
           "term": "Calico Acts",
@@ -110,7 +110,7 @@
       "keyTerms": [
         {
           "term": "Mercantilism",
-          "definition": "Imperial economic policy restricting colonial trade to British ships and ports to accumulate national bullion reserves."
+          "definition": "Imperial economic policy restricting colonial trade to British ships and ports to accumulate national gold and silver reserves."
         },
         {
           "term": "Cape Trafalgar",
@@ -212,7 +212,7 @@
       "keyTerms": [
         {
           "term": "Optimist School",
-          "definition": "Historians who emphasize industrial innovation, global trade integration, and rising British real wages after 1850."
+          "definition": "Historians who emphasise industrial innovation, global trade integration, and rising British real wages after 1850."
         },
         {
           "term": "Mercantilism",
@@ -267,7 +267,7 @@
       "shortDate": "1857–Jun 1858",
       "shortTitle": "1857 Rebellion & Lakshmibai",
       "title": "Enfield Cartridges, The Meerut Uprising & Rani Lakshmibai",
-      "specTag": "Armed Anti-Colonial Insurrection",
+      "specTag": "Armed Anti-Colonial Uprising",
       "enquiryQuestion": "How did Rani Lakshmibai of Jhansi lead rebel forces until June 1858?",
       "lessonIndex": 2,
       "stageNum": 4,
@@ -322,7 +322,7 @@
         },
         {
           "term": "Paternalism",
-          "definition": "Authoritarian imperial ideology claiming British officials ruled colonized peoples as stern, superior guardians."
+          "definition": "Authoritarian imperial ideology claiming British officials ruled colonised peoples as stern, superior guardians."
         }
       ]
     },
@@ -374,7 +374,7 @@
       "imageCaption": "The Famine in India — Distribution of Relief to the Sufferers at Bellary, Madras Presidency (1877): Viceroy Lord Lytton refused to halt grain exports while millions perished.",
       "catalyst": "Colonial engineers built **25,000 miles of Indian railways** and laid submarine telegraph cables (`SS Great Eastern`, 1866) designed to rush **cash crops** to ports and troops to unrest.",
       "turningPoint": "When monsoon rains failed across southern India (**1876–1878**), **Viceroy Lord Lytton** enforced rigid **laissez-faire** market dogma, refusing to cap grain prices or halt **record wheat exports** to Britain.",
-      "impact": "Starving peasants were forced into punitive hard-labour camps on minimal rations as **millions perished** across late-Victorian famines, exposing the lethal cost of colonial economic policy.",
+      "impact": "Starving peasants were forced into harsh hard-labour camps on minimal rations as **millions perished** across late-Victorian famines, exposing the lethal cost of colonial economic policy.",
       "bridgeToNext": "Even as famine devastated India, European industrial powers turned in **1879–1885** to partitioning the **African continent**.",
       "keyAgents": [
         "Queen Victoria",
@@ -383,7 +383,7 @@
       "keyTerms": [
         {
           "term": "Pessimist School",
-          "definition": "Historians who emphasize de-industrialisation, coercive extraction, and preventable late-Victorian famines under imperial rule."
+          "definition": "Historians who emphasise de-industrialisation, coercive extraction, and preventable late-Victorian famines under imperial rule."
         },
         {
           "term": "Drain Theory",
@@ -460,7 +460,7 @@
         },
         {
           "term": "Chartered Company",
-          "definition": "Private syndicate—such as Cecil Rhodes’s British South Africa Company (1889)—granted royal military powers overseas."
+          "definition": "Private company—such as Cecil Rhodes’s British South Africa Company (1889)—granted royal military powers overseas."
         }
       ]
     },
@@ -495,7 +495,7 @@
         },
         {
           "term": "Chartered Company",
-          "definition": "Commercial syndicate wielding private armies—like Rhodes’s Maxim-armed columns in Matabeleland—to seize mineral wealth."
+          "definition": "Commercial company wielding private armies—like Rhodes’s Maxim-armed columns in Matabeleland—to seize mineral wealth."
         }
       ]
     },
@@ -529,7 +529,7 @@
           "definition": "Condescending racial ideology claiming European empires acted as benevolent \"father figures\" civilising colonised societies."
         },
         {
-          "term": "Subaltern Studies",
+          "term": "History from Below",
           "definition": "Historical approach centring the lived experiences, suffering, and agency of colonised peoples rather than imperial elites."
         }
       ]
@@ -538,22 +538,23 @@
       "num": 15,
       "id": "second_british_empire_ms_15",
       "era": "part_3",
-      "date": "1892–1901 & Modern Debate",
-      "shortDate": "1901–Debate",
-      "shortTitle": "Naoroji’s Drain & Verdict",
-      "title": "Dadabhai Naoroji’s \"Drain of Wealth\" & The Historiographical Verdict",
-      "specTag": "Anti-Colonial Economics & Modern Debate",
-      "enquiryQuestion": "How do Niall Ferguson and Shashi Tharoor disagree over the Empire?",
+      "date": "1892–1914",
+      "shortDate": "1901–1914",
+      "shortTitle": "Naoroji & Swadeshi",
+      "title": "Dadabhai Naoroji’s \"Drain of Wealth\", Delhi Durbar & Swadeshi Protest (1901–1914)",
+      "specTag": "Anti-Colonial Economics & Swaraj",
+      "enquiryQuestion": "Did the British Empire bring global modernisation and order, or economic exploitation and devastation?",
       "lessonIndex": 4,
-      "stageNum": 4,
+      "stageNum": 5,
       "imageUrl": "/images/ks3_sbe/sbe_l5_b3_dadabhai_naoroji_portrait.jpg",
       "imageCaption": "Dadabhai Naoroji Upon Election as MP for Finsbury Central (The Strand Magazine, December 1892): Britain’s first Indian MP published Poverty and Un-British Rule in India in 1901.",
-      "catalyst": "Elected in **1892** as Westminster’s **first Indian MP**, economist **Dadabhai Naoroji** audited colonial budgets from 1867 onward to measure the true financial impact of the Raj.",
-      "turningPoint": "In *Poverty and Un-British Rule in India* (**1901**), Naoroji proved his **\"Drain of Wealth\"** theory: Britain siphoned millions in Indian taxes annually to pay London pensions and imperial wars without return.",
-      "impact": "Naoroji’s critique anchors today’s fierce debate between **Niall Ferguson** (highlighting common law, trade, and railways) and **Shashi Tharoor** (indicting de-industrialisation, racism, and famine).",
-      "bridgeToNext": "Completes the chronological arc of the Second British Empire from the 1765 Bengal Diwani to anti-colonial critique and modern historical debate.",
+      "catalyst": "Elected in **1892** as Westminster’s **first Indian MP**, economist **Dadabhai Naoroji** proved in **1901** that Britain siphoned millions in Indian taxes annually to pay London pensions and imperial wars.",
+      "turningPoint": "Following the **1905 partition of Bengal**, the **Swadeshi** movement urged millions to burn imported Lancashire cloth and wear homespun **khadi**, even as **King George V** staged the lavish **1911 Delhi Durbar**.",
+      "impact": "By **1914**, **Bal Gangadhar Tilak** and the **Indian National Congress** were demanding **Swaraj** (self-rule), turning economic critique into organised nationalist resistance.",
+      "bridgeToNext": "Completes the chronological arc of the Second British Empire from the 1765 Bengal Diwani to organised nationalist resistance by 1914.",
       "keyAgents": [
-        "Dadabhai Naoroji"
+        "Dadabhai Naoroji",
+        "Bal Gangadhar Tilak"
       ],
       "keyTerms": [
         {
@@ -561,12 +562,12 @@
           "definition": "Dadabhai Naoroji’s economic proof that Britain systematically extracted vast tax revenues and resources from India without fair return."
         },
         {
-          "term": "Historiography",
-          "definition": "The study of how historians—such as Niall Ferguson and Shashi Tharoor—construct competing interpretations of the past."
+          "term": "Swadeshi",
+          "definition": "Anti-colonial movement launched after 1905 urging Indians to boycott imported British cloth and wear homespun khadi."
         },
         {
-          "term": "Synthesis",
-          "definition": "Combining contrasting historical evidence and rival interpretations into a balanced, substantiated overall judgement."
+          "term": "Swaraj",
+          "definition": "Indian nationalist demand for political self-rule championed by Bal Gangadhar Tilak and Congress campaigners by 1914."
         }
       ]
     }

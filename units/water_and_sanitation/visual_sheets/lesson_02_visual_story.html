@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/icon-192.svg" />
   <title>Year 7 • Enquiry 2: Why Did Public Health Decline During the Middle Ages? | The History Revision Hub</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -274,7 +275,7 @@
             <h2 class="step-heading">Crowded Market Boroughs</h2>
           </div>
           <div class="card-visual">
-            <img class="archival-landscape" src="/images/medieval_trading_cog_ship.jpg" style="object-position: center 50%;" alt="Crowded Market Boroughs" />
+            <img class="archival-landscape" src="/images/medieval_trading_cog_ship.jpg" style="object-position: centre 50%;" alt="Crowded Market Boroughs" />
           </div>
           <div class="stat-strip">
             <span class="stat-dot"></span>
@@ -293,7 +294,7 @@
             <div class="card-meta-row">
               <span class="step-badge">Stage 2</span>
               <div class="card-top-right">
-                <span class="step-date">c.1250–1348</span>
+                <span class="step-date">c.1150–1300</span>
                 <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(1);" title="Listen from Stage 2">🔊</button>
               </div>
             </div>
@@ -360,7 +361,7 @@
             <h2 class="step-heading">The 1348 Black Death Strikes</h2>
           </div>
           <div class="card-visual">
-            <img class="archival-landscape" src="/images/plague_toggenburg_bible_bed.jpg" style="object-position: center 45%;" alt="The 1348 Black Death Strikes" />
+            <img class="archival-landscape" src="/images/plague_toggenburg_bible_bed.jpg" style="object-position: centre 45%;" alt="The 1348 Black Death Strikes" />
           </div>
           <div class="stat-strip">
             <span class="stat-dot"></span>
@@ -412,7 +413,7 @@
             <h2 class="step-heading">People Hated Dirt, Lacked Cash</h2>
           </div>
           <div class="card-visual">
-            <img class="archival-landscape" src="/images/ks3_was/was_l2_s2_titchfield_abbey_monastic_ruins.jpg" style="object-position: center 45%;" alt="People Hated Dirt, Lacked Cash" />
+            <img class="archival-landscape" src="/images/ks3_was/was_l2_s2_titchfield_abbey_monastic_ruins.jpg" style="object-position: centre 45%;" alt="People Hated Dirt, Lacked Cash" />
           </div>
           <div class="stat-strip">
             <span class="stat-dot"></span>
@@ -467,18 +468,19 @@
     fitSheetToViewport();
 
     const AUDIO_STEPS = [
-      { src: '/audio/visual_sheets/water_and_sanitation/l02_s1.mp3', cardId: 'card-0', bridgeId: null, bridgeHoldMs: 0 },
-      { src: '/audio/visual_sheets/water_and_sanitation/l02_s2.mp3', cardId: 'card-1', bridgeId: 'bridge-1', bridgeHoldMs: 1900 },
-      { src: '/audio/visual_sheets/water_and_sanitation/l02_s3.mp3', cardId: 'card-2', bridgeId: 'bridge-2', bridgeHoldMs: 1900 },
-      { src: '/audio/visual_sheets/water_and_sanitation/l02_s4.mp3', cardId: 'card-3', bridgeId: 'bridge-3', bridgeHoldMs: 2300 },
-      { src: '/audio/visual_sheets/water_and_sanitation/l02_s5.mp3', cardId: 'card-4', bridgeId: 'bridge-4', bridgeHoldMs: 2100 },
-      { src: '/audio/visual_sheets/water_and_sanitation/l02_s6.mp3', cardId: 'card-5', bridgeId: 'bridge-5', bridgeHoldMs: 2100 },
-      { src: '/audio/visual_sheets/water_and_sanitation/l02_takeaway.mp3', cardId: 'takeaway-box', bridgeId: null, bridgeHoldMs: 0 },
+      { src: '/audio/visual_sheets/water_and_sanitation/l02_s1.mp3', text: "Why did public health decline during the Middle Ages? Growing medieval boroughs packed traders along muddy lanes with no sewers. Butchers dumped animal guts in gutters while tanners poisoned drinking rivers.", cardId: 'card-0', bridgeId: null, bridgeHoldMs: 0 },
+      { src: '/audio/visual_sheets/water_and_sanitation/l02_s2.mp3', text: "Town councils fought hard to keep narrow lanes clean. Families used wooden privies above backyard cesspits . Night-time gong farmers carted waste to fields, while town Court Leet judges fined messy street dumpers.", cardId: 'card-1', bridgeId: 'bridge-1', bridgeHoldMs: 1900 },
+      { src: '/audio/visual_sheets/water_and_sanitation/l02_s3.mp3', text: "Behind high stone walls, rich monasteries enjoyed far cleaner water. Wealthy monasteries stayed far cleaner than towns. At Canterbury Priory , lead pipes and five settling tanks delivered pure spring water before flushing stone latrines .", cardId: 'card-2', bridgeId: 'bridge-2', bridgeHoldMs: 1900 },
+      { src: '/audio/visual_sheets/water_and_sanitation/l02_s4.mp3', text: "Then in summer 1348, a deadly plague devastated Britain. In 1348 , rat fleas spread the Black Death , killing up to half of Britain. Doctors knew nothing of germs, blaming God, stars, and foul miasma air.", cardId: 'card-3', bridgeId: 'bridge-3', bridgeHoldMs: 2300 },
+      { src: '/audio/visual_sheets/water_and_sanitation/l02_s5.mp3', text: "Fear of foul air soon sparked tough hygiene laws. Fearing foul air, Parliament passed the 1388 Statute of Cambridge . Britain’s first hygiene law set 20 pounds fines for dumping dung or guts in rivers .", cardId: 'card-4', bridgeId: 'bridge-4', bridgeHoldMs: 2100 },
+      { src: '/audio/visual_sheets/water_and_sanitation/l02_s6.mp3', text: "Medieval townsfolk hated filth, yet councils lacked money and pumps. Rich walled abbeys proved medieval builders could pipe clean water. Ordinary towns stayed dirty because councils lacked tax money , water pumps, and germ knowledge .", cardId: 'card-5', bridgeId: 'bridge-5', bridgeHoldMs: 2100 },
+      { src: '/audio/visual_sheets/water_and_sanitation/l02_takeaway.mp3', text: "Here is the big story in one sentence. Medieval towns passed hygiene laws and hired gong farmers, while rich monasteries piped pure water, but towns lacked taxes, pumps, and germ science to stop plague.", cardId: 'takeaway-box', bridgeId: null, bridgeHoldMs: 0 },
     ];
 
     const player = new Audio();
     player.preload = 'none';
     let mode = 'idle';
+    let usingSynth = false;
     let currentStepIdx = 0;
     let bridgeTimer = null;
 
@@ -537,29 +539,58 @@
       }
     }
 
+    function speakFallbackStep(idx) {
+      const step = AUDIO_STEPS[idx];
+      if (!step || !('speechSynthesis' in window) || !step.text) {
+        stopAllAudio();
+        return;
+      }
+      usingSynth = true;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(step.text);
+      utter.lang = 'en-GB';
+      utter.rate = 0.97;
+      utter.onend = () => {
+        if (mode === 'playing' && currentStepIdx === idx) {
+          playStepAt(idx + 1, false);
+        }
+      };
+      utter.onerror = () => stopAllAudio();
+      window.speechSynthesis.speak(utter);
+    }
+
     function playStepAt(idx, jumpedDirectly) {
       if (idx < 0 || idx >= AUDIO_STEPS.length) {
         stopAllAudio();
         return;
       }
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      player.pause();
       currentStepIdx = idx;
       mode = 'playing';
+      usingSynth = false;
       updateHeaderButtons();
       applyStepHighlight(idx, Boolean(jumpedDirectly));
 
+      const step = AUDIO_STEPS[idx];
+      if (!step.src) {
+        speakFallbackStep(idx);
+        return;
+      }
       player.onended = () => {
         if (mode === 'playing') {
           playStepAt(idx + 1, false);
         }
       };
-      player.onerror = () => stopAllAudio();
-      player.src = AUDIO_STEPS[idx].src;
-      player.play().catch(() => stopAllAudio());
+      player.onerror = () => speakFallbackStep(idx);
+      player.src = step.src;
+      player.play().catch(() => speakFallbackStep(idx));
     }
 
     function jumpToStage(targetIdx) {
       if (mode === 'playing' && currentStepIdx === targetIdx) {
-        player.pause();
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.pause();
+        else player.pause();
         mode = 'paused';
         updateHeaderButtons();
         return;
@@ -567,7 +598,8 @@
       if (mode === 'paused' && currentStepIdx === targetIdx) {
         mode = 'playing';
         updateHeaderButtons();
-        player.play().catch(() => stopAllAudio());
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.resume();
+        else player.play().catch(() => speakFallbackStep(targetIdx));
         return;
       }
       playStepAt(targetIdx, true);
@@ -575,22 +607,26 @@
 
     function toggleFullStoryAudio() {
       if (mode === 'playing') {
-        player.pause();
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.pause();
+        else player.pause();
         mode = 'paused';
         updateHeaderButtons();
       } else if (mode === 'paused') {
         mode = 'playing';
         updateHeaderButtons();
-        player.play().catch(() => stopAllAudio());
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.resume();
+        else player.play().catch(() => speakFallbackStep(currentStepIdx));
       } else {
         playStepAt(0, false);
       }
     }
 
     function stopAllAudio() {
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
       player.pause();
       player.currentTime = 0;
       player.onended = null;
+      usingSynth = false;
       mode = 'idle';
       currentStepIdx = 0;
       clearVisualHighlights();

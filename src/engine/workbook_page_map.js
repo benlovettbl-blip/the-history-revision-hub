@@ -1,5 +1,103 @@
 // Auto-generated mapping of curriculum units and lessons to physical printed workbook page numbers
 export const WORKBOOK_PAGE_MAP = {
+  "american_west": {
+    "lesson_1": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Key Topic 1 Booklet (16p)",
+      "unitId": "american_west",
+      "lessonIndex": 0
+    },
+    "lesson_2": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Key Topic 1 Booklet (16p)",
+      "unitId": "american_west",
+      "lessonIndex": 1
+    },
+    "lesson_3": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Key Topic 1 Booklet (16p)",
+      "unitId": "american_west",
+      "lessonIndex": 2
+    },
+    "lesson_4": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Key Topic 1 Booklet (16p)",
+      "unitId": "american_west",
+      "lessonIndex": 3
+    },
+    "lesson_5": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Key Topic 2 Booklet (16p)",
+      "unitId": "american_west",
+      "lessonIndex": 4
+    },
+    "lesson_6": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Key Topic 2 Booklet (16p)",
+      "unitId": "american_west",
+      "lessonIndex": 5
+    },
+    "lesson_7": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Key Topic 2 Booklet (16p)",
+      "unitId": "american_west",
+      "lessonIndex": 6
+    },
+    "lesson_8": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Key Topic 2 Booklet (16p)",
+      "unitId": "american_west",
+      "lessonIndex": 7
+    },
+    "lesson_9": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Key Topic 3 Booklet (16p)",
+      "unitId": "american_west",
+      "lessonIndex": 8
+    },
+    "lesson_10": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Key Topic 3 Booklet (16p)",
+      "unitId": "american_west",
+      "lessonIndex": 9
+    },
+    "lesson_11": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Key Topic 3 Booklet (16p)",
+      "unitId": "american_west",
+      "lessonIndex": 10
+    },
+    "lesson_12": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Key Topic 3 Booklet (16p)",
+      "unitId": "american_west",
+      "lessonIndex": 11
+    }
+  },
   "australia": {
     "lesson_1": {
       "page": 2,
@@ -524,9 +622,9 @@ export const WORKBOOK_PAGE_MAP = {
       "lessonIndex": 2
     },
     "lesson_4": {
-      "page": 10,
-      "endPage": 11,
-      "spread": "pp. 10–11",
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
       "booklet": "Pupil Workbook",
       "unitId": "first_british_empire",
       "lessonIndex": 3
@@ -538,6 +636,22 @@ export const WORKBOOK_PAGE_MAP = {
       "booklet": "Pupil Workbook",
       "unitId": "first_british_empire",
       "lessonIndex": 4
+    },
+    "lesson_6": {
+      "page": 14,
+      "endPage": 15,
+      "spread": "pp. 14–15",
+      "booklet": "Pupil Workbook",
+      "unitId": "first_british_empire",
+      "lessonIndex": 5
+    },
+    "lesson_7": {
+      "page": 16,
+      "endPage": 17,
+      "spread": "pp. 16–17",
+      "booklet": "Pupil Workbook",
+      "unitId": "first_british_empire",
+      "lessonIndex": 6
     }
   },
   "gcse_cold_war": {

@@ -50,7 +50,7 @@ export const SECOND_BRITISH_EMPIRE_CORNERS = {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
         label: "THE 1765 DIWANI",
         title: "Corporate Tax Extraction Across Bengal",
-        detail: "After the Treaty of Allahabad, the East India Company stopped paying silver bullion for cloth and instead bought Indian goods using land taxes wrung from Bengali peasants.",
+        detail: "After the Treaty of Allahabad, the East India Company stopped paying silver coin for cloth and instead bought Indian goods using land taxes wrung from Bengali peasants.",
         starter: "&ldquo;Our corner was decisive because seizing the Diwani inverted global trade, draining Bengal's own peasant taxes to enrich London shareholders...&rdquo;"
       },
       {
@@ -142,7 +142,7 @@ export const SECOND_BRITISH_EMPIRE_CORNERS = {
         corner: "Corner 1", location: "Front Left", color: "#dc2626", bg: "#fef2f2", border: "#fca5a5", badgeBg: "#fee2e2",
         label: "BRITISH ELITES & INVESTORS",
         title: "City Financiers, Chartered Barons & Shareholders",
-        detail: "Wealthy investors in London amassed huge fortunes from colonial railway bonds, mining syndicates, and the fiscal 'Drain of Wealth' documented by Dadabhai Naoroji.",
+        detail: "Wealthy investors in London amassed huge fortunes from colonial railway bonds, mining companies, and the financial 'Drain of Wealth' documented by Dadabhai Naoroji.",
         starter: "&ldquo;Our corner was decisive because imperial tax revenues and mining dividends flowed directly into City of London banks and elite estates...&rdquo;"
       },
       {

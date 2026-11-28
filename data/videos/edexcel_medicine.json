@@ -2,6 +2,43 @@
   "unit_id": "edexcel_medicine",
   "unit_videos": [],
   "lesson_videos": {
+    "lesson_1_1": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=jnBmlXs37Pk",
+        "title": "Medieval supernatural and religious beliefs about causes of disease Edexcel GCSE History",
+        "channel": "The Home Ed Portal",
+        "duration": "2 mins 18 secs",
+        "pathway": "Quick Summary",
+        "moment": "Starter Hook",
+        "teacher_guidance": "Concise Edexcel GCSE explainer covering medieval beliefs in divine punishment, astrology, pilgrimage, and the Catholic Church's control over medical learning (c1250–c1500)."
+      }
+    ],
+    "lesson_2_4": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=ULnzuoE0o7g",
+        "title": "GCSE History Rapid Revision: William Harvey",
+        "channel": "MrClokeHistory",
+        "duration": "5 mins 38 secs",
+        "pathway": "Core Overview",
+        "moment": "Lesson Recap",
+        "teacher_guidance": "Structured Edexcel GCSE revision guide examining William Harvey's 1628 proof of blood circulation, his challenge to Galen, and why immediate impact on treatment remained limited."
+      }
+    ],
+    "lesson_2_5": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=G4nJRqGo9S0",
+        "title": "Great Plague of 1665",
+        "channel": "London Museum",
+        "duration": "4 mins 38 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 3",
+        "block_index": 3,
+        "teacher_guidance": "Museum of London curatorial study exploring 1665 plague remedies, miasma smoke fires, Lord Mayor quarantine orders, and Bills of Mortality in Restoration London."
+      }
+    ],
     "lesson_5_1": [
       {
         "type": "era",
@@ -13,6 +50,30 @@
         "moment": "Full Documentary",
         "block_index": 5,
         "teacher_guidance": "BBC 29-minute documentary exploring the Battle of the Somme through archival records, personal stories, and battlefield footage in northern France — ideal background depth for KT5.1 British Sector battles."
+      }
+    ],
+    "lesson_5_2": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=9E7xYLv8N2E",
+        "title": "Life in the Trenches WW1 | Trench Warfare Explained",
+        "channel": "Imperial War Museums",
+        "duration": "8 mins 43 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Imperial War Museums curatorial guide detailing flooded Western Front trenches, sanitation hazards, body lice, trench fever, and preventative measures against trench foot."
+      }
+    ],
+    "lesson_5_3": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Y8eQN8xYvDo",
+        "title": "GCSE History Rapid Revision: Health and Medical Problems in WWI",
+        "channel": "MrClokeHistory",
+        "pathway": "Core Overview",
+        "moment": "Lesson Recap",
+        "teacher_guidance": "Edexcel Western Front historic environment revision overview covering high-explosive shrapnel wounds, soil-borne gas gangrene, Brodie steel helmets, and chlorine, phosgene, and mustard gas."
       }
     ]
   }

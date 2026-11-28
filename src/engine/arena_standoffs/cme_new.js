@@ -214,7 +214,7 @@ export const CME_NEW_STANDOFFS = {
     roleB: {
       name: "Hardline Critics & Opponents of the Oslo Framework",
       title: "Flawed Gradualism, Settlements & Extremist Violence",
-      objective: "Explain why Oslo faltered by 1995: Palestinians saw West Bank land fragmented into enclaves with settlements expanding and Jerusalem/refugees postponed, while Israelis suffered Hamas bus bombings—culminating in Jewish extremist Yigal Amir assassinating Rabin.",
+      objective: "Explain why Oslo faltered by 1995: Palestinians saw West Bank land fragmented into isolated pockets with settlements expanding and Jerusalem/refugees postponed, while Israelis suffered Hamas bus bombings—culminating in Jewish extremist Yigal Amir assassinating Rabin.",
       starter: "&ldquo;Deferring Jerusalem and refugees while settlements grew and suicide bombings struck Israeli buses eroded public faith on both sides before Rabin's assassination in November 1995 because...&rdquo;",
       keyTerms: ["Deferred Final-Status Issues", "1994 Hebron Massacre", "Hamas Suicide Bombings", "Assassination of Rabin (4 Nov 1995)"]
     }

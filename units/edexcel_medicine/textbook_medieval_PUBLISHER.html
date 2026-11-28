@@ -59,7 +59,7 @@
     .ftr .pg { font-weight: 800; color: var(--navy); white-space: nowrap; flex-shrink: 0; margin-left: 10px; }
 
     /* ================= PAGE 1: COVER ================= */
-    .cover-body-wrap { min-height: 0; }
+    .cover-body-wrap { flex: 1; display: flex; flex-direction: column; justify-content: space-between; padding-bottom: 12px; min-height: 0; }
     .cover-top-bar {
       display: flex;
       justify-content: space-between;
@@ -666,12 +666,30 @@
       white-space: nowrap;
     }
     .spread-stage-q {
+      break-after: avoid;
+      break-inside: avoid;
       font-family: 'Playfair Display', Georgia, serif;
       font-style: italic;
       font-size: 9.2pt;
       color: var(--acc-dark);
-      margin-bottom: 5px;
-      line-height: 1.3;
+      margin-bottom: 4.5px;
+      line-height: 1.28;
+    }
+    .spread-stage-q-bottom {
+      break-before: avoid;
+      page-break-before: avoid;
+      break-after: auto;
+      break-inside: avoid;
+    }
+    .page-lesson:not(.page-spread):not(.page-lesson-ks2) .spread-stage-q {
+      font-size: 8.15pt;
+      line-height: 1.22;
+      margin-bottom: 3px;
+    }
+    .page-lesson-ks2 .spread-stage-q {
+      font-size: 9.4pt;
+      line-height: 1.28;
+      margin-bottom: 4px;
     }
     .block-prose .prose-p {
       font-family: 'Lora', Georgia, serif;
@@ -683,7 +701,7 @@
       hyphens: auto;
     }
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
-    .block-prose .prose-p:last-child { margin-bottom: 0; }
+    .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
     .block-prose strong { font-weight: 700; color: #0b1324; }
 
     /* ================= REFERENCE DOSSIER & VOCAB PAGES ================= */
@@ -866,14 +884,14 @@
 <body>
 
   <section class="page textbook-page page-cover" id="page-1" data-page="1">
-    <div class="cover-body-wrap">
+    <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>THE HISTORY REVISION HUB · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
         <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
       </div>
 
       
-      <div class="cover-hero-grid" style="height: 99mm;">
+      <div class="cover-hero-grid" style="height: 92mm;">
         <div class="cover-title-card">
           <div>
             <div class="cover-kicker">PEARSON EDEXCEL GCSE (9–1) · PAPER 1 THEMATIC STUDY · ERA 1</div>
@@ -896,12 +914,12 @@
         </div>
       </div>
 
-      <div class="cover-synopsis-card">
+      <div class="cover-synopsis-card" style="">
         <div class="syn-head">
-          <span class="syn-kicker">HISTORICAL OVERVIEW · c1250–c1500</span>
+          <span class="syn-kicker">THE BIG STORY · c1250–c1500</span>
           <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
         </div>
-        <p class="syn-body" style="font-size: 10.97pt;">Why did medical ideas and treatments barely change across 250 years of Medieval England? Explore how Catholic Church authority, respect for tradition, and the absence of scientific equipment entrenched supernatural beliefs alongside Hippocrates’ Four Humours and Galen’s Theory of Opposites; compare university physicians, barber-surgeons, apothecaries, wise women, and monastic hospitals; and examine helpless responses to the 1348–49 Black Death.</p>
+        <p class="syn-body" style="font-size: 10.85pt;">Why did medical ideas and treatments barely change across 250 years of Medieval England? Explore how Catholic Church authority, respect for tradition, and the absence of scientific equipment entrenched supernatural beliefs alongside Hippocrates’ Four Humours and Galen’s Theory of Opposites; compare university physicians, barber-surgeons, apothecaries, wise women, and monastic hospitals; and examine helpless responses to the 1348–49 Black Death.</p>
       </div>
 
       
@@ -922,53 +940,53 @@
           <tbody>
             
           <tr>
-            <td class="dir-code" style="padding: 15px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
-            <td class="dir-main" style="padding: 15px 10px;">
+            <td class="dir-code" style="padding: 15.2px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
+            <td class="dir-main" style="padding: 15.2px 10px;">
               <div class="dir-title">Supernatural &amp; Religious Explanations of Disease</div>
               <div class="dir-eq">Why did the medieval Catholic Church hold an unshakeable monopoly over beliefs about the causes of disease?</div>
             </td>
-            <td class="dir-date" style="padding: 15px 10px;">c1250–c1500</td>
-            <td class="dir-pg" style="text-align: right; padding: 15px 10px;">pp. 4–5</td>
+            <td class="dir-date" style="padding: 15.2px 10px;">c1250–c1500</td>
+            <td class="dir-pg" style="text-align: right; padding: 15.2px 10px;">pp. 4–5</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 15px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
-            <td class="dir-main" style="padding: 15px 10px;">
+            <td class="dir-code" style="padding: 15.2px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
+            <td class="dir-main" style="padding: 15.2px 10px;">
               <div class="dir-title">Rational Explanations: Hippocrates, Galen &amp; The Four Humours</div>
               <div class="dir-eq">Why did ancient ideas like the Four Humours and miasma dominate medieval medicine?</div>
             </td>
-            <td class="dir-date" style="padding: 15px 10px;">c1250–c1500</td>
-            <td class="dir-pg" style="text-align: right; padding: 15px 10px;">pp. 6–7</td>
+            <td class="dir-date" style="padding: 15.2px 10px;">c1250–c1500</td>
+            <td class="dir-pg" style="text-align: right; padding: 15.2px 10px;">pp. 6–7</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 15px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
-            <td class="dir-main" style="padding: 15px 10px;">
+            <td class="dir-code" style="padding: 15.2px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
+            <td class="dir-main" style="padding: 15.2px 10px;">
               <div class="dir-title">Approaches to Prevention &amp; Treatment: Rituals, Bleeding &amp; Purging</div>
               <div class="dir-eq">Why did standard medieval medical treatments frequently endanger the lives of the patients they were meant to cure?</div>
             </td>
-            <td class="dir-date" style="padding: 15px 10px;">c1250–c1500</td>
-            <td class="dir-pg" style="text-align: right; padding: 15px 10px;">pp. 8–9</td>
+            <td class="dir-date" style="padding: 15.2px 10px;">c1250–c1500</td>
+            <td class="dir-pg" style="text-align: right; padding: 15.2px 10px;">pp. 8–9</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 15px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
-            <td class="dir-main" style="padding: 15px 10px;">
+            <td class="dir-code" style="padding: 15.2px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
+            <td class="dir-main" style="padding: 15.2px 10px;">
               <div class="dir-title">Medical Care Providers &amp; Monastic Hospitals: ‘Care Not Cure’</div>
               <div class="dir-eq">How did social hierarchy and the Catholic Church shape who provided medical care in medieval England?</div>
             </td>
-            <td class="dir-date" style="padding: 15px 10px;">c1250–c1500</td>
-            <td class="dir-pg" style="text-align: right; padding: 15px 10px;">pp. 10–11</td>
+            <td class="dir-date" style="padding: 15.2px 10px;">c1250–c1500</td>
+            <td class="dir-pg" style="text-align: right; padding: 15.2px 10px;">pp. 10–11</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 15px 10px;"><span class="code-pill">ENQUIRY 05</span></td>
-            <td class="dir-main" style="padding: 15px 10px;">
+            <td class="dir-code" style="padding: 15.2px 10px;"><span class="code-pill">ENQUIRY 05</span></td>
+            <td class="dir-main" style="padding: 15.2px 10px;">
               <div class="dir-title">Case Study: Dealing with the Black Death</div>
               <div class="dir-eq">Why were medieval communities, doctors, and civic authorities completely powerless to stop the Black Death?</div>
             </td>
-            <td class="dir-date" style="padding: 15px 10px;">1348–1349</td>
-            <td class="dir-pg" style="text-align: right; padding: 15px 10px;">pp. 12–13</td>
+            <td class="dir-date" style="padding: 15.2px 10px;">1348–1349</td>
+            <td class="dir-pg" style="text-align: right; padding: 15.2px 10px;">pp. 12–13</td>
           </tr>
           </tbody>
         </table>
@@ -1292,7 +1310,7 @@
           <span>01</span>
         </div>
         <div class="hdr-tt">
-          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 1: MEDICINE IN MEDIEVAL ENGLAND (c1250–c1500) · PART I (STAGES 1–2)</div>
+          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 1: MEDICINE IN MEDIEVAL ENGLAND (c1250–c1500)</div>
           <h2 class="hdr-h2">Supernatural &amp; Religious Explanations of Disease</h2>
         </div>
         <div class="hdr-dt">c1250–c1500</div>
@@ -1301,27 +1319,27 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · c1250–1500</div>
+          <div class="flow-kicker">Divine Punishment</div>
           <div class="flow-lbl">Divine Retribution and Original Sin</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · c1250–1500</div>
+          <div class="flow-kicker">Leprosy &amp; Isolation</div>
           <div class="flow-lbl">Moral Taint: Leprosy and Social Exclusion</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · 1345</div>
+          <div class="flow-kicker">Astrology &amp; Zodiac</div>
           <div class="flow-lbl">Astrological Influences and the Zodiac Man</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · c1350</div>
+          <div class="flow-kicker">Prayers &amp; Pilgrimage</div>
           <div class="flow-lbl">Spiritual Intercession, Relics, and Miracle Cures</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · c1400</div>
+          <div class="flow-kicker">Church Censorship</div>
           <div class="flow-lbl">Monastic Scriptoria, Galen and Church Censorship</div>
         </div>
       </div>
@@ -1336,36 +1354,38 @@
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.9px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
               <span class="block-title">Divine Retribution and Original Sin</span>
-              <span class="block-date">c1250–1500</span>
+              <span class="block-date">Divine Punishment</span>
             </div>
-            <div class="spread-stage-q">“Why did medieval Christians view epidemic disease as punishment from God?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 6.4px;">Between 1250 and 1500, the Roman Catholic Church was the supreme authority governing medieval thought and daily life. Ordinary peasants and learned scholars believed that disease was not merely a physical malfunction, but a direct manifestation of God’s will. Deeply rooted in Christian teachings on <strong>original sin</strong>, sickness was accepted as <strong>divine punishment for sin</strong> sent to test faith or purge wickedness.</p>
-<p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 0px;">Because suffering was viewed as spiritual chastisement, medieval society turned to religious intervention rather than physical science. The Church taught that enduring illness patiently on earth could shorten a soul's time in Purgatory. Consequently, whenever epidemics struck, communities relied on <strong>prayer and repentance</strong> as their primary cure, organising penitential street processions, strict fasting, and solemn confessions before seeking earthly herbal remedies.</p>
+              <p class="prose-p" style="font-size: 13.7pt; line-height: 1.72; margin-bottom: 11.4px;">Between 1250 and 1500, the <strong>Roman Catholic Church</strong> held supreme authority over medieval thought and daily parish life across England. Ordinary villagers and university scholars alike turned to <strong>supernatural</strong> and religious explanations whenever sudden disease struck. Rooted in Christian teachings on <strong>original sin</strong>, sickness was widely accepted as divine punishment for sin sent by God to test faith or purge wickedness.</p>
+<p class="prose-p" style="font-size: 13.7pt; line-height: 1.72; margin-bottom: 0px;">Because bodily suffering was viewed as spiritual judgment, medieval communities turned to religious devotion before earthly medicine. Parish priests taught that enduring illness patiently on earth shortened a soul's painful cleansing in <strong>Purgatory</strong>. Whenever deadly epidemics arrived, townspeople relied on prayer and <strong>repentance</strong>, strict fasting, solemn confessions, and barefoot <strong>penitential street processions</strong> before seeking herbal cures.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did medieval Christians view epidemic disease as punishment from God?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
               <span class="block-title">Moral Taint: Leprosy and Social Exclusion</span>
-              <span class="block-date">c1250–1500</span>
+              <span class="block-date">Leprosy &amp; Isolation</span>
             </div>
-            <div class="spread-stage-q">“How did Biblical moral stigma shape the treatment of medieval lepers?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 6.4px;">Few diseases illustrated the fusion of physical illness and spiritual judgment as vividly as leprosy. Lepers were believed to bear an outward physical sign of internal corruption and sinful lust, suffering intense <strong>biblical moral stigma surrounding leprosy</strong>. Once diagnosed by parish priests or bishops, sufferers were cast out through formal religious separation ceremonies symbolising that they were legally dead to the world.</p>
-<p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 0px;">Segregated victims were forced into permanent <strong>exile to isolated Lazar houses</strong> established outside city walls. Sufferers were legally forbidden from entering narrow town streets, touching healthy children, or drinking from public wells. To prevent contagion, lepers were compelled to wear distinctive grey cloaks, sounding <strong>wooden clappers and hand-bells</strong> to alert passing travellers of their approach along rural parish roads.</p>
+              <p class="prose-p" style="font-size: 13.7pt; line-height: 1.72; margin-bottom: 11.4px;">Few conditions showed how medieval Christians fused physical sickness with moral judgment more starkly than <strong>leprosy</strong>, a disfiguring skin and nerve disease. Sufferers faced fierce biblical moral stigma, as neighbours blamed painful leprosy sores on internal corruption and sinful lust. Once <strong>parish priests</strong> or bishops diagnosed the illness, burial-style separation ceremonies declared victims legally dead to society.</p>
+<p class="prose-p" style="font-size: 13.7pt; line-height: 1.72; margin-bottom: 0px;">Banished sufferers faced permanent exile to isolated <strong>Lazar houses</strong>, special leper shelters built safely outside city walls. Town laws barred lepers from walking narrow market lanes, touching healthy children, or drawing water from public wells. Along country parish roads, they wore <strong>grey cloaks</strong> and sounded <strong>wooden clappers</strong> and hand-bells so travellers could step well clear.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did Biblical moral stigma shape the treatment of medieval lepers?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 01 (Part I): Supernatural &amp; Religious Explanations of Disease · Stages 1–2</span>
+      <span>The History Revision Hub · Enquiry 01: Supernatural &amp; Religious Explanations of Disease</span>
       <span class="pg">Page 4 / 16</span>
     </footer>
   </section>
@@ -1378,59 +1398,62 @@
           <span>01</span>
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
-          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 1: MEDICINE IN MEDIEVAL ENGLAND (c1250–c1500) · PART II (STAGES 3–5)</div>
+          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 1: MEDICINE IN MEDIEVAL ENGLAND (c1250–c1500)</div>
           <h2 class="hdr-h2">Supernatural &amp; Religious Explanations of Disease — Escalation &amp; Consequences</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Stages 3–5</div>
+        <div class="hdr-dt" style="background: var(--navy);">Astrology &amp; Zodiac</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 8.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 9.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
               <span class="block-title">Astrological Influences and the Zodiac Man</span>
-              <span class="block-date">1345</span>
+              <span class="block-date">Astrology &amp; Zodiac</span>
             </div>
-            <div class="spread-stage-q">“How did physicians use Zodiac Man charts and the 1345 alignment?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 11.95pt; line-height: 1.46; margin-bottom: 4.6px;">Alongside divine retribution, medieval society relied heavily on astrology to explain the unpredictable timing and severity of disease. Drawing upon translated Arabic scholarship, medieval physicians believed celestial movements governed human anatomy. Astrological charts such as <strong>Zodiac Man parchment charts</strong> mapped zodiac constellations directly onto human organs, teaching that the Moon, Mars, and Saturn controlled internal organs, humours, and vital blood circulation.</p>
-<p class="prose-p" style="font-size: 11.95pt; line-height: 1.46; margin-bottom: 0px;">Astrological timing was considered essential before performing physical treatments like bloodletting or surgery. When the catastrophic Black Death struck Europe, university scholars blamed the planetary crisis on the infamous <strong>1345 planetary conjunction</strong>, arguing that an ominous <strong>alignment of Mars, Saturn, and Jupiter</strong> in the sign of Aquarius had drawn corrupt poisonous vapours from the earth to infect the atmosphere.</p>
+              <p class="prose-p" style="font-size: 12.2pt; line-height: 1.52; margin-bottom: 5.2px;">Alongside God's wrath, medieval healers used <strong>astrology</strong>, the study of stars and planets, to explain why epidemics arrived without warning. Drawing on translated <strong>Arabic scholarship</strong>, university doctors believed heavenly bodies directly ruled human flesh. Illustrated <strong>Zodiac Man</strong> parchment charts mapped star signs onto specific organs, teaching that astrological timing governed organs, humours, and blood flow.</p>
+<p class="prose-p" style="font-size: 12.2pt; line-height: 1.52; margin-bottom: 0px;">Physicians always checked planetary alignments before ordering risky <strong>bloodletting</strong> or surgery. Cutting an organ under an unfavourable sign, they feared, would kill the patient. When the Black Death struck Europe in 1348, University of Paris scholars blamed a <strong>1345 planetary conjunction</strong>. They claimed an ominous alignment of Mars, Saturn, and Jupiter in <strong>Aquarius</strong> had poisoned the air.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did physicians use Zodiac Man charts and the 1345 alignment?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 8.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 9.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
               <span class="block-title">Spiritual Intercession, Relics, and Miracle Cures</span>
-              <span class="block-date">c1350</span>
+              <span class="block-date">Prayers &amp; Pilgrimage</span>
             </div>
-            <div class="spread-stage-q">“Why did sick people turn to pilgrimage shrines rather than doctors?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 11.95pt; line-height: 1.46; margin-bottom: 4.6px;">Because disease was viewed as supernatural in origin, treatments were predominantly religious and spiritual. Suffering patients undertook an <strong>arduous pilgrimage to Canterbury</strong> to pray at the sacred tomb of Archbishop Thomas Becket, or travelled to Walsingham. Pilgrims sought miraculous healing through <strong>kissing holy relics of saints</strong>, believing that touching holy bones, dried blood, or fragments of the True Cross channelled miraculous divine grace.</p>
-<p class="prose-p" style="font-size: 11.95pt; line-height: 1.46; margin-bottom: 0px;">Wealthy medieval families secured spiritual protection by funding perpetual <strong>chantry masses</strong> and purchasing <strong>indulgences</strong>, paying parish priests to recite prayers for sick relatives to hasten healing or purge sins. Monasteries and cathedrals organised solemn processions carrying jeweled reliquaries through crowded streets during pestilence, demonstrating how medieval healing remained an act of collective religious devotion rather than clinical intervention.</p>
+              <p class="prose-p" style="font-size: 12.2pt; line-height: 1.52; margin-bottom: 5.2px;">Viewing illness as supernatural in origin made saintly intercession seem far more potent than earthly medicine. Sick travellers trekked on pilgrimage to <strong>Canterbury</strong> Cathedral to pray at murdered Archbishop <strong>Thomas Becket's tomb</strong>, or journeyed to Walsingham. There, pilgrims sought miracles by kissing or touching <strong>holy relics</strong> of saints, believing saintly bones channelled divine healing grace to desperate sufferers.</p>
+<p class="prose-p" style="font-size: 12.2pt; line-height: 1.52; margin-bottom: 0px;">Wealthy medieval families funded perpetual <strong>chantry masses</strong> and bought papal <strong>indulgences</strong>, paying parish priests to hasten recovery and purge sins. During outbreaks of pestilence, monks carried <strong>jewelled reliquaries</strong>, ornate caskets holding saints' bones, through crowded town streets. Across rich manors and poor cottages alike, healing remained an act of Christian devotion before physical treatment.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why did sick people turn to pilgrimage shrines rather than doctors?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
               <span class="block-title">Monastic Scriptoria, Galen and Church Censorship</span>
-              <span class="block-date">c1400</span>
+              <span class="block-date">Church Censorship</span>
             </div>
-            <div class="spread-stage-q">“Why did church enforcement of Galen prevent medical progress?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 11.95pt; line-height: 1.46; margin-bottom: 4.6px;">While the Catholic Church preserved ancient medical manuscripts through <strong>Latin copying in monastic scriptoria</strong>, it strictly policed intellectual inquiry. Church authorities enthusiastically embraced the classical writings of Galen because his teachings promoted a single divine creator, turning <strong>Galen’s ‘purposeful creator’ doctrine</strong> into indisputable theological truth. Questioning Galen's anatomical accuracy was condemned as dangerous heresy that challenged God's perfect design of the human body.</p>
-<p class="prose-p" style="font-size: 11.95pt; line-height: 1.46; margin-bottom: 0px;">The Church enforced absolute intellectual conformity across medical universities, fiercely suppressing empirical scientific investigation. When English friar <strong>Roger Bacon</strong> was imprisoned around <strong>1277</strong> by Franciscan superiors after advocating direct scientific experiment and observation over ancient texts, scholars were intimidated into silence. Consequently, medical education remained frozen for over two centuries, prioritising rote recitation of ancient Latin authorities over original clinical research.</p>
+              <p class="prose-p" style="font-size: 12.2pt; line-height: 1.52; margin-bottom: 5.2px;">Although monks saved ancient medical books by hand-copying Latin manuscripts in <strong>monastic scriptoria</strong>, monastery writing rooms gave the Church tight control over medical learning. Church leaders endorsed the second-century Roman physician <strong>Claudius Galen</strong> because Galen's doctrine promoted a single purposeful creator matching Christian scripture. Questioning Galen's anatomical accuracy was condemned as <strong>heresy</strong>, a grave crime against God's design.</p>
+<p class="prose-p" style="font-size: 12.2pt; line-height: 1.52; margin-bottom: 0px;">Across European universities, Church officials crushed independent testing in favour of repeating ancient Latin books. Around <strong>1277</strong>, Franciscan superiors imprisoned the English friar <strong>Roger Bacon</strong> for urging direct scientific experiment and observation, intimidating scholars into silent conformity. Between parish Doom paintings and locked monastery libraries, questioning how sickness struck meant risking an immortal soul.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did church enforcement of Galen prevent medical progress?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 01 (Part II): Supernatural &amp; Religious Explanations of Disease · Stages 3–5</span>
+      <span>The History Revision Hub · Enquiry 01: Supernatural &amp; Religious Explanations of Disease</span>
       <span class="pg">Page 5 / 16</span>
     </footer>
   </section>
@@ -1443,7 +1466,7 @@
           <span>02</span>
         </div>
         <div class="hdr-tt">
-          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 1: MEDICINE IN MEDIEVAL ENGLAND (c1250–c1500) · PART I (STAGES 1–2)</div>
+          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 1: MEDICINE IN MEDIEVAL ENGLAND (c1250–c1500)</div>
           <h2 class="hdr-h2">Rational Explanations: Hippocrates, Galen &amp; The Four Humours</h2>
         </div>
         <div class="hdr-dt">c1250–c1500</div>
@@ -1452,27 +1475,27 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · c460 BC</div>
+          <div class="flow-kicker">Classical Authority</div>
           <div class="flow-lbl">Hippocrates and the Secular Shift in Medicine</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · c1250</div>
+          <div class="flow-kicker">Four Humours</div>
           <div class="flow-lbl">Four Humours and Humoral Equilibrium</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · c1280</div>
+          <div class="flow-kicker">Theory of Opposites</div>
           <div class="flow-lbl">Galen's Theory of Opposites and Animal Dissections</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · c1300</div>
+          <div class="flow-kicker">Urine Charts</div>
           <div class="flow-lbl">Diagnostic Uroscopy: The Matula and the Urine Wheel</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · c1350</div>
+          <div class="flow-kicker">Miasma Theory</div>
           <div class="flow-lbl">Miasma Theory and Foul Environmental Vapours</div>
         </div>
       </div>
@@ -1487,36 +1510,38 @@
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.7px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
               <span class="block-title">Hippocrates and the Secular Shift in Medicine</span>
-              <span class="block-date">c460 BC</span>
+              <span class="block-date">Classical Authority</span>
             </div>
-            <div class="spread-stage-q">“How did Hippocrates separate medicine from superstition?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 6.4px;">In fifth-century BC Greece, Hippocrates revolutionised healing by pioneering the <strong>Hippocratic clinical method</strong>. Instead of attributing illness to divine wrath or demonic possession, he championed careful bedside observation, recording patient symptoms, pulse, and fevers systematically. This revolutionary approach represented a dramatic <strong>rejection of gods</strong> and supernatural superstition, establishing the enduring principle that physical disease was caused by natural bodily imbalances.</p>
-<p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 0px;">Hippocrates also established medical professionalism through the <strong>Hippocratic Oath ethics</strong>, which bound physicians to preserve life, protect patient confidentiality, and do no deliberate harm. His extensive written treatises formed the foundation of Western rational medicine. When translated into Latin during the Middle Ages, his secular diagnostic principles became the core curriculum taught in newly founded European university medical faculties.</p>
+              <p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 12.2px;">Between 1250 and 1500, university doctors in England also used <strong>rational explanations</strong> inherited from <strong>Hippocrates</strong>, an ancient Greek physician. Rejecting gods and demonic possession, the <strong>Hippocratic clinical method</strong> championed careful bedside observation and recording patient symptoms. Physicians logged pulse, rashes, and fevers systematically, explaining sickness as a physical imbalance inside the human body.</p>
+<p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 0px;">Medieval doctors also swore the <strong>Hippocratic Oath</strong>, a secular ethical code binding physicians to preserve life, protect confidentiality, and cause no deliberate harm. Preserved by Islamic scholars and translated into Latin by the thirteenth century, Hippocrates' books anchored European <strong>university medical faculties</strong> at Oxford, Cambridge, and Paris. Yet professors revered his pages as fixed truth rather than testing them afresh.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did Hippocrates separate medicine from superstition?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
               <span class="block-title">The Four Humours and Humoral Equilibrium</span>
-              <span class="block-date">c1250</span>
+              <span class="block-date">Four Humours</span>
             </div>
-            <div class="spread-stage-q">“Why did humoral theory seem logical to medieval people?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 6.4px;">The cornerstone of classical rational medicine was the Theory of the <strong>four bodily humours</strong>, developed by Hippocrates and expanded by Galen. According to this theory, the human body comprised four essential fluids: <strong>blood, phlegm, yellow bile, and black bile</strong>. Good health required an exact equilibrium of these humours, corresponding directly to the four universal elements of air, fire, water, and earth.</p>
-<p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 0px;">Humoral balance fluctuated according to individual temperament, diet, age, and a complex <strong>seasonal balance system</strong>. For example, wet and cold winter seasons increased phlegm, causing coughs, while hot summer weather elevated dry yellow bile, causing fevers. When humours became corrupted or unbalanced, illness resulted, providing medieval doctors with a comprehensive, rational framework to diagnose ailments without reference to supernatural intervention.</p>
+              <p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 12.2px;">At the heart of classical rational medicine lay the <strong>Theory of the Four Humours</strong>, created by Hippocrates and expanded by Galen. This theory taught that every human body held four vital liquids: <strong>blood</strong>, phlegm, yellow bile, and <strong>black bile</strong>. Good health required exact inner balance, linking the four bodily humours to air, fire, water, and earth.</p>
+<p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 0px;">Doctors believed each person's humoral mix shifted with age, diet, temperament, and a strict seasonal balance system. Cold, wet winters bred excess <strong>phlegm</strong> that triggered chest coughs, whereas hot, dry summers raised <strong>yellow bile</strong> and brought inflammatory fevers. Because nosebleeds, vomit, and winter mucus were visible at every sickbed, humoral theory seemed completely logical to medieval people.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did humoral theory seem logical to medieval people?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 02 (Part I): Rational Explanations: Hippocrates, Galen &amp; The Four Humours · Stages 1–2</span>
+      <span>The History Revision Hub · Enquiry 02: Rational Explanations: Hippocrates, Galen &amp; The Four Humours</span>
       <span class="pg">Page 6 / 16</span>
     </footer>
   </section>
@@ -1529,59 +1554,62 @@
           <span>02</span>
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
-          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 1: MEDICINE IN MEDIEVAL ENGLAND (c1250–c1500) · PART II (STAGES 3–5)</div>
+          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 1: MEDICINE IN MEDIEVAL ENGLAND (c1250–c1500)</div>
           <h2 class="hdr-h2">Rational Explanations: Hippocrates, Galen &amp; The Four Humours — Escalation &amp; Consequences</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Stages 3–5</div>
+        <div class="hdr-dt" style="background: var(--navy);">Theory of Opposites</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 10px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
               <span class="block-title">Galen's Theory of Opposites and Animal Dissections</span>
-              <span class="block-date">c1280</span>
+              <span class="block-date">Theory of Opposites</span>
             </div>
-            <div class="spread-stage-q">“How did the Theory of Opposites provide practical treatment rules?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.5; margin-bottom: 5.4px;">In second-century Rome, Claudius Galen expanded Hippocratic humoralism by developing Galen’s influential <strong>Theory of Opposites</strong>. While Hippocrates relied on passive rest, Galen introduced active treatment based on the principle that <strong>contraries cure contraries</strong>. For instance, a cold, moist fever was aggressively treated with hot, dry remedies like crushed pepper and wine, while hot inflammatory fevers were treated with cooling cucumber.</p>
-<p class="prose-p" style="font-size: 12.3pt; line-height: 1.5; margin-bottom: 0px;">Galen also produced extensive anatomical treatises, but because Roman religious law strictly prohibited human dissection, he relied on pigs, dogs, and apes. This led to serious <strong>animal dissection errors</strong>, including claiming the human jawbone comprised two bones and that blood passed through invisible heart septum pores. Canonised by the medieval Church, Galen’s anatomical mistakes remained unchallenged for fourteen centuries.</p>
+              <p class="prose-p" style="font-size: 12.65pt; line-height: 1.58; margin-bottom: 6.2px;">In England, medieval physicians relied above all on the enduring influence of <strong>Claudius Galen</strong>, a Greek doctor in second-century Rome who built the <strong>Theory of Opposites</strong>. Where Hippocrates favoured passive rest, Galen argued that contraries cure contraries through active rebalancing. Doctors treated cold, moist phlegm with hot crushed pepper and wine, or calmed hot fevers with cooling cucumber.</p>
+<p class="prose-p" style="font-size: 12.65pt; line-height: 1.58; margin-bottom: 0px;">Medieval anatomy also rested on Galen's treatises, even though ancient Roman law had forbidden <strong>human dissection</strong>. Forced to cut open pigs, monkeys, and dogs instead, Galen passed over three hundred animal dissection errors into medieval Europe. His mistakes—including a two-bone human jawbone and invisible <strong>heart septum</strong> pores—went unquestioned in Church-backed universities until 1500.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did the Theory of Opposites provide practical treatment rules?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 10px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
               <span class="block-title">Diagnostic Uroscopy: The Matula and the Urine Wheel</span>
-              <span class="block-date">c1300</span>
+              <span class="block-date">Urine Charts</span>
             </div>
-            <div class="spread-stage-q">“Why did uroscopy give physicians great diagnostic authority?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.5; margin-bottom: 5.4px;">Medieval physicians commanded immense diagnostic prestige without ever performing surgery or physically touching their wealthy patients. The primary clinical tool was the <strong>uroscopy urine flask (matula)</strong>, a pear-shaped glass vessel designed to resemble the human bladder. Physicians held the matula up to the light, closely scrutinising the urine sample's clarity, sediment, density, and even tasting drops to detect sweet or acidic imbalances.</p>
-<p class="prose-p" style="font-size: 12.3pt; line-height: 1.5; margin-bottom: 0px;">The physician cross-referenced findings against a colorful <strong>urine diagnostic wheel</strong>, matching twenty distinct shades ranging from white to tawny, red, and black to determine which internal humour was corrupted. Finally, physicians checked planetary positions for <strong>Zodiac Man alignment</strong> before prescribing treatments, ensuring that bloodletting or purging occurred only under favourable astrological auspices to avoid exacerbating internal humoral corruption.</p>
+              <p class="prose-p" style="font-size: 12.65pt; line-height: 1.58; margin-bottom: 6.2px;">University physicians won great diagnostic authority without ever cutting skin or touching wealthy patients directly. Their main bedside emblem was a <strong>matula</strong>, a pear-shaped glass <strong>uroscopy</strong> urine flask blown to resemble a human bladder. Holding the glass flask up to bright window light, physicians checked samples closely by inspecting clarity, sediment, density, and tasting drops.</p>
+<p class="prose-p" style="font-size: 12.65pt; line-height: 1.58; margin-bottom: 0px;">Next, the doctor matched the flask against twenty distinct shades painted on a parchment <strong>urine diagnostic wheel</strong>, identifying precisely which internal humour was corrupted. Before prescribing <strong>bloodletting</strong> or purging, he also checked planetary positions for <strong>Zodiac Man</strong> alignment in his almanac. Pairing uroscopy with star charts let learned doctors charge steep fees despite knowing nothing of microscopic germs.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why did uroscopy give physicians great diagnostic authority?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
               <span class="block-title">Miasma Theory and Foul Environmental Vapours</span>
-              <span class="block-date">c1350</span>
+              <span class="block-date">Miasma Theory</span>
             </div>
-            <div class="spread-stage-q">“Why did rational physicians link bad smells directly to epidemics?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.5; margin-bottom: 5.4px;">To explain why thousands of citizens perished simultaneously during epidemic outbreaks, rational ancient and medieval doctors formulated the <strong>miasma theory (bad air)</strong>. Originating in classical Greece, this theory taught that infectious pestilence was generated when poisonous fumes rose from rotting animal corpses, stagnant swamps, unburied bodies, and decaying organic waste, contaminating the surrounding atmosphere with invisible airborne toxins.</p>
-<p class="prose-p" style="font-size: 12.3pt; line-height: 1.5; margin-bottom: 0px;">Medieval urban life intensified <strong>cesspool stench fears</strong>, as open sewage, butchery offal, and rotting waste clogged unpaved town streets. Breathing this foul, pestilential air was believed to poison vital spirits inside the lungs, causing acute <strong>unbalanced bodily fluids</strong> and rapid humoral decay. This environmental explanation encouraged municipal councils to clear street dung and burn fragrant tar barrels during epidemics to purify the air.</p>
+              <p class="prose-p" style="font-size: 12.65pt; line-height: 1.58; margin-bottom: 6.2px;">To explain why whole neighbourhoods fell sick with deadly pestilence together, ancient and medieval physicians turned to the <strong>miasma theory</strong>. Inherited from classical Greece, miasma blamed epidemics on <strong>poisonous bad air</strong> rising from decaying organic waste, rotting marshes, stagnant swamps, and unburied corpses. Corrupt atmospheric vapours, physicians taught, drifted on the wind to sicken everyone.</p>
+<p class="prose-p" style="font-size: 12.65pt; line-height: 1.58; margin-bottom: 0px;">Crowded medieval towns deepened these fears, as open sewage, <strong>cesspools</strong>, and rotting butchery offal choked unpaved lanes with foul stenches. Inhaling foul air was thought to poison vital spirits and unbalance bodily fluids inside the lungs. Town councils responded by clearing street dung and burning fragrant <strong>tar barrels</strong>, setting the stage for drastic humoral cures at the sickbed.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did rational physicians link bad smells directly to epidemics?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 02 (Part II): Rational Explanations: Hippocrates, Galen &amp; The Four Humours · Stages 3–5</span>
+      <span>The History Revision Hub · Enquiry 02: Rational Explanations: Hippocrates, Galen &amp; The Four Humours</span>
       <span class="pg">Page 7 / 16</span>
     </footer>
   </section>
@@ -1594,7 +1622,7 @@
           <span>03</span>
         </div>
         <div class="hdr-tt">
-          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 1: MEDICINE IN MEDIEVAL ENGLAND (c1250–c1500) · PART I (STAGES 1–2)</div>
+          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 1: MEDICINE IN MEDIEVAL ENGLAND (c1250–c1500)</div>
           <h2 class="hdr-h2">Approaches to Prevention &amp; Treatment: Rituals, Bleeding &amp; Purging</h2>
         </div>
         <div class="hdr-dt">c1250–c1500</div>
@@ -1603,27 +1631,27 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · c1250</div>
+          <div class="flow-kicker">Religious Rituals</div>
           <div class="flow-lbl">Spiritual Remedies: Prayer, Penance and Processions</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · c1300</div>
+          <div class="flow-kicker">Bloodletting</div>
           <div class="flow-lbl">Phlebotomy: Restoring Humoral Balance by Bloodletting</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · c1320</div>
+          <div class="flow-kicker">Purging &amp; Enemas</div>
           <div class="flow-lbl">Purging, Emetics and Clysters: Evacuating Corrupt Humours</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · c1350</div>
+          <div class="flow-kicker">Herbal Remedies</div>
           <div class="flow-lbl">Herbal Remedies, Simples and the Great Theriac</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · c1400</div>
+          <div class="flow-kicker">Regimen Sanitatis</div>
           <div class="flow-lbl">Regimen Sanitatis and Preventative Health</div>
         </div>
       </div>
@@ -1638,36 +1666,38 @@
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.9px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
               <span class="block-title">Spiritual Remedies: Prayer, Penance and Processions</span>
-              <span class="block-date">c1250</span>
+              <span class="block-date">Religious Rituals</span>
             </div>
-            <div class="spread-stage-q">“Why did ordinary people consider prayer more vital than medicine?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 6.4px;">Before administering physical medicines, medieval patients sought divine reconciliation to restore spiritual grace. Because sickness was interpreted as a trial or punishment sent by God, religious treatments were mandatory. Communities engaged in devout <strong>penance and fasting</strong>, while monastic clergy recited continuous <strong>chanted Latin prayers</strong> and held special intercessory masses beside sickbeds, imploring saints to intercede and beg God for physical and spiritual deliverance.</p>
-<p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 0px;">During catastrophic epidemics like the 1348 Black Death, religious panic reached extreme heights across Europe. Believing the apocalypse was at hand, radical religious sects formed <strong>flagellant whipping processions</strong>, marching barefoot between towns while scourging their bare backs with iron-tipped whips to appease God’s wrath. Although extreme, flagellation demonstrated how deeply ordinary medieval people believed that spiritual penance was the only true cure.</p>
+              <p class="prose-p" style="font-size: 13.7pt; line-height: 1.72; margin-bottom: 11.4px;">In medieval England, approaches to <strong>prevention and treatment</strong> grew directly out of everyday beliefs about disease and illness. Because sickness was interpreted as a trial or punishment from God, <strong>religious actions</strong> always came before physical remedies. Anxious families practised <strong>penance</strong>, fasting, chanted Latin prayers, and intercessory masses beside the sickbed, imploring saints for mercy and spiritual salvation.</p>
+<p class="prose-p" style="font-size: 13.7pt; line-height: 1.72; margin-bottom: 0px;">When the <strong>1348 Black Death</strong> swept across Europe, terror drove spiritual remedies to violent extremes. Convinced the apocalypse was near and penance appeased God, <strong>flagellant</strong> whipping processions marched barefoot from town to town. Whipping their bare backs with iron-tipped scourges in market squares, the flagellants showed how fiercely apocalyptic fear outweighed bodily pain.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did ordinary people consider prayer more vital than medicine?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
               <span class="block-title">Phlebotomy: Restoring Humoral Balance by Bloodletting</span>
-              <span class="block-date">c1300</span>
+              <span class="block-date">Bloodletting</span>
             </div>
-            <div class="spread-stage-q">“Why was bloodletting the most universal physical treatment?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 6.4px;">The most widespread rational physical treatment in medieval medicine was bloodletting, or phlebotomy. Humoral pathology taught that excess blood caused inflammation, fever, and violent disease. Surgeons performed <strong>phlebotomy</strong> (vein incision) using specialised <strong>iron fleams</strong>, or applied freshwater <strong>leeches</strong> to delicate skin, allowing these blood-sucking worms to extract corrupted fluid until the patient turned pale or faint.</p>
-<p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 0px;">Another popular bloodletting method was dry or wet cupping, using heated <strong>brass or pewter cupping vessels</strong> to create a vacuum over scarified skin, drawing blood to the surface. Barber-surgeons collected the extracted blood into measured pewter bowls to inspect its colour, thickness, and smell. Bloodletting was administered routinely as preventative healthcare every spring, leaving millions of medieval patients dangerously weakened.</p>
+              <p class="prose-p" style="font-size: 13.7pt; line-height: 1.72; margin-bottom: 11.4px;">Among physical cures, <strong>bloodletting</strong>, also called <strong>phlebotomy</strong>, was the most universal treatment for restoring humoral balance. Humoral theory blamed fevers and inflammation on excess blood, so opening a vein seemed the most direct fix. Practitioners cut veins using specialised iron fleams or <strong>freshwater leeches</strong>, letting blood-sucking worms drain fluid from weak or strong patients alike.</p>
+<p class="prose-p" style="font-size: 13.7pt; line-height: 1.72; margin-bottom: 0px;">Barber-surgeons also practised <strong>wet cupping</strong>, placing heated brass or pewter cupping vessels over scratched skin to create a vacuum and draw blood outward. Monks and townspeople even booked routine bloodletting <strong>every spring</strong> as preventative healthcare alongside sickbed bleeding. Measuring blood in pewter bowls looked scientific, yet heavy blood loss often left sick patients dangerously weak.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why was bloodletting the most universal physical treatment?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 03 (Part I): Approaches to Prevention &amp; Treatment: Rituals, Bleeding &amp; Purging · Stages 1–2</span>
+      <span>The History Revision Hub · Enquiry 03: Approaches to Prevention &amp; Treatment: Rituals, Bleeding &amp; Purging</span>
       <span class="pg">Page 8 / 16</span>
     </footer>
   </section>
@@ -1680,59 +1710,62 @@
           <span>03</span>
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
-          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 1: MEDICINE IN MEDIEVAL ENGLAND (c1250–c1500) · PART II (STAGES 3–5)</div>
+          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 1: MEDICINE IN MEDIEVAL ENGLAND (c1250–c1500)</div>
           <h2 class="hdr-h2">Approaches to Prevention &amp; Treatment: Rituals, Bleeding &amp; Purging — Escalation &amp; Consequences</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Stages 3–5</div>
+        <div class="hdr-dt" style="background: var(--navy);">Purging &amp; Enemas</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 9.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 12px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
               <span class="block-title">Purging, Emetics and Clysters: Evacuating Corrupt Humours</span>
-              <span class="block-date">c1320</span>
+              <span class="block-date">Purging &amp; Enemas</span>
             </div>
-            <div class="spread-stage-q">“How was purging believed to restore bodily equilibrium?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.2pt; line-height: 1.49; margin-bottom: 5.2px;">When phlebotomy was deemed insufficient to balance humours, physicians prescribed systemic purging to cleanse the digestive tract. To induce violent vomiting, doctors administered powerful <strong>emetics (black hellebore)</strong>, bitter herbs, and antimony potions that forced the stomach to expel toxic yellow bile. These caustic herbal concoctions caused agonising abdominal cramps and dehydration, yet were celebrated for cleansing internal impurities.</p>
-<p class="prose-p" style="font-size: 12.2pt; line-height: 1.49; margin-bottom: 0px;">To purge the lower intestines, medical practitioners administered herbal <strong>laxatives and clysters</strong> (enemas). Using a hollow pewter pipe attached to an oiled pig's bladder, barber-surgeons injected warm water, bitter herbs, and crushed chamomile deep into the rectum. This aggressive <strong>humoural fluid evacuation</strong> was intended to expel black bile and putrid matter, reflecting the core medieval belief that expelling fluids restored internal bodily harmony.</p>
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">When bleeding failed to shift stubborn fevers, healers ordered <strong>purging</strong> to flush corrupt humours from the digestive gut. Doctors mixed fierce vomiting brews called <strong>emetics</strong> from black hellebore, bitter herbs, and antimony potions to expel excess <strong>yellow bile</strong> from the stomach. Though these caustic doses caused severe cramps, violent vomiting looked like clear proof of internal cleansing.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">To clear <strong>black bile</strong> and putrid waste from the lower intestines, practitioners gave herbal <strong>laxatives</strong> and warm enemas known as <strong>clysters</strong>. Using a hollow pewter pipe attached to an oiled pig's bladder, barber-surgeons injected warm water and crushed chamomile into the bowel. Dramatic evacuation of gut fluids convinced healers that bodily harmony was returning.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How was purging believed to restore bodily equilibrium?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 9.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 12px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
               <span class="block-title">Herbal Remedies, Simples and the Great Theriac</span>
-              <span class="block-date">c1350</span>
+              <span class="block-date">Herbal Remedies</span>
             </div>
-            <div class="spread-stage-q">“Why did herbal recipes remain popular across all social classes?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.2pt; line-height: 1.49; margin-bottom: 5.2px;">When treating non-fatal everyday illnesses, medieval patients turned to herbal pharmacopeia drawn from classical manuscripts like Dioscorides' <strong>Herbal Materia Medica</strong>. Healers gathered local medicinal plants, preparing herbal teas, soothing honey syrups, and warm poultices from mint, chamomile, sage, and plantain. For ordinary peasant households, these traditional botanical remedies provided affordable, comforting relief for coughs, cuts, joint aches, and digestive discomfort.</p>
-<p class="prose-p" style="font-size: 12.2pt; line-height: 1.49; margin-bottom: 0px;">For wealthy elites, apothecaries compounded the legendary universal antidote <strong>theriac (70 ingredients)</strong>, which blended crushed snake flesh, opium, exotic Arabian spices, and wine. Sold as expensive <strong>remedies by local apothecaries</strong>, theriac was believed to neutralise internal poisons and ward off pestilence. While herbs like willow bark offered mild anti-inflammatory relief, most complex medieval compounds possessed zero clinical power against virulent bacterial infections.</p>
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">For everyday coughs, cuts, and joint aches, peasant families relied on cheap <strong>herbal remedies</strong> rather than violent purges. Literate healers consulted ancient botanical guides like Dioscorides' Herbal <strong><em>Materia Medica</em></strong>, written by a first-century Greek army doctor. Peasant households brewed local mint, chamomile, sage, and plantain with soothing honey into warm teas, syrups, and poultices for sick relatives.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">Wealthy nobles instead bought <strong>theriac</strong>, a famous luxury 70-ingredient antidote mixed by town <strong>apothecaries</strong> from opium, snake flesh, and exotic spices to display high social status. Soothing ingredients like opium and <strong>willow bark</strong> genuinely eased pain or mild fever. Those comforting effects sustained cross-class faith in botanical remedies even though none cured bacterial infections.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why did herbal recipes remain popular across all social classes?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
               <span class="block-title">The Regimen Sanitatis and Preventative Health</span>
-              <span class="block-date">c1400</span>
+              <span class="block-date">Regimen Sanitatis</span>
             </div>
-            <div class="spread-stage-q">“How did wealthy barons attempt to prevent sickness before it struck?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.2pt; line-height: 1.49; margin-bottom: 5.2px;">Alongside curative treatments, medieval medicine emphasised preventative lifestyle moderation codified in the widely translated Salernitan <strong>Regimen Sanitatis rules</strong>. Originating from the medical school at Salerno, this guide instructed citizens to balance six essential factors: diet, exercise, sleep, digestion, fresh air, and emotional tranquility. Moderation was key: overeating, sudden rage, and excessive sleeping were believed to destabilise delicate humoral equilibrium.</p>
-<p class="prose-p" style="font-size: 12.2pt; line-height: 1.49; margin-bottom: 0px;">Because miasma was feared as a major cause of disease, medieval prevention focused on environmental cleansing. Wealthy townspeople carried <strong>sweet pomander scents</strong>, holding hollow silver orbs filled with fragrant ambergris and cloves to their noses. Citizens also purified indoor air by burning <strong>fragrant lavender</strong> indoors and lighting <strong>tar barrels</strong> in the streets to counteract foul atmospheric stenches, illustrating rational attempts to ward off airborne infection.</p>
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">Wealthy barons also tried to prevent sickness before it struck by following the <strong><em>Regimen Sanitatis</em></strong>, Latin health rules from the Italian medical school at <strong>Salerno</strong>. Its verses told nobles to keep six habits in moderation: diet, exercise, sleep, digestion, fresh air, and emotional tranquillity. Overeating, sudden rage, or stale rooms were thought to upset delicate humours.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">Because foul vapours were blamed for pestilence, <strong>purifying the air</strong> sat at the heart of medieval prevention. Wealthy townspeople carried <strong>sweet pomanders</strong>, silver balls packed with ambergris and cloves, to block foul miasma at the nose. Citizens also burned fragrant lavender indoors and tar barrels in the streets, demanding tireless daily effort in return for uncertain relief.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did wealthy barons attempt to prevent sickness before it struck?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 03 (Part II): Approaches to Prevention &amp; Treatment: Rituals, Bleeding &amp; Purging · Stages 3–5</span>
+      <span>The History Revision Hub · Enquiry 03: Approaches to Prevention &amp; Treatment: Rituals, Bleeding &amp; Purging</span>
       <span class="pg">Page 9 / 16</span>
     </footer>
   </section>
@@ -1745,7 +1778,7 @@
           <span>04</span>
         </div>
         <div class="hdr-tt">
-          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 1: MEDICINE IN MEDIEVAL ENGLAND (c1250–c1500) · PART I (STAGES 1–2)</div>
+          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 1: MEDICINE IN MEDIEVAL ENGLAND (c1250–c1500)</div>
           <h2 class="hdr-h2">Medical Care Providers &amp; Monastic Hospitals: ‘Care Not Cure’</h2>
         </div>
         <div class="hdr-dt">c1250–c1500</div>
@@ -1754,27 +1787,27 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · c1250</div>
+          <div class="flow-kicker">Physicians</div>
           <div class="flow-lbl">University-Trained Physicians: Theory Over Practice</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · c1300</div>
+          <div class="flow-kicker">Apothecaries</div>
           <div class="flow-lbl">Guild Apothecaries and Spicers: Retail Medicine</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · c1320</div>
+          <div class="flow-kicker">Barber-Surgeons</div>
           <div class="flow-lbl">Barber-Surgeons and Practical Craft Medicine</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · c1350</div>
+          <div class="flow-kicker">Monastic Hospitals</div>
           <div class="flow-lbl">Monastic Hospitals: The Philosophy of 'Care Not Cure'</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · c1400</div>
+          <div class="flow-kicker">Household Healers</div>
           <div class="flow-lbl">Domestic Women Healers and Household Medicine</div>
         </div>
       </div>
@@ -1789,36 +1822,38 @@
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.1px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
               <span class="block-title">University-Trained Physicians: Theory Over Practice</span>
-              <span class="block-date">c1250</span>
+              <span class="block-date">Physicians</span>
             </div>
-            <div class="spread-stage-q">“Why were university physicians accessible only to the ultra-wealthy?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 6.4px;">Medieval healthcare in England was strictly stratified by social wealth. At the top of the professional medical hierarchy stood elite <strong>university-trained physicians</strong>, educated at Oxford, Cambridge, Paris, or Bologna. These doctors spent up to ten years studying ancient <strong>Latin medical texts and astrological star charts</strong>, mastering Galenic humoral theory and astrological almanacs without ever touching a patient or receiving practical surgical instruction.</p>
-<p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 0px;">Because few university physicians practised in England—fewer than one hundred by 1300—they charged exorbitant <strong>high diagnostic fees</strong>, catering exclusively to the royal court, wealthy bishops, and noble aristocrats. A physician evaluated uroscopy samples, consulted astrological charts, and wrote Latin prescriptions, but considered manual surgical labour beneath their professional dignity, delegating physical operations to practical barber-surgeons.</p>
+              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.73; margin-bottom: 11.5px;">Medieval <strong>medical training</strong>, treatment, and care were sharply divided by wealth and social rank. At the top stood elite university-trained <strong>physicians</strong>, who spent up to ten years studying Latin treatises and astrology at Oxford, Cambridge, Paris, or Bologna. That rare, costly qualification taught Galenic humoral rules without doctors ever dissecting a human corpse or performing surgery.</p>
+<p class="prose-p" style="font-size: 13.75pt; line-height: 1.73; margin-bottom: 0px;">By 1300, <strong>fewer than one hundred</strong> university physicians practised across all of England, letting them command exorbitant diagnostic fees. Only the royal court, wealthy bishops, and noble aristocrats could pay for their <strong>uroscopy</strong> flask checks and star charts. Because scholars viewed manual surgical labour as beneath their dignity, physicians left bleeding and cutting to lower-status craftsmen.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why were university physicians accessible only to the ultra-wealthy?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
               <span class="block-title">Guild Apothecaries and Spicers: Retail Medicine</span>
-              <span class="block-date">c1300</span>
+              <span class="block-date">Apothecaries</span>
             </div>
-            <div class="spread-stage-q">“How did apothecaries provide accessible medicines to townspeople?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 6.4px;">For urban merchants and craftspeople who could not afford a university physician, the local apothecary shop was the first port of call. Operating under strict <strong>apothecary guild trade</strong> regulations, apothecaries trained through rigorous apprenticeships rather than academic degrees. They possessed detailed practical knowledge of botanical chemistry, compounding simples, electuaries, mineral powders, and medicinal syrups imported from Mediterranean and Eastern trade routes.</p>
-<p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 0px;">In their shops, diverse <strong>herbal preparations were sold</strong> alongside spices, preserved fruits, and scented candles. Although physicians viewed apothecaries with professional suspicion, accusing them of prescribing drugs without diagnostic training, apothecaries flourished by providing <strong>cheaper urban access</strong> to medicine. Ordinary townspeople frequently consulted apothecaries directly, purchasing inexpensive herbal purgatives, warming chest cordials, and teething balms without paying an expensive physician’s consultation fee.</p>
+              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.73; margin-bottom: 11.5px;">Urban merchants and craft artisans who could not afford a physician visited the local <strong>apothecary</strong>, an experienced retail mixer of medicines. Medieval apothecaries qualified through rigorous <strong>guild apprenticeships</strong> rather than costly university degrees, keeping remedies affordable for townspeople. Blending local garden herbs with Mediterranean and Eastern spices, they stocked both cheap balms and luxury compounds.</p>
+<p class="prose-p" style="font-size: 13.75pt; line-height: 1.73; margin-bottom: 0px;">Straight from busy town shops, apothecaries sold <strong>herbal simples</strong>, purgatives, and chest cordials alongside spices, preserved fruits, and scented candles. University doctors resented this rival trade deeply and accused apothecaries of prescribing drugs without <strong>diagnostic training</strong>. Even so, ordinary townspeople flocked to apothecaries every week because they provided cheaper urban access without a physician's fee.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did apothecaries provide accessible medicines to townspeople?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 04 (Part I): Medical Care Providers &amp; Monastic Hospitals: ‘Care Not Cure’ · Stages 1–2</span>
+      <span>The History Revision Hub · Enquiry 04: Medical Care Providers &amp; Monastic Hospitals: ‘Care Not Cure’</span>
       <span class="pg">Page 10 / 16</span>
     </footer>
   </section>
@@ -1831,59 +1866,62 @@
           <span>04</span>
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
-          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 1: MEDICINE IN MEDIEVAL ENGLAND (c1250–c1500) · PART II (STAGES 3–5)</div>
+          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 1: MEDICINE IN MEDIEVAL ENGLAND (c1250–c1500)</div>
           <h2 class="hdr-h2">Medical Care Providers &amp; Monastic Hospitals: ‘Care Not Cure’ — Escalation &amp; Consequences</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Stages 3–5</div>
+        <div class="hdr-dt" style="background: var(--navy);">Barber-Surgeons</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 9px;">
+          <div class="block-section spread-block" style="margin-bottom: 12px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
               <span class="block-title">Barber-Surgeons and Practical Craft Medicine</span>
-              <span class="block-date">c1320</span>
+              <span class="block-date">Barber-Surgeons</span>
             </div>
-            <div class="spread-stage-q">“Why were barber-surgeons viewed as lower-status craftsmen?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.1pt; line-height: 1.48; margin-bottom: 5px;">For physical trauma, wound care, and operative procedures, medieval townspeople relied on the practical craftsmen of the <strong>barber-surgeon guild</strong>. Ranked far below physicians in social status, barber-surgeons served apprenticeships and were associated with barbers because both professions wielded sharp razors. They performed everyday minor surgery, providing <strong>bloodletting and tooth extraction</strong>, lancing painful boils, and stitching battlefield flesh wounds.</p>
-<p class="prose-p" style="font-size: 12.1pt; line-height: 1.48; margin-bottom: 0px;">Barber-surgeons also tackled dangerous emergency operations, including emergency <strong>cauterisation and amputation</strong> of crushed limbs and removing bladder stones using specialised iron scoops. Without anaesthetics or antiseptic knowledge, patients were held down by assistants while surgeons worked with raw speed. Wounds were sealed with boiling elderberry oil or red-hot irons, resulting in immense shock, agony, and high mortality rates from postoperative hospital gangrene.</p>
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">For broken bones and everyday wound care, townspeople relied on the guild <strong>barber-surgeon</strong>, who served apprenticeships alongside haircutting barbers rather than studying Latin at university. Working with sharp razors in town stalls, barber-surgeons carried out <strong>bloodletting</strong>, tooth extraction, lancing boils, and stitching wounds. Because they handled blood directly with their hands, their craft carried low social prestige.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">Experienced barber-surgeons also tackled risky amputations, cauterisation, and removing bladder stones with iron scoops and bone saws. With a complete lack of <strong>anaesthetics</strong> or antiseptics, strong assistants pinned conscious patients down while surgeons sealed stumps with boiling elderberry oil or red-hot <strong>cautery irons</strong>. Agonising shock and <strong>hospital gangrene</strong> killed many patients days later.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why were barber-surgeons viewed as lower-status craftsmen?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 9px;">
+          <div class="block-section spread-block" style="margin-bottom: 12px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
               <span class="block-title">Monastic Hospitals: The Philosophy of 'Care Not Cure'</span>
-              <span class="block-date">c1350</span>
+              <span class="block-date">Monastic Hospitals</span>
             </div>
-            <div class="spread-stage-q">“Why did monastic hospitals deliberately avoid medical treatment?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.1pt; line-height: 1.48; margin-bottom: 5px;">By 1500, England possessed over 1,100 hospitals, virtually all founded, funded, and operated by Christian religious orders as <strong>monastic charity hospitals</strong>. Institutions such as St Bartholomew's and St Thomas' in London were run by Catholic monks and nuns. Rather than treating contagious diseases, hospitals provided refuge for travellers, elderly pilgrims, the blind, and the dying, offering food and shelter.</p>
-<p class="prose-p" style="font-size: 12.1pt; line-height: 1.48; margin-bottom: 0px;">Medieval hospitals operated strictly under a <strong>care not cure philosophy</strong>, viewing spiritual salvation as far more important than physical bodily healing. Patients were kept warm, given clean linen, fed wholesome soups, and supported by quiet <strong>bed rest, cleanliness, and prayer</strong>. Chapels were positioned so bedridden inmates could observe the elevation of the Host, preparing their souls for heaven rather than undergoing medical surgery.</p>
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">By 1500, Catholic monks and nuns ran over 1,100 <strong>monastic charity hospitals</strong> across England, valuing immortal souls above physical cures. Famous London foundations like <strong>St Bartholomew's</strong> and <strong>St Thomas'</strong> admitted weary travellers, elderly pilgrims, and the destitute poor. Contagious leprosy or plague victims were strictly barred so monastic hospitals remained safe refuges rather than clinics.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">Inside the wards, monks and nuns followed a strict religious ethos of <strong>care not cure</strong>. Nuns washed bed linen, served wholesome warm broth, and kept wards quiet and clean while trusting divine grace to heal. Hospital chapels stood in full view of the beds so patients could observe the <strong>elevation of the Host</strong> and prepare their souls.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why did monastic hospitals deliberately avoid medical treatment?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
               <span class="block-title">Domestic Women Healers and Household Medicine</span>
-              <span class="block-date">c1400</span>
+              <span class="block-date">Household Healers</span>
             </div>
-            <div class="spread-stage-q">“Why did the vast majority of sick people rely on female family members?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.1pt; line-height: 1.48; margin-bottom: 5px;">Over ninety percent of England’s medieval population lived in rural villages, far from university physicians or town guild apothecaries. For these ordinary families, healthcare was delivered almost entirely by <strong>domestic women healers</strong>, including mothers, grandmothers, and local village wise women. Women held responsibility for family health, preparing remedies from handwritten recipe books (<em>leechbooks</em>) passed down through generations of rural homemakers.</p>
-<p class="prose-p" style="font-size: 12.1pt; line-height: 1.48; margin-bottom: 0px;">Relying on extensive <strong>local herb gardening</strong>, women grew sage, chamomile, mint, and elderberry to brew soothing fever teas, poultices, and cough syrups. Wise women also performed vital <strong>midwifery and domestic nursing</strong>, delivering newborn infants, caring for the elderly, and nursing bedridden neighbours. Despite delivering practical bedside care for centuries, their position remained vulnerable to accusations of witchcraft if treatments failed to cure.</p>
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">Because over ninety percent of medieval people lived in rural villages far from town guilds, everyday care within the community and at home fell to female relatives. Domestic women healers, mothers, and village <strong>wise women</strong> nursed sick neighbours for free in country parishes. They consulted handwritten family recipe books called <strong>leechbooks</strong> that ordinary peasant budgets could afford.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">Growing chamomile, sage, and mint in cottage plots, women brewed <strong>herbal remedies</strong> and handled all village midwifery and bedside nursing. Male physicians avoided intimate female and infant care altogether, yet outspoken wise women risked accusations of <strong>witchcraft</strong> when sick patients died. Every medieval carer stood defenceless against the pestilence approaching England's ports in 1348.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did the vast majority of sick people rely on female family members?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 04 (Part II): Medical Care Providers &amp; Monastic Hospitals: ‘Care Not Cure’ · Stages 3–5</span>
+      <span>The History Revision Hub · Enquiry 04: Medical Care Providers &amp; Monastic Hospitals: ‘Care Not Cure’</span>
       <span class="pg">Page 11 / 16</span>
     </footer>
   </section>
@@ -1896,7 +1934,7 @@
           <span>05</span>
         </div>
         <div class="hdr-tt">
-          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 1: MEDICINE IN MEDIEVAL ENGLAND (c1250–c1500) · PART I (STAGES 1–2)</div>
+          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 1: MEDICINE IN MEDIEVAL ENGLAND (c1250–c1500)</div>
           <h2 class="hdr-h2">Case Study: Dealing with the Black Death</h2>
         </div>
         <div class="hdr-dt">1348–1349</div>
@@ -1905,27 +1943,27 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 1 · June 1348</div>
+          <div class="flow-kicker">June 1348</div>
           <div class="flow-lbl">Pestilence Arrives: Maritime Trade and Melcombe Regis</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 2 · Autumn 1348</div>
+          <div class="flow-kicker">Autumn 1348</div>
           <div class="flow-lbl">Dual Pathology: Bubonic Swellings and Pneumonic Terror</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 3 · Winter 1348</div>
+          <div class="flow-kicker">Winter 1348</div>
           <div class="flow-lbl">Desperate Cures: Live Hens, Bloodletting and Crushed Emeralds</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 4 · 1349</div>
+          <div class="flow-kicker">1349</div>
           <div class="flow-lbl">Quarantine, Butchery Orders and Environmental Cleansing</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">STAGE 5 · 1349–1350</div>
+          <div class="flow-kicker">1349–1350</div>
           <div class="flow-lbl">Demographic Collapse: Mass Graves and Feudal Transformation</div>
         </div>
       </div>
@@ -1940,17 +1978,18 @@
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
               <span class="block-title">The Pestilence Arrives: Maritime Trade and Melcombe Regis</span>
               <span class="block-date">1348</span>
             </div>
-            <div class="spread-stage-q">“How did trade routes unwittingly bring the plague to England?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 6.4px;">In the summer of 1348, the Second Plague Pandemic struck England through international maritime commerce. A merchant cog from Gascony dropped anchor at <strong>Melcombe Regis</strong> in Dorset in June <strong>1348</strong>, carrying a lethal cargo across the English Channel. Within the ship's hold, cargo crates carried the microscopic <strong>Yersinia pestis bacteria</strong>, harboured within the blood of black rats and transmitted by parasitic tropical rat fleas.</p>
-<p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 0px;">When dockers unloaded wool sacks and grain baskets onto wharves, infected <strong>black rats and Oriental rat fleas</strong> escaped into crowded port alleyways. Medieval timber dwellings, open rubbish heaps, and unpaved streets provided the ideal environment for the rodent population to multiply rapidly. Within weeks, the infection established an unstoppable foothold, spreading inland along river trade routes and reaching London by autumn 1348.</p>
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">In June 1348, the <strong>Black Death</strong> arrived at <strong>Melcombe Regis</strong> in Dorset aboard a merchant cog sailing from wine-trading Gascony across the English Channel. Hidden deep inside the ship's dark hold, wool and grain crates carried black rats and Oriental rat fleas infected with <strong><em>Yersinia pestis</em></strong> bacteria. Neither sailors nor dockworkers guessed that tiny flea bites spread lethal disease.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">As dockers unloaded cargo onto crowded Dorset quaysides, infected rats escaped into timber houses and narrow waterfront alleys. Open rubbish heaps, filthy street drains, and river barges multiplied rodents rapidly along southern trade arteries. Within weeks, the pestilence swept inland through <strong>Bristol</strong> and Gloucester before reaching overcrowded <strong>London</strong> by autumn 1348.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did trade routes unwittingly bring the plague to England?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1959,17 +1998,18 @@
               <span class="block-title">The Dual Pathology: Bubonic Swellings and Pneumonic Terror</span>
               <span class="block-date">Autumn 1348</span>
             </div>
-            <div class="spread-stage-q">“Why was the pneumonic strain far deadlier than the bubonic form?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 6.4px;">The Black Death presented in two lethal clinical manifestations. In its bubonic form, flea bites injected plague bacteria directly into the human lymphatic system, producing agonising <strong>bubonic groin swellings (buboes)</strong>, blackened neck tumours, and armpit sores that oozed foul pus and blood. Sufferers experienced raging fevers, violent vomiting, dark subcutaneous blotches, and unbearable muscle spasms before falling into comatose states.</p>
-<p class="prose-p" style="font-size: 12.75pt; line-height: 1.55; margin-bottom: 0px;">Far more terrifying was the pneumonic form, which occurred when bacteria infected the lungs. Victims began <strong>pneumonic bloody coughing</strong>, aerosolising bacteria directly into shared room air and infecting entire households through breathing. The virulence was devastating, with <strong>mortality in three days</strong> following initial fever, killing nearly one hundred percent of pneumonic victims and leaving entire peasant families dead in their timber cottages.</p>
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Across <strong>1348–49</strong>, the plague struck terrified English communities in two deadly forms. In <strong>bubonic plague</strong>, rat flea bites injected bacteria into the lymph nodes, raising agonising blackened swellings called <strong>buboes</strong> in the groin, neck, and armpits. Victims endured raging fevers, violent vomiting, dark blotches, and muscle spasms as internal bleeding stained their skin.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Far deadlier was <strong>pneumonic plague</strong>, which attacked the lungs rather than the lymph glands and triggered violent bloody coughing of infected sputum. Coughing sprayed bacteria straight into shared cottage air, infecting whole families through breathing without needing flea bites at all. Killing nearly every sufferer <strong>within three days</strong>, pneumonic plague wiped out entire rural households.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why was the pneumonic strain far deadlier than the bubonic form?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 05 (Part I): Case Study: Dealing with the Black Death · Stages 1–2</span>
+      <span>The History Revision Hub · Enquiry 05: Case Study: Dealing with the Black Death</span>
       <span class="pg">Page 12 / 16</span>
     </footer>
   </section>
@@ -1982,40 +2022,42 @@
           <span>05</span>
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
-          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 1: MEDICINE IN MEDIEVAL ENGLAND (c1250–c1500) · PART II (STAGES 3–5)</div>
+          <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 1: MEDICINE IN MEDIEVAL ENGLAND (c1250–c1500)</div>
           <h2 class="hdr-h2">Case Study: Dealing with the Black Death — Escalation &amp; Consequences</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Stages 3–5</div>
+        <div class="hdr-dt" style="background: var(--navy);">1348–1350</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns">
         
-          <div class="block-section spread-block" style="margin-bottom: 8.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 12px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
               <span class="block-title">Desperate Cures: Live Hens, Bloodletting and Crushed Emeralds</span>
               <span class="block-date">Winter 1348</span>
             </div>
-            <div class="spread-stage-q">“Why were medical treatments completely useless against the plague?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 11.95pt; line-height: 1.46; margin-bottom: 4.6px;">Lacking understanding of bacterial pathology, medieval medical treatments proved completely futile against the plague. Convinced the pandemic was caused by <strong>divine wrath and corrupt miasma</strong>, healers tried sympathetic remedies to draw poison from the body. Folk practitioners recommended <strong>lancing swollen buboes</strong> or strapping <strong>live plucked hens</strong> or warm dried toads directly against swollen groin sores, which only caused agonising pain, blood poisoning, and septicaemia.</p>
-<p class="prose-p" style="font-size: 11.95pt; line-height: 1.46; margin-bottom: 0px;">Qualified physicians relied on aggressive <strong>bloodletting</strong> and costly <strong>apothecary potions</strong>, draining pints of blood from weakened patients and feeding wealthy nobles expensive potions containing crushed gemstones dissolved in vinegar. Concurrently, patients swallowed powdered theriac containing snake venom, while religious zealots engaged in public flagellation. None of these desperate treatments possessed any pharmacological efficacy, and mortality rates remained catastrophic across all social classes.</p>
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">Medieval responses to the <strong>Black Death</strong> failed completely because healers lacked any knowledge of <strong>bacterial pathology</strong>. Blaming divine wrath and foul air instead, every approach to treatment targeted the wrong cause. Folk practitioners strapped live plucked hens or warm dried toads onto sores, while <strong>lancing swollen buboes</strong> with dirty knives caused agonising secondary blood poisoning.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">Wealthy patients fared no better under university doctors, whose aggressive <strong>bloodletting</strong> weakened frail sufferers with zero antibacterial effect. Rich nobles swallowed <strong>crushed gemstones</strong> dissolved in vinegar or pricey theriac potions while barefoot <strong>flagellants</strong> whipped themselves raw in market streets. Rich lords and poor ploughmen perished alike because no medieval remedy touched <em>Yersinia pestis</em>.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why were medical treatments completely useless against the plague?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 8.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 12px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
               <span class="block-title">Quarantine, Butchery Orders and Environmental Cleansing</span>
               <span class="block-date">1349</span>
             </div>
-            <div class="spread-stage-q">“How did belief in miasma shape royal prevention orders?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 11.95pt; line-height: 1.46; margin-bottom: 4.6px;">As death rates soared, municipal authorities attempted emergency public health measures. In Gloucester and London, town councils introduced rudimentary <strong>quarantine isolation rules</strong>, shutting infected families inside their houses and barring visitors from affected neighbouring parishes. However, because authorities had no concept of flea-borne transmission, isolating humans inside flea-infested timber dwellings actually ensured that entire trapped families perished together in quarantine.</p>
-<p class="prose-p" style="font-size: 11.95pt; line-height: 1.46; margin-bottom: 0px;">Attributing the epidemic to corrupt miasma, King Edward III sent urgent letters demanding <strong>cleaning town butchery waste</strong> from London streets, ordering butchers to stop dumping offal and animal entrails into the River Thames. Furthermore, councils constructed continuous <strong>street fire smoke barriers</strong>, burning pitch, sulphur, and sweet herbs at crossroads day and night to purify the corrupt atmosphere, though these measures failed to stop plague fleas.</p>
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">As parish churchyards filled, royal and town officials improvised urgent attempts to prevent its spread. Town councils in <strong>Gloucester</strong> and London enforced early <strong>quarantine</strong> isolation rules, locking sick households indoors and barring outside visitors. Yet because trapped families remained shut inside with flea-infested rats nesting in timber walls and straw floors, quarantine doomed healthy relatives too.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">Blaming rotting <strong>miasma</strong> for poisoned town air, <strong>King Edward III</strong> ordered London officials in 1349 to clear filthy street dung. Royal orders barred city butchers from dumping butchery waste, offal, and animal entrails into lanes or the River Thames. Councils also burned pitch, sulphur, and sweet herbs day and night, hoping fragrant smoke purified the air.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did belief in miasma shape royal prevention orders?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -2024,17 +2066,18 @@
               <span class="block-title">Demographic Collapse: Mass Graves and Feudal Transformation</span>
               <span class="block-date">1349–1350</span>
             </div>
-            <div class="spread-stage-q">“How did losing a third of England’s people weaken feudal serfdom?”</div>
+            
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 11.95pt; line-height: 1.46; margin-bottom: 4.6px;">By winter 1349, the immense volume of dead overwhelmed churchyards. Authorities purchased suburban fields, excavating deep <strong>mass burial trenches</strong> at East Smithfield outside London walls, where corpses were stacked five deep in rough timber coffins. Between 1348 and 1350, between <strong>one-third and one-half of England’s population perished</strong>, wiping out an estimated 1.5 to 2 million people across England and leaving entire villages completely abandoned.</p>
-<p class="prose-p" style="font-size: 11.95pt; line-height: 1.46; margin-bottom: 0px;">This demographic catastrophe permanently transformed medieval feudal society. The sudden annihilation of agricultural workers generated an acute <strong>labour shortage and rising peasant wages</strong>, empowering surviving peasants to demand higher wages and freely leave their lords' manors. When Parliament attempted to freeze wages through the 1351 Statute of Labourers, deep peasant resentment erupted, fatally undermining feudal servitude and culminating in the 1381 Peasants' Revolt.</p>
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">By winter 1349, London's churchyards overflowed so badly that officials dug deep mass burial trenches at <strong>East Smithfield</strong>, stacking rough coffins five deep. Between 1348 and 1350, between one-third and one-half of England's people—roughly <strong>1.5 to 2 million</strong> people—perished across town and countryside. Hundreds of manors were left desperate for surviving farm workers.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">Acute labour shortages enabled surviving peasants to demand higher wages and leave lords' manors for rival estates offering cash pay. Parliament's harsh <strong>1351 Statute of Labourers</strong> tried freezing wages at pre-plague levels, fuelling deep anger before the <strong>1381 Peasants' Revolt</strong>. Medicine had failed against the plague from Gascony, yet the scarcity of survivors reshaped village life forever.</p>
             </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did losing a third of England’s people weaken feudal serfdom?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 05 (Part II): Case Study: Dealing with the Black Death · Stages 3–5</span>
+      <span>The History Revision Hub · Enquiry 05: Case Study: Dealing with the Black Death</span>
       <span class="pg">Page 13 / 16</span>
     </footer>
   </section>
@@ -2197,35 +2240,35 @@
         <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
       </div>
 
-      <div class="quiz-grid " style="gap: 10.3px;">
+      <div class="quiz-grid " style="gap: 9.9px;">
         
-        <div class="quiz-card" style="padding: 11px 12px;">
+        <div class="quiz-card" style="padding: 10.6px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.6pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Supernatural &amp; Religious Explanations of Disease</span>
+            <span class="quiz-card-tt" style="font-size: 9.52pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Supernatural &amp; Religious Explanations of Disease</span>
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
-          <ol class="quiz-ol" start="1" style="font-size: 11.2pt; line-height: 1.48;">
-            <li style="margin-bottom: 4.9px;">Which institution held supreme authority over medieval thought and daily life between 1250 and 1500?</li><li style="margin-bottom: 4.9px;">In medieval Christian teaching rooted in original sin, why did people believe God sent sickness?</li><li style="margin-bottom: 4.9px;">What primary spiritual remedies did medieval communities rely on before seeking herbal cures during epidemics?</li><li style="margin-bottom: 4.9px;">In medieval society, what did people believe leprosy was an outward physical sign of?</li><li style="margin-bottom: 4.9px;">Who diagnosed medieval leprosy sufferers and conducted formal religious separation ceremonies?</li><li style="margin-bottom: 0px;">Where were segregated leprosy sufferers forced to live in permanent exile?</li>
+          <ol class="quiz-ol" start="1" style="font-size: 11pt; line-height: 1.47;">
+            <li style="margin-bottom: 4.7px;">Which institution held supreme authority over medieval thought and daily life between 1250 and 1500?</li><li style="margin-bottom: 4.7px;">In medieval Christian teaching rooted in original sin, why did people believe God sent sickness?</li><li style="margin-bottom: 4.7px;">What primary spiritual remedies did medieval communities rely on before seeking herbal cures during epidemics?</li><li style="margin-bottom: 4.7px;">In medieval society, what did people believe leprosy was an outward physical sign of?</li><li style="margin-bottom: 4.7px;">Who diagnosed medieval leprosy sufferers and conducted formal religious separation ceremonies?</li><li style="margin-bottom: 0px;">Where were segregated leprosy sufferers forced to live in permanent exile?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 11px 12px;">
+        <div class="quiz-card" style="padding: 10.6px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.6pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Rational Explanations: Hippocrates, Galen &amp; The Four Humours</span>
+            <span class="quiz-card-tt" style="font-size: 9.52pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Rational Explanations: Hippocrates, Galen &amp; The Four Humours</span>
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
-          <ol class="quiz-ol" start="7" style="font-size: 11.2pt; line-height: 1.48;">
-            <li style="margin-bottom: 4.9px;">Which ancient Greek physician pioneered the clinical method in fifth-century BC Greece?</li><li style="margin-bottom: 4.9px;">What core clinical method did Hippocrates champion instead of blaming illness on gods or demons?</li><li style="margin-bottom: 4.9px;">What ethical code bound physicians to preserve life, protect confidentiality, and do no deliberate harm?</li><li style="margin-bottom: 4.9px;">When translated into Latin in the Middle Ages, where did Hippocrates' treatises become the core curriculum?</li><li style="margin-bottom: 4.9px;">What were the four essential bodily fluids in the classical Theory of the Four Humours?</li><li style="margin-bottom: 0px;">Which four universal elements corresponded directly to the Four Humours?</li>
+          <ol class="quiz-ol" start="7" style="font-size: 11pt; line-height: 1.47;">
+            <li style="margin-bottom: 4.7px;">What core clinical method did Hippocrates champion instead of blaming illness on gods or demons?</li><li style="margin-bottom: 4.7px;">What ethical code bound physicians to preserve life, protect confidentiality, and do no deliberate harm?</li><li style="margin-bottom: 4.7px;">When translated into Latin in the Middle Ages, where did Hippocrates' treatises become the core curriculum?</li><li style="margin-bottom: 4.7px;">What were the four essential bodily fluids in the classical Theory of the Four Humours?</li><li style="margin-bottom: 4.7px;">Which four universal elements corresponded directly to the Four Humours?</li><li style="margin-bottom: 0px;">Under the seasonal balance system, which humour increased during cold, wet winter weather to cause coughs?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 11px 12px;">
+        <div class="quiz-card" style="padding: 10.6px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.6pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Approaches to Prevention &amp; Treatment: Rituals, Bleeding &amp; Purging</span>
+            <span class="quiz-card-tt" style="font-size: 9.52pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Approaches to Prevention &amp; Treatment: Rituals, Bleeding &amp; Purging</span>
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
-          <ol class="quiz-ol" start="13" style="font-size: 11.2pt; line-height: 1.48;">
-            <li style="margin-bottom: 4.9px;">Why were religious treatments considered mandatory before physical medicines in medieval England?</li><li style="margin-bottom: 4.9px;">What bedside religious practices did communities and monastic clergy perform for sick patients?</li><li style="margin-bottom: 4.9px;">During the 1348 Black Death, which radical religious groups marched barefoot whipping their backs?</li><li style="margin-bottom: 4.9px;">What extreme belief drove flagellants to scourge themselves publicly during the 1348 pestilence?</li><li style="margin-bottom: 4.9px;">What was the most widespread rational physical treatment in medieval medicine to remove excess blood?</li><li style="margin-bottom: 0px;">What specialised metal blade or living creature did surgeons use to draw blood during phlebotomy?</li>
+          <ol class="quiz-ol" start="13" style="font-size: 11pt; line-height: 1.47;">
+            <li style="margin-bottom: 4.7px;">Why were religious treatments considered mandatory before physical medicines in medieval England?</li><li style="margin-bottom: 4.7px;">What bedside religious practices did communities and monastic clergy perform for sick patients?</li><li style="margin-bottom: 4.7px;">During the 1348 Black Death, which radical religious groups marched barefoot whipping their backs?</li><li style="margin-bottom: 4.7px;">What extreme belief drove flagellants to scourge themselves publicly during the 1348 pestilence?</li><li style="margin-bottom: 4.7px;">What was the most widespread rational physical treatment in medieval medicine to remove excess blood?</li><li style="margin-bottom: 0px;">What specialised metal blade or living creature did surgeons use to draw blood during phlebotomy?</li>
           </ol>
         </div>
       </div>

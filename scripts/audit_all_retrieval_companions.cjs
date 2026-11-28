@@ -185,6 +185,13 @@ const COMPANIONS_CATALOG = [
   },
   {
     tier: 'GCSE',
+    name: 'The American West, c1835–c1895 (Option P3)',
+    file: 'american_west_retrieval_companion.pdf',
+    expectedPages: 16,
+    sheets: 4,
+  },
+  {
+    tier: 'GCSE',
     name: 'Weimar & Nazi Germany',
     file: 'weimar_nazi_germany_retrieval_companion.pdf',
     expectedPages: 16,
@@ -196,6 +203,34 @@ const COMPANIONS_CATALOG = [
     file: 'usa_retrieval_companion.pdf',
     expectedPages: 24,
     sheets: 6,
+  },
+  {
+    tier: 'GCSE',
+    name: 'OCR J198: The Persian Empire, 559–465 BC',
+    file: 'ocr_persian_empire_retrieval_companion.pdf',
+    expectedPages: 16,
+    sheets: 4,
+  },
+  {
+    tier: 'GCSE',
+    name: 'OCR J198: Alexander the Great, 356–323 BC',
+    file: 'ocr_alexander_retrieval_companion.pdf',
+    expectedPages: 16,
+    sheets: 4,
+  },
+  {
+    tier: 'GCSE',
+    name: 'OCR J198: The Foundations of Rome, 753–440 BC',
+    file: 'ocr_foundations_of_rome_retrieval_companion.pdf',
+    expectedPages: 16,
+    sheets: 4,
+  },
+  {
+    tier: 'GCSE',
+    name: 'OCR J198: Cleopatra: Rome and Egypt, 69–30 BC',
+    file: 'ocr_cleopatra_retrieval_companion.pdf',
+    expectedPages: 16,
+    sheets: 4,
   },
 ];
 

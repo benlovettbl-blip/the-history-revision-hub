@@ -262,7 +262,7 @@
       "shortDate": "May 1915",
       "shortTitle": "White Feathers & Propaganda",
       "title": "Coercive Patriotism: Posters, Verse & The White Feather",
-      "specTag": "Enquiry 1 • Social Coercion",
+      "specTag": "Enquiry 1 • Social Pressure",
       "enquiryQuestion": "Why were young British men so desperate to volunteer for the slaughter of 1914?",
       "lessonIndex": 0,
       "stageNum": 5,
@@ -433,8 +433,8 @@
       "date": "1917 – Autumn 1918",
       "shortDate": "1917–Aut 1918",
       "shortTitle": "Trauma & Combined-Arms War",
-      "title": "Trench Trauma, Haig’s Learning Curve & The Hundred Days",
-      "specTag": "Enquiry 2 • Tactical Evolution",
+      "title": "Trench Trauma, Combined-Arms Tactics & The Hundred Days",
+      "specTag": "Enquiry 2 • Combined-Arms Evolution",
       "enquiryQuestion": "Why was the Somme so costly—and does General Haig deserve the blame?",
       "lessonIndex": 1,
       "stageNum": 5,
@@ -442,9 +442,9 @@
       "imageCaption": "Waterlogged frontline trench (January 1917, IWM Q 4665): Surviving freezing mud, trench foot, and shell shock, British forces evolved combined-arms tactics that broke the Hindenburg Line in 1918.",
       "mapUrl": "/images/great_war_part2/maps/gw2_map_l2_western_front_stalemate_somme_1914_18.svg",
       "mapCaption": "Reference Map: Western Front sectors from flooded Flanders mud at Ypres to the decisive August–November 1918 Allied Hundred Days advance.",
-      "catalyst": "Years of waterlogged mud and ceaseless howitzer fire inflicted agonising **trench foot** and psychological **shell shock**, fueling bitter criticism of Haig’s costly offensives.",
-      "turningPoint": "Revisionist historians highlight an industrial **learning curve**: British armies mastered **creeping artillery barrages**, **tanks**, aircraft reconnaissance, and infantry squad tactics during the **1918 Hundred Days Offensive**.",
-      "impact": "Combined-arms warfare shattered German defences from Amiens (August 1918) onward, though historians still debate whether Haig’s earlier attrition cost far too many lives.",
+      "catalyst": "Catastrophic Somme losses in 1916 alongside agonising **trench foot** and **shell shock** forced British commanders to overhaul artillery and infantry tactics.",
+      "turningPoint": "Starting with **Mark I tanks** at Flers-Courcelette in September 1916, British forces mastered **sound-ranging artillery**, **creeping barrages**, and **spotter aircraft** during the **1918 Hundred Days Offensive**.",
+      "impact": "Coordinated combined-arms attacks finally smashed Germany’s fortified **Hindenburg Line** across France in autumn 1918.",
       "bridgeToNext": "Reeling from the Allied Hundred Days advance and strangled by the naval blockade, Imperial Germany’s navy and home front erupted in mutiny.",
       "keyAgents": [
         "Field Marshal Sir Douglas Haig"
@@ -532,7 +532,7 @@
         },
         {
           "term": "League of Nations",
-          "definition": "An international organisation founded in 1920 to keep world peace through collective security, initially excluding Germany."
+          "definition": "An international organisation planned at Paris in 1919 to keep world peace through collective security, initially excluding Germany and rejected by the US Senate."
         }
       ]
     },
@@ -540,11 +540,11 @@
       "num": 15,
       "id": "great_war_part2_ms_15",
       "era": "part_3",
-      "date": "28 June 1919",
-      "shortDate": "28 Jun 1919",
-      "shortTitle": "Versailles Treaty & Keynes",
-      "title": "The Treaty of Versailles, 'Diktat' & Warnings of Future War",
-      "specTag": "Enquiry 5 • The Flawed Peace",
+      "date": "June–Nov 1919",
+      "shortDate": "Jun–Nov 1919",
+      "shortTitle": "Versailles, Protests & Doubts",
+      "title": "The Treaty of Versailles, Berlin Protests & Allied Divisions (1919)",
+      "specTag": "Enquiry 5 • The 1919 Backlash",
       "enquiryQuestion": "Did the Treaty of Versailles solve the problems of 1914, or create the nightmares of 1939?",
       "lessonIndex": 4,
       "stageNum": 3,
@@ -554,8 +554,8 @@
       "mapCaption": "Reference Map: German European territorial losses (13%) and the demilitarised Rhineland imposed under the June 1919 Treaty of Versailles.",
       "catalyst": "Forced to sign without negotiation, Germans across every political party condemned the settlement as a humiliating **'Diktat'** (dictated peace).",
       "turningPoint": "Signed on **28 June 1919**, Versailles imposed **Article 231 War Guilt**, **£6.6 billion reparations**, loss of all colonies and **13% of European land**, a **demilitarised Rhineland**, and a **100,000-man army** cap.",
-      "impact": "Economist **John Maynard Keynes** warned of a destructive **'Carthaginian peace'** and cartoonist **Will Dyson** wept for the **'1940 Class'**—fears borne out when Allied enforcement collapsed in the 1930s.",
-      "bridgeToNext": "Bitter resentment over Versailles and the shock of the Great Depression destabilised Weimar democracy and paved the road toward a second global conflict in 1939.",
+      "impact": "Economist **John Maynard Keynes** warned of a **‘Carthaginian peace’**, cartoonist **Will Dyson** sketched the **‘1940 Class’**, and **Marshal Foch** warned in 1919 of an **‘armistice for twenty years’**.",
+      "bridgeToNext": "In summer 1919 Berlin crowds protested outside the Reichstag, and in November 1919 the **US Senate** rejected both Versailles and the League of Nations, leaving peace fragile.",
       "keyAgents": [
         "John Maynard Keynes",
         "Georges Clemenceau",
@@ -573,10 +573,10 @@
         },
         {
           "term": "Reparations",
-          "definition": "Compulsory financial compensation demanded from defeated Germany, fixed at £6.6 billion in 1921."
+          "definition": "Compulsory financial compensation demanded from defeated Germany under Versailles, later fixed at £6.6 billion."
         },
         {
-          "term": "Demilitarized Zone",
+          "term": "Demilitarised Zone",
           "definition": "A border region—such as the German Rhineland after 1919—where troops, weapons, and fortifications are banned by treaty."
         }
       ]

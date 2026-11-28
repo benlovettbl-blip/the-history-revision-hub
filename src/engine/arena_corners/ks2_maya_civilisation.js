@@ -24,7 +24,7 @@ export const KS2_MAYA_CIVILISATION_CORNERS = {
         corner: "Corner 3", location: "Back Left", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
         label: "RAISED FIELDS & TERRACES",
         title: "Swamp Canals With Rich Mud & Stone Steps on Steep Hillsides",
-        detail: "Beyond forest milpa clearings, Maya engineers dug raised wetland fields fertilized with canal muck and carved stone terraces up highland slopes.",
+        detail: "Beyond forest milpa clearings, Maya engineers dug raised wetland fields fertilised with canal muck and carved stone terraces up highland slopes.",
         starter: "&ldquo;Our group picked raised swamp fields and hillside terraces because clever farming fed tens of thousands of citizens at Tikal and Caracol...&rdquo;"
       },
       {

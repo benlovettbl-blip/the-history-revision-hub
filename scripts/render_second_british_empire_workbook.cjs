@@ -8,6 +8,15 @@ const { renderKs2Ks3BackCover } = require('./components/render_ks2_ks3_back_cove
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 
+function esc(s) {
+  return String(s ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
 function getBase64Image(relPath) {
   if (!relPath) return null;
   const clean = relPath.replace(/^\//, '');
@@ -404,10 +413,10 @@ const enquiryConfigs = [
       },
       {
         step: 5,
-        date: '1920',
+        date: '1900–1908',
         paraRef: '[4.5]',
         questionHeading:
-          'How did E. D. Morel’s "The Black Man\'s Burden" expose colonial capitalism?',
+          'How did King Leopold II’s rubber quotas cause terror across the Congo?',
         bullets: [
           'Stealing Rubber and Palm Oil',
           'Severed Hands in Congo',
@@ -444,11 +453,11 @@ const enquiryConfigs = [
   {
     lessonNum: 5,
     id: 'lesson_5',
-    title: 'Enquiry 5: The Imperial Verdict: Workshop of the World or Age of Exploitation?',
+    title: 'Enquiry 5: Workshop of the World or Age of Extraction (1851–1914)',
     enquiryQuestion:
       'Did the British Empire bring global modernisation and order, or economic exploitation and devastation?',
     specAnchor:
-      'The 1851 Great Exhibition at Crystal Palace; Victorian celebration of global supremacy; Dadabhai Naoroji’s "Drain of Wealth" theory (1901); colonial famines in India (1876–1878, 1899–1900); Optimist vs. Pessimist historiographical balance sheet.',
+      'The 1851 Great Exhibition at Crystal Palace; colonial railways and telegraphs; late-Victorian Indian famines (1876–1878); Dadabhai Naoroji’s "Drain of Wealth" theory (1867–1901); the 1911 Delhi Durbar and 1905–1914 Swadeshi protests; Optimist vs. Pessimist debate.',
     stages: [
       {
         step: 1,
@@ -494,7 +503,7 @@ const enquiryConfigs = [
       },
       {
         step: 4,
-        date: '1901',
+        date: '1892–1901',
         paraRef: '[5.4]',
         questionHeading:
           'How did Dadabhai Naoroji calculate the systematic "Drain of Wealth" from India?',
@@ -508,17 +517,17 @@ const enquiryConfigs = [
       },
       {
         step: 5,
-        date: 'Historiography',
+        date: '1905–1914',
         paraRef: '[5.5]',
         questionHeading:
-          'How do "Optimist" and "Pessimist" historians evaluate the British Empire today?',
+          'How did Swadeshi boycotts challenge British power by 1914?',
         bullets: [
-          'Global Free Trade and Laws',
-          'Crushing Local Industries',
-          'Clashing Moral Judgments',
+          '1911 Delhi Durbar',
+          'Swadeshi Cloth Boycotts',
+          'Congress Demand for Swaraj',
         ],
         focusClue:
-          'Can an historian reach a single verdict, or was the Empire simultaneously modernizing and profoundly destructive?',
+          'How did the 1905 Swadeshi boycotts and 1914 demands for Swaraj challenge British imperial pageantry?',
       },
     ],
     vocabPrompt:
@@ -538,7 +547,7 @@ const enquiryConfigs = [
         'Drain of Wealth &bull; Dadabhai Naoroji &bull; Crystal Palace &bull; Great Exhibition &bull; famine &bull; infrastructure &bull; railways &bull; Optimist vs Pessimist &bull; historiography',
       timelineMissionTitle: 'Mind-Map Mission &bull; pp. 8–9',
       timelineMission:
-        'Turn to <strong>Page 9</strong> and scan the Centrefold QR code (or use the Interactive Mind-Map) to branch out the <strong>1898–1901 Drain of Wealth &amp; Imperial Verdict</strong> node (1851 Crystal Palace, 25,000 rail miles, Naoroji &amp; Victorian famines).',
+        'Turn to <strong>Page 9</strong> and scan the Centrefold QR code (or use the Interactive Mind-Map) to branch out the <strong>1898–1901 Drain of Wealth &amp; Age of Extraction</strong> node (1851 Crystal Palace, 25,000 rail miles, Naoroji &amp; Victorian famines).',
     },
     leftPageQuip:
       'Dadabhai Naoroji, Britain’s first Indian MP, used official British records to prove that colonial taxation bled India of industrial capital.',
@@ -573,13 +582,22 @@ function renderFooterStrip(pageNum, quip, totalPages = 16) {
 // LEFT PAGE RENDERER: 5-STAGE CHRONOLOGICAL INQUIRY SPINE (PURE MONOCHROME)
 // ============================================================================
 function renderSpinePage(cfg, pageNum) {
+  const isThematic = cfg.spineMode === 'thematic';
   const stagesHtml = cfg.stages
     .map((st, sIdx) => {
       const rawQ = (st.questionHeading || st.question || '').replace(/^\[[\d\.]+\]\s*/, '').trim();
       const stageNum = st.step || sIdx + 1;
       const questionText = rawQ;
-      const combinedLen = questionText.length + (st.date ? String(st.date).length : 0);
+      const pillText = isThematic
+        ? st.theme || st.date || st.dates || ''
+        : st.date || st.dates || '';
+      const combinedLen = questionText.length + (pillText ? String(pillText).length : 0);
       const qFontSize = combinedLen > 105 ? '7.8pt' : combinedLen > 95 ? '8.2pt' : combinedLen > 85 ? '8.5pt' : '8.8pt';
+      const badgeHtml = pillText
+        ? isThematic
+          ? `<span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800; color: #000000; background: #ffffff; border: 1.2px solid #000000; padding: 0.4px 5px; border-radius: 2px; text-transform: uppercase; white-space: nowrap; flex-shrink: 0;">${esc(pillText)}</span>`
+          : `<span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">${esc(pillText)}</span>`
+        : '';
 
       return `
         <!-- STAGE ${stageNum} CONTAINER (FULL-WIDTH CME/EEE GOLDEN STANDARD — ZERO TRIGGER COLUMN) -->
@@ -589,10 +607,8 @@ function renderSpinePage(cfg, pageNum) {
               <span style="background: #000000; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; padding: 0.8px 5.5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">
                 Stage ${stageNum}
               </span>
-              <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">
-                ${st.date ? `${st.date}` : ''}
-              </span>
-              <span style="color: #000000; font-size: 8.2pt; font-weight: 900; flex-shrink: 0;">&bull;</span>
+              ${badgeHtml}
+              ${pillText ? '<span style="color: #000000; font-size: 8.2pt; font-weight: 900; flex-shrink: 0;">&bull;</span>' : ''}
               <span class="stage-question-text" data-base-size="${qFontSize}" style="font-family: 'Playfair Display', Georgia, serif; font-size: ${qFontSize}; font-weight: 800; color: #000000; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
                 ${questionText}
               </span>
@@ -620,7 +636,7 @@ function renderSpinePage(cfg, pageNum) {
         <div style="flex: 1; min-width: 0;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
             <span style="font-family: 'Inter', sans-serif; font-size: 8.4pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; background: #ffffff; color: #000000; border: 1.5px solid #000000; padding: 2px 8px; border-radius: 2px;">
-              ENQUIRY ${cfg.lessonNum} &bull; LESSON NOTEBOOK
+              ENQUIRY ${cfg.lessonNum} &bull; ${isThematic ? `${cfg.stages.length}-STAGE ENQUIRY ROADMAP` : 'LESSON NOTEBOOK'}
             </span>
             <span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 800; text-transform: uppercase; color: #000000;">
               YEAR 8 &bull; THE SECOND BRITISH EMPIRE (1783–1914)
@@ -1328,7 +1344,7 @@ function compileEmpireWorkbook() {
             <tr style="border-bottom: 1px solid #e2e8f0;">
               <td style="padding: 7px 10px; border-right: 1.2px solid #cbd5e1;">
                 <div style="font-size: 8.5pt; font-weight: 800; color: #0f284e; line-height: 1.25;">
-                  Enquiry 4: The Scramble for Africa &amp; Imperial Ideology: Maxim Guns &amp; Plunder (1884–1920)
+                  Enquiry 4: The Scramble for Africa &amp; Imperial Ideology: Maxim Guns &amp; Plunder (1884–1908)
                 </div>
                 <div style="font-family: 'Georgia', serif; font-size: 7.8pt; font-style: italic; color: #334155; margin-top: 1px; line-height: 1.2;">
                   Why did European powers partition Africa after 1884, and was it a civilising mission or armed resource theft?
@@ -1344,7 +1360,7 @@ function compileEmpireWorkbook() {
             <tr style="border-bottom: 1px solid #e2e8f0;">
               <td style="padding: 7px 10px; border-right: 1.2px solid #cbd5e1;">
                 <div style="font-size: 8.5pt; font-weight: 800; color: #0f284e; line-height: 1.25;">
-                  Enquiry 5: The Imperial Verdict: Workshop of the World or Age of Exploitation? (1851–1901)
+                  Enquiry 5: Workshop of the World or Age of Extraction (1851–1914)
                 </div>
                 <div style="font-family: 'Georgia', serif; font-size: 7.8pt; font-style: italic; color: #334155; margin-top: 1px; line-height: 1.2;">
                   Did the British Empire bring global modernisation and order, or economic exploitation and devastation?
@@ -1398,7 +1414,7 @@ function compileEmpireWorkbook() {
     part1ContinueLabel: 'Curriculum Spine Continues to Ironclads, Africa &amp; Drain of Wealth (Page 9)',
     part1FooterQuip:
       'The Second British Empire (1783–1914) &bull; Centrefold Curriculum Mind-Map Spine (Part 1).',
-    part2KickerRight: 'YEAR 8 &bull; CURRICULUM ANCHORS (1860–1901)',
+    part2KickerRight: 'YEAR 8 &bull; CURRICULUM ANCHORS (1860–1914)',
     part2Heading: 'HMS Warrior, The Scramble for Africa &amp; Naoroji&rsquo;s Drain of Wealth',
     part2CueHint: 'Technology &amp; Ideology to the left &bull; Conquest &amp; Impact to the right',
     part2CompleteLabel: 'Second British Empire Curriculum Spine Complete (1783–1914)',
@@ -1457,11 +1473,11 @@ function compileEmpireWorkbook() {
         rightCue: 'Fleet Beat Next Two Powers ▸',
       },
       {
-        date: '1898–1901',
-        title: 'Omdurman &amp; Drain of Wealth',
+        date: '1898–1914',
+        title: 'Omdurman, Drain of Wealth &amp; Swadeshi',
         enq: 'Enq 4–5',
         leftCue: '◂ Maxim Guns &amp; Kipling Myth',
-        rightCue: 'Naoroji &amp; Colonial Famines ▸',
+        rightCue: 'Naoroji &amp; Swadeshi Protest ▸',
       },
     ],
     renderFooterStrip,
@@ -1474,7 +1490,7 @@ function compileEmpireWorkbook() {
   html += renderRightPage(enquiryConfigs[3], 11);
 
   // ====================================================================
-  // PAGES 12–13: ENQUIRY 5 (THE IMPERIAL VERDICT: WORKSHOP OR EXPLOITATION?)
+  // PAGES 12–13: ENQUIRY 5 (WORKSHOP OF THE WORLD OR AGE OF EXTRACTION?)
   // ====================================================================
   html += renderSpinePage(enquiryConfigs[4], 12);
   html += renderRightPage(enquiryConfigs[4], 13);
@@ -1519,7 +1535,7 @@ function compileEmpireWorkbook() {
                 "focus": "Explain Why: Berlin Conference, Maxim Guns & Quinine"
           },
           {
-                "title": "Enquiry 5: The Imperial Verdict",
+                "title": "Enquiry 5: Workshop of the World or Age of Extraction",
                 "focus": "Evaluative Essay: Drain of Wealth vs Infrastructure Debate"
           },
           {

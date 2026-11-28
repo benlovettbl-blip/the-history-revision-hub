@@ -276,6 +276,7 @@ function detectIsGcseUnit(unitId, unitData, catalogEntry) {
   if (
     [
       'weimar_nazi_germany',
+      'american_west',
       'gcse_cold_war',
       'eee',
       'usa',
@@ -1466,7 +1467,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
             </div>
           </div>
           <div class="ult-lightbox-body">
-            <img id="ult-lightbox-img" src="" alt="" />
+            <img id="ult-lightbox-img" alt="" />
           </div>
           <div class="ult-lightbox-cap" id="ult-lightbox-cap"></div>
         </div>
@@ -1641,6 +1642,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
   function closeLightbox() {
     lightboxState.open = false;
     if (lightboxEl) lightboxEl.classList.remove('open');
+    if (lightboxImgEl) lightboxImgEl.removeAttribute('src');
   }
 
   function getScrollAnchors() {

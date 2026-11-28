@@ -1667,8 +1667,8 @@
             "lessonIndex": 5,
             "stageIndex": 0,
             "searchTerm": "Tutankhamun",
-            "q2Chain": "Tutankhamun hidden under rubble in KV62 (1323 BC) → Carter & Egyptian team open KV62 (1922) → Cleopatra VII & Roman conquest (30 BC)",
-            "gloss": "Tutankhamun hidden under rubble in KV62 (1323 BC) → Carter & Egyptian team open KV62 (1922) → Cleopatra VII & Roman conquest (30 BC)",
+            "q2Chain": "Tutankhamun hidden under rubble in KV62 (1323 BC) → Cleopatra VII & Roman conquest (30 BC) → Carter & Egyptian team open KV62 (1922)",
+            "gloss": "Tutankhamun hidden under rubble in KV62 (1323 BC) → Cleopatra VII & Roman conquest (30 BC) → Carter & Egyptian team open KV62 (1922)",
             "children": [
               {
                 "id": "kt3_6_s1",
@@ -1775,40 +1775,40 @@
               {
                 "id": "kt3_6_s2",
                 "tier": 3,
-                "label": "1922: Opening KV62’s Treasures",
-                "dateChip": "November 1922",
+                "label": "Alexandria & Queen Cleopatra VII",
+                "dateChip": "332–30 BC",
                 "lessonIndex": 5,
                 "stageIndex": 1,
-                "searchTerm": "Howard Carter",
-                "gloss": "In November 1922, water-boy Hussein Abdel Rassoul found the top step, leading Howard Carter and Egyptian excavators to 5,000 treasures.",
+                "searchTerm": "Cleopatra VII",
+                "gloss": "After Alexander founded Alexandria in 332 BC, nine-language Ptolemaic Queen Cleopatra VII ruled wisely until Roman armies won in 30 BC.",
                 "children": [
                   {
                     "id": "kt3_6_s2_p1",
                     "tier": 4,
-                    "tag": "Event",
-                    "label": "Hussein Spotted First Stone Step",
+                    "tag": "Cause",
+                    "label": "Alexander Founded Port Alexandria",
                     "lessonIndex": 5,
                     "stageIndex": 1,
-                    "searchTerm": "Hussein Abdel Rassoul",
-                    "gloss": "Cleared sixteen buried stone steps; Carter gasped at wonderful things.",
+                    "searchTerm": "Alexandria",
+                    "gloss": "Built tall lighthouse and library; Began Greek-speaking Ptolemaic dynasty.",
                     "children": [
                       {
                         "id": "kt3_6_s2_p1_t1",
                         "tier": 5,
-                        "label": "Cleared sixteen buried stone steps",
+                        "label": "Built tall lighthouse and library",
                         "lessonIndex": 5,
                         "stageIndex": 1,
-                        "searchTerm": "Hussein Abdel Rassoul",
-                        "gloss": "Cleared sixteen buried stone steps"
+                        "searchTerm": "Alexandria",
+                        "gloss": "Built tall lighthouse and library"
                       },
                       {
                         "id": "kt3_6_s2_p1_t2",
                         "tier": 5,
-                        "label": "Carter gasped at wonderful things",
+                        "label": "Began Greek-speaking Ptolemaic dynasty",
                         "lessonIndex": 5,
                         "stageIndex": 1,
-                        "searchTerm": "Hussein Abdel Rassoul",
-                        "gloss": "Carter gasped at wonderful things"
+                        "searchTerm": "Alexandria",
+                        "gloss": "Began Greek-speaking Ptolemaic dynasty"
                       }
                     ]
                   },
@@ -1816,59 +1816,59 @@
                     "id": "kt3_6_s2_p2",
                     "tier": 4,
                     "tag": "Event",
-                    "label": "5,000 Finds & 11kg Gold Mask",
+                    "label": "Nine-Language Cleopatra vs Rome",
                     "lessonIndex": 5,
                     "stageIndex": 1,
-                    "searchTerm": "death mask",
-                    "gloss": "Gilded chariots, thrones, Senet boards; Solid 11kg gold death mask.",
+                    "searchTerm": "Cleopatra VII",
+                    "gloss": "Learned Egyptian plus eight languages; Roman fleet defeated her 30 BC.",
                     "children": [
                       {
                         "id": "kt3_6_s2_p2_t1",
                         "tier": 5,
-                        "label": "Gilded chariots, thrones, Senet boards",
+                        "label": "Learned Egyptian plus eight languages",
                         "lessonIndex": 5,
                         "stageIndex": 1,
-                        "searchTerm": "death mask",
-                        "gloss": "Gilded chariots, thrones, Senet boards"
+                        "searchTerm": "Cleopatra VII",
+                        "gloss": "Learned Egyptian plus eight languages"
                       },
                       {
                         "id": "kt3_6_s2_p2_t2",
                         "tier": 5,
-                        "label": "Solid 11kg gold death mask",
+                        "label": "Roman fleet defeated her 30 BC",
                         "lessonIndex": 5,
                         "stageIndex": 1,
-                        "searchTerm": "death mask",
-                        "gloss": "Solid 11kg gold death mask"
+                        "searchTerm": "Cleopatra VII",
+                        "gloss": "Roman fleet defeated her 30 BC"
                       }
                     ]
                   },
                   {
                     "id": "kt3_6_s2_p3",
                     "tier": 4,
-                    "tag": "Why It Mattered",
-                    "label": "Richest Intact Royal Tomb Found",
+                    "tag": "Result",
+                    "label": "→ Ended 3,000 Years of Pharaohs",
                     "lessonIndex": 5,
                     "stageIndex": 1,
-                    "searchTerm": "sarcophagus",
-                    "gloss": "Took ten years to catalogue; Shared Egyptian craftwork worldwide.",
+                    "searchTerm": "30 BC",
+                    "gloss": "Turned Egypt into Roman province; Ancient wonders still amaze today.",
                     "children": [
                       {
                         "id": "kt3_6_s2_p3_t1",
                         "tier": 5,
-                        "label": "Took ten years to catalogue",
+                        "label": "Turned Egypt into Roman province",
                         "lessonIndex": 5,
                         "stageIndex": 1,
-                        "searchTerm": "sarcophagus",
-                        "gloss": "Took ten years to catalogue"
+                        "searchTerm": "30 BC",
+                        "gloss": "Turned Egypt into Roman province"
                       },
                       {
                         "id": "kt3_6_s2_p3_t2",
                         "tier": 5,
-                        "label": "Shared Egyptian craftwork worldwide",
+                        "label": "Ancient wonders still amaze today",
                         "lessonIndex": 5,
                         "stageIndex": 1,
-                        "searchTerm": "sarcophagus",
-                        "gloss": "Shared Egyptian craftwork worldwide"
+                        "searchTerm": "30 BC",
+                        "gloss": "Ancient wonders still amaze today"
                       }
                     ]
                   }
@@ -1877,40 +1877,40 @@
               {
                 "id": "kt3_6_s3",
                 "tier": 3,
-                "label": "Alexandria & Queen Cleopatra VII",
-                "dateChip": "332–30 BC",
+                "label": "1922: Opening KV62’s Treasures",
+                "dateChip": "November 1922",
                 "lessonIndex": 5,
                 "stageIndex": 2,
-                "searchTerm": "Cleopatra VII",
-                "gloss": "After Alexander founded Alexandria in 332 BC, nine-language Ptolemaic Queen Cleopatra VII ruled wisely until Roman armies won in 30 BC.",
+                "searchTerm": "Howard Carter",
+                "gloss": "In November 1922, water-boy Hussein Abdel Rassoul found the top step, leading Howard Carter and Egyptian excavators to 5,000 treasures.",
                 "children": [
                   {
                     "id": "kt3_6_s3_p1",
                     "tier": 4,
-                    "tag": "Cause",
-                    "label": "Alexander Founded Port Alexandria",
+                    "tag": "Event",
+                    "label": "Hussein Spotted First Stone Step",
                     "lessonIndex": 5,
                     "stageIndex": 2,
-                    "searchTerm": "Alexandria",
-                    "gloss": "Built tall lighthouse and library; Began Greek-speaking Ptolemaic dynasty.",
+                    "searchTerm": "Hussein Abdel Rassoul",
+                    "gloss": "Cleared sixteen buried stone steps; Carter gasped at wonderful things.",
                     "children": [
                       {
                         "id": "kt3_6_s3_p1_t1",
                         "tier": 5,
-                        "label": "Built tall lighthouse and library",
+                        "label": "Cleared sixteen buried stone steps",
                         "lessonIndex": 5,
                         "stageIndex": 2,
-                        "searchTerm": "Alexandria",
-                        "gloss": "Built tall lighthouse and library"
+                        "searchTerm": "Hussein Abdel Rassoul",
+                        "gloss": "Cleared sixteen buried stone steps"
                       },
                       {
                         "id": "kt3_6_s3_p1_t2",
                         "tier": 5,
-                        "label": "Began Greek-speaking Ptolemaic dynasty",
+                        "label": "Carter gasped at wonderful things",
                         "lessonIndex": 5,
                         "stageIndex": 2,
-                        "searchTerm": "Alexandria",
-                        "gloss": "Began Greek-speaking Ptolemaic dynasty"
+                        "searchTerm": "Hussein Abdel Rassoul",
+                        "gloss": "Carter gasped at wonderful things"
                       }
                     ]
                   },
@@ -1918,59 +1918,59 @@
                     "id": "kt3_6_s3_p2",
                     "tier": 4,
                     "tag": "Event",
-                    "label": "Nine-Language Cleopatra vs Rome",
+                    "label": "5,000 Finds & 11kg Gold Mask",
                     "lessonIndex": 5,
                     "stageIndex": 2,
-                    "searchTerm": "Cleopatra VII",
-                    "gloss": "Learned Egyptian plus eight languages; Roman fleet defeated her 30 BC.",
+                    "searchTerm": "death mask",
+                    "gloss": "Gilded chariots, thrones, Senet boards; Solid 11kg gold death mask.",
                     "children": [
                       {
                         "id": "kt3_6_s3_p2_t1",
                         "tier": 5,
-                        "label": "Learned Egyptian plus eight languages",
+                        "label": "Gilded chariots, thrones, Senet boards",
                         "lessonIndex": 5,
                         "stageIndex": 2,
-                        "searchTerm": "Cleopatra VII",
-                        "gloss": "Learned Egyptian plus eight languages"
+                        "searchTerm": "death mask",
+                        "gloss": "Gilded chariots, thrones, Senet boards"
                       },
                       {
                         "id": "kt3_6_s3_p2_t2",
                         "tier": 5,
-                        "label": "Roman fleet defeated her 30 BC",
+                        "label": "Solid 11kg gold death mask",
                         "lessonIndex": 5,
                         "stageIndex": 2,
-                        "searchTerm": "Cleopatra VII",
-                        "gloss": "Roman fleet defeated her 30 BC"
+                        "searchTerm": "death mask",
+                        "gloss": "Solid 11kg gold death mask"
                       }
                     ]
                   },
                   {
                     "id": "kt3_6_s3_p3",
                     "tier": 4,
-                    "tag": "Result",
-                    "label": "→ Ended 3,000 Years of Pharaohs",
+                    "tag": "Why It Mattered",
+                    "label": "Richest Intact Royal Tomb Found",
                     "lessonIndex": 5,
                     "stageIndex": 2,
-                    "searchTerm": "30 BC",
-                    "gloss": "Turned Egypt into Roman province; Ancient wonders still amaze today.",
+                    "searchTerm": "sarcophagus",
+                    "gloss": "Took ten years to catalogue; Shared Egyptian craftwork worldwide.",
                     "children": [
                       {
                         "id": "kt3_6_s3_p3_t1",
                         "tier": 5,
-                        "label": "Turned Egypt into Roman province",
+                        "label": "Took ten years to catalogue",
                         "lessonIndex": 5,
                         "stageIndex": 2,
-                        "searchTerm": "30 BC",
-                        "gloss": "Turned Egypt into Roman province"
+                        "searchTerm": "sarcophagus",
+                        "gloss": "Took ten years to catalogue"
                       },
                       {
                         "id": "kt3_6_s3_p3_t2",
                         "tier": 5,
-                        "label": "Ancient wonders still amaze today",
+                        "label": "Shared Egyptian craftwork worldwide",
                         "lessonIndex": 5,
                         "stageIndex": 2,
-                        "searchTerm": "30 BC",
-                        "gloss": "Ancient wonders still amaze today"
+                        "searchTerm": "sarcophagus",
+                        "gloss": "Shared Egyptian craftwork worldwide"
                       }
                     ]
                   }

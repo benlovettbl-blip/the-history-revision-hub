@@ -1,0 +1,150 @@
+{
+  "unit_id": "ks2_stone_to_iron_age",
+  "unit_videos": [],
+  "lesson_videos": {
+    "lesson_1": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=SJ5s75osk_0",
+        "title": "Discovering Stone Age tools made of flint | History - Ancient Voices",
+        "channel": "BBC Bitesize for Teachers",
+        "duration": "4 mins 50 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Explores how prehistoric hunter-gatherers knapped sharp flint cores into handaxes, scrapers, and spearheads for everyday survival."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=1uIiBflSeLk",
+        "title": "What do ancient bones tell us about the Stone Age? | History - Ancient Voices",
+        "channel": "BBC Bitesize for Teachers",
+        "duration": "4 mins 20 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Shows how archaeologists examine surviving prehistoric bones and teeth to reconstruct Stone Age diets, animals, and woodland life."
+      }
+    ],
+    "lesson_2": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=5AoOh7wXgnY",
+        "title": "Stone Age farming and homes | History - Ancient Voices",
+        "channel": "BBC Bitesize for Teachers",
+        "duration": "3 mins 43 secs",
+        "pathway": "Quick Summary",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Traces how Neolithic communities cleared woodland to plant early crops, raise livestock, and build settled village homes."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Rlkjf-i5_Qw",
+        "title": "Skara Brae: Inside House 7",
+        "channel": "Historic Environment Scotland",
+        "duration": "1 mins 40 secs",
+        "pathway": "Quick Summary",
+        "moment": "After Block 3",
+        "block_index": 3,
+        "teacher_guidance": "Steps inside Orkney's best-preserved Neolithic stone house at Skara Brae to inspect its central hearth, stone beds, and dresser."
+      }
+    ],
+    "lesson_3": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=1bzgUHJARIU",
+        "title": "Stonehenge: Clues to the Past",
+        "channel": "English Heritage",
+        "duration": "4 mins 24 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Investigates the archaeological clues showing how Neolithic communities dug the circular chalk henge and transported Welsh bluestones."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=DkEOsCZfkKo",
+        "title": "Who built Stonehenge?",
+        "channel": "English Heritage",
+        "duration": "5 mins 49 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Examines the builders of Stonehenge, their settlement at nearby Durrington Walls, and how giant sarsen stones were raised."
+      }
+    ],
+    "lesson_4": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=HEYQM58PpiE",
+        "title": "Discovering metalwork in Bronze Age Britain | History - Ancient Voices",
+        "channel": "BBC Bitesize for Teachers",
+        "duration": "5 mins 3 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Demonstrates how Bronze Age smiths smelted copper and tin ore in charcoal furnaces and cast molten bronze into moulds."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=NnV6SJmymcA",
+        "title": "What does Stonehenge gold tell us about the Bronze Age? | History - Ancient Voices",
+        "channel": "BBC Bitesize for Teachers",
+        "duration": "4 mins 57 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 3",
+        "block_index": 3,
+        "teacher_guidance": "Explores finely worked Bronze Age gold grave goods around Stonehenge and what they reveal about wealthy chieftains and long-distance trade."
+      }
+    ],
+    "lesson_5": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=LumBFOVNif8",
+        "title": "Must Farm: Discovering Bronze Age Homes in East Anglia",
+        "channel": "Historic England",
+        "duration": "4 mins 31 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Follows Historic England archaeologists uncovering the burnt Bronze Age stilt roundhouses and everyday household objects preserved in Cambridgeshire silt."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=-0ODOEhgjuE",
+        "title": "Uses of wool in Bronze Age Britain | History - Ancient Voices",
+        "channel": "BBC Bitesize for Teachers",
+        "duration": "3 mins 2 secs",
+        "pathway": "Quick Summary",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Shows how Bronze Age families spun threads and wove fine textiles on upright looms like the cloth artefacts preserved in wet fenland mud."
+      }
+    ],
+    "lesson_6": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=_fP13qn6Bbc",
+        "title": "Daily life at home in Iron Age Britain | History - Ancient Voices",
+        "channel": "BBC Bitesize for Teachers",
+        "duration": "5 mins 5 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Steps inside a reconstructed Iron Age roundhouse to explore thatched roofs, central cooking fires, grinding grain, and iron tools."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=kxIbczNR9a8",
+        "title": "Forts and tribes in Iron Age Britain | History - Ancient Voices",
+        "channel": "BBC Bitesize for Teachers",
+        "duration": "3 mins 31 secs",
+        "pathway": "Quick Summary",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Explains why rival Celtic tribes constructed steep earthwork ramparts and hilltop hillforts across Iron Age Britain."
+      }
+    ]
+  }
+}

@@ -23,8 +23,8 @@ export const EEE_CORNERS = {
       {
         corner: "Corner 3", location: "Back Left", color: "#d97706", bg: "#fffbeb", border: "#fcd34d", badgeBg: "#fef3c7",
         label: "RELIGIOUS DIVISION",
-        title: "Marian Catholic Bishops vs. Returning Protestants",
-        detail: "The House of Lords and northern England remained strongly Catholic while returning Marian exiles demanded a radical Protestant Reformation.",
+        title: "Mary I's Catholic Bishops vs. Returning Protestants",
+        detail: "The House of Lords and northern England remained strongly Catholic while returning Protestant exiles from Mary I's reign demanded a radical Protestant Reformation.",
         starter: "&ldquo;Our corner was decisive because fierce religious divisions threatened to plunge England into sectarian civil war...&rdquo;"
       },
       {
@@ -83,7 +83,7 @@ export const EEE_CORNERS = {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
         label: "NORTHERN CATHOLIC NOBILITY",
         title: "Recusancy Among Powerful Northern Earls",
-        detail: "Roughly a third of English nobility and gentry—especially in Yorkshire, Durham, and Lancashire—quietly sheltered Marian priests and resented losing court influence.",
+        detail: "Roughly a third of English nobility and gentry—especially in Yorkshire, Durham, and Lancashire—quietly sheltered priests ordained under Mary I and resented losing court influence.",
         starter: "&ldquo;Our corner was decisive because armed northern Catholic earls commanded thousands of loyal feudal tenants far from London...&rdquo;"
       },
       {
@@ -189,7 +189,7 @@ export const EEE_CORNERS = {
         corner: "Corner 3", location: "Back Left", color: "#d97706", bg: "#fffbeb", border: "#fcd34d", badgeBg: "#fef3c7",
         label: "COMMERCIAL RIVALRY",
         title: "Antwerp Cloth Embargoes & Seizure of Genoese Loan (1568)",
-        detail: "Trade embargoes on English woollens and Elizabeth seizing Spanish bullion ships sheltering from pirates in English ports poisoned diplomatic trust from 1568.",
+        detail: "Trade embargoes on English woollens and Elizabeth seizing Spanish treasure ships sheltering from pirates in English ports poisoned diplomatic trust from 1568.",
         starter: "&ldquo;Our corner was decisive because seizing Alba's pay ships in 1568 shattered the historic Tudor–Habsburg commercial alliance...&rdquo;"
       },
       {

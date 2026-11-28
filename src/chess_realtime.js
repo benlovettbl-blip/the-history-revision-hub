@@ -3,7 +3,7 @@
  * Connects teacher arbiter actions to pupil devices in real time.
  */
 
-import { CALLSIGN_TO_FIRST_NAME, DEFAULT_LOCAL_NAME_MAP } from './chess_zone.js';
+import { CALLSIGN_TO_FIRST_NAME, DEFAULT_LOCAL_NAME_MAP } from './chess_data.js';
 import {
   getStaffSyncAuthHeader,
   clearStaffSyncAuthDigest,
@@ -196,7 +196,7 @@ export async function broadcastStateToCloud(chessState, showToast = false) {
           if (typeof window !== 'undefined') {
             if (window.showChessToast) {
               window.showChessToast(
-                '🔒 Please enter your Teacher Passkey once to authorize live cloud broadcast.',
+                '🔒 Please enter your Teacher Passkey once to authorise live cloud broadcast.',
                 'info',
               );
             }

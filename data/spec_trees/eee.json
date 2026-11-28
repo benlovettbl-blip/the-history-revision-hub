@@ -72,7 +72,9 @@
           "title": "The Situation on Elizabeth's Accession (1558)",
           "dateFence": "1558",
           "outsideFenceTrap": "Outside 1558–69: 1570 Papal Bull, 1571–86 Catholic Plots & 1585 Treaty of Nonsuch",
-          "linkedLessonIndices": [0],
+          "linkedLessonIndices": [
+            0
+          ],
           "anchors": [
             {
               "id": "kt1_1_a1",
@@ -88,9 +90,18 @@
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
-                  { "label": "Q1 Two Features (4m)", "text": "Name the 19-man Privy Council directing daily royal administration and unpaid Justices of the Peace enforcing statutes and poor laws across the shires." },
-                  { "label": "Q2 Explain Why (12m)", "text": "Show how royal patronage and commercial monopolies bound ambitious nobles like Cecil and Dudley to the Crown despite the absence of a standing army." },
-                  { "label": "Q3/Q4 Verdict (16m)", "text": "Weigh effective Privy Council statecraft against structural Crown weaknesses such as reliance on parliamentary subsidies and conservative northern magnates." }
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "Name the 19-man Privy Council directing daily royal administration and unpaid Justices of the Peace enforcing statutes and poor laws across the shires."
+                  },
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Show how royal patronage and commercial monopolies bound ambitious nobles like Cecil and Dudley to the Crown despite the absence of a standing army."
+                  },
+                  {
+                    "label": "Q3/Q4 Verdict (16m)",
+                    "text": "Weigh effective Privy Council statecraft against structural Crown weaknesses such as reliance on parliamentary subsidies and conservative northern magnates."
+                  }
                 ]
               },
               "questionSearchTerm": "privy council"
@@ -109,9 +120,18 @@
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
-                  { "label": "Q1 Two Features (4m)", "text": "Identify Roman Catholic rejection of Henry VIII's marriage to Anne Boleyn and intense parliamentary pressure on Elizabeth to marry and secure a Protestant succession." },
-                  { "label": "Q2 Explain Why (12m)", "text": "Link Catholic doubts over Elizabeth's legitimacy directly to the rival dynastic claim of her Catholic cousin Mary, Queen of Scots." },
-                  { "label": "Q3/Q4 Verdict (16m)", "text": "Judge whether legitimacy and gender posed a graver danger in 1558 than financial bankruptcy or foreign encirclement." }
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "Identify Roman Catholic rejection of Henry VIII's marriage to Anne Boleyn and intense parliamentary pressure on Elizabeth to marry and secure a Protestant succession."
+                  },
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Link Catholic doubts over Elizabeth's legitimacy directly to the rival dynastic claim of her Catholic cousin Mary, Queen of Scots."
+                  },
+                  {
+                    "label": "Q3/Q4 Verdict (16m)",
+                    "text": "Judge whether legitimacy and gender posed a graver danger in 1558 than financial bankruptcy or foreign encirclement."
+                  }
                 ]
               },
               "questionSearchTerm": "legitimacy"
@@ -130,9 +150,18 @@
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
-                  { "label": "Q1 Two Features (4m)", "text": "Cite the £300,000 Crown debt borrowed at 14 percent interest in Antwerp and French troops stationed along the Scottish border under the Auld Alliance." },
-                  { "label": "Q2 Explain Why (12m)", "text": "Explain how Crown debt and currency debasement prevented Elizabeth from waging war against France to recapture Calais in 1558–59." },
-                  { "label": "Q3/Q4 Verdict (16m)", "text": "Evaluate whether the French and Scottish encirclement of 1558 outweighed domestic religious and dynastic divisions as Elizabeth's most urgent threat." }
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "Cite the £300,000 Crown debt borrowed at 14 percent interest in Antwerp and French troops stationed along the Scottish border under the Auld Alliance."
+                  },
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain how Crown debt and currency debasement prevented Elizabeth from waging war against France to recapture Calais in 1558–59."
+                  },
+                  {
+                    "label": "Q3/Q4 Verdict (16m)",
+                    "text": "Evaluate whether the French and Scottish encirclement of 1558 outweighed domestic religious and dynastic divisions as Elizabeth's most urgent threat."
+                  }
                 ]
               },
               "questionSearchTerm": "calais"
@@ -145,7 +174,9 @@
           "title": "The 'Settlement' of Religion (1559)",
           "dateFence": "1558–1559",
           "outsideFenceTrap": "Outside 1559 Settlement: 1570 Papal Excommunication & 1581 £20 Recusancy Fines",
-          "linkedLessonIndices": [1],
+          "linkedLessonIndices": [
+            1
+          ],
           "anchors": [
             {
               "id": "kt1_2_a1",
@@ -155,18 +186,27 @@
               "recallPrompt": "How was England geographically and politically divided over religion when Elizabeth took the throne?",
               "facts": [
                 "Conservative earls, gentry, and rural parishes in the north and west remained loyal to the Latin Mass, traditional images, and papal authority.",
-                "London, East Anglia, and south-eastern merchant ports strongly favoured Protestantism, reinforced after Mary I's burnings by Calvinist Marian exiles returning from Geneva and Zurich.",
-                "Twenty-six conservative Marian bishops sat in the House of Lords opposing Protestant bills, forcing Elizabeth and Cecil to design a cautious middle-way compromise."
+                "London, East Anglia, and south-eastern merchant ports strongly favoured Protestantism, reinforced after Mary I's burnings by Calvinist exiles from Mary I's reign returning from Geneva and Zurich.",
+                "Twenty-six of Mary I's conservative bishops sat in the House of Lords opposing Protestant bills, forcing Elizabeth and Cecil to design a cautious middle-way compromise."
               ],
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
-                  { "label": "Q1 Two Features (4m)", "text": "Contrast Catholic conservatism across northern shires with radical Protestant Marian exiles returning from Calvinist Geneva and Zurich." },
-                  { "label": "Q2 Explain Why (12m)", "text": "Show how opposition from 26 Marian bishops in the House of Lords and fear of Catholic civil war shaped Elizabeth's moderate 1559 compromise." },
-                  { "label": "Q3/Q4 Verdict (16m)", "text": "Assess whether domestic Catholic traditionalism or foreign Counter-Reformation pressure posed the greater obstacle to settling religion." }
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "Contrast Catholic conservatism across northern shires with radical Protestant exiles from Mary I's reign returning from Calvinist Geneva and Zurich."
+                  },
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Show how opposition from 26 of Mary I's bishops in the House of Lords and fear of Catholic civil war shaped Elizabeth's moderate 1559 compromise."
+                  },
+                  {
+                    "label": "Q3/Q4 Verdict (16m)",
+                    "text": "Assess whether domestic Catholic traditionalism or foreign Counter-Reformation pressure posed the greater obstacle to settling religion."
+                  }
                 ]
               },
-              "questionSearchTerm": "marian"
+              "questionSearchTerm": "settlement"
             },
             {
               "id": "kt1_2_a2",
@@ -182,9 +222,18 @@
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
-                  { "label": "Q1 Two Features (4m)", "text": "Define the Supreme Governor title under the Act of Supremacy and the twelve-penny weekly recusancy fine under the Act of Uniformity." },
-                  { "label": "Q2 Explain Why (12m)", "text": "Explain how ambiguous communion wording and traditional vestments under the Ornaments Rubric encouraged conservative parishioners to conform peacefully." },
-                  { "label": "Q3/Q4 Verdict (16m)", "text": "Debate whether the 1559 Religious Settlement succeeded mainly because of its moderate compromise design or weak early opposition." }
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "Define the Supreme Governor title under the Act of Supremacy and the twelve-penny weekly recusancy fine under the Act of Uniformity."
+                  },
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain how ambiguous communion wording and traditional vestments under the Ornaments Rubric encouraged conservative parishioners to conform peacefully."
+                  },
+                  {
+                    "label": "Q3/Q4 Verdict (16m)",
+                    "text": "Debate whether the 1559 Religious Settlement succeeded mainly because of its moderate compromise design or weak early opposition."
+                  }
                 ]
               },
               "questionSearchTerm": "uniformity"
@@ -196,16 +245,25 @@
               "lessonIndex": 1,
               "recallPrompt": "How was the 1559 Settlement enforced across parishes, and what everyday social roles did the Church of England perform?",
               "facts": [
-                "Although twenty-six of twenty-seven Marian bishops refused the Oath of Supremacy and lost office, roughly 8,000 parish priests conformed and only around 400 resigned or were dismissed.",
+                "Although twenty-six of Mary I's twenty-seven bishops refused the Oath of Supremacy and lost office, roughly 8,000 parish priests conformed and only around 400 resigned or were dismissed.",
                 "In autumn 1559, 125 royal commissioners conducted nationwide diocesan visitations to inspect altars, remove superstitious statues, license preachers, and enforce the new prayer book.",
                 "Church courts policed village morals including slander, sabbath-breaking, heresy, and wills, while churchwardens distributed poor relief and vicars read royal proclamations from pulpits."
               ],
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
-                  { "label": "Q1 Two Features (4m)", "text": "Highlight the autumn 1559 royal visitations by 125 commissioners and Ecclesiastical Church courts prosecuting moral offences, heresy, and disputed wills." },
-                  { "label": "Q2 Explain Why (12m)", "text": "Explain why keeping roughly 8,000 familiar parish vicars in post allowed rural congregations to accept Protestant services without rebellion." },
-                  { "label": "Q3/Q4 Verdict (16m)", "text": "Weigh parish-level enforcement through visitations and pulpits against Elizabeth's deliberate reluctance to persecute loyal Church Papists in the 1560s." }
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "Highlight the autumn 1559 royal visitations by 125 commissioners and Ecclesiastical Church courts prosecuting moral offences, heresy, and disputed wills."
+                  },
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why keeping roughly 8,000 familiar parish vicars in post allowed rural congregations to accept Protestant services without rebellion."
+                  },
+                  {
+                    "label": "Q3/Q4 Verdict (16m)",
+                    "text": "Weigh parish-level enforcement through visitations and pulpits against Elizabeth's deliberate reluctance to persecute loyal Church Papists in the 1560s."
+                  }
                 ]
               },
               "questionSearchTerm": "visitations"
@@ -218,7 +276,9 @@
           "title": "Challenge to the Religious Settlement (1559–69)",
           "dateFence": "1559–1569",
           "outsideFenceTrap": "Outside 1558–69: 1580 Jesuit Mission (Edmund Campion) & 1585 Treaty of Nonsuch",
-          "linkedLessonIndices": [2],
+          "linkedLessonIndices": [
+            2
+          ],
           "anchors": [
             {
               "id": "kt1_3_a1",
@@ -227,16 +287,25 @@
               "lessonIndex": 2,
               "recallPrompt": "Why did Puritans challenge crucifixes and priestly vestments, and why was their opposition limited before 1569?",
               "facts": [
-                "Returning Marian exiles opposed organs, holy days, and silver crucifixes, forcing Elizabeth to remove her Royal Chapel crucifix when newly appointed Protestant bishops threatened resignation.",
+                "Returning Protestant exiles from Mary I's reign opposed organs, holy days, and silver crucifixes, forcing Elizabeth to remove her Royal Chapel crucifix when newly appointed Protestant bishops threatened resignation.",
                 "After Puritans nearly abolished kneeling and vestments at the 1563 Convocation, Archbishop Matthew Parker issued his 1566 Book of Advertisements enforcing the plain white linen surplice.",
                 "When thirty-seven London Puritan ministers refused to wear approved vestments at Lambeth Palace in March 1566 they lost their livings, and lacking noble support most conformed."
               ],
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
-                  { "label": "Q1 Two Features (4m)", "text": "Describe Puritan opposition to silver crucifixes in churches and Archbishop Parker's 1566 Book of Advertisements dismissing 37 non-conforming London priests." },
-                  { "label": "Q2 Explain Why (12m)", "text": "Explain why Puritan opposition posed a limited political threat because Puritans lacked an alternative Protestant monarch or armed noble backing." },
-                  { "label": "Q3/Q4 Verdict (16m)", "text": "Compare the limited Puritan clerical protests of 1559–66 against the far deadlier domestic and foreign Catholic threat by 1568–69." }
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "Describe Puritan opposition to silver crucifixes in churches and Archbishop Parker's 1566 Book of Advertisements dismissing 37 non-conforming London priests."
+                  },
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why Puritan opposition posed a limited political threat because Puritans lacked an alternative Protestant monarch or armed noble backing."
+                  },
+                  {
+                    "label": "Q3/Q4 Verdict (16m)",
+                    "text": "Compare the limited Puritan clerical protests of 1559–66 against the far deadlier domestic and foreign Catholic threat by 1568–69."
+                  }
                 ]
               },
               "questionSearchTerm": "vestments"
@@ -255,9 +324,18 @@
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
-                  { "label": "Q1 Two Features (4m)", "text": "Define Church Papists conforming outwardly on Sundays and William Allen's 1568 Catholic seminary at Douai training missionary priests." },
-                  { "label": "Q2 Explain Why (12m)", "text": "Explain why domestic Catholic resistance stayed largely passive before 1568 because of mild recusancy enforcement and lack of clear papal leadership." },
-                  { "label": "Q3/Q4 Verdict (16m)", "text": "Assess how far the Counter-Reformation and northern noble discontent turned passive recusancy into active rebellion by 1569." }
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "Define Church Papists conforming outwardly on Sundays and William Allen's 1568 Catholic seminary at Douai training missionary priests."
+                  },
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why domestic Catholic resistance stayed largely passive before 1568 because of mild recusancy enforcement and lack of clear papal leadership."
+                  },
+                  {
+                    "label": "Q3/Q4 Verdict (16m)",
+                    "text": "Assess how far the Counter-Reformation and northern noble discontent turned passive recusancy into active rebellion by 1569."
+                  }
                 ]
               },
               "questionSearchTerm": "recusants"
@@ -276,9 +354,18 @@
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
-                  { "label": "Q1 Two Features (4m)", "text": "Cite the Duke of Alba's 10,000 Spanish troops stationed in the Netherlands in 1567 and Elizabeth's November 1568 seizure of the £85,000 Genoese Loan." },
-                  { "label": "Q2 Explain Why (12m)", "text": "Explain how Alba's Catholic army opposite the Thames and the Genoese Loan crisis poisoned Anglo-Spanish relations by 1568–69." },
-                  { "label": "Q3/Q4 Verdict (16m)", "text": "Judge whether Spanish military presence in Flanders posed a greater threat to Elizabeth's settlement in the 1560s than domestic religious dissent." }
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "Cite the Duke of Alba's 10,000 Spanish troops stationed in the Netherlands in 1567 and Elizabeth's November 1568 seizure of the £85,000 Genoese Loan."
+                  },
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain how Alba's Catholic army opposite the Thames and the Genoese Loan crisis poisoned Anglo-Spanish relations by 1568–69."
+                  },
+                  {
+                    "label": "Q3/Q4 Verdict (16m)",
+                    "text": "Judge whether Spanish military presence in Flanders posed a greater threat to Elizabeth's settlement in the 1560s than domestic religious dissent."
+                  }
                 ]
               },
               "questionSearchTerm": "genoese"
@@ -291,7 +378,9 @@
           "title": "The Problem of Mary, Queen of Scots (1568–69)",
           "dateFence": "1568–1569",
           "outsideFenceTrap": "Outside 1558–69: Babington Plot (1586) & Mary's Execution at Fotheringhay (1587)",
-          "linkedLessonIndices": [3],
+          "linkedLessonIndices": [
+            3
+          ],
           "anchors": [
             {
               "id": "kt1_4_a1",
@@ -307,9 +396,18 @@
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
-                  { "label": "Q1 Two Features (4m)", "text": "Note Mary's legitimate Catholic descent from Margaret Tudor and her forced abdication at Lochleven Castle following Lord Darnley's murder." },
-                  { "label": "Q2 Explain Why (12m)", "text": "Explain why Mary's unexpected arrival in Cumbria in May 1568 left Elizabeth with no safe diplomatic option at home or abroad." },
-                  { "label": "Q3/Q4 Verdict (16m)", "text": "Evaluate how far Mary's legitimate claim transformed scattered Catholic discontent into an acute dynastic threat by 1569." }
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "Note Mary's legitimate Catholic descent from Margaret Tudor and her forced abdication at Lochleven Castle following Lord Darnley's murder."
+                  },
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why Mary's unexpected arrival in Cumbria in May 1568 left Elizabeth with no safe diplomatic option at home or abroad."
+                  },
+                  {
+                    "label": "Q3/Q4 Verdict (16m)",
+                    "text": "Evaluate how far Mary's legitimate claim transformed scattered Catholic discontent into an acute dynastic threat by 1569."
+                  }
                 ]
               },
               "questionSearchTerm": "darnley"
@@ -328,9 +426,18 @@
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
-                  { "label": "Q1 Two Features (4m)", "text": "Describe the eight Casket Letters presented at the York Inquiry and Cecil's shrewd 'not proven' verdict justifying Mary's continued English captivity." },
-                  { "label": "Q2 Explain Why (12m)", "text": "Show how keeping Mary captive inside England encouraged the 1569 Duke of Norfolk marriage conspiracy and alienated northern Catholic earls." },
-                  { "label": "Q3/Q4 Verdict (16m)", "text": "Assess whether Elizabeth's handling of Mary in 1568–69 solved her Scottish border security while creating twenty years of domestic treason plots." }
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "Describe the eight Casket Letters presented at the York Inquiry and Cecil's shrewd 'not proven' verdict justifying Mary's continued English captivity."
+                  },
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Show how keeping Mary captive inside England encouraged the 1569 Duke of Norfolk marriage conspiracy and alienated northern Catholic earls."
+                  },
+                  {
+                    "label": "Q3/Q4 Verdict (16m)",
+                    "text": "Assess whether Elizabeth's handling of Mary in 1568–69 solved her Scottish border security while creating twenty years of domestic treason plots."
+                  }
                 ]
               },
               "questionSearchTerm": "casket"
@@ -352,7 +459,9 @@
           "title": "Plots and Revolts at Home (1569–87)",
           "dateFence": "1569–1587",
           "outsideFenceTrap": "Outside 1569–88: 1559 Settlement Visitations & 1568–69 York Casket Letters Inquiry",
-          "linkedLessonIndices": [4],
+          "linkedLessonIndices": [
+            4
+          ],
           "anchors": [
             {
               "id": "kt2_1_a1",
@@ -368,9 +477,18 @@
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
-                  { "label": "Q1 Two Features (4m)", "text": "Cite the rebel Latin Mass celebrated inside Durham Cathedral in November 1569 and the execution of 450 rebels under martial law after the rising collapsed." },
-                  { "label": "Q2 Explain Why (12m)", "text": "Explain how lack of Spanish military intervention, Elizabeth moving Mary south to Coventry, and loyal northern gentry doomed the Northern Revolt." },
-                  { "label": "Q3/Q4 Verdict (16m)", "text": "Judge whether the 1569 Northern Revolt or the 1570 Papal Bull marked the decisive turning point in Crown treatment of English Catholics." }
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "Cite the rebel Latin Mass celebrated inside Durham Cathedral in November 1569 and the execution of 450 rebels under martial law after the rising collapsed."
+                  },
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain how lack of Spanish military intervention, Elizabeth moving Mary south to Coventry, and loyal northern gentry doomed the Northern Revolt."
+                  },
+                  {
+                    "label": "Q3/Q4 Verdict (16m)",
+                    "text": "Judge whether the 1569 Northern Revolt or the 1570 Papal Bull marked the decisive turning point in Crown treatment of English Catholics."
+                  }
                 ]
               },
               "questionSearchTerm": "northern earls"
@@ -389,9 +507,18 @@
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
-                  { "label": "Q1 Two Features (4m)", "text": "Describe Roberto Ridolfi's 1571 cipher plot resulting in Norfolk's execution and the 1583 Throckmorton Plot backed by Spanish ambassador Mendoza." },
-                  { "label": "Q2 Explain Why (12m)", "text": "Show how foreign Spanish and French backing made the 1571–83 plots perilous yet vulnerable to Cecil and Walsingham's intelligence interception." },
-                  { "label": "Q3/Q4 Verdict (16m)", "text": "Weigh Catholic plots against Jesuit and seminary missionary priests as reasons for increasingly harsh anti-Catholic laws between 1571 and 1585." }
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "Describe Roberto Ridolfi's 1571 cipher plot resulting in Norfolk's execution and the 1583 Throckmorton Plot backed by Spanish ambassador Mendoza."
+                  },
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Show how foreign Spanish and French backing made the 1571–83 plots perilous yet vulnerable to Cecil and Walsingham's intelligence interception."
+                  },
+                  {
+                    "label": "Q3/Q4 Verdict (16m)",
+                    "text": "Weigh Catholic plots against Jesuit and seminary missionary priests as reasons for increasingly harsh anti-Catholic laws between 1571 and 1585."
+                  }
                 ]
               },
               "questionSearchTerm": "throckmorton"
@@ -410,9 +537,18 @@
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
-                  { "label": "Q1 Two Features (4m)", "text": "Identify Gilbert Gifford routing coded beer-barrel letters to Walsingham and Thomas Phelippes deciphering Mary's July 1586 endorsement of assassination." },
-                  { "label": "Q2 Explain Why (12m)", "text": "Explain why clear written treason under the 1585 Act and imminent Spanish invasion finally overcame Elizabeth's reluctance to execute an anointed queen." },
-                  { "label": "Q3/Q4 Verdict (16m)", "text": "Evaluate how far Walsingham's spy network was the primary reason Catholic plots failed to overthrow Elizabeth between 1571 and 1587." }
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "Identify Gilbert Gifford routing coded beer-barrel letters to Walsingham and Thomas Phelippes deciphering Mary's July 1586 endorsement of assassination."
+                  },
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why clear written treason under the 1585 Act and imminent Spanish invasion finally overcame Elizabeth's reluctance to execute an anointed queen."
+                  },
+                  {
+                    "label": "Q3/Q4 Verdict (16m)",
+                    "text": "Evaluate how far Walsingham's spy network was the primary reason Catholic plots failed to overthrow Elizabeth between 1571 and 1587."
+                  }
                 ]
               },
               "questionSearchTerm": "babington"
@@ -425,7 +561,9 @@
           "title": "Relations with Spain (1569–85)",
           "dateFence": "1569–1585",
           "outsideFenceTrap": "Outside 1569–85: 1587 Raid on Cadiz & 1588 Armada Channel Battles",
-          "linkedLessonIndices": [5],
+          "linkedLessonIndices": [
+            5
+          ],
           "anchors": [
             {
               "id": "kt2_2_a1",
@@ -441,9 +579,18 @@
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
-                  { "label": "Q1 Two Features (4m)", "text": "Point to Elizabeth's £100,000 loan to the Dutch Estates after the 1576 Spanish Fury and her financial backing for the Duke of Alençon against Spain." },
-                  { "label": "Q2 Explain Why (12m)", "text": "Explain how religious solidarity with Dutch Protestants combined with strategic fear of Spanish Channel ports and Antwerp trade disruption." },
-                  { "label": "Q3/Q4 Verdict (16m)", "text": "Assess whether instability in the Spanish Netherlands was a more important cause of Anglo-Spanish hostility than New World privateering." }
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "Point to Elizabeth's £100,000 loan to the Dutch Estates after the 1576 Spanish Fury and her financial backing for the Duke of Alençon against Spain."
+                  },
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain how religious solidarity with Dutch Protestants combined with strategic fear of Spanish Channel ports and Antwerp trade disruption."
+                  },
+                  {
+                    "label": "Q3/Q4 Verdict (16m)",
+                    "text": "Assess whether instability in the Spanish Netherlands was a more important cause of Anglo-Spanish hostility than New World privateering."
+                  }
                 ]
               },
               "questionSearchTerm": "netherlands"
@@ -462,9 +609,18 @@
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
-                  { "label": "Q1 Two Features (4m)", "text": "Describe Drake's capture of the Spanish Pacific treasure ship Cacafuego (1579) and Elizabeth's defiant public knighting of Drake at Deptford (April 1581)." },
-                  { "label": "Q2 Explain Why (12m)", "text": "Show how Crown investment in privateering cleared England's national debt while convincing Philip II that Elizabeth sponsored piracy against his empire." },
-                  { "label": "Q3/Q4 Verdict (16m)", "text": "Weigh commercial privateering by Hawkins and Drake against religious conflict and the Dutch Revolt in driving England and Spain toward war." }
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "Describe Drake's capture of the Spanish Pacific treasure ship Cacafuego (1579) and Elizabeth's defiant public knighting of Drake at Deptford (April 1581)."
+                  },
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Show how Crown investment in privateering cleared England's national debt while convincing Philip II that Elizabeth sponsored piracy against his empire."
+                  },
+                  {
+                    "label": "Q3/Q4 Verdict (16m)",
+                    "text": "Weigh commercial privateering by Hawkins and Drake against religious conflict and the Dutch Revolt in driving England and Spain toward war."
+                  }
                 ]
               },
               "questionSearchTerm": "deptford"
@@ -477,7 +633,9 @@
           "title": "Outbreak of War with Spain (1585–88)",
           "dateFence": "1584–1587",
           "outsideFenceTrap": "Outside 1585–88 Outbreak: Earlier 1568 Genoese Loan & Post-1588 Atlantic Raids",
-          "linkedLessonIndices": [6],
+          "linkedLessonIndices": [
+            6
+          ],
           "anchors": [
             {
               "id": "kt2_3_a1",
@@ -493,9 +651,18 @@
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
-                  { "label": "Q1 Two Features (4m)", "text": "Identify the August 1585 Treaty of Nonsuch committing 7,400 troops and the January 1587 betrayal of Deventer and Zutphen fort by Stanley and Yorke." },
-                  { "label": "Q2 Explain Why (12m)", "text": "Explain how Orange's assassination and the Franco-Spanish Treaty of Joinville forced Elizabeth to abandon indirect diplomacy in 1585." },
-                  { "label": "Q3/Q4 Verdict (16m)", "text": "Judge whether the 1585 Treaty of Nonsuch was the true trigger for Philip II's Armada compared with Mary Stuart's execution or Drake's raids." }
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "Identify the August 1585 Treaty of Nonsuch committing 7,400 troops and the January 1587 betrayal of Deventer and Zutphen fort by Stanley and Yorke."
+                  },
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain how Orange's assassination and the Franco-Spanish Treaty of Joinville forced Elizabeth to abandon indirect diplomacy in 1585."
+                  },
+                  {
+                    "label": "Q3/Q4 Verdict (16m)",
+                    "text": "Judge whether the 1585 Treaty of Nonsuch was the true trigger for Philip II's Armada compared with Mary Stuart's execution or Drake's raids."
+                  }
                 ]
               },
               "questionSearchTerm": "nonsuch"
@@ -514,9 +681,18 @@
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
-                  { "label": "Q1 Two Features (4m)", "text": "Cite the destruction of 30 Spanish ships inside Cadiz harbour and the burning of seasoned oak barrel staves off Cape St Vincent." },
-                  { "label": "Q2 Explain Why (12m)", "text": "Show how Cadiz bought England twelve months to fortify its coast while condemning Spain's 1588 fleet to spoiled water and salted meat." },
-                  { "label": "Q3/Q4 Verdict (16m)", "text": "Evaluate how much credit Drake's 1587 Cadiz raid deserves for the defeat of the 1588 Armada alongside English naval tactics and weather." }
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "Cite the destruction of 30 Spanish ships inside Cadiz harbour and the burning of seasoned oak barrel staves off Cape St Vincent."
+                  },
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Show how Cadiz bought England twelve months to fortify its coast while condemning Spain's 1588 fleet to spoiled water and salted meat."
+                  },
+                  {
+                    "label": "Q3/Q4 Verdict (16m)",
+                    "text": "Evaluate how much credit Drake's 1587 Cadiz raid deserves for the defeat of the 1588 Armada alongside English naval tactics and weather."
+                  }
                 ]
               },
               "questionSearchTerm": "cadiz"
@@ -529,7 +705,10 @@
           "title": "The Armada (1588)",
           "dateFence": "1588",
           "outsideFenceTrap": "Outside 1588 Armada: 1577–80 Circumnavigation & Post-1588 Naval Expeditions",
-          "linkedLessonIndices": [6, 7],
+          "linkedLessonIndices": [
+            6,
+            7
+          ],
           "anchors": [
             {
               "id": "kt2_4_a1",
@@ -545,9 +724,18 @@
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
-                  { "label": "Q1 Two Features (4m)", "text": "Note the planned rendezvous between Medina Sidonia's 130 ships and Parma's 27,000 troops, and Parma's lack of any deep-water Flemish harbour." },
-                  { "label": "Q2 Explain Why (12m)", "text": "Explain why poor communications, Dutch flyboat blockades, and no deep-water anchorage made linking Medina Sidonia and Parma nearly impossible." },
-                  { "label": "Q3/Q4 Verdict (16m)", "text": "Debate whether Philip II's flawed invasion plan doomed the Armada before a single broadside was fired in the English Channel." }
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "Note the planned rendezvous between Medina Sidonia's 130 ships and Parma's 27,000 troops, and Parma's lack of any deep-water Flemish harbour."
+                  },
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why poor communications, Dutch flyboat blockades, and no deep-water anchorage made linking Medina Sidonia and Parma nearly impossible."
+                  },
+                  {
+                    "label": "Q3/Q4 Verdict (16m)",
+                    "text": "Debate whether Philip II's flawed invasion plan doomed the Armada before a single broadside was fired in the English Channel."
+                  }
                 ]
               },
               "questionSearchTerm": "medina sidonia"
@@ -566,9 +754,18 @@
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
-                  { "label": "Q1 Two Features (4m)", "text": "Describe the eight blazing fireships drifted into Calais Roads on 7 August and the nine-hour close-range artillery Battle of Gravelines on 8 August." },
-                  { "label": "Q2 Explain Why (12m)", "text": "Explain how cutting anchor cables at Calais broke Spain's defensive crescent formation and left ships defenceless during later Irish storms." },
-                  { "label": "Q3/Q4 Verdict (16m)", "text": "Assess whether English tactical decisions at Calais and Gravelines were more decisive than Atlantic storms in destroying the Armada." }
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "Describe the eight blazing fireships drifted into Calais Roads on 7 August and the nine-hour close-range artillery Battle of Gravelines on 8 August."
+                  },
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain how cutting anchor cables at Calais broke Spain's defensive crescent formation and left ships defenceless during later Irish storms."
+                  },
+                  {
+                    "label": "Q3/Q4 Verdict (16m)",
+                    "text": "Assess whether English tactical decisions at Calais and Gravelines were more decisive than Atlantic storms in destroying the Armada."
+                  }
                 ]
               },
               "questionSearchTerm": "gravelines"
@@ -587,9 +784,18 @@
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
-                  { "label": "Q1 Two Features (4m)", "text": "Contrast Hawkins's agile race-built galleons mounting rapid-reloading culverins with Elizabeth's Tilbury speech and 'Protestant Wind' commemorative medals." },
-                  { "label": "Q2 Explain Why (12m)", "text": "Link superior English ship design, faster gunnery, Spanish logistical failures, and Atlantic gales into a sustained multi-causal argument." },
-                  { "label": "Q3/Q4 Verdict (16m)", "text": "Reach a balanced verdict weighing English naval superiority and leadership against Spanish strategic blunders and the weather." }
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "Contrast Hawkins's agile race-built galleons mounting rapid-reloading culverins with Elizabeth's Tilbury speech and 'Protestant Wind' commemorative medals."
+                  },
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Link superior English ship design, faster gunnery, Spanish logistical failures, and Atlantic gales into a sustained multi-causal argument."
+                  },
+                  {
+                    "label": "Q3/Q4 Verdict (16m)",
+                    "text": "Reach a balanced verdict weighing English naval superiority and leadership against Spanish strategic blunders and the weather."
+                  }
                 ]
               },
               "questionSearchTerm": "armada"
@@ -611,7 +817,9 @@
           "title": "Education and Leisure (1558–88)",
           "dateFence": "1558–1588",
           "outsideFenceTrap": "Outside 1558–88: The Globe Theatre (1599) — Cite The Theatre (1576), Curtain (1577) & Rose (1587) Instead",
-          "linkedLessonIndices": [8],
+          "linkedLessonIndices": [
+            8
+          ],
           "anchors": [
             {
               "id": "kt3_1_a1",
@@ -627,9 +835,18 @@
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
-                  { "label": "Q1 Two Features (4m)", "text": "Identify fee-paying town grammar schools teaching a classical Latin curriculum and elementary petty or dame schools teaching basic reading from hornbooks." },
-                  { "label": "Q2 Explain Why (12m)", "text": "Explain how humanist scholarship, Protestant desire to read the English Bible, and expanding merchant trade drove grammar school foundations." },
-                  { "label": "Q3/Q4 Verdict (16m)", "text": "Evaluate how far Elizabethan education genuinely widened opportunity versus reinforcing gender barriers and the rural social hierarchy." }
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "Identify fee-paying town grammar schools teaching a classical Latin curriculum and elementary petty or dame schools teaching basic reading from hornbooks."
+                  },
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain how humanist scholarship, Protestant desire to read the English Bible, and expanding merchant trade drove grammar school foundations."
+                  },
+                  {
+                    "label": "Q3/Q4 Verdict (16m)",
+                    "text": "Evaluate how far Elizabethan education genuinely widened opportunity versus reinforcing gender barriers and the rural social hierarchy."
+                  }
                 ]
               },
               "questionSearchTerm": "grammar schools"
@@ -648,9 +865,18 @@
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
-                  { "label": "Q1 Two Features (4m)", "text": "Describe penny groundlings standing in the open yard at James Burbage's 1576 playhouse The Theatre alongside covered galleries for wealthy gentry." },
-                  { "label": "Q2 Explain Why (12m)", "text": "Explain why Elizabethan theatre boomed through cheap tickets, noble patronage, and dramatic scripts despite Puritan and City alderman hostility." },
-                  { "label": "Q3/Q4 Verdict (16m)", "text": "Assess whether Elizabethan leisure kept social ranks strictly segregated or created shared popular culture in playhouses and baiting rings." }
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "Describe penny groundlings standing in the open yard at James Burbage's 1576 playhouse The Theatre alongside covered galleries for wealthy gentry."
+                  },
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why Elizabethan theatre boomed through cheap tickets, noble patronage, and dramatic scripts despite Puritan and City alderman hostility."
+                  },
+                  {
+                    "label": "Q3/Q4 Verdict (16m)",
+                    "text": "Assess whether Elizabethan leisure kept social ranks strictly segregated or created shared popular culture in playhouses and baiting rings."
+                  }
                 ]
               },
               "questionSearchTerm": "theatre"
@@ -663,7 +889,9 @@
           "title": "The 'Problem' of the Poor (1558–88)",
           "dateFence": "1558–1588",
           "outsideFenceTrap": "Outside 1558–88: The 1601 Poor Law — Focus Exam Detail on the 1563, 1572 & 1576 Acts",
-          "linkedLessonIndices": [9],
+          "linkedLessonIndices": [
+            9
+          ],
           "anchors": [
             {
               "id": "kt3_2_a1",
@@ -679,9 +907,18 @@
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
-                  { "label": "Q1 Two Features (4m)", "text": "Cite rapid 35 percent population growth outstripping food supply and gentry enclosure of arable land into labour-light sheep pastures." },
-                  { "label": "Q2 Explain Why (12m)", "text": "Connect population pressure, bad harvests in 1573–77, sheep enclosure, and cloth-trade slumps to rising rural eviction and urban vagrancy." },
-                  { "label": "Q3/Q4 Verdict (16m)", "text": "Judge whether rapid population growth was a more fundamental cause of Elizabethan poverty than agricultural enclosure or trade embargoes." }
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "Cite rapid 35 percent population growth outstripping food supply and gentry enclosure of arable land into labour-light sheep pastures."
+                  },
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Connect population pressure, bad harvests in 1573–77, sheep enclosure, and cloth-trade slumps to rising rural eviction and urban vagrancy."
+                  },
+                  {
+                    "label": "Q3/Q4 Verdict (16m)",
+                    "text": "Judge whether rapid population growth was a more fundamental cause of Elizabethan poverty than agricultural enclosure or trade embargoes."
+                  }
                 ]
               },
               "questionSearchTerm": "enclosure"
@@ -700,9 +937,18 @@
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
-                  { "label": "Q1 Two Features (4m)", "text": "Contrast whipping and ear-boring under the 1572 Vagabonds Act with parish raw wool stocks and Bridewells under the 1576 Poor Relief Act." },
-                  { "label": "Q2 Explain Why (12m)", "text": "Explain how fear of rebellion and recognition of cloth-trade unemployment shifted Parliament from pure punishment toward national parish work relief." },
-                  { "label": "Q3/Q4 Verdict (16m)", "text": "Evaluate how far attitudes toward the poor softened between 1558 and 1588 versus continuing harsh repression of sturdy vagrants." }
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "Contrast whipping and ear-boring under the 1572 Vagabonds Act with parish raw wool stocks and Bridewells under the 1576 Poor Relief Act."
+                  },
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain how fear of rebellion and recognition of cloth-trade unemployment shifted Parliament from pure punishment toward national parish work relief."
+                  },
+                  {
+                    "label": "Q3/Q4 Verdict (16m)",
+                    "text": "Evaluate how far attitudes toward the poor softened between 1558 and 1588 versus continuing harsh repression of sturdy vagrants."
+                  }
                 ]
               },
               "questionSearchTerm": "vagabonds"
@@ -715,7 +961,9 @@
           "title": "Exploration and Voyages of Discovery (1558–88)",
           "dateFence": "1558–1588",
           "outsideFenceTrap": "Outside 1558–88: East India Company Charter (1600) & Permanent Jamestown Colony (1607)",
-          "linkedLessonIndices": [10],
+          "linkedLessonIndices": [
+            10
+          ],
           "anchors": [
             {
               "id": "kt3_3_a1",
@@ -731,9 +979,18 @@
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
-                  { "label": "Q1 Two Features (4m)", "text": "Name Mercator's 1569 compass-grid map projection alongside brass astrolabes and quadrants used to measure latitude at sea." },
-                  { "label": "Q2 Explain Why (12m)", "text": "Show how Antwerp trade disruption and rivalry with Spain motivated investors while race-built galleons and Mercator charts made ocean voyages viable." },
-                  { "label": "Q3/Q4 Verdict (16m)", "text": "Weigh commercial profit and anti-Spanish privateering against navigational and shipbuilding technology in driving Elizabethan exploration." }
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "Name Mercator's 1569 compass-grid map projection alongside brass astrolabes and quadrants used to measure latitude at sea."
+                  },
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Show how Antwerp trade disruption and rivalry with Spain motivated investors while race-built galleons and Mercator charts made ocean voyages viable."
+                  },
+                  {
+                    "label": "Q3/Q4 Verdict (16m)",
+                    "text": "Weigh commercial profit and anti-Spanish privateering against navigational and shipbuilding technology in driving Elizabethan exploration."
+                  }
                 ]
               },
               "questionSearchTerm": "mercator"
@@ -752,9 +1009,18 @@
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
-                  { "label": "Q1 Two Features (4m)", "text": "Highlight Drake's June 1579 claim to Nova Albion and his £400,000 treasure haul yielding a 4,700 percent profit for investors including the Queen." },
-                  { "label": "Q2 Explain Why (12m)", "text": "Explain why Drake's voyage boosted English naval confidence, funded the Crown, opened Pacific spice contacts, and shattered Spain's imperial monopoly." },
-                  { "label": "Q3/Q4 Verdict (16m)", "text": "Assess whether the main significance of Drake's 1577–80 circumnavigation was financial enrichment, imperial ambition, or worsening relations with Spain." }
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "Highlight Drake's June 1579 claim to Nova Albion and his £400,000 treasure haul yielding a 4,700 percent profit for investors including the Queen."
+                  },
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why Drake's voyage boosted English naval confidence, funded the Crown, opened Pacific spice contacts, and shattered Spain's imperial monopoly."
+                  },
+                  {
+                    "label": "Q3/Q4 Verdict (16m)",
+                    "text": "Assess whether the main significance of Drake's 1577–80 circumnavigation was financial enrichment, imperial ambition, or worsening relations with Spain."
+                  }
                 ]
               },
               "questionSearchTerm": "circumnavigation"
@@ -767,7 +1033,9 @@
           "title": "Attempted Colonisation of Virginia (1584–88)",
           "dateFence": "1584–1588",
           "outsideFenceTrap": "Outside 1558–88: Jamestown (1607) — White's 1590 Return to 'CROATOAN' Sits Just Beyond 1588",
-          "linkedLessonIndices": [11],
+          "linkedLessonIndices": [
+            11
+          ],
           "anchors": [
             {
               "id": "kt3_4_a1",
@@ -783,9 +1051,18 @@
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
-                  { "label": "Q1 Two Features (4m)", "text": "Cite Amadas and Barlowe's 1584 reconnaissance bringing back Manteo and Wanchese, and Richard Hakluyt's arguments for a base to raid Spanish shipping." },
-                  { "label": "Q2 Explain Why (12m)", "text": "Explain how anti-Spanish strategy, desire for raw materials independent of Europe, and commercial investment combined behind Raleigh's Virginia venture." },
-                  { "label": "Q3/Q4 Verdict (16m)", "text": "Evaluate how well planned Raleigh's 1584–85 preparations were compared with the flawed mix of gentlemen and soldiers actually recruited." }
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "Cite Amadas and Barlowe's 1584 reconnaissance bringing back Manteo and Wanchese, and Richard Hakluyt's arguments for a base to raid Spanish shipping."
+                  },
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain how anti-Spanish strategy, desire for raw materials independent of Europe, and commercial investment combined behind Raleigh's Virginia venture."
+                  },
+                  {
+                    "label": "Q3/Q4 Verdict (16m)",
+                    "text": "Evaluate how well planned Raleigh's 1584–85 preparations were compared with the flawed mix of gentlemen and soldiers actually recruited."
+                  }
                 ]
               },
               "questionSearchTerm": "raleigh"
@@ -804,9 +1081,18 @@
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
-                  { "label": "Q1 Two Features (4m)", "text": "Describe the wrecking of seed corn aboard the Tiger at Ocracoke Inlet and violent conflict with Secotan leader Chief Wingina (Pemisapan)." },
-                  { "label": "Q2 Explain Why (12m)", "text": "Link late departure, seawater-ruined food aboard the Tiger, lack of skilled farmers, breakdown of Algonquian relations, and the 1588 Armada blockade." },
-                  { "label": "Q3/Q4 Verdict (16m)", "text": "Assess whether poor planning and colonist recruitment or hostility with Native Algonquians and supply misfortune caused Roanoke's failure." }
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "Describe the wrecking of seed corn aboard the Tiger at Ocracoke Inlet and violent conflict with Secotan leader Chief Wingina (Pemisapan)."
+                  },
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Link late departure, seawater-ruined food aboard the Tiger, lack of skilled farmers, breakdown of Algonquian relations, and the 1588 Armada blockade."
+                  },
+                  {
+                    "label": "Q3/Q4 Verdict (16m)",
+                    "text": "Assess whether poor planning and colonist recruitment or hostility with Native Algonquians and supply misfortune caused Roanoke's failure."
+                  }
                 ]
               },
               "questionSearchTerm": "roanoke"

@@ -272,7 +272,7 @@ export const competitionsData = [
       },
       {
         label: 'Strict Word Limit Constraint',
-        rule: 'Essays must be between 2,000 and 4,000 words in length. This word count includes text and footnotes, but excludes the bibliography. Essays outside this limit are penalized or disqualified.',
+        rule: 'Essays must be between 2,000 and 4,000 words in length. This word count includes text and footnotes, but excludes the bibliography. Essays outside this limit are penalised or disqualified.',
       },
       {
         label: 'Single Candidate Authorship',

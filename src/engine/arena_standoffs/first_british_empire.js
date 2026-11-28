@@ -1,6 +1,6 @@
 /**
- * ARENA STANDOFFS: The First British Empire c1600–1783 (first_british_empire)
- * Complete 5-lesson KS3 specification alignment.
+ * ARENA STANDOFFS: The First British Empire c1600–1838 (first_british_empire)
+ * Complete 7-lesson KS3 specification alignment.
  */
 export const FIRST_BRITISH_EMPIRE_STANDOFFS = {
   lesson_1: {
@@ -22,21 +22,21 @@ export const FIRST_BRITISH_EMPIRE_STANDOFFS = {
     }
   },
   lesson_2: {
-    title: "Olaudah Equiano & William Wilberforce vs. Liverpool Slave Merchants",
-    subtitle: "The Transatlantic Slave Trade & The Middle Passage (1780s–1807)",
+    title: "Olaudah Equiano & Granville Sharp vs. The Gregson Slave-Ship Owners",
+    subtitle: "The Middle Passage & The 1783 Zong Marine Insurance Trial",
     roleA: {
-      name: "Olaudah Equiano & The Sons of Africa",
-      title: "Humanitarian Witness: The Evils of the Middle Passage",
-      objective: "Argue from firsthand experience that chattel slavery and the Middle Passage are crimes against humanity, exposing the horrific suffocation, irons, and murder of enslaved Africans on slave ships.",
-      starter: "&ldquo;I survived the horrors of the Middle Passage where innocent human beings were chained in suffocating filth and darkness; no civilized nation can defend this monstrous trade because...&rdquo;",
-      keyTerms: ["The Interesting Narrative (1789)", "Middle Passage Horrors", "Sons of Africa", "Zong Massacre (1781)"]
+      name: "Olaudah Equiano & Granville Sharp",
+      title: "Prosecuting Mass Murder Aboard the Slave Ship Zong",
+      objective: "Condemn the Gregson slave-ship owners and Captain Collingwood for throwing 133 chained Africans overboard to claim £30 per person in marine insurance, demanding murder charges rather than treating people as cargo.",
+      starter: "&ldquo;One hundred and thirty-three chained human beings were deliberately drowned in the sea while rain fell on the deck; calling mass murder an insurance claim exposes the monstrous evil of this trade because...&rdquo;",
+      keyTerms: ["Zong Massacre (1781)", "133 Captives Drowned", "Equiano & Granville Sharp", "Human Lives vs Cargo"]
     },
     roleB: {
-      name: "Liverpool & Bristol Slave Merchants",
-      title: "Defending the Triangular Trade & British Imperial Wealth",
-      objective: "Argue that the slave trade generates the maritime commerce, customs duties, and cheap sugar that power the entire British economy and Royal Navy, warning abolition will bankrupt the empire.",
-      starter: "&ldquo;The triangular trade is the lifeblood of British shipping and manufacturing; abolishing it will destroy our ports, bankrupt the West Indies, and surrender the trade to France because...&rdquo;",
-      keyTerms: ["Triangular Trade", "Liverpool Merchant Profits", "Sugar Plantation Dependency", "Economic Ruin Argument"]
+      name: "Gregson Shipowners' Lawyers & Solicitor-General John Lee",
+      title: "English Maritime Property & Marine Insurance Law (1783)",
+      objective: "Represent the chill legal argument used in King's Bench in 1783: under British commercial law, enslaved captives are insured chattel cargo, so jettisoning cargo at sea is an insurer's liability, not a murder trial.",
+      starter: "&ldquo;Under the strict letter of English maritime insurance law, this courtroom is hearing a property contract dispute over insured cargo at £30 a head, just as if horses had been thrown overboard because...&rdquo;",
+      keyTerms: ["King's Bench Trial (1783)", "£30 Insurance Claim", "Chattel Property Law", "Liverpool Shipowners"]
     }
   },
   lesson_3: {
@@ -45,7 +45,7 @@ export const FIRST_BRITISH_EMPIRE_STANDOFFS = {
     roleA: {
       name: "Queen Nanny & The Windward Maroons",
       title: "Guerrilla Freedom: Defending Independence in the Blue Mountains",
-      objective: "Defend Maroon liberation, using knowledge of the rugged Blue Mountains and ambush tactics to defeat British redcoats and force King George II to sign the 1739 Peace Treaty recognizing Maroon freedom.",
+      objective: "Defend Maroon liberation, using knowledge of the rugged Blue Mountains and ambush tactics to defeat British redcoats and force King George II to sign the 1739 Peace Treaty recognising Maroon freedom.",
       starter: "&ldquo;We fled your whips and brutal chains to live as free human beings in the mountains; your redcoats cannot conquer our mountain ambushes and spirit because...&rdquo;",
       keyTerms: ["Queen Nanny (National Hero)", "Blue Mountains Stronghold", "Guerrilla Ambush Tactics", "1739 Maroon Peace Treaty"]
     },
@@ -70,7 +70,7 @@ export const FIRST_BRITISH_EMPIRE_STANDOFFS = {
     roleB: {
       name: "King George III & Prime Minister Lord North",
       title: "Imperial Sovereignty & The Declaratory Act",
-      objective: "Argue that Britain spent millions of pounds and British blood protecting the American colonies from France in the Seven Years' War; colonists must pay their fair share of imperial defense.",
+      objective: "Argue that Britain spent millions of pounds and British blood protecting the American colonies from France in the Seven Years' War; colonists must pay their fair share of imperial defence.",
       starter: "&ldquo;Great Britain incurred massive national debt defending the American colonies from the French; our parliament has absolute sovereignty to levy taxes across the empire because...&rdquo;",
       keyTerms: ["Seven Years' War Debt", "Parliamentary Sovereignty", "The Coercive / Intolerable Acts", "Treasonous Rebellion"]
     }
@@ -92,6 +92,41 @@ export const FIRST_BRITISH_EMPIRE_STANDOFFS = {
       starter: "&ldquo;How is it that we hear the loudest yelps for liberty from the drivers of enslaved negroes? The British Crown offers genuine freedom to any enslaved man who flees rebel masters because...&rdquo;",
       keyTerms: ["Lord Dunmore's Proclamation (1775)", "Ethiopian Regiment", "Black Loyalists to Nova Scotia", "Rebel Hypocrisy"]
     }
+  },
+  lesson_6: {
+    title: "General Toussaint Louverture & Olaudah Equiano vs. The West India Planter Lobby",
+    subtitle: "Saint-Domingue, Grassroots Boycotts & The 1807 Slave Trade Debate",
+    roleA: {
+      name: "Toussaint Louverture & Sons of Africa Abolitionists",
+      title: "Universal Human Liberty & Unstoppable Resistance",
+      objective: "Prove that enslaved Africans possess full human equality, citing Equiano's testimony, Clarkson's Brookes evidence, and Haiti's defeat of 40,000 British troops.",
+      starter: "&ldquo;Look at the Brookes ship diagram and look at free Haiti: neither parliamentary excuses nor redcoat regiments can hold half a million human beings in chains because...&rdquo;",
+      keyTerms: ["Brookes Diagram (1788)", "Sons of Africa", "Saint-Domingue / Haiti (1804)", "300,000 Sugar Boycott"]
+    },
+    roleB: {
+      name: "West India Lobby MPs & Liverpool Shipowners",
+      title: "Mercantile Profit, Naval Sailors & Colonial Property",
+      objective: "Defend the commercial arguments used eleven times in Westminster to block Wilberforce—claiming sugar revenues fund the Royal Navy and abolition will hand trade to foreign rivals.",
+      starter: "&ldquo;West Indian sugar estates pay millions in customs duties and train thousands of British seamen; if Westminster bans British ships unilaterally...&rdquo;",
+      keyTerms: ["West India Lobby", "Customs Revenue", "Foreign Rival Argument", "1807 Abolition Act"]
+    }
+  },
+  lesson_7: {
+    title: "Deacon Samuel Sharpe & James Williams vs. Absentee Jamaican Planters (1831–1838)",
+    subtitle: "The Baptist War, The £20 Million Payout & Unpaid Apprenticeship",
+    roleA: {
+      name: "Deacon Samuel Sharpe, Elizabeth Heyrick & James Williams",
+      title: "Immediate Unconditional Freedom Without Unpaid Apprenticeship",
+      objective: "Demand immediate emancipation without unpaid Apprenticeship or penal treadmills, challenging why £20 million went to slaveholders while freed families received nothing.",
+      starter: "&ldquo;Sixty thousand Jamaicans refused to cut cane without wages, yet Parliament paid twenty million pounds to our masters and strapped us to treadmills because...&rdquo;",
+      keyTerms: ["Baptist War (1831–32)", "Immediate Abolition", "Penal Treadmill (1837)", "1 August 1838"]
+    },
+    roleB: {
+      name: "Westminster Whig Ministers & Compensation Commissioners (1833)",
+      title: "Property Law Compromise & Buying Passage Through the Lords",
+      objective: "Explain why ministers argued a £20 million compensation fund and transitional Apprenticeship were the only constitutional way to get the 1833 Bill past the House of Lords without colonial collapse.",
+      starter: "&ldquo;Without compensating 46,000 legal property-holders and staging a transitional Apprenticeship, the House of Lords and colonial assemblies would have blocked the 1833 Bill entirely because...&rdquo;",
+      keyTerms: ["1832 Great Reform Act", "£20 Million Compensation", "Apprenticeship (1834–38)", "House of Lords Compromise"]
+    }
   }
 };
-

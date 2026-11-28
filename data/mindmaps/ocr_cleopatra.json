@@ -3,77 +3,167 @@
   "schemaVersion": "v9-5ring-twigs",
   "optionCode": "J198/02 Sec C",
   "paperType": "OCR J198/02C",
-  "paperLabel": "OCR Paper 2 · Section C (Roman Depth Study · Set Sources)",
+  "paperLabel": "OCR Paper 2 · Section C (Roman Depth Study)",
   "courseTitle": "Cleopatra: Rome and Egypt, 69–30 BC",
   "examDateBoundary": "69–30 BC",
-  "disclaimer": "Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). Independent educational resource by The History Revision Hub — not endorsed by OCR.",
+  "disclaimer": "Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). Independent educational resource by The History Revision Hub — not endorsed by Cambridge OCR.",
   "root": {
     "id": "root",
     "tier": 0,
-    "label": "Cleopatra",
+    "label": "Cleopatra: Rome and Egypt, 69–30 BC",
     "subLabel": "OCR J198/02 Sec C",
     "dateChip": "69–30 BC",
-    "gloss": "Cleopatra: Rome and Egypt, 69–30 BC (OCR Paper 2 · Section C (Roman Depth Study · Set Sources)).",
+    "gloss": "Cleopatra: Rome and Egypt, 69–30 BC (OCR Paper 2 · Section C Roman Depth Study).",
     "children": [
       {
         "id": "kt1",
         "keyTopicNumber": 1,
         "tier": 1,
         "side": "left",
-        "color": "#d97706",
-        "label": "KT1: Ptolemaic Egypt, Upbringing & Julius Ca",
+        "color": "#b45309",
+        "label": "KT1: Ptolemaic Egypt & Caesar (69–47 BC)",
         "dateChip": "KT 1",
         "lessonIndex": 0,
         "stageIndex": 0,
-        "gloss": "Key Topic 1: Ptolemaic Egypt, Upbringing & Julius Caesar (69–47 BC)",
+        "gloss": "Key Topic 1: Ptolemaic Egypt, upbringing, character, Roman clientage in the 60s and 50s BC, civil war with Ptolemy XIII, and relationship with Julius Caesar and Caesarion.",
         "children": [
           {
             "id": "kt1_1",
             "code": "1.1",
             "tier": 2,
-            "label": "1.1 Family, Education, Character and Roman Clientage",
+            "label": "1.1 Family, Character & Roman Clientage",
             "dateChip": "1.1",
             "lessonIndex": 0,
             "stageIndex": 0,
-            "gloss": "Cleopatra's family and Macedonian heritage; her likely education and upbringing; her character as depicted in the sources, including her charm, her humour, and her courage • Rome's relationship with client states and attitude to foreigners; the importance of Egypt for Rome economically and politically; overview of Rome's involvement with Egypt in the 60s and 50s BC",
+            "gloss": "Cleopatra's family and Macedonian heritage; her likely education and upbringing; her character as depicted in the sources, including her charm, her humour, and her courage; Rome's relationship with client states and attitude to foreigners; the importance of Egypt for Rome economically and politically; overview of Rome's involvement with Egypt in the 60s and 50s BC",
             "children": [
               {
                 "id": "kt1_1_s1",
                 "tier": 3,
-                "label": "Cleopatra's family and Macedonian heritage; her l…",
-                "dateChip": "Spec",
+                "label": "Macedonian Family, Upbringing & Character",
+                "dateChip": "69–51 BC",
                 "lessonIndex": 0,
-                "stageIndex": 0,
+                "stageIndex": 1,
                 "gloss": "Cleopatra's family and Macedonian heritage; her likely education and upbringing; her character as depicted in the sources, including her charm, her humour, and her courage",
                 "children": [
                   {
                     "id": "kt1_1_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Cleopatra's family and Macedonian heritage; her likely education and upbringing; her character as depicted in the sources, including her charm, her humour, and her courage",
+                    "tag": "Origin",
+                    "label": "Macedonian heritage & Mouseion education",
                     "lessonIndex": 0,
                     "stageIndex": 0,
-                    "gloss": "Cleopatra's family and Macedonian heritage; her likely education and upbringing; her character as depicted in the sources, including her charm, her humour, and her courage"
+                    "gloss": "Ptolemaic family from Ptolemy I (305 BC), diadem coin of Auletes, likely Alexandria education & 9 languages",
+                    "children": [
+                      {
+                        "id": "kt1_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Ptolemy I Macedonian line & diadem",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "gloss": "Ptolemy I Macedonian line & diadem"
+                      },
+                      {
+                        "id": "kt1_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "9 languages incl. native Egyptian (Ant. 27)",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "gloss": "9 languages incl. native Egyptian (Ant. 27)"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Sources",
+                    "label": "Charm, humour & courage in sources",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "gloss": "Character depicted in sources: conversational charm, salted-fish humour (Ant. 29) & fearless courage",
+                    "children": [
+                      {
+                        "id": "kt1_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Wit & voice over looks + BM young head",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "gloss": "Wit & voice over looks + BM young head"
+                      },
+                      {
+                        "id": "kt1_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Salted-fish humour & royal courage",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "gloss": "Salted-fish humour & royal courage"
+                      }
+                    ]
                   }
                 ]
               },
               {
                 "id": "kt1_1_s2",
                 "tier": 3,
-                "label": "Rome's relationship with client states and attitu…",
-                "dateChip": "Spec",
+                "label": "Client States & Rome in 60s–50s BC",
+                "dateChip": "65–51 BC",
                 "lessonIndex": 0,
-                "stageIndex": 1,
+                "stageIndex": 3,
                 "gloss": "Rome's relationship with client states and attitude to foreigners; the importance of Egypt for Rome economically and politically; overview of Rome's involvement with Egypt in the 60s and 50s BC",
                 "children": [
                   {
                     "id": "kt1_1_s2_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Rome's relationship with client states and attitude to foreigners; the importance of Egypt for Rome economically and politically; overview of Rome's involvement with Egypt in the 60s and 50s BC",
+                    "tag": "Context",
+                    "label": "Roman scorn vs Egypt’s grain & wealth",
                     "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "Rome's relationship with client states and attitude to foreigners; the importance of Egypt for Rome economically and politically; overview of Rome's involvement with Egypt in the 60s and 50s BC"
+                    "stageIndex": 3,
+                    "gloss": "Rome's attitude to foreigners & client states vs importance of Egypt economically and politically",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Nile wheat & Red Sea trade wealth",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "gloss": "Nile wheat & Red Sea trade wealth"
+                      },
+                      {
+                        "id": "kt1_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Senators feared rival annexing Egypt",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "gloss": "Senators feared rival annexing Egypt"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Domino",
+                    "label": "Auletes’ bribes → Gabinians in Alexandria",
+                    "lessonIndex": 0,
+                    "stageIndex": 4,
+                    "gloss": "Overview of 60s and 50s BC: 6,000t bribe (59 BC), Cyprus/Berenice IV (58 BC), Gabinius 10,000t (55 BC)",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "59 BC: 6,000 talents paid to Caesar",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "gloss": "59 BC: 6,000 talents paid to Caesar"
+                      },
+                      {
+                        "id": "kt1_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "55 BC: Gabinius restores Auletes (10,000t)",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "gloss": "55 BC: Gabinius restores Auletes (10,000t)"
+                      }
+                    ]
                   }
                 ]
               }
@@ -83,29 +173,112 @@
             "id": "kt1_2",
             "code": "1.2",
             "tier": 2,
-            "label": "1.2 Accession, Civil War with Ptolemy XIII and Sibling Rivalry",
+            "label": "1.2 Accession, Civil War & Siblings",
             "dateChip": "1.2",
-            "lessonIndex": 0,
-            "stageIndex": 1,
+            "lessonIndex": 1,
+            "stageIndex": 0,
             "gloss": "The death of Ptolemy XII and Cleopatra's first years as queen; civil war between Cleopatra and Ptolemy XIII; Cleopatra's relationship with her brothers and Arsinoe",
             "children": [
               {
                 "id": "kt1_2_s1",
                 "tier": 3,
-                "label": "The death of Ptolemy XII and Cleopatra's first ye…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
+                "label": "Death of Ptolemy XII & Civil War",
+                "dateChip": "51–48 BC",
+                "lessonIndex": 1,
                 "stageIndex": 0,
-                "gloss": "The death of Ptolemy XII and Cleopatra's first years as queen; civil war between Cleopatra and Ptolemy XIII; Cleopatra's relationship with her brothers and Arsinoe",
+                "gloss": "The death of Ptolemy XII and Cleopatra's first years as queen; civil war between Cleopatra and Ptolemy XIII",
                 "children": [
                   {
                     "id": "kt1_2_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The death of Ptolemy XII and Cleopatra's first years as queen; civil war between Cleopatra and Ptolemy XIII; Cleopatra's relationship with her brothers and Arsinoe",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The death of Ptolemy XII and Cleopatra's first years as queen; civil war between Cleopatra and Ptolemy XIII; Cleopatra's relationship with her brothers and Arsinoe"
+                    "tag": "Crisis",
+                    "label": "51 BC solo rule & 50 BC Bibulus mutiny",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "gloss": "Cleopatra's first years as queen: Thea Philopator, Buchis bull, Bibulus' murdered sons & 50 BC famine",
+                    "children": [
+                      {
+                        "id": "kt1_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Dropped boy Ptolemy XIII; Buchis bull",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "gloss": "Dropped boy Ptolemy XIII; Buchis bull"
+                      },
+                      {
+                        "id": "kt1_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Arrested Gabinian killers; Nile famine",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "gloss": "Arrested Gabinian killers; Nile famine"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Domino",
+                    "label": "Pothinus’ coup → Pompey slain at Pelusium",
+                    "lessonIndex": 1,
+                    "stageIndex": 3,
+                    "gloss": "Regents Pothinus, Achillas & Theodotus expel Cleopatra, then murder Pompey shocking Caesar (Caes. 48)",
+                    "children": [
+                      {
+                        "id": "kt1_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Exiled queen raised army near Ascalon",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "gloss": "Exiled queen raised army near Ascalon"
+                      },
+                      {
+                        "id": "kt1_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Pompey slain; 17.5m-drachma debt clash",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "gloss": "Pompey slain; 17.5m-drachma debt clash"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_2_s2",
+                "tier": 3,
+                "label": "Brothers & Rival Sister Arsinoe IV",
+                "dateChip": "51–41 BC",
+                "lessonIndex": 1,
+                "stageIndex": 4,
+                "gloss": "Cleopatra's relationship with her brothers and Arsinoe",
+                "children": [
+                  {
+                    "id": "kt1_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Rivals",
+                    "label": "Ptolemy XIII, Arsinoe IV & Ptolemy XIV",
+                    "lessonIndex": 1,
+                    "stageIndex": 4,
+                    "gloss": "Co-rule custom let courtiers weaponise Ptolemy XIII (d. 47), Arsinoe IV (ex. 41) & Ptolemy XIV (d. 44)",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Ptolemy XIII drowned; Arsinoe slain 41 BC",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "gloss": "Ptolemy XIII drowned; Arsinoe slain 41 BC"
+                      },
+                      {
+                        "id": "kt1_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Boy Ptolemy XIV nominal co-ruler to 44 BC",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "gloss": "Boy Ptolemy XIV nominal co-ruler to 44 BC"
+                      }
+                    ]
                   }
                 ]
               }
@@ -115,29 +288,85 @@
             "id": "kt1_3",
             "code": "1.3",
             "tier": 2,
-            "label": "1.3 Meeting Caesar, Alexandrian War and Birth of Caesarion",
+            "label": "1.3 Julius Caesar & Birth of Caesarion",
             "dateChip": "1.3",
-            "lessonIndex": 0,
-            "stageIndex": 2,
+            "lessonIndex": 2,
+            "stageIndex": 0,
             "gloss": "Cleopatra's initial meeting with Caesar and his decision to support her; Cleopatra's personal and political relationship with Caesar and its impact on both Rome and Egypt; the birth of Caesarion",
             "children": [
               {
                 "id": "kt1_3_s1",
                 "tier": 3,
-                "label": "Cleopatra's initial meeting with Caesar and his d…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
+                "label": "Bed-Sack Meeting & Alexandrian War",
+                "dateChip": "48–47 BC",
+                "lessonIndex": 2,
                 "stageIndex": 0,
-                "gloss": "Cleopatra's initial meeting with Caesar and his decision to support her; Cleopatra's personal and political relationship with Caesar and its impact on both Rome and Egypt; the birth of Caesarion",
+                "gloss": "Cleopatra's initial meeting with Caesar and his decision to support her",
                 "children": [
                   {
                     "id": "kt1_3_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Cleopatra's initial meeting with Caesar and his decision to support her; Cleopatra's personal and political relationship with Caesar and its impact on both Rome and Egypt; the birth of Caesarion",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "Cleopatra's initial meeting with Caesar and his decision to support her; Cleopatra's personal and political relationship with Caesar and its impact on both Rome and Egypt; the birth of Caesarion"
+                    "tag": "Domino",
+                    "label": "Apollodorus’ bed-sack → Battle of the Nile",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "gloss": "Initial meeting with Caesar (Plutarch Caesar 49), harbour fire, Pharos swim & Nile victory (47 BC)",
+                    "children": [
+                      {
+                        "id": "kt1_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Smuggled in linen bed-sack; Cyprus gift",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "gloss": "Smuggled in linen bed-sack; Cyprus gift"
+                      },
+                      {
+                        "id": "kt1_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Pothinus slain; Mithridates helps win Nile",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "gloss": "Pothinus slain; Mithridates helps win Nile"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_3_s2",
+                "tier": 3,
+                "label": "Impact on Both States & Caesarion",
+                "dateChip": "47 BC",
+                "lessonIndex": 2,
+                "stageIndex": 3,
+                "gloss": "Cleopatra's personal and political relationship with Caesar and its impact on both Rome and Egypt; the birth of Caesarion",
+                "children": [
+                  {
+                    "id": "kt1_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "3 legions, Nile barge & Caesarion born",
+                    "lessonIndex": 2,
+                    "stageIndex": 4,
+                    "gloss": "Personal and political relationship impacted both Rome and Egypt (Dio 42.44; Suetonius 52)",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "3 legions & state barge up the Nile",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "gloss": "3 legions & state barge up the Nile"
+                      },
+                      {
+                        "id": "kt1_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Caesarion born: Antony vs Oppius book",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "gloss": "Caesarion born: Antony vs Oppius book"
+                      }
+                    ]
                   }
                 ]
               }
@@ -151,39 +380,95 @@
         "tier": 1,
         "side": "right",
         "color": "#dc2626",
-        "label": "KT2: Queen of Egypt, Isis Persona & Receptio",
+        "label": "KT2: Isis Persona & Rome Visit (47–44 BC)",
         "dateChip": "KT 2",
-        "lessonIndex": 0,
+        "lessonIndex": 3,
         "stageIndex": 0,
-        "gloss": "Key Topic 2: Queen of Egypt, Isis Persona & Reception in Rome (47–44 BC)",
+        "gloss": "Key Topic 2: Graeco-Egyptian public persona, archaeological sources, promotion of Isis, domestic subjects, territorial expansion, and visit to Rome.",
         "children": [
           {
             "id": "kt2_1",
             "code": "2.1",
             "tier": 2,
-            "label": "2.1 Graeco-Egyptian Persona, Isis Promotion and Archaeology",
+            "label": "2.1 Graeco-Egyptian Persona & Isis",
             "dateChip": "2.1",
-            "lessonIndex": 0,
+            "lessonIndex": 3,
             "stageIndex": 0,
             "gloss": "Her Graeco-Egyptian public persona and representation in the archaeological sources; the promotion of Isis as her patron goddess and the rationale for this",
             "children": [
               {
                 "id": "kt2_1_s1",
                 "tier": 3,
-                "label": "Her Graeco-Egyptian public persona and representa…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
+                "label": "Archaeological Sources & Dual Persona",
+                "dateChip": "50–30 BC",
+                "lessonIndex": 3,
                 "stageIndex": 0,
-                "gloss": "Her Graeco-Egyptian public persona and representation in the archaeological sources; the promotion of Isis as her patron goddess and the rationale for this",
+                "gloss": "Her Graeco-Egyptian public persona and representation in the archaeological sources",
                 "children": [
                   {
                     "id": "kt2_1_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Her Graeco-Egyptian public persona and representation in the archaeological sources; the promotion of Isis as her patron goddess and the rationale for this",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "Her Graeco-Egyptian public persona and representation in the archaeological sources; the promotion of Isis as her patron goddess and the rationale for this"
+                    "tag": "Coins",
+                    "label": "Ascalon hooked nose vs Cyprus nursing coin",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "gloss": "Greek diademed realism on Ascalon silver coin vs Cyprus Isis-Aphrodite & double cornucopia coin",
+                    "children": [
+                      {
+                        "id": "kt2_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Ascalon: diadem, melon bun & hooked nose",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "gloss": "Ascalon: diadem, melon bun & hooked nose"
+                      },
+                      {
+                        "id": "kt2_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Cyprus coin: nursing Caesarion + 2 horns",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "gloss": "Cyprus coin: nursing Caesarion + 2 horns"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_1_s2",
+                "tier": 3,
+                "label": "Promotion of Isis & Dendera Relief",
+                "dateChip": "47–30 BC",
+                "lessonIndex": 3,
+                "stageIndex": 2,
+                "gloss": "The promotion of Isis as her patron goddess and the rationale for this",
+                "children": [
+                  {
+                    "id": "kt2_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Rationale",
+                    "label": "New Isis myth → Dendera pharaonic wall",
+                    "lessonIndex": 3,
+                    "stageIndex": 4,
+                    "gloss": "Rationale: Isis guarding infant Horus after Osiris' murder mirrored Cleopatra & Pharaoh Caesarion",
+                    "children": [
+                      {
+                        "id": "kt2_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Nea Isis bridged Greeks and Egyptians",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "gloss": "Nea Isis bridged Greeks and Egyptians"
+                      },
+                      {
+                        "id": "kt2_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Dendera: Double-Crowned Caesarion & sistrum",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "gloss": "Dendera: Double-Crowned Caesarion & sistrum"
+                      }
+                    ]
                   }
                 ]
               }
@@ -193,29 +478,85 @@
             "id": "kt2_2",
             "code": "2.2",
             "tier": 2,
-            "label": "2.2 Domestic Rule, Egyptian Subjects and Territorial Ambition",
+            "label": "2.2 Subjects & Territorial Expansion",
             "dateChip": "2.2",
-            "lessonIndex": 0,
-            "stageIndex": 1,
+            "lessonIndex": 4,
+            "stageIndex": 0,
             "gloss": "Cleopatra's relationship with her subjects; the expansion of Egyptian territory under Cleopatra",
             "children": [
               {
                 "id": "kt2_2_s1",
                 "tier": 3,
-                "label": "Cleopatra's relationship with her subjects; the e…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
+                "label": "Relationship With Egyptian Subjects",
+                "dateChip": "51–30 BC",
+                "lessonIndex": 4,
                 "stageIndex": 0,
-                "gloss": "Cleopatra's relationship with her subjects; the expansion of Egyptian territory under Cleopatra",
+                "gloss": "Cleopatra's relationship with her subjects",
                 "children": [
                   {
                     "id": "kt2_2_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Cleopatra's relationship with her subjects; the expansion of Egyptian territory under Cleopatra",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "Cleopatra's relationship with her subjects; the expansion of Egyptian territory under Cleopatra"
+                    "tag": "Rule",
+                    "label": "Egyptian tongue & 43–41 BC granary relief",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "gloss": "Zero Upper Egyptian revolts, royal granaries opened in 43–41 BC famine & Caesarion co-ruler (44 BC)",
+                    "children": [
+                      {
+                        "id": "kt2_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Spoke Egyptian; zero chora rebellions",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "gloss": "Spoke Egyptian; zero chora rebellions"
+                      },
+                      {
+                        "id": "kt2_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Opened granaries; crowned Caesarion 44 BC",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "gloss": "Opened granaries; crowned Caesarion 44 BC"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_2_s2",
+                "tier": 3,
+                "label": "Expansion of Egyptian Territory",
+                "dateChip": "47–34 BC",
+                "lessonIndex": 4,
+                "stageIndex": 3,
+                "gloss": "The expansion of Egyptian territory under Cleopatra",
+                "children": [
+                  {
+                    "id": "kt2_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Domino",
+                    "label": "Cyprus & Levant grants → timber & balsam",
+                    "lessonIndex": 4,
+                    "stageIndex": 4,
+                    "gloss": "Caesar restored Cyprus (47 BC); Antony added Phoenicia, Coele-Syria, Cilician timber & Jericho (37 BC)",
+                    "children": [
+                      {
+                        "id": "kt2_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Cyprus (47 BC) + Levant & Cilicia (37 BC)",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "gloss": "Cyprus (47 BC) + Levant & Cilicia (37 BC)"
+                      },
+                      {
+                        "id": "kt2_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Ship-timber for 200 ships + 200t balsam",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "gloss": "Ship-timber for 200 ships + 200t balsam"
+                      }
+                    ]
                   }
                 ]
               }
@@ -225,29 +566,74 @@
             "id": "kt2_3",
             "code": "2.3",
             "tier": 2,
-            "label": "2.3 Cleopatra's Visit to Rome and Caesar's Assassination",
+            "label": "2.3 Visit to Rome & Reception",
             "dateChip": "2.3",
-            "lessonIndex": 0,
-            "stageIndex": 2,
+            "lessonIndex": 5,
+            "stageIndex": 0,
             "gloss": "Cleopatra's visit to Rome and her reception",
             "children": [
               {
                 "id": "kt2_3_s1",
                 "tier": 3,
-                "label": "Cleopatra's visit to Rome and her reception",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 0,
+                "label": "Senate Treaty, Venus Statue & Cicero",
+                "dateChip": "46–44 BC",
+                "lessonIndex": 5,
+                "stageIndex": 1,
                 "gloss": "Cleopatra's visit to Rome and her reception",
                 "children": [
                   {
                     "id": "kt2_3_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Cleopatra's visit to Rome and her reception",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "Cleopatra's visit to Rome and her reception"
+                    "tag": "Scandal",
+                    "label": "Horti Caesaris, Venus statue & Senate ally",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "gloss": "Enrolled as friend and ally (Dio 43.27), Arsinoe in triumph & gilded statue in Venus Genetrix temple",
+                    "children": [
+                      {
+                        "id": "kt2_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Formal Senate ally treaty + gifts (Suet. 52)",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "gloss": "Formal Senate ally treaty + gifts (Suet. 52)"
+                      },
+                      {
+                        "id": "kt2_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Trans-Tiber villa & Venus Genetrix statue",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "gloss": "Trans-Tiber villa & Venus Genetrix statue"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Domino",
+                    "label": "Cicero’s hatred & Ides of March → flight",
+                    "lessonIndex": 5,
+                    "stageIndex": 3,
+                    "gloss": "Cicero Ad Atticum 15.15 ('I detest the Queen') & Caesar's murder (15 March 44 BC) force April return",
+                    "children": [
+                      {
+                        "id": "kt2_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Cicero 15.15: Ammonius & 'arrogance'",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "gloss": "Cicero 15.15: Ammonius & 'arrogance'"
+                      },
+                      {
+                        "id": "kt2_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Ides of March; Octavian adopted in will",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "gloss": "Ides of March; Octavian adopted in will"
+                      }
+                    ]
                   }
                 ]
               }
@@ -261,39 +647,95 @@
         "tier": 1,
         "side": "left",
         "color": "#7c3aed",
-        "label": "KT3: Cleopatra, Mark Antony & the Donations ",
+        "label": "KT3: Mark Antony & Donations (44–32 BC)",
         "dateChip": "KT 3",
-        "lessonIndex": 0,
+        "lessonIndex": 6,
         "stageIndex": 0,
-        "gloss": "Key Topic 3: Cleopatra, Mark Antony & the Donations of Alexandria (44–32 BC)",
+        "gloss": "Key Topic 3: Mark Antony in Roman politics after Caesar's death, meeting at Tarsus, political and personal relationship across Egypt and Rome, and breakdown with Octavian including the Donations of Alexandria.",
         "children": [
           {
             "id": "kt3_1",
             "code": "3.1",
             "tier": 2,
-            "label": "3.1 Mark Antony's Position and the Meeting at Tarsus (41 BC)",
+            "label": "3.1 Antony’s Position & Tarsus (41 BC)",
             "dateChip": "3.1",
-            "lessonIndex": 0,
+            "lessonIndex": 6,
             "stageIndex": 0,
             "gloss": "Mark Antony's position in Roman politics after Caesar's death; Cleopatra's meeting with Mark Antony at Tarsus",
             "children": [
               {
                 "id": "kt3_1_s1",
                 "tier": 3,
-                "label": "Mark Antony's position in Roman politics after Ca…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
+                "label": "Mark Antony in Roman Politics",
+                "dateChip": "44–41 BC",
+                "lessonIndex": 6,
                 "stageIndex": 0,
-                "gloss": "Mark Antony's position in Roman politics after Caesar's death; Cleopatra's meeting with Mark Antony at Tarsus",
+                "gloss": "Mark Antony's position in Roman politics after Caesar's death",
                 "children": [
                   {
                     "id": "kt3_1_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Mark Antony's position in Roman politics after Caesar's death; Cleopatra's meeting with Mark Antony at Tarsus",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "Mark Antony's position in Roman politics after Caesar's death; Cleopatra's meeting with Mark Antony at Tarsus"
+                    "tag": "Domino",
+                    "label": "Second Triumvirate & Philippi → Ephesus",
+                    "lessonIndex": 6,
+                    "stageIndex": 1,
+                    "gloss": "Mutina, Second Triumvirate (43 BC), Philippi (42 BC), Ephesus Dionysus & Dellius' summons (Ant. 24–25)",
+                    "children": [
+                      {
+                        "id": "kt3_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "43 BC Triumvirate; 42 BC Philippi victory",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
+                        "gloss": "43 BC Triumvirate; 42 BC Philippi victory"
+                      },
+                      {
+                        "id": "kt3_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Ephesus Dionysus; Dellius summons queen",
+                        "lessonIndex": 6,
+                        "stageIndex": 1,
+                        "gloss": "Ephesus Dionysus; Dellius summons queen"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_1_s2",
+                "tier": 3,
+                "label": "Meeting With Mark Antony at Tarsus",
+                "dateChip": "41–40 BC",
+                "lessonIndex": 6,
+                "stageIndex": 2,
+                "gloss": "Cleopatra's meeting with Mark Antony at Tarsus",
+                "children": [
+                  {
+                    "id": "kt3_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Pact",
+                    "label": "Aphrodite Cydnus barge → Arsinoe executed",
+                    "lessonIndex": 6,
+                    "stageIndex": 3,
+                    "gloss": "Purple-sailed barge on Cydnus (Ant. 26–27), Arsinoe IV executed at Ephesus & Inimitable Livers winter",
+                    "children": [
+                      {
+                        "id": "kt3_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Aphrodite-Isis barge hosted Antony first",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "gloss": "Aphrodite-Isis barge hosted Antony first"
+                      },
+                      {
+                        "id": "kt3_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Arsinoe slain; Philotas' 8 boars in winter",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "gloss": "Arsinoe slain; Philotas' 8 boars in winter"
+                      }
+                    ]
                   }
                 ]
               }
@@ -303,29 +745,74 @@
             "id": "kt3_2",
             "code": "3.2",
             "tier": 2,
-            "label": "3.2 Alliance, Eastern Territories and Octavia",
+            "label": "3.2 Alliance, Territories & Octavia",
             "dateChip": "3.2",
-            "lessonIndex": 0,
-            "stageIndex": 1,
+            "lessonIndex": 7,
+            "stageIndex": 0,
             "gloss": "The development of the political and personal relationship between Cleopatra and Mark Antony and its significance for both Egypt and Rome",
             "children": [
               {
                 "id": "kt3_2_s1",
                 "tier": 3,
-                "label": "The development of the political and personal rel…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 0,
+                "label": "Octavia, Antioch & Parthian Disaster",
+                "dateChip": "40–35 BC",
+                "lessonIndex": 7,
+                "stageIndex": 1,
                 "gloss": "The development of the political and personal relationship between Cleopatra and Mark Antony and its significance for both Egypt and Rome",
                 "children": [
                   {
                     "id": "kt3_2_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The development of the political and personal relationship between Cleopatra and Mark Antony and its significance for both Egypt and Rome",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The development of the political and personal relationship between Cleopatra and Mark Antony and its significance for both Egypt and Rome"
+                    "tag": "Shift",
+                    "label": "Brundisium Octavia marriage → Antioch 37 BC",
+                    "lessonIndex": 7,
+                    "stageIndex": 1,
+                    "gloss": "3.5 years with Octavia (40–37 BC) until Octavian withheld 20,000 Tarentum troops; Antioch grants & twins",
+                    "children": [
+                      {
+                        "id": "kt3_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "40 BC wed Octavia; 37 BC Tarentum breach",
+                        "lessonIndex": 7,
+                        "stageIndex": 0,
+                        "gloss": "40 BC wed Octavia; 37 BC Tarentum breach"
+                      },
+                      {
+                        "id": "kt3_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Antioch: Levant lands + Helios & Selene",
+                        "lessonIndex": 7,
+                        "stageIndex": 1,
+                        "gloss": "Antioch: Levant lands + Helios & Selene"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Domino",
+                    "label": "Parthian losses → Leucocome & Athens snub",
+                    "lessonIndex": 7,
+                    "stageIndex": 3,
+                    "gloss": "20,000+ lost in Parthia (Velleius 2.82), Cleopatra's cash at Leucocome (Ant. 51) & Octavia turned back (53)",
+                    "children": [
+                      {
+                        "id": "kt3_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "36 BC Parthia: Cleopatra aids Leucocome",
+                        "lessonIndex": 7,
+                        "stageIndex": 2,
+                        "gloss": "36 BC Parthia: Cleopatra aids Leucocome"
+                      },
+                      {
+                        "id": "kt3_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "35 BC Athens snub hurt Antony in Rome",
+                        "lessonIndex": 7,
+                        "stageIndex": 3,
+                        "gloss": "35 BC Athens snub hurt Antony in Rome"
+                      }
+                    ]
                   }
                 ]
               }
@@ -335,29 +822,74 @@
             "id": "kt3_3",
             "code": "3.3",
             "tier": 2,
-            "label": "3.3 Donations of Alexandria and Breakdown with Octavian",
+            "label": "3.3 Donations & Breakdown With Octavian",
             "dateChip": "3.3",
-            "lessonIndex": 0,
-            "stageIndex": 2,
+            "lessonIndex": 8,
+            "stageIndex": 0,
             "gloss": "The role played by Cleopatra in the breakdown of Mark Antony and Octavian's relationship, including the Donations of Alexandria",
             "children": [
               {
                 "id": "kt3_3_s1",
                 "tier": 3,
-                "label": "The role played by Cleopatra in the breakdown of …",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 0,
+                "label": "Donations of Alexandria & 32 BC Coin",
+                "dateChip": "34–32 BC",
+                "lessonIndex": 8,
+                "stageIndex": 1,
                 "gloss": "The role played by Cleopatra in the breakdown of Mark Antony and Octavian's relationship, including the Donations of Alexandria",
                 "children": [
                   {
                     "id": "kt3_3_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "The role played by Cleopatra in the breakdown of Mark Antony and Octavian's relationship, including the Donations of Alexandria",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "The role played by Cleopatra in the breakdown of Mark Antony and Octavian's relationship, including the Donations of Alexandria"
+                    "tag": "Trigger",
+                    "label": "34 BC Donations & Regina Regum denarius",
+                    "lessonIndex": 8,
+                    "stageIndex": 1,
+                    "gloss": "Armenian parade in Alexandria, crowning Isis-Cleopatra & Caesarion (Ant. 54) + 32 BC silver denarius",
+                    "children": [
+                      {
+                        "id": "kt3_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Caesarion hailed Caesar's true son (34 BC)",
+                        "lessonIndex": 8,
+                        "stageIndex": 1,
+                        "gloss": "Caesarion hailed Caesar's true son (34 BC)"
+                      },
+                      {
+                        "id": "kt3_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "32 BC silver coin: CLEOPATRAE REGINAE REGUM",
+                        "lessonIndex": 8,
+                        "stageIndex": 2,
+                        "gloss": "32 BC silver coin: CLEOPATRAE REGINAE REGUM"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Domino",
+                    "label": "Octavia evicted & Plancus → Vestal will",
+                    "lessonIndex": 8,
+                    "stageIndex": 3,
+                    "gloss": "Divorce of Octavia (Ant. 57), Plancus defecting from Ephesus & Octavian seizing Vestal burial will (58–59)",
+                    "children": [
+                      {
+                        "id": "kt3_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Octavia evicted; Plancus defects over camp",
+                        "lessonIndex": 8,
+                        "stageIndex": 3,
+                        "gloss": "Octavia evicted; Plancus defects over camp"
+                      },
+                      {
+                        "id": "kt3_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Vestal burial clause + Calvisius' lies",
+                        "lessonIndex": 8,
+                        "stageIndex": 4,
+                        "gloss": "Vestal burial clause + Calvisius' lies"
+                      }
+                    ]
                   }
                 ]
               }
@@ -371,39 +903,84 @@
         "tier": 1,
         "side": "right",
         "color": "#0284c7",
-        "label": "KT4: War with Octavian, Actium & the Deaths ",
+        "label": "KT4: Actium & Deaths in Alexandria (32–30 BC)",
         "dateChip": "KT 4",
-        "lessonIndex": 0,
+        "lessonIndex": 9,
         "stageIndex": 0,
-        "gloss": "Key Topic 4: War with Octavian, Actium & the Deaths in Alexandria (32–30 BC)",
+        "gloss": "Key Topic 4: Causes of war, preparations for Actium, roles of Octavian, Agrippa, Mark Antony and Cleopatra, outcome and different views in sources, careers, and significance of the suicides.",
         "children": [
           {
             "id": "kt4_1",
             "code": "4.1",
             "tier": 2,
-            "label": "4.1 Causes of War and Preparations for Actium",
+            "label": "4.1 Causes & Preparations for Actium",
             "dateChip": "4.1",
-            "lessonIndex": 0,
+            "lessonIndex": 9,
             "stageIndex": 0,
             "gloss": "Causes of the war between Octavian and Antony/Cleopatra; preparations for the battle",
             "children": [
               {
                 "id": "kt4_1_s1",
                 "tier": 3,
-                "label": "Causes of the war between Octavian and Antony/Cle…",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 0,
+                "label": "War on Cleopatra & Agrippa’s Blockade",
+                "dateChip": "32–31 BC",
+                "lessonIndex": 9,
+                "stageIndex": 3,
                 "gloss": "Causes of the war between Octavian and Antony/Cleopatra; preparations for the battle",
                 "children": [
                   {
                     "id": "kt4_1_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Causes of the war between Octavian and Antony/Cleopatra; preparations for the battle",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "Causes of the war between Octavian and Antony/Cleopatra; preparations for the battle"
+                    "tag": "Setup",
+                    "label": "Oath of Italy & 500 undercrewed galleys",
+                    "lessonIndex": 9,
+                    "stageIndex": 1,
+                    "gloss": "War declared formally on Cleopatra (Ant. 60); 200 Egyptian ships/20,000t vs press-ganged Greek rowers (61–62)",
+                    "children": [
+                      {
+                        "id": "kt4_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "War on Cleopatra alone; Oath of Italy",
+                        "lessonIndex": 9,
+                        "stageIndex": 0,
+                        "gloss": "War on Cleopatra alone; Oath of Italy"
+                      },
+                      {
+                        "id": "kt4_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "500 heavy hulls lacked trained oarsmen",
+                        "lessonIndex": 9,
+                        "stageIndex": 1,
+                        "gloss": "500 heavy hulls lacked trained oarsmen"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Domino",
+                    "label": "Agrippa takes Methone → malaria & defections",
+                    "lessonIndex": 9,
+                    "stageIndex": 4,
+                    "gloss": "Agrippa storms Methone, Leucas, Patrae & Corinth (Vell. 2.84); Domitius/Dellius defect & Canidius overruled",
+                    "children": [
+                      {
+                        "id": "kt4_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Agrippa cut grain via Methone & Corinth",
+                        "lessonIndex": 9,
+                        "stageIndex": 3,
+                        "gloss": "Agrippa cut grain via Methone & Corinth"
+                      },
+                      {
+                        "id": "kt4_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Malaria; Domitius/Amyntas defect (Ant. 63)",
+                        "lessonIndex": 9,
+                        "stageIndex": 4,
+                        "gloss": "Malaria; Domitius/Amyntas defect (Ant. 63)"
+                      }
+                    ]
                   }
                 ]
               }
@@ -413,29 +990,85 @@
             "id": "kt4_2",
             "code": "4.2",
             "tier": 2,
-            "label": "4.2 The Battle of Actium: Roles, Outcome and Competing Views",
+            "label": "4.2 Battle of Actium & Source Views",
             "dateChip": "4.2",
-            "lessonIndex": 0,
-            "stageIndex": 1,
+            "lessonIndex": 10,
+            "stageIndex": 0,
             "gloss": "Key events of the battle, including the roles of Octavian, Agrippa, Mark Antony and Cleopatra; the outcome and the reasons for it as described by the sources; different views of the battle in the sources",
             "children": [
               {
                 "id": "kt4_2_s1",
                 "tier": 3,
-                "label": "Key events of the battle, including the roles of …",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 0,
-                "gloss": "Key events of the battle, including the roles of Octavian, Agrippa, Mark Antony and Cleopatra; the outcome and the reasons for it as described by the sources; different views of the battle in the sources",
+                "label": "Roles, Purple Sails & Outcome",
+                "dateChip": "2 Sept 31 BC",
+                "lessonIndex": 10,
+                "stageIndex": 2,
+                "gloss": "Key events of the battle, including the roles of Octavian, Agrippa, Mark Antony and Cleopatra; the outcome and the reasons for it as described by the sources",
                 "children": [
                   {
                     "id": "kt4_2_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Key events of the battle, including the roles of Octavian, Agrippa, Mark Antony and Cleopatra; the outcome and the reasons for it as described by the sources; different views of the battle in the sources",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "Key events of the battle, including the roles of Octavian, Agrippa, Mark Antony and Cleopatra; the outcome and the reasons for it as described by the sources; different views of the battle in the sources"
+                    "tag": "Domino",
+                    "label": "Loaded sails & Agrippa gap → 60 ships flee",
+                    "lessonIndex": 10,
+                    "stageIndex": 2,
+                    "gloss": "Antony loaded sails beforehand (Ant. 64); Agrippa flanked Publicola; 60 ships escaped; 300 ships & 19 legions lost",
+                    "children": [
+                      {
+                        "id": "kt4_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Sails loaded aboard before battle (Ant. 64)",
+                        "lessonIndex": 10,
+                        "stageIndex": 0,
+                        "gloss": "Sails loaded aboard before battle (Ant. 64)"
+                      },
+                      {
+                        "id": "kt4_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Agrippa opened gap; 300 ships & 19 legions",
+                        "lessonIndex": 10,
+                        "stageIndex": 3,
+                        "gloss": "Agrippa opened gap; 300 ships & 19 legions"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt4_2_s2",
+                "tier": 3,
+                "label": "Different Views in the Sources",
+                "dateChip": "31–19 BC",
+                "lessonIndex": 10,
+                "stageIndex": 4,
+                "gloss": "Different views of the battle in the sources",
+                "children": [
+                  {
+                    "id": "kt4_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Views",
+                    "label": "Plutarch & Velleius vs Virgil’s Shield",
+                    "lessonIndex": 10,
+                    "stageIndex": 4,
+                    "gloss": "Plutarch (Nicarchus & <=5,000 dead) & Velleius 2.85 vs Virgil Aeneid 8 (Actian Apollo vs barking Anubis)",
+                    "children": [
+                      {
+                        "id": "kt4_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Plutarch 68: <=5,000 dead & Nicarchus",
+                        "lessonIndex": 10,
+                        "stageIndex": 3,
+                        "gloss": "Plutarch 68: <=5,000 dead & Nicarchus"
+                      },
+                      {
+                        "id": "kt4_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Virgil 8: Apollo vs Anubis & 'Egyptian wife'",
+                        "lessonIndex": 10,
+                        "stageIndex": 4,
+                        "gloss": "Virgil 8: Apollo vs Anubis & 'Egyptian wife'"
+                      }
+                    ]
                   }
                 ]
               }
@@ -445,29 +1078,112 @@
             "id": "kt4_3",
             "code": "4.3",
             "tier": 2,
-            "label": "4.3 Fall of Alexandria, Suicides and Significance for Octavian",
+            "label": "4.3 Alexandria, Suicides & Octavian",
             "dateChip": "4.3",
-            "lessonIndex": 0,
-            "stageIndex": 2,
+            "lessonIndex": 11,
+            "stageIndex": 0,
             "gloss": "Impact of the battle on Cleopatra's and Antony's careers; the method of Cleopatra's suicide and reasons for her actions; Mark Antony's suicide; the significance of the suicides for Octavian",
             "children": [
               {
                 "id": "kt4_3_s1",
                 "tier": 3,
-                "label": "Impact of the battle on Cleopatra's and Antony's …",
-                "dateChip": "Spec",
-                "lessonIndex": 0,
-                "stageIndex": 0,
-                "gloss": "Impact of the battle on Cleopatra's and Antony's careers; the method of Cleopatra's suicide and reasons for her actions; Mark Antony's suicide; the significance of the suicides for Octavian",
+                "label": "Broken Careers & Both Suicides",
+                "dateChip": "Aug 30 BC",
+                "lessonIndex": 11,
+                "stageIndex": 2,
+                "gloss": "Impact of the battle on Cleopatra's and Antony's careers; Mark Antony's suicide; the method of Cleopatra's suicide and reasons for her actions",
                 "children": [
                   {
                     "id": "kt4_3_s1_c1",
                     "tier": 4,
-                    "tag": "Spec Lock",
-                    "label": "Impact of the battle on Cleopatra's and Antony's careers; the method of Cleopatra's suicide and reasons for her actions; Mark Antony's suicide; the significance of the suicides for Octavian",
-                    "lessonIndex": 0,
-                    "stageIndex": 0,
-                    "gloss": "Impact of the battle on Cleopatra's and Antony's careers; the method of Cleopatra's suicide and reasons for her actions; Mark Antony's suicide; the significance of the suicides for Octavian"
+                    "tag": "Domino",
+                    "label": "Fleet deserts → Antony dies in mausoleum",
+                    "lessonIndex": 11,
+                    "stageIndex": 1,
+                    "gloss": "Broken careers & Companions in Death; fleet raised oars (1 Aug 30 BC); Eros' sword & Antony hoisted by ropes",
+                    "children": [
+                      {
+                        "id": "kt4_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Allies defected; fleet saluted Octavian",
+                        "lessonIndex": 11,
+                        "stageIndex": 1,
+                        "gloss": "Allies defected; fleet saluted Octavian"
+                      },
+                      {
+                        "id": "kt4_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Stabbed belly; hoisted by ropes (Ant. 77)",
+                        "lessonIndex": 11,
+                        "stageIndex": 1,
+                        "gloss": "Stabbed belly; hoisted by ropes (Ant. 77)"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Method",
+                    "label": "Dolabella’s warning → asp vs hairpin poison",
+                    "lessonIndex": 11,
+                    "stageIndex": 2,
+                    "gloss": "Proculeius' ladder, Olympus' memoir, Dolabella's triumph tip-off & Plutarch 86 ('no one knows': asp vs hairpin)",
+                    "children": [
+                      {
+                        "id": "kt4_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Proculeius' ladder & Dolabella's warning",
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
+                        "gloss": "Proculeius' ladder & Dolabella's warning"
+                      },
+                      {
+                        "id": "kt4_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Asp in figs vs hairpin (Olympus, Ant. 82–86)",
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
+                        "gloss": "Asp in figs vs hairpin (Olympus, Ant. 82–86)"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt4_3_s2",
+                "tier": 3,
+                "label": "Significance of Suicides for Octavian",
+                "dateChip": "30–27 BC",
+                "lessonIndex": 11,
+                "stageIndex": 4,
+                "gloss": "The significance of the suicides for Octavian",
+                "children": [
+                  {
+                    "id": "kt4_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Egypt’s gold, Caesarion slain & Horace 1.37",
+                    "lessonIndex": 11,
+                    "stageIndex": 4,
+                    "gloss": "Spared executing Antony/crowd pity, killed Caesarion ('many Caesars'), AEGYPTO CAPTA & Horace 'no humble woman'",
+                    "children": [
+                      {
+                        "id": "kt4_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Caesarion slain; Egypt's gold paid legions",
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
+                        "gloss": "Caesarion slain; Egypt's gold paid legions"
+                      },
+                      {
+                        "id": "kt4_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Horace 1.37: 'fatal monster' → fearless queen",
+                        "lessonIndex": 11,
+                        "stageIndex": 4,
+                        "gloss": "Horace 1.37: 'fatal monster' → fearless queen"
+                      }
+                    ]
                   }
                 ]
               }

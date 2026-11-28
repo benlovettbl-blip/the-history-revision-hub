@@ -138,7 +138,7 @@ const ROUNDHOUSE_ZONES = [
       'We wove bendy hazel and willow rods in and out of upright posts to block chilly winds, storing cooking pots around the bright south-east doorway.',
     detailTitle: 'Woven Wattle Hurdle Walls',
     detailText:
-      'Inside the circular wall, families organized distinct zones: sleeping furs on one side, loom weights for weaving, and clay cooking pots near the hearth.',
+      'Inside the circular wall, families organised distinct zones: sleeping furs on one side, loom weights for weaving, and clay cooking pots near the hearth.',
   },
   {
     id: 'silt',
@@ -497,6 +497,7 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
 
   const mountCfg = normalizeMountOpts(opts, legacyCtx);
   const sound = createSoundAndSpeechController();
+  const cinemaVoice = createEscapeCinemaVoicePlayer();
   const persistence = createSessionPersistence(SESSION_KEY);
 
   let shellEl = null;
@@ -608,7 +609,10 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
     state.speakerIcon = icon;
     state.speakerName = speaker;
     state.speechText = quote;
-    if (autoRead) sound.speak(quote);
+    if (autoRead) {
+      cinemaVoice.stop();
+      sound.speak(quote);
+    }
   }
 
   function isStageComplete(stepId) {
@@ -626,10 +630,36 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
     return false;
   }
 
+  function renderTaskCalloutHTML(stepId, instructionText, nextStepId, nextLabel) {
+    if (isStageComplete(stepId)) {
+      return `
+        <div class="ks2lab-unlock-ready">
+          <span>✅ <strong>Stage Complete!</strong> You unlocked the next part of the Must Farm dig.</span>
+          ${
+            nextStepId
+              ? `<button type="button" class="ks2lab-unlock-btn" data-step-go="${nextStepId}">${nextLabel} →</button>`
+              : ''
+          }
+        </div>
+      `;
+    }
+    return `<div class="ks2lab-task-callout">🎯 <strong>Your Task:</strong> ${instructionText}</div>`;
+  }
+
   function goToStep(nextStep) {
     if (!STEPS.some((s) => s.id === nextStep)) return;
+    cinemaVoice.stop();
+    sound.stopSpeech();
     state.step = nextStep;
     state.resetArmed = false;
+
+    if (nextStep === 'prologue' || nextStep === 'epilogue') {
+      const idx = state.cinemaIdx || 0;
+      save();
+      render(true);
+      cinemaVoice.play(`${nextStep === 'epilogue' ? 'mustfarm_end' : 'mustfarm_pro'}_${idx + 1}`);
+      return;
+    }
 
     if (nextStep === 'cover') {
       say(
@@ -677,6 +707,8 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
   }
 
   function resetLab() {
+    cinemaVoice.stop();
+    sound.stopSpeech();
     persistence.clear();
     state.step = 'cover';
     state.resetArmed = false;
@@ -965,18 +997,21 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
         <path d="M90 48 L215 48 L255 155 L245 250 L110 262 L78 175 Z" fill="#2d4f38" stroke="#86efac" stroke-width="2" />
         <path d="M275 290 L600 220 L615 385 L255 385 Z" fill="#3f4e3a" stroke="#fde68a" stroke-width="2" />
         <!-- Trade route dashed arc -->
-        <path d="M206 184 Q310 250 485 332" fill="none" stroke="#fde047" stroke-width="3.5" stroke-dasharray="8 6" />
-        <!-- Sewn-plank Dover Oak Boat icon on Channel -->
-        <g transform="translate(270, 224)">
-          <path d="M0 18 Q36 34 72 18 L60 32 L12 32 Z" fill="#92400e" stroke="#fde68a" stroke-width="2" />
-          <text x="36" y="10" text-anchor="middle" fill="#fef08a" font-size="10.5" font-weight="800">Sewn-Plank Oak Boat</text>
+        <path d="M206 184 Q330 238 485 332" fill="none" stroke="#fde047" stroke-width="3.5" stroke-dasharray="8 6" />
+        <!-- Sewn-plank Dover Oak Boat icon positioned cleanly below-left of route arc -->
+        <g transform="translate(232, 248)">
+          <path d="M0 16 Q36 32 72 16 L60 30 L12 30 Z" fill="#92400e" stroke="#fde68a" stroke-width="2" />
+          <rect x="-18" y="34" width="108" height="19" rx="6" fill="rgba(15,23,42,0.88)" stroke="#fde68a" stroke-width="1" />
+          <text x="36" y="47" text-anchor="middle" fill="#fef08a" font-size="10" font-weight="800">Sewn-Plank Oak Boat</text>
         </g>
-        <!-- Must Farm Pin -->
+        <!-- Must Farm Pin + unclipped pill badge -->
         <circle cx="206" cy="184" r="10" fill="#22c55e" stroke="#ffffff" stroke-width="2.5" />
-        <text x="192" y="168" text-anchor="end" fill="#bbf7d0" font-size="12.5" font-weight="900">Must Farm Fens (${localCount}/3 Local)</text>
-        <!-- Overseas Network Pin -->
+        <rect x="82" y="142" width="196" height="24" rx="7" fill="rgba(15,23,42,0.88)" stroke="#4ade80" stroke-width="1.2" />
+        <text x="180" y="158" text-anchor="middle" fill="#bbf7d0" font-size="11.5" font-weight="900">Must Farm Fens (${localCount}/3 Local)</text>
+        <!-- Overseas Network Pin + unclipped pill badge -->
         <circle cx="485" cy="332" r="10" fill="#f59e0b" stroke="#ffffff" stroke-width="2.5" />
-        <text x="485" y="362" text-anchor="middle" fill="#fde68a" font-size="12.5" font-weight="900">Channel and Mediterranean Routes (${seaCount}/3 Overseas)</text>
+        <rect x="310" y="352" width="314" height="24" rx="7" fill="rgba(15,23,42,0.88)" stroke="#f59e0b" stroke-width="1.2" />
+        <text x="467" y="368" text-anchor="middle" fill="#fde68a" font-size="11.5" font-weight="900">Channel &amp; Mediterranean Routes (${seaCount}/3 Overseas)</text>
       </svg>
     `;
   }
@@ -1177,6 +1212,12 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
           </div>
 
           <div class="ks2lab-panel-col">
+            ${renderTaskCalloutHTML(
+              'stage1',
+              'Click all 4 numbered parts of the stilted roundhouse, then answer the Quick Check below to unlock Stage 2.',
+              'stage2',
+              'Next: Wet Mud Lab',
+            )}
             <div class="ks2lab-card">
               <div class="ks2lab-card-header">
                 <span class="ks2lab-card-kicker">Stage 1 of 5 • Architectural Cutaway (${state.zonesFound.size}/4 Zones)</span>
@@ -1234,6 +1275,12 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
           </div>
 
           <div class="ks2lab-panel-col">
+            ${renderTaskCalloutHTML(
+              'stage2',
+              'Click Phases 1, 2, and 3 below, then click “🏜️ Compare: Ordinary Dry Land Soil” under the diagram to unlock Stage 3.',
+              'stage3',
+              'Next: Dig Trench',
+            )}
             <div class="ks2lab-card">
               <span class="ks2lab-card-kicker">Stage 2 of 5 • Preservation Simulator (${state.phasesVisited.size}/3 Phases + Soil Compare)</span>
               <h3 class="ks2lab-card-title">The Sudden Fire and Waterlogged Time Capsule</h3>
@@ -1288,6 +1335,12 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
           </div>
 
           <div class="ks2lab-panel-col">
+            ${renderTaskCalloutHTML(
+              'stage3',
+              'Tap all 6 trench squares (A1–B3) to brush away wet river silt and log every Bronze Age find to unlock Stage 4.',
+              'stage4',
+              'Next: Trade Sorter',
+            )}
             <div class="ks2lab-card">
               <span class="ks2lab-card-kicker">Stage 3 of 5 • Archaeological Dig (${state.dugFinds.size}/6 Squares Uncovered)</span>
               <h3 class="ks2lab-card-title">Excavate the Must Farm Trench Grid</h3>
@@ -1340,6 +1393,12 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
           </div>
 
           <div class="ks2lab-panel-col">
+            ${renderTaskCalloutHTML(
+              'stage4',
+              'Read each scientific clue below and sort all 6 Must Farm finds into Local Fenland Craft or Long-Distance Trade to unlock Stage 5.',
+              'stage5',
+              'Next: Field Report',
+            )}
             <div class="ks2lab-card">
               <span class="ks2lab-card-kicker">Stage 4 of 5 • Evidence Sorter (${state.sortedTradeIds.size}/${TRADE_ITEMS.length} Sorted)</span>
               <h3 class="ks2lab-card-title">Made Locally in the Fens vs Overseas Trade</h3>
@@ -1429,10 +1488,10 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
         </div>
 
         ${renderWorkbookCodeCardHTML({
-          slotLabel: 'ENQUIRY 5 BACK-COVER LEDGER',
+          slotLabel: 'OFFICIAL HISTORICAL VERDICT PHRASE • STONE AGE TO IRON AGE',
           phrase: 'WET FENLAND MUD PRESERVED BRONZE AGE BRITAIN',
           instruction:
-            'Copy this unlocked phrase into the Escape Room Ledger on the Back Cover of your Stone Age to Iron Age Pupil Workbook!',
+            'Record this unlocked Historical Verdict Phrase in your planner, exercise book, or digital class assignment (Teams / Google Classroom) to verify completion!',
         })}
 
         <div style="margin:10px 0;display:flex;gap:8px;flex-wrap:wrap;">
@@ -1512,8 +1571,6 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
     `;
   }
 
-  const cinemaVoice = createEscapeCinemaVoicePlayer();
-
   function renderBrandBarHTML() {
     const locks = ['stage1', 'stage2', 'stage3', 'stage4'].filter((id) => isStageComplete(id)).length;
     return renderEscapeBrandBarHTML({
@@ -1579,9 +1636,7 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
     if (cStart) {
       const mode = cStart.getAttribute('data-cinema-start');
       state.cinemaIdx = 0;
-      sound.stopSpeech();
       goToStep(mode);
-      cinemaVoice.play(mode === 'epilogue' ? 'mustfarm_end_1' : 'mustfarm_pro_1');
       return;
     }
 
@@ -1624,10 +1679,14 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
     if (actionEl) {
       const act = actionEl.getAttribute('data-action');
       if (act === 'toggle-sound') {
-        sound.toggleMute(state.speechText);
+        const isStage = !['cover', 'prologue', 'epilogue'].includes(state.step);
+        const nowMuted = sound.toggleMute(isStage ? state.speechText : '');
+        cinemaVoice.setMuted(nowMuted);
         render(false);
       } else if (act === 'speak-current') {
+        cinemaVoice.stop();
         sound.speak(state.speechText, true);
+        cinemaVoice.setMuted(false);
         render(false);
       } else if (act === 'reset-lab') {
         if (!state.resetArmed) {
@@ -1651,8 +1710,7 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
         mountCfg.onToggleWindowMode?.(state.isFullscreen);
         render(false);
       } else if (act === 'close-lab') {
-        sound.stopSpeech();
-        if (state.isFullscreen) fsSync.exitFs();
+        teardown();
         mountCfg.onClose?.();
       } else if (act === 'print-cert') {
         openCertificateWindow();
@@ -1824,15 +1882,33 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
     }
   });
 
-  preloadStageAssets(state.step);
-  render(false);
-
-  return () => {
+  let disconnectObserver = null;
+  function teardown() {
+    if (unmounted) return;
     unmounted = true;
+    if (disconnectObserver) {
+      disconnectObserver.disconnect();
+      disconnectObserver = null;
+    }
     if (resetArmTimer) clearTimeout(resetArmTimer);
+    if (state.isFullscreen) fsSync.exitFs();
     scrollLock.dispose();
     fsSync.dispose();
     cinemaVoice.destroy();
     sound.destroy();
-  };
+  }
+
+  if (typeof MutationObserver !== 'undefined' && typeof document !== 'undefined' && document.body) {
+    disconnectObserver = new MutationObserver(() => {
+      if (!container?.isConnected || (shellEl && !shellEl.isConnected)) {
+        teardown();
+      }
+    });
+    disconnectObserver.observe(document.body, { childList: true, subtree: true });
+  }
+
+  preloadStageAssets(state.step);
+  render(false);
+
+  return teardown;
 }

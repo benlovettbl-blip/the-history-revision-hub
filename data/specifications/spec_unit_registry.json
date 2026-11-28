@@ -18,7 +18,9 @@
       "code": "11",
       "specFile": "paper1_11_medicine_britain.json",
       "skipLesson0": false,
-      "metaSkillTopics": ["KT5:2"]
+      "metaSkillTopics": [
+        "KT5:2"
+      ]
     },
     "eee": {
       "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
@@ -98,8 +100,7 @@
       "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
       "code": "P3",
       "specFile": "paper2_p3_american_west.json",
-      "skipLesson0": false,
-      "futureOption": true
+      "skipLesson0": false
     },
     "russia_soviet_union": {
       "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
@@ -119,29 +120,25 @@
       "examBoard": "Cambridge OCR GCSE (9-1) Ancient History (J198)",
       "code": "J198/01-A",
       "specFile": "ocr_j198_persian_empire.json",
-      "skipLesson0": false,
-      "activeTopics": ["KT1:1"]
+      "skipLesson0": false
     },
     "ocr_alexander": {
       "examBoard": "Cambridge OCR GCSE (9-1) Ancient History (J198)",
       "code": "J198/01-D",
       "specFile": "ocr_j198_alexander.json",
-      "skipLesson0": false,
-      "activeTopics": ["KT1:1"]
+      "skipLesson0": false
     },
     "ocr_foundations_of_rome": {
       "examBoard": "Cambridge OCR GCSE (9-1) Ancient History (J198)",
       "code": "J198/02-A",
       "specFile": "ocr_j198_foundations_of_rome.json",
-      "skipLesson0": false,
-      "futureOption": true
+      "skipLesson0": false
     },
     "ocr_cleopatra": {
       "examBoard": "Cambridge OCR GCSE (9-1) Ancient History (J198)",
       "code": "J198/02-C",
       "specFile": "ocr_j198_cleopatra.json",
-      "skipLesson0": false,
-      "futureOption": true
+      "skipLesson0": false
     },
     "ocr_tyranny_democracy": {
       "examBoard": "Cambridge OCR GCSE (9-1) Ancient History (J198)",

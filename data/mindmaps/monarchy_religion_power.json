@@ -368,13 +368,13 @@
                 "lessonIndex": 1,
                 "stageIndex": 1,
                 "searchTerm": "Supreme Governor",
-                "gloss": "Inheriting Marian trauma, Elizabeth established her 1559 Protestant Middle Way as Supreme Governor with an English Prayer Book.",
+                "gloss": "Inheriting trauma from Mary I's reign, Elizabeth established her 1559 Protestant Middle Way as Supreme Governor with an English Prayer Book.",
                 "children": [
                   {
                     "id": "kt1_2_s1_c1",
                     "tier": 4,
                     "tag": "Cause",
-                    "label": "Marian Burnings & Puritan Return",
+                    "label": "Mary I's Burnings & Puritan Return",
                     "lessonIndex": 1,
                     "stageIndex": 0,
                     "searchTerm": "Mary I",
@@ -408,7 +408,7 @@
                     "lessonIndex": 1,
                     "stageIndex": 1,
                     "searchTerm": "Supreme Governor",
-                    "gloss": "Calmed moderate Catholic subjects; Sacked refusing Marian bishops.",
+                    "gloss": "Calmed moderate Catholic subjects; Sacked Mary I's refusing bishops.",
                     "children": [
                       {
                         "id": "kt1_2_s1_c2_t1",
@@ -422,11 +422,11 @@
                       {
                         "id": "kt1_2_s1_c2_t2",
                         "tier": 5,
-                        "label": "Sacked refusing Marian bishops",
+                        "label": "Sacked Mary I's refusing bishops",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "Supreme Governor",
-                        "gloss": "Sacked refusing Marian bishops"
+                        "gloss": "Sacked Mary I's refusing bishops"
                       }
                     ]
                   },
@@ -1529,7 +1529,7 @@
                     "label": "Shattered Royal Inviolability",
                     "lessonIndex": 4,
                     "stageIndex": 3,
-                    "searchTerm": "precedent",
+                    "searchTerm": "accountable",
                     "gloss": "Held anointed king to treason law; Proved power came from people.",
                     "children": [
                       {
@@ -1538,7 +1538,7 @@
                         "label": "Held anointed king to treason law",
                         "lessonIndex": 4,
                         "stageIndex": 3,
-                        "searchTerm": "precedent",
+                        "searchTerm": "accountable",
                         "gloss": "Held anointed king to treason law"
                       },
                       {
@@ -1547,7 +1547,7 @@
                         "label": "Proved power came from people",
                         "lessonIndex": 4,
                         "stageIndex": 3,
-                        "searchTerm": "precedent",
+                        "searchTerm": "accountable",
                         "gloss": "Proved power came from people"
                       }
                     ]

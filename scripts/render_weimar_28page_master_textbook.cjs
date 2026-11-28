@@ -34,6 +34,15 @@ const { auditPageBudget, printSpaceAuditReport } = require('./audit_page_budget.
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 
+function esc(s) {
+  return String(s ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
 // Helper to convert local image to Base64 data URI for zero-latency rendering
 function getBase64Image(relativePath) {
   if (!relativePath) return '';
@@ -103,26 +112,30 @@ function formatMarkdown(text) {
   return text.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>').replace(/\*(.*?)\*/g, '<em>$1</em>');
 }
 
-// Load canonical unit data from public/database.json or units/weimar_nazi_germany/data.js
+function extractParagraphs(rawHtml) {
+  if (!rawHtml) return [];
+  return String(rawHtml)
+    .replace(/<\/p>\s*<p[^>]*>/gi, '\n\n')
+    .replace(/<br\s*\/?>\s*<br\s*\/?>/gi, '\n\n')
+    .replace(/<\/?p[^>]*>/gi, '')
+    .split(/\n\s*\n|\n/)
+    .map((p) => cleanProse(p))
+    .filter((p) => p.length > 0);
+}
+
+function normaliseUkEditorialText(str) {
+  if (!str) return '';
+  return String(str)
+    .replace(/\bcentered\b/gi, 'centred')
+    .replace(/\butilizing\b/gi, 'using')
+    .replace(/\butilized\b/gi, 'used')
+    .replace(/\bsubsidized\b/gi, 'subsidised')
+    .replace(/\binstitutionalizing\b/gi, 'institutionalising')
+    .replace(/\bsterilization\b/gi, 'sterilisation');
+}
+
+// Load canonical unit data directly from data/weimar_nazi_germany.json (SSoT)
 function loadWeimarData() {
-  const dbPath = path.join(ROOT_DIR, 'public', 'database.json');
-  if (fs.existsSync(dbPath)) {
-    try {
-      const db = JSON.parse(fs.readFileSync(dbPath, 'utf8'));
-      if (
-        db.weimar_nazi_germany &&
-        (db.weimar_nazi_germany.lessons ||
-          (db.weimar_nazi_germany.data && db.weimar_nazi_germany.data.lessons))
-      ) {
-        return {
-          title: db.weimar_nazi_germany.title || 'Weimar and Nazi Germany, 1918–1939',
-          lessons: db.weimar_nazi_germany.lessons || db.weimar_nazi_germany.data.lessons,
-        };
-      }
-    } catch (e) {
-      console.warn('Failed to parse database.json, falling back to data.js:', e.message);
-    }
-  }
   const jsonPath = path.join(ROOT_DIR, 'data', 'weimar_nazi_germany.json');
   if (fs.existsSync(jsonPath)) {
     return JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
@@ -140,7 +153,7 @@ const MILESTONE_SPINE = [
   {
     date: '9 Nov 1918',
     title: 'Abdication of the Kaiser & Proclamation of the Republic',
-    desc: "Amid mutiny at Kiel and mass strikes, Prince Max of Baden announces the Kaiser's abdication; Philipp Scheidemann proclaims the German Republic to preempt a communist coup.",
+    desc: "Amid mutiny at Kiel and mass strikes, Prince Max of Baden announces the Kaiser's abdication; Philipp Scheidemann proclaims the German Republic to pre-empt a communist coup.",
     ref: '1.1',
   },
   {
@@ -152,7 +165,7 @@ const MILESTONE_SPINE = [
   {
     date: '28 Jun 1919',
     title: 'The Treaty of Versailles Signed in Hall of Mirrors',
-    desc: 'German delegates submit to the punitive Versailles Diktat: losing 13% of European territory, 100,000 troop limit, Article 231 War Guilt, and £6.6 billion reparations.',
+    desc: 'German delegates submit to the harsh Versailles Diktat: losing 13% of European territory, 100,000 troop limit, Article 231 War Guilt, and £6.6 billion reparations.',
     ref: '1.3',
   },
   {
@@ -236,7 +249,7 @@ const MILESTONE_SPINE = [
   {
     date: '15 Sep 1935',
     title: 'The Nuremberg Laws Enact Biological Anti-Semitism',
-    desc: 'The Reich Citizenship Law and Law for the Protection of German Blood and Honour strip German Jews of civil rights and criminalize interracial marriage and relationships.',
+    desc: 'The Reich Citizenship Law and Law for the Protection of German Blood and Honour strip German Jews of civil rights and criminalise interracial marriage and relationships.',
     ref: '12.2',
   },
   {
@@ -252,7 +265,7 @@ const STRATEGIC_FLASHPOINTS = [
   {
     badge: 'FLASHPOINT 1 &bull; WESTERN SECURITY & SOVEREIGNTY',
     title: 'The Demilitarised Rhineland & The Versailles Frontier',
-    text: "Under Articles 42 to 44 of the Treaty of Versailles, the Rhineland was permanently demilitarised with a 50km exclusion zone on the river's eastern bank. Allied troops occupied the left bank until 1930. This strip exposed Germany's industrial core directly to French invasion, creating permanent diplomatic humiliation and strategic defenselessness until Hitler remilitarised it in March 1936.",
+    text: "Under Articles 42 to 44 of the Treaty of Versailles, the Rhineland was permanently demilitarised with a 50km exclusion zone on the river's eastern bank. Allied troops occupied the left bank until 1930. This strip exposed Germany's industrial core directly to French invasion, creating permanent diplomatic humiliation and strategic defencelessness until Hitler remilitarised it in March 1936.",
   },
   {
     badge: 'FLASHPOINT 2 &bull; TERRITORIAL AMPUTATION & DANZIG',
@@ -266,8 +279,8 @@ const STRATEGIC_FLASHPOINTS = [
   },
   {
     badge: 'FLASHPOINT 4 &bull; COUNTER-REVOLUTIONARY SANCTUARY',
-    title: 'Bavaria: The Conservative Bastion & NSDAP Birthplace',
-    text: 'Following the bloody suppression of the 1919 Munich Soviet Republic by right-wing Freikorps, Bavaria established itself as an autonomous, conservative "cell of order" (Ordnungszelle) hostile to "Red Berlin". This defiant political shelter nurtured paramilitary leagues, shielded anti-republican conspirators, and allowed Adolf Hitler\'s NSDAP to organize its abortive 1923 Bürgerbräukeller Putsch.',
+    title: 'Bavaria: The Conservative Stronghold & NSDAP Birthplace',
+    text: 'Following the bloody suppression of the 1919 Munich Soviet Republic by right-wing Freikorps, Bavaria established itself as an autonomous, conservative "cell of order" (Ordnungszelle) hostile to "Red Berlin". This defiant political shelter nurtured paramilitary leagues, shielded anti-republican conspirators, and allowed Adolf Hitler\'s NSDAP to organise its abortive 1923 Bürgerbräukeller Putsch.',
   },
 ];
 
@@ -397,7 +410,7 @@ const ENQUIRY_EDITORIAL = [
     enquiryQuestion:
       "How did Hitler systematically dismantle Germany's constitutional safeguards in eighteen months to establish absolute personal rule?",
     decisiveMechanism:
-      'Totalitarian Gleichschaltung &bull; Emergency Decrees, Legalized Tyranny, and SS Murder',
+      'Totalitarian Gleichschaltung &bull; Emergency Decrees, Legalised Tyranny, and SS Murder',
     lessonSourceA: 8, // lesson_3_1 (Creation of Dictatorship)
     lessonSourceB: 8,
     isPaired: false,
@@ -431,7 +444,7 @@ const ENQUIRY_EDITORIAL = [
     rectoSubtitle:
       'Part II: Everyday Conformity, Underground Left-Wing Couriers, Youth Defiance & Church Protest',
     enquiryQuestion:
-      'How effective was the Nazi propaganda apparatus in manufacturing consent, and why did organized resistance prove so perilous?',
+      'How effective was the Nazi propaganda apparatus in manufacturing consent, and why did organised resistance prove so perilous?',
     decisiveMechanism:
       'Monopolistic Indoctrination &bull; Censorship, Grand Spectacle, and the Atomisation of Opposition',
     lessonSourceA: 10, // lesson_3_3 (Controlling Attitudes)
@@ -483,7 +496,7 @@ const ENQUIRY_EDITORIAL = [
     ktId: 'KT4',
     shortTitle: 'Racial Ideology, Anti-Semitic Escalation & Road to War',
     versoSubtitle:
-      'Part I: Social Darwinism, Eugenic Sterilisation, 1933 Boycotts & The 1935 Nuremberg Laws',
+      'Part I: 1933 Boycotts &amp; Sterilisation, Persecution of Minorities &amp; The 1935 Nuremberg Laws',
     rectoSubtitle:
       'Part II: Kristallnacht (The Night of Broken Glass), Aryanisation, Forced Emigration & Eve of War',
     enquiryQuestion:
@@ -513,7 +526,7 @@ const QUIZ_CARDS = [
       'Who were the two revolutionary leaders of the left-wing Spartacist Uprising in January 1919?',
       'Which right-wing paramilitary groups were used by Friedrich Ebert to crush left-wing revolts?',
       'Why did French and Belgian military forces invade and occupy the Ruhr Valley in January 1923?',
-      'How did the Weimar government respond to the French occupation of the Ruhr, precipitating hyperinflation?',
+      'How did the Weimar government respond to the French occupation of the Ruhr, triggering hyperinflation?',
     ],
   },
   {
@@ -529,7 +542,7 @@ const QUIZ_CARDS = [
       'What German term was used to describe the liberated, emancipated young woman of the 1920s?',
       'Which famous modernist design school was established by Walter Gropius in 1919?',
       'Name one famous German expressionist artist associated with the "Neue Sachlichkeit" movement.',
-      'Which film, released in 1927 and directed by Fritz Lang, epitomized Weimar cinematic innovation?',
+      'Which film, released in 1927 and directed by Fritz Lang, epitomised Weimar cinematic innovation?',
     ],
   },
   {
@@ -577,7 +590,7 @@ const QUIZ_CARDS = [
       'Who served as Reichsführer-SS and head of the entire Nazi police apparatus from 1934?',
       "What was the official title of Joseph Goebbels' government ministry created in March 1933?",
       'What cheap, mass-produced radio receiver was introduced to beam Nazi broadcasts into homes?',
-      'Which Catholic Bishop of Münster publicly condemned the Nazi T4 euthanasia program in 1941?',
+      'Which Catholic Bishop of Münster publicly condemned the Nazi T4 euthanasia programme in 1941?',
     ],
   },
   {
@@ -590,7 +603,7 @@ const QUIZ_CARDS = [
       'What was the name of the Nazi youth organisation for girls aged 14 to 18?',
       'In which year was membership of the Hitler Youth made strictly compulsory for all eligible boys?',
       'What state organisation, led by Robert Ley, replaced independent trade unions in May 1933?',
-      'What was the German name of the "Strength Through Joy" leisure organization for German workers?',
+      'What was the German name of the "Strength Through Joy" leisure organisation for German workers?',
       'Which 1935 laws stripped German Jews of Reich citizenship and forbade marriages with Aryans?',
       'On what dates did the nationwide anti-Jewish pogrom known as Kristallnacht occur in November 1938?',
       'Approximately how many Jewish men were arrested and sent to concentration camps following Kristallnacht?',
@@ -630,9 +643,9 @@ function generateInsideFrontCover(unitData) {
       const rowsHtml = sec.topics
         .map((t, tIdx) => {
           const code = t.code || `KT ${ktNum}.${tIdx + 1}`;
-          const title = t.title.replace(/^\d+\.\s*/, '').trim();
+          const title = normaliseUkEditorialText(t.title.replace(/^\d+\.\s*/, '').trim());
           const pages = t.spreads || '';
-          const blurb = (t.narrative_blurb || '')
+          const blurb = normaliseUkEditorialText(t.narrative_blurb || '')
             .replace(/\*\*\*([^*]+)\*\*\*/g, '<strong><em>$1</em></strong>')
             .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
 
@@ -788,179 +801,94 @@ function generateTextbookHtml(unitData) {
     `;
   }).join('');
 
-  // 4. 12 ENQUIRY SPREADS (Pages 4–27)
+  // 4. 12 ENQUIRY SPREADS (Pages 4–27 — Complete 80/80 Canonical Narrative Blocks, 3–4 blocks/page)
+  const SPREAD_BLOCK_PLAN = {
+    1:  { verso: [[0,0],[0,1],[0,2]],           recto: [[0,3],[0,4],[1,0],[1,1]] },
+    2:  { verso: [[1,2],[1,3],[1,4]],           recto: [[2,0],[2,1],[2,2]] },
+    3:  { verso: [[2,3],[2,4],[3,0]],           recto: [[3,1],[3,2],[3,3],[3,4]] },
+    4:  { verso: [[4,0],[4,1],[4,2]],           recto: [[4,3],[4,4],[5,0],[5,1]] },
+    5:  { verso: [[5,2],[5,3],[5,4]],           recto: [[6,0],[6,1],[6,2],[6,3]] },
+    6:  { verso: [[6,4],[7,0],[7,1]],           recto: [[7,2],[7,3],[7,4]] },
+    7:  { verso: [[8,0],[8,1],[8,2]],           recto: [[8,3],[8,4],[9,0]] },
+    8:  { verso: [[9,1],[9,2],[9,3]],           recto: [[9,4],[10,0],[10,1],[10,2]] },
+    9:  { verso: [[10,3],[10,4],[11,0],[11,1]], recto: [[11,2],[11,3],[11,4]] },
+    10: { verso: [[12,0],[12,1],[12,2]],        recto: [[12,3],[12,4],[13,0],[13,1]] },
+    11: { verso: [[13,2],[13,3],[13,4],[14,0]], recto: [[14,1],[14,2],[14,3]] },
+    12: { verso: [[14,4],[15,0],[15,1]],        recto: [[15,2],[15,3],[15,4]] },
+  };
+
   let spreadsHtml = '';
 
   ENQUIRY_EDITORIAL.forEach((config) => {
     const num = config.num;
     const versoPage = num * 2 + 2;
     const rectoPage = versoPage + 1;
+    const plan = SPREAD_BLOCK_PLAN[num];
 
-    let versoBlocks = [];
-    let rectoBlocks = [];
+    function buildSliceBlocks(coords, startSubNum) {
+      return coords.map(([lIdx, bIdx], i) => {
+        const lesson = unitData.lessons[lIdx] || {};
+        const blocks = (lesson.narrative_blocks || []).filter((b) => b.text && b.text.trim());
+        const b = blocks[bIdx] || {};
+        const isThematic = lesson.spine_mode === 'thematic';
+        const stages = (lesson.causal_domino_spine && lesson.causal_domino_spine.stages) || [];
+        const wbStages = Array.isArray(lesson.workbook_stages) ? lesson.workbook_stages : [];
+        const stage = stages[bIdx] || null;
+        const wbStage = wbStages[bIdx] || null;
 
-    const lessonA = unitData.lessons[config.lessonSourceA] || {};
-    const lessonB = unitData.lessons[config.lessonSourceB] || {};
+        let rawTitle = cleanProse(b.theme_heading || b.title || `Section ${startSubNum + i}`);
+        rawTitle = rawTitle.replace(/^\d+\.\s*/, '').trim();
 
-    const blocksA = (lessonA.narrative_blocks || []).filter((b) => b.text && b.text.trim());
-    const blocksB = (lessonB.narrative_blocks || []).filter((b) => b.text && b.text.trim());
+        let date = isThematic
+          ? (stage && stage.theme) ||
+            (wbStage && wbStage.theme) ||
+            b.period ||
+            (stage && stage.date) ||
+            (wbStage && (wbStage.date || wbStage.dates)) ||
+            ''
+          : b.period || '';
+        const dateMatch = rawTitle.match(/\(([^)]+)\)$/);
+        if (dateMatch && !date && !isThematic) {
+          date = dateMatch[1];
+          rawTitle = rawTitle.replace(/\s*\([^)]+\)$/, '').trim();
+        } else if (dateMatch && isThematic) {
+          rawTitle = rawTitle.replace(/\s*\([^)]+\)$/, '').trim();
+        }
 
-    if (config.isPaired) {
-      // Lesson A feeds Verso; Lesson B feeds Recto
-      const idx1 = config.versoBlockIndices[0];
-      const idx2 = config.versoBlockIndices[1];
-      const idx3 = config.rectoBlockIndices[0];
-      const idx4 = config.rectoBlockIndices[1];
-
-      const b1 = blocksA[idx1] || blocksA[0] || {};
-      const b2 = blocksA[idx2] || blocksA[1] || {};
-      const b3 = blocksB[idx3] || blocksB[0] || {};
-      const b4 = blocksB[idx4] || blocksB[1] || {};
-
-      const stagesA = (lessonA.causal_domino_spine && lessonA.causal_domino_spine.stages) || [];
-      const stagesB = (lessonB.causal_domino_spine && lessonB.causal_domino_spine.stages) || [];
-
-      const q1 = stagesA[idx1] ? stagesA[idx1].question || stagesA[idx1].workbook_question : '';
-      const q2 = stagesA[idx2] ? stagesA[idx2].question || stagesA[idx2].workbook_question : '';
-      const q3 = stagesB[idx3] ? stagesB[idx3].question || stagesB[idx3].workbook_question : '';
-      const q4 = stagesB[idx4] ? stagesB[idx4].question || stagesB[idx4].workbook_question : '';
-
-      versoBlocks = [
-        {
-          ref: `${num}.1`,
-          date: b1.period || '1918–1924',
-          title: cleanProse(b1.theme_heading || b1.title || 'Part I Foundations'),
-          paras: cleanProse(b1.text)
-            .split(/\n\s*\n|\n/)
-            .map((p) => p.trim())
-            .filter(Boolean),
-          question: q1,
-        },
-        {
-          ref: `${num}.2`,
-          date: b2.period || '1919–1929',
-          title: cleanProse(b2.theme_heading || b2.title || 'Part I Escalation'),
-          paras: cleanProse(b2.text)
-            .split(/\n\s*\n|\n/)
-            .map((p) => p.trim())
-            .filter(Boolean),
-          question: q2,
-        },
-      ];
-
-      rectoBlocks = [
-        {
-          ref: `${num}.3`,
-          date: b3.period || '1923–1933',
-          title: cleanProse(b3.theme_heading || b3.title || 'Part II Turning Point'),
-          paras: cleanProse(b3.text)
-            .split(/\n\s*\n|\n/)
-            .map((p) => p.trim())
-            .filter(Boolean),
-          question: q3,
-        },
-        {
-          ref: `${num}.4`,
-          date: b4.period || '1929–1939',
-          title: cleanProse(b4.theme_heading || b4.title || 'Part II Consequences'),
-          paras: cleanProse(b4.text)
-            .split(/\n\s*\n|\n/)
-            .map((p) => p.trim())
-            .filter(Boolean),
-          question: q4,
-        },
-      ];
-    } else {
-      // Single lesson feeds both Verso and Recto
-      const idx1 = config.versoBlockIndices[0];
-      const idx2 = config.versoBlockIndices[1];
-      const idx3 = config.rectoBlockIndices[0];
-      const idx4 = config.rectoBlockIndices[1];
-
-      const b1 = blocksA[idx1] || blocksA[0] || {};
-      const b2 = blocksA[idx2] || blocksA[1] || {};
-      const b3 = blocksA[idx3] || blocksA[2] || {};
-      const b4 = blocksA[idx4] || blocksA[3] || {};
-
-      const stagesA = (lessonA.causal_domino_spine && lessonA.causal_domino_spine.stages) || [];
-
-      const q1 = stagesA[idx1] ? stagesA[idx1].question || stagesA[idx1].workbook_question : '';
-      const q2 = stagesA[idx2] ? stagesA[idx2].question || stagesA[idx2].workbook_question : '';
-      const q3 = stagesA[idx3] ? stagesA[idx3].question || stagesA[idx3].workbook_question : '';
-      const q4 = stagesA[idx4] ? stagesA[idx4].question || stagesA[idx4].workbook_question : '';
-
-      versoBlocks = [
-        {
-          ref: `${num}.1`,
-          date: b1.period || '1933–1934',
-          title: cleanProse(b1.theme_heading || b1.title || 'Part I Foundations'),
-          paras: cleanProse(b1.text)
-            .split(/\n\s*\n|\n/)
-            .map((p) => p.trim())
-            .filter(Boolean),
-          question: q1,
-        },
-        {
-          ref: `${num}.2`,
-          date: b2.period || '1933–1935',
-          title: cleanProse(b2.theme_heading || b2.title || 'Part I Escalation'),
-          paras: cleanProse(b2.text)
-            .split(/\n\s*\n|\n/)
-            .map((p) => p.trim())
-            .filter(Boolean),
-          question: q2,
-        },
-      ];
-
-      rectoBlocks = [
-        {
-          ref: `${num}.3`,
-          date: b3.period || '1934–1938',
-          title: cleanProse(b3.theme_heading || b3.title || 'Part II Turning Point'),
-          paras: cleanProse(b3.text)
-            .split(/\n\s*\n|\n/)
-            .map((p) => p.trim())
-            .filter(Boolean),
-          question: q3,
-        },
-        {
-          ref: `${num}.4`,
-          date: b4.period || '1936–1939',
-          title: cleanProse(b4.theme_heading || b4.title || 'Part II Consequences'),
-          paras: cleanProse(b4.text)
-            .split(/\n\s*\n|\n/)
-            .map((p) => p.trim())
-            .filter(Boolean),
-          question: q4,
-        },
-      ];
+        return {
+          ref: `${num}.${startSubNum + i}`,
+          date: date || '1918–1939',
+          title: rawTitle,
+          paras: extractParagraphs(b.text),
+        };
+      });
     }
 
-    function renderColumnProse(block) {
+    const versoBlocks = buildSliceBlocks(plan.verso, 1);
+    const rectoBlocks = buildSliceBlocks(plan.recto, versoBlocks.length + 1);
+
+    function renderBlockHtml(block) {
       const parasHtml = block.paras
         .map((p) => `<p class="prose-p">${formatMarkdown(p)}</p>`)
         .join('');
       return `
-        <div class="prose-section">
+        <section class="narrative-block">
           <div class="section-header">
-            <span class="section-ref-pill">Ref [${block.ref}]</span>
-            <span class="section-date-pill">${block.date}</span>
+            <span class="section-ref-pill">[${block.ref}]</span>
+            ${block.date ? `<span class="section-date-pill">${esc(block.date)}</span>` : ''}
             <h3 class="section-title">${block.title}</h3>
           </div>
-          ${
-            block.question
-              ? `
-          <div class="block-workbook-question">
-            <span class="bwq-text">&ldquo;${block.question}&rdquo;</span>
-          </div>`
-              : ''
-          }
           <div class="section-body">
             ${parasHtml}
           </div>
-        </div>
+        </section>
       `;
     }
+
+    const versoFirstRef = versoBlocks[0].ref;
+    const versoLastRef = versoBlocks[versoBlocks.length - 1].ref;
+    const rectoFirstRef = rectoBlocks[0].ref;
+    const rectoLastRef = rectoBlocks[rectoBlocks.length - 1].ref;
 
     spreadsHtml += `
       <!-- SPREAD ${num}: VERSO (Page ${versoPage}) -->
@@ -978,18 +906,15 @@ function generateTextbookHtml(unitData) {
           </header>
 
           <main class="spread-body">
-            <div class="spread-column col-left">
-              ${renderColumnProse(versoBlocks[0])}
-            </div>
-            <div class="spread-column col-right">
-              ${renderColumnProse(versoBlocks[1])}
+            <div class="prose-columns">
+              ${versoBlocks.map(renderBlockHtml).join('')}
             </div>
           </main>
 
           <footer class="page-footer">
             <span class="footer-left">Page ${versoPage} &bull; Weimar and Nazi Germany, 1918–1939</span>
             <span class="footer-mid">The History Revision Hub &bull; GCSE Master Textbook Standard</span>
-            <span class="footer-right">Ref [${num}.1]–[${num}.2]</span>
+            <span class="footer-right">Ref [${versoFirstRef}]–[${versoLastRef}]</span>
           </footer>
         </div>
       </div>
@@ -1009,16 +934,13 @@ function generateTextbookHtml(unitData) {
           </header>
 
           <main class="spread-body">
-            <div class="spread-column col-left">
-              ${renderColumnProse(rectoBlocks[0])}
-            </div>
-            <div class="spread-column col-right">
-              ${renderColumnProse(rectoBlocks[1])}
+            <div class="prose-columns">
+              ${rectoBlocks.map(renderBlockHtml).join('')}
             </div>
           </main>
 
           <footer class="page-footer">
-            <span class="footer-left">Ref [${num}.3]–[${num}.4]</span>
+            <span class="footer-left">Ref [${rectoFirstRef}]–[${rectoLastRef}]</span>
             <span class="footer-mid">The History Revision Hub &bull; GCSE Master Textbook Standard</span>
             <span class="footer-right">Weimar and Nazi Germany, 1918–1939 &bull; Page ${rectoPage}</span>
           </footer>
@@ -1703,32 +1625,36 @@ function generateTextbookHtml(unitData) {
     .spread-body {
       flex: 1;
       display: flex;
-      gap: 16px;
-      overflow: hidden;
-    }
-
-    .spread-column {
-      flex: 1;
-      display: flex;
       flex-direction: column;
       justify-content: flex-start;
       overflow: hidden;
+      min-height: 0;
     }
 
-    .prose-section {
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-start;
-      overflow: hidden;
+    .prose-columns {
+      column-count: 2;
+      column-gap: 8mm;
+      column-fill: balance;
+      text-align: justify;
+      hyphens: auto;
+      min-height: 0;
+    }
+
+    .narrative-block {
+      break-inside: auto;
+      margin-bottom: 7px;
     }
 
     .section-header {
+      break-after: avoid;
+      break-inside: avoid;
       display: flex;
       align-items: baseline;
-      gap: 6px;
+      flex-wrap: wrap;
+      gap: 5px;
       border-bottom: 1px solid #cbd5e1;
-      padding-bottom: 2px;
-      margin-bottom: 5px;
+      padding-bottom: 1.5px;
+      margin-bottom: 4px;
     }
 
     .section-ref-pill {
@@ -1939,7 +1865,7 @@ function generateTextbookHtml(unitData) {
       </div>
       <div class="cover-synopsis-body" id="cover-synopsis-body">
         <p>
-          Born from military collapse and revolution in November 1918, the Weimar Republic established Germany’s first parliamentary democracy. Yet its birth was violently contested by uprisings and burdened by the punitive Versailles Diktat. Surviving the hyperinflation cataclysm of 1923, the republic achieved a fragile golden era under Gustav Stresemann—underwritten by American loans—before the 1929 Wall Street Crash plunged Germany into economic ruin.
+          Born from military collapse and revolution in November 1918, the Weimar Republic established Germany’s first parliamentary democracy. Yet its birth was violently contested by uprisings and burdened by the harsh Versailles Diktat. Surviving the hyperinflation cataclysm of 1923, the republic achieved a fragile golden era under Gustav Stresemann—underwritten by American loans—before the 1929 Wall Street Crash plunged Germany into economic ruin.
         </p>
         <p>
           With six million unemployed and parliament paralysed, the backstairs intrigue of conservative elites facilitated Adolf Hitler’s appointment as Chancellor in January 1933. Through the Reichstag fire decree, the Enabling Act, total Gleichschaltung, and the bloody purge of the SA, Hitler dismantled constitutional freedoms in eighteen months. This master textbook provides an authoritative 28-page narrative tracing Germany's descent into totalitarianism.
@@ -2212,44 +2138,86 @@ function generateTextbookHtml(unitData) {
     function autoFitSpreadTypography() {
       document.querySelectorAll('.spread-body').forEach(body => {
         const page = body.closest('.page');
+        const proseCols = body.querySelector('.prose-columns');
         const footer = page ? page.querySelector('.page-footer') : null;
-        if (!page) return;
+        if (!page || !proseCols) return;
 
-        let attempts = 0;
-        let pSize = 11.5;
-        let pLine = 1.58;
+        const paras = Array.from(proseCols.querySelectorAll('.prose-p'));
+        const blocks = Array.from(proseCols.querySelectorAll('.narrative-block'));
+        const titles = Array.from(proseCols.querySelectorAll('.section-title'));
+        if (!paras.length) return;
 
-        const checkOverflow = () => {
-          const pageOverflow = page.scrollHeight > page.clientHeight + 2;
-          const bodyOverflow = body.scrollHeight > body.clientHeight + 2;
-          let footerOverlap = false;
-          if (footer) {
-            const bRect = body.getBoundingClientRect();
-            const fRect = footer.getBoundingClientRect();
-            if (bRect.bottom > fRect.top - 2) footerOverlap = true;
-          }
-          let colOverflow = false;
-          body.querySelectorAll('.spread-column').forEach(col => {
-            if (col.scrollHeight > col.clientHeight + 2) colOverflow = true;
+        const pRect = page.getBoundingClientRect();
+        const footerTop = footer ? footer.getBoundingClientRect().top : pRect.bottom - 24;
+
+        const getTextBottom = () => {
+          let maxB = 0;
+          proseCols.querySelectorAll('.prose-p, .section-title, .section-header').forEach(el => {
+            const r = el.getBoundingClientRect();
+            if (r.bottom > maxB) maxB = r.bottom;
           });
-          return pageOverflow || bodyOverflow || footerOverlap || colOverflow;
+          return maxB;
         };
 
-        while (checkOverflow() && attempts < 40 && pSize > 8.5) {
+        const checkOverflow = () => {
+          if (page.scrollHeight > page.clientHeight + 2) return true;
+          if (proseCols.scrollWidth > proseCols.clientWidth + 2) return true;
+          if (getTextBottom() > footerTop - 5) return true;
+          for (const el of proseCols.querySelectorAll('*')) {
+            const r = el.getBoundingClientRect();
+            if (r.right > pRect.right - 8) return true;
+            if (r.bottom > pRect.bottom + 2) return true;
+          }
+          return false;
+        };
+
+        const apply = (fs, lh, mb, bmb) => {
+          paras.forEach(p => {
+            p.style.fontSize = fs.toFixed(2) + 'pt';
+            p.style.lineHeight = lh.toFixed(3);
+            p.style.marginBottom = mb.toFixed(1) + 'px';
+          });
+          blocks.forEach(b => {
+            b.style.marginBottom = bmb.toFixed(1) + 'px';
+          });
+          titles.forEach(t => {
+            t.style.fontSize = (fs < 10.4 ? 7.8 : 8.5) + 'pt';
+          });
+        };
+
+        let pSize = 11.5;
+        let pLine = 1.54;
+        let mb = 6.5;
+        let blockMb = 6.5;
+        apply(pSize, pLine, mb, blockMb);
+
+        let down = 0;
+        while (checkOverflow() && down < 70 && pSize > 8.8) {
+          down++;
           pSize -= 0.05;
-          pLine = Math.max(1.30, pLine - 0.007);
-          body.querySelectorAll('.prose-p').forEach(p => {
-            p.style.fontSize = pSize + 'pt';
-            p.style.lineHeight = pLine;
-            p.style.marginBottom = Math.max(2.5, pSize * 0.3) + 'px';
-          });
-          body.querySelectorAll('.section-title').forEach(t => {
-            if (pSize < 10.2) t.style.fontSize = '8.2pt';
-          });
-          body.querySelectorAll('.bwq-text').forEach(q => {
-            if (pSize < 10.0) q.style.fontSize = '6.8pt';
-          });
-          attempts++;
+          pLine = Math.max(1.32, pLine - 0.005);
+          mb = Math.max(2.4, mb - 0.10);
+          blockMb = Math.max(3.0, blockMb - 0.10);
+          apply(pSize, pLine, mb, blockMb);
+        }
+
+        let up = 0;
+        while (!checkOverflow() && up < 60 && pSize < 13.4) {
+          if (footerTop - getTextBottom() <= 10) break;
+          up++;
+          const nextSize = pSize + 0.05;
+          const nextLine = Math.min(1.64, pLine + 0.004);
+          const nextMb = Math.min(11.0, mb + 0.12);
+          const nextBmb = Math.min(11.0, blockMb + 0.12);
+          apply(nextSize, nextLine, nextMb, nextBmb);
+          if (checkOverflow()) {
+            apply(pSize, pLine, mb, blockMb);
+            break;
+          }
+          pSize = nextSize;
+          pLine = nextLine;
+          mb = nextMb;
+          blockMb = nextBmb;
         }
       });
     }
@@ -2274,10 +2242,14 @@ async function main() {
   const htmlContent = generateTextbookHtml(unitData);
 
   const htmlOutputDir = path.join(ROOT_DIR, 'public', 'units', 'weimar_nazi_germany');
-  if (!fs.existsSync(htmlOutputDir)) fs.mkdirSync(htmlOutputDir, { recursive: true });
+  const rootHtmlOutputDir = path.join(ROOT_DIR, 'units', 'weimar_nazi_germany');
+  fs.mkdirSync(htmlOutputDir, { recursive: true });
+  fs.mkdirSync(rootHtmlOutputDir, { recursive: true });
 
   const htmlPath = path.join(htmlOutputDir, 'textbook_UNIFIED.html');
+  const rootHtmlPath = path.join(rootHtmlOutputDir, 'textbook_UNIFIED.html');
   fs.writeFileSync(htmlPath, htmlContent, 'utf8');
+  fs.writeFileSync(rootHtmlPath, htmlContent, 'utf8');
   console.log(
     `Saved unified textbook HTML: ${htmlPath} (${Math.round(htmlContent.length / 1024)} KB)`,
   );
@@ -2314,6 +2286,7 @@ async function main() {
   // Save calibrated HTML so that disk files reflect exact DOM layout
   const calibratedHtml = await page.content();
   fs.writeFileSync(htmlPath, calibratedHtml, 'utf8');
+  fs.writeFileSync(rootHtmlPath, calibratedHtml, 'utf8');
 
   // Reprographics Space Audit
   console.log('\nRunning Automated Reprographics Page Budget Audit...');

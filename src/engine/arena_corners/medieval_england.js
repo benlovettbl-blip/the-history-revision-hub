@@ -9,8 +9,8 @@ export const MEDIEVAL_ENGLAND_CORNERS = {
       {
         corner: "Corner 1", location: "Front Left", color: "#dc2626", bg: "#fef2f2", border: "#fca5a5", badgeBg: "#fee2e2",
         label: "TACTICAL FLEXIBILITY",
-        title: "The Feigned Retreat Maneuver",
-        detail: "When rumors spread William was dead, Norman cavalry feigned retreat, drawing Anglo-Saxon fyrdmen down Senlac Hill and shattering the defensive shield wall.",
+        title: "The Feigned Retreat Manoeuvre",
+        detail: "When rumours spread William was dead, Norman cavalry feigned retreat, drawing Anglo-Saxon fyrdmen down Senlac Hill and shattering the defensive shield wall.",
         starter: "&ldquo;Our corner was decisive because feigned retreats tricked undisciplined Saxon soldiers into breaking their impenetrable shield wall...&rdquo;"
       },
       {
@@ -18,7 +18,7 @@ export const MEDIEVAL_ENGLAND_CORNERS = {
         label: "COMBINED ARMS",
         title: "Norman Cavalry, Crossbows & Heavy Infantry",
         detail: "William commanded a sophisticated combined-arms army: archers to rain arrows from above, heavy spearmen, and mounted knights charging at full gallop.",
-        starter: "&ldquo;Our corner was decisive because William's coordinated use of cavalry, archers, and armored infantry outmatched Harold's static infantry...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because William's coordinated use of cavalry, archers, and armoured infantry outmatched Harold's static infantry...&rdquo;"
       },
       {
         corner: "Corner 3", location: "Back Left", color: "#d97706", bg: "#fffbeb", border: "#fcd34d", badgeBg: "#fef3c7",
@@ -64,7 +64,7 @@ export const MEDIEVAL_ENGLAND_CORNERS = {
         corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
         label: "BUREAUCRATIC CONTROL",
         title: "The Domesday Survey & Oath of Salisbury (1086)",
-        detail: "The Domesday Book recorded every pig, plow, and acre of land in England, establishing total royal tax control backed by William's Oath of Salisbury.",
+        detail: "The Domesday Book recorded every pig, plough, and acre of land in England, establishing total royal tax control backed by William's Oath of Salisbury.",
         starter: "&ldquo;Our corner was decisive because Domesday created a comprehensive bureaucratic audit ensuring no baron or peasant could escape royal taxation...&rdquo;"
       }
     ]
@@ -164,7 +164,7 @@ export const MEDIEVAL_ENGLAND_CORNERS = {
         label: "THE POLL TAXES",
         title: "Flat-Rate War Taxes (1377–1381)",
         detail: "To fund the Hundred Years' War in France, the government imposed three flat-rate poll taxes, demanding the same shilling from an impoverished serf as an earl.",
-        starter: "&ldquo;Our corner was decisive because the hated Poll Tax was the direct spark that ignited nationwide insurrection across Essex and Kent...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because the hated Poll Tax was the direct spark that ignited nationwide uprising across Essex and Kent...&rdquo;"
       }
     ]
   }

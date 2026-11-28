@@ -42,7 +42,7 @@
             "stem": "When ____________ landed in 55 BC and 54 BC, fast ____________ warriors fought hard until he sailed back."
           }
         ],
-        "watch_out": "Julius Caesar raided Britain in 55 and 54 BC, yet he sailed away without conquering the island—full Roman conquest waited nearly a century until AD 43.",
+        "watch_out": "Julius Caesar raided Britain in 55 and 54 BC, then sailed away. Full Roman conquest waited almost 100 years until AD 43.",
         "prose_hash": "14508e06de",
         "prose_fp": "cb20c487",
         "question_hash": "b715c8c19e"
@@ -87,25 +87,27 @@
             "stem": "Inside the warm home, children turned heavy ____________ to make flour while adults wove wool on ____________."
           }
         ],
-        "watch_out": "Leaving out a chimney was not a clumsy mistake—a hole in the thatched roof would have drawn fierce draughts and set the dry straw ablaze.",
+        "watch_out": "Leaving out a chimney was not a mistake. A hole in the thatched roof would pull in fierce winds and set the straw on fire.",
         "prose_hash": "77951de5fa",
         "prose_fp": "132dd139",
         "question_hash": "e992bdca67"
       },
       {
         "stage": 3,
+        "prose_hash": "298ba2bb22",
+        "question_hash": "281cb7ddf5",
         "passage": [
           {
-            "hint": "Fine metalwork treasures",
-            "bullet": "Master smiths twisted pure gold torcs and beat bronze shields → proved advanced artistic skill"
+            "hint": "Twisted gold neck rings",
+            "bullet": "Skilled Celtic smiths twisted gold and silver into heavy torcs → proved Britons were talented metalworkers"
           },
           {
-            "hint": "Memory without books",
-            "bullet": "Druids memorised complex tribal laws, stories, and prayers → passed wisdom on without written books"
+            "hint": "Wise Celtic priests",
+            "bullet": "Druids memorised thousands of laws, poems, and prayers → passed down knowledge without writing books"
           },
           {
             "hint": "Cross-Channel sea trade",
-            "bullet": "Ships carried Cornish tin, wheat, and hides to Europe → rulers minted gold stater coins"
+            "bullet": "British traders shipped Cornish tin, hides, and wheat to Europe and minted gold coins → drew Rome’s attention"
           }
         ],
         "context": [
@@ -120,22 +122,20 @@
         ],
         "stems": [
           {
-            "badge": "METALWORK SKILL",
-            "stem": "Far from being rough savages, skilled smiths crafted twisted ____________ and gleaming ____________ for sacred rivers."
+            "badge": "SKILLED CRAFTS",
+            "stem": "Surviving treasures like ____________ and bronze river shields prove Celtic Britons were ____________."
           },
           {
-            "badge": "ORAL TRADITION",
-            "stem": "Even without written books, wise ____________ kept order by memorising ____________ and religious prayers."
+            "badge": "SPOKEN WISDOM",
+            "stem": "Even without written books, wise ____________ memorised thousands of ____________."
           },
           {
-            "badge": "OVERSEAS TRADE",
-            "stem": "Wooden trading boats carried ____________ and wheat across the Channel, while rulers minted ____________ that caught Rome's eye."
+            "badge": "BUSY TRADE",
+            "stem": "By sailing across the Channel with ____________ and minting ____________, Britons showed their wealth."
           }
         ],
-        "watch_out": "Never assume Iron Age Britons were backward just because they left no written books—gold torcs, bronze shields, and stater coins prove high skill.",
-        "prose_hash": "9cb2d3e48d",
-        "prose_fp": "c7e6e63d",
-        "question_hash": "281cb7ddf5"
+        "watch_out": "Iron Age Britons were not rough savages. Their gold torcs, bronze shields, and gold coins prove their great skill.",
+        "prose_fp": "0895d7f4"
       }
     ],
     "lesson_2": [
@@ -179,7 +179,7 @@
             "stem": "Rich southern farms grew ____________ for the army, while defeated tribes had to pay ____________ to Rome."
           }
         ],
-        "watch_out": "Claudius did not invade Britain for one single reason—he combined his personal need to impress Roman senators with greed for metals, wheat, and taxes.",
+        "watch_out": "Claudius did not invade for just one reason. He wanted glory to impress Roman senators, plus Britain’s metals, wheat, and taxes.",
         "prose_hash": "0ddc44cace",
         "prose_fp": "e0069fc3",
         "question_hash": "8ac1e3372c"
@@ -224,9 +224,9 @@
             "stem": "Unlike part-time tribal fighters, Roman troops trained ____________ to march twenty miles and fight as ____________."
           }
         ],
-        "watch_out": "Roman legionaries did not win by swinging giant heavy swords wildly—they stayed calm behind locked shields and stabbed neatly with a short gladius.",
-        "prose_hash": "b07f5eab8d",
-        "prose_fp": "4416cb5d",
+        "watch_out": "Roman soldiers did not swing giant swords wildly. They stayed calm behind locked shields and stabbed neatly with a short gladius.",
+        "prose_hash": "3a0f5f50bb",
+        "prose_fp": "9a1b8943",
         "question_hash": "3dd87d4200"
       },
       {
@@ -269,9 +269,9 @@
             "stem": "Marching into ____________, Rome took the surrender of ____________ and turned southern Britain into a province."
           }
         ],
-        "watch_out": "Emperor Claudius did not fight the whole invasion himself—General Aulus Plautius won the tough River Medway battle first and waited for Claudius to claim glory.",
-        "prose_hash": "0abe0b262c",
-        "prose_fp": "9991b005",
+        "watch_out": "Emperor Claudius did not fight the whole invasion himself. General Aulus Plautius won at the River Medway before Claudius arrived.",
+        "prose_hash": "49e8ad05b4",
+        "prose_fp": "58f2a566",
         "question_hash": "1dd6081579"
       }
     ],
@@ -316,7 +316,7 @@
             "stem": "Outrage boiled over when officers publicly ____________ Queen Boudicca and mistreated ____________."
           }
         ],
-        "watch_out": "The Iceni had not fought Rome from the very start—King Prasutagus was a peaceful Roman ally until officials betrayed his will in AD 60.",
+        "watch_out": "The Iceni were not always enemies of Rome. King Prasutagus was a peaceful ally until Roman officials broke his will in AD 60.",
         "prose_hash": "fec97c4eee",
         "prose_fp": "6a784840",
         "question_hash": "9c4e2c4011"
@@ -362,8 +362,8 @@
           }
         ],
         "watch_out": "Boudicca did not burn just one city—her rebel alliance destroyed three separate Roman settlements: Camulodunum, Londinium, and Verulamium.",
-        "prose_hash": "7df91b80d3",
-        "prose_fp": "0c3f9fc7",
+        "prose_hash": "2123ac5f7f",
+        "prose_fp": "f20c567d",
         "question_hash": "0df460c0a7"
       },
       {
@@ -406,7 +406,7 @@
             "stem": "Confidence turned into disaster when a ring of ____________ trapped retreating rebels, allowing Rome to rebuild Londinium with ____________."
           }
         ],
-        "watch_out": "Having a much bigger army did not guarantee victory—narrow valley ground and parked family wagons turned British numbers into a deadly trap.",
+        "watch_out": "A much bigger army did not guarantee victory. Narrow valley ground and parked family wagons trapped Boudicca’s fighters.",
         "prose_hash": "42cf0ac8d7",
         "prose_fp": "795ecb50",
         "question_hash": "9ee8d4cc31"
@@ -415,6 +415,51 @@
     "lesson_4": [
       {
         "stage": 1,
+        "passage": [
+          {
+            "hint": "Wet mud keeps wood safe",
+            "bullet": "Wet, oxygen-free mud stopped wood rotting → preserved hundreds of thin ink tablets from AD 100"
+          },
+          {
+            "hint": "Famous party note",
+            "bullet": "Claudia Severa's birthday note to Sulpicia Lepidina → preserves the oldest Latin handwriting by a woman"
+          },
+          {
+            "hint": "Warm winter parcel",
+            "bullet": "A care list of woollen socks, sandals, and underpants → reveals chilly frontier life up north"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Rare everyday voices",
+            "bullet": "Thin wood normally rots in damp soil → Vindolanda uniquely reveals ordinary women and chilly soldiers"
+          },
+          {
+            "hint": "Cold northern weather",
+            "bullet": "Troops posted far from warm Mediterranean lands → needed extra woollen clothes against freezing northern winds"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MUDDY TIME CAPSULE",
+            "stem": "Deep beneath Vindolanda Fort, wet ____________ stopped decay and saved hundreds of thin ____________ from around AD 100."
+          },
+          {
+            "badge": "WOMAN'S HANDWRITING",
+            "stem": "Writing to Sulpicia Lepidina, ____________ sent a warm ____________ invitation containing the oldest surviving Latin handwriting by a woman."
+          },
+          {
+            "badge": "CHILLY SOLDIERS",
+            "stem": "Another personal note lists ____________, sandals, and ____________ sent to keep a cold frontier soldier warm."
+          }
+        ],
+        "watch_out": "The Vindolanda tablets were not carved in stone. They were postcard-thin wooden sheets written in ink, saved by wet mud.",
+        "prose_hash": "720d904dfc",
+        "prose_fp": "ed24a053",
+        "question_hash": "2b67d1c56d"
+      },
+      {
+        "stage": 2,
         "passage": [
           {
             "hint": "Sea-to-sea northern frontier",
@@ -454,54 +499,9 @@
           }
         ],
         "watch_out": "Hadrian's Wall does not follow the modern England–Scotland border, and its milecastle gates controlled trade and taxes rather than sealing everyone out.",
-        "prose_hash": "54e193aa53",
-        "prose_fp": "234d7864",
+        "prose_hash": "4eb8d1d8ed",
+        "prose_fp": "750c8206",
         "question_hash": "56de82c838"
-      },
-      {
-        "stage": 2,
-        "passage": [
-          {
-            "hint": "Airtight wet soil",
-            "bullet": "Wet, oxygen-free mud stopped wood rotting → preserved hundreds of thin ink tablets from AD 100"
-          },
-          {
-            "hint": "Famous party note",
-            "bullet": "Claudia Severa's birthday note to Sulpicia Lepidina → preserves the oldest Latin handwriting by a woman"
-          },
-          {
-            "hint": "Warm winter parcel",
-            "bullet": "A care list of woollen socks, sandals, and underpants → reveals chilly frontier life up north"
-          }
-        ],
-        "context": [
-          {
-            "hint": "Rare everyday voices",
-            "bullet": "Thin wood normally rots in damp soil → Vindolanda uniquely reveals ordinary women and chilly soldiers"
-          },
-          {
-            "hint": "Cold northern weather",
-            "bullet": "Troops posted far from warm Mediterranean lands → needed extra woollen clothes against freezing northern winds"
-          }
-        ],
-        "stems": [
-          {
-            "badge": "MUDDY TIME CAPSULE",
-            "stem": "Deep beneath Vindolanda Fort, wet ____________ stopped decay and saved hundreds of thin ____________ from around AD 100."
-          },
-          {
-            "badge": "WOMAN'S HANDWRITING",
-            "stem": "Writing to Sulpicia Lepidina, ____________ sent a warm ____________ invitation containing the oldest surviving Latin handwriting by a woman."
-          },
-          {
-            "badge": "CHILLY SOLDIERS",
-            "stem": "Another personal note lists ____________, sandals, and ____________ sent to keep a cold frontier soldier warm."
-          }
-        ],
-        "watch_out": "The Vindolanda tablets were not carved into heavy stone slabs—they were postcard-thin shavings of wood written in ink that only survived in oxygen-free mud.",
-        "prose_hash": "61ec9da155",
-        "prose_fp": "1a3ac173",
-        "question_hash": "2b67d1c56d"
       },
       {
         "stage": 3,
@@ -543,9 +543,9 @@
             "stem": "Carved tombstones at ____________ remember ____________ from Syria, his British wife Regina, and Victor from Mauretania."
           }
         ],
-        "watch_out": "Not every soldier on Hadrian's Wall came from the city of Rome in Italy—auxiliary troops arrived from Europe, Syria, and North Africa.",
-        "prose_hash": "f971b151fc",
-        "prose_fp": "1d2b696c",
+        "watch_out": "Not every soldier on Hadrian’s Wall came from Italy. Troops arrived from across Europe, Syria, and North Africa.",
+        "prose_hash": "353f5d7126",
+        "prose_fp": "6a7264c7",
         "question_hash": "924e365479"
       }
     ],
@@ -590,9 +590,9 @@
             "stem": "Townspeople and soldiers gathered inside oval stone ____________ such as ____________ to watch gladiator shows."
           }
         ],
-        "watch_out": "Roman roads were first engineered to march legions and supplies swiftly across Britain—faster merchant trade was an extra benefit alongside military control.",
-        "prose_hash": "3cda139241",
-        "prose_fp": "d08f4685",
+        "watch_out": "Roman roads were built first to march armies and supplies fast. Faster trade for merchants was a useful bonus.",
+        "prose_hash": "ef15be3f97",
+        "prose_fp": "ddea9f2e",
         "question_hash": "1808ef5c18"
       },
       {
@@ -617,7 +617,7 @@
             "bullet": "Lead mined after Claudius's invasion → formed the underground pipes carrying fresh water into towns"
           },
           {
-            "hint": "Unpaid furnace labour",
+            "hint": "Enslaved furnace workers",
             "bullet": "Warm bathhouses relied on enslaved workers shovelling wood fuel → Roman luxury depended on forced labour"
           }
         ],
@@ -635,9 +635,9 @@
             "stem": "Instead of using modern soap, bathers rubbed on ____________ and scraped dirt off with a curved bronze ____________."
           }
         ],
-        "watch_out": "Roman bathers did not wash with bars of bubbly soap—they oiled their skin after steaming and scraped grime away using a curved metal strigil.",
-        "prose_hash": "1befb5f5dc",
-        "prose_fp": "9a025cc7",
+        "watch_out": "Roman bathers did not wash with bubbly soap. They rubbed oil on their skin and scraped dirt off with a curved metal strigil.",
+        "prose_hash": "21dd87cef0",
+        "prose_fp": "91fda3d9",
         "question_hash": "242741d89e"
       },
       {
@@ -658,7 +658,7 @@
         ],
         "context": [
           {
-            "hint": "Pre-Roman building continuity",
+            "hint": "Old roundhouses stayed",
             "bullet": "Country roundhouses still matched Iron Age homes → Roman luxury mainly reached wealthy landowners"
           },
           {
@@ -680,9 +680,9 @@
             "stem": "However, almost ____________ out of ten Britons kept speaking Celtic in ____________ while paying Roman taxes."
           }
         ],
-        "watch_out": "Do not imagine every Briton moved into a mosaic villa—around nine out of ten ordinary people carried on farming from smoky thatched roundhouses.",
-        "prose_hash": "5863aef29e",
-        "prose_fp": "40f24e56",
+        "watch_out": "Not every Briton moved into a mosaic villa. Around nine out of ten people still farmed from smoky thatched roundhouses.",
+        "prose_hash": "d0f3481391",
+        "prose_fp": "785b20a4",
         "question_hash": "5632951f32"
       }
     ],
@@ -699,7 +699,7 @@
             "bullet": "Visigoth armies invaded Italy and threatened Rome → legions sailed away across the Channel"
           },
           {
-            "hint": "Imperial reply letter",
+            "hint": "Emperor’s reply letter",
             "bullet": "Emperor Honorius had no spare soldiers in AD 410 → told British towns to defend themselves"
           }
         ],
@@ -727,9 +727,9 @@
             "stem": "When towns begged for soldiers in AD 410, Emperor ____________ replied that Britons must ____________."
           }
         ],
-        "watch_out": "Britons did not defeat and drive the Roman army out in AD 410—Rome withdrew its legions to save Italy from Visigoth invaders.",
-        "prose_hash": "3da8548b4d",
-        "prose_fp": "174db7e6",
+        "watch_out": "Britons did not defeat and drive the Romans out in AD 410. Rome pulled its armies back to defend Italy from invaders.",
+        "prose_hash": "f1f25a8493",
+        "prose_fp": "c27634dd",
         "question_hash": "0252bb0bdd"
       },
       {
@@ -772,7 +772,7 @@
             "stem": "Fearing raiders, wealthy families buried silver chests like the ____________ and ____________ in Suffolk, never returning for them."
           }
         ],
-        "watch_out": "Buried treasures like the Hoxne Hoard were not thrown away as rubbish—owners hid silver underground for safekeeping and never made it back.",
+        "watch_out": "Treasures like the Hoxne Hoard were not thrown away as rubbish. Families hid silver underground for safety and never returned.",
         "prose_hash": "21b507e1c3",
         "prose_fp": "ef7eb6e4",
         "question_hash": "edeed6026c"
@@ -817,9 +817,9 @@
             "stem": "Alongside spreading ____________, Romans brought familiar foods and wildlife including ____________, cabbages, and rabbits."
           }
         ],
-        "watch_out": "Roman influence did not vanish when the soldiers sailed away in AD 410—our capital city, alphabet, calendar, and town names still carry Rome's imprint.",
-        "prose_hash": "f32274594e",
-        "prose_fp": "5beba3cb",
+        "watch_out": "Roman influence did not vanish when soldiers left in AD 410. Our capital city, alphabet, calendar, and town names still show it.",
+        "prose_hash": "77d7191963",
+        "prose_fp": "972c92cf",
         "question_hash": "7107d6fcb0"
       }
     ]

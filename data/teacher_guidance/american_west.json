@@ -1,0 +1,358 @@
+{
+  "unit_id": "american_west",
+  "unit_overview": {
+    "curriculum_focus": "Pearson Edexcel GCSE (9–1) History Paper 2 Option P3: The American West, c1835–c1895 (1HI0/P3).",
+    "disciplinary_threads": "Consequences (2×4m = 8m), Analytical Narrative Causation (8m), and Importance to Western Development / US–Indigenous Relations (2×8m = 16m).",
+    "non_specialist_summary": "This Period Study examines sixty dramatic years in which US federal policy, pioneer trails, transcontinental railroads, open-range ranching, and homesteading transformed the Great Plains and destroyed the independent buffalo-hunting society of Indigenous nations. Departments can teach the 12 enquiries either via Route A (Chronological KT1 → KT2 → KT3, ideal for Q2 8-mark analytical narratives) or Route B (4-Strand Thematic Delivery using the Living Timeline stream toggles). Always use Pearson’s updated official phrase \"Indigenous peoples of the Plains\" alongside dual-naming on sacred and contested sites (such as Pahá Sápa / Black Hills, Greasy Grass / Little Bighorn, and Čhaŋkpé Ópi / Wounded Knee)."
+  },
+  "lessons": {
+    "lesson_1": {
+      "curriculum_link": "KT 1.1: Indigenous Peoples of the Plains — Beliefs & Ways of Life — aligned to Pearson Edexcel 1HI0/P3 Key Topic 1 (Paper 2 Period Study: 8m Consequences, 8m Analytical Narrative, 16m Importance).",
+      "hinge_question": "Why did US officials repeatedly misread Indigenous political authority at treaty councils?",
+      "hinge_guidance": "Open the course by overturning the 19th-century settler myth that the Great Plains were an \"empty wilderness\". Show pupils a sophisticated, zero-waste civilisation adapted to an extreme environment—and plant two crucial causal anchors that run right through to 1890: (1) why band consensus and independent warrior societies meant one chief could not sign away a nation’s land, and (2) why sacred kinship with Pahá Sápa (the Black Hills) and the buffalo made reservation farming culturally devastating.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing Key Topic 1 date fences with earlier or later Plains turning points in Paper 2 questions.",
+          "correction": "Anchor students strictly to c1835–Honour & Raids using the Chronological Era Atlas and 5-Stage Spine."
+        },
+        {
+          "misconception": "Treating white frontier settlement as homogeneous or viewing Indigenous nations as passive victims without agency.",
+          "correction": "Foreground named Indigenous leaders and speakers alongside African American Exodusters/cowboys, Chinese railroad workers, and pioneer women."
+        },
+        {
+          "misconception": "Writing descriptive stories on Q2 (8m) or Q3 (8m) without explicit causal connectives or importance links.",
+          "correction": "Insist on causal bridges (\"Consequently...\", \"This triggered...\") on Q2 and explicit links to the second half of the stem (\"This was important for X because...\") on Q3."
+        }
+      ],
+      "send_adaptation": "Project the Visual Story Sheet alongside the Single-Card Concept Widget Stepper and Frontier Era Atlas. Have learners complete the Workbook Verso 5-Stage Chronological Spine using Spotlight hints before tackling extended writing.",
+      "stretch_challenge": "Evaluate whether federal legislation, economic/technological change, or local human agency proved most decisive in Indigenous Peoples of the Plains — Beliefs & Ways of Life.",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Painted from life on the Upper Missouri in 1832 by George Catlin, this oil canvas records the circular geometry and sacred buffalo symbolism inside a Mandan medicine lodge prior to devastating 1837 smallpox epidemics and mass white migration. Hinge Question: Why must historians weigh Catlin’s genuine desire to document Plains nations against his romantic 19th-century outsider lens?",
+        "Source B": "Born into an Oglala Lakota family around 1868 before being sent east to Carlisle School, Luther Standing Bear explains from within Lakota culture why sitting directly on Mother Earth expressed spiritual kinship across humans, birds, and animals. Hinge Question: How does Standing Bear’s explanation expose the cultural blind spot behind white claims that unfenced Plains land was \"unused\"?",
+        "Source C": "Travelling west in summer 1846, Boston historian Francis Parkman lived alongside an Oglala Lakota band near Fort Laramie and witnessed the disciplined speed of mounted hunters and women’s immediate processing of hides, sinew, and sun-dried meat. Hinge Question: How does Source C refute settler stereotypes that nomadic Plains life was disorganised or wasteful?",
+        "Source D": "Drawn in 1874 by a Kiowa warrior-artist using coloured pencils on lined paper, this ledger drawing preserves an Indigenous visual chronicle of mounted bravery and close-contact coup honours. Hinge Question: Why is Indigenous ledger art a crucial corrective to relying solely on US Army battle reports?",
+        "Source E": "Speaking at Medicine Lodge Creek in October 1867, Comanche chief Ten Bears eloquently contrasted life in the open wind and sun with confinement inside reservation walls and sheep pens. Hinge Question: Why did US commissioners record speeches like Ten Bears’ accurately yet still press nations onto reservations?"
+      }
+    },
+    "lesson_2": {
+      "curriculum_link": "KT 1.2: Migration & Early Settlement, 1836–50 — aligned to Pearson Edexcel 1HI0/P3 Key Topic 1 (Paper 2 Period Study: 8m Consequences, 8m Analytical Narrative, 16m Importance).",
+      "hinge_question": "Would Manifest Destiny alone have triggered mass migration without the 1837 crash and 1849 gold discoveries?",
+      "hinge_guidance": "Frame KT 1.2 around a vivid comparative puzzle: why did 41 members of the Donner Party perish in winter 1846–47 while Brigham Young moved thousands of Mormons across the Rockies the very same winter/spring with minimal loss of life? Use Stage 5 to anchor why white farmers still bypassed the open Great Plains before 1862.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing Key Topic 1 date fences with earlier or later Plains turning points in Paper 2 questions.",
+          "correction": "Anchor students strictly to 1836–45–c1836–60 using the Chronological Era Atlas and 5-Stage Spine."
+        },
+        {
+          "misconception": "Treating white frontier settlement as homogeneous or viewing Indigenous nations as passive victims without agency.",
+          "correction": "Foreground named Indigenous leaders and speakers alongside African American Exodusters/cowboys, Chinese railroad workers, and pioneer women."
+        },
+        {
+          "misconception": "Writing descriptive stories on Q2 (8m) or Q3 (8m) without explicit causal connectives or importance links.",
+          "correction": "Insist on causal bridges (\"Consequently...\", \"This triggered...\") on Q2 and explicit links to the second half of the stem (\"This was important for X because...\") on Q3."
+        }
+      ],
+      "send_adaptation": "Project the Visual Story Sheet alongside the Single-Card Concept Widget Stepper and Frontier Era Atlas. Have learners complete the Workbook Verso 5-Stage Chronological Spine using Spotlight hints before tackling extended writing.",
+      "stretch_challenge": "Evaluate whether federal legislation, economic/technological change, or local human agency proved most decisive in Migration & Early Settlement, 1836–50.",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Writing in July 1845, Democratic journalist John L. O’Sullivan gave white expansionists a memorable slogan—\"Manifest Destiny\"—claiming Providence had chosen the United States to overspread the continent. Hinge Question: How did framing territorial expansion as God’s destiny shape white migrants’ attitudes toward Indigenous treaty boundaries?",
+        "Source B": "Printed in New York around 1850, this commercial clipper card promised Forty-Niners fast sea passage around South America to San Francisco’s goldfields. Hinge Question: Who profited most reliably from the 1849 Gold Rush—individual pan-miners or the merchants and shipping lines supplying them?",
+        "Source C": "Rescued from Donner Pass in early 1847, thirteen-year-old Virginia Reed wrote plainly to her Illinois cousin about eating raw hides and warned never to take unproven trail cutoffs. Hinge Question: Why did migrants in 1846 trust Lansford Hastings’ printed guidebook when Hastings himself had never taken wagons along that cutoff?",
+        "Source D": "Crossing to Oregon in 1853 while pregnant with her eighth child, Amelia Stewart Knight recorded fresh cholera graves, choking dust, and cooking over buffalo chips. Hinge Question: Why did families accept such lethal risks on the five-month Oregon Trail?",
+        "Source E": "Photographed during the decades-long construction of the granite Salt Lake Temple, early Salt Lake City displays wide planned streets and cooperative engineering. Hinge Question: How did centralized church authority give Mormon settlers an advantage over individualistic frontier towns?"
+      }
+    },
+    "lesson_3": {
+      "curriculum_link": "KT 1.3: Early Settlement Problems & Frontier Lawlessness — aligned to Pearson Edexcel 1HI0/P3 Key Topic 1 (Paper 2 Period Study: 8m Consequences, 8m Analytical Narrative, 16m Importance).",
+      "hinge_question": "Why did violence against Chinese and Mexican miners intensify after 1851 rather than in 1848?",
+      "hinge_guidance": "KT 1.3 introduces Strand 4 (Law, Order & Conflict). Train pupils to distinguish three levels of frontier response—federal/county officers (US Marshals, circuit judges, sheriffs), democratic camp self-help (miners’ courts), and extralegal merchant force (San Francisco Vigilance Committees of 1851 & 1856)—while highlighting Norman Asing’s 1852 letter so pupils see how racism warped frontier justice.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing Key Topic 1 date fences with earlier or later Plains turning points in Paper 2 questions.",
+          "correction": "Anchor students strictly to 1849–52–By 1861–62 using the Chronological Era Atlas and 5-Stage Spine."
+        },
+        {
+          "misconception": "Treating white frontier settlement as homogeneous or viewing Indigenous nations as passive victims without agency.",
+          "correction": "Foreground named Indigenous leaders and speakers alongside African American Exodusters/cowboys, Chinese railroad workers, and pioneer women."
+        },
+        {
+          "misconception": "Writing descriptive stories on Q2 (8m) or Q3 (8m) without explicit causal connectives or importance links.",
+          "correction": "Insist on causal bridges (\"Consequently...\", \"This triggered...\") on Q2 and explicit links to the second half of the stem (\"This was important for X because...\") on Q3."
+        }
+      ],
+      "send_adaptation": "Project the Visual Story Sheet alongside the Single-Card Concept Widget Stepper and Frontier Era Atlas. Have learners complete the Workbook Verso 5-Stage Chronological Spine using Spotlight hints before tackling extended writing.",
+      "stretch_challenge": "Evaluate whether federal legislation, economic/technological change, or local human agency proved most decisive in Early Settlement Problems & Frontier Lawlessness.",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Photographed in El Dorado County in 1848, prospectors shovel creek gravel through wooden sluice boxes along an unpoliced Sierra stream. Hinge Question: Why was a prospector’s claim far harder to protect legally than a fenced eastern farm?",
+        "Source B": "Writing from Rich Bar camp on the Feather River in 1852, Louise Clappe (\"Dame Shirley\") describes a two-hour hotel trial ending in thirty-nine lashes and banishment. Hinge Question: Would a newcomer or non-English-speaking miner stand any chance of an impartial verdict in such a crowd trial?",
+        "Source C": "In May 1852, literate San Francisco merchant Norman Asing challenged Governor Bigler publicly in the Daily Alta California over taxes and courtroom bans that left Chinese miners defenceless against white claim jumpers. Hinge Question: How does Source C prove that state law itself could manufacture frontier lawlessness?",
+        "Source D": "Engraved in June 1851 beneath an \"All-Seeing Eye\", this membership certificate legitimised the 200 businessmen of San Francisco’s first Vigilance Committee. Hinge Question: Why was visual respectability crucial to wealthy merchants hanging men in public squares?",
+        "Source E": "Signed on 9 June 1851, the Vigilance Committee Constitution declared existing courts incapable of protecting life and property. Hinge Question: At what point does citizen self-defence cross the line into treason against elected government?"
+      }
+    },
+    "lesson_4": {
+      "curriculum_link": "KT 1.4: US Policy, the Permanent Indian Frontier & the 1851 Treaties — aligned to Pearson Edexcel 1HI0/P3 Key Topic 1 (Paper 2 Period Study: 8m Consequences, 8m Analytical Narrative, 16m Importance).",
+      "hinge_question": "Why was calling the 1834 boundary \"Permanent\" already obsolete by 1848?",
+      "hinge_guidance": "Close Key Topic 1 by locking down the exam-critical distinction that trips up thousands of GCSE candidates every summer: Indian Appropriations Act (February 1851 = $100,000 Congress law funding reservations in Indian Territory/Minnesota) vs First Fort Laramie Treaty (September 1851 = Horse Creek treaty mapping Plains tribal territories, safe passage, forts, and $50,000 annuities).",
+      "misconceptions": [
+        {
+          "misconception": "Confusing Key Topic 1 date fences with earlier or later Plains turning points in Paper 2 questions.",
+          "correction": "Anchor students strictly to 1834–48–1851–59 using the Chronological Era Atlas and 5-Stage Spine."
+        },
+        {
+          "misconception": "Treating white frontier settlement as homogeneous or viewing Indigenous nations as passive victims without agency.",
+          "correction": "Foreground named Indigenous leaders and speakers alongside African American Exodusters/cowboys, Chinese railroad workers, and pioneer women."
+        },
+        {
+          "misconception": "Writing descriptive stories on Q2 (8m) or Q3 (8m) without explicit causal connectives or importance links.",
+          "correction": "Insist on causal bridges (\"Consequently...\", \"This triggered...\") on Q2 and explicit links to the second half of the stem (\"This was important for X because...\") on Q3."
+        }
+      ],
+      "send_adaptation": "Project the Visual Story Sheet alongside the Single-Card Concept Widget Stepper and Frontier Era Atlas. Have learners complete the Workbook Verso 5-Stage Chronological Spine using Spotlight hints before tackling extended writing.",
+      "stretch_challenge": "Evaluate whether federal legislation, economic/technological change, or local human agency proved most decisive in US Policy, the Permanent Indian Frontier & the 1851 Treaties.",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Enacted in June 1834, the Indian Trade and Intercourse Act legally barred white settlement west of Missouri and Arkansas without federal licence. Hinge Question: Why did Washington abandon enforcing this border within fifteen years instead of rerouting migrants by sea?",
+        "Source B": "Signed on 17 September 1851 near Fort Laramie, Articles 2, 5, and 7 granted US roads and forts, mapped tribal borders, and promised $50,000 annuities (amended by the Senate from 50 to 10 years). Hinge Question: Why did unilateral Senate amendment from fifty years to ten destroy Indigenous trust in written US treaties?",
+        "Source C": "Recorded at Horse Creek in September 1851, Lakota leaders warned Commissioner Mitchell that splitting hunting grounds on paper and naming one \"head chief\" contradicted Plains band reality. Hinge Question: Why did US officials insist on appointing a single head chief even after Lakota elders explained it could not work?",
+        "Source D": "Reporting to Congress in November 1850, Commissioner Luke Lea urged confining Native nations onto small agricultural parcels until assimilated. Hinge Question: How did humanitarian language about \"improvement\" mask land dispossession?",
+        "Source E": "Photographed outside an Indian agency, families queue for flour and potato rations distributed by officials. Hinge Question: How did ration distribution shift power from warrior societies and women to white government agents?"
+      }
+    },
+    "lesson_5": {
+      "curriculum_link": "KT 2.1: Railroads, the 1862 Homestead Act & Farming Solutions — aligned to Pearson Edexcel 1HI0/P3 Key Topic 2 (Paper 2 Period Study: 8m Consequences, 8m Analytical Narrative, 16m Importance).",
+      "hinge_question": "Why did many sensible settlers pay $5 an acre for railroad land rather than take free Homestead land 40 miles from a station?",
+      "hinge_guidance": "Open Key Topic 2 by showing how two wartime Acts signed by Lincoln within weeks of each other in May–July 1862 (Homestead Act + Pacific Railroad Act) reversed KT 1’s bypass of the Great Plains—and foreground the 12,000 Chinese Central Pacific workers and female/freedpeople homesteaders who physically built that transformation.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing Key Topic 2 date fences with earlier or later Plains turning points in Paper 2 questions.",
+          "correction": "Anchor students strictly to 1862–69–By 1876 using the Chronological Era Atlas and 5-Stage Spine."
+        },
+        {
+          "misconception": "Treating white frontier settlement as homogeneous or viewing Indigenous nations as passive victims without agency.",
+          "correction": "Foreground named Indigenous leaders and speakers alongside African American Exodusters/cowboys, Chinese railroad workers, and pioneer women."
+        },
+        {
+          "misconception": "Writing descriptive stories on Q2 (8m) or Q3 (8m) without explicit causal connectives or importance links.",
+          "correction": "Insist on causal bridges (\"Consequently...\", \"This triggered...\") on Q2 and explicit links to the second half of the stem (\"This was important for X because...\") on Q3."
+        }
+      ],
+      "send_adaptation": "Project the Visual Story Sheet alongside the Single-Card Concept Widget Stepper and Frontier Era Atlas. Have learners complete the Workbook Verso 5-Stage Chronological Spine using Spotlight hints before tackling extended writing.",
+      "stretch_challenge": "Evaluate whether federal legislation, economic/technological change, or local human agency proved most decisive in Railroads, the 1862 Homestead Act & Farming Solutions.",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Signed by Abraham Lincoln on 1 July 1862, the Pacific Railroad Act committed federal loans and vast public land grants to bind California to the Union during the Civil War. Hinge Question: Whose ancestral homelands supplied the \"public land\" handed to the Union Pacific and Central Pacific?",
+        "Source B": "Enacted on 20 May 1862, the Homestead Act promised 160 acres to adult citizens, women heads of household, and intending immigrants who farmed five years. Hinge Question: Why was start-up capital (~$800–$1,000 for oxen, plough, seed, and wagon) a hidden barrier for poor eastern factory workers?",
+        "Source C": "Writing home to Indiana in June 1873 from Fillmore County, Nebraska, Mattie Oblinger describes two-foot sod walls, muddy roof leaks, hay fuel, and shared steel ploughs. Hinge Question: What does Mattie Oblinger’s letter reveal about women’s unpaid domestic labour on Plains homesteads?",
+        "Source D": "Granted on 24 November 1874, Joseph Glidden’s Patent No. 157,124 locked sharp wire barbs onto a double-twisted steel strand. Hinge Question: Why has barbed wire been called \"the invention that tamed the West—and ended the open range\"?",
+        "Source E": "Circulated in 1870 by the Union Pacific Land Department, this handbill promised European buyers \"abundant water\" and \"mild climate\" in Nebraska on ten-year credit. Hinge Question: How does identifying the author’s financial motive expose the unreliability of Source E’s climate claims?"
+      }
+    },
+    "lesson_6": {
+      "curriculum_link": "KT 2.2: Growth of Ranching, Cowboys & Cattle Barons — aligned to Pearson Edexcel 1HI0/P3 Key Topic 2 (Paper 2 Period Study: 8m Consequences, 8m Analytical Narrative, 16m Importance).",
+      "hinge_question": "Why was a steer worth ten times more in Chicago ($40) than in southern Texas ($4) in 1865?",
+      "hinge_guidance": "KT 2.2 launches Strand 3 (Ranching & Cattle). Keep the three named individuals crisp—Goodnight (1866 western trail to Fort Sumner + chuckwagon), McCoy (1867 Abilene Kansas Pacific railhead + Chisholm Trail), and Iliff (Colorado open-range ranching + Hereford crossbreeding)—and foreground Nat Love so pupils see the diverse reality of working cowboys.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing Key Topic 2 date fences with earlier or later Plains turning points in Paper 2 questions.",
+          "correction": "Anchor students strictly to 1865–66–1870–76 using the Chronological Era Atlas and 5-Stage Spine."
+        },
+        {
+          "misconception": "Treating white frontier settlement as homogeneous or viewing Indigenous nations as passive victims without agency.",
+          "correction": "Foreground named Indigenous leaders and speakers alongside African American Exodusters/cowboys, Chinese railroad workers, and pioneer women."
+        },
+        {
+          "misconception": "Writing descriptive stories on Q2 (8m) or Q3 (8m) without explicit causal connectives or importance links.",
+          "correction": "Insist on causal bridges (\"Consequently...\", \"This triggered...\") on Q2 and explicit links to the second half of the stem (\"This was important for X because...\") on Q3."
+        }
+      ],
+      "send_adaptation": "Project the Visual Story Sheet alongside the Single-Card Concept Widget Stepper and Frontier Era Atlas. Have learners complete the Workbook Verso 5-Stage Chronological Spine using Spotlight hints before tackling extended writing.",
+      "stretch_challenge": "Evaluate whether federal legislation, economic/technological change, or local human agency proved most decisive in Growth of Ranching, Cowboys & Cattle Barons.",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Published in 1874 by Joseph G. McCoy, this account recalls transforming twelve mud-roofed huts at Abilene into a 3,000-head railhead within sixty days in summer 1867. Hinge Question: Why did Abilene’s boom as a cow town last only five years (1867–72) before shifting west to Ellsworth and Dodge City?",
+        "Source B": "Photographed with his coiled lariat, chaps, and Winchester rifle, formerly enslaved Tennessee-born cowboy Nat Love worked twenty years on western trails. Hinge Question: Why did western cattle trails offer newly emancipated Black men opportunities rarely available under Southern sharecropping?",
+        "Source C": "In his 1907 memoir, Nat Love describes firing revolvers in blinding rain to turn 2,000 stampeding Longhorns into a circle before riders were trampled. Hinge Question: How does Source C contrast with romanticised dime-novel myths of glamorous, effortless cowboy life?",
+        "Source D": "This 1878 Colorado report explains how John Iliff legally bought ~15,000 acres along riverbanks to monopolise 600,000 acres of surrounding public domain. Hinge Question: Was Iliff breaking federal land law—or exploiting a loophole in how 160-acre plots worked on dry plains?",
+        "Source E": "Used on Montana’s Grant-Kohrs Ranch, wrought-iron brands marked calves during spring and autumn roundups across unfenced public grassland. Hinge Question: Why did disputes over unbranded \"maverick\" calves become so explosive between big cattle barons and small ranchers?"
+      }
+    },
+    "lesson_7": {
+      "curriculum_link": "KT 2.3: Law & Order in Cow Towns & Railroad Settlements — aligned to Pearson Edexcel 1HI0/P3 Key Topic 2 (Paper 2 Period Study: 8m Consequences, 8m Analytical Narrative, 16m Importance).",
+      "hinge_question": "Why was a train-robbing gang harder for a county sheriff to catch than a camp claim jumper in 1849?",
+      "hinge_guidance": "KT 2.3 continues Strand 4 (Law, Order & Conflict) into the railroad and cattle era. Contrast Thomas Smith’s calm gun-ban policing (1870) against Wild Bill Hickok’s volatile saloon tenure (1871), show why cross-border train robbery birthed corporate Pinkertons, and foreground US Deputy Marshal Bass Reeves to illustrate increasing federal influence.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing Key Topic 2 date fences with earlier or later Plains turning points in Paper 2 questions.",
+          "correction": "Anchor students strictly to 1866–72–By 1876 using the Chronological Era Atlas and 5-Stage Spine."
+        },
+        {
+          "misconception": "Treating white frontier settlement as homogeneous or viewing Indigenous nations as passive victims without agency.",
+          "correction": "Foreground named Indigenous leaders and speakers alongside African American Exodusters/cowboys, Chinese railroad workers, and pioneer women."
+        },
+        {
+          "misconception": "Writing descriptive stories on Q2 (8m) or Q3 (8m) without explicit causal connectives or importance links.",
+          "correction": "Insist on causal bridges (\"Consequently...\", \"This triggered...\") on Q2 and explicit links to the second half of the stem (\"This was important for X because...\") on Q3."
+        }
+      ],
+      "send_adaptation": "Project the Visual Story Sheet alongside the Single-Card Concept Widget Stepper and Frontier Era Atlas. Have learners complete the Workbook Verso 5-Stage Chronological Spine using Spotlight hints before tackling extended writing.",
+      "stretch_challenge": "Evaluate whether federal legislation, economic/technological change, or local human agency proved most decisive in Law & Order in Cow Towns & Railroad Settlements.",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Posted across Abilene in May 1870 by Mayor Joseph McCoy and enforced by Marshal Thomas Smith, this municipal ordinance required drovers to hand in revolvers at hotels and stables. Hinge Question: Why did saloon owners initially resist gun bans until Smith proved peaceful streets actually increased town business?",
+        "Source B": "In December 1871, Abilene’s town council discharged Wild Bill Hickok and bowed to Dickinson County farmers demanding an end to Texas cattle drives. Hinge Question: How does Source B illustrate the triumph of permanent homesteader voters over transient cattle profits?",
+        "Source C": "Published in 1874 by Allan Pinkerton, this extract advertises how telegraph-linked national detectives solved cross-state train robberies that baffled county sheriffs. Hinge Question: What danger arose when private corporations hired armed detective armies accountable to shareholders rather than voters?",
+        "Source D": "Born enslaved in 1838, US Deputy Marshal Bass Reeves policed 190,000 square kilometres of Indian Territory for thirty-two years, arresting over 3,000 felons. Hinge Question: Why did Bass Reeves’ fluency in Creek, Cherokee, and Seminole make him uniquely effective across Indian Territory?",
+        "Source E": "Opening federal court at Fort Smith in May 1875, Judge Isaac Parker vowed that US law would reach every outlaw refuge west of Arkansas. Hinge Question: Why was federal authority essential in territories that had not yet qualified for statehood?"
+      }
+    },
+    "lesson_8": {
+      "curriculum_link": "KT 2.4: Plains Wars & Changing Indigenous Lives, 1862–75 — aligned to Pearson Edexcel 1HI0/P3 Key Topic 2 (Paper 2 Period Study: 8m Consequences, 8m Analytical Narrative, 16m Importance).",
+      "hinge_question": "Why was every new gold strike (Colorado 1858, Montana 1862, Black Hills 1874) immediately fatal to existing treaties?",
+      "hinge_guidance": "Maintain solemn historical dignity on Sand Creek (Big Sandy Creek, 29 November 1864) and Mankato (1862). Foreground Indigenous voices (Little Crow’s 1862 speech, Red Cloud’s 1870 Cooper Union speech) alongside Captain Silas Soule’s courageous refusal to fire at Sand Creek—never framing massacres as balanced two-sided debates.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing Key Topic 2 date fences with earlier or later Plains turning points in Paper 2 questions.",
+          "correction": "Anchor students strictly to 1862–75–1869–75 using the Chronological Era Atlas and 5-Stage Spine."
+        },
+        {
+          "misconception": "Treating white frontier settlement as homogeneous or viewing Indigenous nations as passive victims without agency.",
+          "correction": "Foreground named Indigenous leaders and speakers alongside African American Exodusters/cowboys, Chinese railroad workers, and pioneer women."
+        },
+        {
+          "misconception": "Writing descriptive stories on Q2 (8m) or Q3 (8m) without explicit causal connectives or importance links.",
+          "correction": "Insist on causal bridges (\"Consequently...\", \"This triggered...\") on Q2 and explicit links to the second half of the stem (\"This was important for X because...\") on Q3."
+        }
+      ],
+      "send_adaptation": "Project the Visual Story Sheet alongside the Single-Card Concept Widget Stepper and Frontier Era Atlas. Have learners complete the Workbook Verso 5-Stage Chronological Spine using Spotlight hints before tackling extended writing.",
+      "stretch_challenge": "Evaluate whether federal legislation, economic/technological change, or local human agency proved most decisive in Plains Wars & Changing Indigenous Lives, 1862–75.",
+      "safeguarding_impartiality": "Approach the November 1864 Sand Creek Massacre (Big Sandy Creek) with solemn historical dignity: foreground Captain Silas Soules’s refusal to fire and Cheyenne survivor testimonies rather than sensationalising violence.",
+      "source_context": {
+        "Source A": "Preserved by his son Wowinapa, Chief Little Crow’s midnight speech on 18 August 1862 warned young Dakota hunters that white Americans outnumbered them \"like the locusts\" even while choosing to stand beside his starving people. Hinge Question: How does Little Crow’s speech illustrate the impossible position of reservation chiefs caught between agency starvation and angry young warriors?",
+        "Source B": "This treaty map displays the 1868 Great Sioux Reservation across western South Dakota alongside unceded Powder River hunting lands. Hinge Question: Why did Sitting Bull view moving onto even a large reservation as surrendering Lakota freedom?",
+        "Source C": "Writing to Major Edward Wynkoop two weeks after Sand Creek, Captain Silas Soule recorded ordering his cavalry company not to fire while Chivington’s militia murdered kneeling children beneath Black Kettle’s American and white flags. Hinge Question: Why did Soule’s written eyewitness letter carry decisive weight in Washington’s 1865 Congressional inquiry?",
+        "Source D": "Addressing New Yorkers at Cooper Union in July 1870, Red Cloud exposed how English clauses in the 1868 treaty differed from oral promises made at Fort Laramie. Hinge Question: Why did Red Cloud switch from battlefield general (1866–68) to public diplomat in Washington and New York after 1868?",
+        "Source E": "Photographed by William H. Illingworth in summer 1874, Custer’s 110-wagon military column snakes across Dakota plains into sacred Pahá Sápa. Hinge Question: Why was sending a 1,000-man army column with newspaper reporters and geologists guaranteed to trigger an uncontrollable gold rush?"
+      }
+    },
+    "lesson_9": {
+      "curriculum_link": "KT 3.1: Farming Technology, the 1886–87 Winter & Exodusters — aligned to Pearson Edexcel 1HI0/P3 Key Topic 3 (Paper 2 Period Study: 8m Consequences, 8m Analytical Narrative, 16m Importance).",
+      "hinge_question": "Why could one 1885 Plains family harvest five times more wheat than an 1865 family?",
+      "hinge_guidance": "Open Key Topic 3 by showing how all three economic strands (mechanised wheat farming, closed-range cattle ranching after 1886–87, and the 1879 Exodusters + 1889/1893 Oklahoma Land Runs) converged to close the American frontier by 1890–93.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing Key Topic 3 date fences with earlier or later Plains turning points in Paper 2 questions.",
+          "correction": "Anchor students strictly to 1876–90–1889–93 using the Chronological Era Atlas and 5-Stage Spine."
+        },
+        {
+          "misconception": "Treating white frontier settlement as homogeneous or viewing Indigenous nations as passive victims without agency.",
+          "correction": "Foreground named Indigenous leaders and speakers alongside African American Exodusters/cowboys, Chinese railroad workers, and pioneer women."
+        },
+        {
+          "misconception": "Writing descriptive stories on Q2 (8m) or Q3 (8m) without explicit causal connectives or importance links.",
+          "correction": "Insist on causal bridges (\"Consequently...\", \"This triggered...\") on Q2 and explicit links to the second half of the stem (\"This was important for X because...\") on Q3."
+        }
+      ],
+      "send_adaptation": "Project the Visual Story Sheet alongside the Single-Card Concept Widget Stepper and Frontier Era Atlas. Have learners complete the Workbook Verso 5-Stage Chronological Spine using Spotlight hints before tackling extended writing.",
+      "stretch_challenge": "Evaluate whether federal legislation, economic/technological change, or local human agency proved most decisive in Farming Technology, the 1886–87 Winter & Exodusters.",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Printed in spring 1878 by Benjamin \"Pap\" Singleton’s association, \"Ho for Kansas!\" recruited Southern Black families for organised Kansas settlements. Hinge Question: Why didKansas’s pre-Civil War reputation as John Brown’s anti-slavery stronghold pull Black Southerners specifically toward Kansas?",
+        "Source B": "Testifying proudly before US Senators in April 1880, seventy-year-old Pap Singleton explained how sharecropping debt and Klan terror drove families to seek independent land. Hinge Question: Why did Southern senators find it hard to believe Black migrants had organised the 1879 Exodus themselves?",
+        "Source C": "Writing from bitter experience in Montana, rancher Granville Stuart vowed never again to own cattle he could not feed and shelter after spring 1887 creeks filled with frozen carcasses. Hinge Question: How did Stuart’s decision shrink opportunities for seasonal cowboys?",
+        "Source D": "Double-strand twisted barbed wire became standard equipment on post-1887 cattle ranches as well as wheat farms. Hinge Question: Why did fencing private hay meadows calm some trail clashes yet spark a final war against small ranchers in Johnson County in 1892?",
+        "Source E": "In 1890 Census Superintendent Robert Porter noted that continuous settlement had broken up any western frontier line. Hinge Question: Whose perspective defined \"unsettled\" in the 1890 US Census?"
+      }
+    },
+    "lesson_10": {
+      "curriculum_link": "KT 3.2: Sheriffs, Billy the Kid, OK Corral & the Johnson County War — aligned to Pearson Edexcel 1HI0/P3 Key Topic 3 (Paper 2 Period Study: 8m Consequences, 8m Analytical Narrative, 16m Importance).",
+      "hinge_question": "Was Billy the Kid created by personal lawlessness—or by the murder of John Tunstall and broken amnesty promises?",
+      "hinge_guidance": "Complete Strand 4 (Law, Order & Conflict) by exposing the shared structural root of Billy the Kid (1878–81), the OK Corral (1881), and the Johnson County War (1892): lawlessness persisted longest where powerful business/cattle factions captured sheriffs, courts, or senators for private economic war.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing Key Topic 3 date fences with earlier or later Plains turning points in Paper 2 questions.",
+          "correction": "Anchor students strictly to 1878–81–1892–95 using the Chronological Era Atlas and 5-Stage Spine."
+        },
+        {
+          "misconception": "Treating white frontier settlement as homogeneous or viewing Indigenous nations as passive victims without agency.",
+          "correction": "Foreground named Indigenous leaders and speakers alongside African American Exodusters/cowboys, Chinese railroad workers, and pioneer women."
+        },
+        {
+          "misconception": "Writing descriptive stories on Q2 (8m) or Q3 (8m) without explicit causal connectives or importance links.",
+          "correction": "Insist on causal bridges (\"Consequently...\", \"This triggered...\") on Q2 and explicit links to the second half of the stem (\"This was important for X because...\") on Q3."
+        }
+      ],
+      "send_adaptation": "Project the Visual Story Sheet alongside the Single-Card Concept Widget Stepper and Frontier Era Atlas. Have learners complete the Workbook Verso 5-Stage Chronological Spine using Spotlight hints before tackling extended writing.",
+      "stretch_challenge": "Evaluate whether federal legislation, economic/technological change, or local human agency proved most decisive in Sheriffs, Billy the Kid, OK Corral & the Johnson County War.",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Written from Lincoln on 13 March 1879 to Governor Lew Wallace, Billy the Kid offered courtroom witness testimony against Tunstall’s and lawyer Chapman’s murderers in exchange for safe custody and amnesty. Hinge Question: How does this letter complicate the image of Billy the Kid created by sensational eastern newspapers?",
+        "Source B": "Built originally as Lawrence Murphy and James Dolan’s monopoly store (\"the House\"), this adobe building became Lincoln County’s courthouse after their bankruptcy. Hinge Question: Why was economic monopoly so corrosive to impartial county courts in isolated territories?",
+        "Source C": "Testifying before Judge Wells Spicer in November 1881, Wyatt Earp insisted Virgil sought only to disarm the Clantons and McLaurys under Tombstone’s firearm ordinance. Hinge Question: Why did half of Cochise County reject Judge Spicer’s exoneration of the Earps?",
+        "Source D": "Found in his blood-soaked pocket outside the burned KC Ranch cabin on 9 April 1892, Nate Champion’s diary recorded holding off fifty WSGA Invaders all day. Hinge Question: Why did Nate Champion’s calm, ordinary words shock American newspaper readers far more than legal speeches?",
+        "Source E": "Holding simultaneous commissions as Tombstone City Marshal and Deputy US Marshal in October 1881, Virgil Earp stood at the faultline between federal express companies and local ranchers. Hinge Question: Why was personal neutrality essential—yet so rare—among frontier marshals?"
+      }
+    },
+    "lesson_11": {
+      "curriculum_link": "KT 3.3: Little Bighorn (1876), the Ghost Dance & Wounded Knee (1890) — aligned to Pearson Edexcel 1HI0/P3 Key Topic 3 (Paper 2 Period Study: 8m Consequences, 8m Analytical Narrative, 16m Importance).",
+      "hinge_question": "Would Custer still have lost on 25 June 1876 even if he had brought Gatling guns?",
+      "hinge_guidance": "Teach Greasy Grass / Little Bighorn (1876) and Čhaŋkpé Ópi / Wounded Knee (1890) with historical rigour and solemn respect. Balance Custer’s mistakes against Indigenous tactical brilliance (Crazy Horse at the Rosebud & flanking ridge, Gall, Moving Robe Woman), and never ask pupils to roleplay or defend the 7th Cavalry’s massacre at Wounded Knee.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing Key Topic 3 date fences with earlier or later Plains turning points in Paper 2 questions.",
+          "correction": "Anchor students strictly to Jan–June 1876–29 Dec 1890 using the Chronological Era Atlas and 5-Stage Spine."
+        },
+        {
+          "misconception": "Treating white frontier settlement as homogeneous or viewing Indigenous nations as passive victims without agency.",
+          "correction": "Foreground named Indigenous leaders and speakers alongside African American Exodusters/cowboys, Chinese railroad workers, and pioneer women."
+        },
+        {
+          "misconception": "Writing descriptive stories on Q2 (8m) or Q3 (8m) without explicit causal connectives or importance links.",
+          "correction": "Insist on causal bridges (\"Consequently...\", \"This triggered...\") on Q2 and explicit links to the second half of the stem (\"This was important for X because...\") on Q3."
+        }
+      ],
+      "send_adaptation": "Project the Visual Story Sheet alongside the Single-Card Concept Widget Stepper and Frontier Era Atlas. Have learners complete the Workbook Verso 5-Stage Chronological Spine using Spotlight hints before tackling extended writing.",
+      "stretch_challenge": "Evaluate whether federal legislation, economic/technological change, or local human agency proved most decisive in Little Bighorn (1876), the Ghost Dance & Wounded Knee (1890).",
+      "safeguarding_impartiality": "Treat the December 1890 Wounded Knee Massacre (Čhaŋkpé Ópi) with solemn dignity: emphasise that Spotted Elk’s band was travelling under a white flag and never ask pupils to roleplay perpetrators.",
+      "source_context": {
+        "Source A": "Drawn in 1881 at Cheyenne River Agency by Miniconjou chief Red Horse, this Smithsonian ledger sheet records Lakota riders overwhelming Custer’s troopers at close range. Hinge Question: Why are Red Horse’s drawings corroborated so strongly by modern battlefield archaeology of cartridge cases at Little Bighorn?",
+        "Source B": "Twenty-two-year-old Hunkpapa woman Moving Robe Woman (Tashenamani) rode into battle at Greasy Grass after hearing her brother One Hawk had been killed defending their village. Hinge Question: How does Moving Robe Woman’s testimony change our picture of who defended Plains camps?",
+        "Source C": "Recorded from Paiute prophet Wovoka’s instructions to Cheyenne and Arapaho visitors in 1890, the Messiah Letter commanded honesty, work, and non-violence while awaiting spiritual renewal. Hinge Question: Why did desperate Lakota families embrace Wovoka’s promise so fervently in 1890 specifically?",
+        "Source D": "Published in Chicago in December 1890, Kurz & Allison’s dramatic print framed Sitting Bull’s killing by agency police as a pitched frontier battle. Hinge Question: How did eastern print media fuel public support for deploying the 7th Cavalry to Pine Ridge?",
+        "Source E": "Speaking in Washington on 11 February 1891, Chief American Horse placed the murder of fleeing mothers and infants beneath Spotted Elk’s truce flag permanently into official Congressional records. Hinge Question: Why was recording survivor testimony in Washington a vital act of historical resistance?"
+      }
+    },
+    "lesson_12": {
+      "curriculum_link": "KT 3.4: Extermination of the Buffalo, Reservations & the Dawes Act (1887) — aligned to Pearson Edexcel 1HI0/P3 Key Topic 3 (Paper 2 Period Study: 8m Consequences, 8m Analytical Narrative, 16m Importance).",
+      "hinge_question": "Why did Generals Sheridan and Sherman refuse requests to protect the buffalo herds in the 1870s?",
+      "hinge_guidance": "Conclude the entire 12-lesson Paper 2 Option P3 course by synthesising the four non-military levers that destroyed traditional Plains ways of life (buffalo extermination by 1883, agency police/courts bypassing chiefs, boarding schools & religious bans, and the 1887 Dawes Act)—while honouring Indigenous survival and writers like Zitkála-Šá and Sarah Winnemucca so the unit ends with agency rather than erasure.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing Key Topic 3 date fences with earlier or later Plains turning points in Paper 2 questions.",
+          "correction": "Anchor students strictly to 1871–83–By 1895 using the Chronological Era Atlas and 5-Stage Spine."
+        },
+        {
+          "misconception": "Treating white frontier settlement as homogeneous or viewing Indigenous nations as passive victims without agency.",
+          "correction": "Foreground named Indigenous leaders and speakers alongside African American Exodusters/cowboys, Chinese railroad workers, and pioneer women."
+        },
+        {
+          "misconception": "Writing descriptive stories on Q2 (8m) or Q3 (8m) without explicit causal connectives or importance links.",
+          "correction": "Insist on causal bridges (\"Consequently...\", \"This triggered...\") on Q2 and explicit links to the second half of the stem (\"This was important for X because...\") on Q3."
+        }
+      ],
+      "send_adaptation": "Project the Visual Story Sheet alongside the Single-Card Concept Widget Stepper and Frontier Era Atlas. Have learners complete the Workbook Verso 5-Stage Chronological Spine using Spotlight hints before tackling extended writing.",
+      "stretch_challenge": "Evaluate whether federal legislation, economic/technological change, or local human agency proved most decisive in Extermination of the Buffalo, Reservations & the Dawes Act (1887).",
+      "safeguarding_impartiality": "Handle Carlisle Indian Industrial School assimilation (\"Kill the Indian, save the man\") sensitively using Zitkála-Šá’s firsthand testimony to examine cultural trauma.",
+      "source_context": {
+        "Source A": "Published in Frank Leslie’s Illustrated Newspaper on 3 June 1871, this engraving shows passengers firing rifles into buffalo herds from moving Kansas-Pacific train windows. Hinge Question: Why did railroad executives encourage buffalo slaughter along their tracks?",
+        "Source B": "In August 1883 at Standing Rock, Sitting Bull confronted Senator Henry Dawes over broken amnesty promises, vanished buffalo, and hungry children. Hinge Question: How did this 1883 clash shape Senator Dawes’s belief that reservations must be broken into private farms?",
+        "Source C": "Published in the Atlantic Monthly in February 1900, Yankton Dakota writer Zitkála-Šá recalled being tied into a chair at age eight while boarding-school staff cut off her braids. Hinge Question: Why did publishing Source C in a major national magazine shock eastern readers who had praised boarding schools?",
+        "Source D": "Photographed by John N. Choate in 1882 and 1885 at Carlisle School, Navajo student Tom Torlino was posed with altered studio lighting to exaggerate assimilation. Hinge Question: What details in Source D were deliberately staged by Pratt and Choate to persuade Congressional funders?",
+        "Source E": "Enacted on 8 February 1887, the Dawes General Allotment Act replaced communal reservation title with 160-acre individual plots and opened \"surplus\" tribal land to white purchase. Hinge Question: How did the Dawes Act directly enable the 1889 and 1893 Oklahoma Land Runs?"
+      }
+    }
+  }
+}

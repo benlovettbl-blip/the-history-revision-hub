@@ -33,7 +33,9 @@ const esc = (s) =>
   String(s || '')
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;');
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
 
 function stripTags(s) {
   return String(s || '')
@@ -468,18 +470,20 @@ function renderSinglePageLessonHtml(cfg, lesson, lIdx, pageNum, totalPages, isKs
   const dispTitle = stripTrailingDate(rawTitle);
   const blocks = Array.isArray(lesson.narrative_blocks) ? lesson.narrative_blocks : [];
   const wbStages = Array.isArray(lesson.workbook_stages) ? lesson.workbook_stages : [];
+  const isThematic = lesson.spine_mode === 'thematic';
   const lessonDate = deriveLessonPeriod(rawTitle, wbStages, cfg.period);
   const eq = getShortEnquiryQuestion(lesson, dispTitle);
 
   const flowCells = blocks
     .map((b, bIdx) => {
-      const rawStDate =
-        wbStages[bIdx]?.date ||
-        wbStages[bIdx]?.dates ||
-        extractDateFromTitle(b.title || b.heading || '') ||
-        '';
-      const stDate = rawStDate ? compactFlowDate(rawStDate) : '';
-      const kickerLabel = stDate ? `STAGE ${bIdx + 1} · ${esc(stDate)}` : `STAGE ${bIdx + 1}`;
+      const rawStDate = isThematic
+        ? wbStages[bIdx]?.theme || wbStages[bIdx]?.date || wbStages[bIdx]?.dates || ''
+        : wbStages[bIdx]?.date ||
+          wbStages[bIdx]?.dates ||
+          extractDateFromTitle(b.title || b.heading || '') ||
+          '';
+      const stDate = rawStDate ? (isThematic ? rawStDate : compactFlowDate(rawStDate)) : '';
+      const kickerLabel = stDate ? esc(stDate) : `${bIdx + 1}`;
       const fullCleanLbl = cleanStageFlowLabel(b.title || b.heading || `Stage ${bIdx + 1}`);
       return `
         <div class="flow-st">
@@ -493,7 +497,9 @@ function renderSinglePageLessonHtml(cfg, lesson, lIdx, pageNum, totalPages, isKs
   const blocksHtml = blocks
     .map((b, bIdx) => {
       const bTitle = normalizeHeadingPunctuation(stripTrailingDate(b.title || b.heading || `Stage ${bIdx + 1}`));
-      const bDate = extractDateFromTitle(b.title || b.heading || '') || wbStages[bIdx]?.date || wbStages[bIdx]?.dates || '';
+      const bDate = isThematic
+        ? wbStages[bIdx]?.theme || wbStages[bIdx]?.date || wbStages[bIdx]?.dates || ''
+        : extractDateFromTitle(b.title || b.heading || '') || wbStages[bIdx]?.date || wbStages[bIdx]?.dates || '';
       const stageQ = stripTags(
         wbStages[bIdx]?.question ||
         wbStages[bIdx]?.questionHeading ||
@@ -503,6 +509,16 @@ function renderSinglePageLessonHtml(cfg, lesson, lIdx, pageNum, totalPages, isKs
         ''
       );
       const parasHtml = formatBlockParagraphs(b);
+      const hasStageQ = Boolean(stageQ && stageQ !== bTitle && stageQ.includes('?'));
+      const qAtBottom = cfg.stageQuestionAtBottom !== false;
+      const topStageQHtml =
+        hasStageQ && !qAtBottom
+          ? `<div class="spread-stage-q">“${esc(stageQ)}”</div>`
+          : '';
+      const bottomStageQHtml =
+        hasStageQ && qAtBottom
+          ? `<div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>${bIdx + 1}.</strong> ${esc(stageQ)}</div>`
+          : '';
       return `
         <div class="block-section">
           <div class="block-hdr">
@@ -510,10 +526,11 @@ function renderSinglePageLessonHtml(cfg, lesson, lIdx, pageNum, totalPages, isKs
             <span class="block-title">${esc(bTitle)}</span>
             ${bDate ? `<span class="block-date">${esc(bDate)}</span>` : ''}
           </div>
-          ${stageQ && stageQ !== bTitle && stageQ.includes('?') ? `<div class="spread-stage-q">“${esc(stageQ)}”</div>` : ''}
+          ${topStageQHtml}
           <div class="block-prose">
             ${parasHtml}
           </div>
+          ${bottomStageQHtml}
         </div>`;
     })
     .join('\n');
@@ -572,6 +589,7 @@ function renderTwoPageSpreadLessonHtml(cfg, lesson, lIdx, versoPageNum, totalPag
   const dispTitle = stripTrailingDate(rawTitle);
   const blocks = Array.isArray(lesson.narrative_blocks) ? lesson.narrative_blocks : [];
   const wbStages = Array.isArray(lesson.workbook_stages) ? lesson.workbook_stages : [];
+  const isThematic = lesson.spine_mode === 'thematic';
   const lessonDate = deriveLessonPeriod(rawTitle, wbStages, cfg.period);
   const eq = getShortEnquiryQuestion(lesson, dispTitle);
 
@@ -580,13 +598,14 @@ function renderTwoPageSpreadLessonHtml(cfg, lesson, lIdx, versoPageNum, totalPag
 
   const flowCells = blocks
     .map((b, bIdx) => {
-      const rawStDate =
-        wbStages[bIdx]?.date ||
-        wbStages[bIdx]?.dates ||
-        extractDateFromTitle(b.title || b.heading || '') ||
-        '';
-      const stDate = rawStDate ? compactFlowDate(rawStDate) : '';
-      const kickerLabel = stDate ? `STAGE ${bIdx + 1} · ${esc(stDate)}` : `STAGE ${bIdx + 1}`;
+      const rawStDate = isThematic
+        ? wbStages[bIdx]?.theme || wbStages[bIdx]?.date || wbStages[bIdx]?.dates || ''
+        : wbStages[bIdx]?.date ||
+          wbStages[bIdx]?.dates ||
+          extractDateFromTitle(b.title || b.heading || '') ||
+          '';
+      const stDate = rawStDate ? (isThematic ? rawStDate : compactFlowDate(rawStDate)) : '';
+      const kickerLabel = stDate ? esc(stDate) : `${bIdx + 1}`;
       const fullCleanLbl = cleanStageFlowLabel(b.title || b.heading || `Stage ${bIdx + 1}`);
       return `
         <div class="flow-st">
@@ -601,7 +620,9 @@ function renderTwoPageSpreadLessonHtml(cfg, lesson, lIdx, versoPageNum, totalPag
       .map((b, idx) => {
         const bIdx = offset + idx;
         const bTitle = normalizeHeadingPunctuation(stripTrailingDate(b.title || b.heading || `Stage ${bIdx + 1}`));
-        const bDate = extractDateFromTitle(b.title || b.heading || '') || wbStages[bIdx]?.date || wbStages[bIdx]?.dates || '';
+        const bDate = isThematic
+          ? wbStages[bIdx]?.theme || wbStages[bIdx]?.date || wbStages[bIdx]?.dates || ''
+          : extractDateFromTitle(b.title || b.heading || '') || wbStages[bIdx]?.date || wbStages[bIdx]?.dates || '';
         const stageQ = wbStages[bIdx]?.question || wbStages[bIdx]?.focus_clue || wbStages[bIdx]?.heading || '';
         const parasHtml = formatBlockParagraphs(b);
         return `
@@ -611,13 +632,16 @@ function renderTwoPageSpreadLessonHtml(cfg, lesson, lIdx, versoPageNum, totalPag
               <span class="block-title">${esc(bTitle)}</span>
               ${bDate ? `<span class="block-date">${esc(bDate)}</span>` : ''}
             </div>
-            ${stageQ && stageQ !== bTitle && stageQ.includes('?') ? `<div class="spread-stage-q">“${esc(stageQ)}”</div>` : ''}
+            ${stageQ && stageQ !== bTitle && stageQ.includes('?') && cfg.stageQuestionAtBottom === false ? `<div class="spread-stage-q">“${esc(stageQ)}”</div>` : ''}
             <div class="block-prose">
               ${parasHtml}
             </div>
+            ${stageQ && stageQ !== bTitle && stageQ.includes('?') && cfg.stageQuestionAtBottom !== false ? `<div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>${bIdx + 1}.</strong> ${esc(stageQ)}</div>` : ''}
           </div>`;
       })
       .join('\n');
+
+  const rectoDate = deriveLessonPeriod('', wbStages.slice(2), lessonDate || cfg.period);
 
   return `
   <section class="page textbook-page page-lesson page-spread" id="page-${versoPageNum}" data-page="${versoPageNum}">
@@ -628,7 +652,7 @@ function renderTwoPageSpreadLessonHtml(cfg, lesson, lIdx, versoPageNum, totalPag
           <span>${numStr}</span>
         </div>
         <div class="hdr-tt">
-          <div class="hdr-kt">${esc(cfg.unitKicker)} · PART I (STAGES 1–2)</div>
+          <div class="hdr-kt">${esc(cfg.unitKicker)}</div>
           <h2 class="hdr-h2">${esc(dispTitle)}</h2>
         </div>
         <div class="hdr-dt">${esc(lessonDate || cfg.period)}</div>
@@ -656,7 +680,7 @@ function renderTwoPageSpreadLessonHtml(cfg, lesson, lIdx, versoPageNum, totalPag
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry ${numStr} (Part I): ${esc(dispTitle)} · Stages 1–2</span>
+      <span>The History Revision Hub · Enquiry ${numStr}: ${esc(dispTitle)}</span>
       <span class="pg">Page ${versoPageNum} / ${totalPages}</span>
     </footer>
   </section>
@@ -669,10 +693,10 @@ function renderTwoPageSpreadLessonHtml(cfg, lesson, lIdx, versoPageNum, totalPag
           <span>${numStr}</span>
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
-          <div class="hdr-kt">${esc(cfg.unitKicker)} · PART II (STAGES 3–${blocks.length})</div>
+          <div class="hdr-kt">${esc(cfg.unitKicker)}</div>
           <h2 class="hdr-h2">${esc(dispTitle)} — Escalation &amp; Consequences</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Stages 3–${blocks.length}</div>
+        <div class="hdr-dt" style="background: var(--navy);">${esc(rectoDate || 'Continued')}</div>
       </div>
     </div>
 
@@ -683,7 +707,7 @@ function renderTwoPageSpreadLessonHtml(cfg, lesson, lIdx, versoPageNum, totalPag
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry ${numStr} (Part II): ${esc(dispTitle)} · Stages 3–${blocks.length}</span>
+      <span>The History Revision Hub · Enquiry ${numStr}: ${esc(dispTitle)}</span>
       <span class="pg">Page ${rectoPageNum} / ${totalPages}</span>
     </footer>
   </section>`;
@@ -717,6 +741,14 @@ async function buildUnitHtml(cfg) {
         : 16;
 
   const heroUri = await encodeHeroImage(cfg.heroImage);
+  const triptychPanels = Array.isArray(cfg.heroTriptych)
+    ? await Promise.all(
+        cfg.heroTriptych.map(async (p) => ({
+          ...p,
+          uri: await encodeHeroImage(p.image),
+        }))
+      )
+    : null;
   const enquiryCountWord = `${lessons.length} Canonical ${isKs2 ? 'Lessons' : 'Enquiries'}`;
   const totalRecallCount =
     tmpl === '12p_3spreads'
@@ -816,11 +848,54 @@ async function buildUnitHtml(cfg) {
     <div class="cover-body-wrap">
       <div class="cover-top-bar">
         <span>THE HISTORY REVISION HUB · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · ${isKs2 ? 'KS2 EDITION' : 'STAGE 1–5 EDITION'}</span>
+        <span>${triptychPanels ? `${esc(cfg.seriesKicker)}` : `PURE NARRATIVE CLASSROOM TEXTBOOK · ${isKs2 ? 'KS2 EDITION' : 'STAGE 1–5 EDITION'}`}</span>
       </div>
 
       ${
-        cfg.heroLayout === 'wide'
+        triptychPanels
+          ? `
+      <div class="cover-editorial-masthead" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #ffffff; border-radius: 8px; padding: 10px 15px 9px 15px; border-bottom: 3.5px solid #d97706; margin-bottom: 6px; display: flex; justify-content: space-between; align-items: center; gap: 12px;">
+        <div style="min-width: 0; flex: 1;">
+          <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 2px;">
+            <span style="background: #fbbf24; color: #0f172a; font-size: 6.8pt; font-weight: 900; letter-spacing: 0.08em; padding: 1.5px 7px; border-radius: 3px; text-transform: uppercase;">${esc(cfg.period)}</span>
+            <span style="font-size: 7.2pt; font-weight: 800; letter-spacing: 0.09em; color: #bfdbfe; text-transform: uppercase;">${esc(cfg.unitKicker)}</span>
+          </div>
+          <h1 class="cover-h1" style="font-size: 21.5pt; line-height: 1.06; letter-spacing: 0.01em;">${esc(cfg.coverTitle)}</h1>
+          <p class="cover-sub" style="margin-top: 3px; font-size: 9.2pt; color: #e2e8f0;">${esc(cfg.coverSubtitle)}</p>
+        </div>
+        <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 4px; flex-shrink: 0;">
+          <span class="meta-chip" style="background: rgba(255,255,255,0.14); border-color: rgba(255,255,255,0.3); font-size: 7.0pt;">${esc(enquiryCountWord)}</span>
+          <span class="meta-chip" style="background: rgba(251,191,36,0.18); border-color: rgba(251,191,36,0.5); color: #fde68a; font-size: 7.0pt;">${totalRecallCount} Retrieval Questions</span>
+        </div>
+      </div>
+
+      ${
+        cfg.overarchingEnquiry
+          ? `
+      <div style="background: #fffbeb; border: 1.5px solid #d97706; border-left: 5px solid #b45309; border-radius: 6px; padding: 5.5px 11px; margin-bottom: 6px; display: flex; align-items: center; gap: 9px;">
+        <span style="background: #b45309; color: #ffffff; font-size: 6.7pt; font-weight: 900; letter-spacing: 0.08em; padding: 2.5px 7px; border-radius: 3px; text-transform: uppercase; white-space: nowrap; flex-shrink: 0;">Big Unit Enquiry</span>
+        <span style="font-family: 'Playfair Display', Georgia, serif; font-size: 11.2pt; font-weight: 700; font-style: italic; color: #0f172a; line-height: 1.2;">“${esc(cfg.overarchingEnquiry)}”</span>
+      </div>`
+          : ''
+      }
+
+      <div style="display: grid; grid-template-columns: 0.92fr 1.12fr 1.12fr; gap: 7px; height: 56mm; margin-bottom: 6px;">
+        ${triptychPanels
+          .map(
+            (p) => `
+        <div style="background: #0f172a; border: 1.5px solid #0f172a; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column;">
+          <div style="position: relative; flex: 1; min-height: 0; overflow: hidden; background: ${p.bg || '#0b1120'};">
+            <img src="${p.uri}" alt="${esc(p.tag)}" style="width: 100%; height: 100%; object-fit: ${p.fit || 'cover'}; object-position: ${p.pos || 'center center'}; display: block;" />
+            <span style="position: absolute; top: 4px; left: 4px; background: rgba(15, 23, 42, 0.88); color: #fbbf24; border: 1px solid rgba(251, 191, 36, 0.55); font-size: 5.8pt; font-weight: 900; letter-spacing: 0.06em; padding: 1.5px 5px; border-radius: 3px; text-transform: uppercase;">${esc(p.tag)}</span>
+          </div>
+          <div style="background: #0f172a; color: #f1f5f9; font-size: 6.2pt; line-height: 1.24; padding: 4px 6.5px; border-top: 1.5px solid #d97706;">
+            ${esc(p.caption)}
+          </div>
+        </div>`
+          )
+          .join('\n')}
+      </div>`
+          : cfg.heroLayout === 'wide'
           ? `
       <div class="cover-wide-title">
         <div>
@@ -864,12 +939,12 @@ async function buildUnitHtml(cfg) {
       </div>`
       }
 
-      <div class="cover-synopsis-card">
+      <div class="cover-synopsis-card" style="${triptychPanels ? 'padding: 7.5px 12px; margin-bottom: 6px;' : ''}">
         <div class="syn-head">
-          <span class="syn-kicker">HISTORICAL OVERVIEW · ${esc(cfg.period)}</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-kicker">THE BIG STORY · ${esc(cfg.period)}</span>
+          <span class="syn-tag">${esc(cfg.overviewTag || '100% Verbatim Curriculum Narrative')}</span>
         </div>
-        <p class="syn-body">${esc(cfg.synopsis)}</p>
+        <p class="syn-body" style="${triptychPanels ? 'font-size: 9.8pt; line-height: 1.42;' : ''}">${esc(cfg.synopsis)}</p>
       </div>
 
       ${coverDirHtml}
@@ -1794,6 +1869,12 @@ async function buildUnitHtml(cfg) {
       margin-bottom: 4.5px;
       line-height: 1.28;
     }
+    .spread-stage-q-bottom {
+      break-before: avoid;
+      page-break-before: avoid;
+      break-after: auto;
+      break-inside: avoid;
+    }
     .page-lesson:not(.page-spread):not(.page-lesson-ks2) .spread-stage-q {
       font-size: 8.15pt;
       line-height: 1.22;
@@ -1814,7 +1895,7 @@ async function buildUnitHtml(cfg) {
       hyphens: auto;
     }
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
-    .block-prose .prose-p:last-child { margin-bottom: 0; }
+    .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
     .block-prose strong { font-weight: 700; color: #0b1324; }
 
     /* ================= REFERENCE DOSSIER & VOCAB PAGES ================= */
@@ -2093,15 +2174,22 @@ async function calibrateAndAuditInBrowser(page) {
       const secs = Array.from(pg.querySelectorAll('.block-section'));
       if (!ftr || !cols || !paras.length) return;
 
+      const isSpreadPart1 = isSpread && secs.length <= 2;
       const minPt = isSpread ? 11.0 : isKs2 ? 11.0 : 9.4;
-      const maxPt = isSpread ? 12.8 : isKs2 ? 13.4 : 12.1;
+      const maxPt = isSpreadPart1 ? 14.2 : isSpread ? 13.0 : isKs2 ? 13.4 : 12.1;
 
       let chosen = null;
       for (let pt = minPt; pt <= maxPt; pt += 0.05) {
         const t = (pt - minPt) / Math.max(0.5, maxPt - minPt);
-        const lh = ((isKs2 ? 1.52 : 1.35) + t * 0.20).toFixed(2);
-        const secMb = ((isKs2 ? 7.5 : 3.5) + t * (isSpread ? 8.0 : 6.0)).toFixed(1);
-        const pMb = (2.5 + t * 3.8).toFixed(1);
+        const lh = (
+          isSpreadPart1
+            ? 1.42 + t * 0.36
+            : isSpread
+              ? 1.38 + t * 0.24
+              : (isKs2 ? 1.52 : 1.35) + t * 0.20
+        ).toFixed(2);
+        const secMb = ((isKs2 ? 7.5 : 3.5) + t * (isSpread ? 10.0 : 6.0)).toFixed(1);
+        const pMb = (2.5 + t * (isSpreadPart1 ? 10.5 : 4.5)).toFixed(1);
 
         paras.forEach((p) => {
           p.style.fontSize = pt.toFixed(2) + 'pt';

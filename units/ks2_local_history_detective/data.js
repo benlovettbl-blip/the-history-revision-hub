@@ -204,8 +204,8 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "AD 43–1086: Secret Codes Inside British Place-Names",
-          "text": "<span class=\"para-ref\">[1.1]</span> Every **British** town sign hides clues from early settlers! Ancient **Celtic** Britons named rivers like **Avon**, while **Roman** forts called **castra** [KAS-truh] gave us **Chester** and **Lancaster**. Later **Anglo-Saxon** farmers left **-ham** homesteads, **-ton** fenced farms, **-ford** river crossings, and **-ley** woodland clearings.<br><br><span class=\"para-ref\">[1.2]</span> Across northern and eastern Britain, **Viking** settlers added **-by** villages like **Whitby** and **-thorpe** hamlets. In **1086**, Norman scribes recorded over **13,000** early place-names inside King William’s great **Domesday Book** [DOOMZ-day BOOK]! Checking those early spellings stops modern road signs tricking us when pronunciations shifted over centuries.",
-          "content": "<span class=\"para-ref\">[1.1]</span> Every **British** town sign hides clues from early settlers! Ancient **Celtic** Britons named rivers like **Avon**, while **Roman** forts called **castra** [KAS-truh] gave us **Chester** and **Lancaster**. Later **Anglo-Saxon** farmers left **-ham** homesteads, **-ton** fenced farms, **-ford** river crossings, and **-ley** woodland clearings.<br><br><span class=\"para-ref\">[1.2]</span> Across northern and eastern Britain, **Viking** settlers added **-by** villages like **Whitby** and **-thorpe** hamlets. In **1086**, Norman scribes recorded over **13,000** early place-names inside King William’s great **Domesday Book** [DOOMZ-day BOOK]! Checking those early spellings stops modern road signs tricking us when pronunciations shifted over centuries.",
+          "text": "<span class=\"para-ref\">[1.1]</span> Every British town sign hides clues from early settlers. Ancient Celtic Britons named rivers like Avon, while Roman forts called **castra** [KAS-truh] gave us Chester and Lancaster. Later Anglo-Saxon farmers left **-ham** homesteads, -ton fenced farms, -ford river crossings, and -ley clearings.<br><br><span class=\"para-ref\">[1.2]</span> In the north and east, Viking settlers added **-by** villages like Whitby and -thorpe hamlets. In 1086, Norman scribes listed over 13,000 place-names inside the **Domesday Book** [DOOMZ-day BOOK], preserving early spellings.",
+          "content": "<span class=\"para-ref\">[1.1]</span> Every British town sign hides clues from early settlers. Ancient Celtic Britons named rivers like Avon, while Roman forts called **castra** [KAS-truh] gave us Chester and Lancaster. Later Anglo-Saxon farmers left **-ham** homesteads, -ton fenced farms, -ford river crossings, and -ley clearings.<br><br><span class=\"para-ref\">[1.2]</span> In the north and east, Viking settlers added **-by** villages like Whitby and -thorpe hamlets. In 1086, Norman scribes listed over 13,000 place-names inside the **Domesday Book** [DOOMZ-day BOOK], preserving early spellings.",
           "image": "/units/ks2_local_history_detective/assets/local_history_place_names_detective_map_ks2.png",
           "image_alt": "Key Stage 2 Place-Name Detective Map of Britain showing Celtic, Roman, Anglo-Saxon, Viking, and Norman place-name endings",
           "caption": "Reference Map: Britain’s Place-Name Detective Map — split any local town or village name to spot who settled there first!",
@@ -229,6 +229,7 @@ window.UNIT_DATA = {
               "question": "Inspect Source A. Name two kinds of historical clues marked on this 1880s Ordnance Survey street plan.",
               "model_answer": "The 1880s map records both working Victorian buildings—like the Theatre Royal, Fire Engine Station, and Post Office—and older vanished church sites plus exact B.M. street heights.",
               "provenance": "Ordnance Survey 1:500 Victorian Town Plan of Gloucester (1880s, Public Domain).",
+              "text": "Map clue: Diagonal hatching shades solid Victorian buildings (County of Gloucester Bank, Theatre Royal, Fire Engine Station, Post Office), dotted crosses mark vanished medieval churches (\"Site of\"), and \"B.M. 68.6\" marks a carved street benchmark.",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_1_sA.mp3",
               "studio_voice_label": "Large-Scale 1880s Ordnance Surve…"
             }
@@ -315,8 +316,8 @@ window.UNIT_DATA = {
         {
           "act": 2,
           "title": "1791–1900: Comparing Victorian Ordnance Survey Maps",
-          "text": "<span class=\"para-ref\">[1.3]</span> Founded in **1791**, Britain’s **Ordnance Survey** sent surveyors across every parish to draw exact maps. By the **1880s**, giant **Victorian** town plans showed every single garden wall, pump, smithy, church, and footpath! Local libraries and free online map viewers let any school look up its own postcode in seconds.<br><br><span class=\"para-ref\">[1.4]</span> Comparing an **1880s** map of a town like **Gloucester** with a modern street map works like time travel. Pupils can spot **vanished mills**, filled-in ponds, old railway sidings, and green **fields** now covered by housing estates.",
-          "content": "<span class=\"para-ref\">[1.3]</span> Founded in **1791**, Britain’s **Ordnance Survey** sent surveyors across every parish to draw exact maps. By the **1880s**, giant **Victorian** town plans showed every single garden wall, pump, smithy, church, and footpath! Local libraries and free online map viewers let any school look up its own postcode in seconds.<br><br><span class=\"para-ref\">[1.4]</span> Comparing an **1880s** map of a town like **Gloucester** with a modern street map works like time travel. Pupils can spot **vanished mills**, filled-in ponds, old railway sidings, and green **fields** now covered by housing estates.",
+          "text": "<span class=\"para-ref\">[1.3]</span> Founded in **1791**, Britain’s **Ordnance Survey** sent surveyors to map every parish. By the 1880s in the 19th century, detailed Victorian plans showed every garden wall, pump, smithy, and church. Free online viewers now let any school check its own street.<br><br><span class=\"para-ref\">[1.4]</span> Comparing an 1880s map of **Gloucester** with a modern map reveals what stayed the same and what got built over. Detectives can spot vanished mills, filled-in ponds, and green fields now covered by houses.",
+          "content": "<span class=\"para-ref\">[1.3]</span> Founded in **1791**, Britain’s **Ordnance Survey** sent surveyors to map every parish. By the 1880s in the 19th century, detailed Victorian plans showed every garden wall, pump, smithy, and church. Free online viewers now let any school check its own street.<br><br><span class=\"para-ref\">[1.4]</span> Comparing an 1880s map of **Gloucester** with a modern map reveals what stayed the same and what got built over. Detectives can spot vanished mills, filled-in ponds, and green fields now covered by houses.",
           "image": "/units/ks2_local_history_detective/assets/l1_p2_chester_roman_fortress_wall.jpg",
           "image_alt": "Surviving Roman city wall stone masonry and red bonding tiles at Tower Hill in London",
           "caption": "Surviving Roman wall masonry at Tower Hill, London (Londinium) — Ordnance Survey maps mark ancient ruins alongside newer streets.",
@@ -340,6 +341,7 @@ window.UNIT_DATA = {
               "question": "Look at Source B. Why did Ordnance Survey map-makers carve horizontal bars and arrows into solid stone walls?",
               "model_answer": "Solid stone walls lasted for centuries without moving or rotting, giving future surveyors a permanent, exact height mark above sea level.",
               "provenance": "Carved Ordnance Survey benchmark on historic British coastal masonry (Wikimedia Commons, CC BY-SA 4.0).",
+              "text": "Artefact note: Cut directly into heavy dressed sandstone blocks beside red brickwork, a three-pronged upward arrow points to a horizontal chiseled bar where surveyors rested an angle-iron bracket.",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_1_sB.mp3",
               "studio_voice_label": "Carved Ordnance Survey Benchmark…"
             }
@@ -348,8 +350,8 @@ window.UNIT_DATA = {
         {
           "act": 3,
           "title": "1840s–1936: Spotting Carved Benchmarks and Trig Pillars",
-          "text": "<span class=\"para-ref\">[1.5]</span> Those **surveyors** also left real physical clues on our streets! Chiseled low onto church towers and bridges sit thousands of **benchmarks**. Each mark shows a horizontal cut line above an upward **broad arrow** for exact height above sea level! Hunt for one near the pavement!<br><br><span class=\"para-ref\">[1.6]</span> From **1936**, map-makers built over **6,500** white concrete **trig pillars** on breezy British **hilltops**. Bolting brass telescopes onto the top plate let teams measure giant triangles across miles of countryside!",
-          "content": "<span class=\"para-ref\">[1.5]</span> Those **surveyors** also left real physical clues on our streets! Chiseled low onto church towers and bridges sit thousands of **benchmarks**. Each mark shows a horizontal cut line above an upward **broad arrow** for exact height above sea level! Hunt for one near the pavement!<br><br><span class=\"para-ref\">[1.6]</span> From **1936**, map-makers built over **6,500** white concrete **trig pillars** on breezy British **hilltops**. Bolting brass telescopes onto the top plate let teams measure giant triangles across miles of countryside!",
+          "text": "<span class=\"para-ref\">[1.5]</span> Map surveyors also left real stone clues outdoors. Chiseled low onto old churches, bridges, and brick walls sit thousands of **benchmarks**. Each mark shows a cut line above an upward **broad arrow** giving exact height above sea level.<br><br><span class=\"para-ref\">[1.6]</span> From 1936, map-makers built over 6,500 white concrete **trig pillars** on British hilltops. Mounting a telescope-like **theodolite** on the top plate let teams measure exact angles across miles of land.",
+          "content": "<span class=\"para-ref\">[1.5]</span> Map surveyors also left real stone clues outdoors. Chiseled low onto old churches, bridges, and brick walls sit thousands of **benchmarks**. Each mark shows a cut line above an upward **broad arrow** giving exact height above sea level.<br><br><span class=\"para-ref\">[1.6]</span> From 1936, map-makers built over 6,500 white concrete **trig pillars** on British hilltops. Mounting a telescope-like **theodolite** on the top plate let teams measure exact angles across miles of land.",
           "image": "/units/ks2_local_history_detective/assets/l1_p3_os_trig_pillar_hilltop.jpg",
           "image_alt": "White concrete Ordnance Survey triangulation pillar perched on a rocky Scottish hilltop overlooking lochs",
           "caption": "White concrete Ordnance Survey triangulation (\"trig\") pillar on a Scottish hilltop — walkers still spot over 6,000 across Britain today.",
@@ -373,6 +375,7 @@ window.UNIT_DATA = {
               "question": "Study Source C. Why is the 1086 Domesday Book so valuable when investigating a village or town’s history?",
               "model_answer": "It records the earliest written spellings, landowners, ploughlands, and watermills for over 13,000 places in 1086, helping historians decode original place-name meanings.",
               "provenance": "Archival engraving of Great and Little Domesday Books, kept at The National Archives, Kew (Public Domain).",
+              "text": "Artefact note: Two thick sheepskin-parchment volumes—Great Domesday and smaller Little Domesday—rest in heavy metal-studded bindings beside medieval tally rolls.",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_1_sC.mp3",
               "studio_voice_label": "Great and Little Domesday Books…"
             }
@@ -458,7 +461,7 @@ window.UNIT_DATA = {
             "trigger": "Roman castra forts (-chester), Anglo-Saxon homesteads (-ham, -ton, -ford), and Viking villages (-by) left lasting clues recorded in the 1086 Domesday Book.",
             "connective": "Centuries later, scientific map-makers drew every lane and field to scale.",
             "question": "How do Roman, Saxon, and Viking endings unlock British town names?",
-            "prose_hash": "3c3333d709",
+            "prose_hash": "81db060bd1",
             "questionHeading": "How do Roman, Saxon, and Viking endings unlock British town names?",
             "focusClue": "How do Roman, Saxon, and Viking endings unlock British town names?",
             "dates": "AD 43–1086",
@@ -474,7 +477,7 @@ window.UNIT_DATA = {
             "trigger": "Founded in 1791, the Ordnance Survey published detailed 1880s Victorian parish and town maps recording every street, mill, and field.",
             "connective": "To make those maps accurate, surveyors carved permanent marks outdoors.",
             "question": "What changes appear when we compare 1880s maps with modern streets?",
-            "prose_hash": "5ac0c7f63f",
+            "prose_hash": "dcbe5fd304",
             "questionHeading": "What changes appear when we compare 1880s maps with modern streets?",
             "focusClue": "What changes appear when we compare 1880s maps with modern streets?",
             "dates": "1791–1900",
@@ -490,7 +493,7 @@ window.UNIT_DATA = {
             "trigger": "Surveyors chiseled broad-arrow benchmarks into stone walls for exact sea-level heights and built hilltop concrete trig pillars from 1936.",
             "connective": "Next, detectives look up from the map to read the buildings themselves!",
             "question": "Why did map-makers carve stone benchmarks and build hilltop concrete pillars?",
-            "prose_hash": "6019c37d21",
+            "prose_hash": "c96db4a3c1",
             "questionHeading": "Why did map-makers carve stone benchmarks and build hilltop concrete pillars?",
             "focusClue": "Why did map-makers carve stone benchmarks and build hilltop concrete pillars?",
             "dates": "1840s–1936",
@@ -526,7 +529,7 @@ window.UNIT_DATA = {
           "dates": "AD 43–1086",
           "para_ref": "[1.1]",
           "paraRef": "[1.1]",
-          "prose_hash": "3c3333d709"
+          "prose_hash": "81db060bd1"
         },
         {
           "step": 2,
@@ -555,7 +558,7 @@ window.UNIT_DATA = {
           "dates": "1791–1900",
           "para_ref": "[1.3]",
           "paraRef": "[1.3]",
-          "prose_hash": "5ac0c7f63f"
+          "prose_hash": "dcbe5fd304"
         },
         {
           "step": 3,
@@ -584,7 +587,7 @@ window.UNIT_DATA = {
           "dates": "1840s–1936",
           "para_ref": "[1.5]",
           "paraRef": "[1.5]",
-          "prose_hash": "6019c37d21"
+          "prose_hash": "c96db4a3c1"
         }
       ],
       "tasks": [
@@ -1005,7 +1008,31 @@ window.UNIT_DATA = {
       },
       "banner_caption": "Chester’s Victorian Eastgate Clock (1897) spanning sandstone walls first laid out around a Roman legionary fortress (\"castra\").",
       "prologue_audio": "/audio/lessons/ks2_local_history_detective/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "extra_videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=ZpIOisr3lf8",
+          "title": "Anglo Saxon Place Names | KS2 History",
+          "channel": "60 Second Histories",
+          "duration": "1 mins 59 secs",
+          "pathway": "Quick Summary",
+          "moment": "After Block 1",
+          "block_index": 1,
+          "teacher_guidance": "Shows how British town and village name endings preserve Old English clues left behind by early medieval settlers."
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=EUv2lD7031c",
+          "title": "Geography | KS1 | KS2 | Cities, towns and villages | BBC Teach",
+          "channel": "BBC Bitesize for Teachers",
+          "duration": "3 mins 27 secs",
+          "pathway": "Core Overview",
+          "moment": "After Block 2",
+          "block_index": 2,
+          "teacher_guidance": "Helps pupils identify core settlement layouts, transport links, and anchor landmarks when comparing historic and modern local maps."
+        }
+      ]
     },
     {
       "id": "lesson_2",
@@ -1170,8 +1197,8 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "1485–1666: Medieval Stone and Tudor Timber Jetties",
-          "text": "<span class=\"para-ref\">[2.1]</span> To read a high street, always look **upstairs** above modern plastic shop signs! Shopkeepers often fit shiny new glass downstairs while leaving centuries-old roofs and windows untouched above! Often the oldest building in town is the **medieval** stone parish church, flanked by **Tudor** houses framed from heavy **oak** **timber** beams.<br><br><span class=\"para-ref\">[2.2]</span> Between those dark beams, craftworkers wove hazel sticks plastered with mud, straw, and lime called **wattle and daub**, painted bright white! Upper floors often jutted out over **narrow** **streets** in an overhanging **jetty** [JET-ee], just like **Little Moreton Hall**.",
-          "content": "<span class=\"para-ref\">[2.1]</span> To read a high street, always look **upstairs** above modern plastic shop signs! Shopkeepers often fit shiny new glass downstairs while leaving centuries-old roofs and windows untouched above! Often the oldest building in town is the **medieval** stone parish church, flanked by **Tudor** houses framed from heavy **oak** **timber** beams.<br><br><span class=\"para-ref\">[2.2]</span> Between those dark beams, craftworkers wove hazel sticks plastered with mud, straw, and lime called **wattle and daub**, painted bright white! Upper floors often jutted out over **narrow** **streets** in an overhanging **jetty** [JET-ee], just like **Little Moreton Hall**.",
+          "text": "<span class=\"para-ref\">[2.1]</span> To read an old high street, detectives look upstairs above modern shop signs. Shopkeepers fit new glass below while older upper floors survive untouched above. Often the oldest landmark is the **medieval** parish church, near **Tudor** houses framed with oak timber beams.<br><br><span class=\"para-ref\">[2.2]</span> Builders filled gaps with woven sticks, mud, straw, and lime called **wattle and daub**. Upper floors jutted out over narrow streets in an overhanging **jetty** [JET-ee], like Cheshire’s Little Moreton Hall.",
+          "content": "<span class=\"para-ref\">[2.1]</span> To read an old high street, detectives look upstairs above modern shop signs. Shopkeepers fit new glass below while older upper floors survive untouched above. Often the oldest landmark is the **medieval** parish church, near **Tudor** houses framed with oak timber beams.<br><br><span class=\"para-ref\">[2.2]</span> Builders filled gaps with woven sticks, mud, straw, and lime called **wattle and daub**. Upper floors jutted out over narrow streets in an overhanging **jetty** [JET-ee], like Cheshire’s Little Moreton Hall.",
           "image": "/units/ks2_local_history_detective/assets/l2_p1_tudor_timber_jetty_house.jpg",
           "image_alt": "Sixteenth-century black-and-white overhanging oak timber-framed gatehouse at Little Moreton Hall in Cheshire",
           "caption": "Overhanging Tudor oak timber frames at Little Moreton Hall, Cheshire — upper \"jetty\" floors gave extra room above narrow streets.",
@@ -1195,6 +1222,7 @@ window.UNIT_DATA = {
               "question": "Inspect Source A. What do the cast-iron letters \"V R\" tell a local history detective about this street?",
               "model_answer": "\"V R\" stands for Victoria Regina (Queen Victoria, 1837–1901), proving this postbox was installed during her reign and the street was already lived in over 125 years ago.",
               "provenance": "Preserved Victorian Penfold hexagonal pillar postbox at Abercromby Square, Liverpool (CC BY-SA 4.0).",
+              "text": "Artefact note: Topped by an ornate acanthus-bud cap, this six-sided bright red iron pillar displays raised \"POST OFFICE\" lettering above intertwined \"V R\" initials and foundry marks at its black base.",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_2_sA.mp3",
               "studio_voice_label": "Hexagonal Victorian \"V.R.\" Penfo…"
             }
@@ -1203,8 +1231,8 @@ window.UNIT_DATA = {
         {
           "act": 2,
           "title": "1714–1901: Georgian Sash Terraces and Victorian Red Brick",
-          "text": "<span class=\"para-ref\">[2.3]</span> After major town fires, builders switched to brick and stone. **Georgian** architects, as at **Bath**, loved calm mathematical symmetry with flat fronts and tall **sliding** **sash** windows divided into neat glass panes. Curved glass fanlights above panelled wooden front doors let warm daylight shine into narrow hallways.<br><br><span class=\"para-ref\">[2.4]</span> When **Victorian** **railways** carried millions of machine-made bricks cheaply across Britain, towns burst with colour! **Victorian** halls—like the **1892** Victoria Building in **Liverpool**—showed off fiery **red brick**, moulded **terracotta**, pointed arches, and tall clock towers.",
-          "content": "<span class=\"para-ref\">[2.3]</span> After major town fires, builders switched to brick and stone. **Georgian** architects, as at **Bath**, loved calm mathematical symmetry with flat fronts and tall **sliding** **sash** windows divided into neat glass panes. Curved glass fanlights above panelled wooden front doors let warm daylight shine into narrow hallways.<br><br><span class=\"para-ref\">[2.4]</span> When **Victorian** **railways** carried millions of machine-made bricks cheaply across Britain, towns burst with colour! **Victorian** halls—like the **1892** Victoria Building in **Liverpool**—showed off fiery **red brick**, moulded **terracotta**, pointed arches, and tall clock towers.",
+          "text": "<span class=\"para-ref\">[2.3]</span> After town fires, builders turned to brick and stone. **Georgian** streets, as at Bath, prized calm symmetry and sliding sash windows with small panes. Curved glass **fanlights** above front doors let daylight into hallways.<br><br><span class=\"para-ref\">[2.4]</span> Once Victorian railways carried cheap machine-made **red bricks** and Welsh slates nationwide, towns burst with colour. Grand halls like Liverpool’s 1892 **Victoria Building** used moulded terracotta, pointed arches, and large plate-glass bay windows.",
+          "content": "<span class=\"para-ref\">[2.3]</span> After town fires, builders turned to brick and stone. **Georgian** streets, as at Bath, prized calm symmetry and sliding sash windows with small panes. Curved glass **fanlights** above front doors let daylight into hallways.<br><br><span class=\"para-ref\">[2.4]</span> Once Victorian railways carried cheap machine-made **red bricks** and Welsh slates nationwide, towns burst with colour. Grand halls like Liverpool’s 1892 **Victoria Building** used moulded terracotta, pointed arches, and large plate-glass bay windows.",
           "image": "/units/ks2_local_history_detective/assets/l2_p2_georgian_sash_terrace_bath.jpg",
           "image_alt": "Sweeping curved classical stone facade and symmetrical sash windows of the Georgian Royal Crescent in Bath",
           "caption": "The Georgian Royal Crescent in Bath (1767–1774) — famous for classical columns and neat rows of tall sliding sash windows.",
@@ -1228,6 +1256,7 @@ window.UNIT_DATA = {
               "question": "Look at Source B. Two clues are carved into this round stone plaque—what are they?",
               "model_answer": "It reveals both the exact year the building was erected (1874) and its original Victorian community purpose as a working-men’s Mechanics Institute.",
               "provenance": "Carved 1874 sandstone datestone on the former Mechanics Institute, Northowram, West Yorkshire (CC BY-SA 2.0).",
+              "text": "Artefact note: Set flush into squared sandstone blocks, raised carved letters curve inside a stone circle reading \"MECHANICS INSTITUTE\" around bold central numerals \"1874\".",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_2_sB.mp3",
               "studio_voice_label": "Carved Stone Building Datestone…"
             }
@@ -1314,8 +1343,8 @@ window.UNIT_DATA = {
         {
           "act": 3,
           "title": "1852–Present: Postbox Cyphers, Datestones and Ghost Signs",
-          "text": "<span class=\"para-ref\">[2.5]</span> Smaller street furniture dates a pavement too! Cast-iron **postboxes** began in **1852** and turned bright red in **1874**. Each box carries a monarch’s **royal cypher**, such as **VR** for Queen **Victoria**, **GR**, **EIIR**, or **CIIIR**! Tough Victorian iron pillars still serve modern streets.<br><br><span class=\"para-ref\">[2.6]</span> Above doorways and school roofs, carved **datestones** display the exact year builders finished work, such as **1874**. High on sunny brick gable walls, faded hand-painted **ghost signs** still whisper vanished **adverts** for Victorian teas, cocoa, and horse stables!",
-          "content": "<span class=\"para-ref\">[2.5]</span> Smaller street furniture dates a pavement too! Cast-iron **postboxes** began in **1852** and turned bright red in **1874**. Each box carries a monarch’s **royal cypher**, such as **VR** for Queen **Victoria**, **GR**, **EIIR**, or **CIIIR**! Tough Victorian iron pillars still serve modern streets.<br><br><span class=\"para-ref\">[2.6]</span> Above doorways and school roofs, carved **datestones** display the exact year builders finished work, such as **1874**. High on sunny brick gable walls, faded hand-painted **ghost signs** still whisper vanished **adverts** for Victorian teas, cocoa, and horse stables!",
+          "text": "<span class=\"para-ref\">[2.5]</span> Street furniture dates a pavement too. Cast-iron **postboxes** began in 1852 and turned red in 1874 so walkers spotted them in fog. Each box carries a monarch’s initials, called a **royal cypher**, such as VR for *Victoria Regina*, GR, E.IIR, or CIIIR.<br><br><span class=\"para-ref\">[2.6]</span> Above doorways, carved **datestones** show the exact year builders finished, such as 1874. High on brick walls, faded painted **ghost signs** still reveal Victorian shop adverts for tea and cocoa.",
+          "content": "<span class=\"para-ref\">[2.5]</span> Street furniture dates a pavement too. Cast-iron **postboxes** began in 1852 and turned red in 1874 so walkers spotted them in fog. Each box carries a monarch’s initials, called a **royal cypher**, such as VR for *Victoria Regina*, GR, E.IIR, or CIIIR.<br><br><span class=\"para-ref\">[2.6]</span> Above doorways, carved **datestones** show the exact year builders finished, such as 1874. High on brick walls, faded painted **ghost signs** still reveal Victorian shop adverts for tea and cocoa.",
           "image": "/units/ks2_local_history_detective/assets/l2_p3_victorian_red_brick_town_hall.jpg",
           "image_alt": "Ornate Victorian red-brick and terracotta clock tower of the 1892 Victoria Building in Liverpool",
           "caption": "Liverpool’s 1892 Victoria Building — its bright machine-made red brick and terracotta inspired the famous phrase \"red-brick\"!",
@@ -1339,6 +1368,7 @@ window.UNIT_DATA = {
               "question": "Study Source C. What can a faded brick \"ghost sign\" tell us about a street’s past?",
               "model_answer": "Ghost signs reveal the everyday goods, grocers, bakeries, or trades that once operated in that building decades ago before modern plastic signs replaced painted brickwork.",
               "provenance": "Surviving painted brick ghost sign (\"Consumers Teas Always Please\") on a British gable wall (Public Domain).",
+              "text": "Artefact note: High up on a triangular red-brick gable end, pale sun-bleached white capital letters spell out \"CONSUMERS TEAS ALWAYS PLEASE\" across weathered courses of brick.",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_2_sC.mp3",
               "studio_voice_label": "Faded Painted Brick \"Ghost Sign\"…"
             }
@@ -1424,7 +1454,7 @@ window.UNIT_DATA = {
             "trigger": "Looking above modern shopfronts reveals medieval stone churches and Tudor oak-beamed houses with wattle-and-daub panels and overhanging upper jetties.",
             "connective": "After town fires, builders turned to neat brick and stone symmetry.",
             "question": "Why did Tudor builders make upper floors overhang narrow town streets?",
-            "prose_hash": "7a59da568d",
+            "prose_hash": "923bad0340",
             "questionHeading": "Why did Tudor builders make upper floors overhang narrow town streets?",
             "focusClue": "Why did Tudor builders make upper floors overhang narrow town streets?",
             "dates": "1485–1666",
@@ -1440,7 +1470,7 @@ window.UNIT_DATA = {
             "trigger": "Georgian streets prized calm symmetry and sliding sash windows, whereas Victorian railways brought bright machine-made red brick, terracotta, and bay windows.",
             "connective": "Smaller cast-iron and carved clues pin down exact reigns and dates.",
             "question": "How do Georgian stone terraces differ from ornate Victorian buildings?",
-            "prose_hash": "351f46c670",
+            "prose_hash": "39183428d6",
             "questionHeading": "How do Georgian stone terraces differ from ornate Victorian buildings?",
             "focusClue": "How do Georgian stone terraces differ from ornate Victorian buildings?",
             "dates": "1714–1901",
@@ -1456,7 +1486,7 @@ window.UNIT_DATA = {
             "trigger": "Cast-iron postbox royal cyphers (like V.R. and G.R.), doorway datestones, and faded brick ghost signs date streets and lost shops.",
             "connective": "Once we date the outside of Number 12, how do we find who lived inside?",
             "question": "What street clues can postboxes, carved dates, and faded paint reveal?",
-            "prose_hash": "d732ebe098",
+            "prose_hash": "50a34ffd5f",
             "questionHeading": "What street clues can postboxes, carved dates, and faded paint reveal?",
             "focusClue": "What street clues can postboxes, carved dates, and faded paint reveal?",
             "dates": "1852–Present",
@@ -1492,7 +1522,7 @@ window.UNIT_DATA = {
           "dates": "1485–1666",
           "para_ref": "[2.1]",
           "paraRef": "[2.1]",
-          "prose_hash": "7a59da568d"
+          "prose_hash": "923bad0340"
         },
         {
           "step": 2,
@@ -1521,7 +1551,7 @@ window.UNIT_DATA = {
           "dates": "1714–1901",
           "para_ref": "[2.3]",
           "paraRef": "[2.3]",
-          "prose_hash": "351f46c670"
+          "prose_hash": "39183428d6"
         },
         {
           "step": 3,
@@ -1550,7 +1580,7 @@ window.UNIT_DATA = {
           "dates": "1852–Present",
           "para_ref": "[2.5]",
           "paraRef": "[2.5]",
-          "prose_hash": "d732ebe098"
+          "prose_hash": "50a34ffd5f"
         }
       ],
       "tasks": [
@@ -1971,7 +2001,31 @@ window.UNIT_DATA = {
       },
       "banner_caption": "Georgian red-brick sash windows standing right beside overhanging black-and-white timber gables on Eastgate Street, Chester.",
       "prologue_audio": "/audio/lessons/ks2_local_history_detective/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "extra_videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=ZPDx60bfZo8",
+          "title": "A 500-Year-Old Tudor Gem ✨ #history #england #uk",
+          "channel": "Historic England",
+          "duration": "1 mins 0 secs",
+          "pathway": "Quick Summary",
+          "moment": "After Block 1",
+          "block_index": 1,
+          "teacher_guidance": "Historic England close-up of exposed oak timber framing and overhanging upper storeys on a surviving five-hundred-year-old Tudor building."
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=FMjUYBDzCig",
+          "title": "Homes Through History | Episode 6: Meet the Housekeeper at Apsley House",
+          "channel": "English Heritage",
+          "duration": "5 mins 32 secs",
+          "pathway": "Core Overview",
+          "moment": "After Block 2",
+          "block_index": 2,
+          "teacher_guidance": "Explores classical stone symmetry, tall sash windows, and period interiors inside English Heritage's Apsley House."
+        }
+      ]
     },
     {
       "id": "lesson_3",
@@ -2135,9 +2189,9 @@ window.UNIT_DATA = {
       "narrative_blocks": [
         {
           "act": 1,
-          "title": "1801–1921: Census Night and Vanished Victorian Jobs",
-          "text": "<span class=\"para-ref\">[3.1]</span> Every ten years since **1801**, Britain has counted its people in the **Census**! Only wartime **1941** missed its count, so historians can follow one street ten years at a time. From **1841**, guided by **William Farr**, local **enumerators** [ih-NYOO-muh-ray-terz] copied every **Victorian** resident’s name, age, birthplace, and **occupations**.<br><br><span class=\"para-ref\">[3.2]</span> Locked away for **100 years** to guard privacy, **1881** Census pages teem with vanished jobs like **ostlers** [OS-lerz] tending inn horses, gas **lamplighters**, washerwomen, and teenage servants! Even tiny terraced cottages sometimes housed ten people under one roof.",
-          "content": "<span class=\"para-ref\">[3.1]</span> Every ten years since **1801**, Britain has counted its people in the **Census**! Only wartime **1941** missed its count, so historians can follow one street ten years at a time. From **1841**, guided by **William Farr**, local **enumerators** [ih-NYOO-muh-ray-terz] copied every **Victorian** resident’s name, age, birthplace, and **occupations**.<br><br><span class=\"para-ref\">[3.2]</span> Locked away for **100 years** to guard privacy, **1881** Census pages teem with vanished jobs like **ostlers** [OS-lerz] tending inn horses, gas **lamplighters**, washerwomen, and teenage servants! Even tiny terraced cottages sometimes housed ten people under one roof.",
+          "title": "Census Night and Vanished Victorian Jobs",
+          "text": "<span class=\"para-ref\">[3.1]</span> Every ten years since 1801, Britain has counted its people in the **Census**. Guided by **Dr William Farr** from 1841, local officials called **enumerators** [ih-NYOO-muh-ray-terz] listed every resident’s name, age, birthplace, and job.<br><br><span class=\"para-ref\">[3.2]</span> Census sheets stay locked for one hundred years to protect privacy. Opened 1881 pages show vanished jobs like **ostlers** [OS-lerz] tending inn horses, gas lamplighters, and washerwomen. Tiny cottages often held ten people under one roof.",
+          "content": "<span class=\"para-ref\">[3.1]</span> Every ten years since 1801, Britain has counted its people in the **Census**. Guided by **Dr William Farr** from 1841, local officials called **enumerators** [ih-NYOO-muh-ray-terz] listed every resident’s name, age, birthplace, and job.<br><br><span class=\"para-ref\">[3.2]</span> Census sheets stay locked for one hundred years to protect privacy. Opened 1881 pages show vanished jobs like **ostlers** [OS-lerz] tending inn horses, gas lamplighters, and washerwomen. Tiny cottages often held ten people under one roof.",
           "image": "/units/ks2_local_history_detective/assets/l3_p1_victorian_terraced_street_houses.jpg",
           "image_alt": "Row of preserved red-brick Victorian terraced houses with sash windows and iron front railings at Beamish",
           "caption": "Victorian terraced houses at Ravensworth Terrace — Census sheets let detectives check who lived at every numbered door ten years apart!",
@@ -2161,6 +2215,7 @@ window.UNIT_DATA = {
               "question": "Inspect Source A. Name three jobs and two different birthplaces recorded on this 1881 Census page.",
               "model_answer": "The page records jobs including Artist, Domestic Servant, Accountant, Joiner, Governess, and Carpenter, with residents born as far apart as Plymouth, Ireland, Wiltshire, and the Isle of Wight!",
               "provenance": "1881 Census of England and Wales, Chelsea / Kensington (The National Archives RG11, Public Domain).",
+              "text": "Document clue: Printed columns head neat handwritten rows at Thistle Grove Lane: \"NAME and Surname\", \"RELATION to Head of Family\", \"AGE last Birthday\", \"Rank, Profession, or OCCUPATION\" (Artist, Domestic Servt, Accountant, Joiner, Governess, Carpenter), and \"WHERE BORN\".",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_3_sA.mp3",
               "studio_voice_label": "Handwritten 1881 Census Enumerat…"
             }
@@ -2168,9 +2223,9 @@ window.UNIT_DATA = {
         },
         {
           "act": 2,
-          "title": "1538–1801: Parish Registers and Churchyard Headstones",
-          "text": "<span class=\"para-ref\">[3.3]</span> How do detectives trace local families before the first Census in **1801**? Since **1538**, every parish church in England and Wales has kept handwritten **parish** registers recording local **baptisms**, **marriages**, and **burials**. Vicars dipped quill pens in dark ink to record rich and poor neighbours alike.<br><br><span class=\"para-ref\">[3.4]</span> Outside in **churchyards**, carved stone **gravestones**—like **1728** memorials—add family names, ages, and verses! Yet winter frost and green lichen slowly wear soft stone away, whereas ink registers locked inside dry church chests survive crisply.",
-          "content": "<span class=\"para-ref\">[3.3]</span> How do detectives trace local families before the first Census in **1801**? Since **1538**, every parish church in England and Wales has kept handwritten **parish** registers recording local **baptisms**, **marriages**, and **burials**. Vicars dipped quill pens in dark ink to record rich and poor neighbours alike.<br><br><span class=\"para-ref\">[3.4]</span> Outside in **churchyards**, carved stone **gravestones**—like **1728** memorials—add family names, ages, and verses! Yet winter frost and green lichen slowly wear soft stone away, whereas ink registers locked inside dry church chests survive crisply.",
+          "title": "Parish Registers and Churchyard Headstones",
+          "text": "<span class=\"para-ref\">[3.3]</span> Before the first Census in 1801, detectives use church records. Since **1538**, parish churches have kept handwritten **parish registers** of baptisms, marriages, and burials. Vicars wrote with quill pens, sometimes spelling January as *IANUARY*.<br><br><span class=\"para-ref\">[3.4]</span> Outside in churchyards, carved **gravestones** add family names and ages. Yet rain, winter frost, and moss slowly wear outdoor stone away, while dry registers locked in church chests survive clearly.",
+          "content": "<span class=\"para-ref\">[3.3]</span> Before the first Census in 1801, detectives use church records. Since **1538**, parish churches have kept handwritten **parish registers** of baptisms, marriages, and burials. Vicars wrote with quill pens, sometimes spelling January as *IANUARY*.<br><br><span class=\"para-ref\">[3.4]</span> Outside in churchyards, carved **gravestones** add family names and ages. Yet rain, winter frost, and moss slowly wear outdoor stone away, while dry registers locked in church chests survive clearly.",
           "image": "/units/ks2_local_history_detective/assets/l3_p2_parish_church_font_interior.jpg",
           "image_alt": "Twelfth-century Norman relief-carved lead baptismal font inside St Anne’s Parish Church in Gloucestershire",
           "caption": "Norman baptismal font at St Anne’s Church, Gloucestershire — from 1538, parish vicars wrote every baby’s baptism into the parish register.",
@@ -2194,6 +2249,7 @@ window.UNIT_DATA = {
               "question": "Look at Source B. What details about baby William’s family did the vicar write down in November 1863?",
               "model_answer": "The register records his baptism date (1 November 1863), his parents William Gage and Sophia Jacobs, their home at 5 Crombie’s Row, and work at a Commercial Wharf.",
               "provenance": "English parish church baptism register entry, No. 172, November 1863 (Public Domain).",
+              "text": "Document clue: Entry No. 172 reads: \"1863 Nov. 1 (born 8 Sep 1863) | William Wymark Son of | William Gage and Sophia | Jacobs | 5, Crombie’s Row | Commercial Wharf | Jhn Kingston.\"",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_3_sB.mp3",
               "studio_voice_label": "Handwritten 1863 Parish Baptism…"
             }
@@ -2201,9 +2257,9 @@ window.UNIT_DATA = {
         },
         {
           "act": 3,
-          "title": "1862–1914: Inside the Headteacher’s School Logbook",
-          "text": "<span class=\"para-ref\">[3.5]</span> What was daily life like for local children? From **1862**, government rules required headteachers in **British** schools to write a weekly diary called a **School Logbook**, now kept in free county archives. Locked inside the school desk each Friday, logbooks recorded true classroom life for visiting **inspectors**.<br><br><span class=\"para-ref\">[3.6]</span> Those handwritten pages explain empty wooden benches! Autumn **harvests** saw children picking potatoes, January **snowstorms** blocked country lanes, measles closed classes, and pupils practised neat sums on grey **slates** beside the warm coal stove.",
-          "content": "<span class=\"para-ref\">[3.5]</span> What was daily life like for local children? From **1862**, government rules required headteachers in **British** schools to write a weekly diary called a **School Logbook**, now kept in free county archives. Locked inside the school desk each Friday, logbooks recorded true classroom life for visiting **inspectors**.<br><br><span class=\"para-ref\">[3.6]</span> Those handwritten pages explain empty wooden benches! Autumn **harvests** saw children picking potatoes, January **snowstorms** blocked country lanes, measles closed classes, and pupils practised neat sums on grey **slates** beside the warm coal stove.",
+          "title": "Inside the Headteacher’s School Logbook",
+          "text": "<span class=\"para-ref\">[3.5]</span> From **1862**, rules required headteachers in British schools to write a weekly **School Logbook**. Kept today in local **County Record Office** archives, logbooks recorded daily school life for visiting inspectors.<br><br><span class=\"para-ref\">[3.6]</span> Those pages explain why desks sat empty. Older children missed class harvesting corn or potatoes, snowstorms blocked lanes, and measles closed rooms. Present pupils practised sums on grey **slate** boards beside the coal stove.",
+          "content": "<span class=\"para-ref\">[3.5]</span> From **1862**, rules required headteachers in British schools to write a weekly **School Logbook**. Kept today in local **County Record Office** archives, logbooks recorded daily school life for visiting inspectors.<br><br><span class=\"para-ref\">[3.6]</span> Those pages explain why desks sat empty. Older children missed class harvesting corn or potatoes, snowstorms blocked lanes, and measles closed rooms. Present pupils practised sums on grey **slate** boards beside the coal stove.",
           "image": "/units/ks2_local_history_detective/assets/l3_p3_victorian_schoolroom_desks_slates.jpg",
           "image_alt": "Preserved Victorian classroom with wooden desks, chalkboard dated 15th June 1856, abacus, and Boys and Girls doors",
           "caption": "Preserved Victorian schoolroom with wooden inkwell desks and chalkboard — locked inside the master’s desk lay the weekly School Logbook.",
@@ -2227,6 +2283,7 @@ window.UNIT_DATA = {
               "question": "Study Source C. What can we learn about Robert May—and why might this stone clue be harder to read in fifty years?",
               "model_answer": "We learn Robert May died on 10 January 1728 aged 70 and was buried with his wife Mary, though rain, frost, and lichen are gradually wearing the lower carved letters away.",
               "provenance": "Eighteenth-century carved limestone headstone of Robert and Mary May in an English parish churchyard (CC BY-SA 4.0).",
+              "text": "Artefact note: Beneath a carved winged emblem, deep capital letters read: \"HERE LYETH THE BODY OF ROBERT MAY WHO DIED IANUARY THE 10th 1728 AGED 70 Y... HERE ALSO LYETH MARY MAY WIFE OF ROBERT MAY.\"",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_3_sC.mp3",
               "studio_voice_label": "Carved 1728 English Churchyard H…"
             }
@@ -2299,56 +2356,59 @@ window.UNIT_DATA = {
         }
       ],
       "causal_domino_spine": {
-        "title": "People and Households Detective Spine",
+        "title": "3-Stage Enquiry Roadmap",
         "subtitle": "From Ten-Year Censuses to Parish Registers and School Logbooks",
         "stages": [
           {
             "step": 1,
             "para_ref": "[3.1]",
-            "date": "1801–1921",
+            "date": "Ten-Year UK Censuses",
             "title": "The Ten-Year UK Census",
             "actor": "Dr William Farr and Enumerators",
             "tag": "📋 UK CENSUS",
             "trigger": "Held every ten years since 1801 (naming everyone from 1841), UK Censuses record household ages, birthplaces, and vanished jobs like ostlers and lamplighters.",
             "connective": "To trace families earlier than 1801, detectives step inside the parish church.",
             "question": "What facts did Victorian households record in the Census every ten years?",
-            "prose_hash": "26f2f7986b",
+            "prose_hash": "70c80f784c",
             "questionHeading": "What facts did Victorian households record in the Census every ten years?",
             "focusClue": "What facts did Victorian households record in the Census every ten years?",
-            "dates": "1801–1921",
-            "paraRef": "[3.1]"
+            "dates": "Ten-Year UK Censuses",
+            "paraRef": "[3.1]",
+            "theme": "Ten-Year UK Censuses"
           },
           {
             "step": 2,
             "para_ref": "[3.3]",
-            "date": "1538–1801",
+            "date": "Parish Books & Stones",
             "title": "Parish Books and Headstones",
             "actor": "Parish Vicars and Stonemasons",
             "tag": "⛪ PARISH BOOKS",
             "trigger": "From 1538, parish church registers recorded local baptisms, marriages, and burials, complemented outdoors by carved churchyard headstones.",
             "connective": "Meanwhile, Victorian classrooms began keeping weekly diaries of children’s lives.",
             "question": "How do church books and gravestones trace families before 1801?",
-            "prose_hash": "f7be865646",
+            "prose_hash": "b01fa4e565",
             "questionHeading": "How do church books and gravestones trace families before 1801?",
             "focusClue": "How do church books and gravestones trace families before 1801?",
-            "dates": "1538–1801",
-            "paraRef": "[3.3]"
+            "dates": "Parish Books & Stones",
+            "paraRef": "[3.3]",
+            "theme": "Parish Books & Stones"
           },
           {
             "step": 3,
             "para_ref": "[3.5]",
-            "date": "1862–1914",
+            "date": "Weekly School Logbooks",
             "title": "Victorian School Logbooks",
             "actor": "Village and Town Headteachers",
             "tag": "🏫 SCHOOL LOGBOOKS",
             "trigger": "From 1862, headteachers wrote weekly School Logbooks recording harvest absences, snowdrifts, illnesses, slate lessons, and inspector visits.",
             "connective": "Next, detectives step outside to trace how the whole town earned its living!",
             "question": "Why did teachers write weekly logbooks in British schools after 1862?",
-            "prose_hash": "d4cd9ef434",
+            "prose_hash": "d6d60dc01d",
             "questionHeading": "Why did teachers write weekly logbooks in British schools after 1862?",
             "focusClue": "Why did teachers write weekly logbooks in British schools after 1862?",
-            "dates": "1862–1914",
-            "paraRef": "[3.5]"
+            "dates": "Weekly School Logbooks",
+            "paraRef": "[3.5]",
+            "theme": "Weekly School Logbooks"
           }
         ]
       },
@@ -2372,15 +2432,16 @@ window.UNIT_DATA = {
             }
           ],
           "model_sentence": "Every ten years, <strong>enumerators</strong> recorded household <strong>occupations</strong> including vanished jobs like gas <strong>lamplighters</strong>.",
-          "title": "1801–1921: Census Night and Vanished Victorian Jobs",
+          "title": "Census Night and Vanished Victorian Jobs",
           "question": "What facts did Victorian households record in the Census every ten years?",
           "questionHeading": "What facts did Victorian households record in the Census every ten years?",
           "focusClue": "What facts did Victorian households record in the Census every ten years?",
-          "date": "1801–1921",
-          "dates": "1801–1921",
+          "date": "Ten-Year UK Censuses",
+          "dates": "Ten-Year UK Censuses",
           "para_ref": "[3.1]",
           "paraRef": "[3.1]",
-          "prose_hash": "26f2f7986b"
+          "prose_hash": "70c80f784c",
+          "theme": "Ten-Year UK Censuses"
         },
         {
           "step": 2,
@@ -2401,15 +2462,16 @@ window.UNIT_DATA = {
             }
           ],
           "model_sentence": "Handwritten <strong>parish registers</strong> of <strong>baptisms</strong> and carved churchyard <strong>headstones</strong> trace local families back to 1538.",
-          "title": "1538–1801: Parish Registers and Churchyard Headstones",
+          "title": "Parish Registers and Churchyard Headstones",
           "question": "How do church books and gravestones trace families before 1801?",
           "questionHeading": "How do church books and gravestones trace families before 1801?",
           "focusClue": "How do church books and gravestones trace families before 1801?",
-          "date": "1538–1801",
-          "dates": "1538–1801",
+          "date": "Parish Books & Stones",
+          "dates": "Parish Books & Stones",
           "para_ref": "[3.3]",
           "paraRef": "[3.3]",
-          "prose_hash": "f7be865646"
+          "prose_hash": "b01fa4e565",
+          "theme": "Parish Books & Stones"
         },
         {
           "step": 3,
@@ -2430,15 +2492,16 @@ window.UNIT_DATA = {
             }
           ],
           "model_sentence": "Keepers of <strong>School Logbooks</strong> recorded pupils writing on <strong>slate boards</strong> or missing lessons during autumn <strong>harvests</strong>.",
-          "title": "1862–1914: Inside the Headteacher’s School Logbook",
+          "title": "Inside the Headteacher’s School Logbook",
           "question": "Why did teachers write weekly logbooks in British schools after 1862?",
           "questionHeading": "Why did teachers write weekly logbooks in British schools after 1862?",
           "focusClue": "Why did teachers write weekly logbooks in British schools after 1862?",
-          "date": "1862–1914",
-          "dates": "1862–1914",
+          "date": "Weekly School Logbooks",
+          "dates": "Weekly School Logbooks",
           "para_ref": "[3.5]",
           "paraRef": "[3.5]",
-          "prose_hash": "d4cd9ef434"
+          "prose_hash": "d6d60dc01d",
+          "theme": "Weekly School Logbooks"
         }
       ],
       "tasks": [
@@ -2602,8 +2665,8 @@ window.UNIT_DATA = {
         },
         {
           "stage": 2,
-          "question": "In which Tudor year (1538) were parish churches across England and Wales ordered to start keeping Parish Registers?",
-          "q": "In which Tudor year (1538) were parish churches across England and Wales ordered to start keeping Parish Registers?",
+          "question": "In which Tudor year were parish churches across England and Wales ordered to start keeping Parish Registers?",
+          "q": "In which Tudor year were parish churches across England and Wales ordered to start keeping Parish Registers?",
           "options": [
             "AD 43",
             "1538",
@@ -2859,7 +2922,31 @@ window.UNIT_DATA = {
       },
       "banner_caption": "English parish church and weathered churchyard headstones — for centuries, parish registers and censuses recorded every local generation.",
       "prologue_audio": "/audio/lessons/ks2_local_history_detective/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "extra_videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=BBiesiBkTec",
+          "title": "Time Travel TV: Census Detectives (Part Two)",
+          "channel": "The National Archives UK",
+          "duration": "2 mins 33 secs",
+          "pathway": "Quick Summary",
+          "moment": "After Block 1",
+          "block_index": 1,
+          "teacher_guidance": "Young archive detectives at The National Archives examine Victorian Census columns to uncover household jobs, ages, and birthplaces."
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=rq-E1e_kiSU",
+          "title": "Researching your local history",
+          "channel": "The National Archives UK",
+          "duration": "13 mins 37 secs",
+          "pathway": "Documentary",
+          "moment": "Lesson Recap",
+          "teacher_guidance": "Archivists demonstrate how historians combine ten-year Census schedules, parish registers, maps, and local records to trace one street."
+        }
+      ],
+      "spine_mode": "thematic"
     },
     {
       "id": "lesson_4",
@@ -3024,8 +3111,8 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "1600–1830: Market Crosses and Turnpike Milestones",
-          "text": "<span class=\"para-ref\">[4.1]</span> For centuries, most British towns grew as **markets** where farmers sold wool, butter, cheese, and corn! Covered halls on pillars—like **Wymondham** Market Cross, built in **1618**—kept traders dry at the town crossroads. Busy market days brought cobblers, blacksmiths, and weavers together round the square every week.<br><br><span class=\"para-ref\">[4.2]</span> In the 1700s, **turnpike** trusts charged tolls to smooth muddy **lanes** for fast horse-drawn **coaches**. Along grass verges today still stand carved stone **milestones** counting exact miles to nearby market towns and London!",
-          "content": "<span class=\"para-ref\">[4.1]</span> For centuries, most British towns grew as **markets** where farmers sold wool, butter, cheese, and corn! Covered halls on pillars—like **Wymondham** Market Cross, built in **1618**—kept traders dry at the town crossroads. Busy market days brought cobblers, blacksmiths, and weavers together round the square every week.<br><br><span class=\"para-ref\">[4.2]</span> In the 1700s, **turnpike** trusts charged tolls to smooth muddy **lanes** for fast horse-drawn **coaches**. Along grass verges today still stand carved stone **milestones** counting exact miles to nearby market towns and London!",
+          "text": "<span class=\"para-ref\">[4.1]</span> Most British towns grew as weekly **markets** selling wool, butter, cheese, and corn. Covered halls like Norfolk’s **1618 Wymondham** Market Cross kept traders dry from rain at the crossroads.<br><br><span class=\"para-ref\">[4.2]</span> In the 1700s, **turnpike** trusts charged gate tolls to maintain smooth lanes and horse water troughs. Carved stone **milestones** along verges still mark exact distances to market towns and London.",
+          "content": "<span class=\"para-ref\">[4.1]</span> Most British towns grew as weekly **markets** selling wool, butter, cheese, and corn. Covered halls like Norfolk’s **1618 Wymondham** Market Cross kept traders dry from rain at the crossroads.<br><br><span class=\"para-ref\">[4.2]</span> In the 1700s, **turnpike** trusts charged gate tolls to maintain smooth lanes and horse water troughs. Carved stone **milestones** along verges still mark exact distances to market towns and London.",
           "image": "/units/ks2_local_history_detective/assets/l4_p1_historic_market_cross_hall.jpg",
           "image_alt": "Octagonal timber-framed 1618 Wymondham Market Cross standing on open wooden pillars in Norfolk",
           "caption": "Wymondham’s 1618 octagonal timber Market Cross in Norfolk — sheltered open pillars downstairs kept butter and cheese sellers dry!",
@@ -3049,6 +3136,7 @@ window.UNIT_DATA = {
               "question": "Inspect Source A. Which two clues on this stone pillar show it comes from the age of horse-drawn travel?",
               "model_answer": "Carved distances (\"From Grantham 7 Miles / From London 117 Miles\") guided stagecoaches, while the stone tap and trough at its base watered thirsty horses!",
               "provenance": "Preserved carved limestone turnpike obelisk milestone and trough in Lincolnshire (Geograph / CC BY-SA 2.0).",
+              "text": "Artefact note: A tall tapered limestone obelisk carries recessed black-painted lettering (\"FROM LINCOLN 18 MILES / FROM GRANTHAM 7 MILES / FROM LONDON 117 MILES\") above a metal spout and rectangular stone drinking trough.",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_4_sA.mp3",
               "studio_voice_label": "Carved Turnpike Stone Milestone…"
             }
@@ -3057,8 +3145,8 @@ window.UNIT_DATA = {
         {
           "act": 2,
           "title": "1760–1840: Waterwheels, Canals and Narrowboat Locks",
-          "text": "<span class=\"para-ref\">[4.3]</span> Fast streams turned giant **waterwheels** to grind flour and spin cotton inside riverside **mills**. Yet heavy **coal**, iron, and fragile **pottery** cracked or sank on bumpy cart tracks! So engineers dug smooth artificial waterways called **canals** across **Britain**.<br><br><span class=\"para-ref\">[4.4]</span> One calm horse walking a flat towpath pulled a thirty-tonne **narrowboat** with ease! Boat families painted bright roses and castles on cabin doors while living aboard all year round. Wooden **locks** lifted boats uphill like water stairs, while bold iron **aqueducts** crossed deep valleys.",
-          "content": "<span class=\"para-ref\">[4.3]</span> Fast streams turned giant **waterwheels** to grind flour and spin cotton inside riverside **mills**. Yet heavy **coal**, iron, and fragile **pottery** cracked or sank on bumpy cart tracks! So engineers dug smooth artificial waterways called **canals** across **Britain**.<br><br><span class=\"para-ref\">[4.4]</span> One calm horse walking a flat towpath pulled a thirty-tonne **narrowboat** with ease! Boat families painted bright roses and castles on cabin doors while living aboard all year round. Wooden **locks** lifted boats uphill like water stairs, while bold iron **aqueducts** crossed deep valleys.",
+          "text": "<span class=\"para-ref\">[4.3]</span> Fast river water turned **waterwheels** inside riverside mills. Heavy coal and china cracked on muddy tracks, so engineers dug smooth **canals** across Britain.<br><br><span class=\"para-ref\">[4.4]</span> One horse on the towpath pulled a 30-tonne **narrowboat** without breaking china. Gated stone locks lifted boats uphill like water steps. High cast-iron canal **aqueducts** carried boats across deep valleys.",
+          "content": "<span class=\"para-ref\">[4.3]</span> Fast river water turned **waterwheels** inside riverside mills. Heavy coal and china cracked on muddy tracks, so engineers dug smooth **canals** across Britain.<br><br><span class=\"para-ref\">[4.4]</span> One horse on the towpath pulled a 30-tonne **narrowboat** without breaking china. Gated stone locks lifted boats uphill like water steps. High cast-iron canal **aqueducts** carried boats across deep valleys.",
           "image": "/units/ks2_local_history_detective/assets/l4_p2_textile_watermill_wheel_britain.jpg",
           "image_alt": "Tall cast-iron waterwheel beside brick mill walling at Daniels Mill in Shropshire",
           "caption": "Cast-iron waterwheel at Daniels Mill, Shropshire — fast-flowing streams powered corn, wool, and cotton mills across Britain.",
@@ -3082,6 +3170,7 @@ window.UNIT_DATA = {
               "question": "Look at Source B. Why were canals and narrowboats built only seven feet wide—and why were they vital for heavy goods?",
               "model_answer": "Narrow locks saved precious water on hills, while gliding smoothly on water let one towpath horse pull heavy coal, bricks, or fragile china without jolting or breaking.",
               "provenance": "Narrowboat leaving Cowley Lock on the Grand Union Canal, England (Geograph / CC BY-SA 2.0).",
+              "text": "Artefact note: Inside a narrow stone-walled water chamber, a blue-and-cream steel narrowboat glides past open mitred timber gates fitted with long black-and-white wooden balance beams.",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_4_sB.mp3",
               "studio_voice_label": "Narrowboat Passing Through Woode…"
             }
@@ -3090,8 +3179,8 @@ window.UNIT_DATA = {
         {
           "act": 3,
           "title": "1830–1965: Steam Stations and Street-Name Work Clues",
-          "text": "<span class=\"para-ref\">[4.5]</span> From the 1830s, **Victorian** **steam** **railways** and brick **viaducts** linked almost every British town and fishing port! Tall signal boxes and goods sheds stood beside every busy platform as fresh milk, fish, and coal sped into red-brick **stations**.<br><br><span class=\"para-ref\">[4.6]</span> Thousands of quiet country **branch lines** closed in the **1960s**, becoming flat walking trails! Even when factories or tracks disappeared long ago, road signs still map local work everywhere in **Mill Lane**, **Tannery Row**, **Wharf Street**, and **Station Road**!",
-          "content": "<span class=\"para-ref\">[4.5]</span> From the 1830s, **Victorian** **steam** **railways** and brick **viaducts** linked almost every British town and fishing port! Tall signal boxes and goods sheds stood beside every busy platform as fresh milk, fish, and coal sped into red-brick **stations**.<br><br><span class=\"para-ref\">[4.6]</span> Thousands of quiet country **branch lines** closed in the **1960s**, becoming flat walking trails! Even when factories or tracks disappeared long ago, road signs still map local work everywhere in **Mill Lane**, **Tannery Row**, **Wharf Street**, and **Station Road**!",
+          "text": "<span class=\"para-ref\">[4.5]</span> From the 1830s, Victorian **steam railways** linked British towns. Fast trains delivered fresh country milk, vegetables, and coastal fish to red-brick stations the very same day.<br><br><span class=\"para-ref\">[4.6]</span> Many country **branch lines** closed in the 1960s, leaving dead-straight walking paths and brick bridges. Even where workshops vanished, street signs like Mill Lane, **Tannery Row**, **Wharf Street**, and Station Road still map old local work.",
+          "content": "<span class=\"para-ref\">[4.5]</span> From the 1830s, Victorian **steam railways** linked British towns. Fast trains delivered fresh country milk, vegetables, and coastal fish to red-brick stations the very same day.<br><br><span class=\"para-ref\">[4.6]</span> Many country **branch lines** closed in the 1960s, leaving dead-straight walking paths and brick bridges. Even where workshops vanished, street signs like Mill Lane, **Tannery Row**, **Wharf Street**, and Station Road still map old local work.",
           "image": "/units/ks2_local_history_detective/assets/l4_p3_preserved_british_steam_station.jpg",
           "image_alt": "Preserved steam train, goods wagons, semaphore signals, and stone arch bridge at Goathland Station in North Yorkshire",
           "caption": "Steam train and goods wagons at Goathland Station — railways carried local coal, milk, and farm produce to towns across Britain.",
@@ -3115,6 +3204,7 @@ window.UNIT_DATA = {
               "question": "Study Source C. How do old cast-iron street signs preserve clues about past town life and transport?",
               "model_answer": "Cast-iron signs preserve older street names and traffic warnings—like banning wide coaches from tight medieval lanes, or naming vanished mills, tanneries, wharves, and stations.",
               "provenance": "Preserved cast-iron street signs on historic British brickwork (Geograph / CC BY-SA 2.0).",
+              "text": "Artefact note: Bolted onto warm hand-made red brick, two white-painted cast-iron plates with raised black letters read \"BROAD ST\" above \"NARROW LANE — NO COACHES\".",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_4_sC.mp3",
               "studio_voice_label": "Historic Cast-Iron British Stree…"
             }
@@ -3200,7 +3290,7 @@ window.UNIT_DATA = {
             "trigger": "Covered market crosses sheltered local farm trade while turnpike trusts smoothed coach roads and set carved stone milestones every mile.",
             "connective": "Yet heavy coal, stone, and china needed smoother bulk transport.",
             "question": "How do market halls and stone mileposts show old travel routes?",
-            "prose_hash": "34d6fec5ee",
+            "prose_hash": "9e18cd9e24",
             "questionHeading": "How do market halls and stone mileposts show old travel routes?",
             "focusClue": "How do market halls and stone mileposts show old travel routes?",
             "dates": "1600–1830",
@@ -3216,7 +3306,7 @@ window.UNIT_DATA = {
             "trigger": "Fast streams turned mill waterwheels while horse-drawn narrowboats climbed wooden canal locks and iron aqueducts carrying heavy coal and pottery.",
             "connective": "Soon steam locomotives sped past canal horses at forty miles an hour!",
             "question": "Why did canals and riversides transform heavy local trade across Britain?",
-            "prose_hash": "a0e8be3f4e",
+            "prose_hash": "bbd4c087bf",
             "questionHeading": "Why did canals and riversides transform heavy local trade across Britain?",
             "focusClue": "Why did canals and riversides transform heavy local trade across Britain?",
             "dates": "1760–1840",
@@ -3232,7 +3322,7 @@ window.UNIT_DATA = {
             "trigger": "Victorian steam railways connected British towns until many country branch lines closed in the 1960s, leaving clues in bridges, cycle paths, and street names.",
             "connective": "Next, detectives visit the town square to read local names carved in stone.",
             "question": "What clues show where closed railway tracks once crossed a town?",
-            "prose_hash": "2e74c2aa69",
+            "prose_hash": "6ef08d4132",
             "questionHeading": "What clues show where closed railway tracks once crossed a town?",
             "focusClue": "What clues show where closed railway tracks once crossed a town?",
             "dates": "1830–1965",
@@ -3268,7 +3358,7 @@ window.UNIT_DATA = {
           "dates": "1600–1830",
           "para_ref": "[4.1]",
           "paraRef": "[4.1]",
-          "prose_hash": "34d6fec5ee"
+          "prose_hash": "9e18cd9e24"
         },
         {
           "step": 2,
@@ -3297,7 +3387,7 @@ window.UNIT_DATA = {
           "dates": "1760–1840",
           "para_ref": "[4.3]",
           "paraRef": "[4.3]",
-          "prose_hash": "a0e8be3f4e"
+          "prose_hash": "bbd4c087bf"
         },
         {
           "step": 3,
@@ -3326,7 +3416,7 @@ window.UNIT_DATA = {
           "dates": "1830–1965",
           "para_ref": "[4.5]",
           "paraRef": "[4.5]",
-          "prose_hash": "2e74c2aa69"
+          "prose_hash": "6ef08d4132"
         }
       ],
       "tasks": [
@@ -3747,7 +3837,31 @@ window.UNIT_DATA = {
       },
       "banner_caption": "A narrowboat gliding high across Thomas Telford’s cast-iron Pontcysyllte Canal Aqueduct (1805) — built to carry heavy coal, lime, and slate smoothly.",
       "prologue_audio": "/audio/lessons/ks2_local_history_detective/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "extra_videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=MFYTnVJIUgY",
+          "title": "Why was the canal built?",
+          "channel": "Canal & River Trust",
+          "duration": "2 mins 14 secs",
+          "pathway": "Quick Summary",
+          "moment": "After Block 2",
+          "block_index": 2,
+          "teacher_guidance": "KS2 Canal & River Trust film explaining why horse-drawn narrowboats on smooth water moved heavy coal and goods far better than muddy roads."
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=xx3RRqbymP8",
+          "title": "Living and travelling on a canal boat | Geography - William Whiskerson",
+          "channel": "BBC Bitesize for Teachers",
+          "duration": "9 mins 44 secs",
+          "pathway": "Core Overview",
+          "moment": "After Block 2",
+          "block_index": 2,
+          "teacher_guidance": "Follows a traditional narrowboat journey along a British canal towpath, through tunnels, and up working lock chambers."
+        }
+      ]
     },
     {
       "id": "lesson_5",
@@ -3911,9 +4025,9 @@ window.UNIT_DATA = {
       "narrative_blocks": [
         {
           "act": 1,
-          "title": "1918–1945: Why Every Village Built a War Memorial",
-          "text": "<span class=\"para-ref\">[5.1]</span> During the First World War (**1914**–**1918**), nearly three-quarters of a million **British** service personnel died overseas and were buried near the battlefields. Most grieving families could not afford boat tickets abroad, so local committees collected pennies from neighbours to build over **100,000** **War Memorials**!<br><br><span class=\"para-ref\">[5.2]</span> Stone **crosses** on village greens and marble church tablets carved local **surnames**—often two **brothers** side by side—where neighbours laid red **poppies**. After **1945**, a second panel honoured local men and women lost in the Second World War.",
-          "content": "<span class=\"para-ref\">[5.1]</span> During the First World War (**1914**–**1918**), nearly three-quarters of a million **British** service personnel died overseas and were buried near the battlefields. Most grieving families could not afford boat tickets abroad, so local committees collected pennies from neighbours to build over **100,000** **War Memorials**!<br><br><span class=\"para-ref\">[5.2]</span> Stone **crosses** on village greens and marble church tablets carved local **surnames**—often two **brothers** side by side—where neighbours laid red **poppies**. After **1945**, a second panel honoured local men and women lost in the Second World War.",
+          "title": "Why Every Village Built a War Memorial",
+          "text": "<span class=\"para-ref\">[5.1]</span> During the First World War from **1914 to 1918**, fallen British service personnel were buried overseas near the battlefields. Grieving families needed a local place to remember them. Across Britain, neighbours raised pennies to build over 100,000 **War Memorials**.<br><br><span class=\"para-ref\">[5.2]</span> Village stone crosses and church plaques listed local surnames, often showing two brothers from one family. Neighbours laid red **poppies**, and after **1945** towns added Second World War names.",
+          "content": "<span class=\"para-ref\">[5.1]</span> During the First World War from **1914 to 1918**, fallen British service personnel were buried overseas near the battlefields. Grieving families needed a local place to remember them. Across Britain, neighbours raised pennies to build over 100,000 **War Memorials**.<br><br><span class=\"para-ref\">[5.2]</span> Village stone crosses and church plaques listed local surnames, often showing two brothers from one family. Neighbours laid red **poppies**, and after **1945** towns added Second World War names.",
           "image": "/units/ks2_local_history_detective/assets/l5_p1_poppy_wreaths_cenotaph_remembrance.jpg",
           "image_alt": "Carved 1914–1918 and 1939–1945 stone Rolls of Honour lined with red poppy wreaths at Garstang War Memorial in Lancashire",
           "caption": "Garstang War Memorial in Lancashire — carved panels honour local residents from both 1914–1918 and 1939–1945 above Remembrance poppy wreaths.",
@@ -3937,6 +4051,7 @@ window.UNIT_DATA = {
               "question": "Inspect Source A. Who paid to put up this marble tablet, and what do the repeated surnames reveal?",
               "model_answer": "Bereaved parents and church neighbours paid for the tablet, and repeated surnames (Camp, Bentley, and Hammond) show single village families losing two sons or brothers!",
               "provenance": "1914–1918 Marble War Memorial Tablet inside St Mary’s Parish Church, Henham, Essex (CC BY-SA 4.0).",
+              "text": "Artefact note: Framed in dark slate between furled standards and a poppy wreath, white marble reads \"1914 – 1918 ... IN GRATEFUL MEMORY OF THESE MEN OF HENHAM WHO GAVE THEIR LIVES\", listing 21 names including Frank and Albert Camp and Arthur and Walter Hammond.",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_5_sA.mp3",
               "studio_voice_label": "Parish Church 1914"
             }
@@ -3944,9 +4059,9 @@ window.UNIT_DATA = {
         },
         {
           "act": 2,
-          "title": "1917–1922: Sir Fabian Ware and Equal White Headstones",
-          "text": "<span class=\"para-ref\">[5.3]</span> Overseas, Red Cross commander **Fabian Ware** saw rain washing pencilled names off wooden grave markers. His ambulance crew photographed and mapped thousands of battlefield graves before winter mud hid them forever. In **1917**, he founded what is now the **Commonwealth** War Graves Commission.<br><br><span class=\"para-ref\">[5.4]</span> Rich families could not buy giant marble statues over poor boys’ graves! Generals and teenage privates rested side by side as **equals** beneath identical white **Portland** stone **headstones**, each carved with their county **regiments**, rank, name, and age.",
-          "content": "<span class=\"para-ref\">[5.3]</span> Overseas, Red Cross commander **Fabian Ware** saw rain washing pencilled names off wooden grave markers. His ambulance crew photographed and mapped thousands of battlefield graves before winter mud hid them forever. In **1917**, he founded what is now the **Commonwealth** War Graves Commission.<br><br><span class=\"para-ref\">[5.4]</span> Rich families could not buy giant marble statues over poor boys’ graves! Generals and teenage privates rested side by side as **equals** beneath identical white **Portland** stone **headstones**, each carved with their county **regiments**, rank, name, and age.",
+          "title": "Sir Fabian Ware and Equal White Headstones",
+          "text": "<span class=\"para-ref\">[5.3]</span> Overseas, Red Cross leader **Sir Fabian Ware** saw rain washing names off wooden crosses. His unit mapped thousands of graves, and in 1917 he founded the **Commonwealth War Graves Commission**.<br><br><span class=\"para-ref\">[5.4]</span> Wealthy families could not buy grand monuments over poorer soldiers. Generals and private soldiers received identical white **Portland limestone** **headstones**, carved with regiments like the Manchester Regiment or *\"Known Unto God\"*.",
+          "content": "<span class=\"para-ref\">[5.3]</span> Overseas, Red Cross leader **Sir Fabian Ware** saw rain washing names off wooden crosses. His unit mapped thousands of graves, and in 1917 he founded the **Commonwealth War Graves Commission**.<br><br><span class=\"para-ref\">[5.4]</span> Wealthy families could not buy grand monuments over poorer soldiers. Generals and private soldiers received identical white **Portland limestone** **headstones**, carved with regiments like the Manchester Regiment or *\"Known Unto God\"*.",
           "image": "/units/ks2_local_history_detective/assets/l5_p2_cwgc_cemetery_portland_headstones.jpg",
           "image_alt": "Rows of uniform white Portland stone Commonwealth War Graves headstones and wooden poppy crosses on green grass",
           "caption": "Uniform white Portland stone Commonwealth War Graves headstones — every service person is honoured equally regardless of rank or wealth.",
@@ -3970,6 +4085,7 @@ window.UNIT_DATA = {
               "question": "Look at Source B. Why are there no military ranks (like General or Private) printed ahead of Lemuel John Bagnall’s name?",
               "model_answer": "Just like Commonwealth War Graves headstones, every bronze Memorial Plaque omitted military rank to show that every fallen person’s sacrifice was honoured equally.",
               "provenance": "First World War bronze Next-of-Kin Memorial Plaque named to Lemuel John Bagnall (Auckland War Memorial Museum AM 2014.34.3-1, CC BY 4.0).",
+              "text": "Artefact note: Around Britannia holding a laurel wreath above a striding British lion run raised capital letters \"HE DIED FOR FREEDOM AND HONOUR\", framing a rectangular tablet cast with the full name \"LEMUEL JOHN BAGNALL\".",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_5_sB.mp3",
               "studio_voice_label": "First World War Bronze Memorial…"
             }
@@ -3977,9 +4093,9 @@ window.UNIT_DATA = {
         },
         {
           "act": 3,
-          "title": "1919–Today: Tracing One Carved Name Back to One Street",
-          "text": "<span class=\"para-ref\">[5.5]</span> How can young detectives turn one carved initial and surname back into a real person? Searching the free Commonwealth War Graves register reveals that person’s full name, age, unit, parents’ names, and exact home address! Often one search links a quiet church plaque straight to a cottage nearby.<br><br><span class=\"para-ref\">[5.6]</span> Families at home also kept silver and rainbow service **medals**, round **bronze** memorial **plaques**, and wartime **newspapers**. Cross-checking the **1911** **censuses** often shows that brave **soldiers** once sat at a school desk down your very own **streets**!",
-          "content": "<span class=\"para-ref\">[5.5]</span> How can young detectives turn one carved initial and surname back into a real person? Searching the free Commonwealth War Graves register reveals that person’s full name, age, unit, parents’ names, and exact home address! Often one search links a quiet church plaque straight to a cottage nearby.<br><br><span class=\"para-ref\">[5.6]</span> Families at home also kept silver and rainbow service **medals**, round **bronze** memorial **plaques**, and wartime **newspapers**. Cross-checking the **1911** **censuses** often shows that brave **soldiers** once sat at a school desk down your very own **streets**!",
+          "title": "Tracing One Carved Name Back to One Street",
+          "text": "<span class=\"para-ref\">[5.5]</span> Free War Graves registers turn one carved surname back into a real neighbour. Pupils can look up a soldier’s age, unit, parents, and home street.<br><br><span class=\"para-ref\">[5.6]</span> Families also kept silver medals and round bronze plaques nicknamed the **Dead Man’s Penny**, awarded equally regardless of rank. Checking **1911 censuses** and library wartime **newspapers** traces those brave soldiers straight back to local streets.",
+          "content": "<span class=\"para-ref\">[5.5]</span> Free War Graves registers turn one carved surname back into a real neighbour. Pupils can look up a soldier’s age, unit, parents, and home street.<br><br><span class=\"para-ref\">[5.6]</span> Families also kept silver medals and round bronze plaques nicknamed the **Dead Man’s Penny**, awarded equally regardless of rank. Checking **1911 censuses** and library wartime **newspapers** traces those brave soldiers straight back to local streets.",
           "image": "/units/ks2_local_history_detective/assets/l5_p3_ww1_british_war_victory_medals.jpg",
           "image_alt": "First World War service medals including the 1914–15 Star, silver British War Medal, and rainbow Victory Medal",
           "caption": "First World War campaign medals — often kept in family drawers alongside letters, photographs, and the bronze Memorial Plaque.",
@@ -4003,6 +4119,7 @@ window.UNIT_DATA = {
               "question": "Study Source C. List four factual clues carved onto Private Graham’s headstone that help historians trace his life.",
               "model_answer": "The stone gives his service number (1521), rank (Private), name (J. Graham), local unit (Manchester Regiment), and exact date of death (14 December 1914).",
               "provenance": "Commonwealth War Graves Commission headstone of Private John Graham, Manchester Regiment (Public Domain).",
+              "text": "Artefact note: Beneath a carved coat-of-arms badge, incised capital letters read: \"1521 PRIVATE J. GRAHAM, MANCHESTER REGIMENT, 14TH DECEMBER 1914\" above an engraved cross and tribute.",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_5_sC.mp3",
               "studio_voice_label": "Commonwealth War Graves Headston…"
             }
@@ -4075,56 +4192,59 @@ window.UNIT_DATA = {
         }
       ],
       "causal_domino_spine": {
-        "title": "Local War Memorials Detective Spine",
+        "title": "3-Stage Enquiry Roadmap",
         "subtitle": "From Village Rolls of Honour to Equal Headstones and Family Records",
         "stages": [
           {
             "step": 1,
             "para_ref": "[5.1]",
-            "date": "1918–1945",
+            "date": "Local War Memorials",
             "title": "Village and Town War Memorials",
             "actor": "Bereaved Families and Local Councils",
             "tag": "🌺 WAR MEMORIALS",
             "trigger": "Because fallen service personnel were buried overseas, British communities built over 100,000 local War Memorials after 1918 and added 1939–1945 names later.",
             "connective": "Meanwhile, overseas cemeteries introduced a landmark rule of equality.",
             "question": "Why did British towns carve local names onto stone crosses after 1918?",
-            "prose_hash": "7541622e29",
+            "prose_hash": "29a5245c7a",
             "questionHeading": "Why did British towns carve local names onto stone crosses after 1918?",
             "focusClue": "Why did British towns carve local names onto stone crosses after 1918?",
-            "dates": "1918–1945",
-            "paraRef": "[5.1]"
+            "dates": "Local War Memorials",
+            "paraRef": "[5.1]",
+            "theme": "Local War Memorials"
           },
           {
             "step": 2,
             "para_ref": "[5.3]",
-            "date": "1917–1922",
+            "date": "Equal CWGC Headstones",
             "title": "Fabian Ware and Equal Headstones",
             "actor": "Sir Fabian Ware and the CWGC",
             "tag": "🪦 EQUAL HONOUR",
             "trigger": "Founded by Fabian Ware in 1917, the War Graves Commission gave generals and privates identical white Portland stone headstones carved with regimental badges.",
             "connective": "Free grave registers let pupils connect overseas headstones to local streets.",
             "question": "How did 1917 war grave rules honour rich and poor soldiers equally?",
-            "prose_hash": "3ba7622307",
+            "prose_hash": "92575d488f",
             "questionHeading": "How did 1917 war grave rules honour rich and poor soldiers equally?",
             "focusClue": "How did 1917 war grave rules honour rich and poor soldiers equally?",
-            "dates": "1917–1922",
-            "paraRef": "[5.3]"
+            "dates": "Equal CWGC Headstones",
+            "paraRef": "[5.3]",
+            "theme": "Equal CWGC Headstones"
           },
           {
             "step": 3,
             "para_ref": "[5.5]",
-            "date": "1919–Today",
+            "date": "Tracing Local Names",
             "title": "Tracing One Name to One Street",
             "actor": "Local History Detectives",
             "tag": "🔍 RECORD LINKAGE",
             "trigger": "Cross-checking CWGC registers, bronze Memorial Plaques, campaign medals, 1911 Censuses, and wartime newspapers traces one carved name back to a local house.",
             "connective": "Finally, detectives meet living witnesses and protect heritage for the future!",
             "question": "What records help pupils trace one carved name back to a street?",
-            "prose_hash": "1244f26c48",
+            "prose_hash": "a698bc5c89",
             "questionHeading": "What records help pupils trace one carved name back to a street?",
             "focusClue": "What records help pupils trace one carved name back to a street?",
-            "dates": "1919–Today",
-            "paraRef": "[5.5]"
+            "dates": "Tracing Local Names",
+            "paraRef": "[5.5]",
+            "theme": "Tracing Local Names"
           }
         ]
       },
@@ -4148,15 +4268,16 @@ window.UNIT_DATA = {
             }
           ],
           "model_sentence": "With graves overseas, communities raised local <strong>War Memorials</strong> carved with neighbours’ <strong>surnames</strong> and honoured by <strong>poppy wreaths</strong>.",
-          "title": "1918–1945: Why Every Village Built a War Memorial",
+          "title": "Why Every Village Built a War Memorial",
           "question": "Why did British towns carve local names onto stone crosses after 1918?",
           "questionHeading": "Why did British towns carve local names onto stone crosses after 1918?",
           "focusClue": "Why did British towns carve local names onto stone crosses after 1918?",
-          "date": "1918–1945",
-          "dates": "1918–1945",
+          "date": "Local War Memorials",
+          "dates": "Local War Memorials",
           "para_ref": "[5.1]",
           "paraRef": "[5.1]",
-          "prose_hash": "7541622e29"
+          "prose_hash": "29a5245c7a",
+          "theme": "Local War Memorials"
         },
         {
           "step": 2,
@@ -4177,15 +4298,16 @@ window.UNIT_DATA = {
             }
           ],
           "model_sentence": "Led by <strong>Fabian Ware</strong>, cemeteries honoured all ranks equally under white <strong>Portland stone</strong> carved with local <strong>regiments</strong>.",
-          "title": "1917–1922: Sir Fabian Ware and Equal White Headstones",
+          "title": "Sir Fabian Ware and Equal White Headstones",
           "question": "How did 1917 war grave rules honour rich and poor soldiers equally?",
           "questionHeading": "How did 1917 war grave rules honour rich and poor soldiers equally?",
           "focusClue": "How did 1917 war grave rules honour rich and poor soldiers equally?",
-          "date": "1917–1922",
-          "dates": "1917–1922",
+          "date": "Equal CWGC Headstones",
+          "dates": "Equal CWGC Headstones",
           "para_ref": "[5.3]",
           "paraRef": "[5.3]",
-          "prose_hash": "3ba7622307"
+          "prose_hash": "92575d488f",
+          "theme": "Equal CWGC Headstones"
         },
         {
           "step": 3,
@@ -4206,15 +4328,16 @@ window.UNIT_DATA = {
             }
           ],
           "model_sentence": "Combining CWGC registers, bronze <strong>memorial plaques</strong>, <strong>service medals</strong>, and <strong>local newspapers</strong> reconnects one carved name to a real home.",
-          "title": "1919–Today: Tracing One Carved Name Back to One Street",
+          "title": "Tracing One Carved Name Back to One Street",
           "question": "What records help pupils trace one carved name back to a street?",
           "questionHeading": "What records help pupils trace one carved name back to a street?",
           "focusClue": "What records help pupils trace one carved name back to a street?",
-          "date": "1919–Today",
-          "dates": "1919–Today",
+          "date": "Tracing Local Names",
+          "dates": "Tracing Local Names",
           "para_ref": "[5.5]",
           "paraRef": "[5.5]",
-          "prose_hash": "1244f26c48"
+          "prose_hash": "a698bc5c89",
+          "theme": "Tracing Local Names"
         }
       ],
       "tasks": [
@@ -4635,7 +4758,32 @@ window.UNIT_DATA = {
       },
       "banner_caption": "Stone War Memorial cross and bronze sculptures surrounded by roses at Port Sunlight — communities across Britain raised memorials after 1918 so grieving families had a place to remember.",
       "prologue_audio": "/audio/lessons/ks2_local_history_detective/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "extra_videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=24DfjKMYKVA",
+          "title": "England's War Memorials",
+          "channel": "Historic England",
+          "duration": "3 mins 49 secs",
+          "pathway": "Core Overview",
+          "moment": "After Block 1",
+          "block_index": 1,
+          "teacher_guidance": "Historic England explains why villages and towns raised local war memorials after 1918 and how pupils can read and protect them respectfully."
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=eaIkkah8nqo",
+          "title": "R is for Remembrance | History - A-Z of WW1",
+          "channel": "BBC Bitesize for Teachers",
+          "duration": "1 mins 55 secs",
+          "pathway": "Quick Summary",
+          "moment": "After Block 2",
+          "block_index": 2,
+          "teacher_guidance": "KS2 BBC Teach guide to war cemeteries, local memorials, service records, and national acts of remembrance."
+        }
+      ],
+      "spine_mode": "thematic"
     },
     {
       "id": "lesson_6",
@@ -4664,7 +4812,7 @@ window.UNIT_DATA = {
             "question": "What happens to a town’s story if every old cottage, cinema, or mill is bulldozed without protection?"
           },
           {
-            "objective": "Synthesize place-names, maps, buildings, censuses, memorials, and oral history into a local Heritage Trail.",
+            "objective": "Synthesise place-names, maps, buildings, censuses, memorials, and oral history into a local Heritage Trail.",
             "primer": "Study the Bedale Heritage Trail lectern board to design a 6-stop Doorstep Detective Trail anywhere in the UK.",
             "question": "Which six stops on your own doorstep would you choose to tell visitors your community’s story?"
           }
@@ -4799,9 +4947,9 @@ window.UNIT_DATA = {
       "narrative_blocks": [
         {
           "act": 1,
-          "title": "1945–Present: Oral History and Memories of Changing Streets",
-          "text": "<span class=\"para-ref\">[6.1]</span> Because personal Censuses stay locked for a century, how do historians study daily life since **1945**? Through **oral history**, recording polite, open-ended **interviews** with older neighbours on voice **recorders**! Good interviewers always ask permission first and listen patiently without interrupting their guest.<br><br><span class=\"para-ref\">[6.2]</span> Older residents recall counter-service Co-op grocers, outdoor street games, and spending heavy twelve-penny **shillings** before **Decimal** Day in **1971**! Because human **memories** can muddle dates, careful detectives cross-check spoken stories against dated archive **photographs** and town newspapers.",
-          "content": "<span class=\"para-ref\">[6.1]</span> Because personal Censuses stay locked for a century, how do historians study daily life since **1945**? Through **oral history**, recording polite, open-ended **interviews** with older neighbours on voice **recorders**! Good interviewers always ask permission first and listen patiently without interrupting their guest.<br><br><span class=\"para-ref\">[6.2]</span> Older residents recall counter-service Co-op grocers, outdoor street games, and spending heavy twelve-penny **shillings** before **Decimal** Day in **1971**! Because human **memories** can muddle dates, careful detectives cross-check spoken stories against dated archive **photographs** and town newspapers.",
+          "title": "Oral History and Memories of Changing Streets",
+          "text": "<span class=\"para-ref\">[6.1]</span> Personal Census sheets stay locked for 100 years, so historians study life since 1945 through **oral history**. Detectives ask clear permission — called **consent** — first and record open interviews with older neighbours.<br><br><span class=\"para-ref\">[6.2]</span> Neighbours recall Saturday High Street grocers and twelve-penny **shillings** before **1971** Decimal coins of 100 new pence. Because memories can muddle years, historians check stories against dated photographs.",
+          "content": "<span class=\"para-ref\">[6.1]</span> Personal Census sheets stay locked for 100 years, so historians study life since 1945 through **oral history**. Detectives ask clear permission — called **consent** — first and record open interviews with older neighbours.<br><br><span class=\"para-ref\">[6.2]</span> Neighbours recall Saturday High Street grocers and twelve-penny **shillings** before **1971** Decimal coins of 100 new pence. Because memories can muddle years, historians check stories against dated photographs.",
           "image": "/units/ks2_local_history_detective/assets/l6_p1_british_pre_decimal_coins_shilling.jpg",
           "image_alt": "Front and back of a 1938 British King George VI silver Two-Shillings coin",
           "caption": "British 1938 Two-Shillings coin — older residents vividly remember learning new 5p and 10p coins on Decimal Day (15 February 1971)!",
@@ -4825,6 +4973,7 @@ window.UNIT_DATA = {
               "question": "Inspect Source A. Which two achievements of Octavia Hill are celebrated on this ceramic Blue Plaque?",
               "model_answer": "The plaque honours Octavia Hill both as a pioneering Victorian housing reformer and as co-founder of the National Trust in 1895.",
               "provenance": "English Heritage glazed ceramic Blue Plaque for Octavia Hill in Marylebone, London (CC BY 2.0).",
+              "text": "Artefact note: Set into dark mortared brick, a circular cobalt-blue glazed ceramic disc with white raised lettering reads: \"ENGLISH HERITAGE / OCTAVIA HILL / 1838–1912 / Housing Reformer / Co-founder of The National Trust / began her work here\".",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_6_sA.mp3",
               "studio_voice_label": "English Heritage Ceramic Blue Pl…"
             }
@@ -4832,9 +4981,9 @@ window.UNIT_DATA = {
         },
         {
           "act": 2,
-          "title": "1866–1947: Octavia Hill, Blue Plaques and Listed Buildings",
-          "text": "<span class=\"para-ref\">[6.3]</span> Historic buildings and green commons only survive when people protect them! In **1866**, London fixed the world’s first ceramic **Blue Plaques** onto famous homes, and in **1895** **Octavia Hill** co-founded the **National Trust** across **Britain**. She called green commons open-air sitting rooms for crowded town families.<br><br><span class=\"para-ref\">[6.4]</span> After wartime bombing and bulldozers threatened ancient streets, Parliament passed **1947** laws creating protected **British** **Listed Buildings** in Grades I, II*, and II. Listing stops historic churches, cottages, postboxes, and mills losing their **heritage** forever.",
-          "content": "<span class=\"para-ref\">[6.3]</span> Historic buildings and green commons only survive when people protect them! In **1866**, London fixed the world’s first ceramic **Blue Plaques** onto famous homes, and in **1895** **Octavia Hill** co-founded the **National Trust** across **Britain**. She called green commons open-air sitting rooms for crowded town families.<br><br><span class=\"para-ref\">[6.4]</span> After wartime bombing and bulldozers threatened ancient streets, Parliament passed **1947** laws creating protected **British** **Listed Buildings** in Grades I, II*, and II. Listing stops historic churches, cottages, postboxes, and mills losing their **heritage** forever.",
+          "title": "Octavia Hill, Blue Plaques and Listed Buildings",
+          "text": "<span class=\"para-ref\">[6.3]</span> Old places survive when citizens protect them. In 1866, London fixed the first ceramic **Blue Plaques** onto notable homes. In 1895, reformer **Octavia Hill** co-founded the **National Trust** to guard green spaces across Britain.<br><br><span class=\"para-ref\">[6.4]</span> In 1947, Parliament created **Listed Buildings** — led by Grade I — so historic buildings cannot be demolished without special permission, protecting local heritage.",
+          "content": "<span class=\"para-ref\">[6.3]</span> Old places survive when citizens protect them. In 1866, London fixed the first ceramic **Blue Plaques** onto notable homes. In 1895, reformer **Octavia Hill** co-founded the **National Trust** to guard green spaces across Britain.<br><br><span class=\"para-ref\">[6.4]</span> In 1947, Parliament created **Listed Buildings** — led by Grade I — so historic buildings cannot be demolished without special permission, protecting local heritage.",
           "image": "/units/ks2_local_history_detective/assets/l6_p2_traditional_british_high_street_shops.jpg",
           "image_alt": "Preserved early-twentieth-century Co-operative Society grocery and drapery shopfront on a cobbled tram street at Beamish",
           "caption": "Preserved Co-operative store and cobbled street at Beamish — open-air museums and Listed Building laws save everyday working heritage.",
@@ -4858,6 +5007,7 @@ window.UNIT_DATA = {
               "question": "Look at Source B. Spot three details in this c. 1900 street scene that have changed on modern high streets.",
               "model_answer": "Shoppers travelled by pony-and-trap on an unpaved dusty road without road markings, independent shops hung striped canvas sun-awnings, and gas streetlamps stood on the corner.",
               "provenance": "Archival c. 1900 photograph of Curzon Street, Calne, Wiltshire (Public Domain).",
+              "text": "Photograph note: Two women in wide Edwardian hats sit in a two-wheeled pony trap outside striped shop awnings on an unpaved street leading toward a stone clock tower and \"BUCKERIDGE\" corner store.",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_6_sB.mp3",
               "studio_voice_label": "Archival c. 1900 Street Photogra…"
             }
@@ -4865,9 +5015,9 @@ window.UNIT_DATA = {
         },
         {
           "act": 3,
-          "title": "Today and Tomorrow: Designing a Doorstep Heritage Trail",
-          "text": "<span class=\"para-ref\">[6.5]</span> Now every tool in your Local History **Detectives** kit fits together! Across Britain, schools and civic groups design outdoor **Heritage Trails** with map boards guiding walkers from landmark to landmark. Sharing your trail leaflet with the local library helps future children explore their own streets too!<br><br><span class=\"para-ref\">[6.6]</span> On your own **doorstep**, **communities** can link six stops! Start with a settler place-name, an 1880s **maps** clue, and a dated building. Finish with a Census house from county **archives**, the War Memorial, and an oral history memory for the **future**!",
-          "content": "<span class=\"para-ref\">[6.5]</span> Now every tool in your Local History **Detectives** kit fits together! Across Britain, schools and civic groups design outdoor **Heritage Trails** with map boards guiding walkers from landmark to landmark. Sharing your trail leaflet with the local library helps future children explore their own streets too!<br><br><span class=\"para-ref\">[6.6]</span> On your own **doorstep**, **communities** can link six stops! Start with a settler place-name, an 1880s **maps** clue, and a dated building. Finish with a Census house from county **archives**, the War Memorial, and an oral history memory for the **future**!",
+          "title": "Designing a Doorstep Heritage Trail",
+          "text": "<span class=\"para-ref\">[6.5]</span> Together, these skills let young Detectives map outdoor **Heritage Trails** linking local buildings, plaques, and stories. Sharing a trail guide with the local library or **County Record Office** archives helps communities explore.<br><br><span class=\"para-ref\">[6.6]</span> Every street on your doorstep holds a settler place-name, clues on 1880s maps, and dated buildings. Nearby wait Census families, a **War Memorial**, and living memories for the future.",
+          "content": "<span class=\"para-ref\">[6.5]</span> Together, these skills let young Detectives map outdoor **Heritage Trails** linking local buildings, plaques, and stories. Sharing a trail guide with the local library or **County Record Office** archives helps communities explore.<br><br><span class=\"para-ref\">[6.6]</span> Every street on your doorstep holds a settler place-name, clues on 1880s maps, and dated buildings. Nearby wait Census families, a **War Memorial**, and living memories for the future.",
           "image": "/units/ks2_local_history_detective/assets/l6_p3_local_heritage_trail_information_board.jpg",
           "image_alt": "Outdoor Bedale Heritage Trail information board displaying archive photographs, school history, and a Blue Plaque trail map",
           "caption": "Outdoor Bedale Heritage Trail board in Yorkshire — combining old school photos, surviving street pumps, and a numbered Blue Plaque map!",
@@ -4891,6 +5041,7 @@ window.UNIT_DATA = {
               "question": "Study Source C. Why do oral historians record interviews AND still cross-check dates with maps or newspapers?",
               "model_answer": "Recording preserves a person’s real voice, feelings, and everyday memories, while cross-checking maps and newspapers confirms exact dates that human memory can easily mix up after fifty years.",
               "provenance": "Uher 4000 Report portable field tape recorder used in broadcast and oral history archives (CC BY-SA 3.0).",
+              "text": "Artefact note: A compact grey metal carry-handle audio recorder features front speaker grilles, piano-key record/stop buttons, microphone socket, and sound-level meter.",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_6_sC.mp3",
               "studio_voice_label": "Portable Field Tape Recorder Use…"
             }
@@ -4963,56 +5114,59 @@ window.UNIT_DATA = {
         }
       ],
       "causal_domino_spine": {
-        "title": "Living Memory and Heritage Conservation Spine",
+        "title": "3-Stage Enquiry Roadmap",
         "subtitle": "From Spoken Oral History to Blue Plaques, Listed Buildings and Trails",
         "stages": [
           {
             "step": 1,
             "para_ref": "[6.1]",
-            "date": "1945–Present",
+            "date": "Oral History & Memory",
             "title": "Oral History and Living Memory",
             "actor": "Older Residents and Pupil Interviewers",
             "tag": "🎙️ ORAL HISTORY",
             "trigger": "Respectful oral history interviews capture post-1945 memories—like corner grocers and pre-1971 shillings—cross-checked against archive photographs.",
             "connective": "Spoken stories pair with laws and charities protecting physical places.",
             "question": "How can spoken stories and old photos capture post-war town life?",
-            "prose_hash": "6cabe63b3c",
+            "prose_hash": "c350f21231",
             "questionHeading": "How can spoken stories and old photos capture post-war town life?",
             "focusClue": "How can spoken stories and old photos capture post-war town life?",
-            "dates": "1945–Present",
-            "paraRef": "[6.1]"
+            "dates": "Oral History & Memory",
+            "paraRef": "[6.1]",
+            "theme": "Oral History & Memory"
           },
           {
             "step": 2,
             "para_ref": "[6.3]",
-            "date": "1866–1947",
+            "date": "Plaques & Listed Laws",
             "title": "National Trust and Listed Buildings",
             "actor": "Octavia Hill and Conservation Pioneers",
             "tag": "🏛️ CONSERVATION",
             "trigger": "Ceramic Blue Plaques (from 1866), Octavia Hill’s 1895 National Trust, and 1947 Listed Building laws safeguard Britain’s historic buildings and green spaces.",
             "connective": "Every school class can join that mission by sharing local history!",
             "question": "How have Blue Plaques and laws saved old British places since 1895?",
-            "prose_hash": "7b6e5dcf38",
+            "prose_hash": "1afda272b8",
             "questionHeading": "How have Blue Plaques and laws saved old British places since 1895?",
             "focusClue": "How have Blue Plaques and laws saved old British places since 1895?",
-            "dates": "1866–1947",
-            "paraRef": "[6.3]"
+            "dates": "Plaques & Listed Laws",
+            "paraRef": "[6.3]",
+            "theme": "Plaques & Listed Laws"
           },
           {
             "step": 3,
             "para_ref": "[6.5]",
-            "date": "Today",
+            "date": "Doorstep Heritage Trail",
             "title": "Designing a Local Heritage Trail",
             "actor": "Young Doorstep History Detectives",
             "tag": "🧭 HERITAGE TRAIL",
             "trigger": "Combining place-names, 1880s OS maps, architecture, censuses, War Memorials, and oral history lets pupils design a local Heritage Trail anywhere in the UK.",
             "connective": "Congratulations—your Local History Detective Toolkit is complete!",
             "question": "What steps help young detectives design a local trail for their town?",
-            "prose_hash": "7d4ba75f0e",
+            "prose_hash": "34870ce281",
             "questionHeading": "What steps help young detectives design a local trail for their town?",
             "focusClue": "What steps help young detectives design a local trail for their town?",
-            "dates": "Today",
-            "paraRef": "[6.5]"
+            "dates": "Doorstep Heritage Trail",
+            "paraRef": "[6.5]",
+            "theme": "Doorstep Heritage Trail"
           }
         ]
       },
@@ -5036,15 +5190,16 @@ window.UNIT_DATA = {
             }
           ],
           "model_sentence": "Careful <strong>oral history</strong> interviews recall spending <strong>shillings</strong> before 1971 and check dates against <strong>archive photos</strong>.",
-          "title": "1945–Present: Oral History and Memories of Changing Streets",
+          "title": "Oral History and Memories of Changing Streets",
           "question": "How can spoken stories and old photos capture post-war town life?",
           "questionHeading": "How can spoken stories and old photos capture post-war town life?",
           "focusClue": "How can spoken stories and old photos capture post-war town life?",
-          "date": "1945–Present",
-          "dates": "1945–Present",
+          "date": "Oral History & Memory",
+          "dates": "Oral History & Memory",
           "para_ref": "[6.1]",
           "paraRef": "[6.1]",
-          "prose_hash": "6cabe63b3c"
+          "prose_hash": "c350f21231",
+          "theme": "Oral History & Memory"
         },
         {
           "step": 2,
@@ -5065,15 +5220,16 @@ window.UNIT_DATA = {
             }
           ],
           "model_sentence": "Inspired by <strong>Octavia Hill</strong>, the 1895 <strong>National Trust</strong> and 1947 <strong>Listed Buildings</strong> laws protect historic places.",
-          "title": "1866–1947: Octavia Hill, Blue Plaques and Listed Buildings",
+          "title": "Octavia Hill, Blue Plaques and Listed Buildings",
           "question": "How have Blue Plaques and laws saved old British places since 1895?",
           "questionHeading": "How have Blue Plaques and laws saved old British places since 1895?",
           "focusClue": "How have Blue Plaques and laws saved old British places since 1895?",
-          "date": "1866–1947",
-          "dates": "1866–1947",
+          "date": "Plaques & Listed Laws",
+          "dates": "Plaques & Listed Laws",
           "para_ref": "[6.3]",
           "paraRef": "[6.3]",
-          "prose_hash": "7b6e5dcf38"
+          "prose_hash": "1afda272b8",
+          "theme": "Plaques & Listed Laws"
         },
         {
           "step": 3,
@@ -5094,15 +5250,16 @@ window.UNIT_DATA = {
             }
           ],
           "model_sentence": "Linking outdoor <strong>doorstep clues</strong> with <strong>county archives</strong> lets classes create local <strong>Heritage Trails</strong> for everyone.",
-          "title": "Today and Tomorrow: Designing a Doorstep Heritage Trail",
+          "title": "Designing a Doorstep Heritage Trail",
           "question": "What steps help young detectives design a local trail for their town?",
           "questionHeading": "What steps help young detectives design a local trail for their town?",
           "focusClue": "What steps help young detectives design a local trail for their town?",
-          "date": "Today",
-          "dates": "Today",
+          "date": "Doorstep Heritage Trail",
+          "dates": "Doorstep Heritage Trail",
           "para_ref": "[6.5]",
           "paraRef": "[6.5]",
-          "prose_hash": "7d4ba75f0e"
+          "prose_hash": "34870ce281",
+          "theme": "Doorstep Heritage Trail"
         }
       ],
       "tasks": [
@@ -5523,7 +5680,32 @@ window.UNIT_DATA = {
       },
       "banner_caption": "Quarry Bank Mill in Cheshire — saved for everyone by the National Trust, the conservation charity co-founded by Octavia Hill in 1895.",
       "prologue_audio": "/audio/lessons/ks2_local_history_detective/lesson_6_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "extra_videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=sGu2NKIpqQo",
+          "title": "Building Coventry Cathedral",
+          "channel": "Historic England",
+          "duration": "6 mins 15 secs",
+          "pathway": "Core Overview",
+          "moment": "After Block 1",
+          "block_index": 1,
+          "teacher_guidance": "Follows Year 5 primary pupils combining Historic England archive photographs with live oral history interviews to record local living memory."
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=BAmnwsVfu1U",
+          "title": "Blue Plaques: The Story Behind How They're Made",
+          "channel": "English Heritage",
+          "duration": "3 mins 6 secs",
+          "pathway": "Quick Summary",
+          "moment": "After Block 2",
+          "block_index": 2,
+          "teacher_guidance": "English Heritage behind-the-scenes film showing how ceramic Blue Plaques are handmade to commemorate historic pioneers and buildings."
+        }
+      ],
+      "spine_mode": "thematic"
     }
   ],
   "key_individuals": [

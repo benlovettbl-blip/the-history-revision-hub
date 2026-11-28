@@ -60,7 +60,7 @@ export const unitSynopses = {
   industrialisation_and_empire: {
     period: '1750 – 1872',
     synopsis:
-      "Steam engines shrieking in smoke-choked valleys, red-hot iron rolling through Henry Cort's puddling furnaces, and coal-fired textile mills driving the heartbeat of the modern world. Britain transformed from an agrarian island into the undisputed 'Workshop of the World', yet this unprecedented economic power was bought with human agony: child scavengers crawling beneath thunderous cotton looms, cholera epidemics stalking filthy back-to-back slums, and desperate handloom weavers smashing machinery. Follow the courageous struggle of millions of ordinary working people—from the bloodied field of Peterloo to the millions-strong petitions of the Chartists and the 1872 Secret Ballot—who fought against the ruling elite to win the right to vote and forge modern British democracy.",
+      "Steam engines shrieking in smoke-choked valleys, red-hot iron rolling through Henry Cort's puddling furnaces, and coal-fired textile mills driving the heartbeat of the modern world. Britain transformed from a rural farming island into the undisputed 'Workshop of the World', yet this unprecedented economic power was bought with human agony: child scavengers crawling beneath thunderous cotton looms, cholera epidemics stalking filthy back-to-back slums, and desperate handloom weavers smashing machinery. Follow the courageous struggle of millions of ordinary working people—from the bloodied field of Peterloo to the millions-strong petitions of the Chartists and the 1872 Secret Ballot—who fought against the ruling elite to win the right to vote and forge modern British democracy.",
     tags: [
       'Steam Engines & Factory System',
       'Child Labour & Factory Acts',
@@ -84,7 +84,7 @@ export const unitSynopses = {
   australia: {
     period: '1770 – 1901',
     synopsis:
-      "Sixty-five thousand years of the world's oldest continuous living culture collided in 1788 with eleven British convict ships casting anchor in Sydney Cove. Step beyond the colonial myth of terra nullius to discover the profound cosmology, complex diplomatic systems, and sophisticated fire-stick land management of First Nations peoples. Confront the brutal realities of convict transportation, the iron-fisted governance of penal colonies, and the fierce resistance of warriors like Pemulwuy during the Frontier Wars. From the blood-soaked Black War in Van Diemen's Land and the miners' democratic insurrection at the Eureka Stockade to the birth of a federated Commonwealth in 1901—explore the enduring story of invasion, resistance, and unbroken Indigenous survival.",
+      "Sixty-five thousand years of the world's oldest continuous living culture collided in 1788 with eleven British convict ships casting anchor in Sydney Cove. Step beyond the colonial myth of terra nullius to discover the profound cosmology, complex diplomatic systems, and sophisticated fire-stick land management of First Nations peoples. Confront the brutal realities of convict transportation, the iron-fisted governance of penal colonies, and the fierce resistance of warriors like Pemulwuy during the Frontier Wars. From the blood-soaked Black War in Van Diemen's Land and the miners' democratic uprising at the Eureka Stockade to the birth of a federated Commonwealth in 1901—explore the enduring story of invasion, resistance, and unbroken Indigenous survival.",
     tags: [
       'First Nations Custodianship & Songlines',
       'First Fleet & Penal Colony (1788)',
@@ -120,7 +120,7 @@ export const unitSynopses = {
   the_shoah: {
     period: '1933 – 1945',
     synopsis:
-      "Before the catastrophic rupture of the Second World War, over nine million Jewish people inhabited every corner of Europe, speaking dozens of languages and enriching the intellectual, artistic, and political fabric of the continent. Trace how Adolf Hitler and the Nazi regime systematically weaponized racial antisemitism to strip German Jews of civil rights and legal personhood, before exploiting the smoke and chaos of total war to engineer the continent-wide annihilation of six million human beings. From the claustrophobic terror of the Warsaw Ghetto and the secret chronicle of the Ringelblum Archive to the mass shootings of the Einsatzgruppen in the killing fields of Ukraine, the industrial extermination machinery of Auschwitz-Birkenau, and the armed heroism of ghetto fighters and righteous rescuers—confront the deepest moral questions of complicity, indifference, human resistance, and the enduring obligation to remember.",
+      "Before the catastrophic rupture of the Second World War, over nine million Jewish people inhabited every corner of Europe, speaking dozens of languages and enriching the intellectual, artistic, and political fabric of the continent. Trace how Adolf Hitler and the Nazi regime systematically weaponised racial antisemitism to strip German Jews of civil rights and legal personhood, before exploiting the smoke and chaos of total war to engineer the continent-wide annihilation of six million human beings. From the claustrophobic terror of the Warsaw Ghetto and the secret chronicle of the Ringelblum Archive to the mass shootings of the Einsatzgruppen in the killing fields of Ukraine, the industrial extermination machinery of Auschwitz-Birkenau, and the armed heroism of ghetto fighters and righteous rescuers—confront the deepest moral questions of complicity, indifference, human resistance, and the enduring obligation to remember.",
     tags: [
       'Pre-War Jewish Life & Culture',
       'Nuremberg Laws & Kristallnacht (1935–38)',
@@ -162,7 +162,7 @@ export const unitSynopses = {
   edexcel_medicine: {
     period: 'c.1250 – Present',
     synopsis:
-      'From medieval barber-surgeons bleeding feverish patients by candlelight to body-snatching Renaissance anatomists, septic Victorian operating theatres, and the miraculous discovery of penicillin and DNA. A thousand-year odyssey of human struggle through agonizing superstition and brilliant scientific rebellion—culminating in the frontline mud of the Western Front, where surgeons, stretcher-bearers, and radiologists pioneered modern trauma surgery beneath German shellfire.',
+      'From medieval barber-surgeons bleeding feverish patients by candlelight to body-snatching Renaissance anatomists, septic Victorian operating theatres, and the miraculous discovery of penicillin and DNA. A thousand-year odyssey of human struggle through agonising superstition and brilliant scientific rebellion—culminating in the frontline mud of the Western Front, where surgeons, stretcher-bearers, and radiologists pioneered modern trauma surgery beneath German shellfire.',
     tags: [
       'Humoral Theory & Galen',
       'Vesalius & Harvey',
@@ -174,7 +174,7 @@ export const unitSynopses = {
   weimar_nazi_germany: {
     period: '1918 – 1939',
     synopsis:
-      "Born amidst the bitter ashes of military collapse and communist street revolution, Germany's fragile Weimar Republic flowered into a dazzling golden era of modernist art, cabaret, and radical democracy—only to be struck down by the catastrophic shock of the 1929 Wall Street Crash. Trace the chilling descent into totalitarian tyranny as Adolf Hitler and the Nazi party weaponized economic despair, virulent scapegoating, and brutal paramilitary violence to tear down democracy from within.",
+      "Born amidst the bitter ashes of military collapse and communist street revolution, Germany's fragile Weimar Republic flowered into a dazzling golden era of modernist art, cabaret, and radical democracy—only to be struck down by the catastrophic shock of the 1929 Wall Street Crash. Trace the chilling descent into totalitarian tyranny as Adolf Hitler and the Nazi party weaponised economic despair, virulent scapegoating, and brutal paramilitary violence to tear down democracy from within.",
     tags: [
       'Treaty of Versailles',
       'Hyperinflation (1923)',
@@ -186,13 +186,25 @@ export const unitSynopses = {
   eee: {
     period: '1558 – 1588',
     synopsis:
-      'A twenty-five-year-old illegitimate queen inherits a bankrupt, religiously fractured island surrounded by the predatory Catholic superpowers of Europe. Marked for assassination by papal bulls, stalked by domestic plots centered on Mary Queen of Scots, and defended by a ruthless network of spymasters and sea-dog privateers, Elizabeth I fought an existential game of geopolitical chess that culminated in the fire-ship triumph over the Spanish Armada.',
+      'A twenty-five-year-old illegitimate queen inherits a bankrupt, religiously fractured island surrounded by the predatory Catholic superpowers of Europe. Marked for assassination by papal bulls, stalked by domestic plots centred on Mary Queen of Scots, and defended by a ruthless network of spymasters and sea-dog privateers, Elizabeth I fought an existential game of geopolitical chess that culminated in the fire-ship triumph over the Spanish Armada.',
     tags: [
       'Religious Settlement (1559)',
       'Mary Queen of Scots',
       "Walsingham's Spy Network",
       'Sir Francis Drake',
       'The Spanish Armada (1588)',
+    ],
+  },
+  american_west: {
+    period: 'c1835 – c1895',
+    synopsis:
+      'Across sixty dramatic years on the Great Plains, two incompatible visions of land and life collided. Trace how Lakota, Cheyenne, and Plains Indigenous nations thrived around the buffalo and sacred Pahá Sápa before overland Oregon Trail wagons, Mormon pioneers, Forty-Niners, transcontinental railroads, open-range cattle barons, Black Exodusters, and homesteaders transformed the continent—culminating in Little Bighorn, the Johnson County War, the Dawes Act, Wounded Knee, and the closure of the frontier.',
+    tags: [
+      'Indigenous Plains Ways of Life & 1851 Treaties',
+      'Oregon Trail, Mormons & 1849 Gold Rush',
+      '1862 Homestead Act, Railroads & Cattle Boom',
+      'Little Bighorn (1876) & Johnson County (1892)',
+      'Buffalo Extermination, Dawes Act & Wounded Knee',
     ],
   },
   gcse_cold_war: {
@@ -229,6 +241,56 @@ export const unitSynopses = {
       'Malcolm X & Black Power',
       'Gulf of Tonkin & Vietcong Tactics',
       'Tet Offensive & Kent State Protests',
+    ],
+  },
+
+  // === CAMBRIDGE OCR GCSE (9–1) ANCIENT HISTORY (J198) ===
+  ocr_persian_empire: {
+    period: '559 – 465 BC',
+    synopsis:
+      'From the rugged mountain highlands of Persis, four Achaemenid monarchs forged the ancient world’s first multi-continental superpower stretching from the Indus Valley to Egypt and the Aegean. Follow Cyrus the Great toppling Media, Lydia, and Babylon through bold campaigns and royal religious tolerance, test Herodotus’ hostile tales of Cambyses II’s "madness" in Egypt against contemporary hieroglyphic stelae, explore Darius I’s satrapies, Royal Road, Persepolis palaces, and defeat at Marathon, and sail with Xerxes I across the Hellespont to Thermopylae, Salamis, Plataea, and Eurymedon.',
+    tags: [
+      'Cyrus the Great & The Cyrus Cylinder',
+      'Cambyses II in Egypt & Apis Stelae',
+      'Darius I, Bisitun & Persepolis',
+      'Ionian Revolt & Marathon (490 BC)',
+      'Xerxes I: Thermopylae, Salamis & Plataea',
+    ],
+  },
+  ocr_alexander: {
+    period: '356 – 323 BC',
+    synopsis:
+      'Taught by Olympias that Achilles and Zeus Ammon ran in his veins and trained by Philip II and Aristotle at Pella and Mieza, Alexander III crossed into Asia at twenty-one and toppled the Persian Empire before dying in Babylon aged thirty-two. Interrogate our prescribed ancient sources—Plutarch, Arrian, Diodorus, the Pompeii Mosaic, the Alexander Sarcophagus, the Babylonian Astronomical Diary, and Hellenistic silver coinage—across Granicus, Tyre, Gaugamela, the burning of Persepolis, Cleitus’ murder at Maracanda, Callisthenes and proskynesis, the Hyphasis mutiny, Hephaestion’s death, and the mystery of 323 BC.',
+    tags: [
+      'Olympias, Philip II & Bucephalas',
+      'Granicus, Siege of Tyre & Siwah',
+      'Gaugamela & Burning of Persepolis',
+      'Cleitus, Persian Dress & Callisthenes',
+      'Hyphasis Mutiny, Susa & Death in Babylon',
+    ],
+  },
+  ocr_foundations_of_rome: {
+    period: '753 – 440 BC',
+    synopsis:
+      'How did a cluster of Iron Age wattle-and-daub huts above the marshy River Tiber become a fiercely Republican city-state governed by consuls, tribunes, and bronze law tables? Test Livy and Dionysius’ dramatic stories of Aeneas, Romulus, Numa, and the Etruscan Tarquins directly against Palatine post-holes, the Cloaca Maxima, the François Tomb, and the Lapis Satricanus—before tracing the 509 BC expulsion of Tarquinius Superbus, Lars Porsena, Lake Regillus, plebeian military strikes to the Sacred Mount, the Twelve Tables, and the Valerio-Horatian Laws.',
+    tags: [
+      'Aeneas, Romulus & Palatine Archaeology',
+      'Servius Tullius & Tarquinius Superbus',
+      '509 BC Republic, Porsena & Lake Regillus',
+      'First Secession & Tribunes (494 BC)',
+      'Twelve Tables & Valerio-Horatian Laws',
+    ],
+  },
+  ocr_cleopatra: {
+    period: '69 – 30 BC',
+    synopsis:
+      'Scholar, naval strategist, living goddess Isis to millions of Egyptians, and public enemy number one in Augustan Rome—who was the real Cleopatra VII? Weigh hostile Roman poetry and biography (Plutarch, Cicero, Virgil, Horace, Suetonius, Dio, Velleius) against Cleopatra’s own Egyptian temple reliefs at Dendera and silver coins from Alexandria, Cyprus, and Ascalon as she navigates sibling civil war, alliance with Julius Caesar and Caesarion’s birth, golden diplomacy with Mark Antony at Tarsus, the Donations of Alexandria, blockade at Actium, and defiant royal suicide in 30 BC.',
+    tags: [
+      'Ptolemaic Alexandria & Nine Languages',
+      'Julius Caesar, Alexandrian War & Caesarion',
+      'Isis-Hathor Persona, Dendera & Rome Visit',
+      'Mark Antony, Tarsus & 34 BC Donations',
+      'Battle of Actium & Royal Suicide (30 BC)',
     ],
   },
 

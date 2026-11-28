@@ -1012,46 +1012,46 @@
             "lessonIndex": 3,
             "stageIndex": 0,
             "searchTerm": "Vindolanda",
-            "q2Chain": "Emperor Hadrian builds 73-mile stone wall (AD 122) → Oxygen-free mud saves Vindolanda letters → Troops from three continents guard frontier",
-            "gloss": "Emperor Hadrian builds 73-mile stone wall (AD 122) → Oxygen-free mud saves Vindolanda letters → Troops from three continents guard frontier",
+            "q2Chain": "Oxygen-free mud saves Vindolanda letters (c. AD 100) → Emperor Hadrian builds 73-mile stone wall (AD 122) → Troops from three continents guard frontier",
+            "gloss": "Oxygen-free mud saves Vindolanda letters (c. AD 100) → Emperor Hadrian builds 73-mile stone wall (AD 122) → Troops from three continents guard frontier",
             "children": [
               {
                 "id": "kt2_4_s1",
                 "tier": 3,
-                "label": "73 Miles of Stone Sea to Sea",
-                "dateChip": "AD 122",
+                "label": "Vindolanda Wooden Ink Letters",
+                "dateChip": "c. AD 100",
                 "lessonIndex": 3,
                 "stageIndex": 0,
-                "searchTerm": "milecastle",
-                "gloss": "Visiting in AD 122, Emperor Hadrian ordered a 73-mile stone wall with milecastles and 16 forts like Housesteads.",
+                "searchTerm": "Claudia Severa",
+                "gloss": "Wet oxygen-free mud at Vindolanda Fort preserved wooden ink tablets including a birthday party invite and parcel of socks.",
                 "children": [
                   {
                     "id": "kt2_4_s1_p1",
                     "tier": 4,
                     "tag": "Cause",
-                    "label": "Stop Raids & Tax Border Trade",
+                    "label": "Wet Airless Mud Stopped Rotting",
                     "lessonIndex": 3,
                     "stageIndex": 0,
-                    "searchTerm": "Caledonia",
-                    "gloss": "Divided province from northern Caledonia; Ran Wallsend to Bowness-on-Solway.",
+                    "searchTerm": "oxygen-free mud",
+                    "gloss": "Buried beneath Vindolanda Fort floors; Saved hundreds of wooden tablets.",
                     "children": [
                       {
                         "id": "kt2_4_s1_p1_t1",
                         "tier": 5,
-                        "label": "Divided province from northern Caledonia",
+                        "label": "Buried beneath Vindolanda Fort floors",
                         "lessonIndex": 3,
                         "stageIndex": 0,
-                        "searchTerm": "Caledonia",
-                        "gloss": "Divided province from northern Caledonia"
+                        "searchTerm": "oxygen-free mud",
+                        "gloss": "Buried beneath Vindolanda Fort floors"
                       },
                       {
                         "id": "kt2_4_s1_p1_t2",
                         "tier": 5,
-                        "label": "Ran Wallsend to Bowness-on-Solway",
+                        "label": "Saved hundreds of wooden tablets",
                         "lessonIndex": 3,
                         "stageIndex": 0,
-                        "searchTerm": "Caledonia",
-                        "gloss": "Ran Wallsend to Bowness-on-Solway"
+                        "searchTerm": "oxygen-free mud",
+                        "gloss": "Saved hundreds of wooden tablets"
                       }
                     ]
                   },
@@ -1059,59 +1059,59 @@
                     "id": "kt2_4_s1_p2",
                     "tier": 4,
                     "tag": "Event",
-                    "label": "Milecastles & 16 Stone Forts",
+                    "label": "Birthday Invite & Woollen Socks",
                     "lessonIndex": 3,
                     "stageIndex": 0,
-                    "searchTerm": "Housesteads",
-                    "gloss": "Gatehouse built every Roman mile; Rainwater flushed stone fort latrines.",
+                    "searchTerm": "woollen socks",
+                    "gloss": "Claudia Severa’s 11 September party; Sent socks, sandals, two underpants.",
                     "children": [
                       {
                         "id": "kt2_4_s1_p2_t1",
                         "tier": 5,
-                        "label": "Gatehouse built every Roman mile",
+                        "label": "Claudia Severa’s 11 September party",
                         "lessonIndex": 3,
                         "stageIndex": 0,
-                        "searchTerm": "Housesteads",
-                        "gloss": "Gatehouse built every Roman mile"
+                        "searchTerm": "woollen socks",
+                        "gloss": "Claudia Severa’s 11 September party"
                       },
                       {
                         "id": "kt2_4_s1_p2_t2",
                         "tier": 5,
-                        "label": "Rainwater flushed stone fort latrines",
+                        "label": "Sent socks, sandals, two underpants",
                         "lessonIndex": 3,
                         "stageIndex": 0,
-                        "searchTerm": "Housesteads",
-                        "gloss": "Rainwater flushed stone fort latrines"
+                        "searchTerm": "woollen socks",
+                        "gloss": "Sent socks, sandals, two underpants"
                       }
                     ]
                   },
                   {
                     "id": "kt2_4_s1_p3",
                     "tier": 4,
-                    "tag": "Result",
-                    "label": "→ Settled Busy Frontier Garrisons",
+                    "tag": "Why It Mattered",
+                    "label": "→ Set Stage for 73-Mile Stone Wall",
                     "lessonIndex": 3,
                     "stageIndex": 0,
-                    "searchTerm": "73 miles",
-                    "gloss": "80 Roman miles across north; Soldiers wrote letters nearby.",
+                    "searchTerm": "Latin handwriting",
+                    "gloss": "Invited friend Sulpicia Lepidina warmly; Proved chilly real frontier life.",
                     "children": [
                       {
                         "id": "kt2_4_s1_p3_t1",
                         "tier": 5,
-                        "label": "80 Roman miles across north",
+                        "label": "Invited friend Sulpicia Lepidina warmly",
                         "lessonIndex": 3,
                         "stageIndex": 0,
-                        "searchTerm": "73 miles",
-                        "gloss": "80 Roman miles across north"
+                        "searchTerm": "Latin handwriting",
+                        "gloss": "Invited friend Sulpicia Lepidina warmly"
                       },
                       {
                         "id": "kt2_4_s1_p3_t2",
                         "tier": 5,
-                        "label": "Soldiers wrote letters nearby",
+                        "label": "Proved chilly real frontier life",
                         "lessonIndex": 3,
                         "stageIndex": 0,
-                        "searchTerm": "73 miles",
-                        "gloss": "Soldiers wrote letters nearby"
+                        "searchTerm": "Latin handwriting",
+                        "gloss": "Proved chilly real frontier life"
                       }
                     ]
                   }
@@ -1120,40 +1120,40 @@
               {
                 "id": "kt2_4_s2",
                 "tier": 3,
-                "label": "Vindolanda Wooden Ink Letters",
-                "dateChip": "c. AD 100",
+                "label": "73 Miles of Stone Sea to Sea",
+                "dateChip": "AD 122",
                 "lessonIndex": 3,
                 "stageIndex": 1,
-                "searchTerm": "Claudia Severa",
-                "gloss": "Wet oxygen-free mud at Vindolanda Fort preserved wooden ink tablets including a birthday party invite and parcel of socks.",
+                "searchTerm": "milecastle",
+                "gloss": "Visiting in AD 122, Emperor Hadrian ordered a 73-mile stone wall with milecastles and 16 forts like Housesteads.",
                 "children": [
                   {
                     "id": "kt2_4_s2_p1",
                     "tier": 4,
                     "tag": "Cause",
-                    "label": "Wet Airless Mud Stopped Rotting",
+                    "label": "Stop Raids & Tax Border Trade",
                     "lessonIndex": 3,
                     "stageIndex": 1,
-                    "searchTerm": "oxygen-free mud",
-                    "gloss": "Buried beneath Vindolanda Fort floors; Saved hundreds of wooden tablets.",
+                    "searchTerm": "Caledonia",
+                    "gloss": "Divided province from northern Caledonia; Ran Wallsend to Bowness-on-Solway.",
                     "children": [
                       {
                         "id": "kt2_4_s2_p1_t1",
                         "tier": 5,
-                        "label": "Buried beneath Vindolanda Fort floors",
+                        "label": "Divided province from northern Caledonia",
                         "lessonIndex": 3,
                         "stageIndex": 1,
-                        "searchTerm": "oxygen-free mud",
-                        "gloss": "Buried beneath Vindolanda Fort floors"
+                        "searchTerm": "Caledonia",
+                        "gloss": "Divided province from northern Caledonia"
                       },
                       {
                         "id": "kt2_4_s2_p1_t2",
                         "tier": 5,
-                        "label": "Saved hundreds of wooden tablets",
+                        "label": "Ran Wallsend to Bowness-on-Solway",
                         "lessonIndex": 3,
                         "stageIndex": 1,
-                        "searchTerm": "oxygen-free mud",
-                        "gloss": "Saved hundreds of wooden tablets"
+                        "searchTerm": "Caledonia",
+                        "gloss": "Ran Wallsend to Bowness-on-Solway"
                       }
                     ]
                   },
@@ -1161,59 +1161,59 @@
                     "id": "kt2_4_s2_p2",
                     "tier": 4,
                     "tag": "Event",
-                    "label": "Birthday Invite & Woollen Socks",
+                    "label": "Milecastles & 16 Stone Forts",
                     "lessonIndex": 3,
                     "stageIndex": 1,
-                    "searchTerm": "woollen socks",
-                    "gloss": "Claudia Severa’s 11 September party; Sent socks, sandals, two underpants.",
+                    "searchTerm": "Housesteads",
+                    "gloss": "Gatehouse built every Roman mile; Rainwater flushed stone fort latrines.",
                     "children": [
                       {
                         "id": "kt2_4_s2_p2_t1",
                         "tier": 5,
-                        "label": "Claudia Severa’s 11 September party",
+                        "label": "Gatehouse built every Roman mile",
                         "lessonIndex": 3,
                         "stageIndex": 1,
-                        "searchTerm": "woollen socks",
-                        "gloss": "Claudia Severa’s 11 September party"
+                        "searchTerm": "Housesteads",
+                        "gloss": "Gatehouse built every Roman mile"
                       },
                       {
                         "id": "kt2_4_s2_p2_t2",
                         "tier": 5,
-                        "label": "Sent socks, sandals, two underpants",
+                        "label": "Rainwater flushed stone fort latrines",
                         "lessonIndex": 3,
                         "stageIndex": 1,
-                        "searchTerm": "woollen socks",
-                        "gloss": "Sent socks, sandals, two underpants"
+                        "searchTerm": "Housesteads",
+                        "gloss": "Rainwater flushed stone fort latrines"
                       }
                     ]
                   },
                   {
                     "id": "kt2_4_s2_p3",
                     "tier": 4,
-                    "tag": "Why It Mattered",
-                    "label": "Oldest Woman’s Latin Handwriting",
+                    "tag": "Result",
+                    "label": "→ Guarded by Multi-Continental Troops",
                     "lessonIndex": 3,
                     "stageIndex": 1,
-                    "searchTerm": "Latin handwriting",
-                    "gloss": "Invited friend Sulpicia Lepidina warmly; Proved chilly real frontier life.",
+                    "searchTerm": "73 miles",
+                    "gloss": "80 Roman miles across north; Soldiers wrote letters nearby.",
                     "children": [
                       {
                         "id": "kt2_4_s2_p3_t1",
                         "tier": 5,
-                        "label": "Invited friend Sulpicia Lepidina warmly",
+                        "label": "80 Roman miles across north",
                         "lessonIndex": 3,
                         "stageIndex": 1,
-                        "searchTerm": "Latin handwriting",
-                        "gloss": "Invited friend Sulpicia Lepidina warmly"
+                        "searchTerm": "73 miles",
+                        "gloss": "80 Roman miles across north"
                       },
                       {
                         "id": "kt2_4_s2_p3_t2",
                         "tier": 5,
-                        "label": "Proved chilly real frontier life",
+                        "label": "Soldiers wrote letters nearby",
                         "lessonIndex": 3,
                         "stageIndex": 1,
-                        "searchTerm": "Latin handwriting",
-                        "gloss": "Proved chilly real frontier life"
+                        "searchTerm": "73 miles",
+                        "gloss": "Soldiers wrote letters nearby"
                       }
                     ]
                   }

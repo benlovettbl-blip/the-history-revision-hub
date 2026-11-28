@@ -116,7 +116,7 @@ export const GREAT_WAR_PART2_CORNERS = {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
         label: "TOTAL STATE REGULATION",
         title: "DORA & Nationalisation of Railways, Mines & Shipping",
-        detail: "The Defense of the Realm Act centralized the entire economy, directing raw materials, rationing food, and ending free-market waste to prioritize the military.",
+        detail: "The Defence of the Realm Act centralised the entire economy, directing raw materials, rationing food, and ending free-market waste to prioritise the military.",
         starter: "&ldquo;Our corner was decisive because DORA transformed Britain into a coordinated total war machine that out-produced the German economy...&rdquo;"
       },
       {
@@ -150,7 +150,7 @@ export const GREAT_WAR_PART2_CORNERS = {
         label: "REPARATIONS BURDEN",
         title: "£6.6 Billion Financial Drain & Economic Collapse",
         detail: "Demanding astronomical financial payments while stripping Germany of 16% of its coal and 13% of its land pushed Germany into hyperinflation and bankruptcy.",
-        starter: "&ldquo;Our corner was decisive because £6.6 billion in reparations starved the German economy of investment and fueled economic extremism...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because £6.6 billion in reparations starved the German economy of investment and fuelled economic extremism...&rdquo;"
       },
       {
         corner: "Corner 3", location: "Back Left", color: "#d97706", bg: "#fffbeb", border: "#fcd34d", badgeBg: "#fef3c7",

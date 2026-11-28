@@ -1,5 +1,5 @@
 export default {
-  "synopsis": "Before the catastrophic rupture of the Second World War, over nine million Jewish people inhabited every corner of Europe, speaking dozens of languages and enriching the intellectual, artistic, and political fabric of the continent. Trace how Adolf Hitler and the Nazi regime systematically weaponized racial antisemitism to strip German Jews of civil rights and legal personhood, before exploiting the smoke and chaos of total war to engineer the continent-wide annihilation of six million human beings. From the claustrophobic terror of the Warsaw Ghetto and the secret chronicle of the Ringelblum Archive to the mass shootings of the Einsatzgruppen in the killing fields of Ukraine, the industrial extermination machinery of Auschwitz-Birkenau, and the armed heroism of ghetto fighters and righteous rescuers—confront the deepest moral questions of complicity, indifference, human resistance, and the enduring obligation to remember.",
+  "synopsis": "Before the catastrophic rupture of the Second World War, over nine million Jewish people inhabited every corner of Europe, speaking dozens of languages and enriching the intellectual, artistic, and political fabric of the continent. Trace how Adolf Hitler and the Nazi regime systematically weaponised racial antisemitism to strip German Jews of civil rights and legal personhood, before exploiting the smoke and chaos of total war to engineer the continent-wide annihilation of six million human beings. From the claustrophobic terror of the Warsaw Ghetto and the secret chronicle of the Ringelblum Archive to the mass shootings of the Einsatzgruppen in the killing fields of Ukraine, the industrial extermination machinery of Auschwitz-Birkenau, and the armed heroism of ghetto fighters and righteous rescuers—confront the deepest moral questions of complicity, indifference, human resistance, and the enduring obligation to remember.",
   "synopsis_tags": [
     "Pre-War Jewish Life & Culture",
     "Nuremberg Laws & Kristallnacht (1935–38)",
@@ -96,10 +96,10 @@ export default {
         "Oneg Shabbat",
         "David Graber"
       ],
-      "lifespan": "1940 – 1943 (Clandestine Warsaw Ghetto Archive)",
+      "lifespan": "1940 – 1943 (Secret Warsaw Ghetto Archive)",
       "role": "Underground Historians Who Buried the Truth in Milk Cans",
       "group": "Ghettoisation & Spiritual Resistance",
-      "bio": "Led by Polish-Jewish historian Dr Emanuel Ringelblum inside the Warsaw Ghetto, the clandestine Oneg Shabbat (\"Joy of the Sabbath\") team collected 35,000 pages of diaries, children’s essays, ration cards, and Treblinka reports—sealing them inside tin boxes and aluminium milk cans buried by 19-year-old David Graber in August 1942.",
+      "bio": "Led by Polish-Jewish historian Dr Emanuel Ringelblum inside the Warsaw Ghetto, the secret Oneg Shabbat (\"Joy of the Sabbath\") team collected 35,000 pages of diaries, children’s essays, ration cards, and Treblinka reports—sealing them inside tin boxes and aluminium milk cans buried by 19-year-old David Graber in August 1942.",
       "quote": "What we were unable to cry and shriek out to the world, we buried in the ground.",
       "citation": "Last Testament of 19-year-old David Graber, sealed inside a Warsaw Ghetto milk can (3 August 1942, Jewish Historical Institute Warsaw)"
     },
@@ -205,68 +205,73 @@ export default {
       "card_position": "center 20%",
       "prologue": "Before the outbreak of the Second World War, approximately 9.5 million Jewish people lived across Europe. They did not form a single, uniform community; rather, European Jewry was an extraordinarily rich and diverse tapestry of languages, traditions, occupations, and beliefs. Why is it impossible to grasp what was destroyed during the Holocaust without first discovering how European Jews lived, worked, and thrived before Nazi tyranny began?",
       "causal_domino_spine": {
-        "title": "Pre-War European Jewish Life: Thematic Spine",
+        "title": "5-Stage Enquiry Roadmap",
         "subtitle": "Diversity, Assimilation, and the Shift to Racial Antisemitism",
         "stages": [
           {
             "step": 1,
             "para_ref": "[1.1]",
-            "date": "c. 1930s",
+            "date": "9.5 Million Lives",
             "title": "A Tapestry of 9.5 Million People",
             "actor": "European Jewry",
             "tag": "👥 DIVERSITY",
             "trigger": "Over 9.5 million Jews lived across the continent, representing 1.7% of Europe’s total population, concentrated predominantly in Central and Eastern Europe.",
             "connective": "Created immense cultural variety, meaning Jewish people experienced entirely different worlds depending on whether they lived in rural villages or modern capitals.",
             "question": "Where did most of Europe’s 9.5 million Jewish people live in the 1930s?",
-            "prose_hash": "107dee6739"
+            "prose_hash": "4c730c8a23",
+            "theme": "9.5 Million Lives"
           },
           {
             "step": 2,
             "para_ref": "[1.2]",
-            "date": "Pre-1939",
+            "date": "Eastern Europe",
             "title": "Yiddishland & Eastern European Tradition",
             "actor": "Eastern European Jewry",
             "tag": "📖 CULTURE",
             "trigger": "In Poland, the Baltic States, and the USSR, millions lived in small towns (shtetls) and vibrant cities, speaking Yiddish and sustaining rich literary, religious, and political traditions.",
             "connective": "Preserved deep communal identity in hubs like Warsaw and Vilna, where Jewish publishing houses, trade unions, and theatres flourished alongside religious academies.",
             "question": "What made Jewish culture flourish in Eastern Europe’s cities like Vilna?",
-            "prose_hash": "1a4a5134dc"
+            "prose_hash": "d394ff646e",
+            "theme": "Eastern Europe"
           },
           {
             "step": 3,
             "para_ref": "[1.3]",
-            "date": "1871–1933",
+            "date": "Western & Central Europe",
             "title": "Integration in Western & Central Europe",
             "actor": "German & Western Jews",
             "tag": "🏛️ INTEGRATION",
             "trigger": "In Germany, Britain, and France, Jews were highly integrated citizens working as doctors, civil servants, musicians, and university professors.",
             "connective": "Over 100,000 German Jews fought patriotically for Germany in WWI, earning 18,000 Iron Crosses and viewing themselves as proud Germans first and foremost.",
             "question": "How had German Jews shown deep loyalty to Germany after 1871?",
-            "prose_hash": "5587728001"
+            "prose_hash": "fab16f315a",
+            "theme": "Western & Central Europe"
           },
           {
             "step": 4,
             "para_ref": "[1.4]",
-            "date": "Centuries to 1930s",
+            "date": "Southern Europe",
             "title": "Sephardic Communities of Southern Europe",
             "actor": "Sephardic Jews",
             "tag": "🌍 HERITAGE",
             "trigger": "Descendants of Jews expelled from Spain in 1492 established thriving Ladino-speaking communities across the Mediterranean, most notably in Thessaloniki (Greece).",
             "connective": "Enriched port cities with merchant shipping, distinct liturgical music, and centuries of peaceful coexistence with Christian and Muslim neighbours.",
             "question": "What made the Sephardic Jewish port community of Thessaloniki unique?",
-            "prose_hash": "cc6a957bdf"
+            "prose_hash": "49ba720c85",
+            "theme": "Southern Europe"
           },
           {
             "step": 5,
             "para_ref": "[1.5]",
-            "date": "Late 19th Century",
+            "date": "Roots of Antisemitism",
             "title": "Religious Anti-Judaism vs Racial Antisemitism",
             "actor": "European Nationalists",
             "tag": "⚠️ IDEOLOGY",
             "trigger": "Ancient Christian religious prejudice (anti-Judaism) was transformed in the late 1800s by pseudo-scientific theorists into biological racial antisemitism.",
             "connective": "Whereas religious converts could previously escape persecution by baptism, biological antisemitism defined Jewishness as an unchangeable racial trait passed through the blood.",
             "question": "Why was Nazi racial antisemitism deadlier than older religious hatred?",
-            "prose_hash": "8305917937"
+            "prose_hash": "6a3cc05aa4",
+            "theme": "Roots of Antisemitism"
           }
         ]
       },
@@ -279,7 +284,7 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Concise introductory overview from Yad Vashem defining the Holocaust as the state-sponsored, systematic persecution and murder of six million Jews by the Nazi regime and its collaborators. Recommended Watch Window: 00:00–00:55 (Full Clip) • Lesson Phase: Quick Starter Check (0–3m). Tone Alert: Solemn, dignified educational overview.",
           "viewing_task": "<ol><li><strong>[00:20] Quick Check:</strong> Approximately how many European Jewish men, women, and children were systematically murdered by Nazi Germany and its collaborators during the Holocaust?</li><li><strong>[00:45] Hinge Question:</strong> Why is it historically essential to understand who European Jews were and how they lived before 1939, rather than viewing them solely as passive victims of Nazi violence?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> Approximately six million Jews (representing two-thirds of European Jewry).</li><li><strong>Hinge Question:</strong> Defining European Jews solely by their destruction dehumanizes them a second time, stripping them of centuries of cultural, artistic, religious, and scientific achievements. Understanding their rich pre-war lives makes students appreciate the immense human and civilizational void left by the genocide.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> Approximately six million Jews (representing two-thirds of European Jewry).</li><li><strong>Hinge Question:</strong> Defining European Jews solely by their destruction dehumanises them a second time, stripping them of centuries of cultural, artistic, religious, and scientific achievements. Understanding their rich pre-war lives makes students appreciate the immense human and civilizational void left by the genocide.</li></ol>"
         },
         {
           "type": "youtube",
@@ -287,9 +292,9 @@ export default {
           "title": "Jewish Life before the Second World War: an Introduction | Yad Vashem",
           "duration": "5 mins 36 secs",
           "pathway": "Enquiry Evidence",
-          "teacher_guidance": "Yad Vashem’s foundational documentary exploring the vibrant diversity of European Jewish life before 1939: religious, secular, Yiddish culture in the shtetls of Poland, and urban integration in Berlin, Vienna, and Paris. Recommended Watch Window: 00:30–04:45 • Lesson Phase: Guided Instruction & Historical Grounding. Tone Alert: Solemn, dignified educational documentary honoring pre-war Jewish culture and human dignity.",
+          "teacher_guidance": "Yad Vashem’s foundational documentary exploring the vibrant diversity of European Jewish life before 1939: religious, secular, Yiddish culture in the shtetls of Poland, and urban integration in Berlin, Vienna, and Paris. Recommended Watch Window: 00:30–04:45 • Lesson Phase: Guided Instruction & Historical Grounding. Tone Alert: Solemn, dignified educational documentary honouring pre-war Jewish culture and human dignity.",
           "viewing_task": "<ol><li><strong>[01:10] Recall:</strong> Approximately how many Jewish people lived in Europe prior to the Second World War in 1939, and in which country was the largest Jewish population concentrated?</li><li><strong>[02:40] Explain:</strong> Contrast the lifestyle of Jews living in the rural <em>shtetls</em> of Eastern Europe with that of integrated, secular Jewish communities in Western European capitals like Berlin, Vienna, and Paris.</li><li><strong>[04:15] Challenge:</strong> Why is it historically essential to study pre-war Jewish life, culture, and achievements before studying the Holocaust: why must victims not be defined solely by their destruction?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Approximately 9.5 million Jewish people; the largest population was in Poland (over 3.3 million Jews, comprising 10% of the Polish population).</li><li><strong>Explain:</strong> In Eastern Europe, millions lived in small market towns (<em>shtetls</em>) where daily life was deeply steeped in traditional Orthodox Judaism, communal religious study, and vibrant Yiddish language and literature. In contrast, many German, Austrian, and French Jews were thoroughly assimilated, secular citizens who served decorated in WWI, worked as university professors, doctors, lawyers, artists, and viewed themselves proudly as patriotic Germans or Frenchmen first.</li><li><strong>Challenge:</strong> Defining European Jews solely as passive victims of Nazi murder dehumanizes them a second time, stripping them of their rich agency, cultural complexity, and centuries of artistic, religious, and scientific contributions. Understanding the diverse richness of Jewish life before 1939 makes students comprehend the catastrophic, irreplaceable scale of the civilizational void left by the genocide.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Approximately 9.5 million Jewish people; the largest population was in Poland (over 3.3 million Jews, comprising 10% of the Polish population).</li><li><strong>Explain:</strong> In Eastern Europe, millions lived in small market towns (<em>shtetls</em>) where daily life was deeply steeped in traditional Orthodox Judaism, communal religious study, and vibrant Yiddish language and literature. In contrast, many German, Austrian, and French Jews were thoroughly assimilated, secular citizens who served decorated in WWI, worked as university professors, doctors, lawyers, artists, and viewed themselves proudly as patriotic Germans or Frenchmen first.</li><li><strong>Challenge:</strong> Defining European Jews solely as passive victims of Nazi murder dehumanises them a second time, stripping them of their rich agency, cultural complexity, and centuries of artistic, religious, and scientific contributions. Understanding the diverse richness of Jewish life before 1939 makes students comprehend the catastrophic, irreplaceable scale of the civilizational void left by the genocide.</li></ol>"
         },
         {
           "type": "youtube",
@@ -297,13 +302,13 @@ export default {
           "title": "Liberators and Survivors: The First Moments | Yad Vashem",
           "duration": "15 mins 27 secs",
           "pathway": "Documentary",
-          "teacher_guidance": "Moving oral history documentary featuring firsthand testimonies from survivors recalling their childhood homes, schools, and Sabbath traditions before the cataclysm. Recommended Watch Window: 01:00–08:30 • Lesson Phase: In-Depth Documentary Investigation & Survivor Testimony. Tone Alert: Dignified, moving survivor memories honoring lost communities.",
-          "viewing_task": "<ol><li><strong>[02:15] Recall:</strong> What languages and cultural traditions were spoken and practiced by Eastern European Jewish families in pre-war Poland and Lithuania?</li><li><strong>[05:40] Explain:</strong> How do survivor recollections illustrate the sudden transformation of daily life when anti-Semitic laws and social ostracism began separating Jewish children from their classmates?</li><li><strong>[07:50] Challenge:</strong> Evaluate how oral testimonies restore personal individuality and human dignity to individuals who were reduced to numbers tattooed on their arms.</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Yiddish, Polish, Russian, and Hebrew, characterized by traditional religious holidays, bustling market squares, and rich Yiddish literature and theater.</li><li><strong>Explain:</strong> Survivors describe the shock of being told by non-Jewish childhood friends that they could no longer play together, being barred from public parks and swimming pools, and watching their fathers forced to step off sidewalks for German soldiers. This reveals how psychological isolation preceded physical deportation.</li><li><strong>Challenge:</strong> Bureaucratic Nazi records deliberately erased human individuality, reducing victims to cargo lists and numbers. Oral testimony allows survivors to reclaim their names, family memories, and personal agency, compelling modern students to confront the genocide as millions of individual human tragedies rather than an incomprehensible aggregate statistic.</li></ol>"
+          "teacher_guidance": "Moving oral history documentary featuring firsthand testimonies from survivors recalling their childhood homes, schools, and Sabbath traditions before the cataclysm. Recommended Watch Window: 01:00–08:30 • Lesson Phase: In-Depth Documentary Investigation & Survivor Testimony. Tone Alert: Dignified, moving survivor memories honouring lost communities.",
+          "viewing_task": "<ol><li><strong>[02:15] Recall:</strong> What languages and cultural traditions were spoken and practised by Eastern European Jewish families in pre-war Poland and Lithuania?</li><li><strong>[05:40] Explain:</strong> How do survivor recollections illustrate the sudden transformation of daily life when anti-Semitic laws and social ostracism began separating Jewish children from their classmates?</li><li><strong>[07:50] Challenge:</strong> Evaluate how oral testimonies restore personal individuality and human dignity to individuals who were reduced to numbers tattooed on their arms.</li></ol>",
+          "model_answer": "<ol><li><strong>Recall:</strong> Yiddish, Polish, Russian, and Hebrew, characterised by traditional religious holidays, bustling market squares, and rich Yiddish literature and theatre.</li><li><strong>Explain:</strong> Survivors describe the shock of being told by non-Jewish childhood friends that they could no longer play together, being barred from public parks and swimming pools, and watching their fathers forced to step off sidewalks for German soldiers. This reveals how psychological isolation preceded physical deportation.</li><li><strong>Challenge:</strong> Bureaucratic Nazi records deliberately erased human individuality, reducing victims to cargo lists and numbers. Oral testimony allows survivors to reclaim their names, family memories, and personal agency, compelling modern students to confront the genocide as millions of individual human tragedies rather than an incomprehensible aggregate statistic.</li></ol>"
         }
       ],
       "teacher_notes": {
-        "primer": "This foundational lesson establishes the humanity, individuality, and cultural richness of European Jewry before Nazi persecution. Grounded in international Holocaust historiography and age-appropriate KS3 enquiry principles, students must understand what was lost before exploring how it was destroyed. Do not begin with victimhood; begin with life, diversity, and belonging.",
+        "primer": "This foundational lesson establishes the humanity, individuality, and cultural richness of European Jewry before Nazi persecution. Grounded in international Holocaust scholarship and age-appropriate KS3 enquiry principles, students must understand what was lost before exploring how it was destroyed. Do not begin with victimhood; begin with life, diversity, and belonging.",
         "objectives": [
           {
             "objective": "Describe the geographical and cultural diversity of the 9.5 million Jewish people living in pre-war Europe.",
@@ -437,7 +442,7 @@ export default {
             "explanation": "Article 231, the War Guilt Clause, caused bitter resentment across interwar German politics."
           },
           {
-            "question": "What international peace-keeping organization was founded in 1919 to resolve disputes without war?",
+            "question": "What international peace-keeping organisation was founded in 1919 to resolve disputes without war?",
             "answer": "The League of Nations",
             "explanation": "Created under the 1919 peace settlement, the League of Nations aimed to uphold collective security."
           },
@@ -512,7 +517,7 @@ export default {
           "image": "/images/the_shoah/maps/shoah_map_l1_prewar_jewish_life_europe_1933.svg",
           "image_alt": "KS3 Year 9 historical GIS choropleth atlas map of interwar Europe (c. 1933) showing pre-war Jewish population distribution across Poland (~3.3 million), the Western Soviet Union (~2.5 million), Romania (~756,000), Germany (~525,000), Hungary (~445,000), Czechoslovakia (~357,000), Western Europe, and Sephardic Salonica, Greece (~55,000)",
           "caption": "Reference Map: Pre-war European Jewish population distribution across interwar borders (c. 1933)—contrasting the Yiddish-speaking heartlands of Poland (~3.3 million) and the Western USSR (~2.5 million) with integrated Central/Western citizens and Sephardic Salonica.",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> From grand Berlin synagogues and Warsaw printing houses to quiet Carpathian market squares, approximately 9.5 million Jewish people lived across continental Europe in the early 1930s. Accounting for under two percent of Europe’s total population, Jewish families formed a richly varied mosaic of languages, religious traditions, and occupations.</p><p class=\"prose-p\">Over sixty percent lived in Central and Eastern Europe, above all across Poland, Hungary, Romania, and the Soviet Union, where millions spoke Yiddish as their everyday mother tongue. Smaller communities thrived across Western Europe, including Germany, Britain, and France, contributing deeply to science, literature, the arts, and civic life.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> From Berlin synagogues and Warsaw printing workshops to quiet village markets, around 9.5 million Jewish people lived across Europe in the early 1930s. Making up under two percent of Europe’s total population, Jewish families varied widely in language, religious practice, and daily work. Some families kept strict religious traditions, while others lived modern city lives.</p><p class=\"prose-p\">Over sixty percent lived in Central and Eastern Europe, especially across Poland, Hungary, Romania, and the Soviet Union. Millions there spoke Yiddish, a traditional Jewish language, as their everyday mother tongue at home. Smaller communities in Germany, Britain, and France contributed deeply to science, literature, and civic life.</p>",
           "source": {
             "letter": "A",
             "type": "visual",
@@ -526,17 +531,14 @@ export default {
             "question_badge": "Cartographic Evidence",
             "question": "What does this population map show about where most European Jews lived before the Second World War?",
             "model_answer": "It shows that over five million Jews lived in Poland and the Soviet Union, meaning Nazi Germany's eastward military conquest immediately trapped Europe's largest Jewish communities.",
-            "provenance_clues": [
-              "Author: Demographic historians using official 1933 national census data.",
-              "Audience: History students and researchers studying pre-war European populations.",
-              "Motive: To show the vast geographic distribution of Jewish life across Europe before Nazi destruction."
-            ],
-            "image_alt": "Choropleth map of pre-war Europe in 1933 showing national Jewish population totals, led by Poland (3,000,000), the Soviet Union (2,525,000), Romania (980,000), Germany (565,000), Hungary (445,000), Czechoslovakia (357,000), and Great Britain (300,000)",
+            "source_context": "Before the outbreak of the Second World War, Jewish communities had lived across Europe for over two millennia, creating an extraordinary mosaic of cultures, languages, and social traditions. The overwhelming demographic centre of European Jewish life was Eastern Europe, where millions of Yiddish-speaking Ashkenazi Jews lived in major urban centres and historic market towns (shtetls).",
             "teacher_notes": {
+              "source_context": "Before the outbreak of the Second World War, Jewish communities had lived across Europe for over two millennia, creating an extraordinary mosaic of cultures, languages, and social traditions. The overwhelming demographic centre of European Jewish life was Eastern Europe, where millions of Yiddish-speaking Ashkenazi Jews lived in major urban centres and historic market towns (shtetls). **Hinge Question:** Why did the immense geographic concentration of Jewish populations in Poland and the western USSR make Nazi eastward military conquest after 1939 immediately catastrophic for European Jewry?",
               "hinge_question": "Why did the immense geographic concentration of Jewish populations in Poland and the western USSR make Nazi eastward military conquest after 1939 immediately catastrophic for European Jewry?"
-            }
+            },
+            "image_alt": "Choropleth map of pre-war Europe in 1933 showing national Jewish population totals, led by Poland (3,000,000), the Soviet Union (2,525,000), Romania (980,000), Germany (565,000), Hungary (445,000), Czechoslovakia (357,000), and Great Britain (300,000)"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> From grand Berlin synagogues and Warsaw printing houses to quiet Carpathian market squares, approximately 9.5 million Jewish people lived across continental Europe in the early 1930s. Accounting for under two percent of Europe’s total population, Jewish families formed a richly varied mosaic of languages, religious traditions, and occupations.</p><p class=\"prose-p\">Over sixty percent lived in Central and Eastern Europe, above all across Poland, Hungary, Romania, and the Soviet Union, where millions spoke Yiddish as their everyday mother tongue. Smaller communities thrived across Western Europe, including Germany, Britain, and France, contributing deeply to science, literature, the arts, and civic life.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> From Berlin synagogues and Warsaw printing workshops to quiet village markets, around 9.5 million Jewish people lived across Europe in the early 1930s. Making up under two percent of Europe’s total population, Jewish families varied widely in language, religious practice, and daily work. Some families kept strict religious traditions, while others lived modern city lives.</p><p class=\"prose-p\">Over sixty percent lived in Central and Eastern Europe, especially across Poland, Hungary, Romania, and the Soviet Union. Millions there spoke Yiddish, a traditional Jewish language, as their everyday mother tongue at home. Smaller communities in Germany, Britain, and France contributed deeply to science, literature, and civic life.</p>",
           "stage_hook_map": {
             "id": "shoah-l1-prewar-jewish-life-1933-map",
             "image": "/images/the_shoah/maps/shoah_map_l1_prewar_jewish_life_europe_1933.svg",
@@ -583,7 +585,7 @@ export default {
                 "title": "Romania (~756k), Hungary (~445k) & Czechoslovakia (~357k)",
                 "body": "Across Central and Danubian Europe, Jewish life spanned extraordinary variety—from secular, Hungarian- and German-speaking doctors, writers, and engineers in cosmopolitan Budapest and Prague to traditional Yiddish-speaking village communities in the Carpathian Mountains and eastern Romania.",
                 "details": "Across Central and Danubian Europe, Jewish life spanned extraordinary variety—from secular, Hungarian- and German-speaking doctors, writers, and engineers in cosmopolitan Budapest and Prague to traditional Yiddish-speaking village communities in the Carpathian Mountains and eastern Romania.",
-                "hinge": "What does the contrast between metropolitan Budapest or Prague and rural Carpathian villages show about the diversity of Central European Jewry?"
+                "hinge": "What does the contrast between cosmopolitan Budapest or Prague and rural Carpathian villages show about the diversity of Central European Jewry?"
               },
               {
                 "num": 4,
@@ -655,7 +657,7 @@ export default {
                 "title": "Romania (~756k), Hungary (~445k) & Czechoslovakia (~357k)",
                 "body": "Across Central and Danubian Europe, Jewish life spanned extraordinary variety—from secular, Hungarian- and German-speaking doctors, writers, and engineers in cosmopolitan Budapest and Prague to traditional Yiddish-speaking village communities in the Carpathian Mountains and eastern Romania.",
                 "details": "Across Central and Danubian Europe, Jewish life spanned extraordinary variety—from secular, Hungarian- and German-speaking doctors, writers, and engineers in cosmopolitan Budapest and Prague to traditional Yiddish-speaking village communities in the Carpathian Mountains and eastern Romania.",
-                "hinge": "What does the contrast between metropolitan Budapest or Prague and rural Carpathian villages show about the diversity of Central European Jewry?"
+                "hinge": "What does the contrast between cosmopolitan Budapest or Prague and rural Carpathian villages show about the diversity of Central European Jewry?"
               },
               {
                 "num": 4,
@@ -691,7 +693,7 @@ export default {
         {
           "act": 2,
           "title": "Yiddishland: The Cultural Heartland of Eastern Europe",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Across Poland, the Baltic states, and the western Soviet Union stretched Eastern Europe’s vibrant cultural heartland, known to historians as Yiddishland. Millions of Jews lived in rural shtetls, or small market towns, and in expanding cities like Warsaw and Kraków, sustaining daily Yiddish newspapers, crowded theatres, and modern literature.</p><p class=\"prose-p\">In Lithuania, the historic city of Vilna earned fame as the \"Jerusalem of the North\" for its extraordinary intellectual energy. There, world-renowned talmudic academies stood alongside secular Tarbut schools, socialist political parties, Zionist youth groups, and avant-garde artists, forming a deeply rooted modern Jewish civilisation.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Across Poland, the Baltic states, and the western Soviet Union lay Eastern Europe’s Jewish cultural heartland, which historians call Yiddishland. Millions of Jews lived in country <em>shtetls</em>, or small market towns, and in busy cities like Warsaw and Kraków. Daily Yiddish newspapers, packed theatres, and lively trade unions thrived there.</p><p class=\"prose-p\">Further north, the historic city of Vilna became famous across the Jewish world as the \"Jerusalem of the North\". World-famous talmudic academies for religious study stood beside modern Hebrew schools, socialist parties, and Zionist youth clubs. Few imagined that this thousand-year community stood in mortal danger.</p>",
           "source": {
             "letter": "B",
             "type": "visual",
@@ -703,29 +705,26 @@ export default {
             "question_badge": "Cultural Vitality",
             "question": "How does this report on Warsaw challenge the idea that pre-war Jews lived quiet, isolated lives?",
             "model_answer": "It proves Warsaw was a lively modern capital where over 350,000 Jews ran daily newspapers, crowded theatres, and sports clubs, deeply connected to modern European culture.",
-            "provenance_clues": [
-              "Author: Polish Jewish journalists and cultural archivists in pre-war Warsaw.",
-              "Audience: Readers across Poland and Jewish communities worldwide.",
-              "Motive: To record the vibrant intellectual, artistic, and political life of Europe's largest Jewish city."
-            ],
             "image": "/images/warsaw_nalewki_street_bookstore_1930s.jpg",
             "src": "/images/warsaw_nalewki_street_bookstore_1930s.jpg",
+            "source_context": "Eastern European Jewry was not a static or isolated population, but a dynamic, highly literate, and politically diverse society that produced world-renowned literature, journalism, and science.",
+            "teacher_notes": {
+              "source_context": "Eastern European Jewry was not a static or isolated population, but a dynamic, highly literate, and politically diverse society that produced world-renowned literature, journalism, and science. **Hinge Question:** How does the flourishing Yiddish press and theatre culture challenge modern misconceptions that pre-war Eastern European Jews lived in isolated, impoverished isolation?",
+              "hinge_question": "How does the flourishing Yiddish press and theatre culture challenge modern misconceptions that pre-war Eastern European Jews lived in isolated, impoverished isolation?"
+            },
             "studio_audio": "/audio/sources/the_shoah/lesson_1_sB.mp3",
             "studio_voice_label": "Warsaw Cultural Record (1930s)",
-            "image_alt": "1930s Warsaw photograph of Esther Gitlin smiling behind the wooden counter of E. Gitlin’s bookstore on Nalewki Street while holding open an illustrated Hebrew reader in front of packed bookshelves",
-            "teacher_notes": {
-              "hinge_question": "How does the flourishing Yiddish press and theatre culture challenge modern misconceptions that pre-war Eastern European Jews lived in isolated, impoverished isolation?"
-            }
+            "image_alt": "1930s Warsaw photograph of Esther Gitlin smiling behind the wooden counter of E. Gitlin’s bookstore on Nalewki Street while holding open an illustrated Hebrew reader in front of packed bookshelves"
           },
           "image": "/images/upgraded/ks3-modern/shoah_l1_block1_tarbut_school_poland_1933.jpg",
           "image_alt": "Pre-war group photograph of Jewish pupils and teachers of the second graduating class of the Tarbut Hebrew-Jewish school in Kostopol, interwar Poland, 1933",
           "caption": "Jewish pupils and teachers of the 'Tarbut' school in Kostopol, Poland (1933), exemplifying the vibrant educational, literary, and communal traditions of interwar Eastern European Jewry.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Across Poland, the Baltic states, and the western Soviet Union stretched Eastern Europe’s vibrant cultural heartland, known to historians as Yiddishland. Millions of Jews lived in rural shtetls, or small market towns, and in expanding cities like Warsaw and Kraków, sustaining daily Yiddish newspapers, crowded theatres, and modern literature.</p><p class=\"prose-p\">In Lithuania, the historic city of Vilna earned fame as the \"Jerusalem of the North\" for its extraordinary intellectual energy. There, world-renowned talmudic academies stood alongside secular Tarbut schools, socialist political parties, Zionist youth groups, and avant-garde artists, forming a deeply rooted modern Jewish civilisation.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Across Poland, the Baltic states, and the western Soviet Union lay Eastern Europe’s Jewish cultural heartland, which historians call Yiddishland. Millions of Jews lived in country <em>shtetls</em>, or small market towns, and in busy cities like Warsaw and Kraków. Daily Yiddish newspapers, packed theatres, and lively trade unions thrived there.</p><p class=\"prose-p\">Further north, the historic city of Vilna became famous across the Jewish world as the \"Jerusalem of the North\". World-famous talmudic academies for religious study stood beside modern Hebrew schools, socialist parties, and Zionist youth clubs. Few imagined that this thousand-year community stood in mortal danger.</p>"
         },
         {
           "act": 3,
           "title": "Integration, Patriotism, and Civic Life in Central Europe",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Across Western and Central Europe, Jewish families experienced decades of civic assimilation. Following full legal emancipation in 1871, German Jews spoke German at home, attended leading universities, and served as respected doctors, judges, musicians, and scholars within mainstream professional and political life.</p><p class=\"prose-p\">During the First World War, over 100,000 German Jewish soldiers served loyally in Germany’s imperial armed forces; 12,000 died on the battlefields, and veterans like Cologne shopkeeper Richard Stern earned the Iron Cross. Viewing themselves as proud, patriotic German citizens, they led major breakthroughs in science, industry, and the arts.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Across Western and Central Europe, Jewish families were deeply woven into national life. After winning full legal emancipation, or equal citizen rights, in 1871, German Jews spoke German at home and studied at leading universities. Many worked as respected doctors, judges, teachers, and musicians.</p><p class=\"prose-p\">During the First World War, over 100,000 German Jewish soldiers fought for Germany, and 12,000 died on the battlefields. Veterans such as Cologne shopkeeper Richard Stern returned home wearing the Iron Cross medal for bravery. Seeing themselves as proud, patriotic citizens, German Jews felt secure inside their homeland.</p>",
           "source": {
             "letter": "C",
             "type": "visual",
@@ -739,17 +738,14 @@ export default {
             "question_badge": "Patriotism & Identity",
             "question": "What does this photograph of soldiers lighting Hanukkah candles show about German Jews during the First World War?",
             "model_answer": "It shows German Jews were proud, patriotic citizens who bravely fought for Germany on the front lines, celebrating their religious holidays alongside their fellow soldiers.",
-            "provenance_clues": [
-              "Author: Imperial German Army battlefield photographer.",
-              "Audience: German soldiers, families at home, and the German public.",
-              "Motive: To document soldiers observing religious traditions on the Western Front during the winter of 1916."
-            ],
-            "image_alt": "Group photograph of dozens of Imperial German Jewish soldiers in greatcoats and spiked Pickelhaube helmets gathered in winter snow around a lit nine-branched Hanukkah menorah marked Hanukkah 1916 in Hebrew",
+            "source_context": "During the First World War, German Jews served with patriotic devotion alongside their Christian comrades, demonstrating their deep integration into German civil society and national life. The virulent anti-Semitic 'stab-in-the-back' myth (Dolchstoßlegende) propagated by Nazi ideologues after 1918 directly contradicted this verified historical reality.",
             "teacher_notes": {
+              "source_context": "During the First World War, German Jews served with patriotic devotion alongside their Christian comrades, demonstrating their deep integration into German civil society and national life. The virulent anti-Semitic 'stab-in-the-back' myth (Dolchstoßlegende) propagated by Nazi ideologues after 1918 directly contradicted this verified historical reality. **Hinge Question:** Why did the widespread military service of German Jews in WWI make the Nazi regime's subsequent anti-Semitic laws feel so disorienting and shocking to German Jewish citizens after 1933?",
               "hinge_question": "Why did the widespread military service of German Jews in WWI make the Nazi regime's subsequent anti-Semitic laws feel so disorienting and shocking to German Jewish citizens after 1933?"
-            }
+            },
+            "image_alt": "Group photograph of dozens of Imperial German Jewish soldiers in greatcoats and spiked Pickelhaube helmets gathered in winter snow around a lit nine-branched Hanukkah menorah marked Hanukkah 1916 in Hebrew"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Across Western and Central Europe, Jewish families experienced decades of civic assimilation. Following full legal emancipation in 1871, German Jews spoke German at home, attended leading universities, and served as respected doctors, judges, musicians, and scholars within mainstream professional and political life.</p><p class=\"prose-p\">During the First World War, over 100,000 German Jewish soldiers served loyally in Germany’s imperial armed forces; 12,000 died on the battlefields, and veterans like Cologne shopkeeper Richard Stern earned the Iron Cross. Viewing themselves as proud, patriotic German citizens, they led major breakthroughs in science, industry, and the arts.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Across Western and Central Europe, Jewish families were deeply woven into national life. After winning full legal emancipation, or equal citizen rights, in 1871, German Jews spoke German at home and studied at leading universities. Many worked as respected doctors, judges, teachers, and musicians.</p><p class=\"prose-p\">During the First World War, over 100,000 German Jewish soldiers fought for Germany, and 12,000 died on the battlefields. Veterans such as Cologne shopkeeper Richard Stern returned home wearing the Iron Cross medal for bravery. Seeing themselves as proud, patriotic citizens, German Jews felt secure inside their homeland.</p>",
           "image": "/images/the_shoah/shoah_l1_b2_berlin_neue_synagoge_interior.jpg",
           "image_alt": "1896 architectural engraving of the grand Moorish-Revival main sanctuary of the New Synagogue on Oranienburger Straße in central Berlin, with congregants and visitors in top hats and coats standing beneath its soaring iron-and-glass domes",
           "caption": "The soaring main sanctuary of Berlin’s New Synagogue on Oranienburger Straße (published in Berlin und seine Bauten, 1896): Built to seat 3,200 worshippers in the heart of the German capital, it symbolised the civic integration and confidence of German Jews after emancipation."
@@ -757,7 +753,7 @@ export default {
         {
           "act": 4,
           "title": "The Sephardic World: Heritage of Southern Europe",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Across Greece, the Balkans, and Turkey thrived Europe’s Sephardic Jewish communities, descended from families expelled from Spain in 1492. For over four centuries, Sephardic Jews preserved their ancestral Judeo-Spanish dialect, Ladino, speaking it daily across bustling Mediterranean courtyards, synagogues, and harbour markets.</p><p class=\"prose-p\">In the northern Greek port of Thessaloniki, long known as Salonica and celebrated as the \"Mother of Israel\", Jewish residents formed over half the population. Because Jewish dockers, merchants, and customs officials powered harbour trade and observed the Sabbath, the entire commercial port fell quiet and closed every Saturday.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Across Greece, the Balkans, and Turkey lived Europe’s Sephardic Jewish communities, descended from families driven out of Spain in 1492. For more than four centuries, Sephardic families kept alive Ladino, their Judeo-Spanish home language. Neighbours spoke Ladino daily across sunlit courtyards, bakeries, and harbour markets.</p><p class=\"prose-p\">In the northern Greek port city of Thessaloniki, long celebrated as the \"Mother of Israel\", over half the population was Jewish. Jewish dockworkers, boatmen, and merchants ran the busy waterfront alongside Christian and Muslim neighbours. Because Jewish workers observed the Sabbath day of rest, the entire port closed every Saturday.</p>",
           "source": {
             "letter": "D",
             "type": "visual",
@@ -769,21 +765,18 @@ export default {
             "question_badge": "Sephardic Heritage",
             "question": "What made Jewish life in the Greek port of Thessaloniki so unique compared to the rest of Europe?",
             "model_answer": "Jews made up most of the city's dockworkers and merchants, speaking Judeo-Spanish and causing the entire commercial port to close every week for the Jewish Sabbath.",
-            "provenance_clues": [
-              "Author: Port authority administrators and civic recorders in Thessaloniki, Greece.",
-              "Audience: Greek city officials, Mediterranean traders, and local citizens.",
-              "Motive: To register maritime shipping schedules and respect the port's weekly Sabbath closures."
-            ],
             "image": "/images/thessaloniki_jewish_heritage.jpg",
             "src": "/images/thessaloniki_jewish_heritage.jpg",
+            "source_context": "The Sephardic Jewish community in Greece and the Mediterranean preserved a distinct linguistic, liturgical, and civic culture over four centuries under Ottoman and Greek rule.",
+            "teacher_notes": {
+              "source_context": "The Sephardic Jewish community in Greece and the Mediterranean preserved a distinct linguistic, liturgical, and civic culture over four centuries under Ottoman and Greek rule. **Hinge Question:** In what ways did the Sephardic cultural world of Thessaloniki differ from the Ashkenazi world of Eastern Europe, and why is this distinction historically significant?",
+              "hinge_question": "In what ways did the Sephardic cultural world of Thessaloniki differ from the Ashkenazi world of Eastern Europe, and why is this distinction historically significant?"
+            },
             "studio_audio": "/audio/sources/the_shoah/lesson_1_sD.mp3",
             "studio_voice_label": "Salonica Heritage Record",
-            "image_alt": "Pre-war photograph of members of the Sephardic Jewish shoemakers’ guild (Corporation des cordonniers israélites de Salonique) marching through Thessaloniki beneath their bilingual French and Hebrew banner bearing a Star of David",
-            "teacher_notes": {
-              "hinge_question": "In what ways did the Sephardic cultural world of Thessaloniki differ from the Ashkenazi world of Eastern Europe, and why is this distinction historically significant?"
-            }
+            "image_alt": "Pre-war photograph of members of the Sephardic Jewish shoemakers’ guild (Corporation des cordonniers israélites de Salonique) marching through Thessaloniki beneath their bilingual French and Hebrew banner bearing a Star of David"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Across Greece, the Balkans, and Turkey thrived Europe’s Sephardic Jewish communities, descended from families expelled from Spain in 1492. For over four centuries, Sephardic Jews preserved their ancestral Judeo-Spanish dialect, Ladino, speaking it daily across bustling Mediterranean courtyards, synagogues, and harbour markets.</p><p class=\"prose-p\">In the northern Greek port of Thessaloniki, long known as Salonica and celebrated as the \"Mother of Israel\", Jewish residents formed over half the population. Because Jewish dockers, merchants, and customs officials powered harbour trade and observed the Sabbath, the entire commercial port fell quiet and closed every Saturday.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Across Greece, the Balkans, and Turkey lived Europe’s Sephardic Jewish communities, descended from families driven out of Spain in 1492. For more than four centuries, Sephardic families kept alive Ladino, their Judeo-Spanish home language. Neighbours spoke Ladino daily across sunlit courtyards, bakeries, and harbour markets.</p><p class=\"prose-p\">In the northern Greek port city of Thessaloniki, long celebrated as the \"Mother of Israel\", over half the population was Jewish. Jewish dockworkers, boatmen, and merchants ran the busy waterfront alongside Christian and Muslim neighbours. Because Jewish workers observed the Sabbath day of rest, the entire port closed every Saturday.</p>",
           "image": "/images/the_shoah/shoah_l1_b3_salonica_port_prewar.jpg",
           "image_alt": "Archival 1916 Agence Rol glass-plate photograph looking across the busy commercial harbour and ships of Salonica (Thessaloniki) toward the terraced hillside city",
           "caption": "The commercial port and waterfront of Thessaloniki (Salonica, Agence Rol / BnF, 1916): Known for centuries as the \"Mother of Israel\", over half the city’s population was Sephardic Jewish, speaking Ladino and closing the entire harbour every Saturday for the Sabbath."
@@ -791,7 +784,7 @@ export default {
         {
           "act": 5,
           "title": "From Religious Anti-Judaism to Racial Antisemitism",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> For centuries, medieval Christian anti-Judaism attacked Jewish religious belief, barring families from craft guilds and expelling whole communities, though persecution could theoretically end through Christian baptism and conversion. In the late nineteenth century, however, nationalists such as journalist Wilhelm Marr reshaped older prejudice into a far deadlier creed.</p><p class=\"prose-p\">These theorists invented modern racial antisemitism, a pseudo-scientific biological racism falsely claiming that Jewishness was a fixed trait carried permanently in the blood. Because neither conversion nor patriotic service could alter ancestry, Adolf Hitler and the Nazi Party made this lethal racial doctrine the core of their totalitarian worldview.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> For centuries, medieval Christian anti-Judaism attacked Jews over religious belief, barring families from trades and expelling communities. Under those older religious laws, persecution could in theory end through Christian baptism and conversion. In the late nineteenth century, however, nationalist writers like Wilhelm Marr turned prejudice into something far deadlier.</p><p class=\"prose-p\">They invented modern racial antisemitism, using pseudo-scientific—or fake scientific—biological racism to claim Jewishness was a fixed danger carried in the blood. Adolf Hitler and the Nazi Party placed this racial lie at the centre of their totalitarian worldview. No act of conversion, loyalty, or service could shield a Jewish family from what followed.</p>",
           "source": {
             "letter": "E",
             "type": "visual",
@@ -803,21 +796,18 @@ export default {
             "question_badge": "Ideological Roots",
             "question": "Why was Wilhelm Marr’s new racial definition of antisemitism more dangerous than older religious prejudice?",
             "model_answer": "Marr falsely claimed Jewishness was an unchangeable biological race rather than a religion, meaning people could no longer escape hatred simply by changing their beliefs.",
-            "provenance_clues": [
-              "Author: Wilhelm Marr, a German political agitator who coined the term antisemitism.",
-              "Audience: German nationalist voters and political supporters in Berlin.",
-              "Motive: To argue that Jews posed an unchangeable biological threat to Germany that politics could not fix."
-            ],
             "image": "/images/upgraded/ks3-modern/shoah_l1_src_e_wilhelm_marr_1879.jpg",
             "src": "/images/upgraded/ks3-modern/shoah_l1_src_e_wilhelm_marr_1879.jpg",
+            "source_context": "In 1879, German journalist Wilhelm Marr coined the term *Antisemitismus* to replace traditional Christian religious prejudice with modern pseudo-scientific racial theory. Under medieval anti-Judaism, baptism offered an escape; under racial antisemitism, identity was locked irreversibly in biological blood.",
+            "teacher_notes": {
+              "source_context": "In 1879, German journalist Wilhelm Marr coined the term *Antisemitismus* to replace traditional Christian religious prejudice with modern pseudo-scientific racial theory. Under medieval anti-Judaism, baptism offered an escape; under racial antisemitism, identity was locked irreversibly in biological blood. **Hinge Question:** Why did defining Jewish identity as an unchangeable biological condition make modern antisemitism far more lethal than medieval religious anti-Judaism?",
+              "hinge_question": "Why did defining Jewish identity as an unchangeable biological condition make modern antisemitism far more lethal than medieval religious anti-Judaism?"
+            },
             "studio_audio": "/audio/sources/the_shoah/lesson_1_sE.mp3",
             "studio_voice_label": "Wilhelm Marr Pamphlet (1879)",
-            "image_alt": "Printed 1879 title page of Wilhelm Marr’s pamphlet Der Sieg des Judenthums über das Germanenthum. Vom nicht confessionellen Standpunkt aus betrachtet (Bern: Rudolph Costenoble, 1879)",
-            "teacher_notes": {
-              "hinge_question": "Why did defining Jewish identity as an unchangeable biological condition make modern antisemitism far more lethal than medieval religious anti-Judaism?"
-            }
+            "image_alt": "Printed 1879 title page of Wilhelm Marr’s pamphlet Der Sieg des Judenthums über das Germanenthum. Vom nicht confessionellen Standpunkt aus betrachtet (Bern: Rudolph Costenoble, 1879)"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> For centuries, medieval Christian anti-Judaism attacked Jewish religious belief, barring families from craft guilds and expelling whole communities, though persecution could theoretically end through Christian baptism and conversion. In the late nineteenth century, however, nationalists such as journalist Wilhelm Marr reshaped older prejudice into a far deadlier creed.</p><p class=\"prose-p\">These theorists invented modern racial antisemitism, a pseudo-scientific biological racism falsely claiming that Jewishness was a fixed trait carried permanently in the blood. Because neither conversion nor patriotic service could alter ancestry, Adolf Hitler and the Nazi Party made this lethal racial doctrine the core of their totalitarian worldview.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> For centuries, medieval Christian anti-Judaism attacked Jews over religious belief, barring families from trades and expelling communities. Under those older religious laws, persecution could in theory end through Christian baptism and conversion. In the late nineteenth century, however, nationalist writers like Wilhelm Marr turned prejudice into something far deadlier.</p><p class=\"prose-p\">They invented modern racial antisemitism, using pseudo-scientific—or fake scientific—biological racism to claim Jewishness was a fixed danger carried in the blood. Adolf Hitler and the Nazi Party placed this racial lie at the centre of their totalitarian worldview. No act of conversion, loyalty, or service could shield a Jewish family from what followed.</p>",
           "concept_widget": {
             "type": "spectrum_slider",
             "eyebrow": "Year 9 Conceptual Shift",
@@ -993,11 +983,6 @@ export default {
           "question_badge": "Cartographic Evidence",
           "question": "What does this population map show about where most European Jews lived before the Second World War?",
           "model_answer": "It shows that over five million Jews lived in Poland and the Soviet Union, meaning Nazi Germany's eastward military conquest immediately trapped Europe's largest Jewish communities.",
-          "provenance_clues": [
-            "Author: Demographic historians using official 1933 national census data.",
-            "Audience: History students and researchers studying pre-war European populations.",
-            "Motive: To show the vast geographic distribution of Jewish life across Europe before Nazi destruction."
-          ],
           "source_context": "Before the outbreak of the Second World War, Jewish communities had lived across Europe for over two millennia, creating an extraordinary mosaic of cultures, languages, and social traditions. The overwhelming demographic centre of European Jewish life was Eastern Europe, where millions of Yiddish-speaking Ashkenazi Jews lived in major urban centres and historic market towns (shtetls).",
           "teacher_notes": {
             "source_context": "Before the outbreak of the Second World War, Jewish communities had lived across Europe for over two millennia, creating an extraordinary mosaic of cultures, languages, and social traditions. The overwhelming demographic centre of European Jewish life was Eastern Europe, where millions of Yiddish-speaking Ashkenazi Jews lived in major urban centres and historic market towns (shtetls). **Hinge Question:** Why did the immense geographic concentration of Jewish populations in Poland and the western USSR make Nazi eastward military conquest after 1939 immediately catastrophic for European Jewry?",
@@ -1016,11 +1001,6 @@ export default {
           "question_badge": "Cultural Vitality",
           "question": "How does this report on Warsaw challenge the idea that pre-war Jews lived quiet, isolated lives?",
           "model_answer": "It proves Warsaw was a lively modern capital where over 350,000 Jews ran daily newspapers, crowded theatres, and sports clubs, deeply connected to modern European culture.",
-          "provenance_clues": [
-            "Author: Polish Jewish journalists and cultural archivists in pre-war Warsaw.",
-            "Audience: Readers across Poland and Jewish communities worldwide.",
-            "Motive: To record the vibrant intellectual, artistic, and political life of Europe's largest Jewish city."
-          ],
           "image": "/images/warsaw_nalewki_street_bookstore_1930s.jpg",
           "src": "/images/warsaw_nalewki_street_bookstore_1930s.jpg",
           "source_context": "Eastern European Jewry was not a static or isolated population, but a dynamic, highly literate, and politically diverse society that produced world-renowned literature, journalism, and science.",
@@ -1045,11 +1025,6 @@ export default {
           "question_badge": "Patriotism & Identity",
           "question": "What does this photograph of soldiers lighting Hanukkah candles show about German Jews during the First World War?",
           "model_answer": "It shows German Jews were proud, patriotic citizens who bravely fought for Germany on the front lines, celebrating their religious holidays alongside their fellow soldiers.",
-          "provenance_clues": [
-            "Author: Imperial German Army battlefield photographer.",
-            "Audience: German soldiers, families at home, and the German public.",
-            "Motive: To document soldiers observing religious traditions on the Western Front during the winter of 1916."
-          ],
           "source_context": "During the First World War, German Jews served with patriotic devotion alongside their Christian comrades, demonstrating their deep integration into German civil society and national life. The virulent anti-Semitic 'stab-in-the-back' myth (Dolchstoßlegende) propagated by Nazi ideologues after 1918 directly contradicted this verified historical reality.",
           "teacher_notes": {
             "source_context": "During the First World War, German Jews served with patriotic devotion alongside their Christian comrades, demonstrating their deep integration into German civil society and national life. The virulent anti-Semitic 'stab-in-the-back' myth (Dolchstoßlegende) propagated by Nazi ideologues after 1918 directly contradicted this verified historical reality. **Hinge Question:** Why did the widespread military service of German Jews in WWI make the Nazi regime's subsequent anti-Semitic laws feel so disorienting and shocking to German Jewish citizens after 1933?",
@@ -1068,11 +1043,6 @@ export default {
           "question_badge": "Sephardic Heritage",
           "question": "What made Jewish life in the Greek port of Thessaloniki so unique compared to the rest of Europe?",
           "model_answer": "Jews made up most of the city's dockworkers and merchants, speaking Judeo-Spanish and causing the entire commercial port to close every week for the Jewish Sabbath.",
-          "provenance_clues": [
-            "Author: Port authority administrators and civic recorders in Thessaloniki, Greece.",
-            "Audience: Greek city officials, Mediterranean traders, and local citizens.",
-            "Motive: To register maritime shipping schedules and respect the port's weekly Sabbath closures."
-          ],
           "image": "/images/thessaloniki_jewish_heritage.jpg",
           "src": "/images/thessaloniki_jewish_heritage.jpg",
           "source_context": "The Sephardic Jewish community in Greece and the Mediterranean preserved a distinct linguistic, liturgical, and civic culture over four centuries under Ottoman and Greek rule.",
@@ -1095,11 +1065,6 @@ export default {
           "question_badge": "Ideological Roots",
           "question": "Why was Wilhelm Marr’s new racial definition of antisemitism more dangerous than older religious prejudice?",
           "model_answer": "Marr falsely claimed Jewishness was an unchangeable biological race rather than a religion, meaning people could no longer escape hatred simply by changing their beliefs.",
-          "provenance_clues": [
-            "Author: Wilhelm Marr, a German political agitator who coined the term antisemitism.",
-            "Audience: German nationalist voters and political supporters in Berlin.",
-            "Motive: To argue that Jews posed an unchangeable biological threat to Germany that politics could not fix."
-          ],
           "image": "/images/upgraded/ks3-modern/shoah_l1_src_e_wilhelm_marr_1879.jpg",
           "src": "/images/upgraded/ks3-modern/shoah_l1_src_e_wilhelm_marr_1879.jpg",
           "source_context": "In 1879, German journalist Wilhelm Marr coined the term *Antisemitismus* to replace traditional Christian religious prejudice with modern pseudo-scientific racial theory. Under medieval anti-Judaism, baptism offered an escape; under racial antisemitism, identity was locked irreversibly in biological blood.",
@@ -1122,16 +1087,16 @@ export default {
           "feature_1": {
             "prompt": "Feature 1: Identify one cultural, linguistic, or communal aspect of Eastern European Jewish life.",
             "starter": "One key feature was... For instance, Jewish communities...",
-            "model": "One key feature was the vibrant linguistic and cultural world of Yiddish literature, theater, and education [1.2]. For instance, millions of Jews across Poland and Lithuania spoke Yiddish as their primary language, supporting thousands of schools, newspapers, and community youth movements."
+            "model": "One key feature was the vibrant linguistic and cultural world of Yiddish literature, theatre, and education. For instance, millions of Jews across Poland and Lithuania spoke Yiddish as their primary language, supporting thousands of schools, newspapers, and community youth movements."
           },
           "feature_2": {
             "prompt": "Feature 2: Identify a second feature regarding religious tradition or the shtetl small-town environment.",
             "starter": "A second key feature was... Specifically, life revolved around...",
-            "model": "A second key feature was strong religious tradition centered in small market towns known as shtetls [1.1, 1.3]. Specifically, daily life was anchored by the synagogue, traditional kosher observance, the Sabbath, and deep rabbinical scholarship."
+            "model": "A second key feature was strong religious tradition centred in small market towns known as shtetls [1.1, 1.3]. Specifically, daily life was anchored by the synagogue, traditional kosher observance, the Sabbath, and deep rabbinical scholarship."
           },
           "topic": "Short Historical Focus • Two Key Features (2 Sentences • 5 mins)",
-          "model_answer": "One key feature was the vibrant linguistic and cultural world of Yiddish literature, theater, and education [1.2]. For instance, millions of Jews across Poland and Lithuania spoke Yiddish as their primary language, supporting thousands of schools, newspapers, and community youth movements. A second key feature was strong religious tradition centered in small market towns known as shtetls [1.1, 1.3]. Specifically, daily life was anchored by the synagogue, traditional kosher observance, the Sabbath, and deep rabbinical scholarship.",
-          "model": "One key feature was the vibrant linguistic and cultural world of Yiddish literature, theater, and education [1.2]. For instance, millions of Jews across Poland and Lithuania spoke Yiddish as their primary language, supporting thousands of schools, newspapers, and community youth movements. A second key feature was strong religious tradition centered in small market towns known as shtetls [1.1, 1.3]. Specifically, daily life was anchored by the synagogue, traditional kosher observance, the Sabbath, and deep rabbinical scholarship."
+          "model_answer": "One key feature was the vibrant linguistic and cultural world of Yiddish literature, theatre, and education. For instance, millions of Jews across Poland and Lithuania spoke Yiddish as their primary language, supporting thousands of schools, newspapers, and community youth movements. A second key feature was strong religious tradition centred in small market towns known as shtetls [1.1, 1.3]. Specifically, daily life was anchored by the synagogue, traditional kosher observance, the Sabbath, and deep rabbinical scholarship.",
+          "model": "One key feature was the vibrant linguistic and cultural world of Yiddish literature, theatre, and education. For instance, millions of Jews across Poland and Lithuania spoke Yiddish as their primary language, supporting thousands of schools, newspapers, and community youth movements. A second key feature was strong religious tradition centred in small market towns known as shtetls [1.1, 1.3]. Specifically, daily life was anchored by the synagogue, traditional kosher observance, the Sabbath, and deep rabbinical scholarship."
         },
         {
           "id": "shoah_l1_consequence_racial_antisemitism",
@@ -1140,14 +1105,14 @@ export default {
           "title": "Short Historical Explanation • Consequence (1 Paragraph • 5 mins)",
           "question": "Explain one consequence of the development of 19th-century racial antisemitism for European Jews.",
           "hints": [
-            "Point: Explain how pseudo-scientific racial antisemitism shifted hatred from religious belief to unchangeable biological \"race\" [1.4].",
+            "Point: Explain how pseudo-scientific racial antisemitism shifted hatred from religious belief to unchangeable biological \"race\".",
             "Evidence: Cite Wilhelm Marr coining the term \"Antisemitismus\" in 1879 and the application of Social Darwinism.",
             "Explanation: Explain why this meant that religious conversion or assimilation could no longer protect Jews from persecution."
           ],
           "scaffolding": {
             "structure_strip": [
               "Point: State the consequence—the transformation of anti-Jewish hatred from religious hostility into an unchangeable biological doctrine.",
-              "Evidence: Reference Wilhelm Marr, Houston Stewart Chamberlain, and Social Darwinist theories of \"racial purity\" [1.4].",
+              "Evidence: Reference Wilhelm Marr, Houston Stewart Chamberlain, and Social Darwinist theories of \"racial purity\".",
               "Explanation: Explain how this eliminated baptism or assimilation as avenues of safety, laying the intellectual framework for Nazi extermination."
             ],
             "sentence_starters": [
@@ -1174,7 +1139,7 @@ export default {
               "Pale of Settlement"
             ]
           },
-          "model_answer": "One decisive consequence of the rise of 19th-century racial antisemitism was that anti-Jewish hostility became biological and inescapable rather than religious. Under pseudo-scientific theories pioneered by figures like Wilhelm Marr and Houston Stewart Chamberlain, Jews were classified as a distinct, unchangeable biological \"race\" rather than a religious group, meaning religious conversion or cultural assimilation could no longer offer protection. Specifically, this new racial ideology fueled political antisemitic parties across Germany and Austria and legitimized violent, state-tolerated pogroms in the Russian Empire (such as the 1881–1884 pogrom waves), driving over two million traumatised Jews to flee Eastern Europe.",
+          "model_answer": "One decisive consequence of the rise of 19th-century racial antisemitism was that anti-Jewish hostility became biological and inescapable rather than religious. Under pseudo-scientific theories pioneered by figures like Wilhelm Marr and Houston Stewart Chamberlain, Jews were classified as a distinct, unchangeable biological \"race\" rather than a religious group, meaning religious conversion or cultural assimilation could no longer offer protection. Specifically, this new racial ideology fuelled political antisemitic parties across Germany and Austria and legitimised violent, state-tolerated pogroms in the Russian Empire (such as the 1881–1884 pogrom waves), driving over two million traumatised Jews to flee Eastern Europe.",
           "topic": "Short Historical Explanation • Consequence (1 Paragraph • 5 mins)"
         }
       ],
@@ -1726,7 +1691,7 @@ export default {
         {
           "step": 1,
           "stage": 1,
-          "date": "c. 1930s",
+          "date": "9.5 Million Lives",
           "questionHeading": "Where did most of Europe’s 9.5 million Jewish people live in the 1930s?",
           "title": "A Tapestry of 9.5 Million People",
           "heading": "Where did most of Europe’s 9.5 million Jewish people live in the 1930s?",
@@ -1736,12 +1701,14 @@ export default {
           "focusClue": "Where did most of Europe’s 9.5 million Jewish people live in the 1930s?",
           "para_ref": "[1.1]",
           "paraRef": "[1.1]",
-          "prose_hash": "107dee6739"
+          "prose_hash": "4c730c8a23",
+          "theme": "9.5 Million Lives",
+          "dates": "9.5 Million Lives"
         },
         {
           "step": 2,
           "stage": 2,
-          "date": "c. 1930s",
+          "date": "Eastern Europe",
           "questionHeading": "What made Jewish culture flourish in Eastern Europe’s cities like Vilna?",
           "title": "Yiddishland & Eastern European Tradition",
           "heading": "What made Jewish culture flourish in Eastern Europe’s cities like Vilna?",
@@ -1751,12 +1718,14 @@ export default {
           "focusClue": "What made Jewish culture flourish in Eastern Europe’s cities like Vilna?",
           "para_ref": "[1.2]",
           "paraRef": "[1.2]",
-          "prose_hash": "1a4a5134dc"
+          "prose_hash": "d394ff646e",
+          "theme": "Eastern Europe",
+          "dates": "Eastern Europe"
         },
         {
           "step": 3,
           "stage": 3,
-          "date": "1871–1933",
+          "date": "Western & Central Europe",
           "questionHeading": "How had German Jews shown deep loyalty to Germany after 1871?",
           "title": "Integration in Western & Central Europe",
           "heading": "How had German Jews shown deep loyalty to Germany after 1871?",
@@ -1766,12 +1735,14 @@ export default {
           "focusClue": "How had German Jews shown deep loyalty to Germany after 1871?",
           "para_ref": "[1.3]",
           "paraRef": "[1.3]",
-          "prose_hash": "5587728001"
+          "prose_hash": "fab16f315a",
+          "theme": "Western & Central Europe",
+          "dates": "Western & Central Europe"
         },
         {
           "step": 4,
           "stage": 4,
-          "date": "c. 1930s",
+          "date": "Southern Europe",
           "questionHeading": "What made the Sephardic Jewish port community of Thessaloniki unique?",
           "title": "Sephardic Communities of Southern Europe",
           "heading": "What made the Sephardic Jewish port community of Thessaloniki unique?",
@@ -1781,12 +1752,14 @@ export default {
           "focusClue": "What made the Sephardic Jewish port community of Thessaloniki unique?",
           "para_ref": "[1.4]",
           "paraRef": "[1.4]",
-          "prose_hash": "cc6a957bdf"
+          "prose_hash": "49ba720c85",
+          "theme": "Southern Europe",
+          "dates": "Southern Europe"
         },
         {
           "step": 5,
           "stage": 5,
-          "date": "19th–20th C.",
+          "date": "Roots of Antisemitism",
           "questionHeading": "Why was Nazi racial antisemitism deadlier than older religious hatred?",
           "title": "Religious Anti-Judaism vs Racial Antisemitism",
           "heading": "Why was Nazi racial antisemitism deadlier than older religious hatred?",
@@ -1796,7 +1769,9 @@ export default {
           "focusClue": "Why was Nazi racial antisemitism deadlier than older religious hatred?",
           "para_ref": "[1.5]",
           "paraRef": "[1.5]",
-          "prose_hash": "8305917937"
+          "prose_hash": "6a3cc05aa4",
+          "theme": "Roots of Antisemitism",
+          "dates": "Roots of Antisemitism"
         }
       ],
       "enquiry": "Who were the Jews of Europe before the Second World War?",
@@ -1821,7 +1796,7 @@ export default {
           {
             "badge": "Stage 1",
             "heading": "9.5 Million European Lives",
-            "date": "c. 1933",
+            "date": "9.5 Million Lives",
             "img": "/images/jewish_population_1933_distribution.png",
             "mode": "contain-light",
             "stat": "Under 2% of Europe’s Total Population",
@@ -1833,7 +1808,7 @@ export default {
           {
             "badge": "Stage 2",
             "heading": "Yiddishland’s Rich Culture",
-            "date": "1920s–1930s",
+            "date": "Eastern Europe",
             "img": "/images/warsaw_nalewki_street_bookstore_1930s.jpg",
             "mode": "contain",
             "stat": "Vilna: “Jerusalem of the North”",
@@ -1845,7 +1820,7 @@ export default {
           {
             "badge": "Stage 3",
             "heading": "Proud Citizens in Germany",
-            "date": "1871–1933",
+            "date": "Western & Central Europe",
             "img": "/images/german_jewish_soldiers_hanukkah_1916.jpg",
             "mode": "landscape",
             "stat": "100,000 German Jews Fought in WWI",
@@ -1857,7 +1832,7 @@ export default {
           {
             "badge": "Stage 4",
             "heading": "Sephardic Life in Salonica",
-            "date": "c. 1910–1930s",
+            "date": "Southern Europe",
             "img": "/images/thessaloniki_jewish_heritage.jpg",
             "mode": "landscape",
             "stat": "Over Half of Thessaloniki Was Jewish",
@@ -1869,7 +1844,7 @@ export default {
           {
             "badge": "Stage 5",
             "heading": "Rise of Racial Antisemitism",
-            "date": "Late 19th C.",
+            "date": "Roots of Antisemitism",
             "img": "/images/wilhelm_marr_antisemitismus_1880.jpg",
             "mode": "contain-light",
             "stat": "False “Blood” Racism Adopted by Hitler",
@@ -1922,7 +1897,8 @@ export default {
       "hero_image": "/images/upgraded/ks3-modern/shoah_l1_banner_warsaw_jewish_quarter_1934.jpg",
       "banner_position": "center 38%",
       "enquiry_question": "Who were the Jews of Europe before the Second World War?",
-      "banner_caption": "Everyday Street Life on Nalewki Street in Jewish Warsaw (Willem van de Poll, 1934, Nationaal Archief NL): Vibrant urban life in Poland’s capital before the Second World War, home to Europe’s largest civic Jewish community."
+      "banner_caption": "Everyday Street Life on Nalewki Street in Jewish Warsaw (Willem van de Poll, 1934, Nationaal Archief NL): Vibrant urban life in Poland’s capital before the Second World War, home to Europe’s largest civic Jewish community.",
+      "spine_mode": "thematic"
     },
     {
       "id": "lesson_2",
@@ -1947,19 +1923,19 @@ export default {
             "trigger": "On 1 April 1933, the regime stages a nationwide boycott of Jewish shops, followed by the Civil Service Law barring Jews from government jobs.",
             "connective": "Legitimised public discrimination and removed Jewish judges, professors, and teachers from public life across Germany.",
             "question": "How did the Nazis target Jewish shops and state jobs in April 1933?",
-            "prose_hash": "805cefd404"
+            "prose_hash": "ad59a63295"
           },
           {
             "step": 2,
             "para_ref": "[2.2]",
-            "date": "September 1935",
+            "date": "Sept 1935",
             "title": "The Nuremberg Laws Enacted",
             "actor": "Reichstag / Nazi Leadership",
             "tag": "⚖️ LEGISLATION",
             "trigger": "The Reich Citizenship Law strips German Jews of citizenship, while the Blood Protection Law criminalises marriage and relations with non-Jews.",
             "connective": "Reduced German Jews to second-class \"subjects\" without political rights, legally codifying pseudo-scientific racial theory into national law.",
             "question": "How did the September 1935 Nuremberg Laws strip Jews of citizenship?",
-            "prose_hash": "f010405300"
+            "prose_hash": "c7f29d6109"
           },
           {
             "step": 3,
@@ -1971,19 +1947,19 @@ export default {
             "trigger": "Over 400 separate anti-Jewish decrees ban Jews from parks, public benches, swimming pools, driving cars, owning radios, and attending universities.",
             "connective": "Inflicted gradual \"social death\", isolating Jewish families from non-Jewish friends and neighbours who increasingly looked away in silence.",
             "question": "How did over 400 Nazi decrees enforce \"social death\" by 1938?",
-            "prose_hash": "12069dd250"
+            "prose_hash": "04768a8041"
           },
           {
             "step": 4,
             "para_ref": "[2.4]",
-            "date": "9–10 Nov 1938",
+            "date": "Nov 1938",
             "title": "The November Pogrom (\"Kristallnacht\")",
             "actor": "Goebbels, SA & SS",
             "tag": "🔥 TERROR",
             "trigger": "Coordinated nationwide violence destroys 1,400 synagogues, trashes 7,500 businesses, murders 91 Jews, and sends 30,000 men to concentration camps.",
             "connective": "Marked the violent shift from legal discrimination to physical terror, followed by an extortionate 1 billion Mark fine imposed on the victims.",
             "question": "What happened across Germany during Kristallnacht in November 1938?",
-            "prose_hash": "1c63adfb96"
+            "prose_hash": "6def08590f"
           },
           {
             "step": 5,
@@ -1995,7 +1971,7 @@ export default {
             "trigger": "Jews desperately seek foreign visas; the July 1938 Evian Conference ends with 32 nations refusing to open borders; Britain accepts 10,000 children via Kindertransport.",
             "connective": "Trapped hundreds of thousands of European Jews within Nazi territory on the eve of the Second World War as global doors slammed shut.",
             "question": "Why did most refugees find borders shut despite the Kindertransport?",
-            "prose_hash": "4ecbb14d8d"
+            "prose_hash": "01f1be44c3"
           }
         ]
       },
@@ -2008,7 +1984,7 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Concise explainer detailing the 9–10 November 1938 nationwide pogrom: the destruction of synagogues, looting of businesses, and mass arrest of 30,000 men. Recommended Watch Window: 00:00–03:00 • Lesson Phase: Quick Starter Check (0–3m). Tone Alert: Clear, focused museum breakdown of state-sponsored terror.",
           "viewing_task": "<ol><li><strong>[01:00] Quick Check:</strong> What pretext did Propaganda Minister Joseph Goebbels use to launch the violent nationwide pogrom known as <em>Kristallnacht</em> in November 1938?</li><li><strong>[02:15] Hinge Question:</strong> Why did the arrest and incarceration of 30,000 Jewish men in concentration camps during Kristallnacht signal that legal emigration was no longer enough to escape persecution?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> The assassination of German diplomat Ernst vom Rath in Paris by Herschel Grynszpan, a desperate 17-year-old Polish Jewish youth.</li><li><strong>Hinge Question:</strong> Prior to November 1938, persecution was primarily legal, civil, and economic. Kristallnacht demonstrated that the Nazi state would deploy direct physical violence, burning synagogues and arresting tens of thousands without trial to terrorize Jewish families into fleeing Germany and forfeiting their remaining wealth.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> The assassination of German diplomat Ernst vom Rath in Paris by Herschel Grynszpan, a desperate 17-year-old Polish Jewish youth.</li><li><strong>Hinge Question:</strong> Prior to November 1938, persecution was primarily legal, civil, and economic. Kristallnacht demonstrated that the Nazi state would deploy direct physical violence, burning synagogues and arresting tens of thousands without trial to terrorise Jewish families into fleeing Germany and forfeiting their remaining wealth.</li></ol>"
         },
         {
           "type": "youtube",
@@ -2027,8 +2003,8 @@ export default {
           "duration": "4 mins 00 secs",
           "pathway": "Documentary",
           "teacher_guidance": "Detailed analysis of how Nazi legal architects like Wilhelm Frick and Hans Frank were held accountable under international law for \"Crimes Against Humanity\", establishing that state laws cannot excuse genocidal atrocities. Recommended Watch Window: 00:00–03:59 (Full Explainer). Lesson Phase: Guided Instruction & Legal Culpability. Tone Alert: Rigorous legal-historical documentary from the US Holocaust Memorial Museum.",
-          "viewing_task": "<ol><li><strong>[00:50] Recall:</strong> What new legal concept was formulated at the 1945–1946 Nuremberg International Military Tribunal to prosecute state-sponsored persecution and genocide?</li><li><strong>[02:15] Explain:</strong> How did Nazi defendants attempt to defend their implementation of the Nuremberg Laws and anti-Semitic decrees, and why did the tribunal reject their \"superior orders\" defense?</li><li><strong>[03:30] Challenge:</strong> Evaluate the enduring legacy of the Nuremberg Principles: how did the trials establish that individual human conscience supersedes the obedience demanded by totalitarian state laws?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> \"Crimes Against Humanity\" and \"Waging Aggressive War\".</li><li><strong>Explain:</strong> Defendants like Wilhelm Keitel and Joachim von Ribbentrop claimed they were merely following the lawful commands of their Head of State (Hitler) and obeying official German legislation. The judges rejected this argument, establishing Principle IV: that an individual who commits a crime against humanity cannot evade moral and legal responsibility by claiming they acted under superior orders.</li><li><strong>Challenge:</strong> The Nuremberg Principles permanently revolutionized international jurisprudence. They dismantled the historic doctrine of Westphalian national sovereignty where a government could treat its own citizens however it wished within its borders, creating modern international criminal law and the 1948 UN Universal Declaration of Human Rights.</li></ol>"
+          "viewing_task": "<ol><li><strong>[00:50] Recall:</strong> What new legal concept was formulated at the 1945–1946 Nuremberg International Military Tribunal to prosecute state-sponsored persecution and genocide?</li><li><strong>[02:15] Explain:</strong> How did Nazi defendants attempt to defend their implementation of the Nuremberg Laws and anti-Semitic decrees, and why did the tribunal reject their \"superior orders\" defence?</li><li><strong>[03:30] Challenge:</strong> Evaluate the enduring legacy of the Nuremberg Principles: how did the trials establish that individual human conscience supersedes the obedience demanded by totalitarian state laws?</li></ol>",
+          "model_answer": "<ol><li><strong>Recall:</strong> \"Crimes Against Humanity\" and \"Waging Aggressive War\".</li><li><strong>Explain:</strong> Defendants like Wilhelm Keitel and Joachim von Ribbentrop claimed they were merely following the lawful commands of their Head of State (Hitler) and obeying official German legislation. The judges rejected this argument, establishing Principle IV: that an individual who commits a crime against humanity cannot evade moral and legal responsibility by claiming they acted under superior orders.</li><li><strong>Challenge:</strong> The Nuremberg Principles permanently revolutionised international jurisprudence. They dismantled the historic doctrine of Westphalian national sovereignty where a government could treat its own citizens however it wished within its borders, creating modern international criminal law and the 1948 UN Universal Declaration of Human Rights.</li></ol>"
         },
         {
           "type": "era",
@@ -2045,7 +2021,7 @@ export default {
         "primer": "This enquiry explores how persecution escalated step-by-step between 1933 and 1939. Emphasise that genocide was not planned in 1933; the regime’s initial objective was forced emigration through legal ostracism and economic destruction. Guide students to examine how ordinary Germans responded to the isolation of their Jewish neighbours.",
         "objectives": [
           {
-            "objective": "Analyze how the 1935 Nuremberg Laws stripped German Jews of citizenship and codified racial theory.",
+            "objective": "Analyse how the 1935 Nuremberg Laws stripped German Jews of citizenship and codified racial theory.",
             "primer": "Study the Reich Citizenship Law and the Law for the Protection of German Blood and Honour using the official Reich race chart.",
             "question": "How did the Nuremberg Laws convert pseudo-scientific biological ideas into state law?"
           },
@@ -2248,7 +2224,7 @@ export default {
         {
           "act": 1,
           "title": "The April Boycott and the Civil Service Purge (1933)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> After Adolf Hitler became Chancellor on 30 January 1933, the Nazi state rapidly turned antisemitic ideology into nationwide boycotts and discriminatory laws. On 1 April 1933, uniformed SA troopers picketed Jewish shops, doctors, and lawyers with placards warning Germans away and smearing \"Jude\" on windows, while veteran Richard Stern wore his Iron Cross.</p><p class=\"prose-p\">Six days later, on 7 April 1933, Berlin enacted the Law for the Restoration of the Professional Civil Service. This sweeping Civil Service Law summarily sacked and dismissed Jewish judges, civil servants, teachers, and university scholars from state posts, stripping loyal citizens of public careers overnight.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> After Adolf Hitler became German Chancellor on 30 January 1933, the Nazi state rapidly turned antisemitic ideology into nationwide boycotts and discriminatory laws. On 1 April 1933, uniformed SA stormtroopers stood outside doorways smearing \"Jude\" on glass. Their boycott aimed to intimidate ordinary Germans into stopping trade with Jewish shops, doctors, and lawyers.</p><p class=\"prose-p\">In Cologne, veteran Richard Stern stood calmly in his shop doorway wearing his wartime Iron Cross. Six days later, on 7 April 1933, Berlin passed the Law for the Restoration of the Professional Civil Service. Overnight, Jewish judges, civil servants, and teachers were sacked from state jobs.</p>",
           "source": {
             "letter": "A",
             "type": "visual",
@@ -2262,17 +2238,14 @@ export default {
             "question_badge": "Intimidation & Boycott",
             "question": "How did Nazi stormtroopers use public intimidation outside department stores in April 1933?",
             "model_answer": "Uniformed stormtroopers blocked shop doorways and held warning signs to intimidate ordinary Germans into stopping all trade with Jewish shopkeepers.",
-            "provenance_clues": [
-              "Author: German photojournalist documenting Nazi Party actions in central Berlin.",
-              "Audience: The German public and international newspapers.",
-              "Motive: To showcase the Nazi regime's nationwide boycott and publicly isolate Jewish businesses."
-            ],
-            "image_alt": "Uniformed SA stormtrooper wearing a swastika armband standing guard outside the Hermann Tietz department store in Berlin on 1 April 1933 beside a Star of David painted on the display case and a placard reading Deutsche! Wehrt Euch! Kauft nicht bei Juden!",
+            "source_context": "On 1 April 1933, the Nazi state initiated its first nationwide, coordinated anti-Jewish action, followed six days later by the Law for the Restoration of the Professional Civil Service, which expelled Jews from universities, courts, and schools.",
             "teacher_notes": {
+              "source_context": "On 1 April 1933, the Nazi state initiated its first nationwide, coordinated anti-Jewish action, followed six days later by the Law for the Restoration of the Professional Civil Service, which expelled Jews from universities, courts, and schools. **Hinge Question:** Why did the Nazi leadership orchestrate a public, visible boycott before passing legislation to purge the civil service?",
               "hinge_question": "Why did the Nazi leadership orchestrate a public, visible boycott before passing legislation to purge the civil service?"
-            }
+            },
+            "image_alt": "Uniformed SA stormtrooper wearing a swastika armband standing guard outside the Hermann Tietz department store in Berlin on 1 April 1933 beside a Star of David painted on the display case and a placard reading Deutsche! Wehrt Euch! Kauft nicht bei Juden!"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> After Adolf Hitler became Chancellor on 30 January 1933, the Nazi state rapidly turned antisemitic ideology into nationwide boycotts and discriminatory laws. On 1 April 1933, uniformed SA troopers picketed Jewish shops, doctors, and lawyers with placards warning Germans away and smearing \"Jude\" on windows, while veteran Richard Stern wore his Iron Cross.</p><p class=\"prose-p\">Six days later, on 7 April 1933, Berlin enacted the Law for the Restoration of the Professional Civil Service. This sweeping Civil Service Law summarily sacked and dismissed Jewish judges, civil servants, teachers, and university scholars from state posts, stripping loyal citizens of public careers overnight.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> After Adolf Hitler became German Chancellor on 30 January 1933, the Nazi state rapidly turned antisemitic ideology into nationwide boycotts and discriminatory laws. On 1 April 1933, uniformed SA stormtroopers stood outside doorways smearing \"Jude\" on glass. Their boycott aimed to intimidate ordinary Germans into stopping trade with Jewish shops, doctors, and lawyers.</p><p class=\"prose-p\">In Cologne, veteran Richard Stern stood calmly in his shop doorway wearing his wartime Iron Cross. Six days later, on 7 April 1933, Berlin passed the Law for the Restoration of the Professional Civil Service. Overnight, Jewish judges, civil servants, and teachers were sacked from state jobs.</p>",
           "image": "/images/the_shoah/shoah_l2_b0_sa_boycott_shop_window_1933.jpg",
           "image_alt": "Uniformed SA stormtroopers wearing swastika armbands holding bundles of anti-Jewish boycott posters and a paste pot outside a Berlin storefront on 1 April 1933",
           "caption": "The nationwide Nazi boycott on 1 April 1933 (Berlin, NARA / USHMM Public Domain): Uniformed SA stormtroopers paste antisemitic posters across shop windows to intimidate German shoppers and isolate Jewish-owned businesses."
@@ -2280,7 +2253,7 @@ export default {
         {
           "act": 2,
           "title": "The 1935 Nuremberg Laws: Redefining Citizenship",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> At the annual Nazi Party rally in September 1935, Adolf Hitler proclaimed the Nuremberg Laws, turning racial theory into criminal statute. Under the Reich Citizenship Law, German Jews had their full citizenship and voting rights revoked, reducing families who had lived in Germany for generations to powerless \"subjects of the state\".</p><p class=\"prose-p\">Simultaneously, the Law for the Protection of German Blood and German Honour banned intermarriage and sexual relations between Jews and non-Jewish German citizens. Bureaucrats issued complex ancestry charts classifying anyone with three or four Jewish grandparents as a full Jew, regardless of personal religious faith or Christian conversion.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> At the annual Nazi Party rally in September 1935, Adolf Hitler announced the Nuremberg Laws, writing racial hatred into German law. Under the Reich Citizenship Law, German Jews lost full citizenship and the right to vote. Families who had lived in Germany for generations became second-class \"subjects of the state\".</p><p class=\"prose-p\">Alongside it, the Law for the Protection of German Blood and German Honour banned marriage and relationships between Jews and non-Jewish Germans. Officials printed detailed family charts to enforce these rules. Anyone with three or four Jewish grandparents was legally classed as Jewish, regardless of personal religious belief.</p>",
           "source": {
             "letter": "B",
             "type": "visual",
@@ -2294,25 +2267,22 @@ export default {
             "question_badge": "Racial Law & Bureaucracy",
             "question": "How did the Nazi regime use this official chart to strip Jewish people of their German citizenship?",
             "model_answer": "The chart used grandparents' religious records to classify citizens into racial categories, legally forbidding Jews from voting, marrying non-Jews, or holding German passports.",
-            "provenance_clues": [
-              "Author: Reich Ministry of the Interior civil servants and lawyers.",
-              "Audience: German judges, civil servants, police officers, and doctors.",
-              "Motive: To provide clear legal rules for enforcing the Nuremberg Laws and segregating the population."
-            ],
-            "image_alt": "Official 1935 Nazi chart titled Die Nürnberger Gesetze classifying citizens across five columns—Deutschblütiger, Mischling 2. Grades, Mischling 1. Grades, and Jude—using white and black circles for four grandparents",
+            "source_context": "Announced at the annual Nuremberg Party Rally in September 1935, the Reich Citizenship Law stripped Jews of German citizenship, while the Law for the Protection of German Blood and German Honour banned marriages and sexual relations between Jews and citizens of \"German or related blood\".",
             "teacher_notes": {
+              "source_context": "Announced at the annual Nuremberg Party Rally in September 1935, the Reich Citizenship Law stripped Jews of German citizenship, while the Law for the Protection of German Blood and German Honour banned marriages and sexual relations between Jews and citizens of \"German or related blood\". **Hinge Question:** Why did the Nazi regime define Jewishness based on the religious records of grandparents rather than physical appearance or genetic science?",
               "hinge_question": "Why did the Nazi regime define Jewishness based on the religious records of grandparents rather than physical appearance or genetic science?"
-            }
+            },
+            "image_alt": "Official 1935 Nazi chart titled Die Nürnberger Gesetze classifying citizens across five columns—Deutschblütiger, Mischling 2. Grades, Mischling 1. Grades, and Jude—using white and black circles for four grandparents"
           },
           "image": "/images/the_shoah/shoah_l2_b1_nuremberg_laws_rgbl_1146.jpg",
           "image_alt": "Original printed page 1146 of the German Reichsgesetzblatt (1935, Part I, No. 100) containing the official Reichsbürgergesetz (Reich Citizenship Law) and Gesetz zum Schutze des deutschen Blutes und der deutschen Ehre promulgated at Nuremberg on 15 September 1935",
           "caption": "The official statute page 1146 of the Reichsgesetzblatt (15 September 1935) enacting both Nuremberg Laws—the Reich Citizenship Law stripping German Jews of citizenship and the Blood and Honour Law criminalising intermarriage.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> At the annual Nazi Party rally in September 1935, Adolf Hitler proclaimed the Nuremberg Laws, turning racial theory into criminal statute. Under the Reich Citizenship Law, German Jews had their full citizenship and voting rights revoked, reducing families who had lived in Germany for generations to powerless \"subjects of the state\".</p><p class=\"prose-p\">Simultaneously, the Law for the Protection of German Blood and German Honour banned intermarriage and sexual relations between Jews and non-Jewish German citizens. Bureaucrats issued complex ancestry charts classifying anyone with three or four Jewish grandparents as a full Jew, regardless of personal religious faith or Christian conversion.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> At the annual Nazi Party rally in September 1935, Adolf Hitler announced the Nuremberg Laws, writing racial hatred into German law. Under the Reich Citizenship Law, German Jews lost full citizenship and the right to vote. Families who had lived in Germany for generations became second-class \"subjects of the state\".</p><p class=\"prose-p\">Alongside it, the Law for the Protection of German Blood and German Honour banned marriage and relationships between Jews and non-Jewish Germans. Officials printed detailed family charts to enforce these rules. Anyone with three or four Jewish grandparents was legally classed as Jewish, regardless of personal religious belief.</p>"
         },
         {
           "act": 3,
           "title": "Daily Exclusion and Social Death (1935–1938)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Between 1933 and 1938, the Nazi regime and local councils enacted over 400 separate anti-Jewish decrees that steadily choked everyday livelihoods. Through the systematic Aryanization of businesses, Jewish owners were pressured to sell family shops and factories to non-Jewish German buyers at rock-bottom prices, draining their life savings.</p><p class=\"prose-p\">In Dresden, scholar Victor Klemperer recorded in his secret diary how relentless rules inflicted total \"social death\". Expelled from state schools, barred from parks and cinemas, restricted to marked benches, and forbidden from owning radios or pets, Jewish families watched former neighbours shun them and cross the street in silence.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Between 1933 and 1938, the Nazi regime and town councils passed over 400 anti-Jewish decrees that crushed everyday livelihoods. Under the forced Aryanisation of businesses, Jewish owners had to sell family shops and factories to non-Jewish buyers for tiny sums. Years of family work and savings vanished overnight.</p><p class=\"prose-p\">In Dresden, Jewish professor Victor Klemperer recorded in his diary how endless rules brought gradual \"social death\". Jewish families were barred from parks, cinemas, and state schools, confined to marked benches, and forbidden to own radios or pets. On familiar pavements, old friends increasingly looked away and crossed the road in silence.</p>",
           "source": {
             "letter": "C",
             "type": "visual",
@@ -2324,21 +2294,18 @@ export default {
             "question_badge": "Personal Testimony",
             "question": "What can you learn from Professor Klemperer’s diary about how daily laws created 'social death' for German Jews?",
             "model_answer": "Klemperer reveals that losing his driving licence, pet cat, typewriter, and academic career crushed his spirit and made him an outcast in his own hometown.",
-            "provenance_clues": [
-              "Author: Professor Victor Klemperer, a German Jewish scholar writing secretly in Dresden.",
-              "Audience: Kept strictly private to avoid discovery and arrest by the Gestapo.",
-              "Motive: To keep an unvarnished eyewitness record of how Nazi laws progressively ruined daily life."
-            ],
             "image": "/images/victor_klemperer_dresden_1938.jpg",
             "src": "/images/victor_klemperer_dresden_1938.jpg",
+            "source_context": "Between 1933 and 1939, over 400 separate discriminatory laws and regulations systematically dismantled the civic, economic, and social existence of German Jews.",
+            "teacher_notes": {
+              "source_context": "Between 1933 and 1939, over 400 separate discriminatory laws and regulations systematically dismantled the civic, economic, and social existence of German Jews. **Hinge Question:** In what ways was the psychological process of \"social death\" as destructive to German Jews as the economic and legal restrictions?",
+              "hinge_question": "In what ways was the psychological process of \"social death\" as destructive to German Jews as the economic and legal restrictions?"
+            },
             "studio_audio": "/audio/sources/the_shoah/lesson_2_sC.mp3",
             "studio_voice_label": "Prof. Victor Klemperer Diary",
-            "image_alt": "Close-up archival portrait of German-Jewish literature professor and secret diarist Victor Klemperer in Dresden wearing a dark coat and patterned tie",
-            "teacher_notes": {
-              "hinge_question": "In what ways was the psychological process of \"social death\" as destructive to German Jews as the economic and legal restrictions?"
-            }
+            "image_alt": "Close-up archival portrait of German-Jewish literature professor and secret diarist Victor Klemperer in Dresden wearing a dark coat and patterned tie"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Between 1933 and 1938, the Nazi regime and local councils enacted over 400 separate anti-Jewish decrees that steadily choked everyday livelihoods. Through the systematic Aryanization of businesses, Jewish owners were pressured to sell family shops and factories to non-Jewish German buyers at rock-bottom prices, draining their life savings.</p><p class=\"prose-p\">In Dresden, scholar Victor Klemperer recorded in his secret diary how relentless rules inflicted total \"social death\". Expelled from state schools, barred from parks and cinemas, restricted to marked benches, and forbidden from owning radios or pets, Jewish families watched former neighbours shun them and cross the street in silence.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Between 1933 and 1938, the Nazi regime and town councils passed over 400 anti-Jewish decrees that crushed everyday livelihoods. Under the forced Aryanisation of businesses, Jewish owners had to sell family shops and factories to non-Jewish buyers for tiny sums. Years of family work and savings vanished overnight.</p><p class=\"prose-p\">In Dresden, Jewish professor Victor Klemperer recorded in his diary how endless rules brought gradual \"social death\". Jewish families were barred from parks, cinemas, and state schools, confined to marked benches, and forbidden to own radios or pets. On familiar pavements, old friends increasingly looked away and crossed the road in silence.</p>",
           "concept_widget": {
             "type": "profile_deck",
             "eyebrow": "Year 9 Legal & Social Persecution",
@@ -2444,7 +2411,7 @@ export default {
         {
           "act": 4,
           "title": "The November Pogrom: Kristallnacht (9–10 November 1938)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Across the night of 9–10 November 1938, legal discrimination erupted into open nationwide violence during Kristallnacht, the Night of Broken Glass. Propaganda Minister Joseph Goebbels unleashed the SA, SS, and Hitler Youth across Germany and annexed Austria, burning over 1,400 synagogues and smashing 7,500 Jewish businesses and homes.</p><p class=\"prose-p\">At least ninety-one Jews were murdered during the forty-eight-hour pogrom, while the Gestapo arrested 30,000 Jewish men and deported them to brutal concentration camps. Adding cynical extortion to terror, Nazi leaders imposed a punitive one-billion-mark fine forcing the shattered Jewish community to pay for the state-ordered destruction.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Across the night of 9–10 November 1938, legal persecution exploded into open terror during Kristallnacht, the Night of Broken Glass. Nazi Propaganda Minister Joseph Goebbels ordered SA stormtroopers, black-uniformed SS guards, and Hitler Youth gangs into the streets. Across Germany and annexed Austria, mobs burned over 1,400 synagogues and smashed 7,500 Jewish shops.</p><p class=\"prose-p\">At least ninety-one Jews were murdered in two nights of violence. Meanwhile, the Gestapo, Hitler’s secret police, arrested 30,000 Jewish men and sent them to concentration camps. Adding cruelty to terror, the regime imposed a harsh one-billion-mark fine forcing Jews to pay for the destruction of their own property.</p>",
           "source": {
             "letter": "D",
             "type": "visual",
@@ -2458,25 +2425,22 @@ export default {
             "question_badge": "State-Sponsored Violence",
             "question": "Why did Frankfurt firefighters protect neighbouring buildings while letting the Boerneplatz Synagogue burn down?",
             "model_answer": "Nazi authorities specifically ordered firefighters to only protect non-Jewish property, proving the Kristallnacht violence was organised by the state, not an accidental riot.",
-            "provenance_clues": [
-              "Author: Eyewitness photographer in Frankfurt am Main.",
-              "Audience: Local residents and German authorities.",
-              "Motive: To record the destruction of the city's historic synagogue during the November Pogrom."
-            ],
-            "image_alt": "Crowds of spectators standing in the street watching thick black smoke billow from the domed roof and arched windows of the burning Börneplatz Synagogue in Frankfurt am Main on 10 November 1938",
+            "source_context": "The November Pogrom resulted in the murder of over 91 Jews, the destruction of more than 1,400 synagogues, the looting of 7,500 Jewish-owned shops, and the mass arrest and incarceration of 30,000 Jewish men in Dachau, Buchenwald, and Sachsenhausen.",
             "teacher_notes": {
+              "source_context": "The November Pogrom resulted in the murder of over 91 Jews, the destruction of more than 1,400 synagogues, the looting of 7,500 Jewish-owned shops, and the mass arrest and incarceration of 30,000 Jewish men in Dachau, Buchenwald, and Sachsenhausen. **Hinge Question:** What does the deliberate instruction to emergency fire crews to protect only \"Aryan\" buildings reveal about the role of the state in Kristallnacht?",
               "hinge_question": "What does the deliberate instruction to emergency fire crews to protect only \"Aryan\" buildings reveal about the role of the state in Kristallnacht?"
-            }
+            },
+            "image_alt": "Crowds of spectators standing in the street watching thick black smoke billow from the domed roof and arched windows of the burning Börneplatz Synagogue in Frankfurt am Main on 10 November 1938"
           },
           "image": "/images/kristallnacht_berlin_aftermath_1938.jpg",
           "image_alt": "Civilians viewing the shattered display windows of a Jewish-owned business in Berlin following the November Pogrom of 1938",
           "caption": "Civilians inspect the shattered storefront of a Jewish-owned commercial shop in Berlin the morning after the state-orchestrated Kristallnacht pogrom of 9–10 November 1938.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Across the night of 9–10 November 1938, legal discrimination erupted into open nationwide violence during Kristallnacht, the Night of Broken Glass. Propaganda Minister Joseph Goebbels unleashed the SA, SS, and Hitler Youth across Germany and annexed Austria, burning over 1,400 synagogues and smashing 7,500 Jewish businesses and homes.</p><p class=\"prose-p\">At least ninety-one Jews were murdered during the forty-eight-hour pogrom, while the Gestapo arrested 30,000 Jewish men and deported them to brutal concentration camps. Adding cynical extortion to terror, Nazi leaders imposed a punitive one-billion-mark fine forcing the shattered Jewish community to pay for the state-ordered destruction.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Across the night of 9–10 November 1938, legal persecution exploded into open terror during Kristallnacht, the Night of Broken Glass. Nazi Propaganda Minister Joseph Goebbels ordered SA stormtroopers, black-uniformed SS guards, and Hitler Youth gangs into the streets. Across Germany and annexed Austria, mobs burned over 1,400 synagogues and smashed 7,500 Jewish shops.</p><p class=\"prose-p\">At least ninety-one Jews were murdered in two nights of violence. Meanwhile, the Gestapo, Hitler’s secret police, arrested 30,000 Jewish men and sent them to concentration camps. Adding cruelty to terror, the regime imposed a harsh one-billion-mark fine forcing Jews to pay for the destruction of their own property.</p>"
         },
         {
           "act": 5,
           "title": "Closed Borders and the Kindertransport (1938–1939)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> After Kristallnacht, tens of thousands queued outside foreign consulates for exit visas, only to confront strict immigration quotas. At the July 1938 Évian Conference in France, delegates from 32 nations met and expressed verbal sympathy while keeping global borders closed to Jewish immigration, trapping impoverished families inside Nazi territory.</p><p class=\"prose-p\">One rare lifeline came between December 1938 and August 1939 through Britain’s Kindertransport rescue initiative, which brought nearly 10,000 unaccompanied refugee children by train and ferry to safety in Britain. Because British visas excluded parents, quiet railway-platform farewells became final partings for mothers and fathers who later perished.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> After Kristallnacht, desperate Jewish families queued outside foreign embassies for exit visas, only to meet strict entry limits. At the July 1938 Évian Conference in France, delegates from 32 nations met to discuss the refugee crisis. Governments offered polite sympathy, yet kept closed global borders to Jewish immigration.</p><p class=\"prose-p\">One rare rescue effort came between December 1938 and August 1939 through Britain’s Kindertransport programme. Trains and ferries carried nearly 10,000 unaccompanied refugee children to foster homes in Britain, though British rules barred their parents from coming. Quiet waves through steamed-up train windows became the last time thousands of children ever saw their mothers and fathers.</p>",
           "source": {
             "letter": "E",
             "type": "visual",
@@ -2488,21 +2452,18 @@ export default {
             "question_badge": "International Bystanders",
             "question": "How did delegate T.W. White's speech at Évian explain Australia’s refusal to accept large numbers of Jewish refugees?",
             "model_answer": "White claimed Australia had no racial problems and did not wish to import them, showing how international countries shut their doors to desperate refugees.",
-            "provenance_clues": [
-              "Author: Colonel T.W. White, Australian Minister for Trade and Customs.",
-              "Audience: International diplomats and League of Nations representatives at Évian, France.",
-              "Motive: To defend Australia's strict immigration quotas and justify rejecting Jewish refugees."
-            ],
             "image": "/images/evian_conference_refugees_1938.png",
             "src": "/images/evian_conference_refugees_1938.png",
+            "source_context": "In July 1938, delegates from 32 nations convened at Évian to address the Jewish refugee crisis, yet virtually all countries refused to raise their immigration quotas, leaving German and Austrian Jews trapped. Following Kristallnacht, Britain approved the Kindertransport, which rescued nearly 10,000 unaccompanied refugee children.",
+            "teacher_notes": {
+              "source_context": "In July 1938, delegates from 32 nations convened at Évian to address the Jewish refugee crisis, yet virtually all countries refused to raise their immigration quotas, leaving German and Austrian Jews trapped. Following Kristallnacht, Britain approved the Kindertransport, which rescued nearly 10,000 unaccompanied refugee children. **Hinge Question:** How did the international community’s refusal to open borders at the Évian Conference signal to Hitler that the world would not intervene to protect European Jews?",
+              "hinge_question": "How did the international community’s refusal to open borders at the Évian Conference signal to Hitler that the world would not intervene to protect European Jews?"
+            },
             "studio_audio": "/audio/sources/the_shoah/lesson_2_sE.mp3",
             "studio_voice_label": "Évian Conference Record (1938)",
-            "image_alt": "Diplomatic delegates in dark suits seated around a conference table as a speaker reads from papers at the July 1938 Évian Conference on Jewish refugees in Évian-les-Bains, France",
-            "teacher_notes": {
-              "hinge_question": "How did the international community’s refusal to open borders at the Évian Conference signal to Hitler that the world would not intervene to protect European Jews?"
-            }
+            "image_alt": "Diplomatic delegates in dark suits seated around a conference table as a speaker reads from papers at the July 1938 Évian Conference on Jewish refugees in Évian-les-Bains, France"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> After Kristallnacht, tens of thousands queued outside foreign consulates for exit visas, only to confront strict immigration quotas. At the July 1938 Évian Conference in France, delegates from 32 nations met and expressed verbal sympathy while keeping global borders closed to Jewish immigration, trapping impoverished families inside Nazi territory.</p><p class=\"prose-p\">One rare lifeline came between December 1938 and August 1939 through Britain’s Kindertransport rescue initiative, which brought nearly 10,000 unaccompanied refugee children by train and ferry to safety in Britain. Because British visas excluded parents, quiet railway-platform farewells became final partings for mothers and fathers who later perished.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> After Kristallnacht, desperate Jewish families queued outside foreign embassies for exit visas, only to meet strict entry limits. At the July 1938 Évian Conference in France, delegates from 32 nations met to discuss the refugee crisis. Governments offered polite sympathy, yet kept closed global borders to Jewish immigration.</p><p class=\"prose-p\">One rare rescue effort came between December 1938 and August 1939 through Britain’s Kindertransport programme. Trains and ferries carried nearly 10,000 unaccompanied refugee children to foster homes in Britain, though British rules barred their parents from coming. Quiet waves through steamed-up train windows became the last time thousands of children ever saw their mothers and fathers.</p>",
           "image": "/images/the_shoah/shoah_l2_b4_kindertransport_arrival_harwich_1938.jpg",
           "image_alt": "Three young Jewish refugee girls wearing numbered Kindertransport identification tags around their necks and carrying rolled blankets past a British police constable upon disembarking at Harwich in December 1938",
           "caption": "The arrival of unaccompanied Jewish refugee children at Harwich, Essex, on the first British Kindertransport (December 1938): Between December 1938 and August 1939, Britain admitted nearly 10,000 children escaping Nazi persecution, though most never saw their parents again."
@@ -2585,11 +2546,6 @@ export default {
           "question_badge": "Intimidation & Boycott",
           "question": "How did Nazi stormtroopers use public intimidation outside department stores in April 1933?",
           "model_answer": "Uniformed stormtroopers blocked shop doorways and held warning signs to intimidate ordinary Germans into stopping all trade with Jewish shopkeepers.",
-          "provenance_clues": [
-            "Author: German photojournalist documenting Nazi Party actions in central Berlin.",
-            "Audience: The German public and international newspapers.",
-            "Motive: To showcase the Nazi regime's nationwide boycott and publicly isolate Jewish businesses."
-          ],
           "source_context": "On 1 April 1933, the Nazi state initiated its first nationwide, coordinated anti-Jewish action, followed six days later by the Law for the Restoration of the Professional Civil Service, which expelled Jews from universities, courts, and schools.",
           "teacher_notes": {
             "source_context": "On 1 April 1933, the Nazi state initiated its first nationwide, coordinated anti-Jewish action, followed six days later by the Law for the Restoration of the Professional Civil Service, which expelled Jews from universities, courts, and schools. **Hinge Question:** Why did the Nazi leadership orchestrate a public, visible boycott before passing legislation to purge the civil service?",
@@ -2610,11 +2566,6 @@ export default {
           "question_badge": "Racial Law & Bureaucracy",
           "question": "How did the Nazi regime use this official chart to strip Jewish people of their German citizenship?",
           "model_answer": "The chart used grandparents' religious records to classify citizens into racial categories, legally forbidding Jews from voting, marrying non-Jews, or holding German passports.",
-          "provenance_clues": [
-            "Author: Reich Ministry of the Interior civil servants and lawyers.",
-            "Audience: German judges, civil servants, police officers, and doctors.",
-            "Motive: To provide clear legal rules for enforcing the Nuremberg Laws and segregating the population."
-          ],
           "source_context": "Announced at the annual Nuremberg Party Rally in September 1935, the Reich Citizenship Law stripped Jews of German citizenship, while the Law for the Protection of German Blood and German Honour banned marriages and sexual relations between Jews and citizens of \"German or related blood\".",
           "teacher_notes": {
             "source_context": "Announced at the annual Nuremberg Party Rally in September 1935, the Reich Citizenship Law stripped Jews of German citizenship, while the Law for the Protection of German Blood and German Honour banned marriages and sexual relations between Jews and citizens of \"German or related blood\". **Hinge Question:** Why did the Nazi regime define Jewishness based on the religious records of grandparents rather than physical appearance or genetic science?",
@@ -2633,11 +2584,6 @@ export default {
           "question_badge": "Personal Testimony",
           "question": "What can you learn from Professor Klemperer’s diary about how daily laws created 'social death' for German Jews?",
           "model_answer": "Klemperer reveals that losing his driving licence, pet cat, typewriter, and academic career crushed his spirit and made him an outcast in his own hometown.",
-          "provenance_clues": [
-            "Author: Professor Victor Klemperer, a German Jewish scholar writing secretly in Dresden.",
-            "Audience: Kept strictly private to avoid discovery and arrest by the Gestapo.",
-            "Motive: To keep an unvarnished eyewitness record of how Nazi laws progressively ruined daily life."
-          ],
           "image": "/images/victor_klemperer_dresden_1938.jpg",
           "src": "/images/victor_klemperer_dresden_1938.jpg",
           "source_context": "Between 1933 and 1939, over 400 separate discriminatory laws and regulations systematically dismantled the civic, economic, and social existence of German Jews.",
@@ -2662,11 +2608,6 @@ export default {
           "question_badge": "State-Sponsored Violence",
           "question": "Why did Frankfurt firefighters protect neighbouring buildings while letting the Boerneplatz Synagogue burn down?",
           "model_answer": "Nazi authorities specifically ordered firefighters to only protect non-Jewish property, proving the Kristallnacht violence was organised by the state, not an accidental riot.",
-          "provenance_clues": [
-            "Author: Eyewitness photographer in Frankfurt am Main.",
-            "Audience: Local residents and German authorities.",
-            "Motive: To record the destruction of the city's historic synagogue during the November Pogrom."
-          ],
           "source_context": "The November Pogrom resulted in the murder of over 91 Jews, the destruction of more than 1,400 synagogues, the looting of 7,500 Jewish-owned shops, and the mass arrest and incarceration of 30,000 Jewish men in Dachau, Buchenwald, and Sachsenhausen.",
           "teacher_notes": {
             "source_context": "The November Pogrom resulted in the murder of over 91 Jews, the destruction of more than 1,400 synagogues, the looting of 7,500 Jewish-owned shops, and the mass arrest and incarceration of 30,000 Jewish men in Dachau, Buchenwald, and Sachsenhausen. **Hinge Question:** What does the deliberate instruction to emergency fire crews to protect only \"Aryan\" buildings reveal about the role of the state in Kristallnacht?",
@@ -2685,11 +2626,6 @@ export default {
           "question_badge": "International Bystanders",
           "question": "How did delegate T.W. White's speech at Évian explain Australia’s refusal to accept large numbers of Jewish refugees?",
           "model_answer": "White claimed Australia had no racial problems and did not wish to import them, showing how international countries shut their doors to desperate refugees.",
-          "provenance_clues": [
-            "Author: Colonel T.W. White, Australian Minister for Trade and Customs.",
-            "Audience: International diplomats and League of Nations representatives at Évian, France.",
-            "Motive: To defend Australia's strict immigration quotas and justify rejecting Jewish refugees."
-          ],
           "image": "/images/evian_conference_refugees_1938.png",
           "src": "/images/evian_conference_refugees_1938.png",
           "source_context": "In July 1938, delegates from 32 nations convened at Évian to address the Jewish refugee crisis, yet virtually all countries refused to raise their immigration quotas, leaving German and Austrian Jews trapped. Following Kristallnacht, Britain approved the Kindertransport, which rescued nearly 10,000 unaccompanied refugee children.",
@@ -2711,13 +2647,13 @@ export default {
           "question": "Write a narrative account analysing the key stages in the persecution of German Jews between 1933 and 1939.",
           "hints": [
             "Beginning (1933): State-sponsored boycotts of Jewish businesses and expulsion from civil service and professions [2.1, 2.2].",
-            "Middle (1935): The Nuremberg Laws stripping German Jews of citizenship and outlawing marriage with non-Jews [2.3].",
+            "Middle (1935): The Nuremberg Laws stripping German Jews of citizenship and outlawing marriage with non-Jews.",
             "End (1938–1939): The Kristallnacht pogrom, forced Aryanisation of property, mass arrests, and desperation to emigrate [2.4, 2.5]."
           ],
           "scaffolding": {
             "structure_strip": [
               "Stage 1 (1933 Economic Boycott & Civil Service Ban): The April 1 boycott and the Law for the Restoration of the Professional Civil Service [2.1, 2.2].",
-              "Stage 2 (1935 Legal Segregation & Nuremberg Laws): Reich Citizenship Law and Law for the Protection of German Blood and Honour [2.3].",
+              "Stage 2 (1935 Legal Segregation & Nuremberg Laws): Reich Citizenship Law and Law for the Protection of German Blood and Honour.",
               "Stage 3 (1938 Violent Terror & Kristallnacht): State-directed pogrom of 9–10 November, burning of synagogues, and deportation to Dachau [2.4, 2.5]."
             ],
             "sentence_starters": [
@@ -2885,11 +2821,11 @@ export default {
             "Collectivisation of farms",
             "Nationalisation of mines",
             "Mercantilist monopoly",
-            "Aryanization of businesses"
+            "Aryanisation of businesses"
           ],
-          "answer": "Aryanization of businesses",
-          "a": "Aryanization of businesses",
-          "explanation": "Systematic \"Aryanization\" stripped Jewish families of their businesses and livelihoods."
+          "answer": "Aryanisation of businesses",
+          "a": "Aryanisation of businesses",
+          "explanation": "Systematic \"Aryanisation\" stripped Jewish families of their businesses and livelihoods."
         },
         {
           "stage": 3,
@@ -2973,7 +2909,7 @@ export default {
           ],
           "answer": "30,000 Jewish men",
           "a": "30,000 Jewish men",
-          "explanation": "The Gestapo arrested 30,000 Jewish men and imposed a punitive one-billion-mark fine on the victims."
+          "explanation": "The Gestapo arrested 30,000 Jewish men and imposed a crushing one-billion-mark fine on the victims."
         },
         {
           "stage": 5,
@@ -3047,8 +2983,8 @@ export default {
           "explanation": "On 1 April 1933, the Nazi state initiated a nationwide boycott against Jewish shops, doctors, and lawyers."
         },
         {
-          "question": "Which Nazi paramilitary organization stood outside Jewish storefronts enforcing the 1933 boycott?",
-          "q": "Which Nazi paramilitary organization stood outside Jewish storefronts enforcing the 1933 boycott?",
+          "question": "Which Nazi paramilitary organisation stood outside Jewish storefronts enforcing the 1933 boycott?",
+          "q": "Which Nazi paramilitary organisation stood outside Jewish storefronts enforcing the 1933 boycott?",
           "options": [
             "SA stormtroopers",
             "The Gestapo",
@@ -3091,7 +3027,7 @@ export default {
           "options": [
             "It stripped German Jews of citizenship and made them 'state subjects'",
             "It ordered all Jews to leave Germany immediately",
-            "It nationalized all Jewish-owned factories",
+            "It nationalised all Jewish-owned factories",
             "It required all Germans to carry military passports"
           ],
           "answer": "It stripped German Jews of citizenship and made them 'state subjects'",
@@ -3298,7 +3234,7 @@ export default {
         {
           "step": 1,
           "stage": 1,
-          "date": "1933–1934",
+          "date": "April 1933",
           "questionHeading": "How did the Nazis target Jewish shops and state jobs in April 1933?",
           "title": "The National Boycott & Civil Service Purge",
           "heading": "How did the Nazis target Jewish shops and state jobs in April 1933?",
@@ -3308,12 +3244,13 @@ export default {
           "focusClue": "How did the Nazis target Jewish shops and state jobs in April 1933?",
           "para_ref": "[2.1]",
           "paraRef": "[2.1]",
-          "prose_hash": "805cefd404"
+          "prose_hash": "ad59a63295",
+          "dates": "April 1933"
         },
         {
           "step": 2,
           "stage": 2,
-          "date": "1935–1936",
+          "date": "Sept 1935",
           "questionHeading": "How did the September 1935 Nuremberg Laws strip Jews of citizenship?",
           "title": "The Nuremberg Laws Enacted",
           "heading": "How did the September 1935 Nuremberg Laws strip Jews of citizenship?",
@@ -3323,7 +3260,8 @@ export default {
           "focusClue": "How did the September 1935 Nuremberg Laws strip Jews of citizenship?",
           "para_ref": "[2.2]",
           "paraRef": "[2.2]",
-          "prose_hash": "f010405300"
+          "prose_hash": "c7f29d6109",
+          "dates": "Sept 1935"
         },
         {
           "step": 3,
@@ -3338,7 +3276,8 @@ export default {
           "focusClue": "How did over 400 Nazi decrees enforce \"social death\" by 1938?",
           "para_ref": "[2.3]",
           "paraRef": "[2.3]",
-          "prose_hash": "12069dd250"
+          "prose_hash": "04768a8041",
+          "dates": "1935–1938"
         },
         {
           "step": 4,
@@ -3353,7 +3292,8 @@ export default {
           "focusClue": "What happened across Germany during Kristallnacht in November 1938?",
           "para_ref": "[2.4]",
           "paraRef": "[2.4]",
-          "prose_hash": "1c63adfb96"
+          "prose_hash": "6def08590f",
+          "dates": "Nov 1938"
         },
         {
           "step": 5,
@@ -3368,7 +3308,8 @@ export default {
           "focusClue": "Why did most refugees find borders shut despite the Kindertransport?",
           "para_ref": "[2.5]",
           "paraRef": "[2.5]",
-          "prose_hash": "4ecbb14d8d"
+          "prose_hash": "01f1be44c3",
+          "dates": "1938–1939"
         }
       ],
       "enquiry": "How were German Jews progressively stripped of citizenship and rights (1933–1939)?",
@@ -3421,9 +3362,9 @@ export default {
             "date": "1935–1938",
             "img": "/units/ks2_ww2/assets/anti_jewish_sign_germany_1935.jpg",
             "mode": "contain",
-            "stat": "Forced “Aryanization” Sales of Businesses",
-            "html": "Over <strong>400 anti-Jewish decrees</strong> forced owners to sell shops cheaply under <strong>Aryanization</strong>. Banned from parks, schools, and cinemas, Jews faced cruel <strong>“social death”</strong>.",
-            "spoken": "Hundreds of decrees soon pushed families out of public life. <short pause> Over 400 anti-Jewish decrees forced owners to sell shops cheaply under Aryanization . Banned from parks, schools, and cinemas, Jews faced cruel “social death” .",
+            "stat": "Forced “Aryanisation” Sales of Businesses",
+            "html": "Over <strong>400 anti-Jewish decrees</strong> forced owners to sell shops cheaply under <strong>Aryanisation</strong>. Banned from parks, schools, and cinemas, Jews faced cruel <strong>“social death”</strong>.",
+            "spoken": "Hundreds of decrees soon pushed families out of public life. <short pause> Over 400 anti-Jewish decrees forced owners to sell shops cheaply under Aryanisation . Banned from parks, schools, and cinemas, Jews faced cruel “social death” .",
             "paired_prose_hash": "12069dd250",
             "connective": "Hundreds of decrees soon pushed families out of public life."
           },
@@ -3513,26 +3454,26 @@ export default {
           {
             "step": 1,
             "para_ref": "[3.1]",
-            "date": "September 1939",
+            "date": "Sept 1939",
             "title": "Invasion of Poland & Massive Territorial Expansion",
             "actor": "The German Wehrmacht & SS",
             "tag": "⚔️ CONQUEST",
             "trigger": "The invasion of Poland brings over 2 million Polish Jews under Nazi rule; Reinhard Heydrich issues the \"Schnellbrief\" ordering Jews concentrated near rail hubs.",
             "connective": "Transformed Nazi policy from persecuting a small minority in Germany to managing millions of captive civilians across occupied Eastern Europe.",
             "question": "How did invading Poland in 1939 put two million more Jews under Nazi rule?",
-            "prose_hash": "37a82c6eba"
+            "prose_hash": "85ef9918c4"
           },
           {
             "step": 2,
             "para_ref": "[3.2]",
-            "date": "Autumn 1939",
+            "date": "1939–1940",
             "title": "The Yellow Star & Forced Labour",
             "actor": "Hans Frank (General Government)",
             "tag": "🏷️ STIGMATISATION",
             "trigger": "Mandatory Star of David armbands are imposed on all Jews aged 10 and above; Jewish businesses, bank accounts, and homes are confiscated.",
             "connective": "Marked victims visibly for public humiliation and enabled German authorities to conscript men and women into brutal forced labour battalions.",
             "question": "Why were Polish Jews forced into Star of David armbands and labour gangs?",
-            "prose_hash": "0634a0506a"
+            "prose_hash": "6a7fabf4b3"
           },
           {
             "step": 3,
@@ -3544,7 +3485,7 @@ export default {
             "trigger": "Hundreds of ghettos are walled off across occupied Poland; in November 1940, the Warsaw Ghetto is sealed behind a 3-metre brick wall topped with broken glass.",
             "connective": "Crowded 450,000 human beings into 1.3 square miles (7 to 9 people per room), severing all normal contact with the outside world.",
             "question": "How were 450,000 Jewish people sealed inside the Warsaw Ghetto in 1940?",
-            "prose_hash": "20823dbd0c"
+            "prose_hash": "f753f8b241"
           },
           {
             "step": 4,
@@ -3556,7 +3497,7 @@ export default {
             "trigger": "Nazi authorities deliberately restrict official food rations to just 180–220 calories per day, weaponising famine and typhus to decimate the population.",
             "connective": "Killed over 80,000 people in the Warsaw Ghetto alone through hunger and disease, countered only by heroic child smugglers sneaking food through wall gaps.",
             "question": "How did brave child smugglers help families survive ghetto starvation?",
-            "prose_hash": "45c9778d87"
+            "prose_hash": "beb0292f19"
           },
           {
             "step": 5,
@@ -3568,7 +3509,7 @@ export default {
             "trigger": "Historian Emanuel Ringelblum coordinates a secret underground team (\"Oneg Shabbat\") to document every aspect of ghetto life, diaries, and Nazi crimes.",
             "connective": "Buried in three airtight milk cans and metal boxes beneath the ghetto rubble, preserving the authentic voices and memory of European Jewry for eternity.",
             "question": "Why did Emanuel Ringelblum’s team bury secret milk cans beneath Warsaw?",
-            "prose_hash": "16ca43f5fe"
+            "prose_hash": "fc6be61241"
           }
         ]
       },
@@ -3589,9 +3530,9 @@ export default {
           "title": "What Were Ghettos in the Holocaust? | USHMM Explainer",
           "duration": "4 mins 22 secs",
           "pathway": "Enquiry Evidence",
-          "teacher_guidance": "USHMM explainer analyzing the establishment of over 1,000 enclosed ghettos across occupied Poland and the Baltic states: overcrowding, Star of David armbands, the Jewish Councils (Judenräte), starvation rations, and typhus epidemics. Recommended Watch Window: 00:30–03:50 • Lesson Phase: Guided Instruction & Primary Analysis. Tone Alert: Objective, somber museum history detailing human suffering and social isolation.",
-          "viewing_task": "<ol><li><strong>[01:05] Recall:</strong> What was the largest enclosed ghetto in Nazi-occupied Europe, where over 400,000 Jews were crammed into an area of barely 1.3 square miles surrounded by 10-foot brick walls?</li><li><strong>[02:15] Explain:</strong> How did Nazi occupation authorities use deliberate starvation rations (giving Jews barely 200 calories per day) and sanitary deprivation to weaponize disease and hunger inside the ghettos?</li><li><strong>[03:10] Challenge:</strong> Evaluate the agonizing moral dilemmas forced upon the Jewish Councils (<em>Judenräte</em>) appointed by the SS: did cooperation help protect communities or make leaders unwitting instruments of Nazi deportation?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> The Warsaw Ghetto in Poland.</li><li><strong>Explain:</strong> The German civil administration strictly restricted food shipments into the ghettos, allocating Jews official rations of less than 200–300 calories per day (a starvation diet). Combined with extreme overcrowding (an average of 7.2 people per room in Warsaw), lack of winter coal, contaminated water, and a ban on medicines, typhus and tuberculosis spread uncontrollably, causing over 80,000 Jews to die of hunger and disease in Warsaw alone before deportations even began.</li><li><strong>Challenge:</strong> Council leaders (like Adam Czerniaków in Warsaw) hoped that by managing municipal administration, orphanages, and organizing productive factory labor for the German war effort, they could make the Jewish population economically indispensable and preserve lives until the war ended. However, when the SS ordered the Judenräte to compile daily quotas of thousands of children, elderly, and sick for \"resettlement to the East\" (the death camps), leaders faced an impossible moral trap, leading Czerniaków to commit suicide rather than sign deportation lists.</li></ol>"
+          "teacher_guidance": "USHMM explainer analysing the establishment of over 1,000 enclosed ghettos across occupied Poland and the Baltic states: overcrowding, Star of David armbands, the Jewish Councils (Judenräte), starvation rations, and typhus epidemics. Recommended Watch Window: 00:30–03:50 • Lesson Phase: Guided Instruction & Primary Analysis. Tone Alert: Objective, somber museum history detailing human suffering and social isolation.",
+          "viewing_task": "<ol><li><strong>[01:05] Recall:</strong> What was the largest enclosed ghetto in Nazi-occupied Europe, where over 400,000 Jews were crammed into an area of barely 1.3 square miles surrounded by 10-foot brick walls?</li><li><strong>[02:15] Explain:</strong> How did Nazi occupation authorities use deliberate starvation rations (giving Jews barely 200 calories per day) and sanitary deprivation to weaponise disease and hunger inside the ghettos?</li><li><strong>[03:10] Challenge:</strong> Evaluate the agonising moral dilemmas forced upon the Jewish Councils (<em>Judenräte</em>) appointed by the SS: did cooperation help protect communities or make leaders unwitting instruments of Nazi deportation?</li></ol>",
+          "model_answer": "<ol><li><strong>Recall:</strong> The Warsaw Ghetto in Poland.</li><li><strong>Explain:</strong> The German civil administration strictly restricted food shipments into the ghettos, allocating Jews official rations of less than 200–300 calories per day (a starvation diet). Combined with extreme overcrowding (an average of 7.2 people per room in Warsaw), lack of winter coal, contaminated water, and a ban on medicines, typhus and tuberculosis spread uncontrollably, causing over 80,000 Jews to die of hunger and disease in Warsaw alone before deportations even began.</li><li><strong>Challenge:</strong> Council leaders (like Adam Czerniaków in Warsaw) hoped that by managing municipal administration, orphanages, and organising productive factory labour for the German war effort, they could make the Jewish population economically indispensable and preserve lives until the war ended. However, when the SS ordered the Judenräte to compile daily quotas of thousands of children, elderly, and sick for \"resettlement to the East\" (the death camps), leaders faced an impossible moral trap, leading Czerniaków to commit suicide rather than sign deportation lists.</li></ol>"
         },
         {
           "type": "youtube",
@@ -3601,11 +3542,11 @@ export default {
           "pathway": "Documentary",
           "teacher_guidance": "Haunting primary archival documentary examining the secret Oneg Shabbat underground archive compiled by historian Emanuel Ringelblum, buried in metal milk cans beneath the ghetto rubble. Recommended Watch Window: 01:00–07:15 • Lesson Phase: Guided Instruction & Primary Document Investigation. Tone Alert: Devastating primary diary excerpts read against historical photographs.",
           "viewing_task": "<ol><li><strong>[01:40] Recall:</strong> What was the codename of the secret underground archive established by Emanuel Ringelblum to document daily life and Nazi atrocities in the Warsaw Ghetto?</li><li><strong>[03:50] Explain:</strong> Describe Abraham Lewin's diary entries recording the \"Great Deportation\" (<em>Grossaktion Warschau</em>) in the summer of 1942: how many Jews were loaded into cattle cars destined for Treblinka death camp each day?</li><li><strong>[06:30] Challenge:</strong> Evaluate the profound moral significance of the Oneg Shabbat archive: why did Ringelblum and his colleagues risk their lives to bury their writings in milk cans beneath the earth?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> <em>Oneg Shabbat</em> (\"Joy of the Sabbath\").</li><li><strong>Explain:</strong> Between 5,000 and 10,000 Jews were rounded up daily at the <em>Umschlagplatz</em> railway siding and packed into sealed freight cars with no water or sanitation. Lewin's diary captures the terror, weeping of mothers, and despair as over 265,000 Warsaw Jews were deported to Treblinka's gas chambers within seven weeks.</li><li><strong>Challenge:</strong> Ringelblum recognized that the Nazis intended not only to murder every Jewish person, but to erase their memory and rewrite history to depict their victims as subhuman vermin. Burying the testimonies, artwork, and statistics in sealed tin boxes and milk cans was an act of supreme spiritual resistance, ensuring that even if none of them survived, the undeniable truth of what happened would reach future generations.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> <em>Oneg Shabbat</em> (\"Joy of the Sabbath\").</li><li><strong>Explain:</strong> Between 5,000 and 10,000 Jews were rounded up daily at the <em>Umschlagplatz</em> railway siding and packed into sealed freight cars with no water or sanitation. Lewin's diary captures the terror, weeping of mothers, and despair as over 265,000 Warsaw Jews were deported to Treblinka's gas chambers within seven weeks.</li><li><strong>Challenge:</strong> Ringelblum recognised that the Nazis intended not only to murder every Jewish person, but to erase their memory and rewrite history to depict their victims as subhuman vermin. Burying the testimonies, artwork, and statistics in sealed tin boxes and milk cans was an act of supreme spiritual resistance, ensuring that even if none of them survived, the undeniable truth of what happened would reach future generations.</li></ol>"
         }
       ],
       "teacher_notes": {
-        "primer": "This enquiry examines the transition from persecution to segregation following the outbreak of WWII. Focus on the concept of agency: despite horrific conditions of starvation and overcrowding, Jewish people organized soup kitchens, underground schools, orphanages (such as Janusz Korczak’s), and cultural events. Highlight the Oneg Shabbat archive as a profound act of resistance.",
+        "primer": "This enquiry examines the transition from persecution to segregation following the outbreak of WWII. Focus on the concept of agency: despite horrific conditions of starvation and overcrowding, Jewish people organised soup kitchens, underground schools, orphanages (such as Janusz Korczak’s), and cultural events. Highlight the Oneg Shabbat archive as a profound act of resistance.",
         "objectives": [
           {
             "objective": "Explain how the invasion of Poland in 1939 transformed Nazi anti-Jewish policy into territorial segregation.",
@@ -3614,7 +3555,7 @@ export default {
           },
           {
             "objective": "Describe the daily struggle for physical survival against starvation and disease inside the Warsaw Ghetto.",
-            "primer": "Analyze the deliberate restriction of rations to ~180 calories per day and the crucial role played by child smugglers.",
+            "primer": "Analyse the deliberate restriction of rations to ~180 calories per day and the crucial role played by child smugglers.",
             "question": "How did food smuggling save tens of thousands of lives from immediate starvation?"
           },
           {
@@ -3702,7 +3643,7 @@ export default {
         ],
         "send_adaptation": "Compare Governor Fischer's official German boundary map (Source C) directly with Mary Berg's diary and David Graber's milk-can testament (Sources D–E) using the Block 5 profile deck before scaffolding the two-paragraph Recto source utility response.",
         "stretch_challenge": "Examine Reinhard Heydrich's 21 September 1939 Schnellbrief (Source A): why did Heydrich insist on concentrating rural Polish Jewish communities specifically into cities located on major railway junctions?",
-        "safeguarding_impartiality": "Holocaust Pedagogical & Pastoral Framing: Frame ghetto conditions through the dignified eyewitness words of diarists Mary Berg and David Graber (Sources D and E) rather than dehumanising Nazi propaganda films. Emphasise mutual aid, child food smugglers, and cultural resilience so victims are encountered as active moral agents striving to keep families alive under impossible coercion."
+        "safeguarding_impartiality": "Holocaust Pedagogical & Pastoral Framing: Frame ghetto conditions through the dignified eyewitness words of diarists Mary Berg and David Graber (Sources D and E) rather than dehumanising Nazi propaganda films. Emphasise mutual aid, child food smugglers, and cultural resilience so victims are encountered as active moral agents striving to keep families alive under impossible Nazi terror."
       },
       "do_now": {
         "type": "questions",
@@ -3710,9 +3651,9 @@ export default {
         "items": [
           {
             "stage": 1,
-            "question": "On what date did Adolf Hitler become Chancellor of Germany?",
-            "answer": "30 January 1933",
-            "explanation": "Adolf Hitler was appointed Chancellor on 30 January 1933 and immediately began persecuting German Jews."
+            "question": "What was the immediate consequence for German Jews after Adolf Hitler became Chancellor in 1933?",
+            "answer": "The Nazi state rapidly turned antisemitic ideology into nationwide boycotts and discriminatory laws",
+            "explanation": "Once Hitler became Chancellor in January 1933, the Nazi regime wasted no time launching a nationwide boycott of Jewish businesses and passing laws to purge Jewish citizens from public jobs."
           },
           {
             "stage": 2,
@@ -3728,9 +3669,9 @@ export default {
           },
           {
             "stage": 4,
-            "question": "On what dates did the Nazi regime unleash the nationwide pogrom known as Kristallnacht (Night of Broken Glass)?",
-            "answer": "9–10 November 1938",
-            "explanation": "Across the nights of 9–10 November 1938, coordinated Nazi violence shattered Jewish communities nationwide."
+            "question": "What harsh financial punishment did the Nazi state impose on the Jewish community after Kristallnacht?",
+            "answer": "A one-billion-mark fine forcing Jews to pay for the destruction of their own property",
+            "explanation": "After orchestrating the destruction of synagogues and 7,500 businesses during Kristallnacht, the Nazi regime cruelly fined the Jewish community one billion marks to pay for the damage."
           },
           {
             "stage": 5,
@@ -3740,9 +3681,9 @@ export default {
           },
           {
             "stage": 1,
-            "question": "On what date did the Nazi regime stage its first nationwide boycott of Jewish shops, doctors, and lawyers?",
-            "answer": "1 April 1933",
-            "explanation": "On 1 April 1933, uniformed Nazi stormtroopers picketed Jewish-owned shops and offices across Germany."
+            "question": "What was the main purpose of the Nazis' first nationwide boycott in April 1933?",
+            "answer": "To intimidate ordinary Germans into stopping trade with Jewish shops, doctors, and lawyers",
+            "explanation": "Uniformed SA men picketed Jewish-owned shops and offices holding placards warning Germans not to buy from Jews, aiming to destroy Jewish livelihoods."
           },
           {
             "stage": 2,
@@ -3753,8 +3694,8 @@ export default {
           {
             "stage": 3,
             "question": "What Nazi policy forced Jewish owners to sell their shops and factories to non-Jewish Germans at rock-bottom prices?",
-            "answer": "Aryanization of businesses",
-            "explanation": "Systematic \"Aryanization\" stripped Jewish families of their businesses and livelihoods."
+            "answer": "Aryanisation of businesses",
+            "explanation": "Systematic \"Aryanisation\" stripped Jewish families of their businesses and livelihoods."
           },
           {
             "stage": 4,
@@ -3787,14 +3728,14 @@ export default {
         },
         {
           "term": "Judenrat",
-          "definition": "A Jewish Council established by Nazi authorities in each ghetto, coerced into administering German orders and managing everyday ghetto logistics under impossible moral strain.",
+          "definition": "A Jewish Council established by Nazi authorities in each ghetto, forced into administering German orders and managing everyday ghetto logistics under impossible moral strain.",
           "syllables": "Ju-de-nrat",
           "phonetic": "judenrat",
           "tier": "3"
         },
         {
           "term": "Oneg Shabbat",
-          "definition": "The clandestine code name (meaning \"Sabbath Delight\") for the secret archive founded by historian Emanuel Ringelblum to document ghetto life and Nazi atrocities.",
+          "definition": "The secret code name (meaning \"Sabbath Delight\") for the underground archive founded by historian Emanuel Ringelblum to document ghetto life and Nazi atrocities.",
           "syllables": "Oneg Sha-bbat",
           "phonetic": "oneg shabbat",
           "tier": "3"
@@ -3814,7 +3755,7 @@ export default {
           "image": "/images/the_shoah/shoah_l3_b0_german_soldiers_jews_sanok_1939.jpg",
           "image_alt": "Armed German Wehrmacht soldiers in steel helmets guarding a crowd of Polish Jewish men, women, and mothers holding young children rounded up in a square in Sanok, Poland, in September 1939",
           "caption": "The German conquest of Poland in September 1939: Armed Wehrmacht troops guard Polish Jewish families rounded up in Sanok as Reinhard Heydrich’s 21 September 1939 Schnellbrief ordered rural communities concentrated into cities along railway junctions.",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> On 1 September 1939, German Panzer divisions and Luftwaffe bombers invaded western Poland, starting the Second World War. Within weeks, conquest placed over two million Polish Jews under Nazi control—a captive population ten times larger than Germany’s remaining Jewish community, making pre-war forced emigration plans completely unworkable.</p><p class=\"prose-p\">On 21 September 1939, SS security chief Reinhard Heydrich issued a secret express letter known as the Schnellbrief to occupation commanders. Heydrich ordered rural Polish Jewish communities uprooted from villages and concentrated into major cities with direct railway junctions, deliberately laying the logistical groundwork for future mass deportations.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> On 1 September 1939, German tanks and bombers invaded western Poland, starting the Second World War in Europe. Within weeks, conquest placed over two million Polish Jews under Nazi rule, ten times larger than Germany’s remaining Jewish population. Pre-war Nazi talk of forced emigration could no longer hide far darker plans.</p><p class=\"prose-p\">On 21 September 1939, SS security chief Reinhard Heydrich sent occupation commanders an express order called the Schnellbrief. He ordered rural Polish Jewish communities driven out of small villages and crowded into major cities with direct railway junctions. Those rail links soon made mass deportations across occupied Poland deadly simple.</p>",
           "source": {
             "letter": "A",
             "type": "visual",
@@ -3826,26 +3767,23 @@ export default {
             "question_badge": "Deportation Directives",
             "question": "What did Reinhard Heydrich order his death squads to do with Polish Jews in September 1939?",
             "model_answer": "Heydrich ordered troops to violently uproot Jewish families from the countryside and concentrate them into large cities near major railway lines for secret future plans.",
-            "provenance_clues": [
-              "Author: Reinhard Heydrich, Chief of the Reich Security Main Office (RSHA).",
-              "Audience: SS Einsatzgruppen commanders operating in occupied Poland.",
-              "Motive: To organize the rapid ghettoization and concentration of Polish Jews along rail lines."
-            ],
             "image": "/images/the_shoah/shoah_l3_s0_reinhard_heydrich_nara.jpg",
             "src": "/images/the_shoah/shoah_l3_s0_reinhard_heydrich_nara.jpg",
+            "source_context": "Written three weeks after the invasion of Poland, Heydrich’s directive established the foundational policy of expelling Jews from the countryside, concentrating them in major urban ghettos, and establishing Jewish Councils (Judenräte) to execute German orders.",
+            "teacher_notes": {
+              "source_context": "Written three weeks after the invasion of Poland, Heydrich’s directive established the foundational policy of expelling Jews from the countryside, concentrating them in major urban ghettos, and establishing Jewish Councils (Judenräte) to execute German orders. **Hinge Question:** Why is the distinction Heydrich draws between \"short-term stages\" and the \"final aim\" central to historical debates on the development of the Holocaust?",
+              "hinge_question": "Why is the distinction Heydrich draws between \"short-term stages\" and the \"final aim\" central to historical debates on the development of the Holocaust?"
+            },
             "studio_audio": "/audio/sources/the_shoah/lesson_3_sA.mp3",
             "studio_voice_label": "Heydrich Schnellbrief (Sept 1939)",
-            "image_alt": "Archival US National Archives portrait of SS-Obergruppenführer Reinhard Heydrich in uniform bearing the SD sleeve diamond, Chief of the Reich Security Main Office (RSHA) who issued the 21 September 1939 Schnellbrief",
-            "teacher_notes": {
-              "hinge_question": "Why is the distinction Heydrich draws between \"short-term stages\" and the \"final aim\" central to historical debates on the development of the Holocaust?"
-            }
+            "image_alt": "Archival US National Archives portrait of SS-Obergruppenführer Reinhard Heydrich in uniform bearing the SD sleeve diamond, Chief of the Reich Security Main Office (RSHA) who issued the 21 September 1939 Schnellbrief"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> On 1 September 1939, German Panzer divisions and Luftwaffe bombers invaded western Poland, starting the Second World War. Within weeks, conquest placed over two million Polish Jews under Nazi control—a captive population ten times larger than Germany’s remaining Jewish community, making pre-war forced emigration plans completely unworkable.</p><p class=\"prose-p\">On 21 September 1939, SS security chief Reinhard Heydrich issued a secret express letter known as the Schnellbrief to occupation commanders. Heydrich ordered rural Polish Jewish communities uprooted from villages and concentrated into major cities with direct railway junctions, deliberately laying the logistical groundwork for future mass deportations.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> On 1 September 1939, German tanks and bombers invaded western Poland, starting the Second World War in Europe. Within weeks, conquest placed over two million Polish Jews under Nazi rule, ten times larger than Germany’s remaining Jewish population. Pre-war Nazi talk of forced emigration could no longer hide far darker plans.</p><p class=\"prose-p\">On 21 September 1939, SS security chief Reinhard Heydrich sent occupation commanders an express order called the Schnellbrief. He ordered rural Polish Jewish communities driven out of small villages and crowded into major cities with direct railway junctions. Those rail links soon made mass deportations across occupied Poland deadly simple.</p>"
         },
         {
           "act": 2,
           "title": "Armbands, Plunder, and Forced Labour in Occupied Poland",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Long before brick ghetto walls rose, German occupation authorities stripped Polish Jews of legal protection and dignity. From November 1939, every Jewish resident aged ten and older had to wear a white armband bearing a blue Star of David, marking families visibly for street abuse while coerced Judenrat councils delivered German decrees.</p><p class=\"prose-p\">Across occupied Polish towns, police roundups seized tens of thousands of Jewish men into gruelling forced labour gangs to clear war rubble and dig ditches under humiliating guard. Simultaneously, authorities froze bank accounts, confiscated family businesses without compensation, and shot prominent community leaders, leaving neighbourhoods impoverished and defenceless.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Long before brick ghetto walls went up, German rulers stripped Polish Jews of legal rights and property. From November 1939, every Jewish resident aged ten and older had to wear a white armband bearing a blue Star of David. German officials also set up Jewish councils, or <em>Judenräte</em>, forced to carry out Nazi orders.</p><p class=\"prose-p\">In street roundups across Polish towns, German police seized thousands of Jewish men into exhausting forced labour gangs to clear rubble under armed guard. At the same time, bank accounts were frozen and businesses confiscated without compensation. Whole communities were left penniless, hungry, and visibly marked before the walls closed around them.</p>",
           "source": {
             "letter": "B",
             "type": "visual",
@@ -3857,21 +3795,18 @@ export default {
             "question_badge": "Segregation & Stigmatisation",
             "question": "Why did Nazi governor Hans Frank force all Polish Jews over age ten to wear a Star of David armband?",
             "model_answer": "He introduced the white armband with a blue star to publicly mark out Jewish people, making it easier for police to humiliate, arrest, and force them into slave labour.",
-            "provenance_clues": [
-              "Author: Hans Frank, Nazi Governor-General of occupied Poland.",
-              "Audience: German military forces, Polish police, and the Jewish population of occupied Poland.",
-              "Motive: To enforce racial segregation and make all Jewish citizens immediately identifiable."
-            ],
             "image": "/images/yellow_badge_armband_poland_1939.jpg",
             "src": "/images/yellow_badge_armband_poland_1939.jpg",
+            "source_context": "Forced identification was introduced in occupied Poland within months of the invasion, separating Jews from their fellow citizens, exposing them to random beatings and round-ups for forced labour, and criminalising ordinary public movement.",
+            "teacher_notes": {
+              "source_context": "Forced identification was introduced in occupied Poland within months of the invasion, separating Jews from their fellow citizens, exposing them to random beatings and round-ups for forced labour, and criminalising ordinary public movement. **Hinge Question:** How did the forced wearing of distinctive armbands and badges prepare the psychological and physical groundwork for ghettoisation?",
+              "hinge_question": "How did the forced wearing of distinctive armbands and badges prepare the psychological and physical groundwork for ghettoisation?"
+            },
             "studio_audio": "/audio/sources/the_shoah/lesson_3_sB.mp3",
             "studio_voice_label": "Occupation Decree (Nov 1939)",
-            "image_alt": "Preserved white cloth armband stamped with a blue six-pointed Star of David mandated for Jewish residents aged ten and over in German-occupied Poland from November 1939",
-            "teacher_notes": {
-              "hinge_question": "How did the forced wearing of distinctive armbands and badges prepare the psychological and physical groundwork for ghettoisation?"
-            }
+            "image_alt": "Preserved white cloth armband stamped with a blue six-pointed Star of David mandated for Jewish residents aged ten and over in German-occupied Poland from November 1939"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Long before brick ghetto walls rose, German occupation authorities stripped Polish Jews of legal protection and dignity. From November 1939, every Jewish resident aged ten and older had to wear a white armband bearing a blue Star of David, marking families visibly for street abuse while coerced Judenrat councils delivered German decrees.</p><p class=\"prose-p\">Across occupied Polish towns, police roundups seized tens of thousands of Jewish men into gruelling forced labour gangs to clear war rubble and dig ditches under humiliating guard. Simultaneously, authorities froze bank accounts, confiscated family businesses without compensation, and shot prominent community leaders, leaving neighbourhoods impoverished and defenceless.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Long before brick ghetto walls went up, German rulers stripped Polish Jews of legal rights and property. From November 1939, every Jewish resident aged ten and older had to wear a white armband bearing a blue Star of David. German officials also set up Jewish councils, or <em>Judenräte</em>, forced to carry out Nazi orders.</p><p class=\"prose-p\">In street roundups across Polish towns, German police seized thousands of Jewish men into exhausting forced labour gangs to clear rubble under armed guard. At the same time, bank accounts were frozen and businesses confiscated without compensation. Whole communities were left penniless, hungry, and visibly marked before the walls closed around them.</p>",
           "image": "/images/the_shoah/shoah_l3_b1_forced_labour_warsaw_1939.jpg",
           "image_alt": "German occupation troops and police directing seized Polish Jewish civilians in coats to clear bomb-damaged street rubble during forced labour details in occupied Warsaw in autumn 1939",
           "caption": "The humiliation and exploitation of Polish Jews in occupied Warsaw (autumn 1939): Even before ghetto walls were built, German authorities mandated Star of David armbands and seized Jewish men off the streets into brutal forced labour gangs."
@@ -3879,7 +3814,7 @@ export default {
         {
           "act": 3,
           "title": "Sealed Behind Brick Walls: The Łódź and Warsaw Ghettos (1940)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Throughout 1940, Nazi authorities enclosed Polish Jews inside sealed urban ghettos across Łódź, Kraków, and Lublin, where teenage diarist Dawid Sierakowiak recorded freezing hunger in his school notebooks. That November in Poland’s capital, the Warsaw Ghetto was sealed off as the largest ghetto in Nazi-occupied Europe.</p><p class=\"prose-p\">Enclosed behind a 3-metre brick wall topped with barbed wire and broken glass, over 450,000 Jewish people were packed into just 1.3 square miles, crowding seven to nine people per room. Cut phone and postal links alongside gate guards under shoot-to-kill orders isolated trapped families from outside contact.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Throughout 1940, Nazi officials locked Polish Jews inside sealed city districts called ghettos across Łódź, Kraków, and Lublin. In Łódź, teenage schoolboy Dawid Sierakowiak recorded gnawing winter hunger day by day in his notebooks. In November 1940, authorities sealed the Warsaw Ghetto in Poland’s capital, creating the largest ghetto in occupied Europe.</p><p class=\"prose-p\">Surrounded by a 3-metre brick wall topped with barbed wire and broken glass, Warsaw’s prison district covered just 1.3 square miles. Over 450,000 Jewish people were forced inside, crowding seven to nine people per room. Armed guards at the gates held orders to shoot anyone trying to leave.</p>",
           "source": {
             "letter": "C",
             "type": "visual",
@@ -3893,25 +3828,22 @@ export default {
             "question_badge": "Cartographic Control",
             "question": "What does this German map reveal about the living conditions inside the sealed Warsaw Ghetto?",
             "model_answer": "It reveals that German authorities trapped over 400,000 people inside a tiny walled zone covering just over one square mile, creating deadly overcrowding and disease.",
-            "provenance_clues": [
-              "Author: German municipal occupation architects in Warsaw.",
-              "Audience: German military authorities, SS administrators, and border guards.",
-              "Motive: To mark the brick walls, guard posts, and restricted perimeter gates enclosing the ghetto."
-            ],
-            "image_alt": "Official October 1940 Warsaw street map marking the thick black boundary line (Granica Dzielnicy Żydowskiej) of the sealed Warsaw Ghetto enclosing the Large and Small Ghettos",
+            "source_context": "The establishment of enclosed ghettos in occupied Poland was a calculated Nazi strategy of spatial isolation, economic expropriation, and demographic containment. By severing the ghetto from the surrounding city with brick walls, armed sentries, and checkpoint gates (ulice wjazdowe), the occupation authorities created conditions of catastrophic overcrowding and weaponised starvation.",
             "teacher_notes": {
+              "source_context": "The establishment of enclosed ghettos in occupied Poland was a calculated Nazi strategy of spatial isolation, economic expropriation, and demographic containment. By severing the ghetto from the surrounding city with brick walls, armed sentries, and checkpoint gates (ulice wjazdowe), the occupation authorities created conditions of catastrophic overcrowding and weaponised starvation. **Hinge Question:** What does the deliberate isolation of over 400,000 people within a sealed 1.3-square-mile zone reveal about the Nazi regime's true strategic purpose for the ghettos?",
               "hinge_question": "What does the deliberate isolation of over 400,000 people within a sealed 1.3-square-mile zone reveal about the Nazi regime's true strategic purpose for the ghettos?"
-            }
+            },
+            "image_alt": "Official October 1940 Warsaw street map marking the thick black boundary line (Granica Dzielnicy Żydowskiej) of the sealed Warsaw Ghetto enclosing the Large and Small Ghettos"
           },
           "image": "/images/the_shoah/shoah_l3_b2_warsaw_ghetto_wall_zelaznej_bramy.jpg",
           "image_alt": "High brick perimeter wall sealing off the Warsaw Ghetto along the edge of Plac Żelaznej Bramy while pedestrians and street traffic pass outside the enclosure",
           "caption": "The three-metre brick perimeter wall sealing off the Warsaw Ghetto at Plac Żelaznej Bramy (1940–1941): Imprisoning over 450,000 Jewish men, women, and children inside just 1.3 square miles at an average density of seven to nine people per room.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Throughout 1940, Nazi authorities enclosed Polish Jews inside sealed urban ghettos across Łódź, Kraków, and Lublin, where teenage diarist Dawid Sierakowiak recorded freezing hunger in his school notebooks. That November in Poland’s capital, the Warsaw Ghetto was sealed off as the largest ghetto in Nazi-occupied Europe.</p><p class=\"prose-p\">Enclosed behind a 3-metre brick wall topped with barbed wire and broken glass, over 450,000 Jewish people were packed into just 1.3 square miles, crowding seven to nine people per room. Cut phone and postal links alongside gate guards under shoot-to-kill orders isolated trapped families from outside contact.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Throughout 1940, Nazi officials locked Polish Jews inside sealed city districts called ghettos across Łódź, Kraków, and Lublin. In Łódź, teenage schoolboy Dawid Sierakowiak recorded gnawing winter hunger day by day in his notebooks. In November 1940, authorities sealed the Warsaw Ghetto in Poland’s capital, creating the largest ghetto in occupied Europe.</p><p class=\"prose-p\">Surrounded by a 3-metre brick wall topped with barbed wire and broken glass, Warsaw’s prison district covered just 1.3 square miles. Over 450,000 Jewish people were forced inside, crowding seven to nine people per room. Armed guards at the gates held orders to shoot anyone trying to leave.</p>"
         },
         {
           "act": 4,
           "title": "Calculated Starvation, Typhus, and the Child Smugglers",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Inside the sealed walls, Nazi administrators weaponised starvation and disease to decimate imprisoned families. Official food rations allotted to Jews in Warsaw provided barely 180 to 220 calories a day, roughly eight percent of an adult’s daily survival requirement. Between 1940 and 1942, hunger and typhus killed more than 80,000 people, whose corpses lined morning pavements.</p><p class=\"prose-p\">Thousands survived longer only through clandestine lifelines run by brave child smugglers, some barely six years old. Squeezing through narrow drainage grates and wall gaps after dark, small children smuggled vital flour, potatoes, and medicine inside their coats, risking instant execution if caught by German police patrolling the wall.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Behind the ghetto walls, Nazi officials used deliberate hunger and overcrowding to destroy trapped families. Official Warsaw rations gave Jews just 180 to 220 calories a day, about eight percent of daily adult needs. Between 1940 and 1942, starvation and typhus fever killed more than 80,000 people inside Warsaw alone.</p><p class=\"prose-p\">Thousands stayed alive longer only through secret food runs made by brave child smugglers, some barely six years old. After dark, small children squeezed through drainpipes and wall gaps with flour and potatoes under their coats. German sentries shot children on sight whenever they caught them at the wall.</p>",
           "source": {
             "letter": "D",
             "type": "visual",
@@ -3923,21 +3855,18 @@ export default {
             "question_badge": "Eyewitness Suffering",
             "question": "What does Mary Berg’s diary tell us about why young children risked their lives smuggling food into the Warsaw Ghetto?",
             "model_answer": "Children squeezed through tiny drainage holes in the ghetto wall to smuggle bread because Nazi rations were so small that families faced total starvation.",
-            "provenance_clues": [
-              "Author: Mary Berg, a 16-year-old Polish Jewish girl writing secretly in Warsaw.",
-              "Audience: Kept as a personal secret diary to document life under siege.",
-              "Motive: To record the everyday bravery, hunger, and suffering of ghetto youth."
-            ],
             "image": "/images/warsaw_ghetto_child_smuggler_1941.jpg",
             "src": "/images/warsaw_ghetto_child_smuggler_1941.jpg",
+            "source_context": "Deliberate starvation and rampant typhus epidemics claimed the lives of over 83,000 people in the Warsaw Ghetto between 1940 and mid-1942 before deportations to Treblinka even began.",
+            "teacher_notes": {
+              "source_context": "Deliberate starvation and rampant typhus epidemics claimed the lives of over 83,000 people in the Warsaw Ghetto between 1940 and mid-1942 before deportations to Treblinka even began. **Hinge Question:** Why did ghetto inhabitants regard child food smuggling as an act of courageous resistance rather than illegal conduct?",
+              "hinge_question": "Why did ghetto inhabitants regard child food smuggling as an act of courageous resistance rather than illegal conduct?"
+            },
             "studio_audio": "/audio/sources/the_shoah/lesson_3_sD.mp3",
             "studio_voice_label": "Warsaw Ghetto Eyewitness Record",
-            "image_alt": "Archival Warsaw Ghetto photograph showing young Jewish child smugglers scaling over the top of the high brick ghetto wall while adults assist from the pavement below",
-            "teacher_notes": {
-              "hinge_question": "Why did ghetto inhabitants regard child food smuggling as an act of courageous resistance rather than illegal conduct?"
-            }
+            "image_alt": "Archival Warsaw Ghetto photograph showing young Jewish child smugglers scaling over the top of the high brick ghetto wall while adults assist from the pavement below"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Inside the sealed walls, Nazi administrators weaponised starvation and disease to decimate imprisoned families. Official food rations allotted to Jews in Warsaw provided barely 180 to 220 calories a day, roughly eight percent of an adult’s daily survival requirement. Between 1940 and 1942, hunger and typhus killed more than 80,000 people, whose corpses lined morning pavements.</p><p class=\"prose-p\">Thousands survived longer only through clandestine lifelines run by brave child smugglers, some barely six years old. Squeezing through narrow drainage grates and wall gaps after dark, small children smuggled vital flour, potatoes, and medicine inside their coats, risking instant execution if caught by German police patrolling the wall.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Behind the ghetto walls, Nazi officials used deliberate hunger and overcrowding to destroy trapped families. Official Warsaw rations gave Jews just 180 to 220 calories a day, about eight percent of daily adult needs. Between 1940 and 1942, starvation and typhus fever killed more than 80,000 people inside Warsaw alone.</p><p class=\"prose-p\">Thousands stayed alive longer only through secret food runs made by brave child smugglers, some barely six years old. After dark, small children squeezed through drainpipes and wall gaps with flour and potatoes under their coats. German sentries shot children on sight whenever they caught them at the wall.</p>",
           "image": "/images/the_shoah/shoah_l3_b3_krochmalna_street_warsaw_ghetto.jpg",
           "image_alt": "Crowded pavement behind a double barbed-wire fence along Krochmalna Street inside the Warsaw Ghetto, where Jewish men, women, and a young child walk past tenements bearing a Star of David sign",
           "caption": "The barbed-wire enclosure along Krochmalna Street in the Warsaw Ghetto (c. 1941): Trapped on starvation rations of barely 180 to 220 calories a day, over 80,000 Warsaw Ghetto residents died of hunger and typhus between 1940 and 1942."
@@ -3945,7 +3874,7 @@ export default {
         {
           "act": 5,
           "title": "Spiritual Resistance: Emanuel Ringelblum and the Milk Cans",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Imprisoned families practised determined spiritual resistance, organising soup kitchens, secret schools, religious services, and cultural concerts to defend human dignity. Meanwhile, historian Emanuel Ringelblum founded a clandestine research team codenamed Oyneg Shabes, or Oneg Shabbat, meaning \"Joy of the Sabbath\", gathering diaries, decrees, and eyewitness testimonies.</p><p class=\"prose-p\">In August 1942, as deportations emptied Warsaw, nineteen-year-old David Graber helped seal thousands of pages inside tin boxes and metal milk cans buried deep beneath ghetto cellar basements. Unearthed from Warsaw’s ruins after 1945, those milk cans ensured authentic Jewish voices survived ghetto destruction and proved Nazi crimes.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Refusing to let hunger strip away their humanity, Warsaw families set up soup kitchens, secret schools, religious services, and cultural concerts. Historian Emanuel Ringelblum also gathered a secret team codenamed <em>Oyneg Shabes</em>, meaning \"Joy of the Sabbath\". Together they collected diaries, ration cards, drawings, and eyewitness accounts of Nazi crimes.</p><p class=\"prose-p\">In August 1942, as mass deportations emptied the ghetto, nineteen-year-old helper David Graber packed thousands of pages into metal boxes and milk cans. Volunteers buried them deep beneath cellar floors shortly before they were murdered. Dug from Warsaw’s ruins after the war, those rusted milk cans carried the voices of the ghetto into history.</p>",
           "source": {
             "letter": "E",
             "type": "visual",
@@ -3956,27 +3885,24 @@ export default {
             "caption": "One of the sealed aluminium milk cans excavated from beneath the ruins of 68 Nowolipki Street in Warsaw in December 1950, containing thousands of documents gathered by Emanuel Ringelblum’s secret Oyneg Shabes archive.",
             "citation": "Emanuel Ringelblum Jewish Historical Institute (ŻIH), Warsaw / UNESCO Memory of the World.",
             "context": "Historian Emanuel Ringelblum organised a covert network of writers, doctors, and rabbis to document every aspect of ghetto life and Nazi crimes. In August 1942, as deportations raged, 19-year-old David Graber wrote before burying the cans: \"What we were unable to shout out to the world, we buried in the ground... May this treasure fall into good hands.\"",
-            "question_badge": "Clandestine Archives",
+            "question_badge": "Secret Archives",
             "question": "Why did David Graber and the Oneg Shabbat group bury diaries and documents inside metal milk cans?",
             "model_answer": "They buried records underground so that the true history and voices of Jewish victims would survive to tell the world what happened, even if none of them survived.",
-            "provenance_clues": [
-              "Author: David Graber, a 19-year-old archivist working with Emanuel Ringelblum.",
-              "Audience: Future generations and historians worldwide after the war.",
-              "Motive: To hide eyewitness evidence of Nazi crimes beneath the ghetto ruins before being killed."
-            ],
+            "source_context": "Historian Emanuel Ringelblum organised a covert network of writers, doctors, and rabbis to document every aspect of ghetto life and Nazi crimes. In August 1942, as deportations raged, 19-year-old David Graber wrote before burying the cans: \"What we were unable to shout out to the world, we buried in the ground... May this treasure fall into good hands.\"",
+            "teacher_notes": {
+              "source_context": "Historian Emanuel Ringelblum organised a covert network of writers, doctors, and rabbis to document every aspect of ghetto life and Nazi crimes. In August 1942, as deportations raged, 19-year-old David Graber wrote before burying the cans: \"What we were unable to shout out to the world, we buried in the ground... May this treasure fall into good hands.\" **Hinge Question:** Why did the creators of the Oneg Shabbat archive risk their lives to preserve written records, poems, and drawings under conditions of total annihilation?",
+              "hinge_question": "Why did the creators of the Oneg Shabbat archive risk their lives to preserve written records, poems, and drawings under conditions of total annihilation?"
+            },
             "text": "David Graber (aged 19, Oneg Shabbat Archive, Warsaw Ghetto, 3 August 1942): \"I should like to see the moment in which the great treasure will be dug up and scream the truth at the world, so the world may know all. So the ones who did not live through it may be glad, and we may feel like veterans with medals on our chests. We would be the fathers, the teachers and educators of the future. What we were unable to cry and shriek out to the world, we buried in the ground. May the treasure fall into good hands, may it last into better times, may it alarm and alert the world to what happened in the twentieth century.\"",
             "studio_audio": "/audio/sources/the_shoah/lesson_3_sE.mp3",
             "studio_voice_label": "David Graber Testament (Aug 1942)",
-            "image_alt": "Three corroded rectangular tin boxes beside two tall metal milk cans excavated from the ruins of Warsaw containing the buried Oneg Shabbat underground ghetto archive",
-            "teacher_notes": {
-              "hinge_question": "Why did the creators of the Oneg Shabbat archive risk their lives to preserve written records, poems, and drawings under conditions of total annihilation?"
-            }
+            "image_alt": "Three corroded rectangular tin boxes beside two tall metal milk cans excavated from the ruins of Warsaw containing the buried Oneg Shabbat underground ghetto archive"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Imprisoned families practised determined spiritual resistance, organising soup kitchens, secret schools, religious services, and cultural concerts to defend human dignity. Meanwhile, historian Emanuel Ringelblum founded a clandestine research team codenamed Oyneg Shabes, or Oneg Shabbat, meaning \"Joy of the Sabbath\", gathering diaries, decrees, and eyewitness testimonies.</p><p class=\"prose-p\">In August 1942, as deportations emptied Warsaw, nineteen-year-old David Graber helped seal thousands of pages inside tin boxes and metal milk cans buried deep beneath ghetto cellar basements. Unearthed from Warsaw’s ruins after 1945, those milk cans ensured authentic Jewish voices survived ghetto destruction and proved Nazi crimes.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Refusing to let hunger strip away their humanity, Warsaw families set up soup kitchens, secret schools, religious services, and cultural concerts. Historian Emanuel Ringelblum also gathered a secret team codenamed <em>Oyneg Shabes</em>, meaning \"Joy of the Sabbath\". Together they collected diaries, ration cards, drawings, and eyewitness accounts of Nazi crimes.</p><p class=\"prose-p\">In August 1942, as mass deportations emptied the ghetto, nineteen-year-old helper David Graber packed thousands of pages into metal boxes and milk cans. Volunteers buried them deep beneath cellar floors shortly before they were murdered. Dug from Warsaw’s ruins after the war, those rusted milk cans carried the voices of the ghetto into history.</p>",
           "concept_widget": {
             "type": "profile_deck",
             "eyebrow": "Year 9 Defending Human Dignity",
-            "title": "Spiritual & Cultural Resistance Inside the Ghettos: Emanuel Ringelblum's Oneg Shabbat, Secret Schools, Soup Kitchens & Clandestine Press",
+            "title": "Spiritual & Cultural Resistance Inside the Ghettos: Emanuel Ringelblum's Oneg Shabbat, Secret Schools, Soup Kitchens & Secret Press",
             "default_index": 0,
             "caption": "Click each tab to explore how imprisoned Jewish communities defended truth, education, mutual care, and human dignity inside sealed ghettos.",
             "items": [
@@ -4005,7 +3931,7 @@ export default {
               },
               {
                 "tab_label": "2. Secret Schools",
-                "title": "Clandestine Schools, Libraries & Orphan Care",
+                "title": "Secret Schools, Libraries & Orphan Care",
                 "dates": "1940–1942 • Warsaw, Łódź & Vilna",
                 "badge": "Defying School Bans",
                 "color": "#059669",
@@ -4050,7 +3976,7 @@ export default {
                 "takeaway": "Against engineered famine and typhus, volunteer house committees and soup kitchens fought to keep vulnerable neighbours and orphans alive."
               },
               {
-                "tab_label": "4. Clandestine Press",
+                "tab_label": "4. Secret Press",
                 "title": "Underground Newspapers, Prayer & Cultural Life",
                 "dates": "1940–1943 • Spiritual Defiance",
                 "badge": "Refusing Dehumanisation",
@@ -4151,11 +4077,6 @@ export default {
           "question_badge": "Deportation Directives",
           "question": "What did Reinhard Heydrich order his death squads to do with Polish Jews in September 1939?",
           "model_answer": "Heydrich ordered troops to violently uproot Jewish families from the countryside and concentrate them into large cities near major railway lines for secret future plans.",
-          "provenance_clues": [
-            "Author: Reinhard Heydrich, Chief of the Reich Security Main Office (RSHA).",
-            "Audience: SS Einsatzgruppen commanders operating in occupied Poland.",
-            "Motive: To organize the rapid ghettoization and concentration of Polish Jews along rail lines."
-          ],
           "image": "/images/the_shoah/shoah_l3_s0_reinhard_heydrich_nara.jpg",
           "src": "/images/the_shoah/shoah_l3_s0_reinhard_heydrich_nara.jpg",
           "source_context": "Written three weeks after the invasion of Poland, Heydrich’s directive established the foundational policy of expelling Jews from the countryside, concentrating them in major urban ghettos, and establishing Jewish Councils (Judenräte) to execute German orders.",
@@ -4178,11 +4099,6 @@ export default {
           "question_badge": "Segregation & Stigmatisation",
           "question": "Why did Nazi governor Hans Frank force all Polish Jews over age ten to wear a Star of David armband?",
           "model_answer": "He introduced the white armband with a blue star to publicly mark out Jewish people, making it easier for police to humiliate, arrest, and force them into slave labour.",
-          "provenance_clues": [
-            "Author: Hans Frank, Nazi Governor-General of occupied Poland.",
-            "Audience: German military forces, Polish police, and the Jewish population of occupied Poland.",
-            "Motive: To enforce racial segregation and make all Jewish citizens immediately identifiable."
-          ],
           "image": "/images/yellow_badge_armband_poland_1939.jpg",
           "src": "/images/yellow_badge_armband_poland_1939.jpg",
           "source_context": "Forced identification was introduced in occupied Poland within months of the invasion, separating Jews from their fellow citizens, exposing them to random beatings and round-ups for forced labour, and criminalising ordinary public movement.",
@@ -4207,11 +4123,6 @@ export default {
           "question_badge": "Cartographic Control",
           "question": "What does this German map reveal about the living conditions inside the sealed Warsaw Ghetto?",
           "model_answer": "It reveals that German authorities trapped over 400,000 people inside a tiny walled zone covering just over one square mile, creating deadly overcrowding and disease.",
-          "provenance_clues": [
-            "Author: German municipal occupation architects in Warsaw.",
-            "Audience: German military authorities, SS administrators, and border guards.",
-            "Motive: To mark the brick walls, guard posts, and restricted perimeter gates enclosing the ghetto."
-          ],
           "source_context": "The establishment of enclosed ghettos in occupied Poland was a calculated Nazi strategy of spatial isolation, economic expropriation, and demographic containment. By severing the ghetto from the surrounding city with brick walls, armed sentries, and checkpoint gates (ulice wjazdowe), the occupation authorities created conditions of catastrophic overcrowding and weaponised starvation.",
           "teacher_notes": {
             "source_context": "The establishment of enclosed ghettos in occupied Poland was a calculated Nazi strategy of spatial isolation, economic expropriation, and demographic containment. By severing the ghetto from the surrounding city with brick walls, armed sentries, and checkpoint gates (ulice wjazdowe), the occupation authorities created conditions of catastrophic overcrowding and weaponised starvation. **Hinge Question:** What does the deliberate isolation of over 400,000 people within a sealed 1.3-square-mile zone reveal about the Nazi regime's true strategic purpose for the ghettos?",
@@ -4230,11 +4141,6 @@ export default {
           "question_badge": "Eyewitness Suffering",
           "question": "What does Mary Berg’s diary tell us about why young children risked their lives smuggling food into the Warsaw Ghetto?",
           "model_answer": "Children squeezed through tiny drainage holes in the ghetto wall to smuggle bread because Nazi rations were so small that families faced total starvation.",
-          "provenance_clues": [
-            "Author: Mary Berg, a 16-year-old Polish Jewish girl writing secretly in Warsaw.",
-            "Audience: Kept as a personal secret diary to document life under siege.",
-            "Motive: To record the everyday bravery, hunger, and suffering of ghetto youth."
-          ],
           "image": "/images/warsaw_ghetto_child_smuggler_1941.jpg",
           "src": "/images/warsaw_ghetto_child_smuggler_1941.jpg",
           "source_context": "Deliberate starvation and rampant typhus epidemics claimed the lives of over 83,000 people in the Warsaw Ghetto between 1940 and mid-1942 before deportations to Treblinka even began.",
@@ -4256,14 +4162,9 @@ export default {
           "caption": "One of the sealed aluminium milk cans excavated from beneath the ruins of 68 Nowolipki Street in Warsaw in December 1950, containing thousands of documents gathered by Emanuel Ringelblum’s secret Oyneg Shabes archive.",
           "citation": "Emanuel Ringelblum Jewish Historical Institute (ŻIH), Warsaw / UNESCO Memory of the World.",
           "context": "Historian Emanuel Ringelblum organised a covert network of writers, doctors, and rabbis to document every aspect of ghetto life and Nazi crimes. In August 1942, as deportations raged, 19-year-old David Graber wrote before burying the cans: \"What we were unable to shout out to the world, we buried in the ground... May this treasure fall into good hands.\"",
-          "question_badge": "Clandestine Archives",
+          "question_badge": "Secret Archives",
           "question": "Why did David Graber and the Oneg Shabbat group bury diaries and documents inside metal milk cans?",
           "model_answer": "They buried records underground so that the true history and voices of Jewish victims would survive to tell the world what happened, even if none of them survived.",
-          "provenance_clues": [
-            "Author: David Graber, a 19-year-old archivist working with Emanuel Ringelblum.",
-            "Audience: Future generations and historians worldwide after the war.",
-            "Motive: To hide eyewitness evidence of Nazi crimes beneath the ghetto ruins before being killed."
-          ],
           "source_context": "Historian Emanuel Ringelblum organised a covert network of writers, doctors, and rabbis to document every aspect of ghetto life and Nazi crimes. In August 1942, as deportations raged, 19-year-old David Graber wrote before burying the cans: \"What we were unable to shout out to the world, we buried in the ground... May this treasure fall into good hands.\"",
           "teacher_notes": {
             "source_context": "Historian Emanuel Ringelblum organised a covert network of writers, doctors, and rabbis to document every aspect of ghetto life and Nazi crimes. In August 1942, as deportations raged, 19-year-old David Graber wrote before burying the cans: \"What we were unable to shout out to the world, we buried in the ground... May this treasure fall into good hands.\" **Hinge Question:** Why did the creators of the Oneg Shabbat archive risk their lives to preserve written records, poems, and drawings under conditions of total annihilation?",
@@ -4284,20 +4185,20 @@ export default {
           "badge": "FORENSIC SOURCE EVALUATION",
           "question": "Study Sources A and B on the digital portal. How useful are Sources A and B for an enquiry into living conditions and physical confinement in the Warsaw Ghetto? Explain your answer using Sources A and B and your knowledge of the historical context.",
           "hints": [
-            "Source A (Mary Berg Diary): Analyze evidence of starvation rations (180 calories/day), claustrophobic brick boundary walls, and secret underground classes [3.1, 3.2].",
+            "Source A (Mary Berg Diary): Analyse evidence of starvation rations (180 calories/day), claustrophobic brick boundary walls, and secret underground classes [3.1, 3.2].",
             "Source B (Emanuel Ringelblum Oneg Shabbat Archive): Examine the underground reports buried in aluminium milk cans documenting typhus mortality and child food smugglers [3.4, 3.5].",
-            "Synthesis: Explain how together they provide both visceral personal experience and systematic clandestine historical evidence free from Nazi censorship."
+            "Synthesis: Explain how together they provide both visceral personal experience and systematic secret historical evidence free from Nazi censorship."
           ],
           "scaffolding": {
             "structure_strip": [
-              "Source A Content & Provenance: Analyze what Mary Berg's secret diary reveals about starvation, walls, and spiritual resistance [3.1, 3.2].",
-              "Source B Content & Provenance: Evaluate Emanuel Ringelblum's Oneg Shabbat archive and its exceptional historical reliability [3.5].",
-              "Judgment: Synthesize the sources' value for understanding both the physical attrition and the spiritual resilience inside the ghetto."
+              "Source A Content & Provenance: Analyse what Mary Berg's secret diary reveals about starvation, walls, and spiritual resistance [3.1, 3.2].",
+              "Source B Content & Provenance: Evaluate Emanuel Ringelblum's Oneg Shabbat archive and its exceptional historical reliability.",
+              "Judgment: Synthesise the sources' value for understanding both the physical attrition and the spiritual resilience inside the ghetto."
             ],
             "sentence_starters": [
               "Source A is immensely valuable for investigating living conditions in the Warsaw Ghetto because it provides eyewitness evidence of...",
               "From Mary Berg's diary, it can be inferred that the Nazi authorities deliberately engineered conditions of...",
-              "The utility of Source B is exceptionally high due to its clandestine provenance, as it was compiled by...",
+              "The utility of Source B is exceptionally high due to its secret provenance, as it was compiled by...",
               "Ringelblum’s Oneg Shabbat archive was buried in aluminium milk cans specifically to...",
               "Together, Sources A and B are indispensable for historians because they document..."
             ],
@@ -4321,7 +4222,7 @@ export default {
               "spiritual resistance"
             ]
           },
-          "model_answer": "Sources A and B are both exceptionally useful for investigating living conditions and physical confinement in the Warsaw Ghetto.<br><br>Source A (Mary Berg’s secret diary) is highly useful for revealing the claustrophobic physical confinement and psychological defiance inside the Warsaw Ghetto from the intimate, contemporaneous perspective of a 16-year-old resident. Her firsthand record of towering brick walls, freezing children, and the 180-calorie daily starvation regime confirms the severe deprivation engineered by Nazi authorities, while her account of secret underground classes in cellars proves the persistence of spiritual resistance. As a personal diary written under mortal terror, its utility lies in its authentic reflection of daily trauma, though its scope is limited to her immediate observations.<br><br>Source B (the Oneg Shabbat archival records) is exceptionally useful as an underground, systematic documentary testament compiled by Emanuel Ringelblum's clandestine team. Buried in sealed aluminium milk cans beneath the ghetto rubble, it provides corroborated factual data on typhus epidemics, child food smuggling, and escalating mortality, completely free from Nazi censorship. Its provenance gives it supreme historical reliability.<br><br>Together, Sources A and B are profoundly useful: Source A captures the visceral, emotional reality of youth trapped behind walls, while Source B provides forensic historical evidence of collective resilience and documentation under mortal danger.",
+          "model_answer": "Sources A and B are both exceptionally useful for investigating living conditions and physical confinement in the Warsaw Ghetto.<br><br>Source A (Mary Berg’s secret diary) is highly useful for revealing the claustrophobic physical confinement and psychological defiance inside the Warsaw Ghetto from the intimate, contemporaneous perspective of a 16-year-old resident. Her firsthand record of towering brick walls, freezing children, and the 180-calorie daily starvation regime confirms the severe deprivation engineered by Nazi authorities, while her account of secret underground classes in cellars proves the persistence of spiritual resistance. As a personal diary written under mortal terror, its utility lies in its authentic reflection of daily trauma, though its scope is limited to her immediate observations.<br><br>Source B (the Oneg Shabbat archival records) is exceptionally useful as an underground, systematic documentary testament compiled by Emanuel Ringelblum's secret team. Buried in sealed aluminium milk cans beneath the ghetto rubble, it provides corroborated factual data on typhus epidemics, child food smuggling, and escalating mortality, completely free from Nazi censorship. Its provenance gives it supreme historical reliability.<br><br>Together, Sources A and B are profoundly useful: Source A captures the visceral, emotional reality of youth trapped behind walls, while Source B provides forensic historical evidence of collective resilience and documentation under mortal danger.",
           "topic": "Primary Source Enquiry • Content & Provenance (2 Paragraphs • 12 mins)"
         }
       ],
@@ -4331,13 +4232,13 @@ export default {
           "question": "Why was the 1939 German invasion of Poland a major turning point in Nazi persecution of Jews?",
           "q": "Why was the 1939 German invasion of Poland a major turning point in Nazi persecution of Jews?",
           "options": [
-            "It brought over two million Polish Jews under Nazi control, ten times Germany's remaining Jewish population",
+            "It placed over two million Polish Jews under Nazi rule",
             "It forced the Nazi regime to release all Jewish prisoners from concentration camps",
             "It led Britain and France to evacuate Poland's Jewish communities by sea",
             "It ended Nazi anti-Jewish laws so Germany could focus solely on fighting Britain"
           ],
-          "answer": "It brought over two million Polish Jews under Nazi control, ten times Germany's remaining Jewish population",
-          "a": "It brought over two million Polish Jews under Nazi control, ten times Germany's remaining Jewish population",
+          "answer": "It placed over two million Polish Jews under Nazi rule",
+          "a": "It placed over two million Polish Jews under Nazi rule",
           "explanation": "Conquering Poland placed more than two million Polish Jews under Nazi rule, prompting Reinhard Heydrich to order their rapid concentration in cities with major railway hubs."
         },
         {
@@ -4562,7 +4463,7 @@ export default {
           ],
           "answer": "Emanuel Ringelblum",
           "a": "Emanuel Ringelblum",
-          "explanation": "Historian Emanuel Ringelblum led a clandestine team documenting Jewish life and Nazi crimes inside Warsaw."
+          "explanation": "Historian Emanuel Ringelblum led a secret team documenting Jewish life and Nazi crimes inside Warsaw."
         },
         {
           "stage": 5,
@@ -4594,8 +4495,8 @@ export default {
         },
         {
           "stage": 5,
-          "question": "What clandestine institutions did Warsaw Ghetto residents organize to preserve human dignity and spiritual resistance?",
-          "q": "What clandestine institutions did Warsaw Ghetto residents organize to preserve human dignity and spiritual resistance?",
+          "question": "What secret institutions did Warsaw Ghetto residents organise to preserve human dignity and spiritual resistance?",
+          "q": "What secret institutions did Warsaw Ghetto residents organise to preserve human dignity and spiritual resistance?",
           "options": [
             "Soup kitchens, secret schools, religious services, and cultural concerts",
             "Stock exchanges and private banks",
@@ -4840,7 +4741,7 @@ export default {
           ],
           "answer": "Emanuel Ringelblum",
           "a": "Emanuel Ringelblum",
-          "explanation": "Historian Emanuel Ringelblum founded the clandestine Oneg Shabbat archive in 1940 to chronicle ghetto life."
+          "explanation": "Historian Emanuel Ringelblum founded the secret Oneg Shabbat archive in 1940 to chronicle ghetto life."
         },
         {
           "question": "What does the code name 'Oneg Shabbat' mean in Hebrew?",
@@ -4883,7 +4784,8 @@ export default {
           "focusClue": "How did invading Poland in 1939 put two million more Jews under Nazi rule?",
           "para_ref": "[3.1]",
           "paraRef": "[3.1]",
-          "prose_hash": "37a82c6eba"
+          "prose_hash": "85ef9918c4",
+          "dates": "Sept 1939"
         },
         {
           "step": 2,
@@ -4898,7 +4800,8 @@ export default {
           "focusClue": "Why were Polish Jews forced into Star of David armbands and labour gangs?",
           "para_ref": "[3.2]",
           "paraRef": "[3.2]",
-          "prose_hash": "0634a0506a"
+          "prose_hash": "6a7fabf4b3",
+          "dates": "1939–1940"
         },
         {
           "step": 3,
@@ -4913,7 +4816,8 @@ export default {
           "focusClue": "How were 450,000 Jewish people sealed inside the Warsaw Ghetto in 1940?",
           "para_ref": "[3.3]",
           "paraRef": "[3.3]",
-          "prose_hash": "20823dbd0c"
+          "prose_hash": "f753f8b241",
+          "dates": "1940–1941"
         },
         {
           "step": 4,
@@ -4928,7 +4832,8 @@ export default {
           "focusClue": "How did brave child smugglers help families survive ghetto starvation?",
           "para_ref": "[3.4]",
           "paraRef": "[3.4]",
-          "prose_hash": "45c9778d87"
+          "prose_hash": "beb0292f19",
+          "dates": "1940–1942"
         },
         {
           "step": 5,
@@ -4943,7 +4848,8 @@ export default {
           "focusClue": "Why did Emanuel Ringelblum’s team bury secret milk cans beneath Warsaw?",
           "para_ref": "[3.5]",
           "paraRef": "[3.5]",
-          "prose_hash": "16ca43f5fe"
+          "prose_hash": "fc6be61241",
+          "dates": "1940–1943"
         }
       ],
       "enquiry": "How did the outbreak of WWII transform Nazi anti-Jewish policy (1939–1941)?",
@@ -5055,7 +4961,7 @@ export default {
           ]
         ]
       },
-      "vocab_cloze_text": "Following the 1939 invasion of Poland and Reinhard Heydrich’s secret [Schnellbrief], German occupiers sealed millions of Jews inside overcrowded urban [Ghetto] districts run day-to-day through a coerced [Judenrat]. Amid deliberate starvation and typhus, families practised [Spiritual Resistance] through secret schools, prayer, and Emanuel Ringelblum’s buried [Oneg Shabbat] archive beneath Warsaw.",
+      "vocab_cloze_text": "Following the 1939 invasion of Poland and Reinhard Heydrich’s secret [Schnellbrief], German occupiers sealed millions of Jews inside overcrowded urban [Ghetto] districts where a [Judenrat] was forced to administer daily German orders. Amid deliberate starvation and typhus, families practised [Spiritual Resistance] through secret schools, prayer, and Emanuel Ringelblum’s buried [Oneg Shabbat] archive beneath Warsaw.",
       "prologue_audio": "/audio/lessons/the_shoah/lesson_3_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
       "banner": {
@@ -5086,14 +4992,14 @@ export default {
           {
             "step": 1,
             "para_ref": "[4.1]",
-            "date": "22 June 1941",
+            "date": "June 1941",
             "title": "Operation Barbarossa: Ideological Total War",
             "actor": "Adolf Hitler & German High Command",
             "tag": "⚔️ INVASION",
             "trigger": "Over 3 million German troops invade the USSR; Hitler issues the \"Commissar Order\" stripping enemy officials and civilians of all international legal protections.",
             "connective": "Framed the invasion not merely as a territorial conquest, but as a biological crusade to annihilate \"Judeo-Bolshevism\" and secure \"Lebensraum\".",
             "question": "Why was Operation Barbarossa fought in 1941 as a war of extermination?",
-            "prose_hash": "a6b91befc9"
+            "prose_hash": "7d2df3881e"
           },
           {
             "step": 2,
@@ -5102,34 +5008,34 @@ export default {
             "title": "The Einsatzgruppen & Order Police Deploy",
             "actor": "SS Einsatzgruppen (A, B, C, D)",
             "tag": "💀 DEATH SQUADS",
-            "trigger": "Four motorized SS killing squads (3,000 men total) assisted by German Order Police battalions deploy across Soviet territory behind the frontline.",
+            "trigger": "Four motorised SS killing squads (3,000 men total) assisted by German Order Police battalions deploy across Soviet territory behind the frontline.",
             "connective": "Initially shot adult male Jewish officials, but by August 1941 on Himmler’s orders expanded to murdering entire Jewish communities: women, children, and infants.",
             "question": "How did the SS Einsatzgruppen murder 1.5 million Soviet Jews?",
-            "prose_hash": "436b76cb35"
+            "prose_hash": "4a4a853b48"
           },
           {
             "step": 3,
             "para_ref": "[4.3]",
-            "date": "29–30 Sept 1941",
+            "date": "Sept 1941",
             "title": "The Babi Yar Ravine Massacre (Kyiv)",
             "actor": "Sonderkommando 4a & Police",
             "tag": "🩸 MASSACRE",
             "trigger": "In a wooded ravine outside Kyiv (Ukraine), German units force 33,771 Jewish men, women, and children to undress and shoot them over 36 continuous hours.",
             "connective": "Demonstrated the horrifying speed of mass shooting operations, recorded in meticulous bureaucratic reports dispatched directly to Berlin.",
             "question": "What happened at the Babyn Yar ravine outside Kyiv in September 1941?",
-            "prose_hash": "997a029fae"
+            "prose_hash": "802e4a4b6a"
           },
           {
             "step": 4,
             "para_ref": "[4.4]",
-            "date": "1941–1942",
+            "date": "Autumn 1941",
             "title": "Massacres in the Baltics & Local Collaboration",
             "actor": "Einsatzgruppe A & Local Auxiliaries",
             "tag": "🤝 COMPLICITY",
             "trigger": "At Ponary forest outside Vilna and the Ninth Fort in Kaunas (Lithuania), over 90% of Lithuanian Jewry is murdered within six months.",
             "connective": "Relied extensively on indigenous nationalist auxiliary police (such as the Lithuanian Ypatingasis būrys) who actively participated in executions.",
             "question": "How did local Baltic police helpers assist German killing squads?",
-            "prose_hash": "5131004df7"
+            "prose_hash": "837d3c7b4e"
           },
           {
             "step": 5,
@@ -5141,7 +5047,7 @@ export default {
             "trigger": "Himmler witnesses a mass shooting in Minsk in August 1941; concerns over the psychological strain on German executioners prompt the development of gas vans.",
             "connective": "Led directly to the establishment of Chełmno in December 1941 using carbon monoxide exhaust fumes, bridging the gap to permanent death camps.",
             "question": "Why did Heinrich Himmler switch from mass shootings to Chełmno gas vans?",
-            "prose_hash": "14ef01df9b"
+            "prose_hash": "669685e66a"
           }
         ]
       },
@@ -5152,9 +5058,9 @@ export default {
           "title": "Einsatzgruppen: Mobile Killing Squads | USHMM",
           "duration": "6 mins 37 secs",
           "pathway": "Starter Hook",
-          "teacher_guidance": "Analyzes the invasion of the Soviet Union (Operation Barbarossa, June 1941) and the transition to systematic mass murder: Einsatzgruppen A, B, C, D, Order Police Battalions, local collaborators, and the massacre at Babi Yar. Recommended Watch Window: 00:00–04:00 • Lesson Phase: Quick Starter Check (0–3m). Tone Alert: Highly sensitive, serious archival documentary detailing the \"Holocaust by Bullets\".",
+          "teacher_guidance": "Analyses the invasion of the Soviet Union (Operation Barbarossa, June 1941) and the transition to systematic mass murder: Einsatzgruppen A, B, C, D, Order Police Battalions, local collaborators, and the massacre at Babi Yar. Recommended Watch Window: 00:00–04:00 • Lesson Phase: Quick Starter Check (0–3m). Tone Alert: Highly sensitive, serious archival documentary detailing the \"Holocaust by Bullets\".",
           "viewing_task": "<ol><li><strong>[01:15] Quick Check:</strong> What were the four mobile paramilitary death squads created by the SS to execute Jews behind the Eastern Front in 1941 called?</li><li><strong>[03:10] Hinge Question:</strong> Why did SS commanders like Heinrich Himmler conclude that mass shootings by firing squad were inefficient and psychologically unviable for executioners, driving the development of industrial gas chambers?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> The <em>Einsatzgruppen</em> (Task Forces A, B, C, and D).</li><li><strong>Hinge Question:</strong> Mass shootings were public, consumed millions of rounds of rifle ammunition needed by the army, and caused severe psychological trauma, alcoholism, and nervous breakdowns among German executioners forced to shoot women and children face-to-face. This led the SS to develop mechanized gas vans and permanent gas chambers to create distance between the killers and their victims.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> The <em>Einsatzgruppen</em> (Task Forces A, B, C, and D).</li><li><strong>Hinge Question:</strong> Mass shootings were public, consumed millions of rounds of rifle ammunition needed by the army, and caused severe psychological trauma, alcoholism, and nervous breakdowns among German executioners forced to shoot women and children face-to-face. This led the SS to develop mechanised gas vans and permanent gas chambers to create distance between the killers and their victims.</li></ol>"
         },
         {
           "type": "youtube",
@@ -5174,7 +5080,7 @@ export default {
           "pathway": "Documentary",
           "teacher_guidance": "Laurence Rees' acclaimed BBC documentary series examining the architectural and bureaucratic evolution of mass murder from gas vans to Zyklon B chambers. Recommended Watch Window: 00:00–03:07 (Full Clip) • Lesson Phase: Guided Instruction & Historical Evolution. Tone Alert: Rigorous, authoritative BBC documentary with rare archival footage.",
           "viewing_task": "<ol><li><strong>[00:45] Recall:</strong> In what Berlin suburb was the secret 1942 conference held where the logistical execution of the \"Final Solution\" was coordinated across German state ministries?</li><li><strong>[01:45] Explain:</strong> Explain how the transition from mobile Einsatzgruppen shootings to fixed extermination camps was designed to accelerate the pace of murder while shielding German executioners from psychological breakdown.</li><li><strong>[02:30] Challenge:</strong> Evaluate how the railway logistics of the German Reichsbahn made the continent-wide deportation of millions of people possible during an active two-front war.</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Wannsee (the Wannsee Conference, 20 January 1942).</li><li><strong>Explain:</strong> Mass shooting required massive amounts of rifle ammunition, was impossible to keep secret, and caused severe psychological trauma and alcoholism among SS executioners. Mechanized gas chambers disguised as showers allowed a handful of SS officers to murder thousands of people in minutes using industrial chemical gas, distancing the perpetrators from physical bloodshed.</li><li><strong>Challenge:</strong> The German state railway (Reichsbahn) was an essential accomplice in genocide. Nazi planners prioritized cattle trains transporting families to death camps even when the Wehrmacht desperately needed rolling stock to supply the Eastern Front, demonstrating that ideological extermination superseded military rationalism in the Nazi worldview.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Wannsee (the Wannsee Conference, 20 January 1942).</li><li><strong>Explain:</strong> Mass shooting required massive amounts of rifle ammunition, was impossible to keep secret, and caused severe psychological trauma and alcoholism among SS executioners. Mechanised gas chambers disguised as showers allowed a handful of SS officers to murder thousands of people in minutes using industrial chemical gas, distancing the perpetrators from physical bloodshed.</li><li><strong>Challenge:</strong> The German state railway (Reichsbahn) was an essential accomplice in genocide. Nazi planners prioritised cattle trains transporting families to death camps even when the Wehrmacht desperately needed rolling stock to supply the Eastern Front, demonstrating that ideological extermination superseded military rationalism in the Nazi worldview.</li></ol>"
         }
       ],
       "teacher_notes": {
@@ -5186,7 +5092,7 @@ export default {
             "question": "Why did the invasion of the USSR trigger the transition from segregation to annihilation?"
           },
           {
-            "objective": "Analyze the organization and methods of the Einsatzgruppen and Order Police battalions at massacres like Babi Yar.",
+            "objective": "Analyse the organisation and methods of the Einsatzgruppen and Order Police battalions at massacres like Babi Yar.",
             "primer": "Study official Operational Situation Reports showing how mass murder was logged bureaucratically with chilling precision.",
             "question": "What do the official Situation Reports reveal about the mentality of the perpetrators?"
           },
@@ -5199,9 +5105,9 @@ export default {
         "source_context": {
           "Source A": "Signed on 6 June 1941 before the invasion of the Soviet Union, the Commissar Order explicitly instructed the German military to bypass the Geneva Conventions and murder captured political officers, fusing anti-communism with antisemitic extermination. **Hinge Question:** How did the German High Command’s official orders prepare ordinary soldiers to accept and facilitate mass atrocities against civilian populations?",
           "Source B": "Following the German invasion of the Soviet Union in June 1941 (Operation Barbarossa), four SS paramilitary formations (Einsatzgruppen A, B, C, D) followed the Wehrmacht forward lines to execute systematic mass shootings. Stahlecker’s map served as chilling bureaucratic proof of the murder of over 218,000 human beings in five months. **Hinge Question:** How does this top-secret Nazi map provide irrefutable primary evidence that the mass murder of European Jews was an orchestrated state policy rather than sporadic military violence?",
-          "Source C": "At Babi Yar, a ravine northwest of Kyiv, nearly 34,000 Jewish men, women, and children were forced to strip, march into the ravine, and lie down atop corpses before being shot in layers by SS and police units over two days. **Hinge Question:** What does the calm, administrative vocabulary of this official report reveal about how perpetrators normalized industrial slaughter?",
+          "Source C": "At Babi Yar, a ravine northwest of Kyiv, nearly 34,000 Jewish men, women, and children were forced to strip, march into the ravine, and lie down atop corpses before being shot in layers by SS and police units over two days. **Hinge Question:** What does the calm, administrative vocabulary of this official report reveal about how perpetrators normalised industrial slaughter?",
           "Source D": "In Lithuania, Latvia, and parts of Ukraine, local auxiliary police and nationalist militias eagerly collaborated with German death squads, often initiating pogroms and conducting the direct shooting of their Jewish neighbours. **Hinge Question:** Why is examining local collaboration across Eastern Europe essential for understanding the catastrophic speed of the \"Holocaust by Bullets\"?",
-          "Source E": "Face-to-face shooting created severe psychological stress and drunkenness among German firing squads. To ease the burden on perpetrators and maximize slaughter, the Nazi leadership developed sealed gas vans at Chełmno (operational December 1941), initiating the transition to industrial gas chambers. **Hinge Question:** How does the technical language of this engineering report demonstrate the dehumanization of both victims and perpetrators?"
+          "Source E": "Face-to-face shooting created severe psychological stress and drunkenness among German firing squads. To ease the burden on perpetrators and maximise slaughter, the Nazi leadership developed sealed gas vans at Chełmno (operational December 1941), initiating the transition to industrial gas chambers. **Hinge Question:** How does the technical language of this engineering report demonstrate the dehumanisation of both victims and perpetrators?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -5256,7 +5162,7 @@ export default {
             ]
           }
         },
-        "curriculum_link": "KS3 National Curriculum (Statutory Holocaust Study): Operation Barbarossa (June 1941), the 'Holocaust by Bullets' (Einsatzgruppen, Order Police, Babyn Yar, Ponary), local collaboration, and perpetrator historiography (Browning vs Goldhagen).",
+        "curriculum_link": "KS3 National Curriculum (Statutory Holocaust Study): Operation Barbarossa (June 1941), the 'Holocaust by Bullets' (Einsatzgruppen, Order Police, Babyn Yar, Ponary), local collaboration, and historians' debates on perpetrators (Browning vs Goldhagen).",
         "hinge_question": "Why does studying Operation Barbarossa in summer 1941 overturn the common belief that the Holocaust happened entirely behind barbed wire inside gas chambers?",
         "hinge_guidance": "Look for pupils citing concrete evidence from Blocks [4.2]–[4.4] and Sources B–D: between June 1941 and 1942, SS Einsatzgruppen, Order Police battalions, and local Baltic/Ukrainian auxiliaries murdered over 1.5 million Jewish men, women, and children in open-air face-to-face mass shootings at ravines and forests such as Babyn Yar (33,771 murdered in 36 hours) and Ponary. Probe pupils on why Himmler ordered Chelmno gas vans in late 1941 (Block [4.5] and Source E)—not out of mercy for victims, but to shield executioners from psychological breakdown.",
         "misconceptions": [
@@ -5283,9 +5189,9 @@ export default {
         "items": [
           {
             "stage": 1,
-            "question": "On what date did German Panzer divisions and Luftwaffe bombers invade Poland, starting the Second World War?",
-            "answer": "1 September 1939",
-            "explanation": "Germany invaded Poland on 1 September 1939, triggering the Second World War."
+            "question": "Why was the 1939 German invasion of Poland a major turning point in Nazi persecution of Jews?",
+            "answer": "It placed over two million Polish Jews under Nazi rule",
+            "explanation": "Conquering Poland placed more than two million Polish Jews under Nazi rule, prompting Reinhard Heydrich to order their rapid concentration in cities with major railway hubs."
           },
           {
             "stage": 2,
@@ -5309,7 +5215,7 @@ export default {
             "stage": 5,
             "question": "Which historian founded the secret underground archive inside the Warsaw Ghetto?",
             "answer": "Emanuel Ringelblum",
-            "explanation": "Historian Emanuel Ringelblum led a clandestine team documenting Jewish life and Nazi crimes inside Warsaw."
+            "explanation": "Historian Emanuel Ringelblum led a secret team documenting Jewish life and Nazi crimes inside Warsaw."
           },
           {
             "stage": 1,
@@ -5353,7 +5259,7 @@ export default {
         },
         {
           "term": "Einsatzgruppen",
-          "definition": "Four mobile paramilitary killing squads (A, B, C, D) organized by the SS and police to murder Jews, communists, and Roma in occupied Soviet territory.",
+          "definition": "Four mobile paramilitary killing squads (A, B, C, D) organised by the SS and police to murder Jews, communists, and Roma in occupied Soviet territory.",
           "syllables": "Ein-satz-grup-pen",
           "phonetic": "ˈaɪnzatsˌɡrʊpən",
           "tier": "3"
@@ -5384,7 +5290,7 @@ export default {
         {
           "act": 1,
           "title": "Operation Barbarossa: A War of Annihilation (June 1941)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> At dawn on 22 June 1941, Adolf Hitler launched Operation Barbarossa, invading the Soviet Union with over three million German and Axis troops. Unlike conventional military campaigns in Western Europe, Nazi leaders designed the invasion from the outset as a Vernichtungskrieg, an ideological and racial war of extermination.</p><p class=\"prose-p\">Conspiracy propaganda steeped soldiers in the antisemitic Judeo-Bolshevism myth, falsely claiming that Jewish people secretly controlled Soviet communism and casting every Soviet Jew as an enemy. Scrapping military law before the invasion, Wehrmacht commanders issued the Commissar Order, instructing troops to shoot captured Soviet political officers without trial.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> At dawn on 22 June 1941, Adolf Hitler launched Operation Barbarossa, sending over three million German and allied troops into the Soviet Union. Unlike earlier campaigns in the West, Hitler conceived it as a racial war of extermination, or <em>Vernichtungskrieg</em>. From the first day, German orders targeted Jews and Soviet political officers alike.</p><p class=\"prose-p\">Nazi propaganda soaked soldiers in the antisemitic Judeo-Bolshevism myth, a lie claiming Jewish people secretly ran Soviet communism. Before marching east, leaders of the <em>Wehrmacht</em>, Germany’s regular armed forces, issued the criminal Commissar Order. Troops were instructed to shoot captured Soviet political officers on the spot without trial.</p>",
           "source": {
             "letter": "A",
             "type": "visual",
@@ -5396,21 +5302,18 @@ export default {
             "question_badge": "Military Directives",
             "question": "What did the Commissar Order instruct German army commanders to do when invading the Soviet Union?",
             "model_answer": "It ordered soldiers to immediately execute all captured Communist officials on the spot, breaking the rules of war and preparing troops to carry out mass murder.",
-            "provenance_clues": [
-              "Author: High Command of the German Armed Forces (OKW).",
-              "Audience: German Army generals, field officers, and front-line soldiers.",
-              "Motive: To turn the invasion of the Soviet Union into a war of ideological and racial extermination."
-            ],
             "image": "/images/kommissarbefehl_order_1941.jpg",
             "src": "/images/kommissarbefehl_order_1941.jpg",
+            "source_context": "Signed on 6 June 1941 before the invasion of the Soviet Union, the Commissar Order explicitly instructed the German military to bypass the Geneva Conventions and murder captured political officers, fusing anti-communism with antisemitic extermination.",
+            "teacher_notes": {
+              "source_context": "Signed on 6 June 1941 before the invasion of the Soviet Union, the Commissar Order explicitly instructed the German military to bypass the Geneva Conventions and murder captured political officers, fusing anti-communism with antisemitic extermination. **Hinge Question:** How did the German High Command’s official orders prepare ordinary soldiers to accept and facilitate mass atrocities against civilian populations?",
+              "hinge_question": "How did the German High Command’s official orders prepare ordinary soldiers to accept and facilitate mass atrocities against civilian populations?"
+            },
             "studio_audio": "/audio/sources/the_shoah/lesson_4_sA.mp3",
             "studio_voice_label": "OKW Commissar Order (June 1941)",
-            "image_alt": "Typewritten top-secret High Command of the Wehrmacht (OKW) directive dated 6 June 1941 stamped Geheime Kommandosache transmitting the Guidelines for the Treatment of Political Commissars (Kommissarbefehl)",
-            "teacher_notes": {
-              "hinge_question": "How did the German High Command’s official orders prepare ordinary soldiers to accept and facilitate mass atrocities against civilian populations?"
-            }
+            "image_alt": "Typewritten top-secret High Command of the Wehrmacht (OKW) directive dated 6 June 1941 stamped Geheime Kommandosache transmitting the Guidelines for the Treatment of Political Commissars (Kommissarbefehl)"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> At dawn on 22 June 1941, Adolf Hitler launched Operation Barbarossa, invading the Soviet Union with over three million German and Axis troops. Unlike conventional military campaigns in Western Europe, Nazi leaders designed the invasion from the outset as a Vernichtungskrieg, an ideological and racial war of extermination.</p><p class=\"prose-p\">Conspiracy propaganda steeped soldiers in the antisemitic Judeo-Bolshevism myth, falsely claiming that Jewish people secretly controlled Soviet communism and casting every Soviet Jew as an enemy. Scrapping military law before the invasion, Wehrmacht commanders issued the Commissar Order, instructing troops to shoot captured Soviet political officers without trial.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> At dawn on 22 June 1941, Adolf Hitler launched Operation Barbarossa, sending over three million German and allied troops into the Soviet Union. Unlike earlier campaigns in the West, Hitler conceived it as a racial war of extermination, or <em>Vernichtungskrieg</em>. From the first day, German orders targeted Jews and Soviet political officers alike.</p><p class=\"prose-p\">Nazi propaganda soaked soldiers in the antisemitic Judeo-Bolshevism myth, a lie claiming Jewish people secretly ran Soviet communism. Before marching east, leaders of the <em>Wehrmacht</em>, Germany’s regular armed forces, issued the criminal Commissar Order. Troops were instructed to shoot captured Soviet political officers on the spot without trial.</p>",
           "image": "/images/the_shoah/maps/shoah_map_l4_ghettos_barbarossa_bullets_1939_42.svg",
           "image_alt": "KS3 Year 9 historical GIS atlas map of Eastern Central Europe (1939–1942) showing sealed ghettos in Occupied Poland (Warsaw, Łódź, Kraków, Lublin), the 22 June 1941 Operation Barbarossa start line, Einsatzgruppen A, B, C, and D advances into the Baltic States, Belarus, and Ukraine, mass-shooting sites at Kaunas, Ponary Forest (Vilna), and Babi Yar (Kyiv), and the first stationary gas-van camp at Chełmno (December 1941)",
           "caption": "Reference Map: Sealed ghettos in Occupied Poland (1939–40), the 22 June 1941 Operation Barbarossa launch line, Einsatzgruppen A–D “Holocaust by Bullets” mass-shooting sites (Ponary, Babi Yar), and Chełmno (December 1941).",
@@ -5568,7 +5471,7 @@ export default {
         {
           "act": 2,
           "title": "The Einsatzgruppen and Order Police Battalions (1941)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Following directly behind advancing Wehrmacht army lines in June 1941 were four mobile paramilitary death squads, the SS Einsatzgruppen A, B, C, and D. Reinforced by militarized Order Police battalions—including ordinary conscripts in units like Reserve Police Battalion 101—these squads cordoned off captured towns to hunt down Soviet Jews.</p><p class=\"prose-p\">In August 1941, Nazi orders escalated to murdering entire Jewish communities, shooting women, children, and elderly grandparents beside open ravines and anti-tank pits. Across occupied Soviet territories, these face-to-face mass shootings—known to historians as the \"Holocaust by Bullets\"—murdered over 1.5 million Jewish civilians.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Close behind the invading German army in June 1941 marched four mobile killing squads called the SS Einsatzgruppen. Numbering around 3,000 men in Groups A to D, they worked alongside militarised Order Police battalions such as Reserve Police Battalion 101. At first, squads hunted Soviet Jews, shooting mainly adult men.</p><p class=\"prose-p\">In August 1941, however, Nazi orders widened to murder entire Jewish communities, including women and small children. Families were marched to anti-tank ditches and forest ravines and shot at close range. Across Eastern Europe, this \"Holocaust by Bullets\" murdered over 1.5 million Jewish civilians.</p>",
           "source": {
             "letter": "B",
             "type": "visual",
@@ -5582,25 +5485,22 @@ export default {
             "question_badge": "Perpetrator Documentation",
             "question": "Why is this top-secret map conclusive proof that Einsatzgruppen mass shootings were planned by the Nazi state?",
             "model_answer": "The map uses coffin symbols to proudly report the exact numbers of tens of thousands of Jewish men, women, and children shot by SS death squads across the Baltic states.",
-            "provenance_clues": [
-              "Author: SS-Brigadeführer Franz Walter Stahlecker, Commander of Einsatzgruppe A.",
-              "Audience: SS chief Heinrich Himmler and Adolf Hitler in Berlin.",
-              "Motive: To report the total number of Jewish civilians murdered during the initial months of Operation Barbarossa."
-            ],
-            "image_alt": "Top-secret January 1942 map titled Von der Einsatzgruppe A durchgeführte Judenexekutionen stamped Geheime Reichssache showing coffin symbols and exact murder tallies across Estonia (963, Judenfrei), Latvia (35,238), Lithuania (136,421), and Belarus (41,828)",
+            "source_context": "Following the German invasion of the Soviet Union in June 1941 (Operation Barbarossa), four SS paramilitary formations (Einsatzgruppen A, B, C, D) followed the Wehrmacht forward lines to execute systematic mass shootings. Stahlecker’s map served as chilling bureaucratic proof of the murder of over 218,000 human beings in five months.",
             "teacher_notes": {
+              "source_context": "Following the German invasion of the Soviet Union in June 1941 (Operation Barbarossa), four SS paramilitary formations (Einsatzgruppen A, B, C, D) followed the Wehrmacht forward lines to execute systematic mass shootings. Stahlecker’s map served as chilling bureaucratic proof of the murder of over 218,000 human beings in five months. **Hinge Question:** How does this top-secret Nazi map provide irrefutable primary evidence that the mass murder of European Jews was an orchestrated state policy rather than sporadic military violence?",
               "hinge_question": "How does this top-secret Nazi map provide irrefutable primary evidence that the mass murder of European Jews was an orchestrated state policy rather than sporadic military violence?"
-            }
+            },
+            "image_alt": "Top-secret January 1942 map titled Von der Einsatzgruppe A durchgeführte Judenexekutionen stamped Geheime Reichssache showing coffin symbols and exact murder tallies across Estonia (963, Judenfrei), Latvia (35,238), Lithuania (136,421), and Belarus (41,828)"
           },
           "image": "/images/einsatzgruppen_ivangorod_1942.jpg",
           "image_alt": "SS Einsatzgruppen executioner aiming rifle at civilians during mass shooting operations in Ivanhorod, Ukraine, 1942",
           "caption": "German mobile killing squad (Einsatzgruppe) member aiming at a woman shielding a child during mass shooting operations in Ivanhorod, Ukraine (1942), illustrating the \"Holocaust by Bullets\".",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Following directly behind advancing Wehrmacht army lines in June 1941 were four mobile paramilitary death squads, the SS Einsatzgruppen A, B, C, and D. Reinforced by militarized Order Police battalions—including ordinary conscripts in units like Reserve Police Battalion 101—these squads cordoned off captured towns to hunt down Soviet Jews.</p><p class=\"prose-p\">In August 1941, Nazi orders escalated to murdering entire Jewish communities, shooting women, children, and elderly grandparents beside open ravines and anti-tank pits. Across occupied Soviet territories, these face-to-face mass shootings—known to historians as the \"Holocaust by Bullets\"—murdered over 1.5 million Jewish civilians.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Close behind the invading German army in June 1941 marched four mobile killing squads called the SS Einsatzgruppen. Numbering around 3,000 men in Groups A to D, they worked alongside militarised Order Police battalions such as Reserve Police Battalion 101. At first, squads hunted Soviet Jews, shooting mainly adult men.</p><p class=\"prose-p\">In August 1941, however, Nazi orders widened to murder entire Jewish communities, including women and small children. Families were marched to anti-tank ditches and forest ravines and shot at close range. Across Eastern Europe, this \"Holocaust by Bullets\" murdered over 1.5 million Jewish civilians.</p>"
         },
         {
           "act": 3,
           "title": "The Massacre at Babyn Yar Outside Kyiv (September 1941)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Outside the Ukrainian capital of Kyiv on 29 September 1941, deceptive wall posters ordered the city’s Jewish residents to assemble near the rail yards with warm clothing. Sonderkommando 4a and Order Police battalions marched tens of thousands to the wooded Babyn Yar gorge, also spelled Babi Yar, forcing victims to surrender valuables and undress.</p><p class=\"prose-p\">Driven down into the ravine in layers, 33,771 Jewish men, women, and children were murdered by machine-gun fire within 36 hours of continuous slaughter. Immediately afterwards, SS commanders tallied every murder in exact numerical reports to Berlin, proving that the massacre was systematic state-directed genocide.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> On 29 September 1941, posters across Ukraine’s capital, Kyiv, ordered Jewish residents to gather near the rail yards with warm clothes. Families were led to believe they were being resettled. Instead, SS unit Sonderkommando 4a and German Order Police battalions marched crowds to the wooded Babyn Yar ravine, also spelled Babi Yar.</p><p class=\"prose-p\">Guards forced families to hand over their belongings, undress, and walk down into the steep gorge. Within 36 hours of non-stop shooting, German forces murdered 33,771 Jewish men, women, and children. Days later, SS clerks typed that exact death toll into routine operational reports sent back to Berlin.</p>",
           "source": {
             "letter": "C",
             "type": "visual",
@@ -5612,21 +5512,18 @@ export default {
             "question_badge": "Administrative Reporting",
             "question": "What does the business-like language in this report reveal about how SS squads viewed mass murder?",
             "model_answer": "It reveals they treated slaughter as a routine daily administrative job, listing thousands of executions as mere 'actions' to hide the horror of their crimes.",
-            "provenance_clues": [
-              "Author: Gestapo and Einsatzgruppen reporting officers in Berlin.",
-              "Audience: Nazi Party leaders, SS commanders, and military headquarters.",
-              "Motive: To summarize daily arrest figures and murder tallies from the Eastern Front."
-            ],
             "image": "/images/babi_yar_massacre_1941.jpg",
             "src": "/images/babi_yar_massacre_1941.jpg",
+            "source_context": "At Babi Yar, a ravine northwest of Kyiv, nearly 34,000 Jewish men, women, and children were forced to strip, march into the ravine, and lie down atop corpses before being shot in layers by SS and police units over two days.",
+            "teacher_notes": {
+              "source_context": "At Babi Yar, a ravine northwest of Kyiv, nearly 34,000 Jewish men, women, and children were forced to strip, march into the ravine, and lie down atop corpses before being shot in layers by SS and police units over two days. **Hinge Question:** What does the calm, administrative vocabulary of this official report reveal about how perpetrators normalised industrial slaughter?",
+              "hinge_question": "What does the calm, administrative vocabulary of this official report reveal about how perpetrators normalised industrial slaughter?"
+            },
             "studio_audio": "/audio/sources/the_shoah/lesson_4_sC.mp3",
             "studio_voice_label": "Einsatzgruppe Operational Report",
-            "image_alt": "October 1941 colour photograph showing a uniformed German guard standing on the sandy rim of the vast Babi Yar ravine outside Kyiv while Soviet prisoners of war with shovels level the floor below",
-            "teacher_notes": {
-              "hinge_question": "What does the calm, administrative vocabulary of this official report reveal about how perpetrators normalized industrial slaughter?"
-            }
+            "image_alt": "October 1941 colour photograph showing a uniformed German guard standing on the sandy rim of the vast Babi Yar ravine outside Kyiv while Soviet prisoners of war with shovels level the floor below"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Outside the Ukrainian capital of Kyiv on 29 September 1941, deceptive wall posters ordered the city’s Jewish residents to assemble near the rail yards with warm clothing. Sonderkommando 4a and Order Police battalions marched tens of thousands to the wooded Babyn Yar gorge, also spelled Babi Yar, forcing victims to surrender valuables and undress.</p><p class=\"prose-p\">Driven down into the ravine in layers, 33,771 Jewish men, women, and children were murdered by machine-gun fire within 36 hours of continuous slaughter. Immediately afterwards, SS commanders tallied every murder in exact numerical reports to Berlin, proving that the massacre was systematic state-directed genocide.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> On 29 September 1941, posters across Ukraine’s capital, Kyiv, ordered Jewish residents to gather near the rail yards with warm clothes. Families were led to believe they were being resettled. Instead, SS unit Sonderkommando 4a and German Order Police battalions marched crowds to the wooded Babyn Yar ravine, also spelled Babi Yar.</p><p class=\"prose-p\">Guards forced families to hand over their belongings, undress, and walk down into the steep gorge. Within 36 hours of non-stop shooting, German forces murdered 33,771 Jewish men, women, and children. Days later, SS clerks typed that exact death toll into routine operational reports sent back to Berlin.</p>",
           "image": "/images/the_shoah/shoah_l4_b2_babi_yar_clothes_haehle_1941.jpg",
           "image_alt": "Original October 1941 Agfacolor slide photographed by Wehrmacht propaganda photographer Johannes Hähle showing a woman’s white shoe, black leather handbag, patterned shawls, and lace headscarf left on the ground beside the Babi Yar ravine outside Kyiv",
           "caption": "The aftermath of the Babyn Yar (Babi Yar) ravine massacre outside Kyiv (photographed on Agfacolor film by Johannes Hähle, early October 1941): Personal shoes, shawls, and a handbag stripped from victims before Sonderkommando 4a and police battalions shot 33,771 Jews in 36 hours."
@@ -5634,7 +5531,7 @@ export default {
         {
           "act": 4,
           "title": "Ponary Forest and Collaboration Across the Baltics",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Mass shootings swept across Lithuania, Latvia, Belarus, and Ukraine with devastating speed. Operating across the Baltic states, Einsatzgruppe A murdered nearly 250,000 Jewish victims within six months, while in the wooded pits of Ponary Forest outside historic Vilnius, killers systematically executed over 70,000 Jewish victims.</p><p class=\"prose-p\">Because the four SS Einsatzgruppen numbered roughly three thousand men, German commanders relied heavily on local collaboration to multiply their manpower. Volunteer auxiliary police battalions from Lithuania and Latvia stepped forward alongside German squads to identify, round up, guard, and shoot their own Jewish neighbours.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Mass shootings tore through Lithuania, Latvia, Belarus, and Ukraine within months of the German invasion. Operating across the Baltic states, Einsatzgruppe A murdered nearly 250,000 Jewish victims in half a year. Outside Vilnius (Vilna), killers executed over 70,000 Jewish victims inside the wooded pits of Ponary Forest.</p><p class=\"prose-p\">Because the four SS Einsatzgruppen numbered only around three thousand men, German officers relied heavily on local helpers. Volunteer auxiliary police battalions in Lithuania and Latvia joined German squads to identify, guard, and shoot their own Jewish neighbours. Within months, centuries-old Baltic communities were almost completely wiped out.</p>",
           "source": {
             "letter": "D",
             "type": "visual",
@@ -5646,21 +5543,18 @@ export default {
             "question_badge": "Eyewitness Testimony",
             "question": "What does Polish journalist Kazimierz Sakowicz tell us about how mass shootings were carried out in the Ponary forest?",
             "model_answer": "Writing from his nearby cottage, Sakowicz secretly recorded truckloads of Jewish families being brought daily to deep forest pits where Lithuanian collaborators shot them.",
-            "provenance_clues": [
-              "Author: Kazimierz Sakowicz, a Polish journalist living near the Ponary forest in Lithuania.",
-              "Audience: Hidden in glass bottles for the world to uncover after the war.",
-              "Motive: To keep an accurate, day-by-day eyewitness record of the 70,000 murders at Ponary."
-            ],
             "image": "/images/ponary_forest_execution_pits_1941.png",
             "src": "/images/ponary_forest_execution_pits_1941.png",
+            "source_context": "In Lithuania, Latvia, and parts of Ukraine, local auxiliary police and nationalist militias eagerly collaborated with German death squads, often initiating pogroms and conducting the direct shooting of their Jewish neighbours.",
+            "teacher_notes": {
+              "source_context": "In Lithuania, Latvia, and parts of Ukraine, local auxiliary police and nationalist militias eagerly collaborated with German death squads, often initiating pogroms and conducting the direct shooting of their Jewish neighbours. **Hinge Question:** Why is examining local collaboration across Eastern Europe essential for understanding the catastrophic speed of the \"Holocaust by Bullets\"?",
+              "hinge_question": "Why is examining local collaboration across Eastern Europe essential for understanding the catastrophic speed of the \"Holocaust by Bullets\"?"
+            },
             "studio_audio": "/audio/sources/the_shoah/lesson_4_sD.mp3",
             "studio_voice_label": "Ponary Forest Witness Record",
-            "image_alt": "Wartime photograph looking down into a snow-lined circular excavation pit with wooden trench walkways in Ponary (Paneriai) Forest outside Vilna under armed guard",
-            "teacher_notes": {
-              "hinge_question": "Why is examining local collaboration across Eastern Europe essential for understanding the catastrophic speed of the \"Holocaust by Bullets\"?"
-            }
+            "image_alt": "Wartime photograph looking down into a snow-lined circular excavation pit with wooden trench walkways in Ponary (Paneriai) Forest outside Vilna under armed guard"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Mass shootings swept across Lithuania, Latvia, Belarus, and Ukraine with devastating speed. Operating across the Baltic states, Einsatzgruppe A murdered nearly 250,000 Jewish victims within six months, while in the wooded pits of Ponary Forest outside historic Vilnius, killers systematically executed over 70,000 Jewish victims.</p><p class=\"prose-p\">Because the four SS Einsatzgruppen numbered roughly three thousand men, German commanders relied heavily on local collaboration to multiply their manpower. Volunteer auxiliary police battalions from Lithuania and Latvia stepped forward alongside German squads to identify, round up, guard, and shoot their own Jewish neighbours.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Mass shootings tore through Lithuania, Latvia, Belarus, and Ukraine within months of the German invasion. Operating across the Baltic states, Einsatzgruppe A murdered nearly 250,000 Jewish victims in half a year. Outside Vilnius (Vilna), killers executed over 70,000 Jewish victims inside the wooded pits of Ponary Forest.</p><p class=\"prose-p\">Because the four SS Einsatzgruppen numbered only around three thousand men, German officers relied heavily on local helpers. Volunteer auxiliary police battalions in Lithuania and Latvia joined German squads to identify, guard, and shoot their own Jewish neighbours. Within months, centuries-old Baltic communities were almost completely wiped out.</p>",
           "image": "/images/the_shoah/shoah_l4_b3_heydrich_stahlecker_1941.jpg",
           "image_alt": "RSHA chief Reinhard Heydrich (left) conferring beside a staff car with bespectacled SS-Brigadeführer Franz Walter Stahlecker (right), commander of Einsatzgruppe A in the Baltic states",
           "caption": "The commanders behind the Baltic massacres: RSHA chief Reinhard Heydrich (left) confers with SS-Brigadeführer Franz Walter Stahlecker (right), whose Einsatzgruppe A killing squads and local Baltic auxiliaries murdered nearly 250,000 Jews across Lithuania, Latvia, and Estonia within six months."
@@ -5669,10 +5563,10 @@ export default {
           "act": 5,
           "title": "Minsk, Perpetrator Strain, and Chełmno Gas Vans (Late 1941)",
           "image": "/images/goering_heydrich_directive_july1941.jpg",
-          "image_alt": "Original 31 July 1941 directive signed by Reichsmarschall Hermann Göring authorizing Reinhard Heydrich to prepare the Final Solution",
-          "caption": "Göring’s Endlösung Authorization (31 July 1941, Nuremberg Document PS-710): Signed letter from Reichsmarschall Hermann Göring charging RSHA chief Reinhard Heydrich to prepare an overall organizational and material plan for the \"Final Solution of the Jewish question.\"",
+          "image_alt": "Original 31 July 1941 directive signed by Reichsmarschall Hermann Göring authorising Reinhard Heydrich to prepare the Final Solution",
+          "caption": "Göring’s Endlösung Authorisation (31 July 1941, Nuremberg Document PS-710): Signed letter from Reichsmarschall Hermann Göring charging RSHA chief Reinhard Heydrich to prepare an overall organizational and material plan for the \"Final Solution of the Jewish question.\"",
           "isReversed": true,
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> By the winter of 1941, the Einsatzgruppen and police battalions had shot over 500,000 people, yet SS leaders worried about open-air executions damaging perpetrator morale. After Heinrich Himmler grew physically sick watching an August 1941 mass shooting in Minsk, commanders reported shooter nervous breakdowns and heavy drinking among execution squads.</p><p class=\"prose-p\">Seeking killing methods easier on the executioners rather than showing any mercy toward victims, Himmler ordered technicians to distance killers from their targets. In December 1941 at Chełmno in occupied Poland, SS units asphyxiated deportees inside sealed exhaust vans pumping carbon monoxide exhaust, bridging shootings and stationary death camps.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> By late 1941, German squads had shot over 500,000 people across the east. In August 1941, SS chief Heinrich Himmler grew physically sick while watching a mass shooting near Minsk. Soon officers reported shooter nervous breakdowns and heavy drinking among execution squads.</p><p class=\"prose-p\">Concerned only for his killers, Himmler ordered technicians to distance men from the act of murder. In December 1941 at Chełmno in Poland, SS guards suffocated victims inside sealed vans using engine exhaust. Those mobile gas vans marked the chilling step from open-air pits to stationary death camps.</p>",
           "source": {
             "letter": "E",
             "type": "visual",
@@ -5680,25 +5574,22 @@ export default {
             "text": "SS-Obersturmbannführer Willy Just to Reich Criminal Police Office, Berlin: Subject: Technical modifications to special vehicles (Saurer gas vans). Since December 1941, ninety-seven thousand have been processed through three vehicles in service, without defect. The application of carbon monoxide exhaust gas must be made more uniform... The connecting hose from the exhaust to the van interior often tears. Furthermore, shortening the freight cargo bed by one metre prevents the shifting of the load towards the rear door, which otherwise creates extreme difficulty for the unloading commandos.",
             "caption": "Forensic investigators examining a Magirus-Deutz gas van at Koło near Chełmno (Kulmhof) in 1945, showing the sealed rear compartment used by the SS to pump lethal carbon monoxide exhaust into victims.",
             "citation": "Nuremberg Trial Documents (Document PS-501) / German Federal Archives.",
-            "context": "Face-to-face shooting created severe psychological stress and drunkenness among German firing squads. To ease the burden on perpetrators and maximize slaughter, the Nazi leadership developed sealed gas vans at Chełmno (operational December 1941), initiating the transition to industrial gas chambers.",
+            "context": "Face-to-face shooting created severe psychological stress and drunkenness among German firing squads. To ease the burden on perpetrators and maximise slaughter, the Nazi leadership developed sealed gas vans at Chełmno (operational December 1941), initiating the transition to industrial gas chambers.",
             "question_badge": "Dehumanising Language",
             "question": "How does Willy Just’s memorandum use engineering terms to disguise the murder of human beings?",
             "model_answer": "He describes human victims as 'pieces' and 'cargo', focusing only on van exhaust pipes and weight balance to mask the cruelty of poison gas murder.",
-            "provenance_clues": [
-              "Author: Willy Just, an SS technical officer and automotive engineer.",
-              "Audience: SS-Obersturmbannführer Walter Rauff, director of mobile gas van operations.",
-              "Motive: To recommend mechanical improvements to make gas vans kill more efficiently."
-            ],
             "image": "/images/chelmno_gas_van_site_1942.jpg",
             "src": "/images/chelmno_gas_van_site_1942.jpg",
+            "source_context": "Face-to-face shooting created severe psychological stress and drunkenness among German firing squads. To ease the burden on perpetrators and maximise slaughter, the Nazi leadership developed sealed gas vans at Chełmno (operational December 1941), initiating the transition to industrial gas chambers.",
+            "teacher_notes": {
+              "source_context": "Face-to-face shooting created severe psychological stress and drunkenness among German firing squads. To ease the burden on perpetrators and maximise slaughter, the Nazi leadership developed sealed gas vans at Chełmno (operational December 1941), initiating the transition to industrial gas chambers. **Hinge Question:** How does the technical language of this engineering report demonstrate the dehumanisation of both victims and perpetrators?",
+              "hinge_question": "How does the technical language of this engineering report demonstrate the dehumanisation of both victims and perpetrators?"
+            },
             "studio_audio": "/audio/sources/the_shoah/lesson_4_sE.mp3",
             "studio_voice_label": "Forensic Evidence · 1942 Memo",
-            "image_alt": "Postwar forensic investigators in coats inspecting a captured Magirus-Deutz box van used at Chełmno extermination camp to asphyxiate victims with carbon monoxide exhaust",
-            "teacher_notes": {
-              "hinge_question": "How does the technical language of this engineering report demonstrate the dehumanization of both victims and perpetrators?"
-            }
+            "image_alt": "Postwar forensic investigators in coats inspecting a captured Magirus-Deutz box van used at Chełmno extermination camp to asphyxiate victims with carbon monoxide exhaust"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> By the winter of 1941, the Einsatzgruppen and police battalions had shot over 500,000 people, yet SS leaders worried about open-air executions damaging perpetrator morale. After Heinrich Himmler grew physically sick watching an August 1941 mass shooting in Minsk, commanders reported shooter nervous breakdowns and heavy drinking among execution squads.</p><p class=\"prose-p\">Seeking killing methods easier on the executioners rather than showing any mercy toward victims, Himmler ordered technicians to distance killers from their targets. In December 1941 at Chełmno in occupied Poland, SS units asphyxiated deportees inside sealed exhaust vans pumping carbon monoxide exhaust, bridging shootings and stationary death camps.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> By late 1941, German squads had shot over 500,000 people across the east. In August 1941, SS chief Heinrich Himmler grew physically sick while watching a mass shooting near Minsk. Soon officers reported shooter nervous breakdowns and heavy drinking among execution squads.</p><p class=\"prose-p\">Concerned only for his killers, Himmler ordered technicians to distance men from the act of murder. In December 1941 at Chełmno in Poland, SS guards suffocated victims inside sealed vans using engine exhaust. Those mobile gas vans marked the chilling step from open-air pits to stationary death camps.</p>"
         }
       ],
       "pair_share": {
@@ -5720,7 +5611,7 @@ export default {
           "explanation": "Hitler defined Operation Barbarossa as a racial and ideological war of total destruction against Judeo-Bolshevism."
         },
         {
-          "question": "What were the four motorized SS paramilitary killing squads deployed in 1941 called?",
+          "question": "What were the four motorised SS paramilitary killing squads deployed in 1941 called?",
           "options": [
             "The Gestapo",
             "The Einsatzgruppen (A, B, C, D)",
@@ -5776,11 +5667,6 @@ export default {
           "question_badge": "Military Directives",
           "question": "What did the Commissar Order instruct German army commanders to do when invading the Soviet Union?",
           "model_answer": "It ordered soldiers to immediately execute all captured Communist officials on the spot, breaking the rules of war and preparing troops to carry out mass murder.",
-          "provenance_clues": [
-            "Author: High Command of the German Armed Forces (OKW).",
-            "Audience: German Army generals, field officers, and front-line soldiers.",
-            "Motive: To turn the invasion of the Soviet Union into a war of ideological and racial extermination."
-          ],
           "image": "/images/kommissarbefehl_order_1941.jpg",
           "src": "/images/kommissarbefehl_order_1941.jpg",
           "source_context": "Signed on 6 June 1941 before the invasion of the Soviet Union, the Commissar Order explicitly instructed the German military to bypass the Geneva Conventions and murder captured political officers, fusing anti-communism with antisemitic extermination.",
@@ -5805,11 +5691,6 @@ export default {
           "question_badge": "Perpetrator Documentation",
           "question": "Why is this top-secret map conclusive proof that Einsatzgruppen mass shootings were planned by the Nazi state?",
           "model_answer": "The map uses coffin symbols to proudly report the exact numbers of tens of thousands of Jewish men, women, and children shot by SS death squads across the Baltic states.",
-          "provenance_clues": [
-            "Author: SS-Brigadeführer Franz Walter Stahlecker, Commander of Einsatzgruppe A.",
-            "Audience: SS chief Heinrich Himmler and Adolf Hitler in Berlin.",
-            "Motive: To report the total number of Jewish civilians murdered during the initial months of Operation Barbarossa."
-          ],
           "source_context": "Following the German invasion of the Soviet Union in June 1941 (Operation Barbarossa), four SS paramilitary formations (Einsatzgruppen A, B, C, D) followed the Wehrmacht forward lines to execute systematic mass shootings. Stahlecker’s map served as chilling bureaucratic proof of the murder of over 218,000 human beings in five months.",
           "teacher_notes": {
             "source_context": "Following the German invasion of the Soviet Union in June 1941 (Operation Barbarossa), four SS paramilitary formations (Einsatzgruppen A, B, C, D) followed the Wehrmacht forward lines to execute systematic mass shootings. Stahlecker’s map served as chilling bureaucratic proof of the murder of over 218,000 human beings in five months. **Hinge Question:** How does this top-secret Nazi map provide irrefutable primary evidence that the mass murder of European Jews was an orchestrated state policy rather than sporadic military violence?",
@@ -5828,17 +5709,12 @@ export default {
           "question_badge": "Administrative Reporting",
           "question": "What does the business-like language in this report reveal about how SS squads viewed mass murder?",
           "model_answer": "It reveals they treated slaughter as a routine daily administrative job, listing thousands of executions as mere 'actions' to hide the horror of their crimes.",
-          "provenance_clues": [
-            "Author: Gestapo and Einsatzgruppen reporting officers in Berlin.",
-            "Audience: Nazi Party leaders, SS commanders, and military headquarters.",
-            "Motive: To summarize daily arrest figures and murder tallies from the Eastern Front."
-          ],
           "image": "/images/babi_yar_massacre_1941.jpg",
           "src": "/images/babi_yar_massacre_1941.jpg",
           "source_context": "At Babi Yar, a ravine northwest of Kyiv, nearly 34,000 Jewish men, women, and children were forced to strip, march into the ravine, and lie down atop corpses before being shot in layers by SS and police units over two days.",
           "teacher_notes": {
-            "source_context": "At Babi Yar, a ravine northwest of Kyiv, nearly 34,000 Jewish men, women, and children were forced to strip, march into the ravine, and lie down atop corpses before being shot in layers by SS and police units over two days. **Hinge Question:** What does the calm, administrative vocabulary of this official report reveal about how perpetrators normalized industrial slaughter?",
-            "hinge_question": "What does the calm, administrative vocabulary of this official report reveal about how perpetrators normalized industrial slaughter?"
+            "source_context": "At Babi Yar, a ravine northwest of Kyiv, nearly 34,000 Jewish men, women, and children were forced to strip, march into the ravine, and lie down atop corpses before being shot in layers by SS and police units over two days. **Hinge Question:** What does the calm, administrative vocabulary of this official report reveal about how perpetrators normalised industrial slaughter?",
+            "hinge_question": "What does the calm, administrative vocabulary of this official report reveal about how perpetrators normalised industrial slaughter?"
           },
           "studio_audio": "/audio/sources/the_shoah/lesson_4_sC.mp3",
           "studio_voice_label": "Einsatzgruppe Operational Report",
@@ -5855,11 +5731,6 @@ export default {
           "question_badge": "Eyewitness Testimony",
           "question": "What does Polish journalist Kazimierz Sakowicz tell us about how mass shootings were carried out in the Ponary forest?",
           "model_answer": "Writing from his nearby cottage, Sakowicz secretly recorded truckloads of Jewish families being brought daily to deep forest pits where Lithuanian collaborators shot them.",
-          "provenance_clues": [
-            "Author: Kazimierz Sakowicz, a Polish journalist living near the Ponary forest in Lithuania.",
-            "Audience: Hidden in glass bottles for the world to uncover after the war.",
-            "Motive: To keep an accurate, day-by-day eyewitness record of the 70,000 murders at Ponary."
-          ],
           "image": "/images/ponary_forest_execution_pits_1941.png",
           "src": "/images/ponary_forest_execution_pits_1941.png",
           "source_context": "In Lithuania, Latvia, and parts of Ukraine, local auxiliary police and nationalist militias eagerly collaborated with German death squads, often initiating pogroms and conducting the direct shooting of their Jewish neighbours.",
@@ -5878,21 +5749,16 @@ export default {
           "text": "SS-Obersturmbannführer Willy Just to Reich Criminal Police Office, Berlin: Subject: Technical modifications to special vehicles (Saurer gas vans). Since December 1941, ninety-seven thousand have been processed through three vehicles in service, without defect. The application of carbon monoxide exhaust gas must be made more uniform... The connecting hose from the exhaust to the van interior often tears. Furthermore, shortening the freight cargo bed by one metre prevents the shifting of the load towards the rear door, which otherwise creates extreme difficulty for the unloading commandos.",
           "caption": "Forensic investigators examining a Magirus-Deutz gas van at Koło near Chełmno (Kulmhof) in 1945, showing the sealed rear compartment used by the SS to pump lethal carbon monoxide exhaust into victims.",
           "citation": "Nuremberg Trial Documents (Document PS-501) / German Federal Archives.",
-          "context": "Face-to-face shooting created severe psychological stress and drunkenness among German firing squads. To ease the burden on perpetrators and maximize slaughter, the Nazi leadership developed sealed gas vans at Chełmno (operational December 1941), initiating the transition to industrial gas chambers.",
+          "context": "Face-to-face shooting created severe psychological stress and drunkenness among German firing squads. To ease the burden on perpetrators and maximise slaughter, the Nazi leadership developed sealed gas vans at Chełmno (operational December 1941), initiating the transition to industrial gas chambers.",
           "question_badge": "Dehumanising Language",
           "question": "How does Willy Just’s memorandum use engineering terms to disguise the murder of human beings?",
           "model_answer": "He describes human victims as 'pieces' and 'cargo', focusing only on van exhaust pipes and weight balance to mask the cruelty of poison gas murder.",
-          "provenance_clues": [
-            "Author: Willy Just, an SS technical officer and automotive engineer.",
-            "Audience: SS-Obersturmbannführer Walter Rauff, director of mobile gas van operations.",
-            "Motive: To recommend mechanical improvements to make gas vans kill more efficiently."
-          ],
           "image": "/images/chelmno_gas_van_site_1942.jpg",
           "src": "/images/chelmno_gas_van_site_1942.jpg",
-          "source_context": "Face-to-face shooting created severe psychological stress and drunkenness among German firing squads. To ease the burden on perpetrators and maximize slaughter, the Nazi leadership developed sealed gas vans at Chełmno (operational December 1941), initiating the transition to industrial gas chambers.",
+          "source_context": "Face-to-face shooting created severe psychological stress and drunkenness among German firing squads. To ease the burden on perpetrators and maximise slaughter, the Nazi leadership developed sealed gas vans at Chełmno (operational December 1941), initiating the transition to industrial gas chambers.",
           "teacher_notes": {
-            "source_context": "Face-to-face shooting created severe psychological stress and drunkenness among German firing squads. To ease the burden on perpetrators and maximize slaughter, the Nazi leadership developed sealed gas vans at Chełmno (operational December 1941), initiating the transition to industrial gas chambers. **Hinge Question:** How does the technical language of this engineering report demonstrate the dehumanization of both victims and perpetrators?",
-            "hinge_question": "How does the technical language of this engineering report demonstrate the dehumanization of both victims and perpetrators?"
+            "source_context": "Face-to-face shooting created severe psychological stress and drunkenness among German firing squads. To ease the burden on perpetrators and maximise slaughter, the Nazi leadership developed sealed gas vans at Chełmno (operational December 1941), initiating the transition to industrial gas chambers. **Hinge Question:** How does the technical language of this engineering report demonstrate the dehumanisation of both victims and perpetrators?",
+            "hinge_question": "How does the technical language of this engineering report demonstrate the dehumanisation of both victims and perpetrators?"
           },
           "studio_audio": "/audio/sources/the_shoah/lesson_4_sE.mp3",
           "studio_voice_label": "Forensic Evidence · 1942 Memo",
@@ -5905,23 +5771,23 @@ export default {
           "type": "extended_writing",
           "tariff": "Comparing Historical Interpretations • Contrasting Views (2 Paragraphs • 12 mins)",
           "title": "Comparing Historical Interpretations • Contrasting Views (2 Paragraphs • 12 mins)",
-          "badge": "HISTORIOGRAPHICAL DEBATE",
+          "badge": "HISTORIANS' DEBATE",
           "question": "Study Interpretations 1 and 2 on the digital portal. How do Interpretations 1 and 2 differ about why ordinary German policemen participated in mass shootings during the Holocaust? Explain your answer using both interpretations and your own knowledge.",
           "hints": [
-            "Interpretation 1 (Browning): Focus on situational peer pressure, group conformity, fear of isolation, and Commander Trapp allowing men to step out [4.2].",
-            "Interpretation 2 (Goldhagen): Focus on deeply ingrained cultural antisemitism, ideological conviction, and willing executioners [4.2].",
+            "Interpretation 1 (Browning): Focus on situational peer pressure, group conformity, fear of isolation, and Commander Trapp allowing men to step out.",
+            "Interpretation 2 (Goldhagen): Focus on deeply ingrained cultural antisemitism, ideological conviction, and willing executioners.",
             "Synthesis: Explain that while Browning views killers as ordinary men corrupted by obedience, Goldhagen views them as ideologically committed antisemitic believers."
           ],
           "scaffolding": {
             "structure_strip": [
-              "Interpretation 1 Argument: Explain Browning's view that conformity, peer pressure, and fear of seeming cowardly drove ordinary reservists to shoot [4.2].",
-              "Interpretation 2 Argument: Contrast with Goldhagen's view that deeply rooted eliminationist antisemitism caused them to kill willingly [4.2].",
-              "Historiographical Comparison: Synthesize how the two historians disagree on whether perpetrators were ordinary men in extraordinary circumstances or willing ideologues."
+              "Interpretation 1 Argument: Explain Browning's view that conformity, peer pressure, and fear of seeming cowardly drove ordinary reservists to shoot.",
+              "Interpretation 2 Argument: Contrast with Goldhagen's view that deeply rooted eliminationist antisemitism caused them to kill willingly.",
+              "Comparing Historians: Synthesise how the two historians disagree on whether perpetrators were ordinary men in extraordinary circumstances or willing ideologues."
             ],
             "sentence_starters": [
               "Interpretations 1 and 2 offer contrasting explanations for why ordinary German policemen took part in...",
               "Interpretation 1, written by historian Christopher Browning, argues that the primary motivation was...",
-              "Browning emphasizes that Commander Trapp gave the men an explicit choice to step out, yet...",
+              "Browning emphasises that Commander Trapp gave the men an explicit choice to step out, yet...",
               "In sharp contrast, Interpretation 2 by Daniel Goldhagen argues that the killers were driven by...",
               "Goldhagen rejects the idea of peer pressure, asserting instead that deeply ingrained...",
               "In conclusion, the fundamental difference between the two interpretations is that Browning sees..."
@@ -5932,7 +5798,7 @@ export default {
               "For example, Browning points out that...",
               "In direct contrast, Interpretation 2 contends that...",
               "Goldhagen argues that perpetrators killed because...",
-              "Consequently, while Interpretation 1 focuses on situational psychology, Interpretation 2 emphasizes..."
+              "Consequently, while Interpretation 1 focuses on situational psychology, Interpretation 2 emphasises..."
             ],
             "word_bank": [
               "Reserve Police Battalion 101",
@@ -6024,8 +5890,8 @@ export default {
         },
         {
           "stage": 2,
-          "question": "Which militarized German police units reinforced the SS Einsatzgruppen in carrying out mass shootings?",
-          "q": "Which militarized German police units reinforced the SS Einsatzgruppen in carrying out mass shootings?",
+          "question": "Which militarised German police units reinforced the SS Einsatzgruppen in carrying out mass shootings?",
+          "q": "Which militarised German police units reinforced the SS Einsatzgruppen in carrying out mass shootings?",
           "options": [
             "Reichsbahn ticket clerks",
             "Order Police battalions",
@@ -6034,7 +5900,7 @@ export default {
           ],
           "answer": "Order Police battalions",
           "a": "Order Police battalions",
-          "explanation": "Militarized German Order Police battalions worked alongside the SS Einsatzgruppen in mass executions."
+          "explanation": "Militarised German Order Police battalions worked alongside the SS Einsatzgruppen in mass executions."
         },
         {
           "stage": 2,
@@ -6278,13 +6144,13 @@ export default {
           "q": "What ideological term did Adolf Hitler use to link Soviet communism with European Jewish people?",
           "options": [
             "\"Judeo-Bolshevism\"",
-            "\"Slavic Hegemony\"",
+            "\"Slavic Dominance\"",
             "\"Cosmopolitan Marxists\"",
             "\"Socialist Plutocracy\""
           ],
           "answer": "\"Judeo-Bolshevism\"",
           "a": "\"Judeo-Bolshevism\"",
-          "explanation": "Hitler fused communism and Judaism into a single ideological enemy he labeled 'Judeo-Bolshevism'."
+          "explanation": "Hitler fused communism and Judaism into a single ideological enemy he labelled 'Judeo-Bolshevism'."
         },
         {
           "question": "What was the Nazi geopolitical goal of securing 'living space' in the East for German settlers called?",
@@ -6293,15 +6159,15 @@ export default {
             "Lebensraum",
             "Anschluss",
             "Gleichschaltung",
-            "Autarky"
+            "Self-sufficiency"
           ],
           "answer": "Lebensraum",
           "a": "Lebensraum",
           "explanation": "The invasion aimed to conquer Lebensraum (living space) by eliminating indigenous populations."
         },
         {
-          "question": "What were the four motorized SS mobile killing squads operating behind front lines called?",
-          "q": "What were the four motorized SS mobile killing squads operating behind front lines called?",
+          "question": "What were the four motorised SS mobile killing squads operating behind front lines called?",
+          "q": "What were the four motorised SS mobile killing squads operating behind front lines called?",
           "options": [
             "Einsatzgruppen (A, B, C, and D)",
             "Wehrmacht Field Brigades",
@@ -6310,7 +6176,7 @@ export default {
           ],
           "answer": "Einsatzgruppen (A, B, C, and D)",
           "a": "Einsatzgruppen (A, B, C, and D)",
-          "explanation": "Four motorized SS death squads designated Einsatzgruppen A, B, C, and D conducted mass shootings."
+          "explanation": "Four motorised SS death squads designated Einsatzgruppen A, B, C, and D conducted mass shootings."
         },
         {
           "question": "Approximately how many men served across the four Einsatzgruppen death squads combined?",
@@ -6378,8 +6244,8 @@ export default {
           "explanation": "Notices ordered Jews to assemble with warm clothes and money under the deceptive claim of 'resettlement'."
         },
         {
-          "question": "Which specialized SS unit spearheaded the executions at the Babi Yar ravine?",
-          "q": "Which specialized SS unit spearheaded the executions at the Babi Yar ravine?",
+          "question": "Which specialised SS unit spearheaded the executions at the Babi Yar ravine?",
+          "q": "Which specialised SS unit spearheaded the executions at the Babi Yar ravine?",
           "options": [
             "SS Sonderkommando 4a",
             "SS Totenkopf Brigade",
@@ -6482,8 +6348,8 @@ export default {
           "explanation": "Executioners suffered severe psychological strain, leading to alcoholism, breakdowns, and suicides."
         },
         {
-          "question": "Which early killing site began using mobile gas vans utilizing exhaust fumes in December 1941?",
-          "q": "Which early killing site began using mobile gas vans utilizing exhaust fumes in December 1941?",
+          "question": "Which early killing site began using mobile gas vans utilising exhaust fumes in December 1941?",
+          "q": "Which early killing site began using mobile gas vans utilising exhaust fumes in December 1941?",
           "options": [
             "Chełmno",
             "Treblinka",
@@ -6509,7 +6375,8 @@ export default {
           "focusClue": "Why was Operation Barbarossa fought in 1941 as a war of extermination?",
           "para_ref": "[4.1]",
           "paraRef": "[4.1]",
-          "prose_hash": "a6b91befc9"
+          "prose_hash": "7d2df3881e",
+          "dates": "June 1941"
         },
         {
           "step": 2,
@@ -6524,7 +6391,8 @@ export default {
           "focusClue": "How did the SS Einsatzgruppen murder 1.5 million Soviet Jews?",
           "para_ref": "[4.2]",
           "paraRef": "[4.2]",
-          "prose_hash": "436b76cb35"
+          "prose_hash": "4a4a853b48",
+          "dates": "Summer 1941"
         },
         {
           "step": 3,
@@ -6539,7 +6407,8 @@ export default {
           "focusClue": "What happened at the Babyn Yar ravine outside Kyiv in September 1941?",
           "para_ref": "[4.3]",
           "paraRef": "[4.3]",
-          "prose_hash": "997a029fae"
+          "prose_hash": "802e4a4b6a",
+          "dates": "Sept 1941"
         },
         {
           "step": 4,
@@ -6554,7 +6423,8 @@ export default {
           "focusClue": "How did local Baltic police helpers assist German killing squads?",
           "para_ref": "[4.4]",
           "paraRef": "[4.4]",
-          "prose_hash": "5131004df7"
+          "prose_hash": "837d3c7b4e",
+          "dates": "Autumn 1941"
         },
         {
           "step": 5,
@@ -6569,7 +6439,8 @@ export default {
           "focusClue": "Why did Heinrich Himmler switch from mass shootings to Chełmno gas vans?",
           "para_ref": "[4.5]",
           "paraRef": "[4.5]",
-          "prose_hash": "14ef01df9b"
+          "prose_hash": "669685e66a",
+          "dates": "Late 1941"
         }
       ],
       "interpretations": [
@@ -6728,14 +6599,14 @@ export default {
           {
             "step": 1,
             "para_ref": "[5.1]",
-            "date": "20 January 1942",
+            "date": "Jan 1942",
             "title": "The Wannsee Conference & Bureaucracy of Murder",
             "actor": "Reinhard Heydrich & 15 State Officials",
             "tag": "📋 COORDINATION",
             "trigger": "Fifteen senior Nazi officials and state department heads meet at a Berlin villa to coordinate the administrative logistics of the \"Final Solution\".",
-            "connective": "Ensured the complete cooperation of ministries, transport networks, and civil servants in organizing the murder of an estimated 11 million European Jews.",
+            "connective": "Ensured the complete cooperation of ministries, transport networks, and civil servants in organising the murder of an estimated 11 million European Jews.",
             "question": "What logistics did fifteen Nazi officials coordinate at Wannsee in 1942?",
-            "prose_hash": "d6780dcb75"
+            "prose_hash": "542a6895bf"
           },
           {
             "step": 2,
@@ -6747,7 +6618,7 @@ export default {
             "trigger": "Three secret, purpose-built death camps—Bełżec, Sobibór, and Treblinka—open in occupied Poland using carbon monoxide engine exhaust chambers.",
             "connective": "Murdered over 1.7 million Polish and European Jews upon immediate arrival, with no selection for work; victims were murdered within two hours of train arrival.",
             "question": "What made Bełżec, Sobibór, and Treblinka pure extermination camps?",
-            "prose_hash": "9281fd89ef"
+            "prose_hash": "119ce35991"
           },
           {
             "step": 3,
@@ -6756,22 +6627,22 @@ export default {
             "title": "Auschwitz-Birkenau: Dual Function & Zyklon B",
             "actor": "SS Camp Commandant Rudolf Höss",
             "tag": "🧪 INDUSTRIAL EXTERMINATION",
-            "trigger": "Auschwitz-Birkenau combines a vast slave labour camp (Monowitz) with four industrial crematoria complexes utilizing Zyklon B hydrogen cyanide gas.",
+            "trigger": "Auschwitz-Birkenau combines a vast slave labour camp (Monowitz) with four industrial crematoria complexes utilising Zyklon B hydrogen cyanide gas.",
             "connective": "Murdered approximately 1.1 million people (including 960,000 Jews, 74,000 Poles, and 21,000 Roma), with SS doctors conducting \"selection\" on the railway ramp.",
             "question": "How did Auschwitz-Birkenau combine slave labour with Zyklon B murder?",
-            "prose_hash": "20d882cf79"
+            "prose_hash": "ac91f11384"
           },
           {
             "step": 4,
             "para_ref": "[5.4]",
             "date": "April–May 1943",
             "title": "The Warsaw Ghetto Uprising",
-            "actor": "Jewish Combat Organization (ŻOB) / Anielewicz",
+            "actor": "Jewish Combat Organisation (ŻOB) / Anielewicz",
             "tag": "⚔️ ARMED RESISTANCE",
             "trigger": "When the SS moves to liquidate the remaining 60,000 Jews in Warsaw, hundreds of young Jewish fighters attack with smuggled pistols, rifles, and Molotov cocktails.",
             "connective": "Held off the German army and SS for nearly a month, choosing to die fighting with honour rather than perish silently in Treblinka gas chambers.",
             "question": "How did Mordechai Anielewicz’s fighters resist in Warsaw for 27 days?",
-            "prose_hash": "450ba5fab5"
+            "prose_hash": "1fc0f11672"
           },
           {
             "step": 5,
@@ -6779,11 +6650,11 @@ export default {
             "date": "1943–1944",
             "title": "Revolts in the Death Camps & Forest Partisans",
             "actor": "Camp Prisoners & Partisans",
-            "tag": "🔥 INSURRECTION",
+            "tag": "🔥 ARMED UPRISINGS",
             "trigger": "Prisoner uprisings erupt at Treblinka (August 1943), Sobibór (October 1943), and the Sonderkommando revolt at Auschwitz (October 1944) blowing up Crematorium IV.",
             "connective": "Forced the SS to dismantle Treblinka and Sobibór, shattering the falsehood that Jewish victims went passively \"like sheep to the slaughter\".",
             "question": "How did prisoner revolts at Treblinka, Sobibór, and Auschwitz fight back?",
-            "prose_hash": "b973ce42f4"
+            "prose_hash": "d70e1cf30e"
           }
         ]
       },
@@ -6794,9 +6665,9 @@ export default {
           "title": "What Was Auschwitz? | USHMM Explainer",
           "duration": "3 mins 44 secs",
           "pathway": "Starter Hook",
-          "teacher_guidance": "USHMM explainer analyzing the Auschwitz-Birkenau complex: the distinction between labor camps and extermination centers, the selection ramp (die Rampe), Zyklon B gas chambers, and the October 1944 Sonderkommando uprising. Recommended Watch Window: 00:20–03:25 • Lesson Phase: Guided Instruction & Structural Analysis. Tone Alert: Serious museum explainer analyzing industrial extermination and armed resistance.",
+          "teacher_guidance": "USHMM explainer analysing the Auschwitz-Birkenau complex: the distinction between labour camps and extermination centres, the selection ramp (die Rampe), Zyklon B gas chambers, and the October 1944 Sonderkommando uprising. Recommended Watch Window: 00:20–03:25 • Lesson Phase: Guided Instruction & Structural Analysis. Tone Alert: Serious museum explainer analysing industrial extermination and armed resistance.",
           "viewing_task": "<ol><li><strong>[00:45] Quick Check:</strong> What were the three main constituent parts of the Auschwitz camp complex in occupied Poland (Auschwitz I, Auschwitz II-Birkenau, Auschwitz III-Monowitz)?</li><li><strong>[01:45] Hinge Question:</strong> How did SS doctors make the split-second life-or-death decisions on the selection ramp at Birkenau, and what proportion of arriving prisoners were murdered immediately?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> Auschwitz I (administrative base); Auschwitz II-Birkenau (extermination camp with gas chambers); Auschwitz III-Monowitz (slave labor camp for IG Farben).</li><li><strong>Hinge Question:</strong> SS doctors like Josef Mengele inspected prisoners emerging from cattle cars, directing approximately 75–80% (including all children, pregnant mothers, elderly, and frail) directly to the gas chambers, while selecting the remaining 20% for slave labor to be worked to death.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> Auschwitz I (administrative base); Auschwitz II-Birkenau (extermination camp with gas chambers); Auschwitz III-Monowitz (slave labour camp for IG Farben).</li><li><strong>Hinge Question:</strong> SS doctors like Josef Mengele inspected prisoners emerging from cattle cars, directing approximately 75–80% (including all children, pregnant mothers, elderly, and frail) directly to the gas chambers, while selecting the remaining 20% for slave labour to be worked to death.</li></ol>"
         },
         {
           "type": "youtube",
@@ -6816,7 +6687,7 @@ export default {
           "pathway": "Documentary",
           "teacher_guidance": "Documents the arrival of Soviet, British, and American forces at Majdanek, Auschwitz, Buchenwald, and Dachau, contrasting initial soldier shock with the ongoing struggle to save dying survivors. Recommended Watch Window: 00:00–03:03 (Full Explainer). Lesson Phase: Guided Instruction & The Shock of Discovery. Tone Alert: Solemn archival footage from liberating cameramen.",
           "viewing_task": "<ol><li><strong>[00:45] Recall:</strong> Which army liberated the Auschwitz-Birkenau extermination camp on 27 January 1945, discovering barely 7,000 emaciated living prisoners?</li><li><strong>[01:30] Explain:</strong> What physical evidence of industrial murder did SS guards fail to destroy before fleeing the camp, including warehouses filled with personal belongings?</li><li><strong>[02:15] Challenge:</strong> Why did the date of the liberation of Auschwitz-Birkenau (27 January) become universally designated by the United Nations as International Holocaust Remembrance Day?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> The Soviet Red Army (the 322nd Rifle Division of the 60th Army).</li><li><strong>Explain:</strong> Although the SS blew up Crematoria II, III, and V and burned down many storage barracks (the \"Canada\" section), Soviet troops discovered hundreds of thousands of men's and women's suits, 836,255 women's coats, 38,000 pairs of men's shoes, and over 7 tons of human hair shaved from victims before gassing.</li><li><strong>Challenge:</strong> Auschwitz-Birkenau was the largest and most lethal extermination center in history, where over 1.1 million human beings (including 1 million Jews) were murdered. Its liberation symbolizes both the moral nadir of human civilization and the absolute necessity of global vigilance against prejudice, making 27 January a permanent international pledge of remembrance.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> The Soviet Red Army (the 322nd Rifle Division of the 60th Army).</li><li><strong>Explain:</strong> Although the SS blew up Crematoria II, III, and V and burned down many storage barracks (the \"Canada\" section), Soviet troops discovered hundreds of thousands of men's and women's suits, 836,255 women's coats, 38,000 pairs of men's shoes, and over 7 tons of human hair shaved from victims before gassing.</li><li><strong>Challenge:</strong> Auschwitz-Birkenau was the largest and most lethal extermination centre in history, where over 1.1 million human beings (including 1 million Jews) were murdered. Its liberation symbolises both the moral nadir of human civilisation and the absolute necessity of global vigilance against prejudice, making 27 January a permanent international pledge of remembrance.</li></ol>"
         }
       ],
       "teacher_notes": {
@@ -6828,7 +6699,7 @@ export default {
             "question": "Why was the involvement of ordinary government departments vital to the success of the Final Solution?"
           },
           {
-            "objective": "Analyze how dedicated extermination camps operated as industrial facilities of immediate murder.",
+            "objective": "Analyse how dedicated extermination camps operated as industrial facilities of immediate murder.",
             "primer": "Contrast the Operation Reinhard camps (pure death camps, zero selection) with Auschwitz-Birkenau (slave labour camp + extermination centre).",
             "question": "What made the Operation Reinhard death camps fundamentally different from pre-war concentration camps?"
           },
@@ -6841,7 +6712,7 @@ export default {
         "source_context": {
           "Source A": "Convened by Reinhard Heydrich at a lakeside villa in Wannsee, Berlin, 15 senior government ministry directors, jurists, and SS generals met for 90 minutes over cognac to coordinate the state machinery for deporting and exterminating 11 million European Jews. **Hinge Question:** How does the Wannsee Protocol prove that the \"Final Solution\" was an enterprise of the entire German civil service, not merely rogue SS fanatics?",
           "Source B": "Codenamed *Aktion Reinhard* in memory of Heydrich, these three purpose-built death camps existed solely to murder. Victims were stripped and forced directly into carbon monoxide gas chambers within two hours of arrival; over 1.7 million Jews were murdered in under 18 months. **Hinge Question:** Why is the Höfle Telegram considered one of the most conclusive pieces of documentary evidence verifying the scale of Operation Reinhard?",
-          "Source C": "The Nazi 'Final Solution' operated on a dual scale: a continent-wide logistical system coordinating state railways (Deutsche Reichsbahn) to deport millions across thousands of miles, and a localized industrial killing apparatus using modern engineering (Topf & Söhne cremation ovens and hermetically sealed gas chambers). **Hinge Question:** How do the continental railway deportation network (Plate 1) and the industrial engineering blueprints of Birkenau's crematoria (Plate 2) demonstrate that the Holocaust was an integrated continental operation requiring modern logistical, corporate, and technological systems?",
+          "Source C": "The Nazi 'Final Solution' operated on a dual scale: a continent-wide logistical system coordinating state railways (Deutsche Reichsbahn) to deport millions across thousands of miles, and local industrial killing centres using modern engineering (Topf & Söhne cremation ovens and hermetically sealed gas chambers). **Hinge Question:** How do the continental railway deportation network (Plate 1) and the industrial engineering blueprints of Birkenau's crematoria (Plate 2) demonstrate that the Holocaust was an integrated continental operation requiring modern logistical, corporate, and technological systems?",
           "Source D": "On 19 April 1943, several hundred young Jewish fighters armed with pistols, Molotov cocktails, and a few rifles held off heavily armed German forces for nearly a month. Leader Mordechai Anielewicz wrote: \"The dream of my life has risen to become reality: self-defence in the ghetto has become a fact.\" **Hinge Question:** Why did the young fighters of the Warsaw Ghetto choose to fight, knowing that military rescue or victory was impossible?",
           "Source E": "Armed uprisings occurred not only in ghettos but also inside the death camps of Treblinka (August 1943), Sobibór (October 1943), and Auschwitz-Birkenau (October 1944), alongside tens of thousands of Jewish partisans fighting in the forests of Poland and Belarus. **Hinge Question:** How does the history of camp revolts and forest partisans dismantle the persistent, harmful myth of Jewish passivity during the Holocaust?"
         },
@@ -6863,7 +6734,7 @@ export default {
               {
                 "time": "28–44m",
                 "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (Hermann Göring’s Endlösung Authorization Directive to…) and Source B (The Höfle Telegram (11 January 1943, Bletchley Park…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "instruction": "Unpack Source A (Hermann Göring’s Endlösung Authorisation Directive to…) and Source B (The Höfle Telegram (11 January 1943, Bletchley Park…), cross-referencing contemporary details and provenance against Stages 1–3."
               },
               {
                 "time": "44–50m",
@@ -6925,9 +6796,9 @@ export default {
         "items": [
           {
             "stage": 1,
-            "question": "On what date did Adolf Hitler launch Operation Barbarossa, invading the Soviet Union with over three million troops?",
-            "answer": "22 June 1941",
-            "explanation": "On 22 June 1941, Nazi Germany launched Operation Barbarossa against the Soviet Union."
+            "question": "Why was Operation Barbarossa fundamentally different from a conventional military invasion?",
+            "answer": "Hitler conceived it as a racial war of extermination targeting Jews and Soviet political officers",
+            "explanation": "Operation Barbarossa was planned as a racial war of extermination (Vernichtungskrieg), backed by the Commissar Order and the false Judeo-Bolshevism conspiracy myth."
           },
           {
             "stage": 2,
@@ -6961,9 +6832,9 @@ export default {
           },
           {
             "stage": 2,
-            "question": "Which militarized German police units reinforced the SS Einsatzgruppen in carrying out mass shootings?",
+            "question": "Which militarised German police units reinforced the SS Einsatzgruppen in carrying out mass shootings?",
             "answer": "Order Police battalions",
-            "explanation": "Militarized German Order Police battalions worked alongside the SS Einsatzgruppen in mass executions."
+            "explanation": "Militarised German Order Police battalions worked alongside the SS Einsatzgruppen in mass executions."
           },
           {
             "stage": 3,
@@ -7008,10 +6879,10 @@ export default {
           "tier": "3"
         },
         {
-          "term": "ŻOB (Jewish Combat Organization)",
+          "term": "ŻOB (Jewish Combat Organisation)",
           "definition": "The underground armed resistance group in the Warsaw Ghetto, commanded by 23-year-old Mordechai Anielewicz during the 1943 uprising.",
-          "syllables": "ŻOB (Je-wish Co-mbat O-rga-niza-tion)",
-          "phonetic": "żob (jewish combat organization)",
+          "syllables": "ŻOB (Je-wish Com-bat Or-gan-i-sa-tion)",
+          "phonetic": "żob (jewish combat organisation)",
           "tier": "3"
         },
         {
@@ -7029,7 +6900,7 @@ export default {
           "image": "/images/the_shoah/maps/shoah_map_l5_final_solution_resistance_1942_44.svg",
           "image_alt": "KS3 Year 9 historical GIS atlas map of Axis-dominated Europe (1942–1944) showing the Wannsee Villa in Berlin (20 January 1942), railway deportation routes from France, the Netherlands, Italy, Greece, and Hungary to Occupied Poland, Operation Reinhard death camps (Bełżec, Sobibór, Treblinka), Auschwitz-Birkenau, the Warsaw Ghetto Uprising (April–May 1943), and the October 1943 Danish sea rescue to Neutral Sweden",
           "caption": "Reference Map: The Nazi Final Solution (1942-44) - continental railway deportations after the Wannsee Conference, Operation Reinhard extermination camps, Auschwitz-Birkenau, armed Jewish resistance revolts, and the October 1943 Danish sea rescue.",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> On 20 January 1942, fifteen senior Nazi officials, SS officers, and ministry civil servants—over half holding university doctorates—met at a lakeside villa in Berlin for the ninety-minute Wannsee Conference. Chaired by Reinhard Heydrich, the summit aligned government departments and railway transport logistics to carry out the \"Final Solution\".</p><p class=\"prose-p\">Because mass murder had already begun in Eastern Europe, officials never debated whether to kill, turning continental deportations instead into a smooth bureaucratic state operation. Recording the minutes, SS transport specialist Adolf Eichmann tabulated a statistical list marking eleven million Jews across occupied, allied, and neutral states for total eradication.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> On 20 January 1942, fifteen senior Nazi leaders, SS officers, and civil servants met at a lakeside villa in Berlin for the ninety-minute Wannsee Conference. Over half the men around the table held university doctorates. Chaired by Reinhard Heydrich, they met to coordinate government logistics and railway cooperation to carry out the \"Final Solution\".</p><p class=\"prose-p\">Since mass murder had already begun in the east, nobody debated whether to kill. Instead, SS transport organiser Adolf Eichmann recorded the minutes and drew up population tables across Europe. His list marked eleven million Jews, even in Britain and neutral states, for systematic destruction.</p>",
           "source": {
             "letter": "A",
             "type": "visual",
@@ -7041,21 +6912,18 @@ export default {
             "question_badge": "Bureaucracy & Annihilation",
             "question": "Why is the Wannsee Conference protocol such important evidence of government-wide cooperation in the Holocaust?",
             "model_answer": "It proves that top civil servants from foreign affairs, transport, and justice gathered at a luxury villa to coordinate the systematic deportation and murder of 11 million European Jews.",
-            "provenance_clues": [
-              "Author: Adolf Eichmann, Head of the Gestapo Jewish Affairs Department.",
-              "Audience: Fifteen senior Nazi government state secretaries and SS leaders.",
-              "Motive: To record government agreement on coordinating deportations to death camps across Europe."
-            ],
             "image": "/images/wannsee_heydrich_endlosung_directive_1941.jpg",
             "src": "/images/wannsee_heydrich_endlosung_directive_1941.jpg",
+            "source_context": "Convened by Reinhard Heydrich at a lakeside villa in Wannsee, Berlin, 15 senior government ministry directors, jurists, and SS generals met for 90 minutes over cognac to coordinate the state machinery for deporting and exterminating 11 million European Jews.",
+            "teacher_notes": {
+              "source_context": "Convened by Reinhard Heydrich at a lakeside villa in Wannsee, Berlin, 15 senior government ministry directors, jurists, and SS generals met for 90 minutes over cognac to coordinate the state machinery for deporting and exterminating 11 million European Jews. **Hinge Question:** How does the Wannsee Protocol prove that the \"Final Solution\" was an enterprise of the entire German civil service, not merely rogue SS fanatics?",
+              "hinge_question": "How does the Wannsee Protocol prove that the \"Final Solution\" was an enterprise of the entire German civil service, not merely rogue SS fanatics?"
+            },
             "studio_audio": "/audio/sources/the_shoah/lesson_5_sA.mp3",
             "studio_voice_label": "Göring Directive (31 July 1941)",
-            "image_alt": "Typewritten cover letter dated 26 February 1942 from Chief of the Security Police and SD Reinhard Heydrich stamped Geheime Reichssache transmitting the 20 January 1942 Wannsee Conference Protocol to Undersecretary Martin Luther and naming Adolf Eichmann",
-            "teacher_notes": {
-              "hinge_question": "How does the Wannsee Protocol prove that the \"Final Solution\" was an enterprise of the entire German civil service, not merely rogue SS fanatics?"
-            }
+            "image_alt": "Typewritten cover letter dated 26 February 1942 from Chief of the Security Police and SD Reinhard Heydrich stamped Geheime Reichssache transmitting the 20 January 1942 Wannsee Conference Protocol to Undersecretary Martin Luther and naming Adolf Eichmann"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> On 20 January 1942, fifteen senior Nazi officials, SS officers, and ministry civil servants—over half holding university doctorates—met at a lakeside villa in Berlin for the ninety-minute Wannsee Conference. Chaired by Reinhard Heydrich, the summit aligned government departments and railway transport logistics to carry out the \"Final Solution\".</p><p class=\"prose-p\">Because mass murder had already begun in Eastern Europe, officials never debated whether to kill, turning continental deportations instead into a smooth bureaucratic state operation. Recording the minutes, SS transport specialist Adolf Eichmann tabulated a statistical list marking eleven million Jews across occupied, allied, and neutral states for total eradication.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> On 20 January 1942, fifteen senior Nazi leaders, SS officers, and civil servants met at a lakeside villa in Berlin for the ninety-minute Wannsee Conference. Over half the men around the table held university doctorates. Chaired by Reinhard Heydrich, they met to coordinate government logistics and railway cooperation to carry out the \"Final Solution\".</p><p class=\"prose-p\">Since mass murder had already begun in the east, nobody debated whether to kill. Instead, SS transport organiser Adolf Eichmann recorded the minutes and drew up population tables across Europe. His list marked eleven million Jews, even in Britain and neutral states, for systematic destruction.</p>",
           "stage_hook_map": {
             "id": "shoah-l5-final-solution-resistance-map",
             "image": "/images/the_shoah/maps/shoah_map_l5_final_solution_resistance_1942_44.svg",
@@ -7211,7 +7079,7 @@ export default {
         {
           "act": 2,
           "title": "Operation Reinhard: The Pure Extermination Camps (1942–1943)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Soon after Wannsee, the SS launched Operation Reinhard, the top-secret codename for exterminating all 2.2 million Jews in the General Government of occupied Poland. Built with no barracks for slave workers, three specialized extermination camps—Bełżec, Sobibór, and Treblinka—had zero slave-labour selection and existed solely for immediate murder.</p><p class=\"prose-p\">Disguised transit-station ramps and false shower claims calmed arriving crowds as families were forced to undress and driven into gas chambers. Pumped with carbon monoxide engine exhaust, almost all deportees were dead within 2 hours of arrival; together, those three camps murdered roughly 1.7 million Jewish people before being dismantled in 1943.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Soon after Wannsee, the SS began Operation Reinhard to murder all 2.2 million Jews in central occupied Poland. Unlike prison camps, three specialised extermination camps at Bełżec, Sobibór, and Treblinka had zero slave-labour selection and existed solely for murder. Fake station signs and lies about showers deceived exhausted families stepping off packed cattle trains.</p><p class=\"prose-p\">Driven into gas chambers pumped with engine exhaust, almost everyone was dead within 2 hours of arrival. Together, those three camps murdered roughly 1.7 million Jewish people in less than two years. In 1943, the SS ploughed soil and planted trees over the sites to hide their crimes.</p>",
           "source": {
             "letter": "B",
             "type": "visual",
@@ -7223,29 +7091,26 @@ export default {
             "question_badge": "Secret Communications",
             "question": "Why was the intercepted Höfle Telegram one of the most critical forensic discoveries of the Holocaust?",
             "model_answer": "This top-secret radio message listed the exact number of 1.2 million Jews murdered at Belzec, Sobibor, Treblinka, and Majdanek during 1942 alone.",
-            "provenance_clues": [
-              "Author: SS-Sturmbannführer Hermann Höfle, operation coordinator for Operation Reinhard.",
-              "Audience: SS-Obersturmbannführer Adolf Eichmann in Berlin and Franz Heim in Krakow.",
-              "Motive: To transmit year-end death toll statistics across the four Operation Reinhard death camps."
-            ],
             "image": "/images/hofle_telegram_intercept_1943.jpg",
             "src": "/images/hofle_telegram_intercept_1943.jpg",
+            "source_context": "Codenamed *Aktion Reinhard* in memory of Heydrich, these three purpose-built death camps existed solely to murder. Victims were stripped and forced directly into carbon monoxide gas chambers within two hours of arrival; over 1.7 million Jews were murdered in under 18 months.",
+            "teacher_notes": {
+              "source_context": "Codenamed *Aktion Reinhard* in memory of Heydrich, these three purpose-built death camps existed solely to murder. Victims were stripped and forced directly into carbon monoxide gas chambers within two hours of arrival; over 1.7 million Jews were murdered in under 18 months. **Hinge Question:** Why is the Höfle Telegram considered one of the most conclusive pieces of documentary evidence verifying the scale of Operation Reinhard?",
+              "hinge_question": "Why is the Höfle Telegram considered one of the most conclusive pieces of documentary evidence verifying the scale of Operation Reinhard?"
+            },
             "studio_audio": "/audio/sources/the_shoah/lesson_5_sB.mp3",
             "studio_voice_label": "Höfle Telegram (Jan 1943)",
-            "image_alt": "Bletchley Park British intelligence transcript of the intercepted 11 January 1943 Geheime Reichssache radio telegram from SS-Sturmbannführer Hermann Höfle recording 1,274,166 total murders across Operation Reinhard camps up to 31 December 1942",
-            "teacher_notes": {
-              "hinge_question": "Why is the Höfle Telegram considered one of the most conclusive pieces of documentary evidence verifying the scale of Operation Reinhard?"
-            }
+            "image_alt": "Bletchley Park British intelligence transcript of the intercepted 11 January 1943 Geheime Reichssache radio telegram from SS-Sturmbannführer Hermann Höfle recording 1,274,166 total murders across Operation Reinhard camps up to 31 December 1942"
           },
           "image": "/images/treblinka_railway_siding_1945.jpg",
           "image_alt": "Railway tracks leading into the Treblinka extermination camp area, photographed after liberation",
           "caption": "The railway spur leading toward the site of Treblinka II extermination camp in occupied Poland, where over 800,000 Jewish men, women, and children were murdered between July 1942 and October 1943.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Soon after Wannsee, the SS launched Operation Reinhard, the top-secret codename for exterminating all 2.2 million Jews in the General Government of occupied Poland. Built with no barracks for slave workers, three specialized extermination camps—Bełżec, Sobibór, and Treblinka—had zero slave-labour selection and existed solely for immediate murder.</p><p class=\"prose-p\">Disguised transit-station ramps and false shower claims calmed arriving crowds as families were forced to undress and driven into gas chambers. Pumped with carbon monoxide engine exhaust, almost all deportees were dead within 2 hours of arrival; together, those three camps murdered roughly 1.7 million Jewish people before being dismantled in 1943.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Soon after Wannsee, the SS began Operation Reinhard to murder all 2.2 million Jews in central occupied Poland. Unlike prison camps, three specialised extermination camps at Bełżec, Sobibór, and Treblinka had zero slave-labour selection and existed solely for murder. Fake station signs and lies about showers deceived exhausted families stepping off packed cattle trains.</p><p class=\"prose-p\">Driven into gas chambers pumped with engine exhaust, almost everyone was dead within 2 hours of arrival. Together, those three camps murdered roughly 1.7 million Jewish people in less than two years. In 1943, the SS ploughed soil and planted trees over the sites to hide their crimes.</p>"
         },
         {
           "act": 3,
           "title": "Auschwitz-Birkenau: Ramp Selection and Zyklon B (1942–1944)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> In southern Poland, Auschwitz-Birkenau functioned as both a giant slave-labour concentration camp and the largest Nazi extermination centre. Arriving cattle-train crowds from across Europe—including Greek teenager Heinz Kounio from Thessaloniki and Italian chemist Primo Levi—faced uniformed SS doctors conducting selections along the Birkenau railway ramp.</p><p class=\"prose-p\">Healthy adults judged fit for slave labour were tattooed with serial numbers and worked toward exhaustion, while young children and the elderly were sent straight to underground gas chambers. Dropping Zyklon B cyanide pellets through ceiling vents, perpetrators murdered at least 1.1 million people at Auschwitz, including roughly one million Jews.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> In southern Poland, the vast camp complex of Auschwitz-Birkenau served as both a slave-labour prison and the largest Nazi killing centre. Deportation trains arrived from across Europe carrying families such as Greek teenager Heinz Kounio and Italian chemist Primo Levi. On the Birkenau railway ramp, uniformed SS doctors carried out life-or-death selections.</p><p class=\"prose-p\">Adults judged strong enough for slave work had numbers tattooed onto their arms and laboured in freezing misery. Mothers, young children, and older people were sent straight to underground gas chambers using poisonous Zyklon B pellets. With at least 1.1 million murdered there, roughly one million victims were Jewish.</p>",
           "source": {
             "letter": "C",
             "type": "visual",
@@ -7259,7 +7124,7 @@ export default {
                 "label": "PLATE 1 • CONTINENTAL LOGISTICAL NETWORK",
                 "title": "The Six Dedicated Extermination Camps and Railway Deportation Corridors in Occupied Poland (1942–1944)",
                 "image": "/images/extermination_camps_poland_map.png",
-                "caption": "Archival cartography demarcating the six dedicated extermination camps established in occupied Poland (Chełmno, Bełżec, Sobibór, Treblinka, Majdanek, Auschwitz-Birkenau) and the Deutsche Reichsbahn rail corridors utilized for continent-wide deportation.",
+                "caption": "Archival cartography demarcating the six dedicated extermination camps established in occupied Poland (Chełmno, Bełżec, Sobibór, Treblinka, Majdanek, Auschwitz-Birkenau) and the Deutsche Reichsbahn rail corridors utilised for continent-wide deportation.",
                 "citation": "United States Holocaust Memorial Museum (USHMM) Cartographic Archives / Yad Vashem Historical Atlas / IPN Warsaw (Accession USHMM-MAP-EXTERM-CAMPS-POLAND-1942)"
               },
               {
@@ -7274,21 +7139,18 @@ export default {
             "is_artwork": false,
             "caption": "Dual forensic archival plates demonstrating the macro-scale logistical transport network (Plate 1) and the micro-scale industrial architecture of mass murder engineered at Auschwitz-Birkenau (Plate 2).",
             "citation": "Plate 1: USHMM Cartographic Archives / Yad Vashem; Plate 2: Auschwitz-Birkenau State Museum / Yad Vashem (APMA-BW-30-1942).",
-            "context": "The Nazi 'Final Solution' operated on a dual scale: a continent-wide logistical system coordinating state railways (Deutsche Reichsbahn) to deport millions across thousands of miles, and a localized industrial killing apparatus using modern engineering (Topf & Söhne cremation ovens and hermetically sealed gas chambers).",
+            "context": "The Nazi 'Final Solution' operated on a dual scale: a continent-wide logistical system coordinating state railways (Deutsche Reichsbahn) to deport millions across thousands of miles, and local industrial killing centres using modern engineering (Topf & Söhne cremation ovens and hermetically sealed gas chambers).",
             "question_badge": "Forensic Logistics",
             "question": "How do these railway maps and building blueprints prove the Holocaust was an industrial process?",
             "model_answer": "They show how national train lines were coordinated across thousands of miles to feed victims into purpose-built factory complexes designed with gas chambers and crematoria.",
-            "provenance_clues": [
-              "Author: SS Central Construction Office architects and German railway schedulers.",
-              "Audience: German construction firms, camp engineers, and train conductors.",
-              "Motive: To design, construct, and operate industrial extermination facilities at Auschwitz-Birkenau."
-            ],
-            "image_alt": "Map of German-occupied Poland marking the major Jewish ghettos with yellow Stars of David, purple deportation arrows, and the six extermination camps—Chełmno, Treblinka, Sobibór, Majdanek, Bełżec, and Auschwitz-Birkenau",
+            "source_context": "The Nazi 'Final Solution' operated on a dual scale: a continent-wide logistical system coordinating state railways (Deutsche Reichsbahn) to deport millions across thousands of miles, and local industrial killing centres using modern engineering (Topf & Söhne cremation ovens and hermetically sealed gas chambers).",
             "teacher_notes": {
+              "source_context": "The Nazi 'Final Solution' operated on a dual scale: a continent-wide logistical system coordinating state railways (Deutsche Reichsbahn) to deport millions across thousands of miles, and local industrial killing centres using modern engineering (Topf & Söhne cremation ovens and hermetically sealed gas chambers). **Hinge Question:** How do the continental railway deportation network (Plate 1) and the industrial engineering blueprints of Birkenau's crematoria (Plate 2) demonstrate that the Holocaust was an integrated continental operation requiring modern logistical, corporate, and technological systems?",
               "hinge_question": "How do the continental railway deportation network (Plate 1) and the industrial engineering blueprints of Birkenau's crematoria (Plate 2) demonstrate that the Holocaust was an integrated continental operation requiring modern logistical, corporate, and technological systems?"
-            }
+            },
+            "image_alt": "Map of German-occupied Poland marking the major Jewish ghettos with yellow Stars of David, purple deportation arrows, and the six extermination camps—Chełmno, Treblinka, Sobibór, Majdanek, Bełżec, and Auschwitz-Birkenau"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> In southern Poland, Auschwitz-Birkenau functioned as both a giant slave-labour concentration camp and the largest Nazi extermination centre. Arriving cattle-train crowds from across Europe—including Greek teenager Heinz Kounio from Thessaloniki and Italian chemist Primo Levi—faced uniformed SS doctors conducting selections along the Birkenau railway ramp.</p><p class=\"prose-p\">Healthy adults judged fit for slave labour were tattooed with serial numbers and worked toward exhaustion, while young children and the elderly were sent straight to underground gas chambers. Dropping Zyklon B cyanide pellets through ceiling vents, perpetrators murdered at least 1.1 million people at Auschwitz, including roughly one million Jews.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> In southern Poland, the vast camp complex of Auschwitz-Birkenau served as both a slave-labour prison and the largest Nazi killing centre. Deportation trains arrived from across Europe carrying families such as Greek teenager Heinz Kounio and Italian chemist Primo Levi. On the Birkenau railway ramp, uniformed SS doctors carried out life-or-death selections.</p><p class=\"prose-p\">Adults judged strong enough for slave work had numbers tattooed onto their arms and laboured in freezing misery. Mothers, young children, and older people were sent straight to underground gas chambers using poisonous Zyklon B pellets. With at least 1.1 million murdered there, roughly one million victims were Jewish.</p>",
           "image": "/images/the_shoah/shoah_l5_b2_auschwitz_zyklon_b_canisters.jpg",
           "image_alt": "Empty tin canisters of Tesch & Stabenow Zyklon B cyanide poison pellets stamped GIFTGAS! with a skull-and-crossbones warning label, recovered by Allied liberators at Auschwitz",
           "caption": "The industrial machinery of murder at Auschwitz-Birkenau: Empty Tesch & Stabenow canisters of Zyklon B (\"Giftgas!\") recovered as forensic evidence after liberation; SS orderlies dropped these cyanide pellets through ceiling vents into underground gas chambers."
@@ -7296,7 +7158,7 @@ export default {
         {
           "act": 4,
           "title": "The Warsaw Ghetto Uprising (April–May 1943)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Refuting myths of passivity, trapped communities chose armed defiance over Treblinka deportation. In April 1943, when SS troops entered the Warsaw Ghetto to liquidate the remaining 60,000 residents, young fighters of the Jewish Combat Organisation, or ŻOB, commanded by 24-year-old Mordechai Anielewicz, ambushed them alongside the ŻZW.</p><p class=\"prose-p\">Fighting German tanks and artillery using smuggled pistols, grenades, and homemade petrol bombs, several hundred poorly armed civilians held out in 27 days of defiance. SS General Jürgen Stroop finally crushed the uprising only by setting apartments ablaze and systematically burning the ghetto block by block.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Even inside sealed ghettos, young people chose armed resistance rather than boarding trains to Treblinka. In April 1943, German troops entered the Warsaw Ghetto to deport its last 60,000 residents. Waiting on rooftops were young fighters of the Jewish Combat Organisation (ŻOB), led by twenty-four-year-old Mordechai Anielewicz, alongside another resistance group, the ŻZW.</p><p class=\"prose-p\">Armed only with smuggled pistols, a few rifles, and homemade petrol bombs, several hundred civilians ambushed German tanks and troops. They held off German forces across 27 days of defiance. SS General Jürgen Stroop crushed the revolt only by burning Warsaw’s apartment blocks to the ground.</p>",
           "source": {
             "letter": "D",
             "type": "visual",
@@ -7304,23 +7166,20 @@ export default {
             "image": "/images/warsaw_ghetto_uprising_1943.jpg",
             "src": "/images/warsaw_ghetto_uprising_1943.jpg",
             "is_artwork": false,
-            "caption": "SS-Brigadeführer Jürgen Stroop’s official commemorative album The Jewish Quarter of Warsaw is No More! showing armed SS troops holding young female and male Jewish Combat Organization (ŻOB) fighters at gunpoint after four weeks of street and bunker battles.",
+            "caption": "SS-Brigadeführer Jürgen Stroop’s official commemorative album The Jewish Quarter of Warsaw is No More! showing armed SS troops holding young female and male Jewish Combat Organisation (ŻOB) fighters at gunpoint after four weeks of street and bunker battles.",
             "citation": "Institute of National Remembrance (IPN), Warsaw / USHMM, Washington D.C.",
             "context": "On 19 April 1943, several hundred young Jewish fighters armed with pistols, Molotov cocktails, and a few rifles held off heavily armed German forces for nearly a month. Leader Mordechai Anielewicz wrote: \"The dream of my life has risen to become reality: self-defence in the ghetto has become a fact.\"",
             "question_badge": "Armed Resistance",
-            "question": "What did the young fighters of the Jewish Combat Organization hope to achieve by fighting back in the Warsaw Ghetto?",
+            "question": "What did the young fighters of the Jewish Combat Organisation hope to achieve by fighting back in the Warsaw Ghetto?",
             "model_answer": "Knowing they could not defeat the German army, they chose to fight with pistols and petrol bombs to defend human honour and die on their own terms.",
-            "provenance_clues": [
-              "Author: German propaganda photographer accompanying SS General Jürgen Stroop.",
-              "Audience: Reichsführer-SS Heinrich Himmler in Berlin.",
-              "Motive: To boast about crushing the Warsaw Ghetto Uprising and burning the ghetto."
-            ],
-            "image_alt": "May 1943 Stroop Report photograph showing captured young male and female Jewish fighters of the Warsaw Ghetto Uprising marching with raised hands past armed SS soldiers in steel helmets",
+            "source_context": "On 19 April 1943, several hundred young Jewish fighters armed with pistols, Molotov cocktails, and a few rifles held off heavily armed German forces for nearly a month. Leader Mordechai Anielewicz wrote: \"The dream of my life has risen to become reality: self-defence in the ghetto has become a fact.\"",
             "teacher_notes": {
+              "source_context": "On 19 April 1943, several hundred young Jewish fighters armed with pistols, Molotov cocktails, and a few rifles held off heavily armed German forces for nearly a month. Leader Mordechai Anielewicz wrote: \"The dream of my life has risen to become reality: self-defence in the ghetto has become a fact.\" **Hinge Question:** Why did the young fighters of the Warsaw Ghetto choose to fight, knowing that military rescue or victory was impossible?",
               "hinge_question": "Why did the young fighters of the Warsaw Ghetto choose to fight, knowing that military rescue or victory was impossible?"
-            }
+            },
+            "image_alt": "May 1943 Stroop Report photograph showing captured young male and female Jewish fighters of the Warsaw Ghetto Uprising marching with raised hands past armed SS soldiers in steel helmets"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Refuting myths of passivity, trapped communities chose armed defiance over Treblinka deportation. In April 1943, when SS troops entered the Warsaw Ghetto to liquidate the remaining 60,000 residents, young fighters of the Jewish Combat Organisation, or ŻOB, commanded by 24-year-old Mordechai Anielewicz, ambushed them alongside the ŻZW.</p><p class=\"prose-p\">Fighting German tanks and artillery using smuggled pistols, grenades, and homemade petrol bombs, several hundred poorly armed civilians held out in 27 days of defiance. SS General Jürgen Stroop finally crushed the uprising only by setting apartments ablaze and systematically burning the ghetto block by block.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Even inside sealed ghettos, young people chose armed resistance rather than boarding trains to Treblinka. In April 1943, German troops entered the Warsaw Ghetto to deport its last 60,000 residents. Waiting on rooftops were young fighters of the Jewish Combat Organisation (ŻOB), led by twenty-four-year-old Mordechai Anielewicz, alongside another resistance group, the ŻZW.</p><p class=\"prose-p\">Armed only with smuggled pistols, a few rifles, and homemade petrol bombs, several hundred civilians ambushed German tanks and troops. They held off German forces across 27 days of defiance. SS General Jürgen Stroop crushed the revolt only by burning Warsaw’s apartment blocks to the ground.</p>",
           "image": "/images/the_shoah/shoah_l5_b3_warsaw_ghetto_uprising_burning_1943.jpg",
           "image_alt": "Official Stroop Report photograph from April–May 1943 showing fierce flames and black smoke pouring from the windows of a Warsaw Ghetto apartment building while a helmeted SS soldier stands on the street below",
           "caption": "The destruction of the Warsaw Ghetto during the April–May 1943 Uprising (Stroop Report, NARA): Unable to defeat Mordechai Anielewicz’s ŻOB and ŻZW fighters in bunker-to-bunker combat for 27 days, General Jürgen Stroop’s SS troops systematically burned the ghetto block by block."
@@ -7328,7 +7187,7 @@ export default {
         {
           "act": 5,
           "title": "Uprisings Inside Treblinka, Sobibór, and Birkenau (1943–1944)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Prisoners resisted even inside heavily guarded death camps. At Treblinka in August 1943, prisoners raided the SS armoury, torched camp buildings, and helped 300 inmates escape; two months later, in October 1943 at Sobibór, an underground prisoner committee ambushed SS officers and enabled another mass breakout of 300 inmates.</p><p class=\"prose-p\">At Auschwitz-Birkenau, young Jewish women led by courier Roza Robota smuggled tiny pinches of gunpowder in their hems from a nearby munitions factory. Using those smuggled explosives in October 1944, prisoners of the Jewish Sonderkommando staged an armed uprising and blew up Crematorium IV inside Birkenau.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Courageous prisoners fought back even inside heavily guarded death camps. At Treblinka in August 1943, inmates seized weapons from the camp armoury, burned buildings, and launched a breakout of 300 prisoners. Two months later, in October 1943 at Sobibór, an underground prisoner committee ambushed SS guards and helped 300 inmates escape.</p><p class=\"prose-p\">At Auschwitz-Birkenau, young Jewish women led by Roza Robota smuggled tiny pinches of gunpowder inside their clothing from a factory. Using that powder in October 1944, prisoners forced to work in the Jewish Sonderkommando rose up and blew up Crematorium IV. Most died in the fighting, defending human dignity inside the darkest places on earth.</p>",
           "source": {
             "letter": "E",
             "type": "visual",
@@ -7340,21 +7199,18 @@ export default {
             "question_badge": "Camp Resistance",
             "question": "How did Roza Robota and slave labourers resist within the Birkenau death camp in October 1944?",
             "model_answer": "Robota smuggled stolen gunpowder from a munitions factory to camp prisoners, who used it to blow up Crematorium IV in a brave act of sabotage.",
-            "provenance_clues": [
-              "Author: Surviving prisoners and underground resistance leaders at Auschwitz-Birkenau.",
-              "Audience: Fellow resistance members and future post-war investigators.",
-              "Motive: To remember the courage of the women and men who destroyed a gas chamber building."
-            ],
             "image": "/images/upgraded/ks3-modern/shoah_l5_src_e_crematorium_iv_ruins.jpg",
             "src": "/images/upgraded/ks3-modern/shoah_l5_src_e_crematorium_iv_ruins.jpg",
+            "source_context": "Armed uprisings occurred not only in ghettos but also inside the death camps of Treblinka (August 1943), Sobibór (October 1943), and Auschwitz-Birkenau (October 1944), alongside tens of thousands of Jewish partisans fighting in the forests of Poland and Belarus.",
+            "teacher_notes": {
+              "source_context": "Armed uprisings occurred not only in ghettos but also inside the death camps of Treblinka (August 1943), Sobibór (October 1943), and Auschwitz-Birkenau (October 1944), alongside tens of thousands of Jewish partisans fighting in the forests of Poland and Belarus. **Hinge Question:** How does the history of camp revolts and forest partisans dismantle the persistent, harmful myth of Jewish passivity during the Holocaust?",
+              "hinge_question": "How does the history of camp revolts and forest partisans dismantle the persistent, harmful myth of Jewish passivity during the Holocaust?"
+            },
             "studio_audio": "/audio/sources/the_shoah/lesson_5_sE.mp3",
             "studio_voice_label": "Survivor Testimony · Roza Robota",
-            "image_alt": "Brick foundation ruins and bilingual Polish-English memorial plaque at the site of Crematorium IV in Auschwitz II-Birkenau, destroyed during the 7 October 1944 Sonderkommando armed revolt",
-            "teacher_notes": {
-              "hinge_question": "How does the history of camp revolts and forest partisans dismantle the persistent, harmful myth of Jewish passivity during the Holocaust?"
-            }
+            "image_alt": "Brick foundation ruins and bilingual Polish-English memorial plaque at the site of Crematorium IV in Auschwitz II-Birkenau, destroyed during the 7 October 1944 Sonderkommando armed revolt"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Prisoners resisted even inside heavily guarded death camps. At Treblinka in August 1943, prisoners raided the SS armoury, torched camp buildings, and helped 300 inmates escape; two months later, in October 1943 at Sobibór, an underground prisoner committee ambushed SS officers and enabled another mass breakout of 300 inmates.</p><p class=\"prose-p\">At Auschwitz-Birkenau, young Jewish women led by courier Roza Robota smuggled tiny pinches of gunpowder in their hems from a nearby munitions factory. Using those smuggled explosives in October 1944, prisoners of the Jewish Sonderkommando staged an armed uprising and blew up Crematorium IV inside Birkenau.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Courageous prisoners fought back even inside heavily guarded death camps. At Treblinka in August 1943, inmates seized weapons from the camp armoury, burned buildings, and launched a breakout of 300 prisoners. Two months later, in October 1943 at Sobibór, an underground prisoner committee ambushed SS guards and helped 300 inmates escape.</p><p class=\"prose-p\">At Auschwitz-Birkenau, young Jewish women led by Roza Robota smuggled tiny pinches of gunpowder inside their clothing from a factory. Using that powder in October 1944, prisoners forced to work in the Jewish Sonderkommando rose up and blew up Crematorium IV. Most died in the fighting, defending human dignity inside the darkest places on earth.</p>",
           "image": "/images/the_shoah/shoah_l5_b4_stanislaw_szmajzner_sobibor.jpg",
           "image_alt": "Wartime photograph of teenage Sobibór extermination camp uprising fighter Stanisław \"Shlomo\" Szmajzner standing in a forest wearing a cap and carrying a Soviet PPSh-41 drum submachine gun after escaping to join the partisans",
           "caption": "From death camp breakout to forest partisan: Teenage Polish-Jewish goldsmith Stanisław \"Shlomo\" Szmajzner, who smuggled rifles out of the SS armoury during the 14 October 1943 Sobibór mass breakout of 300 prisoners and fought on with partisan units in the forests."
@@ -7435,11 +7291,6 @@ export default {
           "question_badge": "Bureaucracy & Annihilation",
           "question": "Why is the Wannsee Conference protocol such important evidence of government-wide cooperation in the Holocaust?",
           "model_answer": "It proves that top civil servants from foreign affairs, transport, and justice gathered at a luxury villa to coordinate the systematic deportation and murder of 11 million European Jews.",
-          "provenance_clues": [
-            "Author: Adolf Eichmann, Head of the Gestapo Jewish Affairs Department.",
-            "Audience: Fifteen senior Nazi government state secretaries and SS leaders.",
-            "Motive: To record government agreement on coordinating deportations to death camps across Europe."
-          ],
           "image": "/images/wannsee_heydrich_endlosung_directive_1941.jpg",
           "src": "/images/wannsee_heydrich_endlosung_directive_1941.jpg",
           "source_context": "Convened by Reinhard Heydrich at a lakeside villa in Wannsee, Berlin, 15 senior government ministry directors, jurists, and SS generals met for 90 minutes over cognac to coordinate the state machinery for deporting and exterminating 11 million European Jews.",
@@ -7462,11 +7313,6 @@ export default {
           "question_badge": "Secret Communications",
           "question": "Why was the intercepted Höfle Telegram one of the most critical forensic discoveries of the Holocaust?",
           "model_answer": "This top-secret radio message listed the exact number of 1.2 million Jews murdered at Belzec, Sobibor, Treblinka, and Majdanek during 1942 alone.",
-          "provenance_clues": [
-            "Author: SS-Sturmbannführer Hermann Höfle, operation coordinator for Operation Reinhard.",
-            "Audience: SS-Obersturmbannführer Adolf Eichmann in Berlin and Franz Heim in Krakow.",
-            "Motive: To transmit year-end death toll statistics across the four Operation Reinhard death camps."
-          ],
           "image": "/images/hofle_telegram_intercept_1943.jpg",
           "src": "/images/hofle_telegram_intercept_1943.jpg",
           "source_context": "Codenamed *Aktion Reinhard* in memory of Heydrich, these three purpose-built death camps existed solely to murder. Victims were stripped and forced directly into carbon monoxide gas chambers within two hours of arrival; over 1.7 million Jews were murdered in under 18 months.",
@@ -7491,7 +7337,7 @@ export default {
               "label": "PLATE 1 • CONTINENTAL LOGISTICAL NETWORK",
               "title": "The Six Dedicated Extermination Camps and Railway Deportation Corridors in Occupied Poland (1942–1944)",
               "image": "/images/extermination_camps_poland_map.png",
-              "caption": "Archival cartography demarcating the six dedicated extermination camps established in occupied Poland (Chełmno, Bełżec, Sobibór, Treblinka, Majdanek, Auschwitz-Birkenau) and the Deutsche Reichsbahn rail corridors utilized for continent-wide deportation.",
+              "caption": "Archival cartography demarcating the six dedicated extermination camps established in occupied Poland (Chełmno, Bełżec, Sobibór, Treblinka, Majdanek, Auschwitz-Birkenau) and the Deutsche Reichsbahn rail corridors utilised for continent-wide deportation.",
               "citation": "United States Holocaust Memorial Museum (USHMM) Cartographic Archives / Yad Vashem Historical Atlas / IPN Warsaw (Accession USHMM-MAP-EXTERM-CAMPS-POLAND-1942)"
             },
             {
@@ -7506,18 +7352,13 @@ export default {
           "is_artwork": false,
           "caption": "Dual forensic archival plates demonstrating the macro-scale logistical transport network (Plate 1) and the micro-scale industrial architecture of mass murder engineered at Auschwitz-Birkenau (Plate 2).",
           "citation": "Plate 1: USHMM Cartographic Archives / Yad Vashem; Plate 2: Auschwitz-Birkenau State Museum / Yad Vashem (APMA-BW-30-1942).",
-          "context": "The Nazi 'Final Solution' operated on a dual scale: a continent-wide logistical system coordinating state railways (Deutsche Reichsbahn) to deport millions across thousands of miles, and a localized industrial killing apparatus using modern engineering (Topf & Söhne cremation ovens and hermetically sealed gas chambers).",
+          "context": "The Nazi 'Final Solution' operated on a dual scale: a continent-wide logistical system coordinating state railways (Deutsche Reichsbahn) to deport millions across thousands of miles, and local industrial killing centres using modern engineering (Topf & Söhne cremation ovens and hermetically sealed gas chambers).",
           "question_badge": "Forensic Logistics",
           "question": "How do these railway maps and building blueprints prove the Holocaust was an industrial process?",
           "model_answer": "They show how national train lines were coordinated across thousands of miles to feed victims into purpose-built factory complexes designed with gas chambers and crematoria.",
-          "provenance_clues": [
-            "Author: SS Central Construction Office architects and German railway schedulers.",
-            "Audience: German construction firms, camp engineers, and train conductors.",
-            "Motive: To design, construct, and operate industrial extermination facilities at Auschwitz-Birkenau."
-          ],
-          "source_context": "The Nazi 'Final Solution' operated on a dual scale: a continent-wide logistical system coordinating state railways (Deutsche Reichsbahn) to deport millions across thousands of miles, and a localized industrial killing apparatus using modern engineering (Topf & Söhne cremation ovens and hermetically sealed gas chambers).",
+          "source_context": "The Nazi 'Final Solution' operated on a dual scale: a continent-wide logistical system coordinating state railways (Deutsche Reichsbahn) to deport millions across thousands of miles, and local industrial killing centres using modern engineering (Topf & Söhne cremation ovens and hermetically sealed gas chambers).",
           "teacher_notes": {
-            "source_context": "The Nazi 'Final Solution' operated on a dual scale: a continent-wide logistical system coordinating state railways (Deutsche Reichsbahn) to deport millions across thousands of miles, and a localized industrial killing apparatus using modern engineering (Topf & Söhne cremation ovens and hermetically sealed gas chambers). **Hinge Question:** How do the continental railway deportation network (Plate 1) and the industrial engineering blueprints of Birkenau's crematoria (Plate 2) demonstrate that the Holocaust was an integrated continental operation requiring modern logistical, corporate, and technological systems?",
+            "source_context": "The Nazi 'Final Solution' operated on a dual scale: a continent-wide logistical system coordinating state railways (Deutsche Reichsbahn) to deport millions across thousands of miles, and local industrial killing centres using modern engineering (Topf & Söhne cremation ovens and hermetically sealed gas chambers). **Hinge Question:** How do the continental railway deportation network (Plate 1) and the industrial engineering blueprints of Birkenau's crematoria (Plate 2) demonstrate that the Holocaust was an integrated continental operation requiring modern logistical, corporate, and technological systems?",
             "hinge_question": "How do the continental railway deportation network (Plate 1) and the industrial engineering blueprints of Birkenau's crematoria (Plate 2) demonstrate that the Holocaust was an integrated continental operation requiring modern logistical, corporate, and technological systems?"
           },
           "image_alt": "Map of German-occupied Poland marking the major Jewish ghettos with yellow Stars of David, purple deportation arrows, and the six extermination camps—Chełmno, Treblinka, Sobibór, Majdanek, Bełżec, and Auschwitz-Birkenau"
@@ -7529,17 +7370,12 @@ export default {
           "image": "/images/warsaw_ghetto_uprising_1943.jpg",
           "src": "/images/warsaw_ghetto_uprising_1943.jpg",
           "is_artwork": false,
-          "caption": "SS-Brigadeführer Jürgen Stroop’s official commemorative album The Jewish Quarter of Warsaw is No More! showing armed SS troops holding young female and male Jewish Combat Organization (ŻOB) fighters at gunpoint after four weeks of street and bunker battles.",
+          "caption": "SS-Brigadeführer Jürgen Stroop’s official commemorative album The Jewish Quarter of Warsaw is No More! showing armed SS troops holding young female and male Jewish Combat Organisation (ŻOB) fighters at gunpoint after four weeks of street and bunker battles.",
           "citation": "Institute of National Remembrance (IPN), Warsaw / USHMM, Washington D.C.",
           "context": "On 19 April 1943, several hundred young Jewish fighters armed with pistols, Molotov cocktails, and a few rifles held off heavily armed German forces for nearly a month. Leader Mordechai Anielewicz wrote: \"The dream of my life has risen to become reality: self-defence in the ghetto has become a fact.\"",
           "question_badge": "Armed Resistance",
-          "question": "What did the young fighters of the Jewish Combat Organization hope to achieve by fighting back in the Warsaw Ghetto?",
+          "question": "What did the young fighters of the Jewish Combat Organisation hope to achieve by fighting back in the Warsaw Ghetto?",
           "model_answer": "Knowing they could not defeat the German army, they chose to fight with pistols and petrol bombs to defend human honour and die on their own terms.",
-          "provenance_clues": [
-            "Author: German propaganda photographer accompanying SS General Jürgen Stroop.",
-            "Audience: Reichsführer-SS Heinrich Himmler in Berlin.",
-            "Motive: To boast about crushing the Warsaw Ghetto Uprising and burning the ghetto."
-          ],
           "source_context": "On 19 April 1943, several hundred young Jewish fighters armed with pistols, Molotov cocktails, and a few rifles held off heavily armed German forces for nearly a month. Leader Mordechai Anielewicz wrote: \"The dream of my life has risen to become reality: self-defence in the ghetto has become a fact.\"",
           "teacher_notes": {
             "source_context": "On 19 April 1943, several hundred young Jewish fighters armed with pistols, Molotov cocktails, and a few rifles held off heavily armed German forces for nearly a month. Leader Mordechai Anielewicz wrote: \"The dream of my life has risen to become reality: self-defence in the ghetto has become a fact.\" **Hinge Question:** Why did the young fighters of the Warsaw Ghetto choose to fight, knowing that military rescue or victory was impossible?",
@@ -7558,11 +7394,6 @@ export default {
           "question_badge": "Camp Resistance",
           "question": "How did Roza Robota and slave labourers resist within the Birkenau death camp in October 1944?",
           "model_answer": "Robota smuggled stolen gunpowder from a munitions factory to camp prisoners, who used it to blow up Crematorium IV in a brave act of sabotage.",
-          "provenance_clues": [
-            "Author: Surviving prisoners and underground resistance leaders at Auschwitz-Birkenau.",
-            "Audience: Fellow resistance members and future post-war investigators.",
-            "Motive: To remember the courage of the women and men who destroyed a gas chamber building."
-          ],
           "image": "/images/upgraded/ks3-modern/shoah_l5_src_e_crematorium_iv_ruins.jpg",
           "src": "/images/upgraded/ks3-modern/shoah_l5_src_e_crematorium_iv_ruins.jpg",
           "source_context": "Armed uprisings occurred not only in ghettos but also inside the death camps of Treblinka (August 1943), Sobibór (October 1943), and Auschwitz-Birkenau (October 1944), alongside tens of thousands of Jewish partisans fighting in the forests of Poland and Belarus.",
@@ -7585,16 +7416,16 @@ export default {
           "feature_1": {
             "prompt": "Feature 1: Describe the physical layout or deception tactics used upon arrival.",
             "starter": "One key feature was... For example, the camps were designed...",
-            "model": "One key feature was elaborate deception designed to prevent panic and revolt [5.1]. For example, camps like Treblinka were disguised as transit railway stations with fake ticket windows, clock faces, and signs directing victims to \"disinfection baths\" that were actually lethal gas chambers."
+            "model": "One key feature was elaborate deception designed to prevent panic and revolt. For example, camps like Treblinka were disguised as transit railway stations with fake ticket windows, clock faces, and signs directing victims to \"disinfection baths\" that were actually lethal gas chambers."
           },
           "feature_2": {
             "prompt": "Feature 2: Describe the speed of the killing process and the role of the Sonderkommando.",
             "starter": "A second key feature was... Specifically, arrival to murder took...",
-            "model": "A second key feature was the rapid, industrial speed of mass murder [5.2]. Specifically, victims were forced into gas chambers within two hours of arrival, and enslaved Jewish prisoners (Sonderkommando) were forced at gunpoint to remove bodies and burn them in massive outdoor cremation pits."
+            "model": "A second key feature was the rapid, industrial speed of mass murder. Specifically, victims were forced into gas chambers within two hours of arrival, and enslaved Jewish prisoners (Sonderkommando) were forced at gunpoint to remove bodies and burn them in massive outdoor cremation pits."
           },
           "topic": "Short Historical Focus • Two Key Features (2 Sentences • 5 mins)",
-          "model_answer": "One key feature was elaborate deception designed to prevent panic and revolt [5.1]. For example, camps like Treblinka were disguised as transit railway stations with fake ticket windows, clock faces, and signs directing victims to \"disinfection baths\" that were actually lethal gas chambers. A second key feature was the rapid, industrial speed of mass murder [5.2]. Specifically, victims were forced into gas chambers within two hours of arrival, and enslaved Jewish prisoners (Sonderkommando) were forced at gunpoint to remove bodies and burn them in massive outdoor cremation pits.",
-          "model": "One key feature was elaborate deception designed to prevent panic and revolt [5.1]. For example, camps like Treblinka were disguised as transit railway stations with fake ticket windows, clock faces, and signs directing victims to \"disinfection baths\" that were actually lethal gas chambers. A second key feature was the rapid, industrial speed of mass murder [5.2]. Specifically, victims were forced into gas chambers within two hours of arrival, and enslaved Jewish prisoners (Sonderkommando) were forced at gunpoint to remove bodies and burn them in massive outdoor cremation pits."
+          "model_answer": "One key feature was elaborate deception designed to prevent panic and revolt. For example, camps like Treblinka were disguised as transit railway stations with fake ticket windows, clock faces, and signs directing victims to \"disinfection baths\" that were actually lethal gas chambers. A second key feature was the rapid, industrial speed of mass murder. Specifically, victims were forced into gas chambers within two hours of arrival, and enslaved Jewish prisoners (Sonderkommando) were forced at gunpoint to remove bodies and burn them in massive outdoor cremation pits.",
+          "model": "One key feature was elaborate deception designed to prevent panic and revolt. For example, camps like Treblinka were disguised as transit railway stations with fake ticket windows, clock faces, and signs directing victims to \"disinfection baths\" that were actually lethal gas chambers. A second key feature was the rapid, industrial speed of mass murder. Specifically, victims were forced into gas chambers within two hours of arrival, and enslaved Jewish prisoners (Sonderkommando) were forced at gunpoint to remove bodies and burn them in massive outdoor cremation pits."
         },
         {
           "id": "shoah_l5_explain_why_warsaw_uprising",
@@ -7603,21 +7434,21 @@ export default {
           "title": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 12 mins)",
           "question": "Explain why Jewish fighters in the Warsaw Ghetto chose to launch an armed uprising in April 1943.",
           "hints": [
-            "Point: Explain how discovery of Treblinka’s extermination purpose convinced ghetto youths that death was certain [5.3].",
-            "Evidence: Cite Mordechai Anielewicz leading the Jewish Combat Organization (ŻOB) with small arms and Molotov cocktails [5.4].",
+            "Point: Explain how discovery of Treblinka’s extermination purpose convinced ghetto youths that death was certain.",
+            "Evidence: Cite Mordechai Anielewicz leading the Jewish Combat Organisation (ŻOB) with small arms and Molotov cocktails.",
             "Explanation: Explain that the fighters fought not for military victory, but to choose their own manner of death and defend human dignity."
           ],
           "scaffolding": {
             "structure_strip": [
-              "PEEL 1 (Knowledge of Treblinka Extermination): Realisation that \"resettlement in the East\" was mass murder in gas chambers [5.3].",
-              "PEEL 2 (Moral Resistance & Choosing the Manner of Death): Mordechai Anielewicz and the ŻOB fighting for honour and human dignity [5.4].",
+              "PEEL 1 (Knowledge of Treblinka Extermination): Realisation that \"resettlement in the East\" was mass murder in gas chambers.",
+              "PEEL 2 (Moral Resistance & Choosing the Manner of Death): Mordechai Anielewicz and the ŻOB fighting for honour and human dignity.",
               "Conclusion: Explain how holding off the SS for four weeks shattered myths of passive Jewish victimhood."
             ],
             "sentence_starters": [
               "A primary reason why the Warsaw Ghetto fighters launched an armed uprising was...",
               "During the mass deportations of summer 1942, underground scouts discovered that...",
-              "Consequently, young Jews realized that passive compliance led only to...",
-              "Under the leadership of Mordechai Anielewicz, the Jewish Combat Organization (ŻOB) decided to...",
+              "Consequently, young Jews realised that passive compliance led only to...",
+              "Under the leadership of Mordechai Anielewicz, the Jewish Combat Organisation (ŻOB) decided to...",
               "In conclusion, they fought not with the hope of military victory, but because..."
             ],
             "connective_bank": [
@@ -7630,7 +7461,7 @@ export default {
             "word_bank": [
               "Warsaw Ghetto Uprising (1943)",
               "Mordechai Anielewicz",
-              "ŻOB (Jewish Combat Organization)",
+              "ŻOB (Jewish Combat Organisation)",
               "Treblinka gas chambers",
               "Molotov cocktails",
               "Jürgen Stroop",
@@ -7638,7 +7469,7 @@ export default {
               "human dignity"
             ]
           },
-          "model_answer": "A primary reason Jewish fighters launched the Warsaw Ghetto Uprising in April 1943 was the definitive knowledge that mass deportation meant industrial slaughter. By early 1943, underground courier reports confirmed that over 265,000 Warsaw Jews deported during the Great Action of summer 1942 had been murdered in Treblinka's gas chambers. Underground resistance organizations, notably the Jewish Combat Organization (ŻOB) led by 23-year-old Mordecai Anielewicz and the Jewish Military Union (ŻZW), recognized that the remaining 50,000 starving inhabitants were slated for complete liquidation.<br><br>Furthermore, the fighters were motivated by a desperate determination to die with honor and resist on their own terms. Armed with only smuggled pistols, homemade Molotov cocktails, and captured weapons, young fighters fought from interconnected cellars and sewer bunkers for nearly a month against heavily armed SS troops equipped with flame-throwers and artillery. As Anielewicz wrote, their armed resistance was not about military survival, but an uncompromising moral assertion of Jewish dignity and defiance against Nazi extermination.",
+          "model_answer": "A primary reason Jewish fighters launched the Warsaw Ghetto Uprising in April 1943 was the definitive knowledge that mass deportation meant industrial slaughter. By early 1943, underground courier reports confirmed that over 265,000 Warsaw Jews deported during the Great Action of summer 1942 had been murdered in Treblinka's gas chambers. Underground resistance organisations, notably the Jewish Combat Organisation (ŻOB) led by 23-year-old Mordecai Anielewicz and the Jewish Military Union (ŻZW), recognised that the remaining 50,000 starving inhabitants were slated for complete liquidation.<br><br>Furthermore, the fighters were motivated by a desperate determination to die with honour and resist on their own terms. Armed with only smuggled pistols, homemade Molotov cocktails, and captured weapons, young fighters fought from interconnected cellars and sewer bunkers for nearly a month against heavily armed SS troops equipped with flame-throwers and artillery. As Anielewicz wrote, their armed resistance was not about military survival, but an uncompromising moral assertion of Jewish dignity and defiance against Nazi extermination.",
           "topic": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 12 mins)"
         }
       ],
@@ -7715,8 +7546,8 @@ export default {
         },
         {
           "stage": 2,
-          "question": "Which three specialized Operation Reinhard camps had zero slave-labour selection and existed solely for murder?",
-          "q": "Which three specialized Operation Reinhard camps had zero slave-labour selection and existed solely for murder?",
+          "question": "Which three specialised Operation Reinhard camps had zero slave-labour selection and existed solely for murder?",
+          "q": "Which three specialised Operation Reinhard camps had zero slave-labour selection and existed solely for murder?",
           "options": [
             "Bełżec, Sobibór, and Treblinka",
             "Dachau, Buchenwald, and Belsen",
@@ -8108,8 +7939,8 @@ export default {
           "explanation": "Over 1.1 million people were murdered at Auschwitz, including 960,000 Jewish men, women, and children."
         },
         {
-          "question": "Who was the 23-year-old commander of the Jewish Combat Organization (ŻOB) in the Warsaw Ghetto?",
-          "q": "Who was the 23-year-old commander of the Jewish Combat Organization (ŻOB) in the Warsaw Ghetto?",
+          "question": "Who was the 23-year-old commander of the Jewish Combat Organisation (ŻOB) in the Warsaw Ghetto?",
+          "q": "Who was the 23-year-old commander of the Jewish Combat Organisation (ŻOB) in the Warsaw Ghetto?",
           "options": [
             "Mordechai Anielewicz",
             "Emanuel Ringelblum",
@@ -8200,7 +8031,8 @@ export default {
           "focusClue": "What logistics did fifteen Nazi officials coordinate at Wannsee in 1942?",
           "para_ref": "[5.1]",
           "paraRef": "[5.1]",
-          "prose_hash": "d6780dcb75"
+          "prose_hash": "542a6895bf",
+          "dates": "Jan 1942"
         },
         {
           "step": 2,
@@ -8215,7 +8047,8 @@ export default {
           "focusClue": "What made Bełżec, Sobibór, and Treblinka pure extermination camps?",
           "para_ref": "[5.2]",
           "paraRef": "[5.2]",
-          "prose_hash": "9281fd89ef"
+          "prose_hash": "119ce35991",
+          "dates": "1942–1943"
         },
         {
           "step": 3,
@@ -8230,7 +8063,8 @@ export default {
           "focusClue": "How did Auschwitz-Birkenau combine slave labour with Zyklon B murder?",
           "para_ref": "[5.3]",
           "paraRef": "[5.3]",
-          "prose_hash": "20d882cf79"
+          "prose_hash": "ac91f11384",
+          "dates": "1942–1944"
         },
         {
           "step": 4,
@@ -8245,7 +8079,8 @@ export default {
           "focusClue": "How did Mordechai Anielewicz’s fighters resist in Warsaw for 27 days?",
           "para_ref": "[5.4]",
           "paraRef": "[5.4]",
-          "prose_hash": "450ba5fab5"
+          "prose_hash": "1fc0f11672",
+          "dates": "April–May 1943"
         },
         {
           "step": 5,
@@ -8260,7 +8095,8 @@ export default {
           "focusClue": "How did prisoner revolts at Treblinka, Sobibór, and Auschwitz fight back?",
           "para_ref": "[5.5]",
           "paraRef": "[5.5]",
-          "prose_hash": "b973ce42f4"
+          "prose_hash": "d70e1cf30e",
+          "dates": "1943–1944"
         }
       ],
       "enquiry": "How did the \"Final Solution\" operate, and how did Jews resist?",
@@ -8372,7 +8208,7 @@ export default {
           ]
         ]
       },
-      "vocab_cloze_text": "In January 1942, senior officials at the [Wannsee Conference] coordinated continental deportations as [Operation Reinhard] built Bełżec, Sobibór, and Treblinka—each a pure [Extermination Camp] alongside Auschwitz-Birkenau. Defying impossible odds, Mordechai Anielewicz’s [ŻOB (Jewish Combat Organization)] fought German troops for four weeks in the 1943 Warsaw Ghetto Uprising, while [Sonderkommando] prisoners revolted at Treblinka, Sobibór, and Birkenau.",
+      "vocab_cloze_text": "In January 1942, senior officials at the [Wannsee Conference] coordinated continental deportations as [Operation Reinhard] built Bełżec, Sobibór, and Treblinka—each a pure [Extermination Camp] alongside Auschwitz-Birkenau. Defying impossible odds, Mordechai Anielewicz’s [ŻOB (Jewish Combat Organisation)] fought German troops for four weeks in the 1943 Warsaw Ghetto Uprising, while [Sonderkommando] prisoners revolted at Treblinka, Sobibór, and Birkenau.",
       "prologue_audio": "/audio/lessons/the_shoah/lesson_5_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
       "banner": {
@@ -8397,68 +8233,73 @@ export default {
       "card_position": "center 20%",
       "prologue": "The destruction of six million European Jews could never have been accomplished by Adolf Hitler or the SS alone. It required the active collaboration, administrative diligence, or passive silence of hundreds of thousands of people across the European continent—from German railway clerks scheduling deportation trains to foreign puppet governments rounding up their own citizens. Yet amidst widespread complicity and moral collapse, a courageous minority risked their lives to rescue their Jewish neighbours. Who bore responsibility for the genocide, and what drove the few who chose to act?",
       "causal_domino_spine": {
-        "title": "Responsibility, Collaboration & Rescue: Analytical Spine",
+        "title": "5-Stage Enquiry Roadmap",
         "subtitle": "The Spectrum of Complicity and the Courage of Rescue",
         "stages": [
           {
             "step": 1,
             "para_ref": "[6.1]",
-            "date": "1941–1945",
+            "date": "Perpetrators",
             "title": "The Spectrum of Perpetrators & Bureaucracy",
             "actor": "German Civil Service & Reichsbahn",
             "tag": "🏛️ INSTITUTIONAL COMPLICITY",
             "trigger": "Mass murder relies on university-educated civil servants, police officers, bank managers seizing assets, and Deutsche Reichsbahn railway staff scheduling death trains.",
             "connective": "Demonstrates that genocide was made possible by ordinary professionals carrying out daily bureaucratic duties without pulling a trigger.",
             "question": "How did \"desk murderers\" and Reichsbahn railway clerks enable genocide?",
-            "prose_hash": "2870c63c92"
+            "prose_hash": "189eefed0d",
+            "theme": "Perpetrators"
           },
           {
             "step": 2,
             "para_ref": "[6.2]",
-            "date": "1940–1944",
+            "date": "Collaborators",
             "title": "European Collaboration: Vichy, Hungary & Auxiliaries",
             "actor": "Vichy France, Arrow Cross & Axis Allies",
             "tag": "🤝 COLLABORATION",
             "trigger": "Collaborative governments and local police forces assist deportations: French police round up 13,000 Jews at the Vel’ d’Hiv (1942); Hungarian authorities deport 437,000 Jews in 1944.",
             "connective": "Proves that the Shoah was an all-European crime, reliant upon indigenous antisemitism and political collaboration across conquered territories.",
             "question": "How did Vichy French police and Hungarian officials aid deportations?",
-            "prose_hash": "0ecc79fe1a"
+            "prose_hash": "2fbdde9590",
+            "theme": "Collaborators"
           },
           {
             "step": 3,
             "para_ref": "[6.3]",
-            "date": "1933–1945",
+            "date": "Bystanders",
             "title": "The Bystanders: Fear, Greed & Indifference",
             "actor": "Ordinary European Citizens",
             "tag": "👁️ BYSTANDERS",
-            "trigger": "Millions of ordinary citizens witnessed neighbours deported, bought \"Aryanized\" stolen property at auctions, or chose not to speak out.",
+            "trigger": "Millions of ordinary citizens witnessed neighbours deported, bought \"Aryanised\" stolen property at auctions, or chose not to speak out.",
             "connective": "Created an atmosphere of widespread silence and moral indifference that enabled perpetrators to operate without fear of popular domestic backlash.",
             "question": "How did silent bystanders across occupied Europe profit from deportations?",
-            "prose_hash": "f50902c6b8"
+            "prose_hash": "a4ff73172e",
+            "theme": "Bystanders"
           },
           {
             "step": 4,
             "para_ref": "[6.4]",
-            "date": "1940–1944",
+            "date": "Rescuers",
             "title": "Righteous Among the Nations: Rescue Defying Death",
             "actor": "Danish People, Le Chambon & Individuals",
             "tag": "🕊️ RESCUE",
             "trigger": "In Denmark, citizens secretly ferry 7,200 Jews to Sweden in fishing boats; in Le Chambon (France), an entire Protestant village shelters 3,500 refugees.",
             "connective": "Proves that rescue was possible when ordinary people took collective action, recognised by Yad Vashem as \"Righteous Among the Nations\".",
             "question": "How did ordinary citizens rescue Jews in Denmark and Le Chambon?",
-            "prose_hash": "5f29c78870"
+            "prose_hash": "6b1003669b",
+            "theme": "Rescuers"
           },
           {
             "step": 5,
             "para_ref": "[6.5]",
-            "date": "1942–1944",
+            "date": "Allied Dilemmas",
             "title": "Allied Knowledge, Dilemmas & Inaction",
             "actor": "British, American & Soviet Governments",
             "tag": "🌐 INTERNATIONAL POLICY",
             "trigger": "In December 1942, the Allies officially condemn Nazi extermination; courier Jan Karski delivers eyewitness accounts, but military priorities take precedence.",
             "connective": "The Allies decline to bomb railway lines to Auschwitz, arguing that total military defeat of Germany was the fastest way to end the camps.",
             "question": "What did Jan Karski report in 1942, and how did the Allies respond?",
-            "prose_hash": "d9aec3d2ae"
+            "prose_hash": "1750e6fc02",
+            "theme": "Allied Dilemmas"
           }
         ]
       },
@@ -8470,7 +8311,7 @@ export default {
           "duration": "2 mins 45 secs",
           "pathway": "Starter Hook",
           "teacher_guidance": "Animated explainer from Yad Vashem explaining the criteria for recognition as Righteous Among the Nations: non-Jewish individuals who risked their lives, freedom, or safety to save Jews during the Holocaust without monetary compensation. Recommended Watch Window: 00:00–02:45 (Full Clip) • Lesson Phase: Quick Starter Check (0–3m). Tone Alert: Fast, accessible animated concept summary.",
-          "viewing_task": "<ol><li><strong>[00:50] Quick Check:</strong> What three strict criteria does Yad Vashem require to bestow the honor of \"Righteous Among the Nations\"?</li><li><strong>[02:00] Hinge Question:</strong> Why did rescuing a Jewish family in occupied Eastern Europe require extraordinary moral and physical courage compared to Western Europe?</li></ol>",
+          "viewing_task": "<ol><li><strong>[00:50] Quick Check:</strong> What three strict criteria does Yad Vashem require to bestow the honour of \"Righteous Among the Nations\"?</li><li><strong>[02:00] Hinge Question:</strong> Why did rescuing a Jewish family in occupied Eastern Europe require extraordinary moral and physical courage compared to Western Europe?</li></ol>",
           "model_answer": "<ol><li><strong>Quick Check:</strong> 1) Active involvement in saving Jewish individuals; 2) Direct mortal risk to the rescuer's life or freedom; 3) Complete absence of financial compensation or self-interest.</li><li><strong>Hinge Question:</strong> In Poland and Ukraine, the Nazi occupation enforced immediate public execution of the rescuer AND their entire family for merely offering a crust of bread or shelter to a Jew, whereas in Western Europe penalties were often imprisonment or fines, making Eastern European rescue extraordinarily perilous.</li></ol>"
         },
         {
@@ -8480,7 +8321,7 @@ export default {
           "duration": "11 mins 04 secs",
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "IWM curator documentary examining rescue and rescue networks: the Danish rescue of October 1943, where Danish fishermen ferried over 7,200 Jews to neutral Sweden in small boats, contrasting with complicity across occupied Europe. Recommended Watch Window: 01:00–06:45 • Lesson Phase: Guided Instruction & Ethical Investigation. Tone Alert: Rigorous, uplifting museum documentary exploring moral responsibility and resistance.",
-          "viewing_task": "<ol><li><strong>[01:45] Recall:</strong> What percentage of the Jewish population of Denmark survived the Holocaust as a result of the nationwide rescue operation in October 1943?</li><li><strong>[03:30] Explain:</strong> Explain how German naval attaché Georg Ferdinand Duckwitz leaked the planned Gestapo roundup, and how Danish doctors, police, clergy, and fishermen mobilized to hide and rescue their Jewish neighbors.</li><li><strong>[05:40] Challenge:</strong> Evaluate the spectrum of human behavior during the Shoah (perpetrators, collaborators, bystanders, and rescuers): why were rescuers like the Danish people or Raoul Wallenberg the rare exception rather than the rule?</li></ol>",
+          "viewing_task": "<ol><li><strong>[01:45] Recall:</strong> What percentage of the Jewish population of Denmark survived the Holocaust as a result of the nationwide rescue operation in October 1943?</li><li><strong>[03:30] Explain:</strong> Explain how German naval attaché Georg Ferdinand Duckwitz leaked the planned Gestapo roundup, and how Danish doctors, police, clergy, and fishermen mobilised to hide and rescue their Jewish neighbours.</li><li><strong>[05:40] Challenge:</strong> Evaluate the spectrum of human behaviour during the Shoah (perpetrators, collaborators, bystanders, and rescuers): why were rescuers like the Danish people or Raoul Wallenberg the rare exception rather than the rule?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> Over 99% of Denmark's Jewish population survived (over 7,200 people were ferried to Sweden, with only 481 captured and sent to Theresienstadt, where Danish authorities continually monitored their welfare).</li><li><strong>Explain:</strong> Duckwitz warned Danish politicians of the upcoming Rosh Hashanah roundup. Within hours, Danish hospital staff admitted hundreds of Jews under false Christian names, clergy read pastoral letters demanding protection for Jewish citizens from church pulpits, ordinary citizens provided safe houses, and Danish fishermen risked their lives ferrying families across the icy Øresund strait to neutral Sweden in over 300 fishing vessels.</li><li><strong>Challenge:</strong> Rescuing Jews required immense physical danger: across Nazi-occupied Eastern Europe, sheltering a Jew was punishable by immediate summary execution of the rescuer and their entire family. Most Europeans were bystanders who turned a blind eye out of terror, indifference, or anti-Semitic prejudice, while many actively collaborated for financial profit (such as claiming abandoned Jewish apartments). In Denmark, rescue succeeded because Danish national identity defined Danish Jews as fellow citizens, creating unified civic solidarity supported by state institutions and proximity to neutral Sweden.</li></ol>"
         }
       ],
@@ -8488,8 +8329,8 @@ export default {
         "primer": "This enquiry moves beyond a simplistic binary of \"evil Nazis\" versus \"helpless victims\" to interrogate the complex historical spectrum of responsibility. Examine Raul Hilberg’s triad of perpetrators, victims, and bystanders. Highlight that collaboration took place in every occupied country, but rescue also occurred when individuals and communities exhibited profound moral courage.",
         "objectives": [
           {
-            "objective": "Analyze the spectrum of responsibility, including civil servants, railway schedulers, and local police forces.",
-            "primer": "Demonstrate how modern genocides depend on ordinary professionals performing specialized logistical tasks.",
+            "objective": "Analyse the spectrum of responsibility, including civil servants, railway schedulers, and local police forces.",
+            "primer": "Demonstrate how modern genocides depend on ordinary professionals performing specialised logistical tasks.",
             "question": "How does modern bureaucracy diffuse personal moral responsibility for catastrophic crimes?"
           },
           {
@@ -8507,7 +8348,7 @@ export default {
           "Source A": "In *The Destruction of the European Jews*, historian Raul Hilberg demonstrated that the genocide was executed not by monsters, but by clerks, engineers, and accountants operating standard administrative routines. **Hinge Question:** How does an ordinary railway timetable illustrate the concept of the \"banality of evil\" formulated by philosopher Hannah Arendt?",
           "Source B": "The Holocaust was an all-European catastrophe that required the active assistance of local police forces, civil servants, and fascist collaborators in France, the Netherlands, Slovakia, Hungary, Romania, Croatia, and the Baltic States. **Hinge Question:** Why did the Nazi authorities depend so heavily on local non-German police forces to carry out round-ups and deportations?",
           "Source C": "Distributed by Hans Scholl, Sophie Scholl, and Christoph Probst at Munich University on 18 February 1943. Within days, they were arrested by the Gestapo, tried by the notorious People's Court, and guillotined that same afternoon. **Hinge Question:** What enabled the tiny minority of students in the White Rose to overcome the silence and passivity that engulfed most German bystanders?",
-          "Source D": "Yad Vashem has recognized over 28,000 non-Jews as \"Righteous Among the Nations\" (including Chiune Sugihara, Irena Sendler, and Raoul Wallenberg) who risked their careers, freedom, or lives to rescue Jewish people without financial gain. **Hinge Question:** What personal qualities or moral convictions distinguished rescuers from the overwhelming majority of citizens who remained passive bystanders?",
+          "Source D": "Yad Vashem has recognised over 28,000 non-Jews as \"Righteous Among the Nations\" (including Chiune Sugihara, Irena Sendler, and Raoul Wallenberg) who risked their careers, freedom, or lives to rescue Jewish people without financial gain. **Hinge Question:** What personal qualities or moral convictions distinguished rescuers from the overwhelming majority of citizens who remained passive bystanders?",
           "Source E": "When German occupation authorities ordered the sudden round-up and deportation of Danish Jews in October 1943, Danish citizens, doctors, pastors, and fishermen mounted a spontaneous nationwide rescue effort. Over several weeks, hundreds of small fishing cutters covertly transported Danish Jews across the narrow Øresund strait to sanctuary in neutral Sweden. **Hinge Question:** What conditions in Denmark—such as local resistance networks, maritime proximity to Sweden, and broad societal solidarity—enabled the rescue of over 95% of Danish Jews, whereas in countries like the Netherlands over 70% were murdered?"
         },
         "delivery_plan": {
@@ -8577,7 +8418,7 @@ export default {
           },
           {
             "misconception": "Pupils believe British and American leaders knew nothing about the extermination camps until liberation in 1945.",
-            "correction": "Polish courier Jan Karski delivered eyewitness testimony to London and Washington in late 1942, prompting the Allies' public December 1942 condemnation—though Allied commanders prioritized general military victory over bombing Auschwitz rail lines (Block [6.5])."
+            "correction": "Polish courier Jan Karski delivered eyewitness testimony to London and Washington in late 1942, prompting the Allies' public December 1942 condemnation—though Allied commanders prioritised general military victory over bombing Auschwitz rail lines (Block [6.5])."
           }
         ],
         "send_adaptation": "Use the Block 3 profile deck to map individuals onto four clear categories (Desk Perpetrator, Collaborator, Bystander, Rescuer) before cross-referencing the Paris police circular and Danish rescue accounts on the Recto source utility task.",
@@ -8590,9 +8431,9 @@ export default {
         "items": [
           {
             "stage": 1,
-            "question": "On what date did fifteen senior Nazi and ministry officials meet at a Berlin villa for the Wannsee Conference?",
-            "answer": "20 January 1942",
-            "explanation": "On 20 January 1942, fifteen senior officials coordinated the bureaucratic logistics of the \"Final Solution\" at Wannsee."
+            "question": "What was the main purpose of the ninety-minute Wannsee Conference held by senior Nazi and ministry officials in 1942?",
+            "answer": "To coordinate government logistics and railway cooperation to carry out the 'Final Solution'",
+            "explanation": "Chaired by Reinhard Heydrich, the Wannsee Conference brought together 15 senior officials to coordinate state ministries and railways for the mass murder of Europe's Jews."
           },
           {
             "stage": 2,
@@ -8626,7 +8467,7 @@ export default {
           },
           {
             "stage": 2,
-            "question": "Which three specialized Operation Reinhard camps had zero slave-labour selection and existed solely for murder?",
+            "question": "Which three specialised Operation Reinhard camps had zero slave-labour selection and existed solely for murder?",
             "answer": "Bełżec, Sobibór, and Treblinka",
             "explanation": "Bełżec, Sobibór, and Treblinka were pure extermination centres where deportees were murdered upon arrival."
           },
@@ -8694,7 +8535,7 @@ export default {
           "image": "/images/nuremberg_courtroom_session_1945_nara.jpg",
           "image_alt": "Courtroom 600 inside the Palace of Justice at Nuremberg during the International Military Tribunal war crimes trial, November 1945",
           "caption": "Courtroom 600 at the Nuremberg Trials (November 1945, US Army Signal Corps / NARA 292601): Defence counsel and twenty-one senior Nazi defendants seated under Allied military guard during the International Military Tribunal.",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> In <em>The Destruction of the European Jews</em>, historian Raul Hilberg proved that genocide relied on modern state bureaucracy and everyday professional complicity. Unarmed civil servants and lawyers acted as Schreibtischtäter, or \"desk murderers\", drafting citizenship bans and property confiscation decrees from quiet ministries without ever pulling a trigger.</p><p class=\"prose-p\">Continental murder depended equally on clerks at the German national railway, the Deutsche Reichsbahn, who scheduled deportation cattle trains to death camps alongside military traffic. Treating human murder like routine freight, railway accountants billed the SS per passenger kilometre, charging half-price passenger km tariffs for children under ten.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> In <em>The Destruction of the European Jews</em>, historian Raul Hilberg proved that genocide relied on office clerks as well as armed guards. Civil servants and lawyers acted as <em>Schreibtischtäter</em>, or \"desk murderers\". Sitting in quiet ministries, they wrote citizenship bans and property seizures without ever firing a shot.</p><p class=\"prose-p\">Mass deportations also depended on timetable clerks at Germany’s state railway, the Deutsche Reichsbahn. Clerks scheduled cattle trains to death camps alongside normal passenger traffic. Treating mass murder like routine travel, railway accountants billed the SS standard passenger tariffs per kilometre, charging half-price fares for children under ten.</p>",
           "source": {
             "letter": "A",
             "type": "visual",
@@ -8706,26 +8547,23 @@ export default {
             "question_badge": "Industrial Logistics",
             "question": "How does an ordinary railway timetable show that thousands of ordinary workers helped commit genocide?",
             "model_answer": "It shows that ordinary train clerks, switch operators, and conductors scheduled and drove deportation trains to death camps just like regular commercial freight.",
-            "provenance_clues": [
-              "Author: Deutsche Reichsbahn (German National Railway) regional timetabling managers.",
-              "Audience: Train drivers, station masters, and track switch operators.",
-              "Motive: To bill the SS passenger fares and ensure deportation trains ran on time."
-            ],
             "image": "/images/auschwitz_ramp_deportation_train_1944.jpg",
             "src": "/images/auschwitz_ramp_deportation_train_1944.jpg",
+            "source_context": "In *The Destruction of the European Jews*, historian Raul Hilberg demonstrated that the genocide was executed not by monsters, but by clerks, engineers, and accountants operating standard administrative routines.",
+            "teacher_notes": {
+              "source_context": "In *The Destruction of the European Jews*, historian Raul Hilberg demonstrated that the genocide was executed not by monsters, but by clerks, engineers, and accountants operating standard administrative routines. **Hinge Question:** How does an ordinary railway timetable illustrate the concept of the \"banality of evil\" formulated by philosopher Hannah Arendt?",
+              "hinge_question": "How does an ordinary railway timetable illustrate the concept of the \"banality of evil\" formulated by philosopher Hannah Arendt?"
+            },
             "studio_audio": "/audio/sources/the_shoah/lesson_6_sA.mp3",
             "studio_voice_label": "Reichsbahn Order (April 1942)",
-            "image_alt": "May 1944 Auschwitz Album photograph showing Hungarian Jewish men, women, and children beside freight cattle cars on the Birkenau railway ramp as SS officers conduct selection beneath the main gatehouse tower",
-            "teacher_notes": {
-              "hinge_question": "How does an ordinary railway timetable illustrate the concept of the \"banality of evil\" formulated by philosopher Hannah Arendt?"
-            }
+            "image_alt": "May 1944 Auschwitz Album photograph showing Hungarian Jewish men, women, and children beside freight cattle cars on the Birkenau railway ramp as SS officers conduct selection beneath the main gatehouse tower"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> In <em>The Destruction of the European Jews</em>, historian Raul Hilberg proved that genocide relied on modern state bureaucracy and everyday professional complicity. Unarmed civil servants and lawyers acted as Schreibtischtäter, or \"desk murderers\", drafting citizenship bans and property confiscation decrees from quiet ministries without ever pulling a trigger.</p><p class=\"prose-p\">Continental murder depended equally on clerks at the German national railway, the Deutsche Reichsbahn, who scheduled deportation cattle trains to death camps alongside military traffic. Treating human murder like routine freight, railway accountants billed the SS per passenger kilometre, charging half-price passenger km tariffs for children under ten.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> In <em>The Destruction of the European Jews</em>, historian Raul Hilberg proved that genocide relied on office clerks as well as armed guards. Civil servants and lawyers acted as <em>Schreibtischtäter</em>, or \"desk murderers\". Sitting in quiet ministries, they wrote citizenship bans and property seizures without ever firing a shot.</p><p class=\"prose-p\">Mass deportations also depended on timetable clerks at Germany’s state railway, the Deutsche Reichsbahn. Clerks scheduled cattle trains to death camps alongside normal passenger traffic. Treating mass murder like routine travel, railway accountants billed the SS standard passenger tariffs per kilometre, charging half-price fares for children under ten.</p>"
         },
         {
           "act": 2,
           "title": "European Collaboration: Vichy France and Hungary (1942–1944)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Across occupied Europe, Nazi genocide relied heavily on active local collaboration. In July 1942, under France’s collaborationist Vichy regime, uniformed French police carried out the Vel’ d’Hiv roundup in Paris, arresting over 13,000 Jews and locking families inside a stifling cycling stadium ahead of eastern deportation.</p><p class=\"prose-p\">In spring 1944, Hungarian authorities and gendarmes assisted Adolf Eichmann’s small SS team so that 437,000 Hungarians were deported to Auschwitz in just 54 days. Without local police forces and railway crews enforcing roundups, small SS teams could never have murdered communities across an entire continent.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Across conquered Europe, Nazi murder depended heavily on non-German officials and police forces who chose to collaborate. In July 1942, under France’s collaborating Vichy regime, French police staged the Vel’ d’Hiv roundup in Paris. Officers arrested over 13,000 Jews, including 4,000 children, and locked families inside a crowded cycling stadium before deportation east.</p><p class=\"prose-p\">In spring 1944, after German troops occupied Hungary, Hungarian officials and gendarmes worked closely with Adolf Eichmann’s small SS team. Together they deported 437,000 Hungarian Jews to Auschwitz in just 54 days. Without local police and railway crews, small German squads could never have emptied communities so fast.</p>",
           "source": {
             "letter": "B",
             "type": "visual",
@@ -8737,21 +8575,18 @@ export default {
             "question_badge": "Police Collaboration",
             "question": "What does this French police report reveal about the role of local authorities in the Vél d’Hiv round-up?",
             "model_answer": "It reveals that French police officers, not German soldiers, arrested over 13,000 Jewish families in Paris and locked them inside an indoor stadium before deportation.",
-            "provenance_clues": [
-              "Author: Prefecture of Police in occupied Paris.",
-              "Audience: The French Vichy government and German occupation headquarters.",
-              "Motive: To report the total number of foreign and French-born Jews arrested across Paris."
-            ],
             "image": "/images/vel_d_hiv_pithiviers_camp_1942.jpg",
             "src": "/images/vel_d_hiv_pithiviers_camp_1942.jpg",
+            "source_context": "The Holocaust was an all-European catastrophe that required the active assistance of local police forces, civil servants, and fascist collaborators in France, the Netherlands, Slovakia, Hungary, Romania, Croatia, and the Baltic States.",
+            "teacher_notes": {
+              "source_context": "The Holocaust was an all-European catastrophe that required the active assistance of local police forces, civil servants, and fascist collaborators in France, the Netherlands, Slovakia, Hungary, Romania, Croatia, and the Baltic States. **Hinge Question:** Why did the Nazi authorities depend so heavily on local non-German police forces to carry out round-ups and deportations?",
+              "hinge_question": "Why did the Nazi authorities depend so heavily on local non-German police forces to carry out round-ups and deportations?"
+            },
             "studio_audio": "/audio/sources/the_shoah/lesson_6_sB.mp3",
             "studio_voice_label": "Paris Police Record (July 1942)",
-            "image_alt": "July 1942 archival photograph showing French gendarmes escorting crowds of arrested Jewish families carrying suitcases across the yard of Pithiviers transit camp after the Paris Vél d’Hiv roundup",
-            "teacher_notes": {
-              "hinge_question": "Why did the Nazi authorities depend so heavily on local non-German police forces to carry out round-ups and deportations?"
-            }
+            "image_alt": "July 1942 archival photograph showing French gendarmes escorting crowds of arrested Jewish families carrying suitcases across the yard of Pithiviers transit camp after the Paris Vél d’Hiv roundup"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Across occupied Europe, Nazi genocide relied heavily on active local collaboration. In July 1942, under France’s collaborationist Vichy regime, uniformed French police carried out the Vel’ d’Hiv roundup in Paris, arresting over 13,000 Jews and locking families inside a stifling cycling stadium ahead of eastern deportation.</p><p class=\"prose-p\">In spring 1944, Hungarian authorities and gendarmes assisted Adolf Eichmann’s small SS team so that 437,000 Hungarians were deported to Auschwitz in just 54 days. Without local police forces and railway crews enforcing roundups, small SS teams could never have murdered communities across an entire continent.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Across conquered Europe, Nazi murder depended heavily on non-German officials and police forces who chose to collaborate. In July 1942, under France’s collaborating Vichy regime, French police staged the Vel’ d’Hiv roundup in Paris. Officers arrested over 13,000 Jews, including 4,000 children, and locked families inside a crowded cycling stadium before deportation east.</p><p class=\"prose-p\">In spring 1944, after German troops occupied Hungary, Hungarian officials and gendarmes worked closely with Adolf Eichmann’s small SS team. Together they deported 437,000 Hungarian Jews to Auschwitz in just 54 days. Without local police and railway crews, small German squads could never have emptied communities so fast.</p>",
           "image": "/images/the_shoah/shoah_l6_b1_vichy_fichier_juif_paris.jpg",
           "image_alt": "Floor-to-ceiling wooden index-card drawers of the Vichy police Fichier Juif (Jewish census file) preserved behind glass at the Mémorial de la Shoah in Paris",
           "caption": "The bureaucratic machinery of Vichy collaboration (Mémorial de la Shoah, Paris): Wooden cabinets housing the October 1940 Fichier Juif (\"Jewish Card Index\") compiled by French police and used to arrest over 13,000 Jewish men, women, and children in the July 1942 Vél d’Hiv roundup."
@@ -8759,7 +8594,7 @@ export default {
         {
           "act": 3,
           "title": "Silent Bystanders, Public Auctions, and Indifference",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> The vast majority of people across Nazi-occupied Europe were bystanders who stood watching neighbours publicly humiliated and marched toward train stations without intervening. Although ruthless police fear stopped public protest for many, widespread everyday indifference allowed daytime roundups to proceed smoothly across European towns.</p><p class=\"prose-p\">Many townspeople also profited directly from deportations, bidding at municipal public auctions of stolen furniture and clothing or moving into emptied apartments stripped from Jewish families. Surveying this silent complicity, British historian Ian Kershaw wrote that \"the road to Auschwitz was built by hatred, but paved with indifference.\"</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Most ordinary people across Nazi-occupied Europe were neither SS killers nor active rescuers, but silent bystanders. Millions watched Jewish neighbours humiliated in the street and marched to railway stations without stepping forward. While fear of the Gestapo silenced many, everyday moral indifference allowed daytime roundups to run smoothly.</p><p class=\"prose-p\">Across hundreds of towns, local residents also profited directly once Jewish families were taken away. Neighbours bid eagerly at public auctions of stolen furniture and coats, while others began moving into apartments left behind. Reflecting on this silence, British historian Ian Kershaw wrote that \"the road to Auschwitz was built by hatred, but paved with indifference.\"</p>",
           "source": {
             "letter": "C",
             "type": "visual",
@@ -8771,21 +8606,18 @@ export default {
             "question_badge": "Civilian Dissent",
             "question": "Why did Hans and Sophie Scholl risk their lives distributing leaflets at Munich University?",
             "model_answer": "They wanted to awaken the conscience of ordinary German students, urging them to break their silence and resist Hitler's murderous regime.",
-            "provenance_clues": [
-              "Author: Hans and Sophie Scholl, student leaders of the White Rose movement.",
-              "Audience: University students and intellectuals across Munich and Germany.",
-              "Motive: To denounce Nazi crimes against humanity and inspire peaceful resistance."
-            ],
             "image": "/images/white_rose_leaflet_scholl_1943.jpg",
             "src": "/images/white_rose_leaflet_scholl_1943.jpg",
+            "source_context": "Distributed by Hans Scholl, Sophie Scholl, and Christoph Probst at Munich University on 18 February 1943. Within days, they were arrested by the Gestapo, tried by the notorious People's Court, and guillotined that same afternoon.",
+            "teacher_notes": {
+              "source_context": "Distributed by Hans Scholl, Sophie Scholl, and Christoph Probst at Munich University on 18 February 1943. Within days, they were arrested by the Gestapo, tried by the notorious People's Court, and guillotined that same afternoon. **Hinge Question:** What enabled the tiny minority of students in the White Rose to overcome the silence and passivity that engulfed most German bystanders?",
+              "hinge_question": "What enabled the tiny minority of students in the White Rose to overcome the silence and passivity that engulfed most German bystanders?"
+            },
             "studio_audio": "/audio/sources/the_shoah/lesson_6_sC.mp3",
             "studio_voice_label": "White Rose Leaflet (Feb 1943)",
-            "image_alt": "Mimeographed German text of the sixth White Rose resistance leaflet opening Kommilitoninnen! Kommilitonen! distributed at Munich University by Hans and Sophie Scholl in February 1943",
-            "teacher_notes": {
-              "hinge_question": "What enabled the tiny minority of students in the White Rose to overcome the silence and passivity that engulfed most German bystanders?"
-            }
+            "image_alt": "Mimeographed German text of the sixth White Rose resistance leaflet opening Kommilitoninnen! Kommilitonen! distributed at Munich University by Hans and Sophie Scholl in February 1943"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> The vast majority of people across Nazi-occupied Europe were bystanders who stood watching neighbours publicly humiliated and marched toward train stations without intervening. Although ruthless police fear stopped public protest for many, widespread everyday indifference allowed daytime roundups to proceed smoothly across European towns.</p><p class=\"prose-p\">Many townspeople also profited directly from deportations, bidding at municipal public auctions of stolen furniture and clothing or moving into emptied apartments stripped from Jewish families. Surveying this silent complicity, British historian Ian Kershaw wrote that \"the road to Auschwitz was built by hatred, but paved with indifference.\"</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Most ordinary people across Nazi-occupied Europe were neither SS killers nor active rescuers, but silent bystanders. Millions watched Jewish neighbours humiliated in the street and marched to railway stations without stepping forward. While fear of the Gestapo silenced many, everyday moral indifference allowed daytime roundups to run smoothly.</p><p class=\"prose-p\">Across hundreds of towns, local residents also profited directly once Jewish families were taken away. Neighbours bid eagerly at public auctions of stolen furniture and coats, while others began moving into apartments left behind. Reflecting on this silence, British historian Ian Kershaw wrote that \"the road to Auschwitz was built by hatred, but paved with indifference.\"</p>",
           "concept_widget": {
             "type": "profile_deck",
             "eyebrow": "Year 9 Moral Choice & Responsibility",
@@ -8891,7 +8723,7 @@ export default {
         {
           "act": 4,
           "title": "Righteous Among the Nations: Denmark and Le Chambon",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Courageous rescuers later honoured as Righteous Among the Nations proved that moral choice survived Nazi terror. After October 1943 Gestapo roundup plans leaked in occupied Denmark, hospitals, neighbours, and fishermen hid Jewish citizens while fishing boats ferried over 7,200 Jews across the Øresund strait to neutral Sweden, saving over 99% of Denmark’s community.</p><p class=\"prose-p\">In the highlands of southern France, Protestant Pastor André Trocmé and villagers in Le Chambon-sur-Lignon turned their mountain community into a quiet refuge. Forging identity papers and hiding children across isolated farms, local families sheltered roughly 3,500 Jewish refugees from Vichy police raids without betraying a single life.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Brave rescuers, later honoured as Righteous Among the Nations, proved that ordinary people still had choices even under Nazi rule. When Gestapo roundup plans leaked in occupied Denmark in October 1943, neighbours, doctors, and students hid Jewish families. At night, Danish fishing boats ferried over 7,200 Jews across the sea to neutral Sweden, saving over 99% of Denmark’s Jewish community.</p><p class=\"prose-p\">In the hills of southern France, Protestant Pastor André Trocmé inspired villagers in Le Chambon-sur-Lignon to open their doors. Local families forged identity papers and hid children across isolated mountain farms. Together the village sheltered roughly 3,500 Jewish refugees from police raids without betraying a single person.</p>",
           "source": {
             "letter": "D",
             "type": "visual",
@@ -8899,33 +8731,30 @@ export default {
             "text": "Chiune Sugihara, Vice-Consul of Japan: \"I had to decide between obeying my government's strict cable orders not to issue visas without financial guarantees, and obeying the dictates of my conscience. I looked at the crowd of hundreds of desperate Jewish families standing outside the consulate gates in Kaunas. I knew that if they stayed, they would be slaughtered. I decided to write visas day and night. For 29 days, until the consulate was closed, my hand cramped as I wrote over 2,139 transit visas through the Soviet Union to Japan, saving thousands of innocent souls.\"",
             "caption": "Handwritten transit visa issued by Japanese vice-consul Chiune Sugihara in Kaunas, Lithuania, defying Tokyo orders to save over 6,000 Polish Jewish refugees.",
             "citation": "Diplomatic Archives of the Ministry of Foreign Affairs of Japan / Yad Vashem Righteous Among the Nations Archive (File M.31.2/1004).",
-            "context": "Yad Vashem has recognized over 28,000 non-Jews as \"Righteous Among the Nations\" (including Chiune Sugihara, Irena Sendler, and Raoul Wallenberg) who risked their careers, freedom, or lives to rescue Jewish people without financial gain.",
+            "context": "Yad Vashem has recognised over 28,000 non-Jews as \"Righteous Among the Nations\" (including Chiune Sugihara, Irena Sendler, and Raoul Wallenberg) who risked their careers, freedom, or lives to rescue Jewish people without financial gain.",
             "question_badge": "Diplomatic Rescue",
             "question": "How did Japanese diplomat Chiune Sugihara save thousands of Polish and Lithuanian Jews in 1940?",
             "model_answer": "Defying direct orders from his government, Sugihara hand-wrote thousands of transit visas day and night so refugees could escape across Russia to safety.",
-            "provenance_clues": [
-              "Author: Chiune Sugihara, Japanese Vice-Consul in Kaunas, Lithuania.",
-              "Audience: Desperate Jewish refugees waiting outside the Japanese consulate.",
-              "Motive: To issue life-saving transit visas across Japan based on humanitarian duty."
-            ],
             "image": "/images/sugihara_visas_for_life_1940.jpg",
             "src": "/images/sugihara_visas_for_life_1940.jpg",
+            "source_context": "Yad Vashem has recognised over 28,000 non-Jews as \"Righteous Among the Nations\" (including Chiune Sugihara, Irena Sendler, and Raoul Wallenberg) who risked their careers, freedom, or lives to rescue Jewish people without financial gain.",
+            "teacher_notes": {
+              "source_context": "Yad Vashem has recognised over 28,000 non-Jews as \"Righteous Among the Nations\" (including Chiune Sugihara, Irena Sendler, and Raoul Wallenberg) who risked their careers, freedom, or lives to rescue Jewish people without financial gain. **Hinge Question:** What personal qualities or moral convictions distinguished rescuers from the overwhelming majority of citizens who remained passive bystanders?",
+              "hinge_question": "What personal qualities or moral convictions distinguished rescuers from the overwhelming majority of citizens who remained passive bystanders?"
+            },
             "studio_audio": "/audio/sources/the_shoah/lesson_6_sD.mp3",
             "studio_voice_label": "Chiune Sugihara Memoir (1940)",
-            "image_alt": "Open passport spread showing Japanese Vice-Consul Chiune Sugihara’s handwritten transit visa and official Consulat du Japon à Kaunas seal dated 22 August 1940 alongside transit stamps",
-            "teacher_notes": {
-              "hinge_question": "What personal qualities or moral convictions distinguished rescuers from the overwhelming majority of citizens who remained passive bystanders?"
-            }
+            "image_alt": "Open passport spread showing Japanese Vice-Consul Chiune Sugihara’s handwritten transit visa and official Consulat du Japon à Kaunas seal dated 22 August 1940 alongside transit stamps"
           },
           "image": "/images/the_shoah/shoah_l6_b3_andre_trocme_le_chambon_1943.jpg",
           "image_alt": "March 1943 photograph of Protestant Pastor André Trocmé (centre) standing hand-in-hand in a doorway with headmaster Roger Darcissac (left) and Pastor Édouard Theis (right) in Le Chambon-sur-Lignon, France",
           "caption": "The Righteous rescuers of Le Chambon-sur-Lignon (March 1943): Protestant Pastor André Trocmé (centre) with headmaster Roger Darcissac (left) and Pastor Édouard Theis (right), whose French mountain village defied Vichy and Nazi police to shelter roughly 3,500 Jewish refugees.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Courageous rescuers later honoured as Righteous Among the Nations proved that moral choice survived Nazi terror. After October 1943 Gestapo roundup plans leaked in occupied Denmark, hospitals, neighbours, and fishermen hid Jewish citizens while fishing boats ferried over 7,200 Jews across the Øresund strait to neutral Sweden, saving over 99% of Denmark’s community.</p><p class=\"prose-p\">In the highlands of southern France, Protestant Pastor André Trocmé and villagers in Le Chambon-sur-Lignon turned their mountain community into a quiet refuge. Forging identity papers and hiding children across isolated farms, local families sheltered roughly 3,500 Jewish refugees from Vichy police raids without betraying a single life.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Brave rescuers, later honoured as Righteous Among the Nations, proved that ordinary people still had choices even under Nazi rule. When Gestapo roundup plans leaked in occupied Denmark in October 1943, neighbours, doctors, and students hid Jewish families. At night, Danish fishing boats ferried over 7,200 Jews across the sea to neutral Sweden, saving over 99% of Denmark’s Jewish community.</p><p class=\"prose-p\">In the hills of southern France, Protestant Pastor André Trocmé inspired villagers in Le Chambon-sur-Lignon to open their doors. Local families forged identity papers and hid children across isolated mountain farms. Together the village sheltered roughly 3,500 Jewish refugees from police raids without betraying a single person.</p>"
         },
         {
           "act": 5,
           "title": "Jan Karski’s Testimony and the Allied Dilemma (1942–1944)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> In late 1942, Polish underground courier Jan Karski infiltrated Warsaw’s ghetto in disguise to witness Nazi terror firsthand. Travelling secretly to London and Washington, Karski delivered direct eyewitness reports to British Foreign Secretary Anthony Eden and US President Roosevelt, pleading with the Allies to save surviving European Jews.</p><p class=\"prose-p\">In December 1942, Allied governments issued a formal public declaration condemning Nazi Germany’s \"cold-blooded extermination\" across Europe. Nevertheless, Britain and America prioritised winning the war first as the fastest rescue, declining Jewish appeals in 1944 to bomb the railway lines to Auschwitz.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> In 1942, Polish courier Jan Karski entered the Warsaw Ghetto in disguise to witness Nazi terror firsthand. Carrying microfilmed evidence to Britain and America, Karski met British Foreign Secretary Anthony Eden and US President Roosevelt. He described mass murder plainly and begged the Allies to rescue surviving Jews.</p><p class=\"prose-p\">In December 1942, the Allied governments issued an official declaration condemning Nazi Germany’s \"cold-blooded extermination\" of the Jews. Even so, commanders argued that defeating Germany’s armies first was the surest way to end the camps. Despite desperate pleas in 1944, Britain and America declined to bomb the railway lines to Auschwitz, and the trains kept rolling.</p>",
           "source": {
             "letter": "E",
             "type": "visual",
@@ -8939,20 +8768,17 @@ export default {
             "question_badge": "National Rescue",
             "question": "How did the people of Denmark work together to save over 95% of their Jewish population in October 1943?",
             "model_answer": "Ordinary fishermen, doctors, and neighbours hid Jewish citizens and ferried over 7,000 people across the sound in small fishing boats to neutral Sweden.",
-            "provenance_clues": [
-              "Author: Danish resistance archives and local maritime historians.",
-              "Audience: The Danish public and international maritime museums.",
-              "Motive: To document the wooden fishing vessels that saved thousands from Nazi capture."
-            ],
+            "source_context": "Photographed in October 1943 along the narrow Øresund strait separating Nazi-occupied Denmark from neutral Sweden, immediately after leaked German orders warned Copenhagen’s Jewish community of an imminent Gestapo deportation round-up.",
+            "teacher_notes": {
+              "source_context": "When German occupation authorities ordered the sudden round-up and deportation of Danish Jews in October 1943, Danish citizens, doctors, pastors, and fishermen mounted a spontaneous nationwide rescue effort. Over several weeks, hundreds of small fishing cutters covertly transported Danish Jews across the narrow Øresund strait to sanctuary in neutral Sweden. **Hinge Question:** What conditions in Denmark—such as local resistance networks, maritime proximity to Sweden, and broad societal solidarity—enabled the rescue of over 95% of Danish Jews, whereas in countries like the Netherlands over 70% were murdered?",
+              "hinge_question": "What conditions in Denmark—such as local resistance networks, maritime proximity to Sweden, and broad societal solidarity—enabled the rescue of over 95% of Danish Jews, whereas in countries like the Netherlands over 70% were murdered?"
+            },
             "text": "Pastoral Protest of Bishop Hans Fuglsang-Damgaard and the Bishops of Denmark (read aloud in Danish churches, 3 October 1943): \"Wherever Jews are persecuted as Jews on racial or religious grounds, it is the duty of the Christian Church to protest against such persecution, because it violates the sense of justice inherent in the Danish people and inseparable from our Danish Christian culture. Notwithstanding our differing religious beliefs, we shall fight to ensure that our Jewish brothers and sisters retain the same freedom that we ourselves prize more highly than life itself. We recognise a duty of conscience to uphold justice and must obey God rather than men.\"",
             "studio_audio": "/audio/sources/the_shoah/lesson_6_sE.mp3",
             "studio_voice_label": "Danish Bishops Protest (Oct 1943)",
-            "image_alt": "Authentic October 1943 photograph from the National Museum of Denmark showing Danish Jewish refugees aboard a small wooden fishing boat flying the Danish flag while crossing the sea from Falster to Ystad in neutral Sweden",
-            "teacher_notes": {
-              "hinge_question": "What conditions in Denmark—such as local resistance networks, maritime proximity to Sweden, and broad societal solidarity—enabled the rescue of over 95% of Danish Jews, whereas in countries like the Netherlands over 70% were murdered?"
-            }
+            "image_alt": "Authentic October 1943 photograph from the National Museum of Denmark showing Danish Jewish refugees aboard a small wooden fishing boat flying the Danish flag while crossing the sea from Falster to Ystad in neutral Sweden"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> In late 1942, Polish underground courier Jan Karski infiltrated Warsaw’s ghetto in disguise to witness Nazi terror firsthand. Travelling secretly to London and Washington, Karski delivered direct eyewitness reports to British Foreign Secretary Anthony Eden and US President Roosevelt, pleading with the Allies to save surviving European Jews.</p><p class=\"prose-p\">In December 1942, Allied governments issued a formal public declaration condemning Nazi Germany’s \"cold-blooded extermination\" across Europe. Nevertheless, Britain and America prioritised winning the war first as the fastest rescue, declining Jewish appeals in 1944 to bomb the railway lines to Auschwitz.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> In 1942, Polish courier Jan Karski entered the Warsaw Ghetto in disguise to witness Nazi terror firsthand. Carrying microfilmed evidence to Britain and America, Karski met British Foreign Secretary Anthony Eden and US President Roosevelt. He described mass murder plainly and begged the Allies to rescue surviving Jews.</p><p class=\"prose-p\">In December 1942, the Allied governments issued an official declaration condemning Nazi Germany’s \"cold-blooded extermination\" of the Jews. Even so, commanders argued that defeating Germany’s armies first was the surest way to end the camps. Despite desperate pleas in 1944, Britain and America declined to bomb the railway lines to Auschwitz, and the trains kept rolling.</p>",
           "image": "/images/the_shoah/shoah_l6_b4_auschwitz_birkenau_aerial_1944_nara.jpg",
           "image_alt": "Annotated US Army Air Forces aerial reconnaissance photograph taken over Oświęcim, Poland, on 26 June 1944 clearly labelling Birkenau (Auschwitz II), Auschwitz I, SS Barracks, and Auschwitz III (Buna)",
           "caption": "Allied aerial intelligence over Auschwitz-Birkenau (26 June 1944, USAAF / NARA 305897): High-altitude Allied reconnaissance clearly captured Birkenau, Auschwitz I, and the Buna industrial complex while Allied leaders debated and declined pleas to bomb the railway lines."
@@ -8996,7 +8822,7 @@ export default {
             "Zero, because all were captured"
           ],
           "answer": 1,
-          "explanation": "Danish citizens organized a spontaneous rescue by fishing boat, successfully ferrying over 7,200 Jews (over 95%) to safety in Sweden."
+          "explanation": "Danish citizens organised a spontaneous rescue by fishing boat, successfully ferrying over 7,200 Jews (over 95%) to safety in Sweden."
         },
         {
           "question": "What title does Yad Vashem bestow on non-Jewish rescuers who risked their lives during the Holocaust?",
@@ -9007,7 +8833,7 @@ export default {
             "Allied Champions of Peace"
           ],
           "answer": 1,
-          "explanation": "Yad Vashem officially recognizes non-Jewish rescuers as \"Righteous Among the Nations\"."
+          "explanation": "Yad Vashem officially recognises non-Jewish rescuers as \"Righteous Among the Nations\"."
         },
         {
           "question": "What was the official reason given by British and American military leaders for refusing to bomb the railway lines to Auschwitz in 1944?",
@@ -9033,11 +8859,6 @@ export default {
           "question_badge": "Industrial Logistics",
           "question": "How does an ordinary railway timetable show that thousands of ordinary workers helped commit genocide?",
           "model_answer": "It shows that ordinary train clerks, switch operators, and conductors scheduled and drove deportation trains to death camps just like regular commercial freight.",
-          "provenance_clues": [
-            "Author: Deutsche Reichsbahn (German National Railway) regional timetabling managers.",
-            "Audience: Train drivers, station masters, and track switch operators.",
-            "Motive: To bill the SS passenger fares and ensure deportation trains ran on time."
-          ],
           "image": "/images/auschwitz_ramp_deportation_train_1944.jpg",
           "src": "/images/auschwitz_ramp_deportation_train_1944.jpg",
           "source_context": "In *The Destruction of the European Jews*, historian Raul Hilberg demonstrated that the genocide was executed not by monsters, but by clerks, engineers, and accountants operating standard administrative routines.",
@@ -9060,11 +8881,6 @@ export default {
           "question_badge": "Police Collaboration",
           "question": "What does this French police report reveal about the role of local authorities in the Vél d’Hiv round-up?",
           "model_answer": "It reveals that French police officers, not German soldiers, arrested over 13,000 Jewish families in Paris and locked them inside an indoor stadium before deportation.",
-          "provenance_clues": [
-            "Author: Prefecture of Police in occupied Paris.",
-            "Audience: The French Vichy government and German occupation headquarters.",
-            "Motive: To report the total number of foreign and French-born Jews arrested across Paris."
-          ],
           "image": "/images/vel_d_hiv_pithiviers_camp_1942.jpg",
           "src": "/images/vel_d_hiv_pithiviers_camp_1942.jpg",
           "source_context": "The Holocaust was an all-European catastrophe that required the active assistance of local police forces, civil servants, and fascist collaborators in France, the Netherlands, Slovakia, Hungary, Romania, Croatia, and the Baltic States.",
@@ -9087,11 +8903,6 @@ export default {
           "question_badge": "Civilian Dissent",
           "question": "Why did Hans and Sophie Scholl risk their lives distributing leaflets at Munich University?",
           "model_answer": "They wanted to awaken the conscience of ordinary German students, urging them to break their silence and resist Hitler's murderous regime.",
-          "provenance_clues": [
-            "Author: Hans and Sophie Scholl, student leaders of the White Rose movement.",
-            "Audience: University students and intellectuals across Munich and Germany.",
-            "Motive: To denounce Nazi crimes against humanity and inspire peaceful resistance."
-          ],
           "image": "/images/white_rose_leaflet_scholl_1943.jpg",
           "src": "/images/white_rose_leaflet_scholl_1943.jpg",
           "source_context": "Distributed by Hans Scholl, Sophie Scholl, and Christoph Probst at Munich University on 18 February 1943. Within days, they were arrested by the Gestapo, tried by the notorious People's Court, and guillotined that same afternoon.",
@@ -9110,20 +8921,15 @@ export default {
           "text": "Chiune Sugihara, Vice-Consul of Japan: \"I had to decide between obeying my government's strict cable orders not to issue visas without financial guarantees, and obeying the dictates of my conscience. I looked at the crowd of hundreds of desperate Jewish families standing outside the consulate gates in Kaunas. I knew that if they stayed, they would be slaughtered. I decided to write visas day and night. For 29 days, until the consulate was closed, my hand cramped as I wrote over 2,139 transit visas through the Soviet Union to Japan, saving thousands of innocent souls.\"",
           "caption": "Handwritten transit visa issued by Japanese vice-consul Chiune Sugihara in Kaunas, Lithuania, defying Tokyo orders to save over 6,000 Polish Jewish refugees.",
           "citation": "Diplomatic Archives of the Ministry of Foreign Affairs of Japan / Yad Vashem Righteous Among the Nations Archive (File M.31.2/1004).",
-          "context": "Yad Vashem has recognized over 28,000 non-Jews as \"Righteous Among the Nations\" (including Chiune Sugihara, Irena Sendler, and Raoul Wallenberg) who risked their careers, freedom, or lives to rescue Jewish people without financial gain.",
+          "context": "Yad Vashem has recognised over 28,000 non-Jews as \"Righteous Among the Nations\" (including Chiune Sugihara, Irena Sendler, and Raoul Wallenberg) who risked their careers, freedom, or lives to rescue Jewish people without financial gain.",
           "question_badge": "Diplomatic Rescue",
           "question": "How did Japanese diplomat Chiune Sugihara save thousands of Polish and Lithuanian Jews in 1940?",
           "model_answer": "Defying direct orders from his government, Sugihara hand-wrote thousands of transit visas day and night so refugees could escape across Russia to safety.",
-          "provenance_clues": [
-            "Author: Chiune Sugihara, Japanese Vice-Consul in Kaunas, Lithuania.",
-            "Audience: Desperate Jewish refugees waiting outside the Japanese consulate.",
-            "Motive: To issue life-saving transit visas across Japan based on humanitarian duty."
-          ],
           "image": "/images/sugihara_visas_for_life_1940.jpg",
           "src": "/images/sugihara_visas_for_life_1940.jpg",
-          "source_context": "Yad Vashem has recognized over 28,000 non-Jews as \"Righteous Among the Nations\" (including Chiune Sugihara, Irena Sendler, and Raoul Wallenberg) who risked their careers, freedom, or lives to rescue Jewish people without financial gain.",
+          "source_context": "Yad Vashem has recognised over 28,000 non-Jews as \"Righteous Among the Nations\" (including Chiune Sugihara, Irena Sendler, and Raoul Wallenberg) who risked their careers, freedom, or lives to rescue Jewish people without financial gain.",
           "teacher_notes": {
-            "source_context": "Yad Vashem has recognized over 28,000 non-Jews as \"Righteous Among the Nations\" (including Chiune Sugihara, Irena Sendler, and Raoul Wallenberg) who risked their careers, freedom, or lives to rescue Jewish people without financial gain. **Hinge Question:** What personal qualities or moral convictions distinguished rescuers from the overwhelming majority of citizens who remained passive bystanders?",
+            "source_context": "Yad Vashem has recognised over 28,000 non-Jews as \"Righteous Among the Nations\" (including Chiune Sugihara, Irena Sendler, and Raoul Wallenberg) who risked their careers, freedom, or lives to rescue Jewish people without financial gain. **Hinge Question:** What personal qualities or moral convictions distinguished rescuers from the overwhelming majority of citizens who remained passive bystanders?",
             "hinge_question": "What personal qualities or moral convictions distinguished rescuers from the overwhelming majority of citizens who remained passive bystanders?"
           },
           "studio_audio": "/audio/sources/the_shoah/lesson_6_sD.mp3",
@@ -9143,11 +8949,6 @@ export default {
           "question_badge": "National Rescue",
           "question": "How did the people of Denmark work together to save over 95% of their Jewish population in October 1943?",
           "model_answer": "Ordinary fishermen, doctors, and neighbours hid Jewish citizens and ferried over 7,000 people across the sound in small fishing boats to neutral Sweden.",
-          "provenance_clues": [
-            "Author: Danish resistance archives and local maritime historians.",
-            "Audience: The Danish public and international maritime museums.",
-            "Motive: To document the wooden fishing vessels that saved thousands from Nazi capture."
-          ],
           "source_context": "Photographed in October 1943 along the narrow Øresund strait separating Nazi-occupied Denmark from neutral Sweden, immediately after leaked German orders warned Copenhagen’s Jewish community of an imminent Gestapo deportation round-up.",
           "teacher_notes": {
             "source_context": "When German occupation authorities ordered the sudden round-up and deportation of Danish Jews in October 1943, Danish citizens, doctors, pastors, and fishermen mounted a spontaneous nationwide rescue effort. Over several weeks, hundreds of small fishing cutters covertly transported Danish Jews across the narrow Øresund strait to sanctuary in neutral Sweden. **Hinge Question:** What conditions in Denmark—such as local resistance networks, maritime proximity to Sweden, and broad societal solidarity—enabled the rescue of over 95% of Danish Jews, whereas in countries like the Netherlands over 70% were murdered?",
@@ -9168,15 +8969,15 @@ export default {
           "badge": "FORENSIC SOURCE EVALUATION",
           "question": "Study Sources C and D on the digital portal. How useful are Sources C and D for an enquiry into the responses of ordinary people and authorities to Nazi persecution and deportations? Explain your answer using Sources C and D and your knowledge of the historical context.",
           "hints": [
-            "Source C (Danish Rescuer Eyewitness): Analyse what the testimony reveals about the October 1943 civilian boatlift across the Øresund to neutral Sweden, saving 7,200 Jews [6.4].",
-            "Source D (Paris Police Circular No. 173-42): Analyse what the administrative circular proves about French police carrying out the Vél' d'Hiv roundup of 13,000 Jews without German SS involvement [6.2].",
+            "Source C (Danish Rescuer Eyewitness): Analyse what the testimony reveals about the October 1943 civilian boatlift across the Øresund to neutral Sweden, saving 7,200 Jews.",
+            "Source D (Paris Police Circular No. 173-42): Analyse what the administrative circular proves about French police carrying out the Vél' d'Hiv roundup of 13,000 Jews without German SS involvement.",
             "Comparative Synthesis: Weigh how the sources contrast active rescue with foreign bureaucratic collaboration across occupied Europe."
           ],
           "scaffolding": {
             "structure_strip": [
-              "Source C Content & Provenance: Evaluate the eyewitness testimony of Danish fishermen rescuing Jewish neighbours to Sweden [6.4].",
-              "Source D Content & Provenance: Evaluate the official Paris police circular ordering the arrest and internment of 13,000 Jews at the Vélodrome d'Hiver [6.2].",
-              "Judgment on Utility: Synthesize how together they illustrate the full moral spectrum between active rescue and foreign state complicity."
+              "Source C Content & Provenance: Evaluate the eyewitness testimony of Danish fishermen rescuing Jewish neighbours to Sweden.",
+              "Source D Content & Provenance: Evaluate the official Paris police circular ordering the arrest and internment of 13,000 Jews at the Vélodrome d'Hiver.",
+              "Judgment on Utility: Synthesise how together they illustrate the full moral spectrum between active rescue and foreign state complicity."
             ],
             "sentence_starters": [
               "Source C is exceptionally useful for an enquiry into rescue efforts because it provides eyewitness evidence of...",
@@ -9206,7 +9007,7 @@ export default {
               "Drancy transit camp"
             ]
           },
-          "model_answer": "Source C and Source D are both highly useful for investigating the contrasting responses of ordinary people and authorities to Nazi persecution and deportations across occupied Europe.<br><br>Source C (eyewitness testimony of a Danish fisherman) is extraordinarily useful for showing how civilian solidarity could frustrate Nazi extermination orders. Its content describes the clandestine October 1943 boatlift across the Øresund, which ferried over 7,200 Danish Jews (99% of the community) to safety in neutral Sweden. Its provenance as a firsthand account gives it high reliability for understanding the logistics, courage, and collective motivation of ordinary citizens who risked their lives without financial gain. However, as an individual perspective, it focuses on the success of the crossing rather than the high-level diplomatic leak that alerted Danish leaders.<br><br>In contrast, Source D (the Paris Prefecture of Police secret circular) is exceptionally useful as an official administrative document proving the active complicity of European collaborators. Issued in July 1942, it proves that over 4,500 French police officers enthusiastically executed Opération Vent Printanier, rounding up 13,152 Jewish people—including 4,115 children—at the Vélodrome d'Hiver with zero German SS involvement. The provenance provides unvarnished, official evidence of how foreign bureaucracies enabled the Holocaust.<br><br>Together, both sources are profoundly useful: Source C proves that rescue was possible when communities took collective moral action, while Source D proves that Nazi genocide was continent-wide and depended upon foreign collaboration.",
+          "model_answer": "Source C and Source D are both highly useful for investigating the contrasting responses of ordinary people and authorities to Nazi persecution and deportations across occupied Europe.<br><br>Source C (eyewitness testimony of a Danish fisherman) is extraordinarily useful for showing how civilian solidarity could frustrate Nazi extermination orders. Its content describes the secret October 1943 boatlift across the Øresund, which ferried over 7,200 Danish Jews (99% of the community) to safety in neutral Sweden. Its provenance as a firsthand account gives it high reliability for understanding the logistics, courage, and collective motivation of ordinary citizens who risked their lives without financial gain. However, as an individual perspective, it focuses on the success of the crossing rather than the high-level diplomatic leak that alerted Danish leaders.<br><br>In contrast, Source D (the Paris Prefecture of Police secret circular) is exceptionally useful as an official administrative document proving the active complicity of European collaborators. Issued in July 1942, it proves that over 4,500 French police officers enthusiastically executed Opération Vent Printanier, rounding up 13,152 Jewish people—including 4,115 children—at the Vélodrome d'Hiver with zero German SS involvement. The provenance provides unvarnished, official evidence of how foreign bureaucracies enabled the Holocaust.<br><br>Together, both sources are profoundly useful: Source C proves that rescue was possible when communities took collective moral action, while Source D proves that Nazi genocide was continent-wide and depended upon foreign collaboration.",
           "topic": "Primary Source Enquiry • Content & Provenance (2 Paragraphs • 12 mins)"
         }
       ],
@@ -9259,12 +9060,12 @@ export default {
           "q": "How did Deutsche Reichsbahn clerks calculate charges to the SS for transporting deported Jewish victims?",
           "options": [
             "Flat annual military grants",
-            "Billing per passenger km tariffs",
+            "Standard passenger tariffs per kilometre",
             "Free state charity transport",
-            "Gold bullion bartering"
+            "Trading gold bars"
           ],
-          "answer": "Billing per passenger km tariffs",
-          "a": "Billing per passenger km tariffs",
+          "answer": "Standard passenger tariffs per kilometre",
+          "a": "Standard passenger tariffs per kilometre",
           "explanation": "Railway bureaucrats billed the SS per passenger-kilometre as third-class one-way group excursions."
         },
         {
@@ -9377,12 +9178,12 @@ export default {
           ],
           "answer": "Indifference",
           "a": "Indifference",
-          "explanation": "Kershaw emphasized that passive indifference toward neighbours’ persecution allowed the Nazi regime to carry out genocide."
+          "explanation": "Kershaw emphasised that passive indifference toward neighbours’ persecution allowed the Nazi regime to carry out genocide."
         },
         {
           "stage": 4,
-          "question": "In which Nazi-occupied country did citizens mobilize in October 1943 to save over 99% of the Jewish community?",
-          "q": "In which Nazi-occupied country did citizens mobilize in October 1943 to save over 99% of the Jewish community?",
+          "question": "In which Nazi-occupied country did citizens mobilise in October 1943 to save over 99% of the Jewish community?",
+          "q": "In which Nazi-occupied country did citizens mobilise in October 1943 to save over 99% of the Jewish community?",
           "options": [
             "Denmark",
             "Hungary",
@@ -9517,7 +9318,7 @@ export default {
           ],
           "answer": "It scheduled and operated deportation trains, calculating billing tariffs per passenger",
           "a": "It scheduled and operated deportation trains, calculating billing tariffs per passenger",
-          "explanation": "Ordinary railway clerks and train drivers scheduled hundreds of death trains, calculating billing tariffs per kilometer."
+          "explanation": "Ordinary railway clerks and train drivers scheduled hundreds of death trains, calculating billing tariffs per kilometre."
         },
         {
           "question": "Who was the leader of the French Vichy government that collaborated actively in anti-Jewish measures?",
@@ -9634,7 +9435,7 @@ export default {
           ],
           "answer": "Sweden",
           "a": "Sweden",
-          "explanation": "Danish citizens organized a spontaneous rescue flotilla, smuggling over 7,200 Jews to safety across the sound to Sweden."
+          "explanation": "Danish citizens organised a spontaneous rescue flotilla, smuggling over 7,200 Jews to safety across the sound to Sweden."
         },
         {
           "question": "What percentage of Denmark's Jewish population survived the Holocaust thanks to collective national rescue?",
@@ -9715,8 +9516,8 @@ export default {
           "explanation": "The Bermuda Conference of April 1943 produced no concrete measures or quota relaxations to assist refugees."
         },
         {
-          "question": "What military action did Jewish organizations repeatedly request Allied air forces to undertake in 1944?",
-          "q": "What military action did Jewish organizations repeatedly request Allied air forces to undertake in 1944?",
+          "question": "What military action did Jewish organisations repeatedly request Allied air forces to undertake in 1944?",
+          "q": "What military action did Jewish organisations repeatedly request Allied air forces to undertake in 1944?",
           "options": [
             "To bomb the railway tracks and gas chambers at Auschwitz-Birkenau",
             "To drop weapons into the Warsaw Ghetto",
@@ -9758,7 +9559,7 @@ export default {
         {
           "step": 1,
           "stage": 1,
-          "date": "1941–1945",
+          "date": "Perpetrators",
           "questionHeading": "How did \"desk murderers\" and Reichsbahn railway clerks enable genocide?",
           "title": "The Spectrum of Perpetrators & Bureaucracy",
           "heading": "How did \"desk murderers\" and Reichsbahn railway clerks enable genocide?",
@@ -9768,12 +9569,14 @@ export default {
           "focusClue": "How did \"desk murderers\" and Reichsbahn railway clerks enable genocide?",
           "para_ref": "[6.1]",
           "paraRef": "[6.1]",
-          "prose_hash": "2870c63c92"
+          "prose_hash": "189eefed0d",
+          "theme": "Perpetrators",
+          "dates": "Perpetrators"
         },
         {
           "step": 2,
           "stage": 2,
-          "date": "1940–1944",
+          "date": "Collaborators",
           "questionHeading": "How did Vichy French police and Hungarian officials aid deportations?",
           "title": "European Collaboration: Vichy, Hungary & Auxiliaries",
           "heading": "How did Vichy French police and Hungarian officials aid deportations?",
@@ -9783,12 +9586,14 @@ export default {
           "focusClue": "How did Vichy French police and Hungarian officials aid deportations?",
           "para_ref": "[6.2]",
           "paraRef": "[6.2]",
-          "prose_hash": "0ecc79fe1a"
+          "prose_hash": "2fbdde9590",
+          "theme": "Collaborators",
+          "dates": "Collaborators"
         },
         {
           "step": 3,
           "stage": 3,
-          "date": "1940–1945",
+          "date": "Bystanders",
           "questionHeading": "How did silent bystanders across occupied Europe profit from deportations?",
           "title": "The Bystanders: Fear, Greed & Indifference",
           "heading": "How did silent bystanders across occupied Europe profit from deportations?",
@@ -9798,12 +9603,14 @@ export default {
           "focusClue": "How did silent bystanders across occupied Europe profit from deportations?",
           "para_ref": "[6.3]",
           "paraRef": "[6.3]",
-          "prose_hash": "f50902c6b8"
+          "prose_hash": "a4ff73172e",
+          "theme": "Bystanders",
+          "dates": "Bystanders"
         },
         {
           "step": 4,
           "stage": 4,
-          "date": "1940–1945",
+          "date": "Rescuers",
           "questionHeading": "How did ordinary citizens rescue Jews in Denmark and Le Chambon?",
           "title": "Righteous Among the Nations: Rescue Defying Death",
           "heading": "How did ordinary citizens rescue Jews in Denmark and Le Chambon?",
@@ -9813,12 +9620,14 @@ export default {
           "focusClue": "How did ordinary citizens rescue Jews in Denmark and Le Chambon?",
           "para_ref": "[6.4]",
           "paraRef": "[6.4]",
-          "prose_hash": "5f29c78870"
+          "prose_hash": "6b1003669b",
+          "theme": "Rescuers",
+          "dates": "Rescuers"
         },
         {
           "step": 5,
           "stage": 5,
-          "date": "1942–1944",
+          "date": "Allied Dilemmas",
           "questionHeading": "What did Jan Karski report in 1942, and how did the Allies respond?",
           "title": "Allied Knowledge, Dilemmas & Inaction",
           "heading": "What did Jan Karski report in 1942, and how did the Allies respond?",
@@ -9828,7 +9637,9 @@ export default {
           "focusClue": "What did Jan Karski report in 1942, and how did the Allies respond?",
           "para_ref": "[6.5]",
           "paraRef": "[6.5]",
-          "prose_hash": "d9aec3d2ae"
+          "prose_hash": "1750e6fc02",
+          "theme": "Allied Dilemmas",
+          "dates": "Allied Dilemmas"
         }
       ],
       "enquiry": "Who was responsible, who collaborated, and who tried to save?",
@@ -9853,7 +9664,7 @@ export default {
           {
             "badge": "Stage 1",
             "heading": "Clerks & “Desk Murderers”",
-            "date": "1941–1945",
+            "date": "Perpetrators",
             "img": "/images/weimar_individuals/joseph_goebbels.jpg",
             "mode": "contain",
             "stat": "Reichsbahn Billed Deportees Per Kilometre",
@@ -9865,7 +9676,7 @@ export default {
           {
             "badge": "Stage 2",
             "heading": "Collaboration Across Europe",
-            "date": "1942–1944",
+            "date": "Collaborators",
             "img": "/images/vel_d_hiv_pithiviers_camp_1942.jpg",
             "mode": "landscape",
             "pos": "center 65%",
@@ -9878,7 +9689,7 @@ export default {
           {
             "badge": "Stage 3",
             "heading": "Silent Bystanders & Profit",
-            "date": "1940–1945",
+            "date": "Bystanders",
             "img": "/images/victor_klemperer_dresden_1938.jpg",
             "mode": "contain",
             "stat": "Auctions of Stolen Homes & Furniture",
@@ -9890,7 +9701,7 @@ export default {
           {
             "badge": "Stage 4",
             "heading": "Righteous Rescuers Defy Death",
-            "date": "1940–1945",
+            "date": "Rescuers",
             "img": "/images/the_shoah/shoah_l6_s4_danish_jews_boat_sweden_1943.jpg",
             "mode": "landscape",
             "pos": "center 40%",
@@ -9903,7 +9714,7 @@ export default {
           {
             "badge": "Stage 5",
             "heading": "Jan Karski & Allied Response",
-            "date": "1942–1944",
+            "date": "Allied Dilemmas",
             "img": "/images/white_rose_leaflet_scholl_1943.jpg",
             "mode": "contain-light",
             "stat": "Dec 1942 Allied Warning, Zero Rail Bombings",
@@ -9955,7 +9766,8 @@ export default {
       "hero_image": "/images/upgraded/ks3-modern/shoah_l6_banner_righteous_among_nations_yad_vashem.jpg",
       "banner_position": "center 62%",
       "enquiry_question": "Who was responsible, who collaborated, and who tried to save?",
-      "banner_caption": "Garden of the Righteous Among the Nations, Yad Vashem (Jerusalem): Commemorating non-Jewish citizens, diplomats, and communities across Europe who risked imprisonment and execution to rescue Jewish lives during the Shoah."
+      "banner_caption": "Garden of the Righteous Among the Nations, Yad Vashem (Jerusalem): Commemorating non-Jewish citizens, diplomats, and communities across Europe who risked imprisonment and execution to rescue Jewish lives during the Shoah.",
+      "spine_mode": "thematic"
     },
     {
       "id": "lesson_7",
@@ -9965,7 +9777,7 @@ export default {
       "skill": "Historical Significance & Legacy: Bearing Witness & Genocide Law",
       "card_image": "/images/the_shoah/shoah_l7_b2_bergen_belsen_dp_camp_1946.jpg",
       "card_position": "center 30%",
-      "prologue": "In the final months of the Second World War, as Allied forces closed in on Germany, the Nazi regime forced hundreds of thousands of starving camp inmates onto brutal \"death marches\". When Allied soldiers liberated camps like Majdanek, Auschwitz, and Bergen-Belsen in 1944 and 1945, they encountered an unimaginable scene of horror. For surviving victims, liberation was not an instant return to normal life; it was the beginning of an agonizing realization that entire families, communities, and centuries of European Jewish culture had been wiped from the face of the earth. What was lost in the Shoah, and what does survivor testimony demand of future generations?",
+      "prologue": "In the final months of the Second World War, as Allied forces closed in on Germany, the Nazi regime forced hundreds of thousands of starving camp inmates onto brutal \"death marches\". When Allied soldiers liberated camps like Majdanek, Auschwitz, and Bergen-Belsen in 1944 and 1945, they encountered an unimaginable scene of horror. For surviving victims, liberation was not an instant return to normal life; it was the beginning of an agonising realisation that entire families, communities, and centuries of European Jewish culture had been wiped from the face of the earth. What was lost in the Shoah, and what does survivor testimony demand of future generations?",
       "causal_domino_spine": {
         "title": "Liberation, Aftermath & Legacy 1944–1948: Chronology Spine",
         "subtitle": "From the Death Marches to the UN Genocide Convention",
@@ -9973,14 +9785,14 @@ export default {
           {
             "step": 1,
             "para_ref": "[7.1]",
-            "date": "Winter 1944–1945",
+            "date": "Winter 1944–45",
             "title": "The Death Marches: Final Spasm of Terror",
             "actor": "SS Camp Guards",
             "tag": "❄️ DEATH MARCHES",
             "trigger": "With Soviet forces advancing, SS authorities force 250,000 emaciated camp prisoners westward into Germany in freezing sub-zero winter conditions.",
             "connective": "Murdered up to 70,000 prisoners through starvation, exhaustion, and roadside executions before Allied troops could reach them.",
             "question": "Why did Himmler force starving inmates onto freezing death marches?",
-            "prose_hash": "1979dc5f70"
+            "prose_hash": "b88d77476f"
           },
           {
             "step": 2,
@@ -9992,7 +9804,7 @@ export default {
             "trigger": "Soviet troops liberate Auschwitz (27 Jan 1945); British troops enter Bergen-Belsen (15 April); BBC reporter Richard Dimbleby broadcasts the horror to the world.",
             "connective": "Exposed the full physical reality of Nazi atrocities to global public consciousness, confronting soldiers with tens of thousands of unburied corpses.",
             "question": "What shocking scenes did British troops and Dimbleby find at Bergen-Belsen?",
-            "prose_hash": "9911af02cd"
+            "prose_hash": "5ba177615e"
           },
           {
             "step": 3,
@@ -10004,7 +9816,7 @@ export default {
             "trigger": "Survivors emerge to find homes destroyed and families murdered; 250,000 linger in Displaced Persons (DP) camps in Germany; 300 child survivors arrive in Windermere, UK.",
             "connective": "Proved that liberation was not the end of suffering, but the start of a painful, decades-long process of grieving and rebuilding shattered lives.",
             "question": "What hardships did survivors face in Displaced Persons camps after 1945?",
-            "prose_hash": "656b0c640f"
+            "prose_hash": "5a2f4c07a5"
           },
           {
             "step": 4,
@@ -10016,19 +9828,19 @@ export default {
             "trigger": "Top Nazi leaders are tried at Nuremberg for \"Crimes Against Humanity\"; legal scholar Raphael Lemkin successfully campaigns for the 1948 UN Genocide Convention.",
             "connective": "Created new international legal standards holding state leaders accountable for mass atrocities, enshrining \"Never Again\" into international law.",
             "question": "How did the 1945 Nuremberg court and Raphael Lemkin reshape world law?",
-            "prose_hash": "b32d662158"
+            "prose_hash": "a81feaa8be"
           },
           {
             "step": 5,
             "para_ref": "[7.5]",
-            "date": "Post-War to Present",
+            "date": "Post-1945",
             "title": "What Was Lost? Preserving Memory & Bearing Witness",
             "actor": "Survivors & Future Generations",
             "tag": "🕯️ MEMORY",
             "trigger": "Six million individual lives were extinguished, annihilating a millennium of Yiddish culture, literature, and European Jewish heritage.",
             "connective": "Places a permanent moral obligation on future generations to listen to survivor testimony, confront contemporary prejudice, and remember.",
             "question": "What civilisation was lost in the Shoah, and why does memory matter?",
-            "prose_hash": "4e8ccb3e09"
+            "prose_hash": "8f103a9e78"
           }
         ]
       },
@@ -10051,7 +9863,7 @@ export default {
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "USHMM documentary detailing the liberation of camps across Europe, the medical disaster facing liberators, and the struggle of survivors who returned to find their entire families murdered. Recommended Watch Window: 00:30–03:00 • Lesson Phase: Guided Instruction & Post-Liberation Reality. Tone Alert: Sobering, respectful museum documentary.",
           "viewing_task": "<ol><li><strong>[00:45] Recall:</strong> What severe infectious disease was sweeping through Bergen-Belsen when British medical teams arrived, killing hundreds of survivors each day even after liberation?</li><li><strong>[01:40] Explain:</strong> Explain the immense difficulties faced by \"Displaced Persons\" (DPs) in post-war Europe: why could many survivors not return to their hometowns in Poland?</li><li><strong>[02:30] Challenge:</strong> Evaluate how the shock of camp liberations permanently altered Western public perceptions of Nazi Germany and shaped post-war human rights conventions.</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Typhus.</li><li><strong>Explain:</strong> Thousands of survivors had no surviving family members, their homes had been confiscated by neighbors, and virulent anti-Semitic pogroms (such as the Kielce pogrom of July 1946) broke out against returning Jews in Poland. This forced over 250,000 survivors into Allied Displaced Persons camps for years while they waited for visas to emigrate.</li><li><strong>Challenge:</strong> Direct photographic and newsreel evidence filmed by British, Soviet, and American cameramen removed all doubts regarding the depravity of the Nazi regime. The sheer horror convinced world leaders that national sovereignty must be subordinated to universal human rights, leading directly to the 1948 UN Convention on the Prevention and Punishment of the Crime of Genocide and the Universal Declaration of Human Rights.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Typhus.</li><li><strong>Explain:</strong> Thousands of survivors had no surviving family members, their homes had been confiscated by neighbours, and virulent anti-Semitic pogroms (such as the Kielce pogrom of July 1946) broke out against returning Jews in Poland. This forced over 250,000 survivors into Allied Displaced Persons camps for years while they waited for visas to emigrate.</li><li><strong>Challenge:</strong> Direct photographic and newsreel evidence filmed by British, Soviet, and American cameramen removed all doubts regarding the depravity of the Nazi regime. The sheer horror convinced world leaders that national sovereignty must be subordinated to universal human rights, leading directly to the 1948 UN Convention on the Prevention and Punishment of the Crime of Genocide and the Universal Declaration of Human Rights.</li></ol>"
         },
         {
           "type": "youtube",
@@ -10061,7 +9873,7 @@ export default {
           "pathway": "Documentary",
           "teacher_guidance": "Authoritative archival documentary capturing Justice Robert H. Jackson's opening address, the screening of liberating film evidence inside the courtroom, and the cross-examination of Hermann Göring and Nazi leadership. Recommended Watch Window: 02:00–10:30 • Lesson Phase: In-Depth Documentary Investigation & International Justice. Tone Alert: Solemn, historic judicial documentary featuring primary courtroom audio.",
           "viewing_task": "<ol><li><strong>[03:15] Recall:</strong> What famous warning did US Chief Prosecutor Robert H. Jackson deliver in his opening statement regarding the historical significance of the Nuremberg Trials?</li><li><strong>[06:40] Explain:</strong> How did Allied prosecutors use Nazi Germany's own captured administrative records, films, and government memos rather than eyewitness testimony as the bedrock of their prosecution?</li><li><strong>[09:20] Challenge:</strong> Evaluate whether the Nuremberg Trials successfully delivered justice: did executing key leaders heal the moral devastation of the Holocaust, and how did it establish the universal principle of individual criminal responsibility?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> \"That four great nations, flushed with victory and stung with injury, stay the hand of vengeance and voluntarily submit their captive enemies to the judgment of the law is one of the most significant tributes that Power has ever paid to Reason.\"</li><li><strong>Explain:</strong> Jackson recognized that defendants might accuse eyewitnesses of emotional bias or exaggerating trauma. By relying on millions of pages of meticulous Nazi paperwork, typed transport manifests, minutes of the Wannsee Conference, and SS extermination reports, prosecutors proved that genocide was the deliberate policy of the Nazi state using the regime's own undeniable paperwork.</li><li><strong>Challenge:</strong> Executing a dozen Nazi leaders could never compensate for the slaughter of six million innocent people. However, Nuremberg succeeded in creating an incontrovertible evidentiary record that permanently discredited the Nazi regime and made Holocaust denial legally impossible. Crucially, it established that heads of state and military commanders cannot shield themselves behind sovereignty or \"following orders\", establishing the foundation for all modern international human rights law.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> \"That four great nations, flushed with victory and stung with injury, stay the hand of vengeance and voluntarily submit their captive enemies to the judgment of the law is one of the most significant tributes that Power has ever paid to Reason.\"</li><li><strong>Explain:</strong> Jackson recognised that defendants might accuse eyewitnesses of emotional bias or exaggerating trauma. By relying on millions of pages of meticulous Nazi paperwork, typed transport manifests, minutes of the Wannsee Conference, and SS extermination reports, prosecutors proved that genocide was the deliberate policy of the Nazi state using the regime's own undeniable paperwork.</li><li><strong>Challenge:</strong> Executing a dozen Nazi leaders could never compensate for the slaughter of six million innocent people. However, Nuremberg succeeded in creating an incontrovertible evidentiary record that permanently discredited the Nazi regime and made Holocaust denial legally impossible. Crucially, it established that heads of state and military commanders cannot shield themselves behind sovereignty or \"following orders\", establishing the foundation for all modern international human rights law.</li></ol>"
         }
       ],
       "teacher_notes": {
@@ -10085,7 +9897,7 @@ export default {
         ],
         "source_context": {
           "Source A": "Between late 1944 and May 1945, the SS forcibly marched over 250,000 camp prisoners westward into Germany in brutal winter conditions to prevent their liberation by the Red Army, murdering an estimated 70,000 to 100,000 people. **Hinge Question:** Why did the Nazi regime expend military resources to march dying prisoners into the interior of Germany when the war was already decisively lost?",
-          "Source B": "When British troops entered Bergen-Belsen on 15 April 1945 under a localized truce arranged to contain a catastrophic typhus epidemic, they were confronted with human suffering on an unprecedented scale. British medical units worked tirelessly to establish emergency hospitals, but over 13,000 survivors died in the weeks following liberation due to severe malnutrition and disease. **Hinge Question:** Why was photographic and film documentation produced by Allied military units at Bergen-Belsen and Dachau in 1945 decisive in defeating Nazi wartime attempts to conceal the Holocaust?",
+          "Source B": "When British troops entered Bergen-Belsen on 15 April 1945 under a localised truce arranged to contain a catastrophic typhus epidemic, they were confronted with human suffering on an unprecedented scale. British medical units worked tirelessly to establish emergency hospitals, but over 13,000 survivors died in the weeks following liberation due to severe malnutrition and disease. **Hinge Question:** Why was photographic and film documentation produced by Allied military units at Bergen-Belsen and Dachau in 1945 decisive in defeating Nazi wartime attempts to conceal the Holocaust?",
           "Source C": "In the immediate aftermath of liberation, hundreds of thousands of surviving European Jews found themselves stateless displaced persons (DPs), unable or unwilling to return to homes and communities where anti-Semitic pogroms still erupted (such as the Kielce pogrom of July 1946). The plight of the SS Exodus passengers became an international symbol of the ongoing crisis of Jewish displacement. **Hinge Question:** Why did the plight of displaced Holocaust survivors between 1945 and 1948 accelerate international support for the United Nations Partition Plan for Palestine?",
           "Source D": "The Nuremberg Trials (1945–1946) established the historic precedent that individuals, regardless of state rank, could be held legally accountable for crimes against peace, war crimes, and crimes against humanity. Polish-Jewish jurist Raphael Lemkin coined the term 'genocide' in 1944, leading directly to the 1948 UN Convention on the Prevention and Punishment of the Crime of Genocide. **Hinge Question:** Why was conducting public, evidence-based trials at Nuremberg critical for establishing the historical truth of the Holocaust?",
           "Source E": "Approximately six million Jewish people—two-thirds of Europe’s Jewish population, including 1.5 million children—were murdered, erasing whole worlds of language, scholarship, and community across Europe. Returning to Turin from Auschwitz-Monowitz, chemist Primo Levi explained that surviving prisoners felt an urgent moral duty to record exact factual testimony—warning that because industrialised genocide happened once in modern Europe, humanity can never assume it is impossible again. **Hinge Question:** Why did Primo Levi warn future generations that \"It happened, therefore it can happen again,\" rather than treating the Shoah as a closed chapter of the past?"
@@ -10188,7 +10000,7 @@ export default {
           },
           {
             "stage": 4,
-            "question": "In which Nazi-occupied country did citizens mobilize in October 1943 to save over 99% of the Jewish community?",
+            "question": "In which Nazi-occupied country did citizens mobilise in October 1943 to save over 99% of the Jewish community?",
             "answer": "Denmark",
             "explanation": "When word leaked of a Gestapo roundup in October 1943, Danish citizens hid and evacuated almost the entire Jewish population."
           },
@@ -10271,7 +10083,7 @@ export default {
         {
           "act": 1,
           "title": "The Death Marches: Winter Evacuations (1944–1945)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[7.1]</span> During the autumn and winter of 1944–1945, as the Soviet Red Army closed in from the east and Western Allied armies crossed the Rhine, SS chief Heinrich Himmler evacuated eastern camps to hide living witnesses. Guards forced hundreds of thousands of starving prisoners onto brutal death marches into interior Germany.</p><p class=\"prose-p\">Wearing only thin cotton prisoner uniforms and wooden clogs, emaciated inmates marched across sub-zero winter roads without food or water. SS guards shot anyone collapsing behind into roadside ditches, killing over 70,000 marchers from eastern camps and leaving 200,000 to 250,000 prisoners dead before the war’s end.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[7.1]</span> During the winter of 1944–1945, Soviet armies closed in from the east while Western Allied troops advanced toward Germany. Determined to hide crimes and keep slave labourers, SS chief Heinrich Himmler ordered eastern camps emptied. Guards forced starving prisoners onto brutal winter evacuations remembered as the death marches.</p><p class=\"prose-p\">Dressed only in thin cotton prisoner uniforms and wooden clogs, weak inmates walked across freezing snow with almost no food or water. SS guards shot anyone who stumbled behind into roadside ditches. Including 70,000 from eastern camps, 200,000 to 250,000 prisoners died before Germany surrendered.</p>",
           "source": {
             "letter": "A",
             "type": "visual",
@@ -10283,21 +10095,18 @@ export default {
             "question_badge": "Death Marches",
             "question": "What can you learn from Elie Wiesel’s testimony about the brutality of the winter death marches?",
             "model_answer": "Wiesel recounts that starving prisoners were forced to run for miles through freezing snow, and SS guards immediately shot anyone who paused or fell behind.",
-            "provenance_clues": [
-              "Author: Elie Wiesel, Holocaust survivor and Nobel Peace Prize laureate, in his memoir Night.",
-              "Audience: Readers worldwide seeking to understand the reality of concentration camps.",
-              "Motive: To bear witness to the suffering of his father and fellow prisoners during the death march."
-            ],
             "image": "/images/death_march_dachau_auschwitz_1945.jpg",
             "src": "/images/death_march_dachau_auschwitz_1945.jpg",
+            "source_context": "Between late 1944 and May 1945, the SS forcibly marched over 250,000 camp prisoners westward into Germany in brutal winter conditions to prevent their liberation by the Red Army, murdering an estimated 70,000 to 100,000 people.",
+            "teacher_notes": {
+              "source_context": "Between late 1944 and May 1945, the SS forcibly marched over 250,000 camp prisoners westward into Germany in brutal winter conditions to prevent their liberation by the Red Army, murdering an estimated 70,000 to 100,000 people. **Hinge Question:** Why did the Nazi regime expend military resources to march dying prisoners into the interior of Germany when the war was already decisively lost?",
+              "hinge_question": "Why did the Nazi regime expend military resources to march dying prisoners into the interior of Germany when the war was already decisively lost?"
+            },
             "studio_audio": "/audio/sources/the_shoah/lesson_7_sA.mp3",
             "studio_voice_label": "Elie Wiesel · Eyewitness Testimony",
-            "image_alt": "Clandestine late April 1945 photograph taken from an upper window showing a column of exhausted Dachau concentration camp prisoners wrapped in blankets marching along a wet Bavarian road under guard",
-            "teacher_notes": {
-              "hinge_question": "Why did the Nazi regime expend military resources to march dying prisoners into the interior of Germany when the war was already decisively lost?"
-            }
+            "image_alt": "Secret late April 1945 photograph taken from an upper window showing a column of exhausted Dachau concentration camp prisoners wrapped in blankets marching along a wet Bavarian road under guard"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.1]</span> During the autumn and winter of 1944–1945, as the Soviet Red Army closed in from the east and Western Allied armies crossed the Rhine, SS chief Heinrich Himmler evacuated eastern camps to hide living witnesses. Guards forced hundreds of thousands of starving prisoners onto brutal death marches into interior Germany.</p><p class=\"prose-p\">Wearing only thin cotton prisoner uniforms and wooden clogs, emaciated inmates marched across sub-zero winter roads without food or water. SS guards shot anyone collapsing behind into roadside ditches, killing over 70,000 marchers from eastern camps and leaving 200,000 to 250,000 prisoners dead before the war’s end.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.1]</span> During the winter of 1944–1945, Soviet armies closed in from the east while Western Allied troops advanced toward Germany. Determined to hide crimes and keep slave labourers, SS chief Heinrich Himmler ordered eastern camps emptied. Guards forced starving prisoners onto brutal winter evacuations remembered as the death marches.</p><p class=\"prose-p\">Dressed only in thin cotton prisoner uniforms and wooden clogs, weak inmates walked across freezing snow with almost no food or water. SS guards shot anyone who stumbled behind into roadside ditches. Including 70,000 from eastern camps, 200,000 to 250,000 prisoners died before Germany surrendered.</p>",
           "image": "/images/the_shoah/shoah_l7_b0_dachau_death_march_memorial_plaque.jpg",
           "image_alt": "Snow-covered memorial burial ground and inscribed stone plaque in Volary, Czechia, commemorating 95 Jewish women murdered by SS guards during a freezing 1945 death march",
           "caption": "In memory of the 1944–1945 winter death marches (Volary Death March Cemetery): Snow blankets the burial site and memorial plaque honouring 95 starving Jewish women marched hundreds of miles in freezing conditions and murdered by SS guards as Allied armies closed in."
@@ -10309,7 +10118,7 @@ export default {
           "image_alt": "US Army Signal Corps photograph of emaciated survivors in wooden barracks bunks at Buchenwald camp",
           "caption": "US Army Signal Corps / Private Harry Miller (16 April 1945). Emaciated survivors in wooden bunk tiers at Buchenwald, including 16-year-old Elie Wiesel (second row, seventh from left), author of Night.",
           "isReversed": false,
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[7.2]</span> Expecting ordinary military or prisoner-of-war camps, Allied soldiers were completely unprepared for what they discovered—from Soviet troops liberating Majdanek and Auschwitz on 27 January 1945, now Holocaust Memorial Day, to American units entering Dachau. On 15 April 1945, the British 11th Armoured Division entered Bergen-Belsen in northern Germany.</p><p class=\"prose-p\">Inside Belsen, British troops found 60,000 starving inmates ravaged by typhus beside 13,000 unburied corpses. Weeping BBC radio correspondent Richard Dimbleby broadcast eyewitness horror from \"a world of a nightmare\", while British army bulldozers had to clear decaying corpses into mass graves to contain rampant typhus.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[7.2]</span> Advancing Allied soldiers expected ordinary prisoner-of-war camps, leaving them stunned by the Nazi camp network. On 27 January 1945, now marked as Holocaust Memorial Day, Soviet troops liberated around 7,000 exhausted survivors left behind at Auschwitz. Three months later, on 15 April 1945, the British 11th Armoured Division entered Bergen-Belsen in northern Germany.</p><p class=\"prose-p\">Inside Belsen, shocked troops found 60,000 starving prisoners ravaged by typhus alongside 13,000 unburied corpses. BBC radio reporter Richard Dimbleby broke down weeping as he broadcast scenes from \"a world of a nightmare\". Despite army doctors’ efforts, thousands of freed prisoners remained too weak to survive those first spring weeks.</p>",
           "source": {
             "letter": "B",
             "type": "visual",
@@ -10319,29 +10128,26 @@ export default {
             "is_artwork": false,
             "caption": "Soldiers of the British Army 11th Armoured Division and Royal Army Medical Corps (RAMC) entering the Bergen-Belsen concentration camp alongside surviving inmates, April 1945. British forces discovered over 60,000 starving, typhus-stricken prisoners and thousands of unburied corpses, providing the British public with first-hand photographic proof of Nazi atrocities.",
             "citation": "Imperial War Museum (IWM Collections, Accession No. BU 5481 / BU 6600, Photographs by Lt. Midgley / Sgt. Oakes) / Ministry of Information Second World War Official Collection.",
-            "context": "When British troops entered Bergen-Belsen on 15 April 1945 under a localized truce arranged to contain a catastrophic typhus epidemic, they were confronted with human suffering on an unprecedented scale. British medical units worked tirelessly to establish emergency hospitals, but over 13,000 survivors died in the weeks following liberation due to severe malnutrition and disease.",
+            "context": "When British troops entered Bergen-Belsen on 15 April 1945 under a localised truce arranged to contain a catastrophic typhus epidemic, they were confronted with human suffering on an unprecedented scale. British medical units worked tirelessly to establish emergency hospitals, but over 13,000 survivors died in the weeks following liberation due to severe malnutrition and disease.",
             "question_badge": "Liberation Evidence",
             "question": "Why were British Army photographs of Bergen-Belsen so crucial when the camp was liberated in April 1945?",
             "model_answer": "The photographs gave undeniable visual proof of the horrific conditions and thousands of unburied dead, making it impossible for Nazi leaders to deny their crimes.",
-            "provenance_clues": [
-              "Author: British Army Film and Photographic Unit (AFPU).",
-              "Audience: British military command, the international press, and the Nuremberg trial judges.",
-              "Motive: To gather forensic evidence of Nazi atrocities for the world to see."
-            ],
+            "source_context": "When British troops entered Bergen-Belsen on 15 April 1945 under a localised truce arranged to contain a catastrophic typhus epidemic, they were confronted with human suffering on an unprecedented scale. British medical units worked tirelessly to establish emergency hospitals, but over 13,000 survivors died in the weeks following liberation due to severe malnutrition and disease.",
+            "teacher_notes": {
+              "source_context": "When British troops entered Bergen-Belsen on 15 April 1945 under a localised truce arranged to contain a catastrophic typhus epidemic, they were confronted with human suffering on an unprecedented scale. British medical units worked tirelessly to establish emergency hospitals, but over 13,000 survivors died in the weeks following liberation due to severe malnutrition and disease. **Hinge Question:** Why was photographic and film documentation produced by Allied military units at Bergen-Belsen and Dachau in 1945 decisive in defeating Nazi wartime attempts to conceal the Holocaust?",
+              "hinge_question": "Why was photographic and film documentation produced by Allied military units at Bergen-Belsen and Dachau in 1945 decisive in defeating Nazi wartime attempts to conceal the Holocaust?"
+            },
             "text": "Richard Dimbleby (BBC War Correspondent, eyewitness radio dispatch from Bergen-Belsen, April 1945): \"Here over an acre of ground lay dead and dying people. You could not see which was which, except perhaps by a convulsive movement, or the last quiver of a sigh from a living skeleton too weak to move. Babies had been born here, tiny wizened things that could not live. A mother, driven mad, screamed at a British sentry to give her milk for her child, and thrust the tiny mite into his arms, and ran off crying terribly. He opened the bundle and found the baby had been dead for days. This day at Belsen was the most horrible of my life.\"",
             "studio_audio": "/audio/sources/the_shoah/lesson_7_sB.mp3",
             "studio_voice_label": "Richard Dimbleby · BBC (April 1945)",
-            "image_alt": "April 1945 Imperial War Museums photograph showing a liberated Jewish mother and her sleeping young child beside a plush toy rabbit in clean hospital beds with medical charts inside the British Army medical ward at Bergen-Belsen",
-            "teacher_notes": {
-              "hinge_question": "Why was photographic and film documentation produced by Allied military units at Bergen-Belsen and Dachau in 1945 decisive in defeating Nazi wartime attempts to conceal the Holocaust?"
-            }
+            "image_alt": "April 1945 Imperial War Museums photograph showing a liberated Jewish mother and her sleeping young child beside a plush toy rabbit in clean hospital beds with medical charts inside the British Army medical ward at Bergen-Belsen"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.2]</span> Expecting ordinary military or prisoner-of-war camps, Allied soldiers were completely unprepared for what they discovered—from Soviet troops liberating Majdanek and Auschwitz on 27 January 1945, now Holocaust Memorial Day, to American units entering Dachau. On 15 April 1945, the British 11th Armoured Division entered Bergen-Belsen in northern Germany.</p><p class=\"prose-p\">Inside Belsen, British troops found 60,000 starving inmates ravaged by typhus beside 13,000 unburied corpses. Weeping BBC radio correspondent Richard Dimbleby broadcast eyewitness horror from \"a world of a nightmare\", while British army bulldozers had to clear decaying corpses into mass graves to contain rampant typhus.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.2]</span> Advancing Allied soldiers expected ordinary prisoner-of-war camps, leaving them stunned by the Nazi camp network. On 27 January 1945, now marked as Holocaust Memorial Day, Soviet troops liberated around 7,000 exhausted survivors left behind at Auschwitz. Three months later, on 15 April 1945, the British 11th Armoured Division entered Bergen-Belsen in northern Germany.</p><p class=\"prose-p\">Inside Belsen, shocked troops found 60,000 starving prisoners ravaged by typhus alongside 13,000 unburied corpses. BBC radio reporter Richard Dimbleby broke down weeping as he broadcast scenes from \"a world of a nightmare\". Despite army doctors’ efforts, thousands of freed prisoners remained too weak to survive those first spring weeks.</p>"
         },
         {
           "act": 3,
           "title": "Stateless Survivors, the Windermere Children, and 1948",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[7.3]</span> Liberation brought the painful reality of murdered families and returning survivors meeting violent post-war hostility from neighbours occupying their homes. While borders stayed restricted, over 250,000 homeless survivors lived for years inside Allied-run Displaced Persons (DP) camps across Germany and Austria, rebuilding schools and family life behind wire.</p><p class=\"prose-p\">In August 1945, Britain welcomed 300 orphaned child survivors, remembered as the Windermere Children, to heal together in England’s Lake District. Meanwhile, turning back the refugee ship SS Exodus from Palestine by British warships in 1947 shocked world opinion, backing Zionist statehood and accelerating Israel’s founding in 1948.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[7.3]</span> For survivors, liberation brought painful grief as they searched in vain for murdered relatives and lost family homes. With foreign borders still tight, over 250,000 homeless survivors lived in Displaced Persons (DP) camps across Germany and Austria. Behind camp fences, survivors slowly started schools, newspapers, and new families.</p><p class=\"prose-p\">In August 1945, Britain welcomed 300 orphaned young survivors, known as the Windermere Children, to recover beside England’s Lake District lakes. Elsewhere, British warships turning back the survivor ship <em>SS Exodus</em> from Palestine in 1947 shocked world opinion. Growing international backing soon led to the founding of the independent state of Israel in 1948.</p>",
           "source": {
             "letter": "C",
             "type": "visual",
@@ -10355,20 +10161,17 @@ export default {
             "question_badge": "Post-War Displacement",
             "question": "What does the story of the ship Exodus show about the struggles of Holocaust survivors after the war ended?",
             "model_answer": "It shows that thousands of homeless survivors were still trapped in displaced persons camps and faced armed blockades when trying to build new lives.",
-            "provenance_clues": [
-              "Author: International photojournalists covering post-war refugee crises in the Mediterranean.",
-              "Audience: Global newspaper readers and United Nations delegates.",
-              "Motive: To highlight the plight of 4,500 Jewish survivors turned back from Palestine."
-            ],
+            "source_context": "In the immediate aftermath of liberation, hundreds of thousands of surviving European Jews found themselves stateless displaced persons (DPs), unable or unwilling to return to homes and communities where anti-Semitic pogroms still erupted (such as the Kielce pogrom of July 1946). The plight of the SS Exodus passengers became an international symbol of the ongoing crisis of Jewish displacement.",
+            "teacher_notes": {
+              "source_context": "In the immediate aftermath of liberation, hundreds of thousands of surviving European Jews found themselves stateless displaced persons (DPs), unable or unwilling to return to homes and communities where anti-Semitic pogroms still erupted (such as the Kielce pogrom of July 1946). The plight of the SS Exodus passengers became an international symbol of the ongoing crisis of Jewish displacement. **Hinge Question:** Why did the plight of displaced Holocaust survivors between 1945 and 1948 accelerate international support for the United Nations Partition Plan for Palestine?",
+              "hinge_question": "Why did the plight of displaced Holocaust survivors between 1945 and 1948 accelerate international support for the United Nations Partition Plan for Palestine?"
+            },
             "text": "Earl G. Harrison (Official Envoy Report to US President Harry S. Truman on Jewish Displaced Persons, August 1945): \"Generally speaking, three months after V-E Day and even longer after liberation of individual groups, many Jewish displaced persons and other possibly non-repatriables are living under guard behind barbed-wire fences, in camps of several descriptions, including some of the most notorious of the concentration camps, amidst crowded, frequently unsanitary and generally grim conditions... As matters now stand, we appear to be treating the Jews as the Nazis treated them except that we do not exterminate them.\"",
             "studio_audio": "/audio/sources/the_shoah/lesson_7_sC.mp3",
             "studio_voice_label": "Harrison Report (Aug 1945)",
-            "image_alt": "Archival July 1947 photograph of the battered refugee steamer SS Exodus 1947 with damaged wooden superstructure moored in Haifa harbour after carrying over 4,500 Holocaust survivors toward Mandatory Palestine",
-            "teacher_notes": {
-              "hinge_question": "Why did the plight of displaced Holocaust survivors between 1945 and 1948 accelerate international support for the United Nations Partition Plan for Palestine?"
-            }
+            "image_alt": "Archival July 1947 photograph of the battered refugee steamer SS Exodus 1947 with damaged wooden superstructure moored in Haifa harbour after carrying over 4,500 Holocaust survivors toward Mandatory Palestine"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.3]</span> Liberation brought the painful reality of murdered families and returning survivors meeting violent post-war hostility from neighbours occupying their homes. While borders stayed restricted, over 250,000 homeless survivors lived for years inside Allied-run Displaced Persons (DP) camps across Germany and Austria, rebuilding schools and family life behind wire.</p><p class=\"prose-p\">In August 1945, Britain welcomed 300 orphaned child survivors, remembered as the Windermere Children, to heal together in England’s Lake District. Meanwhile, turning back the refugee ship SS Exodus from Palestine by British warships in 1947 shocked world opinion, backing Zionist statehood and accelerating Israel’s founding in 1948.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.3]</span> For survivors, liberation brought painful grief as they searched in vain for murdered relatives and lost family homes. With foreign borders still tight, over 250,000 homeless survivors lived in Displaced Persons (DP) camps across Germany and Austria. Behind camp fences, survivors slowly started schools, newspapers, and new families.</p><p class=\"prose-p\">In August 1945, Britain welcomed 300 orphaned young survivors, known as the Windermere Children, to recover beside England’s Lake District lakes. Elsewhere, British warships turning back the survivor ship <em>SS Exodus</em> from Palestine in 1947 shocked world opinion. Growing international backing soon led to the founding of the independent state of Israel in 1948.</p>",
           "image": "/images/the_shoah/shoah_l7_b2_bergen_belsen_dp_camp_1946.jpg",
           "image_alt": "Thousands of liberated Jewish survivors gathered around a stone memorial obelisk and holding Star of David banners at Bergen-Belsen Displaced Persons Camp in April 1946 (Imperial War Museums official photograph)",
           "caption": "The postwar Displaced Persons crisis (Bergen-Belsen DP Camp, April 1946, Imperial War Museums): Thousands of liberated Jewish survivors—unable to return to destroyed communities and hostile neighbours—gather beneath Star of David banners while awaiting a new home."
@@ -10376,7 +10179,7 @@ export default {
         {
           "act": 4,
           "title": "The Nuremberg Trials and Raphael Lemkin’s Genocide Convention",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[7.4]</span> In November 1945, the Allied powers convened the International Military Tribunal at Nuremberg, launching the landmark Nuremberg Trials. Scrapping the following-superior-orders excuse, judges held state leaders personally guilty, prosecuted crimes against humanity across borders, and sentenced twelve senior Nazi defendants to death.</p><p class=\"prose-p\">Meanwhile, Polish-Jewish legal scholar Raphael Lemkin, who lost forty-nine relatives in the Shoah, coined the legal term \"genocide\" to define the deliberate destruction of a national or ethnic group. Lemkin’s tireless campaign secured the 1948 United Nations Genocide Convention, outlawing group destruction permanently under international law.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[7.4]</span> In November 1945, Britain, America, France, and the Soviet Union opened the International Military Tribunal in the German city of Nuremberg. Judges rejected the excuse of following superior orders and ruled that leaders were personally responsible for crimes against humanity. Twelve defendants among the top Nazi leadership were sentenced to death.</p><p class=\"prose-p\">Meanwhile, Polish-Jewish legal scholar Raphael Lemkin, who had lost forty-nine relatives in the Shoah, created a new word for this crime. Combining Greek and Latin roots, Lemkin coined \"genocide\" to mean the deliberate destruction of an entire people. His tireless work secured the 1948 United Nations Genocide Convention under world law.</p>",
           "source": {
             "letter": "D",
             "type": "visual",
@@ -10390,20 +10193,17 @@ export default {
             "question_badge": "Legal Justice & Accountability",
             "question": "Why was holding public trials at Nuremberg so important for the future of international law?",
             "model_answer": "Nuremberg established that political and military leaders cannot hide behind 'obeying orders' and will be held personally accountable for crimes against humanity.",
-            "provenance_clues": [
-              "Author: Allied military photojournalists documenting the International Military Tribunal.",
-              "Audience: Citizens worldwide and future legal courts.",
-              "Motive: To document Nazi leaders being tried under international law for aggressive war and genocide."
-            ],
+            "source_context": "The Nuremberg Trials (1945–1946) established the historic precedent that individuals, regardless of state rank, could be held legally accountable for crimes against peace, war crimes, and crimes against humanity. Polish-Jewish jurist Raphael Lemkin coined the term 'genocide' in 1944, leading directly to the 1948 UN Convention on the Prevention and Punishment of the Crime of Genocide.",
+            "teacher_notes": {
+              "source_context": "The Nuremberg Trials (1945–1946) established the historic precedent that individuals, regardless of state rank, could be held legally accountable for crimes against peace, war crimes, and crimes against humanity. Polish-Jewish jurist Raphael Lemkin coined the term 'genocide' in 1944, leading directly to the 1948 UN Convention on the Prevention and Punishment of the Crime of Genocide. **Hinge Question:** Why was conducting public, evidence-based trials at Nuremberg critical for establishing the historical truth of the Holocaust?",
+              "hinge_question": "Why was conducting public, evidence-based trials at Nuremberg critical for establishing the historical truth of the Holocaust?"
+            },
             "text": "Charter of the International Military Tribunal at Nuremberg (8 August 1945), Article 8: \"The fact that the Defendant acted pursuant to order of his Government or of a superior shall not free him from responsibility.\" — Raphael Lemkin, Axis Rule in Occupied Europe (November 1944): \"New conceptions require new terms. By 'genocide' we mean the destruction of a nation or of an ethnic group. This new word, coined by the author to denote an old practice in its modern development, is made from the ancient Greek word genos (race, tribe) and the Latin cide (killing).\"",
             "studio_audio": "/audio/sources/the_shoah/lesson_7_sD.mp3",
             "studio_voice_label": "Nuremberg Charter & Lemkin (1945)",
-            "image_alt": "November 1945 Nuremberg courtroom photograph showing Hermann Göring, Rudolf Hess, Joachim von Ribbentrop, Wilhelm Keitel, Karl Dönitz, and fellow Nazi defendants seated in two rows in the dock flanked by white-helmeted US military police",
-            "teacher_notes": {
-              "hinge_question": "Why was conducting public, evidence-based trials at Nuremberg critical for establishing the historical truth of the Holocaust?"
-            }
+            "image_alt": "November 1945 Nuremberg courtroom photograph showing Hermann Göring, Rudolf Hess, Joachim von Ribbentrop, Wilhelm Keitel, Karl Dönitz, and fellow Nazi defendants seated in two rows in the dock flanked by white-helmeted US military police"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.4]</span> In November 1945, the Allied powers convened the International Military Tribunal at Nuremberg, launching the landmark Nuremberg Trials. Scrapping the following-superior-orders excuse, judges held state leaders personally guilty, prosecuted crimes against humanity across borders, and sentenced twelve senior Nazi defendants to death.</p><p class=\"prose-p\">Meanwhile, Polish-Jewish legal scholar Raphael Lemkin, who lost forty-nine relatives in the Shoah, coined the legal term \"genocide\" to define the deliberate destruction of a national or ethnic group. Lemkin’s tireless campaign secured the 1948 United Nations Genocide Convention, outlawing group destruction permanently under international law.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.4]</span> In November 1945, Britain, America, France, and the Soviet Union opened the International Military Tribunal in the German city of Nuremberg. Judges rejected the excuse of following superior orders and ruled that leaders were personally responsible for crimes against humanity. Twelve defendants among the top Nazi leadership were sentenced to death.</p><p class=\"prose-p\">Meanwhile, Polish-Jewish legal scholar Raphael Lemkin, who had lost forty-nine relatives in the Shoah, created a new word for this crime. Combining Greek and Latin roots, Lemkin coined \"genocide\" to mean the deliberate destruction of an entire people. His tireless work secured the 1948 United Nations Genocide Convention under world law.</p>",
           "concept_widget": {
             "type": "profile_deck",
             "eyebrow": "Year 9 Legacy in International Law",
@@ -10490,7 +10290,7 @@ export default {
           "image_alt": "Rows of dark grey rectangular concrete stelae rising at varying heights above undulating cobbled paving at the Memorial to the Murdered Jews of Europe in central Berlin",
           "caption": "The field of 2,711 concrete stelae at Berlin’s Memorial to the Murdered Jews of Europe (designed by Peter Eisenman, opened 2005): Honouring the six million Jewish men, women, and children murdered in the Shoah and upholding the pledge of \"Never Again\".",
           "isReversed": true,
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[7.5]</span> By May 1945, Nazi Germany and its collaborators had murdered six million Jews—two-thirds of European Jewry, including 1.5 million children. Beyond that human catastrophe, the Shoah extinguished a thousand-year Yiddish and Sephardic heritage, silencing vibrant shtetls, Vilna’s academies, Warsaw’s theatres, and Thessaloniki’s port community.</p><p class=\"prose-p\">In the post-war decades, survivor testimonies recorded by eyewitness voices like Primo Levi and Elie Wiesel preserved historical truth as witnesses passed away. Their accounts anchored the solemn civic pledge of \"Never Again\", challenging future generations to confront antisemitism early and defend universal human rights.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[7.5]</span> By May 1945, Nazi Germany and its helpers across Europe had murdered six million Jewish people, including 1.5 million children. Two out of every three European Jews were gone. Alongside individual lives, the Shoah destroyed a thousand-year world of Yiddish market towns, Vilna’s academies, Warsaw’s theatres, and Thessaloniki’s Ladino songs.</p><p class=\"prose-p\">In the decades after war ended, survivors including Elie Wiesel and Primo Levi wrote down their memories so the dead would not be forgotten. Their quiet testimonies gave meaning to the promise of \"Never Again\". Listening to each named human life remains our shared duty now that the last witnesses are passing into history.</p>",
           "source": {
             "letter": "E",
             "type": "visual",
@@ -10504,15 +10304,16 @@ export default {
             "model_answer": "Levi argues that bearing witness honours the silenced victims and warns every generation that ordinary modern societies can slide back into hatred and mass murder if citizens forget or stay indifferent.",
             "image": "/images/primo_levi_testimony_1947.jpg",
             "src": "/images/primo_levi_testimony_1947.jpg",
+            "source_context": "Approximately six million Jewish people—two-thirds of Europe’s Jewish population, including 1.5 million children—were murdered, erasing whole worlds of language, scholarship, and community across Europe. Returning to Turin from Auschwitz-Monowitz, chemist Primo Levi explained that surviving prisoners felt an urgent moral duty to record exact factual testimony—warning that because industrialised genocide happened once in modern Europe, humanity can never assume it is impossible again.",
+            "teacher_notes": {
+              "source_context": "Approximately six million Jewish people—two-thirds of Europe’s Jewish population, including 1.5 million children—were murdered, erasing whole worlds of language, scholarship, and community across Europe. Returning to Turin from Auschwitz-Monowitz, chemist Primo Levi explained that surviving prisoners felt an urgent moral duty to record exact factual testimony—warning that because industrialised genocide happened once in modern Europe, humanity can never assume it is impossible again. **Hinge Question:** Why did Primo Levi warn future generations that \"It happened, therefore it can happen again,\" rather than treating the Shoah as a closed chapter of the past?",
+              "hinge_question": "Why did Primo Levi warn future generations that \"It happened, therefore it can happen again,\" rather than treating the Shoah as a closed chapter of the past?"
+            },
             "studio_audio": "/audio/sources/the_shoah/lesson_7_sE.mp3",
             "studio_voice_label": "Primo Levi · Survivor Testament",
-            "source_context": "Approximately six million Jewish people—two-thirds of Europe’s Jewish population, including 1.5 million children—were murdered, erasing whole worlds of language, scholarship, and community across Europe. Returning to Turin from Auschwitz-Monowitz, chemist Primo Levi explained that surviving prisoners felt an urgent moral duty to record exact factual testimony—warning that because industrialised genocide happened once in modern Europe, humanity can never assume it is impossible again.",
-            "image_alt": "Close-up black-and-white portrait of Italian-Jewish chemist and Auschwitz survivor Primo Levi wearing an open-necked shirt and V-neck jumper",
-            "teacher_notes": {
-              "hinge_question": "Why did Primo Levi warn future generations that \"It happened, therefore it can happen again,\" rather than treating the Shoah as a closed chapter of the past?"
-            }
+            "image_alt": "Close-up black-and-white portrait of Italian-Jewish chemist and Auschwitz survivor Primo Levi wearing an open-necked shirt and V-neck jumper"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.5]</span> By May 1945, Nazi Germany and its collaborators had murdered six million Jews—two-thirds of European Jewry, including 1.5 million children. Beyond that human catastrophe, the Shoah extinguished a thousand-year Yiddish and Sephardic heritage, silencing vibrant shtetls, Vilna’s academies, Warsaw’s theatres, and Thessaloniki’s port community.</p><p class=\"prose-p\">In the post-war decades, survivor testimonies recorded by eyewitness voices like Primo Levi and Elie Wiesel preserved historical truth as witnesses passed away. Their accounts anchored the solemn civic pledge of \"Never Again\", challenging future generations to confront antisemitism early and defend universal human rights.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.5]</span> By May 1945, Nazi Germany and its helpers across Europe had murdered six million Jewish people, including 1.5 million children. Two out of every three European Jews were gone. Alongside individual lives, the Shoah destroyed a thousand-year world of Yiddish market towns, Vilna’s academies, Warsaw’s theatres, and Thessaloniki’s Ladino songs.</p><p class=\"prose-p\">In the decades after war ended, survivors including Elie Wiesel and Primo Levi wrote down their memories so the dead would not be forgotten. Their quiet testimonies gave meaning to the promise of \"Never Again\". Listening to each named human life remains our shared duty now that the last witnesses are passing into history.</p>"
         }
       ],
       "pair_share": {
@@ -10527,7 +10328,7 @@ export default {
           "options": [
             "Triumphant victory parades held in Berlin",
             "Forced, guarded evacuations on foot in freezing conditions to prevent camp prisoners from being liberated by advancing Allied armies",
-            "Peace marches organized by the Red Cross",
+            "Peace marches organised by the Red Cross",
             "Voluntary migrations of German civilians"
           ],
           "answer": 1,
@@ -10590,11 +10391,6 @@ export default {
           "question_badge": "Death Marches",
           "question": "What can you learn from Elie Wiesel’s testimony about the brutality of the winter death marches?",
           "model_answer": "Wiesel recounts that starving prisoners were forced to run for miles through freezing snow, and SS guards immediately shot anyone who paused or fell behind.",
-          "provenance_clues": [
-            "Author: Elie Wiesel, Holocaust survivor and Nobel Peace Prize laureate, in his memoir Night.",
-            "Audience: Readers worldwide seeking to understand the reality of concentration camps.",
-            "Motive: To bear witness to the suffering of his father and fellow prisoners during the death march."
-          ],
           "image": "/images/death_march_dachau_auschwitz_1945.jpg",
           "src": "/images/death_march_dachau_auschwitz_1945.jpg",
           "source_context": "Between late 1944 and May 1945, the SS forcibly marched over 250,000 camp prisoners westward into Germany in brutal winter conditions to prevent their liberation by the Red Army, murdering an estimated 70,000 to 100,000 people.",
@@ -10604,7 +10400,7 @@ export default {
           },
           "studio_audio": "/audio/sources/the_shoah/lesson_7_sA.mp3",
           "studio_voice_label": "Elie Wiesel · Eyewitness Testimony",
-          "image_alt": "Clandestine late April 1945 photograph taken from an upper window showing a column of exhausted Dachau concentration camp prisoners wrapped in blankets marching along a wet Bavarian road under guard"
+          "image_alt": "Secret late April 1945 photograph taken from an upper window showing a column of exhausted Dachau concentration camp prisoners wrapped in blankets marching along a wet Bavarian road under guard"
         },
         {
           "letter": "B",
@@ -10615,18 +10411,13 @@ export default {
           "is_artwork": false,
           "caption": "Soldiers of the British Army 11th Armoured Division and Royal Army Medical Corps (RAMC) entering the Bergen-Belsen concentration camp alongside surviving inmates, April 1945. British forces discovered over 60,000 starving, typhus-stricken prisoners and thousands of unburied corpses, providing the British public with first-hand photographic proof of Nazi atrocities.",
           "citation": "Imperial War Museum (IWM Collections, Accession No. BU 5481 / BU 6600, Photographs by Lt. Midgley / Sgt. Oakes) / Ministry of Information Second World War Official Collection.",
-          "context": "When British troops entered Bergen-Belsen on 15 April 1945 under a localized truce arranged to contain a catastrophic typhus epidemic, they were confronted with human suffering on an unprecedented scale. British medical units worked tirelessly to establish emergency hospitals, but over 13,000 survivors died in the weeks following liberation due to severe malnutrition and disease.",
+          "context": "When British troops entered Bergen-Belsen on 15 April 1945 under a localised truce arranged to contain a catastrophic typhus epidemic, they were confronted with human suffering on an unprecedented scale. British medical units worked tirelessly to establish emergency hospitals, but over 13,000 survivors died in the weeks following liberation due to severe malnutrition and disease.",
           "question_badge": "Liberation Evidence",
           "question": "Why were British Army photographs of Bergen-Belsen so crucial when the camp was liberated in April 1945?",
           "model_answer": "The photographs gave undeniable visual proof of the horrific conditions and thousands of unburied dead, making it impossible for Nazi leaders to deny their crimes.",
-          "provenance_clues": [
-            "Author: British Army Film and Photographic Unit (AFPU).",
-            "Audience: British military command, the international press, and the Nuremberg trial judges.",
-            "Motive: To gather forensic evidence of Nazi atrocities for the world to see."
-          ],
-          "source_context": "When British troops entered Bergen-Belsen on 15 April 1945 under a localized truce arranged to contain a catastrophic typhus epidemic, they were confronted with human suffering on an unprecedented scale. British medical units worked tirelessly to establish emergency hospitals, but over 13,000 survivors died in the weeks following liberation due to severe malnutrition and disease.",
+          "source_context": "When British troops entered Bergen-Belsen on 15 April 1945 under a localised truce arranged to contain a catastrophic typhus epidemic, they were confronted with human suffering on an unprecedented scale. British medical units worked tirelessly to establish emergency hospitals, but over 13,000 survivors died in the weeks following liberation due to severe malnutrition and disease.",
           "teacher_notes": {
-            "source_context": "When British troops entered Bergen-Belsen on 15 April 1945 under a localized truce arranged to contain a catastrophic typhus epidemic, they were confronted with human suffering on an unprecedented scale. British medical units worked tirelessly to establish emergency hospitals, but over 13,000 survivors died in the weeks following liberation due to severe malnutrition and disease. **Hinge Question:** Why was photographic and film documentation produced by Allied military units at Bergen-Belsen and Dachau in 1945 decisive in defeating Nazi wartime attempts to conceal the Holocaust?",
+            "source_context": "When British troops entered Bergen-Belsen on 15 April 1945 under a localised truce arranged to contain a catastrophic typhus epidemic, they were confronted with human suffering on an unprecedented scale. British medical units worked tirelessly to establish emergency hospitals, but over 13,000 survivors died in the weeks following liberation due to severe malnutrition and disease. **Hinge Question:** Why was photographic and film documentation produced by Allied military units at Bergen-Belsen and Dachau in 1945 decisive in defeating Nazi wartime attempts to conceal the Holocaust?",
             "hinge_question": "Why was photographic and film documentation produced by Allied military units at Bergen-Belsen and Dachau in 1945 decisive in defeating Nazi wartime attempts to conceal the Holocaust?"
           },
           "text": "Richard Dimbleby (BBC War Correspondent, eyewitness radio dispatch from Bergen-Belsen, April 1945): \"Here over an acre of ground lay dead and dying people. You could not see which was which, except perhaps by a convulsive movement, or the last quiver of a sigh from a living skeleton too weak to move. Babies had been born here, tiny wizened things that could not live. A mother, driven mad, screamed at a British sentry to give her milk for her child, and thrust the tiny mite into his arms, and ran off crying terribly. He opened the bundle and found the baby had been dead for days. This day at Belsen was the most horrible of my life.\"",
@@ -10647,11 +10438,6 @@ export default {
           "question_badge": "Post-War Displacement",
           "question": "What does the story of the ship Exodus show about the struggles of Holocaust survivors after the war ended?",
           "model_answer": "It shows that thousands of homeless survivors were still trapped in displaced persons camps and faced armed blockades when trying to build new lives.",
-          "provenance_clues": [
-            "Author: International photojournalists covering post-war refugee crises in the Mediterranean.",
-            "Audience: Global newspaper readers and United Nations delegates.",
-            "Motive: To highlight the plight of 4,500 Jewish survivors turned back from Palestine."
-          ],
           "source_context": "In the immediate aftermath of liberation, hundreds of thousands of surviving European Jews found themselves stateless displaced persons (DPs), unable or unwilling to return to homes and communities where anti-Semitic pogroms still erupted (such as the Kielce pogrom of July 1946). The plight of the SS Exodus passengers became an international symbol of the ongoing crisis of Jewish displacement.",
           "teacher_notes": {
             "source_context": "In the immediate aftermath of liberation, hundreds of thousands of surviving European Jews found themselves stateless displaced persons (DPs), unable or unwilling to return to homes and communities where anti-Semitic pogroms still erupted (such as the Kielce pogrom of July 1946). The plight of the SS Exodus passengers became an international symbol of the ongoing crisis of Jewish displacement. **Hinge Question:** Why did the plight of displaced Holocaust survivors between 1945 and 1948 accelerate international support for the United Nations Partition Plan for Palestine?",
@@ -10675,11 +10461,6 @@ export default {
           "question_badge": "Legal Justice & Accountability",
           "question": "Why was holding public trials at Nuremberg so important for the future of international law?",
           "model_answer": "Nuremberg established that political and military leaders cannot hide behind 'obeying orders' and will be held personally accountable for crimes against humanity.",
-          "provenance_clues": [
-            "Author: Allied military photojournalists documenting the International Military Tribunal.",
-            "Audience: Citizens worldwide and future legal courts.",
-            "Motive: To document Nazi leaders being tried under international law for aggressive war and genocide."
-          ],
           "source_context": "The Nuremberg Trials (1945–1946) established the historic precedent that individuals, regardless of state rank, could be held legally accountable for crimes against peace, war crimes, and crimes against humanity. Polish-Jewish jurist Raphael Lemkin coined the term 'genocide' in 1944, leading directly to the 1948 UN Convention on the Prevention and Punishment of the Crime of Genocide.",
           "teacher_notes": {
             "source_context": "The Nuremberg Trials (1945–1946) established the historic precedent that individuals, regardless of state rank, could be held legally accountable for crimes against peace, war crimes, and crimes against humanity. Polish-Jewish jurist Raphael Lemkin coined the term 'genocide' in 1944, leading directly to the 1948 UN Convention on the Prevention and Punishment of the Crime of Genocide. **Hinge Question:** Why was conducting public, evidence-based trials at Nuremberg critical for establishing the historical truth of the Holocaust?",
@@ -10726,7 +10507,7 @@ export default {
           ],
           "hints": [
             "Point: Explain how liberation brought immediate delivery from starvation and the gas chambers [7.1, 7.2].",
-            "Evidence: Cite British forces entering Bergen-Belsen in April 1945, providing medical care and ending SS terror [7.1].",
+            "Evidence: Cite British forces entering Bergen-Belsen in April 1945, providing medical care and ending SS terror.",
             "Explanation: Contrast this with the enduring trauma of total familial loss, post-war antisemitic pogroms in Poland, and confinement in DP camps [7.3, 7.4].",
             "Link: Evaluate whether liberation was the end of agony or the start of a prolonged struggle for rehabilitation and a new home."
           ],
@@ -10767,7 +10548,7 @@ export default {
               "State of Israel (1948)"
             ]
           },
-          "model_answer": "On the one hand, military liberation by Allied forces in spring 1945 unquestionably marked the end of systematic Nazi mass murder and daily terror. British, American, and Soviet soldiers ended the horrors of gas chambers, slave labor marches, and deliberate starvation, providing immediate emergency medical triage, clean water, and food supplies to tens of thousands of emaciated prisoners who were days away from death.<br><br>On the other hand, the agony of survivors persisted for years after 1945. Most liberated survivors had lost their entire extended families, homes, and communities, leaving them completely destitute with nowhere to go. Over 250,000 Jewish survivors languished for years in allied Displaced Persons (DP) camps behind barbed wire in Germany and Austria because international borders remained closed. Furthermore, survivors who attempted to return to their hometowns in Eastern Europe faced continuing violent antisemitism, such as the July 1946 Kielce pogrom in Poland where 42 Jewish survivors were murdered by local mobs. Coupled with profound, lifelong psychological trauma and survivor guilt, liberation was the beginning of an agonizing process of rebuilding shattered lives. Therefore, while liberation ended direct Nazi murder, intense physical, social, and emotional suffering continued for decades.",
+          "model_answer": "On the one hand, military liberation by Allied forces in spring 1945 unquestionably marked the end of systematic Nazi mass murder and daily terror. British, American, and Soviet soldiers ended the horrors of gas chambers, slave labour marches, and deliberate starvation, providing immediate emergency medical triage, clean water, and food supplies to tens of thousands of emaciated prisoners who were days away from death.<br><br>On the other hand, the agony of survivors persisted for years after 1945. Most liberated survivors had lost their entire extended families, homes, and communities, leaving them completely destitute with nowhere to go. Over 250,000 Jewish survivors languished for years in allied Displaced Persons (DP) camps behind barbed wire in Germany and Austria because international borders remained closed. Furthermore, survivors who attempted to return to their hometowns in Eastern Europe faced continuing violent antisemitism, such as the July 1946 Kielce pogrom in Poland where 42 Jewish survivors were murdered by local mobs. Coupled with profound, lifelong psychological trauma and survivor guilt, liberation was the beginning of an agonising process of rebuilding shattered lives. Therefore, while liberation ended direct Nazi murder, intense physical, social, and emotional suffering continued for decades.",
           "topic": "Evaluative Historical Essay • Balanced Judgement (3 Paragraphs • 15 mins)"
         }
       ],
@@ -10807,7 +10588,7 @@ export default {
           "options": [
             "Heavy woollen greatcoats and leather boots",
             "Thin cotton prisoner uniforms and wooden clogs",
-            "Rubberized survival suits",
+            "Rubberised survival suits",
             "Fur-lined winter parkas"
           ],
           "answer": "Thin cotton prisoner uniforms and wooden clogs",
@@ -10835,11 +10616,11 @@ export default {
           "options": [
             "They thought the SS had left behind detailed peace treaties for the soldiers to sign",
             "They expected to find all prisoners evacuated safely to neutral Switzerland",
-            "They expected ordinary military or prisoner-of-war camps, not tens of thousands of starving prisoners alongside unburied corpses",
+            "They expected ordinary prisoner-of-war camps, not starving prisoners alongside unburied corpses",
             "They believed the camps had already been rebuilt into modern civilian hospitals"
           ],
-          "answer": "They expected ordinary military or prisoner-of-war camps, not tens of thousands of starving prisoners alongside unburied corpses",
-          "a": "They expected ordinary military or prisoner-of-war camps, not tens of thousands of starving prisoners alongside unburied corpses",
+          "answer": "They expected ordinary prisoner-of-war camps, not starving prisoners alongside unburied corpses",
+          "a": "They expected ordinary prisoner-of-war camps, not starving prisoners alongside unburied corpses",
           "explanation": "British soldiers entering Bergen-Belsen expected a prisoner-of-war camp, but instead confronted 60,000 starving survivors and 13,000 unburied bodies, forcing the army to use bulldozers for mass graves."
         },
         {
@@ -11329,12 +11110,13 @@ export default {
           "focusClue": "Why did Himmler force starving inmates onto freezing death marches?",
           "para_ref": "[7.1]",
           "paraRef": "[7.1]",
-          "prose_hash": "1979dc5f70"
+          "prose_hash": "b88d77476f",
+          "dates": "Winter 1944–45"
         },
         {
           "step": 2,
           "stage": 2,
-          "date": "Spring 1945",
+          "date": "Jan–May 1945",
           "questionHeading": "What shocking scenes did British troops and Dimbleby find at Bergen-Belsen?",
           "title": "Liberation of the Camps: The World Bears Witness",
           "heading": "What shocking scenes did British troops and Dimbleby find at Bergen-Belsen?",
@@ -11344,7 +11126,8 @@ export default {
           "focusClue": "What shocking scenes did British troops and Dimbleby find at Bergen-Belsen?",
           "para_ref": "[7.2]",
           "paraRef": "[7.2]",
-          "prose_hash": "9911af02cd"
+          "prose_hash": "5ba177615e",
+          "dates": "Jan–May 1945"
         },
         {
           "step": 3,
@@ -11359,7 +11142,8 @@ export default {
           "focusClue": "What hardships did survivors face in Displaced Persons camps after 1945?",
           "para_ref": "[7.3]",
           "paraRef": "[7.3]",
-          "prose_hash": "656b0c640f"
+          "prose_hash": "5a2f4c07a5",
+          "dates": "1945–1948"
         },
         {
           "step": 4,
@@ -11374,7 +11158,8 @@ export default {
           "focusClue": "How did the 1945 Nuremberg court and Raphael Lemkin reshape world law?",
           "para_ref": "[7.4]",
           "paraRef": "[7.4]",
-          "prose_hash": "b32d662158"
+          "prose_hash": "a81feaa8be",
+          "dates": "1945–1948"
         },
         {
           "step": 5,
@@ -11389,7 +11174,8 @@ export default {
           "focusClue": "What civilisation was lost in the Shoah, and why does memory matter?",
           "para_ref": "[7.5]",
           "paraRef": "[7.5]",
-          "prose_hash": "4e8ccb3e09"
+          "prose_hash": "8f103a9e78",
+          "dates": "Post-1945"
         }
       ],
       "enquiry": "What was lost, and what does survivor testimony teach us?",
@@ -11645,7 +11431,7 @@ export default {
       "birthplace": "Ciechanów, Poland",
       "dates": "1921–1945",
       "region": "Eastern Europe (Camp Underground Resistance)",
-      "bio": "Born in Ciechanów, Poland, 21-year-old Roza joined the Hashomer Hatzair youth movement before deportation to Auschwitz-Birkenau in 1942. Working under armed SS guard in the Weichsel-Union munitions factory, Roza and a clandestine network of young Jewish women smuggled gunpowder in matchboxes to the Sonderkommando prisoners. This explosive enabled them to blow up Crematorium IV on 7 October 1944. Tortured brutally by the Gestapo, Roza never betrayed her comrades.",
+      "bio": "Born in Ciechanów, Poland, 21-year-old Roza joined the Hashomer Hatzair youth movement before deportation to Auschwitz-Birkenau in 1942. Working under armed SS guard in the Weichsel-Union munitions factory, Roza and an underground network of young Jewish women smuggled gunpowder in matchboxes to the Sonderkommando prisoners. This explosive enabled them to blow up Crematorium IV on 7 October 1944. Tortured brutally by the Gestapo, Roza never betrayed her comrades.",
       "quote": "Her final whispered message from the torture bunker was \"Hazak V'Amatz\"—Be strong and of good courage.",
       "citation": "Noah Zabludowicz, Auschwitz Underground Resistance Record (January 1945)",
       "enquiries": [
@@ -11654,7 +11440,7 @@ export default {
       "journey": [
         {
           "stage": "1. Zionist Youth Activism (1921–1939)",
-          "text": "Active leader in the Hashomer Hatzair youth movement in Ciechanów, emphasizing self-reliance, community solidarity, and socialist Zionism."
+          "text": "Active leader in the Hashomer Hatzair youth movement in Ciechanów, emphasising self-reliance, community solidarity, and socialist Zionism."
         },
         {
           "stage": "2. Ghetto Liquidation & Deportation (1942)",
@@ -11662,7 +11448,7 @@ export default {
         },
         {
           "stage": "3. The Gunpowder Smuggling Network (1943–1944)",
-          "text": "Assigned to the Union munitions factory, Roza organized young women workers (including Ala Gertner, Regina Safirsztajn, and Ester Wajcblum) to secretly scrape explosive gunpowder into tins and matchboxes."
+          "text": "Assigned to the Union munitions factory, Roza organised young women workers (including Ala Gertner, Regina Safirsztajn, and Ester Wajcblum) to secretly scrape explosive gunpowder into tins and matchboxes."
         },
         {
           "stage": "4. The Crematorium IV Uprising (7 October 1944)",
@@ -11868,7 +11654,7 @@ export default {
       "literary_mode": "intimate_eyewitness",
       "provenance_tier": "adapted_primary",
       "source_type": "primary_diary",
-      "source_type_label": "Clandestine Contemporary Diary (1935–1938)",
+      "source_type_label": "Secret Contemporary Diary (1935–1938)",
       "is_primary": true,
       "is_adapted": true,
       "book_title": "I Will Bear Witness: Diary of the Nazi Years in Dresden (1933–1938)",
@@ -11976,7 +11762,7 @@ export default {
       "literary_mode": "intimate_eyewitness",
       "provenance_tier": "adapted_primary",
       "source_type": "primary_diary",
-      "source_type_label": "Clandestine Underground Archive (UNESCO Memory of the World)",
+      "source_type_label": "Secret Underground Archive (UNESCO Memory of the World)",
       "is_primary": true,
       "is_adapted": true,
       "book_title": "Oyneg Shabes: Emanuel Ringelblum’s Notes & David Graber’s Buried Testament (1940–1942)",
@@ -12295,7 +12081,7 @@ export default {
       "literary_mode": "intimate_eyewitness",
       "provenance_tier": "adapted_primary",
       "source_type": "primary_decree",
-      "source_type_label": "Clandestine Resistance Leaflet & Rescue Warning (1943)",
+      "source_type_label": "Secret Resistance Leaflet & Rescue Warning (1943)",
       "is_primary": true,
       "is_adapted": true,
       "book_title": "The White Rose Leaflets in Munich (1943) & The Rescue of the Danish Jews (October 1943)",
@@ -12527,7 +12313,7 @@ export default {
       "definition": "A late nineteenth-century pseudo-scientific doctrine falsely claiming that Jewish identity was an unchangeable biological trait carried in the blood rather than a religious belief."
     },
     {
-      "term": "Aryanization",
+      "term": "Aryanisation",
       "definition": "The Nazi policy of confiscating Jewish-owned shops, homes, and factories or pressuring owners to sell them to non-Jewish buyers at rock-bottom prices."
     },
     {
@@ -12560,7 +12346,7 @@ export default {
     },
     {
       "term": "Judenrat",
-      "definition": "A Jewish council coerced by German occupiers inside each ghetto to carry out German orders while struggling to organise rations, sanitation, medical care, and housing."
+      "definition": "A Jewish council forced by German occupiers inside each ghetto to carry out German orders while struggling to organise rations, sanitation, medical care, and housing."
     },
     {
       "term": "Oneg Shabbat Archive",

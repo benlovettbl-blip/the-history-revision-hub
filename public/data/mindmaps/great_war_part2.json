@@ -311,7 +311,7 @@
                 "lessonIndex": 0,
                 "stageIndex": 4,
                 "searchTerm": "White Feather",
-                "gloss": "Pointing Kitchener posters and public shaming by the White Feather Movement coerced hesitant men into uniform.",
+                "gloss": "Pointing Kitchener posters and public shaming by the White Feather Movement pressured hesitant men into uniform.",
                 "children": [
                   {
                     "id": "kt1_l1_s3_c1",
@@ -441,12 +441,12 @@
             "id": "kt1_l2",
             "code": "2",
             "tier": 2,
-            "label": "2. Trenches, Somme & Haig",
+            "label": "2. Trenches, Somme & Combined Arms",
             "dateChip": "1914–1918",
             "lessonIndex": 1,
             "stageIndex": 0,
             "searchTerm": "Somme",
-            "gloss": "400 miles of zig-zag trenches, trench foot and shell shock, 57,470 casualties on 1 July 1916, and the Haig debate.",
+            "gloss": "400 miles of zig-zag trenches, trench foot and shell shock, 57,470 casualties on 1 July 1916, and 1918 combined-arms victory.",
             "children": [
               {
                 "id": "kt1_l2_s1",
@@ -715,130 +715,130 @@
               {
                 "id": "kt1_l2_s3",
                 "tier": 3,
-                "label": "The General Haig Debate",
+                "label": "1916–1918 Combined-Arms Evolution",
                 "dateChip": "1916–1918",
                 "lessonIndex": 1,
                 "stageIndex": 4,
-                "searchTerm": "Douglas Haig",
-                "gloss": "Historians clash between condemning Haig as the \"Butcher of the Somme\" and crediting his 1918 combined-arms learning curve.",
+                "searchTerm": "combined-arms",
+                "gloss": "British forces paired Mark I tanks, sound-ranging artillery, creeping barrages, and spotter aircraft to break the Hindenburg Line in 1918.",
                 "children": [
                   {
                     "id": "kt1_l2_s3_c1",
                     "tier": 4,
-                    "tag": "Debate",
-                    "label": "Traditional: Callous Butcher in Mud",
+                    "tag": "Weapon",
+                    "label": "Mark I Tanks at Flers-Courcelette",
                     "lessonIndex": 1,
                     "stageIndex": 4,
-                    "searchTerm": "butcher",
-                    "gloss": "Lions led by aristocratic donkeys; Squandered lives in frontal attacks.",
+                    "searchTerm": "Flers-Courcelette",
+                    "gloss": "Deployed in September 1916; Crushed tangled German barbed wire.",
                     "children": [
                       {
                         "id": "kt1_l2_s3_c1_t1",
                         "tier": 5,
-                        "label": "Lions led by aristocratic donkeys",
+                        "label": "Deployed in September 1916",
                         "lessonIndex": 1,
                         "stageIndex": 4,
-                        "searchTerm": "butcher",
-                        "gloss": "Lions led by aristocratic donkeys"
+                        "searchTerm": "Flers-Courcelette",
+                        "gloss": "Deployed in September 1916"
                       },
                       {
                         "id": "kt1_l2_s3_c1_t2",
                         "tier": 5,
-                        "label": "Squandered lives in frontal attacks",
+                        "label": "Crushed tangled German barbed wire",
                         "lessonIndex": 1,
                         "stageIndex": 4,
-                        "searchTerm": "butcher",
-                        "gloss": "Squandered lives in frontal attacks"
+                        "searchTerm": "Flers-Courcelette",
+                        "gloss": "Crushed tangled German barbed wire"
                       }
                     ]
                   },
                   {
                     "id": "kt1_l2_s3_c2",
                     "tier": 4,
-                    "tag": "Debate",
-                    "label": "Modern: Industrial Learning Curve",
+                    "tag": "Science",
+                    "label": "Sound-Ranging & Spotter Aircraft",
                     "lessonIndex": 1,
                     "stageIndex": 4,
-                    "searchTerm": "learning curve",
-                    "gloss": "No general knew trench solutions; Adapted tactics through hard lessons.",
+                    "searchTerm": "sound-ranging",
+                    "gloss": "Located hidden enemy batteries; Directed accurate artillery fire.",
                     "children": [
                       {
                         "id": "kt1_l2_s3_c2_t1",
                         "tier": 5,
-                        "label": "No general knew trench solutions",
+                        "label": "Located hidden enemy batteries",
                         "lessonIndex": 1,
                         "stageIndex": 4,
-                        "searchTerm": "learning curve",
-                        "gloss": "No general knew trench solutions"
+                        "searchTerm": "sound-ranging",
+                        "gloss": "Located hidden enemy batteries"
                       },
                       {
                         "id": "kt1_l2_s3_c2_t2",
                         "tier": 5,
-                        "label": "Adapted tactics through hard lessons",
+                        "label": "Directed accurate artillery fire",
                         "lessonIndex": 1,
                         "stageIndex": 4,
-                        "searchTerm": "learning curve",
-                        "gloss": "Adapted tactics through hard lessons"
+                        "searchTerm": "sound-ranging",
+                        "gloss": "Directed accurate artillery fire"
                       }
                     ]
                   },
                   {
                     "id": "kt1_l2_s3_c3",
                     "tier": 4,
-                    "tag": "Conseq",
-                    "label": "→ Forged 1918 Combined-Arms Tactics",
+                    "tag": "Tactic",
+                    "label": "Creeping Barrages Shield Infantry",
                     "lessonIndex": 1,
                     "stageIndex": 4,
-                    "searchTerm": "combined-arms",
-                    "gloss": "Coordinated tanks and creeping barrages; Integrated aircraft for 1918 victory.",
+                    "searchTerm": "creeping barrages",
+                    "gloss": "Timed curtain of shells; Pinned defenders underground during attacks.",
                     "children": [
                       {
                         "id": "kt1_l2_s3_c3_t1",
                         "tier": 5,
-                        "label": "Coordinated tanks and creeping barrages",
+                        "label": "Timed curtain of shells",
                         "lessonIndex": 1,
                         "stageIndex": 4,
-                        "searchTerm": "combined-arms",
-                        "gloss": "Coordinated tanks and creeping barrages"
+                        "searchTerm": "creeping barrages",
+                        "gloss": "Timed curtain of shells"
                       },
                       {
                         "id": "kt1_l2_s3_c3_t2",
                         "tier": 5,
-                        "label": "Integrated aircraft for 1918 victory",
+                        "label": "Pinned defenders underground during attacks",
                         "lessonIndex": 1,
                         "stageIndex": 4,
-                        "searchTerm": "combined-arms",
-                        "gloss": "Integrated aircraft for 1918 victory"
+                        "searchTerm": "creeping barrages",
+                        "gloss": "Pinned defenders underground during attacks"
                       }
                     ]
                   },
                   {
                     "id": "kt1_l2_s3_c4",
                     "tier": 4,
-                    "tag": "Significance",
-                    "label": "Sharpest British Command Controversy",
+                    "tag": "Conseq",
+                    "label": "→ Smashed Hindenburg Line (1918)",
                     "lessonIndex": 1,
                     "stageIndex": 4,
-                    "searchTerm": "Douglas Haig",
-                    "gloss": "Weighs 1916 slaughter against 1918; Shows how historians revise verdicts.",
+                    "searchTerm": "Hindenburg Line",
+                    "gloss": "Hundred Days combined-arms victory; Ended Western Front stalemate.",
                     "children": [
                       {
                         "id": "kt1_l2_s3_c4_t1",
                         "tier": 5,
-                        "label": "Weighs 1916 slaughter against 1918",
+                        "label": "Hundred Days combined-arms victory",
                         "lessonIndex": 1,
                         "stageIndex": 4,
-                        "searchTerm": "Douglas Haig",
-                        "gloss": "Weighs 1916 slaughter against 1918"
+                        "searchTerm": "Hindenburg Line",
+                        "gloss": "Hundred Days combined-arms victory"
                       },
                       {
                         "id": "kt1_l2_s3_c4_t2",
                         "tier": 5,
-                        "label": "Shows how historians revise verdicts",
+                        "label": "Ended Western Front stalemate",
                         "lessonIndex": 1,
                         "stageIndex": 4,
-                        "searchTerm": "Douglas Haig",
-                        "gloss": "Shows how historians revise verdicts"
+                        "searchTerm": "Hindenburg Line",
+                        "gloss": "Ended Western Front stalemate"
                       }
                     ]
                   }
@@ -1184,7 +1184,7 @@
                     "lessonIndex": 2,
                     "stageIndex": 4,
                     "searchTerm": "1919 London Victory Parade",
-                    "gloss": "Excluded non-white colonial regiments; Denied equal post-war war pensions.",
+                    "gloss": "Excluded non-white colonial regiments; Denied equal post-war pensions.",
                     "children": [
                       {
                         "id": "kt2_l3_s3_c2_t1",
@@ -1198,11 +1198,11 @@
                       {
                         "id": "kt2_l3_s3_c2_t2",
                         "tier": 5,
-                        "label": "Denied equal post-war war pensions",
+                        "label": "Denied equal post-war pensions",
                         "lessonIndex": 2,
                         "stageIndex": 4,
                         "searchTerm": "1919 London Victory Parade",
-                        "gloss": "Denied equal post-war war pensions"
+                        "gloss": "Denied equal post-war pensions"
                       }
                     ]
                   },
@@ -1688,22 +1688,22 @@
         "side": "left",
         "color": "#059669",
         "label": "Part 3: Armistice & Versailles",
-        "dateChip": "1918–1939",
+        "dateChip": "1918–1919",
         "lessonIndex": 4,
         "stageIndex": 0,
         "searchTerm": "Versailles",
-        "gloss": "German naval mutiny and the 1918 Armistice, the clash of the Big Three in Paris, Article 231, and the Versailles verdict.",
+        "gloss": "German naval mutiny and the 1918 Armistice, the clash of the Big Three in Paris, Article 231, and immediate 1919 protests and doubts.",
         "children": [
           {
             "id": "kt3_l5",
             "code": "5",
             "tier": 2,
             "label": "5. Versailles & Flawed Peace",
-            "dateChip": "1918–1939",
+            "dateChip": "1918–1919",
             "lessonIndex": 4,
             "stageIndex": 0,
             "searchTerm": "Treaty of Versailles",
-            "gloss": "From the 11 November 1918 Compiègne Armistice to Article 231, £6.6bn reparations, Keynes’s warning, and 1930s enforcement failure.",
+            "gloss": "From the 11 November 1918 Compiègne Armistice to Article 231, £6.6bn reparations, Keynes’s warning, 1919 Berlin protests, and US Senate rejection.",
             "children": [
               {
                 "id": "kt3_l5_s1",
@@ -1840,7 +1840,7 @@
               {
                 "id": "kt3_l5_s2",
                 "tier": 3,
-                "label": "Article 231 & Punitive Diktat",
+                "label": "Article 231 & Harsh Diktat",
                 "dateChip": "28 June 1919",
                 "lessonIndex": 4,
                 "stageIndex": 2,
@@ -1941,11 +1941,11 @@
                     "id": "kt3_l5_s2_c4",
                     "tier": 4,
                     "tag": "Significance",
-                    "label": "Fuelled Extremist Grievance Politics",
+                    "label": "Tainted Weimar From Its Birth",
                     "lessonIndex": 4,
                     "stageIndex": 2,
                     "searchTerm": "Weimar Republic",
-                    "gloss": "Created deep national humiliation; Exploited during Great Depression.",
+                    "gloss": "Created deep national humiliation; Sparked bitter 1919 protests.",
                     "children": [
                       {
                         "id": "kt3_l5_s2_c4_t1",
@@ -1959,11 +1959,11 @@
                       {
                         "id": "kt3_l5_s2_c4_t2",
                         "tier": 5,
-                        "label": "Exploited during Great Depression",
+                        "label": "Sparked bitter 1919 protests",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "Weimar Republic",
-                        "gloss": "Exploited during Great Depression"
+                        "gloss": "Sparked bitter 1919 protests"
                       }
                     ]
                   }
@@ -1972,12 +1972,12 @@
               {
                 "id": "kt3_l5_s3",
                 "tier": 3,
-                "label": "Keynes, Dyson & Verdict",
-                "dateChip": "1919–1939",
+                "label": "Keynes, Dyson & 1919 Fragility",
+                "dateChip": "1919",
                 "lessonIndex": 4,
                 "stageIndex": 4,
                 "searchTerm": "Keynes",
-                "gloss": "Keynes and cartoonist Will Dyson predicted disaster in 1919, while historians debate treaty harshness versus 1930s appeasement.",
+                "gloss": "Keynes and Will Dyson warned of danger in 1919 as Berlin crowds protested, Marshal Foch doubted the peace, and the US Senate rejected Versailles.",
                 "children": [
                   {
                     "id": "kt3_l5_s3_c1",
@@ -2012,60 +2012,60 @@
                   {
                     "id": "kt3_l5_s3_c2",
                     "tier": 4,
-                    "tag": "Debate",
-                    "label": "Traditional: Treaty Caused Hitler",
+                    "tag": "Protests",
+                    "label": "Summer 1919 Berlin Reichstag Fury",
                     "lessonIndex": 4,
                     "stageIndex": 4,
-                    "searchTerm": "Hitler’s rise",
-                    "gloss": "Bred economic ruin and bitterness; Undermined fragile Weimar democracy.",
+                    "searchTerm": "Reichstag",
+                    "gloss": "Crowds marched with black banners; Nationalists branded Weimar democrats traitors.",
                     "children": [
                       {
                         "id": "kt3_l5_s3_c2_t1",
                         "tier": 5,
-                        "label": "Bred economic ruin and bitterness",
+                        "label": "Crowds marched with black banners",
                         "lessonIndex": 4,
                         "stageIndex": 4,
-                        "searchTerm": "Hitler’s rise",
-                        "gloss": "Bred economic ruin and bitterness"
+                        "searchTerm": "Reichstag",
+                        "gloss": "Crowds marched with black banners"
                       },
                       {
                         "id": "kt3_l5_s3_c2_t2",
                         "tier": 5,
-                        "label": "Undermined fragile Weimar democracy",
+                        "label": "Nationalists branded Weimar democrats traitors",
                         "lessonIndex": 4,
                         "stageIndex": 4,
-                        "searchTerm": "Hitler’s rise",
-                        "gloss": "Undermined fragile Weimar democracy"
+                        "searchTerm": "Reichstag",
+                        "gloss": "Nationalists branded Weimar democrats traitors"
                       }
                     ]
                   },
                   {
                     "id": "kt3_l5_s3_c3",
                     "tier": 4,
-                    "tag": "Debate",
-                    "label": "Modern: Allied Enforcement Failed",
+                    "tag": "Warning",
+                    "label": "Foch’s 1919 Twenty-Year Warning",
                     "lessonIndex": 4,
                     "stageIndex": 4,
-                    "searchTerm": "enforce",
-                    "gloss": "Left German industry, population intact; 1930s Allies failed to enforce.",
+                    "searchTerm": "Foch",
+                    "gloss": "Called Versailles a 20-year armistice; Feared Germany remained too strong.",
                     "children": [
                       {
                         "id": "kt3_l5_s3_c3_t1",
                         "tier": 5,
-                        "label": "Left German industry, population intact",
+                        "label": "Called Versailles a 20-year armistice",
                         "lessonIndex": 4,
                         "stageIndex": 4,
-                        "searchTerm": "enforce",
-                        "gloss": "Left German industry, population intact"
+                        "searchTerm": "Foch",
+                        "gloss": "Called Versailles a 20-year armistice"
                       },
                       {
                         "id": "kt3_l5_s3_c3_t2",
                         "tier": 5,
-                        "label": "1930s Allies failed to enforce",
+                        "label": "Feared Germany remained too strong",
                         "lessonIndex": 4,
                         "stageIndex": 4,
-                        "searchTerm": "enforce",
-                        "gloss": "1930s Allies failed to enforce"
+                        "searchTerm": "Foch",
+                        "gloss": "Feared Germany remained too strong"
                       }
                     ]
                   },
@@ -2073,29 +2073,29 @@
                     "id": "kt3_l5_s3_c4",
                     "tier": 4,
                     "tag": "Conseq",
-                    "label": "→ Unchecked Rearmament Led to 1939",
+                    "label": "→ Nov 1919 US Senate Rejection",
                     "lessonIndex": 4,
                     "stageIndex": 4,
-                    "searchTerm": "rearmament",
-                    "gloss": "Permitted aggressive Nazi expansion; Erupted into World War II.",
+                    "searchTerm": "US Senate",
+                    "gloss": "Rejected Versailles and League; Left Allied enforcement divided.",
                     "children": [
                       {
                         "id": "kt3_l5_s3_c4_t1",
                         "tier": 5,
-                        "label": "Permitted aggressive Nazi expansion",
+                        "label": "Rejected Versailles and League",
                         "lessonIndex": 4,
                         "stageIndex": 4,
-                        "searchTerm": "rearmament",
-                        "gloss": "Permitted aggressive Nazi expansion"
+                        "searchTerm": "US Senate",
+                        "gloss": "Rejected Versailles and League"
                       },
                       {
                         "id": "kt3_l5_s3_c4_t2",
                         "tier": 5,
-                        "label": "Erupted into World War II",
+                        "label": "Left Allied enforcement divided",
                         "lessonIndex": 4,
                         "stageIndex": 4,
-                        "searchTerm": "rearmament",
-                        "gloss": "Erupted into World War II"
+                        "searchTerm": "US Senate",
+                        "gloss": "Left Allied enforcement divided"
                       }
                     ]
                   }

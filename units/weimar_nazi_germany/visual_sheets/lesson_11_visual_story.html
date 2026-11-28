@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/icon-192.svg" />
   <title>Key Topic 3.3 • Nazi Control: How Did Joseph Goebbels Shape Minds Across Nazi Germany? | The History Revision Hub</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -267,7 +268,7 @@
             <div class="card-meta-row">
               <span class="step-badge">Stage 1</span>
               <div class="card-top-right">
-                <span class="step-date">Mar–May 1933</span>
+                <span class="step-date">Culture Chamber</span>
                 <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(0);" title="Listen from Stage 1">🔊</button>
               </div>
             </div>
@@ -294,7 +295,7 @@
             <div class="card-meta-row">
               <span class="step-badge">Stage 2</span>
               <div class="card-top-right">
-                <span class="step-date">1933–1939</span>
+                <span class="step-date">Radio &amp; Press</span>
                 <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(1);" title="Listen from Stage 2">🔊</button>
               </div>
             </div>
@@ -320,7 +321,7 @@
             <div class="card-meta-row">
               <span class="step-badge">Stage 3</span>
               <div class="card-top-right">
-                <span class="step-date">1933–1938</span>
+                <span class="step-date">Nuremberg Rallies</span>
                 <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(2);" title="Listen from Stage 3">🔊</button>
               </div>
             </div>
@@ -354,7 +355,7 @@
             <div class="card-meta-row">
               <span class="step-badge">Stage 4</span>
               <div class="card-top-right">
-                <span class="step-date">Aug 1936</span>
+                <span class="step-date">1936 Olympics</span>
                 <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(3);" title="Listen from Stage 4">🔊</button>
               </div>
             </div>
@@ -380,7 +381,7 @@
             <div class="card-meta-row">
               <span class="step-badge">Stage 5</span>
               <div class="card-top-right">
-                <span class="step-date">1933–1938</span>
+                <span class="step-date">Purging the Arts</span>
                 <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(4);" title="Listen from Stage 5">🔊</button>
               </div>
             </div>
@@ -470,18 +471,19 @@
     fitSheetToViewport();
 
     const AUDIO_STEPS = [
-      { src: '/audio/visual_sheets/weimar_nazi_germany/l11_s1.mp3', cardId: 'card-0', bridgeId: null, bridgeHoldMs: 0 },
-      { src: '/audio/visual_sheets/weimar_nazi_germany/l11_s2.mp3', cardId: 'card-1', bridgeId: 'bridge-1', bridgeHoldMs: 1900 },
-      { src: '/audio/visual_sheets/weimar_nazi_germany/l11_s3.mp3', cardId: 'card-2', bridgeId: 'bridge-2', bridgeHoldMs: 1900 },
-      { src: '/audio/visual_sheets/weimar_nazi_germany/l11_s4.mp3', cardId: 'card-3', bridgeId: 'bridge-3', bridgeHoldMs: 2300 },
-      { src: '/audio/visual_sheets/weimar_nazi_germany/l11_s5.mp3', cardId: 'card-4', bridgeId: 'bridge-4', bridgeHoldMs: 2100 },
-      { src: '/audio/visual_sheets/weimar_nazi_germany/l11_s6.mp3', cardId: 'card-5', bridgeId: 'bridge-5', bridgeHoldMs: 2100 },
-      { src: '/audio/visual_sheets/weimar_nazi_germany/l11_takeaway.mp3', cardId: 'takeaway-box', bridgeId: null, bridgeHoldMs: 0 },
+      { src: '/audio/visual_sheets/weimar_nazi_germany/l11_s1.mp3', text: "How did Joseph Goebbels shape minds across Nazi Germany? Leading the Ministry of Propaganda, Joseph Goebbels created the seven-branch Reich Chamber of Culture, purging Jews, modernists, and socialists.", cardId: 'card-0', bridgeId: null, bridgeHoldMs: 0 },
+      { src: '/audio/visual_sheets/weimar_nazi_germany/l11_s2.mp3', text: "Next, Goebbels piped Hitler’s voice into homes. Mass-produced for 76 marks, the Volksempfänger radio gave Germany 70%+ household ownership by 1939. Short-range dials and prison threats blocked the BBC while 6,000 loudspeakers filled squares.", cardId: 'card-1', bridgeId: 'bridge-1', bridgeHoldMs: 1900 },
+      { src: '/audio/visual_sheets/weimar_nazi_germany/l11_s3.mp3', text: "Giant annual rallies turned politics into theatre. Each September at Nuremberg , architect Albert Speer ringed 500,000 marchers with 152 anti-aircraft searchlights , filmed by Leni Riefenstahl in Triumph of the Will .", cardId: 'card-2', bridgeId: 'bridge-2', bridgeHoldMs: 1900 },
+      { src: '/audio/visual_sheets/weimar_nazi_germany/l11_s4.mp3', text: "In 1936, sport became an international showcase. Hosting the 1936 Berlin Olympics , Goebbels hid anti-Jewish signs to fool foreign visitors as Germany won 33 golds. Yet Black US sprinter Jesse Owens shattered Aryan myths with four gold medals .", cardId: 'card-3', bridgeId: 'bridge-3', bridgeHoldMs: 2300 },
+      { src: '/audio/visual_sheets/weimar_nazi_germany/l11_s5.mp3', text: "At home, censors destroyed Weimar’s modern culture. Censoring literature and the arts, students burned 20,000 books in 1933 while Goebbels mocked “Degenerate Art” and backed Speer’s stone architecture.", cardId: 'card-4', bridgeId: 'bridge-4', bridgeHoldMs: 2100 },
+      { src: '/audio/visual_sheets/weimar_nazi_germany/l11_s6.mp3', text: "Censorship and spectacle worked hand in hand. By silencing every rival viewpoint while filling radios, cinemas, and stadiums with thrilling nationalist pageantry , Goebbels built deep public devotion to the Führer myth .", cardId: 'card-5', bridgeId: 'bridge-5', bridgeHoldMs: 2100 },
+      { src: '/audio/visual_sheets/weimar_nazi_germany/l11_takeaway.mp3', text: "Here is the big story in one sentence. Goebbels combined strict censorship and book burnings with cheap radios, Speer’s Nuremberg rallies, and the 1936 Olympics to silence critics and build the Hitler cult.", cardId: 'takeaway-box', bridgeId: null, bridgeHoldMs: 0 },
     ];
 
     const player = new Audio();
     player.preload = 'none';
     let mode = 'idle';
+    let usingSynth = false;
     let currentStepIdx = 0;
     let bridgeTimer = null;
 
@@ -540,29 +542,58 @@
       }
     }
 
+    function speakFallbackStep(idx) {
+      const step = AUDIO_STEPS[idx];
+      if (!step || !('speechSynthesis' in window) || !step.text) {
+        stopAllAudio();
+        return;
+      }
+      usingSynth = true;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(step.text);
+      utter.lang = 'en-GB';
+      utter.rate = 0.97;
+      utter.onend = () => {
+        if (mode === 'playing' && currentStepIdx === idx) {
+          playStepAt(idx + 1, false);
+        }
+      };
+      utter.onerror = () => stopAllAudio();
+      window.speechSynthesis.speak(utter);
+    }
+
     function playStepAt(idx, jumpedDirectly) {
       if (idx < 0 || idx >= AUDIO_STEPS.length) {
         stopAllAudio();
         return;
       }
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      player.pause();
       currentStepIdx = idx;
       mode = 'playing';
+      usingSynth = false;
       updateHeaderButtons();
       applyStepHighlight(idx, Boolean(jumpedDirectly));
 
+      const step = AUDIO_STEPS[idx];
+      if (!step.src) {
+        speakFallbackStep(idx);
+        return;
+      }
       player.onended = () => {
         if (mode === 'playing') {
           playStepAt(idx + 1, false);
         }
       };
-      player.onerror = () => stopAllAudio();
-      player.src = AUDIO_STEPS[idx].src;
-      player.play().catch(() => stopAllAudio());
+      player.onerror = () => speakFallbackStep(idx);
+      player.src = step.src;
+      player.play().catch(() => speakFallbackStep(idx));
     }
 
     function jumpToStage(targetIdx) {
       if (mode === 'playing' && currentStepIdx === targetIdx) {
-        player.pause();
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.pause();
+        else player.pause();
         mode = 'paused';
         updateHeaderButtons();
         return;
@@ -570,7 +601,8 @@
       if (mode === 'paused' && currentStepIdx === targetIdx) {
         mode = 'playing';
         updateHeaderButtons();
-        player.play().catch(() => stopAllAudio());
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.resume();
+        else player.play().catch(() => speakFallbackStep(targetIdx));
         return;
       }
       playStepAt(targetIdx, true);
@@ -578,22 +610,26 @@
 
     function toggleFullStoryAudio() {
       if (mode === 'playing') {
-        player.pause();
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.pause();
+        else player.pause();
         mode = 'paused';
         updateHeaderButtons();
       } else if (mode === 'paused') {
         mode = 'playing';
         updateHeaderButtons();
-        player.play().catch(() => stopAllAudio());
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.resume();
+        else player.play().catch(() => speakFallbackStep(currentStepIdx));
       } else {
         playStepAt(0, false);
       }
     }
 
     function stopAllAudio() {
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
       player.pause();
       player.currentTime = 0;
       player.onended = null;
+      usingSynth = false;
       mode = 'idle';
       currentStepIdx = 0;
       clearVisualHighlights();

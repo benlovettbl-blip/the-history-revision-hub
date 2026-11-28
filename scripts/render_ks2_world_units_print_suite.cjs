@@ -76,7 +76,7 @@ const WORLD_PRINT_SPECS = [
     mapSub: 'Bookmark this page as you trace Upper Egypt in the south, the northern Nile Delta, Giza, Luxor, and Abu Simbel!',
     mapBoxA: '<strong>Kemet vs. Deshret:</strong> Each summer the Nile inundation left fertile dark silt (Kemet, Black Land) right beside scorching Sahara desert cliffs (Deshret, Red Land).',
     mapBoxB: '<strong>Upper &amp; Lower Egypt:</strong> Because the River Nile flows downhill northwards to the Mediterranean Sea, high Upper Egypt lay in the south and low Delta Egypt in the north!',
-    sowAlign: 'Fulfils the statutory DfE Key Stage 2 ancient civilisations overview AND in-depth study: <em>“The achievements of the earliest civilizations — an overview of where and when the first civilizations appeared and a depth study of Ancient Egypt”</em>.',
+    sowAlign: 'Fulfils the statutory DfE Key Stage 2 ancient civilisations overview AND in-depth study: <em>“The achievements of the earliest civilisations — an overview of where and when the first civilisations appeared and a depth study of Ancient Egypt”</em>.',
     lessonPeriods: ['c.3500–2700 BC', 'c.2670–2490 BC', 'c.3100–196 BC', 'c.2600–1070 BC', 'c.1479–1213 BC', 'c.1332–30 BC'],
     worksheetSlugs: [
       'lesson_01_nile_cradles_worksheet',
@@ -336,7 +336,7 @@ const WORLD_PRINT_SPECS = [
     mapSub: 'Bookmark this page as you trace Baghdad on the Tigris, Damascus, Cairo, Córdoba, Samarkand, and silver coin routes!',
     mapBoxA: '<strong>The Round City (AD 762):</strong> Built where the Tigris and Euphrates canals met, Caliph al-Mansur’s circular capital linked Persia, India, China, Africa, and Europe.',
     mapBoxB: '<strong>Baghdad vs. Early Medieval Britain:</strong> Around AD 900 while Anglo-Saxon burhs held a few thousand people, Baghdad buzzed with nearly one million citizens and 100+ bookshops!',
-    sowAlign: 'Fulfils the statutory DfE Key Stage 2 non-European contrast study: <em>“A non-European society that provides contrasts with British history — Early Islamic civilization, including a study of Baghdad c. AD 900”</em>.',
+    sowAlign: 'Fulfils the statutory DfE Key Stage 2 non-European contrast study: <em>“A non-European society that provides contrasts with British history — Early Islamic civilisation, including a study of Baghdad c. AD 900”</em>.',
     lessonPeriods: ['c.AD 750–800', 'c.AD 790–900', 'c.AD 820–1030', 'c.AD 770–1000', 'c.AD 850–1050', 'AD 1258 & Beyond'],
     worksheetSlugs: [
       'lesson_01_round_city_baghdad_worksheet',
@@ -466,7 +466,7 @@ const WORLD_PRINT_SPECS = [
     mapSub: 'Bookmark this page as you trace Tikal, Palenque, Copán, Calakmul, Chichén Itzá, Uxmal, and coastal Tulum!',
     mapBoxA: '<strong>Three Varied Landscapes:</strong> Maya lands spanned volcanic southern highlands (obsidian &amp; jade), dense central Petén rainforests (Tikal), and dry northern Yucatán limestone plains (cenotes).',
     mapBoxB: '<strong>Independent City-States:</strong> Like Ancient Greece, the Maya never formed one single empire—rival city-states were ruled by holy lords (k’uhul ajaw) and warrior queens!',
-    sowAlign: 'Fulfils the statutory DfE Key Stage 2 non-European contrast study: <em>“A non-European society that provides contrasts with British history — Mayan civilization c. AD 900”</em>.',
+    sowAlign: 'Fulfils the statutory DfE Key Stage 2 non-European contrast study: <em>“A non-European society that provides contrasts with British history — Mayan civilisation c. AD 900”</em>.',
     lessonPeriods: ['c.2000–250 BC', 'c.AD 250–900', 'c.300 BC–AD 900', 'c.AD 250–900', 'c.AD 250–1200', 'c.AD 800–Today'],
     worksheetSlugs: [
       'lesson_01_rainforest_cenotes_maize_worksheet',
@@ -1071,7 +1071,7 @@ const WORLD_PRINT_SPECS = [
       {
         "date": "1838–1847",
         "title": "Brunel, Railways & Railway Time",
-        "desc": "Brunel’s GWR bridges and Railway Mania link towns in hours and standardize Greenwich Railway Time."
+        "desc": "Brunel’s GWR bridges and Railway Mania link towns in hours and standardise Greenwich Railway Time."
       },
       {
         "date": "May 1840",

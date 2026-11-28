@@ -516,7 +516,7 @@
                     "tag": "Conseq",
                     "label": "→ 1948 Czech Coup Spurred Marshall Aid",
                     "lessonIndex": 1,
-                    "stageIndex": 1,
+                    "stageIndex": 3,
                     "searchTerm": "Czechoslovak coup",
                     "gloss": "Communists purged democrats in Prague; Shocked US Congress passed Marshall aid.",
                     "children": [
@@ -525,7 +525,7 @@
                         "tier": 5,
                         "label": "Communists purged democrats in Prague",
                         "lessonIndex": 1,
-                        "stageIndex": 1,
+                        "stageIndex": 3,
                         "searchTerm": "Czechoslovak coup",
                         "gloss": "Communists purged democrats in Prague"
                       },
@@ -534,7 +534,7 @@
                         "tier": 5,
                         "label": "Shocked US Congress passed Marshall aid",
                         "lessonIndex": 1,
-                        "stageIndex": 1,
+                        "stageIndex": 3,
                         "searchTerm": "Czechoslovak coup",
                         "gloss": "Shocked US Congress passed Marshall aid"
                       }
@@ -992,7 +992,7 @@
                 "label": "FRG, GDR & Formation of NATO",
                 "dateChip": "Apr–Oct 1949",
                 "lessonIndex": 2,
-                "stageIndex": 2,
+                "stageIndex": 3,
                 "searchTerm": "Federal Republic of Germany",
                 "gloss": "The Berlin Crisis prompted the 1949 formation of the Federal Republic of Germany, the German Democratic Republic, and the NATO alliance.",
                 "children": [
@@ -1002,7 +1002,7 @@
                     "tag": "Event",
                     "label": "1949 FRG/GDR Split & 12-State NATO",
                     "lessonIndex": 2,
-                    "stageIndex": 3,
+                    "stageIndex": 2,
                     "searchTerm": "NATO",
                     "gloss": "West formed FRG; Stalin created GDR; NATO Article 5 pledged joint defence.",
                     "children": [
@@ -1012,7 +1012,7 @@
                         "label": "West formed FRG; Stalin created GDR",
                         "lessonIndex": 2,
                         "stageIndex": 3,
-                        "searchTerm": "NATO",
+                        "searchTerm": "Federal Republic of Germany",
                         "gloss": "West formed FRG; Stalin created GDR"
                       },
                       {
@@ -1020,7 +1020,7 @@
                         "tier": 5,
                         "label": "NATO Article 5 pledged joint defence",
                         "lessonIndex": 2,
-                        "stageIndex": 3,
+                        "stageIndex": 2,
                         "searchTerm": "NATO",
                         "gloss": "NATO Article 5 pledged joint defence"
                       }
@@ -1032,7 +1032,7 @@
                     "tag": "Conseq",
                     "label": "Permanent US Troops in Europe",
                     "lessonIndex": 2,
-                    "stageIndex": 3,
+                    "stageIndex": 2,
                     "searchTerm": "Article 5",
                     "gloss": "First US peacetime military alliance; Stationed US bombers across West Europe.",
                     "children": [
@@ -1041,7 +1041,7 @@
                         "tier": 5,
                         "label": "First US peacetime military alliance",
                         "lessonIndex": 2,
-                        "stageIndex": 3,
+                        "stageIndex": 2,
                         "searchTerm": "Article 5",
                         "gloss": "First US peacetime military alliance"
                       },
@@ -1050,7 +1050,7 @@
                         "tier": 5,
                         "label": "Stationed US bombers across West Europe",
                         "lessonIndex": 2,
-                        "stageIndex": 3,
+                        "stageIndex": 2,
                         "searchTerm": "Article 5",
                         "gloss": "Stationed US bombers across West Europe"
                       }
@@ -1062,7 +1062,7 @@
                     "tag": "Conseq",
                     "label": "→ Spurred 1955 Warsaw Pact",
                     "lessonIndex": 2,
-                    "stageIndex": 2,
+                    "stageIndex": 3,
                     "searchTerm": "German Democratic Republic",
                     "gloss": "Adenauer & Ulbricht ended unity hopes; Rearmed FRG entry triggered rival pact.",
                     "children": [
@@ -1071,7 +1071,7 @@
                         "tier": 5,
                         "label": "Adenauer & Ulbricht ended unity hopes",
                         "lessonIndex": 2,
-                        "stageIndex": 2,
+                        "stageIndex": 3,
                         "searchTerm": "German Democratic Republic",
                         "gloss": "Adenauer & Ulbricht ended unity hopes"
                       },
@@ -1080,7 +1080,7 @@
                         "tier": 5,
                         "label": "Rearmed FRG entry triggered rival pact",
                         "lessonIndex": 2,
-                        "stageIndex": 2,
+                        "stageIndex": 3,
                         "searchTerm": "German Democratic Republic",
                         "gloss": "Rearmed FRG entry triggered rival pact"
                       }
@@ -1092,7 +1092,7 @@
                     "tag": "Importance",
                     "label": "Militarised Political Containment",
                     "lessonIndex": 2,
-                    "stageIndex": 3,
+                    "stageIndex": 2,
                     "searchTerm": "NATO",
                     "gloss": "Backed West Europe with nuclear shield; Locked central Europe Cold War line.",
                     "forTheme": "Military Blocs",
@@ -1102,7 +1102,7 @@
                         "tier": 5,
                         "label": "Backed West Europe with nuclear shield",
                         "lessonIndex": 2,
-                        "stageIndex": 3,
+                        "stageIndex": 2,
                         "searchTerm": "NATO",
                         "gloss": "Backed West Europe with nuclear shield"
                       },
@@ -1111,7 +1111,7 @@
                         "tier": 5,
                         "label": "Locked central Europe Cold War line",
                         "lessonIndex": 2,
-                        "stageIndex": 3,
+                        "stageIndex": 2,
                         "searchTerm": "NATO",
                         "gloss": "Locked central Europe Cold War line"
                       }
@@ -1475,7 +1475,7 @@
                     "tag": "Conseq",
                     "label": "Kádár Purges & Nagy Executed (1958)",
                     "lessonIndex": 3,
-                    "stageIndex": 3,
+                    "stageIndex": 4,
                     "searchTerm": "János Kádár",
                     "gloss": "János Kádár jailed 35,000 opponents; Nagy hanged June 1958 as warning.",
                     "children": [
@@ -1484,7 +1484,7 @@
                         "tier": 5,
                         "label": "János Kádár jailed 35,000 opponents",
                         "lessonIndex": 3,
-                        "stageIndex": 3,
+                        "stageIndex": 4,
                         "searchTerm": "János Kádár",
                         "gloss": "János Kádár jailed 35,000 opponents"
                       },
@@ -1493,7 +1493,7 @@
                         "tier": 5,
                         "label": "Nagy hanged June 1958 as warning",
                         "lessonIndex": 3,
-                        "stageIndex": 3,
+                        "stageIndex": 4,
                         "searchTerm": "János Kádár",
                         "gloss": "Nagy hanged June 1958 as warning"
                       }
@@ -1505,7 +1505,7 @@
                     "tag": "Importance",
                     "label": "Reasserted Iron Warsaw Pact Grip",
                     "lessonIndex": 3,
-                    "stageIndex": 3,
+                    "stageIndex": 4,
                     "searchTerm": "June 1958",
                     "gloss": "Coexistence barred leaving Soviet bloc; Deterred satellite revolts for 12 years.",
                     "forTheme": "Soviet Control",
@@ -1515,7 +1515,7 @@
                         "tier": 5,
                         "label": "Coexistence barred leaving Soviet bloc",
                         "lessonIndex": 3,
-                        "stageIndex": 3,
+                        "stageIndex": 4,
                         "searchTerm": "June 1958",
                         "gloss": "Coexistence barred leaving Soviet bloc"
                       },
@@ -1524,7 +1524,7 @@
                         "tier": 5,
                         "label": "Deterred satellite revolts for 12 years",
                         "lessonIndex": 3,
-                        "stageIndex": 3,
+                        "stageIndex": 4,
                         "searchTerm": "June 1958",
                         "gloss": "Deterred satellite revolts for 12 years"
                       }
@@ -1538,7 +1538,7 @@
                 "label": "Hungary: International Reaction",
                 "dateChip": "Nov 1956",
                 "lessonIndex": 3,
-                "stageIndex": 4,
+                "stageIndex": 3,
                 "searchTerm": "Suez Crisis",
                 "gloss": "International reaction to the Soviet invasion of Hungary brought outrage, aid, and boycotts, but nuclear risks and Suez prevented military help.",
                 "children": [
@@ -1548,7 +1548,7 @@
                     "tag": "Cause",
                     "label": "Nuclear Deterrence & Suez Split",
                     "lessonIndex": 3,
-                    "stageIndex": 4,
+                    "stageIndex": 3,
                     "searchTerm": "Suez Crisis",
                     "gloss": "Eisenhower avoided H-bomb war risk; Anglo-French Suez war divided NATO.",
                     "children": [
@@ -1557,7 +1557,7 @@
                         "tier": 5,
                         "label": "Eisenhower avoided H-bomb war risk",
                         "lessonIndex": 3,
-                        "stageIndex": 4,
+                        "stageIndex": 3,
                         "searchTerm": "Suez Crisis",
                         "gloss": "Eisenhower avoided H-bomb war risk"
                       },
@@ -1566,7 +1566,7 @@
                         "tier": 5,
                         "label": "Anglo-French Suez war divided NATO",
                         "lessonIndex": 3,
-                        "stageIndex": 4,
+                        "stageIndex": 3,
                         "searchTerm": "Suez Crisis",
                         "gloss": "Anglo-French Suez war divided NATO"
                       }
@@ -1578,7 +1578,7 @@
                     "tag": "Conseq",
                     "label": "UN Outrage & $20m Refugee Relief",
                     "lessonIndex": 3,
-                    "stageIndex": 4,
+                    "stageIndex": 3,
                     "searchTerm": "Radio Free Europe",
                     "gloss": "$20m US relief & refugee resettlement; Radio Free Europe military hopes died.",
                     "children": [
@@ -1587,7 +1587,7 @@
                         "tier": 5,
                         "label": "$20m US relief & refugee resettlement",
                         "lessonIndex": 3,
-                        "stageIndex": 4,
+                        "stageIndex": 3,
                         "searchTerm": "Radio Free Europe",
                         "gloss": "$20m US relief & refugee resettlement"
                       },
@@ -1596,7 +1596,7 @@
                         "tier": 5,
                         "label": "Radio Free Europe military hopes died",
                         "lessonIndex": 3,
-                        "stageIndex": 4,
+                        "stageIndex": 3,
                         "searchTerm": "Radio Free Europe",
                         "gloss": "Radio Free Europe military hopes died"
                       }
@@ -1608,7 +1608,7 @@
                     "tag": "Conseq",
                     "label": "Melbourne Boycotts & Party Splits",
                     "lessonIndex": 3,
-                    "stageIndex": 4,
+                    "stageIndex": 3,
                     "searchTerm": "Melbourne Olympics",
                     "gloss": "Spain, Swiss & Dutch boycotted Games; Outraged Western Communists resigned.",
                     "children": [
@@ -1617,7 +1617,7 @@
                         "tier": 5,
                         "label": "Spain, Swiss & Dutch boycotted Games",
                         "lessonIndex": 3,
-                        "stageIndex": 4,
+                        "stageIndex": 3,
                         "searchTerm": "Melbourne Olympics",
                         "gloss": "Spain, Swiss & Dutch boycotted Games"
                       },
@@ -1626,7 +1626,7 @@
                         "tier": 5,
                         "label": "Outraged Western Communists resigned",
                         "lessonIndex": 3,
-                        "stageIndex": 4,
+                        "stageIndex": 3,
                         "searchTerm": "Melbourne Olympics",
                         "gloss": "Outraged Western Communists resigned"
                       }
@@ -1638,7 +1638,7 @@
                     "tag": "Importance",
                     "label": "Confirmed Unspoken Spheres of Rule",
                     "lessonIndex": 3,
-                    "stageIndex": 4,
+                    "stageIndex": 3,
                     "searchTerm": "Eisenhower",
                     "gloss": "USA avoided force inside Soviet sphere; Emboldened Khrushchev for Berlin push.",
                     "forTheme": "US-Soviet Ties",
@@ -1648,7 +1648,7 @@
                         "tier": 5,
                         "label": "USA avoided force inside Soviet sphere",
                         "lessonIndex": 3,
-                        "stageIndex": 4,
+                        "stageIndex": 3,
                         "searchTerm": "Eisenhower",
                         "gloss": "USA avoided force inside Soviet sphere"
                       },
@@ -1657,7 +1657,7 @@
                         "tier": 5,
                         "label": "Emboldened Khrushchev for Berlin push",
                         "lessonIndex": 3,
-                        "stageIndex": 4,
+                        "stageIndex": 3,
                         "searchTerm": "Eisenhower",
                         "gloss": "Emboldened Khrushchev for Berlin push"
                       }
@@ -2552,7 +2552,7 @@
                     "tag": "Conseq",
                     "label": "Passive Defiance & Palach Protest",
                     "lessonIndex": 7,
-                    "stageIndex": 1,
+                    "stageIndex": 3,
                     "searchTerm": "Jan Palach",
                     "gloss": "Unarmed crowds removed Prague signs; Student Jan Palach protest Jan 1969.",
                     "children": [
@@ -2562,7 +2562,7 @@
                         "label": "Unarmed crowds removed Prague signs",
                         "lessonIndex": 7,
                         "stageIndex": 1,
-                        "searchTerm": "Jan Palach",
+                        "searchTerm": "Prague",
                         "gloss": "Unarmed crowds removed Prague signs"
                       },
                       {
@@ -2570,7 +2570,7 @@
                         "tier": 5,
                         "label": "Student Jan Palach protest Jan 1969",
                         "lessonIndex": 7,
-                        "stageIndex": 1,
+                        "stageIndex": 3,
                         "searchTerm": "Jan Palach",
                         "gloss": "Student Jan Palach protest Jan 1969"
                       }
@@ -2582,7 +2582,7 @@
                     "tag": "Conseq",
                     "label": "→ Husák Purges & Brezhnev Doctrine",
                     "lessonIndex": 7,
-                    "stageIndex": 2,
+                    "stageIndex": 3,
                     "searchTerm": "Gustáv Husák",
                     "gloss": "Husák purged 500,000 party reformists; Moscow codified bloc intervention rule.",
                     "children": [
@@ -2591,7 +2591,7 @@
                         "tier": 5,
                         "label": "Husák purged 500,000 party reformists",
                         "lessonIndex": 7,
-                        "stageIndex": 2,
+                        "stageIndex": 3,
                         "searchTerm": "Gustáv Husák",
                         "gloss": "Husák purged 500,000 party reformists"
                       },
@@ -2601,7 +2601,7 @@
                         "label": "Moscow codified bloc intervention rule",
                         "lessonIndex": 7,
                         "stageIndex": 2,
-                        "searchTerm": "Gustáv Husák",
+                        "searchTerm": "Brezhnev Doctrine",
                         "gloss": "Moscow codified bloc intervention rule"
                       }
                     ]
@@ -2612,7 +2612,7 @@
                     "tag": "Importance",
                     "label": "Crushed Peaceful Communist Reform",
                     "lessonIndex": 7,
-                    "stageIndex": 2,
+                    "stageIndex": 3,
                     "searchTerm": "normalisation",
                     "gloss": "Strict censorship restored under Moscow; Twenty years of Husák normalisation.",
                     "forTheme": "Soviet Control",
@@ -2622,7 +2622,7 @@
                         "tier": 5,
                         "label": "Strict censorship restored under Moscow",
                         "lessonIndex": 7,
-                        "stageIndex": 2,
+                        "stageIndex": 3,
                         "searchTerm": "normalisation",
                         "gloss": "Strict censorship restored under Moscow"
                       },
@@ -2631,7 +2631,7 @@
                         "tier": 5,
                         "label": "Twenty years of Husák normalisation",
                         "lessonIndex": 7,
-                        "stageIndex": 2,
+                        "stageIndex": 3,
                         "searchTerm": "normalisation",
                         "gloss": "Twenty years of Husák normalisation"
                       }
@@ -2645,7 +2645,7 @@
                 "label": "The Brezhnev Doctrine (1968)",
                 "dateChip": "Sept–Nov 1968",
                 "lessonIndex": 7,
-                "stageIndex": 3,
+                "stageIndex": 2,
                 "searchTerm": "Brezhnev Doctrine",
                 "gloss": "Published after Prague’s invasion, the Brezhnev Doctrine justified joint Warsaw Pact force to preserve one-party rule across Czechoslovakia and the bloc.",
                 "children": [
@@ -2655,7 +2655,7 @@
                     "tag": "Event",
                     "label": "Sept 1968 Pravda Sovereignty Rule",
                     "lessonIndex": 7,
-                    "stageIndex": 3,
+                    "stageIndex": 2,
                     "searchTerm": "Pravda",
                     "gloss": "Outlawed internal reform without exit; Threat to one endangered whole bloc.",
                     "children": [
@@ -2664,7 +2664,7 @@
                         "tier": 5,
                         "label": "Outlawed internal reform without exit",
                         "lessonIndex": 7,
-                        "stageIndex": 3,
+                        "stageIndex": 2,
                         "searchTerm": "Pravda",
                         "gloss": "Outlawed internal reform without exit"
                       },
@@ -2673,7 +2673,7 @@
                         "tier": 5,
                         "label": "Threat to one endangered whole bloc",
                         "lessonIndex": 7,
-                        "stageIndex": 3,
+                        "stageIndex": 2,
                         "searchTerm": "Pravda",
                         "gloss": "Threat to one endangered whole bloc"
                       }
@@ -2685,7 +2685,7 @@
                     "tag": "Conseq",
                     "label": "Ended National Satellite Freedom",
                     "lessonIndex": 7,
-                    "stageIndex": 3,
+                    "stageIndex": 2,
                     "searchTerm": "one-party Communist rule",
                     "gloss": "Barred multi-party politics or free press; Enforced strict one-party rule to 1989.",
                     "children": [
@@ -2694,7 +2694,7 @@
                         "tier": 5,
                         "label": "Barred multi-party politics or free press",
                         "lessonIndex": 7,
-                        "stageIndex": 3,
+                        "stageIndex": 2,
                         "searchTerm": "one-party Communist rule",
                         "gloss": "Barred multi-party politics or free press"
                       },
@@ -2703,7 +2703,7 @@
                         "tier": 5,
                         "label": "Enforced strict one-party rule to 1989",
                         "lessonIndex": 7,
-                        "stageIndex": 3,
+                        "stageIndex": 2,
                         "searchTerm": "one-party Communist rule",
                         "gloss": "Enforced strict one-party rule to 1989"
                       }
@@ -2715,7 +2715,7 @@
                     "tag": "Conseq",
                     "label": "Invoked Again in 1979 Afghanistan",
                     "lessonIndex": 7,
-                    "stageIndex": 3,
+                    "stageIndex": 2,
                     "searchTerm": "Warsaw Pact",
                     "gloss": "Legalised collective socialist force; Gave ideological cover for Kabul troops.",
                     "children": [
@@ -2724,7 +2724,7 @@
                         "tier": 5,
                         "label": "Legalised collective socialist force",
                         "lessonIndex": 7,
-                        "stageIndex": 3,
+                        "stageIndex": 2,
                         "searchTerm": "Warsaw Pact",
                         "gloss": "Legalised collective socialist force"
                       },
@@ -2733,7 +2733,7 @@
                         "tier": 5,
                         "label": "Gave ideological cover for Kabul troops",
                         "lessonIndex": 7,
-                        "stageIndex": 3,
+                        "stageIndex": 2,
                         "searchTerm": "Warsaw Pact",
                         "gloss": "Gave ideological cover for Kabul troops"
                       }
@@ -2745,7 +2745,7 @@
                     "tag": "Importance",
                     "label": "Froze Eastern Bloc Until 1989",
                     "lessonIndex": 7,
-                    "stageIndex": 3,
+                    "stageIndex": 2,
                     "searchTerm": "Brezhnev Doctrine",
                     "gloss": "Red Army tank threat propped regimes; Held until Gorbachev Sinatra Doctrine.",
                     "forTheme": "Buffer Zone",
@@ -2755,7 +2755,7 @@
                         "tier": 5,
                         "label": "Red Army tank threat propped regimes",
                         "lessonIndex": 7,
-                        "stageIndex": 3,
+                        "stageIndex": 2,
                         "searchTerm": "Brezhnev Doctrine",
                         "gloss": "Red Army tank threat propped regimes"
                       },
@@ -2764,7 +2764,7 @@
                         "tier": 5,
                         "label": "Held until Gorbachev Sinatra Doctrine",
                         "lessonIndex": 7,
-                        "stageIndex": 3,
+                        "stageIndex": 2,
                         "searchTerm": "Brezhnev Doctrine",
                         "gloss": "Held until Gorbachev Sinatra Doctrine"
                       }
@@ -4711,7 +4711,7 @@
                 "label": "End of the Warsaw Pact (1991)",
                 "dateChip": "1989–July 1991",
                 "lessonIndex": 11,
-                "stageIndex": 2,
+                "stageIndex": 3,
                 "searchTerm": "1 July 1991",
                 "gloss": "Democratic revolutions and the impending collapse of the Soviet Union proved decisive in bringing about the end of the Warsaw Pact in July 1991.",
                 "children": [
@@ -4721,7 +4721,7 @@
                     "tag": "Event",
                     "label": "Troop Pullouts & 1 July 1991 End",
                     "lessonIndex": 11,
-                    "stageIndex": 2,
+                    "stageIndex": 3,
                     "searchTerm": "1 July 1991",
                     "gloss": "Poland, Hungary & Czechs ousted troops; Prague delegates dissolved 36-year pact.",
                     "children": [
@@ -4730,7 +4730,7 @@
                         "tier": 5,
                         "label": "Poland, Hungary & Czechs ousted troops",
                         "lessonIndex": 11,
-                        "stageIndex": 2,
+                        "stageIndex": 3,
                         "searchTerm": "1 July 1991",
                         "gloss": "Poland, Hungary & Czechs ousted troops"
                       },
@@ -4739,7 +4739,7 @@
                         "tier": 5,
                         "label": "Prague delegates dissolved 36-year pact",
                         "lessonIndex": 11,
-                        "stageIndex": 2,
+                        "stageIndex": 3,
                         "searchTerm": "1 July 1991",
                         "gloss": "Prague delegates dissolved 36-year pact"
                       }
@@ -4751,7 +4751,7 @@
                     "tag": "Conseq",
                     "label": "Soviet Buffer Zone Disappeared",
                     "lessonIndex": 11,
-                    "stageIndex": 2,
+                    "stageIndex": 3,
                     "searchTerm": "Warsaw Pact",
                     "gloss": "Red Army garrisons withdrew eastward; Ended four decades of bloc command.",
                     "children": [
@@ -4760,7 +4760,7 @@
                         "tier": 5,
                         "label": "Red Army garrisons withdrew eastward",
                         "lessonIndex": 11,
-                        "stageIndex": 2,
+                        "stageIndex": 3,
                         "searchTerm": "Warsaw Pact",
                         "gloss": "Red Army garrisons withdrew eastward"
                       },
@@ -4769,7 +4769,7 @@
                         "tier": 5,
                         "label": "Ended four decades of bloc command",
                         "lessonIndex": 11,
-                        "stageIndex": 2,
+                        "stageIndex": 3,
                         "searchTerm": "Warsaw Pact",
                         "gloss": "Ended four decades of bloc command"
                       }
@@ -4781,8 +4781,8 @@
                     "tag": "Conseq",
                     "label": "NATO Left as Sole European Bloc",
                     "lessonIndex": 11,
-                    "stageIndex": 2,
-                    "searchTerm": "NATO",
+                    "stageIndex": 3,
+                    "searchTerm": "Warsaw Pact",
                     "gloss": "Western alliance stood unchallenged; Bipolar military division vanished.",
                     "children": [
                       {
@@ -4790,8 +4790,8 @@
                         "tier": 5,
                         "label": "Western alliance stood unchallenged",
                         "lessonIndex": 11,
-                        "stageIndex": 2,
-                        "searchTerm": "NATO",
+                        "stageIndex": 3,
+                        "searchTerm": "Warsaw Pact",
                         "gloss": "Western alliance stood unchallenged"
                       },
                       {
@@ -4799,8 +4799,8 @@
                         "tier": 5,
                         "label": "Bipolar military division vanished",
                         "lessonIndex": 11,
-                        "stageIndex": 2,
-                        "searchTerm": "NATO",
+                        "stageIndex": 3,
+                        "searchTerm": "Warsaw Pact",
                         "gloss": "Bipolar military division vanished"
                       }
                     ]
@@ -4811,7 +4811,7 @@
                     "tag": "Importance",
                     "label": "Ended Military Division of Europe",
                     "lessonIndex": 11,
-                    "stageIndex": 2,
+                    "stageIndex": 3,
                     "searchTerm": "1 July 1991",
                     "gloss": "Confirmed loss of external Soviet empire; Preceded final USSR breakup by months.",
                     "forTheme": "Military Blocs",
@@ -4821,7 +4821,7 @@
                         "tier": 5,
                         "label": "Confirmed loss of external Soviet empire",
                         "lessonIndex": 11,
-                        "stageIndex": 2,
+                        "stageIndex": 3,
                         "searchTerm": "1 July 1991",
                         "gloss": "Confirmed loss of external Soviet empire"
                       },
@@ -4830,7 +4830,7 @@
                         "tier": 5,
                         "label": "Preceded final USSR breakup by months",
                         "lessonIndex": 11,
-                        "stageIndex": 2,
+                        "stageIndex": 3,
                         "searchTerm": "1 July 1991",
                         "gloss": "Preceded final USSR breakup by months"
                       }

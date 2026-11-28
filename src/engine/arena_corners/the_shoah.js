@@ -11,7 +11,7 @@ export const THE_SHOAH_CORNERS = {
         label: "CIVIC INTEGRATION",
         title: "Urban Flourishing & Professional Achievement",
         detail: "In Weimar Germany, Austria, and Western Europe, Jews were prominent doctors, lawyers, scientists, and civic leaders fully embedded in society.",
-        starter: "&ldquo;Our corner was decisive because pre-war Jewish life in Western Europe was characterized by profound cultural integration and citizenship...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because pre-war Jewish life in Western Europe was characterised by profound cultural integration and citizenship...&rdquo;"
       },
       {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
@@ -50,7 +50,7 @@ export const THE_SHOAH_CORNERS = {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
         label: "ECONOMIC DESTITUTION",
         title: "Aryanisation & Boycotts of Businesses",
-        detail: "Forced liquidations, bans from practicing law or medicine, and commercial boycotts impoverished families and drove them out of the economy.",
+        detail: "Forced liquidations, bans from practising law or medicine, and commercial boycotts impoverished families and drove them out of the economy.",
         starter: "&ldquo;Our corner was decisive because systematically destroying livelihoods forced families into financial desperation and social isolation...&rdquo;"
       },
       {
@@ -58,14 +58,14 @@ export const THE_SHOAH_CORNERS = {
         label: "PROPAGANDA INDOCTRINATION",
         title: "Media Censorship & School Curricula",
         detail: "Goebbels' propaganda ministry and anti-Semitic school textbooks poisoned young minds and conditioned ordinary Germans to view Jews as racial enemies.",
-        starter: "&ldquo;Our corner was decisive because pervasive propaganda normalized hatred and conditioned neighbors to become indifferent bystanders...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because pervasive propaganda normalised hatred and conditioned neighbours to become indifferent bystanders...&rdquo;"
       },
       {
         corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
         label: "PHYSICAL VIOLENCE",
         title: "Kristallnacht & Mass Arrests (November 1938)",
         detail: "State-orchestrated pogroms burning synagogues, destroying 7,000 businesses, and sending 30,000 men to concentration camps shattered physical safety.",
-        starter: "&ldquo;Our corner was decisive because organized street terror and concentration camp internment proved physical destruction had begun...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because organised street terror and concentration camp internment proved physical destruction had begun...&rdquo;"
       }
     ]
   },
@@ -77,14 +77,14 @@ export const THE_SHOAH_CORNERS = {
         label: "DEMOGRAPHIC EXPANSION",
         title: "Conquering Two Million Polish Jews",
         detail: "Invading Poland in September 1939 brought nearly two million Jews under direct SS control, transforming a national policy into a continental crisis.",
-        starter: "&ldquo;Our corner was decisive because territorial conquests multiplied the scale of the population under Nazi military subjugation ten-fold...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because territorial conquests multiplied the scale of the population under Nazi military occupation ten-fold...&rdquo;"
       },
       {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
         label: "ENCLOSED GHETTOISATION",
-        title: "The Walled Enclaves of Warsaw & Lodz",
+        title: "The Walled Ghettos of Warsaw & Lodz",
         detail: "Herding hundreds of thousands behind brick walls with starvation rations (180 calories/day) and typhus created death traps of calculated attrition.",
-        starter: "&ldquo;Our corner was decisive because enclosed ghettos deliberately weaponized starvation and disease as tools of mass death...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because enclosed ghettos deliberately weaponised starvation and disease as tools of mass death...&rdquo;"
       },
       {
         corner: "Corner 3", location: "Back Left", color: "#d97706", bg: "#fffbeb", border: "#fcd34d", badgeBg: "#fef3c7",
@@ -124,23 +124,23 @@ export const THE_SHOAH_CORNERS = {
         label: "BUREAUCRATIC COORDINATION",
         title: "The Wannsee Conference (January 1942)",
         detail: "Reinhard Heydrich gathered 15 senior civil servants to coordinate all state ministries, railway logistics, and police departments in the 'Final Solution'.",
-        starter: "&ldquo;Our corner was decisive because the Wannsee Conference mobilized the entire German state bureaucracy into an industrial murder machine...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because the Wannsee Conference mobilised the entire German state bureaucracy into an industrial murder machine...&rdquo;"
       },
       {
         corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
         label: "INDUSTRIAL DEATH CAMPS",
         title: "Poison Gas & Operation Reinhard",
-        detail: "Developing stationary gas chambers at Chełmno, Belzec, Sobibor, and Treblinka industrialized killing to overcome the psychological toll on shooting squads.",
-        starter: "&ldquo;Our corner was decisive because industrial poison gas chambers enabled mass extermination on an unprecedented mechanized scale...&rdquo;"
+        detail: "Developing stationary gas chambers at Chełmno, Belzec, Sobibor, and Treblinka industrialised killing to overcome the psychological toll on shooting squads.",
+        starter: "&ldquo;Our corner was decisive because industrial poison gas chambers enabled mass extermination on an unprecedented mechanised scale...&rdquo;"
       }
     ]
   },
   lesson_5: {
-    enquiry: "What was the MOST significant form of Jewish resistance against the Nazi death apparatus?",
+    enquiry: "What was the MOST significant form of Jewish resistance against the Nazi extermination machine?",
     corners: [
       {
         corner: "Corner 1", location: "Front Left", color: "#dc2626", bg: "#fef2f2", border: "#fca5a5", badgeBg: "#fee2e2",
-        label: "ARMED INSURRECTION",
+        label: "ARMED REVOLT",
         title: "The Warsaw Ghetto Uprising (April 1943)",
         detail: "Young fighters of the ZOB and ZZW armed with pistols and petrol bombs held off German tanks and SS troops for nearly a month.",
         starter: "&ldquo;Our corner was decisive because the Warsaw Ghetto Uprising shattered the myth of passivity and inspired armed revolts across Europe...&rdquo;"
@@ -148,7 +148,7 @@ export const THE_SHOAH_CORNERS = {
       {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
         label: "DEATH CAMP REVOLTS",
-        title: "Insurrections at Treblinka & Sobibor",
+        title: "Revolts at Treblinka & Sobibor",
         detail: "Prisoners stole grenades, killed SS guards, set fire to barracks, and staged mass escapes, forcing the Nazis to close and dismantle the camps.",
         starter: "&ldquo;Our corner was decisive because revolts inside the death camps proved that even at the gates of death, human beings fought back...&rdquo;"
       },
@@ -162,9 +162,9 @@ export const THE_SHOAH_CORNERS = {
       {
         corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
         label: "SPIRITUAL DIGNITY",
-        title: "Clandestine Schools & Mutual Aid",
+        title: "Secret Schools & Mutual Aid",
         detail: "Secret prayer quorums, illicit soup kitchens, underground poetry, and maintaining cultural traditions resisted the regime's goal of psychological dehumanisation.",
-        starter: "&ldquo;Our corner was decisive because preserving human compassion and cultural dignity defeated the Nazi effort to dehumanize victims...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because preserving human compassion and cultural dignity defeated the Nazi effort to dehumanise victims...&rdquo;"
       }
     ]
   },
@@ -208,7 +208,7 @@ export const THE_SHOAH_CORNERS = {
         corner: "Corner 1", location: "Front Left", color: "#dc2626", bg: "#fef2f2", border: "#fca5a5", badgeBg: "#fee2e2",
         label: "INTERNATIONAL LAW",
         title: "The Nuremberg Trial Precedents (1945–1946)",
-        detail: "Establishing that 'superior orders' is no defense and prosecuting 'Crimes Against Humanity' laid the foundations for modern international criminal law.",
+        detail: "Establishing that 'superior orders' is no defence and prosecuting 'Crimes Against Humanity' laid the foundations for modern international criminal law.",
         starter: "&ldquo;Our corner was decisive because Nuremberg established that no head of state or general is above international criminal accountability...&rdquo;"
       },
       {
@@ -223,7 +223,7 @@ export const THE_SHOAH_CORNERS = {
         label: "SURVIVOR VOICE",
         title: "The Eichmann Trial & Living Witness (1961)",
         detail: "Putting Adolf Eichmann on trial in Jerusalem allowed survivors to speak directly to the world on television, permanently transforming global memory.",
-        starter: "&ldquo;Our corner was decisive because centering the voices of living survivors transformed abstract legal history into profound human truth...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because centring the voices of living survivors transformed abstract legal history into profound human truth...&rdquo;"
       },
       {
         corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",

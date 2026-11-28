@@ -16,6 +16,15 @@ const fs = require('fs');
 const path = require('path');
 const { renderVersoLessonQr } = require('./render_verso_lesson_qr.cjs');
 
+function esc(s) {
+  return String(s ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
 function defaultFooterStrip(pageNum, quip, totalPages = 20) {
   const isEven = pageNum % 2 === 0;
   if (isEven) {
@@ -45,11 +54,13 @@ function renderStandardSpinePage({
   paperSpec = 'EDEXCEL GCSE (9–1) HISTORY • PAPER 1 (1HI0/11)',
   enquiryQuestion = '',
   stages = [],
+  spineMode = 'chronological',
   quip = '',
   renderFooterStrip = defaultFooterStrip,
 }) {
   const isEven = pageNum % 2 === 0;
   const pageClass = isEven ? 'verso-page' : 'recto-page';
+  const isThematic = spineMode === 'thematic';
 
   const stagesHtml = stages
     .map((st, sIdx) => {
@@ -58,7 +69,10 @@ function renderStandardSpinePage({
         .replace(/^\[[\d\.]+\]\s*/, '')
         .trim();
 
-      const combinedLen = questionText.length + (st.date || st.dates ? String(st.date || st.dates).length : 0);
+      const pillText = isThematic
+        ? st.theme || st.date || st.dates || ''
+        : st.date || st.dates || '';
+      const combinedLen = questionText.length + (pillText ? String(pillText).length : 0);
       const qFontSize = combinedLen > 105 ? '7.8pt' : combinedLen > 95 ? '8.2pt' : combinedLen > 85 ? '8.5pt' : '8.8pt';
 
       const bullets = st.bullets || (st.keywords ? st.keywords.slice(0, 3) : []);
@@ -74,7 +88,11 @@ function renderStandardSpinePage({
         )
         .join('');
 
-      const dateStr = st.date || st.dates;
+      const badgeHtml = pillText
+        ? isThematic
+          ? `<span style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 800; color: #000000; background: #f4f4f5; border: 1.2px solid #000000; padding: 0.5px 5px; border-radius: 2px; text-transform: uppercase; white-space: nowrap; flex-shrink: 0;">${esc(pillText)}</span><span style="color: #000000; font-size: 8.5pt; font-weight: 900; flex-shrink: 0;">&bull;</span>`
+          : `<span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">${esc(pillText)}</span><span style="color: #000000; font-size: 8.5pt; font-weight: 900; flex-shrink: 0;">&bull;</span>`
+        : '';
 
       return `
         <!-- STAGE ${stageNum} CONTAINER -->
@@ -86,7 +104,7 @@ function renderStandardSpinePage({
               <span style="background: #ffffff; color: #000000; border: 1.4px solid #000000; font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; padding: 0.5px 5.5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">
                 ${stageNum}
               </span>
-              ${dateStr ? `<span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">${dateStr}</span><span style="color: #000000; font-size: 8.5pt; font-weight: 900; flex-shrink: 0;">&bull;</span>` : ''}
+              ${badgeHtml}
               <span class="stage-question-text" data-base-size="${qFontSize}" style="font-family: 'Playfair Display', serif; font-size: ${qFontSize}; font-weight: 900; color: #000000; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
                 ${questionText}
               </span>
@@ -128,7 +146,7 @@ function renderStandardSpinePage({
           <div style="flex: 1; min-width: 0;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1px;">
               <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; background: #000000; color: #ffffff; border: 1.2px solid #000000; padding: 1.5px 7px; border-radius: 2px;">
-                ${keyTopicBadge} &bull; LESSON NOTEBOOK
+                ${keyTopicBadge} &bull; ${isThematic ? `${stages.length}-STAGE ENQUIRY ROADMAP` : 'LESSON NOTEBOOK'}
               </span>
               <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; color: #000000;">
                 ${paperSpec}

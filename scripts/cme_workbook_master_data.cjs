@@ -233,7 +233,7 @@ const CME_BOOKLETS = {
           },
           {
             step: 5,
-            date: 'Feb–Nov 1947',
+            date: 'July–Nov 1947',
             questionHeading: 'How did SS Exodus damage Britain, and what did UN Resolution 181 propose?',
           },
         ],
@@ -812,13 +812,13 @@ const CME_BOOKLETS = {
           },
           {
             step: 4,
-            date: '1968–1970',
-            questionHeading: 'How did the blocked Suez Canal and Bar-Lev Line fuel the War of Attrition?',
+            date: '1967–1970',
+            questionHeading: 'How did the Allon Plan and West Bank settlements obstruct a two-state deal?',
           },
           {
             step: 5,
-            date: '1967–1977',
-            questionHeading: 'How did the Allon Plan and West Bank settlements obstruct "Land for Peace"?',
+            date: '1968–1970',
+            questionHeading: 'How did the blocked Suez Canal and Bar-Lev Line fuel the War of Attrition?',
           },
         ],
         vocabBank: [
@@ -1346,7 +1346,7 @@ const CME_BOOKLETS = {
           },
           {
             step: 3,
-            date: 'Dec 1987–1993',
+            date: 'Dec 1987',
             questionHeading: 'Why did occupation in Gaza and the West Bank spark the First Intifada?',
           },
           {

@@ -357,8 +357,8 @@
             "lessonIndex": 1,
             "stageIndex": 0,
             "searchTerm": "Skara Brae",
-            "q2Chain": "Sea settlers bring wheat & sheep (c. 4000 BC) → Stone homes built at Skara Brae → Ancestor chambers raised at West Kennet",
-            "gloss": "Sea settlers bring wheat & sheep (c. 4000 BC) → Stone homes built at Skara Brae → Ancestor chambers raised at West Kennet",
+            "q2Chain": "Sea settlers bring wheat & sheep (c. 4000 BC) → Ancestor chambers raised at West Kennet → Stone homes built at Skara Brae",
+            "gloss": "Sea settlers bring wheat & sheep (c. 4000 BC) → Ancestor chambers raised at West Kennet → Stone homes built at Skara Brae",
             "children": [
               {
                 "id": "kt1_2_s1",
@@ -465,40 +465,40 @@
               {
                 "id": "kt1_2_s2",
                 "tier": 3,
-                "label": "1850 Storm Uncovers Skara Brae",
-                "dateChip": "c. 3100 BC",
+                "label": "West Kennet Long Barrow Tombs",
+                "dateChip": "c. 3650–2500 BC",
                 "lessonIndex": 1,
                 "stageIndex": 1,
-                "searchTerm": "Skara Brae",
-                "gloss": "A fierce winter storm in 1850 blew sand off Orkney to reveal eight snug stone Neolithic houses linked by roofed passages.",
+                "searchTerm": "West Kennet Long Barrow",
+                "gloss": "Wiltshire farming families raised chalk mounds like West Kennet Long Barrow to honour nearly fifty ancestors inside dark stone chambers.",
                 "children": [
                   {
                     "id": "kt1_2_s2_p1",
                     "tier": 4,
-                    "tag": "Cause",
-                    "label": "Windy Orkney Had Few Trees",
+                    "tag": "Event",
+                    "label": "Five Chambers Under Chalk Mound",
                     "lessonIndex": 1,
                     "stageIndex": 1,
-                    "searchTerm": "Orkney",
-                    "gloss": "Stacked flat coastal flagstones neatly; 1850 winter storm blew sand.",
+                    "searchTerm": "West Kennet Long Barrow",
+                    "gloss": "Heavy boulders guarded dark chambers; Held bones of fifty ancestors.",
                     "children": [
                       {
                         "id": "kt1_2_s2_p1_t1",
                         "tier": 5,
-                        "label": "Stacked flat coastal flagstones neatly",
+                        "label": "Heavy boulders guarded dark chambers",
                         "lessonIndex": 1,
                         "stageIndex": 1,
-                        "searchTerm": "Orkney",
-                        "gloss": "Stacked flat coastal flagstones neatly"
+                        "searchTerm": "West Kennet Long Barrow",
+                        "gloss": "Heavy boulders guarded dark chambers"
                       },
                       {
                         "id": "kt1_2_s2_p1_t2",
                         "tier": 5,
-                        "label": "1850 winter storm blew sand",
+                        "label": "Held bones of fifty ancestors",
                         "lessonIndex": 1,
                         "stageIndex": 1,
-                        "searchTerm": "Orkney",
-                        "gloss": "1850 winter storm blew sand"
+                        "searchTerm": "West Kennet Long Barrow",
+                        "gloss": "Held bones of fifty ancestors"
                       }
                     ]
                   },
@@ -506,29 +506,29 @@
                     "id": "kt1_2_s2_p2",
                     "tier": 4,
                     "tag": "Event",
-                    "label": "Stone Beds, Dressers & Drains",
+                    "label": "Clay Bowls & Hilltop Feasts",
                     "lessonIndex": 1,
                     "stageIndex": 1,
-                    "searchTerm": "stone box beds",
-                    "gloss": "Eight homes linked by passages; Box beds, hearths, indoor drains.",
+                    "searchTerm": "clay bowls",
+                    "gloss": "Left clay bowls and beads; Families feasted outside tomb entrance.",
                     "children": [
                       {
                         "id": "kt1_2_s2_p2_t1",
                         "tier": 5,
-                        "label": "Eight homes linked by passages",
+                        "label": "Left clay bowls and beads",
                         "lessonIndex": 1,
                         "stageIndex": 1,
-                        "searchTerm": "stone box beds",
-                        "gloss": "Eight homes linked by passages"
+                        "searchTerm": "clay bowls",
+                        "gloss": "Left clay bowls and beads"
                       },
                       {
                         "id": "kt1_2_s2_p2_t2",
                         "tier": 5,
-                        "label": "Box beds, hearths, indoor drains",
+                        "label": "Families feasted outside tomb entrance",
                         "lessonIndex": 1,
                         "stageIndex": 1,
-                        "searchTerm": "stone box beds",
-                        "gloss": "Box beds, hearths, indoor drains"
+                        "searchTerm": "clay bowls",
+                        "gloss": "Families feasted outside tomb entrance"
                       }
                     ]
                   },
@@ -536,29 +536,29 @@
                     "id": "kt1_2_s2_p3",
                     "tier": 4,
                     "tag": "Result",
-                    "label": "→ Rooted Villages Built Grand Tombs",
+                    "label": "→ Built Lasting Stone Villages Too",
                     "lessonIndex": 1,
                     "stageIndex": 1,
-                    "searchTerm": "stone dresser",
-                    "gloss": "Displayed treasures on stone dressers; Showed cosy settled village life.",
+                    "searchTerm": "long barrows",
+                    "gloss": "Marked community claim to land; Proved villagers could move boulders.",
                     "children": [
                       {
                         "id": "kt1_2_s2_p3_t1",
                         "tier": 5,
-                        "label": "Displayed treasures on stone dressers",
+                        "label": "Marked community claim to land",
                         "lessonIndex": 1,
                         "stageIndex": 1,
-                        "searchTerm": "stone dresser",
-                        "gloss": "Displayed treasures on stone dressers"
+                        "searchTerm": "long barrows",
+                        "gloss": "Marked community claim to land"
                       },
                       {
                         "id": "kt1_2_s2_p3_t2",
                         "tier": 5,
-                        "label": "Showed cosy settled village life",
+                        "label": "Proved villagers could move boulders",
                         "lessonIndex": 1,
                         "stageIndex": 1,
-                        "searchTerm": "stone dresser",
-                        "gloss": "Showed cosy settled village life"
+                        "searchTerm": "long barrows",
+                        "gloss": "Proved villagers could move boulders"
                       }
                     ]
                   }
@@ -567,40 +567,40 @@
               {
                 "id": "kt1_2_s3",
                 "tier": 3,
-                "label": "West Kennet Long Barrow Tombs",
-                "dateChip": "c. 3650 BC",
+                "label": "1850 Storm Uncovers Skara Brae",
+                "dateChip": "c. 3100–2500 BC",
                 "lessonIndex": 1,
                 "stageIndex": 2,
-                "searchTerm": "West Kennet Long Barrow",
-                "gloss": "Wiltshire farming families raised chalk mounds like West Kennet Long Barrow to honour nearly fifty ancestors inside dark stone chambers.",
+                "searchTerm": "Skara Brae",
+                "gloss": "A fierce winter storm in 1850 blew sand off Orkney to reveal eight snug stone Neolithic houses linked by roofed passages.",
                 "children": [
                   {
                     "id": "kt1_2_s3_p1",
                     "tier": 4,
-                    "tag": "Event",
-                    "label": "Five Chambers Under Chalk Mound",
+                    "tag": "Cause",
+                    "label": "Windy Orkney Had Few Trees",
                     "lessonIndex": 1,
                     "stageIndex": 2,
-                    "searchTerm": "West Kennet Long Barrow",
-                    "gloss": "Heavy boulders guarded dark chambers; Held bones of fifty ancestors.",
+                    "searchTerm": "Orkney",
+                    "gloss": "Stacked flat coastal flagstones neatly; 1850 winter storm blew sand.",
                     "children": [
                       {
                         "id": "kt1_2_s3_p1_t1",
                         "tier": 5,
-                        "label": "Heavy boulders guarded dark chambers",
+                        "label": "Stacked flat coastal flagstones neatly",
                         "lessonIndex": 1,
                         "stageIndex": 2,
-                        "searchTerm": "West Kennet Long Barrow",
-                        "gloss": "Heavy boulders guarded dark chambers"
+                        "searchTerm": "Orkney",
+                        "gloss": "Stacked flat coastal flagstones neatly"
                       },
                       {
                         "id": "kt1_2_s3_p1_t2",
                         "tier": 5,
-                        "label": "Held bones of fifty ancestors",
+                        "label": "1850 winter storm blew sand",
                         "lessonIndex": 1,
                         "stageIndex": 2,
-                        "searchTerm": "West Kennet Long Barrow",
-                        "gloss": "Held bones of fifty ancestors"
+                        "searchTerm": "Orkney",
+                        "gloss": "1850 winter storm blew sand"
                       }
                     ]
                   },
@@ -608,29 +608,29 @@
                     "id": "kt1_2_s3_p2",
                     "tier": 4,
                     "tag": "Event",
-                    "label": "Clay Bowls & Hilltop Feasts",
+                    "label": "Stone Beds, Dressers & Drains",
                     "lessonIndex": 1,
                     "stageIndex": 2,
-                    "searchTerm": "clay bowls",
-                    "gloss": "Left clay bowls and beads; Families feasted outside tomb entrance.",
+                    "searchTerm": "stone box beds",
+                    "gloss": "Eight homes linked by passages; Box beds, hearths, indoor drains.",
                     "children": [
                       {
                         "id": "kt1_2_s3_p2_t1",
                         "tier": 5,
-                        "label": "Left clay bowls and beads",
+                        "label": "Eight homes linked by passages",
                         "lessonIndex": 1,
                         "stageIndex": 2,
-                        "searchTerm": "clay bowls",
-                        "gloss": "Left clay bowls and beads"
+                        "searchTerm": "stone box beds",
+                        "gloss": "Eight homes linked by passages"
                       },
                       {
                         "id": "kt1_2_s3_p2_t2",
                         "tier": 5,
-                        "label": "Families feasted outside tomb entrance",
+                        "label": "Box beds, hearths, indoor drains",
                         "lessonIndex": 1,
                         "stageIndex": 2,
-                        "searchTerm": "clay bowls",
-                        "gloss": "Families feasted outside tomb entrance"
+                        "searchTerm": "stone box beds",
+                        "gloss": "Box beds, hearths, indoor drains"
                       }
                     ]
                   },
@@ -641,26 +641,26 @@
                     "label": "→ Teamwork Prepared Stonehenge Next",
                     "lessonIndex": 1,
                     "stageIndex": 2,
-                    "searchTerm": "long barrows",
-                    "gloss": "Marked community claim to land; Proved villagers could move boulders.",
+                    "searchTerm": "stone dresser",
+                    "gloss": "Displayed treasures on stone dressers; Showed cosy settled village life.",
                     "children": [
                       {
                         "id": "kt1_2_s3_p3_t1",
                         "tier": 5,
-                        "label": "Marked community claim to land",
+                        "label": "Displayed treasures on stone dressers",
                         "lessonIndex": 1,
                         "stageIndex": 2,
-                        "searchTerm": "long barrows",
-                        "gloss": "Marked community claim to land"
+                        "searchTerm": "stone dresser",
+                        "gloss": "Displayed treasures on stone dressers"
                       },
                       {
                         "id": "kt1_2_s3_p3_t2",
                         "tier": 5,
-                        "label": "Proved villagers could move boulders",
+                        "label": "Showed cosy settled village life",
                         "lessonIndex": 1,
                         "stageIndex": 2,
-                        "searchTerm": "long barrows",
-                        "gloss": "Proved villagers could move boulders"
+                        "searchTerm": "stone dresser",
+                        "gloss": "Showed cosy settled village life"
                       }
                     ]
                   }
@@ -1012,18 +1012,18 @@
             "lessonIndex": 3,
             "stageIndex": 0,
             "searchTerm": "Beaker people",
-            "q2Chain": "Beaker newcomers & copper/tin mines (c. 2400 BC) → Casting tough liquid bronze axes → Gold capes & the Amesbury Archer",
-            "gloss": "Beaker newcomers & copper/tin mines (c. 2400 BC) → Casting tough liquid bronze axes → Gold capes & the Amesbury Archer",
+            "q2Chain": "Beaker newcomers & the Amesbury Archer (c. 2400–2300 BC) → Great Orme copper, Cornish tin & cast bronze → Mold Gold Cape & Bush Barrow",
+            "gloss": "Beaker newcomers & the Amesbury Archer (c. 2400–2300 BC) → Great Orme copper, Cornish tin & cast bronze → Mold Gold Cape & Bush Barrow",
             "children": [
               {
                 "id": "kt2_4_s1",
                 "tier": 3,
-                "label": "Beaker Pots, Copper & Tin Mines",
-                "dateChip": "c. 2400 BC",
+                "label": "Beaker Folk & Amesbury Archer",
+                "dateChip": "c. 2400–2300 BC",
                 "lessonIndex": 3,
                 "stageIndex": 0,
-                "searchTerm": "Great Orme",
-                "gloss": "Beaker travellers sailed from Europe with bell-shaped pots and metalworking skills as miners dug Welsh copper and Cornish tin.",
+                "searchTerm": "Amesbury Archer",
+                "gloss": "Beaker travellers sailed from Europe around 2400 BC with clay pots and metalworking, while tooth tests proved the Amesbury Archer grew up near the Alps.",
                 "children": [
                   {
                     "id": "kt2_4_s1_p1",
@@ -1059,16 +1059,16 @@
                     "id": "kt2_4_s1_p2",
                     "tier": 4,
                     "tag": "Event",
-                    "label": "Great Orme Copper & Cornish Tin",
+                    "label": "Amesbury Archer’s 100+ Grave Goods",
                     "lessonIndex": 3,
                     "stageIndex": 0,
-                    "searchTerm": "Cornwall",
-                    "gloss": "Crawled Great Orme copper tunnels; Smelted Cornish tin over fires.",
+                    "searchTerm": "Alps",
+                    "gloss": "Buried near Stonehenge c. 2300 BC; Tooth enamel proved Alpine childhood.",
                     "children": [
                       {
                         "id": "kt2_4_s1_p2_t1",
                         "tier": 5,
-                        "label": "Crawled Great Orme copper tunnels",
+                        "label": "Buried near Stonehenge c. 2300 BC",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "Cornwall",
@@ -1077,7 +1077,7 @@
                       {
                         "id": "kt2_4_s1_p2_t2",
                         "tier": 5,
-                        "label": "Smelted Cornish tin over fires",
+                        "label": "Tooth enamel proved Alpine childhood",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "Cornwall",
@@ -1089,16 +1089,16 @@
                     "id": "kt2_4_s1_p3",
                     "tier": 4,
                     "tag": "Result",
-                    "label": "→ Smiths Mixed Harder Bronze Alloy",
+                    "label": "→ Sparked Search for British Ores",
                     "lessonIndex": 3,
                     "stageIndex": 0,
                     "searchTerm": "smelted",
-                    "gloss": "Crushed rock ran liquid metal; Supplied both metals for bronze.",
+                    "gloss": "Early copper knives and gold rings; Needed harder metal for axes.",
                     "children": [
                       {
                         "id": "kt2_4_s1_p3_t1",
                         "tier": 5,
-                        "label": "Crushed rock ran liquid metal",
+                        "label": "Early copper knives and gold rings",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "smelted",
@@ -1107,7 +1107,7 @@
                       {
                         "id": "kt2_4_s1_p3_t2",
                         "tier": 5,
-                        "label": "Supplied both metals for bronze",
+                        "label": "Needed harder metal for axes",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "smelted",
@@ -1120,27 +1120,27 @@
               {
                 "id": "kt2_4_s2",
                 "tier": 3,
-                "label": "Casting Tough Bronze Axes",
-                "dateChip": "c. 2100–1500 BC",
+                "label": "Mines & Casting Tough Bronze",
+                "dateChip": "c. 2100–1900 BC",
                 "lessonIndex": 3,
                 "stageIndex": 1,
-                "searchTerm": "two-piece moulds",
-                "gloss": "Smiths mixed nine parts copper with one part tin and poured liquid bronze into reusable stone moulds for strong axes.",
+                "searchTerm": "Great Orme",
+                "gloss": "Miners dug Great Orme copper and Cornish tin before smiths smelted nine parts copper with one part tin in reusable two-piece moulds.",
                 "children": [
                   {
                     "id": "kt2_4_s2_p1",
                     "tier": 4,
                     "tag": "Cause",
-                    "label": "Pure Copper Bent Against Oak",
+                    "label": "Great Orme Copper & Cornish Tin",
                     "lessonIndex": 3,
                     "stageIndex": 1,
-                    "searchTerm": "copper",
-                    "gloss": "Chipped flint snapped for good; Soft copper dented on trees.",
+                    "searchTerm": "Great Orme",
+                    "gloss": "Dug green copper in North Wales; Smelted Cornish tin over hot fires.",
                     "children": [
                       {
                         "id": "kt2_4_s2_p1_t1",
                         "tier": 5,
-                        "label": "Chipped flint snapped for good",
+                        "label": "Dug green copper in North Wales",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "copper",
@@ -1149,7 +1149,7 @@
                       {
                         "id": "kt2_4_s2_p1_t2",
                         "tier": 5,
-                        "label": "Soft copper dented on trees",
+                        "label": "Smelted Cornish tin over hot fires",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "copper",
@@ -1222,12 +1222,12 @@
               {
                 "id": "kt2_4_s3",
                 "tier": 3,
-                "label": "Gold Capes & Amesbury Archer",
-                "dateChip": "c. 2300–1500 BC",
+                "label": "Mold Gold Cape & Bush Barrow",
+                "dateChip": "c. 1900–1500 BC",
                 "lessonIndex": 3,
                 "stageIndex": 2,
-                "searchTerm": "Amesbury Archer",
-                "gloss": "Dazzling gold capes and chemical tests on the Amesbury Archer’s teeth proved Bronze Age Britain had wealthy leaders linked to Europe.",
+                "searchTerm": "Mold Gold Cape",
+                "gloss": "Rich trade leaders wore hammered lunulae collars and the Mold Gold Cape, while Bush Barrow honoured one chieftain in gold near Stonehenge.",
                 "children": [
                   {
                     "id": "kt2_4_s3_p1",
@@ -1263,16 +1263,16 @@
                     "id": "kt2_4_s3_p2",
                     "tier": 4,
                     "tag": "Event",
-                    "label": "Amesbury Archer’s 100+ Grave Goods",
+                    "label": "Bush Barrow Chieftain’s Gold Plate",
                     "lessonIndex": 3,
                     "stageIndex": 2,
-                    "searchTerm": "Alps",
-                    "gloss": "Five beakers, copper knives, gold; Tooth enamel proved Alpine childhood.",
+                    "searchTerm": "Bush Barrow",
+                    "gloss": "Built round mound c. 1900 BC; Wore gold plate beside bronze daggers.",
                     "children": [
                       {
                         "id": "kt2_4_s3_p2_t1",
                         "tier": 5,
-                        "label": "Five beakers, copper knives, gold",
+                        "label": "Built round mound c. 1900 BC",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "Alps",
@@ -1281,7 +1281,7 @@
                       {
                         "id": "kt2_4_s3_p2_t2",
                         "tier": 5,
-                        "label": "Tooth enamel proved Alpine childhood",
+                        "label": "Wore gold plate beside bronze daggers",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "Alps",
@@ -1293,16 +1293,16 @@
                     "id": "kt2_4_s3_p3",
                     "tier": 4,
                     "tag": "Why It Mattered",
-                    "label": "Proved Wide European Trade Links",
+                    "label": "Individual Leaders & Trade Wealth",
                     "lessonIndex": 3,
                     "stageIndex": 2,
                     "searchTerm": "Stonehenge",
-                    "gloss": "Buried near Stonehenge c. 2300 BC; Linked British chiefs to Europe.",
+                    "gloss": "Unlike shared Stone Age tombs; Marked wealthy Bronze Age chieftains.",
                     "children": [
                       {
                         "id": "kt2_4_s3_p3_t1",
                         "tier": 5,
-                        "label": "Buried near Stonehenge c. 2300 BC",
+                        "label": "Unlike shared Stone Age tombs",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "Stonehenge",
@@ -1311,7 +1311,7 @@
                       {
                         "id": "kt2_4_s3_p3_t2",
                         "tier": 5,
-                        "label": "Linked British chiefs to Europe",
+                        "label": "Marked wealthy Bronze Age chieftains",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "Stonehenge",

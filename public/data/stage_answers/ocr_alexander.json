@@ -35,8 +35,8 @@
           }
         ],
         "watch_out": "Olympias was a royal Greek-speaking Molossian princess from Epirus— yet pure-blooded Macedonian nobles like Attalus still treated her as a foreign outsider.",
-        "prose_hash": "693a83bba6",
-        "prose_fp": "88632d76",
+        "prose_hash": "833200f546",
+        "prose_fp": "95ad26b8",
         "question_hash": "ea755a381a"
       },
       {
@@ -58,7 +58,7 @@
         "context": [
           {
             "hint": "Triple victory birth day",
-            "bullet": "On Alexander’s birth day in July 356 BC the Temple of Artemis at Ephesus burned down while Philip’s horse won at Olympia → read by seers as portents of invincibility"
+            "bullet": "On Alexander’s birth day in July 356 BC the Temple of Artemis at Ephesus burned down while Philip’s horse won at Olympia → read by seers as omens of invincibility"
           }
         ],
         "stems": [
@@ -71,9 +71,9 @@
             "stem": "Olympias’ Dionysian serpent rites and thunderbolt dream fostered rumours that Alexander’s true father was ____________."
           }
         ],
-        "watch_out": "Plutarch wrote over four centuries later as a moral biographer—treat the thunderbolt and lion-seal dreams as retrospective portents rather than literal diary facts.",
-        "prose_hash": "f2de55d3c1",
-        "prose_fp": "08f706cd",
+        "watch_out": "Plutarch wrote over four centuries later as a moral biographer—treat the thunderbolt and lion-seal dreams as retrospective omens rather than literal diary facts.",
+        "prose_hash": "5d80877bf8",
+        "prose_fp": "7a94b5c7",
         "question_hash": "1a3f552baf"
       },
       {
@@ -109,8 +109,8 @@
           }
         ],
         "watch_out": "Avoid claiming Alexander and Philip hated each other throughout his childhood—Plutarch shows deep mutual pride alongside fierce competition for glory.",
-        "prose_hash": "ada61c3068",
-        "prose_fp": "e30a56c6",
+        "prose_hash": "de47e2cfcc",
+        "prose_fp": "8290726c",
         "question_hash": "bfb5768767"
       },
       {
@@ -146,46 +146,2103 @@
           }
         ],
         "watch_out": "Distinguish Cleopatra Eurydice—Philip II’s young Macedonian bride in 337 BC—from Queen Cleopatra VII of Egypt three centuries later!",
-        "prose_hash": "a7966aedcf",
-        "prose_fp": "590a7b6f",
+        "prose_hash": "f8e8e7a5c3",
+        "prose_fp": "4ced1073",
         "question_hash": "d33ce69db3"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "94d4055a00",
+        "question_hash": "df0b69e163",
+        "passage": [
+          {
+            "hint": "Fragile reconciliation",
+            "bullet": "Demaratus of Corinth arranged Alexander’s return from exile, yet the 336 BC Pixodarus marriage offer showed father-son trust remained broken → court tensions stayed explosive"
+          },
+          {
+            "hint": "Murder in the theatre",
+            "bullet": "Walking unarmed into Aegae’s crowded theatre in October 336 BC, Philip II was stabbed dead by his royal bodyguard Pausanias → Macedon lost its king on the eve of invading Persia"
+          },
+          {
+            "hint": "Army acclaim and purge",
+            "bullet": "Senior commander Antipater swiftly presented twenty-year-old Alexander to the army as king → Alexander III secured the throne and eliminated rivals including Attalus"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Conflicting ancient explanations",
+            "bullet": "Diodorus 16.91–94 attributes Pausanias’ attack to a personal grudge against Attalus, whereas Plutarch 9 notes wider suspicions linking Olympias and Alexander to Philip’s death"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ASSASSINATION AT AEGAE",
+            "stem": "Walking unarmed into Aegae’s theatre in October 336 BC, Philip II was stabbed dead by royal bodyguard ____________ before..."
+          },
+          {
+            "badge": "SECURING THE CROWN",
+            "stem": "With senior general ____________ rallying the Macedonian army behind him, twenty-year-old Alexander swiftly eliminated rivals such as ____________."
+          }
+        ],
+        "watch_out": "Never jump straight to Alexander’s battles in Asia without explaining how Antipater and the army secured his succession at Aegae in 336 BC.",
+        "prose_fp": "2f09efc5"
+      }
+    ],
+    "lesson_1_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Assassination in Aegae’s Theatre",
+            "bullet": "At dawn in October 336 BC, King Philip II walked into the stone theatre at Aegae in a white cloak → set the stage for assassination in aegae’s theatre"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Celebrating his daughter’s royal wedding before Greek envoys, Philip paraded his own gilded statue beside the twelve Olympian gods → confident in Greek goodwill, he ordered his bodyguards to stay well behind him so all could see he needed no spears"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Pausanias stabbed unarmed Philip II with a Celtic dagger because Philip promoted General Attalus rather than punishing him for humiliating Pausanias. → drawing a hidden Celtic dagger, Pausanias stabbed Philip through the ribs, tripped on a vine root while fleeing, and was speared dead"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Alexander’s Youth, Olympias, Philip II and → pausanias stabbed unarmed Philip II with a Celtic dagger because Philip promoted General Attalus rather than punishing him for humiliating Pausanias."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE TRIGGER",
+            "stem": "Driven by ____________ alongside ____________, key actors acted because..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "Without ____________, the threat of ____________ would have..."
+          }
+        ],
+        "watch_out": "Keep your chronology sharp on Assassination in Aegae’s Theatre. Link concrete actions directly to their political and military consequences across the empire.",
+        "prose_hash": "c971aaae75",
+        "prose_fp": "36f2f6a5",
+        "question_hash": "6df04a3d43"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Differing Interpretations of Philip’s Murder",
+            "bullet": "Because pursuing guards killed Pausanias instantly at Aegae, the murder of Philip sparked differing interpretations of the events surrounding it → set the stage for differing interpretations of philip’s murder"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Writing later, Diodorus Siculus argued that Pausanias struck alone out of fierce personal fury → philip had shielded Attalus ahead of the Asian campaign because Attalus was Cleopatra Eurydice’s uncle"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Diodorus attributed the killing to Pausanias’ lone grudge, Plutarch recorded suspicions around Olympias and Alexander, and Alexander publicly blamed Persian gold. → later, Alexander blamed Persian gold to justify war"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Alexander’s Youth, Olympias, Philip II and → diodorus attributed the killing to Pausanias’ lone grudge, Plutarch recorded suspicions around Olympias and Alexander, and Alexander publicly blamed Persian gold."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "In 336 BC, ____________ occurred when ____________, which meant that..."
+          },
+          {
+            "badge": "STRATEGIC IMPACT",
+            "stem": "As a result of ____________, Alexander ____________ and shaped..."
+          }
+        ],
+        "watch_out": "Spell classical names accurately on Differing Interpretations of Philip’s Murder. Remember Q19 tests analytical explanation only, whereas Q20* awards half its marks for source evaluation.",
+        "prose_hash": "8641081fcc",
+        "prose_fp": "07d04914",
+        "question_hash": "4faf137195"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Purging Rivals and Destroying Thebes",
+            "bullet": "Within hours of Philip’s death, veteran general Antipater presented twenty-year-old Alexander to the Macedonian army assembly, which hailed him king → set the stage for purging rivals and destroying thebes"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Moving ruthlessly, Alexander executed rival princes accused of plotting and ordered Attalus killed in Asia Minor → meanwhile, Greek cities stirred with revolt upon hearing a mere boy now ruled Macedon"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Supported by Antipater, Alexander eliminated Attalus and rivals, secured the League of Corinth, and razed rebellious Thebes to deter further Greek revolts. → alexander raced back in two weeks, stormed Thebes, enslaved thirty thousand citizens, and razed the city"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Alexander’s Youth, Olympias, Philip II and → supported by Antipater, Alexander eliminated Attalus and rivals, secured the League of Corinth, and razed rebellious Thebes to deter further Greek revolts."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ANCIENT EVIDENCE",
+            "stem": "By combining ____________ with ____________, Alexander was able to..."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "Once ____________ succeeded, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Contrast how pro-Alexander eyewitnesses Ptolemy and Aristobulus framed Purging Rivals and Destroying Thebes against wider court tensions or non-Greek evidence.",
+        "prose_hash": "6802da8581",
+        "prose_fp": "c6dbf77b",
+        "question_hash": "1924b8e310"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Initial Reasons for Invading Persia",
+            "bullet": "Several initial reasons drove the expedition against Persia in spring 334 BC → set the stage for initial reasons for invading persia"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Above all, Alexander inherited a war Philip had already launched, with Parmenio holding a bridgehead in Asia Minor → publicly, Alexander proclaimed a sacred crusade for the League of Corinth to avenge Xerxes’ burning of Greek temples in 480 BC"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "He inherited Philip’s planned invasion, promised pan-Hellenic vengeance for Xerxes’ 480 BC sack of Greece, needed treasure to pay debts, and craved → winning Homeric glory in Asia would also bind proud generals to his rule"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Alexander’s Youth, Olympias, Philip II and → he inherited Philip’s planned invasion, promised pan-Hellenic vengeance for Xerxes’ 480 BC sack of Greece, needed treasure to pay debts, and craved"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMMAND DECISION",
+            "stem": "In 334 BC, ____________ occurred when ____________, which meant that..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "As a result of ____________, Alexander ____________ and shaped..."
+          }
+        ],
+        "watch_out": "Ground every point on Initial Reasons for Invading Persia in your prescribed ancient sources. Explain author provenance in context rather than writing generic bias claims.",
+        "prose_hash": "4f1bffc7af",
+        "prose_fp": "fdfce9c9",
+        "question_hash": "085f6d1a74"
       },
       {
         "stage": 5,
         "passage": [
           {
-            "hint": "Divine Ammon horn",
-            "bullet": "King Lysimachus stamped the obverse with Alexander wearing the curved ram’s horn of Zeus Ammon → broadcast Alexander’s status as son of a god"
+            "hint": "Antipater’s Regency and Crossing to Asia",
+            "bullet": "Before marching east, Alexander had to ensure restless Greek cities and northern tribes could not strike Macedonia from behind → set the stage for antipater’s regency and crossing to asia"
           },
           {
-            "hint": "Hellenistic royal diadem",
-            "bullet": "Alexander wears the royal cloth diadem with upward divine gaze → linked absolute Asian kingship with superhuman charisma"
+            "hint": "Key turning point",
+            "bullet": "He therefore appointed sixty-year-old Antipater, Philip’s most loyal statesman, as regent of Macedonia and deputy guardian of Greece → antipater kept twelve thousand foot soldiers and fifteen hundred cavalry to guard Europe"
           },
           {
-            "hint": "Reverse victory goddess",
-            "bullet": "The reverse depicts seated Athena holding winged Nike crowning Lysimachus’ Greek name → transferred Alexander’s invincibility onto his former bodyguard’s kingdom"
+            "hint": "Why it mattered",
+            "bullet": "Appointing veteran general Antipater regent with 13,500 soldiers kept Macedonia and restless Greek states secure while Alexander crossed into Asia. → leading thirty-five thousand soldiers across the narrow Hellespont in spring 334 BC, Alexander hurled his spear into Asian soil, never to see"
           }
         ],
         "context": [
           {
-            "hint": "Near-contemporary proof",
-            "bullet": "Minted around 305 to 281 BC within a generation of Alexander’s death → corroborates how rapidly Olympias’ and Siwah’s divine myth became state currency"
+            "hint": "Wider campaign link",
+            "bullet": "Building on Alexander’s Youth, Olympias, Philip II and → appointing veteran general Antipater regent with 13,500 soldiers kept Macedonia and restless Greek states secure while Alexander crossed into Asia."
           }
         ],
         "stems": [
           {
-            "badge": "DIVINE OBVERSE",
-            "stem": "On his silver tetradrachm, King ____________ portrayed Alexander wearing the royal diadem and the curved ram’s horn of ____________."
+            "badge": "TURNING POINT",
+            "stem": "Driven by ____________ alongside ____________, key actors acted because..."
           },
           {
-            "badge": "SUCCESSOR PROPAGANDA",
-            "stem": "Pairing Alexander’s deified portrait with seated ____________ holding Nike helped Lysimachus legitimise his rule over..."
+            "badge": "LASTING SHIFT",
+            "stem": "Without ____________, the threat of ____________ would have..."
           }
         ],
-        "watch_out": "Examiner Report Alert: The curved horn on Lysimachus’ coin is the ram’s horn of Zeus Ammon—NEVER confuse it with the Egyptian god Ptah!",
-        "prose_hash": "b44dec36cc",
-        "prose_fp": "3d355347",
-        "question_hash": "c7f45dd35d"
+        "watch_out": "Keep your chronology sharp on Antipater’s Regency and Crossing to Asia. Link concrete actions directly to their political and military consequences across the empire.",
+        "prose_hash": "43b1c19df4",
+        "prose_fp": "55443389",
+        "question_hash": "22f2da2aa0"
+      }
+    ],
+    "lesson_1_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Homeric Piety and Rituals at Troy",
+            "bullet": "Alexander’s character and religious beliefs blended genuine Greek piety with fierce heroic rivalry → set the stage for homeric piety and rituals at troy"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Every morning on campaign, he offered sacrifices alongside his trusted seer Aristander of Telmessus, consulting the gods before crossing rivers or joining → driven by restless longing, which Arrian calls *pothos*, Alexander strove to outdo Achilles and Heracles"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Guided by seer Aristander and Homeric pothos, Alexander sacrificed to Protesilaus, dedicated his armour to Trojan Athena, and crowned Achilles’ tomb. → finally, he crowned Achilles’ tomb while Hephaestion honoured Patroclus"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on The Murder of Philip II and → guided by seer Aristander and Homeric pothos, Alexander sacrificed to Protesilaus, dedicated his armour to Trojan Athena, and crowned Achilles’ tomb."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE TRIGGER",
+            "stem": "By combining ____________ with ____________, Alexander was able to..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "Once ____________ succeeded, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Spell classical names accurately on Homeric Piety and Rituals at Troy. Remember Q19 tests analytical explanation only, whereas Q20* awards half its marks for source evaluation.",
+        "prose_hash": "7bfa09cdb3",
+        "prose_fp": "9b4e5be9",
+        "question_hash": "0b075860e0"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Frontline Courage and Volatile Flaws",
+            "bullet": "What made Alexander magnetic to his army was fearless frontline courage → set the stage for frontline courage and volatile flaws"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Rather than commanding from the rear like Persian monarchs, he charged first in the front line across rivers and up scaling ladders → after collecting scars from swords and arrows, he visited wounded men personally and granted tax relief to fallen soldiers’ families"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "He shared frontline wounds and cared personally for injured troops, yet exhibited explosive wine-fuelled anger and growing vanity—tempered by genuine remorse. → uniquely among ancient kings, however, Arrian insists Alexander felt bitter remorse whenever anger drove him to wrong a friend"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on The Murder of Philip II and → he shared frontline wounds and cared personally for injured troops, yet exhibited explosive wine-fuelled anger and growing vanity—tempered by genuine remorse."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "In Character Balance, ____________ occurred when ____________, which meant that..."
+          },
+          {
+            "badge": "STRATEGIC IMPACT",
+            "stem": "As a result of ____________, Alexander ____________ and shaped..."
+          }
+        ],
+        "watch_out": "Contrast how pro-Alexander eyewitnesses Ptolemy and Aristobulus framed Frontline Courage and Volatile Flaws against wider court tensions or non-Greek evidence.",
+        "prose_hash": "c2974bb563",
+        "prose_fp": "55f99c52",
+        "question_hash": "82d99be70c"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "The Eighteen-Foot Sarissa Phalanx",
+            "bullet": "At the heart of the army stood the Macedonian phalanx, perfected by Philip and organised into six regional brigades of Foot Companions → set the stage for the eighteen-foot sarissa phalanx"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Drawn up sixteen ranks deep, each soldier gripped an eighteen-foot cornel-wood pike called a *sarissa* with both hands, balanced by an iron → because the first five ranks projected their spear-tips past the front row, enemies faced a terrifying wall of iron"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Tightly packed Foot Companions wielded eighteen-foot cornel-wood sarissas whose overlapping five front ranks fixed enemy lines in place. → wearing light linen armour for rapid marches, the phalanx pinned enemies down, though rough ground or exposed flanks could split its ranks"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on The Murder of Philip II and → tightly packed Foot Companions wielded eighteen-foot cornel-wood sarissas whose overlapping five front ranks fixed enemy lines in place."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ANCIENT EVIDENCE",
+            "stem": "By combining ____________ with ____________, Alexander was able to..."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "Once ____________ succeeded, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Ground every point on The Eighteen-Foot Sarissa Phalanx in your prescribed ancient sources. Explain author provenance in context rather than writing generic bias claims.",
+        "prose_hash": "68ebefe81a",
+        "prose_fp": "fff0b600",
+        "question_hash": "1474053927"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Companion Wedge and Thessalian Cavalry",
+            "bullet": "While the phalanx acted as the pinning anvil, Alexander’s cavalry struck as the decisive hammer → set the stage for companion wedge and thessalian cavalry"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "On the prestigious right wing rode eighteen hundred noble Companion cavalry, led by the Royal Squadron → riding without stirrups or shields, they charged in a triangular wedge formation that punched into the smallest gap in enemy lines"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Parmenio’s Thessalian horsemen held the defensive left wing while Alexander’s Companion cavalry charged in a right-wing wedge armed with xyston lances. → on the left wing under Parmenio, nimble Thessalian cavalry fought in diamond formations to hold back Persian horsemen"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on The Murder of Philip II and → parmenio’s Thessalian horsemen held the defensive left wing while Alexander’s Companion cavalry charged in a right-wing wedge armed with xyston lances."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMMAND DECISION",
+            "stem": "By combining ____________ with ____________, Alexander was able to..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Once ____________ succeeded, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Keep your chronology sharp on Companion Wedge and Thessalian Cavalry. Link concrete actions directly to their political and military consequences across the empire.",
+        "prose_hash": "642108ca33",
+        "prose_fp": "4c10181d",
+        "question_hash": "35e849886c"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Specialist Troops, Weapons and Armour",
+            "bullet": "Victory depended equally on specialist troops linking horse and pike → set the stage for specialist troops, weapons and armour"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Three thousand elite hypaspists guarded the vital gap between the fast cavalry and slower phalanx, and led storming parties at sieges → on rocky slopes and outer flanks, unarmoured Agrianes javelin-men and Cretan archers broke up enemy chariots and horsemen"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Hypaspists guarded the hinge between horse and phalanx while fast Agrianes javelin-men, Cretan archers, linothorax armour, and catapults handled rough terrain and → backed by engineer Diades’ torsion catapults, this army now marched toward the Granicus"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on The Murder of Philip II and → hypaspists guarded the hinge between horse and phalanx while fast Agrianes javelin-men, Cretan archers, linothorax armour, and catapults handled rough terrain and"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Driven by ____________ alongside ____________, key actors acted because..."
+          },
+          {
+            "badge": "LASTING SHIFT",
+            "stem": "Without ____________, the threat of ____________ would have..."
+          }
+        ],
+        "watch_out": "Spell classical names accurately on Specialist Troops, Weapons and Armour. Remember Q19 tests analytical explanation only, whereas Q20* awards half its marks for source evaluation.",
+        "prose_hash": "1d34acc423",
+        "prose_fp": "955e09a8",
+        "question_hash": "8a7f33acb0"
+      }
+    ],
+    "lesson_2_1": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Rejected Advice Before the Granicus",
+            "bullet": "Before the Battles at the Granicus in May 334 BC, Persian governors met near Zeleia → set the stage for rejected advice before the granicus"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Memnon of Rhodes, a shrewd Greek mercenary general serving Persia, warned that Macedonian infantry outclassed theirs → he urged burning crops to starve Alexander’s army, yet proud satrap Arsites refused to burn a single house in his province"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Arsites refused to burn crops in his satrapy as Memnon advised, deploying cavalry on the steep riverbank while Alexander rejected Parmenio’s dawn → reaching the river late in the afternoon, Parmenio advised waiting until dawn, yet Alexander insisted the Granicus was a mere stream beside"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Alexander’s Character, Religious Beliefs and Macedonian → arsites refused to burn crops in his satrapy as Memnon advised, deploying cavalry on the steep riverbank while Alexander rejected Parmenio’s dawn"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE TRIGGER",
+            "stem": "Driven by ____________ alongside ____________, key actors acted because..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "Without ____________, the threat of ____________ would have..."
+          }
+        ],
+        "watch_out": "Contrast how pro-Alexander eyewitnesses Ptolemy and Aristobulus framed Rejected Advice Before the Granicus against wider court tensions or non-Greek evidence.",
+        "prose_hash": "c01ba855a4",
+        "prose_fp": "570dd822",
+        "question_hash": "6671de38d3"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Diagonal Crossing and Xyston Reach",
+            "bullet": "The events of the Battles at the Granicus showcased the tactics Alexander used across his main battles → set the stage for diagonal crossing and xyston reach"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "First, he sent an advance cavalry detachment under Amyntas splashing across to draw the fiercest Persian riders onto one spot → meanwhile, Parmenio anchored the Macedonian left wing with Thessalian horsemen as the sarissa phalanx held the centre"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Amyntas’ feint drew Persian fire while Alexander angled his Companion cavalry diagonally across the current, thrusting long xyston lances alongside mingled light → even so, Macedonian horsemen prevailed by thrusting stout cornel-wood *xyston* lances straight at Persian faces alongside mingled light infantry"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Alexander’s Character, Religious Beliefs and Macedonian → amyntas’ feint drew Persian fire while Alexander angled his Companion cavalry diagonally across the current, thrusting long xyston lances alongside mingled light"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By combining ____________ with ____________, Alexander was able to..."
+          },
+          {
+            "badge": "STRATEGIC IMPACT",
+            "stem": "Once ____________ succeeded, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Ground every point on Diagonal Crossing and Xyston Reach in your prescribed ancient sources. Explain author provenance in context rather than writing generic bias claims.",
+        "prose_hash": "60866ed294",
+        "prose_fp": "79cdfa6c",
+        "question_hash": "48441bc5ba"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Cleitus Saves Bare-Headed Alexander",
+            "bullet": "Marked out by his gleaming shield and twin white helmet plumes, Alexander charged into Persian nobles in the Granicus melee → set the stage for cleitus saves bare-headed alexander"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "When his *xyston* shattered in the crush, he coolly took a fresh lance from his groom Demaratus → spurring forward, Alexander drove its iron point straight into the face of Darius’ son-in-law Mithridates"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Just after Rhoesaces sheared Alexander’s helmet, Cleitus severed Spithridates’ raised sword-arm at the shoulder before it could strike the king from behind. → behind the king, satrap Spithridates raised his sword for a fatal blow, until Cleitus the Black hacked Spithridates’ arm off at the"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Alexander’s Character, Religious Beliefs and Macedonian → just after Rhoesaces sheared Alexander’s helmet, Cleitus severed Spithridates’ raised sword-arm at the shoulder before it could strike the king from behind."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ANCIENT EVIDENCE",
+            "stem": "By combining ____________ with ____________, Alexander was able to..."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "Once ____________ succeeded, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Keep your chronology sharp on Cleitus Saves Bare-Headed Alexander. Link concrete actions directly to their political and military consequences across the empire.",
+        "prose_hash": "6a2662bca1",
+        "prose_fp": "76c1fb6c",
+        "question_hash": "960639749e"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Mercenary Slaughter and Athens Panoplies",
+            "bullet": "Once the Persian horsemen broke, the significance of the tactics shone out as Alexander halted a reckless chase → set the stage for mercenary slaughter and athens panoplies"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "He surrounded the twenty thousand Greek mercenaries stranded on the ridge → bringing his phalanx head-on and cavalry onto every flank, he butchered nearly all of them and chained two thousand survivors for slave"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "He massacred or enslaved Greek mercenaries as traitors fighting for Persia, honoured fallen Macedonians with Lysippos statues, and sent 300 Persian panoplies → to Athens, he sent three hundred Persian panoplies inscribed from \"Alexander and the Greeks, except the Spartans\""
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Alexander’s Character, Religious Beliefs and Macedonian → he massacred or enslaved Greek mercenaries as traitors fighting for Persia, honoured fallen Macedonians with Lysippos statues, and sent 300 Persian panoplies"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMMAND DECISION",
+            "stem": "Driven by ____________ alongside ____________, key actors acted because..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Without ____________, the threat of ____________ would have..."
+          }
+        ],
+        "watch_out": "Spell classical names accurately on Mercenary Slaughter and Athens Panoplies. Remember Q19 tests analytical explanation only, whereas Q20* awards half its marks for source evaluation.",
+        "prose_hash": "c4a4f95474",
+        "prose_fp": "1e94123a",
+        "question_hash": "4319050125"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Solving the Gordian Knot in Phrygia",
+            "bullet": "Victory at the Granicus threw western Asia Minor open → set the stage for solving the gordian knot in phrygia"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Sardis surrendered its citadel treasury without a fight, Ionian cities gained democracies, and Halicarnassus fell → marching inland to Phrygian Gordium in spring 333 BC, Alexander climbed the citadel to inspect King Midas’ ox-cart, tied with the tangled"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Cutting Midas’ wagon knot fulfilled an ancient Asian kingship prophecy confirmed by thunderclaps from Zeus. → overnight thunderclaps confirmed Zeus’ blessing as Darius III marched west"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Alexander’s Character, Religious Beliefs and Macedonian → cutting Midas’ wagon knot fulfilled an ancient Asian kingship prophecy confirmed by thunderclaps from Zeus."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Driven by ____________ alongside ____________, key actors acted because..."
+          },
+          {
+            "badge": "LASTING SHIFT",
+            "stem": "Without ____________, the threat of ____________ would have..."
+          }
+        ],
+        "watch_out": "Contrast how pro-Alexander eyewitnesses Ptolemy and Aristobulus framed Solving the Gordian Knot in Phrygia against wider court tensions or non-Greek evidence.",
+        "prose_hash": "a236b3a07f",
+        "prose_fp": "6e8d2f57",
+        "question_hash": "d073a6e7b9"
+      }
+    ],
+    "lesson_2_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Issus and the Prescribed Artefacts",
+            "bullet": "In November 333 BC, Alexander met King Darius III face-to-face for the first time on the narrow coastal plain of Issus → set the stage for issus and the prescribed artefacts"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Cramped between mountains and sea, Persian numbers counted for little against combined-arms tactics → after the sarissa phalanx pinned the centre, Alexander’s right-wing cavalry charge forced Darius to flee, leaving his royal family captured"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Both glorify Alexander’s frontline cavalry charge—bare-headed with Gorgon breastplate on the Pompeii Mosaic, and wearing Heracles’ lion-skin on King Abdalonymus’ Sidon Sarcophagus. → meanwhile, the marble Alexander Sarcophagus was carved for Sidon’s grateful client king Abdalonymus, never for Alexander himself, showing Alexander in Heracles’ lion-skin"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Battle of the Granicus and the → both glorify Alexander’s frontline cavalry charge—bare-headed with Gorgon breastplate on the Pompeii Mosaic, and wearing Heracles’ lion-skin on King Abdalonymus’ Sidon Sarcophagus."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE TRIGGER",
+            "stem": "By combining ____________ with ____________, Alexander was able to..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "Once ____________ succeeded, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Ground every point on Issus and the Prescribed Artefacts in your prescribed ancient sources. Explain author provenance in context rather than writing generic bias claims.",
+        "prose_hash": "f096137d8c",
+        "prose_fp": "f4cf4b5f",
+        "question_hash": "64d5427c71"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Siege Warfare at Island Tyre",
+            "bullet": "Marching south to strip Darius of every harbour, Alexander reached Tyre in 332 BC → set the stage for siege warfare at island tyre"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Built on a walled island half a mile offshore, Tyre barred him from sacrificing inside its temple of Melqart, identified with Heracles → refusing to leave Persian sea power behind him, Alexander launched relentless siege warfare at Tyre"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "He built and widened a stone mole for 50m catapult towers and combined defecting Phoenician and Cypriot fleets with ship-borne battering rams. → undaunted, Alexander widened the mole and used defecting Phoenician and Cypriot fleets with ship-mounted rams to breach the wall"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Battle of the Granicus and the → he built and widened a stone mole for 50m catapult towers and combined defecting Phoenician and Cypriot fleets with ship-borne battering rams."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By combining ____________ with ____________, Alexander was able to..."
+          },
+          {
+            "badge": "STRATEGIC IMPACT",
+            "stem": "Once ____________ succeeded, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Keep your chronology sharp on Siege Warfare at Island Tyre. Link concrete actions directly to their political and military consequences across the empire.",
+        "prose_hash": "a5117d90c2",
+        "prose_fp": "92a65f67",
+        "question_hash": "447775e2f9"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Fury and Pardon in the Final",
+            "bullet": "In July 332 BC, the actions of Alexander and his army during the final capture of Tyre mixed heroism with terror → set the stage for fury and pardon in the final"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Dropping boarding bridges onto the southern breach, brave commander Admetus mounted the wall first and died there → immediately, Alexander and his hypaspists stormed across while allied fleets forced both harbours"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Macedonians slaughtered 8,000 Tyrians and enslaved 30,000 in fury over murdered captives, while Alexander spared King Azemilcus and pilgrims inside Heracles’ temple. → yet Alexander pardoned King Azemilcus and Carthaginian envoys inside Heracles’ temple, dedicating Tyre’s sacred ship to the god"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Battle of the Granicus and the → macedonians slaughtered 8,000 Tyrians and enslaved 30,000 in fury over murdered captives, while Alexander spared King Azemilcus and pilgrims inside Heracles’ temple."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ANCIENT EVIDENCE",
+            "stem": "By combining ____________ with ____________, Alexander was able to..."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "Once ____________ succeeded, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Spell classical names accurately on Fury and Pardon in the Final. Remember Q19 tests analytical explanation only, whereas Q20* awards half its marks for source evaluation.",
+        "prose_hash": "a3753ae274",
+        "prose_fp": "1cce9da9",
+        "question_hash": "716cf8ff0d"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Egypt and the Oracle at Siwah",
+            "bullet": "After storming Gaza in a two-month siege, Alexander entered Egypt in late 332 BC → set the stage for egypt and the oracle at siwah"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Resentful of harsh Persian rule, Egyptians welcomed him as liberator and native Pharaoh → showing careful respect for local religion, Alexander sacrificed to the sacred Apis bull at Memphis and honoured Egyptian priests"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Welcomed as liberator after honouring the Apis bull at Memphis, Alexander crossed the desert to Siwah where Ammon’s priest hailed him as → inside the shrine, the chief priest greeted him as divine son of Zeus Ammon, cementing his belief in godlike birth"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Battle of the Granicus and the → welcomed as liberator after honouring the Apis bull at Memphis, Alexander crossed the desert to Siwah where Ammon’s priest hailed him as"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMMAND DECISION",
+            "stem": "Driven by ____________ alongside ____________, key actors acted because..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Without ____________, the threat of ____________ would have..."
+          }
+        ],
+        "watch_out": "Contrast how pro-Alexander eyewitnesses Ptolemy and Aristobulus framed Egypt and the Oracle at Siwah against wider court tensions or non-Greek evidence.",
+        "prose_hash": "e2641dded1",
+        "prose_fp": "3428fc5b",
+        "question_hash": "f48fe7f0d1"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Alexandria and Foundation Cities",
+            "bullet": "On Egypt’s coast in 331 BC, Alexander traced out the walls and marketplaces of Alexandria → set the stage for alexandria and foundation cities"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Soldiers used barley meal when chalk ran out, which Aristander read as an omen of future wealth → alexandria led roughly twenty genuine foundation cities established across his empire, though later legend claimed seventy"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Egyptian Alexandria became a premier Mediterranean trade port while eastern foundation cities garrisoned frontiers with veterans and spread Greek civic culture. → with Egypt secure, Alexander marched east toward Gaugamela"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Battle of the Granicus and the → egyptian Alexandria became a premier Mediterranean trade port while eastern foundation cities garrisoned frontiers with veterans and spread Greek civic culture."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "In 331 BC onwards, ____________ occurred when ____________, which meant that..."
+          },
+          {
+            "badge": "LASTING SHIFT",
+            "stem": "As a result of ____________, Alexander ____________ and shaped..."
+          }
+        ],
+        "watch_out": "Ground every point on Alexandria and Foundation Cities in your prescribed ancient sources. Explain author provenance in context rather than writing generic bias claims.",
+        "prose_hash": "8a6309f682",
+        "prose_fp": "0f8f101b",
+        "question_hash": "ad3bc4fd72"
+      }
+    ],
+    "lesson_2_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Refusing a Night Attack at Gaugamela",
+            "bullet": "Determined never to be trapped in a narrow pass again, Darius III flattened the wide plain of Gaugamela in autumn 331 BC → set the stage for refusing a night attack at gaugamela"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "There he marshalled two hundred scythed chariots, fifteen war elephants, and vast cavalry outnumbering Alexander’s forty-seven thousand troops → seeing endless Persian campfires, Parmenio urged a night raid, yet Alexander replied: \"I do not steal victory.\""
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Refusing to \"steal victory\" avoided night confusion and kept Darius’ unfortified army standing exhausted in armour until dawn. → expecting encirclement, Alexander deployed a second reserve line ready to wheel backward into a defensive box"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Siege of Tyre, Issus Artefacts and → refusing to \"steal victory\" avoided night confusion and kept Darius’ unfortified army standing exhausted in armour until dawn."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE TRIGGER",
+            "stem": "Driven by ____________ alongside ____________, key actors acted because..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "Without ____________, the threat of ____________ would have..."
+          }
+        ],
+        "watch_out": "Keep your chronology sharp on Refusing a Night Attack at Gaugamela. Link concrete actions directly to their political and military consequences across the empire.",
+        "prose_hash": "4d216813da",
+        "prose_fp": "e272ccdf",
+        "question_hash": "2af9b8a7d5"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Wedge Charge and the Clay Diary",
+            "bullet": "During the events of the Battles at Gaugamela on 1 October 331 BC, Alexander rode rightward to stretch Bessus’ cavalry sideways → set the stage for wedge charge and the clay diary"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "When Darius launched his scythed chariots, Agrianes javelin-men shot horses and drivers while phalanx ranks parted cleanly into lanes → spotting a gap in Persia’s left, Alexander drove a giant cavalry wedge straight at Darius"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "After Agrianes and open lanes defeated scythed chariots, Alexander’s cavalry wedge smashed through a gap in Persia’s left; Babylonian clay says Darius’ → days later, he entered Babylon peacefully as \"King of the World\""
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Siege of Tyre, Issus Artefacts and → after Agrianes and open lanes defeated scythed chariots, Alexander’s cavalry wedge smashed through a gap in Persia’s left; Babylonian clay says Darius’"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By combining ____________ with ____________, Alexander was able to..."
+          },
+          {
+            "badge": "STRATEGIC IMPACT",
+            "stem": "Once ____________ succeeded, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Spell classical names accurately on Wedge Charge and the Clay Diary. Remember Q19 tests analytical explanation only, whereas Q20* awards half its marks for source evaluation.",
+        "prose_hash": "8bf50dc87a",
+        "prose_fp": "54ab3fa7",
+        "question_hash": "4acc911aa6"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Outflanking the Persian Gates",
+            "bullet": "After seizing fifty thousand talents of silver at Susa, Alexander raced east in winter 330 BC toward Persepolis → set the stage for outflanking the persian gates"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "High in the snowy Zagros mountains at the Persian Gates, loyal satrap Ariobarzanes built a stone wall across the narrow gorge → defenders rolled boulders down onto Alexander’s frontal charge, forcing a rare Macedonian retreat"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "While Craterus pinned Ariobarzanes’ wall with campfires, prisoners guided Alexander over a snowy night trail to strike from front and rear at → racing ahead, he seized Persepolis’ one-hundred-and-twenty-thousand-talent treasury before guards could loot it"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Siege of Tyre, Issus Artefacts and → while Craterus pinned Ariobarzanes’ wall with campfires, prisoners guided Alexander over a snowy night trail to strike from front and rear at"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ANCIENT EVIDENCE",
+            "stem": "By combining ____________ with ____________, Alexander was able to..."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "Once ____________ succeeded, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Contrast how pro-Alexander eyewitnesses Ptolemy and Aristobulus framed Outflanking the Persian Gates against wider court tensions or non-Greek evidence.",
+        "prose_hash": "2bd46b3076",
+        "prose_fp": "0228495b",
+        "question_hash": "e90e1aa1d2"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Parmenio’s Warning at Persepolis",
+            "bullet": "Entering Persepolis, the richest city under the sun, Alexander let his troops plunder private noble mansions → set the stage for parmenio’s warning at persepolis"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Meanwhile, thousands of mules and camels hauled gold and silver out of Xerxes’ royal treasury → resting for four winter months on the palace terrace, Alexander faced a defining political choice over the burning of Persepolis"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Parmenio argued Alexander would be burning his own wealth and alienating Asian subjects by acting like a passing destroyer instead of a → burning Persepolis, Parmenio warned, meant destroying Alexander’s own property, convincing Asians he was merely a passing raider rather than their permanent king"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Siege of Tyre, Issus Artefacts and → parmenio argued Alexander would be burning his own wealth and alienating Asian subjects by acting like a passing destroyer instead of a"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMMAND DECISION",
+            "stem": "Driven by ____________ alongside ____________, key actors acted because..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Without ____________, the threat of ____________ would have..."
+          }
+        ],
+        "watch_out": "Ground every point on Parmenio’s Warning at Persepolis in your prescribed ancient sources. Explain author provenance in context rather than writing generic bias claims.",
+        "prose_hash": "864eea1f3b",
+        "prose_fp": "5a6d7185",
+        "question_hash": "e50df7f07f"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Policy vs Thais in Burning Persepolis",
+            "bullet": "Our prescribed authors preserve two clashing stories of the burning of Persepolis → set the stage for policy vs thais in burning persepolis"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Sober Arrian presents a deliberate act satisfying the League of Corinth before sending allied Greek troops home, though Arrian criticises it as → plutarch, by contrast, blames a drunken banquet led by the Athenian courtesan Thais"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Arrian presents sober pan-Hellenic payback for Xerxes burning Athens, whereas Plutarch narrates Athenian courtesan Thais inciting a drunken torch procession. → leaving smoking cedar ruins behind, Alexander rode north in summer 330 BC after Darius III"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Siege of Tyre, Issus Artefacts and → arrian presents sober pan-Hellenic payback for Xerxes burning Athens, whereas Plutarch narrates Athenian courtesan Thais inciting a drunken torch procession."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "By combining ____________ with ____________, Alexander was able to..."
+          },
+          {
+            "badge": "LASTING SHIFT",
+            "stem": "Once ____________ succeeded, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Keep your chronology sharp on Policy vs Thais in Burning Persepolis. Link concrete actions directly to their political and military consequences across the empire.",
+        "prose_hash": "0faa9525cc",
+        "prose_fp": "7ed1bd70",
+        "question_hash": "ea8d4bb148"
+      }
+    ],
+    "lesson_3_1": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Pursuit and Death of Darius III",
+            "bullet": "Leaving Persepolis in summer 330 BC, the pursuits of Darius III and Bessus reshaped the entire campaign → set the stage for pursuit and death of darius iii"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Learning Darius had retreated past Ecbatana, Alexander rode day and night through the Caspian Gates with picked horsemen → along the way, scouts reported that Bactrian satrap Bessus had deposed and chained his own king"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Bessus stabbing Darius in chains let Alexander bury Darius royally at Persepolis and claim the Persian throne as Darius’ rightful avenger. → that gesture turned him from foreign invader into rightful ruler of Asia avenging regicide"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Battle of Gaugamela, Persian Gates and → bessus stabbing Darius in chains let Alexander bury Darius royally at Persepolis and claim the Persian throne as Darius’ rightful avenger."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE TRIGGER",
+            "stem": "By combining ____________ with ____________, Alexander was able to..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "Once ____________ succeeded, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Spell classical names accurately on Pursuit and Death of Darius III. Remember Q19 tests analytical explanation only, whereas Q20* awards half its marks for source evaluation.",
+        "prose_hash": "57365599a5",
+        "prose_fp": "11903abd",
+        "question_hash": "39ec87a88a"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Philotas and the Murder of Parmenio",
+            "bullet": "Marching into Drangiana in autumn 330 BC, Alexander’s relationships with companions suffered their first bloody rupture → set the stage for philotas and the murder of parmenio"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Proud cavalry commander Philotas, son of Parmenio, was warned twice of a minor plot by Dimnus, yet failed to tell the king → accused of treason before the Macedonian army, Philotas was tortured and executed"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Philotas was executed for concealing Dimnus’ plot, and Alexander had elderly Parmenio stabbed at Ecbatana lest he rebel across Media’s supply lines. → shocked veterans watched Cleitus and Hephaestion split Philotas’ cavalry command"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Battle of Gaugamela, Persian Gates and → philotas was executed for concealing Dimnus’ plot, and Alexander had elderly Parmenio stabbed at Ecbatana lest he rebel across Media’s supply lines."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Driven by ____________ alongside ____________, key actors acted because..."
+          },
+          {
+            "badge": "STRATEGIC IMPACT",
+            "stem": "Without ____________, the threat of ____________ would have..."
+          }
+        ],
+        "watch_out": "Contrast how pro-Alexander eyewitnesses Ptolemy and Aristobulus framed Philotas and the Murder of Parmenio against wider court tensions or non-Greek evidence.",
+        "prose_hash": "14abfdcce6",
+        "prose_fp": "fd2fe220",
+        "question_hash": "1d5e23bece"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Crossing the Oxus and Capturing Bessus",
+            "bullet": "Meanwhile, Bessus wore his Persian tiara upright in Bactria, styling himself Great King \"Artaxerxes V\" → set the stage for crossing the oxus and capturing bessus"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Undeterred by snow blindness and frostbite, Alexander led his army over the icy Hindu Kush in spring 329 BC → caught off guard, Bessus fled north across the wide River Oxus and burned his boats"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Crossing the Hindu Kush snows and floating across the Oxus on stuffed tent-skins forced Spitamenes to surrender Bessus for execution. → alexander had Bessus’ nose and ears mutilated before execution, though Spitamenes soon launched a fierce Sogdian guerrilla revolt"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Battle of Gaugamela, Persian Gates and → crossing the Hindu Kush snows and floating across the Oxus on stuffed tent-skins forced Spitamenes to surrender Bessus for execution."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ANCIENT EVIDENCE",
+            "stem": "By combining ____________ with ____________, Alexander was able to..."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "Once ____________ succeeded, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Ground every point on Crossing the Oxus and Capturing Bessus in your prescribed ancient sources. Explain author provenance in context rather than writing generic bias claims.",
+        "prose_hash": "8575d486b8",
+        "prose_fp": "6622fc7d",
+        "question_hash": "2f3f8b70c8"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Flattery and Resentment at Maracanda",
+            "bullet": "Exhausted by two years of guerrilla fighting in Sogdiana, relationships with companions boiled over at Maracanda in autumn 328 BC → set the stage for flattery and resentment at maracanda"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "On a festival day sacred to Dionysus, Alexander sacrificed instead to the twin Dioscuri → over heavy wine, court flatterers belittled Heracles and Philip II while mocking Macedonian commanders recently ambushed by Spitamenes"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Drunken flatterers mocked defeated Macedonians and belittled Philip II, stinging veteran Cleitus into reminding Alexander who saved him at Granicus. → stretching out his right arm toward Alexander, Cleitus shouted that this very hand had saved the \"son of Ammon\" when Spithridates’ sword"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Battle of Gaugamela, Persian Gates and → drunken flatterers mocked defeated Macedonians and belittled Philip II, stinging veteran Cleitus into reminding Alexander who saved him at Granicus."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMMAND DECISION",
+            "stem": "In Autumn 328 BC, ____________ occurred when ____________, which meant that..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "As a result of ____________, Alexander ____________ and shaped..."
+          }
+        ],
+        "watch_out": "Keep your chronology sharp on Flattery and Resentment at Maracanda. Link concrete actions directly to their political and military consequences across the empire.",
+        "prose_hash": "e10a7015ff",
+        "prose_fp": "36dc5592",
+        "question_hash": "893f10f12f"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Murder of Cleitus and Three-Day Grief",
+            "bullet": "The murder of Cleitus unfolded in seconds after Cleitus sneered that free Macedonians hated bowing to Persian belts → set the stage for murder of cleitus and three-day grief"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Hurling an apple, Alexander reached for his hidden dagger and shouted in Macedonian dialect for his guards → although Ptolemy pushed Cleitus outside, Cleitus stepped back in reciting Euripides, and Alexander speared him through the chest"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "When Cleitus walked back in reciting Euripides, Alexander speared him dead, wept fasting for three days, and rose only after Anaxarchus placed → only when court philosopher Anaxarchus declared that whatever a reigning king does is lawful did Alexander rise, more autocratic than ever"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Battle of Gaugamela, Persian Gates and → when Cleitus walked back in reciting Euripides, Alexander speared him dead, wept fasting for three days, and rose only after Anaxarchus placed"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "By combining ____________ with ____________, Alexander was able to..."
+          },
+          {
+            "badge": "LASTING SHIFT",
+            "stem": "Once ____________ succeeded, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Spell classical names accurately on Murder of Cleitus and Three-Day Grief. Remember Q19 tests analytical explanation only, whereas Q20* awards half its marks for source evaluation.",
+        "prose_hash": "7d318e2e66",
+        "prose_fp": "77d5879e",
+        "question_hash": "93e5511bd5"
+      }
+    ],
+    "lesson_3_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Changing Aims and Persian Partnership",
+            "bullet": "Between 334 and 327 BC, the changing aims of Alexander’s expeditions transformed his views of Persians and the Persian empire → set the stage for changing aims and persian partnership"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Crossing the Hellespont, he echoed Aristotle’s Greek prejudice against \"barbarians\" and preached revenge → yet once Persepolis fell and Darius III died, Alexander aimed to rule all Asia permanently and reach the eastern ocean"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Ruling a continental empire with 40,000 Macedonians required appointing Persian satraps like Mazaeus and training 30,000 Asian epigoni. → he also ordered thirty thousand noble Asian youths, called *epigoni*, taught Greek and trained in Macedonian *sarissa* warfare, alarming his veterans"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Pursuits of Darius and Bessus, Parmenio → ruling a continental empire with 40,000 Macedonians required appointing Persian satraps like Mazaeus and training 30,000 Asian epigoni."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE TRIGGER",
+            "stem": "Driven by ____________ alongside ____________, key actors acted because..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "Without ____________, the threat of ____________ would have..."
+          }
+        ],
+        "watch_out": "Contrast how pro-Alexander eyewitnesses Ptolemy and Aristobulus framed Changing Aims and Persian Partnership against wider court tensions or non-Greek evidence.",
+        "prose_hash": "f4ec70c1b7",
+        "prose_fp": "1a6b72cb",
+        "question_hash": "218bd2b648"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Hybrid Persian Dress and Roxane",
+            "bullet": "From 330 BC, Alexander’s adoption of Persian dress and customs aimed to present him as a legitimate Great King → set the stage for hybrid persian dress and roxane"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Shrewdly avoiding baggy trousers and the tall pointed tiara, he wore a hybrid outfit → it combined the royal diadem, white-striped tunic, and Median belt, while Asian decrees bore Darius’ royal seal"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Adopting a selective Persian diadem and tunic alongside marrying Oxyartes’ daughter Roxane legitimised his kingship across Iranian lands. → sharing bread by Iranian custom won Oxyartes’ loyalty and pacified Sogdiana, yet veteran Macedonians grumbled that conquered Persians were conquering their king"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Pursuits of Darius and Bessus, Parmenio → adopting a selective Persian diadem and tunic alongside marrying Oxyartes’ daughter Roxane legitimised his kingship across Iranian lands."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By combining ____________ with ____________, Alexander was able to..."
+          },
+          {
+            "badge": "STRATEGIC IMPACT",
+            "stem": "Once ____________ succeeded, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Ground every point on Hybrid Persian Dress and Roxane in your prescribed ancient sources. Explain author provenance in context rather than writing generic bias claims.",
+        "prose_hash": "37200a5bcd",
+        "prose_fp": "8eb0c18b",
+        "question_hash": "32969bd8cc"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Cultural Clash Over Proskynesis",
+            "bullet": "Friction peaked in 327 BC at Bactra when Alexander tried introducing the Persian court custom of *proskynesis* for Greeks and Macedonians alike → set the stage for cultural clash over proskynesis"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Inside the Persian empire, bowing low, kneeling, or blowing a kiss toward the king was everyday court etiquette → it showed polite social respect to an earthly superior, never worship of a god"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Persians bowed to salute an earthly monarch, whereas free Greeks viewed bowing flat to a mortal man as slavish blasphemy reserved for → worse still, as Arrian notes, everyone suspected Alexander wanted *proskynesis* to enforce his claim that Zeus Ammon, not Philip, was his father"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Pursuits of Darius and Bessus, Parmenio → persians bowed to salute an earthly monarch, whereas free Greeks viewed bowing flat to a mortal man as slavish blasphemy reserved for"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ANCIENT EVIDENCE",
+            "stem": "Driven by ____________ alongside ____________, key actors acted because..."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "Without ____________, the threat of ____________ would have..."
+          }
+        ],
+        "watch_out": "Keep your chronology sharp on Cultural Clash Over Proskynesis. Link concrete actions directly to their political and military consequences across the empire.",
+        "prose_hash": "8f5c8913b7",
+        "prose_fp": "54af4d33",
+        "question_hash": "0139e0ad16"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Callisthenes and the Goblet Kiss Test",
+            "bullet": "Nowhere did Alexander’s relationships with companions clash more sharply over ideas than with Callisthenes, Aristotle’s great-nephew and campaign historian → set the stage for callisthenes and the goblet kiss test"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "At a staged Bactra banquet, flatterer Anaxarchus urged honouring living Alexander above Dionysus and Heracles → callisthenes bravely replied that divine worship belonged strictly to gods, reminding Alexander he led free Greeks"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Callisthenes rebutted Anaxarchus by defending mortal limits and free Greek speech, then refused to bow during the wine-cup kiss ritual. → warned by Demetrius, Alexander refused to kiss him, and Callisthenes walked off joking: \"Then I leave poorer by a kiss!\""
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Pursuits of Darius and Bessus, Parmenio → callisthenes rebutted Anaxarchus by defending mortal limits and free Greek speech, then refused to bow during the wine-cup kiss ritual."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMMAND DECISION",
+            "stem": "By combining ____________ with ____________, Alexander was able to..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Once ____________ succeeded, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Spell classical names accurately on Callisthenes and the Goblet Kiss Test. Remember Q19 tests analytical explanation only, whereas Q20* awards half its marks for source evaluation.",
+        "prose_hash": "b2a8898017",
+        "prose_fp": "15da77c4",
+        "question_hash": "f07d8de6f0"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Pages’ Plot and Callisthenes’ Arrest",
+            "bullet": "Weeks later, resentment reached Alexander’s teenage Royal Pages, noble Macedonian youths who guarded his tent → set the stage for pages’ plot and callisthenes’ arrest"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "When page Hermolaus speared a wild boar before Alexander could strike, the furious king had him whipped and took his horse → humiliated, Hermolaus and fellow pages plotted to murder sleeping Alexander, failing only when Alexander drank until dawn"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "After whipped page Hermolaus’ assassination plot failed, Alexander used Hermolaus’ friendship with Callisthenes to arrest and silence the historian. → ptolemy wrote Callisthenes was tortured and hanged, whereas Aristobulus claimed he died chained of illness, silencing court dissent before India"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Pursuits of Darius and Bessus, Parmenio → after whipped page Hermolaus’ assassination plot failed, Alexander used Hermolaus’ friendship with Callisthenes to arrest and silence the historian."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "By combining ____________ with ____________, Alexander was able to..."
+          },
+          {
+            "badge": "LASTING SHIFT",
+            "stem": "Once ____________ succeeded, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Contrast how pro-Alexander eyewitnesses Ptolemy and Aristobulus framed Pages’ Plot and Callisthenes’ Arrest against wider court tensions or non-Greek evidence.",
+        "prose_hash": "20503b62d8",
+        "prose_fp": "7f1bd5fb",
+        "question_hash": "2176680d32"
+      }
+    ],
+    "lesson_3_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Heracles and the Birdless Aornus Rock",
+            "bullet": "Pushing past the Hindu Kush toward the Indus in 327–326 BC, Alexander combined border security with *pothos* to reach the eastern edge → set the stage for heracles and the birdless aornus rock"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Fleeing Assacenian tribesmen sheltered atop the Aornus Rock, meaning \"birdless\", a sheer sky-high plateau with springs, woods, and farmland capable of feeding → local legend claimed that not even Zeus’ son Heracles had managed to capture that rock"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Capturing the Assacenian mountain stronghold secured his Indus flank while surpassing a legendary feat where even Heracles reportedly failed. → guided up a secret trail for eighty talents, Ptolemy fortified an upper ridge"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Persian Dress, Proskynesis and Callisthenes → capturing the Assacenian mountain stronghold secured his Indus flank while surpassing a legendary feat where even Heracles reportedly failed."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE TRIGGER",
+            "stem": "Driven by ____________ alongside ____________, key actors acted because..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "Without ____________, the threat of ____________ would have..."
+          }
+        ],
+        "watch_out": "Ground every point on Heracles and the Birdless Aornus Rock in your prescribed ancient sources. Explain author provenance in context rather than writing generic bias claims.",
+        "prose_hash": "059862fd82",
+        "prose_fp": "b3603931",
+        "question_hash": "e3d245fe20"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Timber Mound Across the Aornus Chasm",
+            "bullet": "Blocked by a deep ravine, Alexander’s use of siege warfare at the Aornus Rock matched his engineering at Tyre → set the stage for timber mound across the aornus chasm"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Every soldier cut one hundred wooden stakes to build a great mound → standing beside the workers to praise the keen and punish slackers, Alexander advanced the ramp two hundred yards on Day 1"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Every soldier cut 100 stakes to bridge the deep ravine with a catapult-backed mound in four days, allowing Alexander and 700 hypaspists → alerted in time, Alexander climbed the cliff first with seven hundred hypaspists, routed the fugitives, and hunted wild Indian war elephants"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Persian Dress, Proskynesis and Callisthenes → every soldier cut 100 stakes to bridge the deep ravine with a catapult-backed mound in four days, allowing Alexander and 700 hypaspists"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By combining ____________ with ____________, Alexander was able to..."
+          },
+          {
+            "badge": "STRATEGIC IMPACT",
+            "stem": "Once ____________ succeeded, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Keep your chronology sharp on Timber Mound Across the Aornus Chasm. Link concrete actions directly to their political and military consequences across the empire.",
+        "prose_hash": "f6d558bd65",
+        "prose_fp": "d32cef6b",
+        "question_hash": "a4b4ae3c58"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Porus’ Elephants and Ptolemy’s Coin",
+            "bullet": "Launching his final campaign in the Indus Valley, Alexander allied with Taxiles and faced tall King Porus across the flooded River Hydaspes → set the stage for porus’ elephants and ptolemy’s coin"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Leaving Craterus opposite Porus’ camp as a decoy, Alexander crossed seventeen miles upstream during a violent night thunderstorm and outflanked two hundred → trumpeting elephants terrified horses and trampled infantry in Alexander’s bloodiest fight, though javelin-men drove the wounded beasts back until Porus yielded and"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Outflanking Porus across the stormy Hydaspes defeated 200 war elephants and won Porus as an ally—celebrated on Ptolemy I’s elephant-scalp tetradrachm. → years later, Ptolemy I struck silver coins crowning Alexander in an elephant-scalp headdress"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Persian Dress, Proskynesis and Callisthenes → outflanking Porus across the stormy Hydaspes defeated 200 war elephants and won Porus as an ally—celebrated on Ptolemy I’s elephant-scalp tetradrachm."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ANCIENT EVIDENCE",
+            "stem": "By combining ____________ with ____________, Alexander was able to..."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "Once ____________ succeeded, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Spell classical names accurately on Porus’ Elephants and Ptolemy’s Coin. Remember Q19 tests analytical explanation only, whereas Q20* awards half its marks for source evaluation.",
+        "prose_hash": "aeaf9268b0",
+        "prose_fp": "afaa3e2c",
+        "question_hash": "b63f0de74b"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Monsoon Mutiny at the River Hyphasis",
+            "bullet": "Marching east through seventy days of monsoon rain that rusted armour and rotted uniforms, the army reached breaking point in the mutiny → set the stage for monsoon mutiny at the river hyphasis"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Shaken by Porus’ beasts, veterans heard scouts report that empires beyond the River Ganges fielded thousands of bigger war elephants and vast → when Alexander urged pressing on to the eastern ocean, weeping silence met him until veteran general Coenus begged him to let scarred"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Seventy days of monsoon rain, battle scars, and rumours of thousands of Ganges war elephants led Coenus and the army to refuse → saving face, Alexander cited unfavourable river sacrifices, built twelve stone altars, and turned back"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Persian Dress, Proskynesis and Callisthenes → seventy days of monsoon rain, battle scars, and rumours of thousands of Ganges war elephants led Coenus and the army to refuse"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMMAND DECISION",
+            "stem": "Driven by ____________ alongside ____________, key actors acted because..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Without ____________, the threat of ____________ would have..."
+          }
+        ],
+        "watch_out": "Contrast how pro-Alexander eyewitnesses Ptolemy and Aristobulus framed Monsoon Mutiny at the River Hyphasis against wider court tensions or non-Greek evidence.",
+        "prose_hash": "456ca4c556",
+        "prose_fp": "bd268404",
+        "question_hash": "f7dec38b12"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Pierced Lung at the Mallian Citadel",
+            "bullet": "Turning back at the Hyphasis did not mean peaceful retreat → set the stage for pierced lung at the mallian citadel"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Building a thousand ships on the Hydaspes, Alexander fought fiercely south down the Indus Valley against the Indian Malli tribe in early → climbing a scaling ladder first when ladders snapped behind him, Alexander leaped inside the Mallian citadel wall"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Trapped inside when scaling ladders broke, Alexander suffered a punctured lung from an Indian arrow before reaching the Indian Ocean. → surviving painful surgery to reach the Indian Ocean, weakened Alexander turned west toward the deadly Gedrosian Desert"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Persian Dress, Proskynesis and Callisthenes → trapped inside when scaling ladders broke, Alexander suffered a punctured lung from an Indian arrow before reaching the Indian Ocean."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "In Early 325 BC, ____________ occurred when ____________, which meant that..."
+          },
+          {
+            "badge": "LASTING SHIFT",
+            "stem": "As a result of ____________, Alexander ____________ and shaped..."
+          }
+        ],
+        "watch_out": "Ground every point on Pierced Lung at the Mallian Citadel in your prescribed ancient sources. Explain author provenance in context rather than writing generic bias claims.",
+        "prose_hash": "1a63560de1",
+        "prose_fp": "51151fc0",
+        "question_hash": "8cea9820dc"
+      }
+    ],
+    "lesson_4_1": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Disaster in the Gedrosian Desert",
+            "bullet": "Leaving the Indus mouth in autumn 325 BC, severe difficulties were encountered on the return journey to Babylon → set the stage for disaster in the gedrosian desert"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "While Craterus led heavy units safely north through Arachosia, Alexander marched along the barren Gedrosian Desert coast → he aimed to dig supply wells for Admiral Nearchus’ fleet and outdo Cyrus, whose army had perished there"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Sixty days of scorching dunes, delayed fleet contact with Nearchus, starvation, and thirst killed thousands of soldiers and camp-followers. → exhausted comrades, women, and children were left behind along parched tracks where wind-blown sand erased every path"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Aornus Rock, Indus Valley Campaign and → sixty days of scorching dunes, delayed fleet contact with Nearchus, starvation, and thirst killed thousands of soldiers and camp-followers."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE TRIGGER",
+            "stem": "In Autumn 325 BC, ____________ occurred when ____________, which meant that..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "As a result of ____________, Alexander ____________ and shaped..."
+          }
+        ],
+        "watch_out": "Keep your chronology sharp on Disaster in the Gedrosian Desert. Link concrete actions directly to their political and military consequences across the empire.",
+        "prose_hash": "7d8652d14a",
+        "prose_fp": "46d8ac02",
+        "question_hash": "fb857a6b52"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Helmet of Water and Satrap Purge",
+            "bullet": "Amid those desert hardships, Alexander’s relationship with his army shone brightest when scouts brought him a helmet of water → set the stage for helmet of water and satrap purge"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "In full view of everyone, he poured it onto the sand so all shared equal thirst → soon after, a sudden overnight flash flood down a dry riverbed drowned camp-followers, women, and children"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "He poured out a helmet of water to share equal thirst, endured a deadly flash flood, and executed abusive governors like Abulites. → restoring Cyrus’ looted tomb at Pasargadae, Alexander executed corrupt officials, including Susa’s satrap Abulites"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Aornus Rock, Indus Valley Campaign and → he poured out a helmet of water to share equal thirst, endured a deadly flash flood, and executed abusive governors like Abulites."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By combining ____________ with ____________, Alexander was able to..."
+          },
+          {
+            "badge": "STRATEGIC IMPACT",
+            "stem": "Once ____________ succeeded, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Spell classical names accurately on Helmet of Water and Satrap Purge. Remember Q19 tests analytical explanation only, whereas Q20* awards half its marks for source evaluation.",
+        "prose_hash": "2bc37a25da",
+        "prose_fp": "30075a16",
+        "question_hash": "9080b0d22f"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Five-Day Mass Marriages at Susa",
+            "bullet": "Reaching Susa in spring 324 BC, Alexander staged five-day mass marriages at Susa to unite Macedonian and Iranian ruling houses → set the stage for five-day mass marriages at susa"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Already married to Bactrian Roxane, Alexander wed two royal Persian princesses at once → he married Darius’ eldest daughter Stateira, called Barsine by Arrian, alongside Artaxerxes III’s daughter Parysatis"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Alexander wed Stateira and Parysatis, Hephaestion wed Drypetis, and 80 Companions married noble Persian and Median women. → meanwhile, Craterus, Ptolemy, Nearchus, and eighty companions received noble Persian and Median brides with generous royal dowries"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Aornus Rock, Indus Valley Campaign and → alexander wed Stateira and Parysatis, Hephaestion wed Drypetis, and 80 Companions married noble Persian and Median women."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ANCIENT EVIDENCE",
+            "stem": "In Spring 324 BC, ____________ occurred when ____________, which meant that..."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As a result of ____________, Alexander ____________ and shaped..."
+          }
+        ],
+        "watch_out": "Contrast how pro-Alexander eyewitnesses Ptolemy and Aristobulus framed Five-Day Mass Marriages at Susa against wider court tensions or non-Greek evidence.",
+        "prose_hash": "082bdf63d3",
+        "prose_fp": "434b0702",
+        "question_hash": "8cae9d7d35"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Debt Payoff vs the Epigoni Arrival",
+            "bullet": "Eager to heal his relationship with his army, Alexander registered over ten thousand Macedonians married to Asian women and gave every man → set the stage for debt payoff vs the epigoni arrival"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Learning soldiers feared registering heavy camp debts, he stacked twenty thousand talents of gold on camp tables → debtors cleared every loan without anyone writing down their names"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Despite wedding gifts for 10,000 men and 20,000 talents clearing debts, seeing 30,000 sarissa-trained Asian epigoni made veterans feel replaceable. → seeing this, veteran Macedonians feared Alexander planned to replace them and rule permanently from Babylon"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Aornus Rock, Indus Valley Campaign and → despite wedding gifts for 10,000 men and 20,000 talents clearing debts, seeing 30,000 sarissa-trained Asian epigoni made veterans feel replaceable."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMMAND DECISION",
+            "stem": "Driven by ____________ alongside ____________, key actors acted because..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Without ____________, the threat of ____________ would have..."
+          }
+        ],
+        "watch_out": "Ground every point on Debt Payoff vs the Epigoni Arrival in your prescribed ancient sources. Explain author provenance in context rather than writing generic bias claims.",
+        "prose_hash": "b827220266",
+        "prose_fp": "4047f35e",
+        "question_hash": "78e92a9831"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Opis Mutiny and Reconciliation Feast",
+            "bullet": "Tensions inside Alexander’s relationship with his army exploded that summer at Opis on the Tigris → set the stage for opis mutiny and reconciliation feast"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "When Alexander offered to send aged and wounded veterans home richly rewarded, soldiers felt discarded for Persians → men jeered that he should discharge everyone and campaign with his father Ammon, so Alexander executed thirteen ringleaders"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Executing thirteen ringleaders after the Ammon taunt and creating Persian guard titles brought weeping Macedonians to beg forgiveness at a 9,000-guest banquet. → nine thousand guests shared a reconciliation feast before Craterus led ten thousand veterans home"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Aornus Rock, Indus Valley Campaign and → executing thirteen ringleaders after the Ammon taunt and creating Persian guard titles brought weeping Macedonians to beg forgiveness at a 9,000-guest banquet."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "By combining ____________ with ____________, Alexander was able to..."
+          },
+          {
+            "badge": "LASTING SHIFT",
+            "stem": "Once ____________ succeeded, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Keep your chronology sharp on Opis Mutiny and Reconciliation Feast. Link concrete actions directly to their political and military consequences across the empire.",
+        "prose_hash": "37805d7e29",
+        "prose_fp": "93cad568",
+        "question_hash": "fa42bc2edd"
+      }
+    ],
+    "lesson_4_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Achilles, Patroclus and \"He Too Is",
+            "bullet": "Across the course of Alexander’s life and his relationships with companions, one bond stood unshakeable from childhood at Pella: Hephaestion, son of → set the stage for achilles, patroclus and \"he too is"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Almost the same age and educated together at Mieza, the pair modelled their friendship on Homer’s *Iliad* → at Troy in 334 BC, Alexander crowned Achilles’ tomb while Hephaestion crowned Patroclus’"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Hephaestion crowned Patroclus’ tomb beside Alexander at Troy, and after Issus Alexander reassured Sisygambis that \"he too is Alexander\". → smiling warmly, Alexander reassured her: \"Never mind, Mother, for he too is Alexander!\" Alone among senior companions, Hephaestion never opposed Alexander’s Asian"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Return Journey, Mass Marriages at Susa → hephaestion crowned Patroclus’ tomb beside Alexander at Troy, and after Issus Alexander reassured Sisygambis that \"he too is Alexander\"."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE TRIGGER",
+            "stem": "By combining ____________ with ____________, Alexander was able to..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "Once ____________ succeeded, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Spell classical names accurately on Achilles, Patroclus and \"He Too Is. Remember Q19 tests analytical explanation only, whereas Q20* awards half its marks for source evaluation.",
+        "prose_hash": "f9daf07c58",
+        "prose_fp": "a2bc8cb3",
+        "question_hash": "050434cbe5"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Chiliarch Office and Rivalry With Craterus",
+            "bullet": "While relationships with companions like Parmenio, Cleitus, and Callisthenes ended in bloodshed over Persian customs, Hephaestion rose ever higher → set the stage for chiliarch office and rivalry with craterus"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Wounded in the arm at Gaugamela, he shared Companion cavalry command after Philotas’ execution → across Bactria and India he bridged rivers, provisioned armies, founded frontier cities, and backed *proskynesis* loyally"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Supporting Persian integration loyally as \"lover of Alexander\" unlike Parmenio or Cleitus, Hephaestion rose to imperial Chiliarch and wed Drypetis. → hephaestion was *philalexandros*, \"lover of Alexander\", whereas Craterus was *philobasileus*, \"lover of the king\" and Macedonian tradition"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Return Journey, Mass Marriages at Susa → supporting Persian integration loyally as \"lover of Alexander\" unlike Parmenio or Cleitus, Hephaestion rose to imperial Chiliarch and wed Drypetis."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Driven by ____________ alongside ____________, key actors acted because..."
+          },
+          {
+            "badge": "STRATEGIC IMPACT",
+            "stem": "Without ____________, the threat of ____________ would have..."
+          }
+        ],
+        "watch_out": "Contrast how pro-Alexander eyewitnesses Ptolemy and Aristobulus framed Chiliarch Office and Rivalry With Craterus against wider court tensions or non-Greek evidence.",
+        "prose_hash": "357069c0b9",
+        "prose_fp": "2bf5a73a",
+        "question_hash": "a835fd1c0a"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Seven-Day Fever and Death at Ecbatana",
+            "bullet": "Marching into cool highland Ecbatana in autumn 324 BC, Alexander hosted grand athletic and musical festivals for three thousand Greek performers alongside → set the stage for seven-day fever and death at ecbatana"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Immediately afterward, thirty-two-year-old Hephaestion collapsed with a burning fever that ran for seven anxious days → on the seventh day, while physician Glaucias stepped out to watch the theatre, hungry Hephaestion ignored his strict medical diet"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "On the seventh day of a festival fever while physician Glaucias was away, Hephaestion ate boiled fowl and chilled wine and died → summoned urgently from the boys’ stadium races, Alexander sprinted back moments too late to find his dearest friend alive"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Return Journey, Mass Marriages at Susa → on the seventh day of a festival fever while physician Glaucias was away, Hephaestion ate boiled fowl and chilled wine and died"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ANCIENT EVIDENCE",
+            "stem": "In Autumn 324 BC, ____________ occurred when ____________, which meant that..."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As a result of ____________, Alexander ____________ and shaped..."
+          }
+        ],
+        "watch_out": "Ground every point on Seven-Day Fever and Death at Ecbatana in your prescribed ancient sources. Explain author provenance in context rather than writing generic bias claims.",
+        "prose_hash": "802f487587",
+        "prose_fp": "e751cc51",
+        "question_hash": "fcafa741b1"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Achilles Mourning and Disputed Excesses",
+            "bullet": "Overwhelmed by grief, Alexander modelled his mourning directly on Achilles weeping for Patroclus → set the stage for achilles mourning and disputed excesses"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Flinging himself sobbing across the corpse until companions carried him away, he refused food for three days → he shore his hair close, docked horses’ manes, silenced camp music, and put out the Persian sacred fire"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Imitating Achilles, Alexander fasted three days, shore his hair, docked horses’ manes, and executed Glaucias—though Arrian doubts he razed Asclepius’ temple. → meanwhile, shrewd courtiers like Eumenes heaped gold tributes onto Hephaestion’s bier"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Return Journey, Mass Marriages at Susa → imitating Achilles, Alexander fasted three days, shore his hair, docked horses’ manes, and executed Glaucias—though Arrian doubts he razed Asclepius’ temple."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMMAND DECISION",
+            "stem": "By combining ____________ with ____________, Alexander was able to..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "Once ____________ succeeded, this directly led to ____________."
+          }
+        ],
+        "watch_out": "Keep your chronology sharp on Achilles Mourning and Disputed Excesses. Link concrete actions directly to their political and military consequences across the empire.",
+        "prose_hash": "c50fa06ca5",
+        "prose_fp": "2418b03b",
+        "question_hash": "0cee1c5c3b"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Cossaean War and Siwah’s Hero Cult",
+            "bullet": "Only a winter campaign crushing fierce Cossaean hill-tribes roused Alexander from grief, grimly called a \"funeral offering\" by Plutarch → set the stage for cossaean war and siwah’s hero cult"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Refusing ever to appoint another Chiliarch, Alexander ordered Hephaestion’s cavalry squadron to keep his name and standard forever as Perdiccas bore the → eager for divine honours, Alexander sent envoys to Zeus Ammon at Siwah asking whether Hephaestion might be worshipped as a god"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Seeking divine honours for his friend, Alexander secured Zeus Ammon’s sanction for an empire-wide Hero cult alongside a 10,000-talent Babylon pyre. → planning a colossal ten-thousand-talent pyre at Babylon, Alexander entered his final spring stripped of the one friend he trusted completely"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Return Journey, Mass Marriages at Susa → seeking divine honours for his friend, Alexander secured Zeus Ammon’s sanction for an empire-wide Hero cult alongside a 10,000-talent Babylon pyre."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Driven by ____________ alongside ____________, key actors acted because..."
+          },
+          {
+            "badge": "LASTING SHIFT",
+            "stem": "Without ____________, the threat of ____________ would have..."
+          }
+        ],
+        "watch_out": "Spell classical names accurately on Cossaean War and Siwah’s Hero Cult. Remember Q19 tests analytical explanation only, whereas Q20* awards half its marks for source evaluation.",
+        "prose_hash": "4a1ad1b934",
+        "prose_fp": "b07a9b5b",
+        "question_hash": "b3863d8ce5"
+      }
+    ],
+    "lesson_4_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Chaldean Warnings and Throne Omen",
+            "bullet": "Approaching Babylon in spring 323 BC, Alexander was met by Chaldeans, the city’s astronomer-priests → set the stage for chaldean warnings and throne omen"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Citing an oracle of Bel-Marduk, they begged him not to enter facing west lest he meet his death → suspecting they wanted to keep rich temple revenues, Alexander skirted marshlands before entering anyway"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Chaldean priests warned against entering Babylon, his diadem blew onto royal tombs, and a silent stranger sat in his robes upon his → most ominously, an escaped prisoner silently sat upon Alexander’s empty golden throne wearing his robes and crown"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Hephaestion’s Death and Royal Grief → chaldean priests warned against entering Babylon, his diadem blew onto royal tombs, and a silent stranger sat in his robes upon his"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE TRIGGER",
+            "stem": "In Spring 323 BC, ____________ occurred when ____________, which meant that..."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "As a result of ____________, Alexander ____________ and shaped..."
+          }
+        ],
+        "watch_out": "Contrast how pro-Alexander eyewitnesses Ptolemy and Aristobulus framed Chaldean Warnings and Throne Omen against wider court tensions or non-Greek evidence.",
+        "prose_hash": "7fc3ae4514",
+        "prose_fp": "bd4517a5",
+        "question_hash": "508773fbce"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Distrust of Antipater and Cassander",
+            "bullet": "Surrounded by bad omens, Alexander grew deeply distrustful of veteran regent Antipater in Macedonia → set the stage for distrust of antipater and cassander"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Angry letters from Olympias had stirred royal suspicion, and Craterus already held orders to replace him → fearing recall meant execution like Parmenio, Antipater sent his eldest son Cassander to Babylon to defend his record"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Distrusting Antipater in Macedonia, Alexander furiously banged Antipater’s son Cassander’s head against the wall when he laughed at Persian proskynesis. → meanwhile, restless as ever, Alexander dredged a vast Babylon harbour and marshalled warships to conquer Arabia"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Hephaestion’s Death and Royal Grief → distrusting Antipater in Macedonia, Alexander furiously banged Antipater’s son Cassander’s head against the wall when he laughed at Persian proskynesis."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Driven by ____________ alongside ____________, key actors acted because..."
+          },
+          {
+            "badge": "STRATEGIC IMPACT",
+            "stem": "Without ____________, the threat of ____________ would have..."
+          }
+        ],
+        "watch_out": "Ground every point on Distrust of Antipater and Cassander in your prescribed ancient sources. Explain author provenance in context rather than writing generic bias claims.",
+        "prose_hash": "35469568ba",
+        "prose_fp": "0a2a3217",
+        "question_hash": "8985691a7d"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Medius’ Banquet and the Royal Journals",
+            "bullet": "In late May 323 BC, after feasting with Nearchus, Alexander stayed drinking late at a party hosted by Medius of Larissa → set the stage for medius’ banquet and the royal journals"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Both authors quote the Royal Journals → struck by escalating fever, Alexander bathed repeatedly, offered daily sacrifices from his couch, and still briefed officers on Arabian sailing dates"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Following Medius’ banquet, twelve days of escalating fever left Alexander speechless as weeping Macedonian troops filed past his bed. → unable to speak, dying Alexander raised his head painfully and greeted each man with his eyes"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Hephaestion’s Death and Royal Grief → following Medius’ banquet, twelve days of escalating fever left Alexander speechless as weeping Macedonian troops filed past his bed."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ANCIENT EVIDENCE",
+            "stem": "In May–June 323 BC, ____________ occurred when ____________, which meant that..."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As a result of ____________, Alexander ____________ and shaped..."
+          }
+        ],
+        "watch_out": "Keep your chronology sharp on Medius’ Banquet and the Royal Journals. Link concrete actions directly to their political and military consequences across the empire.",
+        "prose_hash": "ad3ffef4bc",
+        "prose_fp": "932db649",
+        "question_hash": "fcc03cf45e"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Fever vs the Mule-Hoof Poison Rumour",
+            "bullet": "Companions consulted the healing god Serapis and asked dying Alexander to whom he left his kingdom, hearing him whisper *\"kratisto\"*, \"to the → set the stage for fever vs the mule-hoof poison rumour"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "Alexander’s death in June 323 BC sparked differing explanations of the events surrounding it → most credible is the Royal Journals’ twelve-day fever, likely malaria or typhoid, striking a body weakened by wounds and wine"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "The Royal Journals point to natural fever worsened by exhaustion and wine, whereas later political propaganda blamed Styx poison administered by Antipater’s → both Plutarch and Arrian dismiss poison as Successor propaganda, noting Alexander’s corpse lay uncorrupted for days"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Hephaestion’s Death and Royal Grief → the Royal Journals point to natural fever worsened by exhaustion and wine, whereas later political propaganda blamed Styx poison administered by Antipater’s"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMMAND DECISION",
+            "stem": "In June 323 BC, ____________ occurred when ____________, which meant that..."
+          },
+          {
+            "badge": "WIDER SIGNIFICANCE",
+            "stem": "As a result of ____________, Alexander ____________ and shaped..."
+          }
+        ],
+        "watch_out": "Spell classical names accurately on Fever vs the Mule-Hoof Poison Rumour. Remember Q19 tests analytical explanation only, whereas Q20* awards half its marks for source evaluation.",
+        "prose_hash": "57015e94bf",
+        "prose_fp": "529cb14d",
+        "question_hash": "c4f7cc77cf"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Successor Wars and Final Verdict",
+            "bullet": "Dead in Babylon aged thirty-two years and eight months after reigning twelve years and eight months, Alexander left Roxane pregnant and no → set the stage for successor wars and final verdict"
+          },
+          {
+            "hint": "Key turning point",
+            "bullet": "His prediction of \"great funeral games\" came true immediately → rival generals carved up his empire, Olympias desecrated Iolaus’ grave, and Ptolemy hijacked Alexander’s embalmed corpse for Alexandria"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Whispering \"to the strongest\" with no adult heir triggered forty years of Successor Wars while Arrian celebrated his unmatched genius alongside his → across desert cities and silver coins bearing Ammon’s horn, Alexander’s restless quest for glory outlived every general who fought over his crown"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider campaign link",
+            "bullet": "Building on Hephaestion’s Death and Royal Grief → whispering \"to the strongest\" with no adult heir triggered forty years of Successor Wars while Arrian celebrated his unmatched genius alongside his"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "In 323 BC onwards, ____________ occurred when ____________, which meant that..."
+          },
+          {
+            "badge": "LASTING SHIFT",
+            "stem": "As a result of ____________, Alexander ____________ and shaped..."
+          }
+        ],
+        "watch_out": "Contrast how pro-Alexander eyewitnesses Ptolemy and Aristobulus framed Successor Wars and Final Verdict against wider court tensions or non-Greek evidence.",
+        "prose_hash": "a624009a7c",
+        "prose_fp": "743abe25",
+        "question_hash": "f1323620de"
       }
     ]
   }

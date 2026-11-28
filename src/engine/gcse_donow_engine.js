@@ -25,6 +25,7 @@ import { state } from '../state.js';
 
 export const GCSE_RETRIEVAL_UNITS = [
   { id: 'cme_new', label: 'Middle East', title: 'Conflict in the Middle East, 1945–1995', bg: '#f0f9ff', border: '#bae6fd', text: '#0369a1' },
+  { id: 'american_west', label: 'American West', title: 'The American West, c1835–c1895', bg: '#fffbeb', border: '#fde68a', text: '#b45309' },
   { id: 'gcse_cold_war', label: 'Cold War P4', title: 'Superpower Relations & the Cold War, 1941–1991', bg: '#eff6ff', border: '#bfdbfe', text: '#1d4ed8' },
   { id: 'usa', label: 'USA 1954–75', title: 'The USA, 1954–1975', bg: '#f5f3ff', border: '#ddd6fe', text: '#6d28d9' },
   { id: 'weimar_nazi_germany', label: 'Weimar Germany', title: 'Weimar & Nazi Germany, 1918–1939', bg: '#fef2f2', border: '#fecaca', text: '#b91c1c' },
@@ -47,7 +48,21 @@ export const KS3_RETRIEVAL_UNITS = [
   { id: 'water_and_sanitation', label: 'Water & Sanitation', title: 'Water & Sanitation Through Time', bg: '#f0fdfa', border: '#ccfbf1', text: '#0f766e' },
 ];
 
-export const ALL_RETRIEVAL_UNITS = [...GCSE_RETRIEVAL_UNITS, ...KS3_RETRIEVAL_UNITS];
+export const OCR_RETRIEVAL_UNITS = [
+  { id: 'ocr_persian_empire', label: 'Persian Empire', title: 'OCR Paper 1: The Persian Empire, 559–465 BC', bg: '#fff7ed', border: '#fed7aa', text: '#9a3412' },
+  { id: 'ocr_alexander', label: 'Alexander', title: 'OCR Paper 1: Alexander the Great, 356–323 BC', bg: '#fffbeb', border: '#fde68a', text: '#b45309' },
+  { id: 'ocr_foundations_of_rome', label: 'Foundations of Rome', title: 'OCR Paper 2: Foundations of Rome, 753–440 BC', bg: '#fef2f2', border: '#fecaca', text: '#b91c1c' },
+  { id: 'ocr_cleopatra', label: 'Cleopatra', title: 'OCR Paper 2: Cleopatra — Rome & Egypt, 69–30 BC', bg: '#f5f3ff', border: '#ddd6fe', text: '#6d28d9' },
+];
+
+export const ALL_RETRIEVAL_UNITS = [...GCSE_RETRIEVAL_UNITS, ...OCR_RETRIEVAL_UNITS, ...KS3_RETRIEVAL_UNITS];
+
+function isOcrUnitId(uid = '') {
+  return String(uid || (typeof window !== 'undefined' ? window.currentUnitId : '') || '')
+    .trim()
+    .toLowerCase()
+    .startsWith('ocr_');
+}
 
 const LOCAL_STORAGE_KEY_SELECTED_UNITS = 'history_hub_selected_gcse_units';
 const LOCAL_STORAGE_KEY_ACTIVE_MODE = 'history_hub_gcse_donow_mode';
@@ -936,6 +951,8 @@ export function getSynopticGcseQuestions(activeUnit, currentLesson, db, target =
   }
 
   const resolvedTarget = target || getSelectedRetrievalTarget(isKs3);
+  const isOcr = isOcrUnitId(currentUnitId);
+  const activeGcsePool = isOcr ? OCR_RETRIEVAL_UNITS : GCSE_RETRIEVAL_UNITS;
 
   let selectedUnitIds = [];
   let isAllGcse = false;
@@ -950,17 +967,17 @@ export function getSynopticGcseQuestions(activeUnit, currentLesson, db, target =
       selectedUnitIds = KS3_RETRIEVAL_UNITS.map((u) => u.id);
     } else {
       isAllGcse = true;
-      selectedUnitIds = GCSE_RETRIEVAL_UNITS.map((u) => u.id);
+      selectedUnitIds = activeGcsePool.map((u) => u.id);
     }
   } else if (Array.isArray(resolvedTarget)) {
-    selectedUnitIds = resolvedTarget;
-    if (selectedUnitIds.length === GCSE_RETRIEVAL_UNITS.length && GCSE_RETRIEVAL_UNITS.every((u) => selectedUnitIds.includes(u.id))) {
+    selectedUnitIds = isOcr ? resolvedTarget.filter((id) => isOcrUnitId(id)) : resolvedTarget;
+    if (selectedUnitIds.length === activeGcsePool.length && activeGcsePool.every((u) => selectedUnitIds.includes(u.id))) {
       isAllGcse = true;
     } else if (selectedUnitIds.length === KS3_RETRIEVAL_UNITS.length && KS3_RETRIEVAL_UNITS.every((u) => selectedUnitIds.includes(u.id))) {
       isAllKs3 = true;
     }
   } else if (typeof resolvedTarget === 'string') {
-    selectedUnitIds = [resolvedTarget];
+    selectedUnitIds = isOcr && !isOcrUnitId(resolvedTarget) ? [] : [resolvedTarget];
   }
 
   if (selectedUnitIds.length === 0) {
@@ -969,7 +986,7 @@ export function getSynopticGcseQuestions(activeUnit, currentLesson, db, target =
       selectedUnitIds = KS3_RETRIEVAL_UNITS.map((u) => u.id);
     } else {
       isAllGcse = true;
-      selectedUnitIds = GCSE_RETRIEVAL_UNITS.map((u) => u.id);
+      selectedUnitIds = activeGcsePool.map((u) => u.id);
     }
   }
 
@@ -1232,9 +1249,11 @@ export function renderDoNowRowsHTML(questions, mode = 'previous', unitId = '', o
  */
 export function renderGcseUnitChipsHTML(activeTarget = '', isKs3 = false) {
   const currentTarget = activeTarget || getSelectedRetrievalTarget(isKs3);
-  const allStageUnits = isKs3 ? KS3_RETRIEVAL_UNITS : GCSE_RETRIEVAL_UNITS;
+  const isOcr = !isKs3 && isOcrUnitId();
+  const activeGcsePool = isOcr ? OCR_RETRIEVAL_UNITS : GCSE_RETRIEVAL_UNITS;
+  const allStageUnits = isKs3 ? KS3_RETRIEVAL_UNITS : activeGcsePool;
   const allUnitIds = allStageUnits.map((u) => u.id);
-  const otherStageUnits = isKs3 ? GCSE_RETRIEVAL_UNITS : KS3_RETRIEVAL_UNITS;
+  const otherStageUnits = isKs3 ? GCSE_RETRIEVAL_UNITS : isOcr ? [] : KS3_RETRIEVAL_UNITS;
   const stageAllKey = isKs3 ? 'all_ks3' : 'all_gcse';
 
   const isAll = !currentTarget ||
@@ -2372,7 +2391,8 @@ export function initGcseDoNowEngine(currentLesson, activeUnit, db, isKs3 = null,
 
   window.selectGcseDoNowTarget = function (targetId) {
     const isCurKs3 = !!window.isCurrentUnitKs3;
-    const allStageUnits = isCurKs3 ? KS3_RETRIEVAL_UNITS : GCSE_RETRIEVAL_UNITS;
+    const isOcr = !isCurKs3 && isOcrUnitId();
+    const allStageUnits = isCurKs3 ? KS3_RETRIEVAL_UNITS : isOcr ? OCR_RETRIEVAL_UNITS : GCSE_RETRIEVAL_UNITS;
     const allUnitIds = allStageUnits.map((u) => u.id);
     const stageAllKey = isCurKs3 ? 'all_ks3' : 'all_gcse';
 

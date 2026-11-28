@@ -1000,7 +1000,7 @@ function renderPedagogyView() {
           </div>
 
           <p style="color: #334155; font-size: 0.9rem; line-height: 1.55; margin-bottom: 16px;">
-            Establishes the research rationale for combining ambitious narrative storytelling with teacher-modelled shared reading, synchronized Studio speech tracking, interactive dual-coding diagrams, and zero-split-attention double-page spreads across all 30 courses.
+            Establishes the research rationale for combining ambitious narrative storytelling with teacher-modelled shared reading, synchronised Studio speech tracking, interactive dual-coding diagrams, and zero-split-attention double-page spreads across all 30 courses.
           </p>
 
           <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px;">

@@ -194,12 +194,7 @@ export function buildDynamicStudioItem(payload) {
   // Phase 2: Turn & Talk (Provenance & Historical Dilemma)
   let turnAndTalkQuestion = '';
   let turnAndTalkHint = '';
-  if (source && source.provenance_clues && source.provenance_clues.length) {
-    const provSnippet = source.provenance_clues.slice(0, 2).join(' • ');
-    turnAndTalkQuestion = `Turn to your partner: Primary sources are constructed with purpose. Considering the creator and audience (${provSnippet}), why was it vital to present the scene in this exact manner? What perspective might be hidden?`;
-    turnAndTalkHint =
-      'Prompt students to debate how the creator’s motive shaped which details were shown and which were suppressed.';
-  } else if (context) {
+  if (context) {
     const cleanCtx = context.replace(/\s*(?:Hinge Question|Discussion Prompt|Discussion Question|Question):.*$/i, '').trim();
     turnAndTalkQuestion = `Turn to your partner: Context: ${cleanCtx}. Why did the creator choose to depict this specific event or individual in this way, and how would contemporary viewers have reacted?`;
     turnAndTalkHint =
@@ -207,7 +202,7 @@ export function buildDynamicStudioItem(payload) {
   } else {
     turnAndTalkQuestion = `Turn to your partner: Every primary source reflects a deliberate historical viewpoint. Who was the intended audience for this record, and what specific action, belief, or loyalty did the creator seek to inspire?`;
     turnAndTalkHint =
-      'Encourage students to evaluate the author, audience, and motive behind the historical source.';
+      'Encourage students to evaluate the historical context and purpose behind the primary record.';
   }
 
   // Phase 3: Hinge Verdict (Evaluative historical conclusion)
@@ -223,9 +218,6 @@ export function buildDynamicStudioItem(payload) {
     riddleReveal = (source.tasks[1].model_answer || source.tasks[1].starter || caption || context)
       .replace(/^\(/, '')
       .replace(/\)$/, '');
-  } else if (source && source.provenance_clues && source.provenance_clues.length) {
-    riddlePrompt = `Spot the Provenance Clue: How do the creator's background and intended audience reveal the underlying motive behind this source?`;
-    riddleReveal = source.provenance_clues.join(' — ');
   } else {
     riddlePrompt = `Spot the Decisive Detail: What specific visual feature, symbol, or inscription in this record provides the most powerful clue to understanding its historical significance?`;
     riddleReveal =

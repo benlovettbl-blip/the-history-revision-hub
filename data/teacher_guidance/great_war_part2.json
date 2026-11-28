@@ -3,11 +3,11 @@
   "unit_overview": {
     "curriculum_focus": "KS3 National Curriculum: Challenges for Britain, Europe and the wider world 1901 to the present day (First World War mobilisation, Western Front trench warfare, global Empire troops, Home Front total war, and the 1919 peace settlement).",
     "disciplinary_threads": "Multi-Causal Explanation, Forensic Source Cross-Referencing, Historical Interpretations, and Significance & Memory.",
-    "non_specialist_summary": "Picking up in August 1914, this five-enquiry Year 9 unit examines how an expected short European campaign turned into four years of global industrial total war. Pupils investigate voluntary enlistment and Pals Battalions, Western Front stalemate and the historiographical debate over General Douglas Haig on the Somme, the indispensable yet long-marginalised service of four million colonial and Dominion personnel, DORA and female munitions labour at home, and the contested 1919 Treaty of Versailles."
+    "non_specialist_summary": "Picking up in August 1914, this five-enquiry Year 9 unit examines how an expected short European campaign turned into four years of global industrial total war. Pupils investigate voluntary enlistment and Pals Battalions, Western Front stalemate and 1916–1918 combined-arms adaptation, the indispensable yet long-marginalised service of four million colonial and Dominion personnel, DORA and female munitions labour at home, and the contested 1919 Treaty of Versailles."
   },
   "lessons": {
     "lesson_1_enlistment": {
-      "curriculum_link": "KS3 National Curriculum (Challenges 1901–Present): Voluntary recruitment in 1914, Belgian neutrality, Pals Battalions, working-class pragmatism, and social coercion — Multi-Causal Explanation.",
+      "curriculum_link": "KS3 National Curriculum (Challenges 1901–Present): Voluntary recruitment in 1914, Belgian neutrality, Pals Battalions, working-class pragmatism, and social pressure — Multi-Causal Explanation.",
       "hinge_question": "Why does calling 1914 volunteers 'gullible victims of government posters' miss the real economic, community, and moral reasons young men enlisted?",
       "hinge_guidance": "Strong responses weave together at least three genuine drivers from Blocks [1.2]–[1.5] and Source E (Private Arthur Savage): moral outrage at Germany invading neutral Belgium and burning Louvain library (Source A); civic pride and peer solidarity in local Pals Battalions like the Pompey Pals (Source C); guaranteed wages, boots, and three hot meals ('the King's shilling') for poorly paid labourers; alongside intense public shaming from Jessie Pope's verse and the White Feather campaign. Probe any pupil who assumes Britain conscripted men from day one—unlike France and Germany, Britain relied entirely on volunteers until January 1916.",
       "misconceptions": [
@@ -29,9 +29,9 @@
       "safeguarding_impartiality": null
     },
     "lesson_2_trenches_haig": {
-      "curriculum_link": "KS3 National Curriculum (Challenges 1901–Present): Industrial firepower, Western Front trench systems, 1 July 1916 on the Somme, and the Haig 'Butcher vs Learning Curve' debate — Source Cross-Referencing & Interpretations.",
+      "curriculum_link": "KS3 National Curriculum (Challenges 1901–Present): Industrial firepower, Western Front trench systems, 1 July 1916 on the Somme, and 1916–1918 combined-arms evolution — Source Cross-Referencing & Interpretations.",
       "hinge_question": "When we cross-reference General Haig's pre-battle Fourth Army plan (Source C) with Private George Coppard's eyewitness memoir (Source D), why did 1 July 1916 turn into a catastrophe of 57,470 British casualties?",
-      "hinge_guidance": "Look for precise tactical analysis rather than personal insults against generals: Haig assumed a seven-day, 1.5-million-shell bombardment would cut German wire and crush trenches, but most shells were shrapnel rather than armour-piercing high explosive, leaving barbed wire tangled intact while German Maxim crews waited thirty feet underground in concrete dugouts before emerging to sweep No Man's Land. Probe pupils who rely solely on 'lions led by donkeys' stereotypes; direct them to Block [2.5] and John Keegan in Source E on how the British Army adapted via creeping barrages, tanks, and aircraft by 1918.",
+      "hinge_guidance": "Look for precise tactical analysis rather than personal insults against generals: Haig assumed a seven-day, 1.5-million-shell bombardment would cut German wire and crush trenches, but shrapnel failed to clear barbed wire while German Maxim crews waited thirty feet underground in concrete dugouts before emerging to sweep No Man's Land. Probe pupils who rely solely on 'lions led by donkeys' stereotypes; direct them to Block [2.5] on 1916–1918 tactical adaptation (Mark I tanks, sound-ranging artillery, creeping barrages, spotter aircraft) and Source E (Taylor vs Keegan) for historians' debate.",
       "misconceptions": [
         {
           "misconception": "Pupils imagine Western Front trenches were single straight mud ditches where soldiers charged 'over the top' every day.",
@@ -46,8 +46,8 @@
           "correction": "Relentless concussive bombardments inflicted debilitating neurological and psychological trauma (recognised today as PTSD), documented alongside gangrenous trench foot in RAMC medical inspection reports (Source B)."
         }
       ],
-      "send_adaptation": "Use the aerial reconnaissance photo and War Office cross-section schematic (Source A) to label zig-zag traverses and the three trench tiers visually before completing the scaffolded 'Two Key Features' Recto task, then use the Block 5 spectrum slider to map Taylor vs Keegan.",
-      "stretch_challenge": "Evaluate A. J. P. Taylor and John Keegan in Source E alongside Ludendorff's 'Black Day' of August 1918 (previewed in Block [2.5]): if Haig's armies pioneered combined-arms victory in 1918, why does 1 July 1916 still dominate British public memory?",
+      "send_adaptation": "Use the aerial reconnaissance photo and War Office cross-section schematic (Source A) to label zig-zag traverses and the three trench tiers visually before completing the scaffolded 'Two Key Features' Recto task, then use the Block 5 Tactical Evolution Stepper to trace 1916–1918 combined-arms breakthroughs.",
+      "stretch_challenge": "Evaluate A. J. P. Taylor and John Keegan in Source E alongside the 1918 Hundred Days Offensive in Block [2.5]: if British armies mastered combined-arms victory by 1918, why does 1 July 1916 still dominate British public memory?",
       "safeguarding_impartiality": "Sensitive Trauma & Bereavement Framing: Discuss gangrenous trench foot, shell shock (Source B), and mass Somme casualties clinically and respectfully without graphic sensationalism or trivialising trench games, keeping in mind pupils with serving Armed Forces family members."
     },
     "lesson_3_empire_troops": {
@@ -95,9 +95,9 @@
       "safeguarding_impartiality": null
     },
     "lesson_5_versailles": {
-      "curriculum_link": "KS3 National Curriculum (Challenges 1901–Present): The November 1918 Armistice, conflicting aims of the Big Three at Paris, the June 1919 Treaty of Versailles, and historiography (Keynes vs MacMillan) — Evaluative Essay.",
+      "curriculum_link": "KS3 National Curriculum (Challenges 1901–Present): The November 1918 Armistice, conflicting aims of the Big Three at Paris, the June 1919 Treaty of Versailles, and immediate 1919 German and Allied reactions — Evaluative Essay.",
       "hinge_question": "Why did the conflicting aims of Wilson, Clemenceau, and Lloyd George in Paris guarantee a treaty that was too harsh to win German acceptance yet too lenient to crush German power permanently?",
-      "hinge_guidance": "Strong answers pinpoint this fatal middle ground: Clemenceau's traumatised France wanted permanent German dismemberment, Wilson championed self-determination and a League of Nations, and Lloyd George wanted Germany punished yet economically strong enough to buy British exports (Block [5.2]). Consequently, Article 231 War Guilt and £6.6 billion reparations infuriated Germans across every party as a 'Diktat' (Keynes and Will Dyson's '1940 Class' cartoon, Source E), yet Germany retained its industrial heartland and Europe's largest population—meaning peace collapsed in the 1930s when Allied will to enforce the treaty failed (Block [5.5]). Probe deterministic claims that June 1919 automatically made Adolf Hitler's rise inevitable without the 1929 Great Depression or 1930s appeasement.",
+      "hinge_guidance": "Strong answers pinpoint this fatal middle ground: Clemenceau's traumatised France wanted permanent German dismemberment, Wilson championed self-determination and a League of Nations, and Lloyd George wanted Germany punished yet economically strong enough to buy British exports (Block [5.2]). Consequently, Article 231 War Guilt and £6.6 billion reparations infuriated Germans across every party as a 'Diktat' (Keynes and Will Dyson's '1940 Class' cartoon, Source E), sparking Berlin Reichstag protests while Marshal Foch warned of a twenty-year armistice and the US Senate rejected Versailles in November 1919 (Block [5.5]).",
       "misconceptions": [
         {
           "misconception": "Pupils sometimes echo interwar German propaganda that the German Army was undefeated on the battlefield in 1918 ('stabbed in the back').",
@@ -112,7 +112,7 @@
           "correction": "Defeated Germany was barred from the negotiations at Paris (Source C) and handed the finished treaty in May 1919 under threat of Allied invasion—why Germans condemned it as a 'Diktat' (dictated peace)."
         }
       ],
-      "send_adaptation": "Use the Block 2 Big Three profile deck and Block 5 spectrum slider to sort evidence into 'Too Harsh (Keynes / Dyson Source E)' vs 'Manageable if Enforced (MacMillan)' before following the Recto three-paragraph evaluative essay strip.",
+      "send_adaptation": "Use the Block 2 Big Three profile deck and Block 5 Immediate 1919 Backlash Stepper to track reactions in Berlin, Paris, and Washington before following the Recto three-paragraph evaluative essay strip.",
       "stretch_challenge": "Connect Enquiry 1 of Causes of the Great War (the 1871 Treaty of Frankfurt and Hall of Mirrors coronation) to Versailles in June 1919: how did Clemenceau's lifelong memory of 1871 shape French demands, and why did Keynes call the result a 'Carthaginian peace'?",
       "safeguarding_impartiality": null
     }

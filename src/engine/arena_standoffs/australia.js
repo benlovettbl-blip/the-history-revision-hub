@@ -18,7 +18,7 @@ export const AUSTRALIA_STANDOFFS = {
       title: "65,000 Years Sovereignty: The False Myth of 'Terra Nullius'",
       objective: "Condemn Cook firing muskets at Botany Bay, asserting that Aboriginal nations have cared for this land for 65,000 years with complex laws, fire-stick farming, and spiritual songlines, rejecting 'Terra Nullius'.",
       starter: "&ldquo;Our people have cared for this land for over 65,000 years with sacred songlines and law; your claim of 'nobody's land' is a thief's lie to justify invasion because...&rdquo;",
-      keyTerms: ["Gweagal Shield Defense", "The Lie of Terra Nullius", "65,000 Years Sovereignty", "Sacred Songlines"]
+      keyTerms: ["Gweagal Shield Defence", "The Lie of Terra Nullius", "65,000 Years Sovereignty", "Sacred Songlines"]
     }
   },
   lesson_2: {
@@ -51,10 +51,10 @@ export const AUSTRALIA_STANDOFFS = {
     },
     roleB: {
       name: "Governor Arthur Phillip & Captain Watkin Tench",
-      title: "Punitive Expeditions & The Diplomatic Strategy of Bennelong",
-      objective: "Defend kidnapping intermediaries like Bennelong to teach them English and ordering punitive military raids against Pemulwuy to protect vulnerable settler farms from violent spear attacks.",
-      starter: "&ldquo;Our isolated farming families along the Hawkesbury River must be defended from violent raids; military punitive expeditions are necessary to establish civil peace because...&rdquo;",
-      keyTerms: ["Bennelong as Intermediary", "Hawkesbury Settler Raids", "Punitive Military Expeditions", "Outlawing Pemulwuy"]
+      title: "Military Raids & The Diplomatic Strategy of Bennelong",
+      objective: "Defend kidnapping intermediaries like Bennelong to teach them English and ordering harsh military raids against Pemulwuy to protect vulnerable settler farms from violent spear attacks.",
+      starter: "&ldquo;Our isolated farming families along the Hawkesbury River must be defended from violent raids; armed military raids are necessary to establish civil peace because...&rdquo;",
+      keyTerms: ["Bennelong as Intermediary", "Hawkesbury Settler Raids", "Colonial Military Raids", "Outlawing Pemulwuy"]
     }
   },
   lesson_4: {
@@ -87,9 +87,9 @@ export const AUSTRALIA_STANDOFFS = {
     },
     roleB: {
       name: "Governor Sir Charles Hotham & The Gold Commission",
-      title: "Upholding Crown Authority & Suppressing Armed Insurrection",
+      title: "Upholding Crown Authority & Suppressing Armed Rebellion",
       objective: "Defend the police licence hunts and ordering British troops to storm the Eureka Stockade, arguing that armed foreign radicals threatened the rule of law and Queen Victoria's sovereignty in Victoria.",
-      starter: "&ldquo;Diggers who extract the Queen's gold must contribute to the immense cost of roads, police, and administration; an armed insurrection defying the Crown cannot be tolerated because...&rdquo;",
+      starter: "&ldquo;Diggers who extract the Queen's gold must contribute to the immense cost of roads, police, and administration; an armed uprising defying the Crown cannot be tolerated because...&rdquo;",
       keyTerms: ["Governor Charles Hotham", "Gold Licence Fee (30 Shillings)", "Police 'Digger Hunts'", "Storming the Stockade (3 Dec 1854)"]
     }
   }

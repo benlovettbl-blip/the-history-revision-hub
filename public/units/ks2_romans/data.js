@@ -215,8 +215,8 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "Tribes, Warriors & Giant Earth Hillforts",
-          "text": "<span class=\"para-ref\">[1.1]</span> Before Roman soldiers arrived, green Britain belonged to **Iron Age Celts**. Britain had no single king, as **separate tribes** ruled their own lands. They included the **Iceni** [eye-SEE-nee] in the east, the **Catuvellauni** [kat-oo-vel-AW-nee] in the south, and the **Brigantes** [brig-AN-teez] in the north.<br><br><span class=\"para-ref\">[1.2]</span> Tribes protected cattle inside giant **hillforts** like **Maiden Castle** in Dorset. Steep earth **ramparts**, deep ditches, and wooden fences ringed the hilltop. In **55 BC** and **54 BC**, chariot warriors fought **Julius Caesar** until he sailed back.",
-          "content": "<span class=\"para-ref\">[1.1]</span> Before Roman soldiers arrived, green Britain belonged to **Iron Age Celts**. Britain had no single king, as **separate tribes** ruled their own lands. They included the **Iceni** [eye-SEE-nee] in the east, the **Catuvellauni** [kat-oo-vel-AW-nee] in the south, and the **Brigantes** [brig-AN-teez] in the north.<br><br><span class=\"para-ref\">[1.2]</span> Tribes protected cattle inside giant **hillforts** like **Maiden Castle** in Dorset. Steep earth **ramparts**, deep ditches, and wooden fences ringed the hilltop. In **55 BC** and **54 BC**, chariot warriors fought **Julius Caesar** until he sailed back.",
+          "text": "<span class=\"para-ref\">[1.1]</span> Before Roman soldiers arrived, green Britain belonged to **Iron Age Celts**. Britain had no single king, as separate tribes ruled their own lands. They included the Iceni [eye-SEE-nee] in the east, the Catuvellauni [kat-oo-vel-AW-nee] in the south, and the Brigantes [brig-AN-teez] in the north.<br><br><span class=\"para-ref\">[1.2]</span> Tribes protected cattle inside giant **hillforts** like **Maiden Castle** in Dorset. Steep earth ramparts, deep ditches, and wooden fences ringed the hilltop. In 55 BC and 54 BC, chariot warriors fought **Julius Caesar** until he sailed back.",
+          "content": "<span class=\"para-ref\">[1.1]</span> Before Roman soldiers arrived, green Britain belonged to **Iron Age Celts**. Britain had no single king, as separate tribes ruled their own lands. They included the Iceni [eye-SEE-nee] in the east, the Catuvellauni [kat-oo-vel-AW-nee] in the south, and the Brigantes [brig-AN-teez] in the north.<br><br><span class=\"para-ref\">[1.2]</span> Tribes protected cattle inside giant **hillforts** like **Maiden Castle** in Dorset. Steep earth ramparts, deep ditches, and wooden fences ringed the hilltop. In 55 BC and 54 BC, chariot warriors fought **Julius Caesar** until he sailed back.",
           "image": "/units/ks2_romans/assets/old_sarum_iron_age_ramparts.jpg",
           "image_alt": "Giant grass-covered Iron Age earth ramparts and ditches at Maiden Castle hillfort in Dorset",
           "caption": "Surviving Iron Age earthwork ramparts and deep defensive ditch crowning a southern British hilltop.",
@@ -239,6 +239,7 @@ window.UNIT_DATA = {
               "question_badge": "HILLFORT DEFENCES",
               "question": "Look closely at the steep earth banks in Source A. How did Maiden Castle hillfort protect a Celtic tribe from raiders?",
               "model_answer": "Source A shows giant, steep earth ramparts and deep ditches ringing the hilltop. Raiders had to scramble up tiring slopes while defenders stood high behind wooden fences to stop them.",
+              "text": "Artefact note: Green grass now covers these towering chalk-and-earth banks and the deep V-shaped ditch curving between them high above the Dorset countryside, dug out by hand over two thousand years ago.",
               "studio_audio": "/audio/sources/ks2_romans/lesson_1_sA.mp3",
               "studio_voice_label": "Giant Earth Ramparts of Maiden C…"
             }
@@ -247,8 +248,8 @@ window.UNIT_DATA = {
         {
           "act": 2,
           "title": "Inside a Smoky Thatched Roundhouse",
-          "text": "<span class=\"para-ref\">[1.3]</span> Most Celtic farming families lived inside circular homes called **roundhouses**. Builders wove hazel sticks into **wattle-and-daub** walls plastered with clay, mud, and straw. Above rose a cone **thatched roof** with **no chimney**, so wind could not blow sparks inside.<br><br><span class=\"para-ref\">[1.4]</span> Smoke from the central **hearth fire** drifted gently through the thatch. Rising woodsmoke cured meat in the rafters and chased away insects. Parents wove bright wool cloaks on tall wooden **looms**, while children turned heavy **quern stones** [KWURN] to grind wheat into flour.",
-          "content": "<span class=\"para-ref\">[1.3]</span> Most Celtic farming families lived inside circular homes called **roundhouses**. Builders wove hazel sticks into **wattle-and-daub** walls plastered with clay, mud, and straw. Above rose a cone **thatched roof** with **no chimney**, so wind could not blow sparks inside.<br><br><span class=\"para-ref\">[1.4]</span> Smoke from the central **hearth fire** drifted gently through the thatch. Rising woodsmoke cured meat in the rafters and chased away insects. Parents wove bright wool cloaks on tall wooden **looms**, while children turned heavy **quern stones** [KWURN] to grind wheat into flour.",
+          "text": "<span class=\"para-ref\">[1.3]</span> Most Celtic farming families lived inside circular homes called **roundhouses**. Builders wove hazel sticks into **wattle-and-daub** walls plastered with clay, mud, and straw. Above rose a cone thatched roof with no chimney, so wind could not blow sparks inside.<br><br><span class=\"para-ref\">[1.4]</span> Smoke from the central hearth fire drifted gently through the thatch. Rising woodsmoke cured meat in the rafters and chased away insects. Parents wove bright wool cloaks on tall wooden looms, while children turned heavy **quern stones** [KWURN] to grind wheat into flour.",
+          "content": "<span class=\"para-ref\">[1.3]</span> Most Celtic farming families lived inside circular homes called **roundhouses**. Builders wove hazel sticks into **wattle-and-daub** walls plastered with clay, mud, and straw. Above rose a cone thatched roof with no chimney, so wind could not blow sparks inside.<br><br><span class=\"para-ref\">[1.4]</span> Smoke from the central hearth fire drifted gently through the thatch. Rising woodsmoke cured meat in the rafters and chased away insects. Parents wove bright wool cloaks on tall wooden looms, while children turned heavy **quern stones** [KWURN] to grind wheat into flour.",
           "image": "/units/ks2_romans/assets/castell_henllys_roundhouse_interior.jpg",
           "image_alt": "Reconstructed Iron Age Celtic thatched roundhouse at Butser Ancient Farm",
           "caption": "Reconstructed Iron Age Celtic roundhouse showing the steep cone-shaped thatched roof and timber doorway.",
@@ -271,6 +272,7 @@ window.UNIT_DATA = {
               "question_badge": "ROUNDHOUSE DESIGN",
               "question": "Inspect Source B. What natural materials made a roundhouse warm and dry, and why did builders leave no chimney?",
               "model_answer": "Source B has wattle-and-daub walls of woven hazel sticks and clay under a steep straw roof that shed rain. Leaving no chimney stopped wind blowing sparks onto dry thatch, while smoke cured meat overhead.",
+              "text": "Artefact note: Red-and-black painted swirls decorate the low circular whitewashed walls beside the sturdy timber doorway, while a thick cone roof rises to a tight peak without any hole at the top.",
               "studio_audio": "/audio/sources/ks2_romans/lesson_1_sB.mp3",
               "studio_voice_label": "Reconstructed Iron Age Thatched…"
             }
@@ -279,8 +281,8 @@ window.UNIT_DATA = {
         {
           "act": 3,
           "title": "Master Craftworkers, Druids & Sea Traders",
-          "text": "<span class=\"para-ref\">[1.5]</span> **Iron Age** Britons were skilled craftworkers and storytellers, not rough savages. Smiths twisted pure gold ropes into heavy neck rings called **gold torcs**. They placed gleaming **bronze shields** in sacred rivers, while wise **Druids** memorised laws and prayers without writing books.<br><br><span class=\"para-ref\">[1.6]</span> Busy sea traders sailed wooden boats across the **English Channel**. Ships carried **Cornish tin**, iron, cattle hides, hunting dogs, and **wheat** to Europe. Rulers even minted **gold stater coins**, spreading news of Britain's riches straight to **Rome**!",
-          "content": "<span class=\"para-ref\">[1.5]</span> **Iron Age** Britons were skilled craftworkers and storytellers, not rough savages. Smiths twisted pure gold ropes into heavy neck rings called **gold torcs**. They placed gleaming **bronze shields** in sacred rivers, while wise **Druids** memorised laws and prayers without writing books.<br><br><span class=\"para-ref\">[1.6]</span> Busy sea traders sailed wooden boats across the **English Channel**. Ships carried **Cornish tin**, iron, cattle hides, hunting dogs, and **wheat** to Europe. Rulers even minted **gold stater coins**, spreading news of Britain's riches straight to **Rome**!",
+          "text": "<span class=\"para-ref\">[1.5]</span> Iron Age Britons were skilled craftworkers and storytellers, not rough savages. Smiths twisted ropes of gold and silver into heavy neck rings called **gold torcs**. They placed bronze shields in sacred rivers like the River Thames, while **Druids** memorised thousands of laws, poems, and prayers.<br><br><span class=\"para-ref\">[1.6]</span> Sea traders sailed wooden boats across the English Channel with Cornish tin, hides, and wheat. Rulers also minted **gold stater coins**, spreading news of Britain's riches straight to Rome.",
+          "content": "<span class=\"para-ref\">[1.5]</span> Iron Age Britons were skilled craftworkers and storytellers, not rough savages. Smiths twisted ropes of gold and silver into heavy neck rings called **gold torcs**. They placed bronze shields in sacred rivers like the River Thames, while **Druids** memorised thousands of laws, poems, and prayers.<br><br><span class=\"para-ref\">[1.6]</span> Sea traders sailed wooden boats across the English Channel with Cornish tin, hides, and wheat. Rulers also minted **gold stater coins**, spreading news of Britain's riches straight to Rome.",
           "image": "/units/ks2_romans/assets/snettisham_great_torc.jpg",
           "image_alt": "The Snettisham Great Torc — an Iron Age twisted gold neck ring found in Norfolk",
           "caption": "The Snettisham Great Torc (c. 150–50 BC), crafted in Norfolk from over a kilogram of twisted gold threads.",
@@ -375,44 +377,47 @@ window.UNIT_DATA = {
         }
       ],
       "causal_domino_spine": {
-        "title": "Celtic Britain Discovery Spine",
+        "title": "3-Stage Enquiry Roadmap",
         "subtitle": "Tribes, Smoky Roundhouses & Dazzling Iron Age Treasures",
         "stages": [
           {
             "step": 1,
             "para_ref": "[1.1]",
-            "date": "c. 500–54 BC",
+            "date": "Tribes & Hillforts",
             "title": "Tribal Kingdoms & Hillfort Ramparts",
             "actor": "Iceni, Catuvellauni & Brigantes",
             "tag": "🏰 HILLFORTS",
             "trigger": "Dozens of separate Celtic tribes guarded their lands behind giant earth hillforts like Maiden Castle and fought off Julius Caesar in 55–54 BC.",
             "connective": "Sheltered busy farming communities living in circular family homes.",
             "question": "How was Iron Age Britain organised and defended before AD 43?",
-            "prose_hash": "3d5d78f267"
+            "prose_hash": "611a15e309",
+            "theme": "Tribes & Hillforts"
           },
           {
             "step": 2,
             "para_ref": "[1.3]",
-            "date": "Everyday Iron Age",
+            "date": "Thatched Roundhouses",
             "title": "Thatched Roundhouses & Hearth Fires",
             "actor": "Celtic Farming Families",
             "tag": "🔥 ROUNDHOUSES",
             "trigger": "Families built wattle-and-daub roundhouses with cone thatched roofs and no chimney, weaving wool on looms and grinding flour on quern stones.",
             "connective": "Supported skilled craftworkers, priests, and cross-Channel sea trade.",
             "question": "How did a chimney-free thatched roundhouse keep Celtic families warm and fed?",
-            "prose_hash": "871aab6191"
+            "prose_hash": "1394a41085",
+            "theme": "Thatched Roundhouses"
           },
           {
             "step": 3,
             "para_ref": "[1.5]",
-            "date": "c. 350 BC – AD 43",
+            "date": "Crafts & Sea Trade",
             "title": "Gold Torcs, Druids & Sea Trade",
             "actor": "Celtic Smiths, Druids & Traders",
             "tag": "🪙 GOLD & TIN",
             "trigger": "Celts forged gold torcs and bronze shields, Druids memorised laws orally, and ships traded Cornish tin, wheat, and gold stater coins across the Channel.",
             "connective": "Spread stories of Britain's rich metals and farms straight to Rome!",
             "question": "What proves that Iron Age Britons were skilled craftworkers and traders?",
-            "prose_hash": "50074162cc"
+            "prose_hash": "93dc9fb987",
+            "theme": "Crafts & Sea Trade"
           }
         ]
       },
@@ -440,11 +445,12 @@ window.UNIT_DATA = {
           "question": "How was Iron Age Britain organised and defended before AD 43?",
           "questionHeading": "How was Iron Age Britain organised and defended before AD 43?",
           "focusClue": "How was Iron Age Britain organised and defended before AD 43?",
-          "date": "c. 500–54 BC",
-          "dates": "c. 500–54 BC",
+          "date": "Tribes & Hillforts",
+          "dates": "Tribes & Hillforts",
           "para_ref": "[1.1]",
           "paraRef": "[1.1]",
-          "prose_hash": "3d5d78f267"
+          "prose_hash": "611a15e309",
+          "theme": "Tribes & Hillforts"
         },
         {
           "step": 2,
@@ -469,11 +475,12 @@ window.UNIT_DATA = {
           "question": "How did a chimney-free thatched roundhouse keep Celtic families warm and fed?",
           "questionHeading": "How did a chimney-free thatched roundhouse keep Celtic families warm and fed?",
           "focusClue": "How did a chimney-free thatched roundhouse keep Celtic families warm and fed?",
-          "date": "Everyday Iron Age",
-          "dates": "Everyday Iron Age",
+          "date": "Thatched Roundhouses",
+          "dates": "Thatched Roundhouses",
           "para_ref": "[1.3]",
           "paraRef": "[1.3]",
-          "prose_hash": "871aab6191"
+          "prose_hash": "1394a41085",
+          "theme": "Thatched Roundhouses"
         },
         {
           "step": 3,
@@ -498,11 +505,12 @@ window.UNIT_DATA = {
           "question": "What proves that Iron Age Britons were skilled craftworkers and traders?",
           "questionHeading": "What proves that Iron Age Britons were skilled craftworkers and traders?",
           "focusClue": "What proves that Iron Age Britons were skilled craftworkers and traders?",
-          "date": "c. 350 BC – AD 43",
-          "dates": "c. 350 BC – AD 43",
+          "date": "Crafts & Sea Trade",
+          "dates": "Crafts & Sea Trade",
           "para_ref": "[1.5]",
           "paraRef": "[1.5]",
-          "prose_hash": "50074162cc"
+          "prose_hash": "93dc9fb987",
+          "theme": "Crafts & Sea Trade"
         }
       ],
       "tasks": [
@@ -908,7 +916,39 @@ window.UNIT_DATA = {
       },
       "banner_caption": "Iron Age Earthwork Ramparts at British Camp Hillfort (Herefordshire Beacon), Malvern Hills",
       "prologue_audio": "/audio/lessons/ks2_romans/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "spine_mode": "thematic",
+      "extra_videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=j6rCMTOss_k",
+          "title": "Life in Iron Age Britain | The Story of Britain | BBC Teach",
+          "channel": "BBC Bitesize for Teachers",
+          "pathway": "Core Overview",
+          "moment": "Starter Hook",
+          "teacher_guidance": "Animated KS2 overview of Celtic tribal Britain before AD 43, introducing Iron Age farming communities, druids, and iron toolmaking."
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=aqkYAIZlnFc",
+          "title": "History | KS1 | KS2 | Hill forts | BBC Teach",
+          "channel": "BBC Bitesize for Teachers",
+          "pathway": "Quick Summary",
+          "moment": "After Block 1",
+          "block_index": 1,
+          "teacher_guidance": "Explains how and why Iron Age British tribes engineered steep earth ramparts, ditches, and timber gateways around hilltop forts."
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=_fP13qn6Bbc",
+          "title": "Daily life at home in Iron Age Britain | History - Ancient Voices",
+          "channel": "BBC Bitesize for Teachers",
+          "pathway": "Core Overview",
+          "moment": "After Block 2",
+          "block_index": 2,
+          "teacher_guidance": "Archaeologist Raksha Dave explores experimental reconstructions of thatched wattle-and-daub roundhouses, hearth cooking, and everyday domestic crafts."
+        }
+      ]
     },
     {
       "id": "lesson_2",
@@ -917,8 +957,8 @@ window.UNIT_DATA = {
       "subtitle": "40,000 Roman Soldiers, Tortoise Shields & War Elephants at Colchester",
       "enquiryQuestion": "Why and how did Emperor Claudius invade Britain in AD 43?",
       "enquiry_question": "Why and how did Emperor Claudius invade Britain in AD 43?",
-      "prologue": "In AD 43, hundreds of Roman warships appeared through the sea mist off the coast of Kent carrying 40,000 armored soldiers — followed weeks later by Emperor Claudius and trumpeting war elephants! Why did Claudius want Britain so badly, and what made the Roman army so tough to beat?",
-      "blurb": "In AD 43, hundreds of Roman warships appeared through the sea mist off the coast of Kent carrying 40,000 armored soldiers — followed weeks later by Emperor Claudius and trumpeting war elephants! Why did Claudius want Britain so badly, and what made the Roman army so tough to beat?",
+      "prologue": "In AD 43, hundreds of Roman warships appeared through the sea mist off the coast of Kent carrying 40,000 armoured soldiers — followed weeks later by Emperor Claudius and trumpeting war elephants! Why did Claudius want Britain so badly, and what made the Roman army so tough to beat?",
+      "blurb": "In AD 43, hundreds of Roman warships appeared through the sea mist off the coast of Kent carrying 40,000 armoured soldiers — followed weeks later by Emperor Claudius and trumpeting war elephants! Why did Claudius want Britain so badly, and what made the Roman army so tough to beat?",
       "hero_image": "/images/upgraded/ks2-ancient/romans_l2_banner_white_cliffs_dover.jpg",
       "card_image": "/images/upgraded/ks2-ancient/romans_l2_banner_white_cliffs_dover.jpg",
       "banner_position": "center 24%",
@@ -1128,8 +1168,8 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "Britain's Riches & Claudius's Need for Glory",
-          "text": "<span class=\"para-ref\">[2.1]</span> In **AD 41**, nervous **Emperor Claudius** [KLAW-dee-us] took power in Rome. Powerful Roman **senators** doubted him because he walked with a **limp** and spoke with a **stutter**. Having never led an army, Claudius needed **military glory** in **AD 43**.<br><br><span class=\"para-ref\">[2.2]</span> Conquering Britain also promised rich underground mines of **silver**, **Cornish tin**, **lead**, and **iron** for coins, pipes, and weapons. Southern farms grew golden **wheat** for troops, and conquered tribes would pay heavy Roman **taxes**.",
-          "content": "<span class=\"para-ref\">[2.1]</span> In **AD 41**, nervous **Emperor Claudius** [KLAW-dee-us] took power in Rome. Powerful Roman **senators** doubted him because he walked with a **limp** and spoke with a **stutter**. Having never led an army, Claudius needed **military glory** in **AD 43**.<br><br><span class=\"para-ref\">[2.2]</span> Conquering Britain also promised rich underground mines of **silver**, **Cornish tin**, **lead**, and **iron** for coins, pipes, and weapons. Southern farms grew golden **wheat** for troops, and conquered tribes would pay heavy Roman **taxes**.",
+          "text": "<span class=\"para-ref\">[2.1]</span> In AD 41, nervous **Emperor Claudius** [KLAW-dee-us] took power in Rome. Powerful Roman senators doubted him because he walked with a limp and spoke with a stutter. Having never led an army, Claudius needed military glory in **AD 43**.<br><br><span class=\"para-ref\">[2.2]</span> Conquering Britain also promised rich underground mines of silver, Cornish tin, lead, and iron for coins, pipes, and weapons. Southern farms grew golden wheat for troops, and conquered tribes would pay heavy Roman **taxes**.",
+          "content": "<span class=\"para-ref\">[2.1]</span> In AD 41, nervous **Emperor Claudius** [KLAW-dee-us] took power in Rome. Powerful Roman senators doubted him because he walked with a limp and spoke with a stutter. Having never led an army, Claudius needed military glory in **AD 43**.<br><br><span class=\"para-ref\">[2.2]</span> Conquering Britain also promised rich underground mines of silver, Cornish tin, lead, and iron for coins, pipes, and weapons. Southern farms grew golden wheat for troops, and conquered tribes would pay heavy Roman **taxes**.",
           "image": "/units/ks2_romans/assets/claudius_de_britann_coin.jpg",
           "image_alt": "Roman white marble portrait bust of Emperor Claudius wearing an oak-leaf crown",
           "caption": "First-century Roman coin of Emperor Claudius celebrating his military victory and imperial power.",
@@ -1152,6 +1192,7 @@ window.UNIT_DATA = {
               "question_badge": "CLAUDIUS'S NEED FOR GLORY",
               "question": "Look at the marble statue of Emperor Claudius in Source A. Why did Claudius want Romans to see him as a mighty conqueror?",
               "model_answer": "Source A makes Claudius look calm, noble, and powerful. In real life, senators doubted him because of his limp, stutter, and lack of army experience, so conquering Britain proved he was a strong ruler.",
+              "text": "Artefact note: Carved from smooth white marble nearly two thousand years ago, this portrait bust shows a bareheaded Emperor Claudius with neat forward-combed curls, a serious brow, and a calm, steady gaze.",
               "studio_audio": "/audio/sources/ks2_romans/lesson_2_sA.mp3",
               "studio_voice_label": "Roman Marble Bust of Emperor Cla…"
             }
@@ -1160,8 +1201,8 @@ window.UNIT_DATA = {
         {
           "act": 2,
           "title": "The Unstoppable Roman War Machine",
-          "text": "<span class=\"para-ref\">[2.3]</span> Full-time Roman **legionaries** marched **20 miles a day** in hobnailed **caligae** [KAL-ih-guy] sandals. They wore flexible iron strip armour called **lorica segmentata** [lor-EE-kuh seg-men-TAH-tuh]. Under arrow fire, troops locked curved **scutum** [SKOO-tum] shields into a **testudo** [tes-TOO-doh] (\"tortoise\") formation.<br><br><span class=\"para-ref\">[2.4]</span> Legionaries trained daily to fight as one calm team. First, they hurled a bending iron javelin called a **pilum** [PEE-lum] to ruin enemy shields. Next, soldiers stepped close behind their shield wall, stabbing with a short **gladius** [GLAD-ee-us] sword.",
-          "content": "<span class=\"para-ref\">[2.3]</span> Full-time Roman **legionaries** marched **20 miles a day** in hobnailed **caligae** [KAL-ih-guy] sandals. They wore flexible iron strip armour called **lorica segmentata** [lor-EE-kuh seg-men-TAH-tuh]. Under arrow fire, troops locked curved **scutum** [SKOO-tum] shields into a **testudo** [tes-TOO-doh] (\"tortoise\") formation.<br><br><span class=\"para-ref\">[2.4]</span> Legionaries trained daily to fight as one calm team. First, they hurled a bending iron javelin called a **pilum** [PEE-lum] to ruin enemy shields. Next, soldiers stepped close behind their shield wall, stabbing with a short **gladius** [GLAD-ee-us] sword.",
+          "text": "<span class=\"para-ref\">[2.3]</span> Full-time Roman **legionaries** marched 20 miles a day in hobnailed caligae [KAL-ih-guy] sandals. They wore flexible iron strip armour called lorica segmentata [lor-EE-kuh seg-men-TAH-tuh]. Under arrow fire, troops locked curved scutum [SKOO-tum] shields into a **testudo** [tes-TOO-doh], meaning \"tortoise\", formation.<br><br><span class=\"para-ref\">[2.4]</span> Legionaries trained daily to fight as one calm team. First, they hurled a bending iron javelin called a **pilum** [PEE-lum] to ruin enemy shields. Next, soldiers stepped close behind their shield wall, stabbing with a short **gladius** [GLAD-ee-us] sword.",
+          "content": "<span class=\"para-ref\">[2.3]</span> Full-time Roman **legionaries** marched 20 miles a day in hobnailed caligae [KAL-ih-guy] sandals. They wore flexible iron strip armour called lorica segmentata [lor-EE-kuh seg-men-TAH-tuh]. Under arrow fire, troops locked curved scutum [SKOO-tum] shields into a **testudo** [tes-TOO-doh], meaning \"tortoise\", formation.<br><br><span class=\"para-ref\">[2.4]</span> Legionaries trained daily to fight as one calm team. First, they hurled a bending iron javelin called a **pilum** [PEE-lum] to ruin enemy shields. Next, soldiers stepped close behind their shield wall, stabbing with a short **gladius** [GLAD-ee-us] sword.",
           "image": "/units/ks2_romans/assets/roman_testudo_formation.jpg",
           "image_alt": "Roman legionaries locking curved rectangular scutum shields overhead and in front in the testudo tortoise formation",
           "caption": "Roman legionaries locking their curved scutum shields in front and overhead to form the famous testudo (\"tortoise\") shell.",
@@ -1184,6 +1225,7 @@ window.UNIT_DATA = {
               "question_badge": "IRON STRIP ARMOUR",
               "question": "Inspect Source B. How did the overlapping iron strips of lorica segmentata protect a Roman legionary without slowing him down?",
               "model_answer": "Source B uses curved iron bands fastened onto flexible leather straps inside. They stopped enemy spears and swords while bending smoothly so soldiers could march 20 miles a day and dig camps.",
+              "text": "Artefact note: Gleaming horizontal iron bands wrap around the chest beneath layered shoulder plates and a crested brass helmet with cheek-guards, all laced up the front with leather ties and brass hooks.",
               "studio_audio": "/audio/sources/ks2_romans/lesson_2_sB.mp3",
               "studio_voice_label": "Corbridge-Type Lorica Segmentata…"
             }
@@ -1192,8 +1234,8 @@ window.UNIT_DATA = {
         {
           "act": 3,
           "title": "Landing at Richborough & Elephants at Camulodunum",
-          "text": "<span class=\"para-ref\">[2.5]</span> In **AD 43**, General **Aulus Plautius** [AW-lus PLAW-tee-us] sailed over with **four legions** — around **40,000** soldiers. Troops landed at **Richborough in Kent**, dug strong ditches, and marched inland. In a fierce two-day battle at the **River Medway**, Rome defeated brave **Caratacus** [ka-RAT-uh-kus].<br><br><span class=\"para-ref\">[2.6]</span> Plautius waited near the River Thames until **Emperor Claudius** arrived in person with towering **war elephants** that terrified Celtic horses! Claudius marched proudly into **Camulodunum** [kam-yoo-loh-DOO-num] (**Colchester**), winning eleven kings' surrender and turning southern Britain into a Roman **province**.",
-          "content": "<span class=\"para-ref\">[2.5]</span> In **AD 43**, General **Aulus Plautius** [AW-lus PLAW-tee-us] sailed over with **four legions** — around **40,000** soldiers. Troops landed at **Richborough in Kent**, dug strong ditches, and marched inland. In a fierce two-day battle at the **River Medway**, Rome defeated brave **Caratacus** [ka-RAT-uh-kus].<br><br><span class=\"para-ref\">[2.6]</span> Plautius waited near the River Thames until **Emperor Claudius** arrived in person with towering **war elephants** that terrified Celtic horses! Claudius marched proudly into **Camulodunum** [kam-yoo-loh-DOO-num] (**Colchester**), winning eleven kings' surrender and turning southern Britain into a Roman **province**.",
+          "text": "<span class=\"para-ref\">[2.5]</span> In **AD 43**, General **Aulus Plautius** [AW-lus PLAW-tee-us] sailed over with four legions of around 40,000 soldiers. Troops landed at Richborough in Kent, dug strong ditches, and marched inland. In a fierce two-day battle at the River Medway, Rome defeated brave **Caratacus** [ka-RAT-uh-kus].<br><br><span class=\"para-ref\">[2.6]</span> Plautius waited near the River Thames until Emperor Claudius arrived in person with towering war elephants that terrified Celtic horses! Claudius marched proudly into **Camulodunum** [kam-yoo-loh-DOO-num], modern Colchester, winning eleven kings' surrender and turning southern Britain into a Roman province.",
+          "content": "<span class=\"para-ref\">[2.5]</span> In **AD 43**, General **Aulus Plautius** [AW-lus PLAW-tee-us] sailed over with four legions of around 40,000 soldiers. Troops landed at Richborough in Kent, dug strong ditches, and marched inland. In a fierce two-day battle at the River Medway, Rome defeated brave **Caratacus** [ka-RAT-uh-kus].<br><br><span class=\"para-ref\">[2.6]</span> Plautius waited near the River Thames until Emperor Claudius arrived in person with towering war elephants that terrified Celtic horses! Claudius marched proudly into **Camulodunum** [kam-yoo-loh-DOO-num], modern Colchester, winning eleven kings' surrender and turning southern Britain into a Roman province.",
           "image": "/units/ks2_romans/assets/dover_roman_pharos_lighthouse.jpg",
           "image_alt": "Massive Roman stone fort walls standing at Richborough in Kent",
           "caption": "The surviving first-century Roman stone lighthouse at Dover, which guided Roman ships across the English Channel into Kent.",
@@ -1301,7 +1343,7 @@ window.UNIT_DATA = {
             "trigger": "Doubted by senators for his limp and stutter, Emperor Claudius wanted a famous triumph plus Britain's silver, Cornish tin, lead, iron, wheat, and taxes.",
             "connective": "Ordered Rome's professional legions to prepare an invasion fleet.",
             "question": "Why did Emperor Claudius decide to invade Britain in AD 43?",
-            "prose_hash": "f686c8b1c7"
+            "prose_hash": "4cca1c9f4e"
           },
           {
             "step": 2,
@@ -1313,7 +1355,7 @@ window.UNIT_DATA = {
             "trigger": "Legionaries marched 20 miles a day in caligae sandals and lorica segmentata armour, locking scutum shields into the testudo and fighting with pilum and gladius.",
             "connective": "Gave Rome a disciplined battlefield edge over part-time tribal warriors.",
             "question": "What made the Roman army so tough to beat in open battle?",
-            "prose_hash": "0005c62e92"
+            "prose_hash": "003154b136"
           },
           {
             "step": 3,
@@ -1325,7 +1367,7 @@ window.UNIT_DATA = {
             "trigger": "Aulus Plautius landed 40,000 troops at Richborough and beat Caratacus at the Medway before Claudius arrived with war elephants to capture Camulodunum.",
             "connective": "Turned southern Britain into a conquered, tax-paying Roman province.",
             "question": "How did Rome capture Camulodunum (Colchester) in AD 43?",
-            "prose_hash": "e0084650fe"
+            "prose_hash": "a3ea64ef9b"
           }
         ]
       },
@@ -1357,7 +1399,7 @@ window.UNIT_DATA = {
           "dates": "AD 41–43",
           "para_ref": "[2.1]",
           "paraRef": "[2.1]",
-          "prose_hash": "f686c8b1c7"
+          "prose_hash": "4cca1c9f4e"
         },
         {
           "step": 2,
@@ -1386,7 +1428,7 @@ window.UNIT_DATA = {
           "dates": "AD 43 Campaign",
           "para_ref": "[2.3]",
           "paraRef": "[2.3]",
-          "prose_hash": "0005c62e92"
+          "prose_hash": "003154b136"
         },
         {
           "step": 3,
@@ -1415,7 +1457,7 @@ window.UNIT_DATA = {
           "dates": "Summer AD 43",
           "para_ref": "[2.5]",
           "paraRef": "[2.5]",
-          "prose_hash": "e0084650fe"
+          "prose_hash": "a3ea64ef9b"
         }
       ],
       "tasks": [
@@ -1821,7 +1863,38 @@ window.UNIT_DATA = {
       },
       "banner_caption": "Panoramic Sea View of the White Cliffs of Dover Across the English Channel",
       "prologue_audio": "/audio/lessons/ks2_romans/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "extra_videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=rDycMWeS_GY",
+          "title": "The Romans in Britain: Invasion & Rebellion | The Romans | KS2 History",
+          "channel": "BBC Bitesize for Teachers",
+          "pathway": "Core Overview",
+          "moment": "Starter Hook",
+          "teacher_guidance": "Introduces why Rome coveted Britain's mineral wealth and farmland and how Emperor Claudius launched the full-scale invasion of AD 43."
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=OToh53wFh6c",
+          "title": "What Was Life Like? | Episode 2: Romans - Meet a Roman Legionary",
+          "channel": "English Heritage",
+          "pathway": "Core Overview",
+          "moment": "After Block 2",
+          "block_index": 2,
+          "teacher_guidance": "Living-history demonstration examining a Roman legionary's segmented iron armour, curved rectangular shield, javelin, and marching kit."
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=EVoOHwtNJQ8",
+          "title": "Richborough Roman Fort — Gateway to Britannia",
+          "channel": "English Heritage",
+          "pathway": "Documentary",
+          "moment": "After Block 3",
+          "block_index": 3,
+          "teacher_guidance": "Explores the Kent coastal bridgehead at Richborough where Aulus Plautius's four Roman legions landed in AD 43 and built Britannia's monumental gateway."
+        }
+      ]
     },
     {
       "id": "lesson_3",
@@ -2041,8 +2114,8 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "Broken Roman Promises to the Iceni",
-          "text": "<span class=\"para-ref\">[3.1]</span> At first, Rome let friendly British rulers keep their thrones. In **East Anglia**, **King Prasutagus** [praz-oo-TAY-gus] of the **Iceni** stayed a peaceful ally of Rome. Dying in **AD 60**, he left half his wealth to **Emperor Nero** and half to his two daughters.<br><br><span class=\"para-ref\">[3.2]</span> Greedy Roman officials cruelly broke that promise at once! Soldiers marched in, **seized Iceni lands**, and demanded heavy Roman **loans** and taxes back. When **Queen Boudicca** [BOO-dik-uh] protested, officers had her **flogged** and **mistreated her daughters**.",
-          "content": "<span class=\"para-ref\">[3.1]</span> At first, Rome let friendly British rulers keep their thrones. In **East Anglia**, **King Prasutagus** [praz-oo-TAY-gus] of the **Iceni** stayed a peaceful ally of Rome. Dying in **AD 60**, he left half his wealth to **Emperor Nero** and half to his two daughters.<br><br><span class=\"para-ref\">[3.2]</span> Greedy Roman officials cruelly broke that promise at once! Soldiers marched in, **seized Iceni lands**, and demanded heavy Roman **loans** and taxes back. When **Queen Boudicca** [BOO-dik-uh] protested, officers had her **flogged** and **mistreated her daughters**.",
+          "text": "<span class=\"para-ref\">[3.1]</span> At first, Rome let friendly British rulers keep their thrones. In East Anglia, **King Prasutagus** [praz-oo-TAY-gus] of the **Iceni** stayed a peaceful ally of Rome. Dying in AD 60, he left half his wealth to Emperor Nero and half to his two daughters.<br><br><span class=\"para-ref\">[3.2]</span> Greedy Roman officials cruelly broke that promise at once! Soldiers marched in, seized Iceni lands, and demanded heavy Roman loans and taxes back. When **Queen Boudicca** [BOO-dik-uh] protested, officers had her flogged and mistreated her daughters.",
+          "content": "<span class=\"para-ref\">[3.1]</span> At first, Rome let friendly British rulers keep their thrones. In East Anglia, **King Prasutagus** [praz-oo-TAY-gus] of the **Iceni** stayed a peaceful ally of Rome. Dying in AD 60, he left half his wealth to Emperor Nero and half to his two daughters.<br><br><span class=\"para-ref\">[3.2]</span> Greedy Roman officials cruelly broke that promise at once! Soldiers marched in, seized Iceni lands, and demanded heavy Roman loans and taxes back. When **Queen Boudicca** [BOO-dik-uh] protested, officers had her flogged and mistreated her daughters.",
           "image": "/units/ks2_romans/assets/colchester_temple_of_claudius_castle.jpg",
           "image_alt": "Bronze statue at Westminster Bridge showing Queen Boudicca and her daughters in an Iceni war chariot",
           "caption": "Colchester (Camulodunum), standing above the stone base of the Roman Temple of Claudius burned during Boudicca's AD 60 rebellion.",
@@ -2075,8 +2148,8 @@ window.UNIT_DATA = {
         {
           "act": 2,
           "title": "Three Roman Towns Burn to Red Clay",
-          "text": "<span class=\"para-ref\">[3.3]</span> Riding tall in her wooden war **chariot**, **Queen Boudicca** united the **Iceni**, the **Trinovantes** [trin-oh-VAN-teez], and angry neighbours. Roman Governor **Suetonius Paulinus** [swee-TOH-nee-us paw-LY-nus] was hundreds of miles away in **Anglesey** in north Wales! Rebels attacked **Camulodunum** (**Colchester**) first and burned its Roman temple.<br><br><span class=\"para-ref\">[3.4]</span> Next, Boudicca's huge army torched busy **Londinium** [lun-DIN-ee-um] (**London**) and **Verulamium** [ver-oo-LAY-mee-um] (**St Albans**). Burning timber shops baked into a scorching **red clay destruction layer**. Even today, **archaeologists** digging deep under London still find blackened coins and melted pots!",
-          "content": "<span class=\"para-ref\">[3.3]</span> Riding tall in her wooden war **chariot**, **Queen Boudicca** united the **Iceni**, the **Trinovantes** [trin-oh-VAN-teez], and angry neighbours. Roman Governor **Suetonius Paulinus** [swee-TOH-nee-us paw-LY-nus] was hundreds of miles away in **Anglesey** in north Wales! Rebels attacked **Camulodunum** (**Colchester**) first and burned its Roman temple.<br><br><span class=\"para-ref\">[3.4]</span> Next, Boudicca's huge army torched busy **Londinium** [lun-DIN-ee-um] (**London**) and **Verulamium** [ver-oo-LAY-mee-um] (**St Albans**). Burning timber shops baked into a scorching **red clay destruction layer**. Even today, **archaeologists** digging deep under London still find blackened coins and melted pots!",
+          "text": "<span class=\"para-ref\">[3.3]</span> Riding tall in her wooden war chariot, **Queen Boudicca** united the Iceni, the Trinovantes [trin-oh-VAN-teez], and angry neighbours. Roman Governor Suetonius Paulinus [swee-TOH-nee-us paw-LY-nus] was hundreds of miles away in Anglesey in north Wales! Rebels attacked **Camulodunum**, modern Colchester, first and burned its Roman temple.<br><br><span class=\"para-ref\">[3.4]</span> Next, Boudicca's huge army torched busy **Londinium** [lun-DIN-ee-um], now London, and Verulamium [ver-oo-LAY-mee-um], now St Albans. Burning timber shops baked into a scorching **red clay destruction layer**. Even today, archaeologists digging deep under London still find blackened coins and melted pots!",
+          "content": "<span class=\"para-ref\">[3.3]</span> Riding tall in her wooden war chariot, **Queen Boudicca** united the Iceni, the Trinovantes [trin-oh-VAN-teez], and angry neighbours. Roman Governor Suetonius Paulinus [swee-TOH-nee-us paw-LY-nus] was hundreds of miles away in Anglesey in north Wales! Rebels attacked **Camulodunum**, modern Colchester, first and burned its Roman temple.<br><br><span class=\"para-ref\">[3.4]</span> Next, Boudicca's huge army torched busy **Londinium** [lun-DIN-ee-um], now London, and Verulamium [ver-oo-LAY-mee-um], now St Albans. Burning timber shops baked into a scorching **red clay destruction layer**. Even today, archaeologists digging deep under London still find blackened coins and melted pots!",
           "image": "/units/ks2_romans/assets/colchester_balkerne_gate_1876.jpg",
           "image_alt": "Historic 1876 illustration of the Roman Balkerne Gate masonry ruins at Colchester",
           "caption": "Historic engraving of the Roman Balkerne Gate at Colchester — where Boudicca's rebel army struck first while Suetonius was in Anglesey.",
@@ -2099,6 +2172,7 @@ window.UNIT_DATA = {
               "question_badge": "MAP OF THE REVOLT",
               "question": "Use the map in Source B to explain why Governor Suetonius Paulinus could not save Colchester or London straight away in AD 60.",
               "model_answer": "Source B shows Suetonius Paulinus was far away on Anglesey off north-west Wales when East Anglia rebelled. Marching back down Watling Street took weeks, giving Boudicca time to burn three towns.",
+              "text": "Artefact note: Trace the dashed brown line of Watling Street running diagonally across yellow Roman Britannia from Richborough, Londinium, and Verulamium in the south-east up towards Deva near north Wales.",
               "studio_audio": "/audio/sources/ks2_romans/lesson_3_sB.mp3",
               "studio_voice_label": "Map of Roman Britain"
             }
@@ -2107,8 +2181,8 @@ window.UNIT_DATA = {
         {
           "act": 3,
           "title": "Showdown at the Battle of Watling Street (AD 61)",
-          "text": "<span class=\"para-ref\">[3.5]</span> In **AD 61**, **Suetonius Paulinus** marched down **Watling Street** with **10,000** legionaries. Outnumbered, he chose a **narrow wooded valley** to guard his sides. Behind the field, confident Iceni families parked a **ring of wooden wagons** to watch.<br><br><span class=\"para-ref\">[3.6]</span> Charging Britons were squashed together so they could barely swing long swords. Marching in **tight wedges**, Romans hurled javelins and pinned rebels against their own wagons. Rome won, Boudicca died soon after, and **Londinium** was rebuilt inside **stone walls**.",
-          "content": "<span class=\"para-ref\">[3.5]</span> In **AD 61**, **Suetonius Paulinus** marched down **Watling Street** with **10,000** legionaries. Outnumbered, he chose a **narrow wooded valley** to guard his sides. Behind the field, confident Iceni families parked a **ring of wooden wagons** to watch.<br><br><span class=\"para-ref\">[3.6]</span> Charging Britons were squashed together so they could barely swing long swords. Marching in **tight wedges**, Romans hurled javelins and pinned rebels against their own wagons. Rome won, Boudicca died soon after, and **Londinium** was rebuilt inside **stone walls**.",
+          "text": "<span class=\"para-ref\">[3.5]</span> In AD 61, **Suetonius Paulinus** marched down **Watling Street** with 10,000 legionaries. Outnumbered, he chose a narrow wooded valley to guard his sides. Behind the field, confident Iceni families parked a ring of wooden wagons to watch.<br><br><span class=\"para-ref\">[3.6]</span> Charging Britons were squashed together so they could barely swing long swords. Marching in tight wedges, Romans hurled javelins and pinned rebels against their own wagons. Rome won, Boudicca died soon after, and Londinium was rebuilt inside **stone walls**.",
+          "content": "<span class=\"para-ref\">[3.5]</span> In AD 61, **Suetonius Paulinus** marched down **Watling Street** with 10,000 legionaries. Outnumbered, he chose a narrow wooded valley to guard his sides. Behind the field, confident Iceni families parked a ring of wooden wagons to watch.<br><br><span class=\"para-ref\">[3.6]</span> Charging Britons were squashed together so they could barely swing long swords. Marching in tight wedges, Romans hurled javelins and pinned rebels against their own wagons. Rome won, Boudicca died soon after, and Londinium was rebuilt inside **stone walls**.",
           "image": "/units/ks2_romans/assets/verulamium_roman_wall_st_albans.jpg",
           "image_alt": "Surviving Roman stone and red-tile city wall of Londinium at Tower Hill in London",
           "caption": "Surviving Roman stone wall at Verulamium (modern St Albans), rebuilt after Queen Boudicca's rebel army burned the early town.",
@@ -2131,6 +2205,7 @@ window.UNIT_DATA = {
               "question_badge": "LONDINIUM'S STONE WALLS",
               "question": "What physical clues survive in London today, both underground and in Source C, from Boudicca's rebellion and its aftermath?",
               "model_answer": "Underground, diggers uncover a scorching red clay destruction layer of ash and melted pots from AD 60. Above ground, Source C shows the strong stone and red-tile walls Rome built around rebuilt Londinium.",
+              "text": "Artefact note: Standing beside green grass at Tower Hill in modern London, rows of grey stone blocks are still bound with pale Roman mortar and neat horizontal bands of flat orange-red clay tiles.",
               "studio_audio": "/audio/sources/ks2_romans/lesson_3_sC.mp3",
               "studio_voice_label": "Rebuilt Roman Stone & Red-Tile W…"
             }
@@ -2301,7 +2376,7 @@ window.UNIT_DATA = {
             "trigger": "After King Prasutagus left half his wealth to Emperor Nero, officials broke the agreement, seized Iceni lands, demanded loans back, flogged Boudicca, and mistreated her daughters.",
             "connective": "United the furious Iceni and Trinovantes tribes in open rebellion.",
             "question": "Why did Queen Boudicca and the Iceni rise up against Rome in AD 60?",
-            "prose_hash": "66710162e8"
+            "prose_hash": "e48df1e77b"
           },
           {
             "step": 2,
@@ -2313,7 +2388,7 @@ window.UNIT_DATA = {
             "trigger": "With Suetonius Paulinus far away in Anglesey, Boudicca burned Camulodunum, Londinium, and Verulamium into a scorching red clay destruction layer.",
             "connective": "Forced Governor Suetonius Paulinus to race south down Watling Street.",
             "question": "Which three towns did Boudicca burn, and what clue survives underground?",
-            "prose_hash": "ca5dc1cf99"
+            "prose_hash": "da7a7a319a"
           },
           {
             "step": 3,
@@ -2325,7 +2400,7 @@ window.UNIT_DATA = {
             "trigger": "In a narrow wooded valley, 10,000 Roman legionaries in tight wedges pushed the squashed Britons back against their own ring of wooden wagons.",
             "connective": "Ended the revolt and led Rome to rebuild Londinium inside strong stone walls.",
             "question": "Why did Rome win the Battle of Watling Street despite being outnumbered?",
-            "prose_hash": "9eac031ec4"
+            "prose_hash": "23c6786677"
           }
         ]
       },
@@ -2357,7 +2432,7 @@ window.UNIT_DATA = {
           "dates": "AD 60",
           "para_ref": "[3.1]",
           "paraRef": "[3.1]",
-          "prose_hash": "66710162e8"
+          "prose_hash": "e48df1e77b"
         },
         {
           "step": 2,
@@ -2386,7 +2461,7 @@ window.UNIT_DATA = {
           "dates": "AD 60",
           "para_ref": "[3.3]",
           "paraRef": "[3.3]",
-          "prose_hash": "ca5dc1cf99"
+          "prose_hash": "da7a7a319a"
         },
         {
           "step": 3,
@@ -2415,7 +2490,7 @@ window.UNIT_DATA = {
           "dates": "AD 61",
           "para_ref": "[3.5]",
           "paraRef": "[3.5]",
-          "prose_hash": "9eac031ec4"
+          "prose_hash": "23c6786677"
         }
       ],
       "tasks": [
@@ -2833,7 +2908,27 @@ window.UNIT_DATA = {
       },
       "banner_caption": "Surviving Roman Stone and Red-Tile Town Wall of Camulodunum in Colchester Castle Park",
       "prologue_audio": "/audio/lessons/ks2_romans/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "extra_videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=wHdRcXk7I2Q",
+          "title": "History songs | Boudicca! | BBC Bitesize for Teachers",
+          "channel": "BBC Bitesize for Teachers",
+          "pathway": "Quick Summary",
+          "moment": "Starter Hook",
+          "teacher_guidance": "Curriculum-aligned KS2 recall song recounting Roman broken promises to the Iceni, the burning of Camulodunum and Londinium, and Boudicca's final battle."
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=3xbgvnz8eJA",
+          "title": "Children in Roman Britain | Primary History - Roman Voices",
+          "channel": "BBC Bitesize for Teachers",
+          "pathway": "Core Overview",
+          "moment": "Lesson Recap",
+          "teacher_guidance": "Bettany Hughes investigates how Roman rule reshaped everyday family life and Romano-British towns after the early conquest and rebellion years."
+        }
+      ]
     },
     {
       "id": "lesson_4",
@@ -2848,17 +2943,17 @@ window.UNIT_DATA = {
       "card_image": "/images/upgraded/ks2-ancient/romans_l4_banner_hadrians_wall_steel_rigg.jpg",
       "banner_position": "center 42%",
       "teacher_notes": {
-        "primer": "This enquiry takes pupils to Rome's north-west frontier from AD 122 onwards. Pupils discover why Emperor Hadrian constructed a 73-mile (80 Roman mile) stone barrier between the River Tyne and the Solway Firth — not as an impenetrable seal, but as a controlled customs and military zone punctuated by milecastles, turrets, and 16 garrison forts like Housesteads. Using the anaerobic Vindolanda ink tablets (Tab. Vindol. II 291 & 346) and epigraphic tombstones at Burgh-by-Sands and Arbeia (RIB 1064 & 1065), pupils uncover both intimate domestic life and the remarkable multi-continental diversity of Roman Britain's frontier communities.",
+        "primer": "This enquiry takes pupils to Rome's north-west frontier from c. AD 100 to AD 400. Starting with the anaerobic Vindolanda ink tablets from c. AD 100 (Tab. Vindol. II 291 & 346), pupils uncover intimate domestic life on the early northern frontier. Pupils then discover why Emperor Hadrian constructed a 73-mile (80 Roman mile) stone barrier in AD 122 between the River Tyne and the Solway Firth — not as an impenetrable seal, but as a controlled customs and military zone punctuated by milecastles, turrets, and 16 garrison forts like Housesteads. Finally, using epigraphic tombstones at Burgh-by-Sands and Arbeia (RIB 1064 & 1065), pupils explore the multi-continental diversity of Roman Britain's frontier communities.",
         "objectives": [
-          {
-            "objective": "Explain why Emperor Hadrian ordered a 73-mile wall across northern Britain in AD 122 and how milecastles and forts worked.",
-            "primer": "Clarify that milecastles had gates both north and south to regulate movement, prevent raids from Caledonia, and tax cross-border trade.",
-            "question": "How did milecastles and forts like Housesteads let Rome control movement across the frontier?"
-          },
           {
             "objective": "Use the Vindolanda wooden ink tablets as primary evidence for everyday life on the northern frontier.",
             "primer": "Examine how oxygen-free mud preserved Claudia Severa's birthday invitation (Tab. Vindol. II 291) and a soldier's parcel of woollen socks and underpants (II 346).",
             "question": "What do the Vindolanda letters reveal that stone fort walls alone could never tell us?"
+          },
+          {
+            "objective": "Explain why Emperor Hadrian ordered a 73-mile wall across northern Britain in AD 122 and how milecastles and forts worked.",
+            "primer": "Clarify that milecastles had gates both north and south to regulate movement, prevent raids from Caledonia, and tax cross-border trade.",
+            "question": "How did milecastles and forts like Housesteads let Rome control movement across the frontier?"
           },
           {
             "objective": "Investigate archaeological and tombstone evidence showing soldiers and civilians from Europe, the Middle East, and North Africa living along the Wall.",
@@ -2874,7 +2969,7 @@ window.UNIT_DATA = {
         "delivery_plan": {
           "format": "2-Session Primary Enquiry Sequence (2 × 45–50 mins)",
           "lesson_1": {
-            "title": "Session 1: Sea-to-Sea Frontier & Postcards in the Mud (Hadrian's Wall & Vindolanda)",
+            "title": "Session 1: Postcards in the Mud & Hadrian's 73-Mile Stone Wall (Vindolanda & Frontier)",
             "phases": [
               {
                 "time": "00–08m",
@@ -2884,7 +2979,7 @@ window.UNIT_DATA = {
               {
                 "time": "08–25m",
                 "label": "Shared Storytelling & Read-Aloud",
-                "instruction": "Read Acts 1 & 2 together, tracing Wallsend to Bowness-on-Solway on the map and unpacking Milecastle, Frontier, Latrine, and Preserved."
+                "instruction": "Read Acts 1 & 2 together (Vindolanda wooden ink tablets c. AD 100 and Hadrian's Wall AD 122), tracing Wallsend to Bowness-on-Solway on the map and unpacking Preserved, Frontier, Milecastle, and Latrine."
               },
               {
                 "time": "25–42m",
@@ -3039,45 +3134,13 @@ window.UNIT_DATA = {
       "narrative_blocks": [
         {
           "act": 1,
-          "title": "73 Miles of Stone From Sea to Sea (AD 122)",
-          "text": "<span class=\"para-ref\">[4.1]</span> In **AD 122**, **Emperor Hadrian** visited Britain and ordered a stone **frontier** wall across the north. **Hadrian's Wall** ran **73 miles** (**80 Roman miles**) from **Wallsend** on the River Tyne to **Bowness-on-Solway**, dividing Roman Britain from **Caledonia** [kal-ih-DOH-nee-uh] (modern Scotland).<br><br><span class=\"para-ref\">[4.2]</span> At every Roman mile stood a guarded stone gatehouse called a **milecastle** to stop cattle raids and collect border **taxes**. Backed by **16** large forts like **Housesteads**, soldiers even used communal stone **latrines** flushed clean by rainwater channels!",
-          "content": "<span class=\"para-ref\">[4.1]</span> In **AD 122**, **Emperor Hadrian** visited Britain and ordered a stone **frontier** wall across the north. **Hadrian's Wall** ran **73 miles** (**80 Roman miles**) from **Wallsend** on the River Tyne to **Bowness-on-Solway**, dividing Roman Britain from **Caledonia** [kal-ih-DOH-nee-uh] (modern Scotland).<br><br><span class=\"para-ref\">[4.2]</span> At every Roman mile stood a guarded stone gatehouse called a **milecastle** to stop cattle raids and collect border **taxes**. Backed by **16** large forts like **Housesteads**, soldiers even used communal stone **latrines** flushed clean by rainwater channels!",
-          "image": "/images/upgraded/ks2-ancient/romans_l4_blk0_housesteads_crags.jpg",
-          "image_alt": "Hadrian's Wall snaking along steep rocky crags near Housesteads in Northumberland",
-          "caption": "Hadrian's Wall climbing the steep rocky crags near Housesteads in Northumberland — part of the 73-mile stone frontier begun in AD 122.",
-          "isReversed": false,
-          "image_caption": "Hadrian's Wall climbing the steep rocky crags near Housesteads in Northumberland — part of the 73-mile stone frontier begun in AD 122.",
-          "sources": [
-            {
-              "id": "ks2_romans_l4_src_a",
-              "letter": "A",
-              "source_letter": "A",
-              "type": "visual",
-              "src": "/units/ks2_romans/assets/milecastle_39_hadrians_wall.jpg",
-              "image": "/units/ks2_romans/assets/milecastle_39_hadrians_wall.jpg",
-              "title": "Source A: Milecastle 39 on Hadrian's Wall, Northumberland (Built from AD 122)",
-              "caption": "Stone ruins of a guarded Roman milecastle perched along high rocky crags on Hadrian's Wall in Northumberland.",
-              "author": "Roman Second, Sixth, and Twentieth Legions (Archaeological Site)",
-              "date": "c. AD 122–128",
-              "context": "Every single Roman mile along the 73-mile frontier, soldiers built a stone gatehouse called a milecastle to check travellers, stop cattle raids, and collect border taxes.",
-              "question_badge": "GUARDED FRONTIER GATE",
-              "question": "Look closely at Source A. How did building this milecastle along steep crags help Roman soldiers control the northern border?",
-              "model_answer": "Source A sits right on top of high rocky cliffs, giving sentries a clear view for miles while forcing travellers and traders to pass through guarded gates.",
-              "source_context": "Every single Roman mile along the 73-mile frontier, soldiers built a stone gatehouse called a milecastle to check travellers, stop cattle raids, and collect border taxes. **Hinge Question:** Why did Emperor Hadrian build guarded gateways every mile instead of blocking off the north completely?",
-              "studio_audio": "/audio/sources/ks2_romans/lesson_4_sA.mp3",
-              "studio_voice_label": "Milecastle 39 on Hadrian's Wall…"
-            }
-          ]
-        },
-        {
-          "act": 2,
-          "title": "Postcards in the Mud: The Vindolanda Tablets",
-          "text": "<span class=\"para-ref\">[4.3]</span> Just south of the Wall stood **Vindolanda Fort** [vin-doh-LAN-duh]. There, wet, **oxygen-free mud** **preserved** hundreds of thin **wooden ink tablets** from around **AD 100** without rotting.<br><br><span class=\"para-ref\">[4.4]</span> On one tablet, **Claudia Severa** [KLAW-dee-uh seh-VAIR-uh] invited her friend **Sulpicia Lepidina** to a **birthday party** on 11 September — the oldest surviving **Latin handwriting by a woman**! Another tablet lists a parcel for a chilly soldier: **woollen socks**, two pairs of **sandals**, and two pairs of **underpants**.",
-          "content": "<span class=\"para-ref\">[4.3]</span> Just south of the Wall stood **Vindolanda Fort** [vin-doh-LAN-duh]. There, wet, **oxygen-free mud** **preserved** hundreds of thin **wooden ink tablets** from around **AD 100** without rotting.<br><br><span class=\"para-ref\">[4.4]</span> On one tablet, **Claudia Severa** [KLAW-dee-uh seh-VAIR-uh] invited her friend **Sulpicia Lepidina** to a **birthday party** on 11 September — the oldest surviving **Latin handwriting by a woman**! Another tablet lists a parcel for a chilly soldier: **woollen socks**, two pairs of **sandals**, and two pairs of **underpants**.",
+          "title": "Postcards in the Mud: The Vindolanda Tablets (c. AD 100)",
+          "text": "<span class=\"para-ref\">[4.1]</span> Before any stone wall crossed northern Britain, Roman troops manned **Vindolanda Fort** [vin-doh-LAN-duh]. Around AD 100, wet, oxygen-free mud preserved hundreds of thin **wooden ink tablets** and stopped the wood from rotting.<br><br><span class=\"para-ref\">[4.2]</span> On one tablet, officer's wife **Claudia Severa** [KLAW-dee-uh seh-VAIR-uh] invited her friend Sulpicia Lepidina to a birthday party. It holds the oldest surviving Latin handwriting by a woman. Another tablet listed a warm parcel: woollen socks, two pairs of sandals, and two pairs of underpants.",
+          "content": "<span class=\"para-ref\">[4.1]</span> Before any stone wall crossed northern Britain, Roman troops manned **Vindolanda Fort** [vin-doh-LAN-duh]. Around AD 100, wet, oxygen-free mud preserved hundreds of thin **wooden ink tablets** and stopped the wood from rotting.<br><br><span class=\"para-ref\">[4.2]</span> On one tablet, officer's wife **Claudia Severa** [KLAW-dee-uh seh-VAIR-uh] invited her friend Sulpicia Lepidina to a birthday party. It holds the oldest surviving Latin handwriting by a woman. Another tablet listed a warm parcel: woollen socks, two pairs of sandals, and two pairs of underpants.",
           "image": "/images/upgraded/ks2-ancient/romans_l4_blk1_vindolanda_ruins.jpg",
           "image_alt": "Excavated stone foundations of Vindolanda Roman Fort south of Hadrian's Wall",
           "caption": "Stone ruins of Vindolanda Roman Fort in Northumberland, where wet, oxygen-free mud preserved thin wooden ink letters from around AD 100.",
-          "isReversed": true,
+          "isReversed": false,
           "image_caption": "Stone ruins of Vindolanda Roman Fort in Northumberland, where wet, oxygen-free mud preserved thin wooden ink letters from around AD 100.",
           "sources": [
             {
@@ -3104,10 +3167,43 @@ window.UNIT_DATA = {
           ]
         },
         {
+          "act": 2,
+          "title": "73 Miles of Stone From Sea to Sea (AD 122)",
+          "text": "<span class=\"para-ref\">[4.3]</span> In **AD 122**, Emperor Hadrian visited Britain and ordered a stone frontier wall across the north. **Hadrian's Wall** ran 73 miles — 80 Roman miles — from Wallsend to Bowness-on-Solway. It divided Roman Britain from **Caledonia** [kal-ih-DOH-nee-uh], modern Scotland.<br><br><span class=\"para-ref\">[4.4]</span> Every Roman mile had a guarded gatehouse called a **milecastle** to stop raids and collect border taxes. Along the wall stood 16 forts like Housesteads, where rainwater channels flushed waste away from stone latrines.",
+          "content": "<span class=\"para-ref\">[4.3]</span> In **AD 122**, Emperor Hadrian visited Britain and ordered a stone frontier wall across the north. **Hadrian's Wall** ran 73 miles — 80 Roman miles — from Wallsend to Bowness-on-Solway. It divided Roman Britain from **Caledonia** [kal-ih-DOH-nee-uh], modern Scotland.<br><br><span class=\"para-ref\">[4.4]</span> Every Roman mile had a guarded gatehouse called a **milecastle** to stop raids and collect border taxes. Along the wall stood 16 forts like Housesteads, where rainwater channels flushed waste away from stone latrines.",
+          "image": "/images/upgraded/ks2-ancient/romans_l4_blk0_housesteads_crags.jpg",
+          "image_alt": "Hadrian's Wall snaking along steep rocky crags near Housesteads in Northumberland",
+          "caption": "Hadrian's Wall climbing the steep rocky crags near Housesteads in Northumberland — part of the 73-mile stone frontier begun in AD 122.",
+          "isReversed": true,
+          "image_caption": "Hadrian's Wall climbing the steep rocky crags near Housesteads in Northumberland — part of the 73-mile stone frontier begun in AD 122.",
+          "sources": [
+            {
+              "id": "ks2_romans_l4_src_a",
+              "letter": "A",
+              "source_letter": "A",
+              "type": "visual",
+              "src": "/units/ks2_romans/assets/milecastle_39_hadrians_wall.jpg",
+              "image": "/units/ks2_romans/assets/milecastle_39_hadrians_wall.jpg",
+              "title": "Source A: Milecastle 39 on Hadrian's Wall, Northumberland (Built from AD 122)",
+              "caption": "Stone ruins of a guarded Roman milecastle perched along high rocky crags on Hadrian's Wall in Northumberland.",
+              "author": "Roman Second, Sixth, and Twentieth Legions (Archaeological Site)",
+              "date": "c. AD 122–128",
+              "context": "Every single Roman mile along the 73-mile frontier, soldiers built a stone gatehouse called a milecastle to check travellers, stop cattle raids, and collect border taxes.",
+              "question_badge": "GUARDED FRONTIER GATE",
+              "question": "Look closely at Source A. How did building this milecastle along steep crags help Roman soldiers control the northern border?",
+              "model_answer": "Source A sits right on top of high rocky cliffs, giving sentries a clear view for miles while forcing travellers and traders to pass through guarded gates.",
+              "source_context": "Every single Roman mile along the 73-mile frontier, soldiers built a stone gatehouse called a milecastle to check travellers, stop cattle raids, and collect border taxes. **Hinge Question:** Why did Emperor Hadrian build guarded gateways every mile instead of blocking off the north completely?",
+              "text": "Artefact note: Spot the two tiny walkers on the grassy path beside this rectangular stone enclosure, where Hadrian's Wall climbs straight along sheer grey rock cliffs high above a northern lake.",
+              "studio_audio": "/audio/sources/ks2_romans/lesson_4_sA.mp3",
+              "studio_voice_label": "Milecastle 39 on Hadrian's Wall…"
+            }
+          ]
+        },
+        {
           "act": 3,
           "title": "Soldiers & Families From Across the Roman Empire",
-          "text": "<span class=\"para-ref\">[4.5]</span> **Auxiliary** regiments from **three continents** — Europe, the Middle East, and **North Africa** — guarded Hadrian's Wall. **Batavian** soldiers from Europe, **Syrian archers**, and North African **Aurelian Moors** at **Burgh-by-Sands** all patrolled the windy northern border.<br><br><span class=\"para-ref\">[4.6]</span> Busy civilian towns called **vici** [WEE-kee] grew outside fort gates where families and shopkeepers lived. At **Arbeia Fort** [ar-BAY-uh] (South Shields), carved tombstones honour **Barates** [ba-RAH-teez] from **Syria**, his British **Catuvellauni** wife **Regina**, and young **Victor** from **Mauretania** in North Africa.",
-          "content": "<span class=\"para-ref\">[4.5]</span> **Auxiliary** regiments from **three continents** — Europe, the Middle East, and **North Africa** — guarded Hadrian's Wall. **Batavian** soldiers from Europe, **Syrian archers**, and North African **Aurelian Moors** at **Burgh-by-Sands** all patrolled the windy northern border.<br><br><span class=\"para-ref\">[4.6]</span> Busy civilian towns called **vici** [WEE-kee] grew outside fort gates where families and shopkeepers lived. At **Arbeia Fort** [ar-BAY-uh] (South Shields), carved tombstones honour **Barates** [ba-RAH-teez] from **Syria**, his British **Catuvellauni** wife **Regina**, and young **Victor** from **Mauretania** in North Africa.",
+          "text": "<span class=\"para-ref\">[4.5]</span> Non-citizen **auxiliary** regiments from three continents — Europe, the Middle East, and North Africa — guarded Hadrian's Wall. Batavian troops, Syrian archers, and North African **Aurelian Moors** at Burgh-by-Sands all patrolled the windy border.<br><br><span class=\"para-ref\">[4.6]</span> Busy towns called **vici** [WEE-kee] grew outside fort gates where families and shopkeepers lived. At **Arbeia Fort** [ar-BAY-uh] in South Shields, carved tombstones honoured Barates [ba-RAH-teez] from Syria and his British Catuvellauni wife Regina. Nearby stood a stone for Victor from Mauretania in North Africa.",
+          "content": "<span class=\"para-ref\">[4.5]</span> Non-citizen **auxiliary** regiments from three continents — Europe, the Middle East, and North Africa — guarded Hadrian's Wall. Batavian troops, Syrian archers, and North African **Aurelian Moors** at Burgh-by-Sands all patrolled the windy border.<br><br><span class=\"para-ref\">[4.6]</span> Busy towns called **vici** [WEE-kee] grew outside fort gates where families and shopkeepers lived. At **Arbeia Fort** [ar-BAY-uh] in South Shields, carved tombstones honoured Barates [ba-RAH-teez] from Syria and his British Catuvellauni wife Regina. Nearby stood a stone for Victor from Mauretania in North Africa.",
           "image": "/units/ks2_romans/assets/regina_tombstone_south_shields.jpg",
           "image_alt": "Reconstructed twin-tower Roman stone gatehouse at Arbeia Fort in South Shields",
           "caption": "Archaeological remains along the Hadrian's Wall frontier, where soldiers and traders from Europe, Syria, and North Africa lived and served.",
@@ -3288,81 +3384,6 @@ window.UNIT_DATA = {
       "quiz": [
         {
           "stage": 1,
-          "question": "In what year did Emperor Hadrian visit Britain and order his northern stone wall to be built?",
-          "q": "In what year did Emperor Hadrian visit Britain and order his northern stone wall to be built?",
-          "options": [
-            "AD 122",
-            "AD 43",
-            "55 BC",
-            "AD 410"
-          ],
-          "correct": 0,
-          "answer": "AD 122",
-          "a": "AD 122",
-          "explanation": "Emperor Hadrian visited Britain in AD 122 and ordered his legions to construct the northern frontier wall."
-        },
-        {
-          "stage": 1,
-          "question": "How long was Hadrian's Wall from Wallsend on the River Tyne to Bowness-on-Solway?",
-          "q": "How long was Hadrian's Wall from Wallsend on the River Tyne to Bowness-on-Solway?",
-          "options": [
-            "25 miles (30 Roman miles)",
-            "10 miles (12 Roman miles)",
-            "150 miles (165 Roman miles)",
-            "73 miles (80 Roman miles)"
-          ],
-          "correct": 3,
-          "answer": "73 miles (80 Roman miles)",
-          "a": "73 miles (80 Roman miles)",
-          "explanation": "Hadrian's Wall stretched for 73 modern miles (80 Roman miles) from sea to sea across northern Britain."
-        },
-        {
-          "stage": 1,
-          "question": "What was built at every Roman mile along Hadrian's Wall to stop raids and collect taxes from traders?",
-          "q": "What was built at every Roman mile along Hadrian's Wall to stop raids and collect taxes from traders?",
-          "options": [
-            "A wooden roundhouse",
-            "A marble palace",
-            "A guarded gatehouse called a milecastle",
-            "An underground tunnel"
-          ],
-          "correct": 2,
-          "answer": "A guarded gatehouse called a milecastle",
-          "a": "A guarded gatehouse called a milecastle",
-          "explanation": "Soldiers built a fortified gatehouse called a milecastle at every Roman mile to check travellers and collect border taxes."
-        },
-        {
-          "stage": 1,
-          "question": "How were the communal multi-seat stone latrines at Housesteads Roman Fort kept clean?",
-          "q": "How were the communal multi-seat stone latrines at Housesteads Roman Fort kept clean?",
-          "options": [
-            "Ocean waves washed through the fort",
-            "Rainwater channels flushed waste away",
-            "Hot volcanic steam cleaned the seats",
-            "Horses pulled wooden carts underneath"
-          ],
-          "correct": 1,
-          "answer": "Rainwater channels flushed waste away",
-          "a": "Rainwater channels flushed waste away",
-          "explanation": "At Housesteads Fort, engineered rainwater channels flowed beneath the communal stone latrines to flush waste away."
-        },
-        {
-          "stage": 1,
-          "question": "What did the Romans call the unconquered northern lands of modern Scotland beyond Hadrian's Wall?",
-          "q": "What did the Romans call the unconquered northern lands of modern Scotland beyond Hadrian's Wall?",
-          "options": [
-            "Gaul",
-            "Caledonia",
-            "Mauretania",
-            "Lusitania"
-          ],
-          "correct": 1,
-          "answer": "Caledonia",
-          "a": "Caledonia",
-          "explanation": "Hadrian's Wall divided the province of Roman Britain from the northern tribes of Caledonia (modern Scotland)."
-        },
-        {
-          "stage": 2,
           "question": "Why did wafer-thin wooden ink tablets survive for nearly 2,000 years underground at Vindolanda Fort?",
           "q": "Why did wafer-thin wooden ink tablets survive for nearly 2,000 years underground at Vindolanda Fort?",
           "options": [
@@ -3374,10 +3395,11 @@ window.UNIT_DATA = {
           "correct": 0,
           "answer": "Wet, oxygen-free mud stopped the buried wood from rotting",
           "a": "Wet, oxygen-free mud stopped the buried wood from rotting",
-          "explanation": "Waterlogged, oxygen-free mud at Vindolanda stopped wood-rotting bacteria from destroying the thin wooden ink letters."
+          "explanation": "Waterlogged, oxygen-free mud at Vindolanda stopped wood-rotting bacteria from destroying the thin wooden ink letters.",
+          "idx": 1
         },
         {
-          "stage": 2,
+          "stage": 1,
           "question": "Why is Claudia Severa's birthday party invitation from around AD 100 famous around the world?",
           "q": "Why is Claudia Severa's birthday party invitation from around AD 100 famous around the world?",
           "options": [
@@ -3389,10 +3411,11 @@ window.UNIT_DATA = {
           "correct": 3,
           "answer": "It holds the oldest surviving Latin handwriting by a woman",
           "a": "It holds the oldest surviving Latin handwriting by a woman",
-          "explanation": "Claudia Severa's handwritten farewell greeting to Sulpicia Lepidina is the oldest known example of Latin writing by a woman."
+          "explanation": "Claudia Severa's handwritten farewell greeting to Sulpicia Lepidina is the oldest known example of Latin writing by a woman.",
+          "idx": 2
         },
         {
-          "stage": 2,
+          "stage": 1,
           "question": "Who did Claudia Severa warmly invite to celebrate her birthday on her Vindolanda wooden tablet?",
           "q": "Who did Claudia Severa warmly invite to celebrate her birthday on her Vindolanda wooden tablet?",
           "options": [
@@ -3404,10 +3427,11 @@ window.UNIT_DATA = {
           "correct": 2,
           "answer": "Her friend Sulpicia Lepidina",
           "a": "Her friend Sulpicia Lepidina",
-          "explanation": "Claudia Severa wrote to invite her close friend Sulpicia Lepidina, wife of Vindolanda's commander, to her birthday celebration."
+          "explanation": "Claudia Severa wrote to invite her close friend Sulpicia Lepidina, wife of Vindolanda's commander, to her birthday celebration.",
+          "idx": 3
         },
         {
-          "stage": 2,
+          "stage": 1,
           "question": "Which cosy items were sent in a parcel to a chilly soldier on another Vindolanda tablet?",
           "q": "Which cosy items were sent in a parcel to a chilly soldier on another Vindolanda tablet?",
           "options": [
@@ -3419,10 +3443,11 @@ window.UNIT_DATA = {
           "correct": 2,
           "answer": "Woollen socks, two pairs of sandals, and two pairs of underpants",
           "a": "Woollen socks, two pairs of sandals, and two pairs of underpants",
-          "explanation": "One Vindolanda ink tablet records a parcel containing warm woollen socks, two pairs of sandals, and two pairs of underpants."
+          "explanation": "One Vindolanda ink tablet records a parcel containing warm woollen socks, two pairs of sandals, and two pairs of underpants.",
+          "idx": 4
         },
         {
-          "stage": 2,
+          "stage": 1,
           "question": "What do the wooden ink tablets found at Vindolanda reveal about everyday life near Hadrian's Wall?",
           "q": "What do the wooden ink tablets found at Vindolanda reveal about everyday life near Hadrian's Wall?",
           "options": [
@@ -3434,7 +3459,88 @@ window.UNIT_DATA = {
           "correct": 1,
           "answer": "People on the frontier shared friendships, birthday parties, and warm clothing parcels",
           "a": "People on the frontier shared friendships, birthday parties, and warm clothing parcels",
-          "explanation": "From Claudia Severa's birthday party invitation to a parcel of woollen socks and underpants, the Vindolanda tablets show warm friendships and everyday life on the chilly frontier."
+          "explanation": "From Claudia Severa's birthday party invitation to a parcel of woollen socks and underpants, the Vindolanda tablets show warm friendships and everyday life on the chilly frontier.",
+          "idx": 5
+        },
+        {
+          "stage": 2,
+          "question": "In what year did Emperor Hadrian visit Britain and order his northern stone wall to be built?",
+          "q": "In what year did Emperor Hadrian visit Britain and order his northern stone wall to be built?",
+          "options": [
+            "AD 122",
+            "AD 43",
+            "55 BC",
+            "AD 410"
+          ],
+          "correct": 0,
+          "answer": "AD 122",
+          "a": "AD 122",
+          "explanation": "Emperor Hadrian visited Britain in AD 122 and ordered his legions to construct the northern frontier wall.",
+          "idx": 6
+        },
+        {
+          "stage": 2,
+          "question": "How long was Hadrian's Wall from Wallsend on the River Tyne to Bowness-on-Solway?",
+          "q": "How long was Hadrian's Wall from Wallsend on the River Tyne to Bowness-on-Solway?",
+          "options": [
+            "25 miles (30 Roman miles)",
+            "10 miles (12 Roman miles)",
+            "150 miles (165 Roman miles)",
+            "73 miles (80 Roman miles)"
+          ],
+          "correct": 3,
+          "answer": "73 miles (80 Roman miles)",
+          "a": "73 miles (80 Roman miles)",
+          "explanation": "Hadrian's Wall stretched for 73 modern miles (80 Roman miles) from sea to sea across northern Britain.",
+          "idx": 7
+        },
+        {
+          "stage": 2,
+          "question": "What was built at every Roman mile along Hadrian's Wall to stop raids and collect taxes from traders?",
+          "q": "What was built at every Roman mile along Hadrian's Wall to stop raids and collect taxes from traders?",
+          "options": [
+            "A wooden roundhouse",
+            "A marble palace",
+            "A guarded gatehouse called a milecastle",
+            "An underground tunnel"
+          ],
+          "correct": 2,
+          "answer": "A guarded gatehouse called a milecastle",
+          "a": "A guarded gatehouse called a milecastle",
+          "explanation": "Soldiers built a fortified gatehouse called a milecastle at every Roman mile to check travellers and collect border taxes.",
+          "idx": 8
+        },
+        {
+          "stage": 2,
+          "question": "How were the communal multi-seat stone latrines at Housesteads Roman Fort kept clean?",
+          "q": "How were the communal multi-seat stone latrines at Housesteads Roman Fort kept clean?",
+          "options": [
+            "Ocean waves washed through the fort",
+            "Rainwater channels flushed waste away",
+            "Hot volcanic steam cleaned the seats",
+            "Horses pulled wooden carts underneath"
+          ],
+          "correct": 1,
+          "answer": "Rainwater channels flushed waste away",
+          "a": "Rainwater channels flushed waste away",
+          "explanation": "At Housesteads Fort, engineered rainwater channels flowed beneath the communal stone latrines to flush waste away.",
+          "idx": 9
+        },
+        {
+          "stage": 2,
+          "question": "What did the Romans call the unconquered northern lands of modern Scotland beyond Hadrian's Wall?",
+          "q": "What did the Romans call the unconquered northern lands of modern Scotland beyond Hadrian's Wall?",
+          "options": [
+            "Gaul",
+            "Caledonia",
+            "Mauretania",
+            "Lusitania"
+          ],
+          "correct": 1,
+          "answer": "Caledonia",
+          "a": "Caledonia",
+          "explanation": "Hadrian's Wall divided the province of Roman Britain from the northern tribes of Caledonia (modern Scotland).",
+          "idx": 10
         },
         {
           "stage": 3,
@@ -3449,7 +3555,8 @@ window.UNIT_DATA = {
           "correct": 0,
           "answer": "Europe, the Middle East (Asia), and North Africa",
           "a": "Europe, the Middle East (Asia), and North Africa",
-          "explanation": "Auxiliary regiments came from across Europe (Batavians), the Middle East (Syrian archers), and North Africa (Aurelian Moors)."
+          "explanation": "Auxiliary regiments came from across Europe (Batavians), the Middle East (Syrian archers), and North Africa (Aurelian Moors).",
+          "idx": 11
         },
         {
           "stage": 3,
@@ -3464,7 +3571,8 @@ window.UNIT_DATA = {
           "correct": 3,
           "answer": "North Africa",
           "a": "North Africa",
-          "explanation": "The Numerus Maurorum Aurelianorum (Aurelian Moors) stationed at Burgh-by-Sands came from North Africa."
+          "explanation": "The Numerus Maurorum Aurelianorum (Aurelian Moors) stationed at Burgh-by-Sands came from North Africa.",
+          "idx": 12
         },
         {
           "stage": 3,
@@ -3479,7 +3587,8 @@ window.UNIT_DATA = {
           "correct": 3,
           "answer": "Vici",
           "a": "Vici",
-          "explanation": "Busy civilian towns called vici (singular: vicus) grew outside frontier forts to house families, shopkeepers, and craftspeople."
+          "explanation": "Busy civilian towns called vici (singular: vicus) grew outside frontier forts to house families, shopkeepers, and craftspeople.",
+          "idx": 13
         },
         {
           "stage": 3,
@@ -3494,7 +3603,8 @@ window.UNIT_DATA = {
           "correct": 2,
           "answer": "Barates came from Syria and Victor came from Mauretania in North Africa",
           "a": "Barates came from Syria and Victor came from Mauretania in North Africa",
-          "explanation": "Carved tombstones at Arbeia show Barates came from Palmyra in Syria (marrying British freedwoman Regina) and Victor came from Mauretania in North Africa."
+          "explanation": "Carved tombstones at Arbeia show Barates came from Palmyra in Syria (marrying British freedwoman Regina) and Victor came from Mauretania in North Africa.",
+          "idx": 14
         },
         {
           "stage": 3,
@@ -3509,7 +3619,8 @@ window.UNIT_DATA = {
           "correct": 1,
           "answer": "The Catuvellauni tribe",
           "a": "The Catuvellauni tribe",
-          "explanation": "Regina's carved tombstone at South Shields records that she came from the southern British Catuvellauni tribe."
+          "explanation": "Regina's carved tombstone at South Shields records that she came from the southern British Catuvellauni tribe.",
+          "idx": 15
         }
       ],
       "video": [
@@ -3527,11 +3638,23 @@ window.UNIT_DATA = {
       ],
       "causal_domino_spine": {
         "title": "Hadrian's Frontier & Diverse Communities Spine",
-        "subtitle": "From Sea-to-Sea Stone Defences to Wooden Ink Letters and Soldiers From Three Continents",
+        "subtitle": "From Vindolanda Wooden Ink Letters to Sea-to-Sea Stone Defences and Soldiers From Three Continents",
         "stages": [
           {
             "step": 1,
             "para_ref": "[4.1]",
+            "date": "c. AD 100",
+            "title": "Voices in the Mud: Vindolanda Wooden Letters",
+            "actor": "Claudia Severa & Frontier Soldiers",
+            "tag": "✉️ LETTERS",
+            "trigger": "Wet, oxygen-free mud at Vindolanda preserved wooden ink letters including Claudia Severa's birthday invitation and a parcel of woollen socks and underpants.",
+            "connective": "Revealed real friendships, women’s voices, and chilly daily life before the great stone wall was built.",
+            "question": "What did oxygen-free mud preserve underground at Vindolanda Fort?",
+            "prose_hash": "54f9832de1"
+          },
+          {
+            "step": 2,
+            "para_ref": "[4.3]",
             "date": "AD 122",
             "title": "73 Miles of Stone: Hadrian's Wall Built",
             "actor": "Emperor Hadrian & Roman Legions",
@@ -3539,19 +3662,7 @@ window.UNIT_DATA = {
             "trigger": "In AD 122, Emperor Hadrian ordered a 73-mile stone wall from Wallsend to Bowness-on-Solway with milecastles every Roman mile and 16 forts like Housesteads.",
             "connective": "Controlled movement, stopped northern raids, and taxed cross-border traders.",
             "question": "Why did Emperor Hadrian build milecastles and forts along a 73-mile wall?",
-            "prose_hash": "40c90d1209"
-          },
-          {
-            "step": 2,
-            "para_ref": "[4.3]",
-            "date": "c. AD 100",
-            "title": "Voices in the Mud: Vindolanda Wooden Letters",
-            "actor": "Claudia Severa & Frontier Soldiers",
-            "tag": "✉️ LETTERS",
-            "trigger": "Wet, oxygen-free mud at Vindolanda preserved wooden ink letters including Claudia Severa's birthday invitation and a parcel of woollen socks and underpants.",
-            "connective": "Revealed real friendships, women's voices, and chilly daily life on the frontier.",
-            "question": "What did oxygen-free mud preserve underground at Vindolanda Fort?",
-            "prose_hash": "39e83eb3cc"
+            "prose_hash": "f52a31309a"
           },
           {
             "step": 3,
@@ -3563,42 +3674,13 @@ window.UNIT_DATA = {
             "trigger": "Batavians, Syrian archers, and North African Aurelian Moors guarded the Wall while Arbeia tombstones record Syrian Barates, British Regina, and Moorish Victor.",
             "connective": "Turned northern Roman Britain into a bustling, multi-continental frontier society.",
             "question": "Who guarded Hadrian's Wall and lived in the vici towns outside the forts?",
-            "prose_hash": "bc1fffead6"
+            "prose_hash": "26b338c9ec"
           }
         ]
       },
       "workbook_stages": [
         {
           "step": 1,
-          "heading": "Why did Emperor Hadrian build milecastles and forts along a 73-mile wall?",
-          "focus_clue": "Why did Emperor Hadrian build milecastles and forts along a 73-mile wall?",
-          "words": [
-            {
-              "term": "Hadrian's Wall",
-              "clue": "Begun in AD 122, this 73-mile stone barrier stretched from Wallsend on the Tyne to Bowness-on-Solway."
-            },
-            {
-              "term": "milecastle",
-              "clue": "A fortified stone gatehouse placed every Roman mile to check travellers, block raids, and collect taxes."
-            },
-            {
-              "term": "Housesteads",
-              "clue": "One of 16 major stone forts along the Wall, complete with rainwater-flushed communal stone latrines."
-            }
-          ],
-          "model_sentence": "In AD 122, Emperor Hadrian built <strong>Hadrian's Wall</strong> with a guarded <strong>milecastle</strong> every Roman mile and stone forts like <strong>Housesteads</strong> to control the northern border.",
-          "title": "73 Miles of Stone From Sea to Sea (AD 122)",
-          "question": "Why did Emperor Hadrian build milecastles and forts along a 73-mile wall?",
-          "questionHeading": "Why did Emperor Hadrian build milecastles and forts along a 73-mile wall?",
-          "focusClue": "Why did Emperor Hadrian build milecastles and forts along a 73-mile wall?",
-          "date": "AD 122",
-          "dates": "AD 122",
-          "para_ref": "[4.1]",
-          "paraRef": "[4.1]",
-          "prose_hash": "40c90d1209"
-        },
-        {
-          "step": 2,
           "heading": "What did oxygen-free mud preserve underground at Vindolanda Fort?",
           "focus_clue": "What did oxygen-free mud preserve underground at Vindolanda Fort?",
           "words": [
@@ -3622,9 +3704,38 @@ window.UNIT_DATA = {
           "focusClue": "What did oxygen-free mud preserve underground at Vindolanda Fort?",
           "date": "c. AD 100",
           "dates": "c. AD 100",
+          "para_ref": "[4.1]",
+          "paraRef": "[4.1]",
+          "prose_hash": "54f9832de1"
+        },
+        {
+          "step": 2,
+          "heading": "Why did Emperor Hadrian build milecastles and forts along a 73-mile wall?",
+          "focus_clue": "Why did Emperor Hadrian build milecastles and forts along a 73-mile wall?",
+          "words": [
+            {
+              "term": "Hadrian's Wall",
+              "clue": "Begun in AD 122, this 73-mile stone barrier stretched from Wallsend on the Tyne to Bowness-on-Solway."
+            },
+            {
+              "term": "milecastle",
+              "clue": "A fortified stone gatehouse placed every Roman mile to check travellers, block raids, and collect taxes."
+            },
+            {
+              "term": "Housesteads",
+              "clue": "One of 16 major stone forts along the Wall, complete with rainwater-flushed communal stone latrines."
+            }
+          ],
+          "model_sentence": "In AD 122, Emperor Hadrian built <strong>Hadrian's Wall</strong> with a guarded <strong>milecastle</strong> every Roman mile and stone forts like <strong>Housesteads</strong> to control the northern border.",
+          "title": "73 Miles of Stone From Sea to Sea",
+          "question": "Why did Emperor Hadrian build milecastles and forts along a 73-mile wall?",
+          "questionHeading": "Why did Emperor Hadrian build milecastles and forts along a 73-mile wall?",
+          "focusClue": "Why did Emperor Hadrian build milecastles and forts along a 73-mile wall?",
+          "date": "AD 122",
+          "dates": "AD 122",
           "para_ref": "[4.3]",
           "paraRef": "[4.3]",
-          "prose_hash": "39e83eb3cc"
+          "prose_hash": "f52a31309a"
         },
         {
           "step": 3,
@@ -3653,7 +3764,7 @@ window.UNIT_DATA = {
           "dates": "AD 122–400",
           "para_ref": "[4.5]",
           "paraRef": "[4.5]",
-          "prose_hash": "bc1fffead6"
+          "prose_hash": "26b338c9ec"
         }
       ],
       "card_position": "center 42%",
@@ -3675,34 +3786,34 @@ window.UNIT_DATA = {
         "thumbUrl": "/images/upgraded/ks2-ancient/romans_l4_blk0_housesteads_crags.jpg",
         "provenanceNote": "British Museum, Roman Baths Bath, Fishbourne Palace, Yorkshire Museum & Original Hub Cartography (Zero AI Imagery)",
         "bridges": [
-          "Letters in Mud",
+          "73-Mile Wall",
           "Empire Troops",
           "Living Frontier"
         ],
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "73 Miles of Stone Frontier",
-            "date": "From AD 122",
-            "img": "/images/upgraded/ks2-ancient/romans_l4_blk0_housesteads_crags.jpg",
-            "mode": "landscape",
-            "stat": "80 Roman Miles, Milecastles & 16 Stone Forts",
-            "connective": "Why did Hadrian build a 73-mile wall, and who guarded it?",
-            "html": "In AD 122, <strong>Emperor Hadrian</strong> ordered a <strong>73-mile stone wall</strong> from Wallsend to the Solway coast. Guarded <strong>milecastles</strong> and forts like Housesteads stopped raids from Caledonia and collected border taxes.",
-            "paired_prose_hash": "40c90d1209",
-            "spoken": "Why did Hadrian build a 73-mile wall, and who guarded it? <short pause> In AD 122, Emperor Hadrian ordered a 73-mile stone wall from Wallsend to the Solway coast. Guarded milecastles and forts like Housesteads stopped raids from Caledonia and collected border taxes."
-          },
-          {
-            "badge": "Stage 2",
             "heading": "Vindolanda's Wooden Letters",
             "date": "c. AD 100",
             "img": "/units/ks2_romans/assets/vindolanda_birthday_tablet_291.jpg",
             "mode": "contain-light",
             "stat": "Birthday Invite & Warm Socks Saved in Wet Mud",
-            "connective": "Wet, oxygen-free mud at nearby Vindolanda saved real soldiers' mail.",
-            "html": "Thin wooden ink tablets preserved at <strong>Vindolanda Fort</strong> hold <strong>Claudia Severa's</strong> famous birthday party invitation. Another soldier's parcel listed <strong>woollen socks</strong>, sandals, and warm underpants for chilly frontier duty!",
-            "paired_prose_hash": "39e83eb3cc",
-            "spoken": "Wet, oxygen-free mud at nearby Vindolanda saved real soldiers' mail. <short pause> Thin wooden ink tablets preserved at Vindolanda Fort hold Claudia Severa's famous birthday party invitation. Another soldier's parcel listed woollen socks , sandals, and warm underpants for chilly frontier duty!"
+            "connective": "Why did Hadrian build a 73-mile wall, and who guarded it?",
+            "html": "Before the stone wall was built, thin wooden ink tablets preserved at <strong>Vindolanda Fort</strong> hold <strong>Claudia Severa's</strong> birthday invitation. Another soldier's parcel listed <strong>woollen socks</strong>, sandals, and warm underpants for chilly frontier duty!",
+            "paired_prose_hash": "69d280fd76",
+            "spoken": "Why did Hadrian build a 73-mile wall, and who guarded it? <short pause> Before the stone wall was built, thin wooden ink tablets preserved at Vindolanda Fort hold Claudia Severa's birthday invitation. Another soldier's parcel listed woollen socks , sandals, and warm underpants for chilly frontier duty!"
+          },
+          {
+            "badge": "Stage 2",
+            "heading": "73 Miles of Stone Frontier",
+            "date": "From AD 122",
+            "img": "/images/upgraded/ks2-ancient/romans_l4_blk0_housesteads_crags.jpg",
+            "mode": "landscape",
+            "stat": "80 Roman Miles, Milecastles & 16 Stone Forts",
+            "connective": "Twenty years later in AD 122, Emperor Hadrian fixed Rome’s northern border in stone.",
+            "html": "In AD 122, <strong>Emperor Hadrian</strong> ordered a <strong>73-mile stone wall</strong> from Wallsend to the Solway coast. Guarded <strong>milecastles</strong> and forts like Housesteads stopped raids from Caledonia and collected border taxes.",
+            "paired_prose_hash": "a851ccb375",
+            "spoken": "Twenty years later in AD 122, Emperor Hadrian fixed Rome’s northern border in stone. <short pause> In AD 122, Emperor Hadrian ordered a 73-mile stone wall from Wallsend to the Solway coast. Guarded milecastles and forts like Housesteads stopped raids from Caledonia and collected border taxes."
           },
           {
             "badge": "Stage 3",
@@ -3729,7 +3840,7 @@ window.UNIT_DATA = {
             "spoken": "For nearly three centuries, the Wall linked Britain to the wider world. <short pause> Bustling civilian towns called vici grew outside fort gates where diverse families traded daily. Today, Hadrian's Wall still stands across craggy hills as Rome's greatest frontier landmark ."
           }
         ],
-        "takeaway": "Begun in AD 122, Hadrian's 73-mile stone wall controlled Rome's northern border while Vindolanda letters and tombstones reveal soldiers and families from three continents.",
+        "takeaway": "Dated around AD 100, Vindolanda wooden letters reveal chilly northern fort life before Hadrian built his 73-mile stone wall in AD 122, guarded by troops from three continents.",
         "vocab": [
           [
             "1. Frontier",
@@ -3744,11 +3855,33 @@ window.UNIT_DATA = {
             "Soldier from across the Empire earning citizenship after 25 years."
           ]
         ],
-        "spokenTakeaway": "Here is the big story in one sentence. <short pause> Begun in AD 122, Hadrian's 73-mile stone wall controlled Rome's northern border while Vindolanda letters and tombstones reveal soldiers and families from three continents."
+        "spokenTakeaway": "Here is the big story in one sentence. <short pause> Dated around AD 100, Vindolanda wooden letters reveal chilly northern fort life before Hadrian built his 73-mile stone wall in AD 122, guarded by troops from three continents."
       },
       "banner_caption": "Panoramic View of Hadrian's Wall Skirting the Volcanic Crags at Steel Rigg, Northumberland",
       "prologue_audio": "/audio/lessons/ks2_romans/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "extra_videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=-OCFeUDUohs",
+          "title": "Soldiers in Roman Britain | Primary History - Roman Voices",
+          "channel": "BBC Bitesize for Teachers",
+          "pathway": "Core Overview",
+          "moment": "After Block 1",
+          "block_index": 1,
+          "teacher_guidance": "Bettany Hughes visits Hadrian's Wall and Vindolanda to examine wooden ink writing tablets, leather shoes, and frontier garrison life across the Empire."
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=LytpQHYu9hk",
+          "title": "Hands-on Education at Housesteads Roman Fort",
+          "channel": "English Heritage",
+          "pathway": "Quick Summary",
+          "moment": "After Block 2",
+          "block_index": 2,
+          "teacher_guidance": "Showcases the stone ramparts, barrack blocks, and northern frontier landscape of Housesteads Fort along Emperor Hadrian's 73-mile wall."
+        }
+      ]
     },
     {
       "id": "lesson_5",
@@ -3865,6 +3998,11 @@ window.UNIT_DATA = {
             "explanation": "Boudicca burned Camulodunum, Londinium, and Verulamium before being defeated at Watling Street."
           },
           {
+            "question": "What preserved Claudia Severa's birthday invitation and the woollen socks letter at Vindolanda Fort?",
+            "answer": "Wet, oxygen-free mud",
+            "explanation": "Waterlogged, oxygen-free mud prevented the thin wooden ink tablets from rotting away."
+          },
+          {
             "question": "In what year did Emperor Hadrian order a 73-mile stone wall across northern Britain?",
             "answer": "AD 122",
             "explanation": "Begun in AD 122, Hadrian's Wall stretched 73 miles from Wallsend to Bowness-on-Solway."
@@ -3873,11 +4011,6 @@ window.UNIT_DATA = {
             "question": "What were the fortified stone gatehouses placed at every Roman mile along Hadrian's Wall called?",
             "answer": "Milecastles",
             "explanation": "Soldiers stationed at milecastles stopped northern raids and collected border taxes from traders."
-          },
-          {
-            "question": "What preserved Claudia Severa's birthday invitation and the woollen socks letter at Vindolanda Fort?",
-            "answer": "Wet, oxygen-free mud",
-            "explanation": "Waterlogged, oxygen-free mud prevented the thin wooden ink tablets from rotting away."
           },
           {
             "question": "What do the tombstones of Barates, Regina, and Victor at Arbeia Fort prove about Roman Britain?",
@@ -3955,8 +4088,8 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "Straight Stone Roads & Bustling Market Forums",
-          "text": "<span class=\"para-ref\">[5.1]</span> Before Rome arrived, Britons travelled slowly along muddy dirt tracks. Roman surveyors used a wooden sighting **groma** [GROH-muh] to lay **10,000 miles** of dead-straight stone roads. Gently curved (**cambered**) paving stones and deep **side ditches** drained rainwater so carts rolled smoothly in all weathers.<br><br><span class=\"para-ref\">[5.2]</span> Where major highways met, Romans built walled grid towns around an open market **forum** and a **basilica** [buh-SIL-ih-kuh] town hall. Nearby, oval stone **amphitheatres** like **Caerleon** [kar-LEE-on] in South Wales seated cheering crowds for **gladiator** shows.",
-          "content": "<span class=\"para-ref\">[5.1]</span> Before Rome arrived, Britons travelled slowly along muddy dirt tracks. Roman surveyors used a wooden sighting **groma** [GROH-muh] to lay **10,000 miles** of dead-straight stone roads. Gently curved (**cambered**) paving stones and deep **side ditches** drained rainwater so carts rolled smoothly in all weathers.<br><br><span class=\"para-ref\">[5.2]</span> Where major highways met, Romans built walled grid towns around an open market **forum** and a **basilica** [buh-SIL-ih-kuh] town hall. Nearby, oval stone **amphitheatres** like **Caerleon** [kar-LEE-on] in South Wales seated cheering crowds for **gladiator** shows.",
+          "text": "<span class=\"para-ref\">[5.1]</span> Before Rome arrived, Britons travelled slowly along muddy tracks. Roman surveyors used a sighting **groma** [GROH-muh] to lay 10,000 miles of straight stone roads. Gently curved **cambered** stones and deep side ditches drained rainwater so carts rolled in all weathers.<br><br><span class=\"para-ref\">[5.2]</span> Where major highways met, Romans built walled grid towns. At the centre stood an open market **forum** and a **basilica** [buh-SIL-ih-kuh] town hall. Oval stone amphitheatres like Caerleon [kar-LEE-on] in South Wales seated cheering crowds for gladiator shows.",
+          "content": "<span class=\"para-ref\">[5.1]</span> Before Rome arrived, Britons travelled slowly along muddy tracks. Roman surveyors used a sighting **groma** [GROH-muh] to lay 10,000 miles of straight stone roads. Gently curved **cambered** stones and deep side ditches drained rainwater so carts rolled in all weathers.<br><br><span class=\"para-ref\">[5.2]</span> Where major highways met, Romans built walled grid towns. At the centre stood an open market **forum** and a **basilica** [buh-SIL-ih-kuh] town hall. Oval stone amphitheatres like Caerleon [kar-LEE-on] in South Wales seated cheering crowds for gladiator shows.",
           "image": "/units/ks2_romans/assets/wheeldale_roman_road_yorkshire.jpg",
           "image_alt": "Straight stone-paved Roman highway crossing moorland at Blackstone Edge",
           "caption": "Excavated stretch of gently curved Roman stone roadway with kerbstones and side ditches built for army supplies and carts.",
@@ -3979,6 +4112,7 @@ window.UNIT_DATA = {
               "question": "Look closely at the stone road in Source A. How was a Roman highway better than muddy Iron Age tracks?",
               "model_answer": "Source A has tightly fitted stone blocks with a gently curved surface and side drains, letting Roman soldiers, messengers, and carts travel fast even in heavy rain.",
               "source_context": "Using a wooden sighting tool called a groma, Roman engineers laid 10,000 miles of stone roads with curved surfaces and side ditches so rainwater ran straight off. **Hinge Question:** Why was building 10,000 miles of all-weather stone roads essential for keeping Roman control over Britain?",
+              "text": "Artefact note: Heavy grey gritstone blocks still climb in a dead-straight ribbon right across wild Pennine moorland, worn down the middle with a central stone groove and edged with rough kerbstones.",
               "studio_audio": "/audio/sources/ks2_romans/lesson_5_sA.mp3",
               "studio_voice_label": "Paved Roman Stone Highway over B…"
             }
@@ -3987,8 +4121,8 @@ window.UNIT_DATA = {
         {
           "act": 2,
           "title": "Aqueducts, Steam Baths & Underfloor Heating",
-          "text": "<span class=\"para-ref\">[5.3]</span> Stone **aqueducts** and underground **lead pipes** carried fresh spring water into **Roman** towns, fountains, sewers, and **bathhouses** like **Aquae Sulis** [AK-wee SOO-lis] (**Bath**). Townsfolk visited the noisy public baths daily to exercise, chat, and wash.<br><br><span class=\"para-ref\">[5.4]</span> Bathhouses and rich homes used **hypocaust** [HY-poh-kawst] underfloor heating. Enslaved workers stoked a wood furnace so hot air blew between brick **pilae** [PEE-ly] stacks. Bathers rubbed on **olive oil**, then scraped oil and dirt off with a curved bronze **strigil** [STRIJ-il].",
-          "content": "<span class=\"para-ref\">[5.3]</span> Stone **aqueducts** and underground **lead pipes** carried fresh spring water into **Roman** towns, fountains, sewers, and **bathhouses** like **Aquae Sulis** [AK-wee SOO-lis] (**Bath**). Townsfolk visited the noisy public baths daily to exercise, chat, and wash.<br><br><span class=\"para-ref\">[5.4]</span> Bathhouses and rich homes used **hypocaust** [HY-poh-kawst] underfloor heating. Enslaved workers stoked a wood furnace so hot air blew between brick **pilae** [PEE-ly] stacks. Bathers rubbed on **olive oil**, then scraped oil and dirt off with a curved bronze **strigil** [STRIJ-il].",
+          "text": "<span class=\"para-ref\">[5.3]</span> Stone **aqueducts** and underground lead pipes carried fresh spring water into Roman towns, fountains, and sewers. They also fed steaming bathhouses like **Aquae Sulis** [AK-wee SOO-lis], modern Bath. Townsfolk visited the noisy public baths daily to exercise, chat, and wash.<br><br><span class=\"para-ref\">[5.4]</span> Bathhouses and rich homes used **hypocaust** [HY-poh-kawst] underfloor heating. Enslaved workers stoked a wood furnace so hot air blew between brick pilae [PEE-ly] stacks. Bathers rubbed on olive oil, then scraped oil and dirt off with a curved bronze **strigil** [STRIJ-il].",
+          "content": "<span class=\"para-ref\">[5.3]</span> Stone **aqueducts** and underground lead pipes carried fresh spring water into Roman towns, fountains, and sewers. They also fed steaming bathhouses like **Aquae Sulis** [AK-wee SOO-lis], modern Bath. Townsfolk visited the noisy public baths daily to exercise, chat, and wash.<br><br><span class=\"para-ref\">[5.4]</span> Bathhouses and rich homes used **hypocaust** [HY-poh-kawst] underfloor heating. Enslaved workers stoked a wood furnace so hot air blew between brick pilae [PEE-ly] stacks. Bathers rubbed on olive oil, then scraped oil and dirt off with a curved bronze **strigil** [STRIJ-il].",
           "image": "/units/ks2_romans/assets/great_bath_aquae_sulis.jpg",
           "image_alt": "Steaming green spring waters of the Roman Great Bath at Aquae Sulis in Bath",
           "caption": "The Great Bath at Aquae Sulis (Bath), where Roman aqueducts, lead pipes, and hot rooms turned bathing into a daily social event.",
@@ -4011,6 +4145,7 @@ window.UNIT_DATA = {
               "question": "Look at the small brick pillars in Source B. How did a hypocaust system heat Roman bathhouses and rich villas?",
               "model_answer": "Source B shows rows of stacked brick tiles (pilae) holding up the floor so hot air from a wood furnace could flow underneath and warm the stone rooms.",
               "source_context": "Public bathhouses like Aquae Sulis and wealthy villas used hypocaust heating: enslaved workers stoked a wood furnace so hot air flowed between brick tile stacks under the floor. **Hinge Question:** Who did the hard, smoky work needed to keep luxurious Roman bathhouses and villa floors warm?",
+              "text": "Artefact note: With the upper room floor slabs now missing, dozens of short, sturdy square pillars stand in neat grid rows with open air gaps all around them inside Chedworth Villa's stone walls.",
               "studio_audio": "/audio/sources/ks2_romans/lesson_5_sB.mp3",
               "studio_voice_label": "Underfloor Hypocaust Brick Pilla…"
             }
@@ -4019,8 +4154,8 @@ window.UNIT_DATA = {
         {
           "act": 3,
           "title": "Dolphin Mosaics vs Countryside Roundhouses",
-          "text": "<span class=\"para-ref\">[5.5]</span> In peaceful southern Britain, wealthy leaders built grand stone country **villas** like **Fishbourne Palace** in Sussex. Craftspeople pressed thousands of tiny coloured stone **tesserae** [TESS-er-ee] cubes into wet mortar to make **mosaic** floors. Rich diners tasted new foods like **grapes**, **cherries**, **walnuts**, and salty **garum** [GA-rum] fish sauce.<br><br><span class=\"para-ref\">[5.6]</span> Yet life did not change equally for rural **British** farmers. Across the countryside, almost **nine out of ten Britons** kept farming in smoky **thatched roundhouses** and speaking Celtic while paying **Roman taxes**.",
-          "content": "<span class=\"para-ref\">[5.5]</span> In peaceful southern Britain, wealthy leaders built grand stone country **villas** like **Fishbourne Palace** in Sussex. Craftspeople pressed thousands of tiny coloured stone **tesserae** [TESS-er-ee] cubes into wet mortar to make **mosaic** floors. Rich diners tasted new foods like **grapes**, **cherries**, **walnuts**, and salty **garum** [GA-rum] fish sauce.<br><br><span class=\"para-ref\">[5.6]</span> Yet life did not change equally for rural **British** farmers. Across the countryside, almost **nine out of ten Britons** kept farming in smoky **thatched roundhouses** and speaking Celtic while paying **Roman taxes**.",
+          "text": "<span class=\"para-ref\">[5.5]</span> In peaceful southern Britain, wealthy leaders built grand stone **villas** like **Fishbourne Palace** in Sussex. Craftspeople pressed tiny coloured stone tesserae [TESS-er-ee] cubes into mortar to make **mosaic** floors. Rich diners tasted grapes, cherries, walnuts, and salty garum [GA-rum] fish sauce.<br><br><span class=\"para-ref\">[5.6]</span> Yet life did not change equally for rural British farmers. Nearly nine out of ten Britons kept farming in smoky **thatched roundhouses** and speaking Celtic while paying Roman taxes.",
+          "content": "<span class=\"para-ref\">[5.5]</span> In peaceful southern Britain, wealthy leaders built grand stone **villas** like **Fishbourne Palace** in Sussex. Craftspeople pressed tiny coloured stone tesserae [TESS-er-ee] cubes into mortar to make **mosaic** floors. Rich diners tasted grapes, cherries, walnuts, and salty garum [GA-rum] fish sauce.<br><br><span class=\"para-ref\">[5.6]</span> Yet life did not change equally for rural British farmers. Nearly nine out of ten Britons kept farming in smoky **thatched roundhouses** and speaking Celtic while paying Roman taxes.",
           "image": "/units/ks2_romans/assets/bignor_roman_villa_mosaic.jpg",
           "image_alt": "Roman mosaic floor showing Cupid riding a dolphin at Fishbourne Roman Palace in Sussex",
           "caption": "Colourful Romano-British floor mosaic laid from thousands of tiny stone cubes (tesserae) inside a wealthy country villa.",
@@ -4043,6 +4178,7 @@ window.UNIT_DATA = {
               "question": "What does Source C show about rich villa owners, and why shouldn't we assume every Briton lived like this?",
               "model_answer": "Source C shows a detailed floor picture of tiny coloured stone cubes in a rich palace — yet historians know almost nine out of ten Britons still farmed in thatched roundhouses.",
               "source_context": "Wealthy leaders decorated stone villas like Fishbourne Palace with mosaic floors, while almost nine out of ten country Britons kept living in thatched roundhouses. **Hinge Question:** Does a grand mosaic floor at Fishbourne Palace prove that EVERY family in Roman Britain lived in luxury?",
+              "text": "Artefact note: Thousands of tiny cut black, white, red, and yellow cubes form twisted borders, two-handled vases, and sea-horses around a winged boy holding a trident on a dolphin's back.",
               "studio_audio": "/audio/sources/ks2_romans/lesson_5_sC.mp3",
               "studio_voice_label": "'Cupid on a Dolphin' Floor Mosai…"
             }
@@ -4501,44 +4637,47 @@ window.UNIT_DATA = {
       ],
       "video": [],
       "causal_domino_spine": {
-        "title": "Roman Towns, Engineering & Rural Continuity Spine",
+        "title": "3-Stage Enquiry Roadmap",
         "subtitle": "From 10,000 Miles of Stone Highways to Aquae Sulis Baths and Countryside Roundhouses",
         "stages": [
           {
             "step": 1,
             "para_ref": "[5.1]",
-            "date": "1st–2nd Century AD",
+            "date": "Roads & Market Forums",
             "title": "10,000 Miles of Straight Stone Roads & Town Forums",
             "actor": "Roman Surveyors & Town Planners",
             "tag": "🛣️ HIGHWAYS",
             "trigger": "Using a wooden groma, Romans laid 10,000 miles of cambered stone roads linking walled grid towns with forums, basilicas, and amphitheatres like Caerleon.",
             "connective": "Connected forts and markets in all weathers and created Britain's first stone towns.",
             "question": "How did Roman roads and market forums transform travel and trade?",
-            "prose_hash": "c4fdd8ca24"
+            "prose_hash": "7ed6fc8c9e",
+            "theme": "Roads & Market Forums"
           },
           {
             "step": 2,
             "para_ref": "[5.3]",
-            "date": "1st–4th Century AD",
+            "date": "Aqueducts & Baths",
             "title": "Aqueducts, Aquae Sulis Baths & Hypocaust Heating",
             "actor": "Engineers, Bathers & Enslaved Furnace Workers",
             "tag": "♨️ BATHHOUSES",
             "trigger": "Aqueducts and lead pipes fed fountains and bathhouses like Aquae Sulis, heated underneath by furnace-fed hypocaust pilae while bathers used bronze strigils.",
             "connective": "Brought running water, sewers, and underfloor central heating to urban Britain.",
             "question": "How did aqueducts and hypocausts work inside Roman bathhouses?",
-            "prose_hash": "7c97e411d5"
+            "prose_hash": "9ebc58c726",
+            "theme": "Aqueducts & Baths"
           },
           {
             "step": 3,
             "para_ref": "[5.5]",
-            "date": "AD 100–400",
+            "date": "Villas vs Roundhouses",
             "title": "Mosaic Villas vs Nine in Ten Rural Roundhouses",
             "actor": "Villa Elites & Countryside Farmers",
             "tag": "🐬 MOSAICS",
             "trigger": "Rich elites built mosaic villas like Fishbourne Palace and ate cherries and garum, yet almost nine in ten Britons kept farming in thatched roundhouses.",
             "connective": "Showed striking luxury for a wealthy few alongside deep continuity in the countryside.",
             "question": "Did life change equally for rich villa owners and rural British farmers?",
-            "prose_hash": "c98289f1c2"
+            "prose_hash": "23240c4b78",
+            "theme": "Villas vs Roundhouses"
           }
         ]
       },
@@ -4566,11 +4705,12 @@ window.UNIT_DATA = {
           "question": "How did Roman roads and market forums transform travel and trade?",
           "questionHeading": "How did Roman roads and market forums transform travel and trade?",
           "focusClue": "How did Roman roads and market forums transform travel and trade?",
-          "date": "1st–2nd Century AD",
-          "dates": "1st–2nd Century AD",
+          "date": "Roads & Market Forums",
+          "dates": "Roads & Market Forums",
           "para_ref": "[5.1]",
           "paraRef": "[5.1]",
-          "prose_hash": "c4fdd8ca24"
+          "prose_hash": "7ed6fc8c9e",
+          "theme": "Roads & Market Forums"
         },
         {
           "step": 2,
@@ -4595,11 +4735,12 @@ window.UNIT_DATA = {
           "question": "How did aqueducts and hypocausts work inside Roman bathhouses?",
           "questionHeading": "How did aqueducts and hypocausts work inside Roman bathhouses?",
           "focusClue": "How did aqueducts and hypocausts work inside Roman bathhouses?",
-          "date": "1st–4th Century AD",
-          "dates": "1st–4th Century AD",
+          "date": "Aqueducts & Baths",
+          "dates": "Aqueducts & Baths",
           "para_ref": "[5.3]",
           "paraRef": "[5.3]",
-          "prose_hash": "7c97e411d5"
+          "prose_hash": "9ebc58c726",
+          "theme": "Aqueducts & Baths"
         },
         {
           "step": 3,
@@ -4624,11 +4765,12 @@ window.UNIT_DATA = {
           "question": "Did life change equally for rich villa owners and rural British farmers?",
           "questionHeading": "Did life change equally for rich villa owners and rural British farmers?",
           "focusClue": "Did life change equally for rich villa owners and rural British farmers?",
-          "date": "AD 100–400",
-          "dates": "AD 100–400",
+          "date": "Villas vs Roundhouses",
+          "dates": "Villas vs Roundhouses",
           "para_ref": "[5.5]",
           "paraRef": "[5.5]",
-          "prose_hash": "c98289f1c2"
+          "prose_hash": "23240c4b78",
+          "theme": "Villas vs Roundhouses"
         }
       ],
       "card_position": "center 62%",
@@ -4723,7 +4865,39 @@ window.UNIT_DATA = {
       },
       "banner_caption": "Excavated Stone Granaries, Columns, and Paved Main Street at Corbridge Roman Town (Coria), Northumberland",
       "prologue_audio": "/audio/lessons/ks2_romans/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "spine_mode": "thematic",
+      "extra_videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=nN_x9o8MV1o",
+          "title": "Life in Roman Britain | The Story of Britain | BBC Teach",
+          "channel": "BBC Bitesize for Teachers",
+          "pathway": "Core Overview",
+          "moment": "Starter Hook",
+          "teacher_guidance": "Animated KS2 narrative tracing how straight roads, walled towns, market forums, and country villas transformed provincial Roman Britain."
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=oDIYw4eJJyI",
+          "title": "History | KS1 | KS2 | Roman roads | BBC Teach",
+          "channel": "BBC Bitesize for Teachers",
+          "pathway": "Quick Summary",
+          "moment": "After Block 1",
+          "block_index": 1,
+          "teacher_guidance": "Demonstrates how Roman surveyors plotted dead-straight routes and layered stone foundations with drainage ditches across Britain."
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=-JWK1k_FecA",
+          "title": "Public baths in Roman Britain | Primary History - Roman Voices",
+          "channel": "BBC Bitesize for Teachers",
+          "pathway": "Core Overview",
+          "moment": "After Block 2",
+          "block_index": 2,
+          "teacher_guidance": "Bettany Hughes tours Aquae Sulis in Bath to show how aqueducts, underfloor hypocaust heating, and Roman bathhouses worked."
+        }
+      ]
     },
     {
       "id": "lesson_6",
@@ -4930,8 +5104,8 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "Raiders on Every Coast & Leaving in AD 410",
-          "text": "<span class=\"para-ref\">[6.1]</span> Around **AD 400**, after nearly four hundred years in Britain, the **Roman Empire** faced fierce attacks everywhere. **Picts** from Scotland, **Scotti** from Ireland, and seafaring **Angles and Saxons** raided Britain's coasts. Meanwhile, **Visigoth** [VIZ-ih-goth] armies invaded **Italy** and threatened **Rome** itself.<br><br><span class=\"para-ref\">[6.2]</span> Roman legions sailed away across the Channel to defend Italy. When worried British towns begged for help in **AD 410**, **Emperor Honorius** [hoh-NOR-ee-us] replied that Rome had no spare soldiers left, so **British towns must defend themselves**.",
-          "content": "<span class=\"para-ref\">[6.1]</span> Around **AD 400**, after nearly four hundred years in Britain, the **Roman Empire** faced fierce attacks everywhere. **Picts** from Scotland, **Scotti** from Ireland, and seafaring **Angles and Saxons** raided Britain's coasts. Meanwhile, **Visigoth** [VIZ-ih-goth] armies invaded **Italy** and threatened **Rome** itself.<br><br><span class=\"para-ref\">[6.2]</span> Roman legions sailed away across the Channel to defend Italy. When worried British towns begged for help in **AD 410**, **Emperor Honorius** [hoh-NOR-ee-us] replied that Rome had no spare soldiers left, so **British towns must defend themselves**.",
+          "text": "<span class=\"para-ref\">[6.1]</span> Around AD 400, after nearly four hundred years in Britain, the Roman Empire faced fierce attacks everywhere. **Picts** from Scotland, Scotti from Ireland, and seafaring **Angles and Saxons** raided Britain's coasts. Meanwhile, Visigoth [VIZ-ih-goth] armies invaded Italy and threatened Rome.<br><br><span class=\"para-ref\">[6.2]</span> Roman legions sailed across the Channel to defend Italy. Worried British towns begged for help in **AD 410**. **Emperor Honorius** [hoh-NOR-ee-us] replied that Rome had no spare soldiers left, so British towns must defend themselves.",
+          "content": "<span class=\"para-ref\">[6.1]</span> Around AD 400, after nearly four hundred years in Britain, the Roman Empire faced fierce attacks everywhere. **Picts** from Scotland, Scotti from Ireland, and seafaring **Angles and Saxons** raided Britain's coasts. Meanwhile, Visigoth [VIZ-ih-goth] armies invaded Italy and threatened Rome.<br><br><span class=\"para-ref\">[6.2]</span> Roman legions sailed across the Channel to defend Italy. Worried British towns begged for help in **AD 410**. **Emperor Honorius** [hoh-NOR-ee-us] replied that Rome had no spare soldiers left, so British towns must defend themselves.",
           "image": "/units/ks2_romans/assets/pevensey_roman_saxon_shore_fort.jpg",
           "image_alt": "Ten-sided Roman stone Multangular Tower standing at Eboracum in York",
           "caption": "Massive late-Roman stone walls of the coastal fort at Pevensey, built to guard southern Britain against sea raiders.",
@@ -4964,8 +5138,8 @@ window.UNIT_DATA = {
         {
           "act": 2,
           "title": "Buried Silver Treasure & Crumbling Bathhouses",
-          "text": "<span class=\"para-ref\">[6.3]</span> Once the Roman army left Britain, fresh **Roman coins** stopped arriving to pay soldiers' **wages**. Busy town markets shrank and pottery workshops closed their doors. Nobody fixed leaky stone **aqueducts**, **hypocausts**, or **bathhouses**, so grand buildings slowly **crumbled** into silent ruins.<br><br><span class=\"para-ref\">[6.4]</span> Fearing coastal raiders, rich families buried wooden chests of gold coins, spoons, and silver plates underground in a secret **hoard**. Many owners never came home! Centuries later, **Suffolk** farmers ploughed up the glittering **Hoxne Hoard** [HOKS-un] and **Mildenhall Treasure**.",
-          "content": "<span class=\"para-ref\">[6.3]</span> Once the Roman army left Britain, fresh **Roman coins** stopped arriving to pay soldiers' **wages**. Busy town markets shrank and pottery workshops closed their doors. Nobody fixed leaky stone **aqueducts**, **hypocausts**, or **bathhouses**, so grand buildings slowly **crumbled** into silent ruins.<br><br><span class=\"para-ref\">[6.4]</span> Fearing coastal raiders, rich families buried wooden chests of gold coins, spoons, and silver plates underground in a secret **hoard**. Many owners never came home! Centuries later, **Suffolk** farmers ploughed up the glittering **Hoxne Hoard** [HOKS-un] and **Mildenhall Treasure**.",
+          "text": "<span class=\"para-ref\">[6.3]</span> Once the Roman army left Britain, fresh Roman coins stopped arriving to pay soldiers' wages. Busy town markets shrank and pottery workshops closed their doors. Nobody fixed leaky stone aqueducts, hypocausts, or bathhouses, so grand buildings slowly crumbled into silent ruins.<br><br><span class=\"para-ref\">[6.4]</span> Fearing coastal raiders, rich families buried wooden chests of gold coins, spoons, and silver plates underground in a secret **hoard**. Many owners never came home! Centuries later, Suffolk farmers ploughed up the glittering **Hoxne Hoard** [HOKS-un] and **Mildenhall Treasure**.",
+          "content": "<span class=\"para-ref\">[6.3]</span> Once the Roman army left Britain, fresh Roman coins stopped arriving to pay soldiers' wages. Busy town markets shrank and pottery workshops closed their doors. Nobody fixed leaky stone aqueducts, hypocausts, or bathhouses, so grand buildings slowly crumbled into silent ruins.<br><br><span class=\"para-ref\">[6.4]</span> Fearing coastal raiders, rich families buried wooden chests of gold coins, spoons, and silver plates underground in a secret **hoard**. Many owners never came home! Centuries later, Suffolk farmers ploughed up the glittering **Hoxne Hoard** [HOKS-un] and **Mildenhall Treasure**.",
           "image": "/units/ks2_romans/assets/constantine_statue_york_minster.jpg",
           "image_alt": "Carved solid silver Great Dish from the Mildenhall Treasure found in Suffolk",
           "caption": "Bronze monument to Roman Emperor Constantine the Great at York (Eboracum), recalling nearly four centuries of Roman rule.",
@@ -4988,6 +5162,7 @@ window.UNIT_DATA = {
               "question": "Inspect the silver pepper pot in Source B. Why did a rich family bury it after AD 407, and what does its discovery prove?",
               "model_answer": "A wealthy family buried this costly silver spice pot with thousands of coins to hide it from raiders, and never returning for it shows how dangerous the early 400s became.",
               "source_context": "Packed inside an oak chest with gold bracelets, silver spoons, and over 15,000 coins, the Hoxne Hoard was buried after AD 407 and found in 1992 by a Suffolk farmer. **Hinge Question:** What does the fact that nobody ever came back to dig up the Hoxne Hoard suggest about Britain around AD 410?",
+              "text": "Artefact note: Cast from gleaming silver with golden trim, this hollow spice shaker stands on four tiny feet and shows a finely dressed Roman lady wearing a jewelled collar and holding a scroll.",
               "studio_audio": "/audio/sources/ks2_romans/lesson_6_sB.mp3",
               "studio_voice_label": "Silver 'Empress' Pepper Pot from…"
             }
@@ -4996,8 +5171,8 @@ window.UNIT_DATA = {
         {
           "act": 3,
           "title": "Roman Footprints Still Shaping Britain Today",
-          "text": "<span class=\"para-ref\">[6.5]</span> Even after the legions left, Rome left a lasting **legacy** all around us today. **Londinium** grew into **London**, and straight modern **A-roads** follow old Roman highways. Town names ending in **-chester** or **-caster**, like Manchester and Lancaster, mark Roman army forts (**castra** [KAS-truh]).<br><br><span class=\"para-ref\">[6.6]</span> Every day we write with the **Latin** **ABC alphabet** and read **Roman numerals** (**I, V, X**) on clocks. Our **12-month calendar** names **July** and **August** after Roman leaders, and Rome brought **Christianity**, **apples**, **cabbages**, **rabbits**, and **stinging nettles**!",
-          "content": "<span class=\"para-ref\">[6.5]</span> Even after the legions left, Rome left a lasting **legacy** all around us today. **Londinium** grew into **London**, and straight modern **A-roads** follow old Roman highways. Town names ending in **-chester** or **-caster**, like Manchester and Lancaster, mark Roman army forts (**castra** [KAS-truh]).<br><br><span class=\"para-ref\">[6.6]</span> Every day we write with the **Latin** **ABC alphabet** and read **Roman numerals** (**I, V, X**) on clocks. Our **12-month calendar** names **July** and **August** after Roman leaders, and Rome brought **Christianity**, **apples**, **cabbages**, **rabbits**, and **stinging nettles**!",
+          "text": "<span class=\"para-ref\">[6.5]</span> Even after the legions left, Rome left a lasting **legacy** across Britain. **Londinium** grew into London, and straight modern A-roads still follow Roman highways. Town names ending in -chester or -caster, like Manchester and Lancaster, mark old Roman forts called **castra** [KAS-truh].<br><br><span class=\"para-ref\">[6.6]</span> Today we write with the Latin ABC alphabet and read **Roman numerals** such as I, V, and X on clocks. Our 12-month calendar names July and August after Roman leaders. Rome also brought Christianity, apples, cabbages, rabbits, and stinging nettles to Britain.",
+          "content": "<span class=\"para-ref\">[6.5]</span> Even after the legions left, Rome left a lasting **legacy** across Britain. **Londinium** grew into London, and straight modern A-roads still follow Roman highways. Town names ending in -chester or -caster, like Manchester and Lancaster, mark old Roman forts called **castra** [KAS-truh].<br><br><span class=\"para-ref\">[6.6]</span> Today we write with the Latin ABC alphabet and read **Roman numerals** such as I, V, and X on clocks. Our 12-month calendar names July and August after Roman leaders. Rome also brought Christianity, apples, cabbages, rabbits, and stinging nettles to Britain.",
           "image": "/units/ks2_romans/assets/roman_britain_map_ks2.png",
           "image_alt": "Decorated bronze Roman parade cavalry helmet discovered at Ribchester in Lancashire",
           "caption": "Map of Roman Britain showing straight Roman highways, Hadrian's Wall, and fortress towns (-chester / castra) that still shape Britain today.",
@@ -5020,6 +5195,7 @@ window.UNIT_DATA = {
               "question": "Look at the Roman tower in York in Source C. Besides stone walls and straight roads, what everyday legacies did Rome leave us?",
               "model_answer": "Alongside stone walls and straight A-roads, Rome left us cities like London and -chester towns, our Latin ABC alphabet, Roman numerals (I, V, X), the 12-month calendar, Christianity, and apples and cabbages.",
               "source_context": "Built of neat limestone blocks and red tile bands around AD 306, York's Multangular Tower reminds us that Britain's cities, roads, alphabet, and calendar stand on Roman roots. **Hinge Question:** Which Roman legacy shapes your own life more every day: stone towers like Source C, or our ABC alphabet and calendar?",
+              "text": "Artefact note: Rising behind a modern park footpath and black iron lamppost in the heart of York, neat rows of pale Roman limestone blocks still curve cleanly around this ten-sided corner tower.",
               "studio_audio": "/audio/sources/ks2_romans/lesson_6_sC.mp3",
               "studio_voice_label": "The Roman Multangular Tower at E…"
             }
@@ -5426,7 +5602,7 @@ window.UNIT_DATA = {
             "trigger": "Picts, Scotti, Angles, and Saxons raided Britain while Visigoths attacked Italy; legions left and in AD 410 Emperor Honorius told British towns to defend themselves.",
             "connective": "Ended nearly four hundred years of Roman military rule in Britain.",
             "question": "Why did the Roman army leave Britain around AD 410?",
-            "prose_hash": "ac82db298d"
+            "prose_hash": "492180785e"
           },
           {
             "step": 2,
@@ -5438,7 +5614,7 @@ window.UNIT_DATA = {
             "trigger": "New Roman coins stopped arriving, bathhouses crumbled into ruin, and anxious families buried silver chests like the Hoxne Hoard and Mildenhall Treasure.",
             "connective": "Left glittering buried time capsules discovered by Suffolk farmers centuries later.",
             "question": "Why did families bury silver hoards as bathhouses crumbled?",
-            "prose_hash": "99852d4b3b"
+            "prose_hash": "9dad823ade"
           },
           {
             "step": 3,
@@ -5450,7 +5626,7 @@ window.UNIT_DATA = {
             "trigger": "Londinium became London, -chester towns mark Roman forts (castra), A-roads follow Roman routes, and we still use Latin ABCs, Roman numerals, and the 12-month calendar.",
             "connective": "Ensured Roman ideas, language, towns, and foods still shape our daily lives today.",
             "question": "What lasting Roman legacy still shapes Britain every day?",
-            "prose_hash": "206c40421a"
+            "prose_hash": "05bba90ead"
           }
         ]
       },
@@ -5482,7 +5658,7 @@ window.UNIT_DATA = {
           "dates": "AD 400–410",
           "para_ref": "[6.1]",
           "paraRef": "[6.1]",
-          "prose_hash": "ac82db298d"
+          "prose_hash": "492180785e"
         },
         {
           "step": 2,
@@ -5511,7 +5687,7 @@ window.UNIT_DATA = {
           "dates": "After AD 407–410",
           "para_ref": "[6.3]",
           "paraRef": "[6.3]",
-          "prose_hash": "99852d4b3b"
+          "prose_hash": "9dad823ade"
         },
         {
           "step": 3,
@@ -5540,13 +5716,13 @@ window.UNIT_DATA = {
           "dates": "AD 410 – Today",
           "para_ref": "[6.5]",
           "paraRef": "[6.5]",
-          "prose_hash": "206c40421a"
+          "prose_hash": "05bba90ead"
         }
       ],
       "card_position": "center 48%",
       "banner": {
         "image": "/images/upgraded/ks2-ancient/romans_l6_banner_burgh_castle_fort.jpg",
-        "caption": "Late-Roman Saxon Shore Stone Fort Walls and Bastions at Burgh Castle (Gariannonum), Norfolk",
+        "caption": "Late-Roman Saxon Shore Stone Fort Walls and Defensive Towers at Burgh Castle (Gariannonum), Norfolk",
         "position": "center 48%"
       },
       "banner_image": "/images/upgraded/ks2-ancient/romans_l6_banner_burgh_castle_fort.jpg",
@@ -5633,9 +5809,31 @@ window.UNIT_DATA = {
         ],
         "spokenTakeaway": "Here is the big story in one sentence. <short pause> Roman legions left Britain in AD 410 as raiders attacked the Empire, leaving buried silver hoards alongside lasting roads, cities, calendar months, and our ABC alphabet."
       },
-      "banner_caption": "Late-Roman Saxon Shore Stone Fort Walls and Bastions at Burgh Castle (Gariannonum), Norfolk",
+      "banner_caption": "Late-Roman Saxon Shore Stone Fort Walls and Defensive Towers at Burgh Castle (Gariannonum), Norfolk",
       "prologue_audio": "/audio/lessons/ks2_romans/lesson_6_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "extra_videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=_mmYaSJ-hrU",
+          "title": "History on Stage | After the Eagles: Life in the Decline of the Roman Empire",
+          "channel": "English Heritage",
+          "pathway": "Core Overview",
+          "moment": "After Block 1",
+          "block_index": 1,
+          "teacher_guidance": "Dramatises the anxious final years of Roman rule around AD 410 as imperial legions departed and Romano-British communities faced coastal raiders alone."
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=SajyHgJTy3E",
+          "title": "How Did The Romans Change Britain? | History in a Nutshell | Animated History",
+          "channel": "English Heritage",
+          "pathway": "Quick Summary",
+          "moment": "After Block 3",
+          "block_index": 3,
+          "teacher_guidance": "Animated synthesis reviewing four centuries of Roman impact on Britain's towns, highway network, language, architecture, and diet."
+        }
+      ]
     }
   ],
   "key_individuals": [

@@ -55,17 +55,17 @@ export const MONARCHY_RELIGION_POWER_CORNERS = {
       },
       {
         corner: "Corner 3", location: "Back Left", color: "#d97706", bg: "#fffbeb", border: "#fcd34d", badgeBg: "#fef3c7",
-        label: "PENAL COERCION",
+        label: "PENAL LAWS",
         title: "Heavy Recusancy Fines & Hanging of Jesuit Priests",
-        detail: "The 1581 Act against Reconciliation raised fines to a crippling £20 a month and made harboring Catholic priests treason, crushing the underground Catholic network.",
-        starter: "&ldquo;Our corner was decisive because ruthless state coercion and bankrupting recusancy fines physically dismantled the Catholic infrastructure...&rdquo;"
+        detail: "The 1581 Act against Reconciliation raised fines to a crippling £20 a month and made harbouring Catholic priests treason, crushing the underground Catholic network.",
+        starter: "&ldquo;Our corner was decisive because ruthless state force and bankrupting recusancy fines physically dismantled the Catholic infrastructure...&rdquo;"
       },
       {
         corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
         label: "PATRIOTIC PROPAGANDA",
         title: "National Identity & Anti-Spanish Protestantism",
         detail: "Events like the 1572 St Bartholomew's Day Massacre in France cemented the idea that being English meant being Protestant and defending the realm from Spain.",
-        starter: "&ldquo;Our corner was decisive because Elizabeth linked Protestantism to English patriotism and national defense against Spanish tyranny...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because Elizabeth linked Protestantism to English patriotism and national defence against Spanish tyranny...&rdquo;"
       }
     ]
   },

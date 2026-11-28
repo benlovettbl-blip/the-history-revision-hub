@@ -261,7 +261,7 @@ export function renderHomepage() {
         ${renderUnitSynopsis(appStore.state.activeUnitData, activeUnitId)}
         ${cmeRevisionGuideBannerHTML}
         ${medicineVisualGuideBannerHTML}
-        ${isTripUnit ? '' : ['edexcel_medicine', 'cme_new', 'weimar_nazi_germany', 'eee', 'usa', 'gcse_cold_war'].includes(activeUnitId) ? `<h2 style="margin-top: 40px; text-align: left; color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 10px;">Key Topic Lessons</h2>` : ''}
+        ${isTripUnit ? '' : ['edexcel_medicine', 'cme_new', 'american_west', 'weimar_nazi_germany', 'eee', 'usa', 'gcse_cold_war'].includes(activeUnitId) || String(activeUnitId || '').startsWith('ocr_') ? `<h2 style="margin-top: 40px; text-align: left; color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 10px;">Key Topic Lessons</h2>` : ''}
         ${lessonsHTML}
       </div>
     `;
@@ -561,9 +561,10 @@ export function renderSidebar() {
     navContainer.appendChild(worksheetLink);
   }
 
-  const isGcseActiveUnit = ['edexcel_medicine', 'eee', 'gcse_cold_war', 'cme_new', 'weimar_nazi_germany', 'usa'].includes(
-    appStore.state.selectedUnitId || window.currentUnitId,
-  );
+  const activeSelId = String(appStore.state.selectedUnitId || window.currentUnitId || '');
+  const isGcseActiveUnit =
+    ['edexcel_medicine', 'eee', 'american_west', 'gcse_cold_war', 'cme_new', 'weimar_nazi_germany', 'usa'].includes(activeSelId) ||
+    activeSelId.startsWith('ocr_');
   if (!isGcseActiveUnit && appStore.state.activeUnitData.guided_reading) {
     const grLink = document.createElement('a');
     grLink.className = 'lesson-link';

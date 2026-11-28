@@ -18,7 +18,7 @@ export const MEDIEVAL_ENGLAND_STANDOFFS = {
       "name": "King Harold Godwinson & Anglo-Saxon Shield Wall",
       "title": "Elected King by the Witan & Defender of England",
       "objective": "Argue that the Witan legally elected you King of England, and having just marched 200 miles to defeat the Viking invasion at Stamford Bridge, your exhausted warriors fought bravely for freedom.",
-      "starter": "&ldquo;I was the rightful, crowned king chosen by the English Witan, and we fought with unmatched valor because...&rdquo;",
+      "starter": "&ldquo;I was the rightful, crowned king chosen by the English Witan, and we fought with unmatched valour because...&rdquo;",
       "keyTerms": [
         "The Witan",
         "Stamford Bridge",
@@ -39,7 +39,7 @@ export const MEDIEVAL_ENGLAND_STANDOFFS = {
         "Motte-and-Bailey Castles",
         "Harrying of the North",
         "Domesday Book",
-        "Feudal Subjugation"
+        "Feudal Control"
       ]
     },
     "roleB": {
@@ -117,8 +117,8 @@ export const MEDIEVAL_ENGLAND_STANDOFFS = {
     "roleA": {
       "name": "Wat Tyler & Rebel Commoners",
       "title": "Abolition of Serfdom & End to the Poll Tax",
-      "objective": "Argue that the Black Death proved the labor of common peasants is what keeps England alive, and demand the total abolition of serfdom, free trade in wages, and the cancellation of the corrupt Poll Tax.",
-      "starter": "&ldquo;We are born free men, not cattle; our labor sustains the realm, and we will no longer tolerate serfdom because...&rdquo;",
+      "objective": "Argue that the Black Death proved the labour of common peasants is what keeps England alive, and demand the total abolition of serfdom, free trade in wages, and the cancellation of the corrupt Poll Tax.",
+      "starter": "&ldquo;We are born free men, not cattle; our labour sustains the realm, and we will no longer tolerate serfdom because...&rdquo;",
       "keyTerms": [
         "Abolition of Serfdom",
         "Poll Tax Rebellion",

@@ -32,6 +32,15 @@ const { auditPageBudget, printSpaceAuditReport } = require('./audit_page_budget.
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 
+function esc(s) {
+  return String(s ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
 // Helper to convert local image to Base64 data URI for zero-latency rendering
 function getBase64Image(relativePath) {
   if (!relativePath) return '';
@@ -96,21 +105,35 @@ function formatMarkdown(text) {
   return text.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>').replace(/\*(.*?)\*/g, '<em>$1</em>');
 }
 
-// Load canonical unit data from public/database.json or units/usa/data.js
+function extractParagraphs(rawHtml) {
+  if (!rawHtml) return [];
+  return String(rawHtml)
+    .replace(/<\/p>\s*<p[^>]*>/gi, '\n\n')
+    .replace(/<br\s*\/?>\s*<br\s*\/?>/gi, '\n\n')
+    .replace(/<\/?p[^>]*>/gi, '')
+    .split(/\n\s*\n|\n/)
+    .map((p) => cleanProse(p))
+    .filter((p) => p.length > 0);
+}
+
+function normaliseUkEditorialText(str) {
+  if (!str) return '';
+  return String(str)
+    .replace(/\borganizing\b/gi, 'organising')
+    .replace(/\bfederalize\b/gi, 'federalise')
+    .replace(/\bself-defense\b/gi, 'self-defence')
+    .replace(/\bsocial programs\b/gi, 'social programmes')
+    .replace(/\bfueled\b/gi, 'fuelled')
+    .replace(/\bpopularized\b/gi, 'popularised')
+    .replace(/\butilized\b/gi, 'used')
+    .replace(/\bVietnamization\b/g, 'Vietnamisation');
+}
+
+// Load canonical unit data directly from data/usa.json (SSoT)
 function loadUsaData() {
-  const dbPath = path.join(ROOT_DIR, 'public', 'database.json');
-  if (fs.existsSync(dbPath)) {
-    try {
-      const db = JSON.parse(fs.readFileSync(dbPath, 'utf8'));
-      if (db.usa && (db.usa.lessons || (db.usa.data && db.usa.data.lessons))) {
-        return {
-          title: db.usa.title || 'Conflict at Home and Abroad: the USA, 1954–75',
-          lessons: db.usa.lessons || db.usa.data.lessons,
-        };
-      }
-    } catch (e) {
-      console.warn('Failed to parse database.json, falling back to data.js:', e.message);
-    }
+  const jsonPath = path.join(ROOT_DIR, 'data', 'usa.json');
+  if (fs.existsSync(jsonPath)) {
+    return JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
   }
   const dataPath = path.join(ROOT_DIR, 'units', 'usa', 'data.js');
   let raw = fs.readFileSync(dataPath, 'utf8');
@@ -175,7 +198,7 @@ const MILESTONE_SPINE = [
   {
     date: 'July–Aug 1964',
     title: 'Civil Rights Act of 1964 & Gulf of Tonkin Resolution',
-    desc: 'LBJ signs historic legislation outlawing public segregation; Congress passes the Gulf of Tonkin Resolution, giving Johnson blank-check war powers in Vietnam.',
+    desc: 'LBJ signs historic legislation outlawing public segregation; Congress passes the Gulf of Tonkin Resolution, giving Johnson blank-cheque war powers in Vietnam.',
     ref: '5.3, 8.2',
   },
   {
@@ -204,7 +227,7 @@ const MILESTONE_SPINE = [
   },
   {
     date: 'Nov 1969',
-    title: 'Nixon\'s "Silent Majority" & Vietnamization',
+    title: 'Nixon\'s "Silent Majority" & Vietnamisation',
     desc: 'Nixon appeals to patriotic middle-class Americans while beginning US troop withdrawals and shifting the combat burden onto South Vietnamese ARVN forces.',
     ref: '10.3, 11.3',
   },
@@ -232,7 +255,7 @@ const MILESTONE_SPINE = [
 const STRATEGIC_FLASHPOINTS = [
   {
     badge: 'FLASHPOINT 01',
-    title: 'The 17th Parallel Demilitarized Zone (DMZ)',
+    title: 'The 17th Parallel Demilitarised Zone (DMZ)',
     text: 'Established by the 1954 Geneva Accords, the 5-kilometre-wide DMZ along the Ben Hai River formed an impassable conventional barrier between North and South Vietnam. Prevented by international diplomacy and fear of Chinese intervention from launching ground invasions north of this line, US military forces were locked into an asymmetric defensive posture, allowing North Vietnam to maintain permanent rear sanctuaries and supply southern insurgents through neutral border territories.',
   },
   {
@@ -248,7 +271,7 @@ const STRATEGIC_FLASHPOINTS = [
   {
     badge: 'FLASHPOINT 04',
     title: 'The Mekong Delta & Jungle Counter-Insurgency',
-    text: 'A waterlogged labyrinth of mangrove swamps, canals, and dense jungle canopy, the Mekong Delta housed over 5 million Vietnamese peasants and the covert infrastructure of the Vietcong (VCI). Conventional American armor and air cavalry struggled in the saturated rice paddies, where guerrillas melted away through Chu Chi tunnels and booby traps. The resulting US reliance on napalm, free-fire zones, and Search and Destroy alienated the rural population.',
+    text: 'A waterlogged labyrinth of mangrove swamps, canals, and dense jungle canopy, the Mekong Delta housed over 5 million Vietnamese peasants and the covert infrastructure of the Vietcong (VCI). Conventional American armour and air cavalry struggled in the saturated rice paddies, where guerrillas melted away through Chu Chi tunnels and booby traps. The resulting US reliance on napalm, free-fire zones, and Search and Destroy alienated the rural population.',
   },
 ];
 
@@ -286,16 +309,16 @@ const QUIZ_QUESTIONS = {
     'What historic bridge was the site of the "Bloody Sunday" state trooper assault on Selma marchers in March 1965?',
     'What discriminatory voter suppression mechanism was explicitly abolished by the Voting Rights Act of 1965?',
     'Which militant religious organisation was Malcolm X affiliated with before breaking away in 1964?',
-    'Which SNCC leader popularized the slogan "Black Power" during the 1966 March Against Fear?',
+    'Which SNCC leader popularised the slogan "Black Power" during the 1966 March Against Fear?',
     'Which revolutionary political party was founded in Oakland in 1966 by Huey Newton and Bobby Seale?',
     'Which 1968 presidential commission warned that America was "moving toward two societies: separate and unequal"?',
   ],
   card4: [
     'Which French colonial fortress fell to the Vietminh in May 1954, ending French imperial rule in Indochina?',
     'At which parallel of latitude was Vietnam temporarily partitioned under the 1954 Geneva Accords?',
-    'What geopolitical theory held that if South Vietnam fell to communism, neighboring nations would follow?',
+    'What geopolitical theory held that if South Vietnam fell to communism, neighbouring nations would follow?',
     'Which Roman Catholic politician became the US-backed President of South Vietnam in 1955?',
-    'What controversial program relocated Vietnamese peasants into fortified villages to isolate them from guerrillas?',
+    'What controversial programme relocated Vietnamese peasants into fortified villages to isolate them from guerrillas?',
     "Which Buddhist monk committed self-immolation in Saigon in June 1963 in protest against Diem's regime?",
     'Which US destroyer was allegedly attacked by North Vietnamese torpedo boats in the Gulf of Tonkin in August 1964?',
     'What congressional measure passed in August 1964 granted President Johnson authority to wage undeclared war?',
@@ -305,7 +328,7 @@ const QUIZ_QUESTIONS = {
   card5: [
     'What complex underground tunnel network outside Saigon served as a major Vietcong tactical base?',
     'What name was given to the concealed sharpened bamboo stakes dipped in poison used by Vietcong guerrillas?',
-    'Through which two neighboring countries did the Ho Chi Minh Trail run to supply southern insurgents?',
+    'Through which two neighbouring countries did the Ho Chi Minh Trail run to supply southern insurgents?',
     'What military strategy, championed by General Westmoreland, measured victory by enemy "body count"?',
     'What chemical herbicide was sprayed over 4.5 million acres of South Vietnamese forest during Operation Ranch Hand?',
     'On what major Vietnamese holiday did the Vietcong and NVA launch a massive surprise offensive in January 1968?',
@@ -359,7 +382,7 @@ const ENQUIRY_EDITORIAL = [
     specSummary:
       'Brown v. Topeka (1954); events at Little Rock High School (1957); KKK opposition.',
     ktGroup: 'PART I: CONFLICT AT HOME (1954–1975)',
-    title: 'Breaking the Color Line in Education: Brown v. Topeka & Little Rock (1954–1957)',
+    title: 'Breaking the Colour Line in Education: Brown v. Topeka & Little Rock (1954–1957)',
     shortTitle: 'Desegregating Education: Brown & Little Rock',
     enquiryQuestion:
       'Why did the desegregation of Southern public schools provoke a constitutional crisis requiring federal troops?',
@@ -446,7 +469,7 @@ const ENQUIRY_EDITORIAL = [
     rectoSubtitle:
       'Part II: The Long Hot Summers: Watts, Detroit Riots & The Kerner Commission Report',
     rectoAnchor:
-      'Persistent Northern economic inequality, police brutality, and institutional racism fueled urban uprisings and radicalized younger activists away from non-violent integration.',
+      'Persistent Northern economic inequality, police brutality, and institutional racism fuelled urban uprisings and radicalised younger activists away from non-violent integration.',
     densityClass: 'spread-density-medium',
     lessonSourceA: 6, // lesson_2_3
     lessonSourceB: 7, // lesson_2_4
@@ -524,13 +547,13 @@ const ENQUIRY_EDITORIAL = [
     specSummary:
       'The 1968 Tet Offensive; impact on military policy; public disillusionment and Walter Cronkite.',
     ktGroup: 'PART II: CONFLICT ABROAD (1954–1975)',
-    title: 'The Turning Point: The 1968 Tet Offensive and Vietnamization (1968–1972)',
-    shortTitle: 'The Tet Offensive & Vietnamization',
+    title: 'The Turning Point: The 1968 Tet Offensive and Vietnamisation (1968–1972)',
+    shortTitle: 'The Tet Offensive & Vietnamisation',
     enquiryQuestion:
       'Why did the Tet Offensive shatter American public belief in military victory and force a strategy of phased withdrawal?',
     versoSubtitle: 'Part I: The Lunar New Year Assault Across 100 Cities & The Credibility Gap',
     rectoSubtitle:
-      'Part II: Nixon’s Vietnamization Policy, The Cambodian Incursion & Madman Theory',
+      'Part II: Nixon’s Vietnamisation Policy, The Cambodian Incursion & Madman Theory',
     rectoAnchor:
       'Though a military catastrophe for communist forces, the Tet Offensive demolished official claims of imminent victory, forcing Washington onto a protracted path of negotiated exit.',
     densityClass: 'spread-density-medium',
@@ -551,7 +574,7 @@ const ENQUIRY_EDITORIAL = [
     versoSubtitle:
       'Part I: The Television War, The My Lai Massacre Revelations & The Kent State Shootings',
     rectoSubtitle:
-      'Part II: Nixon’s "Silent Majority" Mobilisation, Hard Hat Riots & Domestic Polarization',
+      'Part II: Nixon’s "Silent Majority" Mobilisation, Hard Hat Riots & Domestic Polarisation',
     rectoAnchor:
       'Unfiltered television footage, draft resistance, and horrific atrocity reports ignited violent campus protests, triggering a conservative counter-mobilisation of working-class voters.',
     densityClass: 'spread-density-medium',
@@ -564,7 +587,7 @@ const ENQUIRY_EDITORIAL = [
     ktCode: 'KT 4.3 & 4.4',
     specTitle: 'Peace Negotiations, US Withdrawal & Fall of Saigon, 1969–75',
     specSummary:
-      'Vietnamization; bombing of Cambodia and Laos; Paris Peace Accords (1973); Fall of Saigon (1975).',
+      'Vietnamisation; bombing of Cambodia and Laos; Paris Peace Accords (1973); Fall of Saigon (1975).',
     ktGroup: 'PART II: CONFLICT ABROAD (1954–1975)',
     title: 'The American Exit, The Fall of Saigon, and The Lessons of Defeat (1973–1975)',
     shortTitle: 'Paris Accords, Fall of Saigon & Defeat',
@@ -615,9 +638,9 @@ function generateInsideFrontCover(unitData) {
       const rowsHtml = sec.topics
         .map((t, tIdx) => {
           const code = t.code || `KT ${ktNum}.${tIdx + 1}`;
-          const title = t.title.replace(/^\d+\.\s*/, '').trim();
+          const title = normaliseUkEditorialText(t.title.replace(/^\d+\.\s*/, '').trim());
           const pages = t.spreads || '';
-          const blurb = (t.narrative_blurb || '')
+          const blurb = normaliseUkEditorialText(t.narrative_blurb || '')
             .replace(/\*\*\*([^*]+)\*\*\*/g, '<strong><em>$1</em></strong>')
             .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
 
@@ -765,153 +788,54 @@ function buildUsaHtml() {
     let versoBlocks = [];
     let rectoBlocks = [];
 
-    if (!config.isPaired) {
-      // Single lesson maps directly: Act 1 & 2 -> Verso, Act 3 & 4 -> Recto
-      const lesson = unitData.lessons[config.lessonSourceA];
+    const resolveUsaBlockDate = (isThematic, b, stages, wbStages, idx, fallback) => {
+      const stage =
+        stages[idx] ||
+        stages.find((s) => s.para_ref && s.para_ref.includes('.' + (idx + 1))) ||
+        null;
+      const wbStage = wbStages[idx] || null;
+      return isThematic
+        ? (stage && stage.theme) ||
+            (wbStage && wbStage.theme) ||
+            (b && b.period) ||
+            (stage && stage.date) ||
+            (wbStage && (wbStage.date || wbStage.dates)) ||
+            ''
+        : (b && b.period) || fallback;
+    };
+
+    function buildLessonBlockList(lesson, startRefNum, fallbackDate, includeQuestion) {
+      const isThematic = lesson.spine_mode === 'thematic';
       const blocks = (lesson.narrative_blocks || []).filter((b) => b.text && b.text.trim());
       const stages = (lesson.causal_domino_spine && lesson.causal_domino_spine.stages) || [];
+      const wbStages = Array.isArray(lesson.workbook_stages) ? lesson.workbook_stages : [];
 
-      const q1 = stages[0] ? stages[0].question || stages[0].workbook_question : '';
-      const q2 = stages[1] ? stages[1].question || stages[1].workbook_question : '';
-      const q3 = stages[2] ? stages[2].question || stages[2].workbook_question : '';
-      const q4 = stages[3] ? stages[3].question || stages[3].workbook_question : '';
+      return blocks.map((b, idx) => {
+        const q = includeQuestion && stages[idx]
+          ? stages[idx].question || stages[idx].workbook_question || ''
+          : '';
+        return {
+          ref: `${num}.${startRefNum + idx}`,
+          date: resolveUsaBlockDate(isThematic, b, stages, wbStages, idx, fallbackDate),
+          title: (b.theme_heading || b.title || `Section ${idx + 1}`).replace(/^Act\s*\d+:\s*/i, '').trim(),
+          paras: extractParagraphs(b.text),
+          question: q,
+        };
+      });
+    }
 
-      versoBlocks = [
-        {
-          ref: `${num}.1`,
-          date: '1954–1965',
-          title: blocks[0]
-            ? blocks[0].title.replace(/^Act\s*\d+:\s*/i, '')
-            : 'Part I Initial Dynamics',
-          paras: blocks[0]
-            ? blocks[0].text
-                .split(/\n\s*\n|\n/)
-                .map((p) => p.trim())
-                .filter(Boolean)
-            : [],
-          question: q1,
-        },
-        {
-          ref: `${num}.2`,
-          date: '1955–1968',
-          title: blocks[1]
-            ? blocks[1].title.replace(/^Act\s*\d+:\s*/i, '')
-            : 'Part I Escalation & Turning Point',
-          paras: blocks[1]
-            ? blocks[1].text
-                .split(/\n\s*\n|\n/)
-                .map((p) => p.trim())
-                .filter(Boolean)
-            : [],
-          question: q2,
-        },
-      ];
-
-      rectoBlocks = [
-        {
-          ref: `${num}.3`,
-          date: '1960–1970',
-          title: blocks[2]
-            ? blocks[2].title.replace(/^Act\s*\d+:\s*/i, '')
-            : 'Part II Turning Point & Crisis',
-          paras: blocks[2]
-            ? blocks[2].text
-                .split(/\n\s*\n|\n/)
-                .map((p) => p.trim())
-                .filter(Boolean)
-            : [],
-          question: q3,
-        },
-        {
-          ref: `${num}.4`,
-          date: '1964–1975',
-          title: blocks[3]
-            ? blocks[3].title.replace(/^Act\s*\d+:\s*/i, '')
-            : 'Part II Consequences & Verdict',
-          paras: blocks[3]
-            ? blocks[3].text
-                .split(/\n\s*\n|\n/)
-                .map((p) => p.trim())
-                .filter(Boolean)
-            : [],
-          question: q4,
-        },
-      ];
+    if (!config.isPaired) {
+      // Single 5-block lesson: Verso gets Blocks 1–3, Recto gets Blocks 4–5 (5/5 blocks)
+      const lesson = unitData.lessons[config.lessonSourceA] || {};
+      const allFive = buildLessonBlockList(lesson, 1, '1954–1975', true);
+      versoBlocks = allFive.slice(0, 3);
+      rectoBlocks = allFive.slice(3, 5);
     } else {
-      // Paired lessons: Lesson A provides Verso (Acts 1 & 2), Lesson B provides Recto (Acts 1 & 2)
-      const lessonA = unitData.lessons[config.lessonSourceA];
-      const lessonB = unitData.lessons[config.lessonSourceB];
-
-      const blocksA = (lessonA.narrative_blocks || []).filter((b) => b.text && b.text.trim());
-      const blocksB = (lessonB.narrative_blocks || []).filter((b) => b.text && b.text.trim());
-
-      const stagesA = (lessonA.causal_domino_spine && lessonA.causal_domino_spine.stages) || [];
-      const stagesB = (lessonB.causal_domino_spine && lessonB.causal_domino_spine.stages) || [];
-
-      const q1 = stagesA[0] ? stagesA[0].question || stagesA[0].workbook_question : '';
-      const q2 = stagesA[1] ? stagesA[1].question || stagesA[1].workbook_question : '';
-      const q3 = stagesB[0] ? stagesB[0].question || stagesB[0].workbook_question : '';
-      const q4 = stagesB[1] ? stagesB[1].question || stagesB[1].workbook_question : '';
-
-      versoBlocks = [
-        {
-          ref: `${num}.1`,
-          date: '1950–1965',
-          title: blocksA[0]
-            ? blocksA[0].title.replace(/^Act\s*\d+:\s*/i, '')
-            : 'Part I Foundations',
-          paras: blocksA[0]
-            ? blocksA[0].text
-                .split(/\n\s*\n|\n/)
-                .map((p) => p.trim())
-                .filter(Boolean)
-            : [],
-          question: q1,
-        },
-        {
-          ref: `${num}.2`,
-          date: '1955–1968',
-          title: blocksA[1] ? blocksA[1].title.replace(/^Act\s*\d+:\s*/i, '') : 'Part I Escalation',
-          paras: blocksA[1]
-            ? blocksA[1].text
-                .split(/\n\s*\n|\n/)
-                .map((p) => p.trim())
-                .filter(Boolean)
-            : [],
-          question: q2,
-        },
-      ];
-
-      rectoBlocks = [
-        {
-          ref: `${num}.3`,
-          date: '1960–1970',
-          title: blocksB[0]
-            ? blocksB[0].title.replace(/^Act\s*\d+:\s*/i, '')
-            : 'Part II Counter-Current',
-          paras: blocksB[0]
-            ? blocksB[0].text
-                .split(/\n\s*\n|\n/)
-                .map((p) => p.trim())
-                .filter(Boolean)
-            : [],
-          question: q3,
-        },
-        {
-          ref: `${num}.4`,
-          date: '1965–1975',
-          title: blocksB[1]
-            ? blocksB[1].title.replace(/^Act\s*\d+:\s*/i, '')
-            : 'Part II Ultimate Verdict',
-          paras: blocksB[1]
-            ? blocksB[1].text
-                .split(/\n\s*\n|\n/)
-                .map((p) => p.trim())
-                .filter(Boolean)
-            : [],
-          question: q4,
-        },
-      ];
+      // Paired lessons: Lesson A (all 5 blocks) on Verso, Lesson B (all 5 blocks) on Recto (10/10 blocks)
+      const lessonA = unitData.lessons[config.lessonSourceA] || {};
+      const lessonB = unitData.lessons[config.lessonSourceB] || {};
+      versoBlocks = buildLessonBlockList(lessonA, 1, '1950–1975', false);
+      rectoBlocks = buildLessonBlockList(lessonB, versoBlocks.length + 1, '1954–1975', false);
     }
 
     function renderNarrativeBlock(b) {
@@ -927,7 +851,7 @@ function buildUsaHtml() {
         <div class="narrative-block">
           <div class="narrative-block-header">
             <span class="block-ref">[${b.ref}]</span>
-            <span class="block-date">${b.date}</span>
+            ${b.date ? `<span class="block-date">${esc(b.date)}</span>` : ''}
             <h3 class="block-title">${b.title}</h3>
           </div>
           ${
@@ -1035,7 +959,7 @@ function buildUsaHtml() {
       locator: 'pp. 16–19 • Ref [7.1]–[8.4]',
     },
     {
-      title: 'Vietcong Tactics, Tet & Vietnamization',
+      title: 'Vietcong Tactics, Tet & Vietnamisation',
       badge: 'ENQUIRIES 9 & 10',
       locator: 'pp. 20–23 • Ref [9.1]–[10.4]',
     },
@@ -1775,10 +1699,12 @@ function buildUsaHtml() {
       min-height: 0;
     }
     .narrative-block {
-      break-inside: avoid-column;
+      break-inside: auto;
       margin-bottom: 7px;
     }
     .narrative-block-header {
+      break-after: avoid;
+      break-inside: avoid;
       display: flex;
       align-items: baseline;
       gap: 5px;
@@ -2391,7 +2317,7 @@ function buildUsaHtml() {
           let currentMb = parseFloat(window.getComputedStyle(paragraphs[0]).marginBottom) || 6;
           let iterations = 0;
 
-          while (checkOverflow() && currentFs > 8.5 && iterations < 50) {
+          while (checkOverflow() && currentFs > 8.5 && iterations < 80) {
             currentFs -= 0.05;
             currentMb = Math.max(2.2, currentMb - 0.1);
             paragraphs.forEach(p => {
@@ -2409,24 +2335,24 @@ function buildUsaHtml() {
             iterations++;
           }
 
-          // 2. Scale up if substantial empty clearance exists (> 30px)
+          // 2. Scale up if substantial empty clearance exists (> 22px)
           let lowestBottom = prose.getBoundingClientRect().bottom;
           let clearance = footerTop - lowestBottom;
 
-          if (clearance > 30 && !checkOverflow()) {
+          if (clearance > 22 && !checkOverflow()) {
             let bestUpFs = currentFs;
             let bestUpMb = currentMb;
 
-            for (let testFs = currentFs + 0.05; testFs <= 13.8; testFs += 0.05) {
-              const testLh = (1.50 + (testFs - 10.5) * 0.035).toFixed(2);
-              const testMb = Math.min(15, currentMb + (testFs - currentFs) * 1.8);
+            for (let testFs = currentFs + 0.05; testFs <= 15.2; testFs += 0.05) {
+              const testLh = Math.min(1.72, 1.50 + (testFs - 10.5) * 0.042).toFixed(2);
+              const testMb = Math.min(10.5, currentMb + (testFs - currentFs) * 0.9);
               paragraphs.forEach(p => {
                 p.style.fontSize = testFs.toFixed(2) + 'pt';
                 p.style.lineHeight = testLh;
-                p.style.marginBottom = testMb.toFixed(1) + 'px';
+                p.style.marginBottom = (p === p.parentElement.lastElementChild ? 0 : testMb).toFixed(1) + 'px';
               });
-              blocks.forEach(b => {
-                b.style.marginBottom = (testMb * 1.1).toFixed(1) + 'px';
+              blocks.forEach((b, bIdx) => {
+                b.style.marginBottom = (bIdx === blocks.length - 1 ? 0 : Math.min(12.0, testMb * 1.05)).toFixed(1) + 'px';
               });
 
               const newBottom = prose.getBoundingClientRect().bottom;
@@ -2440,14 +2366,14 @@ function buildUsaHtml() {
               }
             }
 
-            const finalLh = (1.50 + (bestUpFs - 10.5) * 0.035).toFixed(2);
+            const finalLh = Math.min(1.72, 1.50 + (bestUpFs - 10.5) * 0.042).toFixed(2);
             paragraphs.forEach(p => {
               p.style.fontSize = bestUpFs.toFixed(2) + 'pt';
               p.style.lineHeight = finalLh;
-              p.style.marginBottom = bestUpMb.toFixed(1) + 'px';
+              p.style.marginBottom = (p === p.parentElement.lastElementChild ? 0 : bestUpMb).toFixed(1) + 'px';
             });
-            blocks.forEach(b => {
-              b.style.marginBottom = (bestUpMb * 1.1).toFixed(1) + 'px';
+            blocks.forEach((b, bIdx) => {
+              b.style.marginBottom = (bIdx === blocks.length - 1 ? 0 : Math.min(12.0, bestUpMb * 1.05)).toFixed(1) + 'px';
             });
           }
         }

@@ -50,8 +50,8 @@ export const INDUSTRIALISATION_AND_EMPIRE_CORNERS = {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
         label: "CLOCK TYRANNY",
         title: "The Loss of Independence & Brutal 16-Hour Days",
-        detail: "Artisans lost control of their own working pace, subordinated to the relentless ticking of factory clocks with punitive fines for lateness, speaking, or opening windows.",
-        starter: "&ldquo;Our corner was decisive because factory owners used the tyranny of the clock and punitive fines to crush human dignity and freedom...&rdquo;"
+        detail: "Artisans lost control of their own working pace, subordinated to the relentless ticking of factory clocks with harsh fines for lateness, speaking, or opening windows.",
+        starter: "&ldquo;Our corner was decisive because factory owners used the tyranny of the clock and harsh fines to crush human dignity and freedom...&rdquo;"
       },
       {
         corner: "Corner 3", location: "Back Left", color: "#d97706", bg: "#fffbeb", border: "#fcd34d", badgeBg: "#fef3c7",
@@ -90,7 +90,7 @@ export const INDUSTRIALISATION_AND_EMPIRE_CORNERS = {
         corner: "Corner 3", location: "Back Left", color: "#d97706", bg: "#fffbeb", border: "#fcd34d", badgeBg: "#fef3c7",
         label: "LAISSEZ-FAIRE NEGLECT",
         title: "Refusal of Landlords & Councils to Pay Sanitation Rates",
-        detail: "Local councils dominated by property owners refused to spend public money on sewers or clean piped water, prioritizing low taxes over human lives.",
+        detail: "Local councils dominated by property owners refused to spend public money on sewers or clean piped water, prioritising low taxes over human lives.",
         starter: "&ldquo;Our corner was decisive because greedy landlords and local councils refused to pay municipal taxes for sewers under the excuse of laissez-faire...&rdquo;"
       },
       {
@@ -110,7 +110,7 @@ export const INDUSTRIALISATION_AND_EMPIRE_CORNERS = {
         label: "LUDDITE SABOTAGE",
         title: "General Ned Ludd & Industrial Machine-Breaking (1811–1816)",
         detail: "Skilled weavers smashed stocking frames under cover of darkness, forcing the government to deploy 12,000 troops to the North—more soldiers than Wellington had in Spain.",
-        starter: "&ldquo;Our corner was decisive because armed Luddite machine-breaking paralyzed northern industry and required more troops to suppress than Napoleon in Spain...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because armed Luddite machine-breaking paralysed northern industry and required more troops to suppress than Napoleon in Spain...&rdquo;"
       },
       {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
@@ -131,7 +131,7 @@ export const INDUSTRIALISATION_AND_EMPIRE_CORNERS = {
         label: "TOLPUDDLE MARTYRS",
         title: "The Friendly Society & Trade Union Oath (1834)",
         detail: "Six Dorset farm workers formed an agricultural trade union; their transportation to Australia sparked national solidarity protests and birthed the modern British labour movement.",
-        starter: "&ldquo;Our corner was decisive because the Tolpuddle Martyrs proved working men could organize peaceful trade unions that defeated government persecution...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because the Tolpuddle Martyrs proved working men could organise peaceful trade unions that defeated government persecution...&rdquo;"
       }
     ]
   },
@@ -149,7 +149,7 @@ export const INDUSTRIALISATION_AND_EMPIRE_CORNERS = {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
         label: "CHARTIST PRESSURE",
         title: "The People's Charter & Millions of Signatures (1838–1848)",
-        detail: "Chartism mobilized millions of working-class men and women in mass rallies and petitions, establishing democratic principles that Parliament eventually enacted one by one.",
+        detail: "Chartism mobilised millions of working-class men and women in mass rallies and petitions, establishing democratic principles that Parliament eventually enacted one by one.",
         starter: "&ldquo;Our corner was decisive because the Chartist movement created an unstoppable moral crusade that made universal democracy inevitable...&rdquo;"
       },
       {
@@ -157,7 +157,7 @@ export const INDUSTRIALISATION_AND_EMPIRE_CORNERS = {
         label: "RISE OF INDUSTRIAL GENTRY",
         title: "Abolishing Rotten Boroughs for Industrial Cities",
         detail: "Industrial boomtowns like Manchester and Birmingham had zero MPs while unpopulated fields (Old Sarum) had two; middle-class factory owners demanded their rightful political power.",
-        starter: "&ldquo;Our corner was decisive because wealthy industrial factory owners refused to let aristocratic landlords monopolize Parliament while great cities were unrepresented...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because wealthy industrial factory owners refused to let aristocratic landlords monopolise Parliament while great cities were unrepresented...&rdquo;"
       },
       {
         corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",

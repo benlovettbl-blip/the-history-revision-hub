@@ -43,8 +43,8 @@
           }
         ],
         "watch_out": "Maya lands were not all steaming jungle—they stretched across cool volcanic mountains, rainforest lowlands, and dry limestone plains.",
-        "prose_hash": "cc4dfd3504",
-        "prose_fp": "2017fde8",
+        "prose_hash": "a9e0ca230c",
+        "prose_fp": "724a4fe9",
         "question_hash": "929d3ae5ea"
       },
       {
@@ -180,8 +180,8 @@
           }
         ],
         "watch_out": "Never call the Classic Maya a single united empire—each city-state had its own independent Ajaw king and rival army.",
-        "prose_hash": "444d001799",
-        "prose_fp": "36c4df36",
+        "prose_hash": "c9c66e44d4",
+        "prose_fp": "6b5784d0",
         "question_hash": "74d530170c"
       },
       {
@@ -269,9 +269,9 @@
             "stem": "Painted walls at ____________ reveal noisy court celebrations featuring ____________, ____________, and nobles dressed in jaguar pelts."
           }
         ],
-        "watch_out": "Do not assume only men held power in Maya cities—women like Lady Six Sky ruled, led wars, and appeared on royal stone stelae.",
-        "prose_hash": "648fa80f89",
-        "prose_fp": "85da0064",
+        "watch_out": "Do not assume only men held power in Maya cities. Royal women like Lady Six Sky ruled, led armies, and stood on carved stone pillars.",
+        "prose_hash": "3f33a882d4",
+        "prose_fp": "9c7901c7",
         "question_hash": "17742b2afa"
       }
     ],
@@ -361,7 +361,7 @@
             "stem": "Inventing place-value zero centuries before Europe helped merchants ____________ and builders ____________."
           }
         ],
-        "watch_out": "Maya numbers stacked vertically in powers of twenty rather than reading left-to-right in tens—one dot on the second row meant twenty, not ten!",
+        "watch_out": "Maya numbers stacked upwards in twenties, not sideways in tens. One dot on the second row meant twenty, never ten!",
         "prose_hash": "7cc06af84e",
         "prose_fp": "aeab525c",
         "question_hash": "80e31b51f5"
@@ -543,7 +543,7 @@
             "stem": "Built directly beside tall step-pyramids, roaring Pok-ta-Pok matches were played to honour ____________."
           }
         ],
-        "watch_out": "Pok-ta-Pok was not football or basketball—touching the heavy rubber ball with hands or feet broke the rules, so players used padded hips.",
+        "watch_out": "Pok-ta-Pok was not football or basketball. Touching the heavy rubber ball with hands or feet broke the rules, so players used padded hips.",
         "prose_hash": "c283b063a5",
         "prose_fp": "a447a454",
         "question_hash": "2171b2f44f"
@@ -635,7 +635,7 @@
             "stem": "Climbing to the high summit allowed priests to track ____________ and tell farmers when to ____________."
           }
         ],
-        "watch_out": "Do not forget the single top temple platform—four staircases of 91 steps only reach 364 until you add that final step to make 365!",
+        "watch_out": "Do not forget the single temple platform at the top. Four staircases of 91 steps make 364, and the top platform makes 365!",
         "prose_hash": "8172315e80",
         "prose_fp": "88458d0d",
         "question_hash": "010a3dec0d"
@@ -728,8 +728,8 @@
           }
         ],
         "watch_out": "Historians reject single-disaster myths—Tikal and Palenque emptied gradually over a century through drought, soil loss, and war combined.",
-        "prose_hash": "4a0eaf02ac",
-        "prose_fp": "0a289143",
+        "prose_hash": "828f9a9837",
+        "prose_fp": "cf36865e",
         "question_hash": "7a14606fc5"
       },
       {
@@ -772,7 +772,7 @@
             "stem": "Perched on Caribbean cliffs, walled ____________ welcomed giant sea canoes trading ____________, ____________, and cotton."
           }
         ],
-        "watch_out": "The AD 900 decline only hit southern rainforest cities—northern Yucatán cities like Chichén Itzá and Tulum thrived for another six hundred years!",
+        "watch_out": "The AD 900 decline only hit southern rainforest cities. Northern cities like Chichén Itzá and Tulum thrived for 600 more years!",
         "prose_hash": "e0d7228461",
         "prose_fp": "3abc8f0a",
         "question_hash": "4af4133236"

@@ -149,7 +149,13 @@ export function renderDashboard() {
   const gcseMeta = {
     edexcel_medicine: { paper: '1', paperNumber: 1, stage: 'gcse', paperBadge: 'Paper 1', stageLabel: 'Edexcel Paper 1' },
     eee: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2', stageLabel: 'Edexcel Paper 2' },
-    gcse_cold_war: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2', stageLabel: 'Edexcel Paper 2' },
+    american_west: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2', stageLabel: 'Edexcel Paper 2' },
+    american_west: {
+    paperCode: '1HI0/P3',
+    paperName: 'Paper 2 (Booklet P): The American West, c1835–c1895',
+    searchHint: 'Select Paper 2 Booklet P3 (1HI0/P3) for Question Papers, Mark Schemes, and Examiner Reports.',
+  },
+  gcse_cold_war: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2', stageLabel: 'Edexcel Paper 2' },
     cme_new: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2', stageLabel: 'Edexcel Paper 2' },
     weimar_nazi_germany: { paper: '3', paperNumber: 3, stage: 'gcse', paperBadge: 'Paper 3', stageLabel: 'Edexcel Paper 3' },
     usa: { paper: '3', paperNumber: 3, stage: 'gcse', paperBadge: 'Paper 3', stageLabel: 'Edexcel Paper 3' },
@@ -175,7 +181,7 @@ export function renderDashboard() {
     water_and_sanitation: 'Water & Sanitation (1250–Present)',
     medieval_england: 'Medieval England (1066–1485)',
     monarchy_religion_power: 'Crown, Church & Parliament (1517–1689)',
-    first_british_empire: 'The First British Empire (1600–1783)',
+    first_british_empire: 'The First British Empire (1600–1838)',
     industrialisation_and_empire: 'The Industrial Revolution (1750–1872)',
     second_british_empire: 'The Second British Empire (1783–1914)',
     australia: 'Invasion & Survival in Australia',
@@ -183,6 +189,7 @@ export function renderDashboard() {
     great_war_part2: 'The Great War (1914–1919)',
     the_shoah: 'The Shoah (1933–1948)',
     cold_war: 'The Cold War (1945–1991)',
+    american_west: 'The American West (c1835–c1895)',
     gcse_cold_war: 'Superpower Relations & the Cold War (1941–1991)',
     second_world_war: 'The Second World War',
     post_war_britain: 'Rights, Protest & Post-War Britain',
@@ -2446,7 +2453,7 @@ window.setHubExamClockMinutes = function (mins, label) {
 
 function getHubTimingStrategyRows(unitId) {
   let rows = [];
-  if (unitId === 'cme_new' || unitId === 'gcse_cold_war' || unitId === 'cold_war') {
+  if (unitId === 'cme_new' || unitId === 'american_west' || unitId === 'gcse_cold_war' || unitId === 'cold_war') {
     rows = [
       {
         tariff: '4 Marks (×2)',
@@ -2686,6 +2693,11 @@ const PEARSON_PORTAL_UNITS = {
     paperName: 'Paper 2 (Booklet P): Conflict in the Middle East, 1945–95',
     searchHint: 'Select Paper 2 Booklet P5 (1HI0/P5) for Question Papers, Mark Schemes, and Examiner Reports.',
   },
+  american_west: {
+    paperCode: '1HI0/P3',
+    paperName: 'Paper 2 (Booklet P): The American West, c1835–c1895',
+    searchHint: 'Select Paper 2 Booklet P3 (1HI0/P3) for Question Papers, Mark Schemes, and Examiner Reports.',
+  },
   gcse_cold_war: {
     paperCode: '1HI0/P4',
     paperName: 'Paper 2 (Booklet P): Superpower Relations and the Cold War, 1941–91',
@@ -2818,6 +2830,13 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
   if (unitId === 'cme_new') {
     specTitle = 'Paper 2: Conflict in the Middle East, 1945–1995';
     specPaperRef = '1HI0/P5';
+    defaultTime = '55 Minutes';
+    defaultMarks = '32 Marks';
+    pacingSummary =
+      'Single Booklet Duration: 55 mins &bull; Q1(a)/(b) Consequence (12m total) &bull; Q2 Narrative (15m) &bull; Q3 Importance (28m)';
+  } else if (unitId === 'american_west') {
+    specTitle = 'Paper 2: The American West, c1835–c1895';
+    specPaperRef = '1HI0/P3';
     defaultTime = '55 Minutes';
     defaultMarks = '32 Marks';
     pacingSummary =
@@ -3098,6 +3117,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
       unitId === 'weimar_nazi_germany' ||
       unitId === 'eee' ||
       unitId === 'usa' ||
+      unitId === 'american_west' ||
       unitId === 'gcse_cold_war' ||
       unitId === 'cold_war' ||
       (unitId === 'edexcel_medicine' && mock.id !== 'mock_2025_clone'),
@@ -3338,7 +3358,7 @@ export async function renderReadingView(options = {}) {
   const unitId = state.selectedUnitId || window.currentUnitId || 'great_war_part2';
   const unitData = state.activeUnitData || {};
 
-  if (['edexcel_medicine', 'eee', 'gcse_cold_war', 'cme_new', 'weimar_nazi_germany', 'usa'].includes(unitId)) {
+  if (['edexcel_medicine', 'eee', 'american_west', 'gcse_cold_war', 'cme_new', 'weimar_nazi_germany', 'usa'].includes(unitId)) {
     if (container) {
       container.innerHTML = `
         <div style="max-width: 780px; margin: 40px auto; padding: 28px; background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 12px; text-align: center; font-family: 'Inter', sans-serif; box-shadow: 0 4px 16px rgba(15,23,42,0.06);">

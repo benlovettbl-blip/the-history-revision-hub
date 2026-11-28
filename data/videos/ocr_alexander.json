@@ -1,0 +1,41 @@
+{
+  "unit_id": "ocr_alexander",
+  "unit_videos": [],
+  "lesson_videos": {
+    "lesson_1_1": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=bVjKL1zd-vQ",
+        "title": "Was Alexander the Great really that great? - Stephanie Honchell Smith",
+        "channel": "TED-Ed",
+        "duration": "6 mins 27 secs",
+        "pathway": "Quick Summary",
+        "moment": "Starter Hook",
+        "block_index": 1,
+        "teacher_guidance": "Courtroom-style evaluation of Alexander's Macedonian upbringing, ambition, and contested ancient reputation that introduces the core OCR Greek Depth Study enquiry."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=8FSPSxTqLFo",
+        "title": "Olympias: Mother to Alexander the Great and Second Wife of Phillip II of Macedon",
+        "channel": "World History Encyclopedia",
+        "duration": "8 mins 11 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Explores Molossian princess Olympias's Dionysian rites, Zeus Ammon birth omens, fierce dynastic protection of Alexander at Pella, and the 337 BC wedding-feast exile crisis."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=yVTrkESkuTw",
+        "title": "Diplomatic Genius of Philip of Macedon",
+        "channel": "Kings and Generals",
+        "duration": "23 mins 25 secs",
+        "pathway": "Documentary",
+        "moment": "After Block 4",
+        "block_index": 4,
+        "teacher_guidance": "Analyses how King Philip II transformed Macedon through polygamous marriage alliances, sarissa army reforms, and victory alongside eighteen-year-old Alexander at Chaeronea in 338 BC."
+      }
+    ]
+  }
+}

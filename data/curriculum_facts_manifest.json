@@ -313,5 +313,49 @@
       "Roanoke Island expeditions (1585 and 1587)",
       "Thomas Harriot and Manteo/Wanchese"
     ]
+  },
+  "american_west": {
+    "title": "Pearson Edexcel GCSE (9–1) History: Paper 2 Option P3: The American West, c1835–c1895",
+    "banned_peripheral_trivia": [
+      "exact pistol serial numbers",
+      "fictional Hollywood gunfight dialogue",
+      "post-1895 Dust Bowl",
+      "Geronimo Apache campaign in 1HI0/P3"
+    ],
+    "approved_vocabulary": [
+      "Indigenous peoples of the Plains",
+      "Tipi and travois",
+      "Counting coup",
+      "Wakan Tanka (Great Spirit)",
+      "Pahá Sápa / Black Hills",
+      "Permanent Indian Frontier (1834 Indian Trade and Intercourse Act)",
+      "Oregon Trail (from 1836) and South Pass",
+      "Manifest Destiny (John O'Sullivan, 1845)",
+      "Donner Party (1846–47) and Hastings Cutoff",
+      "Mormon migration (1846–47) and Brigham Young",
+      "California Gold Rush (1848–49) and Forty-Niners",
+      "Fort Laramie Treaty (1851)",
+      "Indian Appropriations Act (1851)",
+      "Claim jumping, road agents, and Vigilance Committees",
+      "Pacific Railroad Act (1862) and Promontory Summit (1869)",
+      "Homestead Act (1862)",
+      "Timber Culture Act (1873)",
+      "Joseph Glidden barbed wire (1874), sod-buster plough, and Halladay windmill",
+      "Texas Longhorn and Texas fever",
+      "Goodnight-Loving Trail (1866), Joseph McCoy and Abilene (1867), John Iliff",
+      "Little Crow's War (1862)",
+      "Sand Creek Massacre / Big Sandy Creek (1864)",
+      "Red Cloud's War (1866–68) and Bozeman Trail",
+      "Second Fort Laramie Treaty (1868) and Great Sioux Reservation",
+      "Exoduster movement to Kansas (1879) and Benjamin 'Pap' Singleton",
+      "Winter of 1886–87 ('Great Die-Up') and end of the open range",
+      "Billy the Kid, Wyatt Earp, and Gunfight at the OK Corral (1881)",
+      "Johnson County War (1892)",
+      "Battle of the Little Bighorn / Greasy Grass (1876)",
+      "Ghost Dance movement and Wounded Knee Massacre / Čhaŋkpé Ópi (1890)",
+      "Extermination of the northern and southern buffalo herds",
+      "Dawes Act / General Allotment Act (1887)",
+      "Oklahoma Land Rush (1889 and Cherokee Outlet 1893) and 1890 closure of the frontier"
+    ]
   }
 }

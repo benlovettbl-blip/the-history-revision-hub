@@ -23,7 +23,7 @@ const KS3_MARKING_DATA = {
             tier: 'Bronze',
             q: 'Who appeared on famous recruitment posters pointing his finger with the slogan "Your Country Needs You"?',
             a: 'Lord Horatio Kitchener (Secretary of State for War)',
-            exp: 'Kitchener predicted a long, grueling war requiring an army of millions, launching mass recruitment campaigns.',
+            exp: 'Kitchener predicted a long, gruelling war requiring an army of millions, launching mass recruitment campaigns.',
           },
           {
             num: 2,
@@ -64,16 +64,16 @@ const KS3_MARKING_DATA = {
       },
       {
         number: 2,
-        title: '2. Trench Warfare & The Haig Controversy (1915–1916)',
-        shortTitle: 'Trenches & Haig',
-        enquiryFocus: 'Did British generals make the horror of trench warfare worse, or was Haig trapped in an industrial learning curve?',
+        title: '2. Trench Warfare, the Somme & Combined Arms (1914–1918)',
+        shortTitle: 'Trenches & Combined Arms',
+        enquiryFocus: 'Why was the Somme so costly—and does General Haig deserve the blame?',
         questions: [
           {
             num: 7,
             tier: 'Bronze',
             q: 'Which weapon was responsible for approximately 60% of all combat casualties on the Western Front?',
             a: 'Heavy Artillery (high-explosive shells and shrapnel)',
-            exp: 'Relentless artillery barrages pulverized trenches, caused catastrophic physical trauma, and induced severe shell shock.',
+            exp: 'Relentless artillery barrages pulverised trenches, caused catastrophic physical trauma, and induced severe shell shock.',
           },
           {
             num: 8,
@@ -92,16 +92,16 @@ const KS3_MARKING_DATA = {
           {
             num: 10,
             tier: 'Silver',
-            q: 'Why did the week-long British artillery bombardment fail to destroy German defenses before the Somme in 1916?',
+            q: 'Why did the week-long British artillery bombardment fail to destroy German defences before the Somme in 1916?',
             a: 'A third of the shells were duds and deep German concrete bunkers protected troops underground',
             exp: 'When the bombardment lifted, German machine-gunners emerged from deep dugouts to mow down British infantry crossing No Man’s Land.',
           },
           {
             num: 11,
             tier: 'Gold',
-            q: 'Why is Field Marshal Sir Douglas Haig remembered both as the "Butcher of the Somme" and the architect of victory?',
-            a: 'Critics condemn his costly attrition tactics, while defenders argue he adapted modern technology to win in 1918',
-            exp: 'Haig presided over 57,000 casualties on 1 July 1916, but later mastered combined-arms warfare in the decisive 1918 Hundred Days Offensive.',
+            q: 'How did British artillery and air tactics evolve between 1916 and 1918 to break German defences?',
+            a: 'Surveyors used flash-spotting and sound-ranging while spotter aircraft guided accurate artillery fire',
+            exp: 'Alongside Mark I tanks first used at Flers-Courcelette in 1916, artillery science enabled combined-arms breakthroughs in 1918.',
           },
           {
             num: 12,
@@ -150,7 +150,7 @@ const KS3_MARKING_DATA = {
             num: 17,
             tier: 'Gold',
             q: 'Why was the global contribution of colonial and African troops largely erased from popular British memory after 1918?',
-            a: 'Postwar imperial propaganda centered national remembrance exclusively on white European soldiers on the Western Front',
+            a: 'Postwar imperial propaganda centred national remembrance exclusively on white European soldiers on the Western Front',
             exp: 'War memorials and histories celebrated British sacrifices in Flanders, sidelining the hundreds of thousands of African, Indian, and Caribbean troops.',
           },
           {
@@ -158,7 +158,7 @@ const KS3_MARKING_DATA = {
             tier: 'Gold',
             q: 'How did participation in the Great War accelerate demands for national independence across the British Empire?',
             a: 'Colonial troops who fought for "freedom in Europe" returned home demanding equal political self-determination',
-            exp: 'Sacrifices made by Indian and African soldiers undermined European claims of racial superiority and catalyzed early anti-colonial movements.',
+            exp: 'Sacrifices made by Indian and African soldiers undermined European claims of racial superiority and catalysed early anti-colonial movements.',
           },
         ],
       },
@@ -173,7 +173,7 @@ const KS3_MARKING_DATA = {
             tier: 'Bronze',
             q: 'What landmark law passed in August 1914 gave the British government sweeping emergency powers over daily life?',
             a: 'DORA (Defence of the Realm Act)',
-            exp: 'DORA permitted the government to censor newspapers, take over factories, nationalize railways, and dilute beer.',
+            exp: 'DORA permitted the government to censor newspapers, take over factories, nationalise railways, and dilute beer.',
           },
           {
             num: 20,
@@ -200,7 +200,7 @@ const KS3_MARKING_DATA = {
             num: 23,
             tier: 'Gold',
             q: 'How did women’s wartime work permanently shatter traditional Victorian gender stereotypes?',
-            a: 'Women could capably perform heavy industrial labor, operate machinery, and sustain the war economy',
+            a: 'Women could capably perform heavy industrial labour, operate machinery, and sustain the war economy',
             exp: 'Nearly a million women worked in munitions, transport, and agriculture, disproving Victorian arguments that women were physically and mentally frail.',
           },
           {
@@ -256,7 +256,7 @@ const KS3_MARKING_DATA = {
           {
             num: 30,
             tier: 'Gold',
-            q: 'Why did British political cartoonist Will Dyson portray a weeping toddler labeled "1940 Class" outside the Versailles peace conference?',
+            q: 'Why did British political cartoonist Will Dyson portray a weeping toddler labelled "1940 Class" outside the Versailles peace conference?',
             a: 'He prophetically warned that the punitive terms would breed resentment, leading children born in 1919 to fight another world war by 1940',
             exp: 'Dyson’s cartoon, "Peace and Future Cannon Fodder", showed Georges Clemenceau saying "Curious! I seem to hear a child weeping!", predicting World War II.',
           },
@@ -445,7 +445,7 @@ const KS3_MARKING_DATA = {
           { num: 5, tier: 'Explain', q: 'Why did archaeologists in 1939 find no wooden planks or human skeleton inside Mound 1 at Sutton Hoo?', a: 'Suffolk’s acidic sandy soil completely rotted away organic wood and human bones over 1,300 years, leaving rows of iron ship rivets.', exp: 'Edith Pretty and archaeologist Basil Brown uncovered the ghostly 27-metre ship outline and dazzling burial chamber.' },
           { num: 6, tier: 'Detail', q: 'How do treasures inside Sutton Hoo (likely King Raedwald, c. AD 625) prove Britain was NOT in a backward "Dark Age"?', a: 'The dragon-browed iron helmet and gold clasps inlaid with garnets from Sri Lanka, Byzantine silver spoons, and Frankish coins prove master art and long-distance trade.', exp: 'The burial linked East Anglia to trade networks stretching across Europe, Constantinople, and South Asia.' },
           { num: 7, tier: 'Recall', q: 'From which two directions did missionaries Augustine (AD 597) and Aidan (AD 635) bring Christianity to Anglo-Saxon kingdoms?', a: 'Augustine came from Rome to Canterbury in Kent (AD 597); Aidan came from Iona in Scotland to Lindisfarne in Northumbria (AD 635).', exp: 'Monasteries became centres of reading, stone architecture, calfskin vellum manuscripts, and illuminated art like the Lindisfarne Gospels.' },
-          { num: 8, tier: 'Recall', q: 'Which Northumbrian monk at Jarrow wrote the History of the English Church and People in AD 731?', a: 'The Venerable Bede.', exp: 'Bede popularized counting dates from AD ("Anno Domini") and earned the title "Father of English History".' },
+          { num: 8, tier: 'Recall', q: 'Which Northumbrian monk at Jarrow wrote the History of the English Church and People in AD 731?', a: 'The Venerable Bede.', exp: 'Bede popularised counting dates from AD ("Anno Domini") and earned the title "Father of English History".' },
         ],
       },
       {

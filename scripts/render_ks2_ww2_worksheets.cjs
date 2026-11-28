@@ -618,10 +618,11 @@ function buildWorksheetHtml(ws, lesson) {
       ? `Postcard Home (${esc(canonicalEnq)}): Write a short postcard to Mum and Dad describing your train ride, brown luggage label, and new countryside billet.`
       : `Enquiry Answer: ${esc(canonicalEnq)}`;
 
+  const isThematic = lesson.spine_mode === 'thematic';
   const stageCardsHtml = stages
     .slice(0, 3)
     .map((st, idx) => {
-      const dateStr = (st.date || '').toUpperCase();
+      const dateStr = isThematic ? (st.theme || st.date || '') : (st.date || '').toUpperCase();
       // Keep card title compact so 3-column layout never overflows
       const cleanTitle = String(st.title || '')
         .replace(/\s*\([^)]*\)\s*/g, ' ')
@@ -632,7 +633,7 @@ function buildWorksheetHtml(ws, lesson) {
       return `
           <div class="timeline-step-card">
             <div style="flex-shrink:0;">
-              <div class="step-badge">STAGE ${idx + 1} • ${esc(dateStr)}</div>
+              <div class="step-badge">${isThematic ? `THEME ${idx + 1}` : `STAGE ${idx + 1}`} • ${esc(dateStr)}</div>
               <div class="step-title">${esc(cleanTitle)}</div>
               <p class="step-desc">${esc(desc)}</p>
             </div>
@@ -1730,12 +1731,47 @@ ${page3Html}
 
 async function main() {
   const unit = loadCanonicalUnitData();
-  const extracted = JSON.parse(
-    fs.readFileSync(
-      'C:/Users/fives/.gemini/antigravity/brain/31f993ab-5a3f-4adc-b83e-c1fe533ca630/scratch/extracted_worksheets.json',
-      'utf8'
-    )
-  );
+  const scratchPath = 'C:/Users/fives/.gemini/antigravity/brain/31f993ab-5a3f-4adc-b83e-c1fe533ca630/scratch/extracted_worksheets.json';
+  let extracted;
+  if (fs.existsSync(scratchPath)) {
+    extracted = JSON.parse(fs.readFileSync(scratchPath, 'utf8'));
+  } else {
+    const { JSDOM } = require('jsdom');
+    const files = fs.readdirSync(PUB_WS_DIR).filter((f) => /^lesson_\d+.*\.html$/.test(f)).sort();
+    extracted = files.map((file, idx) => {
+      const doc = new JSDOM(fs.readFileSync(path.join(PUB_WS_DIR, file), 'utf8')).window.document;
+      const num = idx + 1;
+      return {
+        file,
+        num,
+        hasPage3: num === 2 || num === 4,
+        h1: doc.querySelector('.enquiry-title-group h1')?.textContent.trim() || '',
+        srcAImg: doc.querySelector('.archival-plate-box img.archival-img')?.getAttribute('src') || '',
+        srcACap: doc.querySelector('.archival-plate-box p.archival-caption')?.innerHTML || '',
+        storyProse: doc.querySelector('.story-text-box p.story-prose')?.innerHTML || '',
+        t1Title: doc.querySelector('.p1-task1 .task-num-title')?.textContent.trim() || '',
+        t1Tag: doc.querySelector('.p1-task1 .task-tag')?.textContent.trim() || '',
+        srcBImg: doc.querySelector('.artifact-container img.artifact-img')?.getAttribute('src') || '',
+        srcBCap: doc.querySelector('.artifact-container p.artifact-caption')?.innerHTML || '',
+        t1Qs: Array.from(doc.querySelectorAll('.detective-questions .q-item')).map((el) => el.textContent.trim()),
+        t2Title: doc.querySelector('.p1-task2 .task-num-title')?.textContent.trim() || '',
+        t2Tag: doc.querySelector('.p1-task2 .task-tag')?.textContent.trim() || '',
+        p2Brand: doc.querySelector('#sheet-page-2 .brand-text')?.textContent.trim() || '',
+        t3Title: doc.querySelector('.p2-task3 .task-num-title')?.textContent.trim() || '',
+        t3Tag: doc.querySelector('.p2-task3 .task-tag')?.textContent.trim() || '',
+        t3Subcap: doc.querySelector('.p2-task3 .canvas-subcaption')?.textContent.trim() || '',
+        t3Items: Array.from(doc.querySelectorAll('.p2-task3 .ledger-row')).map((r) => ({
+          title: r.querySelector('.ledger-item-title')?.textContent.trim() || '',
+          prompt: r.querySelector('.ledger-reason-prompt')?.textContent.trim() || '',
+        })),
+        t4Heads: Array.from(doc.querySelectorAll('.p2-task4 .head-card')).map((c) => ({
+          name: c.querySelector('.head-name')?.textContent.trim() || '',
+          prompt: c.querySelector('.thought-prompt')?.textContent.trim() || '',
+        })),
+        t5Scaffold: doc.querySelector('.p2-task5 .wb-scaffold-strip')?.innerHTML || '',
+      };
+    });
+  }
 
   // 1. Write all 11 HTML files to both public/units and units/
   for (let i = 0; i < extracted.length; i++) {

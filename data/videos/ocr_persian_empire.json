@@ -1,0 +1,111 @@
+{
+  "unit_id": "ocr_persian_empire",
+  "unit_videos": [],
+  "lesson_videos": {
+    "lesson_1_1": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=NvR38MPMNAk",
+        "title": "Cyrus the Great",
+        "channel": "MASSOLIT",
+        "duration": "6 mins 59 secs",
+        "pathway": "Core Overview",
+        "moment": "Starter Hook",
+        "block_index": 1,
+        "teacher_guidance": "University Classics lecture examining Cyrus II's highland origins in Persis, the overthrow of Median overlord Astyages in 550 BC, and the foundations of Achaemenid kingship."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Wvdy0UQNO9E",
+        "title": "A day in the life of the oracle of Delphi - Mark Robinson",
+        "channel": "TED-Ed",
+        "duration": "5 mins 8 secs",
+        "pathway": "Quick Summary",
+        "moment": "After Block 3",
+        "block_index": 3,
+        "teacher_guidance": "Animated explainer reconstructing how ancient monarchs such as King Croesus of Lydia consulted Apollo's priestess at Delphi and why ambiguous prophecies invited miscalculation."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=ZoH2UQZBaPY",
+        "title": "Cyrus the Great - Rise of the Achaemenid Empire DOCUMENTARY",
+        "channel": "Kings and Generals",
+        "duration": "21 mins 7 secs",
+        "pathway": "Documentary",
+        "moment": "After Block 4",
+        "block_index": 4,
+        "teacher_guidance": "Campaign documentary tracing Cyrus's rise from Anshan, Harpagus's defection, the baggage-camel stratagem against Lydian cavalry at Thymbra, and the fall of Sardis."
+      }
+    ],
+    "lesson_1_2": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=iokGgmrOj4Q",
+        "title": "A new beginning for the Middle East: The Cyrus Cylinder and Ancient Persia",
+        "channel": "The British Museum",
+        "duration": "14 mins 49 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 3",
+        "block_index": 3,
+        "teacher_guidance": "British Museum curatorial exploration of the baked-clay Cyrus Cylinder from 539 BC, showing how Cyrus legitimised his seizure of Babylon through Marduk's priesthood and temple restoration."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=nRMzrzu0wRw",
+        "title": "The Cyrus Cylinder",
+        "channel": "Getty Museum",
+        "duration": "15 mins 32 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 4",
+        "block_index": 4,
+        "teacher_guidance": "Museum examination of the Akkadian cuneiform foundation barrel from Babylon, detailing Cyrus's policy of returning displaced cult statues and exiled peoples across Mesopotamia."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=89WmcZfMrFQ",
+        "title": "Did Cyrus the Great Create Human Rights?",
+        "channel": "Kings and Generals",
+        "duration": "19 mins 59 secs",
+        "pathway": "Documentary",
+        "moment": "Lesson Recap",
+        "block_index": 5,
+        "teacher_guidance": "Evaluates the OCR Period Study debate over 539–538 BC by weighing the Cyrus Cylinder, Nabonidus Chronicle, and Jewish return to Jerusalem against Mesopotamian royal propaganda traditions."
+      }
+    ],
+    "lesson_1_3": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=2nMn4TnbkdA",
+        "title": "Ancient Persia and the Achaemenid Persian Empire",
+        "channel": "World History Encyclopedia",
+        "duration": "14 mins 38 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Surveys Achaemenid royal ideology, multicultural imperial architecture and paradise gardens first laid out at Pasargadae, and the dynastic transition from Cyrus to Cambyses II."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=QpmsftF2We4",
+        "title": "Neil MacGregor: 2600 years of history in one object",
+        "channel": "TED",
+        "duration": "19 mins 37 secs",
+        "pathway": "Documentary",
+        "moment": "After Block 3",
+        "block_index": 3,
+        "teacher_guidance": "Former British Museum Director Neil MacGregor assesses Cyrus the Great's enduring legacy across Iranian memory, connecting his royal monuments in Persis to Achaemenid statecraft."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=UuPNMQmwLAQ",
+        "title": "Scythians - Rise and Fall of the Original Horselords DOCUMENTARY",
+        "channel": "Kings and Generals",
+        "duration": "24 mins 6 secs",
+        "pathway": "Documentary",
+        "moment": "After Block 4",
+        "block_index": 4,
+        "teacher_guidance": "Examines the Central Asian steppe horse-archer confederations—including Queen Tomyris and the Massagetae—against whom Cyrus fought his fatal northern frontier campaign in 530 BC."
+      }
+    ]
+  }
+}

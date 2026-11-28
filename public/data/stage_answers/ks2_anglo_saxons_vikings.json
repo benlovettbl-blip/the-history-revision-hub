@@ -43,8 +43,8 @@
           }
         ],
         "watch_out": "Angles, Saxons, and Jutes did not all come for war—many migrated as farming families escaping flooded homelands.",
-        "prose_hash": "1607e66f06",
-        "prose_fp": "2da50fe0",
+        "prose_hash": "94a724d2ba",
+        "prose_fp": "71ecd167",
         "question_hash": "3ebad28751"
       },
       {
@@ -69,7 +69,7 @@
             "bullet": "Settlers nicknamed roofless Roman stone walls the work of giants → preferred warm timber buildings"
           },
           {
-            "hint": "Archaeological proof",
+            "hint": "Buried village clues",
             "bullet": "Excavated huts at West Stow in Suffolk prove villagers wove their own cloth and forged tools"
           }
         ],
@@ -88,8 +88,8 @@
           }
         ],
         "watch_out": "Anglo-Saxons did not move into empty Roman villas—they left stone ruins behind and built timber villages near fresh water.",
-        "prose_hash": "4443632a0e",
-        "prose_fp": "af4f53a9",
+        "prose_hash": "889b76cb8c",
+        "prose_fp": "24b4415a",
         "question_hash": "fe90d2737e"
       },
       {
@@ -133,8 +133,8 @@
           }
         ],
         "watch_out": "Early Anglo-Saxon Britain was never one united country—seven rival kingdoms competed for power across the Heptarchy.",
-        "prose_hash": "795f1f1bb7",
-        "prose_fp": "19f20328",
+        "prose_hash": "f87510a840",
+        "prose_fp": "4b5ebed4",
         "question_hash": "f0a7ec663a"
       }
     ],
@@ -180,8 +180,8 @@
           }
         ],
         "watch_out": "No skeleton survived inside Mound 1 because acidic Suffolk sand dissolved both the body and the oak timbers.",
-        "prose_hash": "1bae32cd29",
-        "prose_fp": "20597ac1",
+        "prose_hash": "d1c565c97f",
+        "prose_fp": "be54c8c8",
         "question_hash": "904cca0a33"
       },
       {
@@ -225,8 +225,8 @@
           }
         ],
         "watch_out": "Christianity did not reach Anglo-Saxon England from Rome alone—Celtic monks from Iona converted the northern kingdoms.",
-        "prose_hash": "da0e19016e",
-        "prose_fp": "206ff382",
+        "prose_hash": "96372851ec",
+        "prose_fp": "45995716",
         "question_hash": "9c70007d12"
       },
       {
@@ -270,8 +270,8 @@
           }
         ],
         "watch_out": "Monasteries were not just quiet prayer halls—they were Anglo-Saxon Britain's only schools, libraries, and book workshops.",
-        "prose_hash": "b1f445f89b",
-        "prose_fp": "c83f6460",
+        "prose_hash": "a25a6fb6b0",
+        "prose_fp": "6c0e9302",
         "question_hash": "d5004363ab"
       }
     ],
@@ -317,8 +317,8 @@
           }
         ],
         "watch_out": "Vikings did not attack monasteries simply out of hatred for Christianity—coastal priories were unguarded treasure chests.",
-        "prose_hash": "1fc2cdc3ed",
-        "prose_fp": "643eba98",
+        "prose_hash": "e92f274392",
+        "prose_fp": "942cf51c",
         "question_hash": "c31e3e3c6d"
       },
       {
@@ -362,8 +362,8 @@
           }
         ],
         "watch_out": "Longships were not only ocean vessels—their shallow 1-metre draught let Vikings row deep inland along narrow rivers.",
-        "prose_hash": "69f1923935",
-        "prose_fp": "112f3d70",
+        "prose_hash": "47b1e54e6d",
+        "prose_fp": "1ed934c5",
         "question_hash": "7542ca47fc"
       },
       {
@@ -407,8 +407,8 @@
           }
         ],
         "watch_out": "After AD 865 Vikings were no longer summer hit-and-run pirates—the Great Heathen Army stayed all winter to conquer land.",
-        "prose_hash": "990279b9d4",
-        "prose_fp": "4adeb934",
+        "prose_hash": "6774f21b3d",
+        "prose_fp": "13bf94c4",
         "question_hash": "07bf7816a8"
       }
     ],
@@ -454,29 +454,31 @@
           }
         ],
         "watch_out": "Hiding in the Athelney marshes was not cowardly surrender—Alfred used the swamps to regroup and plan his counter-attack.",
-        "prose_hash": "449db3fcf7",
-        "prose_fp": "105d74fc",
+        "prose_hash": "e57c021a74",
+        "prose_fp": "d565e486",
         "question_hash": "46d50fd435"
       },
       {
         "stage": 2,
+        "prose_hash": "f0511bfa97",
+        "question_hash": "c773c57f35",
         "passage": [
           {
-            "hint": "Rival's baptism",
-            "bullet": "Alfred spared defeated Guthrum → stood as godfather at his Christian baptism as Aethelstan"
+            "hint": "Guthrum becomes Christian",
+            "bullet": "After Edington, Viking leader Guthrum surrendered and was baptised → King Alfred stood as his godfather"
           },
           {
-            "hint": "Border highway",
-            "bullet": "Their peace treaty drew a frontier along the old Roman road of Watling Street"
+            "hint": "Roman road border",
+            "bullet": "The Treaty of Alfred and Guthrum split England along Watling Street → Vikings ruled the Danelaw in the north and east"
           },
           {
-            "hint": "Divided territories",
-            "bullet": "Alfred held Wessex, western Mercia, and London → Vikings ruled the northern and eastern Danelaw"
+            "hint": "King of the English",
+            "bullet": "Alfred recaptured walled London in AD 886 → united Wessex and western Mercia under one English crown"
           }
         ],
         "context": [
           {
-            "hint": "Scandinavian farm endings",
+            "hint": "Viking town endings",
             "bullet": "Towns ending in -by and -thorpe still mark where Scandinavian families farmed inside the Danelaw"
           },
           {
@@ -486,37 +488,37 @@
         ],
         "stems": [
           {
-            "badge": "PEACE THROUGH FAITH",
-            "stem": "Rather than executing his defeated rival, Alfred stood as godfather when Guthrum was baptised as ____________."
+            "badge": "MAKING PEACE",
+            "stem": "After beating Guthrum at Edington, King Alfred made peace by ____________."
           },
           {
-            "badge": "WATLING STREET",
-            "stem": "Under their treaty, an agreed border followed ____________, leaving northern and eastern lands inside the ____________."
+            "badge": "SPLITTING ENGLAND",
+            "stem": "The Treaty of Alfred and Guthrum used ____________ to divide Alfred’s land from the ____________."
           },
           {
-            "badge": "SAXON HEARTLAND",
-            "stem": "South and west of the line, Alfred governed ____________ and recaptured walled ____________ in AD 886."
+            "badge": "LASTING CLUES",
+            "stem": "Even today, town names ending in ____________ show where Viking families settled."
           }
         ],
-        "watch_out": "King Alfred did not drive every Viking out of Britain—his treaty left northern and eastern England under Danish law.",
-        "prose_hash": "321c07ad44",
-        "prose_fp": "a08988ff",
-        "question_hash": "c773c57f35"
+        "watch_out": "The Danelaw was not a separate island. It was the northern and eastern half of England where Viking laws were followed.",
+        "prose_fp": "d1e1beeb"
       },
       {
         "stage": 3,
+        "prose_hash": "319217287f",
+        "question_hash": "50ecc9a040",
         "passage": [
           {
-            "hint": "Fortified town network",
-            "bullet": "Thirty-three earth-walled burhs like Wareham meant no Wessex villager lived over 20 miles from safety"
+            "hint": "Walled burh towns",
+            "bullet": "Alfred built 33 fortified towns called burhs within 20 miles of every farm → families could reach safety fast"
           },
           {
-            "hint": "Coastal patrol fleet",
-            "bullet": "Fast 60-oar royal warships patrolled southern waters → intercepted Viking raiders out at sea"
+            "hint": "New 60-oar warships",
+            "bullet": "Alfred built tall 60-oar warships → helped guard the coast against fresh Viking raids"
           },
           {
-            "hint": "Schools and books",
-            "bullet": "Court schools, Old English translations, the Alfred Jewel, and the Anglo-Saxon Chronicle revived learning"
+            "hint": "Books in Old English",
+            "bullet": "Alfred opened court schools and translated Latin books into Old English → began the Anglo-Saxon Chronicle"
           }
         ],
         "context": [
@@ -531,22 +533,20 @@
         ],
         "stems": [
           {
-            "badge": "DEFENSIVE BURHS",
-            "stem": "To protect every Wessex family within twenty miles, Alfred constructed 33 fortified ____________ and launched ____________ warships."
+            "badge": "SAFE TOWNS",
+            "stem": "To protect Wessex from raids, King Alfred built 33 ____________ and ____________."
           },
           {
-            "badge": "REVIVING LEARNING",
-            "stem": "Believing wisdom mattered as much as weapons, the king opened ____________ and translated books from ____________ into Old English."
+            "badge": "HELPING LEARNING",
+            "stem": "Alfred also cared about education, so he translated Latin books into ____________ and started ____________."
           },
           {
-            "badge": "LASTING LEGACY",
-            "stem": "Treasures such as the ____________ and the yearly records of the ____________ helped earn him the title 'the Great'."
+            "badge": "WHY \"THE GREAT\"",
+            "stem": "By combining strong defence with ____________, Alfred became the only English king called ____________."
           }
         ],
-        "watch_out": "Alfred was not called 'the Great' for battles alone—his burh network, navy, and Old English schools secured Wessex.",
-        "prose_hash": "9e274a59e2",
-        "prose_fp": "1a426525",
-        "question_hash": "50ecc9a040"
+        "watch_out": "Alfred did not earn the name \"the Great\" just by winning battles. His walled towns, ships, and schools all mattered too.",
+        "prose_fp": "5d400483"
       }
     ],
     "lesson_5": [
@@ -591,8 +591,8 @@
           }
         ],
         "watch_out": "Written chronicles came from monks who suffered raids—archaeology at Coppergate proves most Jorvik residents were clean craftworkers.",
-        "prose_hash": "a2fb6bffd3",
-        "prose_fp": "e2d0ea89",
+        "prose_hash": "06c2e4ffe3",
+        "prose_fp": "632a0dee",
         "question_hash": "9d45906edf"
       },
       {
@@ -636,8 +636,8 @@
           }
         ],
         "watch_out": "Vikings used wide, deep cargo knarrs for ocean trade and settlement—not sleek, narrow raiding longships.",
-        "prose_hash": "1a99978a09",
-        "prose_fp": "44053119",
+        "prose_hash": "308c870a02",
+        "prose_fp": "d67edef8",
         "question_hash": "9d4bd4d306"
       },
       {
@@ -681,8 +681,8 @@
           }
         ],
         "watch_out": "Danelaw society was not lawless chaos—communities settled disputes by voting at outdoor Thing assemblies.",
-        "prose_hash": "c49e1a5e32",
-        "prose_fp": "4b20ae18",
+        "prose_hash": "78b8410972",
+        "prose_fp": "834a1624",
         "question_hash": "93b7fa8930"
       }
     ],
@@ -728,8 +728,8 @@
           }
         ],
         "watch_out": "Alfred the Great never ruled all of England—his grandson Athelstan became the first King of All England in AD 927.",
-        "prose_hash": "4c281c2fa3",
-        "prose_fp": "4b15d6a7",
+        "prose_hash": "fe9e4a86c2",
+        "prose_fp": "8254abcb",
         "question_hash": "fc07c3dd1e"
       },
       {
@@ -773,8 +773,8 @@
           }
         ],
         "watch_out": "King Cnut did not rule England as a brutal Viking raider—he protected English laws and Christian churches.",
-        "prose_hash": "f70a703abd",
-        "prose_fp": "739815dc",
+        "prose_hash": "c9b4a50f90",
+        "prose_fp": "8677825e",
         "question_hash": "1cb932623b"
       },
       {
@@ -818,8 +818,8 @@
           }
         ],
         "watch_out": "Do not muddle the two 1066 battles—Stamford Bridge defeated Viking Harald Hardrada, whereas Hastings defeated Saxon Harold Godwinson.",
-        "prose_hash": "99add4229b",
-        "prose_fp": "fc76df21",
+        "prose_hash": "59887b745b",
+        "prose_fp": "c9471267",
         "question_hash": "bc33c2b88c"
       }
     ]

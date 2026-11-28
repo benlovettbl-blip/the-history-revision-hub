@@ -70,7 +70,7 @@ export default {
       "lifespan": "1819 – 1901",
       "role": "Queen of the United Kingdom (1837–1901) & Empress of India (from 1876)",
       "image": "/images/ks3_sbe/sbe_l3_b4_queen_victoria_empress_bassano.jpg",
-      "image_position": "center 18%",
+      "image_position": "centre 18%",
       "origins": "Constitutional monarch whose sixty-three-year reign spanned the height of Britain’s industrial, naval, and territorial dominance across a quarter of the globe.",
       "significance": "Inaugurated the 1851 Great Exhibition celebrating Britain as the \"Workshop of the World\", assumed direct Crown sovereignty over India after the 1857 Rebellion, and was proclaimed Empress of India (Kaisar-i-Hind) in 1876.",
       "achievements": [
@@ -102,7 +102,7 @@ export default {
       "lifespan": "1812 – 1860",
       "role": "Governor-General of India (1848–1856)",
       "image": "/images/ks3_sbe/sbe_l3_b0_lord_dalhousie_watson_gordon.jpg",
-      "image_position": "center 18%",
+      "image_position": "centre 18%",
       "origins": "Aggressive Scottish moderniser and East India Company Governor-General who combined railway and telegraph construction with sweeping territorial annexations.",
       "significance": "Enforced the controversial \"Doctrine of Lapse\"—seizing Hindu princely states lacking a biological male heir—and annexed wealthy Awadh in 1856, directly provoking the 1857 Indian Rebellion.",
       "achievements": [
@@ -120,7 +120,7 @@ export default {
       "lifespan": "1828 – 1858",
       "role": "Sovereign Queen of Jhansi & Commander in the 1857 Indian Rebellion",
       "image": "/images/ks3_sbe/sbe_l3_cameo_rani_lakshmibai_equestrian.jpg",
-      "image_position": "center 18%",
+      "image_position": "centre 18%",
       "origins": "Twenty-two-year-old Maratha queen whose principality of Jhansi in central India was annexed by Lord Dalhousie under the Doctrine of Lapse after her husband died leaving an adopted son.",
       "significance": "Emerged alongside Mughal Emperor Bahadur Shah II as the most celebrated military commander of the 1857–58 Uprising, leading rebel cavalry from horseback until her death in battle at Gwalior in June 1858.",
       "achievements": [
@@ -138,7 +138,7 @@ export default {
       "lifespan": "c. 1826 – 1884",
       "role": "King of the Zulu Kingdom (1873–1879)",
       "image": "/images/cetshwayo_king_of_zulus.jpg",
-      "image_position": "center 28%",
+      "image_position": "centre 28%",
       "origins": "Ruler of the sovereign Zulu Kingdom in southern Africa who resisted British confederation demands when imperial troops invaded Zululand in January 1879.",
       "significance": "His disciplined regiments inflicted one of the heaviest defeats ever suffered by a modern British colonial army at the Battle of Isandlwana (1879), before heavier British artillery and rapid-fire rifles overwhelmed Ulundi.",
       "achievements": [
@@ -155,7 +155,7 @@ export default {
       "lifespan": "1865 – 1936",
       "role": "Bombay-Born British Author & Poet of High Imperialism",
       "image": "/images/ks3_sbe/sbe_l4_b3_rudyard_kipling_portrait.jpg",
-      "image_position": "center 20%",
+      "image_position": "centre 20%",
       "origins": "Influential Victorian writer and poet whose stories and verse celebrated British soldiers and administrators across the Empire.",
       "significance": "Published \"The White Man’s Burden\" in February 1899, exemplifying the paternalistic racial ideology that disguised violent colonial conquest and raw-material extraction as a moral \"civilising mission\".",
       "achievements": [
@@ -169,7 +169,7 @@ export default {
       "lifespan": "1853 – 1902",
       "role": "De Beers Diamond Magnate & Prime Minister of the Cape Colony (1890–1896)",
       "image": "/images/ks3_sbe/sbe_l4_cameo_cecil_rhodes_portrait.jpg",
-      "image_position": "center 18%",
+      "image_position": "centre 18%",
       "origins": "Ruthless British mining financier who monopolised Kimberley diamond production and used his Chartered British South Africa Company to annex vast tracts of southern Africa.",
       "significance": "Championed an unbroken \"Cape to Cairo\" strip of British territory—immortalised in Punch’s 1892 \"Rhodes Colossus\" cartoon—illustrating how private corporate plunder and imperial expansion worked hand in hand.",
       "achievements": [
@@ -186,11 +186,11 @@ export default {
       "lifespan": "1825 – 1917",
       "role": "Indian Economist, Nationalist Leader & First Asian British MP (1892)",
       "image": "/images/ks3_sbe/sbe_l5_b3_dadabhai_naoroji_portrait.jpg",
-      "image_position": "center 18%",
+      "image_position": "centre 18%",
       "origins": "Bombay scholar, co-founder of the Indian National Congress, and Liberal MP for Finsbury Central who used official British trade and tax records to critique the Raj.",
       "significance": "Formulated the landmark \"Drain of Wealth\" thesis (from 1867), proving that Britain extracted millions of pounds in Indian peasant taxes annually to pay London salaries, pensions, and wars—leaving India vulnerable to devastating famines such as 1876–78.",
       "achievements": [
-        "Published Poverty and Un-British Rule in India, documenting the systematic fiscal drain from India to London.",
+        "Published Poverty and Un-British Rule in India, documenting the systematic financial drain from India to London.",
         "Elected to Westminster in 1892 as the first Asian Member of the British Parliament, campaigning for Indian self-government."
       ],
       "key_distinction": "Modern Imperial Debate: Niall Ferguson highlights railways, telegraphs, and legal institutions; Dadabhai Naoroji and Shashi Tharoor highlight de-industrialisation of Bengal handlooms, the Drain of Wealth, and Viceroy Lytton’s famine export policies."
@@ -201,7 +201,7 @@ export default {
       "lifespan": "1873 – 1924",
       "role": "Investigative Journalist & Co-Founder of the Congo Reform Association",
       "image": "/images/ks3_sbe/sbe_ki8_ed_morel_portrait.jpg",
-      "image_position": "center 18%",
+      "image_position": "centre 18%",
       "origins": "Shipping clerk at Antwerp docks who noticed vessels arriving from King Leopold II’s Congo Free State packed with valuable rubber and ivory, yet sailing back carrying only rifles, ammunition, and chains.",
       "significance": "Exposed the state-backed forced-labour terror, hostage-taking, and mutilations in Leopold II’s Congo Free State, leading twentieth-century Europe’s first mass international human-rights campaign.",
       "achievements": [
@@ -213,9 +213,9 @@ export default {
   "lessons": [
     {
       "id": "lesson_1",
-      "title": "Engines of Empire: Mercantilism, Naval Hegemony & Portsmouth Dockyard",
+      "title": "Engines of Empire: Mercantilism, Naval Supremacy & Portsmouth Dockyard",
       "teacher_notes": {
-        "primer": "This lesson investigates the dual engines of British imperial supremacy in the 19th century: commercial mercantilism (driven by corporate chartered monopolies like the East India Company) and state industrial naval power (centered at Portsmouth Royal Dockyard). Challenges pupils to evaluate whether the British Empire was built primarily on technological and commercial enterprise or on military coercion, gunboat diplomacy, and the deliberate de-industrialisation of colonized economies like India.",
+        "primer": "This lesson investigates the dual engines of British imperial supremacy in the 19th century: commercial mercantilism (driven by corporate chartered monopolies like the East India Company) and state industrial naval power (centred at Portsmouth Royal Dockyard). Challenges pupils to evaluate whether the British Empire was built primarily on technological and commercial enterprise or on military force, gunboat diplomacy, and the deliberate de-industrialisation of colonised economies like India.",
         "delivery_plan": {
           "format": "2-Lesson Enquiry Sequence (2x 50 mins) or 100-min Double Period",
           "lesson_1": {
@@ -234,7 +234,7 @@ export default {
               {
                 "time": "30–45m",
                 "label": "Archival & Technological Analysis",
-                "instruction": "Study Source B (Portsmouth Dockyard and HMS Warrior). Analyze how Marc Brunel’s automated block mills and steam ironclads enforced global gunboat diplomacy and the Two-Power Standard."
+                "instruction": "Study Source B (Portsmouth Dockyard and HMS Warrior). Analyse how Marc Brunel’s automated block mills and steam ironclads enforced global gunboat diplomacy and the Two-Power Standard."
               },
               {
                 "time": "45–50m",
@@ -244,7 +244,7 @@ export default {
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Corporate Conquest, Historiographical Balance & Extended Writing (50 mins)",
+            "title": "Lesson 2: Corporate Conquest, Historical Balance & Extended Writing (50 mins)",
             "phases": [
               {
                 "time": "00–10m",
@@ -253,8 +253,8 @@ export default {
               },
               {
                 "time": "10–25m",
-                "label": "Shared Reading & Historiographical Debate",
-                "instruction": "Read Acts 3 & 4. Debate the competing historiographical interpretations: Was the British Empire built on commercial enterprise or coercive military violence and colonial de-industrialisation?"
+                "label": "Shared Reading & Historical Debate",
+                "instruction": "Read Acts 3 & 4. Debate the competing historical interpretations: Was the British Empire built on commercial enterprise or coercive military violence and colonial de-industrialisation?"
               },
               {
                 "time": "25–45m",
@@ -272,34 +272,34 @@ export default {
         "objectives": [
           {
             "objective": "Explain how mercantilist trade networks and corporate monopolies like the East India Company extracted colonial wealth.",
-            "primer": "Focus on paragraph [1.2] and Source A, highlighting how raw materials from colonies were monopolized to feed British manufacturing hubs.",
+            "primer": "Focus on paragraph [1.2] and Source A, highlighting how raw materials from colonies were monopolised to feed British manufacturing hubs.",
             "question": "Why was a private joint-stock corporation granted sovereign state powers to conquer territory and raise private armies?"
           },
           {
-            "objective": "Analyse how the Portsmouth Naval Industrial Complex and steam technology sustained global maritime hegemony.",
+            "objective": "Analyse how the Portsmouth Naval Industrial Complex and steam technology sustained global maritime supremacy.",
             "primer": "Reference paragraph [2.2] and Source B, examining how Marc Brunel’s mass-produced block mills and ironclads like HMS Warrior guaranteed command of the seas.",
             "question": "How did Portsmouth Dockyard’s industrial automation transform Britain from an island kingdom into a global naval hegemon?"
           },
           {
             "objective": "Evaluate the human and economic cost of British imperial rule on indigenous populations using archival dispatches.",
-            "primer": "Guide pupils to interrogate Source C and Source D in paragraph [3.2], analyzing the catastrophic de-industrialisation of Indian handloom weaving.",
+            "primer": "Guide pupils to interrogate Source C and Source D in paragraph [3.2], analysing the catastrophic de-industrialisation of Indian handloom weaving.",
             "question": "What does the destruction of Dhaka’s textile industry reveal about the dark reality beneath British free-trade rhetoric?"
           }
         ],
         "source_context": {
-          "Source A": "Walter Crane's magnificent 1886 map celebrated Queen Victoria's global empire. Britain sits at the meridian center, connected by steamship lanes to colonies across five continents. **Hinge Question:** Why did Victorian cartographers place Britain at the physical center of world maps, and how did this shape British imperial identity?",
-          "Source B": "Launched in 1860 to counter French naval expansion, HMS Warrior was the ultimate weapon of Victorian industrial supremacy. Featuring a 4.5-inch wrought iron armor belt and steam engines, Warrior made all wooden warships obsolete overnight. **Hinge Question:** How did industrial iron and steam technology convert the Royal Navy from an armed sailing fleet into an invincible instrument of global coercion?",
+          "Source A": "Walter Crane's magnificent 1886 map celebrated Queen Victoria's global empire. Britain sits at the meridian centre, connected by steamship lanes to colonies across five continents. **Hinge Question:** Why did Victorian cartographers place Britain at the physical centre of world maps, and how did this shape British imperial identity?",
+          "Source B": "Launched in 1860 to counter French naval expansion, HMS Warrior was the ultimate weapon of Victorian industrial supremacy. Featuring a 4.5-inch wrought iron armor belt and steam engines, Warrior made all wooden warships obsolete overnight. **Hinge Question:** How did industrial iron and steam technology convert the Royal Navy from an armed sailing fleet into an invincible instrument of global military force?",
           "Source C": "Enacted in 1660 and reinforced throughout the eighteenth century, the Navigation Acts formed the legal backbone of British mercantilism by banning foreign ships from colonial trade. **Hinge Question:** How did forcing colonies to use only British ships help fund the growth of the Royal Navy?",
           "Source D": "Written the morning after Nelson’s death off Cape Trafalgar, Vice-Admiral Collingwood’s dispatch announced the destruction of Napoleon’s combined invasion fleet. **Hinge Question:** Why did smashing both the French and Spanish fleets in a single battle usher in a century of \"Pax Britannica\"?",
           "Source E": "In March 1889, First Lord of the Admiralty Lord George Hamilton asked Parliament for £21.5 million to build 70 warships, enshrining the Two-Power Standard in law. **Hinge Question:** Why did the rise of industrial rivals like France, Russia, and Germany force Britain to pass the 1889 Naval Defence Act?"
         },
-        "curriculum_link": "KS3 Industry & Empire (1783–1914): Naval hegemony and local history — linking mercantilist trade, Trafalgar (1805), Portsmouth Dockyard mass production, HMS Warrior, and the 1889 Two-Power Standard.",
+        "curriculum_link": "KS3 Industry & Empire (1783–1914): Naval supremacy and local history — linking mercantilist trade, Trafalgar (1805), Portsmouth Dockyard mass production, HMS Warrior, and the 1889 Two-Power Standard.",
         "hinge_question": "Why couldn't Britain maintain a global trading empire after 1805 with wooden sailing ships alone—and how did Portsmouth Royal Dockyard keep the Royal Navy ahead of every rival?",
         "hinge_guidance": "Look for pupils connecting industrial manufacturing directly to sea control: after Nelson's 1805 Trafalgar victory (Source D) secured ocean trade lanes, Marc Brunel's 1803 steam block mills at Portsmouth pioneered factory mass production for 10,000+ dockyard workers, 1860 ironclad HMS Warrior (Source B) rendered wooden fleets obsolete overnight, and the £21.5m 1889 Naval Defence Act (Source E) locked in the Two-Power Standard against France, Russia, and Germany.",
         "misconceptions": [
           {
             "misconception": "The British Empire expanded solely through peaceful free-market shopping and exploration.",
-            "correction": "Imperial trade rested on legal coercion under the Navigation Acts (Source C) and overwhelming Royal Navy gunboat power—secured at Trafalgar in 1805 and maintained by a £21.5 million battleship budget in 1889 (Source E)."
+            "correction": "Imperial trade rested on legal force under the Navigation Acts (Source C) and overwhelming Royal Navy gunboat power—secured at Trafalgar in 1805 and maintained by a £21.5 million battleship budget in 1889 (Source E)."
           },
           {
             "misconception": "Factory assembly-line mass production was invented by Henry Ford's car plants in twentieth-century America.",
@@ -318,7 +318,7 @@ export default {
         "scaffolded": [
           "Explain how mercantilist trade networks and the East India Company extracted wealth and raw materials.",
           "Analyse how Portsmouth Royal Dockyard and steam industrial technology sustained the Royal Navy’s global supremacy.",
-          "Evaluate the impact of British imperial rule on colonized peoples, contrasting corporate profits with indigenous de-industrialisation."
+          "Evaluate the impact of British imperial rule on colonised peoples, contrasting corporate profits with indigenous de-industrialisation."
         ]
       },
       "do_now": {
@@ -353,7 +353,7 @@ export default {
           {
             "question": "Which freed African author published a bestselling autobiography in London in 1789 exposing the horrors of slavery?",
             "answer": "Olaudah Equiano",
-            "explanation": "Olaudah Equiano’s 1789 narrative galvanized public support across Britain for the abolitionist movement."
+            "explanation": "Olaudah Equiano’s 1789 narrative galvanised public support across Britain for the abolitionist movement."
           },
           {
             "question": "In what year did the British Parliament pass the Act abolishing the slave trade throughout the British Empire?",
@@ -383,14 +383,14 @@ export default {
           {
             "question": "What 1783 treaty formally recognised the independence of the United States and ended the War of Independence?",
             "answer": "The Treaty of Paris (1783)",
-            "explanation": "Signed in September 1783, the Treaty of Paris recognized American sovereignty and closed the First British Empire in North America."
+            "explanation": "Signed in September 1783, the Treaty of Paris recognised American sovereignty and closed the First British Empire in North America."
           }
         ]
       },
       "vocab": [
         {
           "term": "Mercantilism",
-          "definition": "An economic policy in which an imperial mother country restricts colonial trade to accumulate gold and silver bullion and protect home industries.",
+          "definition": "An economic policy in which an imperial mother country restricts colonial trade to accumulate gold and silver treasure and protect home industries.",
           "syllables": "Mer-can-til-ism",
           "phonetic": "mur-kan-til-iz-um",
           "tier": "3"
@@ -432,7 +432,7 @@ export default {
         }
       ],
       "causal_domino_spine": {
-        "title": "Engines of Empire: Mercantilism, Naval Hegemony & Portsmouth Dockyard",
+        "title": "Engines of Empire: Mercantilism, Naval Supremacy & Portsmouth Dockyard",
         "subtitle": "Key Turning Points & Causal Dominoes (5-Stage Framework)",
         "stages": [
           {
@@ -442,22 +442,22 @@ export default {
             "actor": "British Parliament & Merchant Guilds",
             "tag": "⚖️ MERCANTILISM",
             "trigger": "Parliament enforced the Navigation Acts, banning foreign vessels from colonial trade and requiring all goods to pass through British ports on British-crewed ships.",
-            "connective": "Guaranteed that colonial raw materials flowed directly into British factories, accumulating massive national bullion reserves.",
+            "connective": "Guaranteed that colonial raw materials flowed directly into British factories, accumulating massive national gold and silver reserves.",
             "question": "How did Navigation Acts enrich British ports through colonial trade?",
             "para_ref": "[1.1]",
-            "prose_hash": "74c27aa921"
+            "prose_hash": "3adc5af17b"
           },
           {
             "step": 2,
             "date": "1805–1815",
-            "title": "Trafalgar & Global Naval Hegemony",
+            "title": "Trafalgar & Global Naval Supremacy",
             "actor": "Admiral Lord Nelson & Royal Navy",
             "tag": "⚓ NAVAL SUPREMACY",
             "trigger": "Nelson annihilated the combined Franco-Spanish fleet at Trafalgar without losing a single ship, eliminating European naval competition for a century.",
             "connective": "Established the Pax Britannica, allowing the Royal Navy to police global sea lanes and enforce gunboat diplomacy unhindered.",
             "question": "How did Admiral Nelson’s tactics win sea control at Trafalgar in 1805?",
             "para_ref": "[1.2]",
-            "prose_hash": "e584569838"
+            "prose_hash": "943750e359"
           },
           {
             "step": 3,
@@ -469,7 +469,7 @@ export default {
             "connective": "Supplied the fleet with 130,000 interchangeable wooden rigging blocks annually, keeping the Royal Navy operational across all global oceans.",
             "question": "Why was Portsmouth Royal Dockyard vital to Britain’s naval power?",
             "para_ref": "[1.3]",
-            "prose_hash": "77c26a5d91"
+            "prose_hash": "6e921f7cf2"
           },
           {
             "step": 4,
@@ -481,7 +481,7 @@ export default {
             "connective": "Rendered every traditional wooden warship on Earth instantly obsolete overnight, maintaining Britain’s maritime technological supremacy.",
             "question": "How did HMS Warrior make wooden battleships outdated in 1860?",
             "para_ref": "[1.4]",
-            "prose_hash": "73c4c08749"
+            "prose_hash": "cf1fc24f94"
           },
           {
             "step": 5,
@@ -490,10 +490,10 @@ export default {
             "actor": "British Parliament & Royal Navy",
             "tag": "📜 TWO-POWER STANDARD",
             "trigger": "Parliament passed the Naval Defence Act 1889, legally mandating that the Royal Navy must maintain a battleship fleet equal to the next two strongest navies combined.",
-            "connective": "Institutionalised British naval supremacy into British law and triggered a massive late-Victorian naval building program.",
+            "connective": "Institutionalised British naval supremacy into British law and triggered a massive late-Victorian naval building programme.",
             "question": "What did the 1889 Two-Power Standard require from the Royal Navy?",
             "para_ref": "[1.5]",
-            "prose_hash": "93bcc9e2ad"
+            "prose_hash": "e38d786922"
           }
         ]
       },
@@ -506,7 +506,7 @@ export default {
         {
           "date": "October 1805",
           "title": "Battle of Trafalgar",
-          "desc": "Lord Nelson’s decisive victory annihilates the Franco-Spanish fleet, securing unchallengeable British naval hegemony across global sea trade lanes."
+          "desc": "Lord Nelson’s decisive victory annihilates the Franco-Spanish fleet, securing unchallengeable British naval supremacy across global sea trade lanes."
         },
         {
           "date": "1839–1842",
@@ -522,11 +522,11 @@ export default {
       "narrative_blocks": [
         {
           "theme_heading": "Mercantilism & The Closed Imperial Economy (1783–1815)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Every hogshead of Jamaican sugar and bale of colonial cotton unloaded on an eighteenth-century London quay arrived under legal lock and key. Britain ran a closed mercantilist economic system enforced by strict Navigation Acts, compelling Caribbean and American colonies to ship raw sugar and cotton exclusively to British ports in British-crewed hulls.</p><p class=\"prose-p\">Foreign Dutch or French captains who tried undercutting London merchants faced Royal Navy seizure on the high seas. By turning cheap colonial crops into pricey finished exports, British merchants and bankers piled up chests of gold coins that financed global expansion.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Every barrel of Jamaican sugar and bale of colonial cotton unloaded in eighteenth-century London arrived under strict trade laws. Britain ran a closed mercantilist economic system designed to enrich the home country. Parliament enforced strict Navigation Acts compelling Caribbean and American colonies to ship raw sugar and cotton exclusively to British ports on British-built ships.</p>\n<p class=\"prose-p\">Foreign Dutch or French captains who tried trading directly with British colonies faced Royal Navy seizure at sea. Cheap colonial crops fed home workshops and turned into high-value manufactured exports. Locking out foreign rivals allowed British merchants and bankers to amass chests of gold coins and huge gold reserves.</p>",
           "title": "Mercantilism & The Closed Imperial Economy (1783–1815)",
           "heading": "Mercantilism & The Closed Imperial Economy (1783–1815)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Every hogshead of Jamaican sugar and bale of colonial cotton unloaded on an eighteenth-century London quay arrived under legal lock and key. Britain ran a closed mercantilist economic system enforced by strict Navigation Acts, compelling Caribbean and American colonies to ship raw sugar and cotton exclusively to British ports in British-crewed hulls.</p><p class=\"prose-p\">Foreign Dutch or French captains who tried undercutting London merchants faced Royal Navy seizure on the high seas. By turning cheap colonial crops into pricey finished exports, British merchants and bankers piled up chests of gold coins that financed global expansion.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> During the eighteenth and nineteenth centuries, Great Britain constructed its imperial power on a mercantilist economic system. British Navigation Acts legally compelled Caribbean and American colonies to export valuable raw sugar and cotton exclusively to British ports aboard British-built ships.</p><p class=\"prose-p\">Safeguarded across oceans by armed merchant fleets, domestic manufacturers transformed these cheap raw materials into valuable industrial exports. By restricting colonial trade, British merchants and financiers accumulated towering piles of gold coins, cementing Britain's global commercial dominance.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Every barrel of Jamaican sugar and bale of colonial cotton unloaded in eighteenth-century London arrived under strict trade laws. Britain ran a closed mercantilist economic system designed to enrich the home country. Parliament enforced strict Navigation Acts compelling Caribbean and American colonies to ship raw sugar and cotton exclusively to British ports on British-built ships.</p>\n<p class=\"prose-p\">Foreign Dutch or French captains who tried trading directly with British colonies faced Royal Navy seizure at sea. Cheap colonial crops fed home workshops and turned into high-value manufactured exports. Locking out foreign rivals allowed British merchants and bankers to amass chests of gold coins and huge gold reserves.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Every barrel of Jamaican sugar and bale of colonial cotton unloaded in eighteenth-century London arrived under strict trade laws. Britain ran a closed mercantilist economic system designed to enrich the home country. Parliament enforced strict Navigation Acts compelling Caribbean and American colonies to ship raw sugar and cotton exclusively to British ports on British-built ships.</p>\n<p class=\"prose-p\">Foreign Dutch or French captains who tried trading directly with British colonies faced Royal Navy seizure at sea. Cheap colonial crops fed home workshops and turned into high-value manufactured exports. Locking out foreign rivals allowed British merchants and bankers to amass chests of gold coins and huge gold reserves.</p>",
           "concept_widget": {
             "type": "profile_deck",
             "eyebrow": "Year 8 Imperial Economics",
@@ -604,7 +604,7 @@ export default {
                 "takeaway": "Britain kept high-profit factory manufacturing at home while using overseas colonies as guaranteed markets for finished British goods."
               },
               {
-                "tab_label": "4. Bullion & Fleet",
+                "tab_label": "4. Treasure & Fleet",
                 "title": "Gold Reserves & Customs Taxes Fund the Navy",
                 "dates": "Treasury → Portsmouth Royal Dockyard",
                 "badge": "Self-Reinforcing Loop",
@@ -631,44 +631,44 @@ export default {
         },
         {
           "theme_heading": "The Battle of Trafalgar & Ocean Dominance (21 October 1805)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Off storm-darkened Cape Trafalgar on 21 October 1805, signal flags fluttered up HMS Victory’s masthead before Admiral Lord Nelson broke every polite rule of eighteenth-century sea warfare. Outnumbered twenty-seven British battleships to thirty-three allied French and Spanish warships, Nelson steered straight at the enemy in two attacking columns rather than trading long-range cannonballs in neat parallel lines.</p><p class=\"prose-p\">Crashing through the Franco-Spanish line at pistol shot, British gunners shattered nineteen enemy ships without losing one of their own, though a French musket ball killed Nelson on deck. That Battle of Trafalgar handed Britain a century of ocean mastery.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Off Cape Trafalgar on southern Spain’s coast on 21 October 1805, Admiral Lord Nelson prepared HMS <em>Victory</em> for battle. Facing thirty-three allied French and Spanish warships with twenty-seven battleships, Nelson broke eighteenth-century naval tradition. Instead of fighting in parallel lines, he steered straight through the enemy fleet in two attacking columns.</p>\n<p class=\"prose-p\">Firing devastating broadsides at close range, British gunners succeeded in smashing enemy flagships and capturing nineteen vessels without losing one British ship. A French musket ball killed Nelson on deck, yet his Battle of Trafalgar ended European naval rivalry for a century. Controlling global sea lanes let Britain enforce the <em>Pax Britannica</em> across world oceans.</p>",
           "title": "The Battle of Trafalgar & Ocean Dominance (21 October 1805)",
           "heading": "The Battle of Trafalgar & Ocean Dominance (21 October 1805)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Off storm-darkened Cape Trafalgar on 21 October 1805, signal flags fluttered up HMS Victory’s masthead before Admiral Lord Nelson broke every polite rule of eighteenth-century sea warfare. Outnumbered twenty-seven British battleships to thirty-three allied French and Spanish warships, Nelson steered straight at the enemy in two attacking columns rather than trading long-range cannonballs in neat parallel lines.</p><p class=\"prose-p\">Crashing through the Franco-Spanish line at pistol shot, British gunners shattered nineteen enemy ships without losing one of their own, though a French musket ball killed Nelson on deck. That Battle of Trafalgar handed Britain a century of ocean mastery.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> On 21 October 1805, Admiral Lord Nelson secured Britain’s complete naval supremacy off Cape Trafalgar. Commanding twenty-seven battleships against thirty-three allied French and Spanish warships, Nelson boldly divided his fleet into two attacking columns to pierce the enemy line.</p><p class=\"prose-p\">Nelson's aggressive battle tactics succeeded by smashing enemy flagships at point-blank range with pulverising broadsides. Following the battle, the Royal Navy reigned supreme, controlling global sea lanes and safeguarding worldwide merchant shipping routes from foreign interference for over a century.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Off Cape Trafalgar on southern Spain’s coast on 21 October 1805, Admiral Lord Nelson prepared HMS <em>Victory</em> for battle. Facing thirty-three allied French and Spanish warships with twenty-seven battleships, Nelson broke eighteenth-century naval tradition. Instead of fighting in parallel lines, he steered straight through the enemy fleet in two attacking columns.</p>\n<p class=\"prose-p\">Firing devastating broadsides at close range, British gunners succeeded in smashing enemy flagships and capturing nineteen vessels without losing one British ship. A French musket ball killed Nelson on deck, yet his Battle of Trafalgar ended European naval rivalry for a century. Controlling global sea lanes let Britain enforce the <em>Pax Britannica</em> across world oceans.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Off Cape Trafalgar on southern Spain’s coast on 21 October 1805, Admiral Lord Nelson prepared HMS <em>Victory</em> for battle. Facing thirty-three allied French and Spanish warships with twenty-seven battleships, Nelson broke eighteenth-century naval tradition. Instead of fighting in parallel lines, he steered straight through the enemy fleet in two attacking columns.</p>\n<p class=\"prose-p\">Firing devastating broadsides at close range, British gunners succeeded in smashing enemy flagships and capturing nineteen vessels without losing one British ship. A French musket ball killed Nelson on deck, yet his Battle of Trafalgar ended European naval rivalry for a century. Controlling global sea lanes let Britain enforce the <em>Pax Britannica</em> across world oceans.</p>",
           "image": "/images/battle_of_trafalgar_turner.jpg",
           "caption": "J. M. W. Turner, The Battle of Trafalgar, 21 October 1805 (1822–1824, National Maritime Museum BHC0565): Admiral Lord Nelson’s flagship HMS Victory pierces the Franco-Spanish battle line, securing over a century of Royal Navy mastery across global trade routes.",
           "image_alt": "J. M. W. Turner’s oil painting The Battle of Trafalgar, 21 October 1805 showing Admiral Lord Nelson’s three-deck flagship HMS Victory towering amid cannon smoke, torn sails, and sailors in lifeboats"
         },
         {
           "theme_heading": "Portsmouth Royal Dockyard: Industrial Engine of Empire (1800–1850)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Wooden fleets did not rule five oceans by romance alone; Britain’s naval power stayed afloat because of smoke, sawdust, and ten thousand calloused pairs of hands on the Hampshire coast. Between 1800 and 1850, Portsmouth Royal Dockyard was the largest industrial manufacturing complex on earth, employing more than ten thousand smiths, shipwrights, caulkers, and ropemakers.</p><p class=\"prose-p\">Because a single battleship needed over a thousand pulley blocks, engineer Marc Brunel installed forty-five steam-driven block machines there in 1803—ten unskilled hands now matched a hundred master craftsmen. Next door, giant forges hammered out anchors, cannon, and protective copper sheathing against tropical shipworms.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Wooden fleets stayed afloat thanks to industrial muscle on England’s southern Hampshire coast. Between 1800 and 1850, Portsmouth Royal Dockyard stood as the largest industrial manufacturing complex on earth. More than ten thousand skilled shipwrights, smiths, and caulkers built and repaired Britain’s battle fleets there.</p>\n<p class=\"prose-p\">Because one warship needed over a thousand rigging pulleys, French-born engineer Marc Brunel installed steam block mills in 1803. Ten workers now matched a hundred hand carvers on the world’s first mass-production assembly line. Nearby heavy forges cast iron anchors, cannons, and copper sheathing to protect wooden hulls from tropical sea-worms.</p>",
           "title": "Portsmouth Royal Dockyard: Industrial Engine of Empire (1800–1850)",
           "heading": "Portsmouth Royal Dockyard: Industrial Engine of Empire (1800–1850)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Wooden fleets did not rule five oceans by romance alone; Britain’s naval power stayed afloat because of smoke, sawdust, and ten thousand calloused pairs of hands on the Hampshire coast. Between 1800 and 1850, Portsmouth Royal Dockyard was the largest industrial manufacturing complex on earth, employing more than ten thousand smiths, shipwrights, caulkers, and ropemakers.</p><p class=\"prose-p\">Because a single battleship needed over a thousand pulley blocks, engineer Marc Brunel installed forty-five steam-driven block machines there in 1803—ten unskilled hands now matched a hundred master craftsmen. Next door, giant forges hammered out anchors, cannon, and protective copper sheathing against tropical shipworms.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> The vital heartbeat of British naval power was Portsmouth Royal Dockyard, the largest industrial manufacturing complex on earth. More than ten thousand dockyard smiths, shipwrights, caulkers, and carpenters worked day and night to build, repair, and maintain the Royal Navy’s mighty battle fleets.</p><p class=\"prose-p\">In 1803, Marc Brunel installed revolutionary steam wooden block mills, pioneering the world’s first mass-production assembly line. Nearby dockyard forges echoed continuously, forging iron anchors, copper sheathing, and giant naval cannons to equip Britain's armada.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Wooden fleets stayed afloat thanks to industrial muscle on England’s southern Hampshire coast. Between 1800 and 1850, Portsmouth Royal Dockyard stood as the largest industrial manufacturing complex on earth. More than ten thousand skilled shipwrights, smiths, and caulkers built and repaired Britain’s battle fleets there.</p>\n<p class=\"prose-p\">Because one warship needed over a thousand rigging pulleys, French-born engineer Marc Brunel installed steam block mills in 1803. Ten workers now matched a hundred hand carvers on the world’s first mass-production assembly line. Nearby heavy forges cast iron anchors, cannons, and copper sheathing to protect wooden hulls from tropical sea-worms.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Wooden fleets stayed afloat thanks to industrial muscle on England’s southern Hampshire coast. Between 1800 and 1850, Portsmouth Royal Dockyard stood as the largest industrial manufacturing complex on earth. More than ten thousand skilled shipwrights, smiths, and caulkers built and repaired Britain’s battle fleets there.</p>\n<p class=\"prose-p\">Because one warship needed over a thousand rigging pulleys, French-born engineer Marc Brunel installed steam block mills in 1803. Ten workers now matched a hundred hand carvers on the world’s first mass-production assembly line. Nearby heavy forges cast iron anchors, cannons, and copper sheathing to protect wooden hulls from tropical sea-worms.</p>",
           "image": "/images/portsmouth_map.jpg",
           "caption": "Admiralty Survey Plan: 'A Plan of His Majesty’s Dock Yard at Portsmouth, 1774' (British Library Maps K.Top.14.42): Mapping the Great Basin, dry docks, Double Rope House, and slipways of the vast naval base where Marc Brunel installed steam-powered block mills in 1803.",
           "image_alt": "Hand-coloured 1774 Admiralty survey map titled A Plan of His Majesty’s Dock Yard at Portsmouth, 1774 showing the Great Basin, dry docks, building slips, Double Rope House, and timber yards"
         },
         {
           "theme_heading": "HMS Warrior & The Ironclad Revolution (1860–1861)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> When France launched a timber warship clad in iron plates in 1859, the Admiralty answered by making every wooden fleet on earth instantly quaint. Sliding down the Thames into service in 1860, HMS Warrior stretched longer than any battleship afloat and answered French naval innovations with four-inch iron armour plates bolted over eighteen inches of solid teak wood.</p><p class=\"prose-p\">Driven by roaring steam boilers alongside tall masts, she could outrun anything she could not outgun and smash anything she caught. Cannonballs simply bounced off her black iron flank, turning Nelson’s oak walls into floating museum pieces overnight.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> When France launched an iron-plated warship in 1859, Britain answered French naval innovations by building an unprecedented ocean giant. Launched on the River Thames in 1860, HMS <em>Warrior</em> combined tall sailing masts with powerful twin steam engines. Her builders bolted four-inch iron armour plates over eighteen inches of solid teak wood.</p>\n<p class=\"prose-p\">During gunnery firing tests, <em>Warrior</em> proved invulnerable by bouncing cannon shells harmlessly off her black ironclad hull. Faster than any wooden battleship and too tough to pierce, she could outrun anything she could not outgun. Overnight, Nelson’s proud oak warships became outdated museum relics.</p>",
           "title": "HMS Warrior & The Ironclad Revolution (1860–1861)",
           "heading": "HMS Warrior & The Ironclad Revolution (1860–1861)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> When France launched a timber warship clad in iron plates in 1859, the Admiralty answered by making every wooden fleet on earth instantly quaint. Sliding down the Thames into service in 1860, HMS Warrior stretched longer than any battleship afloat and answered French naval innovations with four-inch iron armour plates bolted over eighteen inches of solid teak wood.</p><p class=\"prose-p\">Driven by roaring steam boilers alongside tall masts, she could outrun anything she could not outgun and smash anything she caught. Cannonballs simply bounced off her black iron flank, turning Nelson’s oak walls into floating museum pieces overnight.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> In 1860, Great Britain launched HMS Warrior in response to French naval innovations, igniting a revolutionary transformation in warship design. Warrior abandoned traditional wooden construction in favour of revolutionary four-inch iron armour plates backed by eighteen inches of solid teak wood.</p><p class=\"prose-p\">Propelled by massive twin steam engines alongside towering sails, Warrior made every traditional wooden battleship obsolete overnight. During live firing trials, Warrior proved virtually indestructible, bouncing cannon shells off its sides and deterring foreign naval rivals.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> When France launched an iron-plated warship in 1859, Britain answered French naval innovations by building an unprecedented ocean giant. Launched on the River Thames in 1860, HMS <em>Warrior</em> combined tall sailing masts with powerful twin steam engines. Her builders bolted four-inch iron armour plates over eighteen inches of solid teak wood.</p>\n<p class=\"prose-p\">During gunnery firing tests, <em>Warrior</em> proved invulnerable by bouncing cannon shells harmlessly off her black ironclad hull. Faster than any wooden battleship and too tough to pierce, she could outrun anything she could not outgun. Overnight, Nelson’s proud oak warships became outdated museum relics.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> When France launched an iron-plated warship in 1859, Britain answered French naval innovations by building an unprecedented ocean giant. Launched on the River Thames in 1860, HMS <em>Warrior</em> combined tall sailing masts with powerful twin steam engines. Her builders bolted four-inch iron armour plates over eighteen inches of solid teak wood.</p>\n<p class=\"prose-p\">During gunnery firing tests, <em>Warrior</em> proved invulnerable by bouncing cannon shells harmlessly off her black ironclad hull. Faster than any wooden battleship and too tough to pierce, she could outrun anything she could not outgun. Overnight, Nelson’s proud oak warships became outdated museum relics.</p>",
           "image": "/images/ks3_sbe/sbe_l1_b3_hms_warrior_ironclad_1860.jpg",
           "image_alt": "Archival 1860s Royal Navy broadside photograph of the iron-hulled steam frigate HMS Warrior afloat showing her long black hull pierced with gunports, twin steam funnels, and three tall square-rigged masts",
           "caption": "Archival Broadside Photograph of Ironclad Warship HMS Warrior (c. 1861–1867, Royal Navy): Built with 4.5-inch wrought-iron armour backed by eighteen inches of solid teak and twin steam engines, Warrior rendered traditional wooden battleships obsolete overnight."
         },
         {
           "theme_heading": "The Two-Power Standard & Victorian Naval Deterrence (1889)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> By the late 1880s, smoky shipyards in Kiel, Cherbourg, and Kronstadt warned Westminster that Britain’s solo sea monopoly was drawing challengers. As Germany, France, and Russia laid down modern steel battleships, anxious MPs passed the 1889 Naval Defence Act writing British maritime nerves directly into statute law.</p><p class=\"prose-p\">Its famous Two-Power Standard decreed that the Royal Navy must outmatch the next two largest foreign fleets combined. Backed by an unprecedented £21.5 million shipbuilding cheque, slipways at Portsmouth thundered day and night so no rival coalition could starve Britain’s island empire into surrender.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> By the late 1880s, smoky foreign shipyards warned Westminster that Britain’s solo sea dominance faced new rivals. Emerging industrial powers Germany, France, and Russia were laying down modern steel warships of their own. Anxious MPs passed the landmark 1889 Naval Defence Act to lock naval superiority into British statute.</p>\n<p class=\"prose-p\">That law established the strict Two-Power Standard, requiring a Royal Navy battlefleet matching two foreign fleets combined. Backed by a huge £21.5 million budget, British shipyards constructed dozens of new battleships. Portsmouth’s slipways thundered day and night so no rival alliance could starve Britain’s island empire—yet a dangerous naval arms race had begun.</p>",
           "title": "The Two-Power Standard & Victorian Naval Deterrence (1889)",
           "heading": "The Two-Power Standard & Victorian Naval Deterrence (1889)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> By the late 1880s, smoky shipyards in Kiel, Cherbourg, and Kronstadt warned Westminster that Britain’s solo sea monopoly was drawing challengers. As Germany, France, and Russia laid down modern steel battleships, anxious MPs passed the 1889 Naval Defence Act writing British maritime nerves directly into statute law.</p><p class=\"prose-p\">Its famous Two-Power Standard decreed that the Royal Navy must outmatch the next two largest foreign fleets combined. Backed by an unprecedented £21.5 million shipbuilding cheque, slipways at Portsmouth thundered day and night so no rival coalition could starve Britain’s island empire into surrender.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> By the late nineteenth century, emerging industrial competitors Germany, France, and Russia challenged Britain’s supremacy at sea. In 1889, Parliament passed the decisive Naval Defence Act law, officially establishing the famous Two-Power Standard as official government policy.</p><p class=\"prose-p\">The legislation required the Royal Navy to maintain fighting naval power matching two foreign fleets combined. Supported by a massive £21.5 million budget, Portsmouth dockyards constructed dozens of new battleships, guaranteeing British control over global maritime empire.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> By the late 1880s, smoky foreign shipyards warned Westminster that Britain’s solo sea dominance faced new rivals. Emerging industrial powers Germany, France, and Russia were laying down modern steel warships of their own. Anxious MPs passed the landmark 1889 Naval Defence Act to lock naval superiority into British statute.</p>\n<p class=\"prose-p\">That law established the strict Two-Power Standard, requiring a Royal Navy battlefleet matching two foreign fleets combined. Backed by a huge £21.5 million budget, British shipyards constructed dozens of new battleships. Portsmouth’s slipways thundered day and night so no rival alliance could starve Britain’s island empire—yet a dangerous naval arms race had begun.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> By the late 1880s, smoky foreign shipyards warned Westminster that Britain’s solo sea dominance faced new rivals. Emerging industrial powers Germany, France, and Russia were laying down modern steel warships of their own. Anxious MPs passed the landmark 1889 Naval Defence Act law to lock naval superiority into British statute.</p>\n<p class=\"prose-p\">That law established the strict Two-Power Standard, requiring a Royal Navy battlefleet matching two foreign fleets combined. Backed by a huge £21.5 million budget, British shipyards constructed dozens of new battleships. Portsmouth’s slipways thundered day and night so no rival alliance could starve Britain’s island empire—yet a dangerous naval arms race had begun.</p>",
           "image": "/images/ks3_sbe/sbe_l1_b4_royal_navy_spithead_fleet.jpg",
           "caption": "'Steam Tactics of the Reserve Squadron' — Royal Navy Armoured Warships HMS Thunderer, HMS Warspite, and HMS Galatea (Charles de Lacy, Illustrated London News, July 1897): Expanded under the £21.5 million Naval Defence Act of 1889 to uphold Britain’s Two-Power Standard.",
           "image_alt": "Illustrated London News engraving by Charles de Lacy titled THE NAVAL MANOEUVRES — STEAM TACTICS OF THE RESERVE SQUADRON showing Victorian armoured warships HMS Thunderer, HMS Warspite, and HMS Galatea ploughing through heavy seas"
@@ -974,7 +974,7 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:20–04:45 | Lesson Phase: Lesson Hook | Tone Alert: Rapid-fire overview of naval power, chartered companies, and industrial dominance.",
           "viewing_task": "[01:30] Quick Check: What role did the Royal Navy play in protecting British global commerce?\n[03:45] Hinge Question: Was the British Empire built primarily by private commercial traders or by the British state and military?",
-          "model_answer": "Quick Check: The Royal Navy secured global sea routes, eliminated rival fleets, protected merchant convoys, and enforced gunboat diplomacy.\nHinge Question: While the British state provided naval backing, the vanguard of empire was private enterprise: chartered corporations, venture capitalists, and merchant syndicates conquered territories for commercial profit before the Crown assumed administrative control."
+          "model_answer": "Quick Check: The Royal Navy secured global sea routes, eliminated rival fleets, protected merchant convoys, and enforced gunboat diplomacy.\nHinge Question: While the British state provided naval backing, the vanguard of empire was private enterprise: chartered corporations, venture capitalists, and merchant companies conquered territories for commercial profit before the Crown assumed administrative control."
         },
         {
           "id": "fQktE-YKlJg",
@@ -985,18 +985,7 @@ export default {
           "pathway": "Core Enquiry",
           "teacher_guidance": "Recommended Watch Window: 01:00–08:30 | Lesson Phase: Causal Framework | Tone Alert: Dense, informative animated cartography tracing imperial growth across four continents.",
           "viewing_task": "[02:30] Recall: What was the economic doctrine of mercantilism, and how did it govern colonial trade?\n[05:15] Explain: How did Britain pivot from its Atlantic empire to its Second Empire in Asia and Africa following the loss of the Thirteen Colonies?\n[07:45] Challenge: How did telegraph lines, steamships, and railway networks transform imperial administration in the 19th century?",
-          "model_answer": "Recall: Mercantilism dictated that colonies existed solely to provide raw materials to the mother country and purchase British manufactured goods, banning direct trade with rival nations.\nExplain: After losing America in 1783, Britain redirected its imperial focus toward India, Singapore, Australia, and Africa, prioritising territorial extraction and global trade routes.\nChallenge: Steam engines and underwater telegraph cables compressed transit times from months to hours, allowing Whitehall civil servants to exert instant, centralized military and economic control over distant colonies."
-        },
-        {
-          "id": "T504u17Ao9A",
-          "type": "youtube",
-          "url": "https://www.youtube.com/watch?v=T504u17Ao9A",
-          "title": "Victoria & Abdul (2017) | Official Trailer (Focus Features)",
-          "duration": "2 mins 42 secs",
-          "pathway": "Cinematic",
-          "teacher_guidance": "Recommended Watch Window: 00:00–02:25 | Lesson Phase: Visual & Cultural Impact | Tone Alert: Period drama starring Judi Dench exploring the racial and social hierarchies of Victorian court life.",
-          "viewing_task": "[01:15] Cinematic Discussion Focus: How does the film portray Queen Victoria's Empress of India title alongside the deep-seated racial prejudice of her royal household and ministers?",
-          "model_answer": "Cinematic Discussion Focus: The film contrasts Queen Victoria's genuine personal affection for her Indian clerk Abdul Karim with the rigid racism and colonial condescension of the British royal court, illustrating how Victorian imperialists viewed Indian subjects as intrinsically inferior."
+          "model_answer": "Recall: Mercantilism dictated that colonies existed solely to provide raw materials to the mother country and purchase British manufactured goods, banning direct trade with rival nations.\nExplain: After losing America in 1783, Britain redirected its imperial focus toward India, Singapore, Australia, and Africa, prioritising territorial extraction and global trade routes.\nChallenge: Steam engines and underwater telegraph cables compressed transit times from months to hours, allowing Whitehall civil servants to exert instant, centralised military and economic control over distant colonies."
         },
         {
           "id": "5Cc4LaSRiSc",
@@ -1014,19 +1003,19 @@ export default {
         {
           "letter": "A",
           "title": "Source A (Archival Cartography): Walter Crane, Imperial Federation Map of the World (1886)",
-          "context": "Walter Crane's magnificent 1886 map celebrated Queen Victoria's global empire. Britain sits at the meridian center, connected by steamship lanes to colonies across five continents.",
+          "context": "Walter Crane's magnificent 1886 map celebrated Queen Victoria's global empire. Britain sits at the meridian centre, connected by steamship lanes to colonies across five continents.",
           "image": "/images/ks3_sbe/sbe_l1_s0_imperial_federation_map_1886.jpg",
           "caption": "Source A: Walter Crane, Imperial Federation Map of the World Showing the Extent of the British Empire in 1886 (Supplement to The Graphic, 24 July 1886, statistical data by Capt. J. C. R. Colomb MP), placing Britain at the centre of global steamship lanes.",
           "id": "sbe_l1_src_a",
           "question": "What does this world map suggest about how Victorians felt about Britain's place in the world?",
           "question_badge": "Source Inference",
           "question_type": "Source Inference",
-          "model_answer": "By placing Britain right in the center of the world and coloring its colonies bright pink, the map suggests Victorians believed Britain was the natural ruler and leader of the entire globe.",
+          "model_answer": "By placing Britain right in the centre of the world and colouring its colonies bright pink, the map suggests Victorians believed Britain was the natural ruler and leader of the entire globe.",
           "citation": "Walter Crane • Published in The Graphic, 1886 / British Library.",
-          "source_context": "Walter Crane's magnificent 1886 map celebrated Queen Victoria's global empire. Britain sits at the meridian center, connected by steamship lanes to colonies across five continents.",
+          "source_context": "Walter Crane's magnificent 1886 map celebrated Queen Victoria's global empire. Britain sits at the meridian centre, connected by steamship lanes to colonies across five continents.",
           "teacher_notes": {
-            "source_context": "Walter Crane's magnificent 1886 map celebrated Queen Victoria's global empire. Britain sits at the meridian center, connected by steamship lanes to colonies across five continents. **Hinge Question:** Why did Victorian cartographers place Britain at the physical center of world maps, and how did this shape British imperial identity?",
-            "hinge_question": "Why did Victorian cartographers place Britain at the physical center of world maps, and how did this shape British imperial identity?"
+            "source_context": "Walter Crane's magnificent 1886 map celebrated Queen Victoria's global empire. Britain sits at the meridian centre, connected by steamship lanes to colonies across five continents. **Hinge Question:** Why did Victorian cartographers place Britain at the physical centre of world maps, and how did this shape British imperial identity?",
+            "hinge_question": "Why did Victorian cartographers place Britain at the physical centre of world maps, and how did this shape British imperial identity?"
           },
           "type": "visual",
           "src": "/images/ks3_sbe/sbe_l1_s0_imperial_federation_map_1886.jpg",
@@ -1035,7 +1024,7 @@ export default {
         {
           "letter": "B",
           "title": "Source B (Visual Record): HMS Warrior at Portsmouth Royal Dockyard (1860)",
-          "context": "Launched in 1860 to counter French naval expansion, HMS Warrior was the ultimate weapon of Victorian industrial supremacy. Featuring a 4.5-inch wrought iron armor belt and steam engines, Warrior made all wooden warships obsolete overnight.",
+          "context": "Launched in 1860 to counter French naval expansion, HMS Warrior was the ultimate weapon of Victorian industrial supremacy. Featuring a 4.5-inch wrought iron armour belt and steam engines, Warrior made all wooden warships obsolete overnight.",
           "image": "/images/ks3_sbe/sbe_l1_s1_hms_warrior_portsmouth.jpg",
           "caption": "Source B: HMS Warrior (launched 1860), Britain’s revolutionary iron-hulled, steam-powered armoured frigate permanently berthed at Portsmouth Historic Dockyard.",
           "id": "sbe_l1_src_b",
@@ -1044,10 +1033,10 @@ export default {
           "question_type": "Technology & Power",
           "model_answer": "Its thick iron armour and powerful steam engine allowed it to crush enemy wooden fleets and travel anywhere in the world regardless of the wind, making British naval power unbeatable.",
           "citation": "Portsmouth Royal Naval Dockyard / National Museum of the Royal Navy.",
-          "source_context": "Launched in 1860 to counter French naval expansion, HMS Warrior was the ultimate weapon of Victorian industrial supremacy. Featuring a 4.5-inch wrought iron armor belt and steam engines, Warrior made all wooden warships obsolete overnight.",
+          "source_context": "Launched in 1860 to counter French naval expansion, HMS Warrior was the ultimate weapon of Victorian industrial supremacy. Featuring a 4.5-inch wrought iron armour belt and steam engines, Warrior made all wooden warships obsolete overnight.",
           "teacher_notes": {
-            "source_context": "Launched in 1860 to counter French naval expansion, HMS Warrior was the ultimate weapon of Victorian industrial supremacy. Featuring a 4.5-inch wrought iron armor belt and steam engines, Warrior made all wooden warships obsolete overnight. **Hinge Question:** How did industrial iron and steam technology convert the Royal Navy from an armed sailing fleet into an invincible instrument of global coercion?",
-            "hinge_question": "How did industrial iron and steam technology convert the Royal Navy from an armed sailing fleet into an invincible instrument of global coercion?"
+            "source_context": "Launched in 1860 to counter French naval expansion, HMS Warrior was the ultimate weapon of Victorian industrial supremacy. Featuring a 4.5-inch wrought iron armour belt and steam engines, Warrior made all wooden warships obsolete overnight. **Hinge Question:** How did industrial iron and steam technology convert the Royal Navy from an armed sailing fleet into an invincible instrument of global military force?",
+            "hinge_question": "How did industrial iron and steam technology convert the Royal Navy from an armed sailing fleet into an invincible instrument of global military force?"
           },
           "type": "visual",
           "src": "/images/ks3_sbe/sbe_l1_s1_hms_warrior_portsmouth.jpg",
@@ -1147,7 +1136,7 @@ export default {
             "structure_strip": [
               "PEEL 1 (Securing Global Trade & Pax Britannica): Explain how naval power protected merchant shipping and enforced the Two-Power Standard [1.1, 1.2].",
               "PEEL 2 (Industrial Innovation & Portsmouth Dockyard): Explain how steam power, iron hulls, and HMS Warrior outclassed wooden navies [1.3, 1.4].",
-              "PEEL 3 (Global Coaling Stations & Choke Points): Explain how naval bases from Gibraltar to Singapore allowed continuous imperial power projection [1.5].",
+              "PEEL 3 (Global Coaling Stations & Choke Points): Explain how naval bases from Gibraltar to Singapore allowed continuous imperial power projection.",
               "Conclusion: Weigh whether technological supremacy or global geopolitical positioning was most vital."
             ],
             "sentence_starters": [
@@ -1202,11 +1191,11 @@ export default {
             },
             {
               "term": "Armed Merchant Fleets",
-              "clue": "The Royal Navy escorted armed merchant fleets across Atlantic and Indian Ocean routes, ensuring that trade profits flowed straight into London to accumulate piles of gold coins and silver bullion in the national treasury."
+              "clue": "The Royal Navy escorted armed merchant fleets across Atlantic and Indian Ocean routes, ensuring that trade profits flowed straight into London to accumulate piles of gold coins and silver treasure in the national treasury."
             },
             {
               "term": "Piles of Gold Coins",
-              "clue": "The Royal Navy escorted armed merchant fleets across Atlantic and Indian Ocean routes, ensuring that trade profits flowed straight into London to accumulate piles of gold coins and silver bullion in the national treasury."
+              "clue": "The Royal Navy escorted armed merchant fleets across Atlantic and Indian Ocean routes, ensuring that trade profits flowed straight into London to accumulate piles of gold coins and silver treasure in the national treasury."
             }
           ],
           "model_sentence": "Driven by imports of <strong>Raw Sugar and Cotton</strong> carried across oceans by <strong>Armed Merchant Fleets</strong>, British ports accumulated vast <strong>Piles of Gold Coins</strong>.",
@@ -1215,7 +1204,7 @@ export default {
           "question": "How did Navigation Acts enrich British ports through colonial trade?",
           "heading": "How did Navigation Acts enrich British ports through colonial trade?",
           "focus_clue": "How did Navigation Acts enrich British ports through colonial trade?",
-          "prose_hash": "74c27aa921",
+          "prose_hash": "3adc5af17b",
           "para_ref": "[1.1]"
         },
         {
@@ -1244,12 +1233,12 @@ export default {
             }
           ],
           "model_sentence": "Deploying <strong>Twenty-Seven Battleships</strong> under Nelson at Trafalgar, the Royal Navy broke enemy lines by <strong>Smashing Enemy Flagships</strong> and <strong>Controlling Global Sea Lanes</strong>.",
-          "title": "Trafalgar & Global Naval Hegemony",
+          "title": "Trafalgar & Global Naval Supremacy",
           "dates": "1805–1815",
           "question": "How did Admiral Nelson’s tactics win sea control at Trafalgar in 1805?",
           "heading": "How did Admiral Nelson’s tactics win sea control at Trafalgar in 1805?",
           "focus_clue": "How did Admiral Nelson’s tactics win sea control at Trafalgar in 1805?",
-          "prose_hash": "e584569838",
+          "prose_hash": "943750e359",
           "para_ref": "[1.2]"
         },
         {
@@ -1283,7 +1272,7 @@ export default {
           "question": "Why was Portsmouth Royal Dockyard vital to Britain’s naval power?",
           "heading": "Why was Portsmouth Royal Dockyard vital to Britain’s naval power?",
           "focus_clue": "Why was Portsmouth Royal Dockyard vital to Britain’s naval power?",
-          "prose_hash": "77c26a5d91",
+          "prose_hash": "6e921f7cf2",
           "para_ref": "[1.3]"
         },
         {
@@ -1317,7 +1306,7 @@ export default {
           "question": "How did HMS Warrior make wooden battleships outdated in 1860?",
           "heading": "How did HMS Warrior make wooden battleships outdated in 1860?",
           "focus_clue": "How did HMS Warrior make wooden battleships outdated in 1860?",
-          "prose_hash": "73c4c08749",
+          "prose_hash": "cf1fc24f94",
           "para_ref": "[1.4]"
         },
         {
@@ -1334,7 +1323,7 @@ export default {
           "words": [
             {
               "term": "Naval Defence Act Law",
-              "clue": "In 1889, Parliament formalized British naval supremacy into statutory law through the landmark Naval Defence Act law."
+              "clue": "In 1889, Parliament formalised British naval supremacy into statutory law through the landmark Naval Defence Act law."
             },
             {
               "term": "Matching Two Foreign Fleets",
@@ -1342,7 +1331,7 @@ export default {
             },
             {
               "term": "Dozens of New Battleships",
-              "clue": "Backed by £21.5 million in emergency defense funding, shipyards laid down dozens of new battleships, deterring European coalitions and protecting oceanic trade until the First World War."
+              "clue": "Backed by £21.5 million in emergency defence funding, shipyards laid down dozens of new battleships, deterring European coalitions and protecting oceanic trade until the First World War."
             }
           ],
           "model_sentence": "Enshrined in the 1889 <strong>Naval Defence Act Law</strong>, the Royal Navy committed to <strong>Matching Two Foreign Fleets</strong> by commissioning <strong>Dozens of New Battleships</strong>.",
@@ -1351,7 +1340,7 @@ export default {
           "question": "What did the 1889 Two-Power Standard require from the Royal Navy?",
           "heading": "What did the 1889 Two-Power Standard require from the Royal Navy?",
           "focus_clue": "What did the 1889 Two-Power Standard require from the Royal Navy?",
-          "prose_hash": "93bcc9e2ad",
+          "prose_hash": "e38d786922",
           "para_ref": "[1.5]"
         }
       ],
@@ -1392,7 +1381,7 @@ export default {
             "date": "21 Oct 1805",
             "img": "/images/battle_of_trafalgar_turner.jpg",
             "mode": "landscape",
-            "pos": "center 55%",
+            "pos": "centre 55%",
             "stat": "27 British Ships Smashed 33 Enemy Warships",
             "html": "At <strong>Trafalgar in 1805</strong>, <strong>Admiral Nelson</strong> split 27 warships into two columns to smash 33 French and Spanish ships, winning 100 years of <strong>sea control</strong>.",
             "spoken": "Victory at sea soon locked down every ocean route. <short pause> At Trafalgar in 1805 , Admiral Nelson split 27 warships into two columns to smash 33 French and Spanish ships, winning 100 years of sea control .",
@@ -1419,7 +1408,7 @@ export default {
             "date": "1860",
             "img": "/images/ks3_sbe/sbe_l1_s1_hms_warrior_portsmouth.jpg",
             "mode": "landscape",
-            "pos": "center 70%",
+            "pos": "centre 70%",
             "stat": "4.5-Inch Iron Armour Made Wooden Fleets Obsolete",
             "html": "Launched in <strong>1860</strong>, steam-powered <strong>HMS Warrior</strong> carried thick wrought-iron armour over solid teak. Enemy cannonballs bounced off, making <strong>wooden warships</strong> outdated overnight.",
             "spoken": "Industrial iron and steam soon revolutionised the warships themselves. <short pause> Launched in 1860 , steam-powered HMS Warrior carried thick wrought-iron armour over solid teak. Enemy cannonballs bounced off, making wooden warships outdated overnight.",
@@ -1474,11 +1463,11 @@ export default {
         "image": "/images/upgraded/ks3-empire-gw/sbe_l1_banner_british_fleet_portsmouth.jpg",
         "alt": "Eighteenth-century maritime oil painting showing British Royal Navy ships of the line flying the White and Red Ensigns anchored off Portsmouth Royal Dockyard buildings",
         "caption": "A View of Part of the British Fleet at Portsmouth (Royal Collection): Guarded by wooden battleships and later steam ironclads, Portsmouth Royal Dockyard served as the industrial nerve centre of Britain’s maritime empire.",
-        "position": "center 45%"
+        "position": "centre 45%"
       },
       "banner_image": "/images/upgraded/ks3-empire-gw/sbe_l1_banner_british_fleet_portsmouth.jpg",
       "hero_image": "/images/upgraded/ks3-empire-gw/sbe_l1_banner_british_fleet_portsmouth.jpg",
-      "banner_position": "center 45%",
+      "banner_position": "centre 45%",
       "card_image": "/images/ks3_sbe/sbe_l1_card_hms_victory_portsmouth.jpg",
       "enquiry": "How did naval power and Portsmouth Dockyard sustain the British Empire?",
       "enquiryQuestion": "How did naval power and Portsmouth Dockyard sustain the British Empire?",
@@ -1495,7 +1484,7 @@ export default {
           {
             "objective": "Explain how the 1757 Battle of Plassey and 1765 Bengal Diwani turned the East India Company into a territorial ruler",
             "primer": "Trace how Robert Clive exploited fractures at Nawab Siraj ud-Daulah’s court and used Bengal’s own land taxes to buy Indian goods and fund private sepoy armies.",
-            "question": "Once the East India Company controlled Bengal’s tax revenues after 1765, why did it no longer need to ship British silver bullion to pay for Indian textiles?"
+            "question": "Once the East India Company controlled Bengal’s tax revenues after 1765, why did it no longer need to ship British silver treasure to pay for Indian textiles?"
           },
           {
             "objective": "Analyse how British tariffs and Lancashire mechanisation destroyed Bengal’s handloom industry",
@@ -1570,11 +1559,11 @@ export default {
         },
         "curriculum_link": "KS3 Global Economic History & Empire (1700–1850): Analysing how protectionist tariffs, the 1765 Diwani, and Lancashire steam mills de-industrialised Mughal India's textile economy.",
         "hinge_question": "In 1700 India produced over a quarter of the world's textiles—so how did British laws and Lancashire steam mills turn Bengal from the world's cloth workshop into a raw-cotton supplier by 1840?",
-        "hinge_guidance": "Strong answers reject the myth that British steam mills simply won a 'fair free-market race': first, Parliament passed the 1700/1721 Calico Acts (Source C) and 70% import tariffs to lock Indian cloth out of Britain; second, the 1765 Bengal Diwani (Source A) let the Company buy goods using Bengali peasant taxes rather than silver bullion; third, cheap Lancashire factory cloth flooded India virtually tariff-free—devastating Dhaka handloom weavers as admitted by Charles Trevelyan and Governor-General Bentinck (Sources D–E).",
+        "hinge_guidance": "Strong answers reject the myth that British steam mills simply won a 'fair free-market race': first, Parliament passed the 1700/1721 Calico Acts (Source C) and 70% import tariffs to lock Indian cloth out of Britain; second, the 1765 Bengal Diwani (Source A) let the Company buy goods using Bengali peasant taxes rather than silver treasure; third, cheap Lancashire factory cloth flooded India virtually tariff-free—devastating Dhaka handloom weavers as admitted by Charles Trevelyan and Governor-General Bentinck (Sources D–E).",
         "misconceptions": [
           {
             "misconception": "India was always a purely rural farming country before British factories introduced modern manufacturing.",
-            "correction": "Before colonial rule, Mughal Bengal and Gujarat were the textile workshop of the world—weaving exquisite Dhaka muslins and calicoes that drew silver and gold bullion from across Europe."
+            "correction": "Before colonial rule, Mughal Bengal and Gujarat were the textile workshop of the world—weaving exquisite Dhaka muslins and calicoes that drew silver and gold coins from across Europe."
           },
           {
             "misconception": "Lancashire cotton mills outcompeted Indian handloom weavers through fair, equal free trade.",
@@ -1592,7 +1581,7 @@ export default {
         "overarching": "How did East India Company corporate expansion and British industrialisation de-industrialise the Indian economy?",
         "scaffolded": [
           "Explain how Mughal India dominated global textile production and why Parliament enacted the protective Calico Acts.",
-          "Analyse how the 1765 Bengal Diwani inverted global trade flows from silver bullion imports to colonial revenue extraction.",
+          "Analyse how the 1765 Bengal Diwani inverted global trade flows from silver treasure imports to colonial revenue extraction.",
           "Evaluate the catastrophic impact of Lancashire steam mills and unequal tariffs on Indian handloom weavers and Bentinck's lament."
         ]
       },
@@ -1672,7 +1661,7 @@ export default {
         },
         {
           "term": "Treaty of Allahabad",
-          "definition": "The 1765 settlement in which defeated Mughal Emperor Shah Alam II transferred fiscal control over Bengal, Bihar, and Orissa to the East India Company.",
+          "definition": "The 1765 settlement in which defeated Mughal Emperor Shah Alam II transferred tax and financial control over Bengal, Bihar, and Orissa to the East India Company.",
           "syllables": "Trea-ty of Al-la-ha-bad",
           "phonetic": "tree-tee ov al-uh-huh-bad",
           "tier": "3"
@@ -1715,11 +1704,11 @@ export default {
             "title": "Mughal India: The World’s Textile Workshop",
             "actor": "Mughal Artisans & Bengali Pit-Loom Weavers",
             "tag": "🧵 ARTISANAL SUPREMACY",
-            "trigger": "Millions of skilled Indian weavers produced nearly a quarter of global textiles, trading delicate Dhaka muslins and calicoes for European silver bullion.",
+            "trigger": "Millions of skilled Indian weavers produced nearly a quarter of global textiles, trading delicate Dhaka muslins and calicoes for European silver treasure.",
             "connective": "Established Indian finished cottons as the world's most desired commodity, forcing European nations into massive trade deficits.",
             "question": "How did Mughal India become the world’s leading cloth workshop?",
             "para_ref": "[2.1]",
-            "prose_hash": "1cafd5a360"
+            "prose_hash": "8af36b15d2"
           },
           {
             "step": 2,
@@ -1731,23 +1720,23 @@ export default {
             "connective": "Sheltered British domestic manufacturers behind state protection, granting English inventors the time to mechanise cotton spinning.",
             "question": "Why did Parliament pass the 1700 and 1721 Calico Acts against Indian cloth?",
             "para_ref": "[2.2]",
-            "prose_hash": "b1a2a82adc"
+            "prose_hash": "89c5973604"
           },
           {
             "step": 3,
-            "date": "August 1765",
-            "title": "The Diwani of Bengal: Fiscal Tribute Inverts Trade",
+            "date": "1765",
+            "title": "The Diwani of Bengal: Tax Tribute Reverses Trade",
             "actor": "Robert Clive & Mughal Emperor Shah Alam II",
-            "tag": "💰 FISCAL EXTRACTION",
+            "tag": "💰 TAX EXTRACTION",
             "trigger": "Following the Battle of Buxar, the East India Company extracted the Diwani (tax collection rights) over twenty million subjects across Bengal.",
             "connective": "Inverted global trade flows: the Company used extracted Bengali taxes to buy Indian textiles for London markets, initiating the Drain of Wealth.",
             "question": "How did the 1765 Diwani let the Company buy Indian silk without silver?",
             "para_ref": "[2.3]",
-            "prose_hash": "3b23c6f9ce"
+            "prose_hash": "bc6f243f55"
           },
           {
             "step": 4,
-            "date": "1800–1830",
+            "date": "1813–1835",
             "title": "Lancashire Steam Mechanisation & One-Way Free Trade",
             "actor": "Manchester Cotton Mill Owners & Colonial Administrators",
             "tag": "🏭 STEAM FLOOD",
@@ -1755,7 +1744,7 @@ export default {
             "connective": "Flooded Indian village bazaars with machine-made cloth, pricing traditional handloom artisans out of their own domestic markets.",
             "question": "How did Lancashire mills and 70% border taxes ruin Indian weavers?",
             "para_ref": "[2.4]",
-            "prose_hash": "44dd79be3c"
+            "prose_hash": "a91b3fea5e"
           },
           {
             "step": 5,
@@ -1767,7 +1756,7 @@ export default {
             "connective": "Drove hundreds of thousands into landless agricultural peasant labour, prompting Governor-General William Bentinck to lament that weavers’ bones were bleaching the plains of India.",
             "question": "How did collapsing cloth exports affect weaving towns like Dhaka by 1834?",
             "para_ref": "[2.5]",
-            "prose_hash": "cc4eed12c0"
+            "prose_hash": "699acf131d"
           }
         ]
       },
@@ -1780,7 +1769,7 @@ export default {
         {
           "date": "August 1765",
           "title": "The 1765 Bengal Diwani",
-          "desc": "Robert Clive secures sovereign tax-collection rights over Bengal, using land taxes to purchase Indian goods without exporting British bullion."
+          "desc": "Robert Clive secures sovereign tax-collection rights over Bengal, using land taxes to purchase Indian goods without exporting British silver."
         },
         {
           "date": "1779–1815",
@@ -1801,22 +1790,22 @@ export default {
       "narrative_blocks": [
         {
           "theme_heading": "Mughal India: The World’s Textile Workshop (1650–1750)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Long before a single Lancashire chimney smoked, weavers in Dhaka spun cotton muslin so gossamer-thin that poets called it \"woven air\". Throughout the seventeenth century, Mughal India stood as the planet’s premier cloth workshop, supplying over a quarter of world output from bustling loom villages across Bengal and Gujarat.</p><p class=\"prose-p\">Handloom families wove luminous silk, calicoes, and muslin that made coarse European woollens itch and fade by comparison. Having almost nothing Indian consumers wanted to buy in return, European trading companies had to pay cash in silver ingots and gold bullion, enriching Mughal bankers and towns.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Long before Lancashire chimneys smoked, Mughal India—a wealthy Muslim-ruled empire across South Asia—led global manufacturing. Throughout the seventeenth century, India produced over a quarter of world output in finished textiles. Across bustling weaving villages in Bengal and Gujarat, millions of skilled artisan families worked at wooden looms.</p>\n<p class=\"prose-p\">On village handlooms, weavers crafted fine silk, bright printed calicoes, and cotton muslin so light poets called it \"woven air\". Because Indian shoppers wanted few rough European woollens in return, European trading companies competed by paying in silver ingots and solid gold coins. Global treasure flowed steadily into Mughal ports and banking houses.</p>",
           "title": "Mughal India: The World’s Textile Workshop (1650–1750)",
           "heading": "Mughal India: The World’s Textile Workshop (1650–1750)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Long before a single Lancashire chimney smoked, weavers in Dhaka spun cotton muslin so gossamer-thin that poets called it \"woven air\". Throughout the seventeenth century, Mughal India stood as the planet’s premier cloth workshop, supplying over a quarter of world output from bustling loom villages across Bengal and Gujarat.</p><p class=\"prose-p\">Handloom families wove luminous silk, calicoes, and muslin that made coarse European woollens itch and fade by comparison. Having almost nothing Indian consumers wanted to buy in return, European trading companies had to pay cash in silver ingots and gold bullion, enriching Mughal bankers and towns.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Throughout the seventeenth century, Mughal India was the undisputed textile manufacturing workshop of the globe, producing over a quarter of world output. Across flourishing villages in Bengal and Gujarat, millions of skilled artisanal weavers created exquisite fine village handloom silk, calicoes, and muslin cloths.</p><p class=\"prose-p\">European merchant trading corporations competed aggressively for these luxury fabrics, paying in silver ingots and gold bullion. This continuous influx of precious metals enriched Indian banking dynasties and sustained vibrant regional urban economies.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Long before Lancashire chimneys smoked, Mughal India—a wealthy Muslim-ruled empire across South Asia—led global manufacturing. Throughout the seventeenth century, India produced over a quarter of world output in finished textiles. Across bustling weaving villages in Bengal and Gujarat, millions of skilled artisan families worked at wooden looms.</p>\n<p class=\"prose-p\">On village handlooms, weavers crafted fine silk, bright printed calicoes, and cotton muslin so light poets called it \"woven air\". Because Indian shoppers wanted few rough European woollens in return, European trading companies competed by paying in silver ingots and solid gold coins. Global treasure flowed steadily into Mughal ports and banking houses.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Long before Lancashire chimneys smoked, Mughal India—a wealthy Muslim-ruled empire across South Asia—led global manufacturing. Throughout the seventeenth century, India produced over a quarter of world output in finished textiles. Across bustling weaving villages in Bengal and Gujarat, millions of skilled artisan families worked at wooden looms.</p>\n<p class=\"prose-p\">Weavers crafted fine village handloom silk, bright printed calicoes, and cotton muslin so light poets called it \"woven air\". Because Indian shoppers wanted few rough European woollens in return, European trading companies competed by paying in silver ingots and solid gold coins. Global treasure flowed steadily into Mughal ports and banking houses.</p>",
           "image": "/images/bengal_weaver.jpg",
           "caption": "Nineteenth-Century Indian Company School Gouache, 'Weaver at his Loom' (Wellcome Collection): Before colonial tariff walls and factory imports, skilled Indian artisans operating village handlooms produced over a quarter of the world’s cotton and silk textiles.",
           "image_alt": "Nineteenth-century Indian Company School gouache painting inscribed Weaver at his Loom showing an Indian handloom weaver in a white dhoti and turban seated at a pit-treadle loom working bright red warp threads with wooden shuttles"
         },
         {
           "theme_heading": "The Protectionist Calico Acts (1700–1721)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Bright, washable Indian cotton dresses delighted London shoppers so much that English wool and silk makers panicked—and reached for bottles of vitriol. In 1719, angry mobs of protesting English weavers marched on Westminster and hurled burning acid onto women caught wearing imported Indian calico gowns in the street.</p><p class=\"prose-p\">Rather than lecturing its own weavers about free competition, Parliament dutifully passed the protectionist 1700 and 1721 Calico Acts outlawing printed cotton imports to shelter home wool sales. Behind that cosy legal wall, British inventors spent the next sixty years copying Indian cloth by machine.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Washable, colourful Indian cottons flooded London shops and undercut heavier English wool and silk cloth. Threatened with ruin in 1719, crowds of protesting English weavers marched angrily on Westminster. Riotous London weavers even threw burning acid onto women caught wearing imported Indian calico dresses in the street.</p>\n<p class=\"prose-p\">Rather than preaching free trade to angry domestic voters, MPs stepped in to protect British workshops. Parliament passed the 1700 and 1721 Calico Acts, outlawing the sale or wearing of printed Indian cottons to shield home wool sales. Behind that protective legal wall, English inventors spent decades trying to copy Indian spinning by machine.</p>",
           "title": "The Protectionist Calico Acts (1700–1721)",
           "heading": "The Protectionist Calico Acts (1700–1721)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Bright, washable Indian cotton dresses delighted London shoppers so much that English wool and silk makers panicked—and reached for bottles of vitriol. In 1719, angry mobs of protesting English weavers marched on Westminster and hurled burning acid onto women caught wearing imported Indian calico gowns in the street.</p><p class=\"prose-p\">Rather than lecturing its own weavers about free competition, Parliament dutifully passed the protectionist 1700 and 1721 Calico Acts outlawing printed cotton imports to shelter home wool sales. Behind that cosy legal wall, British inventors spent the next sixty years copying Indian cloth by machine.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> As comfortable, colourful Indian cottons flooded the English market, domestic textile manufacturers grew alarmed. In London, angry mobs of protesting English weavers rioted outside the Houses of Parliament, threatening royal officials and throwing acid onto women wearing Indian calico dresses.</p><p class=\"prose-p\">Parliament succumbed to pressure by passing the protectionist 1700 and 1721 Calico Acts, banning printed cotton cloth from being imported, sold, or worn in Britain. This statutory ban safeguarded domestic manufactures, protecting home wool sales from Asian competition.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Washable, colourful Indian cottons flooded London shops and undercut heavier English wool and silk cloth. Threatened with ruin in 1719, crowds of protesting English weavers marched angrily on Westminster. Riotous London weavers even threw burning acid onto women caught wearing imported Indian calico dresses in the street.</p>\n<p class=\"prose-p\">Rather than preaching free trade to angry domestic voters, MPs stepped in to protect British workshops. Parliament passed the 1700 and 1721 Calico Acts, outlawing the sale or wearing of printed Indian cottons to shield home wool sales. Behind that protective legal wall, English inventors spent decades trying to copy Indian spinning by machine.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Washable, colourful Indian cottons flooded London shops and undercut heavier English wool and silk cloth. Threatened with ruin in 1719, crowds of protesting English weavers marched angrily on Westminster. Riotous London weavers even threw burning acid onto women caught wearing imported Indian calico dresses in the street.</p>\n<p class=\"prose-p\">Rather than preaching free trade to angry domestic voters, MPs stepped in to protect British workshops. Parliament passed the 1700 and 1721 Calico Acts, outlawing the sale or wearing of printed Indian cottons to shield home wool sales. Behind that protective legal wall, English inventors spent decades trying to copy Indian spinning by machine.</p>",
           "concept_widget": {
             "type": "profile_deck",
             "eyebrow": "Year 8 Economic Turning Point",
@@ -1851,13 +1840,13 @@ export default {
                 "tab_label": "2. 1765 Bengal Diwani",
                 "title": "Taxing Bengali Peasants Instead of Paying Silver",
                 "dates": "Treaty of Allahabad (August 1765)",
-                "badge": "Bullion Flow Inverted",
+                "badge": "Silver Flow Reversed",
                 "color": "#a855f7",
                 "bg_color": "rgba(168, 85, 247, 0.22)",
                 "metrics": [
                   {
                     "label": "Before 1765",
-                    "value": "Europeans Paid Silver & Gold Bullion for Cloth"
+                    "value": "Europeans Paid Silver & Gold coins for Cloth"
                   },
                   {
                     "label": "Diwani Grant",
@@ -1920,34 +1909,34 @@ export default {
           }
         },
         {
-          "theme_heading": "The 1765 Diwani of Bengal: Fiscal Extraction Inverts the Flow (1765)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Everything flipped inside a crimson campaign tent after the 1765 Treaty of Allahabad, when clerk-turned-general Robert Clive dictated terms to defeated Mughal Emperor Shah Alam II. With one stroke of a reed pen, the East India Company gained the Diwani—the sovereign right to collect land taxes from twenty million people in Bengal.</p><p class=\"prose-p\">Instead of shipping silver from London to pay weavers, Company clerks now bought Bengali cloth using local taxes wrung straight from Bengali cultivators. India was effectively forced to buy its own exports and hand them to British shareholders free of charge.</p>",
-          "title": "The 1765 Diwani of Bengal: Fiscal Extraction Inverts the Flow (1765)",
-          "heading": "The 1765 Diwani of Bengal: Fiscal Extraction Inverts the Flow (1765)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Everything flipped inside a crimson campaign tent after the 1765 Treaty of Allahabad, when clerk-turned-general Robert Clive dictated terms to defeated Mughal Emperor Shah Alam II. With one stroke of a reed pen, the East India Company gained the Diwani—the sovereign right to collect land taxes from twenty million people in Bengal.</p><p class=\"prose-p\">Instead of shipping silver from London to pay weavers, Company clerks now bought Bengali cloth using local taxes wrung straight from Bengali cultivators. India was effectively forced to buy its own exports and hand them to British shareholders free of charge.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> The British military triumph in Bengal following the 1765 Treaty of Allahabad transformed Company commerce forever. Defeated Mughal Emperor Shah Alam II granted the Company the Diwani, granting British merchants the sovereign power of collecting peasant crop taxes across twenty million inhabitants.</p><p class=\"prose-p\">Company factors no longer imported European bullion, instead buying silk with local taxes wrung straight from Bengali cultivators. Halting silver shipments saved British directors vast sums, initiating a devastating drain of wealth from India directly to London.</p>",
+          "theme_heading": "The 1765 Diwani of Bengal: Tax Extraction Reverses the Flow (1765)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Trade balances flipped completely in 1765 when Britain’s private East India Company defeated Indian rulers in battle. Under the 1765 Treaty of Allahabad, Company commander Robert Clive forced defeated Mughal Emperor Shah Alam II to sign away Bengal’s finances. The Company gained the Diwani—the sovereign right to collect land taxes from twenty million people in Bengal.</p>\n<p class=\"prose-p\">That 1765 Diwani of Bengal ended the need to ship silver imports from London. Company agents now bought Indian silk and cotton using local taxes wrung straight from Bengali cultivators. In effect, Bengali farming families paid the taxes used to buy their own country’s cloth for London.</p>",
+          "title": "The 1765 Diwani of Bengal: Tax Extraction Reverses the Flow (1765)",
+          "heading": "The 1765 Diwani of Bengal: Tax Extraction Reverses the Flow (1765)",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Trade balances flipped completely in 1765 when Britain’s private East India Company defeated Indian rulers in battle. Under the 1765 Treaty of Allahabad, Company commander Robert Clive forced defeated Mughal Emperor Shah Alam II to sign away Bengal’s finances. The Company gained the Diwani—the sovereign right to collect land taxes from twenty million people in Bengal.</p>\n<p class=\"prose-p\">That 1765 Diwani of Bengal ended the need to ship silver imports from London. Company agents now bought Indian silk and cotton using local taxes wrung straight from Bengali cultivators. In effect, Bengali farming families paid the taxes used to buy their own country’s cloth for London.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Trade balances flipped completely in 1765 when Britain’s private East India Company defeated Indian rulers in battle. Under the 1765 Treaty of Allahabad, Company commander Robert Clive forced defeated Mughal Emperor Shah Alam II to sign away Bengal’s finances. The Company gained the Diwani—the sovereign right to collect land taxes from twenty million people in Bengal.</p>\n<p class=\"prose-p\">That 1765 Diwani of Bengal ended the need to ship silver imports from London. Company agents now bought Indian silk and cotton using local taxes wrung straight from Bengali cultivators. In effect, Bengali farming families paid the taxes used to buy their own country’s cloth for London.</p>",
           "image": "/images/ks3_sbe/sbe_l2_b2_east_offering_riches_britannia_1778.jpg",
           "image_alt": "Spiridione Roma’s 1778 oval ceiling painting The East Offering its Riches to Britannia showing dark-skinned female personifications of India and China kneeling before enthroned white-robed Britannia with trays of pearls, jewels, and porcelain while an East Indiaman ship waits offshore",
           "caption": "Spiridione Roma, The East Offering its Riches to Britannia (1778, British Library Foster 245): Commissioned for the Revenue Committee Room at East India House in London shortly after the 1765 Bengal Diwani inverted trade into colonial wealth extraction."
         },
         {
           "theme_heading": "Lancashire Steam Mills & Unequal Tariffs (1800–1835)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Once steam mules roared across Lancashire, Britain suddenly discovered a heartfelt passion for \"free trade\"—strictly in one direction. While high-speed Lancashire mills churned out millions of cheap machine-spun yards, Westminster slapped a crushing seventy percent border tariff on Indian handwoven cottons entering Britain.</p><p class=\"prose-p\">Going the other way, British factory cloth sailed into Calcutta and Bombay virtually tariff-free under colonial rule. Priced out of both Europe and their own village bazaars, local spinners and handloom weavers watched centuries of family craft collapse within a single generation.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> By 1800, steam-powered mills across Lancashire in northern England were spinning millions of yards of cheap cotton cloth. To block Asian rivals, Westminster placed a crushing seventy percent border tax—known as an import tariff—on Indian cottons entering Britain. Priced out by heavy duties, Indian weavers lost their European buyers.</p>\n<p class=\"prose-p\">Going the opposite way between 1800 and 1835, British factory cottons entered Indian ports virtually tariff-free under colonial rule. Cheap machine-made cloth flooded Indian village bazaars at prices hand workers could never match. Across India, local spinners and handloom weavers watched centuries of skilled family craft collapse.</p>",
           "title": "Lancashire Steam Mills & Unequal Tariffs (1800–1835)",
           "heading": "Lancashire Steam Mills & Unequal Tariffs (1800–1835)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Once steam mules roared across Lancashire, Britain suddenly discovered a heartfelt passion for \"free trade\"—strictly in one direction. While high-speed Lancashire mills churned out millions of cheap machine-spun yards, Westminster slapped a crushing seventy percent border tariff on Indian handwoven cottons entering Britain.</p><p class=\"prose-p\">Going the other way, British factory cloth sailed into Calcutta and Bombay virtually tariff-free under colonial rule. Priced out of both Europe and their own village bazaars, local spinners and handloom weavers watched centuries of family craft collapse within a single generation.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> The invention of steam-powered textile machinery in Britain inverted historic global trade flows. High-speed Lancashire factory mills produced millions of yards of cheap machine-spun cloth. To destroy Asian competition, the British government slapped a seventy percent border tax on imported Indian cottons.</p><p class=\"prose-p\">Simultaneously, British industrial textiles entered Indian ports virtually tariff-free, flooding bazaars with cheap cotton cloth. Machine production systematically undercut local spinners and handloom weavers, devastating a centuries-old artisanal economy across Indian provinces.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> By 1800, steam-powered mills across Lancashire in northern England were spinning millions of yards of cheap cotton cloth. To block Asian rivals, Westminster placed a crushing seventy percent border tax—known as an import tariff—on Indian cottons entering Britain. Priced out by heavy duties, Indian weavers lost their European buyers.</p>\n<p class=\"prose-p\">Going the opposite way between 1800 and 1835, British factory cottons entered Indian ports virtually tariff-free under colonial rule. Cheap machine-made cloth flooded Indian village bazaars at prices hand workers could never match. Across India, local spinners and handloom weavers watched centuries of skilled family craft collapse.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> By 1800, steam-powered mills across Lancashire in northern England were spinning millions of yards of cheap cotton cloth. To block Asian rivals, Westminster placed a crushing seventy percent border tax—known as an import tariff—on Indian cottons entering Britain. Priced out by heavy duties, Indian weavers lost their European buyers.</p>\n<p class=\"prose-p\">Going the opposite way between 1800 and 1835, British factory cottons entered Indian ports virtually tariff-free under colonial rule. Cheap machine-made cloth flooded Indian village bazaars at prices hand workers could never match. Across India, local spinners and handloom weavers watched centuries of skilled family craft collapse.</p>",
           "image": "/images/ks3_sbe/sbe_l2_b3_lancashire_power_loom_mill_1835.jpg",
           "caption": "Thomas Allom, Power-Loom Weaving in a Lancashire Steam Mill (from Edward Baines, History of the Cotton Manufacture in Great Britain, 1835): Protected by 70% British import tariffs against Indian cloth, steam-spun Manchester cotton flooded Indian bazaars duty-free.",
           "image_alt": "Thomas Allom’s 1835 steel engraving Power-Loom Weaving showing rows of cast-iron steam-driven power looms linked by overhead leather drive belts tended by female factory workers and a male overlooker inside a Lancashire cotton mill"
         },
         {
           "theme_heading": "The Devastation of Handloom Weavers & Bentinck’s Lament (1834–1850)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> By the 1830s in Dhaka, jungle creepers curled through the silent courtyards of muslin workshops that had once clothed Mughal emperors. Across Bengal, rigged tariffs triggered sweeping de-industrialisation, halving Dhaka’s population as families pawned their ancestral looms for rice.</p><p class=\"prose-p\">Hundreds of thousands of ruined artisans drifted into the countryside as landless agricultural peasants growing raw cotton for the very British mills that had bankrupted them. Even British Governor-General William Bentinck confessed in 1834 that the misery had no parallel in commercial history: \"the bones of the cotton weavers are bleaching the plains of India.\"</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Unequal taxes triggered sweeping de-industrialisation—the collapse of traditional manufacturing—across Bengal’s historic cloth towns. Once-bustling Dhaka saw its famous loom city deserted, shrinking from 150,000 residents to under 30,000 as starving handloom families sold their looms. Silent courtyards replaced workshops that had once clothed emperors.</p>\n<p class=\"prose-p\">Hundreds of thousands of ruined weavers were forced into farm labour as landless agricultural peasants. Many ended up growing raw cotton to feed the very British factories that had bankrupted them. Even British Governor-General William Bentinck admitted in 1834 that \"the bones of the cotton weavers are bleaching the plains of India.\"</p>",
           "title": "The Devastation of Handloom Weavers & Bentinck’s Lament (1834–1850)",
           "heading": "The Devastation of Handloom Weavers & Bentinck’s Lament (1834–1850)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> By the 1830s in Dhaka, jungle creepers curled through the silent courtyards of muslin workshops that had once clothed Mughal emperors. Across Bengal, rigged tariffs triggered sweeping de-industrialisation, halving Dhaka’s population as families pawned their ancestral looms for rice.</p><p class=\"prose-p\">Hundreds of thousands of ruined artisans drifted into the countryside as landless agricultural peasants growing raw cotton for the very British mills that had bankrupted them. Even British Governor-General William Bentinck confessed in 1834 that the misery had no parallel in commercial history: \"the bones of the cotton weavers are bleaching the plains of India.\"</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Within decades, Britain’s unequal tariff regime and commercial dominance caused catastrophic de-industrialisation across the subcontinent. Once-bustling textile centres like Dhaka saw their famous loom city deserted as weaving workshops shut down and handloom exports collapsed under industrial competition.</p><p class=\"prose-p\">Deprived of their traditional livelihood, hundreds of thousands of starving handloom families were forced into farm labour as impoverished agricultural peasants. In 1834, Governor-General William Bentinck observed that the bones of the cotton weavers were bleaching the plains of India.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Unequal taxes triggered sweeping de-industrialisation—the collapse of traditional manufacturing—across Bengal’s historic cloth towns. Once-bustling Dhaka saw its famous loom city deserted, shrinking from 150,000 residents to under 30,000 as starving handloom families sold their looms. Silent courtyards replaced workshops that had once clothed emperors.</p>\n<p class=\"prose-p\">Hundreds of thousands of ruined weavers were forced into farm labour as landless agricultural peasants. Many ended up growing raw cotton to feed the very British factories that had bankrupted them. Even British Governor-General William Bentinck admitted in 1834 that \"the bones of the cotton weavers are bleaching the plains of India.\"</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Unequal taxes triggered sweeping de-industrialisation—the collapse of traditional manufacturing—across Bengal’s historic cloth towns. Once-bustling Dhaka saw its famous loom city deserted, shrinking from 150,000 residents to under 30,000 as starving handloom families sold their looms. Silent courtyards replaced workshops that had once clothed emperors.</p>\n<p class=\"prose-p\">Hundreds of thousands of ruined weavers were forced into farm labour as landless agricultural peasants. Many ended up growing raw cotton to feed the very British factories that had bankrupted them. Even British Governor-General William Bentinck admitted in 1834 that \"the bones of the cotton weavers are bleaching the plains of India.\"</p>",
           "image": "/images/ks3_sbe/sbe_l2_b4_dacca_muslin_manufacture.jpg",
           "image_alt": "1866 eight-panel archival engraving titled PROCESSES IN THE MANUFACTURE OF DACCA MUSLINS illustrating Bengali artisans spinning fine yarn, warping, applying the reed, pit-loom weaving, and steaming bleached cloth",
           "caption": "'Processes in the Manufacture of Dacca Muslins' (John Forbes Watson, The Textile Manufactures and the Costumes of the People of India, 1866): Recording the intricate Bengali handloom craft devastated by unequal colonial tariffs during Governor-General Bentinck’s era."
@@ -2002,13 +1991,13 @@ export default {
           "q": "With what precious commodities did European trading companies pay for Indian textiles before 1765?",
           "options": [
             "Raw British coal and iron ore",
-            "Silver ingots and gold bullion",
+            "Silver ingots and gold coins",
             "Lancashire cotton yarn",
             "Paper treasury notes"
           ],
-          "answer": "Silver ingots and gold bullion",
-          "a": "Silver ingots and gold bullion",
-          "explanation": "European merchant corporations paid in silver ingots and gold bullion, enriching Indian banking dynasties and urban economies."
+          "answer": "Silver ingots and gold coins",
+          "a": "Silver ingots and gold coins",
+          "explanation": "European merchant corporations paid in silver ingots and gold coins, enriching Indian banking dynasties and urban economies."
         },
         {
           "stage": 2,
@@ -2078,7 +2067,7 @@ export default {
           ],
           "answer": "Treaty of Allahabad",
           "a": "Treaty of Allahabad",
-          "explanation": "After the 1765 Treaty of Allahabad, the East India Company gained sovereign fiscal control over Bengal’s revenues."
+          "explanation": "After the 1765 Treaty of Allahabad, the East India Company gained sovereign tax control over Bengal’s revenues."
         },
         {
           "stage": 3,
@@ -2113,14 +2102,14 @@ export default {
           "question": "How did the East India Company finance its purchases of Bengali silk after securing the Diwani in 1765?",
           "q": "How did the East India Company finance its purchases of Bengali silk after securing the Diwani in 1765?",
           "options": [
-            "Fresh shipments of Spanish silver bullion",
+            "Fresh shipments of Spanish silver treasure",
             "Local taxes wrung straight from Bengali cultivators",
             "Loans from French merchant banks",
             "Profits from American tobacco"
           ],
           "answer": "Local taxes wrung straight from Bengali cultivators",
           "a": "Local taxes wrung straight from Bengali cultivators",
-          "explanation": "Instead of importing European silver bullion, Company factors bought Indian silk using taxes extracted directly from Bengali peasants."
+          "explanation": "Instead of importing European silver treasure, Company factors bought Indian silk using taxes extracted directly from Bengali peasants."
         },
         {
           "stage": 4,
@@ -2162,7 +2151,7 @@ export default {
           ],
           "answer": "Virtually tariff-free",
           "a": "Virtually tariff-free",
-          "explanation": "While Indian cloth faced punitive British duties, British factory textiles entered Indian ports virtually tariff-free."
+          "explanation": "While Indian cloth faced heavy British import tariffs, British factory textiles entered Indian ports virtually tariff-free."
         },
         {
           "stage": 4,
@@ -2241,7 +2230,7 @@ export default {
         "pair": "Compare your arguments with your partner. Decide how protective British tariffs and steam machinery reinforced one another.",
         "share": "Share your pair's verdict with the class, citing Governor-General William Bentinck's 1834 observation on Bengal's cotton weavers."
       },
-      "vocab_cloze_text": "In the seventeenth century Mughal India produced over a quarter of world textiles, prompting Parliament to pass the protectionist [Calico Acts] banning printed Indian cottons in Britain. Following the 1765 [Treaty of Allahabad], the Company acquired the [Diwani] of Bengal and used peasant land taxes instead of silver bullion to purchase cloth. When steam-powered [Lancashire] mills flooded Indian bazaars tariff-free while Britain slapped steep duties on Indian goods, catastrophic [De-industrialisation] ruined hundreds of thousands of skilled [Handloom Weavers].",
+      "vocab_cloze_text": "In the seventeenth century Mughal India produced over a quarter of world textiles, prompting Parliament to pass the protectionist [Calico Acts] banning printed Indian cottons in Britain. Following the 1765 [Treaty of Allahabad], the Company acquired the [Diwani] of Bengal and used peasant land taxes instead of silver treasure to purchase cloth. When steam-powered [Lancashire] mills flooded Indian bazaars tariff-free while Britain slapped steep duties on Indian goods, catastrophic [De-industrialisation] ruined hundreds of thousands of skilled [Handloom Weavers].",
       "prologue": "In 1700, Mughal India was the textile workshop of the world, generating nearly one-quarter of global manufacturing output. Within a century, the East India Company seized the 1765 Bengal Diwani, while Lancashire steam mills flooded the subcontinent with cheap machine-woven cloth. As unequal British tariffs dismantled domestic handlooms, ancient weaving capitals collapsed. How did British corporate expansion dismantle the world's greatest artisanal economy?",
       "video": [
         {
@@ -2251,9 +2240,9 @@ export default {
           "title": "East India Company | Timelines.tv History of Britain C05",
           "duration": "5 mins 13 secs",
           "pathway": "Starter Hook",
-          "teacher_guidance": "Recommended Watch Window: 00:00–05:13 | Lesson Phase: Lesson Hook | Tone Alert: Concise overview of how a London merchant company seized Bengal and transformed Indian trade into fiscal extraction.",
-          "viewing_task": "[01:15] Quick Check: Why did European merchants originally sail to Mughal India carrying silver bullion?\n[03:40] Hinge Question: How did seizing the Diwani of Bengal in 1765 reverse the flow of wealth between India and Britain?",
-          "model_answer": "Quick Check: Mughal India produced exquisite cotton calicoes, silks, and spices far superior to European cloth, so British traders had to pay in silver and gold bullion.\nHinge Question: After 1765, the East India Company collected Bengal’s land taxes directly and used Indian peasants’ own taxes—rather than British silver—to buy Indian textiles for export to London."
+          "teacher_guidance": "Recommended Watch Window: 00:00–05:13 | Lesson Phase: Lesson Hook | Tone Alert: Concise overview of how a London merchant company seized Bengal and transformed Indian trade into tax extraction.",
+          "viewing_task": "[01:15] Quick Check: Why did European merchants originally sail to Mughal India carrying silver treasure?\n[03:40] Hinge Question: How did seizing the Diwani of Bengal in 1765 reverse the flow of wealth between India and Britain?",
+          "model_answer": "Quick Check: Mughal India produced exquisite cotton calicoes, silks, and spices far superior to European cloth, so British traders had to pay in silver and gold coins.\nHinge Question: After 1765, the East India Company collected Bengal’s land taxes directly and used Indian peasants’ own taxes—rather than British silver—to buy Indian textiles for export to London."
         },
         {
           "id": "BUnCmpD78Dg",
@@ -2413,15 +2402,15 @@ export default {
           ],
           "hints": [
             "Point: Explain how British tariff legislation protected domestic manufacturers while dismantling Indian textile production [2.1, 2.2].",
-            "Evidence: Cite import duties of up to 70–80% placed on Indian textiles entering Britain, contrasted with one-way free trade forced upon India [2.3].",
-            "Explanation: Explain how steam-powered mechanized mills in Manchester and Lancashire flooded Indian bazaars with cheap machine-woven cloth.",
+            "Evidence: Cite import duties of up to 70–80% placed on Indian textiles entering Britain, contrasted with one-way free trade forced upon India.",
+            "Explanation: Explain how steam-powered mechanised mills in Manchester and Lancashire flooded Indian bazaars with cheap machine-woven cloth.",
             "Link: Show how millions of skilled Indian handloom weavers lost their livelihoods, turning India into a raw material exporter."
           ],
           "scaffolding": {
             "structure_strip": [
               "PEEL 1 (Unequal British Tariffs): Explain how British customs duties excluded Indian fine cloth while forcing Indian ports to accept British goods duty-free [2.1, 2.2].",
-              "PEEL 2 (Lancashire Steam Mechanisation): Explain how steam-driven spinning mules and power looms allowed Manchester to produce vast quantities of cheap cloth [2.3].",
-              "PEEL 3 (Collapse of Artisan Weaving Communities): Explain the devastation of traditional handloom centers like Dhaka and Murshidabad [2.4, 2.5].",
+              "PEEL 2 (Lancashire Steam Mechanisation): Explain how steam-driven spinning mules and power looms allowed Manchester to produce vast quantities of cheap cloth.",
+              "PEEL 3 (Collapse of Artisan Weaving Communities): Explain the devastation of traditional handloom centres like Dhaka and Murshidabad [2.4, 2.5].",
               "Conclusion: Evaluate whether state tariff policy or mechanical industrialisation was the primary driver of de-industrialisation."
             ],
             "sentence_starters": [
@@ -2461,7 +2450,7 @@ export default {
         {
           "step": 1,
           "paraRef": "[2.1]",
-          "date": "1700–1757",
+          "date": "1650–1700",
           "questionHeading": "How did Mughal India become the world’s leading cloth workshop?",
           "bullets": [
             "Quarter of World Output",
@@ -2485,17 +2474,17 @@ export default {
           ],
           "model_sentence": "Before British colonial rule, India manufactured a <strong>Quarter of World Output</strong>, trading <strong>Fine Village Handloom Silk</strong> across Asia in exchange for merchants <strong>Paying in Silver Ingots</strong>.",
           "title": "Mughal India: The World’s Textile Workshop",
-          "dates": "1700–1757",
+          "dates": "1650–1700",
           "question": "How did Mughal India become the world’s leading cloth workshop?",
           "heading": "How did Mughal India become the world’s leading cloth workshop?",
           "focus_clue": "How did Mughal India become the world’s leading cloth workshop?",
-          "prose_hash": "1cafd5a360",
+          "prose_hash": "8af36b15d2",
           "para_ref": "[2.1]"
         },
         {
           "step": 2,
           "paraRef": "[2.2]",
-          "date": "1721",
+          "date": "1700–1721",
           "questionHeading": "Why did Parliament pass the 1700 and 1721 Calico Acts against Indian cloth?",
           "bullets": [
             "Protesting English Weavers",
@@ -2519,11 +2508,11 @@ export default {
           ],
           "model_sentence": "In response to violent demonstrations by <strong>protesting English Weavers</strong>, Parliament passed legislation <strong>banning Printed Cotton Cloth</strong> in order to succeed in <strong>protecting Home Wool Sales</strong>.",
           "title": "British Protectionism & The Calico Acts",
-          "dates": "1721",
+          "dates": "1700–1721",
           "question": "Why did Parliament pass the 1700 and 1721 Calico Acts against Indian cloth?",
           "heading": "Why did Parliament pass the 1700 and 1721 Calico Acts against Indian cloth?",
           "focus_clue": "Why did Parliament pass the 1700 and 1721 Calico Acts against Indian cloth?",
-          "prose_hash": "b1a2a82adc",
+          "prose_hash": "89c5973604",
           "para_ref": "[2.2]"
         },
         {
@@ -2544,20 +2533,20 @@ export default {
             },
             {
               "term": "Buying Silk with Local Taxes",
-              "clue": "Instead of shipping bullion from Britain, the Company began buying silk with local taxes, using Bengal’s own tax revenue to purchase goods for European export, effectively halting silver shipments from Britain altogether."
+              "clue": "Instead of shipping silver from Britain, the Company began buying silk with local taxes, using Bengal’s own tax revenue to purchase goods for European export, effectively halting silver shipments from Britain altogether."
             },
             {
               "term": "Halting Silver Shipments",
-              "clue": "Instead of shipping bullion from Britain, the Company began buying silk with local taxes, using Bengal’s own tax revenue to purchase goods for European export, effectively halting silver shipments from Britain altogether."
+              "clue": "Instead of shipping silver from Britain, the Company began buying silk with local taxes, using Bengal’s own tax revenue to purchase goods for European export, effectively halting silver shipments from Britain altogether."
             }
           ],
           "model_sentence": "Under the Diwani treaty, the East India Company began <strong>collecting Peasant Crop Taxes</strong> across Bengal, using this revenue for <strong>buying Silk with Local Taxes</strong> and decisively <strong>halting Silver Shipments</strong> from London.",
-          "title": "The Diwani of Bengal: Fiscal Tribute Inverts Trade",
+          "title": "The Diwani of Bengal: Tax Tribute Reverses Trade",
           "dates": "1765",
           "question": "How did the 1765 Diwani let the Company buy Indian silk without silver?",
           "heading": "How did the 1765 Diwani let the Company buy Indian silk without silver?",
           "focus_clue": "How did the 1765 Diwani let the Company buy Indian silk without silver?",
-          "prose_hash": "3b23c6f9ce",
+          "prose_hash": "bc6f243f55",
           "para_ref": "[2.3]"
         },
         {
@@ -2591,13 +2580,13 @@ export default {
           "question": "How did Lancashire mills and 70% border taxes ruin Indian weavers?",
           "heading": "How did Lancashire mills and 70% border taxes ruin Indian weavers?",
           "focus_clue": "How did Lancashire mills and 70% border taxes ruin Indian weavers?",
-          "prose_hash": "44dd79be3c",
+          "prose_hash": "a91b3fea5e",
           "para_ref": "[2.4]"
         },
         {
           "step": 5,
           "paraRef": "[2.5]",
-          "date": "1834",
+          "date": "1834–1850",
           "questionHeading": "How did collapsing cloth exports affect weaving towns like Dhaka by 1834?",
           "bullets": [
             "Dhaka Loom City Deserted",
@@ -2621,11 +2610,11 @@ export default {
           ],
           "model_sentence": "Left ruined as the ancient <strong>Dhaka Loom City Deserted</strong>, thousands of <strong>Starving Handloom Families</strong> were displaced from weaving and <strong>Forced into Farm Labour</strong>.",
           "title": "The Handloom Collapse & Bentinck’s Bleaching Plains",
-          "dates": "1834",
+          "dates": "1834–1850",
           "question": "How did collapsing cloth exports affect weaving towns like Dhaka by 1834?",
           "heading": "How did collapsing cloth exports affect weaving towns like Dhaka by 1834?",
           "focus_clue": "How did collapsing cloth exports affect weaving towns like Dhaka by 1834?",
-          "prose_hash": "cc4eed12c0",
+          "prose_hash": "699acf131d",
           "para_ref": "[2.5]"
         }
       ],
@@ -2650,7 +2639,7 @@ export default {
           {
             "badge": "Stage 1",
             "heading": "Mughal India’s Cloth Workshop",
-            "date": "1650–1750",
+            "date": "1650–1700",
             "img": "/images/siraj_ud_daulah.jpg",
             "mode": "contain-light",
             "stat": "Over 25% of World Cloth Woven in Mughal India",
@@ -2679,7 +2668,7 @@ export default {
             "date": "1765",
             "img": "/images/ks3_sbe/sbe_l2_s0_shah_alam_clive_diwani_1765.jpg",
             "mode": "landscape",
-            "pos": "center 65%",
+            "pos": "centre 65%",
             "stat": "Bengali Peasant Taxes Paid for Company Silk",
             "html": "In <strong>1765</strong>, defeated Emperor Shah Alam II gave the Company the <strong>Diwani of Bengal</strong>. Merchants stopped bringing silver and bought Indian cloth using <strong>local peasant taxes</strong>.",
             "spoken": "Conquest in Bengal then turned trade into wealth extraction. <short pause> In 1765 , defeated Emperor Shah Alam II gave the Company the Diwani of Bengal . Merchants stopped bringing silver and bought Indian cloth using local peasant taxes .",
@@ -2690,7 +2679,7 @@ export default {
           {
             "badge": "Stage 4",
             "heading": "Lancashire Mills & 70% Tariffs",
-            "date": "1800–1835",
+            "date": "1813–1835",
             "img": "/images/19th_century_mill.jpg",
             "mode": "landscape",
             "stat": "70% Tax on Indian Cloth vs Duty-Free Mill Goods",
@@ -2747,11 +2736,11 @@ export default {
         "image": "/images/upgraded/ks3-empire-gw/sbe_l2_banner_calcutta_garden_reach_daniell.jpg",
         "alt": "Thomas and William Daniell aquatint of East India Company merchant ships sailing along the Hooghly River past classical colonial mansions at Garden Reach, Calcutta while Indian palanquin bearers walk along the riverbank beneath palm trees",
         "caption": "Calcutta from the Garden Reach (Thomas & William Daniell, 1797): East India Company merchant vessels crowded the Hooghly River as Company tax extraction and unequal tariffs transformed Bengal’s economy.",
-        "position": "center 48%"
+        "position": "centre 48%"
       },
       "banner_image": "/images/upgraded/ks3-empire-gw/sbe_l2_banner_calcutta_garden_reach_daniell.jpg",
       "hero_image": "/images/upgraded/ks3-empire-gw/sbe_l2_banner_calcutta_garden_reach_daniell.jpg",
-      "banner_position": "center 48%",
+      "banner_position": "centre 48%",
       "card_image": "/images/east_india_house.jpg",
       "enquiry": "How did East India Company rule ruin India’s world-leading textile industry?",
       "enquiryQuestion": "How did East India Company rule ruin India’s world-leading textile industry?",
@@ -2866,7 +2855,7 @@ export default {
         "overarching": "Why did corporate military rule spark the 1857 Indian Rebellion, and how did it establish the British Raj?",
         "scaffolded": [
           "Explain the long-term political grievances (Doctrine of Lapse, annexation of Awadh) and the immediate cartridge spark of the 1857 uprising.",
-          "Analyse the course of the uprising, the heroic defense of Jhansi by Rani Lakshmibai, and the violence of the conflict.",
+          "Analyse the course of the uprising, the heroic defence of Jhansi by Rani Lakshmibai, and the violence of the conflict.",
           "Evaluate how the rebellion forced Parliament to pass the 1858 Government of India Act, dissolving the Company to establish direct Crown rule."
         ]
       },
@@ -2890,7 +2879,7 @@ export default {
             "stage": 3,
             "question": "Following which 1765 treaty did the East India Company acquire the Diwani tax-collecting rights in Bengal?",
             "answer": "Treaty of Allahabad",
-            "explanation": "After the 1765 Treaty of Allahabad, the East India Company gained sovereign fiscal control over Bengal’s revenues."
+            "explanation": "After the 1765 Treaty of Allahabad, the East India Company gained sovereign tax control over Bengal’s revenues."
           },
           {
             "stage": 4,
@@ -2993,7 +2982,7 @@ export default {
             "connective": "Inflamed widespread resentment among high-caste Hindu and Muslim sepoys who viewed corporate expansion as a direct attack on their sovereignty and status.",
             "question": "Why did Dalhousie’s Doctrine of Lapse and seizing Awadh anger Indians?",
             "para_ref": "[3.1]",
-            "prose_hash": "46c810b13d"
+            "prose_hash": "8f83645046"
           },
           {
             "step": 2,
@@ -3005,19 +2994,19 @@ export default {
             "connective": "Violated sacred religious laws for both Hindu and Muslim soldiers and sparked widespread fear of forced conversion to Christianity.",
             "question": "Why did greased Enfield rifle cartridges alarm Hindu and Muslim sepoys?",
             "para_ref": "[3.2]",
-            "prose_hash": "de602f0016"
+            "prose_hash": "bcbc9f24d8"
           },
           {
             "step": 3,
             "date": "May–July 1857",
             "title": "The Meerut Outbreak & The March on Delhi",
             "actor": "Insurgent Sepoys & Emperor Bahadur Shah Zafar",
-            "tag": "⚔️ ARMED INSURRECTION",
+            "tag": "⚔️ ARMED UPRISING",
             "trigger": "Sepoys mutinied at Meerut, liberated their comrades, marched to Delhi, and proclaimed Emperor Bahadur Shah Zafar sovereign of India.",
             "connective": "Transformed a military mutiny into a widespread civil war across the northern plains, culminating in the siege of Cawnpore.",
             "question": "How did the 1857 Meerut mutiny and march on Delhi unite rebels?",
             "para_ref": "[3.3]",
-            "prose_hash": "9990bc01ab"
+            "prose_hash": "5e1f35fdff"
           },
           {
             "step": 4,
@@ -3025,11 +3014,11 @@ export default {
             "title": "Rani Lakshmibai & The Armed Defence of Jhansi",
             "actor": "Rani Lakshmibai & Tantia Tope",
             "tag": "🛡️ PRINCELY RESISTANCE",
-            "trigger": "Refusing to surrender her annexed state, Rani Lakshmibai fortified Jhansi, directed artillery defense, and escaped on horseback to fight at Gwalior.",
+            "trigger": "Refusing to surrender her annexed state, Rani Lakshmibai fortified Jhansi, directed artillery defence, and escaped on horseback to fight at Gwalior.",
             "connective": "Provided the uprising with an inspiring military leader praised even by British generals for unmatched bravery.",
             "question": "How did Rani Lakshmibai of Jhansi lead rebel forces until June 1858?",
             "para_ref": "[3.4]",
-            "prose_hash": "fad7b59992"
+            "prose_hash": "01ff2d4b1c"
           },
           {
             "step": 5,
@@ -3041,7 +3030,7 @@ export default {
             "connective": "Inaugurated the British Raj, replacing corporate mercenary rule with direct imperial governance and racial segregation.",
             "question": "How did the Government of India Act 1858 change how Britain ruled India?",
             "para_ref": "[3.5]",
-            "prose_hash": "87d575bbcd"
+            "prose_hash": "f1c39c70f8"
           }
         ]
       },
@@ -3064,7 +3053,7 @@ export default {
         {
           "date": "June 1858",
           "title": "The Fall of Jhansi & Death of Lakshmibai",
-          "desc": "Rani Lakshmibai leads the heroic defense of Jhansi before falling in battle at Kotah-ki-Serai near Gwalior."
+          "desc": "Rani Lakshmibai leads the heroic defence of Jhansi before falling in battle at Kotah-ki-Serai near Gwalior."
         },
         {
           "date": "August 1858",
@@ -3075,22 +3064,22 @@ export default {
       "narrative_blocks": [
         {
           "theme_heading": "The Doctrine of Lapse & Territorial Annexations (1848–1856)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> For centuries, an Indian ruler without a son could lawfully adopt an heir so his dynasty and court continued unbroken—until Scottish Governor-General Lord Dalhousie arrived in 1848 and announced he knew better. Under Dalhousie’s blunt Doctrine of Lapse, any Hindu princely state lacking a biological male heir simply \"lapsed\" into East India Company pockets.</p><p class=\"prose-p\">One after another, proud kingdoms including Jhansi, Satara and Nagpur were swallowed off the map. Then in 1856 Dalhousie seized fertile Awadh on grounds of \"misgovernment\", humiliating noble families and thousands of Company soldiers recruited from Awadh’s villages.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> For centuries, a Hindu ruler without a son could lawfully adopt an heir to inherit his throne. That custom ended after 1848 under Scottish East India Company Governor-General Lord Dalhousie. Through his new Doctrine of Lapse, the Company began seizing heirless kingdoms whenever a ruler died without a biological son.</p>\n<p class=\"prose-p\">Using that rule, Dalhousie swallowed proud Indian states including Jhansi alongside Satara and Nagpur across central India. In 1856, he went further by annexing wealthy Awadh in northern India, claiming its ruler governed badly. Losing Awadh outraged royal courts and 75,000 Indian Company soldiers—called sepoys—recruited from Awadh’s villages.</p>",
           "title": "The Doctrine of Lapse & Territorial Annexations (1848–1856)",
           "heading": "The Doctrine of Lapse & Territorial Annexations (1848–1856)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> For centuries, an Indian ruler without a son could lawfully adopt an heir so his dynasty and court continued unbroken—until Scottish Governor-General Lord Dalhousie arrived in 1848 and announced he knew better. Under Dalhousie’s blunt Doctrine of Lapse, any Hindu princely state lacking a biological male heir simply \"lapsed\" into East India Company pockets.</p><p class=\"prose-p\">One after another, proud kingdoms including Jhansi, Satara and Nagpur were swallowed off the map. Then in 1856 Dalhousie seized fertile Awadh on grounds of \"misgovernment\", humiliating noble families and thousands of Company soldiers recruited from Awadh’s villages.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By the 1850s, Indian resentment against aggressive East India Company rule had reached boiling point. Governor-General Lord Dalhousie introduced the controversial Doctrine of Lapse, seizing heirless kingdoms whenever a native Hindu prince died without an acknowledged biological male heir.</p><p class=\"prose-p\">The Company annexed proud princely territories including Satara, Nagpur, Jhansi, disinheriting adopted heirs. Popular outrage peaked in 1856 when Dalhousie deposed the local Nawab by annexing wealthy Awadh, outraging thousands of aristocratic families and royal sepoy regiments.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> For centuries, a Hindu ruler without a son could lawfully adopt an heir to inherit his throne. That custom ended after 1848 under Scottish East India Company Governor-General Lord Dalhousie. Through his new Doctrine of Lapse, the Company began seizing heirless kingdoms whenever a ruler died without a biological son.</p>\n<p class=\"prose-p\">Using that rule, Dalhousie swallowed proud Indian states including Jhansi alongside Satara and Nagpur across central India. In 1856, he went further by annexing wealthy Awadh in northern India, claiming its ruler governed badly. Losing Awadh outraged royal courts and 75,000 Indian Company soldiers—called sepoys—recruited from Awadh’s villages.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> For centuries, a Hindu ruler without a son could lawfully adopt an heir to inherit his throne. That custom ended after 1848 under Scottish East India Company Governor-General Lord Dalhousie. Through his new Doctrine of Lapse, the Company began seizing heirless kingdoms whenever a ruler died without a biological son.</p>\n<p class=\"prose-p\">Using that rule, Dalhousie swallowed proud Indian states including Jhansi alongside Satara and Nagpur across central India. In 1856, he went further by annexing wealthy Awadh in northern India, claiming its ruler governed badly. Losing Awadh outraged royal courts and 75,000 Indian Company soldiers—called sepoys—recruited from Awadh’s villages.</p>",
           "image": "/images/ks3_sbe/sbe_l3_b0_lord_dalhousie_watson_gordon.jpg",
           "caption": "James Andrew Broun-Ramsay, 1st Marquess of Dalhousie (1847, by Sir John Watson-Gordon, National Portrait Gallery NPG 188): As Governor-General of India (1848–1856), Dalhousie’s 'Doctrine of Lapse' and 1856 annexation of Awadh outraged princely families and Bengal sepoys.",
           "image_alt": "Sir John Watson-Gordon’s 1847 full-length oil portrait of James Andrew Broun-Ramsay, 1st Marquess of Dalhousie standing in a dark frock coat beside gold-embroidered ceremonial robes"
         },
         {
           "theme_heading": "The Greased Enfield Cartridges & Religious Alarm (April–May 1857)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Into that dry tinderbox marched drill sergeants carrying crates of the newly issued Pattern 1853 Enfield rifle. To ram a bullet down its rifled barrel, Indian sepoys had to load by biting open greased paper tubes smeared with tallow to keep tropical damp out of the gunpowder.</p><p class=\"prose-p\">Campfires buzzed with the explosive rumour—soon backed by panicked supply contractors’ admissions—that the tallow mixed cow and pig fat, defiling sacred cows for Hindus and forbidden pork for Muslims. Soldiers became convinced Company officers were plotting secret contamination and forced conversion to Christianity.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Anger boiled over in early 1857 when British officers issued Indian sepoys the new Pattern 1853 Enfield rifle. Loading the weapon meant biting open greased paper tubes with the teeth before pouring gunpowder down the barrel. Army workshops coated those cartridges with animal tallow to keep damp out.</p>\n<p class=\"prose-p\">Word swept army camps that the grease mixed cow and pig fat. Biting cow and pig fat violated sacred cows for Hindu soldiers and strictly forbidden pork for Muslim troops. Furious regiments feared British officers were defiling their faiths on purpose to plot forced conversion to Christianity.</p>",
           "title": "The Greased Enfield Cartridges & Religious Alarm (April–May 1857)",
           "heading": "The Greased Enfield Cartridges & Religious Alarm (April–May 1857)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Into that dry tinderbox marched drill sergeants carrying crates of the newly issued Pattern 1853 Enfield rifle. To ram a bullet down its rifled barrel, Indian sepoys had to load by biting open greased paper tubes smeared with tallow to keep tropical damp out of the gunpowder.</p><p class=\"prose-p\">Campfires buzzed with the explosive rumour—soon backed by panicked supply contractors’ admissions—that the tallow mixed cow and pig fat, defiling sacred cows for Hindus and forbidden pork for Muslims. Soldiers became convinced Company officers were plotting secret contamination and forced conversion to Christianity.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In early 1857, the British military command issued the newly designed Pattern 1853 Enfield rifle to Indian soldiers. Loading the weapon required biting open greased paper tubes coated in animal grease to release the powder charge, provoking widespread religious alarm.</p><p class=\"prose-p\">Rumours spread rapidly that sepoys were biting cow and pig fat, desecrating religious laws for Hindus who revere the sacred cow, and Muslims who abhor pork. This provoked profound fear of forced conversion to Christianity, convincing soldiers that the British intended to destroy their caste.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Anger boiled over in early 1857 when British officers issued Indian sepoys the new Pattern 1853 Enfield rifle. Loading the weapon meant biting open greased paper tubes with the teeth before pouring gunpowder down the barrel. Army workshops coated those cartridges with animal tallow to keep damp out.</p>\n<p class=\"prose-p\">Word swept army camps that the grease mixed cow and pig fat. Biting cow and pig fat violated sacred cows for Hindu soldiers and strictly forbidden pork for Muslim troops. Furious regiments feared British officers were defiling their faiths on purpose to plot forced conversion to Christianity.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Anger boiled over in early 1857 when British officers issued Indian sepoys the new Pattern 1853 Enfield rifle. Loading the weapon meant biting open greased paper tubes with the teeth before pouring gunpowder down the barrel. Army workshops coated those cartridges with animal tallow to keep damp out.</p>\n<p class=\"prose-p\">Word swept army camps that the grease mixed cow and pig fat. Biting cow and pig fat violated sacred cows for Hindu soldiers and strictly forbidden pork for Muslim troops. Furious regiments feared British officers were defiling their faiths on purpose to plot forced conversion to Christianity.</p>",
           "concept_widget": {
             "type": "profile_deck",
             "eyebrow": "Year 8 Causation Breakdown",
@@ -3195,11 +3184,11 @@ export default {
         },
         {
           "theme_heading": "The Meerut Mutiny & The March on Delhi (May–July 1857)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> On a blazing parade ground at Meerut in May 1857, British officers stripped uniform coats and riveted heavy leg-irons onto eighty-five comrades who refused to touch the cartridges. Next Sunday evening while British troops attended church parade, furious regiments broke open the Meerut jail, shot their officers, and rode forty miles through the moonlight to Delhi.</p><p class=\"prose-p\">Crowding beneath the Red Fort balconies at dawn, rebel cavalry hailed eighty-one-year-old Mughal poet Emperor Bahadur Shah II as rightful ruler of Hindustan. Overnight, a barrack-square mutiny turned into a vast Hindu-Muslim war of liberation.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> At the northern garrison town of Meerut in May 1857, eighty-five comrades refused to touch the greased cartridges. British officers stripped their uniforms on parade and riveted heavy leg-irons onto them for hard labour. On 10 May 1857, angry fellow sepoys rose up, breaking open jail cells to free their prisoners.</p>\n<p class=\"prose-p\">Shooting their British officers, the Meerut regiments rode forty miles overnight to the old Mughal capital of Delhi. Inside Delhi’s Red Fort, soldiers hailed aged Emperor Bahadur Shah II—also known as Bahadur Shah Zafar—as India’s rightful ruler. That alliance forged powerful Hindu and Muslim unity against British Company rule.</p>",
           "title": "The Meerut Mutiny & The March on Delhi (May–July 1857)",
           "heading": "The Meerut Mutiny & The March on Delhi (May–July 1857)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> On a blazing parade ground at Meerut in May 1857, British officers stripped uniform coats and riveted heavy leg-irons onto eighty-five comrades who refused to touch the cartridges. Next Sunday evening while British troops attended church parade, furious regiments broke open the Meerut jail, shot their officers, and rode forty miles through the moonlight to Delhi.</p><p class=\"prose-p\">Crowding beneath the Red Fort balconies at dawn, rebel cavalry hailed eighty-one-year-old Mughal poet Emperor Bahadur Shah II as rightful ruler of Hindustan. Overnight, a barrack-square mutiny turned into a vast Hindu-Muslim war of liberation.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> On 10 May 1857, sepoys at the Meerut military garrison revolted after eighty-five comrades were sentenced to hard labour for refusing the ammunition. After breaking open jail cells and killing their British officers, the mutinous soldiers marched through the night to Delhi.</p><p class=\"prose-p\">Reaching the historic Mughal capital, the sepoys persuaded aged Emperor Bahadur Shah II to lead their rebellion. The uprising fostered remarkable Hindu and Muslim unity, uniting peasants, landowners, and royal soldiers in an armed struggle to overthrow British rule.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> At the northern garrison town of Meerut in May 1857, eighty-five comrades refused to touch the greased cartridges. British officers stripped their uniforms on parade and riveted heavy leg-irons onto them for hard labour. On 10 May 1857, angry fellow sepoys rose up, breaking open jail cells to free their prisoners.</p>\n<p class=\"prose-p\">Shooting their British officers, the Meerut regiments rode forty miles overnight to the old Mughal capital of Delhi. Inside Delhi’s Red Fort, soldiers hailed aged Emperor Bahadur Shah II—also known as Bahadur Shah Zafar—as India’s rightful ruler. That alliance forged powerful Hindu and Muslim unity against British Company rule.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> At the northern garrison town of Meerut in May 1857, eighty-five comrades refused to touch the greased cartridges. British officers stripped their uniforms on parade and riveted heavy leg-irons onto them for hard labour. On 10 May 1857, angry fellow sepoys rose up, breaking open jail cells to free their prisoners.</p>\n<p class=\"prose-p\">Shooting their British officers, the Meerut regiments rode forty miles overnight to the old Mughal capital of Delhi. Inside Delhi’s Red Fort, soldiers hailed aged Emperor Bahadur Shah II—also known as Bahadur Shah Zafar—as India’s rightful ruler. That alliance forged powerful Hindu and Muslim unity against British Company rule.</p>",
           "image": "/images/second_british_empire/maps/sbe_map_l3_india_deindustrialisation_rebellion_1857.svg",
           "image_alt": "KS3 Year 8 historical GIS map of undivided India (1765–1858) showing Bengal textile deindustrialisation, East India Company annexations of Awadh and Jhansi, and the 1857 Indian Rebellion from Meerut and Mughal Delhi to Lucknow and Gwalior",
           "caption": "Reference Map: East India Company Rule, Textile Deindustrialisation, Annexation & The 1857 Indian Rebellion across undivided India (1765–1858)—tracking Bengal, Dalhousie’s annexations of Jhansi and Awadh, and the 1857 uprising from Meerut and Delhi to Lucknow and Gwalior.",
@@ -3356,22 +3345,22 @@ export default {
         },
         {
           "theme_heading": "Rani Lakshmibai & The Heroic Stand at Jhansi (1857–1858)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> When Dalhousie brushed aside her adopted son and seized her kingdom, twenty-two-year-old widowed queen Rani Lakshmibai of Jhansi reportedly replied cleanly: \"I shall not surrender my Jhansi.\" Besieged inside her hilltop fortress in March 1858, she directed cannon fire from the ramparts before escaping British troops at midnight—riding horseback with her young adopted child strapped to her back.</p><p class=\"prose-p\">Joining rebel commanders eastward, she led cavalry charges wielding a curved talwar sword in front-line battle until she fell fighting at Gwalior in June 1858, praised even by British General Hugh Rose as the bravest leader of the war.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> In central India, twenty-two-year-old widowed queen Rani Lakshmibai of Jhansi led fierce resistance after Dalhousie rejected her adopted heir. When British troops besieged her hilltop fort in March 1858, she directed cannon fire from the stone walls. As British soldiers breached the gates at midnight, she escaped riding horseback with her young adopted child strapped to her back.</p>\n<p class=\"prose-p\">Joining rebel armies further east, Lakshmibai rode into battle on horseback leading front-line cavalry charges with a curved talwar sword. She fought bravely until she was killed in action at Gwalior in June 1858. Even opposing British General Sir Hugh Rose called her the finest military leader among the rebels.</p>",
           "title": "Rani Lakshmibai & The Heroic Stand at Jhansi (1857–1858)",
           "heading": "Rani Lakshmibai & The Heroic Stand at Jhansi (1857–1858)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> When Dalhousie brushed aside her adopted son and seized her kingdom, twenty-two-year-old widowed queen Rani Lakshmibai of Jhansi reportedly replied cleanly: \"I shall not surrender my Jhansi.\" Besieged inside her hilltop fortress in March 1858, she directed cannon fire from the ramparts before escaping British troops at midnight—riding horseback with her young adopted child strapped to her back.</p><p class=\"prose-p\">Joining rebel commanders eastward, she led cavalry charges wielding a curved talwar sword in front-line battle until she fell fighting at Gwalior in June 1858, praised even by British General Hugh Rose as the bravest leader of the war.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> In central India, twenty-two-year-old Rani Lakshmibai of Jhansi emerged as the most courageous military leader of the uprising after the British annexed her principality. When British forces breached Jhansi’s fortress walls, the warrior queen escaped at midnight, riding battle horseback with her young adopted child strapped to her back.</p><p class=\"prose-p\">Rani Lakshmibai rallied rebel cavalry, swinging curved talwar sword in ferocious front-line combat against British infantry. In June 1858, she was killed in action at Gwalior, earning the lasting admiration of her British opponents as a brilliant military strategist.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> In central India, twenty-two-year-old widowed queen Rani Lakshmibai of Jhansi led fierce resistance after Dalhousie rejected her adopted heir. When British troops besieged her hilltop fort in March 1858, she directed cannon fire from the stone walls. As British soldiers breached the gates at midnight, she escaped riding horseback with her young adopted child strapped to her back.</p>\n<p class=\"prose-p\">Joining rebel armies further east, Lakshmibai rode into battle on horseback leading front-line cavalry charges with a curved talwar sword. She fought bravely until she was killed in action at Gwalior in June 1858. Even opposing British General Sir Hugh Rose called her the finest military leader among the rebels.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> In central India, twenty-two-year-old widowed queen Rani Lakshmibai of Jhansi led fierce resistance after Dalhousie rejected her adopted heir. When British troops besieged her hilltop fort in March 1858, she directed cannon fire from the stone walls. As British soldiers breached the gates at midnight, she escaped riding horseback with her young adopted child strapped to her back.</p>\n<p class=\"prose-p\">Joining rebel armies further east, Lakshmibai rode into battle on horseback leading front-line cavalry charges with a curved talwar sword. She fought bravely until she was killed in action at Gwalior in June 1858. Even opposing British General Sir Hugh Rose called her the finest military leader among the rebels.</p>",
           "image": "/images/ks3_sbe/sbe_l3_b3_rani_of_jhansi_siege_1858.jpg",
           "image_alt": "Nineteenth-century Indian gouache battle painting showing Rani Lakshmibai of Jhansi mounted on a brown warhorse with her young adopted son seated in front of her, raising a curved talwar sword against white-helmeted British cavalrymen and redcoat infantry",
           "caption": "Rani Lakshmibai Leading Her Troops Against British Forces (19th-Century Indian Gouache, Wellcome Collection): Depicting the warrior queen of Jhansi riding into battle with her young adopted son strapped before her and wielding a curved talwar sword."
         },
         {
           "theme_heading": "The Government of India Act 1858: The British Raj (1858)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> After shattering rebel cities with ruthless reprisals and blowing captives from cannon mouths, Westminster decided a private joint-stock trading corporation could no longer be trusted with a subcontinent. Parliament passed the Government of India Act 1858, abolishing the East India Company and placing India under a royal Viceroy answering directly to London.</p><p class=\"prose-p\">Across Indian squares, heralds read Queen Victoria’s November proclamation inaugurating the British Raj and promising religious toleration without further annexations. Yet behind the royal pageantry, British officials retreated into segregated hill stations and walled cantonments, ruling more cautiously—and far more aloofly—than before.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> British armies crushed the rebellion with terrible violence, executing prisoners and shattering northern cities. Shocked by how nearly Britain had lost India, Parliament passed the Government of India Act 1858, dissolving Company rule permanently. Authority passed to the British Raj—direct Crown command led on the ground by a royal Viceroy.</p>\n<p class=\"prose-p\">In November 1858, the Queen Victoria proclamation promised Indian princes no further land seizures and pledged religious toleration for all faiths. Yet trust between rulers and subjects never healed after the bloodshed of 1857. British officials retreated behind guarded compounds, governing India more cautiously and at arm’s length.</p>",
           "title": "The Government of India Act 1858: The British Raj (1858)",
           "heading": "The Government of India Act 1858: The British Raj (1858)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> After shattering rebel cities with ruthless reprisals and blowing captives from cannon mouths, Westminster decided a private joint-stock trading corporation could no longer be trusted with a subcontinent. Parliament passed the Government of India Act 1858, abolishing the East India Company and placing India under a royal Viceroy answering directly to London.</p><p class=\"prose-p\">Across Indian squares, heralds read Queen Victoria’s November proclamation inaugurating the British Raj and promising religious toleration without further annexations. Yet behind the royal pageantry, British officials retreated into segregated hill stations and walled cantonments, ruling more cautiously—and far more aloofly—than before.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Following the brutal suppression of the rebellion, Parliament passed the historic Government of India Act 1858, dissolving Company rule and ending commercial control over India forever. Sovereign authority was transferred directly to the Crown, governed in India through a royal Viceroy direct Crown command.</p><p class=\"prose-p\">The famous Queen Victoria proclamation promised religious toleration and fair treatment under British imperial law. However, the new British Raj deepened racial segregation, ruling India through authoritarian military force and maintaining strict racial superiority.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> British armies crushed the rebellion with terrible violence, executing prisoners and shattering northern cities. Shocked by how nearly Britain had lost India, Parliament passed the Government of India Act 1858, dissolving Company rule permanently. Authority passed to the British Raj—direct Crown command led on the ground by a royal Viceroy.</p>\n<p class=\"prose-p\">In November 1858, the Queen Victoria proclamation promised Indian princes no further land seizures and pledged religious toleration for all faiths. Yet trust between rulers and subjects never healed after the bloodshed of 1857. British officials retreated behind guarded compounds, governing India more cautiously and at arm’s length.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> British armies crushed the rebellion with terrible violence, executing prisoners and shattering northern cities. Shocked by how nearly Britain had lost India, Parliament passed the Government of India Act 1858, dissolving Company rule permanently. Authority passed to the British Raj—direct Crown command led on the ground by a royal Viceroy.</p>\n<p class=\"prose-p\">In November 1858, the Queen Victoria proclamation promised Indian princes no further land seizures and pledged religious toleration for all faiths. Yet trust between rulers and subjects never healed after the bloodshed of 1857. British officials retreated behind guarded compounds, governing India more cautiously and at arm’s length.</p>",
           "image": "/images/ks3_sbe/sbe_l3_b4_queen_victoria_empress_bassano.jpg",
           "caption": "Queen Victoria, Proclaimed Empress of India (Kaisar-i-Hind) (1882 portrait by Alexander Bassano): Following the Government of India Act 1858 that dissolved the East India Company, India was ruled directly by the Crown through a Viceroy under the British Raj.",
           "image_alt": "Alexander Bassano’s 1882 formal portrait photograph of Queen Victoria wearing her small diamond crown, white lace veil, diamond necklace, and royal sash as Queen-Empress of India"
@@ -3676,8 +3665,8 @@ export default {
           "duration": "5 mins 30 secs",
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:15–04:45 | Lesson Phase: Lesson Hook | Tone Alert: Archival paintings and location filming at Meerut and Delhi.",
-          "viewing_task": "[01:10] Quick Check: What rumor regarding Enfield rifle cartridges triggered mutiny among Hindu and Muslim sepoys at Meerut in May 1857?\n[03:40] Hinge Question: Was the 1857 uprising merely a religious mutiny over greased cartridges, or a broad national rebellion against decades of economic and cultural subjugation?",
-          "model_answer": "Quick Check: Cartridges were rumored to be greased with cow fat (sacred to Hindus) and pig fat (forbidden to Muslims), requiring soldiers to bite them open.\nHinge Question: The cartridge crisis was merely the spark: the underlying fuel was deep public fury over corporate land confiscations (Doctrine of Lapse), exorbitant land taxes, cultural arrogance, and Christian missionary interference."
+          "viewing_task": "[01:10] Quick Check: What rumour regarding Enfield rifle cartridges triggered mutiny among Hindu and Muslim sepoys at Meerut in May 1857?\n[03:40] Hinge Question: Was the 1857 uprising merely a religious mutiny over greased cartridges, or a broad national rebellion against decades of economic and cultural control?",
+          "model_answer": "Quick Check: Cartridges were rumoured to be greased with cow fat (sacred to Hindus) and pig fat (forbidden to Muslims), requiring soldiers to bite them open.\nHinge Question: The cartridge crisis was merely the spark: the underlying fuel was deep public fury over corporate land confiscations (Doctrine of Lapse), exorbitant land taxes, cultural arrogance, and Christian missionary interference."
         },
         {
           "id": "rGoPN3WOBxU",
@@ -3688,18 +3677,7 @@ export default {
           "pathway": "Core Enquiry",
           "teacher_guidance": "Recommended Watch Window: 00:20–04:50 | Lesson Phase: Structural Analysis | Tone Alert: Analytical breakdown of the rebellion's causes and the Crown takeover.",
           "viewing_task": "[01:15] Recall: What was Governor-General Dalhousie's 'Doctrine of Lapse'?\n[02:45] Explain: Why did mutinous sepoys march directly to Delhi to proclaim the elderly Mughal Emperor Bahadur Shah Zafar as leader?\n[04:20] Challenge: How did the 1858 Government of India Act dismantle the East India Company and inaugurate the direct British Raj?",
-          "model_answer": "Recall: A policy allowing the Company to annex any princely state whose ruler died without a direct biological male heir, disinheriting adopted heirs.\nExplain: Sepoys recognized that only the historic Mughal emperor possessed the symbolic, legitimate sovereignty needed to unite both Hindu and Muslim factions across India against British rule.\nChallenge: The rebellion shocked Parliament into recognizing that a profit-seeking corporation could no longer be trusted to govern a subcontinent. Parliament dissolved the Company's powers and transferred all sovereignty directly to Queen Victoria, establishing the British Raj."
-        },
-        {
-          "id": "5iIIaoJ9qKU",
-          "type": "youtube",
-          "url": "https://www.youtube.com/watch?v=5iIIaoJ9qKU",
-          "title": "Mangal Pandey: The Rising (2005) | Official Trailer",
-          "duration": "2 mins 41 secs",
-          "pathway": "Cinematic",
-          "teacher_guidance": "Recommended Watch Window: 00:00–02:20 | Lesson Phase: Visual & Cultural Impact | Tone Alert: Dramatises sepoy Mangal Pandey's defiance at Barrackpore.",
-          "viewing_task": "[01:10] Cinematic Discussion Focus: How does the film frame Mangal Pandey's individual act of rebellion as the awakening of Indian national consciousness against colonial tyranny?",
-          "model_answer": "Cinematic Discussion Focus: The trailer visually elevates Pandey from an obedient soldier into an anti-colonial martyr: his refusal to bite the greased cartridge is framed as a sacred defense of personal honour, religion, and freedom from corporate oppression."
+          "model_answer": "Recall: A policy allowing the Company to annex any princely state whose ruler died without a direct biological male heir, disinheriting adopted heirs.\nExplain: Sepoys recognised that only the historic Mughal emperor possessed the symbolic, legitimate sovereignty needed to unite both Hindu and Muslim factions across India against British rule.\nChallenge: The rebellion shocked Parliament into recognising that a profit-seeking corporation could no longer be trusted to govern a subcontinent. Parliament dissolved the Company's powers and transferred all sovereignty directly to Queen Victoria, establishing the British Raj."
         },
         {
           "id": "0r18gI2iw1k",
@@ -3838,15 +3816,15 @@ export default {
           ],
           "hints": [
             "Point: Explain how political annexations under the Doctrine of Lapse alienated Indian rulers and soldiers [3.1, 3.2].",
-            "Evidence: Cite the annexation of Awadh in 1856, where 75,000 Company sepoys originated, and the disinheritance of rulers like the Rani of Jhansi [3.2].",
-            "Explanation: Explain how the Enfield rifle grease rumors united Hindu and Muslim sepoys against perceived Christian forced conversion [3.3].",
+            "Evidence: Cite the annexation of Awadh in 1856, where 75,000 Company sepoys originated, and the disinheritance of rulers like the Rani of Jhansi.",
+            "Explanation: Explain how the Enfield rifle grease rumours united Hindu and Muslim sepoys against perceived Christian forced conversion.",
             "Link: Show how mutiny at Meerut sparked a widespread popular uprising across Delhi, Kanpur, and Lucknow."
           ],
           "scaffolding": {
             "structure_strip": [
-              "PEEL 1 (Religious & Cultural Grievances): Enfield rifle cartridges greased with cow and pig fat violating Hindu and Muslim faith [3.3].",
+              "PEEL 1 (Religious & Cultural Grievances): Enfield rifle cartridges greased with cow and pig fat violating Hindu and Muslim faith.",
               "PEEL 2 (Political Annexations & the Doctrine of Lapse): Dalhousie’s seizure of princely states and the 1856 annexation of Awadh [3.1, 3.2].",
-              "PEEL 3 (Economic Exploitation & Feudal Discontent): High land taxation, impoverishment of peasants, and grievances of displaced nobility [3.4].",
+              "PEEL 3 (Economic Exploitation & Feudal Discontent): High land taxation, impoverishment of peasants, and grievances of displaced nobility.",
               "Conclusion: Evaluate whether religious panic or political annexation was the spark versus the structural cause."
             ],
             "sentence_starters": [
@@ -3914,13 +3892,13 @@ export default {
           "question": "Why did Dalhousie’s Doctrine of Lapse and seizing Awadh anger Indians?",
           "heading": "Why did Dalhousie’s Doctrine of Lapse and seizing Awadh anger Indians?",
           "focus_clue": "Why did Dalhousie’s Doctrine of Lapse and seizing Awadh anger Indians?",
-          "prose_hash": "46c810b13d",
+          "prose_hash": "8f83645046",
           "para_ref": "[3.1]"
         },
         {
           "step": 2,
           "paraRef": "[3.2]",
-          "date": "Early 1857",
+          "date": "April–May 1857",
           "questionHeading": "Why did greased Enfield rifle cartridges alarm Hindu and Muslim sepoys?",
           "bullets": [
             "Greased Paper Tubes",
@@ -3944,17 +3922,17 @@ export default {
           ],
           "model_sentence": "Issued with new Lee-Enfield <strong>Greased Paper Tubes</strong>, Hindu and Muslim sepoys revolted against <strong>Biting Cow and Pig Fat</strong> due to widespread <strong>Fear of Forced Conversion</strong>.",
           "title": "The Greased Enfield Cartridges & Religious Alarm",
-          "dates": "Early 1857",
+          "dates": "April–May 1857",
           "question": "Why did greased Enfield rifle cartridges alarm Hindu and Muslim sepoys?",
           "heading": "Why did greased Enfield rifle cartridges alarm Hindu and Muslim sepoys?",
           "focus_clue": "Why did greased Enfield rifle cartridges alarm Hindu and Muslim sepoys?",
-          "prose_hash": "de602f0016",
+          "prose_hash": "bcbc9f24d8",
           "para_ref": "[3.2]"
         },
         {
           "step": 3,
           "paraRef": "[3.3]",
-          "date": "May 1857",
+          "date": "May–July 1857",
           "questionHeading": "How did the 1857 Meerut mutiny and march on Delhi unite rebels?",
           "bullets": [
             "Breaking Open Jail Cells",
@@ -3978,11 +3956,11 @@ export default {
           ],
           "model_sentence": "Rebellious sepoys stormed Meerut by <strong>Breaking Open Jail Cells</strong>, marching on Delhi to rally around the <strong>Aged Emperor Bahadur Shah</strong> in a display of <strong>Hindu and Muslim Unity</strong>.",
           "title": "The Meerut Outbreak & The March on Delhi",
-          "dates": "May 1857",
+          "dates": "May–July 1857",
           "question": "How did the 1857 Meerut mutiny and march on Delhi unite rebels?",
           "heading": "How did the 1857 Meerut mutiny and march on Delhi unite rebels?",
           "focus_clue": "How did the 1857 Meerut mutiny and march on Delhi unite rebels?",
-          "prose_hash": "9990bc01ab",
+          "prose_hash": "5e1f35fdff",
           "para_ref": "[3.3]"
         },
         {
@@ -4016,7 +3994,7 @@ export default {
           "question": "How did Rani Lakshmibai of Jhansi lead rebel forces until June 1858?",
           "heading": "How did Rani Lakshmibai of Jhansi lead rebel forces until June 1858?",
           "focus_clue": "How did Rani Lakshmibai of Jhansi lead rebel forces until June 1858?",
-          "prose_hash": "fad7b59992",
+          "prose_hash": "01ff2d4b1c",
           "para_ref": "[3.4]"
         },
         {
@@ -4050,7 +4028,7 @@ export default {
           "question": "How did the Government of India Act 1858 change how Britain ruled India?",
           "heading": "How did the Government of India Act 1858 change how Britain ruled India?",
           "focus_clue": "How did the Government of India Act 1858 change how Britain ruled India?",
-          "prose_hash": "87d575bbcd",
+          "prose_hash": "f1c39c70f8",
           "para_ref": "[3.5]"
         }
       ],
@@ -4144,7 +4122,7 @@ export default {
             "date": "1858–1947",
             "img": "/images/gw_indian_army.jpg",
             "mode": "landscape",
-            "pos": "center 20%",
+            "pos": "centre 20%",
             "stat": "90 Years of British Raj Backed by Armed Force",
             "html": "The 1857 uprising ended private corporate rule, yet the new <strong>British Raj</strong> tightened <strong>military control</strong> and racial hierarchy until Indian independence in <strong>1947</strong>.",
             "spoken": "The great rebellion ended corporate greed, yet hardened imperial control. <short pause> The 1857 uprising ended private corporate rule, yet the new British Raj tightened military control and racial hierarchy until Indian independence in 1947 .",
@@ -4172,11 +4150,11 @@ export default {
         "image": "/images/upgraded/ks3-empire-gw/sbe_l3_banner_relief_of_lucknow_1857.jpg",
         "alt": "Thomas Jones Barker’s 1859 oil painting The Relief of Lucknow showing British generals Sir Colin Campbell, Sir James Outram, and Sir Henry Havelock shaking hands amid smoke, horses, camels, and wounded soldiers outside Lucknow’s domed skyline",
         "caption": "The Relief of Lucknow, November 1857 (Thomas Jones Barker, 1859, National Portrait Gallery): Fierce fighting raged across northern and central India during the 1857–1858 Uprising before Parliament dissolved the East India Company.",
-        "position": "center 46%"
+        "position": "centre 46%"
       },
       "banner_image": "/images/upgraded/ks3-empire-gw/sbe_l3_banner_relief_of_lucknow_1857.jpg",
       "hero_image": "/images/upgraded/ks3-empire-gw/sbe_l3_banner_relief_of_lucknow_1857.jpg",
-      "banner_position": "center 46%",
+      "banner_position": "centre 46%",
       "card_image": "/images/ks3_sbe/sbe_l3_card_cashmere_gate_delhi_1858.jpg",
       "enquiry": "Why did corporate military rule spark the 1857 Rebellion and establish the British Raj?",
       "enquiryQuestion": "Why did corporate military rule spark the 1857 Rebellion and establish the British Raj?",
@@ -4188,7 +4166,7 @@ export default {
       "id": "lesson_4",
       "title": "The Scramble for Africa & Imperial Ideology: Maxim Guns & Plunder",
       "teacher_notes": {
-        "primer": "This lesson investigates the colossal imperial expansion between 1884 and 1914 known as the \"Scramble for Africa\". Explores the 1884–85 Berlin Conference where European powers partitioned the African continent without consulting African leaders. Analyzes technological drivers (the Maxim gun, quinine, steam gunboats), economic motives (rubber, gold, diamonds, palm oil), and the conflicting ideological perspectives of Rudyard Kipling (\"The White Man's Burden\") and radical critic E.D. Morel (\"The Black Man's Burden\").",
+        "primer": "This lesson investigates the colossal imperial expansion between 1884 and 1914 known as the \"Scramble for Africa\". Explores the 1884–85 Berlin Conference where European powers partitioned the African continent without consulting African leaders. Analyses technological drivers (the Maxim gun, quinine, steam gunboats), economic motives (rubber, gold, diamonds, palm oil), and the conflicting ideological perspectives of Rudyard Kipling (\"The White Man's Burden\") and radical critic E.D. Morel (\"The Black Man's Burden\").",
         "delivery_plan": {
           "format": "2-Lesson Enquiry Sequence (2x 50 mins) or 100-min Double Period",
           "lesson_1": {
@@ -4207,12 +4185,12 @@ export default {
               {
                 "time": "30–45m",
                 "label": "Military & Forensic Analysis",
-                "instruction": "Examine Source B (The Maxim Machine Gun, 1884). Analyze how rapid-firing artillery made anti-colonial resistance nearly impossible."
+                "instruction": "Examine Source B (The Maxim Machine Gun, 1884). Analyse how rapid-firing artillery made anti-colonial resistance nearly impossible."
               },
               {
                 "time": "45–50m",
                 "label": "Formative Hinge Plenary",
-                "instruction": "Conduct check for understanding on Hinge Question 1: How did the Maxim gun transform colonial conquest from military diplomacy into industrialized slaughter?"
+                "instruction": "Conduct check for understanding on Hinge Question 1: How did the Maxim gun transform colonial conquest from military diplomacy into industrialised slaughter?"
               }
             ]
           },
@@ -4256,14 +4234,14 @@ export default {
           {
             "objective": "Evaluate the ideological debate between imperial paternalism (\"civilising mission\") and colonial extraction using primary sources.",
             "primer": "Guide pupils to contrast Kipling (Source C) and Morel (Source D) in paragraphs [3.2] and [4.2].",
-            "question": "What phrase did Kipling use to define colonized peoples, and what phrase did Morel use to expose European greed?"
+            "question": "What phrase did Kipling use to define colonised peoples, and what phrase did Morel use to expose European greed?"
           }
         ],
         "source_context": {
           "Source A": "Contemporary engraving by Adalbert von Rößler depicting German Chancellor Otto von Bismarck presiding over the opening of the Berlin Conference in November 1884. Bismarck addresses ambassadors from fourteen European powers in front of a giant wall map of Africa. Not a single African representative was invited. **Hinge Question:** How does Source A illustrate that the partition of Africa was an act of European diplomatic power that completely excluded African voices?",
           "Source B": "The world’s first fully automatic recoil-operated machine gun, invented by Hiram Maxim in 1884, firing 600 rounds per minute. British colonial forces deployed Maxim guns across Africa, including General Kitchener’s army at Omdurman in 1898. **Hinge Question:** Why did Victorian imperialists celebrate the Maxim gun as a \"humanitarian\" weapon of rapid pacification, while African historians view it as an instrument of mechanized slaughter?",
-          "Source C": "Poem published in 1899 urging imperial powers to colonize and rule foreign societies as a moral obligation. **Hinge Question:** What phrase reveals Kipling’s paternalistic belief that colonized peoples were incapable of governing themselves?",
-          "Source D": "British journalist E. D. Morel founded the Congo Reform Association to expose the atrocities committed by European concession companies in Africa. **Hinge Question:** According to Morel, what was the real motivation that drove European syndicates into the African interior?",
+          "Source C": "Poem published in 1899 urging imperial powers to colonise and rule foreign societies as a moral obligation. **Hinge Question:** What phrase reveals Kipling’s paternalistic belief that colonised peoples were incapable of governing themselves?",
+          "Source D": "British journalist E. D. Morel founded the Congo Reform Association to expose the atrocities committed by European concession companies in Africa. **Hinge Question:** According to Morel, what was the real motivation that drove European trading companies into the African interior?",
           "Source E": "In 1888, agents representing diamond magnate Cecil Rhodes secured the \"Rudd Concession\" from King Lobengula of the Ndebele (Matabele) nation in southern Africa. While Lobengula believed he had merely granted limited digging rights to a few miners, Rhodes used the English text to claim all mineral rights across Zimbabwe and secure a royal charter for the British South Africa Company. Upon discovering the deception, Lobengula dispatched an urgent diplomatic petition directly to Queen Victoria. **Hinge Question:** Why did Cecil Rhodes and European imperialists rely on deceptive legal contracts alongside Maxim guns to seize African territories?"
         },
         "curriculum_link": "KS3 New Imperialism & The Scramble for Africa (1879–1914): Evaluating diplomatic partition, technological asymmetry (Maxim gun & quinine), colonial ideology, and African resistance.",
@@ -4364,14 +4342,14 @@ export default {
       "vocab": [
         {
           "term": "Scramble for Africa",
-          "definition": "The rapid invasion, occupation, and colonization of 90% of the African continent by European powers between 1881 and 1914.",
+          "definition": "The rapid invasion, occupation, and colonisation of 90% of the African continent by European powers between 1881 and 1914.",
           "syllables": "Scra-mble for A-fri-ca",
           "phonetic": "scramble for africa",
           "tier": "2"
         },
         {
           "term": "Berlin Conference (1884–85)",
-          "definition": "A meeting of fourteen European powers organized by Otto von Bismarck to establish ground rules for dividing Africa, without any African delegates present.",
+          "definition": "A meeting of fourteen European powers organised by Otto von Bismarck to establish ground rules for dividing Africa, without any African delegates present.",
           "syllables": "Be-rlin Co-nfe-re-nce (1884–85)",
           "phonetic": "berlin conference (1884–85)",
           "tier": "2"
@@ -4392,14 +4370,14 @@ export default {
         },
         {
           "term": "Paternalism",
-          "definition": "The condescending imperial ideology claiming European conquerors were \"father figures\" bringing moral civilization to supposedly childlike colonial peoples.",
+          "definition": "The condescending imperial ideology claiming European conquerors were \"father figures\" bringing moral civilisation to supposedly childlike colonial peoples.",
           "syllables": "Pa-te-rna-lism",
           "phonetic": "paternalism",
           "tier": "2"
         },
         {
           "term": "Chartered Company",
-          "definition": "A private commercial syndicate (such as Cecil Rhodes’s British South Africa Company) granted royal military and administrative powers to exploit colonial territory.",
+          "definition": "A private commercial company (such as Cecil Rhodes’s British South Africa Company) granted royal military and administrative powers to exploit colonial territory.",
           "syllables": "Cha-rte-red Co-mpa-ny",
           "phonetic": "chartered company",
           "tier": "2"
@@ -4419,11 +4397,11 @@ export default {
             "connective": "Legitimised the colonial partition of Africa under European international law and eliminated diplomatic friction between European imperial rivals.",
             "question": "Why did fourteen Western nations meet in Berlin in 1884 with no Africans?",
             "para_ref": "[4.1]",
-            "prose_hash": "18d8b97583"
+            "prose_hash": "6a0ba3ff54"
           },
           {
             "step": 2,
-            "date": "1884",
+            "date": "1885",
             "title": "The Doctrine of Effective Occupation",
             "actor": "European Imperial Expeditions",
             "tag": "🚩 EFFECTIVE OCCUPATION",
@@ -4431,19 +4409,19 @@ export default {
             "connective": "Accelerated an armed stampede of military columns into the interior to establish forts and claim rubber, mineral, and palm oil territories.",
             "question": "How did the rule of Effective Occupation speed up inland conquest?",
             "para_ref": "[4.2]",
-            "prose_hash": "e7567f5a19"
+            "prose_hash": "4e206cbc9b"
           },
           {
             "step": 3,
-            "date": "1884–1898",
-            "title": "The Maxim Gun, Quinine & Military Hegemony",
+            "date": "1885–1898",
+            "title": "The Maxim Gun, Quinine & Military Supremacy",
             "actor": "Hiram Maxim & British Imperial Forces",
             "tag": "⚙️ MAXIM GUN & QUININE",
             "trigger": "Hiram Maxim invented the automatic machine gun firing 600 rounds per minute, while quinine medicine neutralised deadly malaria in equatorial Africa.",
             "connective": "Gave small European forces overwhelming technological superiority over brave African resistance armies, culminating in the 1898 Battle of Omdurman.",
             "question": "How did quinine medicine and Maxim guns enable conquest in Africa?",
             "para_ref": "[4.3]",
-            "prose_hash": "8052d446fa"
+            "prose_hash": "04097d3868"
           },
           {
             "step": 4,
@@ -4455,11 +4433,11 @@ export default {
             "connective": "Wrapped diamond monopolies and violent land seizures in the soothing language of Christian paternalism so voters viewed conquest as charity.",
             "question": "How did Rudyard Kipling’s 1899 poem try to justify overseas conquest?",
             "para_ref": "[4.4]",
-            "prose_hash": "71153e9d16"
+            "prose_hash": "852ad5b370"
           },
           {
             "step": 5,
-            "date": "1920",
+            "date": "1900–1908",
             "title": "Rubber Quotas & Terror in the Congo",
             "actor": "E. D. Morel & African Reformers",
             "tag": "⚠️ EXPOSING PLUNDER",
@@ -4467,7 +4445,7 @@ export default {
             "connective": "Exposed the hypocrisy of the civilising mission, enriching European tycoons while causing the premature deaths of an estimated ten million Congolese people.",
             "question": "How did King Leopold II’s rubber quotas cause terror across the Congo?",
             "para_ref": "[4.5]",
-            "prose_hash": "ca7360b54a"
+            "prose_hash": "89699cb4aa"
           }
         ]
       },
@@ -4496,22 +4474,22 @@ export default {
       "narrative_blocks": [
         {
           "theme_heading": "The Berlin West Africa Conference 1884–1885 (1884–1885)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Beneath crystal chandeliers in Berlin in November 1884, frock-coated diplomats stood before a five-metre wall map of Africa with coloured pencils poised. Hosted by German Chancellor Otto von Bismarck to stop rival powers fighting each other over Congo river trade, envoys from fourteen Western imperial nations haggled politely over rivers and mountains most had never seen.</p><p class=\"prose-p\">Straight-edge rulers sliced cleanly right through centuries-old kingdoms, pasture trails, and language groups. Most telling of all, around Bismarck’s mahogany table sat precisely zero Africans—not one king, chief, or envoy from the continent being carved up.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In November 1884, German Chancellor Otto von Bismarck invited diplomats to Berlin for a conference lasting into 1885. Rival European governments were clashing over trade along the Congo River, and Bismarck wanted them to partition Africa peacefully without fighting a European war. Envoys from fourteen Western imperial nations stood around a giant wall map of Africa.</p>\n<p class=\"prose-p\">Using straight rulers, diplomats drew geometric border lines slicing right through ancient kingdoms, trade routes, and shared languages. Most revealing of all, around the conference table sat zero Africans. Not a single African king, elder, or envoy was invited to speak for the continent being divided.</p>",
           "title": "The Berlin West Africa Conference 1884–1885 (1884–1885)",
           "heading": "The Berlin West Africa Conference 1884–1885 (1884–1885)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Beneath crystal chandeliers in Berlin in November 1884, frock-coated diplomats stood before a five-metre wall map of Africa with coloured pencils poised. Hosted by German Chancellor Otto von Bismarck to stop rival powers fighting each other over Congo river trade, envoys from fourteen Western imperial nations haggled politely over rivers and mountains most had never seen.</p><p class=\"prose-p\">Straight-edge rulers sliced cleanly right through centuries-old kingdoms, pasture trails, and language groups. Most telling of all, around Bismarck’s mahogany table sat precisely zero Africans—not one king, chief, or envoy from the continent being carved up.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In November 1884, representatives from fourteen Western imperial nations gathered in Berlin to carve up the African continent without triggering war between themselves. Convened by German Chancellor Otto von Bismarck, the diplomatic delegates sat around large tables negotiating imperial territorial claims.</p><p class=\"prose-p\">European diplomats partitioned ancient kingdoms by drawing lines across maps, dividing linguistic communities and trading corridors with artificial geometric borders. Tellingly, zero Africans invited were allowed to participate in decisions determining the sovereign fate of their homelands.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In November 1884, German Chancellor Otto von Bismarck invited diplomats to Berlin for a conference lasting into 1885. Rival European governments were clashing over trade along the Congo River, and Bismarck wanted them to partition Africa peacefully without fighting a European war. Envoys from fourteen Western imperial nations stood around a giant wall map of Africa.</p>\n<p class=\"prose-p\">Using straight rulers, diplomats drew geometric border lines slicing right through ancient kingdoms, trade routes, and shared languages. Most revealing of all, around the conference table sat zero Africans. Not a single African king, elder, or envoy was invited to speak for the continent being divided.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In November 1884, German Chancellor Otto von Bismarck invited diplomats to Berlin for a conference lasting into 1885. Rival European governments were clashing over trade along the Congo River, and Bismarck wanted them to partition Africa peacefully without fighting a European war. Envoys from fourteen Western imperial nations stood around a giant wall map of Africa.</p>\n<p class=\"prose-p\">Using straight rulers, diplomats drew geometric border lines slicing right through ancient kingdoms, trade routes, and shared languages. Most revealing of all, around the conference table sat zero Africans. Not a single African king, elder, or envoy was invited to speak for the continent being divided.</p>",
           "image": "/images/ks3_sbe/sbe_l4_b0_berlin_conference_cartoon_1884.jpg",
           "image_alt": "December 1884 Belgian satirical cartoon by François Maréchal showing King Leopold II standing at a table covered with a map labelled AFRIQUE slicing a large pumpkin inscribed CONGO with a knife flanked by crowned Emperor Wilhelm I of Germany and the Russian bear",
           "caption": "Satirical Cartoon on the Berlin Conference: King Leopold II Carving the 'Congo' Above a Map of 'Afrique' Flanked by Crowned European Powers (François Maréchal, Le Frondeur, 20 December 1884): Fourteen Western nations partitioned Africa with zero African leaders invited."
         },
         {
           "theme_heading": "The Principle of Effective Occupation (1885–1914)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Before Berlin, European empires had lazily shaded coastal strips on maps while leaving great inland kingdoms largely untouched. Bismarck’s delegates tore up that habit by writing the Principle of Effective Occupation into international treaty law, ruling that empires could no longer claim interiors merely by building coastal forts or minor coastal trading settlements.</p><p class=\"prose-p\">To make a border stick in European eyes, governments now had to prove real control on the ground by marching troops into interior regions and establishing fortified administrative posts, flagpoles, and tax collectors. That single rule triggered a ruthless armed race between European powers to conquer the African interior.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Before 1885, European powers mostly stayed near African beaches while leaving vast inland kingdoms independent. At Berlin, diplomats wrote the Principle of Effective Occupation into European treaty law. Empires could no longer claim inland territories on paper merely by building coastal forts or minor coastal trading settlements.</p>\n<p class=\"prose-p\">To make a border claim count among rivals, European powers had to prove physical control on the ground. That meant planting national flags, marching troops into interior regions and establishing fortified administrative posts and tax offices. Between 1885 and 1914, this rule sparked a ruthless armed race between European powers to conquer the African interior.</p>",
           "title": "The Principle of Effective Occupation (1885–1914)",
           "heading": "The Principle of Effective Occupation (1885–1914)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Before Berlin, European empires had lazily shaded coastal strips on maps while leaving great inland kingdoms largely untouched. Bismarck’s delegates tore up that habit by writing the Principle of Effective Occupation into international treaty law, ruling that empires could no longer claim interiors merely by building coastal forts or minor coastal trading settlements.</p><p class=\"prose-p\">To make a border stick in European eyes, governments now had to prove real control on the ground by marching troops into interior regions and establishing fortified administrative posts, flagpoles, and tax collectors. That single rule triggered a ruthless armed race between European powers to conquer the African interior.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> The Berlin Conference established the Principle of Effective Occupation to govern imperial land claims. Under this doctrine, European governments could no longer claim vast African territories merely by building coastal forts or establishing minor coastal trading settlements.</p><p class=\"prose-p\">Instead, empires had to demonstrate physical control by marching troops into interior regions, establishing fortified administrative posts, and planting national flags over tribal kingdoms. This rule unleashed a ruthless armed race between European powers to conquer the African interior.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Before 1885, European powers mostly stayed near African beaches while leaving vast inland kingdoms independent. At Berlin, diplomats wrote the Principle of Effective Occupation into European treaty law. Empires could no longer claim inland territories on paper merely by building coastal forts or minor coastal trading settlements.</p>\n<p class=\"prose-p\">To make a border claim count among rivals, European powers had to prove physical control on the ground. That meant planting national flags, marching troops into interior regions and establishing fortified administrative posts and tax offices. Between 1885 and 1914, this rule sparked a ruthless armed race between European powers to conquer the African interior.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Before 1885, European powers mostly stayed near African beaches while leaving vast inland kingdoms independent. At Berlin, diplomats wrote the Principle of Effective Occupation into European treaty law. Empires could no longer claim inland territories on paper merely by building coastal forts or minor coastal trading settlements.</p>\n<p class=\"prose-p\">To make a border claim count among rivals, European powers had to prove physical control on the ground. That meant planting national flags, marching troops into interior regions and establishing fortified administrative posts and tax offices. Between 1885 and 1914, this rule sparked a ruthless armed race between European powers to conquer the African interior.</p>",
           "image": "/images/second_british_empire/maps/sbe_map_l4_scramble_for_africa_resistance_1879_1914.svg",
           "caption": "Reference Map: The Scramble for Africa, Imperial Partition & African Resistance (1879–1914)—showing the 1884–85 Berlin Conference, Britain’s Suez-to-Cape axis, Leopold II’s Congo Free State, independent Ethiopia and Liberia, and armed resistance in Zululand and Matabeleland.",
           "image_alt": "KS3 Year 8 historical GIS map of the Scramble for Africa and African resistance (1879–1914) showing the 1884–85 Berlin Conference, Britain’s Suez-to-Cape axis, French colonies, Leopold II’s Congo Free State, independent Ethiopia and Liberia, Zululand, and Matabeleland",
@@ -4531,8 +4509,8 @@ export default {
                 "badge": "Effective Occupation • 0 Africans",
                 "date": "Nov 1884 – Feb 1885",
                 "title": "Berlin West Africa Conference (1884–85): Carving Up a Continent",
-                "body": "Convened by German Chancellor Otto von Bismarck without inviting a single African monarch or delegate, fourteen Western powers established the rule of “Effective Occupation”: empires had to march troops inland and plant administrative posts to claim territory. By 1914, over 90% of Africa was colonized, leaving only Ethiopia (which defeated Italy at Adwa in 1896) and Liberia independent.",
-                "details": "Convened by German Chancellor Otto von Bismarck without inviting a single African monarch or delegate, fourteen Western powers established the rule of “Effective Occupation”: empires had to march troops inland and plant administrative posts to claim territory. By 1914, over 90% of Africa was colonized, leaving only Ethiopia (which defeated Italy at Adwa in 1896) and Liberia independent.",
+                "body": "Convened by German Chancellor Otto von Bismarck without inviting a single African monarch or delegate, fourteen Western powers established the rule of “Effective Occupation”: empires had to march troops inland and plant administrative posts to claim territory. By 1914, over 90% of Africa was colonised, leaving only Ethiopia (which defeated Italy at Adwa in 1896) and Liberia independent.",
+                "details": "Convened by German Chancellor Otto von Bismarck without inviting a single African monarch or delegate, fourteen Western powers established the rule of “Effective Occupation”: empires had to march troops inland and plant administrative posts to claim territory. By 1914, over 90% of Africa was colonised, leaving only Ethiopia (which defeated Italy at Adwa in 1896) and Liberia independent.",
                 "hinge": "Why did the Berlin Conference’s “Effective Occupation” rule trigger a violent military stampede into the African interior?"
               },
               {
@@ -4603,8 +4581,8 @@ export default {
                 "badge": "Effective Occupation • 0 Africans",
                 "date": "Nov 1884 – Feb 1885",
                 "title": "Berlin West Africa Conference (1884–85): Carving Up a Continent",
-                "body": "Convened by German Chancellor Otto von Bismarck without inviting a single African monarch or delegate, fourteen Western powers established the rule of “Effective Occupation”: empires had to march troops inland and plant administrative posts to claim territory. By 1914, over 90% of Africa was colonized, leaving only Ethiopia (which defeated Italy at Adwa in 1896) and Liberia independent.",
-                "details": "Convened by German Chancellor Otto von Bismarck without inviting a single African monarch or delegate, fourteen Western powers established the rule of “Effective Occupation”: empires had to march troops inland and plant administrative posts to claim territory. By 1914, over 90% of Africa was colonized, leaving only Ethiopia (which defeated Italy at Adwa in 1896) and Liberia independent.",
+                "body": "Convened by German Chancellor Otto von Bismarck without inviting a single African monarch or delegate, fourteen Western powers established the rule of “Effective Occupation”: empires had to march troops inland and plant administrative posts to claim territory. By 1914, over 90% of Africa was colonised, leaving only Ethiopia (which defeated Italy at Adwa in 1896) and Liberia independent.",
+                "details": "Convened by German Chancellor Otto von Bismarck without inviting a single African monarch or delegate, fourteen Western powers established the rule of “Effective Occupation”: empires had to march troops inland and plant administrative posts to claim territory. By 1914, over 90% of Africa was colonised, leaving only Ethiopia (which defeated Italy at Adwa in 1896) and Liberia independent.",
                 "hinge": "Why did the Berlin Conference’s “Effective Occupation” rule trigger a violent military stampede into the African interior?"
               },
               {
@@ -4667,34 +4645,34 @@ export default {
           }
         },
         {
-          "theme_heading": "The Maxim Gun & Quinine: Military Asymmetry (1884–1898)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> For centuries West Africa had been nicknamed the \"White Man’s Grave\" because malarial mosquitoes killed European soldiers far faster than spears ever could. That shield vanished once military doctors dosed columns daily with quinine, a bitter anti-malarial medicine refined from South American cinchona tree bark.</p><p class=\"prose-p\">Healthy invaders carried an even deadlier American-born London invention: Hiram Maxim’s recoil-operated gun, spitting six hundred rounds per minute from canvas ammo belts. Outside Omdurman in Sudan in September 1898, Kitchener’s gunners mowed down over ten thousand brave Mahdist fighters before they could even reach British rifle lines, losing just forty-eight men.</p>",
-          "title": "The Maxim Gun & Quinine: Military Asymmetry (1884–1898)",
-          "heading": "The Maxim Gun & Quinine: Military Asymmetry (1884–1898)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> For centuries West Africa had been nicknamed the \"White Man’s Grave\" because malarial mosquitoes killed European soldiers far faster than spears ever could. That shield vanished once military doctors dosed columns daily with quinine, a bitter anti-malarial medicine refined from South American cinchona tree bark.</p><p class=\"prose-p\">Healthy invaders carried an even deadlier American-born London invention: Hiram Maxim’s recoil-operated gun, spitting six hundred rounds per minute from canvas ammo belts. Outside Omdurman in Sudan in September 1898, Kitchener’s gunners mowed down over ten thousand brave Mahdist fighters before they could even reach British rifle lines, losing just forty-eight men.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> European conquest of Africa was made possible by revolutionary technological advances. Quinine, an anti-malarial bitter bark fever medicine derived from South American cinchona trees, allowed European explorers and colonial troops to survive deadly tropical fevers in deep rainforests.</p><p class=\"prose-p\">Militarily, the invention of the Hiram Maxim machine gun produced devastating technological inequality on the battlefield. Firing six hundred rounds per minute, Maxim machine guns slaughtered traditional African armies, leaving ten thousand dead at Omdurman during Kitchener’s 1898 invasion of Sudan.</p>",
+          "theme_heading": "The Maxim Gun & Quinine: Military Asymmetry (1885–1898)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> For centuries, deadly mosquito-borne malaria stopped European armies from marching deep into tropical Africa. That barrier fell once military doctors gave soldiers daily doses of quinine—a bitter bark fever medicine refined from South American cinchona trees. Protected from fever, European columns carried a devastating new weapon invented by American-born engineer Hiram Maxim.</p>\n<p class=\"prose-p\">Maxim’s water-cooled automatic machine gun fired six hundred rounds per minute from a single trigger pull. In September 1898 outside Omdurman in Sudan, British General Kitchener turned Maxim guns against brave Sudanese Mahdist warriors. Within hours, gunfire left over ten thousand dead at Omdurman against just forty-eight British soldiers lost.</p>",
+          "title": "The Maxim Gun & Quinine: Military Asymmetry (1885–1898)",
+          "heading": "The Maxim Gun & Quinine: Military Asymmetry (1885–1898)",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> For centuries, deadly mosquito-borne malaria stopped European armies from marching deep into tropical Africa. That barrier fell once military doctors gave soldiers daily doses of quinine—a bitter bark fever medicine refined from South American cinchona trees. Protected from fever, European columns carried a devastating new weapon invented by American-born engineer Hiram Maxim.</p>\n<p class=\"prose-p\">Maxim’s water-cooled automatic machine gun fired six hundred rounds per minute from a single trigger pull. In September 1898 outside Omdurman in Sudan, British General Kitchener turned Maxim guns against brave Sudanese Mahdist warriors. Within hours, gunfire left over ten thousand dead at Omdurman against just forty-eight British soldiers lost.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> For centuries, deadly mosquito-borne malaria stopped European armies from marching deep into tropical Africa. That barrier fell once military doctors gave soldiers daily doses of quinine—a bitter bark fever medicine refined from South American cinchona trees. Protected from fever, European columns carried a devastating new weapon invented by American-born engineer Hiram Maxim.</p>\n<p class=\"prose-p\">Maxim’s water-cooled automatic machine gun fired six hundred rounds per minute from a single trigger pull. In September 1898 outside Omdurman in Sudan, British General Kitchener turned Maxim guns against brave Sudanese Mahdist warriors. Within hours, gunfire left over ten thousand dead at Omdurman against just forty-eight British soldiers lost.</p>",
           "image": "/images/ks3_sbe/sbe_l4_b2_battle_of_omdurman_1898.jpg",
           "image_alt": "1898 colour chromolithograph by A. Sutherland titled OMDURMAN — THE FIRST BATTLE — 6.30 a.m. SEPTEMBER 2nd, 1898 showing ranks of British, Sudanese, and Egyptian infantry and Maxim machine-gun batteries firing across open desert against thousands of charging Mahdist warriors",
           "caption": "'Omdurman — The First Battle, 2 September 1898' (A. Sutherland chromolithograph, Wellcome Collection V0041182): Numbered key 20–21 marks General Kitchener’s belt-fed Maxim machine-gun batteries, whose devastating firepower left over 10,000 Mahdist fighters dead."
         },
         {
           "theme_heading": "Rudyard Kipling & The Myth of \"The White Man's Burden\" (1899)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Shooting down spearmen with water-cooled machine guns required an awfully grand moral excuse back home at Sunday breakfast tables. In February 1899, Bombay-born poet Rudyard Kipling supplied it with \"The White Man’s Burden\", urging the United States and Britain to rule overseas empires as a thankless, noble chore.</p><p class=\"prose-p\">With breathtaking imperial nerve, Kipling cast conquerors as selfless schoolmasters while slandering colonised societies—many older than London itself—as \"half-devil and half-child\". Wrapped in this soothing language of Christian paternalism, diamond monopolies and land seizures could be sold to voters as charity.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Conquering foreign lands with machine guns needed a comforting moral excuse for voters back in Europe. In February 1899, British imperial poet Rudyard Kipling published a famous poem in <em>The Times</em> titled \"The White Man’s Burden\". Kipling urged the United States and Britain to rule non-white overseas populations as a noble task.</p>\n<p class=\"prose-p\">Claiming selfless duty, Kipling portrayed armed conquerors as patient teachers bringing order to the world. Worse still, his verses used the degrading racist slur \"half-devil and half-child\" to insult ancient colonised societies. Dressed up as Christian charity, violent land seizures and diamond monopolies were sold to voters as kindness.</p>",
           "title": "Rudyard Kipling & The Myth of \"The White Man's Burden\" (1899)",
           "heading": "Rudyard Kipling & The Myth of \"The White Man's Burden\" (1899)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Shooting down spearmen with water-cooled machine guns required an awfully grand moral excuse back home at Sunday breakfast tables. In February 1899, Bombay-born poet Rudyard Kipling supplied it with \"The White Man’s Burden\", urging the United States and Britain to rule overseas empires as a thankless, noble chore.</p><p class=\"prose-p\">With breathtaking imperial nerve, Kipling cast conquerors as selfless schoolmasters while slandering colonised societies—many older than London itself—as \"half-devil and half-child\". Wrapped in this soothing language of Christian paternalism, diamond monopolies and land seizures could be sold to voters as charity.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Imperial conquest was underpinned by pervasive racial propaganda. In February 1899, author Rudyard Kipling published an influential poem in The Times titled \"The White Man's Burden\", urging the United States and Britain to conquer non-white populations overseas.</p><p class=\"prose-p\">Kipling justified imperial violence by claiming selfless duty and moral mission, while openly dehumanising colonized peoples using the racist slur half-devil and half-child. This paternalistic ideology masked brutal economic plunder beneath the noble language of Christian civilization.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Conquering foreign lands with machine guns needed a comforting moral excuse for voters back in Europe. In February 1899, British imperial poet Rudyard Kipling published a famous poem in <em>The Times</em> titled \"The White Man’s Burden\". Kipling urged the United States and Britain to rule non-white overseas populations as a noble task.</p>\n<p class=\"prose-p\">Claiming selfless duty, Kipling portrayed armed conquerors as patient teachers bringing order to the world. Worse still, his verses used the degrading racist slur \"half-devil and half-child\" to insult ancient colonised societies. Dressed up as Christian charity, violent land seizures and diamond monopolies were sold to voters as kindness.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Conquering foreign lands with machine guns needed a comforting moral excuse for voters back in Europe. In February 1899, British imperial poet Rudyard Kipling published a famous poem in <em>The Times</em> titled \"The White Man’s Burden\". Kipling urged the United States and Britain to rule non-white overseas populations as a noble task.</p>\n<p class=\"prose-p\">Claiming selfless duty, Kipling portrayed armed conquerors as patient teachers bringing order to the world. Worse still, his verses used the degrading racist slur \"half-devil and half-child\" to insult ancient colonised societies. Dressed up as Christian charity, violent land seizures and diamond monopolies were sold to voters as kindness.</p>",
           "image": "/images/ks3_sbe/sbe_l4_b3_rudyard_kipling_portrait.jpg",
           "caption": "Author and Poet Rudyard Kipling (photographed by Elliott & Fry, June 1895): His February 1899 poem 'The White Man’s Burden' used paternalistic racial stereotypes to frame violent colonial conquest as a moral 'civilising mission'.",
           "image_alt": "Elliott & Fry half-length studio portrait photograph of author Rudyard Kipling wearing wire-rimmed spectacles, a thick dark moustache, and a dark tweed suit"
         },
         {
-          "theme_heading": "Resource Extraction, Cetshwayo & Resistance in the Congo (1879–1908)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Down on the Antwerp docks around 1900, shipping clerk E. D. Morel noticed a chilling puzzle in the cargo ledgers: ships from King Leopold II’s personal Congo Free State arrived bursting with wild rubber and ivory, yet sailed back carrying zero trade goods—only rifles, bullets, and chains. Across colonised Africa, regimes extracted rubber and palm oil, copper, and diamonds through forced labour.</p><p class=\"prose-p\">In Leopold’s Congo, gendarmes burned villages, held wives hostage, and collected baskets of severed hands to prove every cartridge had been spent enforcing rubber quotas. Behind Europe’s \"civilising\" speeches, forced-labour terror killed an estimated ten million Congolese people.</p>",
-          "title": "Resource Extraction, Cetshwayo & Resistance in the Congo (1879–1908)",
-          "heading": "Resource Extraction, Cetshwayo & Resistance in the Congo (1879–1908)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Down on the Antwerp docks around 1900, shipping clerk E. D. Morel noticed a chilling puzzle in the cargo ledgers: ships from King Leopold II’s personal Congo Free State arrived bursting with wild rubber and ivory, yet sailed back carrying zero trade goods—only rifles, bullets, and chains. Across colonised Africa, regimes extracted rubber and palm oil, copper, and diamonds through forced labour.</p><p class=\"prose-p\">In Leopold’s Congo, gendarmes burned villages, held wives hostage, and collected baskets of severed hands to prove every cartridge had been spent enforcing rubber quotas. Behind Europe’s \"civilising\" speeches, forced-labour terror killed an estimated ten million Congolese people.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Behind civilizing rhetoric lay unvarnished economic exploitation. European colonial authorities seized vast territories, stealing rubber and palm oil, copper, diamonds, and ivory from indigenous African populations through forced labour and confiscatory taxes.</p><p class=\"prose-p\">In King Leopold II’s Congo Free State, failure to fulfill severe rubber quotas led to hostage taking, village burnings, and severed hands in Congo. This state-backed terror operated primarily for enriching European tycoons while causing the premature deaths of an estimated ten million Congolese people.</p>",
+          "theme_heading": "Resource Extraction and Terror in the Congo (1900–1908)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Around 1900 on Belgium’s Antwerp docks, shipping clerk E. D. Morel spotted a grim clue in cargo ledgers. Ships from Belgian King Leopold II’s Congo Free State unloaded ivory and rubber, yet sailed back carrying only guns and chains. Across Africa, colonial companies grew rich seizing wild rubber and palm oil alongside copper and diamonds.</p>\n<p class=\"prose-p\">In Leopold’s Congo, armed guards burned villages and took hostages to enforce brutal wild-rubber quotas. Soldiers cut off and collected severed hands in the Congo to prove bullets were not wasted. Behind Europe’s proud talk of civilisation, forced labour and terror killed an estimated ten million Congolese people.</p>",
+          "title": "Resource Extraction and Terror in the Congo (1900–1908)",
+          "heading": "Resource Extraction and Terror in the Congo (1900–1908)",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Around 1900 on Belgium’s Antwerp docks, shipping clerk E. D. Morel spotted a grim clue in cargo ledgers. Ships from Belgian King Leopold II’s Congo Free State unloaded ivory and rubber, yet sailed back carrying only guns and chains. Across Africa, colonial companies grew rich seizing wild rubber and palm oil alongside copper and diamonds.</p>\n<p class=\"prose-p\">In Leopold’s Congo, armed guards burned villages and took hostages to enforce brutal wild-rubber quotas. Soldiers cut off and collected severed hands in the Congo to prove bullets were not wasted. Behind Europe’s proud talk of civilisation, forced labour and terror killed an estimated ten million Congolese people.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Around 1900 on Belgium’s Antwerp docks, shipping clerk E. D. Morel spotted a grim clue in cargo ledgers. Ships from Belgian King Leopold II’s Congo Free State unloaded ivory and rubber, yet sailed back carrying only guns and chains. Across Africa, colonial companies grew rich stealing rubber and palm oil, copper, and diamonds.</p>\n<p class=\"prose-p\">In Leopold’s Congo, armed guards burned villages and took hostages to enforce brutal wild-rubber quotas. Soldiers collected severed hands in the Congo to prove bullets were not wasted, while enriching European tycoons. Behind Europe’s proud talk of civilisation, forced labour and terror killed an estimated ten million Congolese people.</p>",
           "image": "/images/cetshwayo_king_of_zulus.jpg",
           "caption": "King Cetshwayo kaMpande of the Zulu Kingdom (photographed by Alexander Bassano, 1882): Cetshwayo’s disciplined regiments defeated invading British troops at Isandlwana in January 1879 before colonial artillery and rapid-fire rifles overwhelmed Zululand.",
           "image_alt": "Alexander Bassano’s 1882 studio portrait photograph of King Cetshwayo kaMpande of the Zulu Kingdom wearing the traditional Zulu headring (isicoco) above a dark European double-breasted suit"
@@ -4791,7 +4769,7 @@ export default {
           "q": "How did European powers have to prove Effective Occupation over claimed African territories after 1885?",
           "options": [
             "Marching troops into interior regions and establishing fortified administrative posts",
-            "Purchasing land with silver bullion",
+            "Purchasing land with silver treasure",
             "Holding democratic plebiscites",
             "Securing papal bulls from Rome"
           ],
@@ -5007,24 +4985,13 @@ export default {
           "model_answer": "Recall: Quinine (preventing malaria), the steamship (navigating inland rivers), and the Maxim machine gun (delivering overwhelming firepower).\nExplain: European factories required massive supplies of industrial raw materials (copper for electrical wiring, rubber for tyres) while domestic markets were saturated, compelling governments to seize protected imperial trade zones.\nChallenge: Imperialists framed conquest as a noble humanitarian obligation ('The White Man's Burden') to bring Christianity, commerce, and civilization, disguising ruthless resource theft behind moral benevolence."
         },
         {
-          "id": "6WuoiR0I8Es",
-          "type": "youtube",
-          "url": "https://www.youtube.com/watch?v=6WuoiR0I8Es",
-          "title": "Zulu (1964) | Original Movie Trailer (Michael Caine / Stanley Baker)",
-          "duration": "2 mins 37 secs",
-          "pathway": "Cinematic",
-          "teacher_guidance": "Recommended Watch Window: 00:00–02:24 | Lesson Phase: Visual & Cultural Impact | Tone Alert: Classic cinema depicting the 1879 Battle of Rorke's Drift during the Anglo-Zulu War.",
-          "viewing_task": "[01:15] Cinematic Discussion Focus: How does the film frame British imperial soldiers facing the Zulu impi? How does cinema shape public memory of imperial military conflicts?",
-          "model_answer": "Cinematic Discussion Focus: The film depicts British soldiers as heroic underdogs defending an isolated outpost with stoic discipline, while presenting Zulu warriors as brave and disciplined. However, the film omits the aggressive British invasion of Zululand that triggered the war and ignores the broader catastrophe of British colonial annexation."
-        },
-        {
           "type": "youtube",
           "id": "JG3uCJGlhZo",
           "url": "https://www.youtube.com/watch?v=JG3uCJGlhZo",
           "title": "Empire: Playing the Game (Episode 3) | BBC / Jeremy Paxman",
           "duration": "58 mins 53 secs",
           "pathway": "Documentary Depth",
-          "teacher_guidance": "Recommended Watch Window: 02:00–14:00 | Lesson Phase: Imperial Conquest & The Scramble for Africa | Tone Alert: Authoritative BBC documentary analyzing Cecil Rhodes, the Maxim gun, and the partition of Africa.",
+          "teacher_guidance": "Recommended Watch Window: 02:00–14:00 | Lesson Phase: Imperial Conquest & The Scramble for Africa | Tone Alert: Authoritative BBC documentary analysing Cecil Rhodes, the Maxim gun, and the partition of Africa.",
           "viewing_task": "[06:20] Technological Superiority: How did the invention of the Maxim machine gun decisively shift power to British forces during the Scramble for Africa?",
           "model_answer": "The Maxim gun enabled small contingents of British and colonial troops to devastate vastly larger African armies, turning imperial battles into one-sided slaughter and facilitating rapid territorial annexation."
         }
@@ -5065,8 +5032,8 @@ export default {
           "citation": "Imperial War Museums / Royal Armouries, Leeds.",
           "source_context": "The world’s first fully automatic recoil-operated machine gun, invented by Hiram Maxim in 1884, firing 600 rounds per minute. British colonial forces deployed Maxim guns across Africa, including General Kitchener’s army at Omdurman in 1898.",
           "teacher_notes": {
-            "source_context": "The world’s first fully automatic recoil-operated machine gun, invented by Hiram Maxim in 1884, firing 600 rounds per minute. British colonial forces deployed Maxim guns across Africa, including General Kitchener’s army at Omdurman in 1898. **Hinge Question:** Why did Victorian imperialists celebrate the Maxim gun as a \"humanitarian\" weapon of rapid pacification, while African historians view it as an instrument of mechanized slaughter?",
-            "hinge_question": "Why did Victorian imperialists celebrate the Maxim gun as a \"humanitarian\" weapon of rapid pacification, while African historians view it as an instrument of mechanized slaughter?"
+            "source_context": "The world’s first fully automatic recoil-operated machine gun, invented by Hiram Maxim in 1884, firing 600 rounds per minute. British colonial forces deployed Maxim guns across Africa, including General Kitchener’s army at Omdurman in 1898. **Hinge Question:** Why did Victorian imperialists celebrate the Maxim gun as a \"humanitarian\" weapon of rapid pacification, while African historians view it as an instrument of mechanised slaughter?",
+            "hinge_question": "Why did Victorian imperialists celebrate the Maxim gun as a \"humanitarian\" weapon of rapid pacification, while African historians view it as an instrument of mechanised slaughter?"
           },
           "type": "visual",
           "src": "/images/ks3_sbe/sbe_l4_s1_maxim_machine_gun_1895.jpg",
@@ -5075,19 +5042,19 @@ export default {
         {
           "letter": "C",
           "title": "Source C (Imperial Poetry): Rudyard Kipling, The White Man’s Burden (1899)",
-          "context": "Poem published in 1899 urging imperial powers to colonize and rule foreign societies as a moral obligation.",
+          "context": "Poem published in 1899 urging imperial powers to colonise and rule foreign societies as a moral obligation.",
           "text": "“Take up the White Man’s burden—\nSend forth the best ye breed—\nGo bind your sons to exile\nTo serve your captives’ need;\n\nTo wait in heavy harness,\nOn fluttered folk and wild—\nYour new-caught, sullen peoples,\nHalf-devil and half-child.”",
           "caption": "Source C: Excerpt from Rudyard Kipling’s famous poem, published in McClure’s Magazine in February 1899.",
           "id": "sbe_l4_src_c",
           "question": "How did Kipling use racist ideas to justify conquering foreign lands?",
           "question_badge": "Propaganda & Ideology",
           "question_type": "Propaganda & Ideology",
-          "model_answer": "Kipling claimed that Europeans had a noble moral duty to govern non-white peoples, insultingly describing colonized people as child-like and uncivilized to disguise ruthless imperial robbery.",
+          "model_answer": "Kipling claimed that Europeans had a noble moral duty to govern non-white peoples, insultingly describing colonised people as child-like and uncivilized to disguise ruthless imperial robbery.",
           "citation": "Rudyard Kipling • McClure's Magazine, February 1899.",
-          "source_context": "Poem published in 1899 urging imperial powers to colonize and rule foreign societies as a moral obligation.",
+          "source_context": "Poem published in 1899 urging imperial powers to colonise and rule foreign societies as a moral obligation.",
           "teacher_notes": {
-            "source_context": "Poem published in 1899 urging imperial powers to colonize and rule foreign societies as a moral obligation. **Hinge Question:** What phrase reveals Kipling’s paternalistic belief that colonized peoples were incapable of governing themselves?",
-            "hinge_question": "What phrase reveals Kipling’s paternalistic belief that colonized peoples were incapable of governing themselves?"
+            "source_context": "Poem published in 1899 urging imperial powers to colonise and rule foreign societies as a moral obligation. **Hinge Question:** What phrase reveals Kipling’s paternalistic belief that colonised peoples were incapable of governing themselves?",
+            "hinge_question": "What phrase reveals Kipling’s paternalistic belief that colonised peoples were incapable of governing themselves?"
           },
           "type": "written",
           "src": "",
@@ -5105,12 +5072,12 @@ export default {
           "question": "How does Morel's text directly challenge Kipling's poem about the purpose of empire?",
           "question_badge": "Corroboration & Counter-Narrative",
           "question_type": "Corroboration & Counter-Narrative",
-          "model_answer": "Morel exposes the truth that Europeans invaded Africa for rubber, gold, and forced labor, proving that colonization brought misery and mass slaughter rather than civilization.",
+          "model_answer": "Morel exposes the truth that Europeans invaded Africa for rubber, gold, and forced labour, proving that colonisation brought misery and mass slaughter rather than civilisation.",
           "citation": "E. D. Morel • National Labour Press, Manchester, 1920 / British Library.",
           "source_context": "British journalist E. D. Morel founded the Congo Reform Association to expose the atrocities committed by European concession companies in Africa.",
           "teacher_notes": {
-            "source_context": "British journalist E. D. Morel founded the Congo Reform Association to expose the atrocities committed by European concession companies in Africa. **Hinge Question:** According to Morel, what was the real motivation that drove European syndicates into the African interior?",
-            "hinge_question": "According to Morel, what was the real motivation that drove European syndicates into the African interior?"
+            "source_context": "British journalist E. D. Morel founded the Congo Reform Association to expose the atrocities committed by European concession companies in Africa. **Hinge Question:** According to Morel, what was the real motivation that drove European trading companies into the African interior?",
+            "hinge_question": "According to Morel, what was the real motivation that drove European trading companies into the African interior?"
           },
           "type": "written",
           "src": "",
@@ -5155,14 +5122,14 @@ export default {
           ],
           "hints": [
             "Point: Explain how technological and medical breakthroughs gave European armies overwhelming military advantages [4.1, 4.2].",
-            "Evidence: Cite Hiram Maxim’s machine gun (firing 600 rounds per minute), steam gunboats penetrating African river systems, and quinine treatment for malaria [4.2].",
-            "Explanation: Explain how the 1884–85 Berlin Conference established diplomatic ground rules between European rivals to partition the continent without warring against each other [4.3].",
-            "Link: Show how African kingdoms were often divided against each other and unable to resist mechanized European firepower."
+            "Evidence: Cite Hiram Maxim’s machine gun (firing 600 rounds per minute), steam gunboats penetrating African river systems, and quinine treatment for malaria.",
+            "Explanation: Explain how the 1884–85 Berlin Conference established diplomatic ground rules between European rivals to partition the continent without warring against each other.",
+            "Link: Show how African kingdoms were often divided against each other and unable to resist mechanised European firepower."
           ],
           "scaffolding": {
             "structure_strip": [
               "PEEL 1 (Technological & Medical Superiority): The Maxim machine gun, steam gunboats, and quinine treatment against malaria [4.1, 4.2].",
-              "PEEL 2 (Diplomatic Consensus at Berlin Conference): The 1884–85 conference establishing \"effective occupation\" to avoid European war [4.3].",
+              "PEEL 2 (Diplomatic Consensus at Berlin Conference): The 1884–85 conference establishing \"effective occupation\" to avoid European war.",
               "PEEL 3 (Economic Greed & Strategic Imperial Rivalry): Cecil Rhodes, King Leopold II, copper, rubber, gold, and securing the Cape-to-Cairo route [4.4, 4.5].",
               "Conclusion: Weigh whether industrial military technology or imperial diplomatic coordination was most decisive."
             ],
@@ -5231,13 +5198,13 @@ export default {
           "question": "Why did fourteen Western nations meet in Berlin in 1884 with no Africans?",
           "heading": "Why did fourteen Western nations meet in Berlin in 1884 with no Africans?",
           "focus_clue": "Why did fourteen Western nations meet in Berlin in 1884 with no Africans?",
-          "prose_hash": "18d8b97583",
+          "prose_hash": "6a0ba3ff54",
           "para_ref": "[4.1]"
         },
         {
           "step": 2,
           "paraRef": "[4.2]",
-          "date": "1884",
+          "date": "1885",
           "questionHeading": "How did the rule of Effective Occupation speed up inland conquest?",
           "bullets": [
             "Building Coastal Forts",
@@ -5261,17 +5228,17 @@ export default {
           ],
           "model_sentence": "European imperial powers moved beyond simply <strong>building Coastal Forts</strong> by aggressively <strong>marching Troops into Interior</strong> territories and <strong>planting National Flags</strong> to claim exclusive colonial sovereignty.",
           "title": "The Doctrine of Effective Occupation",
-          "dates": "1884",
+          "dates": "1885",
           "question": "How did the rule of Effective Occupation speed up inland conquest?",
           "heading": "How did the rule of Effective Occupation speed up inland conquest?",
           "focus_clue": "How did the rule of Effective Occupation speed up inland conquest?",
-          "prose_hash": "e7567f5a19",
+          "prose_hash": "4e206cbc9b",
           "para_ref": "[4.2]"
         },
         {
           "step": 3,
           "paraRef": "[4.3]",
-          "date": "1884–1898",
+          "date": "1885–1898",
           "questionHeading": "How did quinine medicine and Maxim guns enable conquest in Africa?",
           "bullets": [
             "Six Hundred Rounds per Minute",
@@ -5294,12 +5261,12 @@ export default {
             }
           ],
           "model_sentence": "Capable of firing <strong>Six Hundred Rounds per Minute</strong> and protected by <strong>Bitter Bark Fever Medicine</strong>, British Maxim guns left <strong>Ten Thousand Dead at Omdurman</strong>.",
-          "title": "The Maxim Gun, Quinine & Military Hegemony",
-          "dates": "1884–1898",
+          "title": "The Maxim Gun, Quinine & Military Supremacy",
+          "dates": "1885–1898",
           "question": "How did quinine medicine and Maxim guns enable conquest in Africa?",
           "heading": "How did quinine medicine and Maxim guns enable conquest in Africa?",
           "focus_clue": "How did quinine medicine and Maxim guns enable conquest in Africa?",
-          "prose_hash": "8052d446fa",
+          "prose_hash": "04097d3868",
           "para_ref": "[4.3]"
         },
         {
@@ -5316,7 +5283,7 @@ export default {
           "words": [
             {
               "term": "Poem in The Times",
-              "clue": "In 1899, imperial poet Rudyard Kipling published an influential poem in The Times titled The White Man’s Burden ."
+              "clue": "In 1899, imperial poet Rudyard Kipling published an influential poem in The Times titled The White Man’s Burden."
             },
             {
               "term": "Claiming Selfless Duty",
@@ -5333,13 +5300,13 @@ export default {
           "question": "How did Rudyard Kipling’s 1899 poem try to justify overseas conquest?",
           "heading": "How did Rudyard Kipling’s 1899 poem try to justify overseas conquest?",
           "focus_clue": "How did Rudyard Kipling’s 1899 poem try to justify overseas conquest?",
-          "prose_hash": "71153e9d16",
+          "prose_hash": "852ad5b370",
           "para_ref": "[4.4]"
         },
         {
           "step": 5,
           "paraRef": "[4.5]",
-          "date": "1920",
+          "date": "1900–1908",
           "questionHeading": "How did King Leopold II’s rubber quotas cause terror across the Congo?",
           "bullets": [
             "Stealing Rubber and Palm Oil",
@@ -5363,11 +5330,11 @@ export default {
           ],
           "model_sentence": "Through <strong>stealing Rubber and Palm Oil</strong> and the implementation of <strong>Severed Hands in Congo</strong>, structural pressure mounted, directly precipitating <strong>Enriching European Tycoons</strong>.",
           "title": "Rubber Quotas & Terror in the Congo",
-          "dates": "1920",
+          "dates": "1900–1908",
           "question": "How did King Leopold II’s rubber quotas cause terror across the Congo?",
           "heading": "How did King Leopold II’s rubber quotas cause terror across the Congo?",
           "focus_clue": "How did King Leopold II’s rubber quotas cause terror across the Congo?",
-          "prose_hash": "ca7360b54a",
+          "prose_hash": "89699cb4aa",
           "para_ref": "[4.5]"
         }
       ],
@@ -5395,7 +5362,7 @@ export default {
             "date": "1884–1885",
             "img": "/images/ks3_sbe/sbe_l4_s0_berlin_conference_roessler_1884.jpg",
             "mode": "landscape",
-            "pos": "center 40%",
+            "pos": "centre 40%",
             "stat": "14 Western Powers Carved Map With Zero Africans",
             "html": "In <strong>1884</strong>, <strong>Otto von Bismarck</strong> hosted 14 Western nations in Berlin. Diplomats drew straight borders across African kingdoms with <strong>zero African leaders</strong> invited.",
             "spoken": "How did European industrial powers partition Africa, and how did they try to justify conquest? <short pause> In 1884 , Otto von Bismarck hosted 14 Western nations in Berlin. Diplomats drew straight borders across African kingdoms with zero African leaders invited.",
@@ -5406,7 +5373,7 @@ export default {
           {
             "badge": "Stage 2",
             "heading": "Effective Occupation Rule",
-            "date": "1885–1914",
+            "date": "1885",
             "img": "/images/map_africa_1914.png",
             "mode": "contain-light",
             "stat": "Empires Needed Inland Troops to Claim Territory",
@@ -5419,7 +5386,7 @@ export default {
           {
             "badge": "Stage 3",
             "heading": "Quinine & The Maxim Gun",
-            "date": "1884–1898",
+            "date": "1885–1898",
             "img": "/images/ks3_sbe/sbe_l4_s1_maxim_machine_gun_1895.jpg",
             "mode": "landscape",
             "stat": "600 Rounds/Min Killed 10,000 at Omdurman (1898)",
@@ -5432,7 +5399,7 @@ export default {
           {
             "badge": "Stage 4",
             "heading": "Kipling’s Imperial Myth",
-            "date": "Feb 1899",
+            "date": "1899",
             "img": "/images/rudyard_kipling.jpg",
             "mode": "contain-light",
             "stat": "1899 Poem Masked Conquest Behind Moral Slogans",
@@ -5445,7 +5412,7 @@ export default {
           {
             "badge": "Stage 5",
             "heading": "Rubber Plunder & Congo Terror",
-            "date": "1885–1908",
+            "date": "1900–1908",
             "img": "/images/pears_soap_white_mans_burden.jpg",
             "mode": "contain-light",
             "stat": "Forced Rubber Quotas Cost Millions of Lives",
@@ -5485,7 +5452,7 @@ export default {
           ]
         ]
       },
-      "vocab_cloze_text": "At the [Berlin Conference (1884–85)], fourteen Western powers accelerated the [Scramble for Africa] without inviting a single African leader, demanding [Effective Occupation] on the ground to claim territory. Private syndicates such as Rhodes’s [Chartered Company] used quinine and the rapid-firing [Maxim Gun] to crush resistance, cloaking violent conquest and resource plunder behind claims of civilising [Paternalism].",
+      "vocab_cloze_text": "At the [Berlin Conference (1884–85)], fourteen Western powers accelerated the [Scramble for Africa] without inviting a single African leader, demanding [Effective Occupation] on the ground to claim territory. Private companies such as Rhodes’s [Chartered Company] used quinine and the rapid-firing [Maxim Gun] to crush resistance, cloaking violent conquest and resource plunder behind claims of civilising [Paternalism].",
       "pair_share": {
         "prompt": "Discuss with your partner: Why did European powers portray the Scramble for Africa as a 'civilising mission' when conquest relied on the Maxim gun and resource extraction?",
         "think": "Spend 1 minute reviewing paragraphs [4.3] and [4.4], contrasting the Maxim gun at Omdurman with Kipling's poem 'The White Man's Burden'.",
@@ -5496,11 +5463,11 @@ export default {
         "image": "/images/upgraded/ks3-empire-gw/sbe_l4_banner_rorkes_drift_1879.jpg",
         "alt": "Alphonse de Neuville’s 1880 oil painting The Defence of Rorke’s Drift depicting British redcoats in pith helmets firing behind biscuit-box barricades beside a burning thatch hospital roof during the 1879 Anglo-Zulu War",
         "caption": "The Defence of Rorke’s Drift, January 1879 (Alphonse de Neuville, 1880, Art Gallery of New South Wales): Fierce Zulu resistance during the 1879 Anglo-Zulu War preceded the 1884–1885 Berlin Conference and the Maxim-gun partition of Africa.",
-        "position": "center 48%"
+        "position": "centre 48%"
       },
       "banner_image": "/images/upgraded/ks3-empire-gw/sbe_l4_banner_rorkes_drift_1879.jpg",
       "hero_image": "/images/upgraded/ks3-empire-gw/sbe_l4_banner_rorkes_drift_1879.jpg",
-      "banner_position": "center 48%",
+      "banner_position": "centre 48%",
       "card_image": "/images/ks3_sbe/sbe_l4_card_battle_of_isandlwana_fripp.jpg",
       "enquiry": "How did European industrial powers partition Africa, and how was conquest justified?",
       "enquiryQuestion": "How did European industrial powers partition Africa, and how was conquest justified?",
@@ -5510,7 +5477,7 @@ export default {
     },
     {
       "id": "lesson_5",
-      "title": "The Imperial Verdict: Workshop of the World or Exploitation",
+      "title": "Workshop of the World or Age of Extraction (1851–1914)",
       "teacher_notes": {
         "primer": "The capstone synoptic enquiry of the Second British Empire unit. Pupils bring together the entire nineteenth-century imperial arc—from Portsmouth Royal Dockyard and gunboat diplomacy, through the Bengal Diwani, Indian de-industrialisation, and the 1857 Rebellion, to the Berlin Conference and Scramble for Africa—engaging directly with Dadabhai Naoroji’s 'Drain of Wealth' critique alongside Victorian imperial apologists to reach a balanced, evidence-grounded historical verdict.",
         "delivery_plan": {
@@ -5536,7 +5503,7 @@ export default {
               {
                 "time": "45–50m",
                 "label": "Formative Hinge Plenary",
-                "instruction": "Conduct check for understanding on Hinge Question 3: Can the industrial success of Victorian Britain be morally separated from the colonization and de-industrialisation of India?"
+                "instruction": "Conduct check for understanding on Hinge Question 3: Can the industrial success of Victorian Britain be morally separated from the colonisation and de-industrialisation of India?"
               }
             ]
           },
@@ -5546,11 +5513,11 @@ export default {
               {
                 "time": "00–10m",
                 "label": "Spaced Retrieval & Vocab Anchor",
-                "instruction": "Complete retrieval Do Now in printed workbook. Review foundational historiographical schools: Optimists (Ashton/Hartwell) vs. Pessimists (Thompson/Hobsbawm)."
+                "instruction": "Complete retrieval Do Now in printed workbook. Review foundational historical schools: Optimists (Ashton/Hartwell) vs. Pessimists (Thompson/Hobsbawm)."
               },
               {
                 "time": "10–25m",
-                "label": "Shared Reading & Historiographical Debate",
+                "label": "Shared Reading & Historical Debate",
                 "instruction": "Read Acts 3 & 4. Debate the capstone historical verdict: Was 19th-century transformation a universal tide of progress or an imperial pyramid of structural inequality?"
               },
               {
@@ -5569,30 +5536,30 @@ export default {
         "objectives": [
           {
             "objective": "Evaluate the \"Optimist\" interpretation that industrialisation created unprecedented civilizational wealth and higher living standards.",
-            "primer": "Focus on paragraph [1.2] and Source A, guiding pupils to analyze quantitative statistical evidence: rising real wages, railway transport, and sanitation.",
+            "primer": "Focus on paragraph [1.2] and Source A, guiding pupils to analyse quantitative statistical evidence: rising real wages, railway transport, and sanitation.",
             "question": "What quantitative economic indicators do Optimist historians cite to prove that life improved for ordinary Britons?"
           },
           {
-            "objective": "Evaluate the \"Pessimist\" and Subaltern interpretations that human degradation, environmental ruin, and imperial exploitation outweighed material gains.",
+            "objective": "Evaluate the \"Pessimist\" and Colonised interpretations that human degradation, environmental ruin, and imperial exploitation outweighed material gains.",
             "primer": "Reference paragraph [2.2] and Source B, examining how rising GDP concealed physical exploitation, shortened life expectancy, and colonial plunder.",
             "question": "Why do critics argue that national economic growth concealed catastrophic human and environmental devastation?"
           },
           {
             "objective": "Synthesize domestic British transformation with global imperial extraction to construct a balanced historical judgment.",
             "primer": "Guide pupils to interrogate Source C and Source D in paragraphs [3.2] and [4.2], comparing the industrial bourgeoisie with colonial Indian subjects.",
-            "question": "Can the industrial success of Victorian Britain be morally separated from the colonization and de-industrialisation of India?"
+            "question": "Can the industrial success of Victorian Britain be morally separated from the colonisation and de-industrialisation of India?"
           }
         ],
         "source_context": {
           "Source A": "Economic data frequently cited by Optimist historians like Sir John Clapham and T.S. Ashton to demonstrate that the second half of the 19th century witnessed a substantial rise in working-class material living standards. **Hinge Question:** Why do statistical increases in sugar and tea consumption not necessarily prove that workers were happier or healthier?",
           "Source B": "Friedrich Engels spent two years investigating Manchester textile factories for his family firm, documenting the human alienation and bodily destruction of the proletariat. **Hinge Question:** How does Engels' critique challenge the cold economic statistics presented by Optimist historians?",
           "Source C": "John Leech's celebrated 1843 engraving visually divided Victorian society into two distinct worlds: the gilded, lavish salon of the capitalist bourgeoisie above, and the dark, subterranean pit of working-class toil below. **Hinge Question:** How does Leech use visual contrast in Source C to challenge the Victorian narrative of universal industrial progress?",
-          "Source D": "Dadabhai Naoroji's pioneering 'Drain Theory' provided the scientific economic critique that underpinned the Indian National Congress, proving that British prosperity was subsidized by colonial impoverishment. **Hinge Question:** What evidence does Source D provide that Victorian British wealth was directly dependent upon the systematic underdevelopment of India?",
+          "Source D": "Dadabhai Naoroji's pioneering 'Drain Theory' provided the scientific economic critique that underpinned the Indian National Congress, proving that British prosperity was subsidised by colonial impoverishment. **Hinge Question:** What evidence does Source D provide that Victorian British wealth was directly dependent upon the systematic underdevelopment of India?",
           "Source E": "Lord Curzon served as Viceroy of India from 1899 to 1905, presiding over the British Raj at its zenith. Curzon firmly believed in the \"civilising mission\", arguing that British imperial governance was a selfless moral duty that brought peace, impartial courts of law, irrigation canals, and modern railway infrastructure to millions of subjects. **Hinge Question:** Why did Victorian imperial administrators like Curzon view British rule as a \"providential instrument for good\", while Indian nationalists viewed it as systematic economic exploitation?"
         },
-        "curriculum_link": "KS3 Synoptic Historiography Capstone (1851–Present): Evaluating competing historical interpretations of the British Empire (Dadabhai Naoroji, Lord Curzon, Niall Ferguson, and Shashi Tharoor).",
+        "curriculum_link": "KS3 Synoptic Historical debate Capstone (1851–Present): Evaluating competing historical interpretations of the British Empire (Dadabhai Naoroji, Lord Curzon, Niall Ferguson, and Shashi Tharoor).",
         "hinge_question": "British engineers built 25,000 miles of railways across India—why do historians like Niall Ferguson and Shashi Tharoor look at those exact same railway tracks and reach completely opposite verdicts?",
-        "hinge_guidance": "Look for genuine historiographical maturity: Ferguson cites railways, telegraph networks, common law, and global trade as modernising foundations, whereas Dadabhai Naoroji's 'Drain of Wealth' critique (Source D) and Tharoor point out those railways were paid for out of Indian peasant taxes primarily to rush raw cotton to ports, carry British troops to crush unrest, and export grain to Britain even while ten million Indians starved in the 1876–78 Great Famine under Viceroy Lytton. Also highlight Engels and Punch (Sources B–C) showing imperial wealth bypassed Britain's own slum workers.",
+        "hinge_guidance": "Look for genuine historical maturity: Ferguson cites railways, telegraph networks, common law, and global trade as modernising foundations, whereas Dadabhai Naoroji's 'Drain of Wealth' critique (Source D) and Tharoor point out those railways were paid for out of Indian peasant taxes primarily to rush raw cotton to ports, carry British troops to crush unrest, and export grain to Britain even while ten million Indians starved in the 1876–78 Great Famine under Viceroy Lytton. Also highlight Engels and Punch (Sources B–C) showing imperial wealth bypassed Britain's own slum workers.",
         "misconceptions": [
           {
             "misconception": "Imperial wealth made every ordinary person living in Victorian Britain rich and comfortable.",
@@ -5604,10 +5571,10 @@ export default {
           },
           {
             "misconception": "Late-Victorian Indian famines (1876–1878) killed millions purely because Britain had no food or transport left to help.",
-            "correction": "Railways and grain existed, but Viceroy Lord Lytton enforced rigid laissez-faire free-market dogma—refusing to halt record wheat exports to Britain while forcing starving peasants into punitive hard-labour camps."
+            "correction": "Railways and grain existed, but Viceroy Lord Lytton enforced rigid laissez-faire free-market dogma—refusing to halt record wheat exports to Britain while forcing starving peasants into harsh hard-labour camps."
           }
         ],
-        "send_adaptation": "Pre-teach Drain of Wealth (Dadabhai Naoroji's proof that Britain siphoned millions in Indian tax money to London without fair return) and historiography (why historians reach different verdicts on the past). Use a two-column 'Balance Sheet' organiser pairing Lord Curzon/Ferguson against Dadabhai Naoroji/Tharoor before drafting the balanced 3-paragraph essay.",
+        "send_adaptation": "Pre-teach Drain of Wealth (Dadabhai Naoroji's proof that Britain siphoned millions in Indian tax money to London without fair return) and historical debate (why historians reach different verdicts on the past). Use a two-column 'Balance Sheet' organiser pairing Lord Curzon/Ferguson against Dadabhai Naoroji/Tharoor before drafting the balanced 3-paragraph essay.",
         "stretch_challenge": "Challenge higher-attaining pupils to evaluate Dadabhai Naoroji's career (elected in 1892 by working-class London voters in Finsbury Central as Britain's first Indian MP, Source D): how did Naoroji turn Britain's own parliamentary institutions and colonial statistics into the sharpest weapon against imperial rule?",
         "safeguarding_impartiality": "In line with DfE statutory political impartiality guidance, present contested interpretations of the British Empire (Lord Curzon and Niall Ferguson alongside Dadabhai Naoroji and Shashi Tharoor) as an evidence-grounded disciplinary debate—equipping pupils of all backgrounds to weigh infrastructure, law, economic extraction, and famine mortality rigorously without partisan assertion or present-day collective blame."
       },
@@ -5616,7 +5583,7 @@ export default {
         "scaffolded": [
           "Analyse the \"Optimist\" argument using quantitative data on wages, public health, and technological innovation.",
           "Analyse the \"Pessimist\" argument regarding working-class slum squalor, alienation, and colonial economic extraction.",
-          "Synthesize competing historiographical interpretations into a rigorous, balanced capstone enquiry essay."
+          "Synthesize competing historical interpretations into a rigorous, balanced capstone enquiry essay."
         ]
       },
       "do_now": {
@@ -5687,10 +5654,10 @@ export default {
       },
       "vocab": [
         {
-          "term": "Historiography",
-          "definition": "The study of how historical interpretations, perspectives, and debates change over time among different academic historians.",
-          "syllables": "Hi-sto-rio-graphy",
-          "phonetic": "historiography",
+          "term": "Historical Interpretations",
+          "definition": "How different historians explain, judge, and debate the past using rival pieces of evidence.",
+          "syllables": "Hi-sto-ri-cal In-ter-pre-ta-tions",
+          "phonetic": "historical interpretations",
           "tier": "2"
         },
         {
@@ -5722,15 +5689,15 @@ export default {
           "tier": "2"
         },
         {
-          "term": "Subaltern Studies",
-          "definition": "An academic approach to history focusing on the perspectives, experiences, and agency of marginalized, colonized, and working-class populations.",
-          "syllables": "Su-ba-ltern Stu-dies",
-          "phonetic": "subaltern studies",
+          "term": "History from Below",
+          "definition": "Studying history through the voices, experiences, and resistance of ordinary working-class and colonised peoples.",
+          "syllables": "Hi-sto-ry from Be-low",
+          "phonetic": "history from below",
           "tier": "3"
         }
       ],
       "causal_domino_spine": {
-        "title": "The Imperial Verdict: Workshop of the World or Age of Exploitation?",
+        "title": "Workshop of the World or Age of Extraction? (1851–1914)",
         "subtitle": "Key Turning Points & Causal Dominoes (5-Stage Framework)",
         "stages": [
           {
@@ -5743,7 +5710,7 @@ export default {
             "connective": "Proclaimed Britain as the undisputed \"Workshop of the World\", showcasing steam engines, textiles, and colonial wealth as emblems of providential progress.",
             "question": "What did the 1851 Great Exhibition and Koh-i-Noor diamond show?",
             "para_ref": "[5.1]",
-            "prose_hash": "79caf9d33d"
+            "prose_hash": "e790b4ec82"
           },
           {
             "step": 2,
@@ -5755,7 +5722,7 @@ export default {
             "connective": "Linked the interior to coastal ports, primarily designed to transport export crops to Britain and rapidly deploy imperial troops to suppress unrest.",
             "question": "Why did British engineers build 25,000 miles of railways across India?",
             "para_ref": "[5.2]",
-            "prose_hash": "82d46ad089"
+            "prose_hash": "568ff7a0f2"
           },
           {
             "step": 3,
@@ -5767,11 +5734,11 @@ export default {
             "connective": "Resulted in the preventable deaths of over 10 million Indians and proved the callous brutality of rigid free-trade policies during humanitarian crises.",
             "question": "Why did ten million Indians starve while grain was shipped to Britain?",
             "para_ref": "[5.3]",
-            "prose_hash": "6d7edc51ce"
+            "prose_hash": "296163d2fc"
           },
           {
             "step": 4,
-            "date": "1901",
+            "date": "1867–1901",
             "title": "Naoroji’s \"Drain of Wealth\" & Economic Critique",
             "actor": "Dadabhai Naoroji (Westminster MP)",
             "tag": "💰 DRAIN OF WEALTH",
@@ -5779,19 +5746,19 @@ export default {
             "connective": "Demolished the claim that British rule was financially benevolent, proving that India paid for its own conquest while its wealth was systematically siphoned off.",
             "question": "What did Dadabhai Naoroji’s \"Drain of Wealth\" argument prove in 1867?",
             "para_ref": "[5.4]",
-            "prose_hash": "dca0f1cb71"
+            "prose_hash": "2090afe7e8"
           },
           {
             "step": 5,
-            "date": "Historiography",
-            "title": "The Imperial Balance Sheet & Modern Verdict",
-            "actor": "Modern Historians (Ferguson vs. Tharoor)",
-            "tag": "⚖️ HISTORICAL VERDICT",
-            "trigger": "Historians remain divided between \"The Traditional View\" (Niall Ferguson), highlighting railways, free trade, and English common law, and \"The Modern View\" (Shashi Tharoor), highlighting de-industrialisation, tax drain, and famines.",
-            "connective": "Challenges students to weigh gleaming Victorian viaducts and legal institutions against the heavy human price paid by colonised peoples.",
-            "question": "How do Niall Ferguson and Shashi Tharoor disagree over the Empire?",
+            "date": "1905–1914",
             "para_ref": "[5.5]",
-            "prose_hash": "4eb20855ed"
+            "title": "The 1911 Delhi Durbar & Swadeshi Protest",
+            "actor": "King George V, Tilak & Indian National Congress",
+            "tag": "🔥 DURBAR & SWADESHI",
+            "trigger": "While King George V staged the opulent 1911 Delhi Durbar, the 1905 partition of Bengal ignited Swadeshi boycotts of British cotton.",
+            "connective": "Transformed economic protest into organised nationalist demands for Swaraj led by Tilak and the Indian National Congress by 1914.",
+            "question": "How did Swadeshi boycotts challenge British power by 1914?",
+            "prose_hash": "ad86a34e2b"
           }
         ]
       },
@@ -5820,150 +5787,87 @@ export default {
       "narrative_blocks": [
         {
           "theme_heading": "The 1851 Great Exhibition: Workshop of the World (1851)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Under glistening arches of iron and three hundred thousand panes of glass in Hyde Park in May 1851, six million visitors wandered wide-eyed through the Great Exhibition. Designed by gardener Joseph Paxton, the soaring Crystal Palace trumpeted mid-Victorian Britain’s proudest boast: that one smoky island had become the \"Workshop of the World\".</p><p class=\"prose-p\">Beside thumping Lancashire looms and hydraulic presses gleamed a velvet-lined gilded cage holding the Koh-i-Noor diamond, freshly taken from twelve-year-old Maharaja Duleep Singh after annexing the Punjab. Industrial genius and colonial trophy sat side by side under the same glass roof.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In May 1851, Queen Victoria and Prince Albert opened the Great Exhibition inside London’s Hyde Park. Designer Joseph Paxton housed 100,000 industrial exhibits beneath the soaring glass and iron Crystal Palace. Over six million ticket holders wandered past roaring steam engines that celebrated Britain as the \"Workshop of the World\".</p>\n<p class=\"prose-p\">Beside Lancashire powerlooms and heavy presses gleamed a gilded cage holding the famous Koh-i-Noor diamond. East India Company officials had recently taken the gem from twelve-year-old Punjabi ruler Maharaja Duleep Singh after conquering the Punjab. Under one glass roof, British factory invention and looted colonial treasure stood side by side.</p>",
           "title": "The 1851 Great Exhibition: Workshop of the World (1851)",
           "heading": "The 1851 Great Exhibition: Workshop of the World (1851)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Under glistening arches of iron and three hundred thousand panes of glass in Hyde Park in May 1851, six million visitors wandered wide-eyed through the Great Exhibition. Designed by gardener Joseph Paxton, the soaring Crystal Palace trumpeted mid-Victorian Britain’s proudest boast: that one smoky island had become the \"Workshop of the World\".</p><p class=\"prose-p\">Beside thumping Lancashire looms and hydraulic presses gleamed a velvet-lined gilded cage holding the Koh-i-Noor diamond, freshly taken from twelve-year-old Maharaja Duleep Singh after annexing the Punjab. Industrial genius and colonial trophy sat side by side under the same glass roof.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In May 1851, Queen Victoria inaugurated the Great Exhibition in London’s Hyde Park. Housed within Joseph Paxton’s magnificent glass and iron Crystal Palace, the grand spectacle celebrated Britain’s self-proclaimed status as the triumphant \"Workshop of the World\".</p><p class=\"prose-p\">Over six million ticket holders marvelled at cutting-edge steam engines, electric telegraphs, and imperial manufactured commodities. Central to the Indian pavilion was the looted Koh-i-Noor diamond confiscated from child Maharaja Duleep Singh, symbolising Britain's unchallenged imperial subjugation.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In May 1851, Queen Victoria and Prince Albert opened the Great Exhibition inside London’s Hyde Park. Designer Joseph Paxton housed 100,000 industrial exhibits beneath the soaring glass and iron Crystal Palace. Over six million ticket holders wandered past roaring steam engines that celebrated Britain as the \"Workshop of the World\".</p>\n<p class=\"prose-p\">Beside Lancashire powerlooms and heavy presses gleamed a gilded cage holding the famous Koh-i-Noor diamond. East India Company officials had recently taken the gem from twelve-year-old Punjabi ruler Maharaja Duleep Singh after conquering the Punjab. Under one glass roof, British factory invention and looted colonial treasure stood side by side.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In May 1851, Queen Victoria and Prince Albert opened the Great Exhibition inside London’s Hyde Park. Designer Joseph Paxton housed 100,000 industrial exhibits beneath the soaring glass and iron Crystal Palace. Over six million ticket holders wandered past roaring steam engines that celebrated Britain as the \"Workshop of the World\".</p>\n<p class=\"prose-p\">Beside Lancashire powerlooms and heavy presses gleamed a gilded cage holding the famous Koh-i-Noor diamond. East India Company officials had recently taken the gem from twelve-year-old Punjabi ruler Maharaja Duleep Singh after conquering the Punjab. Under one glass roof, British factory invention and looted colonial treasure stood side by side.</p>",
           "image": "/images/great_exhibition_1851.jpg",
           "caption": "'The Crystal Palace in Hyde Park for Grand International Exhibition of 1851' (Read & Co., London, 1851): Visited by six million people, the Great Exhibition showcased British steam machinery alongside colonial treasures including the confiscated Koh-i-Noor diamond.",
           "image_alt": "Hand-coloured 1851 engraving titled THE CRYSTAL PALACE IN HYDE PARK FOR GRAND INTERNATIONAL EXHIBITION OF 1851 showing Joseph Paxton’s vast glass-and-iron exhibition hall flying flags behind carriages and visitors in Hyde Park"
         },
         {
           "theme_heading": "Colonial Infrastructure: Railways, Canals & Telegraphs (1853–1900)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Defenders of British rule pointed proudly to iron bridges spanning wide Indian rivers and train timetables ticking to the minute from Bombay to Calcutta. By 1900, colonial engineers and hundreds of thousands of Indian navvies had laid over twenty-five thousand rail miles alongside irrigation canals and humming electric telegraph wires.</p><p class=\"prose-p\">Yet track maps told a sharp story about whose convenience came first: lines ran straight from inland cotton and wheat districts to export ports to extract agricultural commodities, and into garrison towns to deploy military regiments rapidly to suppress domestic unrest after 1857.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Supporters of British rule pointed proudly to iron bridges and steam trains crossing the Indian subcontinent. Between 1853 and 1900, British engineers and hundreds of thousands of Indian labourers laid over twenty-five thousand rail miles. Workers also dug huge irrigation canals and strung electric telegraph wires linking distant provinces.</p>\n<p class=\"prose-p\">Yet railway maps showed clearly whose needs came first under colonial rule. Tracks ran straight from inland farms to coastal ports to extract agricultural commodities like raw cotton and grain for Britain. Those same lines connected army bases to deploy military regiments rapidly to suppress domestic unrest after 1857.</p>",
           "title": "Colonial Infrastructure: Railways, Canals & Telegraphs (1853–1900)",
           "heading": "Colonial Infrastructure: Railways, Canals & Telegraphs (1853–1900)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Defenders of British rule pointed proudly to iron bridges spanning wide Indian rivers and train timetables ticking to the minute from Bombay to Calcutta. By 1900, colonial engineers and hundreds of thousands of Indian navvies had laid over twenty-five thousand rail miles alongside irrigation canals and humming electric telegraph wires.</p><p class=\"prose-p\">Yet track maps told a sharp story about whose convenience came first: lines ran straight from inland cotton and wheat districts to export ports to extract agricultural commodities, and into garrison towns to deploy military regiments rapidly to suppress domestic unrest after 1857.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Proponents of the British Empire highlighted extensive modernization projects across colonized territories. In India, British colonial engineers constructed over twenty-five thousand rail miles, integrating distant regional markets and transforming transportation networks across the subcontinent.</p><p class=\"prose-p\">Authorities simultaneously invested in digging river canals for irrigation and stringing thousands of miles of electric telegraph wires. While these networks modernised transport, they were designed primarily to extract agricultural commodities and deploy military regiments rapidly to suppress domestic unrest.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Supporters of British rule pointed proudly to iron bridges and steam trains crossing the Indian subcontinent. Between 1853 and 1900, British engineers and hundreds of thousands of Indian labourers laid over twenty-five thousand rail miles. Workers also dug huge irrigation canals and strung electric telegraph wires linking distant provinces.</p>\n<p class=\"prose-p\">Yet railway maps showed clearly whose needs came first under colonial rule. Tracks ran straight from inland farms to coastal ports to extract agricultural commodities like raw cotton and grain for Britain. Those same lines connected army bases to deploy military regiments rapidly to suppress domestic unrest after 1857.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Supporters of British rule pointed proudly to iron bridges and steam trains crossing the Indian subcontinent. Between 1853 and 1900, British engineers and hundreds of thousands of Indian labourers laid over twenty-five thousand rail miles. Workers also dug huge irrigation canals and strung electric telegraph wires linking distant provinces.</p>\n<p class=\"prose-p\">Yet railway maps showed clearly whose needs came first under colonial rule. Tracks ran straight from inland farms to coastal ports to extract agricultural commodities like raw cotton and grain for Britain. Those same lines connected army bases to deploy military regiments rapidly to suppress domestic unrest after 1857.</p>",
           "image": "/images/great_eastern_telegraph_cable.jpg",
           "caption": "Paying Out Submarine Telegraph Cable Inside the Tank of SS Great Eastern (Robert Charles Dudley, 1866): Undersea telegraph cables and 25,000 miles of Indian railways linked London to Bombay in minutes—speeding both raw-material exports and military troop movements.",
           "image_alt": "Robert Charles Dudley’s 1866 watercolour showing crewmen standing around the vast dimly lit circular interior tank aboard SS Great Eastern guiding coils of submarine telegraph cable upward through timber framing"
         },
         {
           "theme_heading": "The Great Famines & Strict Laissez-Faire Dogma (1876–1878)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Those same railway tracks carried grain straight past dying villages toward British cargo ships when the monsoon rains failed in 1876. While Viceroy Lytton staged a lavish imperial banquet for sixty thousand guests at Delhi, he enforced strict free-market economic theory, forbidding officials from capping soaring food prices or halting wheat exports.</p><p class=\"prose-p\">Starving families had to walk miles to break stones in punitive hard labour relief camps on rations smaller than inmates received inside Nazi Buchenwald decades later. Across late-Victorian famines, up to ten million Indians perished while London warehouses brimmed with Indian grain.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> When monsoon rains failed in 1876–1878, those railway lines carried wheat straight past starving Indian villages toward British cargo ships. While staging a grand imperial feast in Delhi, Britain’s ruler in India, Viceroy Lytton, followed strict free-market economic theory. Lytton refused to cap soaring food prices or halt grain exports to Europe.</p>\n<p class=\"prose-p\">Desperate farming families walked miles to break stones inside harsh hard labour relief camps for tiny bowls of grain. Weakened by hunger and camp disease, exhausted workers collapsed beside the roadside. Across the late-Victorian Great Famines, around ten million starved to death while London warehouses stayed full of Indian wheat.</p>",
           "title": "The Great Famines & Strict Laissez-Faire Dogma (1876–1878)",
           "heading": "The Great Famines & Strict Laissez-Faire Dogma (1876–1878)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Those same railway tracks carried grain straight past dying villages toward British cargo ships when the monsoon rains failed in 1876. While Viceroy Lytton staged a lavish imperial banquet for sixty thousand guests at Delhi, he enforced strict free-market economic theory, forbidding officials from capping soaring food prices or halting wheat exports.</p><p class=\"prose-p\">Starving families had to walk miles to break stones in punitive hard labour relief camps on rations smaller than inmates received inside Nazi Buchenwald decades later. Across late-Victorian famines, up to ten million Indians perished while London warehouses brimmed with Indian grain.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> The catastrophic human costs of British rule were starkly revealed during the Great Famines of the late nineteenth century. When monsoon rains failed, Viceroy Lytton market dogma refused to ban food exports or cap wheat prices, fanatically enforcing strict free-market economic theory.</p><p class=\"prose-p\">Desperate peasants seeking government food aid were forced into punitive hard labour relief camps receiving starvation rations. Consequently, an estimated ten million starved to death across India, even as record grain exports flowed directly to Britain.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> When monsoon rains failed in 1876–1878, those railway lines carried wheat straight past starving Indian villages toward British cargo ships. While staging a grand imperial feast in Delhi, Britain’s ruler in India, Viceroy Lytton, followed strict free-market economic theory. Lytton refused to cap soaring food prices or halt grain exports to Europe.</p>\n<p class=\"prose-p\">Desperate farming families walked miles to break stones inside harsh hard labour relief camps for tiny bowls of grain. Weakened by hunger and camp disease, exhausted workers collapsed beside the roadside. Across the late-Victorian Great Famines, around ten million starved to death while London warehouses stayed full of Indian wheat.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> When monsoon rains failed in 1876–1878, those railway lines carried wheat straight past starving Indian villages toward British cargo ships. While staging a grand imperial feast in Delhi, Britain’s ruler in India, Viceroy Lytton, followed strict free-market economic theory. Lytton refused to cap soaring food prices or halt grain exports to Europe.</p>\n<p class=\"prose-p\">Desperate farming families walked miles to break stones inside harsh hard labour relief camps for tiny bowls of grain. Weakened by hunger and camp disease, exhausted workers collapsed beside the roadside. Across the late-Victorian Great Famines, around ten million starved to death while London warehouses stayed full of Indian wheat.</p>",
           "image": "/images/madras_famine_1877.jpg",
           "caption": "'The Famine in India — Distribution of Relief to the Sufferers at Bellary, Madras Presidency' (1877): During the 1876–1878 Great Famine, Viceroy Lord Lytton refused to halt grain exports to Britain while millions perished across southern and western India.",
           "image_alt": "October 1877 engraving titled THE FAMINE IN INDIA — DISTRIBUTION OF RELIEF TO THE SUFFERERS AT BELLARY, MADRAS PRESIDENCY showing two British officials in pith helmets recording rations before emaciated Indian men, women, and children"
         },
         {
           "theme_heading": "Dadabhai Naoroji & The \"Drain of Wealth\" Theory (1867–1901)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Nobody dismantled Britain’s imperial balance sheet more devastatingly than a bespectacled Bombay mathematics professor using Westminster’s own blue books. From 1867, Dadabhai Naoroji set out his famous Drain of Wealth theory, calculating that Britain siphoned millions of pounds out of Indian peasant taxes every single year with zero economic return.</p><p class=\"prose-p\">Indian taxpayers even footed the bill for London Whitehall salaries, imperial wars and official pensions retired civil servants spent in Cheltenham. In 1892, Finsbury voters in London elected Naoroji as Westminster’s first Asian MP—putting the Empire’s sharpest critic right onto the green Commons benches.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Indian scholar and Bombay mathematics professor Dadabhai Naoroji used Britain’s own government reports to challenge imperial rule. Starting in 1867, Naoroji set out his famous Drain of Wealth theory in books and speeches. He calculated that Britain siphoned millions of pounds in Indian tax revenue to London every year without fair return.</p>\n<p class=\"prose-p\">Indian peasant taxes even paid for British imperial wars and official pensions spent by retired civil servants in England. That yearly drain starved India of money needed for schools and local industry. In 1892, London voters in Finsbury elected Naoroji as the first Indian Westminster MP to demand Indian self-rule inside Parliament.</p>",
           "title": "Dadabhai Naoroji & The \"Drain of Wealth\" Theory (1867–1901)",
           "heading": "Dadabhai Naoroji & The \"Drain of Wealth\" Theory (1867–1901)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Nobody dismantled Britain’s imperial balance sheet more devastatingly than a bespectacled Bombay mathematics professor using Westminster’s own blue books. From 1867, Dadabhai Naoroji set out his famous Drain of Wealth theory, calculating that Britain siphoned millions of pounds out of Indian peasant taxes every single year with zero economic return.</p><p class=\"prose-p\">Indian taxpayers even footed the bill for London Whitehall salaries, imperial wars and official pensions retired civil servants spent in Cheltenham. In 1892, Finsbury voters in London elected Naoroji as Westminster’s first Asian MP—putting the Empire’s sharpest critic right onto the green Commons benches.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Indian scholars mounted devastating intellectual challenges against British economic policy. In 1867, Dadabhai Naoroji pioneered the \"Drain of Wealth\" theory, subsequently publishing a landmark London book on poverty detailing systemic imperial exploitation of Indian resources.</p><p class=\"prose-p\">Naoroji demonstrated how millions siphoned in tax money were transferred directly to Britain to fund imperial wars and official pensions without return. Elected as the first Indian Westminster MP in 1892, Naoroji used Parliament to demand Indian self-determination and political equality.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Indian scholar and Bombay mathematics professor Dadabhai Naoroji used Britain’s own government reports to challenge imperial rule. Starting in 1867, Naoroji set out his famous Drain of Wealth theory in books and speeches. He calculated that Britain siphoned millions of pounds in Indian tax revenue to London every year without fair return.</p>\n<p class=\"prose-p\">Indian peasant taxes even paid for British imperial wars and official pensions spent by retired civil servants in England. That yearly drain starved India of money needed for schools and local industry. In 1892, London voters in Finsbury elected Naoroji as the first Indian Westminster MP to demand Indian self-rule inside Parliament.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Indian scholar and Bombay mathematics professor Dadabhai Naoroji used Britain’s own government reports to challenge imperial rule. Starting in 1867, Naoroji set out his famous Drain of Wealth theory in books and speeches. He calculated that Britain siphoned millions of pounds in Indian tax revenue to London every year without fair return.</p>\n<p class=\"prose-p\">Indian peasant taxes even paid for British imperial wars and official pensions spent by retired civil servants in England. That yearly drain starved India of money needed for schools and local industry. In 1892, London voters in Finsbury elected Naoroji as the first Indian Westminster MP to demand Indian self-rule inside Parliament.</p>",
           "image": "/images/ks3_sbe/sbe_l5_b3_dadabhai_naoroji_portrait.jpg",
           "caption": "Dadabhai Naoroji at Age Sixty-Six Upon His Election as MP for Finsbury Central (The Strand Magazine, December 1892): Britain’s first Indian MP used official colonial tax records to prove how the 'Drain of Wealth' siphoned millions of pounds annually from India to London.",
           "image_alt": "1892 wood-engraved portrait from The Strand Magazine showing Indian economist and Westminster MP Dadabhai Naoroji at age sixty-six wearing round spectacles, a full white beard, and a dark buttoned coat"
         },
         {
-          "theme_heading": "Historiographical Verdict: Niall Ferguson vs Shashi Tharoor (20th–21st Century)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Walk into a university debate today and the British Empire still sparks arguments almost as fierce as Naoroji’s speeches in 1892. Defenders in \"The Traditional View\", such as historian Niall Ferguson, argue Britain wired the modern world together through railways, free trade, parliamentary institutions, and English common law.</p><p class=\"prose-p\">Critics in \"The Modern View\", led by writer Shashi Tharoor, counter that colonial rule de-industrialised prosperous nations by crushing local industries, draining taxes, and presiding over preventable famines—leaving historians to weigh gleaming Victorian viaducts against the human price paid to build them.</p>",
-          "title": "Historiographical Verdict: Niall Ferguson vs Shashi Tharoor (20th–21st Century)",
-          "heading": "Historiographical Verdict: Niall Ferguson vs Shashi Tharoor (20th–21st Century)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Walk into a university debate today and the British Empire still sparks arguments almost as fierce as Naoroji’s speeches in 1892. Defenders in \"The Traditional View\", such as historian Niall Ferguson, argue Britain wired the modern world together through railways, free trade, parliamentary institutions, and English common law.</p><p class=\"prose-p\">Critics in \"The Modern View\", led by writer Shashi Tharoor, counter that colonial rule de-industrialised prosperous nations by crushing local industries, draining taxes, and presiding over preventable famines—leaving historians to weigh gleaming Victorian viaducts against the human price paid to build them.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Modern historians remain deeply polarised over the historical legacy of the British Empire. Historian Niall Ferguson contends the Empire fostered global development by promoting parliamentary democracy, global free trade and laws, English common law, and international communications networks.</p><p class=\"prose-p\">In stark contrast, Shashi Tharoor argues British colonial rule de-industrialised prosperous nations by crushing local industries, extracting taxation, and causing catastrophic famines. These clashing moral judgments reflect profound ongoing debate over the human cost of British imperialism.</p>",
+          "theme_heading": "The 1911 Delhi Durbar and Swadeshi Resistance (1905–1914)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> In December 1911 at the grand Delhi Durbar, King George V sat enthroned beneath white marble pavilions before Indian princes. Trumpets and jewelled elephants proclaimed permanent British rule, yet protest bonfires were already burning across Calcutta. Outrage over the 1905 partition of Bengal—when British officials split the province in two—had sparked the Swadeshi (\"own-country\") movement.</p>\n<p class=\"prose-p\">Swadeshi campaigners boycotted and burned imported Lancashire cotton, spinning and wearing homespun Indian cloth called khadi instead. By 1914, nationalist leader Bal Gangadhar Tilak and the Indian National Congress were demanding Swaraj, meaning Indian self-rule. What began with British merchants buying Bengali cloth had come full circle in bonfires of Manchester cotton.</p>",
+          "title": "The 1911 Delhi Durbar and Swadeshi Resistance (1905–1914)",
+          "heading": "The 1911 Delhi Durbar and Swadeshi Resistance (1905–1914)",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> In December 1911 at the grand Delhi Durbar, King George V sat enthroned beneath white marble pavilions before Indian princes. Trumpets and jewelled elephants proclaimed permanent British rule, yet protest bonfires were already burning across Calcutta. Outrage over the 1905 partition of Bengal—when British officials split the province in two—had sparked the Swadeshi (\"own-country\") movement.</p>\n<p class=\"prose-p\">Swadeshi campaigners boycotted and burned imported Lancashire cotton, spinning and wearing homespun Indian cloth called khadi instead. By 1914, nationalist leader Bal Gangadhar Tilak and the Indian National Congress were demanding Swaraj, meaning Indian self-rule. What began with British merchants buying Bengali cloth had come full circle in bonfires of Manchester cotton.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> In December 1911 at the grand Delhi Durbar, King George V sat enthroned beneath white marble pavilions before Indian princes. Trumpets and jewelled elephants proclaimed permanent British rule, yet protest bonfires were already burning across Calcutta. Outrage over the 1905 partition of Bengal—when British officials split the province in two—had sparked the Swadeshi (\"own-country\") movement.</p>\n<p class=\"prose-p\">Swadeshi campaigners boycotted and burned imported Lancashire cotton, spinning and wearing homespun Indian cloth called khadi instead. By 1914, nationalist leader Bal Gangadhar Tilak and the Indian National Congress were demanding Swaraj, meaning Indian self-rule. What began with British merchants buying Bengali cloth had come full circle in bonfires of Manchester cotton.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Year 8 Historical Interpretations",
-            "title": "How Should Historians Judge the British Empire?",
-            "default_index": 1,
-            "caption": "Slide or click across the three viewpoints to compare why historians still fiercely debate the legacy of British rule.",
-            "stops": [
+            "type": "causal_stepper",
+            "eyebrow": "Year 8 Turning Point • 1905–1914",
+            "title": "Imperial Pageantry vs Swadeshi Protest (1905–1914)",
+            "default_index": 0,
+            "steps": [
               {
-                "short_label": "1. The Traditional View",
-                "label": "The Traditional View ('Force for Modernisation')",
+                "tab_label": "1. 1905 Partition",
+                "date": "1905",
+                "badge": "Swadeshi Spark",
+                "color": "#d97706",
+                "title": "Partition of Bengal Sparks Cotton Bonfires",
+                "prose": "When British officials divided Bengal in 1905, protesters in Calcutta launched the Swadeshi movement, burning imported Lancashire cloth in public squares and choosing homespun Indian khadi instead."
+              },
+              {
+                "tab_label": "2. 1911 Durbar",
+                "date": "Dec 1911",
+                "badge": "Imperial Spectacle",
                 "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.2)",
-                "summary": "Historians such as Niall Ferguson argue the British Empire spread modern infrastructure, global commerce, submarine telegraphs, and English common law across the world.",
-                "traits": [
-                  {
-                    "category": "Transport & Tech",
-                    "glyph": "clothes",
-                    "value": "25,000+ Miles of Indian Rail & Telegraphs"
-                  },
-                  {
-                    "category": "Law & Governance",
-                    "glyph": "law",
-                    "value": "English Common Law & Civil Service"
-                  },
-                  {
-                    "category": "Global Trade",
-                    "glyph": "leader",
-                    "value": "Suez Route, Ports & Capital Investment"
-                  },
-                  {
-                    "category": "Key Historian",
-                    "glyph": "language",
-                    "value": "Niall Ferguson, Empire (2003)"
-                  }
-                ]
+                "title": "King George V’s Delhi Durbar",
+                "prose": "In December 1911, King George V appeared beneath white marble pavilions outside Delhi before gilded elephants and Indian princes to project unshakeable imperial authority."
               },
               {
-                "short_label": "2. Complex Mixed Legacy",
-                "label": "Complex Mixed Legacy (Built for Imperial Control)",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "summary": "Many historians stress that railways, canals, and courts were real engineering achievements—yet were paid for by colonised taxpayers and designed first to serve British power and profit.",
-                "traits": [
-                  {
-                    "category": "Who Paid?",
-                    "glyph": "law",
-                    "value": "Funded by Indian Peasant Land Taxes"
-                  },
-                  {
-                    "category": "Railway Design",
-                    "glyph": "clothes",
-                    "value": "Linked Cotton Fields to Export Ports"
-                  },
-                  {
-                    "category": "Military Purpose",
-                    "glyph": "leader",
-                    "value": "Rushed Troops to Crush Rebellions Fast"
-                  },
-                  {
-                    "category": "Unequal Benefit",
-                    "glyph": "people",
-                    "value": "Guaranteed 5% Profit to British Investors"
-                  }
-                ]
-              },
-              {
-                "short_label": "3. The Modern View",
-                "label": "The Modern View ('System of Exploitation & Drain')",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "summary": "Critics from Dadabhai Naoroji (1901) to Shashi Tharoor (2017) argue British rule de-industrialised wealthy societies, drained taxes to London, and worsened deadly famines.",
-                "traits": [
-                  {
-                    "category": "Textile Collapse",
-                    "glyph": "clothes",
-                    "value": "India’s World Share Fell 25% → Under 2%"
-                  },
-                  {
-                    "category": "Fiscal Drain",
-                    "glyph": "law",
-                    "value": "Millions Drained Yearly for London Pensions"
-                  },
-                  {
-                    "category": "Human Cost",
-                    "glyph": "people",
-                    "value": "10M+ Famine Deaths While Grain Exported"
-                  },
-                  {
-                    "category": "Key Thinkers",
-                    "glyph": "language",
-                    "value": "Dadabhai Naoroji & Shashi Tharoor"
-                  }
-                ]
+                "tab_label": "3. 1914 Swaraj",
+                "date": "By 1914",
+                "badge": "Nationalist Demand",
+                "color": "#dc2626",
+                "title": "Congress and Tilak Demand Swaraj (Self-Rule)",
+                "prose": "Beneath the pomp of the Durbar, Bal Gangadhar Tilak and Indian National Congress campaigners united economic boycotts with political demands for Swaraj, laying the groundwork for twentieth-century independence."
               }
-            ]
+            ],
+            "caption": "Step through each stage—or tap Show All—to see how British spectacle clashed with rising Indian self-rule demands between 1905 and 1914."
           }
         }
       ],
@@ -6022,7 +5926,7 @@ export default {
           ],
           "answer": "Koh-i-Noor diamond",
           "a": "Koh-i-Noor diamond",
-          "explanation": "The looted Koh-i-Noor diamond taken from young Maharaja Duleep Singh symbolised British imperial subjugation at the Exhibition."
+          "explanation": "The looted Koh-i-Noor diamond taken from young Maharaja Duleep Singh symbolised British imperial control at the Exhibition."
         },
         {
           "stage": 2,
@@ -6059,7 +5963,7 @@ export default {
           "options": [
             "To promote domestic holiday tourism",
             "To link independent handloom guilds",
-            "To transport gold bullion into villages",
+            "To transport gold coins into villages",
             "To extract agricultural commodities"
           ],
           "answer": "To extract agricultural commodities",
@@ -6100,7 +6004,7 @@ export default {
           "q": "What rigid economic doctrine did Viceroy Lytton enforce when monsoon rains failed across India in 1876–1878?",
           "options": [
             "Strict free-market economic theory",
-            "Mercantilist bullion hoarding",
+            "Mercantilist gold hoarding",
             "State socialist rationing",
             "Communal price controls"
           ],
@@ -6120,7 +6024,7 @@ export default {
           ],
           "answer": "Hard labour relief camps",
           "a": "Hard labour relief camps",
-          "explanation": "Desperate famine victims seeking aid were forced into punitive hard labour relief camps on starvation rations."
+          "explanation": "Desperate famine victims seeking aid were forced into harsh hard-labour relief camps on starvation rations."
         },
         {
           "stage": 3,
@@ -6194,59 +6098,59 @@ export default {
         },
         {
           "stage": 5,
-          "question": "Which modern historian argues that the British Empire promoted global development through free trade, parliamentary democracy, and common law?",
-          "q": "Which modern historian argues that the British Empire promoted global development through free trade, parliamentary democracy, and common law?",
+          "question": "Which British monarch was enthroned before Indian princes at the 1911 Delhi Durbar?",
+          "q": "Which British monarch was enthroned before Indian princes at the 1911 Delhi Durbar?",
           "options": [
-            "Shashi Tharoor",
-            "Niall Ferguson",
-            "Raul Hilberg",
-            "E. P. Thompson"
+            "King Edward VII",
+            "King George V",
+            "Queen Victoria",
+            "King George III"
           ],
-          "answer": "Niall Ferguson",
-          "a": "Niall Ferguson",
-          "explanation": "Historian Niall Ferguson contends that the Empire spread parliamentary institutions, free trade, English common law, and global communications."
+          "answer": "King George V",
+          "a": "King George V",
+          "explanation": "In December 1911, King George V sat enthroned beneath white marble pavilions at the Delhi Durbar to proclaim British permanence."
         },
         {
           "stage": 5,
-          "question": "Which modern author argues that British colonial rule de-industrialised India, extracted heavy taxes, and caused catastrophic famines?",
-          "q": "Which modern author argues that British colonial rule de-industrialised India, extracted heavy taxes, and caused catastrophic famines?",
+          "question": "Which British decision in 1905 triggered widespread Swadeshi boycotts across Calcutta and India?",
+          "q": "Which British decision in 1905 triggered widespread Swadeshi boycotts across Calcutta and India?",
           "options": [
-            "Shashi Tharoor",
-            "Niall Ferguson",
-            "Rudyard Kipling",
-            "Joseph Paxton"
+            "The 1905 partition of Bengal",
+            "The 1858 Government of India Act",
+            "The 1884 Berlin Conference",
+            "The 1765 Diwani of Bengal"
           ],
-          "answer": "Shashi Tharoor",
-          "a": "Shashi Tharoor",
-          "explanation": "Shashi Tharoor argues that British colonialism crushed local industries, drained Indian wealth, and caused devastating famines."
+          "answer": "The 1905 partition of Bengal",
+          "a": "The 1905 partition of Bengal",
+          "explanation": "Following the 1905 partition of Bengal, the Swadeshi movement urged millions to boycott imported Lancashire cotton."
         },
         {
           "stage": 5,
-          "question": "Which legal tradition does Niall Ferguson highlight alongside parliamentary democracy as a positive legacy of the British Empire?",
-          "q": "Which legal tradition does Niall Ferguson highlight alongside parliamentary democracy as a positive legacy of the British Empire?",
+          "question": "What homespun Indian cloth did Swadeshi protesters wear instead of imported Lancashire cotton?",
+          "q": "What homespun Indian cloth did Swadeshi protesters wear instead of imported Lancashire cotton?",
           "options": [
-            "Napoleonic civil code",
-            "Roman inquisitorial law",
-            "Feudal manorial custom",
-            "English common law"
+            "Silk brocade",
+            "Khadi",
+            "Velvet",
+            "Linen"
           ],
-          "answer": "English common law",
-          "a": "English common law",
-          "explanation": "Defenders of empire such as Niall Ferguson point to the global spread of English common law and international trade."
+          "answer": "Khadi",
+          "a": "Khadi",
+          "explanation": "Swadeshi protesters burned imported Lancashire cloth in bonfires and wore homespun khadi to support Indian weavers."
         },
         {
           "stage": 5,
-          "question": "According to Shashi Tharoor, what destructive economic impact did British rule have on prosperous colonised nations?",
-          "q": "According to Shashi Tharoor, what destructive economic impact did British rule have on prosperous colonised nations?",
+          "question": "What political goal meaning self-rule did Bal Gangadhar Tilak and Congress demand by 1914?",
+          "q": "What political goal meaning self-rule did Bal Gangadhar Tilak and Congress demand by 1914?",
           "options": [
-            "Eliminated all agricultural taxation",
-            "Created protected handloom monopolies",
-            "De-industrialised prosperous nations by crushing local industries",
-            "Guaranteed equal industrial tariffs"
+            "Mercantilism",
+            "Laissez-faire",
+            "Swaraj",
+            "Effective Occupation"
           ],
-          "answer": "De-industrialised prosperous nations by crushing local industries",
-          "a": "De-industrialised prosperous nations by crushing local industries",
-          "explanation": "Tharoor emphasises that British rule de-industrialised once-prosperous nations by crushing domestic industries and extracting taxes."
+          "answer": "Swaraj",
+          "a": "Swaraj",
+          "explanation": "By 1914, Bal Gangadhar Tilak and Indian National Congress campaigners were demanding Swaraj—self-rule—against British control."
         }
       ],
       "pair_share": {
@@ -6255,7 +6159,7 @@ export default {
         "pair": "Compare your conclusions with your partner, testing the Optimist view (Ferguson) against the Pessimist view (Naoroji & Tharoor).",
         "share": "Share your pair's balanced synthesis with the class."
       },
-      "vocab_cloze_text": "The legacy of the British Empire remains at the centre of fierce [Historiography] among modern historians. Writers associated with the [Optimist School] highlight global trade networks, railways, and administrative institutions, whereas critics in the [Pessimist School] emphasise famine, violent conquest, and economic coercion. Indian nationalist Dadabhai Naoroji formulated [Drain Theory] to show how colonial taxation transferred billions in wealth from India to Britain, while scholars in [Subaltern Studies] examine empire from the viewpoint of ordinary colonised people so students can reach a reasoned [Synthesis].",
+      "vocab_cloze_text": "The legacy of the British Empire remains at the centre of fierce [Historical Interpretations] among modern historians. Writers associated with the [Optimist School] highlight global trade networks, railways, and administrative institutions, whereas critics in the [Pessimist School] emphasise famine, violent conquest, and economic force. Indian nationalist Dadabhai Naoroji formulated [Drain Theory] to show how colonial taxation transferred billions in wealth from India to Britain, while scholars in [History from Below] examine empire from the viewpoint of ordinary colonised people so students can reach a reasoned [Synthesis].",
       "prologue": "By 1914, the sun never set on the British Empire. In London, imperialists celebrated civilising progress, railways, and global commerce. Yet across the colonies, millions experienced economic extraction, famine, and racial subjugation. Looking back across two centuries of global rule, who truly benefited from the British Empire, and who paid the price?",
       "video": [
         {
@@ -6265,7 +6169,7 @@ export default {
           "title": "Was the British Empire a Force for Good? (Part 1) | BBC Bitesize",
           "duration": "6 mins 24 secs",
           "pathway": "Starter Hook",
-          "teacher_guidance": "Recommended Watch Window: 00:20–05:30 | Lesson Phase: Historiographical Debate | Tone Alert: Balanced debate exploring infrastructure, railways, and legal codes vs exploitation and famine.",
+          "teacher_guidance": "Recommended Watch Window: 00:20–05:30 | Lesson Phase: Historical Debate | Tone Alert: Balanced debate exploring infrastructure, railways, and legal codes vs exploitation and famine.",
           "viewing_task": "[01:30] Quick Check: What infrastructure did the British construct in India, and who primarily paid for it?\n[04:45] Hinge Question: Were imperial railways built primarily to benefit the Indian public or to transport British troops and extract raw materials to ports?",
           "model_answer": "Quick Check: Over 25,000 miles of railways and irrigation canals, funded entirely through taxes extracted from Indian taxpayers.\nHinge Question: While Indians eventually used railways for travel, their primary strategic purpose was colonial control: rapidly deploying troops to quell uprisings and funnelling raw cotton, coal, and grain straight to coastal ports for export to Britain."
         },
@@ -6276,20 +6180,9 @@ export default {
           "title": "Was the British Empire a Force for Good? (Part 2) | BBC Bitesize",
           "duration": "7 mins 18 secs",
           "pathway": "Core Enquiry",
-          "teacher_guidance": "Recommended Watch Window: 00:30–06:30 | Lesson Phase: Deep Historiographical Synthesis | Tone Alert: Evaluates the human cost, deindustrialisation of native economies, and unequal power dynamics.",
+          "teacher_guidance": "Recommended Watch Window: 00:30–06:30 | Lesson Phase: Deep Historical Synthesis | Tone Alert: Evaluates the human cost, deindustrialisation of native economies, and unequal power dynamics.",
           "viewing_task": "[01:45] Recall: How did British tariffs destroy the traditional Indian handloom textile industry?\n[03:50] Explain: What role did free-market dogma play in British government inaction during imperial famines in India and Ireland?\n[05:40] Challenge: In evaluating whether the empire was a 'force for good', why must historians examine whose voices and perspectives are being prioritized?",
-          "model_answer": "Recall: Britain slapped heavy import duties on Indian textiles while flooding Indian markets tariff-free with cheap factory cloth from Manchester, wiping out millions of Indian weavers.\nExplain: Colonial administrators adhered to strict laissez-faire economic dogma, refusing to intervene in grain markets or provide price controls even as millions starved.\nChallenge: Pro-empire arguments typically reflect the perspectives of British elites who profited, whereas colonized populations bore the devastating costs of land loss, racial discrimination, deindustrialisation, and loss of sovereignty."
-        },
-        {
-          "id": "5y8DZUShVis",
-          "type": "youtube",
-          "url": "https://www.youtube.com/watch?v=5y8DZUShVis",
-          "title": "Gandhi (1982) | Official Movie Trailer (Ben Kingsley / Richard Attenborough)",
-          "duration": "2 mins 56 secs",
-          "pathway": "Cinematic",
-          "teacher_guidance": "Recommended Watch Window: 00:00–02:56 | Lesson Phase: Visual & Cultural Impact | Tone Alert: Multi-Oscar-winning historical epic depicting satyagraha and the dismantling of the British Raj.",
-          "viewing_task": "[01:40] Cinematic Discussion Focus: How does the film frame Mahatma Gandhi's strategy of non-violent civil disobedience against the military might of the British Empire?",
-          "model_answer": "Cinematic Discussion Focus: The trailer visually contrasts humble, spinning-wheel simplicity with opulent British viceregal splendour, demonstrating how moral resistance and non-violent mass protest exposed the ethical bankruptcy of colonial rule."
+          "model_answer": "Recall: Britain slapped heavy import duties on Indian textiles while flooding Indian markets tariff-free with cheap factory cloth from Manchester, wiping out millions of Indian weavers.\nExplain: Colonial administrators adhered to strict laissez-faire economic dogma, refusing to intervene in grain markets or provide price controls even as millions starved.\nChallenge: Pro-empire arguments typically reflect the perspectives of British elites who profited, whereas colonised populations bore the devastating costs of land loss, racial discrimination, deindustrialisation, and loss of sovereignty."
         },
         {
           "type": "youtube",
@@ -6384,7 +6277,7 @@ export default {
         {
           "letter": "D",
           "title": "Source D (Economic Critique): Dadabhai Naoroji, Poverty and Un-British Rule in India (1901)",
-          "context": "Dadabhai Naoroji's pioneering 'Drain Theory' provided the scientific economic critique that underpinned the Indian National Congress, proving that British prosperity was subsidized by colonial impoverishment.",
+          "context": "Dadabhai Naoroji's pioneering 'Drain Theory' provided the scientific economic critique that underpinned the Indian National Congress, proving that British prosperity was subsidised by colonial impoverishment.",
           "text": "“The British rule in India is an exhausting, bleeding process. The European civil and military services extract vast fortunes from Indian taxation and remit them directly to England, while British industrial tariffs prevent the development of our own indigenous industries. Between thirty and forty million pounds sterling are drained from India every year without any economic return. This continuous drain of wealth is the true, fundamental cause of the recurring famines that kill millions.”",
           "caption": "Source D: Dadabhai Naoroji, the first Indian MP elected to the British House of Commons, detailing the economic \"Drain of Wealth\".",
           "id": "sbe_l5_src_d",
@@ -6393,9 +6286,9 @@ export default {
           "question_type": "Author’s Purpose & Economics",
           "model_answer": "Naoroji proved that Britain took millions of pounds in taxes from impoverished Indian peasants each year to pay for British pensions and armies, leaving India starved of money to feed its own people.",
           "citation": "Dadabhai Naoroji • Swan Sonnenschein & Co., London, 1901 / London School of Economics Library.",
-          "source_context": "Dadabhai Naoroji's pioneering 'Drain Theory' provided the scientific economic critique that underpinned the Indian National Congress, proving that British prosperity was subsidized by colonial impoverishment.",
+          "source_context": "Dadabhai Naoroji's pioneering 'Drain Theory' provided the scientific economic critique that underpinned the Indian National Congress, proving that British prosperity was subsidised by colonial impoverishment.",
           "teacher_notes": {
-            "source_context": "Dadabhai Naoroji's pioneering 'Drain Theory' provided the scientific economic critique that underpinned the Indian National Congress, proving that British prosperity was subsidized by colonial impoverishment. **Hinge Question:** What evidence does Source D provide that Victorian British wealth was directly dependent upon the systematic underdevelopment of India?",
+            "source_context": "Dadabhai Naoroji's pioneering 'Drain Theory' provided the scientific economic critique that underpinned the Indian National Congress, proving that British prosperity was subsidised by colonial impoverishment. **Hinge Question:** What evidence does Source D provide that Victorian British wealth was directly dependent upon the systematic underdevelopment of India?",
             "hinge_question": "What evidence does Source D provide that Victorian British wealth was directly dependent upon the systematic underdevelopment of India?"
           },
           "type": "written",
@@ -6414,7 +6307,7 @@ export default {
           "question": "How does Lord Curzon justify British control over India and other colonies in this speech?",
           "question_badge": "Imperial Ideology & Bias",
           "question_type": "Imperial Ideology & Bias",
-          "model_answer": "Curzon argues that the British Empire was a moral force for good that replaced warfare and tyranny with peace, fair laws, railways, and irrigation to help colonized peoples.",
+          "model_answer": "Curzon argues that the British Empire was a moral force for good that replaced warfare and tyranny with peace, fair laws, railways, and irrigation to help colonised peoples.",
           "citation": "Lord Curzon of Kedleston, Address at the Byculla Club, Bombay, November 1901 / Speeches by Lord Curzon of Kedleston, Vol. II.",
           "source_context": "Lord Curzon served as Viceroy of India from 1899 to 1905, presiding over the British Raj at its zenith. Curzon firmly believed in the \"civilising mission\", arguing that British imperial governance was a selfless moral duty that brought peace, impartial courts of law, irrigation canals, and modern railway infrastructure to millions of subjects.",
           "teacher_notes": {
@@ -6441,7 +6334,7 @@ export default {
           ],
           "hints": [
             "Point: Explain why imperialist/optimist historians argue that the British Empire modernised global infrastructure and rule of law [5.1, 5.2].",
-            "Evidence: Cite the construction of 25,000 miles of railways in India, common law judicial systems, and modern communications [5.2].",
+            "Evidence: Cite the construction of 25,000 miles of railways in India, common law judicial systems, and modern communications.",
             "Explanation: Contrast this with the nationalist/pessimist argument led by Dadabhai Naoroji regarding the systematic \"Drain of Wealth\" and colonial famines [5.3, 5.4].",
             "Link: Conclude by explaining why contrasting political perspectives and selective evidence make agreement impossible."
           ],
@@ -6449,15 +6342,15 @@ export default {
             "structure_strip": [
               "PEEL 1 (The Imperialist / Optimist Perspective): Global railways, legal frameworks, parliamentary governance, and anti-slavery naval patrols [5.1, 5.2].",
               "PEEL 2 (The Anti-Colonial / Pessimist Perspective): The Drain of Wealth, de-industrialisation, racial hierarchies, and lethal famines [5.3, 5.4].",
-              "PEEL 3 (The Legacy of Imperial Partition): Border drawing in the Middle East, Africa, and India leading to post-colonial conflicts [5.5].",
-              "Conclusion: Explain why modern identity, historical memory, and contrasting values perpetuate this debate."
+              "PEEL 3 (The Legacy of Imperial Partition): Border drawing in the Middle East, Africa, and India leading to post-colonial conflicts.",
+              "Conclusion: Explain why modern identity, historical memory, and contrasting values continue this debate."
             ],
             "sentence_starters": [
               "The historical impact of the British Empire remains fiercely contested because historians evaluate conflicting evidence, such as...",
-              "From the imperialist or \"optimist\" perspective, Britain introduced transformative modernization, including...",
+              "From the imperialist or \"optimist\" perspective, Britain introduced transformative modernisation, including...",
               "In stark contrast, anti-colonial and \"pessimist\" historians argue that the Empire was fundamentally an exploitative system that...",
               "In particular, Dadabhai Naoroji formulated the \"Drain of Wealth\" theory, which demonstrated that...",
-              "Furthermore, arbitrary colonial borders drawn during decolonization caused lasting catastrophe, such as...",
+              "Furthermore, arbitrary colonial borders drawn during decolonisation caused lasting catastrophe, such as...",
               "In conclusion, the debate persists because it touches upon fundamental moral questions regarding whether infrastructure balances out human exploitation."
             ],
             "connective_bank": [
@@ -6477,10 +6370,10 @@ export default {
               "common law",
               "Partition of India (1947)",
               "Bengal Famine (1943)",
-              "historiographical debate"
+              "historical debate"
             ]
           },
-          "model_answer": "A primary reason the British Empire remains fiercely debated is the stark contrast between infrastructural modernization and brutal colonial exploitation. Proponents highlight the construction of railways, legal systems, and modern education, arguing it laid the foundations for global commerce.<br><br>Conversely, critics emphasize the devastating economic destruction, racism, and violent repression inflicted on colonized peoples. Policies created man-made famines, such as the 1943 Bengal famine, and displaced indigenous cultures. Therefore, because the Empire brought technological advancement to some while causing immense human suffering and economic drain to millions, its legacy remains deeply contested today.",
+          "model_answer": "A primary reason the British Empire remains fiercely debated is the stark contrast between infrastructural modernisation and brutal colonial exploitation. Proponents highlight the construction of railways, legal systems, and modern education, arguing it laid the foundations for global commerce.<br><br>Conversely, critics emphasise the devastating economic destruction, racism, and violent repression inflicted on colonised peoples. Policies created man-made famines, such as the 1943 Bengal famine, and displaced indigenous cultures. Therefore, because the Empire brought technological advancement to some while causing immense human suffering and economic drain to millions, its legacy remains deeply contested today.",
           "topic": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)"
         }
       ],
@@ -6504,11 +6397,11 @@ export default {
             },
             {
               "term": "Six Million Ticket Holders",
-              "clue": "Over six million ticket holders marveled at 100,000 industrial exhibits, celebrating Britain’s title as the \"Workshop of the World.\" Colonial exhibits showcased raw resources from across the globe alongside the looted Koh-i-Noor diamond from the Sikh Empire, visually celebrating Britain as the center of global wealth and engineering power."
+              "clue": "Over six million ticket holders marveled at 100,000 industrial exhibits, celebrating Britain’s title as the \"Workshop of the World.\" Colonial exhibits showcased raw resources from across the globe alongside the looted Koh-i-Noor diamond from the Sikh Empire, visually celebrating Britain as the centre of global wealth and engineering power."
             },
             {
               "term": "Looted Koh-i-Noor Diamond",
-              "clue": "Over six million ticket holders marveled at 100,000 industrial exhibits, celebrating Britain’s title as the \"Workshop of the World.\" Colonial exhibits showcased raw resources from across the globe alongside the looted Koh-i-Noor diamond from the Sikh Empire, visually celebrating Britain as the center of global wealth and engineering power."
+              "clue": "Over six million ticket holders marveled at 100,000 industrial exhibits, celebrating Britain’s title as the \"Workshop of the World.\" Colonial exhibits showcased raw resources from across the globe alongside the looted Koh-i-Noor diamond from the Sikh Empire, visually celebrating Britain as the centre of global wealth and engineering power."
             }
           ],
           "model_sentence": "Showcased inside the monumental <strong>Glass and Iron Crystal Palace</strong> before <strong>Six Million Ticket Holders</strong>, imperial wealth was symbolised by the <strong>Looted Koh-i-Noor Diamond</strong>.",
@@ -6517,7 +6410,7 @@ export default {
           "question": "What did the 1851 Great Exhibition and Koh-i-Noor diamond show?",
           "heading": "What did the 1851 Great Exhibition and Koh-i-Noor diamond show?",
           "focus_clue": "What did the 1851 Great Exhibition and Koh-i-Noor diamond show?",
-          "prose_hash": "79caf9d33d",
+          "prose_hash": "e790b4ec82",
           "para_ref": "[5.1]"
         },
         {
@@ -6551,7 +6444,7 @@ export default {
           "question": "Why did British engineers build 25,000 miles of railways across India?",
           "heading": "Why did British engineers build 25,000 miles of railways across India?",
           "focus_clue": "Why did British engineers build 25,000 miles of railways across India?",
-          "prose_hash": "82d46ad089",
+          "prose_hash": "568ff7a0f2",
           "para_ref": "[5.2]"
         },
         {
@@ -6572,11 +6465,11 @@ export default {
             },
             {
               "term": "Hard Labour Relief Camps",
-              "clue": "Starving peasants were forced into punitive hard labour relief camps, and over ten million starved to death across British India while grain departed for European markets."
+              "clue": "Starving peasants were forced into harsh hard-labour relief camps, and over ten million starved to death across British India while grain departed for European markets."
             },
             {
               "term": "Ten Million Starved to Death",
-              "clue": "Starving peasants were forced into punitive hard labour relief camps, and over ten million starved to death across British India while grain departed for European markets."
+              "clue": "Starving peasants were forced into harsh hard-labour relief camps, and over ten million starved to death across British India while grain departed for European markets."
             }
           ],
           "model_sentence": "Governed by <strong>Viceroy Lytton Market Dogma</strong> that exported grain while confining famine victims to <strong>Hard Labour Relief Camps</strong>, over <strong>Ten Million Starved to Death</strong> in the 1870s.",
@@ -6585,13 +6478,13 @@ export default {
           "question": "Why did ten million Indians starve while grain was shipped to Britain?",
           "heading": "Why did ten million Indians starve while grain was shipped to Britain?",
           "focus_clue": "Why did ten million Indians starve while grain was shipped to Britain?",
-          "prose_hash": "6d7edc51ce",
+          "prose_hash": "296163d2fc",
           "para_ref": "[5.3]"
         },
         {
           "step": 4,
           "paraRef": "[5.4]",
-          "date": "1901",
+          "date": "1867–1901",
           "questionHeading": "What did Dadabhai Naoroji’s \"Drain of Wealth\" argument prove in 1867?",
           "bullets": [
             "London Book on Poverty",
@@ -6615,46 +6508,46 @@ export default {
           ],
           "model_sentence": "Exposed in Dadabhai Naoroji's famous <strong>London Book on Poverty</strong> documenting <strong>Millions Siphoned in Tax Money</strong>, Naoroji made history as the <strong>First Indian Westminster MP</strong>.",
           "title": "Naoroji’s \"Drain of Wealth\" & Economic Critique",
-          "dates": "1901",
+          "dates": "1867–1901",
           "question": "What did Dadabhai Naoroji’s \"Drain of Wealth\" argument prove in 1867?",
           "heading": "What did Dadabhai Naoroji’s \"Drain of Wealth\" argument prove in 1867?",
           "focus_clue": "What did Dadabhai Naoroji’s \"Drain of Wealth\" argument prove in 1867?",
-          "prose_hash": "dca0f1cb71",
+          "prose_hash": "2090afe7e8",
           "para_ref": "[5.4]"
         },
         {
           "step": 5,
+          "date": "1905–1914",
+          "dates": "1905–1914",
+          "para_ref": "[5.5]",
           "paraRef": "[5.5]",
-          "date": "Historiography",
-          "questionHeading": "How do Niall Ferguson and Shashi Tharoor disagree over the Empire?",
+          "title": "The 1911 Delhi Durbar & Swadeshi Protest",
+          "question": "How did Swadeshi boycotts challenge British power by 1914?",
+          "questionHeading": "How did Swadeshi boycotts challenge British power by 1914?",
+          "heading": "How did Swadeshi boycotts challenge British power by 1914?",
+          "focus_clue": "How did Swadeshi boycotts challenge British power by 1914?",
+          "focusClue": "How did Swadeshi boycotts challenge British power by 1914?",
           "bullets": [
-            "Global Free Trade and Laws",
-            "Crushing Local Industries",
-            "Clashing Moral Judgments"
+            "1911 Delhi Durbar",
+            "Swadeshi Cloth Boycotts",
+            "Congress Demand for Swaraj"
           ],
-          "focusClue": "How do Niall Ferguson and Shashi Tharoor disagree over the Empire?",
           "words": [
             {
-              "term": "Global Free Trade and Laws",
-              "clue": "\"Optimist\" historians like Niall Ferguson emphasize the spread of global free trade and laws, parliamentary democracy, and international capital investment."
+              "term": "1911 Delhi Durbar",
+              "clue": "At the grand 1911 Delhi Durbar, King George V sat enthroned before Indian princes beneath marble pavilions to display British imperial permanence."
             },
             {
-              "term": "Crushing Local Industries",
-              "clue": "In contrast, \"Pessimist\" and post-colonial historians like Shashi Tharoor emphasize imperial looting, crushing local industries, racial discrimination, and partition violence, leaving clashing moral judgments that continue to shape modern world politics."
+              "term": "Swadeshi Cloth Boycotts",
+              "clue": "After the 1905 partition of Bengal, Swadeshi campaigners burned imported Lancashire cotton and wore homespun khadi instead."
             },
             {
-              "term": "Clashing Moral Judgments",
-              "clue": "In contrast, \"Pessimist\" and post-colonial historians like Shashi Tharoor emphasize imperial looting, crushing local industries, racial discrimination, and partition violence, leaving clashing moral judgments that continue to shape modern world politics."
+              "term": "Congress Demand for Swaraj",
+              "clue": "By 1914, Bal Gangadhar Tilak and the Indian National Congress were demanding Swaraj, or self-rule, against British control."
             }
           ],
-          "model_sentence": "While British imperialists celebrated <strong>Global Free Trade and Laws</strong>, critics highlighted the injustice of <strong>Crushing Local Industries</strong>, creating deeply <strong>Clashing Moral Judgments</strong>.",
-          "title": "The Imperial Balance Sheet & Modern Verdict",
-          "dates": "Historiography",
-          "question": "How do Niall Ferguson and Shashi Tharoor disagree over the Empire?",
-          "heading": "How do Niall Ferguson and Shashi Tharoor disagree over the Empire?",
-          "focus_clue": "How do Niall Ferguson and Shashi Tharoor disagree over the Empire?",
-          "prose_hash": "4eb20855ed",
-          "para_ref": "[5.5]"
+          "model_sentence": "While the <strong>1911 Delhi Durbar</strong> projected imperial power, <strong>Swadeshi Cloth Boycotts</strong> fuelled the <strong>Congress Demand for Swaraj</strong> by 1914.",
+          "prose_hash": "ad86a34e2b"
         }
       ],
       "visual_story_sheet": {
@@ -6671,8 +6564,8 @@ export default {
           "25,000 miles of rail →",
           "1876 famine kills 10m →",
           "Naoroji proves drain →",
-          "Historians clash today →",
-          "Empire verdict weighed →"
+          "1911 Delhi Durbar →",
+          "Swadeshi demands Swaraj"
         ],
         "cards": [
           {
@@ -6729,16 +6622,16 @@ export default {
           },
           {
             "badge": "Stage 5",
-            "heading": "Ferguson vs Tharoor Debate",
-            "date": "Modern Debate",
+            "heading": "Delhi Durbar & Swadeshi Protest",
+            "date": "1905–1914",
             "img": "/images/rhodes_colossus.png",
             "mode": "contain-light",
-            "stat": "Railways & Law vs De-Industrialisation & Famine",
-            "html": "<strong>Niall Ferguson</strong> argues Britain spread railways, trade, and law, whereas <strong>Shashi Tharoor</strong> argues colonial rule crushed industry, drained taxes, and worsened <strong>famines</strong>.",
-            "spoken": "Even today, historians fiercely debate the empire’s legacy. <short pause> Niall Ferguson argues Britain spread railways, trade, and law, whereas Shashi Tharoor argues colonial rule crushed industry, drained taxes, and worsened famines .",
-            "paired_prose_hash": "0e949239a4",
-            "connective": "Even today, historians fiercely debate the empire’s legacy.",
-            "prose_hash": "4eb20855ed"
+            "stat": "1911 Royal Pageant vs Swaraj Boycotts",
+            "html": "In 1911, <strong>King George V</strong> staged the grand <strong>Delhi Durbar</strong>. Yet after Bengal’s 1905 partition, <strong>Swadeshi</strong> boycotts and <strong>Congress</strong> demands for <strong>Swaraj</strong> grew rapidly by 1914.",
+            "spoken": "Imperial pageantry could not silence rising protest in India. <short pause> In 1911 , King George V staged the grand Delhi Durbar . Yet after Bengal’s 1905 partition , Swadeshi boycotts and Congress demands for Swaraj grew rapidly by 1914.",
+            "paired_prose_hash": "a14953a35b",
+            "connective": "Imperial pageantry could not silence rising protest in India.",
+            "prose_hash": "a14953a35b"
           },
           {
             "badge": "⚡ Outcome",
@@ -6765,7 +6658,7 @@ export default {
             "Dadabhai Naoroji’s proof that Britain drained Indian taxes without return."
           ],
           [
-            "3. Historiography",
+            "3. Historical Debate",
             "How different historians interpret and debate the past using rival evidence."
           ]
         ]
@@ -6774,11 +6667,11 @@ export default {
         "image": "/images/upgraded/ks3-empire-gw/sbe_l5_banner_suez_canal_opening_1869.jpg",
         "alt": "Édouard Riou’s 1869 painting of the ceremonial inauguration of the Suez Canal at Port Said showing flag-draped pavilions along the sandy Mediterranean shore with steamships and tall-masted vessels anchored behind",
         "caption": "Inauguration of the Suez Canal at Port Said (17 November 1869, Édouard Riou): Slashing sea voyages between Britain and India by over 4,000 miles, global imperial infrastructure bound colonial raw materials tightly to British industry.",
-        "position": "center 52%"
+        "position": "centre 52%"
       },
       "banner_image": "/images/upgraded/ks3-empire-gw/sbe_l5_banner_suez_canal_opening_1869.jpg",
       "hero_image": "/images/upgraded/ks3-empire-gw/sbe_l5_banner_suez_canal_opening_1869.jpg",
-      "banner_position": "center 52%",
+      "banner_position": "centre 52%",
       "card_image": "/images/ks3_sbe/sbe_l5_card_rhodes_colossus_1892.jpg",
       "enquiry": "How and why do historians disagree fiercely over the legacy of the British Empire?",
       "enquiryQuestion": "How and why do historians disagree fiercely over the legacy of the British Empire?",
@@ -6790,7 +6683,7 @@ export default {
   "glossary": [
     {
       "term": "Industrial Revolution",
-      "definition": "The rapid transition from hand production and agrarian economies to powered machinery and factory manufacturing, beginning in Britain around 1750."
+      "definition": "The rapid transition from hand production and farming economies to powered machinery and factory manufacturing, beginning in Britain around 1750."
     },
     {
       "term": "Industrialisation",
@@ -6845,8 +6738,8 @@ export default {
       "definition": "Britain's official naval defence policy that the Royal Navy must maintain a fleet of capital battleships equal to or greater than the combined navies of the next two largest world powers."
     },
     {
-      "term": "Historiography",
-      "definition": "The study of historical writing and the evolving methods and interpretations used by historians over time."
+      "term": "Historical Interpretations",
+      "definition": "The study of how different historians explain, judge, and debate past events using rival evidence."
     },
     {
       "term": "Optimist View",
@@ -6854,7 +6747,7 @@ export default {
     },
     {
       "term": "Pessimist View",
-      "definition": "The historical interpretation emphasizing the catastrophic human misery, slum squalor, brutal factory discipline, and health crises suffered by industrial generations."
+      "definition": "The historical interpretation emphasising the catastrophic human misery, slum squalor, brutal factory discipline, and health crises suffered by industrial generations."
     },
     {
       "term": "Synthesis",
@@ -7384,8 +7277,8 @@ export default {
   "yearGroup": "Key Stage 3",
   "category": "KS3",
   "teacher_guidance_overview": {
-    "curriculum_focus": "KS3 National Curriculum: Ideas, political power, industry and empire: Britain, 1745–1901 (Naval hegemony, Indian de-industrialisation, the 1857 Indian Rebellion and British Raj, the Scramble for Africa, and contested legacies of empire).",
-    "disciplinary_threads": "Multi-Causal Explanation, Economic & Military Interdependence, Evidential & Ideological Critique, and Historiographical Debate.",
-    "non_specialist_summary": "This Year 8 unit explores how industrial Britain forged the largest empire in world history between 1783 and 1914—and how colonized peoples experienced, resisted, and critiqued it. Starting locally at Portsmouth Royal Dockyard and HMS Warrior, pupils examine how British tariffs and Lancashire steam mills ruined Bengal's handloom weavers, why the 1857 Rebellion ended East India Company rule to create the Crown's Raj, how Maxim guns and the 1884 Berlin Conference partitioned Africa, and why historians from Dadabhai Naoroji to Niall Ferguson and Shashi Tharoor debate the Empire's legacy today."
+    "curriculum_focus": "KS3 National Curriculum: Ideas, political power, industry and empire: Britain, 1745–1901 (Naval supremacy, Indian de-industrialisation, the 1857 Indian Rebellion and British Raj, the Scramble for Africa, and contested legacies of empire).",
+    "disciplinary_threads": "Multi-Causal Explanation, Economic & Military Interdependence, Evidential & Ideological Critique, and Historical Debate.",
+    "non_specialist_summary": "This Year 8 unit explores how industrial Britain forged the largest empire in world history between 1783 and 1914—and how colonised peoples experienced, resisted, and critiqued it. Starting locally at Portsmouth Royal Dockyard and HMS Warrior, pupils examine how British tariffs and Lancashire steam mills ruined Bengal's handloom weavers, why the 1857 Rebellion ended East India Company rule to create the Crown's Raj, how Maxim guns and the 1884 Berlin Conference partitioned Africa, and why historians from Dadabhai Naoroji to Niall Ferguson and Shashi Tharoor debate the Empire's legacy today."
   }
 };

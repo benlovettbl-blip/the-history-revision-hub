@@ -51,12 +51,17 @@ const STAGE_MAP = {
     'post_war_britain',
   ],
   gcse: [
+    'american_west',
     'cme_new',
     'edexcel_medicine',
     'eee',
     'gcse_cold_war',
     'usa',
     'weimar_nazi_germany',
+    'ocr_persian_empire',
+    'ocr_alexander',
+    'ocr_cleopatra',
+    'ocr_foundations_of_rome',
   ],
 };
 

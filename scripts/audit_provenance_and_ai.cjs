@@ -52,27 +52,251 @@ let aiArtifactViolations = 0;
 let commercialRightsViolations = 0;
 
 const galleryItems = [];
+const seenPerUnit = new Map(); // key: `${unitKey}::${normPath}` -> { checkedCommercial: boolean }
+
+const RETIRED_OR_NON_UNIT_KEYS = new Set([
+  'trip_ypres',
+  'american_west',
+  'banner_captions_patch',
+  'curriculum_facts_manifest',
+  'first_fleet',
+  'temp_water_backup',
+]);
+
+// Merge unit list from live data/*.json (SSoT) + database.json fallback
+const dataDir = path.join(rootDir, 'data');
+const unitsToAudit = new Map();
 
 for (const [unitKey, raw] of Object.entries(db)) {
-  if (unitKey === 'trip_ypres') continue; // Decommissioned per REC-013
+  if (RETIRED_OR_NON_UNIT_KEYS.has(unitKey) || unitKey.endsWith('_spec')) continue;
+  unitsToAudit.set(unitKey, raw.data || raw);
+}
 
-  const unitData = raw.data || raw;
+if (fs.existsSync(dataDir)) {
+  for (const file of fs.readdirSync(dataDir)) {
+    if (!file.endsWith('.json')) continue;
+    const unitKey = file.replace(/\.json$/, '');
+    if (RETIRED_OR_NON_UNIT_KEYS.has(unitKey) || unitKey.endsWith('_spec')) continue;
+    try {
+      const parsed = JSON.parse(fs.readFileSync(path.join(dataDir, file), 'utf8'));
+      unitsToAudit.set(unitKey, parsed.data || parsed);
+    } catch (err) {
+      console.error(`❌ Failed to parse data/${file}: ${err.message}`);
+      process.exit(1);
+    }
+  }
+}
+
+function isLocalAssetPath(val) {
+  return (
+    typeof val === 'string' &&
+    val.trim().startsWith('/') &&
+    /\.(?:jpg|jpeg|png|webp|gif|svg)$/i.test(val.trim())
+  );
+}
+
+for (const [unitKey, unitData] of unitsToAudit.entries()) {
+  if (!unitData || typeof unitData !== 'object') continue;
+
+  // Handle top-level array collections in database.json (e.g. key_individuals, micro_histories)
+  if (Array.isArray(unitData)) {
+    unitData.forEach((entry, idx) => {
+      if (!entry || typeof entry !== 'object') return;
+      const label = entry.name || entry.title || `Item ${idx + 1}`;
+      if (isLocalAssetPath(entry.image)) {
+        inspectImage(entry.image, unitKey, unitKey, label, 'Collection Plate', entry.caption || label, true);
+      }
+      if (isLocalAssetPath(entry.portrait)) {
+        inspectImage(entry.portrait, unitKey, unitKey, label, 'Collection Portrait', entry.caption || label, true);
+      }
+    });
+    continue;
+  }
+
   const unitTitle = unitData.title || unitKey;
+
+  // Unit-level illustrative / UI assets (Layer 2 -> Commercial Clearance Required)
+  if (isLocalAssetPath(unitData.cover_image)) {
+    inspectImage(unitData.cover_image, unitKey, unitTitle, '[Unit Cover]', 'Unit Cover', unitTitle, true);
+  }
+  if (isLocalAssetPath(unitData.homepage_background)) {
+    inspectImage(
+      unitData.homepage_background,
+      unitKey,
+      unitTitle,
+      '[Homepage Hero]',
+      'Homepage Background',
+      unitTitle,
+      true,
+    );
+  }
+  if (Array.isArray(unitData.workbooks)) {
+    unitData.workbooks.forEach((wb, wbIdx) => {
+      if (wb && isLocalAssetPath(wb.image)) {
+        inspectImage(
+          wb.image,
+          unitKey,
+          unitTitle,
+          `[Workbook ${wbIdx + 1}] ${wb.title || ''}`,
+          'Workbook Cover',
+          wb.enquiry || wb.title || '',
+          true,
+        );
+      }
+    });
+  }
+  if (Array.isArray(unitData.key_individuals)) {
+    unitData.key_individuals.forEach((ki) => {
+      if (!ki || typeof ki !== 'object') return;
+      const kiLabel = `[Key Individual] ${ki.name || ki.title || ''}`;
+      if (isLocalAssetPath(ki.image)) {
+        inspectImage(ki.image, unitKey, unitTitle, kiLabel, 'Key Individual Portrait', ki.role || ki.name || '', true);
+      }
+      if (isLocalAssetPath(ki.portrait)) {
+        inspectImage(
+          ki.portrait,
+          unitKey,
+          unitTitle,
+          kiLabel,
+          'Key Individual Portrait',
+          ki.role || ki.name || '',
+          true,
+        );
+      }
+      if (Array.isArray(ki.sources)) {
+        ki.sources.forEach((ks, ksIdx) => {
+          const ksImg = ks && (ks.image || ks.src);
+          if (isLocalAssetPath(ksImg)) {
+            inspectImage(
+              ksImg,
+              unitKey,
+              unitTitle,
+              kiLabel,
+              `Key Individual Source ${ksIdx + 1}`,
+              ks.title || ks.caption || '',
+              false,
+            );
+          }
+        });
+      }
+    });
+  }
+  if (Array.isArray(unitData.geographical_locations)) {
+    unitData.geographical_locations.forEach((gl) => {
+      if (gl && isLocalAssetPath(gl.image)) {
+        inspectImage(
+          gl.image,
+          unitKey,
+          unitTitle,
+          `[Location] ${gl.name || ''}`,
+          'Geographical Location',
+          gl.description || gl.name || '',
+          true,
+        );
+      }
+    });
+  }
+  if (Array.isArray(unitData.timeline)) {
+    unitData.timeline.forEach((tl, tlIdx) => {
+      if (!tl || typeof tl !== 'object') return;
+      if (isLocalAssetPath(tl.image)) {
+        inspectImage(
+          tl.image,
+          unitKey,
+          unitTitle,
+          `[Timeline ${tlIdx + 1}]`,
+          'Timeline Plate',
+          tl.title || tl.image_caption || '',
+          true,
+        );
+      }
+      if (Array.isArray(tl.events)) {
+        tl.events.forEach((ev) => {
+          if (ev && isLocalAssetPath(ev.image)) {
+            inspectImage(
+              ev.image,
+              unitKey,
+              unitTitle,
+              `[Timeline] ${ev.date || ''}`,
+              'Timeline Event Plate',
+              ev.text || ev.image_caption || '',
+              true,
+            );
+          }
+        });
+      }
+    });
+  }
+
   const lessons = unitData.lessons || [];
 
   lessons.forEach((l, lIdx) => {
     const lNum = lIdx + 1;
     const lTitle = `[Lesson ${lNum}] ${l.title || ''}`;
 
-    // Banner (Layer 2 Illustrative -> Must be Commercial Cleared)
-    if (l.banner && l.banner.image) {
+    // Banner & Lesson Header/Card Images (Layer 2 Illustrative -> Must be Commercial Cleared)
+    if (l.banner && isLocalAssetPath(l.banner.image)) {
       inspectImage(l.banner.image, unitKey, unitTitle, lTitle, 'Banner', l.banner.caption || '', true);
+    }
+    if (isLocalAssetPath(l.hero_image)) {
+      inspectImage(l.hero_image, unitKey, unitTitle, lTitle, 'Hero Image', l.title || '', true);
+    }
+    if (isLocalAssetPath(l.card_image)) {
+      inspectImage(l.card_image, unitKey, unitTitle, lTitle, 'Card Image', l.title || '', true);
+    }
+    if (isLocalAssetPath(l.cover_image)) {
+      inspectImage(l.cover_image, unitKey, unitTitle, lTitle, 'Lesson Cover', l.title || '', true);
+    }
+    if (l.primary_source && typeof l.primary_source === 'object') {
+      const psImg = l.primary_source.image || l.primary_source.src;
+      if (isLocalAssetPath(psImg)) {
+        inspectImage(
+          psImg,
+          unitKey,
+          unitTitle,
+          lTitle,
+          'Primary Source',
+          l.primary_source.title || l.primary_source.caption || '',
+          false,
+        );
+      }
+    }
+
+    // Visual Story Sheet Cards & Thumbnails (Layer 2 Illustrative -> Must be Commercial Cleared)
+    if (l.visual_story_sheet && typeof l.visual_story_sheet === 'object') {
+      if (isLocalAssetPath(l.visual_story_sheet.thumbUrl)) {
+        inspectImage(
+          l.visual_story_sheet.thumbUrl,
+          unitKey,
+          unitTitle,
+          lTitle,
+          'Visual Story Thumbnail',
+          l.visual_story_sheet.title || '',
+          true,
+        );
+      }
+      if (Array.isArray(l.visual_story_sheet.cards)) {
+        l.visual_story_sheet.cards.forEach((card, cIdx) => {
+          const cardImg = card && (card.img || card.image);
+          if (isLocalAssetPath(cardImg)) {
+            inspectImage(
+              cardImg,
+              unitKey,
+              unitTitle,
+              lTitle,
+              `Visual Story Card ${cIdx + 1}`,
+              card.heading || card.alt || '',
+              true,
+            );
+          }
+        });
+      }
     }
 
     // Narrative Blocks (Layer 2 Illustrative -> Must be Commercial Cleared)
     if (Array.isArray(l.narrative_blocks)) {
       l.narrative_blocks.forEach((b, bIdx) => {
-        if (b.image) {
+        if (isLocalAssetPath(b.image)) {
           inspectImage(
             b.image,
             unitKey,
@@ -83,9 +307,28 @@ for (const [unitKey, raw] of Object.entries(db)) {
             true,
           );
         }
+        if (b.photo_slider && typeof b.photo_slider === 'object') {
+          for (const [psField, psLabel] of [
+            ['before_image', 'Before'],
+            ['after_image', 'After'],
+            ['satellite_image', 'Satellite'],
+          ]) {
+            if (isLocalAssetPath(b.photo_slider[psField])) {
+              inspectImage(
+                b.photo_slider[psField],
+                unitKey,
+                unitTitle,
+                lTitle,
+                `Photo Slider (${psLabel}) ${bIdx + 1}`,
+                b.photo_slider.title || '',
+                true,
+              );
+            }
+          }
+        }
         if (b.stage_hook_map && typeof b.stage_hook_map === 'object') {
           const hookImg = b.stage_hook_map.image || b.stage_hook_map.src || b.stage_hook_map.image_url;
-          if (hookImg) {
+          if (isLocalAssetPath(hookImg)) {
             inspectImage(
               hookImg,
               unitKey,
@@ -104,7 +347,7 @@ for (const [unitKey, raw] of Object.entries(db)) {
           const scAfter =
             (b.slide_compare.after && (b.slide_compare.after.image || b.slide_compare.after.src)) ||
             b.slide_compare.after_image;
-          if (scBefore) {
+          if (isLocalAssetPath(scBefore)) {
             inspectImage(
               scBefore,
               unitKey,
@@ -115,7 +358,7 @@ for (const [unitKey, raw] of Object.entries(db)) {
               true,
             );
           }
-          if (scAfter) {
+          if (isLocalAssetPath(scAfter)) {
             inspectImage(
               scAfter,
               unitKey,
@@ -129,7 +372,7 @@ for (const [unitKey, raw] of Object.entries(db)) {
         }
         if (b.concept_widget && Array.isArray(b.concept_widget.items)) {
           b.concept_widget.items.forEach((cwItem, cwIdx) => {
-            if (cwItem && cwItem.portrait) {
+            if (cwItem && isLocalAssetPath(cwItem.portrait)) {
               inspectImage(
                 cwItem.portrait,
                 unitKey,
@@ -142,23 +385,81 @@ for (const [unitKey, raw] of Object.entries(db)) {
             }
           });
         }
+        // Nested legacy block source(s) (Layer 3)
+        if (b.source && typeof b.source === 'object') {
+          for (const cand of [b.source.image, b.source.src, b.source.source, b.source.secondary_image]) {
+            if (isLocalAssetPath(cand)) {
+              inspectImage(
+                cand,
+                unitKey,
+                unitTitle,
+                lTitle,
+                `Source ${b.source.letter || b.source.id || ''}`.trim(),
+                b.source.title || b.source.caption || '',
+                false,
+              );
+            }
+          }
+          if (Array.isArray(b.source.plates)) {
+            b.source.plates.forEach((pl) => {
+              if (pl && isLocalAssetPath(pl.image)) {
+                inspectImage(pl.image, unitKey, unitTitle, lTitle, 'Source Plate', pl.title || pl.caption || '', false);
+              }
+            });
+          }
+        }
+        if (Array.isArray(b.sources)) {
+          b.sources.forEach((bs) => {
+            if (!bs || typeof bs !== 'object') return;
+            for (const cand of [
+              bs.image,
+              bs.src,
+              bs.image_url,
+              bs.source,
+              bs.secondary_image,
+              bs.reverse_image,
+              bs.obverse_image,
+            ]) {
+              if (isLocalAssetPath(cand)) {
+                inspectImage(
+                  cand,
+                  unitKey,
+                  unitTitle,
+                  lTitle,
+                  `Source ${bs.letter || bs.id || ''}`.trim(),
+                  bs.title || bs.caption || '',
+                  false,
+                );
+              }
+            }
+          });
+        }
       });
     }
 
-    // Primary Sources
+    // Primary Sources (Layer 3)
     if (Array.isArray(l.sources)) {
       l.sources.forEach((s) => {
-        const img = s.image || s.src;
-        if (img && typeof img === 'string' && img.startsWith('/')) {
-          inspectImage(
-            img,
-            unitKey,
-            unitTitle,
-            lTitle,
-            `Source ${s.letter || s.id || ''}`,
-            s.title || s.caption || '',
-            false,
-          );
+        if (!s || typeof s !== 'object') return;
+        const sLabel = `Source ${s.letter || s.id || ''}`.trim();
+        const sCap = s.title || s.caption || '';
+        for (const cand of [s.image, s.src, s.image_url, s.source, s.secondary_image]) {
+          if (isLocalAssetPath(cand)) {
+            inspectImage(cand, unitKey, unitTitle, lTitle, sLabel, sCap, false);
+          }
+        }
+        if (isLocalAssetPath(s.reverse_image)) {
+          inspectImage(s.reverse_image, unitKey, unitTitle, lTitle, `${sLabel} (Reverse)`, sCap, false);
+        }
+        if (isLocalAssetPath(s.obverse_image)) {
+          inspectImage(s.obverse_image, unitKey, unitTitle, lTitle, `${sLabel} (Obverse)`, sCap, false);
+        }
+        if (Array.isArray(s.plates)) {
+          s.plates.forEach((pl) => {
+            if (pl && isLocalAssetPath(pl.image)) {
+              inspectImage(pl.image, unitKey, unitTitle, lTitle, `${sLabel} Plate`, pl.title || pl.caption || '', false);
+            }
+          });
         }
       });
     }
@@ -166,29 +467,37 @@ for (const [unitKey, raw] of Object.entries(db)) {
 }
 
 function inspectImage(imgPath, unitKey, unitTitle, lTitle, type, caption, requireCommercialClearance) {
+  const cleanImgPath = imgPath.trim();
+  const normPath = cleanImgPath.toLowerCase();
+  const dedupKey = `${unitKey}::${normPath}`;
+
+  const existing = seenPerUnit.get(dedupKey);
+  if (existing) {
+    // If previously seen only in a Layer 3 slot and now reused in a Layer 2 commercial slot, enforce commercial check
+    if (requireCommercialClearance && !existing.checkedCommercial) {
+      existing.checkedCommercial = true;
+      if (existing.rightsRecord && existing.rightsRecord.commercial_use_permitted !== true) {
+        console.error(
+          `❌ [NON-COMMERCIAL LAYER 2 ASSET] ${unitKey} -> ${cleanImgPath} (${type}) has commercial_use_permitted !== true. Layer 2 illustrative plates, banners & slide-compare images MUST be 100% cleared for commercial sale.`,
+        );
+        commercialRightsViolations++;
+      }
+    }
+    return;
+  }
+
   totalImagesInspected++;
-  const normPath = imgPath.toLowerCase().trim();
 
   // 1. Physical existence check
-  const localFile = path.join(rootDir, 'public', imgPath.replace(/^\//, ''));
+  const localFile = path.join(rootDir, 'public', cleanImgPath.replace(/^\//, ''));
   const fileExists = fs.existsSync(localFile);
   if (!fileExists) {
-    console.error(`❌ [404 FILE MISSING] ${unitKey} -> ${imgPath} not found at ${localFile}`);
+    console.error(`❌ [404 FILE MISSING] ${unitKey} -> ${cleanImgPath} not found at ${localFile}`);
     fileMissingViolations++;
   }
 
-  // 2. Provenance lookup check
+  // 2. Exact asset_path provenance lookup check (no loose basename fallback!)
   let rightsRecord = rightsByPath.get(normPath) || null;
-  if (!rightsRecord) {
-    // Try matching basename
-    const baseName = path.basename(normPath);
-    for (const [rp, s] of rightsByPath.entries()) {
-      if (rp.endsWith(baseName)) {
-        rightsRecord = s;
-        break;
-      }
-    }
-  }
 
   if (!rightsRecord && normPath.endsWith('.svg')) {
     rightsRecord = {
@@ -200,22 +509,27 @@ function inspectImage(imgPath, unitKey, unitTitle, lTitle, type, caption, requir
     };
   }
 
+  seenPerUnit.set(dedupKey, {
+    checkedCommercial: Boolean(requireCommercialClearance),
+    rightsRecord,
+  });
+
   if (!rightsRecord) {
-    console.warn(`⚠️ [UNTRACKED PROVENANCE] ${unitKey} -> ${imgPath}`);
+    console.warn(`⚠️ [UNTRACKED PROVENANCE] ${unitKey} -> ${cleanImgPath} (${type})`);
     provenanceViolations++;
   } else if (requireCommercialClearance && rightsRecord.commercial_use_permitted !== true) {
     console.error(
-      `❌ [NON-COMMERCIAL LAYER 2 ASSET] ${unitKey} -> ${imgPath} (${type}) has commercial_use_permitted !== true. Layer 2 illustrative plates, banners & slide-compare images MUST be 100% cleared for commercial sale.`,
+      `❌ [NON-COMMERCIAL LAYER 2 ASSET] ${unitKey} -> ${cleanImgPath} (${type}) has commercial_use_permitted !== true. Layer 2 illustrative plates, banners & slide-compare images MUST be 100% cleared for commercial sale.`,
     );
     commercialRightsViolations++;
   }
 
   // 3. AI Forensic Check
-  const inspectText = `${imgPath} ${caption} ${(rightsRecord && rightsRecord.artifact_title) || ''} ${(rightsRecord && rightsRecord.creator) || ''}`;
+  const inspectText = `${cleanImgPath} ${caption} ${(rightsRecord && rightsRecord.artifact_title) || ''} ${(rightsRecord && rightsRecord.creator) || ''}`;
   for (const flag of aiRedFlags) {
     if (flag.test(inspectText)) {
       console.error(
-        `🚨 [POTENTIAL AI SYNTHETIC MARKER] ${unitKey} -> ${imgPath} matched pattern: ${flag}`,
+        `🚨 [POTENTIAL AI SYNTHETIC MARKER] ${unitKey} -> ${cleanImgPath} matched pattern: ${flag}`,
       );
       aiArtifactViolations++;
       break;
@@ -227,7 +541,7 @@ function inspectImage(imgPath, unitKey, unitTitle, lTitle, type, caption, requir
     unitTitle,
     lessonTitle: lTitle,
     type,
-    imagePath: imgPath,
+    imagePath: cleanImgPath,
     caption,
     fileExists,
     rightsRecord,

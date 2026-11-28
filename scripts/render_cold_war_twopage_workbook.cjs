@@ -27,6 +27,15 @@ const { renderVersoLessonQr } = require('./components/render_verso_lesson_qr.cjs
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 
+function esc(s) {
+  return String(s ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
 function getBase64Image(relPath) {
   if (!relPath) return null;
   const clean = relPath.replace(/^\//, '');
@@ -631,7 +640,7 @@ const enquiryConfigs = [
           text: 'Explain the counter-argument: that nuclear deterrence (MAD), crisis diplomacy (Cuban Missile Crisis), and treaties (INF, SALT) successfully averted catastrophic World War Three.',
         },
         {
-          col: '3. SYNOPTIC VERDICT',
+          col: '3. SYNOPTIC CONCLUSION',
           text: 'Reach a nuanced historical conclusion: that while Europe experienced an artificial "Long Peace", the conflict was waged with ferocious violence across the developing world.',
         },
       ],
@@ -679,12 +688,21 @@ function renderFooterStrip(pageNum, quip, totalPages = 20) {
 // LEFT PAGE RENDERER: 5-STAGE CHRONOLOGICAL INQUIRY SPINE
 // ============================================================================
 function renderSpinePage(cfg, pageNum, totalPages = 20) {
+  const isThematic = cfg.spineMode === 'thematic';
   const stagesHtml = cfg.stages
     .map((st, sIdx) => {
       const stageNum = st.step || sIdx + 1;
       const questionText = (st.questionHeading || st.focusClue || st.title || '').replace(/^\[[\d\.]+\]\s*/, '').trim();
-      const combinedLen = questionText.length + (st.date ? String(st.date).length : 0);
+      const pillText = isThematic
+        ? st.theme || st.date || st.dates || ''
+        : st.date || st.dates || '';
+      const combinedLen = questionText.length + (pillText ? String(pillText).length : 0);
       const qFontSize = combinedLen > 105 ? '7.8pt' : combinedLen > 95 ? '8.2pt' : combinedLen > 85 ? '8.5pt' : '8.8pt';
+      const badgeHtml = pillText
+        ? isThematic
+          ? `<span style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 800; color: #000000; background: #f4f4f5; border: 1.2px solid #000000; padding: 0.5px 5px; border-radius: 2px; text-transform: uppercase; white-space: nowrap; flex-shrink: 0;">${esc(pillText)}</span>`
+          : `<span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">${esc(pillText)}</span>`
+        : '';
 
       return `
         <!-- STAGE ${stageNum} CONTAINER -->
@@ -696,10 +714,8 @@ function renderSpinePage(cfg, pageNum, totalPages = 20) {
               <span style="background: #ffffff; color: #000000; border: 1.4px solid #000000; font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; padding: 0.5px 5.5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">
                 ${stageNum}
               </span>
-              <span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">
-                ${st.date ? `${st.date}` : ''}
-              </span>
-              <span style="color: #000000; font-size: 8.5pt; font-weight: 900; flex-shrink: 0;">&bull;</span>
+              ${badgeHtml}
+              ${pillText ? '<span style="color: #000000; font-size: 8.5pt; font-weight: 900; flex-shrink: 0;">&bull;</span>' : ''}
               <span class="stage-question-text" data-base-size="${qFontSize}" style="font-family: 'Playfair Display', serif; font-size: ${qFontSize}; font-weight: 900; color: #000000; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
                 ${questionText}
               </span>
@@ -732,7 +748,7 @@ function renderSpinePage(cfg, pageNum, totalPages = 20) {
         <div style="flex: 1; min-width: 0;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
             <span style="font-family: 'Inter', sans-serif; font-size: 8.4pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; background: #ffffff; color: #000000; border: 1.5px solid #000000; padding: 2px 8px; border-radius: 2px;">
-              ENQUIRY ${cfg.lessonNum} &bull; LESSON NOTEBOOK
+              ENQUIRY ${cfg.lessonNum} &bull; ${isThematic ? `${cfg.stages.length}-STAGE ENQUIRY ROADMAP` : 'LESSON NOTEBOOK'}
             </span>
             <span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 800; text-transform: uppercase; color: #000000; white-space: nowrap;">
               YEAR 9 &bull; THE COLD WAR &amp; GLOBAL FLASHPOINTS (1945–1991)

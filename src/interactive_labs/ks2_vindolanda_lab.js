@@ -501,6 +501,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
 
   const mountCfg = normalizeMountOpts(opts, legacyCtx);
   const sound = createSoundAndSpeechController();
+  const cinemaVoice = createEscapeCinemaVoicePlayer();
   const persistence = createSessionPersistence(SESSION_KEY);
 
   let shellEl = null;
@@ -607,7 +608,10 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
     state.speakerIcon = icon;
     state.speakerName = speaker;
     state.speechText = quote;
-    if (autoRead) sound.speak(quote);
+    if (autoRead) {
+      cinemaVoice.stop();
+      sound.speak(quote);
+    }
   }
 
   function isStageComplete(stepId) {
@@ -625,10 +629,36 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
     return false;
   }
 
+  function renderTaskCalloutHTML(stepId, instructionText, nextStepId, nextLabel) {
+    if (isStageComplete(stepId)) {
+      return `
+        <div class="ks2lab-unlock-ready">
+          <span>✅ <strong>Stage Complete!</strong> You unlocked the next frontier investigation.</span>
+          ${
+            nextStepId
+              ? `<button type="button" class="ks2lab-unlock-btn" data-step-go="${nextStepId}">${nextLabel} →</button>`
+              : ''
+          }
+        </div>
+      `;
+    }
+    return `<div class="ks2lab-task-callout">🎯 <strong>Your Task:</strong> ${instructionText}</div>`;
+  }
+
   function goToStep(nextStep) {
     if (!STEPS.some((s) => s.id === nextStep)) return;
+    cinemaVoice.stop();
+    sound.stopSpeech();
     state.step = nextStep;
     state.resetArmed = false;
+
+    if (nextStep === 'prologue' || nextStep === 'epilogue') {
+      const idx = state.cinemaIdx || 0;
+      save();
+      render(true);
+      cinemaVoice.play(`${nextStep === 'epilogue' ? 'vindolanda_end' : 'vindolanda_pro'}_${idx + 1}`);
+      return;
+    }
 
     if (nextStep === 'cover') {
       say(
@@ -676,6 +706,8 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
   }
 
   function resetLab() {
+    cinemaVoice.stop();
+    sound.stopSpeech();
     persistence.clear();
     state.step = 'cover';
     state.resetArmed = false;
@@ -1149,6 +1181,12 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
           </div>
 
           <div class="ks2lab-panel-col">
+            ${renderTaskCalloutHTML(
+              'stage1',
+              'Click all 4 numbered zones across Vindolanda Fort, then answer the Quick Check below to unlock Stage 2.',
+              'stage2',
+              'Next: Birthday Tablet',
+            )}
             <div class="ks2lab-card">
               <span class="ks2lab-card-kicker">Stage 1 of 5 • Garrison Inspector (${state.fortZonesFound.size}/4 Zones)</span>
               <h3 class="ks2lab-card-title">Garrison on the Northern Frontier</h3>
@@ -1198,6 +1236,12 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
           </div>
 
           <div class="ks2lab-panel-col">
+            ${renderTaskCalloutHTML(
+              'stage2',
+              'Select each of the 3 ink passages on Claudia Severa’s wooden tablet and choose its matching translation to unlock Stage 3.',
+              'stage3',
+              'Next: Soldier’s Kit',
+            )}
             <div class="ks2lab-card">
               <span class="ks2lab-card-kicker">Stage 2 of 5 • Wooden Leaf-Tablet Decoder (${state.decodedPassages.size}/3 Passages)</span>
               <h3 class="ks2lab-card-title">Decode Claudia Severa’s Birthday Invitation</h3>
@@ -1259,6 +1303,12 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
           </div>
 
           <div class="ks2lab-panel-col">
+            ${renderTaskCalloutHTML(
+              'stage3',
+              'Tap all 4 real Vindolanda winter supplies to pack the satchel AND tap the bare-legged summer tunic to bust the myth and unlock Stage 4.',
+              'stage4',
+              'Next: Empire Voices',
+            )}
             <div class="ks2lab-card">
               <span class="ks2lab-card-kicker">Stage 3 of 5 • Quartermaster’s Kit (${state.packedKit.size}/4 Packed + ${state.mythSpotted ? '1/1' : '0/1'} Myth Busted)</span>
               <h3 class="ks2lab-card-title">Pack a Chilly Frontier Soldier’s Parcel</h3>
@@ -1317,6 +1367,12 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
           </div>
 
           <div class="ks2lab-panel-col">
+            ${renderTaskCalloutHTML(
+              'stage4',
+              'Read each regiment or family clue below and match all 4 profiles to their homeland across the Roman Empire to unlock Stage 5.',
+              'stage5',
+              'Next: Frontier Dispatch',
+            )}
             <div class="ks2lab-card">
               <span class="ks2lab-card-kicker">Stage 4 of 5 • Diverse Frontier Matcher (${state.matchedProfiles.size}/${FRONTIER_PROFILES.length} Matched)</span>
               <h3 class="ks2lab-card-title">Who Lived Beside Hadrian’s Wall?</h3>
@@ -1404,10 +1460,10 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
         </div>
 
         ${renderWorkbookCodeCardHTML({
-          slotLabel: 'ENQUIRY 4 BACK-COVER LEDGER',
+          slotLabel: 'OFFICIAL HISTORICAL VERDICT PHRASE • ROMANS IN BRITAIN',
           phrase: 'INK TABLETS REVEALED MULTICULTURAL ROMAN BRITAIN',
           instruction:
-            'Copy this unlocked phrase into the Escape Room Ledger on the Back Cover of your Romans in Britain Pupil Workbook!',
+            'Record this unlocked Historical Verdict Phrase in your planner, exercise book, or digital class assignment (Teams / Google Classroom) to verify completion!',
         })}
 
         <div style="margin:10px 0;display:flex;gap:8px;flex-wrap:wrap;">
@@ -1487,8 +1543,6 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
     `;
   }
 
-  const cinemaVoice = createEscapeCinemaVoicePlayer();
-
   function renderBrandBarHTML() {
     const locks = ['stage1', 'stage2', 'stage3', 'stage4'].filter((id) => isStageComplete(id)).length;
     return renderEscapeBrandBarHTML({
@@ -1553,9 +1607,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
     if (cStart) {
       const mode = cStart.getAttribute('data-cinema-start');
       state.cinemaIdx = 0;
-      sound.stopSpeech();
       goToStep(mode);
-      cinemaVoice.play(mode === 'epilogue' ? 'vindolanda_end_1' : 'vindolanda_pro_1');
       return;
     }
 
@@ -1598,10 +1650,14 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
     if (actionEl) {
       const act = actionEl.getAttribute('data-action');
       if (act === 'toggle-sound') {
-        sound.toggleMute(state.speechText);
+        const isStage = !['cover', 'prologue', 'epilogue'].includes(state.step);
+        const nowMuted = sound.toggleMute(isStage ? state.speechText : '');
+        cinemaVoice.setMuted(nowMuted);
         render(false);
       } else if (act === 'speak-current') {
+        cinemaVoice.stop();
         sound.speak(state.speechText, true);
+        cinemaVoice.setMuted(false);
         render(false);
       } else if (act === 'reset-lab') {
         if (!state.resetArmed) {
@@ -1625,8 +1681,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
         mountCfg.onToggleWindowMode?.(state.isFullscreen);
         render(false);
       } else if (act === 'close-lab') {
-        sound.stopSpeech();
-        if (state.isFullscreen) fsSync.exitFs();
+        teardown();
         mountCfg.onClose?.();
       } else if (act === 'print-cert') {
         openCertificateWindow();
@@ -1815,15 +1870,33 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
     }
   });
 
-  preloadStageAssets(state.step);
-  render(false);
-
-  return () => {
+  let disconnectObserver = null;
+  function teardown() {
+    if (unmounted) return;
     unmounted = true;
+    if (disconnectObserver) {
+      disconnectObserver.disconnect();
+      disconnectObserver = null;
+    }
     if (resetArmTimer) clearTimeout(resetArmTimer);
+    if (state.isFullscreen) fsSync.exitFs();
     scrollLock.dispose();
     fsSync.dispose();
     cinemaVoice.destroy();
     sound.destroy();
-  };
+  }
+
+  if (typeof MutationObserver !== 'undefined' && typeof document !== 'undefined' && document.body) {
+    disconnectObserver = new MutationObserver(() => {
+      if (!container?.isConnected || (shellEl && !shellEl.isConnected)) {
+        teardown();
+      }
+    });
+    disconnectObserver.observe(document.body, { childList: true, subtree: true });
+  }
+
+  preloadStageAssets(state.step);
+  render(false);
+
+  return teardown;
 }

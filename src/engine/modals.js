@@ -2060,7 +2060,7 @@ window.finishQuizModal = function () {
     descriptor = 'Good Work! Solid grasp of core lesson knowledge.';
     descriptorColor = '#2563eb';
   } else {
-    descriptor = 'Keep Practicing! Review key terms and chronology before your next assessment.';
+    descriptor = 'Keep Practising! Review key terms and chronology before your next assessment.';
     descriptorColor = '#d97706';
   }
 
@@ -3182,7 +3182,7 @@ window.openEmergencyCoverModal = async function (initialUnitId, initialUnitData)
       if (sidebarBtn) sidebarBtn.style.display = 'flex';
     } else {
       if (entered !== null) {
-        alert('Access restricted to authorized teaching staff.');
+        alert('Access restricted to authorised teaching staff.');
       }
       return;
     }
@@ -3503,6 +3503,11 @@ window.openEmergencyCoverModal = async function (initialUnitId, initialUnitData)
       group: 'GCSE History',
     },
     { id: 'eee', title: 'Paper 2: Early Elizabethan England (1558–1588)', group: 'GCSE History' },
+    {
+      id: 'american_west',
+      title: 'Paper 2: The American West (c1835–c1895)',
+      group: 'GCSE History',
+    },
     {
       id: 'gcse_cold_war',
       title: 'Paper 2: Superpower Relations & the Cold War (1941–1991)',
@@ -4351,7 +4356,7 @@ window.openEmergencyCoverModal = async function (initialUnitId, initialUnitData)
         <div id="coverRawTextDrawer" style="display: none; width: 100%; max-width: 860px; margin-top: 18px;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
             <span style="font-size: 0.74rem; font-weight: 700; color: #94a3b8; text-transform: uppercase;">Raw Plain-Text Email Feed:</span>
-            <span style="font-size: 0.7rem; color: #64748b;">Synchronized continuously with Cloze fields above</span>
+            <span style="font-size: 0.7rem; color: #64748b;">Synchronised continuously with Cloze fields above</span>
           </div>
           <textarea id="coverEmailOutputArea" readonly style="width: 100%; height: 260px; box-sizing: border-box; background: #070d1e; border: 1px solid #1e293b; border-radius: 8px; color: #f1f5f9; padding: 14px; font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 0.82rem; line-height: 1.6; resize: vertical; outline: none; box-shadow: inset 0 2px 4px rgba(0,0,0,0.5);"></textarea>
         </div>

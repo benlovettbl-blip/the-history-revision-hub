@@ -1,0 +1,160 @@
+{
+  "unit_id": "ks2_early_islamic_baghdad",
+  "unit_videos": [],
+  "lesson_videos": {
+    "lesson_1": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=rQ0EKiCt6H8",
+        "title": "The rise and fall of the medieval Islamic Empire - Petra Sijpesteijn & Birte Kristiansen",
+        "channel": "TED-Ed",
+        "duration": "5 mins 5 secs",
+        "pathway": "Core Overview",
+        "moment": "Starter Hook",
+        "block_index": 1,
+        "teacher_guidance": "Animated overview tracing the rapid spread of early Islam from Arabia and why the Abbasid Caliphate built Baghdad at the crossroads of Afro-Eurasia."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=CNO9aOlGNkE",
+        "title": "A day in the life of a teenager in medieval Baghdad - Birte Kristiansen and Petra Sijpesteijn",
+        "channel": "TED-Ed",
+        "duration": "4 mins 46 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 3",
+        "block_index": 3,
+        "teacher_guidance": "Follows young residents inside medieval Baghdad to illustrate daily study, markets, and civic life in a city of nearly one million people."
+      }
+    ],
+    "lesson_2": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=JpQGgEQeF9s",
+        "title": "Invention & Innovation in Baghdad 900AD | History of Early Civilisations | BBC Teach",
+        "channel": "BBC Bitesize for Teachers",
+        "duration": "5 mins 52 secs",
+        "pathway": "Core Overview",
+        "moment": "Starter Hook",
+        "block_index": 1,
+        "teacher_guidance": "Introduces scholars and inventors working in AD 900 Baghdad under the patronage of the Abbasid court and the House of Wisdom."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=_YqYtdPUis4",
+        "title": "The evolution of the book - Julie Dreyfuss",
+        "channel": "TED-Ed",
+        "duration": "4 mins 17 secs",
+        "pathway": "Quick Summary",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Explains how paper-making spread from China into the Islamic world, replacing costly parchment and transforming libraries and bookshops."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=EFK8Ruc1lSQ",
+        "title": "The House of Wisdom and the legacy of Arabic Science",
+        "channel": "The Royal Society",
+        "duration": "60 mins 24 secs",
+        "pathway": "Documentary",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Physicist Jim Al-Khalili explores Baghdad's Translation Movement, Hunayn ibn Ishaq, and how Arabic scholarship preserved and expanded ancient manuscripts."
+      }
+    ],
+    "lesson_3": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=cZH0YnFpjwU",
+        "title": "A brief history of numerical systems - Alessandra King",
+        "channel": "TED-Ed",
+        "duration": "5 mins 7 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Shows how Hindu-Arabic place-value numerals from 0 to 9 made complex calculations far faster than earlier numeral systems."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=z-xQKfMWK2Y",
+        "title": "Science and Islam - Ibn al-Haytham & Optics | Science Documentary | Reel Truth. Science",
+        "channel": "Banijay Science",
+        "duration": "58 mins 52 secs",
+        "pathway": "Documentary",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Examines Ibn al-Haytham's camera obscura experiments proving light travels in straight lines into the eye alongside Golden Age medical science."
+      }
+    ],
+    "lesson_4": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=2QyKqsQ72hY",
+        "title": "What food did they eat in Baghdad 900AD | History of Early Civilisations | BBC Teach",
+        "channel": "BBC Bitesize for Teachers",
+        "duration": "7 mins 14 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Demonstrates how overland Silk Road caravans and Indian Ocean dhow voyages supplied Baghdad's bazaars with spices, rice, and exotic ingredients."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=prdfejAsrNI",
+        "title": "Curators' Tour of Silk Roads exhibition at the British Museum",
+        "channel": "The British Museum",
+        "duration": "25 mins 57 secs",
+        "pathway": "Documentary",
+        "moment": "After Block 3",
+        "block_index": 3,
+        "teacher_guidance": "British Museum curators present early medieval trade treasures, including Abbasid silver dirhams carried north to Viking Scandinavia and Anglo-Saxon Britain."
+      }
+    ],
+    "lesson_5": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=yfVj50dWCC4",
+        "title": "How Houses looked in Baghdad 900AD | History of Early Civilisations | BBC Teach",
+        "channel": "BBC Bitesize for Teachers",
+        "duration": "5 mins 50 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 1",
+        "block_index": 1,
+        "teacher_guidance": "Explores how thick mud-brick walls, shaded central courtyards, and rooftop windcatchers kept tenth-century Baghdad family homes cool."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=pg1NpMmPv48",
+        "title": "The complex geometry of Islamic design - Eric Broug",
+        "channel": "TED-Ed",
+        "duration": "5 mins 6 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Reveals how Islamic craftspeople used only a ruler and compass to construct intricate geometric tilework and repeating star patterns."
+      }
+    ],
+    "lesson_6": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=wJz-IpI0awE",
+        "title": "Great Fashion in Baghdad 900AD | History of Early Civilisations | BBC Teach",
+        "channel": "BBC Bitesize for Teachers",
+        "duration": "6 mins 9 secs",
+        "pathway": "Core Overview",
+        "moment": "Starter Hook",
+        "teacher_guidance": "Highlights Baghdad's woven silk textiles, dye workshops, and craft traditions that spread across medieval trade networks."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=YeB-1F-UKO0",
+        "title": "A brief history of chess - Alex Gendler",
+        "channel": "TED-Ed",
+        "duration": "5 mins 40 secs",
+        "pathway": "Quick Summary",
+        "moment": "After Block 3",
+        "block_index": 3,
+        "teacher_guidance": "Traces how Indian chaturanga evolved into shatranj across the Islamic world and entered Europe via Islamic Spain alongside enduring Arabic words and ideas."
+      }
+    ]
+  }
+}

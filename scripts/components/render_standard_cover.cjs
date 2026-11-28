@@ -75,8 +75,9 @@ function renderStandardFrontCover({
   const isMedicineThematic = isMedicine && !isWesternFront;
   const isCME = unitId === 'cme_new';
   const isGcseColdWar = unitId === 'gcse_cold_war';
+  const isAmericanWest = unitId === 'american_west';
 
-  if (isCME || isEee || isGcseColdWar) {
+  if (isCME || isEee || isGcseColdWar || isAmericanWest) {
     let canonicalSpec = specBox;
     if (UNIT_SPEC_MAP[unitId]) {
       try {
@@ -108,7 +109,15 @@ function renderStandardFrontCover({
                 ? 'kt3.1-detente-salt-helsinki'
                 : 'kt1.1-grand-alliance-conferences'
           }`
-        : `https://historyrevisionhub.co.uk/?view=lessons&unit=cme_new&lesson=${
+        : isAmericanWest
+          ? `https://historyrevisionhub.co.uk/?view=lessons&unit=american_west&lesson=${
+              keyTopicNum === 2
+                ? 'lesson_5'
+                : keyTopicNum === 3
+                  ? 'lesson_9'
+                  : 'lesson_1'
+            }`
+          : `https://historyrevisionhub.co.uk/?view=lessons&unit=cme_new&lesson=${
             keyTopicNum === 2
               ? 'kt2.1-water-wars'
               : keyTopicNum === 3
@@ -131,7 +140,9 @@ function renderStandardFrontCover({
         ? 'What does this contemporary source reveal about power, crisis, and ambition in Early Elizabethan England?'
         : isGcseColdWar
           ? 'Why did this moment mark a decisive turning point in US–Soviet superpower relations?'
-          : 'Why did this moment become a defining turning point in the Middle East conflict?');
+          : isAmericanWest
+            ? 'What does this source reveal about how migration, technology, and federal policy transformed the Great Plains?'
+            : 'Why did this moment become a defining turning point in the Middle East conflict?');
 
     // Flatten official Pearson Edexcel subtopics + points into a crisp Personal Learning Checklist
     const allSubtopics = canonicalSpec.subtopics || [];
@@ -141,7 +152,7 @@ function renderStandardFrontCover({
       0,
     );
     const totalTableRows = allSubtopics.length + totalSpecRows;
-    const isVeryDensePlc = isGcseColdWar && totalSpecChars >= 850;
+    const isVeryDensePlc = (isGcseColdWar || isAmericanWest) && totalSpecChars >= 800;
     const isDensePlc = totalSpecRows >= 10 || totalTableRows >= 12;
     const plcRowPad = isVeryDensePlc ? '1.5px 6px' : isDensePlc ? '1.8px 6px' : '2.8px 7px';
     const plcFont = isVeryDensePlc ? '6.55pt' : isDensePlc ? '6.75pt' : '7.1pt';
@@ -181,12 +192,16 @@ function renderStandardFrontCover({
       ? 'Pearson Edexcel GCSE (9–1) History &bull; Paper 2: Early Elizabethan England, 1558–88'
       : isGcseColdWar
         ? 'Pearson Edexcel GCSE (9–1) History &bull; Paper 2: Superpower Relations and the Cold War, 1941–91'
-        : 'Pearson Edexcel GCSE (9–1) History &bull; Paper 2: Conflict in the Middle East, 1945–95';
+        : isAmericanWest
+          ? 'Pearson Edexcel GCSE (9–1) History &bull; Paper 2: The American West, c1835–c1895'
+          : 'Pearson Edexcel GCSE (9–1) History &bull; Paper 2: Conflict in the Middle East, 1945–95';
     const paperHeaderRight = isEee
       ? 'Option B4 (1HI0/B4)'
       : isGcseColdWar
         ? 'Option P4 (1HI0/P4)'
-        : 'Option P5 (1HI0/P5)';
+        : isAmericanWest
+          ? 'Option P3 (1HI0/P3)'
+          : 'Option P5 (1HI0/P5)';
     const detailsHeading = isEee
       ? '3 Details to Spot in This Source:'
       : '3 Details to Spot in This Photograph:';
@@ -1188,9 +1203,10 @@ function renderStandardBackCover({
   const isCME = unitId === 'cme_new';
   const isEEE = unitId === 'eee';
   const isGcseColdWar = unitId === 'gcse_cold_war';
+  const isAmericanWest = unitId === 'american_west';
   const isColdWar = unitId === 'cold_war';
 
-  if (isCME || isEEE || isGcseColdWar) {
+  if (isCME || isEEE || isGcseColdWar || isAmericanWest) {
     const commentLineHeightMm = enquiries.length <= 3 ? '7.4' : '6.3';
     const q1ColHeader = isEEE
       ? `Q1<span style="font-size: 5.7pt; color: #cbd5e1;">(/2)</span>`

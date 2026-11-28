@@ -4,1136 +4,1136 @@
     "lesson_1_enlistment": [
       {
         "stage": 1,
+        "prose_hash": "4c245adcf9",
+        "prose_fp": "0d728f1a",
+        "question_hash": "99f096e7ad",
         "passage": [
           {
+            "hint": "No call-up law",
+            "bullet": "Britain had no peacetime conscription laws → relied on the Royal Navy instead of a huge army"
+          },
+          {
             "hint": "Tiny regular army",
-            "bullet": "No conscription laws and just 120,000 regular soldiers → British land forces were heavily outnumbered"
+            "bullet": "The British Expeditionary Force had barely 120,000 soldiers → far smaller than rival European armies"
           },
           {
-            "hint": "Naval defence model",
-            "bullet": "Reliance on Royal Navy supremacy rather than mass conscripts → Britain lacked a continental-sized army"
-          },
-          {
-            "hint": "Long war forecast",
-            "bullet": "Kitchener foresaw a multi-year war devouring millions → demanded 500,000 volunteers to shatter quick-victory illusions"
+            "hint": "Kitchener's three-year warning",
+            "bullet": "Lord Kitchener warned the war would last at least three years → urgently appealed for 500,000 volunteers"
           }
         ],
         "context": [
           {
-            "hint": "Rival European armies",
-            "bullet": "Germany, France, and Russia conscripted millions in peacetime → fielded vast armies immediately in 1914"
+            "hint": "Huge rival armies",
+            "bullet": "Germany, France, and Russia called up millions in peacetime → fielded vast armies immediately in 1914"
           },
           {
-            "hint": "Expeditionary Force scale",
-            "bullet": "Kaiser Wilhelm’s generals dismissed Britain’s tiny force → rapid mass recruitment became urgent for survival"
+            "hint": "Urgent recruitment drive",
+            "bullet": "German generals mocked Britain's tiny army → rapid volunteer enlistment became vital for survival"
           }
         ],
         "stems": [
           {
-            "badge": "LAND FORCE GAP",
-            "stem": "Entering the conflict without ____________ and fielding only ____________ regular troops, Britain needed..."
+            "badge": "SMALL ARMY",
+            "stem": "Unlike European rivals with peacetime conscription, Britain's regular ____________ had barely ____________ professional soldiers."
           },
           {
-            "badge": "NAVAL RELIANCE",
-            "stem": "Whereas rival European empires mobilised ____________, British defence had traditionally depended upon ____________, leaving..."
+            "badge": "LONG WAR WARNING",
+            "stem": "Rejecting hopes of a short war, War Secretary ____________ warned that fighting would last at least ____________ years."
           },
           {
-            "badge": "LONG WAR REALITY",
-            "stem": "Recognising that industrial warfare would last ____________ rather than weeks, War Secretary ____________ appealed for..."
+            "badge": "URGENT APPEAL",
+            "stem": "To close the manpower gap quickly, Kitchener issued a national call for ____________ volunteers in August 1914."
           }
         ],
-        "watch_out": "Britain did not introduce compulsory conscription until January 1916—every recruit in 1914 enlisted voluntarily.",
-        "prose_hash": "dd2c493093",
-        "prose_fp": "41590c7c",
-        "question_hash": "99f096e7ad"
+        "watch_out": "Britain did not force men to join in 1914—conscription only began in 1916 after volunteer numbers ran low."
       },
       {
         "stage": 2,
+        "prose_hash": "f350615672",
+        "prose_fp": "c8bcaafb",
+        "question_hash": "fdf001774d",
         "passage": [
           {
-            "hint": "Broken neutrality treaty",
-            "bullet": "Germany invaded neutral Belgium and mocked the 1839 Treaty of London → violated international law"
+            "hint": "Broken peace promise",
+            "bullet": "Germany invaded neutral Belgium and mocked the 1839 Treaty of London → broke international law"
           },
           {
-            "hint": "Civilian terror reports",
-            "bullet": "German troops killed Belgian civilians and burned Louvain library → sparked moral fury across Britain"
+            "hint": "Attacks on civilians",
+            "bullet": "German troops killed Belgian civilians and burned Louvain's medieval library → sparked public anger across Britain"
           },
           {
-            "hint": "Press moral framing",
-            "bullet": "Newspapers cast the war as a righteous crusade → men enlisted to defend small nations"
+            "hint": "Newspaper war appeal",
+            "bullet": "British newspapers called the war a righteous fight for small nations → inspired thousands to enlist"
           }
         ],
         "context": [
           {
-            "hint": "German war plan",
-            "bullet": "Germany’s Schlieffen Plan swept through flat Belgian territory → bypassed heavy French border fortresses"
+            "hint": "German attack route",
+            "bullet": "Germany's Schlieffen Plan marched through flat Belgian land → dodged heavy French border forts"
           },
           {
-            "hint": "Channel coast security",
-            "bullet": "German control of Belgian Channel ports → threatened Britain’s naval security across the narrow sea"
+            "hint": "Channel coast danger",
+            "bullet": "German control of Belgian ports → threatened British naval safety across the English Channel"
           }
         ],
         "stems": [
           {
             "badge": "BROKEN TREATY",
-            "stem": "Dismissing the 1839 ____________ as a mere ____________, imperial Germany outraged Britain by invading..."
+            "stem": "Calling the 1839 ____________ a scrap of paper, Germany outraged Britain by invading neutral ____________."
           },
           {
-            "badge": "BELGIAN ATROCITIES",
-            "stem": "Shocking accounts of violence against ____________, including the destruction of ____________, provoked intense..."
+            "badge": "BELGIAN SUFFERING",
+            "stem": "Reports of attacks on Belgian ____________ and the burning of ____________ library sparked anger across British towns."
           },
           {
-            "badge": "RIGHTEOUS CRUSADE",
-            "stem": "Guided by emotive newspaper reporting, young recruits viewed enlistment as a moral duty to protect ____________ from..."
+            "badge": "MORAL CAUSE",
+            "stem": "British newspapers framed the war as a righteous fight to defend ____________ and protect ____________ nations."
           }
         ],
-        "watch_out": "Britain had no formal military alliance obliging war for France—German violation of Belgian neutrality triggered British entry.",
-        "prose_hash": "a77d5287c1",
-        "prose_fp": "d1c4dc5c",
-        "question_hash": "fdf001774d"
+        "watch_out": "Britain had no formal treaty forcing war for France—Germany's invasion of neutral Belgium brought Britain into the war."
       },
       {
         "stage": 3,
+        "prose_hash": "667606dc55",
+        "prose_fp": "46f2d6fa",
+        "question_hash": "09ba2da86b",
         "passage": [
           {
-            "hint": "Serving alongside mates",
-            "bullet": "Friends, neighbours, and workmates trained and fought together → eased fears of joining the army"
+            "hint": "Serving with mates",
+            "bullet": "The War Office approved local Pals Battalions → friends, neighbours, and workmates trained and fought together"
           },
           {
-            "hint": "Civic pride boost",
-            "bullet": "Local units such as the Pompey Pals harnessed town pride → strengthened frontline battalion morale"
+            "hint": "Portsmouth's Pompey Pals",
+            "bullet": "Dockers, clerks, and sportsmen formed Portsmouth's Pompey Pals → local pride boosted recruitment and morale"
           },
           {
-            "hint": "Concentrated local loss",
-            "bullet": "Grouping whole neighbourhoods into one unit → a single battle could devastate an entire town"
+            "hint": "Danger to whole towns",
+            "bullet": "Keeping mates in the same unit carried a terrible risk → one bloody battle could devastate a whole town"
           }
         ],
         "context": [
           {
-            "hint": "Future Somme tragedy",
-            "bullet": "Heavy fighting on 1 July 1916 decimated Pals units → whole streets mourned together overnight"
+            "hint": "Somme tragedy ahead",
+            "bullet": "Heavy losses on 1 July 1916 shattered Pals units → whole streets lost their young men in one morning"
           },
           {
-            "hint": "War Office bottleneck",
-            "bullet": "Local mayors and employers funded early Pals battalions → relieved overwhelmed War Office recruitment depots"
+            "hint": "Local help for recruiters",
+            "bullet": "Town mayors and employers helped raise Pals units → eased pressure on packed army recruiting offices"
           }
         ],
         "stems": [
           {
-            "badge": "CIVIC CAMARADERIE",
-            "stem": "Recruiting friends, neighbours, and ____________ into shared local units boosted ____________ and encouraged men to..."
+            "badge": "LOCAL UNITS",
+            "stem": "To organise the rush of recruits, the War Office approved ____________ so friends and ____________ could serve together."
           },
           {
-            "badge": "MUNICIPAL IDENTITY",
-            "stem": "Across industrial cities and ports, battalions like the ____________ drew clerks, dockers, and sportsmen together through..."
+            "badge": "POMPEY PALS",
+            "stem": "In Portsmouth, dockers, clerks, and sportsmen joined the ____________, showing how local pride boosted ____________."
           },
           {
-            "badge": "DEVASTATING RISK",
-            "stem": "Concentrating one town’s young men inside a single unit meant one heavy battle could devastate ____________..."
+            "badge": "HIDDEN DANGER",
+            "stem": "Although fighting beside mates raised morale, one day of heavy fighting risked devastating an entire ____________."
           }
         ],
-        "watch_out": "Pals Battalions were an effective recruitment triumph in 1914, yet proved socially catastrophic once industrial battles began in 1916.",
-        "prose_hash": "0e2a4a70ce",
-        "prose_fp": "e4a72313",
-        "question_hash": "09ba2da86b"
+        "watch_out": "Make sure you explain both sides: Pals Battalions boosted recruitment and morale, yet risked wiping out whole streets in a single battle."
       },
       {
         "stage": 4,
-        "prose_hash": "ad44dbb79e",
+        "prose_hash": "1fae1bffce",
+        "prose_fp": "b01f6a8c",
         "question_hash": "13f74858ba",
         "passage": [
           {
-            "hint": "Regular Pay & Food",
-            "bullet": "Regular Pay & Food → enlisting earned the 'King’s Shilling' and regular army pay of one shilling and two pence a day, three guaranteed hot meals, clean woollen uniforms, and sturdy leather boots"
+            "hint": "Escaping harsh poverty",
+            "bullet": "Poor workers endured low pay, damp tenements, and twelve-hour factory shifts → army life looked much better"
           },
           {
-            "hint": "Escape Factory Drudgery",
-            "bullet": "Escape Factory Drudgery → the powerful incentive for young industrial workers to trade grim factory routines and low wages for outdoor military adventure, regular pay, and travel"
+            "hint": "Regular pay and kit",
+            "bullet": "Taking the King's shilling guaranteed daily pay, hot meals, warm woollen uniforms, and sturdy leather boots"
           },
           {
-            "hint": "Over by Christmas",
-            "bullet": "Over by Christmas → naive teenage lads viewed joining up as an exhilarating overseas adventure and a chance to travel the world, convinced that the fighting would be glorious, swift, and 'over by Christmas'"
+            "hint": "Over by Christmas myth",
+            "bullet": "Rumours claimed the war would finish by Christmas → tempted young men to leave dull factory work"
           }
         ],
         "context": [
           {
-            "hint": "Pre-war welfare limits",
-            "bullet": "Limited Edwardian state welfare left casual labourers vulnerable → army separation allowances supported poor wives"
+            "hint": "Support for poor families",
+            "bullet": "Edwardian Britain had little welfare help → army family allowances helped poor wives pay rent and buy food"
           },
           {
-            "hint": "Recruit physical health",
-            "bullet": "Years of slum malnutrition stunted working-class health → army doctors rejected many undersized early volunteers"
+            "hint": "Poor pre-war health",
+            "bullet": "Years of slum poverty harmed working-class health → army doctors turned away many undersized early volunteers"
           }
         ],
         "stems": [
           {
-            "badge": "COMPETING PRESSURES",
-            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+            "badge": "ESCAPING POVERTY",
+            "stem": "For workers trapped in damp ____________ and twelve-hour ____________ shifts, the army looked like a healthy escape."
           },
           {
-            "badge": "DECISIVE FACTOR",
-            "stem": "The crucial reason was ____________, which meant that ____________."
+            "badge": "GUARANTEED ESSENTIALS",
+            "stem": "Taking the ____________ promised regular daily pay, hot ____________, warm uniforms, and sturdy leather boots."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Alongside wider pressures such as ____________, this forced..."
+            "badge": "SHORT-WAR RUMOUR",
+            "stem": "Believing the adventure would be over by ____________ encouraged thousands of young workers to leave ____________."
           }
         ],
-        "watch_out": "Link facts directly to the question: Combined economic necessity with the naive belief that the war would be an exciting adventure ‘over by Christmas’, speeding recruitment.",
-        "prose_fp": "a447d59e"
+        "watch_out": "Do not assume men joined only out of patriotism—steady pay, hot food, and escaping twelve-hour factory shifts mattered just as much."
       },
       {
         "stage": 5,
+        "prose_hash": "d869bfca98",
+        "prose_fp": "685ddf43",
+        "question_hash": "fef4540f8e",
         "passage": [
           {
-            "hint": "Direct poster gaze",
-            "bullet": "Kitchener’s pointing poster addressed passers-by personally → turned enlistment into an unavoidable patriotic duty"
+            "hint": "Pointing Kitchener poster",
+            "bullet": "Lord Kitchener's pointing poster stared straight at passers-by → told every man to serve King and country"
           },
           {
-            "hint": "Public cowardice symbol",
-            "bullet": "White Feather women handed feathers to men in civilian clothes → branded non-recruits as cowards"
+            "hint": "White Feather shaming",
+            "bullet": "White Feather campaigners handed feathers to men in civilian clothes → branded them cowards in public"
           },
           {
-            "hint": "Psychological street shame",
-            "bullet": "Fear of public humiliation on streets and trams → pressured hesitant youths into recruitment offices"
+            "hint": "Unbearable street mockery",
+            "bullet": "Public mockery on trams and streets → pushed anxious young men into recruiting offices"
           }
         ],
         "context": [
           {
-            "hint": "Essential war workers",
-            "bullet": "Skilled engineers and miners out of uniform were wrongly shamed → government issued official war-work badges"
+            "hint": "Mistaken shaming",
+            "bullet": "Skilled miners and war workers in plain clothes were wrongly shamed → government gave them official war-work badges"
           },
           {
-            "hint": "Shift toward compulsion",
-            "bullet": "Harsh civilian shaming still failed to replace rising casualties → Parliament eventually passed conscription in 1916"
+            "hint": "Limits of shaming",
+            "bullet": "Even harsh street shaming could not replace rising casualties → Parliament brought in conscription in 1916"
           }
         ],
         "stems": [
           {
-            "badge": "STATE PROPAGANDA",
-            "stem": "Pointing directly out from street hoardings, the famous ____________ poster demanded that every young man..."
+            "badge": "RECRUITING POSTERS",
+            "stem": "Staring straight out from street hoardings, the pointing ____________ poster urged every man to serve ____________."
           },
           {
-            "badge": "PUBLIC HUMILIATION",
-            "stem": "Campaigners confronted men dressed in ____________, handing over feathers in public to brand them..."
+            "badge": "WHITE FEATHERS",
+            "stem": "Campaigners handed ____________ to men in civilian clothes on streets and trams to brand them as ____________."
           },
           {
-            "badge": "SOCIAL COERCION",
-            "stem": "Under relentless neighbourhood scrutiny, unbearable ____________ made staying out of uniform psychologically impossible for..."
+            "badge": "SOCIAL PRESSURE",
+            "stem": "Constant public ____________ made staying out of uniform feel unbearable for thousands of anxious young ____________."
           }
         ],
-        "watch_out": "White feathers were sometimes mistakenly handed to wounded soldiers on leave or vital munitions workers in civilian clothes.",
-        "prose_hash": "b98ebe3558",
-        "prose_fp": "4fdaa2ed",
-        "question_hash": "fef4540f8e"
+        "watch_out": "White feathers were sometimes handed by mistake to wounded soldiers on leave or vital war workers in civilian clothes."
       }
     ],
     "lesson_2_trenches_haig": [
       {
         "stage": 1,
+        "prose_hash": "8982a04b90",
+        "prose_fp": "1ad4a353",
+        "question_hash": "a383921244",
         "passage": [
           {
-            "hint": "Failed flanking race",
-            "bullet": "Outflanking manoeuvres ended at the Channel in the Race to the Sea → blocked open movement"
+            "hint": "Race to the Sea",
+            "bullet": "Both armies tried to march round each other until hitting the English Channel → ended open mobile warfare"
           },
           {
-            "hint": "Defensive firepower dominance",
-            "bullet": "Rapid-firing machine guns and shrapnel artillery swept open ground → made cavalry and infantry charges suicidal"
+            "hint": "Deadly modern weapons",
+            "bullet": "Rapid-firing machine guns and bursting shrapnel swept open fields → made standing or charging above ground suicidal"
           },
           {
-            "hint": "Unbroken subterranean line",
-            "bullet": "Infantry dug into earth to survive → created 400 miles of trenches from sea to Switzerland"
+            "hint": "400-mile trench line",
+            "bullet": "Soldiers dug into the earth to survive → created 400 miles of trenches from the North Sea to Switzerland"
           }
         ],
         "context": [
           {
-            "hint": "Collapsed German timetable",
-            "bullet": "Allied victory at the Marne halted Germany’s Schlieffen Plan → ended hopes of rapid knockout victory"
+            "hint": "Failed German plan",
+            "bullet": "Allied victory at the Marne stopped Germany's Schlieffen Plan → ended hopes of a quick knockout win"
           },
           {
-            "hint": "Industrial shell demand",
-            "bullet": "Static siege warfare devoured millions of artillery rounds → triggered Britain’s 1915 munitions shortage"
+            "hint": "Huge shell demand",
+            "bullet": "Static trench fighting burned through millions of shells → led to Britain's 1915 shell shortage"
           }
         ],
         "stems": [
           {
-            "badge": "END OF MOBILITY",
-            "stem": "Once rival armies reached the English Channel during the ____________, outflanking manoeuvres gave way to..."
+            "badge": "MOVEMENT STOPS",
+            "stem": "Open warfare ended during the ____________ when rival armies tried to get round each other all the way to the ____________."
           },
           {
-            "badge": "LETHAL FIREPOWER",
-            "stem": "Sweeping open battlefields with shrapnel shells and rapid-firing ____________ forced exposed infantry to..."
+            "badge": "DEADLY FIREPOWER",
+            "stem": "Rapid-firing ____________ and bursting artillery ____________ made crossing open ground suicidal for soldiers."
           },
           {
-            "badge": "CONTINUOUS FRONT",
-            "stem": "Carving earthen shelters for survival produced an unbroken fortified line stretching from ____________ to..."
+            "badge": "DIGGING IN",
+            "stem": "To survive, infantry dug protective ditches that grew into a ____________-mile front line from the North Sea to ____________."
           }
         ],
-        "watch_out": "Trenches were dug to save soldiers’ lives against lethal modern artillery and machine guns—not out of commanders’ lack of imagination.",
-        "prose_hash": "faf534334e",
-        "prose_fp": "3884b912",
-        "question_hash": "a383921244"
+        "watch_out": "Soldiers dug trenches to stay alive against modern machine guns and artillery—not because generals lacked ideas."
       },
       {
         "stage": 2,
+        "prose_hash": "0d14e8df7e",
+        "prose_fp": "52ec4418",
+        "question_hash": "194d7870dd",
         "passage": [
           {
-            "hint": "Layered defence network",
-            "bullet": "Front, support, and reserve lines linked together → absorbed attacks and allowed rapid reinforcement"
+            "hint": "Three linked lines",
+            "bullet": "Front, support, and reserve trenches linked together → slowed attackers and brought up fresh troops"
           },
           {
-            "hint": "Angled blast barriers",
-            "bullet": "Zig-zag trenches with sandbagged traverses → stopped enemies firing along straight lines and contained shell blasts"
+            "hint": "Zig-zag blast walls",
+            "bullet": "Zig-zag bays with sandbagged traverses → blocked straight enemy fire and contained shell blasts"
           },
           {
-            "hint": "Wire and shelters",
-            "bullet": "Deep barbed wire funnelled attackers into kill zones → thirty-foot concrete dugouts sheltered defenders below"
+            "hint": "Wire and deep dugouts",
+            "bullet": "Thick barbed wire belts slowed attackers outside → thirty-foot concrete dugouts sheltered German defenders below"
           }
         ],
         "context": [
           {
-            "hint": "German terrain advantage",
-            "bullet": "German forces held higher chalk ridges in France → built deeper, drier concrete bunkers than Britain"
+            "hint": "Higher German ground",
+            "bullet": "German armies held higher chalk hills in France → built deeper, drier concrete shelters than British troops"
           },
           {
-            "hint": "Rotating battalion routine",
-            "bullet": "Soldiers rotated between frontline, support, and reserve trenches → rarely spent every week in frontline combat"
+            "hint": "Trench rotation system",
+            "bullet": "Battalions rotated between front, support, and reserve lines → soldiers did not spend every week at the front"
           }
         ],
         "stems": [
           {
-            "badge": "LAYERED NETWORK",
-            "stem": "Organised in depth across front, ____________, and ____________ positions, Western Front defences prevented..."
+            "badge": "THREE-LINE SYSTEM",
+            "stem": "Simple ditches grew into a three-tier network linking front, ____________, and ____________ positions."
           },
           {
-            "badge": "BLAST PROTECTION",
-            "stem": "Military engineers cut angled bays separated by sandbagged ____________ so that raiding troops or shells could not..."
+            "badge": "ZIG-ZAG DESIGN",
+            "stem": "Engineers dug ____________ trenches with sandbagged traverses to stop straight enemy fire and trap ____________."
           },
           {
-            "badge": "WIRE AND DUGOUTS",
-            "stem": "Thick belts of ____________ channelled attackers toward machine guns, whereas underground ____________ protected defenders during..."
+            "badge": "WIRE AND SHELTERS",
+            "stem": "Dense belts of ____________ slowed attackers in front, while thirty-foot concrete ____________ shielded German defenders."
           }
         ],
-        "watch_out": "Trenches were never dug in straight lines—a single shell or enemy machine gun could have swept an entire straight trench.",
-        "prose_hash": "778071a664",
-        "prose_fp": "851a91b8",
-        "question_hash": "194d7870dd"
+        "watch_out": "Trenches were never dug in straight lines—one shell or enemy gun could have wiped out everyone along a straight trench."
       },
       {
         "stage": 3,
-        "prose_hash": "795b6fd3ae",
+        "prose_hash": "6815605857",
+        "prose_fp": "f6b00595",
         "question_hash": "a33f27c3d1",
         "passage": [
           {
-            "hint": "Trench Foot & Gangrene",
-            "bullet": "Trench Foot & Gangrene → waterlogged clay and relentless rain caused Trench Foot, a crippling fungal infection where poor circulation caused flesh to rot, leading to gangrene and amputation"
+            "hint": "Flooded trench foot",
+            "bullet": "Standing for days in knee-deep freezing water → caused trench foot, rotting flesh, and painful amputations"
           },
           {
-            "hint": "Corpses, Lice & Rats",
-            "bullet": "Corpses, Lice & Rats → millions of body lice infested uniforms, causing itching and trench fever, while giant brown rats fed on corpses and rations"
+            "hint": "Rats and liquid mud",
+            "bullet": "Heavy shelling turned earth into liquid slush → bloated rats darted along timber duckboards"
           },
           {
-            "hint": "Shell Shock Trauma",
-            "bullet": "Shell Shock Trauma → the constant terror of instant obliteration caused 'shell shock' —acute psychological trauma leaving soldiers shaking, mute, or catatonic"
+            "hint": "Deafening shell shock",
+            "bullet": "Weeks of non-stop shelling shattered soldiers' nerves → left shell shock victims trembling and unable to speak"
           }
         ],
         "context": [
           {
-            "hint": "Harsh military discipline",
-            "bullet": "Early army doctors misunderstood psychological trauma → some shell-shocked soldiers faced court-martial for cowardice"
+            "hint": "Misunderstood trauma",
+            "bullet": "Many army officers did not understand shell shock → some traumatised soldiers were unfairly accused of cowardice"
           },
           {
-            "hint": "Colonial climate shock",
-            "bullet": "Indian soldiers arriving in thin cotton uniforms in 1914 → suffered severe frostbite in Flanders mud"
+            "hint": "Winter climate shock",
+            "bullet": "Indian troops arriving in thin cotton uniforms in 1914 → suffered severe frostbite in freezing Flanders mud"
           }
         ],
         "stems": [
           {
-            "badge": "DEFINING FEATURE",
-            "stem": "A central feature of physical and psychological trauma in the mud was ____________, which led to..."
+            "badge": "TRENCH FOOT",
+            "stem": "Standing for days in flooded clay caused ____________, a fungal rot that blackened toes and forced ____________."
           },
           {
-            "badge": "HISTORICAL IMPACT",
-            "stem": "As a consequence of ____________, ____________ changed markedly."
+            "badge": "MUD AND VERMIN",
+            "stem": "Heavy howitzer shelling churned the ground into liquid ____________ while bloated ____________ ran along timber duckboards."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+            "badge": "MENTAL TRAUMA",
+            "stem": "Weeks of deafening bombardment caused ____________, leaving traumatised soldiers ____________ and unable to speak."
           }
         ],
-        "watch_out": "Link facts directly to the question: Physically and mentally degraded frontline soldiers, making survival an ongoing battle against the elements as much as against the enemy.",
-        "prose_fp": "5f62f06e"
+        "watch_out": "Remember both physical and mental suffering—freezing water caused trench foot, while constant shelling shattered soldiers' minds with shell shock."
       },
       {
         "stage": 4,
+        "prose_hash": "1898c644f0",
+        "prose_fp": "d97ddfa9",
+        "question_hash": "f919cc0416",
         "passage": [
           {
-            "hint": "Failed artillery barrage",
-            "bullet": "Haig’s seven-day, 1.5-million-shell bombardment relied heavily on shrapnel → failed to cut thick German barbed wire"
+            "hint": "Failed seven-day shelling",
+            "bullet": "Britain fired 1.5 million shells over seven days → shrapnel failed to cut thick German barbed wire"
           },
           {
-            "hint": "Deep German bunkers",
-            "bullet": "German defenders rode out the shelling inside deep underground dugouts → emerged rapidly once firing lifted"
+            "hint": "Safe German bunkers",
+            "bullet": "German defenders waited safely in deep underground shelters → emerged with Maxim machine guns once shelling stopped"
           },
           {
-            "hint": "Exposed infantry advance",
-            "bullet": "Heavily laden soldiers walked across No Man’s Land → intact machine guns inflicted 57,470 first-day casualties"
+            "hint": "Bloodiest British day",
+            "bullet": "Heavily laden British soldiers crossed No Man's Land → suffered 57,470 casualties, including 19,240 dead, in one day"
           }
         ],
         "context": [
           {
-            "hint": "Allied Verdun crisis",
-            "bullet": "French forces faced collapse at Verdun → forced Britain to attack on the Somme mid-summer"
+            "hint": "Helping France at Verdun",
+            "bullet": "French troops faced collapse at Verdun → forced General Haig to attack on the Somme in summer 1916"
           },
           {
-            "hint": "Inexperienced volunteer units",
-            "bullet": "Kitchener’s Pals battalions had limited combat experience → suffered catastrophic community losses on day one"
+            "hint": "Pals units shattered",
+            "bullet": "Many volunteer Pals Battalions lacked battle experience → suffered devastating losses on 1 July 1916"
           }
         ],
         "stems": [
           {
-            "badge": "INEFFECTIVE BOMBARDMENT",
-            "stem": "Although British guns fired ____________ shells over seven days, shrapnel rounds failed to cut ____________ or crush..."
+            "badge": "FAILED BOMBARDMENT",
+            "stem": "Although Britain fired ____________ shells over seven days, shrapnel failed to cut Germany's thick ____________."
           },
           {
             "badge": "SURVIVING DEFENDERS",
-            "stem": "Sheltering deep underground in reinforced ____________, German machine-gun crews emerged intact as soon as..."
+            "stem": "German gunners waited safely inside deep ____________ shelters, then rushed out with ____________ machine guns."
           },
           {
-            "badge": "NO MAN'S LAND",
-            "stem": "Ordered to walk across open ground toward uncut wire, exposed battalions were swept by waiting ____________..."
+            "badge": "HEAVY CASUALTIES",
+            "stem": "Crossing No Man's Land into machine-gun fire cost Britain ____________ casualties, including ____________ dead, in one day."
           }
         ],
-        "watch_out": "Not all 57,470 casualties on 1 July 1916 were killed—around 19,240 died, while the remainder were wounded, missing, or captured.",
-        "prose_hash": "bc58faaac5",
-        "prose_fp": "01eebe67",
-        "question_hash": "f919cc0416"
+        "watch_out": "Haig did not attack on the Somme for no reason—he launched the offensive to take German pressure off the French army at Verdun."
       },
       {
         "stage": 5,
-        "prose_hash": "05e09aa279",
-        "question_hash": "1cb882ae1c",
+        "prose_hash": "530900e00d",
+        "prose_fp": "fa46f2c2",
+        "question_hash": "84bf07bcc1",
         "passage": [
           {
-            "hint": "Lions Led by Donkeys",
-            "bullet": "Lions Led by Donkeys → popular post-war memory, reinforced by 1960s critics like Alan Clark, denounced Haig as a callous 'Butcher of the Somme' who squandered a generation in futile frontal assaults across muddy quagmires"
+            "hint": "First Mark I tanks",
+            "bullet": "Britain used Mark I tanks at Flers-Courcelette in September 1916 → rolled over craters and flattened uncut wire"
           },
           {
-            "hint": "Industrial Learning Curve",
-            "bullet": "Industrial Learning Curve → however, modern revisionist historians like Gary Sheffield argue Haig was trapped on a steep 'learning curve' in an unprecedented industrial war"
+            "hint": "Smarter artillery and planes",
+            "bullet": "Sound-ranging, spotter planes, and creeping barrages → located German guns and shielded advancing infantry"
           },
           {
-            "hint": "Allied Victory in 1918",
-            "bullet": "Allied Victory in 1918 → haig's successful orchestration of the Hundred Days Offensive combining infantry, tanks, creeping barrages, and aircraft to break the Hindenburg Line"
+            "hint": "1918 combined-arms win",
+            "bullet": "Tanks, artillery, aircraft, and flexible infantry worked together → smashed the Hindenburg Line in the 1918 Hundred Days"
           }
         ],
         "context": [
           {
-            "hint": "Hundred Days breakthrough",
-            "bullet": "Allied combined-arms offensives in autumn 1918 shattered German lines → triggered naval mutiny and Armistice"
+            "hint": "Flexible small units",
+            "bullet": "Rigid 1916 walking lines gave way to trained small platoons → let soldiers work round enemy strongpoints"
           },
           {
-            "hint": "Coalition war pressure",
-            "bullet": "Sustained British pressure on the Somme wore down German reserves → relieved besieged French forces"
+            "hint": "Ending the stalemate",
+            "bullet": "Breaking the Hindenburg Line in autumn 1918 shattered German morale → forced Germany toward the November Armistice"
           }
         ],
         "stems": [
           {
-            "badge": "REGIONAL OR SOCIAL DIVIDE",
-            "stem": "While ____________ favoured ____________, rival groups demanded..."
+            "badge": "NEW TANK WEAPON",
+            "stem": "At Flers-Courcelette in September 1916, Britain deployed ____________ tanks to crush uncut ____________."
           },
           {
-            "badge": "AVOIDING CRISIS",
-            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+            "badge": "BETTER ARTILLERY",
+            "stem": "Using flash-spotting, ____________, and timed ____________ barrages helped British guns shield advancing infantry."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Combined with earlier challenges over ____________, this meant..."
+            "badge": "1918 BREAKTHROUGH",
+            "stem": "Working with spotter ____________, combined-arms tactics finally broke Germany's ____________ Line in 1918."
           }
         ],
-        "watch_out": "Link facts directly to the question: Gradually transformed the British Army into the sophisticated combined-arms fighting force that broke the German Hindenburg Line in 1918.",
-        "prose_fp": "6902a63a"
+        "watch_out": "British tactics did not stay stuck in 1916—by 1918, tanks, aircraft, artillery, and infantry worked together to win."
       }
     ],
     "lesson_3_empire_troops": [
       {
         "stage": 1,
+        "prose_hash": "66145cc9ab",
+        "prose_fp": "99ac2bcf",
+        "question_hash": "db988b532b",
         "passage": [
           {
-            "hint": "Global manpower scale",
-            "bullet": "Over four million colonial and dominion personnel from five continents → reinforced Britain across global fronts"
+            "hint": "Four million imperial troops",
+            "bullet": "Britain called up over four million colonial and dominion troops from five continents → fought across global fronts"
           },
           {
-            "hint": "Overseas resource shipments",
-            "bullet": "Merchant ships carried colonial wheat and oil → fed British civilians and fuelled Royal Navy warships"
+            "hint": "Vital overseas supplies",
+            "bullet": "Merchant ships braved German submarines to bring colonial wheat and oil → fed cities and fuelled warships"
           },
           {
-            "hint": "Economic survival shield",
-            "bullet": "Imperial raw materials, labour, and food reserves → prevented Allied collapse under German U-boat attacks"
+            "hint": "Preventing economic collapse",
+            "bullet": "Imperial raw materials, food, and labour → kept Britain's war effort running and stopped Allied collapse"
           }
         ],
         "context": [
           {
             "hint": "Small island army",
-            "bullet": "Britain began August 1914 with only 120,000 regulars → needed imperial troops while volunteers trained"
+            "bullet": "Britain started August 1914 with only 120,000 regulars → needed imperial troops while British volunteers trained"
           },
           {
-            "hint": "Atlantic U-boat blockade",
-            "bullet": "Unrestricted German submarine warfare in 1917 → made imperial merchant convoys vital to prevent starvation"
+            "hint": "Submarine food threat",
+            "bullet": "German U-boat attacks in 1917 → made imperial supply convoys essential to stop Britain starving"
           }
         ],
         "stems": [
           {
-            "badge": "IMPERIAL MANPOWER",
-            "stem": "Drawing upon ____________ continents, Britain mobilised millions of dominion and colonial personnel to fight across..."
+            "badge": "GLOBAL TROOPS",
+            "stem": "Across ____________ continents, Britain mobilised over ____________ colonial and dominion personnel for the war."
           },
           {
-            "badge": "VITAL SUPPLIES",
-            "stem": "Overseas merchant shipping sustained the island nation by delivering essential ____________ for civilians and ____________ for..."
+            "badge": "SUPPLY LIFELINE",
+            "stem": "Merchant ships braved German ____________ to carry colonial ____________ and oil to British ports."
           },
           {
-            "badge": "RESILIENCE AT SEA",
-            "stem": "Without this global lifeline of raw materials and labour, Britain risked ____________ under German..."
+            "badge": "KEEPING BRITAIN GOING",
+            "stem": "This imperial supply of food, raw materials, and ____________ fed British cities and prevented Allied ____________."
           }
         ],
-        "watch_out": "World War I was never solely a white European trench conflict—imperial manpower and colonial resources sustained Britain throughout.",
-        "prose_hash": "4d1fc57eb8",
-        "prose_fp": "5d7f5bea",
-        "question_hash": "db988b532b"
+        "watch_out": "The First World War was never just a European trench war—colonial troops and overseas supplies kept Britain fighting."
       },
       {
         "stage": 2,
+        "prose_hash": "62fb7c5c13",
+        "prose_fp": "b4eea09c",
+        "question_hash": "b46539b8f7",
         "passage": [
           {
-            "hint": "Saving First Ypres",
-            "bullet": "Indian battalions reinforced exhausted British regulars at First Ypres → halted a decisive German breakthrough"
+            "hint": "Holding First Ypres",
+            "bullet": "Indian battalions reinforced exhausted British regulars at First Ypres in autumn 1914 → helped stop a German breakthrough"
           },
           {
-            "hint": "Freezing mud endurance",
-            "bullet": "Troops fought in flooded Flanders trenches wearing thin cotton khaki → endured severe casualties and frostbite"
+            "hint": "Freezing cotton uniforms",
+            "bullet": "Sikh and Baluchi troops fought in flooded Flanders trenches in thin cotton khaki → suffered heavy losses"
           },
           {
-            "hint": "Hollebeke heroism",
-            "bullet": "Wounded Sepoy Khudadad Khan manned his gun alone → won first South Asian Victoria Cross"
+            "hint": "Sepoy Khudadad Khan",
+            "bullet": "Wounded Sepoy Khudadad Khan kept firing his machine gun alone at Hollebeke → first South Asian Victoria Cross"
           }
         ],
         "context": [
           {
-            "hint": "Middle Eastern fronts",
-            "bullet": "Over 1.3 million Indian volunteers served globally → formed the backbone of Mesopotamia and Palestine campaigns"
+            "hint": "1.3 million volunteers",
+            "bullet": "Over 1.3 million Indian volunteers served worldwide → formed the backbone of campaigns in Mesopotamia and Palestine"
           },
           {
-            "hint": "Training time bought",
-            "bullet": "Indian soldiers held the Western Front in 1914 → bought vital months for Kitchener’s volunteers"
+            "hint": "Buying vital time",
+            "bullet": "Indian soldiers held the Western Front in 1914 → gave Kitchener's new volunteers time to train"
           }
         ],
         "stems": [
           {
-            "badge": "REINFORCING FLANDERS",
-            "stem": "Rushed to France in autumn 1914, Indian battalions plugged critical gaps at ____________ and stopped..."
+            "badge": "SAVING FLANDERS",
+            "stem": "Rushed to France in autumn 1914, the Indian Expeditionary Force held ____________ and supported exhausted ____________."
           },
           {
-            "badge": "WINTER HARDSHIP",
-            "stem": "Fighting in freezing waterlogged mud while dressed only in ____________, Indian infantrymen suffered..."
+            "badge": "BITTER WINTER",
+            "stem": "Shivering in thin ____________ khaki inside flooded trenches, Sikh and Baluchi soldiers endured freezing ____________."
           },
           {
-            "badge": "INDIVIDUAL VALOUR",
-            "stem": "At Hollebeke, severely wounded ____________ kept firing his machine gun alone, earning the..."
+            "badge": "HEROIC COURAGE",
+            "stem": "At Hollebeke, wounded ____________ fired his machine gun alone and became the first South Asian to win the ____________."
           }
         ],
-        "watch_out": "Every one of the 1.3 million Indian personnel who served in the Great War was a volunteer—conscription was never imposed on India.",
-        "prose_hash": "4732ee114f",
-        "prose_fp": "1a0c5f1a",
-        "question_hash": "b46539b8f7"
+        "watch_out": "Every one of the 1.3 million Indian personnel in the Great War was a volunteer—conscription was never used in India."
       },
       {
         "stage": 3,
+        "prose_hash": "70c4d3ea8c",
+        "prose_fp": "6e9c65d0",
+        "question_hash": "ea5565660f",
         "passage": [
           {
-            "hint": "Ottoman knockout aim",
-            "bullet": "Allied forces launched an amphibious landing at Gallipoli → aimed to knock Ottoman Turkey out early"
+            "hint": "Anzac Cove landing",
+            "bullet": "ANZAC troops landed below Anzac Cove's steep cliffs on 25 April 1915 → pinned down by Ottoman machine guns"
           },
           {
-            "hint": "Clifftop stalemate",
-            "bullet": "Entrenched Ottoman machine guns above steep Anzac Cove cliffs → pinned dominion troops for eight months"
+            "hint": "Stalemate and ANZAC pride",
+            "bullet": "Bloody Gallipoli fighting ended in full evacuation → shared courage forged lasting Australian and New Zealand pride"
           },
           {
-            "hint": "Forging national identity",
-            "bullet": "Endurance and comradeship despite military defeat and evacuation → forged lasting Australian and New Zealand pride"
+            "hint": "Caribbean BWIR service",
+            "bullet": "15,600 Caribbean volunteers joined the British West Indies Regiment → served in Egypt, Palestine, and on the Somme"
           }
         ],
         "context": [
           {
-            "hint": "Western Front deadlock",
-            "bullet": "Deadlocked trenches in France pushed British leaders to seek an eastern breakthrough → misjudged Ottoman defences"
+            "hint": "Seeking an eastern break",
+            "bullet": "Deadlock in France led Britain to attack Ottoman Turkey at Gallipoli → badly underestimated Turkish defences"
           },
           {
-            "hint": "Wider colonial service",
-            "bullet": "West Indian and Indian regiments fought alongside ANZACs → made eastern Mediterranean campaigns truly imperial"
+            "hint": "Racist combat bans",
+            "bullet": "War Office colour bars kept BWIR troops out of frontline fighting in France → still risked death hauling live shells"
           }
         ],
         "stems": [
           {
-            "badge": "STRATEGIC GOAL",
-            "stem": "In April 1915, Allied commanders ordered amphibious landings hoping to knock the ____________ out of..."
+            "badge": "GALLIPOLI LANDING",
+            "stem": "Landing below steep cliffs at ____________ on 25 April 1915, ____________ troops were pinned by Ottoman machine guns."
           },
           {
-            "badge": "BEACHHEAD TRAP",
-            "stem": "Pinned beneath steep cliffs at ____________ by entrenched Turkish ____________, dominion troops endured..."
+            "badge": "NATIONAL IDENTITY",
+            "stem": "Although the Gallipoli stalemate ended in ____________, shared courage and sacrifice forged lasting ____________ pride."
           },
           {
-            "badge": "ENDURING LEGEND",
-            "stem": "Even though eight months of stalemate ended in ____________, soldiers’ sacrifice forged distinct..."
+            "badge": "CARIBBEAN VOLUNTEERS",
+            "stem": "Despite racist combat bans, ____________ volunteers in the British West Indies Regiment served in Egypt, Palestine, and hauled shells on the ____________."
           }
         ],
-        "watch_out": "Gallipoli was a costly Allied military failure ending in evacuation, yet became the founding symbol of Australian and New Zealand nationhood.",
-        "prose_hash": "fdcf61db82",
-        "prose_fp": "ea2203e3",
-        "question_hash": "ea5565660f"
+        "watch_out": "Gallipoli was a military defeat for the Allies, yet Australians and New Zealanders remember Anzac Day for the courage shown there."
       },
       {
         "stage": 4,
+        "prose_hash": "fcbc35d0d7",
+        "prose_fp": "0f23addd",
+        "question_hash": "5958e4b707",
         "passage": [
           {
-            "hint": "Vital frontline logistics",
-            "bullet": "140,000 Chinese workers dug trenches, repaired railways, and cleared battlefields → kept Allied armies supplied"
+            "hint": "Vital behind-the-lines work",
+            "bullet": "140,000 Chinese workers dug trenches, fixed railways, and cleared unexploded shells → kept Allied armies supplied"
           },
           {
-            "hint": "Hazardous munitions labour",
-            "bullet": "Labourers unloaded heavy shells and toxic chemical munitions under bombardment → faced lethal battlefield dangers"
+            "hint": "Dangerous shell handling",
+            "bullet": "Workers unloaded heavy artillery shells and toxic gas munitions under enemy fire → faced constant danger"
           },
           {
-            "hint": "Segregation and curfews",
-            "bullet": "Authorities enforced barbed-wire curfew camps and corporal punishment → segregated Chinese workers from French civilians"
+            "hint": "Guarded curfew camps",
+            "bullet": "British authorities locked workers in guarded camps with harsh beatings → barred all contact with French civilians"
           }
         ],
         "context": [
           {
-            "hint": "Freeing combat riflemen",
-            "bullet": "Heavy Western Front losses drained manpower → Chinese logistics workers freed British soldiers for frontline combat"
+            "hint": "Freeing frontline soldiers",
+            "bullet": "Heavy Western Front losses drained British manpower → Chinese workers freed soldiers to fight at the front"
           },
           {
-            "hint": "Post-armistice clearance hazard",
-            "bullet": "Chinese labourers stayed into 1919 clearing unexploded shells and burying dead → hundreds died after peace"
+            "hint": "Post-war clearance deaths",
+            "bullet": "Chinese labourers stayed into 1919 clearing live shells and burying the dead → hundreds died after peace"
           }
         ],
         "stems": [
           {
-            "badge": "ESSENTIAL LOGISTICS",
-            "stem": "Behind the Western Front, recruited labourers sustained Allied armies by repairing ____________ and digging ____________..."
+            "badge": "VITAL LABOUR",
+            "stem": "Behind the Western Front, ____________ Chinese labourers dug trenches, repaired ____________, and cleared dangerous battlefields."
           },
           {
-            "badge": "DANGEROUS DUTIES",
-            "stem": "Working exhausting shifts under shellfire, workers handled heavy ammunition and toxic ____________ while clearing..."
+            "badge": "LETHAL WORK",
+            "stem": "Working under constant ____________, crews unloaded heavy artillery shells and toxic ____________ munitions."
           },
           {
-            "badge": "RACIAL SEGREGATION",
-            "stem": "Despite indispensable service, British authorities confined workers inside ____________ and barred contact with..."
+            "badge": "UNFAIR TREATMENT",
+            "stem": "Despite their sacrifice, British officers confined them in guarded ____________ camps and enforced strict racial ____________."
           }
         ],
-        "watch_out": "Although classed as non-combatant labourers, Chinese Labour Corps workers worked within artillery range and died from shelling, mines, and disease.",
-        "prose_hash": "1c16c2eaff",
-        "prose_fp": "a9b4a3ad",
-        "question_hash": "5958e4b707"
+        "watch_out": "Even though they were classed as non-combat workers, Chinese Labour Corps men worked within shelling range and died from bombs, mines, and disease."
       },
       {
         "stage": 5,
+        "prose_hash": "295a08d529",
+        "prose_fp": "a7b48e6b",
+        "question_hash": "136fee9da5",
         "passage": [
           {
-            "hint": "East African losses",
-            "bullet": "Over one million African porters died carrying supplies → imperial officials left zero individual marked graves"
+            "hint": "Unmarked African dead",
+            "bullet": "Over 100,000 African porters died hauling supplies in East Africa → officials left zero marked graves"
           },
           {
             "hint": "Unequal burial policy",
-            "bullet": "White dead received named headstones while colonial labourers lay in mass pits → institutionalised racial inequality"
+            "bullet": "White British dead got named headstones → fallen African and Asian workers lay in unnamed mass pits"
           },
           {
-            "hint": "Victory parade exclusion",
-            "bullet": "Non-white colonial troops were barred from London’s 1919 Victory Parade → denied equal pensions and remembrance"
+            "hint": "Barred from Victory Parade",
+            "bullet": "Officials banned non-white troops from London's 1919 Victory Parade → denied equal pensions and remembrance"
           }
         ],
         "context": [
           {
-            "hint": "Anti-colonial awakening",
-            "bullet": "Post-war racial discrimination and broken promises → fuelled anti-colonial nationalist movements across India and Africa"
+            "hint": "Anger across the Empire",
+            "bullet": "Unfair post-war treatment and broken promises → fuelled independence movements across India and Africa"
           },
           {
-            "hint": "Delayed official apology",
-            "bullet": "Institutional unequal commemoration persisted for a century → Commonwealth War Graves Commission acknowledged bias only recently"
+            "hint": "Late official apology",
+            "bullet": "Unequal remembrance lasted a century → the Commonwealth War Graves Commission admitted this bias only recently"
           }
         ],
         "stems": [
           {
-            "badge": "UNMARKED SACRIFICE",
-            "stem": "Across East Africa, although over ____________ porters perished carrying supplies, imperial officials left..."
+            "badge": "EAST AFRICAN LOSSES",
+            "stem": "In East Africa, over ____________ African porters died carrying supplies, yet officials left no ____________ graves."
           },
           {
-            "badge": "TWO-TIER REMEMBRANCE",
-            "stem": "Whereas white British soldiers received individual ____________, fallen colonial labourers were buried in..."
+            "badge": "UNEQUAL BURIALS",
+            "stem": "While white soldiers received individual engraved ____________, African and Asian labourers were buried in unnamed ____________."
           },
           {
-            "badge": "POST-WAR ERASURE",
-            "stem": "Excluding non-white regiments from the 1919 ____________ symbolised decades of denied ____________ and..."
+            "badge": "EXCLUDED VETERANS",
+            "stem": "Barring non-white regiments from London's 1919 ____________ denied loyal veterans equal ____________ and remembrance."
           }
         ],
-        "watch_out": "Equal commemoration applied mainly to white imperial soldiers—hundreds of thousands of African and Asian casualties went unnamed by official policy.",
-        "prose_hash": "62776a7943",
-        "prose_fp": "e002e7c7",
-        "question_hash": "136fee9da5"
+        "watch_out": "Equal remembrance was not given to all imperial dead—official policy left hundreds of thousands of African and Asian casualties unnamed."
       }
     ],
     "lesson_4_home_front_dora": [
       {
         "stage": 1,
+        "prose_hash": "eaaab84354",
+        "prose_fp": "f0fd429b",
+        "question_hash": "eeeae8a971",
         "passage": [
           {
-            "hint": "Emergency state powers",
-            "bullet": "Parliament suspended liberal civil liberties → requisitioned private factories and farmland for war production"
+            "hint": "Taking over factories",
+            "bullet": "Under DORA in August 1914, government took over private factories and farmland → boosted vital war supplies"
           },
           {
-            "hint": "Strict press blackouts",
-            "bullet": "Government censors blocked reports of military setbacks and heavy casualties → protected civilian morale and security"
+            "hint": "Strict press censorship",
+            "bullet": "Censors hid military defeats in newspapers → protected public morale and stopped enemy spying"
           },
           {
-            "hint": "Pubs and alcohol",
-            "bullet": "Authorities shortened pub opening hours and watered down beer → curbed drunkenness to raise factory output"
+            "hint": "Pub rules for workers",
+            "bullet": "Ministers cut pub hours and watered down beer → reduced lateness in vital war factories"
           }
         ],
         "context": [
           {
-            "hint": "Pre-war liberal tradition",
-            "bullet": "Edwardian Britain prized minimal state interference → DORA marked a dramatic shift to total war"
+            "hint": "Shift to total war",
+            "bullet": "Pre-war Britain kept government out of daily life → DORA brought sudden state control over civilians"
           },
           {
-            "hint": "Lasting licensing rules",
-            "bullet": "Wartime pub closing hours and British Summer Time → outlasted 1918 and reshaped everyday life"
+            "hint": "Rules that lasted",
+            "bullet": "Wartime pub closing hours and British Summer Time → stayed in place long after 1918"
           }
         ],
         "stems": [
           {
-            "badge": "SWEEPING POWERS",
-            "stem": "Enacted in August 1914, emergency legislation suspended traditional ____________, enabling ministers to commandeer ____________ and..."
+            "badge": "STATE CONTROL",
+            "stem": "Four days after war began, the ____________ allowed ministers to take over private ____________ and farmland."
           },
           {
-            "badge": "CONTROLLING INFORMATION",
-            "stem": "Strict newspaper ____________ hid frontline disasters from the public in order to sustain ____________ and prevent..."
+            "badge": "HIDING BAD NEWS",
+            "stem": "Strict press ____________ hid military setbacks to keep up public ____________ and prevent spying."
           },
           {
-            "badge": "WORKPLACE DISCIPLINE",
-            "stem": "Regulating everyday habits through early ____________ and weaker ____________ aimed to maximise industrial..."
+            "badge": "DAILY RESTRICTIONS",
+            "stem": "To stop factory workers turning up late, the government cut ____________ hours and watered down ____________."
           }
         ],
-        "watch_out": "DORA was passed immediately in August 1914—not late in the war—giving the government sweeping total-war powers from the very first week.",
-        "prose_hash": "615392ef10",
-        "prose_fp": "06429172",
-        "question_hash": "eeeae8a971"
+        "watch_out": "DORA was not just about catching spies—it let the government control factories, newspapers, pub hours, and everyday civilian life."
       },
       {
         "stage": 2,
+        "prose_hash": "8f3aafd3f2",
+        "prose_fp": "4aff7a74",
+        "question_hash": "8e8e8d6c69",
         "passage": [
           {
-            "hint": "Frontline ammunition shortage",
-            "bullet": "Stalled May 1915 offensives lacked high-explosive shells → Daily Mail headlines blamed Kitchener for needless deaths"
+            "hint": "Four shells per gun",
+            "bullet": "In May 1915, frontline guns were rationed to four shells a day → Daily Mail exposed the shell famine"
           },
           {
-            "hint": "Coalition government shake-up",
-            "bullet": "Public outrage forced Prime Minister Asquith into a coalition → created Lloyd George’s Ministry of Munitions"
+            "hint": "New Munitions Ministry",
+            "bullet": "Public outrage forced Asquith into a coalition → created the Ministry of Munitions under David Lloyd George"
           },
           {
-            "hint": "State-run shell factories",
-            "bullet": "Lloyd George nationalised private workshops and built state factories → multiplied shell output under central control"
+            "hint": "State shell factories",
+            "bullet": "Lloyd George took over private workshops and built huge state factories → massively boosted shell output"
           }
         ],
         "context": [
           {
-            "hint": "Western Front siege",
-            "bullet": "400 miles of trenches devoured ammunition rapidly → overwhelmed slow pre-war private arms contractors"
+            "hint": "Trench shell hunger",
+            "bullet": "400 miles of trenches used up shells at huge speed → overwhelmed slow pre-war private arms firms"
           },
           {
-            "hint": "Somme shell surge",
-            "bullet": "State munitions factories produced millions of shells by 1916 → though early batch quality varied badly"
+            "hint": "Mixed early quality",
+            "bullet": "State factories made millions of shells by 1916 → though many early shells were faulty duds"
           }
         ],
         "stems": [
           {
-            "badge": "NEWSPAPER SCANDAL",
-            "stem": "Explosive May 1915 press reports exposed a severe lack of ____________, accusing ministers of costing lives through..."
+            "badge": "SHELL SCANDAL",
+            "stem": "In May 1915, ____________ headlines exposed that frontline guns were rationed to just ____________ shells per gun."
           },
           {
             "badge": "POLITICAL SHAKE-UP",
-            "stem": "Mounting anger compelled Asquith to form a ____________ and establish the new ____________ to oversee..."
+            "stem": "The crisis forced Prime Minister ____________ into a wartime coalition and put ____________ in charge of munitions."
           },
           {
-            "badge": "STATE PRODUCTION",
-            "stem": "Replacing slow private contracting, the government nationalised ____________ and constructed huge state ____________ to..."
+            "badge": "STATE FACTORIES",
+            "stem": "Taking direct control, Lloyd George took over private ____________ and built vast government ____________ factories."
           }
         ],
-        "watch_out": "Private free-market firms proved unable to supply industrial trench warfare alone, forcing unprecedented state takeover of British manufacturing.",
-        "prose_hash": "a397d99240",
-        "prose_fp": "4687784c",
-        "question_hash": "8e8e8d6c69"
+        "watch_out": "The 1915 shell crisis happened because private companies could not keep up with trench warfare—forcing the state to run war industry directly."
       },
       {
         "stage": 3,
+        "prose_hash": "48ccd7bfec",
+        "prose_fp": "cb5dc443",
+        "question_hash": "784464c47a",
         "passage": [
           {
-            "hint": "Exhausted volunteer pool",
-            "bullet": "Heavy 1915 trench casualties drained willing recruits → voluntary enlistment could no longer replace losses"
+            "hint": "Volunteers running out",
+            "bullet": "Heavy Western Front casualties drained Britain's pool of volunteers → voluntary enlistment could no longer fill gaps"
           },
           {
             "hint": "Military Service Act",
-            "bullet": "Parliament compelled unmarried men aged eighteen to forty-one to serve → ended Britain’s voluntary army tradition"
+            "bullet": "In January 1916, Parliament passed the Military Service Act → forced unmarried men aged 18 to 41 to serve"
           },
           {
-            "hint": "Moral war refusers",
-            "bullet": "16,000 conscientious objectors refused service on moral or religious grounds → faced harsh prison labour"
+            "hint": "Conscientious objectors",
+            "bullet": "About 16,000 conscientious objectors refused to fight on moral grounds → many faced prison and hard labour"
           }
         ],
         "context": [
           {
-            "hint": "Fading 1914 enthusiasm",
-            "bullet": "Grim 1915 Western Front casualty lists arrived home → ended initial 1914 patriotic enlistment rushes"
+            "hint": "Fading 1914 rush",
+            "bullet": "Grim 1915 casualty lists reached British towns → ended the cheerful 1914 rush to sign up"
           },
           {
-            "hint": "Expanding married call-up",
-            "bullet": "Relentless trench losses persisted into May 1916 → extended compulsory conscription to married men too"
+            "hint": "Married men called up",
+            "bullet": "Rising losses continued into May 1916 → Parliament extended compulsory call-up to married men too"
           }
         ],
         "stems": [
           {
-            "badge": "VOLUNTARY COLLAPSE",
-            "stem": "Relentless trench casualties in 1915 exhausted ____________, proving persuasion alone could not sustain..."
+            "badge": "VOLUNTEER SHORTAGE",
+            "stem": "Heavy slaughter on the ____________ drained Britain's pool of willing ____________ by the end of 1915."
           },
           {
             "badge": "COMPULSORY CALL-UP",
-            "stem": "Passing the ____________ in early 1916, MPs required ____________ aged eighteen to forty-one to join..."
+            "stem": "In January 1916, the ____________ Act forced unmarried men aged ____________ to forty-one to join the army."
           },
           {
-            "badge": "CONSCIENTIOUS RESISTANCE",
-            "stem": "Roughly 16,000 ____________ refused military service for religious or ethical reasons, risking..."
+            "badge": "MORAL REFUSAL",
+            "stem": "Around 16,000 ____________ appealed to local tribunals on moral grounds, and many were sent to ____________."
           }
         ],
-        "watch_out": "Not all conscientious objectors refused war work—many served bravely as unarmed stretcher-bearers, while absolutists faced harsh imprisonment.",
-        "prose_hash": "fe3733612f",
-        "prose_fp": "2aeec1f1",
-        "question_hash": "784464c47a"
+        "watch_out": "Conscription began in January 1916 for unmarried men first—married men were added a few months later as losses grew."
       },
       {
         "stage": 4,
+        "prose_hash": "0faeee3f89",
+        "prose_fp": "aca9692b",
+        "question_hash": "95c8cae325",
         "passage": [
           {
-            "hint": "Toxic TNT poisoning",
-            "bullet": "Daily contact with poisonous TNT and cordite caused toxic jaundice → turned workers’ skin yellow"
+            "hint": "Poisonous yellow dust",
+            "bullet": "Handling toxic TNT and cordite caused painful jaundice → turned Canary Girls' skin yellow and hair green"
           },
           {
-            "hint": "Lethal factory blasts",
-            "bullet": "Volatile explosives created constant blast hazards → the 1917 Silvertown factory explosion killed seventy-three people"
+            "hint": "Deadly factory blasts",
+            "bullet": "Filling shells risked huge explosions → the 1917 Silvertown blast in London killed 73 people"
           },
           {
-            "hint": "Indispensable shell output",
-            "bullet": "Nearly one million female munitions workers endured toxic fumes → produced 80% of British shells"
+            "hint": "80% of British shells",
+            "bullet": "Nearly one million British women worked in heavy munitions → produced 80% of all British shells"
           }
         ],
         "context": [
           {
-            "hint": "Conscription labour gap",
-            "bullet": "Mass conscription of male factory hands in 1916 → made female industrial labour essential"
+            "hint": "Filling male job gaps",
+            "bullet": "Calling up millions of men in 1916 → made women's factory work vital to keep Britain fighting"
           },
           {
-            "hint": "Post-war jobs and votes",
-            "bullet": "War work helped win votes for women over thirty in 1918 → yet factories dismissed most"
+            "hint": "Votes but lost jobs",
+            "bullet": "War work helped women over 30 win the vote in 1918 → yet factories dismissed most women after peace"
           }
         ],
         "stems": [
           {
-            "badge": "CHEMICAL POISONING",
-            "stem": "Handling poisonous ____________ and cordite without protection left munitions workers with ____________ and green-tinted hair..."
+            "badge": "TOXIC CHEMICALS",
+            "stem": "Working with poisonous ____________ and cordite gave ____________ bright yellow skin, green hair, and painful jaundice."
           },
           {
-            "badge": "EXPLOSION HAZARDS",
-            "stem": "Alongside toxic fumes, volatile explosives risked catastrophic blasts such as the 1917 ____________ disaster, which..."
+            "badge": "EXPLOSION RISK",
+            "stem": "Packing explosive shells was deadly work, shown by the 1917 ____________ blast that killed ____________ people."
           },
           {
-            "badge": "INDISPENSABLE SACRIFICE",
-            "stem": "Enduring daily chemical hazards across war factories, nearly ____________ women still produced most of Britain’s ____________..."
+            "badge": "VITAL OUTPUT",
+            "stem": "Nearly one million women entered munitions factories and produced ____________ of all British ____________."
           }
         ],
-        "watch_out": "Yellow skin among Canary Girls was not a harmless cosmetic stain—it was toxic liver jaundice caused by absorbing poisonous TNT.",
-        "prose_hash": "9de351c199",
-        "prose_fp": "516b042c",
-        "question_hash": "95c8cae325"
+        "watch_out": "Do not treat munitions work as safe home-front duty—toxic TNT poisoned workers' health and factory blasts killed dozens in seconds."
       },
       {
         "stage": 5,
+        "prose_hash": "f79e0a4ca0",
+        "prose_fp": "db457ae1",
+        "question_hash": "ecdfca29b7",
         "passage": [
           {
-            "hint": "Atlantic U-boat crisis",
-            "bullet": "Unrestricted German U-boat attacks sank Atlantic merchant ships → cut Britain’s wheat reserves to six weeks"
+            "hint": "U-boat supply threat",
+            "bullet": "German U-boats sank hundreds of Atlantic cargo ships in 1917 → left Britain with six weeks of wheat"
           },
           {
             "hint": "Compulsory ration books",
-            "bullet": "Early 1918 ration books capped sugar, meat, and butter → ended panic buying and unfair queues"
+            "bullet": "In early 1918, government brought in ration books for sugar, meat, butter, and jam → ended panic buying"
           },
           {
             "hint": "Protected naval convoys",
-            "bullet": "Armed Royal Navy warships escorted merchant convoys across the Atlantic → defeated the submarine blockade"
+            "bullet": "Allied warships escorted merchant ships in convoys → defeated the German U-boat blockade"
           }
         ],
         "context": [
           {
-            "hint": "Colonial food lifeline",
-            "bullet": "Heavy British reliance on imported imperial grain and meat → created vulnerability to submarine blockade"
+            "hint": "Reliance on imports",
+            "bullet": "Britain imported most of its grain and meat by sea → made the country vulnerable to submarine attack"
           },
           {
-            "hint": "American war entry",
-            "bullet": "Germany’s unrestricted U-boat campaign sank American vessels → brought the United States into the war"
+            "hint": "America joins the war",
+            "bullet": "Germany's unrestricted U-boat attacks sank American ships → helped bring the United States into the war"
           }
         ],
         "stems": [
           {
-            "badge": "STARVATION CRISIS",
-            "stem": "Unleashing unrestricted ____________ campaigns in 1917, Germany sank merchant shipping until British wheat stocks fell to..."
+            "badge": "STARVATION DANGER",
+            "stem": "When German ____________ sank hundreds of merchant ships in 1917, Britain was down to ____________ weeks of wheat."
           },
           {
-            "badge": "FAIR DISTRIBUTION",
-            "stem": "To stop soaring prices and grocer queues from breaking morale, ministers introduced compulsory ____________ in 1918 for..."
+            "badge": "FAIR RATIONING",
+            "stem": "To stop soaring prices and panic buying, the government introduced ____________ in 1918 for sugar, meat, and ____________."
           },
           {
-            "badge": "PROTECTING TRADE",
-            "stem": "Grouping merchant vessels inside armed naval ____________ sharply reduced sinkings and secured Atlantic..."
+            "badge": "DEFEATING U-BOATS",
+            "stem": "Grouping cargo ships into guarded Allied naval ____________ finally broke Germany's ____________ blockade."
           }
         ],
-        "watch_out": "Compulsory rationing began only in early 1918 during the final year of war, and actually improved the diet of many poorest families.",
-        "prose_hash": "392f19caaf",
-        "prose_fp": "d3eba5d8",
-        "question_hash": "ecdfca29b7"
+        "watch_out": "Britain beat the U-boat threat using two steps together: fair rationing at home and guarded naval convoys at sea."
       }
     ],
     "lesson_5_versailles": [
       {
         "stage": 1,
+        "prose_hash": "5d04f8ac38",
+        "prose_fp": "f61d1e1a",
+        "question_hash": "9f4171f6ff",
         "passage": [
           {
-            "hint": "Frontline and blockade",
-            "bullet": "Allied Hundred Days breakthroughs and Royal Navy starvation blockade → shattered Germany’s military capacity"
+            "hint": "Blockade and defeat",
+            "bullet": "Britain's naval blockade and the Allied Hundred Days Offensive → broke Germany's ability to keep fighting"
           },
           {
-            "hint": "Kiel naval mutiny",
-            "bullet": "Sailors at Kiel refused a suicidal sea battle → sparked nationwide workers’ strikes and revolution"
+            "hint": "Kiel sailors rebel",
+            "bullet": "Sailors at Kiel refused a suicidal final sea attack → sparked workers' strikes and uprisings across Germany"
           },
           {
-            "hint": "Abdication and Compiègne",
-            "bullet": "Kaiser Wilhelm fled to Holland → civilian leaders signed the Compiègne railway Armistice on 11 November"
+            "hint": "Kaiser flees, ceasefire signed",
+            "bullet": "Kaiser Wilhelm fled to Holland → German envoys signed the Compiègne railway armistice on 11 November 1918"
           }
         ],
         "context": [
           {
-            "hint": "Combined-arms Allied push",
-            "bullet": "Coordinated Allied tanks, aircraft, and artillery alongside fresh American divisions → broke German trench defences"
+            "hint": "Allied combined-arms push",
+            "bullet": "Allied tanks, planes, artillery, and fresh American troops → broke through Germany's main trench lines"
           },
           {
             "hint": "Stab-in-the-back myth",
-            "bullet": "Signing the ceasefire before Allied troops occupied Berlin → let nationalists falsely blame civilian politicians"
+            "bullet": "Signing the ceasefire before Allied troops reached Berlin → let nationalists falsely blame civilian politicians"
           }
         ],
         "stems": [
           {
-            "badge": "MILITARY EXHAUSTION",
-            "stem": "Crushed between the Allied ____________ Offensive and a starving naval blockade, German forces could no longer..."
+            "badge": "MILITARY COLLAPSE",
+            "stem": "Beaten by the Allied ____________ Offensive and starved by the naval ____________, Germany's war effort collapsed."
           },
           {
-            "badge": "DOMESTIC REVOLUTION",
-            "stem": "Ordered out on a hopeless final sortie, sailors at ____________ rebelled, igniting urban ____________ across..."
+            "badge": "KIEL MUTINY",
+            "stem": "Refusing a suicidal final sea attack, sailors at ____________ mutinied and sparked ____________ across German cities."
           },
           {
-            "badge": "NOVEMBER CEASEFIRE",
-            "stem": "After the Kaiser fled into exile in ____________, German envoys entered a Compiègne ____________ to sign..."
+            "badge": "11 NOVEMBER CEASEFIRE",
+            "stem": "After the Kaiser fled to ____________, German envoys signed the armistice inside Marshal Foch's ____________ at Compiègne."
           }
         ],
-        "watch_out": "The 11 November 1918 Armistice was a military ceasefire stopping the fighting—the formal peace treaty at Versailles came seven months later.",
-        "prose_hash": "296c9ede52",
-        "prose_fp": "c8abf70d",
-        "question_hash": "9f4171f6ff"
+        "watch_out": "The 11 November 1918 Armistice only stopped the fighting—the formal peace treaty at Versailles was signed seven months later."
       },
       {
         "stage": 2,
+        "prose_hash": "231828ca3d",
+        "prose_fp": "fe970f9b",
+        "question_hash": "09bc845362",
         "passage": [
           {
-            "hint": "American idealist vision",
-            "bullet": "Woodrow Wilson pushed his Fourteen Points → backed ethnic self-determination and a peacekeeping League of Nations"
+            "hint": "Wilson's Fourteen Points",
+            "bullet": "US President Woodrow Wilson backed his Fourteen Points → wanted self-determination and a League of Nations"
           },
           {
-            "hint": "French security demands",
-            "bullet": "Georges Clemenceau sought harsh reparations and military crippling → aimed to shield devastated France from invasion"
+            "hint": "Clemenceau's harsh revenge",
+            "bullet": "French leader Georges Clemenceau demanded heavy reparations and disarmament → aimed to protect France from invasion"
           },
           {
-            "hint": "British trade compromise",
-            "bullet": "David Lloyd George moderated French vengeance → wanted an economically stable Germany for British trade"
+            "hint": "Lloyd George's middle ground",
+            "bullet": "British PM David Lloyd George softened French demands → wanted Germany healthy enough to trade with Britain"
           }
         ],
         "context": [
           {
-            "hint": "Unequal wartime damage",
-            "bullet": "Invaded France suffered ruined towns whereas America remained untouched → drove clashing peace demands"
+            "hint": "Different war damage",
+            "bullet": "Northern France was ruined by fighting while America was untouched → explained why their leaders disagreed"
           },
           {
-            "hint": "British election pledges",
-            "bullet": "Voters mourning heavy Somme and Passchendaele losses → pressured Lloyd George publicly to punish Germany"
+            "hint": "Angry British voters",
+            "bullet": "Voters mourning Somme and Passchendaele losses → pressured Lloyd George in public to punish Germany"
           }
         ],
         "stems": [
           {
-            "badge": "WILSONIAN IDEALISM",
-            "stem": "Guided by his ____________, the American President prioritised national ____________ and a new League of Nations..."
+            "badge": "WILSON'S PEACE PLAN",
+            "stem": "US President ____________ pushed his ____________ Points, calling for national self-determination and a League of Nations."
           },
           {
             "badge": "FRENCH SECURITY",
-            "stem": "Determined to protect invaded France, Premier ____________ demanded heavy ____________ and the permanent crippling of..."
+            "stem": "To protect twice-invaded France, Premier ____________ demanded harsh revenge, heavy ____________, and German disarmament."
           },
           {
-            "badge": "BRITISH PRAGMATISM",
-            "stem": "Balancing angry voters against commercial recovery, Britain’s leader sought a middle ground to preserve ____________..."
+            "badge": "BRITISH COMPROMISE",
+            "stem": "Caught in the middle, ____________ softened French demands to keep Germany as a key European ____________ partner."
           }
         ],
-        "watch_out": "Lloyd George was not purely lenient—he secured German colonies and warships for Britain while opposing French plans to shatter German industry.",
-        "prose_hash": "47b29ceb8f",
-        "prose_fp": "95b626fb",
-        "question_hash": "09bc845362"
+        "watch_out": "Lloyd George was not simply soft on Germany—he took German colonies and warships for Britain while trying to protect European trade."
       },
       {
         "stage": 3,
+        "prose_hash": "61b8e3e258",
+        "prose_fp": "0e923d52",
+        "question_hash": "c58d3ae63b",
         "passage": [
           {
-            "hint": "War guilt and debt",
-            "bullet": "Article 231 forced sole moral war blame onto Germany → legally justified £6.6 billion reparations"
+            "hint": "War Guilt and £6.6bn",
+            "bullet": "Article 231 forced sole war blame onto Germany → justified £6.6 billion in financial reparations"
           },
           {
-            "hint": "Land and empire loss",
-            "bullet": "Germany lost all colonies, 13% of European land, and Rhineland troops → weakened frontier defences"
+            "hint": "Lost land and defences",
+            "bullet": "Germany lost all colonies, 13% of European land, and Rhineland troops → left borders exposed"
           },
           {
-            "hint": "Disarmament and Diktat",
-            "bullet": "Capping the army at 100,000 without talks → enraged Germans across parties as a forced Diktat"
+            "hint": "Army cap and Diktat",
+            "bullet": "Capping the army at 100,000 with no talks → united all German parties in hating this forced Diktat"
           }
         ],
         "context": [
           {
-            "hint": "Shared 1914 origins",
-            "bullet": "Multiple alliances and empires escalated the July 1914 crisis → made sole German blame feel unjust"
+            "hint": "Shared 1914 blame",
+            "bullet": "Several rival empires and alliances triggered war in 1914 → made blaming Germany alone feel deeply unfair"
           },
           {
-            "hint": "Weimar Republic taint",
-            "bullet": "Democratic Weimar leaders had to sign after the Kaiser fled → extremists branded democrats November Criminals"
+            "hint": "Blaming new democrats",
+            "bullet": "Weimar's democratic leaders had to sign after the Kaiser fled → extremists smeared them as November Criminals"
           }
         ],
         "stems": [
           {
-            "badge": "MORAL AND FINANCIAL BLAME",
-            "stem": "Forced by the ____________ clause to accept sole blame, Germany faced a crippling ____________ reparations bill..."
+            "badge": "WAR GUILT CLAUSE",
+            "stem": "Forced by ____________ to accept sole blame for the war, Germany was ordered to pay ____________ in reparations."
           },
           {
-            "badge": "TERRITORIAL AND ARMS CUTS",
-            "stem": "Stripped of 13% of European territory and restricted to ____________ soldiers with zero aircraft, Germany felt..."
+            "badge": "LAND AND ARMY CUTS",
+            "stem": "Germany lost 13% of its European land, all overseas ____________, and had its army capped at ____________ volunteers."
           },
           {
-            "badge": "IMPOSED SETTLEMENT",
-            "stem": "Barred from negotiating at Paris, German citizens across every party condemned the non-negotiable treaty as a ____________..."
+            "badge": "FORCED DIKTAT",
+            "stem": "Made to sign without any negotiation under threat of ____________, Germans across all parties condemned the treaty as a ____________."
           }
         ],
-        "watch_out": "Germans expected a negotiated peace based on Wilson’s Fourteen Points—being excluded from talks made them brand Versailles a dictated peace, or Diktat.",
-        "prose_hash": "030c61f011",
-        "prose_fp": "91a9979d",
-        "question_hash": "c58d3ae63b"
+        "watch_out": "Germans expected fair peace talks based on Wilson's Fourteen Points—being shut out of talks made them call Versailles a forced Diktat."
       },
       {
         "stage": 4,
+        "prose_hash": "0c93091f99",
+        "prose_fp": "35f48492",
+        "question_hash": "c195a54619",
         "passage": [
           {
             "hint": "Keynes resigns in protest",
-            "bullet": "Economist John Maynard Keynes resigned → warned a Carthaginian peace would crush European trade and livelihoods"
+            "bullet": "Economist John Maynard Keynes quit the British team → warned a harsh peace would wreck European trade"
           },
           {
-            "hint": "Breeding political extremism",
-            "bullet": "Keynes predicted starving German workers and economic ruin → would fuel violent extremism in Central Europe"
+            "hint": "Fear of extremism",
+            "bullet": "Keynes warned that pushing German workers into poverty → would breed dangerous extremism in Central Europe"
           },
           {
-            "hint": "Prophetic cartoon child",
-            "bullet": "Will Dyson’s 1919 cartoon showed a weeping 1940 Class child → foresaw future conscripts fighting again"
+            "hint": "Weeping 1940 Class child",
+            "bullet": "Will Dyson's May 1919 cartoon showed a weeping toddler labelled 1940 Class → predicted another war in twenty years"
           }
         ],
         "context": [
           {
-            "hint": "Hyperinflation and Depression",
-            "bullet": "Subsequent 1923 Ruhr crisis and 1929 Great Depression → deepened German economic anger toward Versailles"
+            "hint": "Later economic crises",
+            "bullet": "The 1923 Ruhr crisis and 1929 Great Depression → deepened German anger toward Versailles"
           },
           {
-            "hint": "Undermining Allied resolve",
-            "bullet": "Keynes’s influential critique convinced many British leaders Versailles was unfair → encouraged 1930s appeasement"
+            "hint": "Changing British minds",
+            "bullet": "Keynes's famous warning persuaded many British leaders Versailles was too harsh → later fed 1930s appeasement"
           }
         ],
         "stems": [
           {
-            "badge": "ECONOMIC WARNING",
-            "stem": "Resigning from the British delegation, economist ____________ condemned Versailles as a destructive ____________ peace that would..."
+            "badge": "KEYNES'S WARNING",
+            "stem": "Quitting the peace team, economist ____________ warned that a destructive ____________ peace would wreck European trade."
           },
           {
-            "badge": "POLITICAL DANGER",
-            "stem": "Impoverishing German workers and wrecking European trade risked driving desperate voters toward ____________ across..."
+            "badge": "EXTREMIST DANGER",
+            "stem": "He argued that forcing German ____________ into poverty would breed political ____________ across Central Europe."
           },
           {
-            "badge": "PROPHETIC CARTOON",
-            "stem": "Sketching a weeping child labelled ____________ outside Versailles, the cartoonist predicted another conflict within..."
+            "badge": "1940 CLASS CARTOON",
+            "stem": "In May 1919, cartoonist ____________ drew a weeping toddler labelled ____________, predicting another war twenty years later."
           }
         ],
-        "watch_out": "Will Dyson drew his 1940 Class cartoon in May 1919—predicting the exact generation of toddlers who would fight World War II twenty years later.",
-        "prose_hash": "3223c65478",
-        "prose_fp": "e93b878a",
-        "question_hash": "c195a54619"
+        "watch_out": "Will Dyson drew his 1940 Class cartoon in May 1919—predicting that 1919's toddlers would fight another war in twenty years."
       },
       {
         "stage": 5,
+        "prose_hash": "5b38a676fe",
+        "prose_fp": "8bb7a467",
+        "question_hash": "020c0f8dc0",
         "passage": [
           {
-            "hint": "Traditional harshness view",
-            "bullet": "Traditional historians argue harsh terms humiliated Weimar democracy → handed Hitler grievances during the Great Depression"
+            "hint": "Berlin protests and anger",
+            "bullet": "Crowds protested outside Berlin's Reichstag in summer 1919 → nationalists called Weimar democrats traitors for signing"
           },
           {
-            "hint": "Intact German strength",
-            "bullet": "Modern scholars note Germany kept Europe’s largest population and core industry → remained potentially dominant"
+            "hint": "Foch's twenty-year warning",
+            "bullet": "French Marshal Ferdinand Foch warned in 1919 → called Versailles an armistice for twenty years, not real peace"
           },
           {
-            "hint": "Failed 1930s enforcement",
-            "bullet": "Versailles failed once Britain and France lost willpower in the 1930s → left Nazi rearmament unchecked"
+            "hint": "US Senate rejects treaty",
+            "bullet": "In November 1919, the US Senate rejected Versailles and the League of Nations → divided the victorious Allies"
           }
         ],
         "context": [
           {
-            "hint": "Between two stools",
-            "bullet": "Versailles fell between two stools → too harsh to reconcile Germany, too mild to cripple it"
+            "hint": "Weakened Allied unity",
+            "bullet": "Without America in the League of Nations → Britain and France had to enforce the peace without US backing"
           },
           {
-            "hint": "1920s Weimar recovery",
-            "bullet": "Weimar Germany stabilised briefly in the mid-1920s → showed war was not inevitable before 1929 crashed"
+            "hint": "Fragile German democracy",
+            "bullet": "Being blamed for the hated June 1919 treaty → damaged support for Germany's new democracy from the start"
           }
         ],
         "stems": [
           {
-            "badge": "TRADITIONAL VERDICT",
-            "stem": "Traditional interpretations blame punitive Versailles clauses for poisoning ____________ and fuelling Nazi support during the..."
+            "badge": "GERMAN ANGER",
+            "stem": "In summer 1919, crowds protested outside Berlin's ____________ while nationalists branded Weimar democrats as ____________."
           },
           {
-            "badge": "MODERN COUNTER-VIEW",
-            "stem": "Modern historians counter that Germany retained its core ____________ and Europe’s largest ____________, leaving its..."
+            "badge": "FOCH'S DOUBT",
+            "stem": "French commander ____________ feared Germany stayed too strong, calling Versailles an ____________ for twenty years."
           },
           {
-            "badge": "ENFORCEMENT FAILURE",
-            "stem": "Crucially, peace collapsed in the 1930s when Britain and France failed to stop illegal German ____________..."
+            "badge": "ALLIED SPLIT",
+            "stem": "In November 1919, Allied unity broke down when the ____________ refused to approve Versailles or the ____________."
           }
         ],
-        "watch_out": "World War II was not made inevitable in 1919 alone—the Great Depression and Allied failure to enforce treaty limits in the 1930s were decisive.",
-        "prose_hash": "fe261e35b6",
-        "prose_fp": "90e68c68",
-        "question_hash": "a78109de92"
+        "watch_out": "Keep your answer grounded in 1919 reactions across Berlin, Paris, and Washington instead of jumping straight ahead to later decades."
       }
     ]
   }

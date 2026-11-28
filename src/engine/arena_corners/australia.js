@@ -64,7 +64,7 @@ export const AUSTRALIA_CORNERS = {
         corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
         label: "CRUEL PENAL SYSTEM",
         title: "Scurvy, Flogging & The Tyranny of the Rum Corps",
-        detail: "Exhausted by dysentery and scurvy, convicts were subjected to 500 lashes of the whip, while corrupt military officers monopolized food and rum supplies.",
+        detail: "Exhausted by dysentery and scurvy, convicts were subjected to 500 lashes of the whip, while corrupt military officers monopolised food and rum supplies.",
         starter: "&ldquo;Our corner was decisive because brutal floggings and corrupt officers trading in rum destroyed convict morale and teamwork...&rdquo;"
       }
     ]
@@ -97,7 +97,7 @@ export const AUSTRALIA_CORNERS = {
         corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
         label: "RETALIATION FOR DISEASE",
         title: "Moral Justification Against Smallpox & Atrocities",
-        detail: "Pemulwuy's war was fueled by deep moral rage against British desecration of hunting lands and the devastating 1789 smallpox outbreak that had killed his kin.",
+        detail: "Pemulwuy's war was fuelled by deep moral rage against British desecration of hunting lands and the devastating 1789 smallpox outbreak that had killed his kin.",
         starter: "&ldquo;Our corner was decisive because the moral fury of avenging smallpox deaths and stolen lands gave Pemulwuy's warriors unyielding courage...&rdquo;"
       }
     ]
@@ -109,8 +109,8 @@ export const AUSTRALIA_CORNERS = {
         corner: "Corner 1", location: "Front Left", color: "#dc2626", bg: "#fef2f2", border: "#fca5a5", badgeBg: "#fee2e2",
         label: "GOVERNOR ARTHUR'S MARTIAL LAW",
         title: "The 1828 Martial Law & The 'Black Line' Drive",
-        detail: "Governor Arthur placed Van Diemen's Land under martial law, offering bounties for captured Palawa and organizing 2,200 armed men in the 'Black Line' human sweep.",
-        starter: "&ldquo;Our corner was decisive because official state martial law and government bounties organized the systematic military removal of Indigenous clans...&rdquo;"
+        detail: "Governor Arthur placed Van Diemen's Land under martial law, offering bounties for captured Palawa and organising 2,200 armed men in the 'Black Line' human sweep.",
+        starter: "&ldquo;Our corner was decisive because official state martial law and government bounties organised the systematic military removal of Indigenous clans...&rdquo;"
       },
       {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",

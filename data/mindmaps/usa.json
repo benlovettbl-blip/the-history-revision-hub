@@ -2694,7 +2694,7 @@
                     "tag": "Evidence",
                     "label": "Smith & Carlos Podium Salute",
                     "lessonIndex": 6,
-                    "stageIndex": 4,
+                    "stageIndex": 3,
                     "searchTerm": "1968 Mexico City Olympics",
                     "gloss": "Barefoot 200m medallists (Oct 1968); Raised black-gloved fists on global TV.",
                     "children": [
@@ -2703,7 +2703,7 @@
                         "tier": 5,
                         "label": "Barefoot 200m medallists (Oct 1968)",
                         "lessonIndex": 6,
-                        "stageIndex": 4,
+                        "stageIndex": 3,
                         "searchTerm": "1968 Mexico City Olympics",
                         "gloss": "Barefoot 200m medallists (Oct 1968)"
                       },
@@ -2712,7 +2712,7 @@
                         "tier": 5,
                         "label": "Raised black-gloved fists on global TV",
                         "lessonIndex": 6,
-                        "stageIndex": 4,
+                        "stageIndex": 3,
                         "searchTerm": "1968 Mexico City Olympics",
                         "gloss": "Raised black-gloved fists on global TV"
                       }
@@ -2724,7 +2724,7 @@
                     "tag": "View 1",
                     "label": "Global Symbol of Racial Pride",
                     "lessonIndex": 6,
-                    "stageIndex": 4,
+                    "stageIndex": 3,
                     "searchTerm": "Olympic podium black fist salute",
                     "gloss": "Demanded political self-determination; Empowered Black cultural identity.",
                     "children": [
@@ -2733,7 +2733,7 @@
                         "tier": 5,
                         "label": "Demanded political self-determination",
                         "lessonIndex": 6,
-                        "stageIndex": 4,
+                        "stageIndex": 3,
                         "searchTerm": "Olympic podium black fist salute",
                         "gloss": "Demanded political self-determination"
                       },
@@ -2742,7 +2742,7 @@
                         "tier": 5,
                         "label": "Empowered Black cultural identity",
                         "lessonIndex": 6,
-                        "stageIndex": 4,
+                        "stageIndex": 3,
                         "searchTerm": "Olympic podium black fist salute",
                         "gloss": "Empowered Black cultural identity"
                       }
@@ -2826,7 +2826,7 @@
                     "tag": "Evidence",
                     "label": "Free Breakfasts & FBI COINTELPRO",
                     "lessonIndex": 6,
-                    "stageIndex": 3,
+                    "stageIndex": 4,
                     "searchTerm": "Free Breakfast for Children Program",
                     "gloss": "Fed thousands of inner-city children; 1969 FBI raid killed Fred Hampton.",
                     "children": [
@@ -2835,7 +2835,7 @@
                         "tier": 5,
                         "label": "Fed thousands of inner-city children",
                         "lessonIndex": 6,
-                        "stageIndex": 3,
+                        "stageIndex": 4,
                         "searchTerm": "Free Breakfast for Children Program",
                         "gloss": "Fed thousands of inner-city children"
                       },
@@ -2844,7 +2844,7 @@
                         "tier": 5,
                         "label": "1969 FBI raid killed Fred Hampton",
                         "lessonIndex": 6,
-                        "stageIndex": 3,
+                        "stageIndex": 4,
                         "searchTerm": "Free Breakfast for Children Program",
                         "gloss": "1969 FBI raid killed Fred Hampton"
                       }
@@ -2856,7 +2856,7 @@
                     "tag": "View 1",
                     "label": "Practical Ghetto Welfare Aid",
                     "lessonIndex": 6,
-                    "stageIndex": 3,
+                    "stageIndex": 4,
                     "searchTerm": "Free Breakfast for Children Program",
                     "gloss": "Free health clinics & legal aid; Tackled neglected inner-city poverty.",
                     "children": [
@@ -2865,7 +2865,7 @@
                         "tier": 5,
                         "label": "Free health clinics & legal aid",
                         "lessonIndex": 6,
-                        "stageIndex": 3,
+                        "stageIndex": 4,
                         "searchTerm": "Free Breakfast for Children Program",
                         "gloss": "Free health clinics & legal aid"
                       },
@@ -2874,7 +2874,7 @@
                         "tier": 5,
                         "label": "Tackled neglected inner-city poverty",
                         "lessonIndex": 6,
-                        "stageIndex": 3,
+                        "stageIndex": 4,
                         "searchTerm": "Free Breakfast for Children Program",
                         "gloss": "Tackled neglected inner-city poverty"
                       }
@@ -2886,7 +2886,7 @@
                     "tag": "View 2",
                     "label": "Armed Shootouts Drew Crushing Raid",
                     "lessonIndex": 6,
-                    "stageIndex": 3,
+                    "stageIndex": 4,
                     "searchTerm": "FBI COINTELPRO surveillance",
                     "gloss": "Rifles at Sacramento & police clashes; Triggered Hoover's COINTELPRO crackdown.",
                     "children": [
@@ -2895,7 +2895,7 @@
                         "tier": 5,
                         "label": "Rifles at Sacramento & police clashes",
                         "lessonIndex": 6,
-                        "stageIndex": 3,
+                        "stageIndex": 4,
                         "searchTerm": "FBI COINTELPRO surveillance",
                         "gloss": "Rifles at Sacramento & police clashes"
                       },
@@ -2904,7 +2904,7 @@
                         "tier": 5,
                         "label": "Triggered Hoover's COINTELPRO crackdown",
                         "lessonIndex": 6,
-                        "stageIndex": 3,
+                        "stageIndex": 4,
                         "searchTerm": "FBI COINTELPRO surveillance",
                         "gloss": "Triggered Hoover's COINTELPRO crackdown"
                       }
@@ -3941,7 +3941,7 @@
                     "lessonIndex": 9,
                     "stageIndex": 2,
                     "searchTerm": "Gulf of Tonkin Resolution",
-                    "gloss": "7 Aug Tonkin Resolution (88–2 Senate); 'All necessary measures' war blank check.",
+                    "gloss": "7 Aug Tonkin Resolution (88–2 Senate); 'All necessary measures' war blank cheque.",
                     "children": [
                       {
                         "id": "kt3_2_s2_c2_t1",
@@ -3955,11 +3955,11 @@
                       {
                         "id": "kt3_2_s2_c2_t2",
                         "tier": 5,
-                        "label": "'All necessary measures' war blank check",
+                        "label": "'All necessary measures' war blank cheque",
                         "lessonIndex": 9,
                         "stageIndex": 2,
                         "searchTerm": "Gulf of Tonkin Resolution",
-                        "gloss": "'All necessary measures' war blank check"
+                        "gloss": "'All necessary measures' war blank cheque"
                       }
                     ]
                   },
@@ -4000,7 +4000,7 @@
                     "label": "Broad Cold War Consensus Backed It",
                     "lessonIndex": 9,
                     "stageIndex": 2,
-                    "searchTerm": "Congress 'blank check'",
+                    "searchTerm": "Congress 'blank cheque'",
                     "gloss": "House voted 416–0; Senate 88–2; Bipartisan belief in halting Hanoi.",
                     "children": [
                       {
@@ -4009,7 +4009,7 @@
                         "label": "House voted 416–0; Senate 88–2",
                         "lessonIndex": 9,
                         "stageIndex": 2,
-                        "searchTerm": "Congress 'blank check'",
+                        "searchTerm": "Congress 'blank cheque'",
                         "gloss": "House voted 416–0; Senate 88–2"
                       },
                       {
@@ -4018,7 +4018,7 @@
                         "label": "Bipartisan belief in halting Hanoi",
                         "lessonIndex": 9,
                         "stageIndex": 2,
-                        "searchTerm": "Congress 'blank check'",
+                        "searchTerm": "Congress 'blank cheque'",
                         "gloss": "Bipartisan belief in halting Hanoi"
                       }
                     ]

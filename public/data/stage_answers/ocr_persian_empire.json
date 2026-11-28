@@ -4,77 +4,77 @@
     "lesson_1_1": [
       {
         "stage": 1,
+        "prose_hash": "b2dff89e16",
+        "question_hash": "41b3055ed2",
         "passage": [
           {
-            "hint": "Highland Persian kingdom",
-            "bullet": "Cyrus II succeeded his father Cambyses I as King of Anshan in Persis in 559 BC → began as a regional ruler rather than an emperor"
+            "hint": "Vassal king in Persis",
+            "bullet": "Upon his accession in 559 BC, Cyrus II ruled rugged highland Anshan as a minor vassal king → owed annual tribute to Median King Astyages in Ecbatana"
           },
           {
-            "hint": "Subordinate status under Ecbatana",
-            "bullet": "Persis ruled as a tributary vassal paying tribute to King Astyages of the Median Empire → owed obedience to Ecbatana"
+            "hint": "Persian highland discontent",
+            "bullet": "Tough Persian hill-fighters resented paying regular tribute north to Media → gave Cyrus eager local backing to challenge Median overlordship"
           },
           {
-            "hint": "Clan coalition building",
-            "bullet": "Cyrus united tough Persian mountain infantry and horsemen while courting dissatisfied Median nobles → built a springboard for rebellion"
+            "hint": "Secret noble diplomacy",
+            "bullet": "Behind later Greek shepherd legends, Cyrus quietly courted unhappy Median nobles → undermined Astyages’ support before open war began"
           }
         ],
         "context": [
           {
             "hint": "Greek birth folklore",
-            "bullet": "Herodotus preserved stories that Cyrus was Astyages’ grandson through Princess Mandane → framed his rise as destined"
+            "bullet": "Herodotus preserved tales that Cyrus was Astyages’ own grandson raised by a shepherd → framed his rise as destined rather than pure rebellion"
           }
         ],
         "stems": [
           {
-            "badge": "TRIBUTARY VASSAL",
-            "stem": "Upon his accession as King of ____________ in 559 BC, Cyrus II governed as a subordinate ____________ beneath..."
+            "badge": "TRIBUTARY STATUS",
+            "stem": "When Cyrus II took power at ____________ in 559 BC, he ruled as a subordinate ____________ owing annual tribute to..."
           },
           {
-            "badge": "HIGHLAND COALITION",
-            "stem": "Although Persis owed tribute to King ____________ at Ecbatana, Cyrus strengthened his position by uniting..."
+            "badge": "BUILDING ALLIANCES",
+            "stem": "Beyond Persian hill-fighters who resented ____________, Cyrus quietly prepared his challenge by winning over..."
           }
         ],
-        "watch_out": "Cyrus did not inherit an empire in 559 BC—he started as a subordinate vassal king of Anshan under Median overlordship.",
-        "prose_hash": "cde455912f",
-        "prose_fp": "5ebd7485",
-        "question_hash": "41b3055ed2"
+        "watch_out": "Never assume Cyrus began his reign in 559 BC as master of a huge empire—he started out as a tributary vassal king of Anshan beneath Media.",
+        "prose_fp": "49416547"
       },
       {
         "stage": 2,
+        "prose_hash": "82c6cad470",
+        "question_hash": "76dc4b15f6",
         "passage": [
           {
-            "hint": "Babylonian clay record",
-            "bullet": "The contemporary Nabonidus Chronicle states Astyages’ own Median army rebelled in 550 BC → soldiers seized Astyages in chains and handed him to Cyrus"
+            "hint": "Median army mutiny",
+            "bullet": "The contemporary Nabonidus Chronicle records that when Astyages marched against Anshan in 550 BC, his own Median army mutinied → handed their king to Cyrus in chains"
           },
           {
             "hint": "Harpagus switches sides",
-            "bullet": "Herodotus highlights the defection of Median general Harpagus mid-battle → shattered Median resistance from within"
+            "bullet": "In Herodotus’ parallel account, Median commander Harpagus deserted mid-battle on the plain of Pasargadae → explained why Astyages’ forces collapsed internally"
           },
           {
-            "hint": "Smart treatment of rivals",
-            "bullet": "Cyrus captured Ecbatana and its treasury yet spared Astyages’ life → turned Median nobles like Harpagus into loyal Persian generals"
+            "hint": "Clemency wins partners",
+            "bullet": "After taking Ecbatana, Cyrus spared Astyages’ life and kept Median nobles in high command → fused Persians and Medes into one imperial elite"
           }
         ],
         "context": [
           {
             "hint": "Two independent witnesses",
-            "bullet": "Mesopotamian temple annals corroborate Greek oral history on the Median mutiny → gives historians high confidence in internal betrayal"
+            "bullet": "Babylonian temple annals corroborate Greek oral tradition on internal Median betrayal → confirms Astyages fell through mutiny rather than Persian numbers alone"
           }
         ],
         "stems": [
           {
-            "badge": "MEDIAN ARMY MUTINY",
-            "stem": "According to the Babylonian ____________, Astyages lost in 550 BC because his own Median soldiers..."
+            "badge": "CLAY CHRONICLE PROOF",
+            "stem": "According to the contemporary ____________, Astyages fell in 550 BC because his own ____________ mutinied and..."
           },
           {
-            "badge": "IMPERIAL CONCILIATION",
-            "stem": "After capturing ____________, Cyrus shrewdly spared ____________ and promoted Median commanders like Harpagus so that..."
+            "badge": "SMART CLEMENCY",
+            "stem": "After seizing the Median capital of ____________, Cyrus secured lasting loyalty by sparing ____________ and promoting..."
           }
         ],
-        "watch_out": "Do not rely solely on Herodotus’ gruesome banquet story—always pair it with the contemporary Babylonian Nabonidus Chronicle confirming the Median mutiny.",
-        "prose_hash": "1cc5f1f643",
-        "prose_fp": "d2e64550",
-        "question_hash": "76dc4b15f6"
+        "watch_out": "Always cite the Nabonidus Chronicle alongside Herodotus on 550 BC—avoid reducing Astyages’ defeat solely to Harpagus’ cannibal-feast revenge story.",
+        "prose_fp": "c6f0031c"
       },
       {
         "stage": 3,
@@ -84,7 +84,7 @@
             "bullet": "The Oracle of Apollo at Delphi foretold that crossing the Halys River would destroy a great empire → never specified which kingdom would fall"
           },
           {
-            "hint": "Bullion overconfidence",
+            "hint": "gold and silver overconfidence",
             "bullet": "Blinded by Lydia’s Pactolus gold and Croeseid coinage, King Croesus assumed Apollo meant Cyrus’ realm → failed to question the riddle"
           },
           {
@@ -109,8 +109,8 @@
           }
         ],
         "watch_out": "Croesus was the aggressor at the Halys River—he crossed east into Persian-claimed Cappadocia before Cyrus marched west to Sardis.",
-        "prose_hash": "880600f54f",
-        "prose_fp": "3486ba94",
+        "prose_hash": "8b4f919446",
+        "prose_fp": "a8e6d98f",
         "question_hash": "69e32b3f4b"
       },
       {
@@ -146,15 +146,15 @@
           }
         ],
         "watch_out": "Remember BOTH stages at Sardis: defeating the Lydian cavalry with baggage camels on the plain of Thymbra AND scaling the steep citadel cliff after fourteen days.",
-        "prose_hash": "8e2e22ab43",
-        "prose_fp": "f4f56622",
+        "prose_hash": "25cf9308ad",
+        "prose_fp": "53e6486c",
         "question_hash": "7f44e2ec02"
       },
       {
         "stage": 5,
         "passage": [
           {
-            "hint": "Minting and bullion wealth",
+            "hint": "Minting and gold and silver wealth",
             "bullet": "Persia seized Sardis’ pure gold and silver mints → enriched the Achaemenid royal treasury across western Asia Minor"
           },
           {
@@ -183,8 +183,8 @@
           }
         ],
         "watch_out": "Conquering Lydia around 546 BC brought Persia onto the Aegean Sea and under control of Ionian Greeks—planting the long-term roots of the Graeco-Persian Wars.",
-        "prose_hash": "622836ec5e",
-        "prose_fp": "ca228947",
+        "prose_hash": "c69c01d8c6",
+        "prose_fp": "820d528c",
         "question_hash": "ef6970123b"
       }
     ],
@@ -222,8 +222,8 @@
           }
         ],
         "watch_out": "Nabonidus did not ban Marduk outright, but elevating Sin of Harran and missing ten Akitu festivals handed Cyrus a gift-wrapped propaganda grievance.",
-        "prose_hash": "8dfe8f726e",
-        "prose_fp": "ce5e6f27",
+        "prose_hash": "4358958242",
+        "prose_fp": "dab8f553",
         "question_hash": "6eca0578fc"
       },
       {
@@ -259,8 +259,8 @@
           }
         ],
         "watch_out": "Never say the whole 539 BC campaign was bloodless—Babylon’s streets were spared only because Cyrus had already smashed Nabonidus’ army at Opis.",
-        "prose_hash": "ced7be3e28",
-        "prose_fp": "21a99687",
+        "prose_hash": "eb986c5ad2",
+        "prose_fp": "5fd2d8c7",
         "question_hash": "50142bd495"
       },
       {
@@ -296,83 +296,83 @@
           }
         ],
         "watch_out": "Avoid calling the Cyrus Cylinder a modern human rights charter—analyse it in context as 6th-century BC Mesopotamian royal legitimacy propaganda.",
-        "prose_hash": "2d2ee9d934",
-        "prose_fp": "f52d6f73",
+        "prose_hash": "9bae16b10d",
+        "prose_fp": "6830dd00",
         "question_hash": "76af339a6e"
       },
       {
         "stage": 4,
         "passage": [
           {
-            "hint": "Returning divine statues",
-            "bullet": "Cyrus returned seized cult statues to Mesopotamian sanctuaries such as Ashur, Susa, and Der and rebuilt ruined shrines → reversed Nabonidus’ policy"
+            "hint": "Returning seized cult statues",
+            "bullet": "Cyrus reversed Nabonidus’ seizures by returning divine statues across the Tigris and rebuilding ruined sanctuaries"
           },
           {
-            "hint": "Keeping local administration",
-            "bullet": "Babylonian cuneiform scribes, judges, and merchant houses stayed in post under governor Gubaru → ensured smooth silver and grain tribute"
+            "hint": "Repatriating displaced peoples",
+            "bullet": "Displaced villagers were sent home to tend their ancestral temples and fields rather than ruled by Assyrian-style terror"
           },
           {
-            "hint": "Bloodless Levantine gain",
-            "bullet": "Pragmatic generosity encouraged Syria, Phoenicia, and Palestine to submit peacefully → backed always by harsh military force at Opis if defied"
+            "hint": "Keeping Babylonian officials",
+            "bullet": "Retaining local scribes, judges, and merchant houses under governor Gubaru kept silver taxes flowing peacefully"
           }
         ],
         "context": [
           {
-            "hint": "Contrast with Assyria",
-            "bullet": "Co-opting subject elites proved far cheaper and stabler than ruling vast territories through mass terror deportations alone"
+            "hint": "Syria and Levant submit",
+            "bullet": "Peaceful treatment of Babylon encouraged rulers across Syria, Phoenicia, and Palestine to submit without another war"
           }
         ],
         "stems": [
           {
-            "badge": "RESTORING SANCTUARIES",
-            "stem": "Cyrus’ attitude towards conquered peoples combined returning seized ____________ to their sanctuaries with resettling displaced..."
+            "badge": "SACRED RESTORATION",
+            "stem": "Unlike earlier Assyrian conquerors, Cyrus sent seized divine statues back across the ____________ and rebuilt..."
           },
           {
-            "badge": "IMPERIAL CALCULATION",
-            "stem": "Keeping Babylonian scribes and merchants intact under governor ____________ ensured reliable tribute and peaceful submission across..."
+            "badge": "IMPERIAL CONTINUITY",
+            "stem": "By keeping Babylonian scribes and judges in office under governor ____________, Cyrus secured..."
           }
         ],
-        "watch_out": "Pair Cyrus’ religious generosity with strategic realism: toleration kept rich provinces paying tribute willingly without tying down Persian armies.",
-        "prose_hash": "1f0da90e65",
-        "prose_fp": "f13483a5",
+        "watch_out": "Always link Cyrus’ generosity to practical statecraft: happy priesthoods and intact merchant banks paid reliable imperial tribute.",
+        "prose_hash": "a4eafd763c",
+        "prose_fp": "474f7b75",
         "question_hash": "56dffc44f8"
       },
       {
         "stage": 5,
+        "prose_hash": "7dd8f9b1d3",
+        "question_hash": "2fc0f414ed",
         "passage": [
           {
-            "hint": "Ending Babylonian Captivity",
-            "bullet": "In 538 BC Cyrus issued the Edict of Restoration recorded in the Book of Ezra → allowed Jewish exiles under Sheshbazzar and Zerubbabel to return to Jerusalem"
+            "hint": "Edict of Restoration",
+            "bullet": "In 538 BC Cyrus issued the Edict of Restoration recorded in the Book of Ezra → allowed exiled Jewish families under Sheshbazzar and Zerubbabel to rebuild Jerusalem’s Temple"
           },
           {
-            "hint": "Returning Temple treasures",
-            "bullet": "Cyrus handed back the sacred gold and silver vessels looted by Nebuchadnezzar II and funded rebuilding the Temple of Yahweh → hailed in Isaiah 45 as anointed"
+            "hint": "Returning looted vessels",
+            "bullet": "Cyrus returned Nebuchadnezzar II’s stolen gold and silver temple cups and funded Lebanon cedar from royal taxes → won lasting gratitude echoed in Isaiah 45:1"
           },
           {
-            "hint": "Securing the Egyptian border",
-            "bullet": "Planting a grateful Judaean community in Palestine strengthened Persian control along the strategic corridor bordering rival Egypt"
+            "hint": "Buffer facing rival Egypt",
+            "bullet": "Restoring a loyal Persian-backed Judaea planted grateful allies along the road bordering independent Egypt → combined religious toleration with sharp frontier security"
           }
         ],
         "context": [
           {
-            "hint": "Matching imperial pattern",
-            "bullet": "Although the Cyrus Cylinder does not name Jerusalem directly, its general policy of restoring exiled cults corroborates the Book of Ezra"
+            "hint": "Consistent imperial policy",
+            "bullet": "Although the Cyrus Cylinder never mentions Jerusalem by name, returning Mesopotamian gods and freeing Jewish exiles followed the same pacification strategy"
           }
         ],
         "stems": [
           {
             "badge": "EDICT OF RESTORATION",
-            "stem": "According to the Book of ____________, Cyrus ended the Babylonian Captivity in 538 BC by returning looted vessels and funding..."
+            "stem": "Under the 538 BC ____________ recorded in the Book of Ezra, Cyrus allowed Jewish exiles to return and rebuild..."
           },
           {
-            "badge": "FRONTIER SECURITY",
-            "stem": "Strategically, Cyrus’ liberation of the Jews planted a loyal community near ____________ while earning praise in Isaiah 45 as..."
+            "badge": "STRATEGIC BORDER LOGIC",
+            "stem": "By returning looted ____________ and funding cedar timber, Cyrus won Judaean loyalty while securing Persia’s frontier near..."
           }
         ],
-        "watch_out": "Remember that the Cyrus Cylinder never mentions Jews or Jerusalem by name—pair the Cylinder’s Mesopotamian restoration policy with Ezra 1 and Isaiah 45.",
-        "prose_hash": "09f53f5618",
-        "prose_fp": "bff1dce2",
-        "question_hash": "2fc0f414ed"
+        "watch_out": "Never claim the Cyrus Cylinder explicitly names Jerusalem or the Jews—those details come from Ezra 1 and 6 and Isaiah 45.",
+        "prose_fp": "352be758"
       }
     ],
     "lesson_1_3": [
@@ -409,8 +409,8 @@
           }
         ],
         "watch_out": "Pasargadae was primarily a ceremonial highland capital and royal park in Persis—Babylon, Ecbatana, and Sardis remained vital administrative hubs.",
-        "prose_hash": "7147353023",
-        "prose_fp": "e13fdc3c",
+        "prose_hash": "17c1d76964",
+        "prose_fp": "fd3ddbb7",
         "question_hash": "791a4cda8c"
       },
       {
@@ -446,8 +446,8 @@
           }
         ],
         "watch_out": "Notice the Egyptian-Syrian hemhem crown at Gate R predates Cambyses’ 525 BC conquest of Egypt—borrowed via Phoenician and Levantine royal art.",
-        "prose_hash": "701d4dcd03",
-        "prose_fp": "d003bda1",
+        "prose_hash": "241629d438",
+        "prose_fp": "cd9ced28",
         "question_hash": "da37a86c5a"
       },
       {
@@ -483,83 +483,1778 @@
           }
         ],
         "watch_out": "Link the tomb’s architecture directly to OCR’s Consistent Theme on royal architecture and religion: austere dignity rather than pharaonic pyramid excess.",
-        "prose_hash": "912cc54f81",
-        "prose_fp": "d6fb3d37",
+        "prose_hash": "9486d3556b",
+        "prose_fp": "9b0b6aff",
         "question_hash": "adad61f4ce"
       },
       {
         "stage": 4,
+        "prose_hash": "a39873fbae",
+        "question_hash": "ac9416cebb",
         "passage": [
           {
-            "hint": "Herodotus’ Massagetae drama",
-            "bullet": "Herodotus states Cyrus invaded Queen Tomyris’ Massagetae in 530 BC, trapped her son Spargapises with wine, was killed, and had his head dipped in a wineskin of blood"
+            "hint": "Herodotus’ Tomyris epic",
+            "bullet": "Herodotus 1.214 depicts Queen Tomyris of the Massagetae routing Cyrus and plunging his head into a wineskin of blood → warns Greek readers against imperial hubris"
           },
           {
-            "hint": "Rival Greek literary versions",
-            "bullet": "Ctesias claimed Cyrus died three days after a battle wound fighting the Derbices, whereas Xenophon’s Cyropaedia pictured him dying peacefully in bed in Persis"
+            "hint": "Competing written accounts",
+            "bullet": "Court doctor Ctesias blamed a javelin wound fighting the Derbices while Xenophon’s Cyropaedia invented a peaceful palace deathbed → exposes rival literary aims"
           },
           {
-            "hint": "Hard archaeological check",
-            "bullet": "Herodotus himself admitted many stories circulated, and Cyrus’ golden coffin inside Pasargadae’s tomb proves Persian troops brought his intact body home"
+            "hint": "Intact tomb at Pasargadae",
+            "bullet": "Cyrus’ white limestone tomb at Pasargadae housed an intact body in a golden coffin → contradicts Herodotus’ claim of unburied mutilation on the steppe"
           }
         ],
         "context": [
           {
-            "hint": "Moralising hubris vs philosopher-king",
-            "bullet": "Greek authors shaped Cyrus’ death to fit their genre: Herodotus warned against imperial hubris while Xenophon praised ideal monarchy"
+            "hint": "Herodotus’ own honesty",
+            "bullet": "Herodotus openly admits many rival stories existed about Cyrus’ end and chose the dramatic Tomyris version he found most convincing"
           }
         ],
         "stems": [
           {
-            "badge": "HERODOTUS VS CTESIAS",
-            "stem": "While Herodotus claims ____________ of the Massagetae plunged Cyrus’ head into blood, Ctesias and Xenophon offer rival accounts where..."
+            "badge": "COMPETING TRADITIONS",
+            "stem": "While Herodotus claimed Queen ____________ of the Massagetae killed Cyrus in revenge, rival writers such as ____________ and ____________ instead..."
           },
           {
-            "badge": "PASARGADAE PROOF",
-            "stem": "Crucially, the presence of Cyrus’ body inside his tomb at ____________ proves that even if he fell on the steppe frontier..."
+            "badge": "ARCHAEOLOGICAL CHECK",
+            "stem": "Cyrus’ stepped limestone tomb at ____________ challenges Herodotus’ blood-wineskin climax because it held..."
           }
         ],
-        "watch_out": "Quote or cite Herodotus’ own admission in 1.214 that many stories were told about Cyrus’ death—it earns top AO2/AO3 credit without crude bias clichés.",
-        "prose_hash": "e2804cf6fe",
-        "prose_fp": "35b06009",
-        "question_hash": "ac9416cebb"
+        "watch_out": "Remember all writers agree Cyrus secured the steppe frontier enough to pass power peacefully to Cambyses II in 530 BC with zero revolts.",
+        "prose_fp": "153f8d80"
       },
       {
         "stage": 5,
         "passage": [
           {
-            "hint": "Twenty-nine years of empire-building",
-            "bullet": "Between 559 and 530 BC Cyrus transformed tiny tributary Anshan into a superpower uniting Media, Lydia, Ionia, Babylonia, and the Levant"
+            "hint": "Remembered as a father",
+            "bullet": "Herodotus 3.89 records that Persians remembered Cyrus warmly as a father compared with Cambyses and Darius"
           },
           {
-            "hint": "Orderly royal succession",
-            "bullet": "Before marching north Cyrus appointed his eldest son Cambyses II as heir while giving younger son Bardiya eastern commands → prevented immediate civil war"
+            "hint": "Twenty-nine years of expansion",
+            "bullet": "From tiny vassal Anshan in 559 BC Cyrus united Media, Lydia, Ionian Greece, Babylonia, and the Levant"
           },
           {
-            "hint": "Unfinished frontier challenges",
-            "bullet": "Cyrus left turbulent Central Asian nomads, unconquered Saite Egypt, and latent tension between Cambyses II and Bardiya for the next reign"
+            "hint": "Smooth succession in 530 BC",
+            "bullet": "Trained in royal ritual at Babylon, eldest son Cambyses II succeeded peacefully while Bardiya held eastern status"
           }
         ],
         "context": [
           {
-            "hint": "Remembered as a father",
-            "bullet": "Herodotus 3.89 notes Persians remembered Cyrus fondly as a gentle father compared with Cambyses as a master"
+            "hint": "Durable imperial foundation",
+            "bullet": "Even a sudden frontier death in 530 BC triggered zero provincial rebellions because Cyrus had co-opted conquered elites"
           }
         ],
         "stems": [
           {
-            "badge": "IMPERIAL FOUNDATION",
-            "stem": "By 530 BC Cyrus had united Media, Lydia, Ionia, and ____________ and secured a smooth succession for his eldest son ____________."
+            "badge": "PERSIAN MEMORY",
+            "stem": "In Herodotus Book 3, Persians contrasted Darius and Cambyses with Cyrus by remembering Cyrus as a..."
           },
           {
-            "badge": "UNFINISHED BUSINESS",
-            "stem": "Nevertheless, Cyrus left key challenges including unconquered ____________ and potential dynastic friction with younger son ____________."
+            "badge": "STABLE HANDOVER",
+            "stem": "When news of Cyrus’ death arrived in 530 BC, his eldest son ____________ took the throne smoothly without revolt."
           }
         ],
-        "watch_out": "Balance your verdict on 530 BC: the empire’s core was remarkably stable thanks to elite inclusion, yet Egypt and sibling rivalry tested Cambyses II immediately.",
-        "prose_hash": "e5fe37df58",
-        "prose_fp": "a0e99c3b",
+        "watch_out": "Use the peaceful handover of 530 BC as hard proof that Cyrus’ blend of military speed and religious respect built real stability.",
+        "prose_hash": "6754be8b17",
+        "prose_fp": "35d2bd1a",
         "question_hash": "c4a83534a5"
+      }
+    ],
+    "lesson_2_1": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Court gossip about Princess Nitetis",
+            "bullet": "Herodotus claimed Pharaoh Amasis II sent Apries’ daughter Nitetis disguised as his own child after an eye-doctor’s grudge → sparked personal fury in Greek storytelling"
+          },
+          {
+            "hint": "Last independent Near Eastern superpower",
+            "bullet": "After Cyrus absorbed Media, Lydia, and Babylon, grain-rich Saite Egypt stood as Persia’s sole remaining imperial rival"
+          },
+          {
+            "hint": "Four years of methodical planning",
+            "bullet": "Egypt had earlier allied with Croesus in 547 BC, and four patient years of Persian preparation from 530 to 526 BC prove cool strategic calculation"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Egyptian national pride",
+            "bullet": "Herodotus rightly rejected Egyptian claims that Cambyses was half-Egyptian through Nitetis as patriotic invention"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COURT GOSSIP VS STRATEGY",
+            "stem": "Although Herodotus tells a personal grudge story involving Princess ____________, strategically Saite Egypt was..."
+          },
+          {
+            "badge": "UNFINISHED IMPERIAL MAP",
+            "stem": "Four years of patient preparation between 530 and 526 BC prove Cambyses targeted Pharaoh ____________ to eliminate..."
+          }
+        ],
+        "watch_out": "Always pair Herodotus’ colourful Nitetis story with hard imperial strategy: wealthy Egypt had backed Lydia against Cyrus and remained Persia’s last great rival.",
+        "prose_hash": "79948c96d5",
+        "prose_fp": "a618dc55",
+        "question_hash": "bd9431e4cd"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "abcba85af8",
+        "question_hash": "0e6804759c",
+        "passage": [
+          {
+            "hint": "Defector shares border secrets",
+            "bullet": "Greek mercenary commander Phanes of Halicarnassus defected from Pharaoh Amasis II → revealed Egypt’s frontier weaknesses and advised allying with desert nomads"
+          },
+          {
+            "hint": "Blood-oaths with the Arabs",
+            "bullet": "Cambyses swore solemn friendship treaties with the King of the Arabs rather than fighting them → turned a hostile desert into a safe corridor"
+          },
+          {
+            "hint": "Camel water pipeline",
+            "bullet": "Arabian camel-drivers lined the three-day Gaza-to-Pelusium route with thousands of water-filled camel-skins → enabled Persia’s army to cross the Sinai intact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Methodical four-year planning",
+            "bullet": "Pairing Arabian desert logistics with a new Phoenician-Cypriot fleet proves Cambyses prepared systematically rather than rushing recklessly into Egypt"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "INTELLIGENCE DEFECTOR",
+            "stem": "When mercenary captain ____________ deserted Amasis II, he revealed Egypt’s defences and urged Cambyses to negotiate with..."
+          },
+          {
+            "badge": "DESERT LOGISTICS",
+            "stem": "By swearing friendship oaths with the King of the Arabs, Cambyses arranged thousands of ____________ to carry water between..."
+          }
+        ],
+        "watch_out": "Do not confuse Phanes of Halicarnassus—who gave desert and border intelligence—with Polycrates of Samos, who sent forty warships.",
+        "prose_fp": "997518b5"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Voluntary Levantine sea power",
+            "bullet": "Great Phoenician port cities such as Sidon, Tyre, and Byblos submitted willingly and supplied the core of Persia’s new Mediterranean war-fleet"
+          },
+          {
+            "hint": "Island allies switch sides",
+            "bullet": "The kings of Cyprus broke free from Egyptian tribute to join Cambyses alongside conquered Ionian Greek squadrons"
+          },
+          {
+            "hint": "Samian tyrant’s defection",
+            "bullet": "Tyrant Polycrates of Samos abandoned his Egyptian alliance and dispatched forty triremes manned by political rivals to aid Persia"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Amphibious Nile warfare",
+            "bullet": "Commanding the sea allowed Persian ships to carry grain and troops directly into the Nile mouths up to Memphis"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PHOENICIAN BACKBONE",
+            "stem": "To outflank the Nile Delta by sea, Cambyses assembled warships from voluntary ____________ port cities and the kings of..."
+          },
+          {
+            "badge": "AEGEAN REALPOLITIK",
+            "stem": "Even Egypt’s former Greek ally ____________ of Samos switched sides by offering forty triremes to..."
+          }
+        ],
+        "watch_out": "Highlight naval innovation on essays: whereas Cyrus fought almost wholly on land, Cambyses turned Persia into a major Mediterranean sea power.",
+        "prose_hash": "04e2ab511b",
+        "prose_fp": "de7b1ba5",
+        "question_hash": "c42695190e"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Untried pharaoh at Pelusium",
+            "bullet": "Pharaoh Amasis II died just before spring 525 BC, leaving his inexperienced son Psammetichus III to lose a bloody pitched battle at Pelusium"
+          },
+          {
+            "hint": "Massacred Mytilenean truce ship",
+            "bullet": "When Cambyses sailed a Mytilenean ship into Memphis offering terms, panicked crowds tore the vessel and its two-hundred-man crew apart"
+          },
+          {
+            "hint": "Siege of Memphis and retaliation",
+            "bullet": "Cambyses besieged and captured walled Memphis, executing two thousand Egyptian nobles including the pharaoh’s son in ten-for-one royal justice"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Mercenary fury before battle",
+            "bullet": "Before Pelusium, Egypt’s Greek and Carian mercenaries slaughtered Phanes’ sons over a mixing-bowl in sight of their father"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "GATEWAY VICTORY",
+            "stem": "In spring 525 BC Cambyses shattered Pharaoh ____________’s Egyptian and mercenary army outside the frontier fortress of..."
+          },
+          {
+            "badge": "FALL OF MEMPHIS",
+            "stem": "After crowds inside ____________ murdered a Mytilenean herald crew, Cambyses besieged the capital until it surrendered."
+          }
+        ],
+        "watch_out": "Keep Pelusium and Memphis in exact order: pitched frontier battle at Pelusium first, followed by the siege and surrender of walled Memphis.",
+        "prose_hash": "dd5843df99",
+        "prose_fp": "13ccac15",
+        "question_hash": "9ec721ba54"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "7f34eb9018",
+        "question_hash": "e10ec323d1",
+        "passage": [
+          {
+            "hint": "Libya, Cyrene, and Barca submit",
+            "bullet": "Terrified by Memphis’ fall, Libyan tribes surrendered without fighting while Greek cities Cyrene and Barca sent silver tribute → Herodotus added Cambyses tossed Cyrene’s small gift to his troops"
+          },
+          {
+            "hint": "Psammetichus spared then executed",
+            "bullet": "Following Cyrus’ clemency with Astyages, Cambyses initially spared captive Psammetichus III at court → forced him to drink bull’s blood only after he stirred up an Egyptian revolt"
+          },
+          {
+            "hint": "Nile Valley bound into Persia",
+            "bullet": "In one campaign, Cambyses bound the rich Nile Valley into the Persian Empire → extended Achaemenid power into North Africa"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Completing four empires",
+            "bullet": "Conquering Saite Egypt united Media, Lydia, Babylon, and the Nile Valley under one Achaemenid ruler for the first time"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "NORTH AFRICAN SUBMISSION",
+            "stem": "After Memphis fell, ____________ tribes surrendered without fighting while the Greek cities of ____________ and Barca sent..."
+          },
+          {
+            "badge": "ROYAL CLEMENCY REVERSED",
+            "stem": "Although Cambyses at first spared captive ____________ at court, he later forced him to drink bull’s blood when..."
+          }
+        ],
+        "watch_out": "Keep the sequence clear: Cambyses first spared Psammetichus III like Cyrus spared Astyages, and executed him only after he plotted an Egyptian revolt.",
+        "prose_fp": "1f8664b6"
+      }
+    ],
+    "lesson_2_2": [
+      {
+        "stage": 1,
+        "prose_hash": "0f20e91f15",
+        "question_hash": "9bcf4d43e0",
+        "passage": [
+          {
+            "hint": "Burning Amasis’ mummy",
+            "bullet": "Herodotus claimed Cambyses dragged Pharaoh Amasis II’s mummy from its tomb at Sais, whipped it, and burned it → even Herodotus doubted this given Persian fire-taboos"
+          },
+          {
+            "hint": "Stabbing the Apis bull",
+            "bullet": "Angry at Memphis’ joyous festival after his desert setbacks, Cambyses allegedly stabbed the sacred Apis calf in the thigh → claimed priests buried it in secret"
+          },
+          {
+            "hint": "Mocking Ptah and tombs",
+            "bullet": "Herodotus also accused him of opening ancient graves and jeering at Ptah’s statue → concluded Cambyses suffered sacred madness from birth"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Hostile Greek oral lens",
+            "bullet": "Visiting Egypt roughly seventy-five years later, Herodotus repeated vivid priestly tales shaped as a moral tragedy of royal madness"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ALLEGED SACRILEGE",
+            "stem": "At Sais and Memphis, Herodotus accused Cambyses of burning ____________’s mummy and stabbing the sacred ____________ in the..."
+          },
+          {
+            "badge": "INTERNAL CLUES",
+            "stem": "Even Herodotus paused over the mummy-burning charge because Persian religion strictly forbade polluting sacred ____________ with..."
+          }
+        ],
+        "watch_out": "Always separate Herodotus’ dramatic allegations in Stage 1 from what Egyptian stones prove in Stages 3 and 4.",
+        "prose_fp": "b077c80c"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "ceb54b2654",
+        "question_hash": "5d41ede2eb",
+        "passage": [
+          {
+            "hint": "Carthage fleet cancelled",
+            "bullet": "Phoenician sailors refused to attack their own kin at Carthage and Cambyses accepted their refusal → revealed respect for loyal maritime subjects"
+          },
+          {
+            "hint": "Vanished Siwa detachment",
+            "bullet": "Herodotus claimed fifty thousand troops sent west toward Siwa Oasis disappeared in a giant sandstorm → blamed reckless royal anger"
+          },
+          {
+            "hint": "Supply limits in Kush",
+            "bullet": "Cambyses’ southern column marching against Kush ran short of food and turned back → though Persia still held northern Nubia and Kharga Oasis"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Exaggerated frontier setbacks",
+            "bullet": "Egyptian storytellers inflated real desert supply problems into total disaster to set up Herodotus’ tale of Cambyses losing his mind"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "NAVAL LIMITATION",
+            "stem": "Cambyses’ planned expedition west against ____________ collapsed because ____________ crews refused to fight their own kinsfolk."
+          },
+          {
+            "badge": "DESERT OVERSTRETCH",
+            "stem": "While Herodotus claimed fifty thousand soldiers perished en route to ____________, Cambyses’ southern march into ____________ failed through..."
+          }
+        ],
+        "watch_out": "Note that Persia actually kept fortified outposts in northern Nubia and Kharga Oasis—Cambyses’ desert operations were partial setbacks, not total collapse.",
+        "prose_fp": "04b75a5a"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "105ebef424",
+        "question_hash": "821a165cdf",
+        "passage": [
+          {
+            "hint": "Year 6 Serapeum Stele",
+            "bullet": "Louvre Apis Epitaph Stele IM 4133 dates to Year 6 of Cambyses in 524 BC → depicts him kneeling in native pharaonic dress before the Apis bull"
+          },
+          {
+            "hint": "Colossal granite sarcophagus",
+            "bullet": "Hieroglyphs confirm the bull died naturally, was wrapped in royal linen, and received a stone coffin gifted by King Cambyses → crushes the secret-burial claim"
+          },
+          {
+            "hint": "Tight chronological check",
+            "bullet": "The next Apis calf lived peacefully into Year 4 of Darius I in 518 BC → leaves almost zero historical space for a murdered calf"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Mariette’s Saqqara discovery",
+            "bullet": "Excavating the underground Serapeum vaults near Memphis overturned two millennia of taking Herodotus’ Apis tale at face value"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SAQQARA EVIDENCE",
+            "stem": "Dated to 524 BC, the Year 6 ____________ Stele at Saqqara depicts Cambyses dressed as a ____________ kneeling before..."
+          },
+          {
+            "badge": "REFUTING HERODOTUS",
+            "stem": "Gift-inscriptions on the giant ____________ sarcophagus prove the Apis bull died naturally and was buried publicly rather than..."
+          }
+        ],
+        "watch_out": "Quote the exact pharaonic title on the stele—King of Upper and Lower Egypt, Cambyses—to show how directly stone evidence refutes Herodotus.",
+        "prose_fp": "adbd6309"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "c0aa449b2d",
+        "question_hash": "7e083de4de",
+        "passage": [
+          {
+            "hint": "Promoting Egyptian talent",
+            "bullet": "Cambyses appointed former Saite fleet commander Udjahorresnet as Chief Physician and palace adviser → copied Cyrus’ habit of keeping local elites in post"
+          },
+          {
+            "hint": "Pharaonic title Mesuti-Re",
+            "bullet": "Udjahorresnet composed Cambyses’ traditional Horus throne-name Mesuti-Re meaning Offspring of Ra → framed Persian rule as lawful pharaonic kingship"
+          },
+          {
+            "hint": "Purifying Neith at Sais",
+            "bullet": "After Udjahorresnet petitioned him, Cambyses evicted squatting foreign soldiers from Neith’s temple at Sais, restored offerings, and bowed before the goddess"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Balanced eyewitness candour",
+            "bullet": "Because Udjahorresnet honestly admits troops initially billeted with rubbish inside Sais’ temple in 525 BC, his praise of Cambyses’ restoration carries strong weight"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PHARAONIC CONTINUITY",
+            "stem": "Former Saite admiral ____________ composed Cambyses’ Egyptian throne-name ____________ and persuaded the king to..."
+          },
+          {
+            "badge": "CREDIBLE TESTIMONY",
+            "stem": "Udjahorresnet’s Vatican statue seems especially trustworthy because he openly admits invading troops initially..."
+          }
+        ],
+        "watch_out": "Highlight Udjahorresnet’s Persian gold lion-bracelet on his wrist—visual proof of an Egyptian noble honoured at the Achaemenid court.",
+        "prose_fp": "3d5d37d3"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Demotic cuts to temple handouts decree",
+            "bullet": "An Egyptian Demotic papyrus proves Cambyses drastically cut state subsidies of silver, grain, cattle, and firewood to all temples except three"
+          },
+          {
+            "hint": "Early wartime billeting",
+            "bullet": "Initial occupation of sanctuaries by foreign soldiers during the 525 BC invasion left lasting resentment among proud local clergy"
+          },
+          {
+            "hint": "Hostile informants plus Darius’ coup",
+            "bullet": "Angry priests took revenge by feeding sacrilege stories to Greek travellers like Herodotus, while Darius I never defended his deposed predecessor"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Pocketbook anger over theology",
+            "bullet": "Losing tax-free temple income angered wealthy priesthoods far more than Cambyses’ foreign birth"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TEMPLE SUBSIDY CUTS",
+            "stem": "According to an Egyptian Demotic papyrus, Cambyses angered wealthy priesthoods by slashing royal grants of..."
+          },
+          {
+            "badge": "POISONED ORAL MEMORY",
+            "stem": "Resentful over lost temple income and early troop billeting, Egyptian priests later portrayed Pharaoh Mesuti-Re to ____________ as..."
+          }
+        ],
+        "watch_out": "Never stop at saying Herodotus was wrong—use the Demotic temple-subsidy cuts to explain WHY Egyptian priests invented the madness smear.",
+        "prose_hash": "387d574d29",
+        "prose_fp": "b5e4ac4b",
+        "question_hash": "c7340f80e3"
+      }
+    ],
+    "lesson_2_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Three-year royal absence on the Nile",
+            "bullet": "Cambyses II stayed away in Egypt from 525 to 522 BC, weakening royal supervision over the Iranian heartland"
+          },
+          {
+            "hint": "March 522 BC proclamation",
+            "bullet": "Heralds rode across the provinces announcing Cyrus’ younger son Bardiya, called Smerdis in Greek, now ruled as Great King"
+          },
+          {
+            "hint": "Alleged earlier secret fratricide",
+            "bullet": "Both Darius and Herodotus claimed Bardiya had already been secretly murdered on Cambyses’ orders before the Egyptian war"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Swift provincial acceptance",
+            "bullet": "Babylonian cuneiform tablets and Iranian garrisons rapidly dated documents to the new king Bardiya in spring 522 BC"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "HEARTLAND REVOLT",
+            "stem": "In March 522 BC while Cambyses lingered in Egypt, heralds proclaimed his younger brother ____________ Great King across..."
+          },
+          {
+            "badge": "SECRET MURDER CLAIM",
+            "stem": "According to Darius and Herodotus, that rebellion shocked Cambyses because he had allegedly ordered Bardiya..."
+          }
+        ],
+        "watch_out": "Keep all three names straight on OCR exams: Bardiya in Old Persian, Smerdis in Herodotus, and Gaumata for Darius’ alleged Magian impostor.",
+        "prose_hash": "658c3fb438",
+        "prose_fp": "524a449a",
+        "question_hash": "0a6bbede6d"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "279870f68c",
+        "question_hash": "a4fedd3f1a",
+        "passage": [
+          {
+            "hint": "Herodotus' thigh-wound tale",
+            "bullet": "Herodotus claimed Cambyses' bare dagger accidentally stabbed his thigh at Ecbatana → mirrored the exact spot where he allegedly wounded the Apis bull"
+          },
+          {
+            "hint": "Gangrene and Ctesias' version",
+            "bullet": "Gangrene killed the childless king twenty days later → yet Ctesias claimed he cut his thigh whittling wood in Babylon"
+          },
+          {
+            "hint": "Darius' eerie Bisitun wording",
+            "bullet": "Darius' Bisitun rock text says Cambyses died his own death → leaves historians torn between accident, suicide, and foul play"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Rival Ctesias tradition",
+            "bullet": "Court doctor Ctesias placed the thigh accident in Babylon while whittling wood, confirming competing rumours surrounded Cambyses’ convenient death"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONFLICTING ACCOUNTS",
+            "stem": "While Herodotus blamed a horse-mounting dagger accident at ____________, Ctesias claimed Cambyses wounded himself while..."
+          },
+          {
+            "badge": "THE BISITUN CLUE",
+            "stem": "Darius' ____________ inscription cryptically states that Cambyses died ____________, sparking debate over accident, suicide, or murder."
+          },
+          {
+            "badge": "CONVENIENT TIMING",
+            "stem": "Because the childless king died of ____________ just as rivals moved for power, modern historians question whether..."
+          }
+        ],
+        "watch_out": "Never treat Herodotus' moral tale of divine punishment for the Apis bull as proven fact—compare it against Ctesias' version and Darius' cryptic Bisitun wording.",
+        "prose_fp": "8535178a"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "962448288c",
+        "question_hash": "ad186cf315",
+        "passage": [
+          {
+            "hint": "Popular tax and army relief",
+            "bullet": "Herodotus 3.67 records the sitting king granted every province a three-year break from tribute and military service → won deep gratitude outside Persian nobles"
+          },
+          {
+            "hint": "Checking for severed ears",
+            "bullet": "In Herodotus’ thriller, Otanes had his daughter Phaidyme feel the sleeping king’s head → claimed the absence of ears unmasked Gaumata the Magian"
+          },
+          {
+            "hint": "Storming Sikayauvati fortress",
+            "bullet": "In September 522 BC Darius and six senior Persian nobles burst into Sikayauvati fortress in Media and stabbed the ruler to death"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Noble clan self-interest",
+            "bullet": "The Seven Persian Conspirators won lasting court privileges by toppling a populist king whose three-year tax holiday hurt aristocratic estates"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EARLESS IMPOSTOR CLAIM",
+            "stem": "In Herodotus’ conspiracy narrative, noble ____________ asked his daughter Phaidyme to check whether the sleeping ruler lacked ____________..."
+          },
+          {
+            "badge": "COUP AT SIKAYAUVATI",
+            "stem": "Even though the sitting king’s three-year ____________ holiday made him popular across Asia, Darius and six Persian nobles stormed ____________ and..."
+          }
+        ],
+        "watch_out": "Keep all three names exact: Bardiya in Old Persian, Smerdis in Herodotus, and Gaumata for Darius’ alleged Magian double.",
+        "prose_fp": "591a762b"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "30ff8cb8d4",
+        "question_hash": "e8703b5040",
+        "passage": [
+          {
+            "hint": "Royal bloodline marriages",
+            "bullet": "Darius married Cyrus’ daughters Atossa and Artystone alongside Bardiya’s daughter Parmys → prevented rival nobles from marrying into Cyrus’ direct line"
+          },
+          {
+            "hint": "Rewarding allies and Achaemenes",
+            "bullet": "He rewarded the Seven Persian Conspirators with high status and claimed a shared royal ancestor named Achaemenes → grafted his cousin-branch onto Cyrus’ house"
+          },
+          {
+            "hint": "Nine provinces erupt in revolt",
+            "bullet": "Angry over losing Bardiya’s tax relief and doubting Darius’ coup, nine provinces immediately rebelled in autumn 522 BC—including Babylon and Persis under Vahyazdata"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Father Hystaspes still living",
+            "bullet": "Because Darius’ own father Hystaspes was alive in 522 BC, Darius lacked normal hereditary priority and faced fierce resistance even in Persia"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DYNASTIC MARRIAGES",
+            "stem": "To bind his cousin’s branch to Cyrus the Great’s line, Darius married ____________ and ____________ while claiming shared ancestor..."
+          },
+          {
+            "badge": "IMMEDIATE BACKLASH",
+            "stem": "Rather than welcoming Darius’ coup, nine provinces—including ____________ and Cyrus’ homeland of ____________—immediately erupted into..."
+          }
+        ],
+        "watch_out": "Stress that Persis itself rebelled under Vahyazdata right after September 522 BC—crucial proof that Persians did not simply accept Darius’ story.",
+        "prose_fp": "1a06938f"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "980a972b24",
+        "question_hash": "7866c39eeb",
+        "passage": [
+          {
+            "hint": "Triumph carved at Bisitun",
+            "bullet": "After nineteen battles crushed all nine rebel kings, Darius carved the Bisitun relief three hundred feet above Media’s highway → pictured his foot crushing Gaumata"
+          },
+          {
+            "hint": "Ahuramazda against the Lie",
+            "bullet": "Hovering in a winged disc, Ahuramazda is credited over sixty times for victory → condemned Gaumata and every rival rebel as followers of the Lie"
+          },
+          {
+            "hint": "Trilingual and Aramaic reach",
+            "bullet": "Inscribed in Old Persian, Elamite, and Babylonian cuneiform around 520–519 BC, Darius even sent Aramaic papyrus copies to garrisons like Elephantine in Egypt"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Winners write the cliff",
+            "bullet": "Both Bisitun and Herodotus’ aristocratic informants come from the victorious Seven Conspirators—leaving historians to question Darius’ convenient Gaumata alibi"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRILINGUAL PROPAGANDA",
+            "stem": "Three hundred feet up Mount ____________, Darius carved his victory over Gaumata in Old Persian, ____________, and ____________ cuneiform."
+          },
+          {
+            "badge": "DIVINE LEGITIMACY",
+            "stem": "Crediting ____________ over sixty times and branding rebels followers of ____________, Darius even dispatched Aramaic copies to..."
+          }
+        ],
+        "watch_out": "Pair what Bisitun visually broadcasts with why Darius needed such an inaccessible, empire-wide billboard after killing Cyrus’ alleged son.",
+        "prose_fp": "33654292"
+      }
+    ],
+    "lesson_3_1": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Nineteen battles in twelve months",
+            "bullet": "Following Darius’ September 522 BC coup, loyal generals fought nineteen battles in one year against nine rebel kings"
+          },
+          {
+            "hint": "Heartland Persian revolt",
+            "bullet": "Even Cyrus’ homeland of Persis rebelled under Vahyazdata claiming to be Bardiya, yet divided rebels never united"
+          },
+          {
+            "hint": "Twice recapturing Babylon",
+            "bullet": "Darius crossed the Tigris on skin-floats to crush Nidintu-Bel in 522 BC before Intaphernes crushed Arakha in 521 BC"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bisitun vs Zopyrus folklore",
+            "bullet": "Bisitun proves two rapid campaigns retook Babylon, whereas Herodotus tells a colourful nose-cutting trick about Zopyrus"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "YEAR OF REVOLTS",
+            "stem": "Across 522 and 521 BC, Darius’ forces fought ____________ battles to defeat nine divided rebel kings including..."
+          },
+          {
+            "badge": "RESTORING BABYLON",
+            "stem": "Wealthy Babylon rose twice under ____________ and Arakha before Darius restored firm Persian control."
+          }
+        ],
+        "watch_out": "Contrast Bisitun’s fast military timeline with Herodotus 3.153–158’s twenty-month Zopyrus story for instant AO3 credit.",
+        "prose_hash": "2ebf7bd95c",
+        "prose_fp": "7716afeb",
+        "question_hash": "5973ec3110"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Lowland winter capital at Susa",
+            "bullet": "Darius rebuilt Susa with vast mud-brick halls decorated with polychrome glazed-brick roaring lions and guards"
+          },
+          {
+            "hint": "Empire-wide Susa Charter",
+            "bullet": "The Susa Foundation Charter records Lebanon cedar, Sardian gold, Indian ivory, Ionian masons, and Babylonian brickmakers"
+          },
+          {
+            "hint": "Nile to Red Sea waterway",
+            "bullet": "In Egypt Darius completed the canal linking the Nile to the Red Sea so twenty-four cargo vessels sailed to Persia"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Economic and symbolic unity",
+            "bullet": "Mega-projects pooled provincial skills while speeding maritime trade between Egypt and the Persian heartland"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SUSA CHARTER",
+            "stem": "According to Darius’ Susa Foundation Charter, materials such as ____________ cedar and Babylonian glazed bricks symbolised..."
+          },
+          {
+            "badge": "RED SEA TRADE",
+            "stem": "Completing the ____________ canal linked the River Nile to the Red Sea so cargo ships sailed directly to Persia."
+          }
+        ],
+        "watch_out": "Remember all three named building projects in OCR 3.1: Susa, Persepolis, and the Egyptian Red Sea canal.",
+        "prose_hash": "c9c9705364",
+        "prose_fp": "39126459",
+        "question_hash": "b611768e86"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Terrace capital in Persis",
+            "bullet": "Around 518 BC Darius cut a giant stone terrace at Persepolis crowned by twenty-metre double-headed bull columns"
+          },
+          {
+            "hint": "Paid ration workforce",
+            "bullet": "Clay Persepolis Fortification Tablets prove male and female workers received measured rations of barley, beer, and wine"
+          },
+          {
+            "hint": "Harmonious Apadana reliefs",
+            "bullet": "Apadana staircases carved twenty-three unchained nations led gently by the hand bearing regional gifts"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Contrast with Assyrian terror",
+            "bullet": "Unlike Assyrian palace reliefs of tortured captives, Persepolis advertised peaceful voluntary cooperation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PAID ARTISANS",
+            "stem": "Excavated clay ____________ at Persepolis prove the palace was built by ration-paid workers rather than..."
+          },
+          {
+            "badge": "PEACEFUL TRIBUTE",
+            "stem": "Along the ____________ staircases, twenty-three subject delegations walk upright bearing regional gifts to the king."
+          }
+        ],
+        "watch_out": "Cite the Persepolis Fortification Tablets to disprove Greek stereotypes that everyone in Persia worked under the whip as unpaid slaves.",
+        "prose_hash": "c39ef8cd3e",
+        "prose_fp": "8eaf9e58",
+        "question_hash": "51a0e891eb"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Ahuramazda vs falsehood",
+            "bullet": "Darius praised supreme creator god Ahuramazda and cast himself as champion of Truth against cosmic rebellion called the Lie"
+          },
+          {
+            "hint": "Cliff tomb at Naqsh-e Rustam",
+            "bullet": "Above Darius’ cross-shaped rock tomb at Naqsh-e Rustam, soldiers of thirty nations lift his platform before a fire altar"
+          },
+          {
+            "hint": "Pragmatic foreign tolerance",
+            "bullet": "Outside Iran Darius still honoured Apis and Amun in Egypt and confirmed Cyrus’ funding for Jerusalem’s Temple in Ezra 6"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Dual religious strategy",
+            "bullet": "Devotion to Ahuramazda united the Persian elite without forcing conquered provinces to abandon native gods"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRUTH AGAINST THE LIE",
+            "stem": "Across his inscriptions Darius credited ____________ for his kingship and branded political rebellion as..."
+          },
+          {
+            "badge": "PRAGMATIC TOLERANCE",
+            "stem": "While carving a Persian fire altar at ____________, Darius still funded non-Persian temples in Egypt and Jerusalem."
+          }
+        ],
+        "watch_out": "Never claim Darius forced conquered subjects to worship Ahuramazda—he combined strong Iranian royal faith with Cyrus-style local tolerance.",
+        "prose_hash": "5ba5393bcb",
+        "prose_fp": "f794943d",
+        "question_hash": "6cb9111993"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Twenty taxed satrapies",
+            "bullet": "Darius organised twenty satrapies paying fixed yearly silver tribute or Indian gold dust—earning the nickname shopkeeper"
+          },
+          {
+            "hint": "Pure gold Daric coinage",
+            "bullet": "Minting the 98%-pure gold Daric stamped with the running Royal Archer standardised trade and military pay"
+          },
+          {
+            "hint": "Royal Road and inspectors",
+            "bullet": "Along the 1,677-mile Royal Road from Susa to Sardis, 111 relay posts carried royal couriers in seven days alongside the King’s Eyes"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Preventing governor revolts",
+            "bullet": "Independent royal secretaries, fortress commanders, and surprise inspectors stopped satraps building private empires"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SHOPKEEPER NICKNAME",
+            "stem": "Persians nicknamed Darius a ____________ in Herodotus 3.89 because he fixed annual tribute across twenty..."
+          },
+          {
+            "badge": "IMPERIAL COMMUNICATIONS",
+            "stem": "Using 111 horse-changing stations along the ____________, royal couriers rode from Susa to Sardis in seven days."
+          }
+        ],
+        "watch_out": "Persis itself remained exempt from land tribute, which is why Persian aristocrats sneered at Darius counting silver like a merchant.",
+        "prose_hash": "8e3efc4aff",
+        "prose_fp": "a023f3fe",
+        "question_hash": "1da49549fe"
+      }
+    ],
+    "lesson_3_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "First Aegean island conquest",
+            "bullet": "Around 517 BC Darius sent Otanes to conquer wealthy Samos, installing Polycrates’ brother Syloson as vassal ruler"
+          },
+          {
+            "hint": "Skylax maps the Indus",
+            "bullet": "Greek explorer Skylax of Caryanda sailed down the Indus River and across the Indian Ocean to Egypt over thirty months"
+          },
+          {
+            "hint": "Richest gold-dust province",
+            "bullet": "Darius annexed the Indus Valley in India, adding 360 talents of gold dust every year as Persia’s richest tribute"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Sea and eastern reach",
+            "bullet": "Chios and Lesbos soon submitted in the west while Indian gold enriched Persepolis and Susa in the east"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "AEGEAN FOOTHOLD",
+            "stem": "Persian expansion into the Aegean Sea began when Otanes conquered the island of ____________ and installed Syloson."
+          },
+          {
+            "badge": "INDUS WEALTH",
+            "stem": "Following Skylax’s voyage, Darius’ campaign in ____________ yielded 360 talents of gold dust annually."
+          }
+        ],
+        "watch_out": "Link Skylax’s voyage directly to Darius’ Egyptian Red Sea canal—both connected India, Persia, and Egypt by sea!",
+        "prose_hash": "6c2cc6d120",
+        "prose_fp": "881c511e",
+        "question_hash": "d600298a77"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Bridging Bosporus and Danube",
+            "bullet": "Around 513 BC Mandrokles of Samos bridged the Bosporus while Ionian Greek tyrants bridged the Danube for Darius"
+          },
+          {
+            "hint": "Scythian scorched-earth retreat",
+            "bullet": "Nomadic Scythian horse-archers burned pasture, blocked wells, and mocked Darius with a bird, mouse, frog, and five arrows"
+          },
+          {
+            "hint": "Thrace and Macedon gained",
+            "bullet": "Histiaeus of Miletus kept the Danube bridge intact for Darius’ retreat, and Megabazus conquered Thrace and won Macedon’s submission"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Mixed strategic outcome",
+            "bullet": "Although Darius failed north of the Danube, Persia gained a rich permanent European foothold bordering Greece"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "NOMADIC TACTICS",
+            "stem": "North of the Danube, nomadic ____________ frustrated Darius’ army by burning grass and refusing pitched battle."
+          },
+          {
+            "badge": "EUROPEAN GAINS",
+            "stem": "After ____________ saved the Danube bridge, General Megabazus conquered Thrace and took earth and water from Macedon."
+          }
+        ],
+        "watch_out": "Avoid calling the c. 513 BC European campaign a total failure—Persia walked away controlling coastal Thrace and tributary Macedon!",
+        "prose_hash": "0bc76e8b0f",
+        "prose_fp": "87bae3a0",
+        "question_hash": "6a90a6f925"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Athens expels Hippias",
+            "bullet": "In 510 BC Athenians drove out tyrant Hippias and created a citizen democracy just as Persia neared Greece"
+          },
+          {
+            "hint": "Earth and water at Sardis",
+            "bullet": "Fearing Sparta in 507 BC, Athenian envoys gave satrap Artaphernes earth and water at Sardis before Athens disowned the deal"
+          },
+          {
+            "hint": "Ultimatum over Hippias",
+            "bullet": "Exiled Hippias lobbied Artaphernes, and Athens’ refusal to restore Hippias left Athens and Persia openly hostile"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Sacred oath broken",
+            "bullet": "To Persians, giving earth and water was an unbreakable religious pledge—making Athens an oath-breaking rebel in Darius’ eyes"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "BROKEN SUBMISSION",
+            "stem": "Seeking help against Sparta in 507 BC, Athenian envoys gave Artaphernes ____________ at Sardis before disowning it."
+          },
+          {
+            "badge": "TYRANT FLASHPOINT",
+            "stem": "Tensions deepened when Athens rejected Artaphernes’ demand to take back its exiled former tyrant ____________."
+          }
+        ],
+        "watch_out": "Always mention the 507 BC earth-and-water episode on OCR exams—it explains why Persia saw Athens as a rebel vassal rather than a stranger.",
+        "prose_hash": "7e712cfbdf",
+        "prose_fp": "bcbefca0",
+        "question_hash": "cdbd491fb4"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Deep Ionian grievances",
+            "bullet": "Ionian Greek cities resented Persian silver tribute, military levies, and unpopular Persian-backed puppet tyrants"
+          },
+          {
+            "hint": "Failed siege of Naxos",
+            "bullet": "After quarrelling with Megabates and failing at Naxos in 499 BC, Aristagoras of Miletus stepped down and sparked revolt"
+          },
+          {
+            "hint": "Burning of lower Sardis",
+            "bullet": "Joined by twenty Athenian and five Eretrian ships in 498 BC, Ionians burned lower Sardis and Cybele’s sacred temple"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Beginning of evils",
+            "bullet": "Torching Cybele’s temple at Sardis provoked Darius’ famous dinner-time vow to remember the Athenians"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "NAXOS TRIGGER",
+            "stem": "Fearing punishment after his 499 BC siege of ____________ failed, Aristagoras renounced his tyranny in Miletus."
+          },
+          {
+            "badge": "SARDIS ABLAZE",
+            "stem": "Backed by twenty ships from ____________ and five from Eretria, raiders burned lower Sardis and Cybele’s shrine in 498 BC."
+          }
+        ],
+        "watch_out": "Weigh BOTH causes together: Aristagoras’ personal panic after Naxos was merely the spark that lit deep anti-tyrant anger across Ionia.",
+        "prose_hash": "9d0233980a",
+        "prose_fp": "0b75c6f1",
+        "question_hash": "905b93b020"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Desertion at Lade",
+            "bullet": "After Athens withdrew, Samian and Lesbian squadrons deserted mid-battle at Lade in 494 BC against 600 Persian ships"
+          },
+          {
+            "hint": "Destruction of Miletus",
+            "bullet": "Persia stormed Miletus, killed its men, deported survivors to the Persian Gulf, and burned Apollo’s shrine at Didyma"
+          },
+          {
+            "hint": "Artaphernes’ fair 493 BC settlement",
+            "bullet": "In 493 BC Artaphernes banned inter-city wars, surveyed farmland fairly without hiking tribute, and readied revenge on Athens"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Stick then carrot",
+            "bullet": "Crushing ringleader Miletus terrified rebels, while fair taxes and courts kept the rest of Ionia calm"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "NAVAL COLLAPSE",
+            "stem": "Midway through the 494 BC ____________, Samian and Lesbian ships deserted, sealing the doom of Miletus."
+          },
+          {
+            "badge": "SMART PACIFICATION",
+            "stem": "One year later in 493 BC, satrap ____________ prevented fresh revolts by enforcing arbitration and fair land tribute."
+          }
+        ],
+        "watch_out": "Highlight Artaphernes’ 493 BC settlement alongside Mardonius’ 492 BC democracies to show Persia learned intelligently from the revolt.",
+        "prose_hash": "9365a6cbd6",
+        "prose_fp": "d6b22d57",
+        "question_hash": "20bebbfb7a"
+      }
+    ],
+    "lesson_3_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Ionian tyrants replaced",
+            "bullet": "In spring 492 BC Darius’ son-in-law Mardonius deposed the remaining Ionian Greek tyrants and established democracies"
+          },
+          {
+            "hint": "Northern corridor secured",
+            "bullet": "Crossing the Hellespont, Mardonius took gold-rich Thasos and forced Thrace and Macedon firmly under Persian rule"
+          },
+          {
+            "hint": "Gale off Mount Athos",
+            "bullet": "Rounding stormy Mount Athos, a fierce north wind wrecked roughly 300 Persian ships and drowned twenty thousand men"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Strategic success despite storm",
+            "bullet": "Despite shipwreck at Athos, Mardonius secured the entire northern land bridge up to Thessaly"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "POLITICAL PRAGMATISM",
+            "stem": "Reaching Ionia in 492 BC, ____________ astonished Greeks by replacing hated puppet tyrants with..."
+          },
+          {
+            "badge": "NORTHERN ADVANCE",
+            "stem": "Although a gale off ____________ wrecked 300 ships, Mardonius successfully subdued Thasos, Thrace, and Macedon."
+          }
+        ],
+        "watch_out": "Never write off 492 BC as a failure: Mardonius pacified Ionia politically and locked down Macedonia for future invasions.",
+        "prose_hash": "5cda4a7ce8",
+        "prose_fp": "068e50b1",
+        "question_hash": "c1abcbdab1"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Heralds killed in 491 BC",
+            "bullet": "While islands like Aegina gave earth and water in 491 BC, Athens and Sparta executed Darius’ heralds"
+          },
+          {
+            "hint": "Central Aegean sea route",
+            "bullet": "In 490 BC Datis and young Artaphernes sailed 600 ships across the central Aegean to avoid Mount Athos"
+          },
+          {
+            "hint": "Delos honoured, Eretria burned",
+            "bullet": "Datis burned Naxos, honoured Apollo on Delos with 300 talents of incense, and burned and enslaved Eretria after six days"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Targeted retribution",
+            "bullet": "Honouring Delos won island goodwill while burning Eretria avenged half of the 498 BC raid on Sardis"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ISLAND DIPLOMACY",
+            "stem": "Skipping Mount Athos in 490 BC, Datis burned Naxos yet honoured Apollo’s sanctuary on ____________ with frankincense."
+          },
+          {
+            "badge": "VENGEANCE FOR SARDIS",
+            "stem": "After a six-day siege betrayed from within, Datis burned ____________’s temples and shipped its citizens to Persia."
+          }
+        ],
+        "watch_out": "Note that half of Darius’ 490 BC mission succeeded completely—Naxos and Eretria were both conquered before Marathon!",
+        "prose_hash": "8c7b37099c",
+        "prose_fp": "459fe099",
+        "question_hash": "2f14634d58"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Hippias chooses cavalry ground",
+            "bullet": "Aged ex-tyrant Hippias guided Datis’ fleet across from Eretria to the flat coastal plain of Marathon"
+          },
+          {
+            "hint": "Pheidippides runs 140 miles",
+            "bullet": "Trained runner Pheidippides raced to Sparta in two days begging aid after Eretria’s enslavement"
+          },
+          {
+            "hint": "Carneia delays Sparta",
+            "bullet": "Bound by sacred Carneia law until the full moon, Sparta stayed behind, leaving 10,000 Athenians and 1,000 Plataeans alone"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Divided Athenian command",
+            "bullet": "Athens’ ten elected generals split five-to-five over whether to attack or wait before Miltiades appealed to Callimachus"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TYRANT GUIDE",
+            "stem": "Hoping to regain power in Athens, aged ____________ guided Datis to the cavalry plain of Marathon."
+          },
+          {
+            "badge": "SPARTAN DELAY",
+            "stem": "Despite ____________’s 140-mile run, religious Carneia rules kept Sparta back, leaving only ____________ beside Athens."
+          }
+        ],
+        "watch_out": "Give tiny Plataea its due credit: 1,000 Plataean hoplites marched out so Athens did not fight completely alone.",
+        "prose_hash": "0ac4e4c8ca",
+        "prose_fp": "c802a345",
+        "question_hash": "ab18323d3d"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Thin centre, heavy wings",
+            "bullet": "Winning War Archon Callimachus’ vote, Miltiades stretched his thin Greek centre wide while packing both hoplite wings deep"
+          },
+          {
+            "hint": "Eight-stade bronze charge",
+            "bullet": "Charging eight stades at a run through arrows, bronze-armoured Greek wings shattered Persia’s lighter flanks"
+          },
+          {
+            "hint": "Double envelopment and march home",
+            "bullet": "Wheeling inward on the victorious Persian centre, Greeks killed 6,400 Persians for 192 Athenians and raced back to block Datis off Athens"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Where was Persian cavalry",
+            "bullet": "Miltiades likely struck just as Datis re-embarked part of his horsemen to sail round Cape Sunium toward Athens"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "WING ENVELOPMENT",
+            "stem": "At the Battle of Marathon, ____________ thinned his centre and wheeled both victorious wings inward to crush..."
+          },
+          {
+            "badge": "SAVING THE CITY",
+            "stem": "After losing 192 citizens against 6,400 Persians, Athenian hoplites force-marched home to foil Datis off ____________."
+          }
+        ],
+        "watch_out": "Remember that Persia’s elite centre actually broke the thin Greek centre first—Athens won because its wings turned inward rather than chasing!",
+        "prose_hash": "673cf31f19",
+        "prose_fp": "d1222bb7",
+        "question_hash": "f2e7336961"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Athenian democratic pride",
+            "bullet": "Marathon shattered the myth of Persian invincibility, buried Hippias’ tyranny, and honoured the 192 dead under the Soros"
+          },
+          {
+            "hint": "Border setback from Susa",
+            "bullet": "In Darius’ eyes losing 6,400 troops after taking Naxos and Eretria was an insulting frontier reverse, not imperial crisis"
+          },
+          {
+            "hint": "Three-year mobilisation and Egypt",
+            "bullet": "Darius shook Asia for three years raising ships and grain for a royal invasion until Egypt revolted and Darius died in 486 BC"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Escalation rather than peace",
+            "bullet": "Marathon guaranteed a far larger Persian invasion once Darius’ successor crushed Egypt"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING VIEWS",
+            "stem": "While Marathon cemented citizen democracy in Athens, from Susa’s viewpoint Darius responded by mobilising Asia for..."
+          },
+          {
+            "badge": "486 BC INTERRUPTION",
+            "stem": "Before Darius could lead his new army west, a major revolt erupted in ____________ and Darius died in autumn 486 BC."
+          }
+        ],
+        "watch_out": "Comparing Athens’ heroic view of Marathon with Susa’s imperial view is the hallmark of a Grade 8/9 Period Study answer.",
+        "prose_hash": "96a438187b",
+        "prose_fp": "9ab473e8",
+        "question_hash": "5744a15168"
+      }
+    ],
+    "lesson_4_1": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Rival royal brothers",
+            "bullet": "Before Darius died in 486 BC, eldest son Artobazanes competed peacefully against Queen Atossa’s eldest son Xerxes"
+          },
+          {
+            "hint": "Born in the purple",
+            "bullet": "Spartan exile Demaratus advised Xerxes to stress he was born after Darius became king—and carried Cyrus’ blood through Atossa"
+          },
+          {
+            "hint": "Peaceful Harem Inscription",
+            "bullet": "Xerxes’ Persepolis Harem Inscription confirms Darius chose him heir, allowing a smooth handover in November 486 BC"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Contrast with 522 BC",
+            "bullet": "Unlike Darius’ bloody coup of 522 BC, Xerxes’ accession triggered zero fighting inside the royal family"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CYRUS BLOODLINE",
+            "stem": "Xerxes outranked his elder half-brother ____________ because he was born to reigning Darius and Cyrus’ daughter..."
+          },
+          {
+            "badge": "CORROBORATED HANDOVER",
+            "stem": "Both Herodotus and Xerxes’ ____________ Inscription at Persepolis confirm Darius selected Xerxes before dying in 486 BC."
+          }
+        ],
+        "watch_out": "Pair Herodotus 7.2–3 with Xerxes’ own Harem Inscription XPf—rare Greek-and-Persian agreement!",
+        "prose_hash": "6b6d1ec7bf",
+        "prose_fp": "312c2185",
+        "question_hash": "0c03922cb7"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "fc0cd2f3c8",
+        "question_hash": "97a13affe1",
+        "passage": [
+          {
+            "hint": "Tightening grip on Egypt",
+            "bullet": "Marching to the Nile in 485 BC, Xerxes swiftly crushed Egypt’s revolt linked to Khababash → replaced mild policy with harsher rule under brother Achaemenes"
+          },
+          {
+            "hint": "Megabyzus pacifies Babylonia",
+            "bullet": "In 484 BC General Megabyzus crushed two Babylonian uprisings led by Bel-shimanni and Shamash-eriba → split Babylonia’s huge satrapy and punished rebels"
+          },
+          {
+            "hint": "Daiva Inscription ideology",
+            "bullet": "Xerxes’ Daiva Inscription XPh celebrated smashing rebel sanctuaries of false daiva gods and upholding Ahuramazda → projected uncompromising royal order"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Cuneiform check on Herodotus",
+            "bullet": "Modern clay tablets show Babylon’s Esagila temple kept functioning after 484 BC, showing Xerxes punished rebels selectively rather than destroying all Babylonian religion"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "RECOVERING EGYPT",
+            "stem": "Refusing to rush into Greece first, Xerxes crushed Egypt’s 485 BC revolt and appointed his brother ____________ as satrap under..."
+          },
+          {
+            "badge": "BABYLONIAN SUPPRESSION",
+            "stem": "When ____________ and Shamash-eriba rebelled in 484 BC, general ____________ swiftly restored order while the Daiva Inscription praised..."
+          }
+        ],
+        "watch_out": "Highlight that Xerxes secured Egypt’s grain and 200 warships plus Babylon’s silver BEFORE committing to the Greek expedition.",
+        "prose_fp": "95bf0374"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "436d652fab",
+        "question_hash": "d1182a8725",
+        "passage": [
+          {
+            "hint": "Neat decimal structure",
+            "bullet": "Persia’s standing Iranian core marched in decimal units of 10, 100, 1,000, and 10,000 men → made feeding and commanding vast columns orderly"
+          },
+          {
+            "hint": "Full-strength 10,000 Immortals",
+            "bullet": "Named the Immortals because reserves instantly replaced any sick or fallen soldier → kept the elite division permanently at ten thousand"
+          },
+          {
+            "hint": "Royal guard and subject levies",
+            "bullet": "One thousand spearmen carried gold pomegranates and nine thousand carried silver → backed by Median, Saka, Phoenician, and Egyptian levies from twenty satrapies"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Multi-lingual coordination risk",
+            "bullet": "Combining elite Iranian professionals with multi-ethnic levies gave Persia huge numbers and navies, yet mixed languages slowed complex battle orders"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DECIMAL COMMAND",
+            "stem": "Organised in decimal divisions from 10 up to ____________, Persia’s permanent core centred on the elite ____________ whose ranks..."
+          },
+          {
+            "badge": "IMPERIAL LEVIES",
+            "stem": "Alongside Iranian spearmen carrying gold and silver ____________, Xerxes’ twenty satrapies supplied specialist horsemen and ____________ warships."
+          }
+        ],
+        "watch_out": "Explain precisely why the Immortals earned their name—instant replacement reserves, not supernatural immortality!",
+        "prose_fp": "f946148b"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Spara shield-wall and arrows",
+            "bullet": "Front-rank infantry planted woven wicker spara shields while massed composite-bow archers loosed devastating arrow barrages"
+          },
+          {
+            "hint": "Encircling plains cavalry",
+            "bullet": "Fast Persian, Median, and Bactrian cavalry swept round open flanks once missile fire disordered enemy formations"
+          },
+          {
+            "hint": "Light armour vulnerability",
+            "bullet": "Soft felt caps, linen or fish-scale tunics, and shorter spears struggled face-to-face against bronze Greek hoplites in narrow passes"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Built for Near Eastern plains",
+            "bullet": "Tactics perfected on the wide plains of Lydia, Mesopotamia, and Egypt broke down inside rocky fifty-foot Greek defiles"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PLAINS FIREPOWER",
+            "stem": "On open ground Persian infantry planted woven wicker ____________ shields so massed archers and cavalry could..."
+          },
+          {
+            "badge": "CLOSE-COMBAT GAP",
+            "stem": "Inside narrow Greek passes, lighter Persian tunics and shorter spears struggled against heavy bronze ____________."
+          }
+        ],
+        "watch_out": "Contrast open plains versus narrow bottlenecks—that single geographical insight explains Thermopylae, Salamis, AND Plataea!",
+        "prose_hash": "ba2e839e30",
+        "prose_fp": "eb1455b7",
+        "question_hash": "2b21a742d3"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "53e0cc89cb",
+        "question_hash": "84cc708d6b",
+        "passage": [
+          {
+            "hint": "Mardonius urges conquest",
+            "bullet": "At Susa’s royal council, ambitious cousin Mardonius pressed Xerxes to avenge Sardis and Marathon → secretly hoped to become satrap of conquered Europe"
+          },
+          {
+            "hint": "Artabanus warns of hubris",
+            "bullet": "Wise uncle Artabanus warned that narrow seas and hungry terrain could trap a giant host → highlighted real logistical risks in Greece"
+          },
+          {
+            "hint": "Hard imperial logic",
+            "bullet": "Beyond Herodotus’ night dreams, a new Great King faced duty to honour Darius’ vow, punish oath-breaking Athens, and prove himself by expanding borders"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Securing Ionia’s Aegean flank",
+            "bullet": "Persia’s Ionian cities would never remain wholly secure while independent Athens sat across the Aegean with a growing warship fleet"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COUNCIL DEBATE",
+            "stem": "In Xerxes’ royal council at Susa, ambitious ____________ pushed to avenge Sardis and Marathon while wise uncle ____________ warned against..."
+          },
+          {
+            "badge": "ROYAL IMPERIAL DUTY",
+            "stem": "Beneath Herodotus’ dream stories, Xerxes invaded Greece to honour ____________’s unfinished vow, punish Athens, and..."
+          }
+        ],
+        "watch_out": "Separate Herodotus’ dramatic supernatural dreams from Xerxes’ solid dynastic and strategic reasons for invading Greece.",
+        "prose_fp": "ab41b86b"
+      }
+    ],
+    "lesson_4_2": [
+      {
+        "stage": 1,
+        "prose_hash": "97bf95378b",
+        "question_hash": "4105c9a6e6",
+        "passage": [
+          {
+            "hint": "Mount Athos ship canal",
+            "bullet": "To avoid repeating Mardonius' 492 BC shipwreck off stormy cliffs → Xerxes dug a 1.2-mile Mount Athos canal wide enough for two triremes"
+          },
+          {
+            "hint": "Forward grain supply depots",
+            "bullet": "Engineers bridged the River Strymon and stockpiled grain and salted meat across Thrace and Macedon → kept the vast army supplied"
+          },
+          {
+            "hint": "Twin Hellespont pontoon bridges",
+            "bullet": "After a storm snapped the first cables, Xerxes ordered 300 lashes for the sea → rebuilt stronger bridges across 674 warships"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Archaeology confirms Athos canal",
+            "bullet": "Modern geophysical surveys proved Xerxes’ Athos canal was real master-engineering rather than mere boastful pride"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "AVOIDING SHIPWRECK",
+            "stem": "Determined to prevent another disaster like ____________'s 492 BC storm, Xerxes ordered workmen to dig the ____________."
+          },
+          {
+            "badge": "LOGISTICS AND BRIDGES",
+            "stem": "Stockpiling grain across Thrace and bridging the ____________ with ____________ warships allowed Xerxes' army to cross safely into Europe."
+          },
+          {
+            "badge": "SYMBOLIC AUTHORITY",
+            "stem": "Ordering ____________ given to the stormy Hellespont projected royal power while Phoenician and ____________ engineers rebuilt stronger bridges."
+          }
+        ],
+        "watch_out": "Do not dismiss the Mount Athos canal as pure royal arrogance—modern archaeology confirms it was a real engineering project to protect Xerxes' fleet.",
+        "prose_fp": "a945ea80"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "bb84954e4e",
+        "question_hash": "4c579cdee2",
+        "passage": [
+          {
+            "hint": "Crossing at Doriscus",
+            "bullet": "After marching from Sardis and crossing the Hellespont for seven days → Herodotus claimed 1.7 million troops at Doriscus, though historians estimate 80,000–150,000"
+          },
+          {
+            "hint": "Straining local towns",
+            "bullet": "Even at realistic army sizes, feeding Xerxes' royal court for a single meal → nearly bankrupted Thracian towns along the route"
+          },
+          {
+            "hint": "Hellenic League twin bottleneck",
+            "bullet": "Thirty-one Greek states formed the Hellenic League at Corinth under Spartan command → Leonidas held Thermopylae while 271 warships guarded Artemisium"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Linked land-and-sea lock",
+            "bullet": "Artemisium stopped Persian ships landing behind Leonidas while Thermopylae blocked Xerxes’ land march south"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ARMY SCALE",
+            "stem": "Although Herodotus claimed ____________ soldiers paraded at ____________, modern historians estimate a more realistic force of..."
+          },
+          {
+            "badge": "GREEK UNITY",
+            "stem": "Around thirty-one Greek states formed the ____________ at Corinth under Spartan command after abandoning the northern pass at ____________."
+          },
+          {
+            "badge": "TWIN BOTTLENECK",
+            "stem": "To neutralise Persian numbers, King ____________ defended the narrow pass of ____________ while 271 warships blocked Artemisium."
+          }
+        ],
+        "watch_out": "Always distinguish Herodotus' exaggerated 1.7 million figure from modern historians' 80,000–150,000 estimate—and link Thermopylae directly to the naval block at Artemisium.",
+        "prose_fp": "b1d87aea"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Spartans combing their hair",
+            "bullet": "Before battle a Persian scout saw Spartans exercising and combing their hair, fulfilling Demaratus’ warning to Xerxes"
+          },
+          {
+            "hint": "Fifty-foot pass trap",
+            "bullet": "Inside the narrow pass Persian cavalry was useless and wicker-shielded Medes and Cissians broke on Greek bronze shields and long spears"
+          },
+          {
+            "hint": "Immortals repulsed",
+            "bullet": "Even Hydarnes’ 10,000 Immortals were bloodily beaten back by disciplined Spartan feigned retreats across two days"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Terrain beats numbers",
+            "bullet": "Fighting fifty feet wide meant 100,000 Persians could engage no more men at the front than Leonidas’ Greeks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TERRAIN ADVANTAGE",
+            "stem": "During the first two days at Thermopylae, the narrow pass neutralised Persian cavalry while shorter spears failed against..."
+          },
+          {
+            "badge": "SPARTAN DRILL",
+            "stem": "Even Hydarnes’ elite ____________ suffered heavy losses when Spartans staged disciplined feigned retreats."
+          }
+        ],
+        "watch_out": "Quote Herodotus 7.211 on shorter spears in a narrow space—it directly links KT 4.1 military gear to KT 4.2 battle results.",
+        "prose_hash": "b970104843",
+        "prose_fp": "01e87877",
+        "question_hash": "fd66c0bc63"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Ephialtes betrays Anopaea path",
+            "bullet": "Local Malian Ephialtes guided Hydarnes’ Immortals by night over the Anopaea mountain track past 1,000 Phocian guards"
+          },
+          {
+            "hint": "Allies saved, rearguard stays",
+            "bullet": "Leonidas dismissed most Peloponnesian troops south while staying to fight to the death with 300 Spartans, 700 Thespians, and 400 Thebans"
+          },
+          {
+            "hint": "Arrow storm on Kolonos Hill",
+            "bullet": "Surrounded with broken spears, the last defenders fell under Persian arrows—forcing the Greek fleet to retreat from Artemisium"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Excavated bronze arrowheads",
+            "bullet": "Marinatos’ 1939 excavation of hundreds of Persian bronze arrowheads on Kolonos Hill confirms Day 3’s missile climax"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MOUNTAIN BETRAYAL",
+            "stem": "Deadlock in the Battle of Thermopylae ended when local Malian ____________ guided Hydarnes over the Anopaea path."
+          },
+          {
+            "badge": "FINAL STAND",
+            "stem": "After sending most allies away, ____________ died on Day 3 alongside 300 Spartans and 700 loyal ____________."
+          }
+        ],
+        "watch_out": "Remember Thermopylae WAS a Persian strategic victory: Xerxes killed a Spartan king, medised Boeotia, and opened the road to Athens!",
+        "prose_hash": "0cbaa06542",
+        "prose_fp": "3f366f2d",
+        "question_hash": "fcd547d7db"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "b2c981f7bd",
+        "question_hash": "cae24dfab1",
+        "passage": [
+          {
+            "hint": "Themistocles’ wooden wall",
+            "bullet": "With Boeotia exposed, Themistocles persuaded Athenians that Delphi’s wooden wall meant 200 trireme warships rather than Acropolis planks → preserved Athens’ fighting strength"
+          },
+          {
+            "hint": "Evacuation to Troezen and Salamis",
+            "bullet": "Under the evacuation decree, women and children sailed to Troezen and Salamis while able-bodied men boarded the fleet → left Xerxes capturing an empty shell"
+          },
+          {
+            "hint": "Burning the Acropolis rock",
+            "bullet": "In September 480 BC Persians scaled the cliff near Aglaurus’ shrine, slew the few temple holdouts, and torched the Acropolis → fulfilled Darius’ vow for Sardis"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Hollow victory on land",
+            "bullet": "Although Xerxes sent a victory rider back to Artabanus in Susa, Athens’ citizen assembly and 200 triremes waited unbroken just offshore at Salamis"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "WOODEN WALL STRATEGY",
+            "stem": "Convincing citizens that Delphi’s ____________ meant Athens’ 200 warships, ____________ evacuated families to Troezen and ____________."
+          },
+          {
+            "badge": "PYRRHIC SACK OF ATHENS",
+            "stem": "Although Xerxes’ troops scaled the cliff and burned the ____________ in September 480 BC, Athens survived because..."
+          }
+        ],
+        "watch_out": "Contrast Xerxes’ symbolic triumph—torching Athens’ temples—with the strategic reality that Athens’ citizen body and fleet remained intact.",
+        "prose_fp": "fd6ece07"
+      }
+    ],
+    "lesson_4_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Themistocles holds the fleet",
+            "bullet": "Themistocles stopped Eurybiades retreating to the Isthmus by warning Athens’ 200 triremes would sail away to Italy"
+          },
+          {
+            "hint": "Artemisia’s ignored warning",
+            "bullet": "Queen Artemisia alone warned Xerxes not to fight in narrow water when marching on Corinth would scatter the Greeks safely"
+          },
+          {
+            "hint": "Sicinnus’ secret night bait",
+            "bullet": "Believing Sicinnus’ night tip that Greeks were fleeing, Xerxes sent Egyptian ships round Megara and kept crews rowing all night"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Autumn weather pressure",
+            "bullet": "Approaching autumn gales tempted Xerxes to seek one quick knockout blow before winter"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "WISE ROYAL COUNSEL",
+            "stem": "Alone among Xerxes’ commanders, Queen ____________ of Halicarnassus warned him against risking ships at Salamis."
+          },
+          {
+            "badge": "NIGHT DECEPTION",
+            "stem": "Sending his tutor ____________ by night, Themistocles tricked Xerxes into exhausting his oarsmen sealing the narrow channels."
+          }
+        ],
+        "watch_out": "Compare Thermopylae and Salamis: at Thermopylae Greeks held a narrow land pass; at Salamis Themistocles lured Persia into a narrow sea pass!",
+        "prose_hash": "024abca627",
+        "prose_fp": "f94e4770",
+        "question_hash": "87252a2bec"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Eyewitness Aeschylus",
+            "bullet": "Veteran playwright Aeschylus staged The Persians in 472 BC describing 370–380 Greek triremes striking with bronze rams"
+          },
+          {
+            "hint": "Jammed Persian hulls and oars",
+            "bullet": "Funnelled into narrow straits, crowded Persian ships sheared off each other’s oars as rear captains pressed forward under Xerxes’ gaze"
+          },
+          {
+            "hint": "Psyttaleia wiped out",
+            "bullet": "Xerxes’ brother Ariabignes fell, Aristides’ hoplites stormed Psyttaleia islet, and shattered Persian squadrons fled to Phalerum"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Watching from Mount Aegaleos",
+            "bullet": "Ironically, Xerxes watching from Mount Aegaleos worsened the jam because rear captains refused to back water"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "NARROW STRAITS CHAOS",
+            "stem": "As eyewitness playwright ____________ recalled in 472 BC, crowded Persian warships jammed in the straits and sheared off..."
+          },
+          {
+            "badge": "DECISIVE RAMMING",
+            "stem": "Under Xerxes’ gaze from Mount Aegaleos, heavier Greek triremes shattered Phoenician lines while Aristides stormed ____________."
+          }
+        ],
+        "watch_out": "Cite Aeschylus’ 472 BC play alongside the Lenormant Trireme Relief as contemporary 5th-century Athenian evidence.",
+        "prose_hash": "f5fed05352",
+        "prose_fp": "6246a726",
+        "question_hash": "94940d4f24"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Strategic royal withdrawal",
+            "bullet": "Following Artemisia’s advice to protect the Hellespont and Asia, Xerxes returned to Sardis leaving Mardonius with elite troops"
+          },
+          {
+            "hint": "Mardonius killed at Plataea",
+            "bullet": "In summer 479 BC Spartan regent Pausanias led united Greek hoplites to crush Mardonius’ spara line and kill him at Plataea"
+          },
+          {
+            "hint": "Mycale sparks Ionian breakaway",
+            "bullet": "Reportedly on the same day at Cape Mycale in Ionia, Greeks burned the Persian ship-camp and launched the Delian League"
+          }
+        ],
+        "context": [
+          {
+            "hint": "End of mainland threat",
+            "bullet": "Plataea and Mycale permanently ended Persian attempts to conquer mainland Greece"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ROYAL WITHDRAWAL",
+            "stem": "Taking Artemisia’s advice after Salamis, Xerxes returned to Sardis while leaving ____________ in Greece with picked troops."
+          },
+          {
+            "badge": "479 BC TWIN VICTORIES",
+            "stem": "In summer 479 BC Pausanias killed Mardonius at ____________ on the same reported day Greeks burned Persia’s camp at ____________."
+          }
+        ],
+        "watch_out": "Avoid Aeschylus’ dramatic exaggeration that Xerxes fled home alone in rags—Xerxes withdrew in order to Sardis while leaving an army behind.",
+        "prose_hash": "d6a7d2c195",
+        "prose_fp": "f21474a0",
+        "question_hash": "9612535099"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Finishing Darius’ Apadana",
+            "bullet": "Back in peacefully taxed Iran, Xerxes completed Darius’ Apadana and built Persepolis’ colossal Gate of All Nations"
+          },
+          {
+            "hint": "Winged bulls and XPa",
+            "bullet": "Guarded by bearded winged lamassu bulls, XPa proclaimed Ahuramazda blessed all that Xerxes and his father Darius built"
+          },
+          {
+            "hint": "Hadish and Hundred Columns",
+            "bullet": "Xerxes raised his own Palace, Harem, and Tripylon, and began the vast Hall of a Hundred Columns"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Refuting Greek decline myths",
+            "bullet": "Monumental limestone architecture proves losing Greece barely dented Persian treasury wealth across nineteen satrapies"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PERSEPOLIS BOOM",
+            "stem": "Disproving Greek claims of ruin after 479 BC, Xerxes finished Darius’ Apadana and built the winged-bull ____________."
+          },
+          {
+            "badge": "DYNASTIC PRIDE",
+            "stem": "Alongside his Hadish palace and the ____________, Xerxes’ XPa inscription celebrated protecting and expanding Darius’ work."
+          }
+        ],
+        "watch_out": "Always deploy Persepolis’ Gate of All Nations and Hall of a Hundred Columns on Q5* essays to prove Xerxes’ later reign was wealthy and stable!",
+        "prose_hash": "b769507a59",
+        "prose_fp": "f08e1ec7",
+        "question_hash": "5072664f75"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Double victory at Eurymedon",
+            "bullet": "Around 469 or 466 BC Miltiades’ son Cimon captured 200 Persian ships and routed the land camp on one day at the River Eurymedon"
+          },
+          {
+            "hint": "Plutarch’s famous peace debate",
+            "bullet": "Plutarch says Eurymedon forced a famous peace barring Persian ships west of the Chelidonian Isles, though Callisthenes denied a formal treaty"
+          },
+          {
+            "hint": "465 BC assassination yet intact empire",
+            "bullet": "Guard chief Artabanus assassinated Xerxes in August 465 BC, yet Artaxerxes I inherited a secure superpower from Egypt to India"
+          }
+        ],
+        "context": [
+          {
+            "hint": "135 more years of empire",
+            "bullet": "Although Athens ruled the Aegean after Eurymedon, the Achaemenid Empire endured intact until Alexander the Great in 330 BC"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DOUBLE TRIUMPH",
+            "stem": "Leading the Delian League at the ____________, Cimon destroyed both a Phoenician fleet and Persian land army on one day."
+          },
+          {
+            "badge": "PEACE CONTROVERSY",
+            "stem": "While Plutarch links Eurymedon to a ____________ barring Persian warships from the Aegean, historian ____________ doubted a formal treaty."
+          }
+        ],
+        "watch_out": "Mention Callisthenes’ scepticism inside Plutarch Cimon 13—examiners love candidates who know \"the famous peace\" is historically debated!",
+        "prose_hash": "d7a7f41499",
+        "prose_fp": "f3127751",
+        "question_hash": "3f0e33325a"
       }
     ]
   }

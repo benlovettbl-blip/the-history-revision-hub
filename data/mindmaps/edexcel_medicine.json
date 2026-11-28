@@ -1439,7 +1439,7 @@
                     "tag": "Change",
                     "label": "Grouped Diseases Like Plant Species",
                     "lessonIndex": 6,
-                    "stageIndex": 1,
+                    "stageIndex": 3,
                     "searchTerm": "Observationes Medicae",
                     "gloss": "1676 Observationes Medicae grouped diseases; Grouped shared symptoms like plants.",
                     "children": [
@@ -1448,7 +1448,7 @@
                         "tier": 5,
                         "label": "1676 Observationes Medicae grouped diseases",
                         "lessonIndex": 6,
-                        "stageIndex": 1,
+                        "stageIndex": 3,
                         "searchTerm": "Observationes Medicae",
                         "gloss": "1676 Observationes Medicae grouped diseases"
                       },
@@ -1457,7 +1457,7 @@
                         "tier": 5,
                         "label": "Grouped shared symptoms like plants",
                         "lessonIndex": 6,
-                        "stageIndex": 1,
+                        "stageIndex": 3,
                         "searchTerm": "Observationes Medicae",
                         "gloss": "Grouped shared symptoms like plants"
                       }
@@ -1500,7 +1500,7 @@
                     "tag": "Impact",
                     "label": "Separated Scarlet Fever & Measles",
                     "lessonIndex": 6,
-                    "stageIndex": 2,
+                    "stageIndex": 1,
                     "searchTerm": "cinchona",
                     "gloss": "Distinguished measles from scarlet fever; Used Peruvian cinchona against malaria.",
                     "children": [
@@ -1509,7 +1509,7 @@
                         "tier": 5,
                         "label": "Distinguished measles from scarlet fever",
                         "lessonIndex": 6,
-                        "stageIndex": 2,
+                        "stageIndex": 1,
                         "searchTerm": "cinchona",
                         "gloss": "Distinguished measles from scarlet fever"
                       },
@@ -1518,7 +1518,7 @@
                         "tier": 5,
                         "label": "Used Peruvian cinchona against malaria",
                         "lessonIndex": 6,
-                        "stageIndex": 2,
+                        "stageIndex": 1,
                         "searchTerm": "cinchona",
                         "gloss": "Used Peruvian cinchona against malaria"
                       }
@@ -1748,7 +1748,7 @@
                     "tag": "Change",
                     "label": "New World Bark & Chemical Cures",
                     "lessonIndex": 6,
-                    "stageIndex": 2,
+                    "stageIndex": 1,
                     "searchTerm": "quinine",
                     "gloss": "Imported South American cinchona bark; Added rhubarb, ipecacuanha, chemical salts.",
                     "children": [
@@ -1757,7 +1757,7 @@
                         "tier": 5,
                         "label": "Imported South American cinchona bark",
                         "lessonIndex": 6,
-                        "stageIndex": 2,
+                        "stageIndex": 1,
                         "searchTerm": "quinine",
                         "gloss": "Imported South American cinchona bark"
                       },
@@ -1766,7 +1766,7 @@
                         "tier": 5,
                         "label": "Added rhubarb, ipecacuanha, chemical salts",
                         "lessonIndex": 6,
-                        "stageIndex": 2,
+                        "stageIndex": 1,
                         "searchTerm": "quinine",
                         "gloss": "Added rhubarb, ipecacuanha, chemical salts"
                       }
@@ -1778,7 +1778,7 @@
                     "tag": "Factor",
                     "label": "Overseas Trade & Licenced Guilds",
                     "lessonIndex": 6,
-                    "stageIndex": 2,
+                    "stageIndex": 1,
                     "searchTerm": "Cinchona",
                     "gloss": "Merchant voyages stocked apothecary shelves; 1540 Barber-Surgeons guild licensed care.",
                     "forTheme": "Tech",
@@ -1788,7 +1788,7 @@
                         "tier": 5,
                         "label": "Merchant voyages stocked apothecary shelves",
                         "lessonIndex": 6,
-                        "stageIndex": 2,
+                        "stageIndex": 1,
                         "searchTerm": "Cinchona",
                         "gloss": "Merchant voyages stocked apothecary shelves"
                       },
@@ -1797,7 +1797,7 @@
                         "tier": 5,
                         "label": "1540 Barber-Surgeons guild licensed care",
                         "lessonIndex": 6,
-                        "stageIndex": 2,
+                        "stageIndex": 1,
                         "searchTerm": "Cinchona",
                         "gloss": "1540 Barber-Surgeons guild licensed care"
                       }
@@ -5805,7 +5805,7 @@
                     "tag": "Problem",
                     "label": "Cloth Caps Left Skulls Exposed",
                     "lessonIndex": 22,
-                    "stageIndex": 2,
+                    "stageIndex": 3,
                     "searchTerm": "Brodie",
                     "gloss": "Soft cloth caps lacked protection; Parapet observation caused skull fractures.",
                     "children": [
@@ -5814,7 +5814,7 @@
                         "tier": 5,
                         "label": "Soft cloth caps lacked protection",
                         "lessonIndex": 22,
-                        "stageIndex": 2,
+                        "stageIndex": 3,
                         "searchTerm": "Brodie",
                         "gloss": "Soft cloth caps lacked protection"
                       },
@@ -5823,7 +5823,7 @@
                         "tier": 5,
                         "label": "Parapet observation caused skull fractures",
                         "lessonIndex": 22,
-                        "stageIndex": 2,
+                        "stageIndex": 3,
                         "searchTerm": "Brodie",
                         "gloss": "Parapet observation caused skull fractures"
                       }
@@ -5835,7 +5835,7 @@
                     "tag": "Solution",
                     "label": "Head Trauma → 1915 Brodie Steel Helmet",
                     "lessonIndex": 22,
-                    "stageIndex": 2,
+                    "stageIndex": 3,
                     "searchTerm": "Brodie",
                     "gloss": "Pressed steel rim deflected shrapnel; Cut fatal head wounds 80%.",
                     "children": [
@@ -5844,7 +5844,7 @@
                         "tier": 5,
                         "label": "Pressed steel rim deflected shrapnel",
                         "lessonIndex": 22,
-                        "stageIndex": 2,
+                        "stageIndex": 3,
                         "searchTerm": "Brodie",
                         "gloss": "Pressed steel rim deflected shrapnel"
                       },
@@ -5853,7 +5853,7 @@
                         "tier": 5,
                         "label": "Cut fatal head wounds 80%",
                         "lessonIndex": 22,
-                        "stageIndex": 2,
+                        "stageIndex": 3,
                         "searchTerm": "Brodie",
                         "gloss": "Cut fatal head wounds 80%"
                       }
@@ -5867,7 +5867,7 @@
                 "label": "Chlorine, Phosgene & Mustard Gas",
                 "dateChip": "1915–1918",
                 "lessonIndex": 22,
-                "stageIndex": 3,
+                "stageIndex": 2,
                 "searchTerm": "mustard gas",
                 "gloss": "Effects of chemical gas attacks escalated from 1915 chlorine and phosgene lung suffocation to 1917 blistering mustard gas.",
                 "children": [
@@ -5877,7 +5877,7 @@
                     "tag": "Feature",
                     "label": "Chlorine & Phosgene Suffocated Lungs",
                     "lessonIndex": 22,
-                    "stageIndex": 3,
+                    "stageIndex": 2,
                     "searchTerm": "phosgene",
                     "gloss": "April 1915 Ypres chlorine asphyxiation; Dec 1915 phosgene delayed collapse.",
                     "children": [
@@ -5886,7 +5886,7 @@
                         "tier": 5,
                         "label": "April 1915 Ypres chlorine asphyxiation",
                         "lessonIndex": 22,
-                        "stageIndex": 3,
+                        "stageIndex": 2,
                         "searchTerm": "phosgene",
                         "gloss": "April 1915 Ypres chlorine asphyxiation"
                       },
@@ -5895,7 +5895,7 @@
                         "tier": 5,
                         "label": "Dec 1915 phosgene delayed collapse",
                         "lessonIndex": 22,
-                        "stageIndex": 3,
+                        "stageIndex": 2,
                         "searchTerm": "phosgene",
                         "gloss": "Dec 1915 phosgene delayed collapse"
                       }
@@ -5967,7 +5967,7 @@
                     "tag": "Solution",
                     "label": "Gas Attacks → 1916 Small Box Respirator",
                     "lessonIndex": 22,
-                    "stageIndex": 3,
+                    "stageIndex": 4,
                     "searchTerm": "Small Box Respirator",
                     "gloss": "1915 urine-soaked pads neutralised chlorine; 1916 charcoal respirator saved lungs.",
                     "children": [
@@ -5976,8 +5976,8 @@
                         "tier": 5,
                         "label": "1915 urine-soaked pads neutralised chlorine",
                         "lessonIndex": 22,
-                        "stageIndex": 3,
-                        "searchTerm": "Small Box Respirator",
+                        "stageIndex": 2,
+                        "searchTerm": "urine",
                         "gloss": "1915 urine-soaked pads neutralised chlorine"
                       },
                       {
@@ -5985,7 +5985,7 @@
                         "tier": 5,
                         "label": "1916 charcoal respirator saved lungs",
                         "lessonIndex": 22,
-                        "stageIndex": 3,
+                        "stageIndex": 4,
                         "searchTerm": "Small Box Respirator",
                         "gloss": "1916 charcoal respirator saved lungs"
                       }

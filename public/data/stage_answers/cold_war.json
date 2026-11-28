@@ -4,228 +4,228 @@
     "lesson_1": [
       {
         "stage": 1,
+        "prose_hash": "3aa90d9fd5",
+        "question_hash": "343567aeb7",
         "passage": [
           {
-            "hint": "Free-market economy",
-            "bullet": "US capitalism relied on private business, open trade, and personal wealth → clashed with state ownership"
+            "hint": "1918 Allied troops",
+            "bullet": "After Russia’s 1917 revolution, Britain, France, and America backed anti-Bolshevik White armies → left deep distrust"
           },
           {
-            "hint": "Central state planning",
-            "bullet": "Moscow abolished private property and ran all factories, banks, and farms → blocked open Western markets"
+            "hint": "US free-market system",
+            "bullet": "America championed free-market capitalism → private owners ran businesses for profit"
           },
           {
-            "hint": "Shattered wartime alliance",
-            "bullet": "Defeating Hitler removed their shared enemy → rival economic blueprints made lasting peaceful coexistence unsustainable"
+            "hint": "Soviet state planning",
+            "bullet": "Soviet command socialism ended private ownership → Moscow planners controlled every factory, farm, and bank"
           }
         ],
         "context": [
           {
-            "hint": "Bolshevik world revolution",
-            "bullet": "Marxist-Leninist theory predicted capitalism’s eventual collapse → convinced Washington that Moscow sought global communist expansion"
+            "hint": "Global revolution fear",
+            "bullet": "Communism predicted capitalism would collapse → convinced Washington that Moscow wanted worldwide communist rule"
           },
           {
-            "hint": "Great Depression fears",
-            "bullet": "US leaders wanted open European trade after 1945 → feared closed Soviet spheres would trigger slump"
+            "hint": "Shared enemy gone",
+            "bullet": "Defeating Hitler in 1945 removed their common foe → exposed two opposite economic systems"
           }
         ],
         "stems": [
           {
-            "badge": "ECONOMIC CONTRAST",
-            "stem": "Whereas the United States championed ____________ built on private business, the Soviet Union enforced..."
+            "badge": "EARLY DISTRUST",
+            "stem": "Long before 1945, suspicion grew when Britain, France, and America sent troops in ____________ to help..."
           },
           {
-            "badge": "STATE CONTROL",
-            "stem": "Under Marxist-Leninist socialism, central planners in ____________ controlled all ____________, leaving no room for..."
+            "badge": "OPPOSITE ECONOMIES",
+            "stem": "While America backed ____________ based on private profit, the USSR used ____________ where Moscow controlled..."
           },
           {
-            "badge": "ALLIANCE BREAKDOWN",
-            "stem": "Once Nazi Germany fell in 1945, these opposing economic systems made ____________ almost impossible because..."
+            "badge": "POST-1945 SPLIT",
+            "stem": "Once ____________ was defeated in 1945, the two superpowers had no shared enemy to hide..."
           }
         ],
-        "watch_out": "The USA and USSR fought as allies against Hitler—their split began over post-war economic systems, not wartime combat.",
-        "prose_hash": "510582bb2e",
-        "prose_fp": "023bb794",
-        "question_hash": "343567aeb7"
+        "watch_out": "Cold War rivalry did not begin in 1945. Deep distrust stretched back to Russia’s 1917 revolution and the 1918 Allied intervention.",
+        "prose_fp": "7c2ac6f3"
       },
       {
         "stage": 2,
+        "prose_hash": "6d78c9e231",
+        "question_hash": "f252a40b5c",
         "passage": [
           {
-            "hint": "Western democratic freedoms",
-            "bullet": "US liberal democracy guaranteed multi-party elections, an uncensored press, and civil liberties → condemned one-party tyranny"
+            "hint": "US free elections",
+            "bullet": "The United States was a liberal democracy → guaranteed multi-party elections, independent courts, and an uncensored press"
           },
           {
-            "hint": "Politburo monopoly",
-            "bullet": "The Communist Party Politburo held sole power in Moscow → crushed rival parties and internal dissent"
+            "hint": "Soviet one-party rule",
+            "bullet": "The Communist Party ruled the USSR alone → voters got one approved candidate while secret police watched"
           },
           {
-            "hint": "Competing legitimacy claims",
-            "bullet": "Soviet ideology branded Western parliaments a bourgeois sham → claimed workers needed a proletarian dictatorship"
+            "hint": "Clashing views",
+            "bullet": "Western voters saw one-party rule as tyranny → Soviet leaders called Western democracy a trick for rich owners"
           }
         ],
         "context": [
           {
-            "hint": "Stalin’s 1930s purges",
-            "bullet": "Stalin’s Great Terror show trials and gulags in the 1930s → horrified Western democratic voters"
+            "hint": "No legal opposition",
+            "bullet": "Claiming to rule for the working class → the Communist Party banned every rival political party"
           },
           {
-            "hint": "Eastern European elections",
-            "bullet": "Conflicting definitions of democracy → soon sparked bitter clashes over free elections in liberated Poland"
+            "hint": "Eastern Europe clash",
+            "bullet": "Opposite ideas of democracy → soon sparked bitter rows over free elections in Poland"
           }
         ],
         "stems": [
           {
-            "badge": "LIBERAL DEMOCRACY",
-            "stem": "American constitutional democracy rested on ____________ and an uncensored press, whereas Soviet rule relied on..."
+            "badge": "WESTERN DEMOCRACY",
+            "stem": "As a liberal democracy, the United States guaranteed ____________, independent courts, and..."
           },
           {
-            "badge": "ONE-PARTY RULE",
-            "stem": "Ruled solely by the ____________, the Soviet state crushed internal dissent and dismissed Western parliaments as..."
+            "badge": "ONE-PARTY STATE",
+            "stem": "By contrast, the USSR was ruled solely by ____________, giving voters only ____________ while..."
           },
           {
             "badge": "MUTUAL SUSPICION",
-            "stem": "Each superpower viewed the other’s political model as illegitimate because ____________ clashed directly with..."
+            "stem": "Western voters saw Soviet rule as ____________, whereas Soviet leaders dismissed Western democracy as..."
           }
         ],
-        "watch_out": "Soviet leaders used the word democracy too, claiming one-party proletarian rule represented workers better than multi-party elections.",
-        "prose_hash": "232499e5af",
-        "prose_fp": "01d0b641",
-        "question_hash": "f252a40b5c"
+        "watch_out": "Soviet citizens did go to voting halls, so do not say there were zero elections. The catch was that only Communist Party candidates appeared on the ballot.",
+        "prose_fp": "66a1f92a"
       },
       {
         "stage": 3,
+        "prose_hash": "b4061f84d4",
+        "question_hash": "ab69485fd0",
         "passage": [
           {
-            "hint": "Russian Civil War",
-            "bullet": "Western troops aided anti-Bolshevik White armies after 1917 → convinced Stalin capitalist powers sought Russia’s destruction"
+            "hint": "1938 Munich betrayal",
+            "bullet": "Britain and France gave Czech land to Hitler without inviting Stalin → convinced Moscow they steered Hitler east"
           },
           {
-            "hint": "1930s appeasement",
-            "bullet": "Western appeasement of Hitler in the 1930s → made Stalin suspect Britain steered Nazi aggression eastward"
+            "hint": "1939 Nazi-Soviet Pact",
+            "bullet": "Stalin signed a shock deal with Hitler in August 1939 → stunned Western democracies"
           },
           {
-            "hint": "August 1939 betrayal",
-            "bullet": "Stalin’s 1939 Nazi-Soviet Pact divided Poland and supplied German oil → left lasting Western bitterness"
+            "hint": "Dividing Poland",
+            "bullet": "Secret clauses split Poland in half and sent Soviet oil and grain to Germany → left lasting bitterness"
           }
         ],
         "context": [
           {
-            "hint": "Delayed Second Front",
-            "bullet": "Allied delays opening a Second Front until D-Day in 1944 → deepened Stalin’s wartime resentment"
+            "hint": "No collective trust",
+            "bullet": "Munich appeasement shattered Stalin’s faith in Western promises → pushed him to buy time with Hitler"
           },
           {
-            "hint": "Munich exclusion",
-            "bullet": "Excluding Moscow from the 1938 Munich Agreement → pushed Stalin toward his cynical bargain with Hitler"
+            "hint": "Unforgotten wounds",
+            "bullet": "Even after fighting Hitler together from 1941 → neither side forgot these 1938–39 betrayals in 1945"
           }
         ],
         "stems": [
           {
-            "badge": "SOVIET GRIEVANCES",
-            "stem": "Long before 1945, Stalin distrusted the West because Allied troops had backed ____________ after 1917 and..."
+            "badge": "MUNICH EXCLUSION",
+            "stem": "Left out of the September 1938 ____________, Stalin concluded that Britain and France hoped to..."
           },
           {
-            "badge": "WESTERN OUTRAGE",
-            "stem": "In August 1939, Stalin shocked Britain and France by signing ____________, which carved up ____________ and..."
+            "badge": "AUGUST 1939 PACT",
+            "stem": "Western leaders felt equally betrayed when Moscow signed the ____________, secretly dividing ____________ and shipping..."
           },
           {
-            "badge": "RESURFACING WOUNDS",
-            "stem": "Temporary wartime cooperation could not erase ____________, meaning that once Hitler fell in 1945..."
+            "badge": "LASTING BITTERNESS",
+            "stem": "Once peace returned in 1945, these pre-war betrayals meant neither side could..."
           }
         ],
-        "watch_out": "Do not assume Cold War mistrust began in 1945—mutual grievances stretched back to Allied intervention in 1918.",
-        "prose_hash": "786cb2aa00",
-        "prose_fp": "390fad8d",
-        "question_hash": "22b6b58adf"
+        "watch_out": "Blame ran both ways before the war. Stalin distrusted the West over 1938 Munich, while the West distrusted Stalin over the 1939 Nazi-Soviet Pact.",
+        "prose_fp": "95bf3967"
       },
       {
         "stage": 4,
         "passage": [
           {
-            "hint": "Trinity to Hiroshima",
+            "hint": "1945 atomic monopoly",
             "bullet": "Bombing Hiroshima and Nagasaki in August 1945 → gave President Truman a temporary US nuclear monopoly"
           },
           {
-            "hint": "Kremlin threat perception",
-            "bullet": "Stalin viewed America’s monopoly as atomic blackmail → refused to yield to US pressure in Europe"
+            "hint": "Stalin’s reaction",
+            "bullet": "Stalin viewed America’s bomb as atomic blackmail → refused to back down in post-war Europe"
           },
           {
-            "hint": "Crash Soviet programme",
-            "bullet": "Stalin ordered Soviet physicists to build an atom bomb fast → ignited a superpower arms race"
+            "hint": "Soviet bomb race",
+            "bullet": "Stalin ordered Soviet physicists to build an atom bomb fast → sparked a dangerous superpower arms race"
           }
         ],
         "context": [
           {
             "hint": "Wartime secrecy",
-            "bullet": "Roosevelt and Churchill hid the Manhattan Project from Moscow → fuelled Stalin’s suspicion of Western motives"
+            "bullet": "America and Britain hid their bomb project from Moscow → deepened Stalin’s suspicion of Western plans"
           },
           {
             "hint": "1949 Soviet test",
-            "bullet": "Soviet espionage accelerated Moscow’s research → ended America’s nuclear monopoly ahead of schedule in 1949"
+            "bullet": "Soviet scientists tested their own bomb in 1949 → ended America’s nuclear lead after four years"
           }
         ],
         "stems": [
           {
             "badge": "ATOMIC MONOPOLY",
-            "stem": "Following the July 1945 ____________ test and the bombings of Japan, the United States alone possessed..."
+            "stem": "After the July 1945 ____________ test and the bombings of Japan, only the United States held..."
           },
           {
-            "badge": "STALIN’S REACTION",
-            "stem": "Rather than backing down in Europe, Stalin interpreted America’s nuclear monopoly as ____________ designed to..."
+            "badge": "STALIN’S RESPONSE",
+            "stem": "Instead of backing down in Europe, Stalin saw America’s bomb as ____________ meant to..."
           },
           {
-            "badge": "ARMS ESCALATION",
-            "stem": "Determined to match Washington’s firepower, Moscow ordered ____________, triggering a decades-long..."
+            "badge": "ARMS RACE",
+            "stem": "Determined to catch up fast, Stalin ordered ____________, starting a dangerous..."
           }
         ],
-        "watch_out": "America’s nuclear monopoly was temporary, lasting only from 1945 until the first successful Soviet atomic test in 1949.",
-        "prose_hash": "9e156a9c77",
-        "prose_fp": "57e93408",
+        "watch_out": "America’s nuclear monopoly did not last long. It ended just four years later when the USSR tested its own atomic bomb in 1949.",
+        "prose_hash": "7a962dcd94",
+        "prose_fp": "a175d301",
         "question_hash": "8318d73351"
       },
       {
         "stage": 5,
+        "prose_hash": "e799a763e0",
+        "question_hash": "0f777ffc19",
         "passage": [
           {
-            "hint": "Collapsed European powers",
-            "bullet": "Ruined European empires left a vast power vacuum → drew US and Soviet armies into Germany"
+            "hint": "Ruined European powers",
+            "bullet": "Bombed cities and exhausted empires left a huge power vacuum across Central Europe → only two superpowers stood strong"
           },
           {
-            "hint": "Security dilemma",
-            "bullet": "Facing each other along the River Elbe → each side misread defensive security steps as aggression"
+            "hint": "Two-sided rivalry",
+            "bullet": "World politics split into a tense bipolar rivalry → each capital read the other’s defence moves as attack plans"
           },
           {
-            "hint": "Bipolar deadlock",
-            "bullet": "Rival spheres of influence replaced multi-power diplomacy → nuclear fear prevented war while making peace impossible"
+            "hint": "Fear of nuclear war",
+            "bullet": "Total nuclear destruction risked wiping out both sides → kept rivalry cold rather than an all-out shooting war"
           }
         ],
         "context": [
           {
-            "hint": "British exhaustion",
-            "bullet": "Bankrupt Britain could no longer police Europe alone → forced Washington to abandon peacetime isolationism"
+            "hint": "Meeting at the Elbe",
+            "bullet": "US and Soviet troops shook hands in Germany in 1945 → yet their commanders already watched each other warily"
           },
           {
-            "hint": "Red Army occupation",
-            "bullet": "Millions of Red Army troops occupied Eastern Europe → gave Stalin decisive control on the ground"
+            "hint": "Raymond Aron’s verdict",
+            "bullet": "French thinker Raymond Aron summed up the new nuclear age → \"Peace is impossible; war is improbable\""
           }
         ],
         "stems": [
           {
             "badge": "POWER VACUUM",
-            "stem": "Across a shattered continent in late 1945, the collapse of old European powers left ____________ face to face along..."
+            "stem": "With old European empires exhausted in 1945, Central Europe became a ____________ contested by..."
           },
           {
-            "badge": "DEFENSIVE MISREADING",
-            "stem": "Even though both superpowers sought security, rivalry hardened because each side interpreted ____________ as..."
+            "badge": "MUTUAL FEAR",
+            "stem": "World politics hardened into a ____________ rivalry because each side viewed the other’s security moves as..."
           },
           {
-            "badge": "BIPOLAR STANDOFF",
-            "stem": "Divided into competing ____________, Europe entered a deadlock where nuclear terror made open war..."
+            "badge": "COLD STALEMATE",
+            "stem": "As Raymond Aron noted, nuclear weapons stopped direct war while making true peace..."
           }
         ],
-        "watch_out": "A bipolar world means global power concentrated in two rival superpowers rather than several roughly equal European empires.",
-        "prose_hash": "cf70078381",
-        "prose_fp": "62fc6031",
-        "question_hash": "0f777ffc19"
+        "watch_out": "Europe’s 1945 power vacuum happened because Britain, France, and Germany were exhausted by war, leaving the USA and USSR face to face.",
+        "prose_fp": "112302cc"
       }
     ],
     "lesson_2": [
@@ -234,224 +234,224 @@
         "passage": [
           {
             "hint": "Four-zone Germany",
-            "bullet": "The Big Three agreed to disarm Germany → split both Germany and Berlin into four zones"
+            "bullet": "The Big Three agreed to divide defeated Germany and Berlin → created four occupation zones"
           },
           {
-            "hint": "World peacekeeping",
-            "bullet": "Stalin agreed to join the new United Nations → sustained hopes for cooperative post-war security"
+            "hint": "United Nations pledge",
+            "bullet": "Stalin agreed to join the new United Nations → kept hopes alive for post-war peace"
           },
           {
-            "hint": "Pacific war pledge",
-            "bullet": "Moscow promised to enter the war against Japan → met Roosevelt’s urgent military goal in Asia"
+            "hint": "War against Japan",
+            "bullet": "Stalin promised to join the war against Japan after Germany fell → met Roosevelt’s key goal in Asia"
           }
         ],
         "context": [
           {
-            "hint": "Unfinished Nazi war",
-            "bullet": "Hitler remained undefeated in February 1945 → kept the Big Three incentivised to preserve unity"
+            "hint": "Hitler still unbeaten",
+            "bullet": "Nazi Germany had not yet surrendered in February 1945 → kept the Big Three willing to compromise"
           },
           {
-            "hint": "Red Army advance",
-            "bullet": "Soviet troops already stood near Berlin → gave Stalin strong bargaining leverage at Livadia Palace"
+            "hint": "Red Army strength",
+            "bullet": "Soviet troops already stood near Berlin → gave Stalin strong bargaining power at Yalta"
           }
         ],
         "stems": [
           {
-            "badge": "GERMAN OCCUPATION",
-            "stem": "Meeting at Yalta in February 1945, the Big Three agreed to disarm Germany and divide it into ____________..."
+            "badge": "GERMAN ZONES",
+            "stem": "Meeting at Yalta in February 1945, the Big Three agreed to split defeated Germany and Berlin into..."
           },
           {
-            "badge": "INTERNATIONAL COOPERATION",
-            "stem": "To preserve Allied unity, Roosevelt secured Stalin’s pledge to join ____________ and enter the fight against..."
+            "badge": "STALIN’S PLEDGES",
+            "stem": "In return for Asian land gains, Stalin agreed to join ____________ and enter the war against..."
           },
           {
-            "badge": "FRAGILE CONSENSUS",
-            "stem": "Compromise remained achievable in February 1945 largely because ____________ had not yet surrendered, so..."
+            "badge": "FRAGILE UNITY",
+            "stem": "Allied leaders stayed polite in February 1945 largely because ____________ was not yet defeated, so..."
           }
         ],
-        "watch_out": "Yalta took place in February 1945 before Nazi Germany surrendered—do not confuse its calmer tone with Potsdam.",
-        "prose_hash": "c9cca8aff2",
-        "prose_fp": "6fc2e019",
+        "watch_out": "Yalta happened in February 1945 before Nazi Germany surrendered. Do not mix up its calmer deals with the tense Potsdam summit in July.",
+        "prose_hash": "f15102d3ca",
+        "prose_fp": "bfabafbc",
         "question_hash": "5c3c6ad52f"
       },
       {
         "stage": 2,
         "passage": [
           {
-            "hint": "Soviet security buffer",
-            "bullet": "After suffering twenty-seven million wartime deaths → Stalin demanded a loyal Polish buffer zone against invasion"
+            "hint": "Soviet buffer zone",
+            "bullet": "After 27 million Soviet wartime deaths → Stalin demanded a friendly Polish buffer zone against future invasions"
           },
           {
-            "hint": "Rival Polish regimes",
-            "bullet": "Britain backed the exiled London Poles, whereas Stalin installed the communist Lublin regime → deadlocked talks"
+            "hint": "Rival Polish leaders",
+            "bullet": "Britain backed the democratic London Poles → Stalin backed the communist Lublin government instead"
           },
           {
-            "hint": "Broken election pledge",
-            "bullet": "Stalin signed the Declaration on Liberated Europe yet sidelined Polish democrats → shattered Western trust"
+            "hint": "Arresting democrats",
+            "bullet": "Stalin signed the Declaration on Liberated Europe yet arrested sixteen non-communist Polish leaders → broke Western trust"
           }
         ],
         "context": [
           {
-            "hint": "1939 war aim",
-            "bullet": "Britain had declared war in 1939 to defend Poland → abandoning Polish sovereignty humiliated Churchill"
+            "hint": "Britain’s 1939 promise",
+            "bullet": "Britain entered the war in 1939 to defend Poland → abandoning Polish freedom alarmed London and Washington"
           },
           {
-            "hint": "Repeated invasion corridor",
-            "bullet": "German armies had invaded Russia through Poland twice since 1914 → hardened Stalin’s refusal to compromise"
+            "hint": "Invasion route",
+            "bullet": "German armies had invaded Russia through Poland twice since 1914 → hardened Stalin’s demand for control"
           }
         ],
         "stems": [
           {
-            "badge": "BUFFER SECURITY",
-            "stem": "Determined to prevent another invasion after losing ____________, Stalin insisted Poland must serve as..."
+            "badge": "SECURITY BUFFER",
+            "stem": "After suffering ____________ wartime casualties, Stalin insisted Poland must act as a friendly..."
           },
           {
-            "badge": "COMPETING GOVERNMENTS",
-            "stem": "Allied unity cracked when Stalin backed ____________ while Britain defended the democratic..."
+            "badge": "RIVAL GOVERNMENTS",
+            "stem": "Allied trust cracked when Britain backed the ____________ while Stalin installed the communist..."
           },
           {
-            "badge": "BROKEN PROMISES",
-            "stem": "Although Moscow signed ____________ promising free elections, sidelining Polish democrats convinced the West that..."
+            "badge": "BROKEN PROMISE",
+            "stem": "Although Stalin signed ____________ promising free elections, arresting sixteen non-communist leaders convinced the West that..."
           }
         ],
-        "watch_out": "The London Poles were democratic exiles in Britain, whereas the Lublin Poles were pro-Soviet communists backed by Stalin.",
-        "prose_hash": "bdb1fae0e6",
-        "prose_fp": "d9ad1a07",
+        "watch_out": "The London Poles were democratic exiles in Britain. The Lublin Poles were pro-Soviet communists backed by Stalin.",
+        "prose_hash": "1eb46b5709",
+        "prose_fp": "054c4d64",
         "question_hash": "08a3b9fab4"
       },
       {
         "stage": 3,
+        "prose_hash": "b4a4acc886",
+        "question_hash": "f787dc9135",
         "passage": [
           {
-            "hint": "White House change",
-            "bullet": "Staunchly anti-communist Harry Truman replaced Roosevelt in April 1945 → confronted Stalin far more bluntly"
+            "hint": "Truman replaces Roosevelt",
+            "bullet": "Roosevelt died in April 1945 → plain-speaking Harry S. Truman took a far tougher line against communism"
           },
           {
-            "hint": "British election shift",
-            "bullet": "Clement Attlee replaced Churchill mid-summit → left experienced Stalin facing two untested Western negotiators"
+            "hint": "Attlee replaces Churchill",
+            "bullet": "Labour’s Clement Attlee replaced Churchill midway through Potsdam → left Stalin facing two new Western leaders"
           },
           {
-            "hint": "Vanished shared enemy",
-            "bullet": "Nazi Germany’s surrender removed their common foe → turned Potsdam talks openly bitter over Eastern Europe"
+            "hint": "Common enemy gone",
+            "bullet": "With Hitler dead by July 1945 → wartime unity quickly turned into open superpower rivalry"
           }
         ],
         "context": [
           {
-            "hint": "Roosevelt’s personal style",
-            "bullet": "Roosevelt had favoured personal charm with Stalin → Truman preferred blunt confrontation over broken pledges"
+            "hint": "Blunt new style",
+            "bullet": "Truman scolded Soviet Foreign Minister Molotov over Poland → ended Roosevelt’s softer personal charm"
           },
           {
-            "hint": "Red Army control",
-            "bullet": "Soviet troops already occupied Eastern European capitals by July → limited Western power to force elections"
+            "hint": "Facts on the ground",
+            "bullet": "Red Army troops already held Eastern Europe by July → limited Western power to force free elections"
           }
         ],
         "stems": [
           {
-            "badge": "NEW LEADERSHIP",
-            "stem": "Following Roosevelt’s sudden death in April 1945, ____________ brought a much tougher ____________ stance to Potsdam..."
+            "badge": "NEW US LEADER",
+            "stem": "After Roosevelt died in April 1945, ____________ took office and quickly scolded ____________ over..."
           },
           {
-            "badge": "BRITISH TRANSITION",
-            "stem": "Midway through the July summit, ____________ replaced Churchill while ____________ remained the sole leader from Yalta..."
+            "badge": "NEW BRITISH LEADER",
+            "stem": "Halfway through Potsdam in July 1945, ____________ replaced Churchill after the British election, leaving Stalin facing..."
           },
           {
-            "badge": "FRAYING ALLIANCE",
-            "stem": "Without ____________ uniting the Big Three, talks at Potsdam soured rapidly over Soviet actions in..."
+            "badge": "END OF UNITY",
+            "stem": "With ____________ dead and no shared Nazi threat left, talks at Potsdam quickly shifted into..."
           }
         ],
-        "watch_out": "Churchill attended the opening days of Potsdam before election defeat brought Clement Attlee to the negotiating table.",
-        "prose_hash": "11bbf20418",
-        "prose_fp": "67204370",
-        "question_hash": "f787dc9135"
+        "watch_out": "Only Stalin attended both Yalta and Potsdam from start to finish. Roosevelt died in April, and Attlee replaced Churchill midway through Potsdam.",
+        "prose_fp": "b9b44926"
       },
       {
         "stage": 4,
         "passage": [
           {
-            "hint": "New Mexico breakthrough",
-            "bullet": "Success at the 16 July Trinity nuclear test → emboldened Truman to negotiate firmly with Moscow"
+            "hint": "Trinity test success",
+            "bullet": "News of the 16 July Trinity atomic test → gave Truman confidence to take a tougher line with Stalin"
           },
           {
-            "hint": "Cryptic summit warning",
-            "bullet": "Truman hinted at a weapon of unusual destructive force → aimed to extract Soviet concessions"
+            "hint": "Truman’s casual hint",
+            "bullet": "On 24 July Truman mentioned a new weapon of unusual destructive force → aimed to pressure Moscow"
           },
           {
-            "hint": "Espionage and distrust",
-            "bullet": "Soviet spies had already alerted Stalin → made Truman’s secrecy look like deliberate atomic bullying"
+            "hint": "Spies and suspicion",
+            "bullet": "Soviet spies had already told Stalin about the bomb → Western secrecy convinced Stalin Washington planned to bully him"
           }
         ],
         "context": [
           {
-            "hint": "Japanese surrender race",
-            "bullet": "Atomic weapons let America defeat Japan without Soviet troops → reduced Moscow’s leverage in Asia"
+            "hint": "Defeating Japan",
+            "bullet": "Atomic bombs let America beat Japan without Soviet troops → reduced Stalin’s bargaining power in Asia"
           },
           {
-            "hint": "Accelerated Soviet bomb",
-            "bullet": "Truman’s veiled threat backfired → spurred Stalin to speed up the secret Soviet nuclear project"
+            "hint": "Backfiring secrecy",
+            "bullet": "Hiding the weapon from a wartime ally → pushed Stalin to speed up the Soviet nuclear project"
           }
         ],
         "stems": [
           {
-            "badge": "TRINITY LEVERAGE",
-            "stem": "Emboldened by the successful ____________ on 16 July 1945, Truman hoped America’s monopoly would..."
+            "badge": "TRINITY NEWS",
+            "stem": "Backed by news of the 16 July ____________ test, Truman took a much tougher line against ____________ at Potsdam."
           },
           {
-            "badge": "VEILED WARNING",
-            "stem": "On 24 July, Truman casually informed Stalin of ____________, unaware that ____________ had already..."
+            "badge": "SECRET HINT",
+            "stem": "On 24 July, Truman told Stalin about ____________, not knowing that ____________ had already..."
           },
           {
             "badge": "DEEPENED DISTRUST",
-            "stem": "Instead of intimidating the Kremlin into ____________, Washington’s atomic secrecy convinced Stalin that..."
+            "stem": "Instead of making Stalin give way, keeping the bomb secret convinced Moscow that Washington planned to..."
           }
         ],
-        "watch_out": "Stalin appeared calm at Potsdam not because he misunderstood Truman, but because Soviet spies had already briefed him.",
-        "prose_hash": "ffff107789",
-        "prose_fp": "5a4b2aad",
+        "watch_out": "Stalin stayed calm at Potsdam not because he missed Truman’s hint. Soviet spies inside America’s bomb project had already briefed him.",
+        "prose_hash": "18a7d4e4a5",
+        "prose_fp": "28e738ec",
         "question_hash": "e4012cc61f"
       },
       {
         "stage": 5,
         "passage": [
           {
-            "hint": "Kremlin compensation claim",
-            "bullet": "Devastated by Nazi invasion, Stalin demanded twenty billion dollars in German reparations → half for Moscow"
+            "hint": "Stalin’s war bill",
+            "bullet": "After Nazi invasion ruined western Russia → Stalin demanded $20 billion in reparations, with half for the USSR"
           },
           {
-            "hint": "Versailles memory",
-            "bullet": "Truman and Attlee remembered 1919 reparations wrecking Weimar Germany → refused to cripple German recovery"
+            "hint": "1919 Weimar lesson",
+            "bullet": "Truman and Attlee remembered harsh 1919 reparations wrecking Weimar Germany → refused to cripple German recovery"
           },
           {
-            "hint": "Zone-by-zone compromise",
-            "bullet": "Each power took reparations from its own zone → split Germany economically into rival spheres"
+            "hint": "Split by zone",
+            "bullet": "Each power took reparations from its own zone → split Germany’s economy and ended the Grand Alliance"
           }
         ],
         "context": [
           {
-            "hint": "Ruhr industrial heartland",
-            "bullet": "Rich Ruhr factories lay inside western zones → frustrated Stalin’s bid for heavy industrial machinery"
+            "hint": "Western factories",
+            "bullet": "Germany’s richest industrial zones lay in the west → Moscow only got limited western machines in trade for food"
           },
           {
-            "hint": "Future German states",
-            "bullet": "Separate economic policies across occupation zones → laid the groundwork for two rival German republics"
+            "hint": "Road to division",
+            "bullet": "Separate zone economies from 1945 → paved the way for two separate German states in 1949"
           }
         ],
         "stems": [
           {
-            "badge": "SOVIET DEMANDS",
-            "stem": "Because Nazi armies had devastated western Russia, Stalin demanded ____________ in German reparations to..."
+            "badge": "SOVIET DEMAND",
+            "stem": "Because Nazi invasion had ruined western Russia, Stalin demanded ____________ in German reparations so..."
           },
           {
             "badge": "WESTERN REFUSAL",
-            "stem": "Recalling how harsh 1919 penalties had destabilised ____________, Truman and Attlee refused to..."
+            "stem": "Remembering how harsh 1919 penalties had wrecked ____________, Truman and Attlee refused to..."
           },
           {
-            "badge": "HARDENED DIVISION",
-            "stem": "Allowing each occupier to take reparations from ____________ effectively killed the Grand Alliance by..."
+            "badge": "ECONOMIC SPLIT",
+            "stem": "Taking reparations from ____________ split Germany’s economy and ended the wartime..."
           }
         ],
-        "watch_out": "Potsdam did not create two separate German countries immediately—it divided reparations by zone, paving the way for 1949.",
-        "prose_hash": "69d9915d9a",
-        "prose_fp": "4094f2bd",
+        "watch_out": "Potsdam did not create two separate German countries right away. It split reparations by zone, setting up the 1949 divide.",
+        "prose_hash": "229eed9f38",
+        "prose_fp": "3df73960",
         "question_hash": "88708d9bf3"
       }
     ],
@@ -460,180 +460,180 @@
         "stage": 1,
         "passage": [
           {
-            "hint": "Slicing rival parties",
-            "bullet": "Communists used rigged elections and secret police arrests → sliced away rival parties across Eastern Europe"
+            "hint": "Salami tactics",
+            "bullet": "Communists used rigged votes and secret police arrests → removed rival parties slice by slice across Eastern Europe"
           },
           {
             "hint": "Fulton warning",
-            "bullet": "Churchill warned in Fulton that an iron curtain divided Europe → exposed Soviet satellite control"
+            "bullet": "Churchill warned at Fulton in March 1946 that an \"iron curtain\" divided Europe → exposed Soviet satellite rule"
           },
           {
-            "hint": "Kremlin backlash",
-            "bullet": "Stalin denounced Churchill in Pravda as a Hitler-like warmonger → turned wartime allies into public foes"
+            "hint": "Stalin’s angry reply",
+            "bullet": "Stalin attacked Churchill in Soviet newspapers as a Hitler-like warmonger → turned wartime allies into open rivals"
           }
         ],
         "context": [
           {
-            "hint": "Broken Yalta pledges",
-            "bullet": "Installing loyal regimes in Poland, Hungary, and Romania → violated Stalin’s 1945 promise of free elections"
+            "hint": "Broken Yalta vows",
+            "bullet": "Loyal regimes in Poland, Hungary, Romania, Bulgaria, and Albania → broke Stalin’s 1945 free-election promise"
           },
           {
-            "hint": "Truman’s silent backing",
-            "bullet": "Truman sat beside Churchill on stage → signalled growing White House readiness to confront Moscow"
+            "hint": "Truman on stage",
+            "bullet": "President Truman sat beside Churchill at Fulton → signalled growing US readiness to confront Moscow"
           }
         ],
         "stems": [
           {
-            "badge": "EASTERN TAKEOVER",
-            "stem": "Between 1945 and 1947, Soviet-backed communists created loyal ____________ by using ____________ to eliminate..."
+            "badge": "SATELLITE STATES",
+            "stem": "Between 1945 and 1947, Stalin built loyal ____________ using rigged votes and ____________ to remove..."
           },
           {
             "badge": "FULTON SPEECH",
-            "stem": "Speaking at Fulton in March 1946, Churchill declared that ____________ had descended, separating..."
+            "stem": "Speaking beside Truman in March 1946, Churchill warned that ____________ had descended across..."
           },
           {
-            "badge": "PUBLIC RUPTURE",
-            "stem": "Stalin reacted furiously in ____________, accusing Churchill of ____________ and deepening the post-war divide."
+            "badge": "OPEN RIVALRY",
+            "stem": "Stalin hit back in Soviet newspapers, branding Churchill a ____________ and deepening..."
           }
         ],
-        "watch_out": "Churchill’s 1946 Iron Curtain was a political metaphor for divided Europe, not the physical Berlin Wall built in 1961.",
-        "prose_hash": "a07fbbf5b4",
-        "prose_fp": "d6477ac6",
+        "watch_out": "Churchill’s 1946 Iron Curtain was a political border dividing Europe, not the brick-and-concrete Berlin Wall built in 1961.",
+        "prose_hash": "a568d55828",
+        "prose_fp": "3433e570",
         "question_hash": "ce3cd3a480"
       },
       {
         "stage": 2,
+        "prose_hash": "ba360e29d4",
+        "question_hash": "05ac766e14",
         "passage": [
           {
-            "hint": "Mediterranean flashpoint",
-            "bullet": "Britain could no longer fund Greece and Turkey → prompted Truman to pledge US military containment"
+            "hint": "Truman Doctrine",
+            "bullet": "On 12 March 1947 Truman pledged money and arms to threatened free nations → launched US containment against communism"
           },
           {
-            "hint": "Military containment pledge",
-            "bullet": "Truman promised money and arms to threatened free nations → ended peacetime American isolationism permanently"
+            "hint": "Fighting poverty",
+            "bullet": "Truman believed hunger and despair fed communism → saw economic recovery as vital defence"
           },
           {
-            "hint": "European economic recovery",
-            "bullet": "Over thirteen billion dollars rebuilt Western European industry and farms → stopped poverty breeding communist support"
+            "hint": "Marshall Plan aid",
+            "bullet": "George Marshall launched over $13 billion in economic aid in June 1947 → revived Western European trade and jobs"
           }
         ],
         "context": [
           {
-            "hint": "Containment vs rollback",
-            "bullet": "Containment aimed to stop communism spreading further → avoided risking nuclear war inside Stalin’s existing bloc"
+            "hint": "Britain steps back",
+            "bullet": "Exhausted Britain could no longer fund Greece and Turkey in 1947 → pushed America to lead the West"
           },
           {
-            "hint": "Export market boost",
-            "bullet": "Prosperous Western European economies bought American goods → protected US industry from a post-war slump"
+            "hint": "Containment aim",
+            "bullet": "Containment aimed to stop communism spreading further → avoided starting a nuclear war inside Stalin’s bloc"
           }
         ],
         "stems": [
           {
-            "badge": "MEDITERRANEAN CRISIS",
-            "stem": "When bankrupt Britain withdrew financial support from ____________ in 1947, President Truman stepped in to..."
+            "badge": "TRUMAN DOCTRINE",
+            "stem": "When exhausted Britain could no longer support ____________, Truman announced the ____________ in March 1947 to..."
           },
           {
-            "badge": "MILITARY CONTAINMENT",
-            "stem": "Under the March 1947 ____________, Washington pledged money and weapons so that free peoples could..."
+            "badge": "CONTAINMENT",
+            "stem": "Believing poverty helped communism grow, Washington adopted ____________ to stop Soviet influence..."
           },
           {
-            "badge": "ECONOMIC SHIELD",
-            "stem": "Secretary of State George Marshall backed containment with ____________ in reconstruction aid because..."
+            "badge": "MARSHALL AID",
+            "stem": "In June 1947, ____________ launched over ____________ in economic aid to rebuild..."
           }
         ],
-        "watch_out": "Containment meant halting communism from spreading into new countries, not invading Eastern Europe to roll back Soviet rule.",
-        "prose_hash": "827ce6e182",
-        "prose_fp": "bd4f98d6",
-        "question_hash": "05ac766e14"
+        "watch_out": "Containment did not mean invading Eastern Europe to remove communism. It meant stopping communism from spreading into any new countries.",
+        "prose_fp": "550c5f77"
       },
       {
         "stage": 3,
+        "prose_hash": "c1201eddc1",
+        "question_hash": "c9cf394a9b",
         "passage": [
           {
-            "hint": "Rejecting American aid",
-            "bullet": "Stalin branded Marshall Aid dollar imperialism → forbade Eastern European satellite states from accepting US funds"
+            "hint": "Banning Marshall Aid",
+            "bullet": "Stalin blocked Poland and Czechoslovakia from Marshall Aid → called it American economic imperialism"
           },
           {
-            "hint": "Ideological discipline",
-            "bullet": "Moscow established Cominform in September 1947 → enforced strict Kremlin control over foreign communist parties"
+            "hint": "Cominform control",
+            "bullet": "In September 1947 Stalin set up Cominform → kept Eastern European communist parties strictly obedient to Moscow"
           },
           {
-            "hint": "February 1948 shock",
-            "bullet": "Czech communists seized power in the Prague Coup → wiped out Eastern Europe’s last democratic coalition"
+            "hint": "1948 Prague Coup",
+            "bullet": "Armed Czech communists seized power in February 1948 and Jan Masaryk died → ended Eastern Europe’s last democracy"
           }
         ],
         "context": [
           {
-            "hint": "Congressional vote",
-            "bullet": "Outrage over Czechoslovakia’s fall in February 1948 → persuaded the US Congress to pass Marshall Aid"
+            "hint": "US Congress reacts",
+            "bullet": "Shock over Czechoslovakia’s takeover in February 1948 → persuaded the US Congress to pass full Marshall Plan funding"
           },
           {
-            "hint": "Buffer zone completion",
-            "bullet": "Controlling Prague sealed Stalin’s central European frontier → completed the Soviet buffer zone planned since Yalta"
+            "hint": "Sealing the bloc",
+            "bullet": "Controlling Prague completed Stalin’s loyal eastern buffer → ended all hope of free coalitions"
           }
         ],
         "stems": [
           {
-            "badge": "MOSCOW’S BAN",
-            "stem": "Dismissing American recovery funds as ____________, Stalin barred Eastern European governments from..."
+            "badge": "REJECTING AID",
+            "stem": "Condemning Marshall Aid as ____________, Stalin banned ____________ from joining the recovery plan."
           },
           {
-            "badge": "PARTY CONTROL",
-            "stem": "Founded in September 1947, ____________ allowed Stalin and Zhdanov to enforce strict obedience across..."
+            "badge": "COMINFORM",
+            "stem": "In September 1947, Moscow created ____________ to keep Eastern European communist parties..."
           },
           {
-            "badge": "CZECH TAKEOVER",
-            "stem": "Any lingering hope of coalition rule vanished in February 1948 when ____________ prompted Congress to..."
+            "badge": "PRAGUE COUP",
+            "stem": "Eastern Europe’s last democracy fell in February 1948 when ____________ seized ministries and ____________ died, prompting Congress to..."
           }
         ],
-        "watch_out": "Do not confuse Cominform, founded in 1947 for ideological party control, with the Warsaw Pact military alliance of 1955.",
-        "prose_hash": "406f1402fc",
-        "prose_fp": "1143c7d3",
-        "question_hash": "c9cf394a9b"
+        "watch_out": "Stalin’s 1948 Prague Coup backfired in Washington. Shock at Czechoslovakia’s fall convinced the US Congress to approve full Marshall Aid.",
+        "prose_fp": "4f8a319f"
       },
       {
         "stage": 4,
         "passage": [
           {
-            "hint": "Western currency reform",
-            "bullet": "Creating Trizonia and launching the Deutsche Mark → provoked Stalin to blockade isolated West Berlin"
+            "hint": "New Western currency",
+            "bullet": "Creating Trizonia and launching the Deutsche Mark in June 1948 → alarmed Stalin into blockading West Berlin"
           },
           {
-            "hint": "Surface routes severed",
-            "bullet": "Stalin cut all road, rail, and canal links in June 1948 → tried starving Allies out"
+            "hint": "Cutting land routes",
+            "bullet": "On 24 June 1948 Stalin cut all road, rail, and canal links → tried to starve the Allies out"
           },
           {
-            "hint": "Airborne supply bridge",
-            "bullet": "Allied planes delivered 2.3 million tons over 324 days → forced Stalin to lift the blockade"
+            "hint": "324-day airlift",
+            "bullet": "Operation Vittles flew in 2.3 million tons of food and coal → beat Stalin peacefully by May 1949"
           }
         ],
         "context": [
           {
             "hint": "Avoiding shooting war",
-            "bullet": "Supplying Berlin by air rather than tank convoys → avoided starting a direct shooting war"
+            "bullet": "Supplying West Berlin by air instead of armed tank convoys → avoided starting a third world war"
           },
           {
-            "hint": "Four-zone geography",
-            "bullet": "Potsdam placed Berlin deep inside the Soviet zone → left West Berlin vulnerable to encirclement"
+            "hint": "Island in East",
+            "bullet": "Potsdam placed Berlin deep inside the Soviet zone → left West Berlin easy to surround by land"
           }
         ],
         "stems": [
           {
             "badge": "BLOCKADE TRIGGER",
-            "stem": "Alarmed by the creation of ____________ and the new ____________, Stalin cut off surface routes to..."
+            "stem": "Alarmed by ____________ and the new ____________, Stalin cut off all road, rail, and canal routes to..."
           },
           {
             "badge": "AIRBORNE LIFELINE",
-            "stem": "Rather than retreating or firing first, Allied crews sustained West Berlin for ____________ by flying in..."
+            "stem": "Rather than retreating or firing first, Allied planes kept West Berlin alive for ____________ by delivering..."
           },
           {
-            "badge": "STALIN’S RETREAT",
-            "stem": "Because shooting down unarmed cargo planes risked war, Moscow finally ____________ in May 1949."
+            "badge": "PEACEFUL VICTORY",
+            "stem": "Because shooting down unarmed supply planes risked war, Stalin lifted the blockade in..."
           }
         ],
-        "watch_out": "The 1948–49 Berlin Blockade closed road, rail, and canal links—do not confuse it with the 1961 Berlin Wall.",
-        "prose_hash": "cf46274459",
-        "prose_fp": "e8a36330",
+        "watch_out": "The 1948–49 Berlin Blockade cut road, rail, and canal links. Do not confuse it with the concrete Berlin Wall built in 1961.",
+        "prose_hash": "1e98d13cd0",
+        "prose_fp": "840ad8a6",
         "question_hash": "3838ef8a14"
       },
       {
@@ -641,44 +641,44 @@
         "passage": [
           {
             "hint": "Two German states",
-            "bullet": "Berlin’s crisis split Germany in 1949 → formed democratic West Germany and communist East Germany"
+            "bullet": "In 1949 the occupation zones split into two countries → democratic West Germany and communist East Germany"
           },
           {
-            "hint": "Western collective defence",
-            "bullet": "Twelve Western nations founded NATO in April 1949 → pledged joint military defence against Soviet attack"
+            "hint": "NATO formed",
+            "bullet": "Twelve Western nations founded NATO in April 1949 → promised joint defence against any Soviet attack"
           },
           {
-            "hint": "1955 counter-alliance",
-            "bullet": "West Germany’s entry into NATO in 1955 → prompted Moscow to create the rival Warsaw Pact"
+            "hint": "1955 Warsaw Pact",
+            "bullet": "When West Germany joined NATO in 1955 → Moscow answered with its own rival alliance, the Warsaw Pact"
           }
         ],
         "context": [
           {
-            "hint": "End of Potsdam unity",
-            "bullet": "Rival governments in Bonn and East Berlin → buried Potsdam’s plan for a unified Germany"
+            "hint": "Potsdam buried",
+            "bullet": "Rival capitals in Bonn and East Berlin → ended Potsdam’s 1945 plan for one united Germany"
           },
           {
-            "hint": "Armed European peace",
-            "bullet": "Two nuclear-backed military alliances faced each other across Germany → froze European borders until 1989"
+            "hint": "Two armed shields",
+            "bullet": "Two rival military alliances faced off across Germany → locked Europe into armed division until 1989"
           }
         ],
         "stems": [
           {
-            "badge": "GERMAN PARTITION",
-            "stem": "In 1949, the former occupation zones hardened into the democratic ____________ in Bonn and the communist..."
+            "badge": "DIVIDED GERMANY",
+            "stem": "In 1949, Germany’s occupation zones hardened into democratic ____________ in Bonn and communist ____________ in the east."
           },
           {
-            "badge": "ATLANTIC ALLIANCE",
-            "stem": "Determined to deter further Soviet intimidation, the United States and Western allies established ____________ in April 1949 to..."
+            "badge": "WESTERN ALLIANCE",
+            "stem": "To deter Soviet attack, twelve Western nations founded ____________ in April 1949 based on..."
           },
           {
-            "badge": "RIVAL BLOCS",
-            "stem": "Once West Germany joined NATO in 1955, Moscow responded with ____________, locking Europe into..."
+            "badge": "SOVIET REPLY",
+            "stem": "Once West Germany joined NATO in 1955, Moscow formed ____________, locking Europe behind..."
           }
         ],
-        "watch_out": "NATO formed in 1949 during the Berlin Blockade, whereas the Soviet Warsaw Pact formed six years later in 1955.",
-        "prose_hash": "cd15849c77",
-        "prose_fp": "baa5613d",
+        "watch_out": "NATO formed in 1949 during the Berlin Blockade. The Soviet Warsaw Pact formed six years later in 1955 after West Germany joined NATO.",
+        "prose_hash": "c8e4b37bc9",
+        "prose_fp": "e0725fb5",
         "question_hash": "8f2c57602d"
       }
     ],
@@ -687,273 +687,273 @@
         "stage": 1,
         "passage": [
           {
-            "hint": "Nationalisation and trade",
-            "bullet": "Castro seized US sugar and oil firms → Washington’s trade embargo drove Cuba toward Soviet aid"
+            "hint": "Trade ban",
+            "bullet": "Castro took state control of US sugar and oil firms → Washington’s trade ban drove Cuba to Soviet aid"
           },
           {
-            "hint": "Failed exile landing",
-            "bullet": "Cuban troops crushed the CIA-backed Bay of Pigs invasion in three days → humiliated President Kennedy"
+            "hint": "Bay of Pigs failure",
+            "bullet": "Castro’s troops crushed the CIA-backed landing of 1,400 exiles in three days → embarrassed President Kennedy"
           },
           {
-            "hint": "Kremlin military shield",
-            "bullet": "Fearing a full American invasion after April 1961 → Castro sought Soviet weapons and protection"
+            "hint": "Asking Moscow",
+            "bullet": "Fearing a full American invasion after April 1961 → Castro asked Khrushchev for Soviet military protection"
           }
         ],
         "context": [
           {
-            "hint": "Caribbean doorstep",
-            "bullet": "Cuba lay ninety miles off Florida → breached Washington’s long-standing anti-communist grip on the Americas"
+            "hint": "Ninety miles away",
+            "bullet": "Cuba lay just ninety miles south of Florida → alarmed Washington to have a Soviet ally so close"
           },
           {
-            "hint": "Ideological alignment",
-            "bullet": "US hostility accelerated Castro’s shift → transformed a nationalist revolution into an openly communist Soviet ally"
+            "hint": "Shift to Moscow",
+            "bullet": "US trade bans and the failed invasion → pushed Castro closer to Khrushchev’s Soviet bloc"
           }
         ],
         "stems": [
           {
-            "badge": "ECONOMIC SQUEEZE",
-            "stem": "After Fidel Castro nationalised American-owned ____________ in Cuba, Washington imposed ____________ that pushed Havana toward..."
+            "badge": "TRADE CLASH",
+            "stem": "After Fidel Castro took control of American-owned ____________ in Cuba, Washington blocked trade and pushed Havana toward..."
           },
           {
             "badge": "BAY OF PIGS",
-            "stem": "In April 1961, Kennedy’s CIA-backed landing of ____________ collapsed within three days, leaving..."
+            "stem": "In April 1961, the CIA-backed landing of ____________ failed within three days, leaving Kennedy..."
           },
           {
-            "badge": "SOVIET EMBRACE",
-            "stem": "Convinced that Washington would invade again, Castro turned to ____________ for military protection just..."
+            "badge": "SOVIET SHIELD",
+            "stem": "Convinced that America would invade again, Castro turned to ____________ for weapons and..."
           }
         ],
-        "watch_out": "The April 1961 Bay of Pigs invasion used CIA-trained Cuban exiles rather than regular US Army combat divisions.",
-        "prose_hash": "2844098023",
-        "prose_fp": "ea61cc71",
+        "watch_out": "The April 1961 Bay of Pigs landing used CIA-trained Cuban exiles, not regular US Army combat troops.",
+        "prose_hash": "8a39e1308c",
+        "prose_fp": "44f60196",
         "question_hash": "0b6270874e"
       },
       {
         "stage": 2,
+        "prose_hash": "b62254d515",
+        "question_hash": "039af74a4e",
         "passage": [
           {
-            "hint": "Closing missile gap",
-            "bullet": "Khrushchev’s Operation Anadyr countered US Jupiter missiles in Turkey → narrowed America’s 17-to-1 ICBM lead"
+            "hint": "Secret missile shipments",
+            "bullet": "In summer 1962 Khrushchev secretly shipped 40,000 troops and nuclear missiles to Cuba under Operation Anadyr"
           },
           {
-            "hint": "Aerial launch photos",
-            "bullet": "U-2 reconnaissance flights on 14 October photographed Soviet launch pads → exposed secret nuclear deployment"
+            "hint": "Balancing US power",
+            "bullet": "America held a 17-to-1 warhead lead and Jupiter missiles in Turkey → Cuban missiles shielded Castro and balanced US power"
           },
           {
-            "hint": "Three-minute strike window",
-            "bullet": "Cuban-based missiles could strike Washington within three minutes → slashed US nuclear warning times"
+            "hint": "U-2 spy photos",
+            "bullet": "On 14 October Major Richard Heyser photographed launch pads at San Cristóbal → missiles could hit US cities in minutes"
           }
         ],
         "context": [
           {
-            "hint": "Midterm political pressure",
-            "bullet": "Kennedy had looked weak after the Bay of Pigs → could not tolerate Soviet missiles offshore"
+            "hint": "Kennedy under pressure",
+            "bullet": "Kennedy had looked weak after the Bay of Pigs → could not let Soviet nuclear missiles stay ninety miles offshore"
           },
           {
-            "hint": "Berlin bargaining chip",
-            "bullet": "Khrushchev hoped nuclear leverage in Cuba → might force Western concessions over isolated West Berlin"
+            "hint": "Minutes from disaster",
+            "bullet": "Short flight times from Cuba → left Washington almost no warning if nuclear missiles were fired"
           }
         ],
         "stems": [
           {
             "badge": "OPERATION ANADYR",
-            "stem": "Secretly shipping missiles to Cuba allowed Khrushchev to shield Castro and offset America’s ____________ alongside..."
+            "stem": "In summer 1962, Khrushchev secretly sent ____________ and nuclear missiles to Cuba in order to..."
           },
           {
-            "badge": "AERIAL DISCOVERY",
-            "stem": "On 14 October 1962, a high-altitude ____________ photographed medium-range launch sites under construction at..."
+            "badge": "CLOSING THE GAP",
+            "stem": "Because America held a ____________ warhead lead and missiles in ____________, putting rockets in Cuba let Khrushchev..."
           },
           {
-            "badge": "STRATEGIC THREAT",
-            "stem": "Soviet warheads ninety miles away alarmed Washington because they could hit major US cities within ____________..."
+            "badge": "SPY PLANE PROOF",
+            "stem": "On 14 October 1962, pilot ____________ photographed launch pads at ____________ that could strike..."
           }
         ],
-        "watch_out": "Khrushchev placed missiles in Cuba partly because American Jupiter nuclear missiles already sat near Soviet borders in Turkey.",
-        "prose_hash": "62d6408efd",
-        "prose_fp": "f4e53036",
-        "question_hash": "039af74a4e"
+        "watch_out": "Khrushchev did not send missiles to Cuba purely to start a war. He wanted to protect Castro and balance American Jupiter missiles in Turkey.",
+        "prose_fp": "76c6dba0"
       },
       {
         "stage": 3,
+        "prose_hash": "ea1a0fbb8f",
+        "question_hash": "6b8bd3a188",
         "passage": [
           {
-            "hint": "ExComm hawk pressure",
-            "bullet": "Pentagon generals urged surgical airstrikes and invasion → risked killing Soviet soldiers stationed in Cuba"
+            "hint": "ExComm debate",
+            "bullet": "Kennedy met his twelve-member ExComm team from 16 October → military chiefs urged airstrikes and an invasion"
           },
           {
-            "hint": "West Berlin vulnerability",
-            "bullet": "Kennedy feared bombing Cuba would trigger immediate Soviet retaliation → threatened vulnerable Allied-held West Berlin"
+            "hint": "Avoiding escalation",
+            "bullet": "Kennedy rejected air raids → feared killing Russian crews would spark a Soviet attack on West Berlin"
           },
           {
-            "hint": "Legal blockade alternative",
-            "bullet": "Ordering a naval quarantine at DEFCON 2 blocked missile ships → avoided legally declaring war"
+            "hint": "Naval quarantine",
+            "bullet": "On 22 October he ordered a US Navy \"quarantine\" stopping weapon ships → avoided declaring war while moving to DEFCON 2"
           }
         ],
         "context": [
           {
-            "hint": "Room for diplomacy",
-            "bullet": "Stopping ships at sea rather than bombing bases → bought Khrushchev vital days to negotiate"
+            "hint": "Buying time",
+            "bullet": "Blocking ships at sea instead of bombing sites → gave Khrushchev precious days to back down"
           },
           {
-            "hint": "1948 Berlin memory",
-            "bullet": "West Berlin remained surrounded by communist territory → made European escalation Kennedy’s sharpest strategic fear"
+            "hint": "West Berlin fear",
+            "bullet": "West Berlin sat surrounded inside East Germany → made European retaliation Kennedy’s biggest worry"
           }
         ],
         "stems": [
           {
-            "badge": "REJECTING AIRSTRIKES",
-            "stem": "Inside ExComm, Kennedy overruled generals demanding ____________ because killing Soviet troops risked..."
+            "badge": "EXCOMM ADVICE",
+            "stem": "Meeting daily with ____________ from 16 October, Kennedy resisted military chiefs who pushed for..."
           },
           {
-            "badge": "LEGAL WORDING",
-            "stem": "Speaking on television on 22 October, Kennedy ordered a ____________ rather than a blockade to avoid..."
+            "badge": "FEAR OF RETALIATION",
+            "stem": "Kennedy rejected airstrikes on Cuba because killing Soviet crews risked triggering a Soviet move on..."
           },
           {
-            "badge": "CONTROLLED PRESSURE",
-            "stem": "While Strategic Air Command moved to ____________, the naval ring gave Khrushchev time to..."
+            "badge": "NAVAL QUARANTINE",
+            "stem": "Calling the blockade a ____________ on 22 October let the US Navy stop weapon ships without..."
           }
         ],
-        "watch_out": "Kennedy called the naval ring a quarantine because a formal blockade is an act of war under international law.",
-        "prose_hash": "7db23e3528",
-        "prose_fp": "851701e4",
-        "question_hash": "6b8bd3a188"
+        "watch_out": "Kennedy called the naval blockade a \"quarantine\" on purpose. Under international law, a blockade counted as an act of war.",
+        "prose_fp": "c5af18f3"
       },
       {
         "stage": 4,
         "passage": [
           {
             "hint": "Black Saturday restraint",
-            "bullet": "After a U-2 shoot-down, submarine officer Vasili Arkhipov blocked a nuclear torpedo → averted naval war"
+            "bullet": "After a U-2 shoot-down on 27 October, Vasili Arkhipov blocked a nuclear torpedo on submarine B-59 → averted war"
           },
           {
-            "hint": "Public Cuba terms",
-            "bullet": "Khrushchev withdrew Soviet missiles under UN inspection → won Washington’s public pledge never to invade Cuba"
+            "hint": "Public Cuba pledge",
+            "bullet": "Khrushchev removed Soviet missiles under UN checks → won America’s public promise never to invade Cuba"
           },
           {
-            "hint": "Secret missile trade",
-            "bullet": "Robert Kennedy privately promised Ambassador Dobrynin to remove US Jupiter missiles in Turkey → sealed peace"
+            "hint": "Secret Turkey trade",
+            "bullet": "Robert Kennedy privately promised Ambassador Dobrynin to withdraw US Jupiter missiles from Turkey → sealed peace"
           }
         ],
         "context": [
           {
-            "hint": "NATO alliance optics",
-            "bullet": "Keeping the Turkish missile withdrawal secret → protected NATO unity and made Kennedy appear triumphant"
+            "hint": "Protecting NATO unity",
+            "bullet": "Keeping the Turkey deal secret → protected NATO unity and made Kennedy look like the clear winner"
           },
           {
-            "hint": "Khrushchev’s Kremlin fall",
-            "bullet": "Backing down publicly while hiding the Turkish concession → humiliated Khrushchev before Moscow hardliners"
+            "hint": "Khrushchev loses face",
+            "bullet": "Hiding the US concession → made Khrushchev look weak to Moscow hardliners"
           }
         ],
         "stems": [
           {
-            "badge": "BRINK OF WAR",
-            "stem": "Danger peaked on 27 October when ____________ over Cuba and Vasili Arkhipov refused to..."
+            "badge": "BLACK SATURDAY",
+            "stem": "Danger peaked on 27 October when a U-2 plane was shot down and officer ____________ refused to..."
           },
           {
-            "badge": "BACK-CHANNEL DEAL",
-            "stem": "Through secret midnight talks, ____________ and Ambassador Dobrynin agreed Moscow would dismantle Cuban sites if..."
+            "badge": "MIDNIGHT TALKS",
+            "stem": "In secret talks, ____________ and Ambassador Dobrynin agreed Moscow would remove Cuban missiles if..."
           },
           {
-            "badge": "HIDDEN CONCESSION",
-            "stem": "Alongside its public non-invasion pledge, Washington privately agreed to withdraw ____________ from..."
+            "badge": "SECRET TRADE",
+            "stem": "Alongside promising never to invade Cuba, Washington privately agreed to remove ____________ from..."
           }
         ],
-        "watch_out": "Cuba was not a one-sided Soviet surrender—Kennedy secretly traded obsolete US Jupiter missiles in Turkey to secure peace.",
-        "prose_hash": "9831ee533b",
-        "prose_fp": "690a65d4",
+        "watch_out": "The crisis did not end in a one-sided Soviet surrender. Kennedy secretly traded US Jupiter missiles in Turkey to secure peace.",
+        "prose_hash": "20efc21377",
+        "prose_fp": "334a1dcc",
         "question_hash": "f45df32f23"
       },
       {
         "stage": 5,
         "passage": [
           {
-            "hint": "Direct crisis link",
-            "bullet": "June 1963 saw a Washington–Moscow hotline installed → replaced slow telegrams during fast-moving nuclear crises"
+            "hint": "Direct teletype link",
+            "bullet": "In June 1963 Washington and Moscow installed a direct \"hotline\" → replaced slow decoded messages during crises"
           },
           {
-            "hint": "Atmospheric test limits",
-            "bullet": "August 1963’s Partial Test Ban Treaty outlawed atmospheric, space, and underwater blasts → curbed radioactive fallout"
+            "hint": "Test Ban Treaty",
+            "bullet": "August 1963’s Partial Test Ban Treaty outlawed nuclear blasts in the air, sea, and space → cut fallout"
           },
           {
-            "hint": "Nuclear deterrence lesson",
-            "bullet": "Coming within minutes of DEFCON 1 → proved Mutually Assured Destruction demanded calmer superpower restraint"
+            "hint": "Stepping back",
+            "bullet": "Coming within one step of nuclear war at DEFCON 2 → pushed both superpowers toward calmer restraint"
           }
         ],
         "context": [
           {
             "hint": "Underground loophole",
-            "bullet": "Underground nuclear testing remained legal after 1963 → allowed both superpowers to keep expanding warhead stockpiles"
+            "bullet": "Underground nuclear tests stayed legal after 1963 → let both sides keep building new warheads"
           },
           {
             "hint": "Shift to proxy wars",
-            "bullet": "Direct nuclear clash now looked suicidal → channelled Cold War rivalry deeper into Asian proxy wars"
+            "bullet": "Direct nuclear war now looked suicidal → shifted rivalry deeper into proxy wars overseas"
           }
         ],
         "stems": [
           {
-            "badge": "CRISIS COMMUNICATION",
-            "stem": "Shaken by slow telegram delays in October 1962, both capitals installed ____________ in June 1963 so..."
+            "badge": "FAST MESSAGES",
+            "stem": "Shaken by slow message delays in October 1962, both capitals installed a ____________ in June 1963 so..."
           },
           {
             "badge": "TEST BAN TREATY",
-            "stem": "Two months later, Britain, the US, and the USSR signed ____________, banning nuclear blasts in..."
+            "stem": "In August 1963, Britain, the US, and the USSR signed ____________, banning nuclear blasts in..."
           },
           {
-            "badge": "DETERRENCE REALITY",
-            "stem": "Both leaders accepted restraint after 1962 because ____________ meant a nuclear war would leave..."
+            "badge": "CALMER RESTRAINT",
+            "stem": "Having stared into nuclear disaster at ____________, both leaders accepted that..."
           }
         ],
-        "watch_out": "The 1963 hotline was a rapid teletype text link rather than a red telephone, and underground tests continued.",
-        "prose_hash": "46ff0656ca",
-        "prose_fp": "2150f77b",
+        "watch_out": "The 1963 hotline was a fast teletype text link, not a red telephone. Also, underground nuclear tests were still allowed.",
+        "prose_hash": "32bd9858d0",
+        "prose_fp": "3c65457a",
         "question_hash": "46874899a4"
       }
     ],
     "lesson_5": [
       {
         "stage": 1,
+        "prose_hash": "88c66ff602",
+        "question_hash": "3b367eebc3",
         "passage": [
           {
-            "hint": "Twin 1949 shocks",
-            "bullet": "Mao’s Chinese Revolution and the first Soviet atom bomb in 1949 → ended Western strategic confidence"
+            "hint": "Two 1949 shocks",
+            "bullet": "The Soviet atomic bomb test and Mao Zedong’s communist victory in China → turned the Cold War global"
           },
           {
-            "hint": "Fourfold defence surge",
-            "bullet": "Policy blueprint NSC-68 demanded a fourfold defence spending surge → globalised American military containment"
+            "hint": "NSC-68 spending",
+            "bullet": "Early 1950 secret paper NSC-68 urged Truman to quadruple US defence spending → prepared America to fight worldwide"
           },
           {
-            "hint": "Regional chain reaction",
-            "bullet": "Washington’s Domino Theory warned one communist victory in Asia → would topple neighbouring states sequentially"
+            "hint": "Domino Theory",
+            "bullet": "US leaders feared if one Asian nation fell to communism → neighbours would topple like falling dominoes"
           }
         ],
         "context": [
           {
-            "hint": "Beyond European containment",
-            "bullet": "Earlier 1947 containment had focused on Europe → 1949 extended Cold War intervention across post-colonial Asia"
+            "hint": "Beyond Europe",
+            "bullet": "1947 containment had focused on Europe → 1949 pulled America into armed conflicts across Asia"
           },
           {
-            "hint": "Sino-Soviet fear",
-            "bullet": "US planners viewed Moscow and Beijing as one monolithic bloc → misread local Asian nationalism"
+            "hint": "Moscow and Beijing",
+            "bullet": "US planners saw Russia and China as one united communist threat → often misread local Asian nationalism"
           }
         ],
         "stems": [
           {
-            "badge": "1949 SHOCKWAVES",
-            "stem": "Communist triumph under ____________ in China alongside the 1949 Soviet atomic test convinced Washington that..."
+            "badge": "1949 SHOCKS",
+            "stem": "The Cold War went global in late 1949 after the Soviet ____________ and ____________ victory in China."
           },
           {
-            "badge": "DEFENCE SURGE",
-            "stem": "Drafted in early 1950, ____________ urged President Truman to quadruple ____________ in order to..."
+            "badge": "NSC-68 BUILD-UP",
+            "stem": "In early 1950, top-secret paper ____________ urged President Truman to quadruple ____________ so America could..."
           },
           {
-            "badge": "DOMINO LOGIC",
-            "stem": "American strategists intervened across Asia because ____________ predicted that if one nation fell..."
+            "badge": "DOMINO THEORY",
+            "stem": "Under the ____________, Washington feared that if one Asian country turned communist, its neighbours would..."
           }
         ],
-        "watch_out": "US officials assumed Moscow directed every Asian communist movement, overlooking deep nationalist tensions between Mao and Stalin.",
-        "prose_hash": "8f82a5d315",
-        "prose_fp": "a5edeef2",
-        "question_hash": "3b367eebc3"
+        "watch_out": "NSC-68 was a secret US strategy paper, not a treaty. It pushed America from European aid to huge global military spending.",
+        "prose_fp": "0d94e37b"
       },
       {
         "stage": 2,
@@ -963,176 +963,176 @@
             "bullet": "Kim Il-sung’s Soviet-armed North Korean army crossed the 38th Parallel → pinned defenders around Pusan"
           },
           {
-            "hint": "Amphibious landing backlash",
-            "bullet": "MacArthur’s Inchon landing drove north near China’s border → provoked a massive Chinese counter-offensive"
+            "hint": "Inchon and China",
+            "bullet": "MacArthur’s bold Inchon sea landing drove north near China’s border → provoked a huge Chinese counter-attack"
           },
           {
-            "hint": "Bloody 1953 armistice",
-            "bullet": "Fighting killed over three million people by July 1953 → restored stalemate along the 38th Parallel"
+            "hint": "1953 armistice",
+            "bullet": "Over three million people died by July 1953 → ended in stalemate along the 38th Parallel Demilitarised Zone"
           }
         ],
         "context": [
           {
             "hint": "Proxy war pattern",
-            "bullet": "Soviet tanks armed the North while UN troops backed the South → avoided direct US–Soviet war"
+            "bullet": "Soviet tanks armed the North while UN troops backed the South → avoided direct US–Soviet combat"
           },
           {
-            "hint": "Nuclear restraint",
-            "bullet": "Truman refused proposals to use atomic bombs against China → kept Korea a limited conventional war"
+            "hint": "No atomic bombs",
+            "bullet": "Truman rejected calls to drop atomic bombs on China → kept Korea a limited non-nuclear war"
           }
         ],
         "stems": [
           {
             "badge": "NORTHERN INVASION",
-            "stem": "Divided at ____________ since 1945, Korea erupted into war in June 1950 when ____________ invaded..."
+            "stem": "Split at the ____________ since 1945, Korea erupted into war in June 1950 when ____________ invaded..."
           },
           {
-            "badge": "CHINESE INTERVENTION",
-            "stem": "After General MacArthur’s amphibious landing at ____________ pushed UN forces near China’s frontier, Beijing..."
+            "badge": "CHINESE COUNTER-ATTACK",
+            "stem": "After General MacArthur’s landing at ____________ pushed UN troops near China’s border, Beijing..."
           },
           {
-            "badge": "COSTLY DEADLOCK",
-            "stem": "By July 1953, over ____________ had died, yet the armistice left Korea divided almost exactly..."
+            "badge": "BLOODY STALEMATE",
+            "stem": "By July 1953, over ____________ had died, yet the armistice left Korea divided along..."
           }
         ],
-        "watch_out": "Korea ended with a 1953 armistice ceasefire along the Demilitarized Zone rather than a final peace treaty.",
-        "prose_hash": "7f1d6f2eb5",
-        "prose_fp": "288b29da",
+        "watch_out": "The Korean War ended with a 1953 ceasefire along the Demilitarised Zone, not a final peace treaty.",
+        "prose_hash": "99eb44d833",
+        "prose_fp": "a7cec262",
         "question_hash": "cbe718bc95"
       },
       {
         "stage": 3,
         "passage": [
           {
-            "hint": "French colonial defeat",
-            "bullet": "Ho Chi Minh’s 1954 victory at Dien Bien Phu → ended French rule and split Vietnam"
+            "hint": "French defeat",
+            "bullet": "Ho Chi Minh’s Viet Minh beat France at Dien Bien Phu in May 1954 → Geneva Accords split Vietnam"
           },
           {
-            "hint": "Cancelled unity vote",
-            "bullet": "Fearing Ho would win 1956 unity elections → Washington propped up Saigon against southern Vietcong rebels"
+            "hint": "Cancelled vote",
+            "bullet": "Fearing Ho would win unity elections → America backed an anti-communist government in South Vietnam"
           },
           {
-            "hint": "Congressional war powers",
-            "bullet": "August 1964’s Gulf of Tonkin incident gave Johnson sweeping war powers → sent 500,000 US soldiers"
+            "hint": "Gulf of Tonkin",
+            "bullet": "August 1964 naval clashes gave President Johnson sweeping war powers → sent over 500,000 US troops"
           }
         ],
         "context": [
           {
             "hint": "Domino fears",
-            "bullet": "Domino Theory fears for Southeast Asia → locked successive US presidents into defending unpopular Saigon rulers"
+            "bullet": "Fear of communism spreading across Southeast Asia → locked US presidents into defending South Vietnam"
           },
           {
-            "hint": "Anti-colonial roots",
-            "bullet": "Many Vietnamese viewed Ho Chi Minh as an anti-colonial liberator → weakened Saigon’s popular legitimacy"
+            "hint": "Anti-colonial hero",
+            "bullet": "Many Vietnamese saw Ho Chi Minh as a freedom fighter against France → weakened Saigon’s support"
           }
         ],
         "stems": [
           {
-            "badge": "GENEVA DIVISION",
-            "stem": "Following France’s 1954 defeat at ____________, Vietnam was temporarily partitioned along ____________ pending national elections."
+            "badge": "1954 DIVISION",
+            "stem": "After France’s defeat at ____________ in May 1954, the ____________ temporarily split Vietnam along..."
           },
           {
-            "badge": "SOUTHERN INSURGENCY",
-            "stem": "Because Washington feared ____________ would win the 1956 vote, US aid propped up Saigon against..."
+            "badge": "BACKING SAIGON",
+            "stem": "Fearing ____________ would win planned unity elections, Washington backed an anti-communist government in..."
           },
           {
             "badge": "MASS ESCALATION",
-            "stem": "In August 1964, ____________ persuaded Congress to grant President Johnson broad authority, deploying over..."
+            "stem": "After the August 1964 ____________ incident, Congress gave President Johnson sweeping powers, sending over..."
           }
         ],
-        "watch_out": "Vietnam was divided along the 17th Parallel in 1954—do not confuse it with Korea’s 38th Parallel.",
-        "prose_hash": "9c740b042e",
-        "prose_fp": "794d4f56",
+        "watch_out": "Vietnam was split along the 17th Parallel in 1954. Do not mix it up with Korea’s 38th Parallel.",
+        "prose_hash": "5ca7bc0d36",
+        "prose_fp": "1793b9e1",
         "question_hash": "25615cdbfe"
       },
       {
         "stage": 4,
+        "prose_hash": "99fabfa097",
+        "question_hash": "33061af521",
         "passage": [
           {
-            "hint": "Underground supply network",
-            "bullet": "Booby traps, the Ho Chi Minh Trail, and Cu Chi tunnels → helped guerrillas evade open battle"
+            "hint": "Guerrilla ambushes",
+            "bullet": "Vietcong fighters used hidden jungle trails, ambushes, and booby traps → avoided open battles with US armies"
           },
           {
-            "hint": "Destructive US firepower",
-            "bullet": "Helicopter search-and-destroy raids, napalm, and Agent Orange → inflicted heavy casualties without breaking Vietcong supplies"
+            "hint": "Cu Chi tunnels",
+            "bullet": "Outside Saigon, guerrillas hid inside 250km of hand-dug Cu Chi tunnels → survived heavy American bombing"
           },
           {
-            "hint": "Lost hearts and minds",
-            "bullet": "Rural destruction alienated Vietnamese villagers while televised carnage → fuelled mass anti-war protests across America"
+            "hint": "Firepower backfires",
+            "bullet": "Napalm, Agent Orange, and burned villages angered rural farmers → pushed locals toward the Vietcong while TV shocked Americans"
           }
         ],
         "context": [
           {
-            "hint": "Soviet and Chinese aid",
-            "bullet": "Moscow and Beijing supplied Hanoi with anti-aircraft weapons → sustained resistance without direct superpower combat"
+            "hint": "Outside supplies",
+            "bullet": "North Vietnam sent weapons south down jungle trails → kept guerrilla fighters supplied despite bombing"
           },
           {
-            "hint": "Living-room war",
-            "bullet": "Vietnam was America’s first uncensored television war → eroded public trust in Pentagon victory claims"
+            "hint": "Television war",
+            "bullet": "Nightly TV footage of casualties → turned millions of ordinary Americans against the war"
           }
         ],
         "stems": [
           {
-            "badge": "ASYMMETRIC TACTICS",
-            "stem": "Refusing pitched battles, Vietcong guerrillas negated US firepower by moving supplies down ____________ and hiding inside..."
+            "badge": "GUERRILLA TACTICS",
+            "stem": "Rather than fighting open battles, ____________ fighters used hidden trails, ____________, and booby traps to..."
           },
           {
-            "badge": "ATTRITION BACKFIRE",
-            "stem": "American reliance on search-and-destroy raids, ____________, and Agent Orange backfired in villages by..."
+            "badge": "TUNNEL NETWORKS",
+            "stem": "Outside Saigon, guerrillas sheltered inside the 250km ____________ tunnel complex, making US ____________ less effective."
           },
           {
-            "badge": "HOME-FRONT BACKLASH",
-            "stem": "As nightly television broadcasts showed mounting bloodshed, ____________ grew fiercely across the United States."
+            "badge": "LOSING SUPPORT",
+            "stem": "Using ____________ and burning rural villages angered local farmers while nightly ____________ turned Americans against..."
           }
         ],
-        "watch_out": "Agent Orange was a toxic chemical defoliant sprayed to strip jungle cover, whereas napalm was an incendiary weapon.",
-        "prose_hash": "8057081ce8",
-        "prose_fp": "435e8da2",
-        "question_hash": "33061af521"
+        "watch_out": "Massive US firepower did not win in Vietnam. Bombing villages drove angry farmers to support the Vietcong instead.",
+        "prose_fp": "4e4f6089"
       },
       {
         "stage": 5,
         "passage": [
           {
-            "hint": "1968 surprise offensive",
-            "bullet": "Surprise Tet attacks on over a hundred towns → shattered American public belief in imminent victory"
+            "hint": "1968 Tet shock",
+            "bullet": "Surprise Tet attacks hit over a hundred cities → televised US Embassy fighting shattered American public support"
           },
           {
-            "hint": "Phased troop withdrawal",
-            "bullet": "Nixon shifted combat to South Vietnamese troops → withdrew US forces after the 1973 Paris Accords"
+            "hint": "US troop pullout",
+            "bullet": "Nixon’s Vietnamisation and the 1973 Paris Peace Accords → pulled American combat troops out of Vietnam"
           },
           {
-            "hint": "April 1975 collapse",
-            "bullet": "Saigon’s capture in April 1975 → proved superpower firepower could not crush determined local nationalism"
+            "hint": "Saigon falls 1975",
+            "bullet": "North Vietnamese tanks entered Saigon in April 1975 → proved nuclear firepower could not beat local nationalism"
           }
         ],
         "context": [
           {
-            "hint": "Tactical vs political result",
-            "bullet": "US troops retook every town during Tet → yet lost the decisive political battle at home"
+            "hint": "Won battles, lost support",
+            "bullet": "US troops retook every town during Tet → yet lost the political battle at home in America"
           },
           {
-            "hint": "Containment questioned",
-            "bullet": "Defeat in Vietnam shattered Washington’s confidence → made Americans reluctant to fight new overseas proxy wars"
+            "hint": "Limits of power",
+            "bullet": "Defeat in Vietnam shook Washington’s confidence → showed superpower weapons had clear limits"
           }
         ],
         "stems": [
           {
-            "badge": "TET TURNING POINT",
-            "stem": "Although US troops defeated the January 1968 ____________ militarily, televised street fighting pushed Washington toward..."
+            "badge": "TET SHOCK",
+            "stem": "Although US troops retook every town during the January 1968 ____________, televised fighting shattered..."
           },
           {
-            "badge": "DIPLOMATIC EXIT",
-            "stem": "Negotiations led by Nixon and Kissinger produced ____________, pulling American combat forces out before..."
+            "badge": "TROOP PULLOUT",
+            "stem": "Through ____________ and the 1973 ____________, President Nixon pulled American combat forces out before..."
           },
           {
             "badge": "SUPERPOWER LIMITS",
-            "stem": "When North Vietnamese tanks entered ____________ in April 1975, the war demonstrated that..."
+            "stem": "When North Vietnamese tanks rolled into ____________ in April 1975, the war proved that..."
           }
         ],
-        "watch_out": "The 1968 Tet Offensive was a heavy military defeat for the Vietcong, yet a decisive psychological defeat for Washington.",
-        "prose_hash": "44b7931a3b",
-        "prose_fp": "5049e7a9",
+        "watch_out": "The 1968 Tet Offensive was a military defeat for the Vietcong, yet it became a decisive political defeat for Washington.",
+        "prose_hash": "5566218f97",
+        "prose_fp": "af106226",
         "question_hash": "9868b5fc30"
       }
     ],
@@ -1141,452 +1141,452 @@
         "stage": 1,
         "passage": [
           {
-            "hint": "Skilled refugee exodus",
-            "bullet": "Over 2.7 million East Germans fled west → drained Ulbricht’s state of doctors and engineers"
+            "hint": "Brain drain",
+            "bullet": "Over 2.7 million East Germans fled west through Berlin → drained doctors, teachers, and engineers"
           },
           {
-            "hint": "Overnight border seal",
-            "bullet": "Khrushchev backed Walter Ulbricht on 13 August 1961 → sealed West Berlin behind wire and concrete"
+            "hint": "August 1961 Wall",
+            "bullet": "On 13 August 1961 Walter Ulbricht’s guards sealed West Berlin → used barbed wire and concrete walls"
           },
           {
-            "hint": "Ideological embarrassment",
-            "bullet": "Locking citizens inside East Germany stopped economic collapse → exposed communism’s failure to match Western prosperity"
+            "hint": "Ruled by fear",
+            "bullet": "After 1968 Moscow added the Brezhnev Doctrine → warned Soviet tanks would crush any eastern revolt"
           }
         ],
         "context": [
           {
-            "hint": "Marshall Aid contrast",
-            "bullet": "Prosperous West Berlin showcased Marshall Aid recovery → acted as an escape hatch inside East Germany"
+            "hint": "West Berlin magnet",
+            "bullet": "Prosperous West Berlin showed off Western recovery → acted as an open escape route inside East Germany"
           },
           {
-            "hint": "Brezhnev Doctrine link",
-            "bullet": "Moscow later enforced the Brezhnev Doctrine → warned satellite states Red Army tanks would crush defections"
+            "hint": "Embarrassing admission",
+            "bullet": "Building a wall to trap its own citizens → showed communism could not match Western living standards"
           }
         ],
         "stems": [
           {
             "badge": "BRAIN DRAIN",
-            "stem": "Between 1949 and 1961, East Germany faced economic ruin as ____________ escaped west through Berlin, including..."
+            "stem": "Between 1949 and 1961, East Germany faced ruin as ____________ people fled west, including..."
           },
           {
-            "badge": "AUGUST 1961 SEAL",
+            "badge": "SEALING BERLIN",
             "stem": "Backed by Khrushchev, East German leader ____________ ordered guards on 13 August 1961 to..."
           },
           {
-            "badge": "SYMBOL OF REPRESSION",
-            "stem": "While concrete barriers halted the ____________, building the Wall admitted to the world that..."
+            "badge": "RULE BY FEAR",
+            "stem": "Later backed by the ____________, concrete walls and Soviet tanks showed the eastern bloc was held together by..."
           }
         ],
-        "watch_out": "East Germany built the Wall around West Berlin to stop its own citizens escaping west, not to block Western invaders.",
-        "prose_hash": "05999e31f2",
-        "prose_fp": "e421d321",
+        "watch_out": "East Germany built the Berlin Wall to stop its own people escaping west, not to keep Western armies out.",
+        "prose_hash": "82455a1f65",
+        "prose_fp": "2a9bf698",
         "question_hash": "c74acd339e"
       },
       {
         "stage": 2,
         "passage": [
           {
-            "hint": "Brezhnev economic rot",
-            "bullet": "Farms missed grain targets and factories lagged behind computers → left Soviet families queueing for basics"
+            "hint": "Failing economy",
+            "bullet": "Under Brezhnev, farms missed grain targets and factories lagged behind computers → left families queueing at empty shops"
           },
           {
-            "hint": "Ten-year guerrilla drain",
-            "bullet": "Fighting US-armed mujahideen in Afghanistan after 1979 → bled Soviet troops, morale, and state finances"
+            "hint": "Ten-year Afghan war",
+            "bullet": "Invading Afghanistan in December 1979 → trapped Soviet troops in a costly ten-year war against US-armed mujahideen"
           },
           {
-            "hint": "Space shield pressure",
-            "bullet": "Military spending consumed a quarter of Soviet wealth → Reagan’s Star Wars shield bankrupted Kremlin budgets"
+            "hint": "Star Wars pressure",
+            "bullet": "Weapons swallowed a quarter of Soviet wealth → Reagan’s \"Star Wars\" space shield stretched Moscow past breaking point"
           }
         ],
         "context": [
           {
-            "hint": "Vietnam parallel",
-            "bullet": "Guerrilla resistance turned Afghanistan into Moscow’s Vietnam → exposed the limits of Red Army armour"
+            "hint": "Moscow’s Vietnam",
+            "bullet": "Guerrilla fighters turned Afghanistan into Moscow’s Vietnam → drained Red Army troops and morale"
           },
           {
-            "hint": "End of détente",
-            "bullet": "Moscow’s 1979 Afghan invasion shattered 1970s détente → triggered renewed American rearmament under Ronald Reagan"
+            "hint": "End of 1970s thaw",
+            "bullet": "The 1979 Afghan invasion ended 1970s détente → triggered fresh US arms spending under Ronald Reagan"
           }
         ],
         "stems": [
           {
-            "badge": "DOMESTIC STAGNATION",
-            "stem": "Under Leonid Brezhnev, central planning stalled as ____________ while Moscow diverted a quarter of wealth into..."
+            "badge": "FAILING ECONOMY",
+            "stem": "Under ____________, Soviet shops ran short as farms missed targets and defence swallowed..."
           },
           {
-            "badge": "AFGHAN QUAGMIRE",
+            "badge": "AFGHAN WAR",
             "stem": "Invading ____________ in December 1979 trapped the Red Army in a ten-year war against..."
           },
           {
-            "badge": "INSUPPORTABLE ARMS RACE",
-            "stem": "When President Reagan unveiled his ____________ space shield, the stagnant Soviet economy could no longer..."
+            "badge": "UNAFFORDABLE RACE",
+            "stem": "When President Reagan announced his ____________ missile shield in 1983, a bankrupt USSR could no longer..."
           }
         ],
-        "watch_out": "Reagan’s Star Wars was never actually deployed in space, yet the threat of high-tech escalation strained Soviet finances.",
-        "prose_hash": "83f5cf1755",
-        "prose_fp": "ca49b7ad",
+        "watch_out": "Reagan’s \"Star Wars\" shield was never actually built in space. Even the threat of a high-tech race drained Soviet budgets.",
+        "prose_hash": "601065ed07",
+        "prose_fp": "612a31b1",
         "question_hash": "44a58edc61"
       },
       {
         "stage": 3,
+        "prose_hash": "543da39f74",
+        "question_hash": "1f18ec9c26",
         "passage": [
           {
-            "hint": "Media openness",
-            "bullet": "Glasnost relaxed censorship and allowed open media criticism → eroded Communist Party authority across society"
+            "hint": "Glasnost openness",
+            "bullet": "In 1985 Gorbachev introduced Glasnost → eased censorship to allow free public debate and honest newspapers"
           },
           {
-            "hint": "Economic restructuring",
-            "bullet": "Perestroika eased central planning for small businesses → disrupted state supply chains without fixing shortages"
+            "hint": "Perestroika reform",
+            "bullet": "Perestroika allowed small private businesses → disrupted state supplies and weakened Communist Party control"
           },
           {
-            "hint": "Non-intervention policy",
-            "bullet": "Ending the Brezhnev Doctrine removed Red Army threats → emboldened Eastern Europeans to demand elections"
+            "hint": "Sinatra Doctrine",
+            "bullet": "Gorbachev scrapped the Brezhnev Doctrine → let Eastern Europe choose its own path without Soviet tanks"
           }
         ],
         "context": [
           {
-            "hint": "Intended to save communism",
-            "bullet": "Gorbachev aimed to modernise socialism rather than end it → inadvertently unleashed forces beyond Kremlin control"
+            "hint": "Meant to save USSR",
+            "bullet": "Gorbachev hoped to save communism by reforming it → accidentally unleashed demands he could not control"
           },
           {
-            "hint": "Unpropped satellite regimes",
-            "bullet": "Unpopular eastern regimes had relied on Soviet tanks since 1945 → collapsed once Moscow withdrew force"
+            "hint": "No more tanks",
+            "bullet": "Once fear of the Red Army vanished → millions across Eastern Europe demanded democracy"
           }
         ],
         "stems": [
           {
-            "badge": "REFORM TWIN PILLARS",
-            "stem": "Trying to rescue Soviet socialism after 1985, Mikhail Gorbachev introduced ____________ for open debate alongside..."
+            "badge": "OPENNESS",
+            "stem": "Hoping to save communism in 1985, ____________ launched ____________ to ease censorship and allow..."
           },
           {
-            "badge": "NO MORE TANKS",
-            "stem": "Crucially, Gorbachev replaced the Brezhnev Doctrine with ____________, promising that Red Army troops would not..."
+            "badge": "RESTRUCTURING",
+            "stem": "Alongside it, ____________ allowed small private businesses, yet it disrupted ____________ and weakened..."
           },
           {
-            "badge": "UNINTENDED COLLAPSE",
-            "stem": "Once Eastern European citizens realised Moscow would not intervene by force, ____________ swept across..."
+            "badge": "ENDING FORCE",
+            "stem": "Scrapping the ____________ under the \"Sinatra Doctrine\" meant Soviet tanks would no longer stop..."
           }
         ],
-        "watch_out": "Gorbachev launched Glasnost and Perestroika to reform and preserve Soviet communism, never intending to dissolve the USSR.",
-        "prose_hash": "59da02ab32",
-        "prose_fp": "090d1042",
-        "question_hash": "1f18ec9c26"
+        "watch_out": "Gorbachev did not set out to destroy the Soviet Union. He wanted to save communism, but ending censorship and force sped its collapse.",
+        "prose_fp": "9223ac31"
       },
       {
         "stage": 4,
         "passage": [
           {
-            "hint": "Polish union breakthrough",
-            "bullet": "Lech Wałęsa’s Solidarity swept Poland’s June 1989 elections → proved peaceful opposition could end communist rule"
+            "hint": "Solidarity wins",
+            "bullet": "Lech Wałęsa’s Solidarity union won free elections in Poland in June 1989 → proved peaceful change worked"
           },
           {
-            "hint": "Central European border",
-            "bullet": "Hungary opened its Austrian frontier in September 1989 → let thousands of East Germans bypass Berlin"
+            "hint": "Hungary cuts wire",
+            "bullet": "Hungary opened its border with Austria in September 1989 → let thousands of East Germans escape west"
           },
           {
-            "hint": "Press conference blunder",
-            "bullet": "Schabowski’s mistaken 9 November broadcast sent crowds to checkpoints → overwhelmed guards opened the Wall"
+            "hint": "Live TV blunder",
+            "bullet": "Schabowski’s mistaken 9 November broadcast sent crowds to Berlin checkpoints → guards opened the Wall"
           }
         ],
         "context": [
           {
-            "hint": "Silent Soviet barracks",
-            "bullet": "Gorbachev kept Soviet troops inside their barracks → ensured 1989’s revolutions succeeded without bloodshed"
+            "hint": "No Soviet troops",
+            "bullet": "Gorbachev kept Soviet armies in their barracks → let 1989’s revolutions succeed peacefully"
           },
           {
             "hint": "1990 German unity",
-            "bullet": "Breaching the Wall ended forty years of division → delivered peaceful German reunification in 1990"
+            "bullet": "Citizens chipping down the Wall → led to peaceful German reunification eleven months later in 1990"
           }
         ],
         "stems": [
           {
-            "badge": "CHAIN REACTION",
-            "stem": "Peaceful upheaval gathered pace in 1989 when ____________ won Polish elections and ____________ opened its Austrian border."
+            "badge": "PEACEFUL WAVE",
+            "stem": "Change sped up in 1989 when ____________ won Polish elections and ____________ cut its Austrian border fence."
           },
           {
-            "badge": "NOVEMBER 9 BLUNDER",
-            "stem": "During a live press conference on 9 November, spokesman ____________ mistakenly declared that East Berliners could..."
+            "badge": "9 NOVEMBER BLUNDER",
+            "stem": "On live television on 9 November, spokesman ____________ mistakenly announced that travel started..."
           },
           {
             "badge": "FALL AND UNITY",
-            "stem": "Faced with vast crowds and zero Soviet intervention, guards lifted the barriers, paving the way for ____________ in 1990."
+            "stem": "As joyful crowds surged to checkpoints and guards lifted barriers, Germany achieved peaceful ____________ in..."
           }
         ],
-        "watch_out": "The Berlin Wall fell in November 1989, but the Soviet Union itself continued to exist for two more years until December 1991.",
-        "prose_hash": "720ab07a3f",
-        "prose_fp": "1d4153b9",
+        "watch_out": "The Berlin Wall fell in November 1989, but the Soviet Union lasted two more years until December 1991.",
+        "prose_hash": "1a8964c301",
+        "prose_fp": "8a0e4b38",
         "question_hash": "abe4b2e2a9"
       },
       {
         "stage": 5,
         "passage": [
           {
-            "hint": "Crimean house arrest",
-            "bullet": "Communist hardliners detained Gorbachev in Crimea in August 1991 → tried reversing reform and republic independence"
+            "hint": "August 1991 coup",
+            "bullet": "Hardline plotters put Gorbachev under house arrest in August 1991 → tried to save communist rule"
           },
           {
-            "hint": "Parliament tank defiance",
-            "bullet": "Boris Yeltsin rallied Moscow crowds atop a tank → defeated the coup and shattered Party authority"
+            "hint": "Yeltsin on a tank",
+            "bullet": "Russian President Boris Yeltsin climbed onto a tank outside parliament → rallied crowds and defeated the plotters"
           },
           {
-            "hint": "Republics break away",
-            "bullet": "Fifteen constituent republics voted to break away → forced Gorbachev’s resignation on 25 December 1991"
+            "hint": "Christmas Day end",
+            "bullet": "Fifteen republics broke away → Gorbachev resigned on 25 December 1991 and the Soviet flag came down"
           }
         ],
         "context": [
           {
-            "hint": "Eastern bloc contagion",
-            "bullet": "Watching satellite states win freedom in 1989 → inspired Baltic and Soviet republics to demand independence"
+            "hint": "Spread of independence",
+            "bullet": "Seeing Eastern Europe win freedom in 1989 → inspired Baltic states and Ukraine to demand independence"
           },
           {
-            "hint": "End of bipolarity",
-            "bullet": "Lowering the Kremlin flag ended Soviet rule → closed the Cold War’s bipolar era"
+            "hint": "End of the Cold War",
+            "bullet": "Lowering the red flag over the Kremlin → ended Soviet rule and closed the Cold War"
           }
         ],
         "stems": [
           {
-            "badge": "AUGUST PLOT",
-            "stem": "Desperate to stop the fifteen republics breaking away, communist hardliners staged ____________ and placed Gorbachev..."
+            "badge": "AUGUST COUP",
+            "stem": "Trying to stop the fifteen republics breaking away, hardline plotters staged ____________ and placed Gorbachev..."
           },
           {
-            "badge": "POPULAR DEFIANCE",
-            "stem": "Climbing onto a tank outside parliament, ____________ rallied Muscovites and fatally broke the authority of..."
+            "badge": "DEFEATING THE PLOT",
+            "stem": "Climbing onto a tank outside parliament, ____________ rallied Moscow crowds and shattered the power of..."
           },
           {
-            "badge": "FINAL DISSOLUTION",
-            "stem": "As constituent republics voted for independence, Gorbachev resigned on ____________, bringing the Cold War to..."
+            "badge": "FINAL COLLAPSE",
+            "stem": "As republic after republic voted for independence, Gorbachev resigned on ____________, ending..."
           }
         ],
-        "watch_out": "Hardliners launched the August 1991 coup to save the USSR, yet their failure destroyed Communist Party power and sped collapse.",
-        "prose_hash": "c1bd52d4f3",
-        "prose_fp": "4b280d32",
+        "watch_out": "Hardliners launched the August 1991 coup to save the USSR. Instead, their failure broke Communist Party power and sped up collapse.",
+        "prose_hash": "d6070be643",
+        "prose_fp": "fc722cb2",
         "question_hash": "7d596644be"
       }
     ],
     "lesson_7": [
       {
         "stage": 1,
+        "prose_hash": "09eb61ad32",
+        "question_hash": "3a6e4181d2",
         "passage": [
           {
-            "hint": "European peace lens",
-            "bullet": "Nuclear deterrence froze NATO–Warsaw Pact borders in Europe → inspired Gaddis’s Long Peace interpretation"
+            "hint": "Traditional view",
+            "bullet": "Traditional historians like John Lewis Gaddis called 1945–1991 the \"Long Peace\" → nuclear deterrence prevented war in Europe"
           },
           {
-            "hint": "Geographic blind spot",
-            "bullet": "Focusing solely on calm European capitals → ignores devastating Cold War bloodshed across non-European continents"
+            "hint": "Too Europe-focused",
+            "bullet": "Modern global historians call this label Eurocentric → focuses too narrowly on quiet capitals like Paris and Berlin"
           },
           {
-            "hint": "Global proxy battlegrounds",
-            "bullet": "Superpowers exported armed rivalry across Asia, Africa, and Latin America → made war hot globally"
+            "hint": "Hot proxy wars",
+            "bullet": "Looking beyond Europe reveals deadly proxy conflicts → Washington and Moscow fuelled bloodshed across Asia, Africa, and Latin America"
           }
         ],
         "context": [
           {
-            "hint": "Post-1949 shift",
-            "bullet": "Once NATO and the Berlin Airlift stabilised Europe → Cold War combat shifted rapidly into Korea"
+            "hint": "European standoff",
+            "bullet": "US and Soviet tanks faced off in Berlin without firing a shot → kept Europe’s border frozen"
           },
           {
-            "hint": "Historiographical debate",
-            "bullet": "Modern global historians widen the geographic lens → reframe the Cold War around decolonising societies"
+            "hint": "Modern global view",
+            "bullet": "Widening the map beyond Europe → shows the Cold War was anything but peaceful for millions worldwide"
           }
         ],
         "stems": [
           {
             "badge": "TRADITIONAL VIEW",
-            "stem": "Historians such as John Lewis Gaddis described 1945–91 as ____________ because nuclear deterrence kept..."
+            "stem": "Because nuclear deterrence prevented another European world war, historians such as ____________ called 1945–1991 the..."
           },
           {
-            "badge": "GLOBAL CRITIQUE",
-            "stem": "Modern scholars challenge that label as ____________, pointing out that calm in Berlin masked..."
+            "badge": "MODERN CHALLENGE",
+            "stem": "Global historians reject that label as ____________ because it focuses too narrowly on..."
           },
           {
-            "badge": "HOT BATTLEGROUNDS",
-            "stem": "Across Asia, Africa, and Latin America, superpower rivalry erupted into ____________ rather than peaceful stalemate."
+            "badge": "WIDER WORLD",
+            "stem": "Looking beyond Europe shows Washington and Moscow fuelled deadly ____________ across..."
           }
         ],
-        "watch_out": "Calling 1945–91 the Long Peace is accurate only for Europe—millions died in violent Cold War conflicts elsewhere.",
-        "prose_hash": "a523c496da",
-        "prose_fp": "90fb353e",
-        "question_hash": "3a6e4181d2"
+        "watch_out": "The \"Long Peace\" label only fits Europe. Across Asia, Africa, and Latin America, the Cold War brought brutal hot wars.",
+        "prose_fp": "7473b24f"
       },
       {
         "stage": 2,
         "passage": [
           {
-            "hint": "Global South casualties",
-            "bullet": "Over twenty million died across the Global South → including heavy tolls in Korea and Vietnam"
+            "hint": "Twenty million dead",
+            "bullet": "Over twenty million people died across the Global South → including three million in Korea and two million in Vietnam"
           },
           {
-            "hint": "Arming local regimes",
-            "bullet": "Superpowers armed dictatorships and insurgencies from Angola to Afghanistan → escalated post-colonial disputes into slaughter"
+            "hint": "Arming local sides",
+            "bullet": "Competing for regional control, both superpowers armed dictatorships and rebel groups from Angola to Afghanistan"
           },
           {
-            "hint": "Lasting post-colonial scars",
-            "bullet": "Proxy wars shattered newly independent nations → left ruined towns, mass refugees, and unexploded landmines"
+            "hint": "Lasting scars",
+            "bullet": "Even after foreign advisers left → newly independent nations faced ruined villages, refugee camps, and hidden landmines"
           }
         ],
         "context": [
           {
-            "hint": "Afghan and Asian tolls",
-            "bullet": "American intervention in Vietnam and Soviet invasion of Afghanistan → turned ideological rivalry into civilian tragedy"
+            "hint": "Empires ending",
+            "bullet": "European empires collapsed at peak Cold War rivalry → dragged fragile new nations into superpower fights"
           },
           {
-            "hint": "Decolonisation timing",
-            "bullet": "European empires collapsed during peak superpower rivalry → pulled fragile new nations into proxy wars"
+            "hint": "Civilian toll",
+            "bullet": "Heavy bombing and modern weapons → turned superpower rivalry into mass civilian suffering"
           }
         ],
         "stems": [
           {
-            "badge": "DEATH TOLL",
-            "stem": "Between 1945 and 1991, over ____________ lost their lives across ____________, proving the era was far from bloodless."
+            "badge": "HUGE DEATH TOLL",
+            "stem": "Between 1945 and 1991, over ____________ people died across ____________, proving the era was far from bloodless."
           },
           {
-            "badge": "SUPERPOWER MEDDLING",
-            "stem": "Pursuing regional hegemony, both Washington and Moscow supplied weapons to ____________ in countries such as..."
+            "badge": "ARMING RIVALS",
+            "stem": "Competing for regional control, Washington and Moscow supplied weapons to ____________ in nations from..."
           },
           {
-            "badge": "HUMAN LEGACY",
-            "stem": "Long after superpower troops withdrew, post-colonial societies endured ____________ and millions of..."
+            "badge": "LASTING SCARS",
+            "stem": "Long after foreign advisers went home, newly independent countries were left with ____________ and..."
           }
         ],
-        "watch_out": "Proxy wars were rarely invented from scratch by superpowers—Washington and Moscow poured lethal weapons into local post-colonial struggles.",
-        "prose_hash": "f3a3f3601c",
-        "prose_fp": "906e57f1",
+        "watch_out": "Superpowers rarely invented local quarrels from scratch. Instead, Washington and Moscow poured modern weapons into post-colonial conflicts.",
+        "prose_hash": "38ca1d43c1",
+        "prose_fp": "01a31244",
         "question_hash": "62fc374c04"
       },
       {
         "stage": 3,
         "passage": [
           {
-            "hint": "Foreign regime change",
-            "bullet": "CIA covert coups toppled elected leaders in Iran and Guatemala → enforced Western influence secretly"
+            "hint": "CIA secret coups",
+            "bullet": "CIA agents ran secret coups in 1953 and 1954 → toppled elected governments in Iran and Guatemala"
           },
           {
-            "hint": "Worldwide spy networks",
-            "bullet": "Moscow’s KGB ran worldwide espionage rings and funded insurgents → challenged Western influence from the shadows"
+            "hint": "KGB spy rings",
+            "bullet": "Moscow’s KGB ran global spy rings and secret weapon shipments → backed rebel groups overseas"
           },
           {
-            "hint": "Domestic informant state",
-            "bullet": "East Germany’s Stasi recruited neighbour informers and kept millions of files → crushed domestic dissent"
+            "hint": "East German Stasi",
+            "bullet": "East Germany’s Stasi kept huge spy files on millions → pressured neighbours to inform on friends and family"
           }
         ],
         "context": [
           {
-            "hint": "Hypocrisy abroad",
-            "bullet": "Overthrowing elected leaders in Iran and Guatemala → contradicted Washington’s Truman Doctrine rhetoric on free peoples"
+            "hint": "Words vs actions",
+            "bullet": "Toppling elected leaders in Iran and Guatemala → clashed with America’s promise to defend free peoples"
           },
           {
-            "hint": "Post-Wall revelations",
-            "bullet": "Stasi archives opened after the Berlin Wall fell in 1989 → exposed pervasive eastern surveillance"
+            "hint": "Widespread spying",
+            "bullet": "Stasi archives opened after 1989 → revealed deep everyday spying across East Germany"
           }
         ],
         "stems": [
           {
-            "badge": "COVERT COUPS",
-            "stem": "Keeping rivalry below open combat, the American ____________ backed secret coups that overthrew elected leaders in..."
+            "badge": "SECRET COUPS",
+            "stem": "Operating below open war, the American ____________ ran covert coups that toppled elected leaders in..."
           },
           {
-            "badge": "SOVIET ESPIONAGE",
-            "stem": "In response, the Soviet ____________ operated global spy networks and channelled covert funding to..."
+            "badge": "SOVIET SPYING",
+            "stem": "In reply, Moscow’s ____________ ran worldwide spy rings and sent secret ____________ to..."
           },
           {
-            "badge": "INTERNAL SURVEILLANCE",
-            "stem": "Inside East Germany, the ____________ silenced opposition by recruiting ordinary neighbours to..."
+            "badge": "STASI CONTROL",
+            "stem": "Inside East Germany, the ____________ kept vast spy files and pressured ordinary neighbours to..."
           }
         ],
-        "watch_out": "Do not confuse the Soviet KGB intelligence agency with the Stasi, which was East Germany’s domestic secret police.",
-        "prose_hash": "8f39441173",
-        "prose_fp": "a031ee22",
+        "watch_out": "Do not mix up the KGB and the Stasi. The KGB was the Soviet intelligence agency, while the Stasi was East Germany’s secret police.",
+        "prose_hash": "4884362766",
+        "prose_fp": "fce590d9",
         "question_hash": "337b9ac731"
       },
       {
         "stage": 4,
+        "prose_hash": "f69a28b26f",
+        "question_hash": "78c106629f",
         "passage": [
           {
-            "hint": "Early orbital lead",
-            "bullet": "Sputnik 1 in 1957 and Gagarin’s 1961 orbit → rattled American confidence in technological superiority"
+            "hint": "Soviet space firsts",
+            "bullet": "Sputnik 1 in 1957 and Yuri Gagarin in 1961 → let Moscow claim a technological lead over capitalism"
           },
           {
-            "hint": "Lunar prestige race",
-            "bullet": "Massive NASA funding landed Apollo 11 on the Moon in 1969 → reclaimed US prestige"
+            "hint": "American reply",
+            "bullet": "Washington backed NASA to land Apollo 11 on the Moon in July 1969 → later proposed Reagan’s Star Wars shield"
           },
           {
-            "hint": "Dual-use rocket danger",
-            "bullet": "Space rockets mirrored intercontinental ballistic missiles → drove nuclear stockpiles able to destroy Earth repeatedly"
+            "hint": "Deadly missile race",
+            "bullet": "Space rockets doubled as military tech → drove rapid advances in missiles carrying nuclear warheads"
           }
         ],
         "context": [
           {
-            "hint": "Cuban missile link",
-            "bullet": "Early ICBM imbalances exposed during the Space Race → helped trigger Khrushchev’s 1962 gamble in Cuba"
+            "hint": "Prestige battle",
+            "bullet": "Spaceflight acted as a non-violent scoreboard → let each superpower claim its system was superior"
           },
           {
-            "hint": "Soviet economic strain",
-            "bullet": "Matching NASA and Reagan’s Star Wars shield → drained scarce capital from Soviet consumer industries"
+            "hint": "Hidden military goal",
+            "bullet": "Rockets that launched satellites into orbit → could also fire nuclear warheads across continents"
           }
         ],
         "stems": [
           {
-            "badge": "SOVIET BREAKTHROUGHS",
-            "stem": "Technological rivalry intensified when Soviet engineers launched ____________ in 1957 and sent ____________ into orbit in 1961."
+            "badge": "SOVIET FIRSTS",
+            "stem": "Launching ____________ in 1957 and sending ____________ into space in 1961 let Moscow claim..."
           },
           {
-            "badge": "LUNAR RESPONSE",
-            "stem": "Determined to prove Western superiority, Washington poured billions into ____________, culminating in the July 1969..."
+            "badge": "MOON LANDING",
+            "stem": "Determined to answer back, Washington mobilised ____________ to land ____________ on the Moon in..."
           },
           {
-            "badge": "MISSILE PARALLEL",
-            "stem": "Beneath peaceful space exploration lay a deadly ____________, since orbital rockets also carried..."
+            "badge": "MISSILE RACE",
+            "stem": "Beneath the glory of spaceflight, the race drove rapid advances in ____________ carrying..."
           }
         ],
-        "watch_out": "The Space Race was never pure science—the same rocket boosters that launched satellites could deliver nuclear warheads across continents.",
-        "prose_hash": "9d2e212e56",
-        "prose_fp": "26968327",
-        "question_hash": "78c106629f"
+        "watch_out": "The Space Race was not just peaceful science. The same rocket technology built stronger missiles for nuclear warheads.",
+        "prose_fp": "6246d82d"
       },
       {
         "stage": 5,
         "passage": [
           {
-            "hint": "Collective nuclear suicide",
-            "bullet": "Mutually Assured Destruction guaranteed massive nuclear retaliation → turned direct US–Soviet combat into mutual annihilation"
+            "hint": "Collective suicide",
+            "bullet": "Mutually Assured Destruction guaranteed massive nuclear retaliation → turned direct US–Soviet war into mutual suicide"
           },
           {
-            "hint": "Limits of 1970s thaw",
-            "bullet": "Brief 1970s détente slowed missile growth → failed to halt arms sales and covert meddling"
+            "hint": "Limits of détente",
+            "bullet": "Calmer 1970s détente slowed missile building → failed to stop proxy wars and covert plots"
           },
           {
-            "hint": "Displaced global violence",
-            "bullet": "Nuclear terror kept European borders frozen → displaced superpower bloodshed onto four Global South continents"
+            "hint": "Shifted violence",
+            "bullet": "Nuclear fear kept Europe’s border cold for 46 years → pushed superpower violence onto four other continents"
           }
         ],
         "context": [
           {
-            "hint": "Aron’s 1945 prophecy",
-            "bullet": "Confirmed Raymond Aron’s 1945 verdict → nuclear weapons made total war unthinkable yet true peace impossible"
+            "hint": "Global meddling",
+            "bullet": "From Operation Ajax in Iran to Latin America’s \"Dirty Wars\" → covert rivalry scarred four continents"
           },
           {
-            "hint": "Cuban brinkmanship lesson",
-            "bullet": "Surviving October 1962’s nuclear scare → reinforced both capitals’ refusal to fight each other directly"
+            "hint": "Lesson of Cuba",
+            "bullet": "Surviving October 1962’s nuclear brink → strengthened both capitals’ refusal to fight directly"
           }
         ],
         "stems": [
           {
-            "badge": "SUICIDAL DETERRENCE",
-            "stem": "Direct war between Washington and Moscow never occurred because ____________ ensured any nuclear first strike would..."
+            "badge": "FEAR OF DESTRUCTION",
+            "stem": "Direct war between Washington and Moscow never broke out because ____________ meant nuclear war would become..."
           },
           {
-            "badge": "INCOMPLETE THAW",
-            "stem": "Even during periods of ____________ in the 1970s, both superpowers continued competing indirectly through..."
+            "badge": "LIMITED THAW",
+            "stem": "Even during 1970s ____________ talks that slowed missile building, both capitals kept competing through..."
           },
           {
-            "badge": "SYNOPTIC VERDICT",
-            "stem": "Ultimately, nuclear terror kept Europe cold between 1945 and 1991 only by shifting armed conflict into ____________..."
+            "badge": "WORLDWIDE COST",
+            "stem": "Nuclear fear kept Europe cold for forty-six years only by turning much of the wider world into..."
           }
         ],
-        "watch_out": "Détente in the 1970s eased nuclear tensions temporarily—it did not end Cold War espionage or Third World proxy wars.",
-        "prose_hash": "e15c6cd8e5",
-        "prose_fp": "966e4817",
+        "watch_out": "1970s détente eased nuclear tensions for a time, but it never stopped Cold War spying or proxy wars overseas.",
+        "prose_hash": "9d8be1ec22",
+        "prose_fp": "1c4e01ec",
         "question_hash": "3d008c8495"
       }
     ]

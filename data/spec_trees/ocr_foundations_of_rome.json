@@ -1,60 +1,60 @@
 {
   "unitId": "ocr_foundations_of_rome",
   "optionCode": "J198/02 Sec A",
-  "paperLabel": "OCR Paper 2 · Section A (Compulsory Period Study)",
+  "paperLabel": "OCR Paper 2 · Section A (Compulsory Longer Period Study)",
   "courseTitle": "The Foundations of Rome: From Kingship to Republic, 753–440 BC",
   "examDateBoundary": "753–440 BC",
-  "disclaimer": "Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). Independent educational resource by The History Revision Hub — not endorsed by OCR.",
+  "disclaimer": "Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). Independent educational resource by The History Revision Hub — not endorsed by Cambridge OCR.",
   "rescueTop10": [
     {
       "year": "753 BC",
-      "event": "Legendary Founding of Rome by Romulus",
-      "significance": "Palatine fortifications, Asylum, Sabine women, 100 Senators, and patron-client system vs Iron Age hut post-holes."
+      "event": "Aeneas, Romulus & Palatine Archaeology",
+      "significance": "Twins rescued by she-wolf; Romulus slays Remus on Palatine (vs 9th–8th c. hut post-holes & Lapis Niger recei)."
     },
     {
-      "year": "715–642 BC",
-      "event": "Numa Pompilius & Tullus Hostilius",
-      "significance": "Numa establishes Vestals, Pontiffs, and Temple of Janus; Tullus wins Horatii duel and destroys Alba Longa."
+      "year": "c. 750–716 BC",
+      "event": "Sabine Union, 100 Patres & Apotheosis as Quirinus",
+      "significance": "Hersilia’s Sabine women unite Romulus & Titus Tatius; 3 tribes, 30 curiae, 100 patres, 3,000 legion, spolia opima."
+    },
+    {
+      "year": "715–616 BC",
+      "event": "Numa’s Religion, Tullus’ Alba Longa & Ancus’ Ostia",
+      "significance": "Numa’s Vestals/Pontiffs & 43-yr peace; Horatii duel & Alba razed; Ancus’ fetials, Pons Sublicius & Ostia port."
     },
     {
       "year": "616–579 BC",
-      "event": "Tarquinius Priscus & Etruscan Urbanisation",
-      "significance": "Drains Forum via Cloaca Maxima, lays out Circus Maximus, and expands Senate."
+      "event": "Tarquinius Priscus: Ambitus, 100 Senators & Cloaca",
+      "significance": "Tanaquil’s eagle omen, open electioneering, 100 lesser-clan senators, Cloaca Maxima, Circus Maximus & doubled horse."
     },
     {
       "year": "578–535 BC",
-      "event": "Servius Tullius’ Census & Centuriate Reforms",
-      "significance": "Reorganises citizens by wealth into Comitia Centuriata, urban tribes, Servian Walls, and Diana temple."
+      "event": "Servius Tullius: Cradle Flames, Mastarna & Census",
+      "significance": "Tanaquil’s palace regency (vs Vulci François Tomb Mastarna); 5 hoplite classes, 193 centuries & Aventine Diana."
     },
     {
-      "year": "534–509 BC",
-      "event": "Tyranny of Tarquinius Superbus & Lucretia",
-      "significance": "Murders Servius, builds Jupiter Capitolinus temple, and falls in 509 BC after Sextus assaults Lucretia."
+      "year": "535–509 BC",
+      "event": "Tarquinius Superbus: Tyranny, Gabii & Capitol Temple",
+      "significance": "Murders Servius with Tullia; unconsulted Senate, forced labour, Sextus’ poppies at Gabii & huge Jupiter podium."
     },
     {
-      "year": "509–496 BC",
-      "event": "Birth of Republic, Lars Porsenna & Lake Regillus",
-      "significance": "Brutus & Collatinus become first consuls; survive Porsenna of Clusium and Latin League at Lake Regillus."
+      "year": "509 BC",
+      "event": "Lucretia, Brutus, Dual Consuls & Publicola’s Appeal",
+      "significance": "Collatia suicide sparks expulsion; 2 annual consuls, Rex Sacrorum, 300 Senate, Brutus’ sons slain & provocatio."
     },
     {
-      "year": "494 BC",
-      "event": "First Plebeian Secession to Mons Sacer",
-      "significance": "Debt bondage (nexum) drives plebeian walkout; Menenius Agrippa negotiates sacrosanct Tribunes of the Plebs."
+      "year": "509–493 BC",
+      "event": "Silva Arsia, Lars Porsena, Lake Regillus & Latin Pact",
+      "significance": "Cocles/Scaevola/Cloelia vs Tacitus’ surrender & Aricia; Dictator Postumius wins Regillus; 493 Foedus Cassianum."
     },
     {
-      "year": "471 BC",
-      "event": "Volero Publilius’ Reforms (Lex Publilia)",
-      "significance": "Transfers election of plebeian tribunes to the Tribal Assembly (Concilium Plebis), curbing patrician interference."
+      "year": "495–471 BC",
+      "event": "Nexum Debt, First Secession (494) & Lex Publilia (471)",
+      "significance": "Sicinius’ Mons Sacer strike wins sacrosanct Tribunes (lex sacrata); Volero moves votes to Concilium Plebis vs Appius."
     },
     {
-      "year": "451–449 BC",
-      "event": "Decemvirate, Twelve Tables & Second Secession",
-      "significance": "Written Twelve Tables codified, but Appius Claudius’ tyranny (Verginia) sparks the Second Secession."
-    },
-    {
-      "year": "449–445 BC",
-      "event": "Valerio-Horatian Laws & Lex Canuleia",
-      "significance": "Restores appeal, makes plebiscita binding, and Lex Canuleia (445 BC) legalises patrician-plebeian intermarriage."
+      "year": "451–440 BC",
+      "event": "Twelve Tables, Second Secession & 440s Reforms",
+      "significance": "Appius Crassus’ Table XI & Verginia spark 449 Secession; Valerio-Horatian Laws, 445 Canuleia, Consular Tribunes & Censors."
     }
   ],
   "keyTopics": [
@@ -63,14 +63,14 @@
       "number": 1,
       "title": "Key Time Span 1: The legendary kings: Origins of Rome, 753–616 BC",
       "dateFence": "753–440 BC",
-      "outsideFenceWarning": "Stay focused inside 753–440 BC (J198/02 Sec A — zero AO4 modern historians!).",
+      "outsideFenceWarning": "OCR J198/02 Sec A Period Study: Q3 & Q4 use an UNSEEN ancient passage (no author-biography needed on Q3!); Q5* (20m + 5 SPaG) MUST span at least TWO eras!",
       "subTopics": [
         {
           "id": "kt1_1",
           "code": "1.1",
           "title": "1.1 Aeneas, Romulus and Archaeological Origins",
           "dateFence": "753–440 BC",
-          "outsideFenceTrap": "",
+          "outsideFenceTrap": "Stop cleanly at 440 BC—do not confuse fifth-century Consular Tribunes with the 367 BC Licinian-Sextian plebeian consulship or 287 BC Lex Hortensia!",
           "linkedLessonIndices": [
             0
           ],
@@ -80,21 +80,21 @@
               "title": "The Aeneas and Romulus foundation myths",
               "dateTag": "KT 1.1",
               "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The Aeneas and Romulus foundation myths\"?",
+              "recallPrompt": "What key events, individuals, and archaeological/literary evidence must you recall for: \"The Aeneas and Romulus foundation myths\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The Aeneas and Romulus foundation myths.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Fleeing burning Troy with his father Anchises, Aeneas married King Latinus' daughter Lavinia, founded Lavinium, and left his son Ascanius to establish Alba Longa's royal line.",
+                "Saved from drowning by a she-wolf and shepherd Faustulus after Amulius imprisoned Rhea Silvia, the twins disputed six versus twelve vultures in augury before Romulus killed Remus for leaping his Palatine wall."
               ],
               "examLens": {
-                "lensType": "OCR Paper 2 · Section A (Compulsory Period Study)",
+                "lensType": "OCR Paper 2 · Section A (Compulsory Longer Period Study)",
                 "points": [
                   {
-                    "label": "Unseen Passage A (Q3/Q4)",
-                    "text": "Embed 2–3 short \"direct quotes\" from Passage A and test against accurate own knowledge (no provenance needed on Q3/Q4)."
+                    "label": "Unseen Passage Q3 & Q4 (10m + 15m)",
+                    "text": "Quote 2–3 short phrases directly from the unseen Livy/Dionysius passage and test their accuracy against archaeology and wider own knowledge."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The Aeneas and Romulus foundation myths\" against contrasting factors across The Foundations of Rome: From Kingship to Republic, 753–440 BC to reach a sustained judgement."
+                    "label": "Q5* Two-Era Period Essay (20m + 5 SPaG)",
+                    "text": "Connect \"The Aeneas and Romulus foundation myths\" across at least TWO eras (e.g. Kingship vs Early Republic) across our four OCR themes: Politics, Religion/Society, Warfare, and Myth vs Reality."
                   }
                 ]
               },
@@ -105,21 +105,21 @@
               "title": "The nature and origin of the historical evidence for this period, including archaeological and geographical issues",
               "dateTag": "KT 1.1",
               "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The nature and origin of the historical evidence for this period, including archaeological and geographical issues\"?",
+              "recallPrompt": "What key events, individuals, and archaeological/literary evidence must you recall for: \"The nature and origin of the historical evidence for this period, including archaeological and geographical issues\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The nature and origin of the historical evidence for this period, including archaeological and geographical issues.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Writing ~700 years later under Augustus from oral tales and Fabius Pictor, Livy openly admitted early stories were poetic moral legends while Dionysius reshaped them to flatter Greeks.",
+                "Bronze Age pottery, Villanovan hut urns, eighth-century Palatine post-holes, and shifting burials show separate hilltop villages merged gradually around the Forum rather than springing up overnight."
               ],
               "examLens": {
-                "lensType": "OCR Paper 2 · Section A (Compulsory Period Study)",
+                "lensType": "OCR Paper 2 · Section A (Compulsory Longer Period Study)",
                 "points": [
                   {
-                    "label": "Unseen Passage A (Q3/Q4)",
-                    "text": "Embed 2–3 short \"direct quotes\" from Passage A and test against accurate own knowledge (no provenance needed on Q3/Q4)."
+                    "label": "Unseen Passage Q3 & Q4 (10m + 15m)",
+                    "text": "Quote 2–3 short phrases directly from the unseen Livy/Dionysius passage and test their accuracy against archaeology and wider own knowledge."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The nature and origin of the historical evidence for this period, including archaeological and geographical issues\" against contrasting factors across The Foundations of Rome: From Kingship to Republic, 753–440 BC to reach a sustained judgement."
+                    "label": "Q5* Two-Era Period Essay (20m + 5 SPaG)",
+                    "text": "Connect \"The nature and origin of the historical evidence for this period, including archaeological and geographical issues\" across at least TWO eras (e.g. Kingship vs Early Republic) across our four OCR themes: Politics, Religion/Society, Warfare, and Myth vs Reality."
                   }
                 ]
               },
@@ -132,31 +132,31 @@
           "code": "1.2",
           "title": "1.2 Romulus' Institutions, Sabines, Senate and Army",
           "dateFence": "753–440 BC",
-          "outsideFenceTrap": "",
+          "outsideFenceTrap": "Stop cleanly at 440 BC—do not confuse fifth-century Consular Tribunes with the 367 BC Licinian-Sextian plebeian consulship or 287 BC Lex Hortensia!",
           "linkedLessonIndices": [
-            0
+            1
           ],
           "anchors": [
             {
               "id": "kt1_2_a1",
               "title": "Romulus' political initiatives; Rome's relationship with the Sabines; the role of the Senate; Romulus' death",
               "dateTag": "KT 1.2",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"Romulus' political initiatives; Rome's relationship with the Sabines; the role of the Senate; Romulus' death\"?",
+              "lessonIndex": 1,
+              "recallPrompt": "What key events, individuals, and archaeological/literary evidence must you recall for: \"Romulus' political initiatives; Rome's relationship with the Sabines; the role of the Senate; Romulus' death\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: Romulus' political initiatives; Rome's relationship with the Sabines; the role of the Senate; Romulus' death.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Romulus opened the Capitoline Asylum to outsiders, projected royal authority via twelve Etruscan lictors, and appointed 100 patres to advise him in the Senate.",
+                "After Romans seized Sabine women at the Consualia games and Titus Tatius took the Capitoline via Tarpeia, Hersilia and the Sabine mothers stepped between the armies to forge joint kingship."
               ],
               "examLens": {
-                "lensType": "OCR Paper 2 · Section A (Compulsory Period Study)",
+                "lensType": "OCR Paper 2 · Section A (Compulsory Longer Period Study)",
                 "points": [
                   {
-                    "label": "Unseen Passage A (Q3/Q4)",
-                    "text": "Embed 2–3 short \"direct quotes\" from Passage A and test against accurate own knowledge (no provenance needed on Q3/Q4)."
+                    "label": "Unseen Passage Q3 & Q4 (10m + 15m)",
+                    "text": "Quote 2–3 short phrases directly from the unseen Livy/Dionysius passage and test their accuracy against archaeology and wider own knowledge."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"Romulus' political initiatives; Rome's relationship with the Sabines; the role of the Senate; Romulus' death\" against contrasting factors across The Foundations of Rome: From Kingship to Republic, 753–440 BC to reach a sustained judgement."
+                    "label": "Q5* Two-Era Period Essay (20m + 5 SPaG)",
+                    "text": "Connect \"Romulus' political initiatives; Rome's relationship with the Sabines; the role of the Senate; Romulus' death\" across at least TWO eras (e.g. Kingship vs Early Republic) across our four OCR themes: Politics, Religion/Society, Warfare, and Myth vs Reality."
                   }
                 ]
               },
@@ -166,22 +166,22 @@
               "id": "kt1_2_a2",
               "title": "Romulus' religious initiatives",
               "dateTag": "KT 1.2",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"Romulus' religious initiatives\"?",
+              "lessonIndex": 1,
+              "recallPrompt": "What key events, individuals, and archaeological/literary evidence must you recall for: \"Romulus' religious initiatives\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: Romulus' religious initiatives.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Citizens were grouped into three tribes (Ramnes, Tities, Luceres) and thirty curiae supplying a 3,000-man infantry legion, 300 cavalry, and 300 elite Celeres bodyguards.",
+                "Romulus dedicated Acron's armour as spolia opima to Jupiter Feretrius, vowed Jupiter Stator, honoured Hercules, and defeated Fidenae (by ambush) and Veii (winning a 100-year truce)."
               ],
               "examLens": {
-                "lensType": "OCR Paper 2 · Section A (Compulsory Period Study)",
+                "lensType": "OCR Paper 2 · Section A (Compulsory Longer Period Study)",
                 "points": [
                   {
-                    "label": "Unseen Passage A (Q3/Q4)",
-                    "text": "Embed 2–3 short \"direct quotes\" from Passage A and test against accurate own knowledge (no provenance needed on Q3/Q4)."
+                    "label": "Unseen Passage Q3 & Q4 (10m + 15m)",
+                    "text": "Quote 2–3 short phrases directly from the unseen Livy/Dionysius passage and test their accuracy against archaeology and wider own knowledge."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"Romulus' religious initiatives\" against contrasting factors across The Foundations of Rome: From Kingship to Republic, 753–440 BC to reach a sustained judgement."
+                    "label": "Q5* Two-Era Period Essay (20m + 5 SPaG)",
+                    "text": "Connect \"Romulus' religious initiatives\" across at least TWO eras (e.g. Kingship vs Early Republic) across our four OCR themes: Politics, Religion/Society, Warfare, and Myth vs Reality."
                   }
                 ]
               },
@@ -191,22 +191,22 @@
               "id": "kt1_2_a3",
               "title": "Romulus' organisation of the Roman army; Romulus' conflicts with neighbouring communities",
               "dateTag": "KT 1.2",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"Romulus' organisation of the Roman army; Romulus' conflicts with neighbouring communities\"?",
+              "lessonIndex": 1,
+              "recallPrompt": "What key events, individuals, and archaeological/literary evidence must you recall for: \"Romulus' organisation of the Roman army; Romulus' conflicts with neighbouring communities\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: Romulus' organisation of the Roman army; Romulus' conflicts with neighbouring communities.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Proculus Julius swore Romulus rose to heaven in a storm as the god Quirinus, whereas a whispered rumour claimed resentful senators tore him apart before ruling via a one-year interregnum.",
+                "Proculus Julius swore Romulus rose to heaven in a storm as the god Quirinus, whereas a whispered rumour claimed resentful senators tore him apart before ruling via a one-year interregnum."
               ],
               "examLens": {
-                "lensType": "OCR Paper 2 · Section A (Compulsory Period Study)",
+                "lensType": "OCR Paper 2 · Section A (Compulsory Longer Period Study)",
                 "points": [
                   {
-                    "label": "Unseen Passage A (Q3/Q4)",
-                    "text": "Embed 2–3 short \"direct quotes\" from Passage A and test against accurate own knowledge (no provenance needed on Q3/Q4)."
+                    "label": "Unseen Passage Q3 & Q4 (10m + 15m)",
+                    "text": "Quote 2–3 short phrases directly from the unseen Livy/Dionysius passage and test their accuracy against archaeology and wider own knowledge."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"Romulus' organisation of the Roman army; Romulus' conflicts with neighbouring communities\" against contrasting factors across The Foundations of Rome: From Kingship to Republic, 753–440 BC to reach a sustained judgement."
+                    "label": "Q5* Two-Era Period Essay (20m + 5 SPaG)",
+                    "text": "Connect \"Romulus' organisation of the Roman army; Romulus' conflicts with neighbouring communities\" across at least TWO eras (e.g. Kingship vs Early Republic) across our four OCR themes: Politics, Religion/Society, Warfare, and Myth vs Reality."
                   }
                 ]
               },
@@ -219,31 +219,31 @@
           "code": "1.3",
           "title": "1.3 Numa Pompilius, Tullus Hostilius and Ancus Marcius",
           "dateFence": "753–440 BC",
-          "outsideFenceTrap": "",
+          "outsideFenceTrap": "Stop cleanly at 440 BC—do not confuse fifth-century Consular Tribunes with the 367 BC Licinian-Sextian plebeian consulship or 287 BC Lex Hortensia!",
           "linkedLessonIndices": [
-            0
+            2
           ],
           "anchors": [
             {
               "id": "kt1_3_a1",
               "title": "The succession of Numa; Numa's diplomacy and religious policies; Numa's religious reforms",
               "dateTag": "KT 1.3",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The succession of Numa; Numa's diplomacy and religious policies; Numa's religious reforms\"?",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, individuals, and archaeological/literary evidence must you recall for: \"The succession of Numa; Numa's diplomacy and religious policies; Numa's religious reforms\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The succession of Numa; Numa's diplomacy and religious policies; Numa's religious reforms.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Chosen from Sabine Cures after the interregnum, Numa claimed Egeria's guidance to establish the Pontifex Maximus, flamines, Vestal Virgins, Salii, 12-month calendar, and closed Temple of Janus across 43 peaceful years.",
+                "Surviving triplet Publius Horatius slew all three Curiatii; after Mettius Fufetius betrayed Rome at Fidenae, Tullus executed him, razed Alba Longa, settled Albans on the Caelian Hill, and built the Curia Hostilia."
               ],
               "examLens": {
-                "lensType": "OCR Paper 2 · Section A (Compulsory Period Study)",
+                "lensType": "OCR Paper 2 · Section A (Compulsory Longer Period Study)",
                 "points": [
                   {
-                    "label": "Unseen Passage A (Q3/Q4)",
-                    "text": "Embed 2–3 short \"direct quotes\" from Passage A and test against accurate own knowledge (no provenance needed on Q3/Q4)."
+                    "label": "Unseen Passage Q3 & Q4 (10m + 15m)",
+                    "text": "Quote 2–3 short phrases directly from the unseen Livy/Dionysius passage and test their accuracy against archaeology and wider own knowledge."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The succession of Numa; Numa's diplomacy and religious policies; Numa's religious reforms\" against contrasting factors across The Foundations of Rome: From Kingship to Republic, 753–440 BC to reach a sustained judgement."
+                    "label": "Q5* Two-Era Period Essay (20m + 5 SPaG)",
+                    "text": "Connect \"The succession of Numa; Numa's diplomacy and religious policies; Numa's religious reforms\" across at least TWO eras (e.g. Kingship vs Early Republic) across our four OCR themes: Politics, Religion/Society, Warfare, and Myth vs Reality."
                   }
                 ]
               },
@@ -253,22 +253,22 @@
               "id": "kt1_3_a2",
               "title": "The legal system in the reign of Tullus Hostilius; Tullus Hostilius' conflict with Alba Longa",
               "dateTag": "KT 1.3",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The legal system in the reign of Tullus Hostilius; Tullus Hostilius' conflict with Alba Longa\"?",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, individuals, and archaeological/literary evidence must you recall for: \"The legal system in the reign of Tullus Hostilius; Tullus Hostilius' conflict with Alba Longa\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The legal system in the reign of Tullus Hostilius; Tullus Hostilius' conflict with Alba Longa.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Condemned for treason (perduellio) by two duumviri judges after stabbing his weeping sister Horatia, Publius Horatius appealed via provocatio to the Roman citizen assembly and won acquittal.",
+                "Ancus posted Numa's rites on Forum oak boards, introduced 33-day fetial 'just war' spear ceremonies, conquered Politorium and neighbouring Latin towns, and settled thousands of Latins on the Aventine Hill."
               ],
               "examLens": {
-                "lensType": "OCR Paper 2 · Section A (Compulsory Period Study)",
+                "lensType": "OCR Paper 2 · Section A (Compulsory Longer Period Study)",
                 "points": [
                   {
-                    "label": "Unseen Passage A (Q3/Q4)",
-                    "text": "Embed 2–3 short \"direct quotes\" from Passage A and test against accurate own knowledge (no provenance needed on Q3/Q4)."
+                    "label": "Unseen Passage Q3 & Q4 (10m + 15m)",
+                    "text": "Quote 2–3 short phrases directly from the unseen Livy/Dionysius passage and test their accuracy against archaeology and wider own knowledge."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The legal system in the reign of Tullus Hostilius; Tullus Hostilius' conflict with Alba Longa\" against contrasting factors across The Foundations of Rome: From Kingship to Republic, 753–440 BC to reach a sustained judgement."
+                    "label": "Q5* Two-Era Period Essay (20m + 5 SPaG)",
+                    "text": "Connect \"The legal system in the reign of Tullus Hostilius; Tullus Hostilius' conflict with Alba Longa\" across at least TWO eras (e.g. Kingship vs Early Republic) across our four OCR themes: Politics, Religion/Society, Warfare, and Myth vs Reality."
                   }
                 ]
               },
@@ -278,22 +278,22 @@
               "id": "kt1_3_a3",
               "title": "Ancus Marcius' expansion of Rome",
               "dateTag": "KT 1.3",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"Ancus Marcius' expansion of Rome\"?",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, individuals, and archaeological/literary evidence must you recall for: \"Ancus Marcius' expansion of Rome\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: Ancus Marcius' expansion of Rome.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Ancus fortified the west-bank Janiculum Hill linked by the wooden Pons Sublicius bridge, built the Mamertine Forum prison, and founded the river-mouth port and salt pans at Ostia.",
+                "Ancus fortified the west-bank Janiculum Hill linked by the wooden Pons Sublicius bridge, built the Mamertine Forum prison, and founded the river-mouth port and salt pans at Ostia."
               ],
               "examLens": {
-                "lensType": "OCR Paper 2 · Section A (Compulsory Period Study)",
+                "lensType": "OCR Paper 2 · Section A (Compulsory Longer Period Study)",
                 "points": [
                   {
-                    "label": "Unseen Passage A (Q3/Q4)",
-                    "text": "Embed 2–3 short \"direct quotes\" from Passage A and test against accurate own knowledge (no provenance needed on Q3/Q4)."
+                    "label": "Unseen Passage Q3 & Q4 (10m + 15m)",
+                    "text": "Quote 2–3 short phrases directly from the unseen Livy/Dionysius passage and test their accuracy against archaeology and wider own knowledge."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"Ancus Marcius' expansion of Rome\" against contrasting factors across The Foundations of Rome: From Kingship to Republic, 753–440 BC to reach a sustained judgement."
+                    "label": "Q5* Two-Era Period Essay (20m + 5 SPaG)",
+                    "text": "Connect \"Ancus Marcius' expansion of Rome\" across at least TWO eras (e.g. Kingship vs Early Republic) across our four OCR themes: Politics, Religion/Society, Warfare, and Myth vs Reality."
                   }
                 ]
               },
@@ -308,38 +308,38 @@
       "number": 2,
       "title": "Key Time Span 2: The Etruscan kings, 616–509 BC",
       "dateFence": "753–440 BC",
-      "outsideFenceWarning": "Stay focused inside 753–440 BC (J198/02 Sec A — zero AO4 modern historians!).",
+      "outsideFenceWarning": "OCR J198/02 Sec A Period Study: Q3 & Q4 use an UNSEEN ancient passage (no author-biography needed on Q3!); Q5* (20m + 5 SPaG) MUST span at least TWO eras!",
       "subTopics": [
         {
           "id": "kt2_1",
           "code": "2.1",
           "title": "2.1 Tarquinius Priscus, Urban Rome and Etruscan Power",
           "dateFence": "753–440 BC",
-          "outsideFenceTrap": "",
+          "outsideFenceTrap": "Stop cleanly at 440 BC—do not confuse fifth-century Consular Tribunes with the 367 BC Licinian-Sextian plebeian consulship or 287 BC Lex Hortensia!",
           "linkedLessonIndices": [
-            0
+            3
           ],
           "anchors": [
             {
               "id": "kt2_1_a1",
               "title": "The manner in which each monarch gained power; the methods adopted by the Etruscan Kings to secure their power",
               "dateTag": "KT 2.1",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The manner in which each monarch gained power; the methods adopted by the Etruscan Kings to secure their power\"?",
+              "lessonIndex": 3,
+              "recallPrompt": "What key events, individuals, and archaeological/literary evidence must you recall for: \"The manner in which each monarch gained power; the methods adopted by the Etruscan Kings to secure their power\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The manner in which each monarch gained power; the methods adopted by the Etruscan Kings to secure their power.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Urged by his Etruscan wife Tanaquil—who read the Janiculum eagle omen—wealthy half-Corinthian Lucumo won Romans over with inherited riches, sent Ancus' sons away hunting, and canvassed openly (ambitus).",
+                "Priscus packed the Senate with 100 loyal patres minores ('lesser houses'), displayed awe-inspiring Etruscan royal insignia and twelve fasces, and spent personal wealth on plebeian patronage."
               ],
               "examLens": {
-                "lensType": "OCR Paper 2 · Section A (Compulsory Period Study)",
+                "lensType": "OCR Paper 2 · Section A (Compulsory Longer Period Study)",
                 "points": [
                   {
-                    "label": "Unseen Passage A (Q3/Q4)",
-                    "text": "Embed 2–3 short \"direct quotes\" from Passage A and test against accurate own knowledge (no provenance needed on Q3/Q4)."
+                    "label": "Unseen Passage Q3 & Q4 (10m + 15m)",
+                    "text": "Quote 2–3 short phrases directly from the unseen Livy/Dionysius passage and test their accuracy against archaeology and wider own knowledge."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The manner in which each monarch gained power; the methods adopted by the Etruscan Kings to secure their power\" against contrasting factors across The Foundations of Rome: From Kingship to Republic, 753–440 BC to reach a sustained judgement."
+                    "label": "Q5* Two-Era Period Essay (20m + 5 SPaG)",
+                    "text": "Connect \"The manner in which each monarch gained power; the methods adopted by the Etruscan Kings to secure their power\" across at least TWO eras (e.g. Kingship vs Early Republic) across our four OCR themes: Politics, Religion/Society, Warfare, and Myth vs Reality."
                   }
                 ]
               },
@@ -349,22 +349,22 @@
               "id": "kt2_1_a2",
               "title": "The development of the city of Rome; the importance of the Tarquin's personal wealth in gaining popularity",
               "dateTag": "KT 2.1",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The development of the city of Rome; the importance of the Tarquin's personal wealth in gaining popularity\"?",
+              "lessonIndex": 3,
+              "recallPrompt": "What key events, individuals, and archaeological/literary evidence must you recall for: \"The development of the city of Rome; the importance of the Tarquin's personal wealth in gaining popularity\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The development of the city of Rome; the importance of the Tarquin's personal wealth in gaining popularity.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "He drained the marshy Forum valley via the early Cloaca Maxima sewer, built Forum shops, expanded Vestals to six, and laid out the Circus Maximus for Etruscan chariot races and boxing.",
+                "Sacking Latin Apiolae funded the Roman Games, burning rafts defeated the Sabines, Collatia surrendered via deditio, and Latin/Etruscan conquests brought land, tribute, wall stone, and royal prestige."
               ],
               "examLens": {
-                "lensType": "OCR Paper 2 · Section A (Compulsory Period Study)",
+                "lensType": "OCR Paper 2 · Section A (Compulsory Longer Period Study)",
                 "points": [
                   {
-                    "label": "Unseen Passage A (Q3/Q4)",
-                    "text": "Embed 2–3 short \"direct quotes\" from Passage A and test against accurate own knowledge (no provenance needed on Q3/Q4)."
+                    "label": "Unseen Passage Q3 & Q4 (10m + 15m)",
+                    "text": "Quote 2–3 short phrases directly from the unseen Livy/Dionysius passage and test their accuracy against archaeology and wider own knowledge."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The development of the city of Rome; the importance of the Tarquin's personal wealth in gaining popularity\" against contrasting factors across The Foundations of Rome: From Kingship to Republic, 753–440 BC to reach a sustained judgement."
+                    "label": "Q5* Two-Era Period Essay (20m + 5 SPaG)",
+                    "text": "Connect \"The development of the city of Rome; the importance of the Tarquin's personal wealth in gaining popularity\" across at least TWO eras (e.g. Kingship vs Early Republic) across our four OCR themes: Politics, Religion/Society, Warfare, and Myth vs Reality."
                   }
                 ]
               },
@@ -374,22 +374,22 @@
               "id": "kt2_1_a3",
               "title": "The political and economic significance of Tarquinius Priscus' victories",
               "dateTag": "KT 2.1",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The political and economic significance of Tarquinius Priscus' victories\"?",
+              "lessonIndex": 3,
+              "recallPrompt": "What key events, individuals, and archaeological/literary evidence must you recall for: \"The political and economic significance of Tarquinius Priscus' victories\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The political and economic significance of Tarquinius Priscus' victories.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Stopped from renaming tribes when augur Attus Navius sliced a whetstone with a razor, Priscus doubled existing equites centuries to 1,800 instead, before Ancus Marcius' sons hired axe-men to murder him.",
+                "Stopped from renaming tribes when augur Attus Navius sliced a whetstone with a razor, Priscus doubled existing equites centuries to 1,800 instead, before Ancus Marcius' sons hired axe-men to murder him."
               ],
               "examLens": {
-                "lensType": "OCR Paper 2 · Section A (Compulsory Period Study)",
+                "lensType": "OCR Paper 2 · Section A (Compulsory Longer Period Study)",
                 "points": [
                   {
-                    "label": "Unseen Passage A (Q3/Q4)",
-                    "text": "Embed 2–3 short \"direct quotes\" from Passage A and test against accurate own knowledge (no provenance needed on Q3/Q4)."
+                    "label": "Unseen Passage Q3 & Q4 (10m + 15m)",
+                    "text": "Quote 2–3 short phrases directly from the unseen Livy/Dionysius passage and test their accuracy against archaeology and wider own knowledge."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The political and economic significance of Tarquinius Priscus' victories\" against contrasting factors across The Foundations of Rome: From Kingship to Republic, 753–440 BC to reach a sustained judgement."
+                    "label": "Q5* Two-Era Period Essay (20m + 5 SPaG)",
+                    "text": "Connect \"The political and economic significance of Tarquinius Priscus' victories\" across at least TWO eras (e.g. Kingship vs Early Republic) across our four OCR themes: Politics, Religion/Society, Warfare, and Myth vs Reality."
                   }
                 ]
               },
@@ -402,31 +402,31 @@
           "code": "2.2",
           "title": "2.2 Servius Tullius: Omens, Reforms and Army Reorganisation",
           "dateFence": "753–440 BC",
-          "outsideFenceTrap": "",
+          "outsideFenceTrap": "Stop cleanly at 440 BC—do not confuse fifth-century Consular Tribunes with the 367 BC Licinian-Sextian plebeian consulship or 287 BC Lex Hortensia!",
           "linkedLessonIndices": [
-            0
+            4
           ],
           "anchors": [
             {
               "id": "kt2_2_a1",
               "title": "Servius Tullius' reforms; the influence of omens ascribed to Servius Tullius",
               "dateTag": "KT 2.2",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"Servius Tullius' reforms; the influence of omens ascribed to Servius Tullius\"?",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, individuals, and archaeological/literary evidence must you recall for: \"Servius Tullius' reforms; the influence of omens ascribed to Servius Tullius\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: Servius Tullius' reforms; the influence of omens ascribed to Servius Tullius.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Marked out in childhood by harmless flames round his sleeping head, Servius took acting power when Tanaquil hid Priscus' axe-murder from an upper window, ruling without a popular election.",
+                "Registering citizen property across five wealth classes plus eighteen equites centuries, Servius replaced clan warbands with a Greek-style bronze-armoured hoplite phalanx equipped according to wealth."
               ],
               "examLens": {
-                "lensType": "OCR Paper 2 · Section A (Compulsory Period Study)",
+                "lensType": "OCR Paper 2 · Section A (Compulsory Longer Period Study)",
                 "points": [
                   {
-                    "label": "Unseen Passage A (Q3/Q4)",
-                    "text": "Embed 2–3 short \"direct quotes\" from Passage A and test against accurate own knowledge (no provenance needed on Q3/Q4)."
+                    "label": "Unseen Passage Q3 & Q4 (10m + 15m)",
+                    "text": "Quote 2–3 short phrases directly from the unseen Livy/Dionysius passage and test their accuracy against archaeology and wider own knowledge."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"Servius Tullius' reforms; the influence of omens ascribed to Servius Tullius\" against contrasting factors across The Foundations of Rome: From Kingship to Republic, 753–440 BC to reach a sustained judgement."
+                    "label": "Q5* Two-Era Period Essay (20m + 5 SPaG)",
+                    "text": "Connect \"Servius Tullius' reforms; the influence of omens ascribed to Servius Tullius\" across at least TWO eras (e.g. Kingship vs Early Republic) across our four OCR themes: Politics, Religion/Society, Warfare, and Myth vs Reality."
                   }
                 ]
               },
@@ -436,22 +436,22 @@
               "id": "kt2_2_a2",
               "title": "Reorganisation of the army; the political and economic significance of Servius Tullius' victories",
               "dateTag": "KT 2.2",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"Reorganisation of the army; the political and economic significance of Servius Tullius' victories\"?",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, individuals, and archaeological/literary evidence must you recall for: \"Reorganisation of the army; the political and economic significance of Servius Tullius' victories\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: Reorganisation of the army; the political and economic significance of Servius Tullius' victories.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Voting first by unequal block centuries, 18 equites plus 80 First Class centuries cast 98 of 193 votes—securing a majority before middle classes or the single capite censi poor century voted.",
+                "He created four residential urban tribes, added the Quirinal, Viminal, and Esquiline behind an earth agger, and built the federal Aventine Temple of Diana crowned by the Sabine heifer omen."
               ],
               "examLens": {
-                "lensType": "OCR Paper 2 · Section A (Compulsory Period Study)",
+                "lensType": "OCR Paper 2 · Section A (Compulsory Longer Period Study)",
                 "points": [
                   {
-                    "label": "Unseen Passage A (Q3/Q4)",
-                    "text": "Embed 2–3 short \"direct quotes\" from Passage A and test against accurate own knowledge (no provenance needed on Q3/Q4)."
+                    "label": "Unseen Passage Q3 & Q4 (10m + 15m)",
+                    "text": "Quote 2–3 short phrases directly from the unseen Livy/Dionysius passage and test their accuracy against archaeology and wider own knowledge."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"Reorganisation of the army; the political and economic significance of Servius Tullius' victories\" against contrasting factors across The Foundations of Rome: From Kingship to Republic, 753–440 BC to reach a sustained judgement."
+                    "label": "Q5* Two-Era Period Essay (20m + 5 SPaG)",
+                    "text": "Connect \"Reorganisation of the army; the political and economic significance of Servius Tullius' victories\" across at least TWO eras (e.g. Kingship vs Early Republic) across our four OCR themes: Politics, Religion/Society, Warfare, and Myth vs Reality."
                   }
                 ]
               },
@@ -464,31 +464,31 @@
           "code": "2.3",
           "title": "2.3 Tyranny of Tarquinius Superbus and Evidence for the Etruscan Era",
           "dateFence": "753–440 BC",
-          "outsideFenceTrap": "",
+          "outsideFenceTrap": "Stop cleanly at 440 BC—do not confuse fifth-century Consular Tribunes with the 367 BC Licinian-Sextian plebeian consulship or 287 BC Lex Hortensia!",
           "linkedLessonIndices": [
-            0
+            5
           ],
           "anchors": [
             {
               "id": "kt2_3_a1",
               "title": "The tyranny of Tarquinius Superbus; the impact of Tarquinius Superbus' military record",
               "dateTag": "KT 2.3",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The tyranny of Tarquinius Superbus; the impact of Tarquinius Superbus' military record\"?",
+              "lessonIndex": 5,
+              "recallPrompt": "What key events, individuals, and archaeological/literary evidence must you recall for: \"The tyranny of Tarquinius Superbus; the impact of Tarquinius Superbus' military record\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The tyranny of Tarquinius Superbus; the impact of Tarquinius Superbus' military record.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Urged on by Tullia—who drove her carriage over murdered Servius on Vicus Sceleratus—Superbus refused him burial, ruled without election, kept armed bodyguards, held solo capital trials, and ignored the Senate.",
+                "He framed Latin critic Turnus Herdonius with planted swords at Ferentina to merge Latin troops under Roman centurions, forced plebeians into sewer/quarry labour, and bought three Sibylline Books."
               ],
               "examLens": {
-                "lensType": "OCR Paper 2 · Section A (Compulsory Period Study)",
+                "lensType": "OCR Paper 2 · Section A (Compulsory Longer Period Study)",
                 "points": [
                   {
-                    "label": "Unseen Passage A (Q3/Q4)",
-                    "text": "Embed 2–3 short \"direct quotes\" from Passage A and test against accurate own knowledge (no provenance needed on Q3/Q4)."
+                    "label": "Unseen Passage Q3 & Q4 (10m + 15m)",
+                    "text": "Quote 2–3 short phrases directly from the unseen Livy/Dionysius passage and test their accuracy against archaeology and wider own knowledge."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The tyranny of Tarquinius Superbus; the impact of Tarquinius Superbus' military record\" against contrasting factors across The Foundations of Rome: From Kingship to Republic, 753–440 BC to reach a sustained judgement."
+                    "label": "Q5* Two-Era Period Essay (20m + 5 SPaG)",
+                    "text": "Connect \"The tyranny of Tarquinius Superbus; the impact of Tarquinius Superbus' military record\" across at least TWO eras (e.g. Kingship vs Early Republic) across our four OCR themes: Politics, Religion/Society, Warfare, and Myth vs Reality."
                   }
                 ]
               },
@@ -498,22 +498,22 @@
               "id": "kt2_3_a2",
               "title": "The nature and origin of the historical evidence for this period, including both the literary and archaeological sources",
               "dateTag": "KT 2.3",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The nature and origin of the historical evidence for this period, including both the literary and archaeological sources\"?",
+              "lessonIndex": 5,
+              "recallPrompt": "What key events, individuals, and archaeological/literary evidence must you recall for: \"The nature and origin of the historical evidence for this period, including both the literary and archaeological sources\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The nature and origin of the historical evidence for this period, including both the literary and archaeological sources.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Combining forty talents of Suessa Pometia plunder, Etruscan craftsmen like Vulca of Veii, and forced citizen labour, Superbus built the huge Capitoline Jupiter Temple and vaulted the Cloaca Maxima.",
+                "Superbus stormed Volscian Suessa Pometia, captured Gabii via Sextus and the tallest-poppies message (sealed on an oxhide shield treaty), planted colonies at Signia and Circeii, and besieged Ardea."
               ],
               "examLens": {
-                "lensType": "OCR Paper 2 · Section A (Compulsory Period Study)",
+                "lensType": "OCR Paper 2 · Section A (Compulsory Longer Period Study)",
                 "points": [
                   {
-                    "label": "Unseen Passage A (Q3/Q4)",
-                    "text": "Embed 2–3 short \"direct quotes\" from Passage A and test against accurate own knowledge (no provenance needed on Q3/Q4)."
+                    "label": "Unseen Passage Q3 & Q4 (10m + 15m)",
+                    "text": "Quote 2–3 short phrases directly from the unseen Livy/Dionysius passage and test their accuracy against archaeology and wider own knowledge."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The nature and origin of the historical evidence for this period, including both the literary and archaeological sources\" against contrasting factors across The Foundations of Rome: From Kingship to Republic, 753–440 BC to reach a sustained judgement."
+                    "label": "Q5* Two-Era Period Essay (20m + 5 SPaG)",
+                    "text": "Connect \"The nature and origin of the historical evidence for this period, including both the literary and archaeological sources\" across at least TWO eras (e.g. Kingship vs Early Republic) across our four OCR themes: Politics, Religion/Society, Warfare, and Myth vs Reality."
                   }
                 ]
               },
@@ -528,38 +528,38 @@
       "number": 3,
       "title": "Key Time Span 3: Origins of the Republic, 509–494 BC",
       "dateFence": "753–440 BC",
-      "outsideFenceWarning": "Stay focused inside 753–440 BC (J198/02 Sec A — zero AO4 modern historians!).",
+      "outsideFenceWarning": "OCR J198/02 Sec A Period Study: Q3 & Q4 use an UNSEEN ancient passage (no author-biography needed on Q3!); Q5* (20m + 5 SPaG) MUST span at least TWO eras!",
       "subTopics": [
         {
           "id": "kt3_1",
           "code": "3.1",
           "title": "3.1 Expulsion of Superbus, Consulship and Senate",
           "dateFence": "753–440 BC",
-          "outsideFenceTrap": "",
+          "outsideFenceTrap": "Stop cleanly at 440 BC—do not confuse fifth-century Consular Tribunes with the 367 BC Licinian-Sextian plebeian consulship or 287 BC Lex Hortensia!",
           "linkedLessonIndices": [
-            0
+            6
           ],
           "anchors": [
             {
               "id": "kt3_1_a1",
               "title": "The removal of Tarquinius Superbus; the creation of the early Republic including the development of the Consulship and the Senate",
               "dateTag": "KT 3.1",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The removal of Tarquinius Superbus; the creation of the early Republic including the development of the Consulship and the Senate\"?",
+              "lessonIndex": 6,
+              "recallPrompt": "What key events, individuals, and archaeological/literary evidence must you recall for: \"The removal of Tarquinius Superbus; the creation of the early Republic including the development of the Consulship and the Senate\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The removal of Tarquinius Superbus; the creation of the early Republic including the development of the Consulship and the Senate.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "After Prince Sextus Tarquinius threatened Lucretia at swordpoint and she took her own life before witnesses, Lucius Junius Brutus swore over her bloody knife to achieve the removal of Tarquinius Superbus.",
+                "Using his legal authority as Tribune of the Celeres to summon the Forum assembly, Brutus persuaded citizens to bar Rome’s gates and rode to Ardea to win over the army, forcing Superbus into exile at Caere."
               ],
               "examLens": {
-                "lensType": "OCR Paper 2 · Section A (Compulsory Period Study)",
+                "lensType": "OCR Paper 2 · Section A (Compulsory Longer Period Study)",
                 "points": [
                   {
-                    "label": "Unseen Passage A (Q3/Q4)",
-                    "text": "Embed 2–3 short \"direct quotes\" from Passage A and test against accurate own knowledge (no provenance needed on Q3/Q4)."
+                    "label": "Unseen Passage Q3 & Q4 (10m + 15m)",
+                    "text": "Quote 2–3 short phrases directly from the unseen Livy/Dionysius passage and test their accuracy against archaeology and wider own knowledge."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The removal of Tarquinius Superbus; the creation of the early Republic including the development of the Consulship and the Senate\" against contrasting factors across The Foundations of Rome: From Kingship to Republic, 753–440 BC to reach a sustained judgement."
+                    "label": "Q5* Two-Era Period Essay (20m + 5 SPaG)",
+                    "text": "Connect \"The removal of Tarquinius Superbus; the creation of the early Republic including the development of the Consulship and the Senate\" across at least TWO eras (e.g. Kingship vs Early Republic) across our four OCR themes: Politics, Religion/Society, Warfare, and Myth vs Reality."
                   }
                 ]
               },
@@ -572,31 +572,31 @@
           "code": "3.2",
           "title": "3.2 Silva Arsia, Lars Porsena and Lake Regillus",
           "dateFence": "753–440 BC",
-          "outsideFenceTrap": "",
+          "outsideFenceTrap": "Stop cleanly at 440 BC—do not confuse fifth-century Consular Tribunes with the 367 BC Licinian-Sextian plebeian consulship or 287 BC Lex Hortensia!",
           "linkedLessonIndices": [
-            0
+            7
           ],
           "anchors": [
             {
               "id": "kt3_2_a1",
               "title": "Military challenges to the early Republic and the Roman response, including the Battle of Silva Arsia, the invasion of Lars Porsena and the Battle of Lake Regillus",
               "dateTag": "KT 3.2",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"Military challenges to the early Republic and the Roman response, including the Battle of Silva Arsia, the invasion of Lars Porsena and the Battle of Lake Regillus\"?",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, individuals, and archaeological/literary evidence must you recall for: \"Military challenges to the early Republic and the Roman response, including the Battle of Silva Arsia, the invasion of Lars Porsena and the Battle of Lake Regillus\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: Military challenges to the early Republic and the Roman response, including the Battle of Silva Arsia, the invasion of Lars Porsena and the Battle of Lake Regillus.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Consul Lucius Junius Brutus and Prince Arruns Tarquinius speared each other to death in single combat near the Arsian Forest, before Silvanus’ midnight voice panicked the Etruscans and gave Publius Valerius victory.",
+                "Horatius Cocles defended the Pons Sublicius until it was felled, Gaius Mucius Scaevola burned his right hand in Porsena’s altar fire, and hostage Cloelia swam the Tiber with Roman girls under javelin fire."
               ],
               "examLens": {
-                "lensType": "OCR Paper 2 · Section A (Compulsory Period Study)",
+                "lensType": "OCR Paper 2 · Section A (Compulsory Longer Period Study)",
                 "points": [
                   {
-                    "label": "Unseen Passage A (Q3/Q4)",
-                    "text": "Embed 2–3 short \"direct quotes\" from Passage A and test against accurate own knowledge (no provenance needed on Q3/Q4)."
+                    "label": "Unseen Passage Q3 & Q4 (10m + 15m)",
+                    "text": "Quote 2–3 short phrases directly from the unseen Livy/Dionysius passage and test their accuracy against archaeology and wider own knowledge."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"Military challenges to the early Republic and the Roman response, including the Battle of Silva Arsia, the invasion of Lars Porsena and the Battle of Lake Regillus\" against contrasting factors across The Foundations of Rome: From Kingship to Republic, 753–440 BC to reach a sustained judgement."
+                    "label": "Q5* Two-Era Period Essay (20m + 5 SPaG)",
+                    "text": "Connect \"Military challenges to the early Republic and the Roman response, including the Battle of Silva Arsia, the invasion of Lars Porsena and the Battle of Lake Regillus\" across at least TWO eras (e.g. Kingship vs Early Republic) across our four OCR themes: Politics, Religion/Society, Warfare, and Myth vs Reality."
                   }
                 ]
               },
@@ -609,31 +609,31 @@
           "code": "3.3",
           "title": "3.3 Patrician-Plebeian Tensions and Early Republican Evidence",
           "dateFence": "753–440 BC",
-          "outsideFenceTrap": "",
+          "outsideFenceTrap": "Stop cleanly at 440 BC—do not confuse fifth-century Consular Tribunes with the 367 BC Licinian-Sextian plebeian consulship or 287 BC Lex Hortensia!",
           "linkedLessonIndices": [
-            0
+            8
           ],
           "anchors": [
             {
               "id": "kt3_3_a1",
               "title": "Impact of the foundation of the Republic upon the plebeian and patrician class, in particular the tensions developing between the two groups",
               "dateTag": "KT 3.3",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"Impact of the foundation of the Republic upon the plebeian and patrician class, in particular the tensions developing between the two groups\"?",
+              "lessonIndex": 8,
+              "recallPrompt": "What key events, individuals, and archaeological/literary evidence must you recall for: \"Impact of the foundation of the Republic upon the plebeian and patrician class, in particular the tensions developing between the two groups\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: Impact of the foundation of the Republic upon the plebeian and patrician class, in particular the tensions developing between the two groups.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Closing ranks soon after welcoming Sabine chief Appius Claudius Sabinus (c. 504 BC), hereditary patricians monopolised the consulship, controlled the Senate, claimed sole right to read divine auspices, and judged unwritten law.",
+                "Once Tarquin died at Cumae in 495 BC, unpaid citizen-farmers away fighting Sabines, Volsci, and Aequi saw their farms raided and borrowed at high interest to pay wartime tributum, falling into chained nexum bondage."
               ],
               "examLens": {
-                "lensType": "OCR Paper 2 · Section A (Compulsory Period Study)",
+                "lensType": "OCR Paper 2 · Section A (Compulsory Longer Period Study)",
                 "points": [
                   {
-                    "label": "Unseen Passage A (Q3/Q4)",
-                    "text": "Embed 2–3 short \"direct quotes\" from Passage A and test against accurate own knowledge (no provenance needed on Q3/Q4)."
+                    "label": "Unseen Passage Q3 & Q4 (10m + 15m)",
+                    "text": "Quote 2–3 short phrases directly from the unseen Livy/Dionysius passage and test their accuracy against archaeology and wider own knowledge."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"Impact of the foundation of the Republic upon the plebeian and patrician class, in particular the tensions developing between the two groups\" against contrasting factors across The Foundations of Rome: From Kingship to Republic, 753–440 BC to reach a sustained judgement."
+                    "label": "Q5* Two-Era Period Essay (20m + 5 SPaG)",
+                    "text": "Connect \"Impact of the foundation of the Republic upon the plebeian and patrician class, in particular the tensions developing between the two groups\" across at least TWO eras (e.g. Kingship vs Early Republic) across our four OCR themes: Politics, Religion/Society, Warfare, and Myth vs Reality."
                   }
                 ]
               },
@@ -643,22 +643,22 @@
               "id": "kt3_3_a2",
               "title": "The nature and origin of the historical evidence for this period",
               "dateTag": "KT 3.3",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The nature and origin of the historical evidence for this period\"?",
+              "lessonIndex": 8,
+              "recallPrompt": "What key events, individuals, and archaeological/literary evidence must you recall for: \"The nature and origin of the historical evidence for this period\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The nature and origin of the historical evidence for this period.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "After a scarred veteran centurion showed his creditor whip-marks in the Forum, moderate consul Publius Servilius suspended debt arrests to defeat the Volsci, only for hardline Appius Claudius Sabinus to re-chain returning soldiers.",
+                "Writing nearly 500 years later after the 390 BC Gallic fire, Livy and Dionysius relied on annalists since Fabius Pictor who used biased Valerian/Claudian funeral speeches and projected Gracchan-era (133–121 BC) land strife backward."
               ],
               "examLens": {
-                "lensType": "OCR Paper 2 · Section A (Compulsory Period Study)",
+                "lensType": "OCR Paper 2 · Section A (Compulsory Longer Period Study)",
                 "points": [
                   {
-                    "label": "Unseen Passage A (Q3/Q4)",
-                    "text": "Embed 2–3 short \"direct quotes\" from Passage A and test against accurate own knowledge (no provenance needed on Q3/Q4)."
+                    "label": "Unseen Passage Q3 & Q4 (10m + 15m)",
+                    "text": "Quote 2–3 short phrases directly from the unseen Livy/Dionysius passage and test their accuracy against archaeology and wider own knowledge."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The nature and origin of the historical evidence for this period\" against contrasting factors across The Foundations of Rome: From Kingship to Republic, 753–440 BC to reach a sustained judgement."
+                    "label": "Q5* Two-Era Period Essay (20m + 5 SPaG)",
+                    "text": "Connect \"The nature and origin of the historical evidence for this period\" across at least TWO eras (e.g. Kingship vs Early Republic) across our four OCR themes: Politics, Religion/Society, Warfare, and Myth vs Reality."
                   }
                 ]
               },
@@ -673,38 +673,38 @@
       "number": 4,
       "title": "Key Time Span 4: Securing the Republic, 494–440 BC",
       "dateFence": "753–440 BC",
-      "outsideFenceWarning": "Stay focused inside 753–440 BC (J198/02 Sec A — zero AO4 modern historians!).",
+      "outsideFenceWarning": "OCR J198/02 Sec A Period Study: Q3 & Q4 use an UNSEEN ancient passage (no author-biography needed on Q3!); Q5* (20m + 5 SPaG) MUST span at least TWO eras!",
       "subTopics": [
         {
           "id": "kt4_1",
           "code": "4.1",
           "title": "4.1 Sicinius, First Secession and Plebeian Soldier Leverage",
           "dateFence": "753–440 BC",
-          "outsideFenceTrap": "",
+          "outsideFenceTrap": "Stop cleanly at 440 BC—do not confuse fifth-century Consular Tribunes with the 367 BC Licinian-Sextian plebeian consulship or 287 BC Lex Hortensia!",
           "linkedLessonIndices": [
-            0
+            9
           ],
           "anchors": [
             {
               "id": "kt4_1_a1",
               "title": "The development of Plebeian influence on government; Sicinius and the First Secession of the Plebeians",
               "dateTag": "KT 4.1",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The development of Plebeian influence on government; Sicinius and the First Secession of the Plebeians\"?",
+              "lessonIndex": 9,
+              "recallPrompt": "What key events, individuals, and archaeological/literary evidence must you recall for: \"The development of Plebeian influence on government; Sicinius and the First Secession of the Plebeians\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The development of Plebeian influence on government; Sicinius and the First Secession of the Plebeians.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "After plebeians trusted Manius Valerius’ debt promise and defeated the Sabines, Volsci, and Aequi in ten legions, hardline senators led by Appius Claudius blocked debt relief, prompting Valerius to resign in disgust.",
+                "Rejecting murder of the consuls, Sicinius seized the legionary standards and marched the army peacefully across the River Anio to fortify Mons Sacer, leaving patricians defenceless inside Rome."
               ],
               "examLens": {
-                "lensType": "OCR Paper 2 · Section A (Compulsory Period Study)",
+                "lensType": "OCR Paper 2 · Section A (Compulsory Longer Period Study)",
                 "points": [
                   {
-                    "label": "Unseen Passage A (Q3/Q4)",
-                    "text": "Embed 2–3 short \"direct quotes\" from Passage A and test against accurate own knowledge (no provenance needed on Q3/Q4)."
+                    "label": "Unseen Passage Q3 & Q4 (10m + 15m)",
+                    "text": "Quote 2–3 short phrases directly from the unseen Livy/Dionysius passage and test their accuracy against archaeology and wider own knowledge."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The development of Plebeian influence on government; Sicinius and the First Secession of the Plebeians\" against contrasting factors across The Foundations of Rome: From Kingship to Republic, 753–440 BC to reach a sustained judgement."
+                    "label": "Q5* Two-Era Period Essay (20m + 5 SPaG)",
+                    "text": "Connect \"The development of Plebeian influence on government; Sicinius and the First Secession of the Plebeians\" across at least TWO eras (e.g. Kingship vs Early Republic) across our four OCR themes: Politics, Religion/Society, Warfare, and Myth vs Reality."
                   }
                 ]
               },
@@ -714,22 +714,22 @@
               "id": "kt4_1_a2",
               "title": "Change and continuity in patrician and plebeian lives; the power of the patricians relative to the plebeians; problems facing the plebeian class",
               "dateTag": "KT 4.1",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"Change and continuity in patrician and plebeian lives; the power of the patricians relative to the plebeians; problems facing the plebeian class\"?",
+              "lessonIndex": 9,
+              "recallPrompt": "What key events, individuals, and archaeological/literary evidence must you recall for: \"Change and continuity in patrician and plebeian lives; the power of the patricians relative to the plebeians; problems facing the plebeian class\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: Change and continuity in patrician and plebeian lives; the power of the patricians relative to the plebeians; problems facing the plebeian class.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Sent by anxious senators, Menenius Agrippa told the Fable of the Belly and the Limbs to show that starving the Senate withered the whole Roman state, persuading Sicinius to negotiate for legal safeguards.",
+                "Strictly plebeian Tribunes wielded auxilium citizen rescue and intercessio veto power, shielded by a collective lex sacrata oath making anyone harming a tribune cursed to Jupiter alongside two Aventine Plebeian Aediles."
               ],
               "examLens": {
-                "lensType": "OCR Paper 2 · Section A (Compulsory Period Study)",
+                "lensType": "OCR Paper 2 · Section A (Compulsory Longer Period Study)",
                 "points": [
                   {
-                    "label": "Unseen Passage A (Q3/Q4)",
-                    "text": "Embed 2–3 short \"direct quotes\" from Passage A and test against accurate own knowledge (no provenance needed on Q3/Q4)."
+                    "label": "Unseen Passage Q3 & Q4 (10m + 15m)",
+                    "text": "Quote 2–3 short phrases directly from the unseen Livy/Dionysius passage and test their accuracy against archaeology and wider own knowledge."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"Change and continuity in patrician and plebeian lives; the power of the patricians relative to the plebeians; problems facing the plebeian class\" against contrasting factors across The Foundations of Rome: From Kingship to Republic, 753–440 BC to reach a sustained judgement."
+                    "label": "Q5* Two-Era Period Essay (20m + 5 SPaG)",
+                    "text": "Connect \"Change and continuity in patrician and plebeian lives; the power of the patricians relative to the plebeians; problems facing the plebeian class\" across at least TWO eras (e.g. Kingship vs Early Republic) across our four OCR themes: Politics, Religion/Society, Warfare, and Myth vs Reality."
                   }
                 ]
               },
@@ -739,22 +739,22 @@
               "id": "kt4_1_a3",
               "title": "The military implications of the plebeian revolts and the role of soldiers in those revolts; impact of war upon Roman politics",
               "dateTag": "KT 4.1",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The military implications of the plebeian revolts and the role of soldiers in those revolts; impact of war upon Roman politics\"?",
+              "lessonIndex": 9,
+              "recallPrompt": "What key events, individuals, and archaeological/literary evidence must you recall for: \"The military implications of the plebeian revolts and the role of soldiers in those revolts; impact of war upon Roman politics\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The military implications of the plebeian revolts and the role of soldiers in those revolts; impact of war upon Roman politics.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Tribunes gave plebeians a defensive shield strong enough to indict Gaius Marcius Coriolanus during the 491 BC grain famine, yet patricians still monopolised consulships, unwritten courts, nexum contracts, and ager publicus.",
+                "Tribunes gave plebeians a defensive shield strong enough to indict Gaius Marcius Coriolanus during the 491 BC grain famine, yet patricians still monopolised consulships, unwritten courts, nexum contracts, and ager publicus."
               ],
               "examLens": {
-                "lensType": "OCR Paper 2 · Section A (Compulsory Period Study)",
+                "lensType": "OCR Paper 2 · Section A (Compulsory Longer Period Study)",
                 "points": [
                   {
-                    "label": "Unseen Passage A (Q3/Q4)",
-                    "text": "Embed 2–3 short \"direct quotes\" from Passage A and test against accurate own knowledge (no provenance needed on Q3/Q4)."
+                    "label": "Unseen Passage Q3 & Q4 (10m + 15m)",
+                    "text": "Quote 2–3 short phrases directly from the unseen Livy/Dionysius passage and test their accuracy against archaeology and wider own knowledge."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The military implications of the plebeian revolts and the role of soldiers in those revolts; impact of war upon Roman politics\" against contrasting factors across The Foundations of Rome: From Kingship to Republic, 753–440 BC to reach a sustained judgement."
+                    "label": "Q5* Two-Era Period Essay (20m + 5 SPaG)",
+                    "text": "Connect \"The military implications of the plebeian revolts and the role of soldiers in those revolts; impact of war upon Roman politics\" across at least TWO eras (e.g. Kingship vs Early Republic) across our four OCR themes: Politics, Religion/Society, Warfare, and Myth vs Reality."
                   }
                 ]
               },
@@ -767,31 +767,31 @@
           "code": "4.2",
           "title": "4.2 Volero Publilius (471 BC) and the Appius Claudius Family",
           "dateFence": "753–440 BC",
-          "outsideFenceTrap": "",
+          "outsideFenceTrap": "Stop cleanly at 440 BC—do not confuse fifth-century Consular Tribunes with the 367 BC Licinian-Sextian plebeian consulship or 287 BC Lex Hortensia!",
           "linkedLessonIndices": [
-            0
+            10
           ],
           "anchors": [
             {
               "id": "kt4_2_a1",
               "title": "The Volero Publilius uprising and the reforms of 471",
               "dateTag": "KT 4.2",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The Volero Publilius uprising and the reforms of 471\"?",
+              "lessonIndex": 10,
+              "recallPrompt": "What key events, individuals, and archaeological/literary evidence must you recall for: \"The Volero Publilius uprising and the reforms of 471\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The Volero Publilius uprising and the reforms of 471.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Consul Spurius Cassius was executed in 485 BC on charges of regnum for proposing to share ager publicus, patricians used clientes to elect tame tribunes, and Tribune Gnaeus Genucius died mysteriously in 473 BC.",
+                "Ordered to enlist as a common soldier while frightened tribunes stayed silent, Volero threw off the lictor, rallied the Forum crowd to snap the fasces, and won election as Tribune for 472 BC."
               ],
               "examLens": {
-                "lensType": "OCR Paper 2 · Section A (Compulsory Period Study)",
+                "lensType": "OCR Paper 2 · Section A (Compulsory Longer Period Study)",
                 "points": [
                   {
-                    "label": "Unseen Passage A (Q3/Q4)",
-                    "text": "Embed 2–3 short \"direct quotes\" from Passage A and test against accurate own knowledge (no provenance needed on Q3/Q4)."
+                    "label": "Unseen Passage Q3 & Q4 (10m + 15m)",
+                    "text": "Quote 2–3 short phrases directly from the unseen Livy/Dionysius passage and test their accuracy against archaeology and wider own knowledge."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The Volero Publilius uprising and the reforms of 471\" against contrasting factors across The Foundations of Rome: From Kingship to Republic, 753–440 BC to reach a sustained judgement."
+                    "label": "Q5* Two-Era Period Essay (20m + 5 SPaG)",
+                    "text": "Connect \"The Volero Publilius uprising and the reforms of 471\" across at least TWO eras (e.g. Kingship vs Early Republic) across our four OCR themes: Politics, Religion/Society, Warfare, and Myth vs Reality."
                   }
                 ]
               },
@@ -801,22 +801,22 @@
               "id": "kt4_2_a2",
               "title": "The impact of Appius Claudius and his family upon patrician and plebeian relations",
               "dateTag": "KT 4.2",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The impact of Appius Claudius and his family upon patrician and plebeian relations\"?",
+              "lessonIndex": 10,
+              "recallPrompt": "What key events, individuals, and archaeological/literary evidence must you recall for: \"The impact of Appius Claudius and his family upon patrician and plebeian relations\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The impact of Appius Claudius and his family upon patrician and plebeian relations.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Re-elected with Gaius Laetorius, Volero moved election of Tribunes (expanded to five) and Aediles from the client-manipulated Comitia Curiata to the geographic, patrician-free Concilium Plebis.",
+                "Mirroring his father’s 495 BC harshness, Consul Appius Claudius tried to arrest Tribune Laetorius in the Forum until moderate co-consul Titus Quinctius Capitolinus led Appius inside the Curia and passed the Lex Publilia."
               ],
               "examLens": {
-                "lensType": "OCR Paper 2 · Section A (Compulsory Period Study)",
+                "lensType": "OCR Paper 2 · Section A (Compulsory Longer Period Study)",
                 "points": [
                   {
-                    "label": "Unseen Passage A (Q3/Q4)",
-                    "text": "Embed 2–3 short \"direct quotes\" from Passage A and test against accurate own knowledge (no provenance needed on Q3/Q4)."
+                    "label": "Unseen Passage Q3 & Q4 (10m + 15m)",
+                    "text": "Quote 2–3 short phrases directly from the unseen Livy/Dionysius passage and test their accuracy against archaeology and wider own knowledge."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The impact of Appius Claudius and his family upon patrician and plebeian relations\" against contrasting factors across The Foundations of Rome: From Kingship to Republic, 753–440 BC to reach a sustained judgement."
+                    "label": "Q5* Two-Era Period Essay (20m + 5 SPaG)",
+                    "text": "Connect \"The impact of Appius Claudius and his family upon patrician and plebeian relations\" across at least TWO eras (e.g. Kingship vs Early Republic) across our four OCR themes: Politics, Religion/Society, Warfare, and Myth vs Reality."
                   }
                 ]
               },
@@ -829,31 +829,31 @@
           "code": "4.3",
           "title": "4.3 Decemvirates, Twelve Tables, Second Secession and Valerio-Horatian Laws",
           "dateFence": "753–440 BC",
-          "outsideFenceTrap": "",
+          "outsideFenceTrap": "Stop cleanly at 440 BC—do not confuse fifth-century Consular Tribunes with the 367 BC Licinian-Sextian plebeian consulship or 287 BC Lex Hortensia!",
           "linkedLessonIndices": [
-            0
+            11
           ],
           "anchors": [
             {
               "id": "kt4_3_a1",
               "title": "The Decemvirates, Second Secession and Twelve Tables",
               "dateTag": "KT 4.3",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The Decemvirates, Second Secession and Twelve Tables\"?",
+              "lessonIndex": 11,
+              "recallPrompt": "What key events, individuals, and archaeological/literary evidence must you recall for: \"The Decemvirates, Second Secession and Twelve Tables\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The Decemvirates, Second Secession and Twelve Tables.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "After Terentilius Harsa demanded written limits on consuls in 462 BC and envoys studied Solon’s laws in Athens (454 BC), Rome suspended consuls and tribunes in 451 BC for the First Decemvirate, which fairly wrote Ten Tables.",
+                "Parading 120 axe-bearing lictors and refusing to resign, Appius Claudius Crassus enacted Table XI banning intermarriage, had hero Siccius Dentatus murdered, and rigged a slave claim on Verginia, whom father Verginius stabbed to save her freedom."
               ],
               "examLens": {
-                "lensType": "OCR Paper 2 · Section A (Compulsory Period Study)",
+                "lensType": "OCR Paper 2 · Section A (Compulsory Longer Period Study)",
                 "points": [
                   {
-                    "label": "Unseen Passage A (Q3/Q4)",
-                    "text": "Embed 2–3 short \"direct quotes\" from Passage A and test against accurate own knowledge (no provenance needed on Q3/Q4)."
+                    "label": "Unseen Passage Q3 & Q4 (10m + 15m)",
+                    "text": "Quote 2–3 short phrases directly from the unseen Livy/Dionysius passage and test their accuracy against archaeology and wider own knowledge."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The Decemvirates, Second Secession and Twelve Tables\" against contrasting factors across The Foundations of Rome: From Kingship to Republic, 753–440 BC to reach a sustained judgement."
+                    "label": "Q5* Two-Era Period Essay (20m + 5 SPaG)",
+                    "text": "Connect \"The Decemvirates, Second Secession and Twelve Tables\" across at least TWO eras (e.g. Kingship vs Early Republic) across our four OCR themes: Politics, Religion/Society, Warfare, and Myth vs Reality."
                   }
                 ]
               },
@@ -863,22 +863,22 @@
               "id": "kt4_3_a2",
               "title": "The Valerio-Horatian laws and the other reforms of the 440s",
               "dateTag": "KT 4.3",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The Valerio-Horatian laws and the other reforms of the 440s\"?",
+              "lessonIndex": 11,
+              "recallPrompt": "What key events, individuals, and archaeological/literary evidence must you recall for: \"The Valerio-Horatian laws and the other reforms of the 440s\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The Valerio-Horatian laws and the other reforms of the 440s.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Roused by Verginius and Icilius, both Roman armies occupied the Aventine Hill and marched with civilian families to Mons Sacer, negotiating only with Valerius and Horatius until the isolated Decemvirs abdicated.",
+                "Consuls Valerius and Horatius restored provocatio, tribunician sacrosanctity, binding plebiscita, and bronze Twelve Tables (449 BC), followed by the Lex Canuleia on intermarriage (445 BC), Consular Tribunes (444 BC), and Censorship (443 BC)."
               ],
               "examLens": {
-                "lensType": "OCR Paper 2 · Section A (Compulsory Period Study)",
+                "lensType": "OCR Paper 2 · Section A (Compulsory Longer Period Study)",
                 "points": [
                   {
-                    "label": "Unseen Passage A (Q3/Q4)",
-                    "text": "Embed 2–3 short \"direct quotes\" from Passage A and test against accurate own knowledge (no provenance needed on Q3/Q4)."
+                    "label": "Unseen Passage Q3 & Q4 (10m + 15m)",
+                    "text": "Quote 2–3 short phrases directly from the unseen Livy/Dionysius passage and test their accuracy against archaeology and wider own knowledge."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The Valerio-Horatian laws and the other reforms of the 440s\" against contrasting factors across The Foundations of Rome: From Kingship to Republic, 753–440 BC to reach a sustained judgement."
+                    "label": "Q5* Two-Era Period Essay (20m + 5 SPaG)",
+                    "text": "Connect \"The Valerio-Horatian laws and the other reforms of the 440s\" across at least TWO eras (e.g. Kingship vs Early Republic) across our four OCR themes: Politics, Religion/Society, Warfare, and Myth vs Reality."
                   }
                 ]
               },
@@ -888,22 +888,22 @@
               "id": "kt4_3_a3",
               "title": "The nature and origin of the historical evidence for this period",
               "dateTag": "KT 4.3",
-              "lessonIndex": 0,
-              "recallPrompt": "What key historical facts and ancient evidence must you recall for: \"The nature and origin of the historical evidence for this period\"?",
+              "lessonIndex": 11,
+              "recallPrompt": "What key events, individuals, and archaeological/literary evidence must you recall for: \"The nature and origin of the historical evidence for this period\"?",
               "facts": [
-                "Verbatim OCR J198 Specification Clause: The nature and origin of the historical evidence for this period.",
-                "Pair accurate classical names, places, and dates BC with ancient literary and archaeological witnesses."
+                "Archaic Latin Twelve Tables clauses preserved by Cicero and Gellius prove genuine fifth-century codification, whereas Verginia mirroring 509 BC Lucretia and retrojected 287 BC plebiscita laws show late annalistic shaping.",
+                "Archaic Latin Twelve Tables clauses preserved by Cicero and Gellius prove genuine fifth-century codification, whereas Verginia mirroring 509 BC Lucretia and retrojected 287 BC plebiscita laws show late annalistic shaping."
               ],
               "examLens": {
-                "lensType": "OCR Paper 2 · Section A (Compulsory Period Study)",
+                "lensType": "OCR Paper 2 · Section A (Compulsory Longer Period Study)",
                 "points": [
                   {
-                    "label": "Unseen Passage A (Q3/Q4)",
-                    "text": "Embed 2–3 short \"direct quotes\" from Passage A and test against accurate own knowledge (no provenance needed on Q3/Q4)."
+                    "label": "Unseen Passage Q3 & Q4 (10m + 15m)",
+                    "text": "Quote 2–3 short phrases directly from the unseen Livy/Dionysius passage and test their accuracy against archaeology and wider own knowledge."
                   },
                   {
-                    "label": "20-Mark Essay Link",
-                    "text": "Weigh \"The nature and origin of the historical evidence for this period\" against contrasting factors across The Foundations of Rome: From Kingship to Republic, 753–440 BC to reach a sustained judgement."
+                    "label": "Q5* Two-Era Period Essay (20m + 5 SPaG)",
+                    "text": "Connect \"The nature and origin of the historical evidence for this period\" across at least TWO eras (e.g. Kingship vs Early Republic) across our four OCR themes: Politics, Religion/Society, Warfare, and Myth vs Reality."
                   }
                 ]
               },

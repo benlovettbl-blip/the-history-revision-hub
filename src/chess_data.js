@@ -3229,7 +3229,7 @@ export const HISTORICAL_CHESS_SPOTLIGHTS = [
     drill: {
       headline: 'The Berserker Shock Attack (2-Minute Tactical Drill)',
       scenario:
-        'White has mobilized their knight and bishop against Black’s uncastled f7 square. Channel your inner Viking berserker: what aggressive sacrifice blows open Black’s king defences?',
+        'White has mobilised their knight and bishop against Black’s uncastled f7 square. Channel your inner Viking berserker: what aggressive sacrifice blows open Black’s king defences?',
       hint: 'Look for a forcing check on f7 that drags the Black monarch out into the cold.',
       solution:
         '1. Bxf7+! Kxf7 2. Ng5+ Ke8 3. Ne6! — The knight fork traps Black’s queen on d8, forcing an immediate resignation!',
@@ -3245,7 +3245,7 @@ export const HISTORICAL_CHESS_SPOTLIGHTS = [
     icon: 'fa-horse-head',
     color: '#dc2626',
     excerpt:
-      'Napoleon Bonaparte was notorious for playing chess at lightning speed, frequently knocking over pieces in impatience. Playing against Madame de Rémusat before his coronation as Emperor, Napoleon launched premature cavalry raids with his knights, leaving his rear guard defenseless.',
+      'Napoleon Bonaparte was notorious for playing chess at lightning speed, frequently knocking over pieces in impatience. Playing against Madame de Rémusat before his coronation as Emperor, Napoleon launched premature cavalry raids with his knights, leaving his rear guard defenceless.',
     didYouKnow:
       'Napoleon’s personal chess set from his exile on Saint Helena was carved from ivory with Chinese characters, sent to him by admiring British sympathizers.',
     drill: {
@@ -3276,7 +3276,7 @@ export const HISTORICAL_CHESS_SPOTLIGHTS = [
         'Fischer famously surprised Spassky by playing 1. c4 (English Opening) instead of his customary 1. e4. In the middlegame, White has an open f-file and an active light-squared bishop. How does White deliver the positional coup de grâce?',
       hint: 'A devastating bishop sacrifice on e6 dismantles Black’s pawn wall and clears the path for the queen.',
       solution:
-        '1. e5! dxe5 2. Ne4! — Transferring the knight to d6 while paralyzing Spassky’s dark-squared bishop, cementing an inescapable bind.',
+        '1. e5! dxe5 2. Ne4! — Transferring the knight to d6 while paralysing Spassky’s dark-squared bishop, cementing an inescapable bind.',
       hingeQuestion:
         'How did proxy competitions like the 1972 World Chess Championship allow superpowers to compete without triggering nuclear war?',
     },
@@ -3969,3 +3969,84 @@ export const HISTORICAL_CHESS_QUOTES = [
     era: 'World Champion 1985–2000',
   },
 ];
+
+// Pupil Callsign & Handle Reference Registry (100% GDPR Anonymous)
+export const DEFAULT_LOCAL_NAME_MAP = {
+  p_1789653842949: 'Sir Francis Drake',
+  p_1789653874979: 'Andreas Vesalius',
+  p_1789653816754: 'Alexander Fleming',
+  p_1789653887768: 'The Shuttle Diplomat',
+  p_1789653828428: 'The Thomas Splint',
+  p_1789653854856: 'Joseph Lister',
+  p_1789653903667: 'The Tudor Spymaster',
+  p_1789653983357: 'The Golden Stresemann',
+  p_1789653925819: 'The White Rose',
+  p_1789653972946: 'The RAMC Field Medic',
+  p_1789653960520: 'William Harvey',
+  p_1789653940195: 'The Bar Lev Defender',
+  p_1791467946326: 'The Armada Fireship',
+};
+
+export const PLAYER_USERNAMES = {
+  p_1789653842949: 'FrancisDrake',
+  p_1789653874979: 'AndreasVesalius',
+  p_1789653816754: 'AlexanderFleming',
+  p_1789653887768: 'ShuttleDiplomat',
+  p_1789653828428: 'ThomasSplint',
+  p_1789653854856: 'JosephLister',
+  p_1789653903667: 'TudorSpymaster',
+  p_1789653983357: 'GoldenStresemann',
+  p_1789653925819: 'WhiteRose',
+  p_1789653972946: 'RAMCFieldMedic',
+  p_1789653960520: 'WilliamHarvey',
+  p_1789653940195: 'BarLevDefender',
+  p_1791467946326: 'ArmadaFireship',
+};
+
+export const CALLSIGN_MAP = {
+  Grandmaster_01: 'Sir Francis Drake',
+  Grandmaster_02: 'Andreas Vesalius',
+  Grandmaster_04: 'The Shuttle Diplomat',
+  Grandmaster_07: 'The Tudor Spymaster',
+  Grandmaster_12: 'The Bar Lev Defender',
+  Knight_04: 'The Shuttle Diplomat',
+  Knight_09: 'The White Rose',
+  Bishop_05: 'The Thomas Splint',
+  Bishop_10: 'The RAMC Field Medic',
+  Rook_03: 'Alexander Fleming',
+  Rook_08: 'The Golden Stresemann',
+  Pawn_06: 'Joseph Lister',
+  Pawn_11: 'William Harvey',
+  Knight_13: 'The Armada Fireship',
+  'The Armada Fireship': 'The Armada Fireship',
+  'Sir Francis Drake': 'Sir Francis Drake',
+  'Andreas Vesalius': 'Andreas Vesalius',
+  'Alexander Fleming': 'Alexander Fleming',
+  'The Shuttle Diplomat': 'The Shuttle Diplomat',
+  'The Thomas Splint': 'The Thomas Splint',
+  'Joseph Lister': 'Joseph Lister',
+  'The Tudor Spymaster': 'The Tudor Spymaster',
+  'The Golden Stresemann': 'The Golden Stresemann',
+  'The White Rose': 'The White Rose',
+  'The RAMC Field Medic': 'The RAMC Field Medic',
+  'William Harvey': 'William Harvey',
+  'The Bar Lev Defender': 'The Bar Lev Defender',
+  'The Iron Chancellor': 'The Golden Stresemann',
+  'The Dreadnought Admiral': 'Sir Francis Drake',
+  'The Black Prince': 'The Thomas Splint',
+  'The Trafalgar Admiral': 'The Shuttle Diplomat',
+  'The Viking Berserker': 'The Armada Fireship',
+  'The Jutland Tactician': 'Andreas Vesalius',
+  'The Ironside': 'Joseph Lister',
+  "The Barons' Champion": 'The Bar Lev Defender',
+  'The Mechanical Turk': 'William Harvey',
+  'The Iron Duke': 'Alexander Fleming',
+  'The Viking Jarl': 'The White Rose',
+  'The Waterloo Grenadier': 'The RAMC Field Medic',
+};
+if (Array.isArray(APPROVED_CHESS_CALLSIGNS)) {
+  APPROVED_CHESS_CALLSIGNS.forEach((cs) => {
+    CALLSIGN_MAP[cs] = cs;
+  });
+}
+export const CALLSIGN_TO_FIRST_NAME = CALLSIGN_MAP;

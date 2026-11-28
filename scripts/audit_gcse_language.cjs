@@ -42,6 +42,7 @@ const BANNED_CORPORATE_JARGON = [
 
 // Official Pearson Edexcel GCSE (9–1) Issue 6 Specification Files per Unit
 const GCSE_SPEC_FILE_MAP = {
+  american_west: 'paper2_p3_american_west.json',
   edexcel_medicine: 'paper1_11_medicine_britain.json',
   eee: 'paper2_b4_early_elizabethan_england.json',
   gcse_cold_war: 'paper2_p4_superpower_cold_war.json',
@@ -88,9 +89,13 @@ const GCSE_SPEC_SUMMARY_GUARDRAILS = {
   gcse_cold_war: [
     { regex: /\b199[2-9]\b|\bputin\b|\byeltsin.*199[3-9]\b/i, fix: 'Out of period! Pearson Edexcel Option P4 strictly covers 1941–91 (ends with collapse of the Soviet Union, Dec 1991).' },
   ],
+  american_west: [
+    { regex: /\bindian\s+citizenship\s+act\b|\b1924\b|\balcatraz\b|\bwounded\s+knee\s+1973\b|\bdust\s+bowl\b/i, fix: 'Out of period! Pearson Edexcel Option P3 strictly covers c1835–c1895.' },
+  ],
 };
 
 const TARGET_GCSE_UNITS = [
+  'american_west',
   'cme_new',
   'gcse_cold_war',
   'edexcel_medicine',

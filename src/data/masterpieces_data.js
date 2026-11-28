@@ -408,7 +408,7 @@ export const MASTERPIECES_DATA = [
       'Joseph Wright of Derby, Self-Portrait (c. 1765–1768), Derby Museum and Art Gallery',
     curatorBadge: 'The Enlightenment · The Lunar Society & Scientific Revolution',
     curatorHook:
-      'A dramatic nocturnal masterpiece of the Age of Enlightenment. An itinerant natural philosopher demonstrates the creation of a vacuum by pumping air out of a glass receiver containing a live white cockatoo, surrounded by an intimate circle of observers whose reactions span cold scientific detachment, youthful wonder, and agonizing grief.',
+      'A dramatic nocturnal masterpiece of the Age of Enlightenment. An itinerant natural philosopher demonstrates the creation of a vacuum by pumping air out of a glass receiver containing a live white cockatoo, surrounded by an intimate circle of observers whose reactions span cold scientific detachment, youthful wonder, and agonising grief.',
     thematicLinks: [
       'The Scientific Revolution & Enlightenment in Britain',
       'The Lunar Society of Birmingham & Industrial Pioneers',
@@ -545,7 +545,7 @@ export const MASTERPIECES_DATA = [
       riddle:
         'Look closely at the large box lantern sitting on the earth between the firing squad and the condemned: Who does its light deliberately illuminate, and who does it plunge into impenetrable darkness?',
       reveal:
-        'The square yellow lantern is the sole artificial light source in the painting. Instead of illuminating the faces of the soldiers who brought it, its harsh geometric beam shines exclusively on the condemned martyrs and the pool of blood, while casting the faceless French troops in cold shadow—a visual metaphor showing that the Enlightenment ("The Age of Light") had produced mechanized slaughter!',
+        'The square yellow lantern is the sole artificial light source in the painting. Instead of illuminating the faces of the soldiers who brought it, its harsh geometric beam shines exclusively on the condemned martyrs and the pool of blood, while casting the faceless French troops in cold shadow—a visual metaphor showing that the Enlightenment ("The Age of Light") had produced mechanised slaughter!',
     },
   },
   {
@@ -613,7 +613,7 @@ export const MASTERPIECES_DATA = [
         color: '#ef4444',
         icon: 'fa-gavel',
         question:
-          'Discussion Prompt: Was Hogarth’s primary purpose to blame and punish the moral depravity of the poor, or was he weaponizing shocking visual propaganda to force Parliament to regulate ruthless commercial distillers?',
+          'Discussion Prompt: Was Hogarth’s primary purpose to blame and punish the moral depravity of the poor, or was he weaponising shocking visual propaganda to force Parliament to regulate ruthless commercial distillers?',
         teacherHint:
           'Remind pupils that Hogarth published this alongside *Beer Street* specifically to influence the debate on the Gin Act 1751.',
       },
@@ -690,9 +690,9 @@ export const MASTERPIECES_DATA = [
         color: '#ef4444',
         icon: 'fa-gavel',
         question:
-          'Discussion Prompt: Was Sargent’s monumental frieze intended as a patriotic tribute to British soldierly stoicism and brotherhood, or is it an anti-heroic indictment of modern industrialized slaughter that blinded a generation?',
+          'Discussion Prompt: Was Sargent’s monumental frieze intended as a patriotic tribute to British soldierly stoicism and brotherhood, or is it an anti-heroic indictment of modern industrialised slaughter that blinded a generation?',
         teacherHint:
-          'Mention E.M. Forster’s review observing that the painting reveals war not as glorious combat, but as pathetic, mechanized suffering.',
+          'Mention E.M. Forster’s review observing that the painting reveals war not as glorious combat, but as pathetic, mechanised suffering.',
       },
     ],
     detectiveRiddle: {
@@ -803,7 +803,7 @@ export const MASTERPIECES_DATA = [
     artistBio: {
       headline: 'The Court Painters of the Tudor Royal Household',
       summary:
-        'Commissioned in the final years of Henry VIII’s reign by artists in the royal workshop following the death of Hans Holbein the Younger. The composition unites living and deceased royals in an idealized architectural palace to broadcast dynastic stability.',
+        'Commissioned in the final years of Henry VIII’s reign by artists in the royal workshop following the death of Hans Holbein the Younger. The composition unites living and deceased royals in an idealised architectural palace to broadcast dynastic stability.',
       fastFacts: [
         'Depicts Henry VIII alongside Jane Seymour eight years after her death in childbirth in 1537.',
         'Prince Edward stands at his father’s right hand, receiving the symbolic transfer of supreme regal power.',
@@ -881,7 +881,7 @@ export const MASTERPIECES_DATA = [
         'Court painter to the Electors of Saxony at Wittenberg and close personal friend of Martin Luther. Cranach ran an innovative workshop that produced woodcuts, broadsheets, and portraits that spread Protestant doctrine across Europe.',
       fastFacts: [
         'Served as mayor of Wittenberg and was godfather to Martin Luther’s first son, Johannes.',
-        'Developed the visual iconography of the Reformation, emphasizing Scripture, personal faith, and academic dignity.',
+        'Developed the visual iconography of the Reformation, emphasising Scripture, personal faith, and academic dignity.',
         'Pioneered rapid woodcut printing techniques to counter Catholic counter-reformation imagery.',
       ],
     },
@@ -1153,7 +1153,7 @@ export const MASTERPIECES_DATA = [
       riddle:
         'Compare the shape and waterline of the English ship in the foreground with the Spanish vessels: How did English naval architecture transform warfare at sea?',
       reveal:
-        'English shipwrights cut down the towering fore- and aft-castles, creating low, race-built galleons that could sail closer to the wind and maneuver rapidly. Fitted with heavy culverins on four-wheeled truck carriages that could be quickly reloaded inside the gun deck, the English fought a revolutionary artillery battle at standoff distance, neutralizing Spain’s deadly boarding tactics.',
+        'English shipwrights cut down the towering fore- and aft-castles, creating low, race-built galleons that could sail closer to the wind and manoeuvre rapidly. Fitted with heavy culverins on four-wheeled truck carriages that could be quickly reloaded inside the gun deck, the English fought a revolutionary artillery battle at standoff distance, neutralising Spain’s deadly boarding tactics.',
     },
   },
   {
@@ -1419,7 +1419,7 @@ export const MASTERPIECES_DATA = [
         color: '#f59e0b',
         icon: 'fa-magnifying-glass',
         question:
-          'Examine the cross-sections labeled Fig 2 and Fig 3. Look at the spacing allocated between each individual person. How much room does each human being have to move or breathe?',
+          'Examine the cross-sections labelled Fig 2 and Fig 3. Look at the spacing allocated between each individual person. How much room does each human being have to move or breathe?',
         teacherHint:
           'Point out that each adult man was allocated a space of just 6 feet by 16 inches—less room than a corpse in a coffin.',
       },
@@ -1433,7 +1433,7 @@ export const MASTERPIECES_DATA = [
         question:
           'Turn to your partner: Notice that this poster looks like an architectural blueprint or engineer’s diagram. Why did the abolitionists choose a cold, technical format instead of an emotional painting?',
         teacherHint:
-          'Encourage pupils to realize that slave traders claimed enslaved people were treated humanely; the mathematical precision of the ship plan was undeniable forensic proof of cruelty.',
+          'Encourage pupils to realise that slave traders claimed enslaved people were treated humanely; the mathematical precision of the ship plan was undeniable forensic proof of cruelty.',
       },
       {
         step: 3,
@@ -1482,7 +1482,7 @@ export const MASTERPIECES_DATA = [
       fastFacts: [
         'Engraved and rushed this print onto the streets of Boston within just three weeks of the 5 March 1770 clash.',
         'Copied the original composition directly from artist Henry Pelham without giving him credit or payment.',
-        'Intentionally added provocative political slogans, including labeling the British Custom House as "Butcher’s Hall".',
+        'Intentionally added provocative political slogans, including labelling the British Custom House as "Butcher’s Hall".',
       ],
     },
     starterQuestions: [
@@ -1508,7 +1508,7 @@ export const MASTERPIECES_DATA = [
         question:
           'Turn to your partner: In historical reality, the colonists were pelting the soldiers with chunks of ice, oyster shells, and heavy wooden clubs in the dark. Does Revere show any of those weapons in the crowd’s hands?',
         teacherHint:
-          'Encourage pupils to notice the crowd is dressed in respectable coats with open, empty hands, looking completely defenseless.',
+          'Encourage pupils to notice the crowd is dressed in respectable coats with open, empty hands, looking completely defenceless.',
       },
       {
         step: 3,
@@ -1556,7 +1556,7 @@ export const MASTERPIECES_DATA = [
         'A former soldier and aide-de-camp to General George Washington during the Revolutionary War. Trumbull dedicated decades of his life to creating the definitive visual record of the birth of the American nation.',
       fastFacts: [
         'Son of the colonial Governor of Connecticut; studied painting in London under Benjamin West.',
-        'Traveled thousands of miles across America on horseback to paint 42 of the signers from life before they died of old age.',
+        'Travelled thousands of miles across America on horseback to paint 42 of the signers from life before they died of old age.',
         'His monumental 12-by-18-foot canvas has hung in the Capitol Rotunda in Washington D.C. since 1826.',
       ],
     },
@@ -1583,7 +1583,7 @@ export const MASTERPIECES_DATA = [
         question:
           'Turn to your partner: The room appears serene, orderly, and harmonious. Why did Trumbull omit the blistering summer heat, the flies, and the furious arguments over whether to condemn the slave trade?',
         teacherHint:
-          'Guide students to recognize that Trumbull was painting a founding civic myth for a new nation, not a gritty documentary.',
+          'Guide students to recognise that Trumbull was painting a founding civic myth for a new nation, not a gritty documentary.',
       },
       {
         step: 3,
@@ -1935,7 +1935,7 @@ export const MASTERPIECES_DATA = [
         question:
           'Turn to your partner: Before conscription in 1916, Britain relied entirely on voluntary enlistment. Why did the recruitment committee choose a stern, military commander rather than King George V or elected Prime Minister Asquith?',
         teacherHint:
-          'Emphasize Kitchener’s reputation as an incorruptible national hero and his early prediction of a long, costly war.',
+          'Emphasise Kitchener’s reputation as an incorruptible national hero and his early prediction of a long, costly war.',
       },
       {
         step: 3,
@@ -1955,7 +1955,7 @@ export const MASTERPIECES_DATA = [
       riddle:
         'Spot the Cover Story: This image is world-famous as an official government poster, but where did it actually appear first on 5 September 1914?',
       reveal:
-        'It was not originally an official government poster at all! It first appeared as the cover illustration for "London Opinion", a popular weekly satirical entertainment and gossip magazine priced at one penny. The Parliamentary Recruiting Committee recognized its extraordinary psychological power and licensed it for street billboards across the British Empire, inspiring America’s famous Uncle Sam poster!',
+        'It was not originally an official government poster at all! It first appeared as the cover illustration for "London Opinion", a popular weekly satirical entertainment and gossip magazine priced at one penny. The Parliamentary Recruiting Committee recognised its extraordinary psychological power and licensed it for street billboards across the British Empire, inspiring America’s famous Uncle Sam poster!',
     },
   },
   {
@@ -1999,7 +1999,7 @@ export const MASTERPIECES_DATA = [
         color: '#8b5cf6',
         icon: 'fa-comments',
         question:
-          'Turn to your partner: This poster was designed specifically for men who had hesitated to volunteer. How does the slogan "Women of Britain Say GO!" weaponize female approval, family honor, and guilt against civilian men staying at home?',
+          'Turn to your partner: This poster was designed specifically for men who had hesitated to volunteer. How does the slogan "Women of Britain Say GO!" weaponise female approval, family honour, and guilt against civilian men staying at home?',
         teacherHint:
           'Encourage students to connect this to the White Feather movement and public shaming of eligible civilian men.',
       },

@@ -57,7 +57,7 @@ export const WEIMAR_NAZI_GERMANY_CORNERS = {
         corner: "Corner 3", location: "Back Left", color: "#d97706", bg: "#fffbeb", border: "#fcd34d", badgeBg: "#fef3c7",
         label: "VERSAILLES HUMILIATION",
         title: "The Diktat, Article 231 & £6.6 Billion Reparations",
-        detail: "Losing 13% of territory, all colonies, Alsace-Lorraine, and accepting total war guilt fueled permanent national grievance and right-wing fury.",
+        detail: "Losing 13% of territory, all colonies, Alsace-Lorraine, and accepting total war guilt fuelled permanent national grievance and right-wing fury.",
         starter: "&ldquo;Our corner was decisive because the Versailles treaty crippled Germany's economy and gave nationalist extremists an unbeatable grievance...&rdquo;"
       },
       {
@@ -70,12 +70,12 @@ export const WEIMAR_NAZI_GERMANY_CORNERS = {
     ]
   },
   lesson_1_3: {
-    enquiry: "What was the PRIMARY achievement that stabilized Germany during the Stresemann Era (1924–1929)?",
+    enquiry: "What was the PRIMARY achievement that stabilised Germany during the Stresemann Era (1924–1929)?",
     corners: [
       {
         corner: "Corner 1", location: "Front Left", color: "#dc2626", bg: "#fef2f2", border: "#fca5a5", badgeBg: "#fee2e2",
         label: "CURRENCY STABILISATION",
-        title: "The Rentenmark & Fiscal Discipline",
+        title: "The Rentenmark & Budget Discipline",
         detail: "Replacing worthless marks with the Rentenmark backed by agricultural land restored price stability, commercial faith, and halted inflation immediately.",
         starter: "&ldquo;Our corner was decisive because restoring a sound, reliable currency was the essential prerequisite for all economic recovery...&rdquo;"
       },
@@ -97,8 +97,8 @@ export const WEIMAR_NAZI_GERMANY_CORNERS = {
         corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
         label: "INDUSTRIAL RATIONALISATION",
         title: "Cartels, High-Tech Exports & Infrastructure",
-        detail: "German industrial giants (IG Farben, Krupp) modernized assembly lines, overtaking Britain in chemical, electrical, and steel production by 1928.",
-        starter: "&ldquo;Our corner was decisive because high-tech industrial modernization turned Germany into Europe's leading manufacturing powerhouse...&rdquo;"
+        detail: "German industrial giants (IG Farben, Krupp) modernised assembly lines, overtaking Britain in chemical, electrical, and steel production by 1928.",
+        starter: "&ldquo;Our corner was decisive because high-tech industrial modernisation turned Germany into Europe's leading manufacturing powerhouse...&rdquo;"
       }
     ]
   },
@@ -117,7 +117,7 @@ export const WEIMAR_NAZI_GERMANY_CORNERS = {
         label: "AVANT-GARDE MODERNISM",
         title: "Bauhaus Architecture & Expressionist Cinema",
         detail: "Gropius' Bauhaus functionalism, Otto Dix's hard-hitting paintings, and Lang's cinema (Metropolis) made Berlin the cultural capital of the globe.",
-        starter: "&ldquo;Our corner was decisive because radical artistic freedom and functionalist design revolutionized world architecture and culture forever...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because radical artistic freedom and functionalist design revolutionised world architecture and culture forever...&rdquo;"
       },
       {
         corner: "Corner 3", location: "Back Left", color: "#d97706", bg: "#fffbeb", border: "#fcd34d", badgeBg: "#fef3c7",
@@ -142,7 +142,7 @@ export const WEIMAR_NAZI_GERMANY_CORNERS = {
         corner: "Corner 1", location: "Front Left", color: "#dc2626", bg: "#fef2f2", border: "#fca5a5", badgeBg: "#fee2e2",
         label: "ORATORICAL POWER",
         title: "Hitler's Hypnotic Beer-Hall Speeches",
-        detail: "Mastering oratorical delivery, dramatic pacing, and emotional manipulation, Hitler articulated the bitter wounded pride of demobilized soldiers.",
+        detail: "Mastering oratorical delivery, dramatic pacing, and emotional manipulation, Hitler articulated the bitter wounded pride of demobilised soldiers.",
         starter: "&ldquo;Our corner was decisive because Hitler's unique rhetorical magnetism gave voice to national humiliation and attracted thousands to rallies...&rdquo;"
       },
       {
@@ -157,7 +157,7 @@ export const WEIMAR_NAZI_GERMANY_CORNERS = {
         label: "PARAMILITARY COERCION",
         title: "Ernst Röhm & The SA Brownshirts (Sturmabteilung)",
         detail: "Forming uniformed squads of ruthless WWI veterans to protect party speakers, beat up left-wing opponents, and dominate Munich streets.",
-        starter: "&ldquo;Our corner was decisive because physical intimidation and organized violence cleared public meeting halls of all opposition...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because physical intimidation and organised violence cleared public meeting halls of all opposition...&rdquo;"
       },
       {
         corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
@@ -190,14 +190,14 @@ export const WEIMAR_NAZI_GERMANY_CORNERS = {
         label: "PROPAGANDA BREAKTHROUGH",
         title: "The Munich Trial & Writing Mein Kampf",
         detail: "Using the treason trial as a national megaphone to denounce Weimar and spending nine months in Landsberg Prison drafting his racial worldview.",
-        starter: "&ldquo;Our corner was decisive because the trial gave Hitler national celebrity and time to crystallize his ideological blueprint in Mein Kampf...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because the trial gave Hitler national celebrity and time to crystallise his ideological blueprint in Mein Kampf...&rdquo;"
       },
       {
         corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
         label: "ABSOLUTE FÜHRER PRINCIPLE",
         title: "The 1926 Bamberg Conference",
         detail: "Crushing the northern socialist wing of Gregor Strasser and establishing the Führerprinzip: Hitler's word was absolute and unquestionable.",
-        starter: "&ldquo;Our corner was decisive because centralizing absolute authority in Hitler prevented internal ideological rebellion and unified the party...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because centralising absolute authority in Hitler prevented internal ideological rebellion and unified the party...&rdquo;"
       }
     ]
   },
@@ -214,15 +214,15 @@ export const WEIMAR_NAZI_GERMANY_CORNERS = {
       {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
         label: "DEMOCRATIC PARALYSIS",
-        title: "Brüning's Austerity & Article 48 Rule",
+        title: "Brüning's Spending Cuts & Article 48 Rule",
         detail: "The SPD-led coalition collapsed, and Chancellor Brüning slashed unemployment benefits and ruled by emergency decree, proving parliament was dead.",
-        starter: "&ldquo;Our corner was decisive because parliamentary paralysis and brutal austerity convinced voters that democracy had failed completely...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because parliamentary paralysis and brutal spending cuts convinced voters that democracy had failed completely...&rdquo;"
       },
       {
         corner: "Corner 3", location: "Back Left", color: "#d97706", bg: "#fffbeb", border: "#fcd34d", badgeBg: "#fef3c7",
         label: "MORTAL FEAR OF COMMUNISM",
         title: "The KPD Threat to Middle-Class Property",
-        detail: "With the Communist Party surging to 100 Reichstag seats, farmers, shopkeepers, and factory owners backed the Nazis as their only armed defense.",
+        detail: "With the Communist Party surging to 100 Reichstag seats, farmers, shopkeepers, and factory owners backed the Nazis as their only armed defence.",
         starter: "&ldquo;Our corner was decisive because bourgeois fear of Soviet-style confiscation and revolution drove the middle class to support Hitler...&rdquo;"
       },
       {
@@ -275,7 +275,7 @@ export const WEIMAR_NAZI_GERMANY_CORNERS = {
         label: "EMERGENCY SUSPENSION",
         title: "The Reichstag Fire Decree (February 1933)",
         detail: "Exploiting Marinus van der Lubbe's arson, Hindenburg signed a decree permanently suspending freedom of speech, assembly, and habeas corpus.",
-        starter: "&ldquo;Our corner was decisive because the Reichstag Fire Decree legally authorized the indefinite police detention of all political opponents...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because the Reichstag Fire Decree legally authorised the indefinite police detention of all political opponents...&rdquo;"
       },
       {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
@@ -320,9 +320,9 @@ export const WEIMAR_NAZI_GERMANY_CORNERS = {
       {
         corner: "Corner 3", location: "Back Left", color: "#d97706", bg: "#fffbeb", border: "#fcd34d", badgeBg: "#fef3c7",
         label: "VOLUNTARY DENUNCIATION",
-        title: "Citizen Informers & Neighborhood Spies",
-        detail: "With only 15,000 Gestapo officers for 65 million people, over 80% of investigations were sparked by ordinary citizens reporting their neighbors.",
-        starter: "&ldquo;Our corner was decisive because willing citizen denunciations created an invisible net of surveillance that turned neighbor against neighbor...&rdquo;"
+        title: "Citizen Informers & Neighbourhood Spies",
+        detail: "With only 15,000 Gestapo officers for 65 million people, over 80% of investigations were sparked by ordinary citizens reporting their neighbours.",
+        starter: "&ldquo;Our corner was decisive because willing citizen denunciations created an invisible net of surveillance that turned neighbour against neighbour...&rdquo;"
       },
       {
         corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
@@ -340,14 +340,14 @@ export const WEIMAR_NAZI_GERMANY_CORNERS = {
         corner: "Corner 1", location: "Front Left", color: "#dc2626", bg: "#fef2f2", border: "#fca5a5", badgeBg: "#fee2e2",
         label: "THE PEOPLE'S RADIO",
         title: "The Volksempfänger & Loudspeaker Pillars",
-        detail: "Subsidized radios sold cheaply to 70% of households lacked shortwave bands, ensuring citizens could only hear Goebbels' synchronized broadcast speeches.",
+        detail: "Subsidised radios sold cheaply to 70% of households lacked shortwave bands, ensuring citizens could only hear Goebbels' synchronised broadcast speeches.",
         starter: "&ldquo;Our corner was decisive because putting a state-controlled radio into every home piped Hitler's voice directly into family living rooms...&rdquo;"
       },
       {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
         label: "MASS RITUAL & SPECTACLE",
         title: "The Nuremberg Rallies & Cathedral of Light",
-        detail: "Albert Speer's massive architectural rallies with 200,000 synchronized marchers and 130 anti-aircraft searchlights made individuals feel tiny and obedient.",
+        detail: "Albert Speer's massive architectural rallies with 200,000 synchronised marchers and 130 anti-aircraft searchlights made individuals feel tiny and obedient.",
         starter: "&ldquo;Our corner was decisive because theatrical mass spectacles overwhelmed individual critical thought with religious devotion to the Führer...&rdquo;"
       },
       {
@@ -361,7 +361,7 @@ export const WEIMAR_NAZI_GERMANY_CORNERS = {
         corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
         label: "THE FÜHRER MYTH",
         title: "Hitler Presented as National Saviour",
-        detail: "Projecting Hitler as a modest, incorruptible genius who restored German honor, detached from the unpopularity of violent street brownshirts.",
+        detail: "Projecting Hitler as a modest, incorruptible genius who restored German honour, detached from the unpopularity of violent street brownshirts.",
         starter: "&ldquo;Our corner was decisive because personal devotion to the 'Hitler Myth' united millions who otherwise disliked the Nazi party...&rdquo;"
       }
     ]
@@ -381,20 +381,20 @@ export const WEIMAR_NAZI_GERMANY_CORNERS = {
         label: "DESTRUCTION OF OPPOSITION",
         title: "Banning the SPD, KPD & Independent Unions",
         detail: "Arresting leaders and sending thousands of socialists and communists to Dachau in 1933 decapitated working-class political leadership completely.",
-        starter: "&ldquo;Our corner was decisive because crushing the organized left destroyed the only institutions capable of coordinating mass resistance...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because crushing the organised left destroyed the only institutions capable of coordinating mass resistance...&rdquo;"
       },
       {
         corner: "Corner 3", location: "Back Left", color: "#d97706", bg: "#fffbeb", border: "#fcd34d", badgeBg: "#fef3c7",
         label: "SOCIETAL ATOMISATION",
         title: "The Block Warden System & Fear of Sippenhaft",
         detail: "A Nazi Blockleiter on every street reporting disloyal murmurs and the threat that whole families would be arrested (Sippenhaft) kept citizens isolated.",
-        starter: "&ldquo;Our corner was decisive because fear of family arrest and local block wardens prevented individuals from trusting anyone to organize...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because fear of family arrest and local block wardens prevented individuals from trusting anyone to organise...&rdquo;"
       },
       {
         corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
         label: "FRAGMENTED OPPOSITION",
         title: "Divided Churches & Youth Subcultures",
-        detail: "Church leaders (Concordat 1933) and youth rebels (Edelweiss Pirates) acted in self-defense or non-conformity rather than plotting to overthrow the government.",
+        detail: "Church leaders (Concordat 1933) and youth rebels (Edelweiss Pirates) acted in self-defence or non-conformity rather than plotting to overthrow the government.",
         starter: "&ldquo;Our corner was decisive because existing dissent was fragmented, uncoordinated, and focused on private survival rather than revolution...&rdquo;"
       }
     ]
@@ -454,7 +454,7 @@ export const WEIMAR_NAZI_GERMANY_CORNERS = {
         label: "CLASSROOM INDOCTRINATION",
         title: "Rassenkunde (Race Studies) & Rewritten History",
         detail: "Biology classes dedicated to skull measuring and race hygiene; history rewritten as perpetual struggle between heroic Aryans and 'sub-human' enemies.",
-        starter: "&ldquo;Our corner was decisive because rewriting the school curriculum normalized racial pseudo-science as objective biological truth...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because rewriting the school curriculum normalised racial pseudo-science as objective biological truth...&rdquo;"
       },
       {
         corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
@@ -479,8 +479,8 @@ export const WEIMAR_NAZI_GERMANY_CORNERS = {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
         label: "SUBSIDISED LEISURE",
         title: "Strength Through Joy (Kraft durch Freude - KdF)",
-        detail: "Providing cheap theatre outings, subsidized Mediterranean cruises on dedicated cruise liners, and the popular promise of the KdF-Wagen (Volkswagen).",
-        starter: "&ldquo;Our corner was decisive because access to subsidized luxury cruises and holidays gave workers a sense of social elevation and dignity...&rdquo;"
+        detail: "Providing cheap theatre outings, subsidised Mediterranean cruises on dedicated cruise liners, and the popular promise of the KdF-Wagen (Volkswagen).",
+        starter: "&ldquo;Our corner was decisive because access to subsidised luxury cruises and holidays gave workers a sense of social elevation and dignity...&rdquo;"
       },
       {
         corner: "Corner 3", location: "Back Left", color: "#d97706", bg: "#fffbeb", border: "#fcd34d", badgeBg: "#fef3c7",
@@ -506,13 +506,13 @@ export const WEIMAR_NAZI_GERMANY_CORNERS = {
         label: "INITIAL PURGES",
         title: "The April 1933 Boycott & Civil Service Law",
         detail: "The nationwide SA boycott of Jewish shops and immediate expulsion of Jewish doctors, teachers, and civil servants from government employment.",
-        starter: "&ldquo;Our corner was decisive because the 1933 decrees immediately signaled that the state would use official power to exclude minorities...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because the 1933 decrees immediately signalled that the state would use official power to exclude minorities...&rdquo;"
       },
       {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
         label: "RACIAL LAW",
         title: "The 1935 Nuremberg Race Laws",
-        detail: "The Reich Citizenship Law and Blood Protection Law institutionalized biological anti-Semitism into the legal code, stripping away German nationality.",
+        detail: "The Reich Citizenship Law and Blood Protection Law institutionalised biological anti-Semitism into the legal code, stripping away German nationality.",
         starter: "&ldquo;Our corner was decisive because the Nuremberg Laws legally redefined German Jews as stateless alien subjects with no constitutional rights...&rdquo;"
       },
       {
@@ -526,7 +526,7 @@ export const WEIMAR_NAZI_GERMANY_CORNERS = {
         corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
         label: "FINANCIAL EXPROPRIATION",
         title: "The 1 Billion Mark Fine & Forced Emigration",
-        detail: "Blaming Jews for the damage of Kristallnacht, confiscating insurance payouts, seizing all jewelry and stocks, and forcing desperate emigration without wealth.",
+        detail: "Blaming Jews for the damage of Kristallnacht, confiscating insurance payouts, seizing all jewellery and stocks, and forcing desperate emigration without wealth.",
         starter: "&ldquo;Our corner was decisive because total economic theft and forced expulsion left minority communities completely destitute and trapped...&rdquo;"
       }
     ]

@@ -447,7 +447,7 @@
             "lessonIndex": 1,
             "stageIndex": 0,
             "searchTerm": "Act of Supremacy",
-            "gloss": "16m Essay Lens: Broadly accepted 'middle way' securing peaceful parish conformity vs uneasy compromise opposed by Marian bishops and zealous Puritans.",
+            "gloss": "16m Essay Lens: Broadly accepted 'middle way' securing peaceful parish conformity vs uneasy compromise opposed by Mary I's Catholic bishops and zealous Puritans.",
             "children": [
               {
                 "id": "kt1_2_s1",
@@ -553,11 +553,11 @@
                     "id": "kt1_2_s1_c1",
                     "tier": 4,
                     "tag": "Counter",
-                    "label": "26 of 27 Marian Bishops Refused",
+                    "label": "26 of Mary I's 27 Bishops Refused",
                     "lessonIndex": 1,
                     "stageIndex": 0,
-                    "searchTerm": "Marian bishops",
-                    "gloss": "Catholic bishops opposed bills in Lords; Returning Marian exiles hated vestments.",
+                    "searchTerm": "Mary I",
+                    "gloss": "Catholic bishops opposed bills in Lords; Returning Geneva exiles hated vestments.",
                     "children": [
                       {
                         "id": "kt1_2_s1_c1_t1",
@@ -565,17 +565,17 @@
                         "label": "Catholic bishops opposed bills in Lords",
                         "lessonIndex": 1,
                         "stageIndex": 0,
-                        "searchTerm": "Marian bishops",
+                        "searchTerm": "Mary I",
                         "gloss": "Catholic bishops opposed bills in Lords"
                       },
                       {
                         "id": "kt1_2_s1_c1_t2",
                         "tier": 5,
-                        "label": "Returning Marian exiles hated vestments",
+                        "label": "Returning Geneva exiles hated vestments",
                         "lessonIndex": 1,
                         "stageIndex": 0,
-                        "searchTerm": "Marian bishops",
-                        "gloss": "Returning Marian exiles hated vestments"
+                        "searchTerm": "Geneva exiles",
+                        "gloss": "Returning Geneva exiles hated vestments"
                       }
                     ]
                   }
@@ -4502,7 +4502,7 @@
                     "lessonIndex": 10,
                     "stageIndex": 4,
                     "searchTerm": "4,700% profit",
-                    "gloss": "£400,000 haul paid 4,700% profit; Nova Albion claim inspired colonization.",
+                    "gloss": "£400,000 haul paid 4,700% profit; Nova Albion claim inspired colonisation.",
                     "children": [
                       {
                         "id": "kt3_3_s3_a1_t1",
@@ -4516,11 +4516,11 @@
                       {
                         "id": "kt3_3_s3_a1_t2",
                         "tier": 5,
-                        "label": "Nova Albion claim inspired colonization",
+                        "label": "Nova Albion claim inspired colonisation",
                         "lessonIndex": 10,
                         "stageIndex": 4,
                         "searchTerm": "4,700% profit",
-                        "gloss": "Nova Albion claim inspired colonization"
+                        "gloss": "Nova Albion claim inspired colonisation"
                       }
                     ]
                   },

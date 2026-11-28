@@ -6,135 +6,135 @@
         "stage": 1,
         "passage": [
           {
-            "hint": "1837",
-            "bullet": "1837 → Year eighteen-year-old Victoria inherited the British throne."
+            "hint": "Young Queen Victoria",
+            "bullet": "Victoria became queen aged eighteen in 1837 → She reigned while elected Parliament passed laws."
           },
           {
-            "hint": "Prince Albert",
-            "bullet": "Prince Albert → Victoria’s husband who championed British science and engineering."
+            "hint": "Early steam engine",
+            "bullet": "Stephenson’s Rocket of 1829 → This coal-powered locomotive showed trains could travel fast between towns."
           },
           {
-            "hint": "Paddington",
-            "bullet": "Paddington → London station reached by Victoria’s 25-minute first train ride in 1842."
+            "hint": "Royal train ride",
+            "bullet": "Victoria’s 1842 trip to Paddington → Riding from Slough proved to nervous families that trains were safe."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "Crowned aged eighteen in 1837, Queen Victoria married Prince Albert in 1840 and rode her first fast steam train into Paddington in June 1842."
+            "hint": "Before steam trains",
+            "bullet": "Slow horse coaches bumped along muddy roads, so many people feared noisy steam engines."
           },
           {
-            "hint": "What followed next",
-            "bullet": "Royal backing helped spark a nationwide boom in iron tracks and bridges."
+            "hint": "Royal seal of trust",
+            "bullet": "Queen Victoria and Prince Albert backed new engineering, sparking a nationwide railway boom."
           }
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "During 1837–1842, queen victoria and prince albert transformed Britain through ____________ and ____________."
+            "badge": "ROYAL EXAMPLE",
+            "stem": "In June 1842, Queen Victoria boosted steam travel by riding a train from ____________ to ____________."
           },
           {
-            "badge": "HISTORICAL EVIDENCE",
-            "stem": "Combining 1837 with Prince Albert, Victorians ____________."
+            "badge": "WHY IT WORKED",
+            "stem": "Nervous British families began to trust railways because ____________."
           },
           {
-            "badge": "CONSEQUENCE",
-            "stem": "Because of Paddington, everyday Victorian life ____________."
+            "badge": "BIGGER PICTURE",
+            "stem": "Alongside her husband Prince Albert, Victoria helped Britain enter a new age of ____________."
           }
         ],
-        "watch_out": "Crowned aged eighteen in 1837, Queen Victoria married Prince Albert in 1840 and rode her first fast steam train into Paddington in June 1842. Royal backing helped spark a nationwide boom in iron tracks and bridges.",
-        "prose_hash": "4319f10600",
-        "prose_fp": "f4bd6384",
+        "watch_out": "Make sure you explain why Victoria’s ride mattered. Many ordinary families were scared of fast steam trains until the Queen tried one.",
+        "prose_hash": "f035612f97",
+        "prose_fp": "99431555",
         "question_hash": "551e7f4dec"
       },
       {
         "stage": 2,
         "passage": [
           {
-            "hint": "navvies",
-            "bullet": "navvies → Hardworking labourers who dug railway cuttings and laid iron tracks."
+            "hint": "Hardworking track builders",
+            "bullet": "Navvies dug cuttings with picks and shovels → They laid about 6,000 miles of iron track."
           },
           {
-            "hint": "Box Tunnel",
-            "bullet": "Box Tunnel → Two-mile rock tunnel blasted by Brunel on the Great Western line."
+            "hint": "London to Bristol line",
+            "bullet": "Brunel’s Great Western Railway → Fast trains cut the London to Bristol journey to four hours."
           },
           {
-            "hint": "SS Great Britain",
-            "bullet": "SS Great Britain → Brunel’s pioneering iron-hulled screw-propeller ocean steamship."
+            "hint": "Tunnel, bridge, and ship",
+            "bullet": "Box Tunnel, Clifton Bridge, and SS Great Britain → Brunel linked railways across rock, gorges, and oceans."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "Navvies laid 6,000 miles of track while Isambard Kingdom Brunel built the Great Western Railway, Box Tunnel, Clifton Bridge, and SS Great Britain."
+            "hint": "Fresh food in cities",
+            "bullet": "Express trains carried country milk, fish, and vegetables into busy towns before they spoiled."
           },
           {
-            "hint": "What followed next",
-            "bullet": "Fast express trains soon required one shared clock and cheaper mail."
+            "hint": "1840s Railway Mania",
+            "bullet": "Building tracks so fast soon created a new problem with town clocks across Britain."
           }
         ],
         "stems": [
           {
-            "badge": "CAUSE AND SHIFT",
-            "stem": "Across 1838–1850, isambard kingdom brunel and navvies drove change when ____________."
+            "badge": "BRUNEL’S RAILWAY",
+            "stem": "To link London and Bristol in four hours, Isambard Kingdom Brunel built ____________."
           },
           {
-            "badge": "PRIMARY DETAIL",
-            "stem": "Evidence from navvies and Box Tunnel shows that ____________."
+            "badge": "ENGINEERING FEATS",
+            "stem": "Along the route and in Bristol, Brunel also created ____________ and ____________."
           },
           {
-            "badge": "TURNING POINT",
-            "stem": "Through SS Great Britain, families and children ____________."
+            "badge": "EVERYDAY CHANGE",
+            "stem": "Faster railways helped city families because trains carried ____________ before it spoiled."
           }
         ],
-        "watch_out": "Navvies laid 6,000 miles of track while Isambard Kingdom Brunel built the Great Western Railway, Box Tunnel, Clifton Bridge, and SS Great Britain. Fast express trains soon required one shared clock and cheaper mail.",
-        "prose_hash": "6b0e0289b1",
-        "prose_fp": "8d849679",
+        "watch_out": "Remember to name Brunel’s railway and his famous structures. Do not forget the navvies who dug the ground and laid the tracks.",
+        "prose_hash": "8bd0bd2993",
+        "prose_fp": "f6089eae",
         "question_hash": "e34d3579fb"
       },
       {
         "stage": 3,
         "passage": [
           {
-            "hint": "Greenwich",
-            "bullet": "Greenwich → London observatory time adopted across stations as shared Railway Time."
+            "hint": "One shared clock",
+            "bullet": "Greenwich Railway Time → Every station used the same clock to stop missed trains and crashes."
           },
           {
-            "hint": "Penny Black",
-            "bullet": "Penny Black → World’s first sticky one-penny stamp launched in May 1840."
+            "hint": "First sticky stamp",
+            "bullet": "Rowland Hill’s 1840 Penny Black → Anyone could post a letter anywhere in Britain for one penny."
           },
           {
-            "hint": "V.R.",
-            "bullet": "V.R. → Royal initials for Victoria Regina cast onto red iron pillar boxes."
+            "hint": "Red street postboxes",
+            "bullet": "Red V.R. postboxes → Initials for Victoria Regina let poor families post letters home easily."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "Stations adopted shared Greenwich Railway Time, while Rowland Hill’s 1840 Penny Black stamp and red V.R. postboxes carried letters for one penny."
+            "hint": "Costly old post",
+            "bullet": "Before 1840, the person receiving a letter on the doorstep had to pay expensive delivery fees."
           },
           {
-            "hint": "What followed next",
-            "bullet": "Yet coal and steam also drew thousands of children into smoky mills and pits."
+            "hint": "Keeping families close",
+            "bullet": "Cheap stamps and fast mail trains let workers in distant towns stay in touch with relatives."
           }
         ],
         "stems": [
           {
-            "badge": "HISTORICAL IMPACT",
-            "stem": "By 1840–1855, rowland hill and stationmasters reshaped society using ____________."
+            "badge": "BEFORE 1840",
+            "stem": "Before Rowland Hill’s reform, poor families struggled to get letters because ____________."
           },
           {
-            "badge": "KEY CONNECTION",
-            "stem": "Linking Greenwich directly to Penny Black meant ____________."
+            "badge": "FAIRER SYSTEM",
+            "stem": "The 1840 Penny Black stamp helped poor families because senders paid ____________."
           },
           {
-            "badge": "LASTING LEGACY",
-            "stem": "Thanks to V.R., Victorian Britain ____________."
+            "badge": "CONNECTED BRITAIN",
+            "stem": "Together with red V.R. postboxes and shared Railway Time, cheap post allowed families to ____________."
           }
         ],
-        "watch_out": "Stations adopted shared Greenwich Railway Time, while Rowland Hill’s 1840 Penny Black stamp and red V.R. postboxes carried letters for one penny. Yet coal and steam also drew thousands of children into smoky mills and pits.",
-        "prose_hash": "c8abac17ee",
-        "prose_fp": "03119997",
+        "watch_out": "Do not just say stamps were cheaper. Explain that senders paid one penny upfront instead of poor receivers paying high doorstep fees.",
+        "prose_hash": "8633de108c",
+        "prose_fp": "5633fbb7",
         "question_hash": "5ded4f0d73"
       }
     ],
@@ -143,43 +143,43 @@
         "stage": 1,
         "passage": [
           {
-            "hint": "Cottonopolis",
-            "bullet": "Cottonopolis → Victorian nickname for smoky Manchester packed with steam cotton mills."
+            "hint": "Steam cotton mills",
+            "bullet": "Steam machines replaced cottage spinning → Country families packed carts to find wages in Northern towns."
           },
           {
-            "hint": "1851",
-            "bullet": "1851 → Census year proving more Britons lived in towns than in the countryside."
+            "hint": "Smoky Manchester nickname",
+            "bullet": "Manchester was called Cottonopolis → Red-brick mills and tall chimneys filled the sky with grey smoke."
           },
           {
-            "hint": "cellars",
-            "bullet": "cellars → Damp, crowded basement rooms rented by poor factory families."
+            "hint": "1851 town census",
+            "bullet": "The 1851 Census → For the first time, more Britons lived in towns than the countryside."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "Country families moved into smoky Northern mill towns like Manchester, and by the 1851 Census over half of Britain lived in towns."
+            "hint": "Damp cellar homes",
+            "bullet": "Poor factory families squeezed into damp brick cellars beside muddy, crowded back lanes."
           },
           {
-            "hint": "What followed next",
-            "bullet": "Low adult wages forced poor parents to send young children into noisy cotton mills."
+            "hint": "Low adult pay",
+            "bullet": "Tiny adult wages meant parents had to send young children to work just to buy bread."
           }
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "During 1837–1851, rural families seeking factory wages transformed Britain through ____________ and ____________."
+            "badge": "WHY THEY MOVED",
+            "stem": "Country families crowded into Manchester by 1851 because steam machines replaced ____________."
           },
           {
-            "badge": "HISTORICAL EVIDENCE",
-            "stem": "Combining Cottonopolis with 1851, Victorians ____________."
+            "badge": "TOWN GROWTH",
+            "stem": "Manchester earned the nickname Cottonopolis because ____________."
           },
           {
-            "badge": "CONSEQUENCE",
-            "stem": "Because of cellars, everyday Victorian life ____________."
+            "badge": "HARD LIVING",
+            "stem": "Once in town, poor families lived in ____________ and needed children’s pennies for ____________."
           }
         ],
-        "watch_out": "Country families moved into smoky Northern mill towns like Manchester, and by the 1851 Census over half of Britain lived in towns. Low adult wages forced poor parents to send young children into noisy cotton mills.",
+        "watch_out": "Explain both sides of the move. Families left villages because cottage spinning faded, and they came to Manchester for mill wages.",
         "prose_hash": "99fae4e302",
         "prose_fp": "d97b3b07",
         "question_hash": "21c62e965e"
@@ -188,43 +188,43 @@
         "stage": 2,
         "passage": [
           {
-            "hint": "twelve-hour",
-            "bullet": "twelve-hour → Exhausting daily factory shift worked by children six days a week."
+            "hint": "Long noisy shifts",
+            "bullet": "Twelve-hour shifts from five in the morning → Tired children worked in hot, dusty Lancashire mills."
           },
           {
-            "hint": "piecers",
-            "bullet": "piecers → Nimble children leaning over spinning frames to tie broken threads."
+            "hint": "Tying snapped threads",
+            "bullet": "Nimble child piecers → Young workers leaned over spinning frames to twist broken cotton threads."
           },
           {
-            "hint": "power looms",
-            "bullet": "power looms → Deafening steam-driven weaving machines that scavengers crawled beneath."
+            "hint": "Crawling under looms",
+            "bullet": "Barefoot child scavengers → Tiny children crawled beneath moving iron power looms to sweep loose fluff."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "Children worked twelve-hour Lancashire mill shifts as piecers tying snapped threads and barefoot scavengers crawling beneath moving iron looms."
+            "hint": "Cheap nimble hands",
+            "bullet": "Mill owners hired children cheaply because small fingers could fit inside tight, fast machines."
           },
           {
-            "hint": "What followed next",
-            "bullet": "Meanwhile, even younger children laboured out of sight deep underground."
+            "hint": "Strict mill bosses",
+            "bullet": "Overseers fined late workers, while thick white cotton dust made children cough all winter."
           }
         ],
         "stems": [
           {
-            "badge": "CAUSE AND SHIFT",
-            "stem": "Across 1837–1847, lancashire mill children and overseers drove change when ____________."
+            "badge": "DANGEROUS JOB",
+            "stem": "Child scavengers risked terrible injury in Lancashire mills because they crawled under ____________."
           },
           {
-            "badge": "PRIMARY DETAIL",
-            "stem": "Evidence from twelve-hour and piecers shows that ____________."
+            "badge": "WHY CHILDREN",
+            "stem": "Mill owners hired young piecers and scavengers cheaply because ____________."
           },
           {
-            "badge": "TURNING POINT",
-            "stem": "Through power looms, families and children ____________."
+            "badge": "DAILY HARDSHIP",
+            "stem": "Working twelve-hour shifts harmed children’s health because ____________."
           }
         ],
-        "watch_out": "Children worked twelve-hour Lancashire mill shifts as piecers tying snapped threads and barefoot scavengers crawling beneath moving iron looms. Meanwhile, even younger children laboured out of sight deep underground.",
+        "watch_out": "Keep piecers and scavengers separate. Piecers leaned over frames to tie snapped threads, while scavengers crawled underneath moving looms.",
         "prose_hash": "e0054820ae",
         "prose_fp": "35123744",
         "question_hash": "70c35809be"
@@ -233,43 +233,43 @@
         "stage": 3,
         "passage": [
           {
-            "hint": "trappers",
-            "bullet": "trappers → Eight-year-olds sitting in total darkness pulling pit air doors open."
+            "hint": "Dark tunnel doors",
+            "bullet": "Eight-year-old trappers like Sarah Gooder → They sat alone in pitch darkness pulling air doors open."
           },
           {
-            "hint": "corves",
-            "bullet": "corves → Heavy wooden coal tubs dragged along low wet seams by hurriers."
+            "hint": "Pulling heavy coal",
+            "bullet": "Older child hurriers → Wearing belts and iron chains, they dragged heavy wooden coal corves uphill."
           },
           {
-            "hint": "Davy lamps",
-            "bullet": "Davy lamps → Wire-mesh oil lanterns stopping underground firedamp gas exploding."
+            "hint": "Safe mesh lamps",
+            "bullet": "Wire-mesh Davy lamps → Miners used these lanterns to stop invisible firedamp gas from exploding."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "Eight-year-old trappers sat alone in pitch-black tunnels opening air doors while chained hurriers dragged heavy coal corves past firedamp gas."
+            "hint": "Hungry steam engines",
+            "bullet": "Trains and factories burned huge piles of coal from South Wales, Yorkshire, and Durham."
           },
           {
-            "hint": "What followed next",
-            "bullet": "Shocked reformers soon fought in Parliament to rescue working and destitute children."
+            "hint": "Twelve hours underground",
+            "bullet": "Young children worked long shifts in cold, wet tunnels with no candles to light the dark."
           }
         ],
         "stems": [
           {
-            "badge": "HISTORICAL IMPACT",
-            "stem": "By 1837–1842, sarah gooder and child miners reshaped society using ____________."
+            "badge": "SARAH’S JOB",
+            "stem": "Deep underground, eight-year-old trappers like Sarah Gooder sat in darkness to ____________."
           },
           {
-            "badge": "KEY CONNECTION",
-            "stem": "Linking trappers directly to corves meant ____________."
+            "badge": "HURRIERS’ WORK",
+            "stem": "In low wet tunnels, older child hurriers used belts and chains to ____________."
           },
           {
-            "badge": "LASTING LEGACY",
-            "stem": "Thanks to Davy lamps, Victorian Britain ____________."
+            "badge": "HIDDEN DANGER",
+            "stem": "Coal pits were deadly places because ____________, so miners carried ____________."
           }
         ],
-        "watch_out": "Eight-year-old trappers sat alone in pitch-black tunnels opening air doors while chained hurriers dragged heavy coal corves past firedamp gas. Shocked reformers soon fought in Parliament to rescue working and destitute children.",
+        "watch_out": "Name both underground jobs clearly. Trappers opened air doors in the dark, while hurriers dragged heavy coal tubs called corves.",
         "prose_hash": "2a1f74dba2",
         "prose_fp": "f17f6850",
         "question_hash": "7d4bff2954"
@@ -280,43 +280,43 @@
         "stage": 1,
         "passage": [
           {
-            "hint": "1834 Poor Law",
-            "bullet": "1834 Poor Law → Law setting up harsh Union Workhouses for destitute families."
+            "hint": "Families split apart",
+            "bullet": "The 1834 Poor Law → Bleak workhouses split husbands, wives, and crying children into locked wards."
           },
           {
-            "hint": "gruel",
-            "bullet": "gruel → Thin watery oatmeal porridge served in silent workhouse halls."
+            "hint": "Thin watery porridge",
+            "bullet": "Silent hall meals of gruel → Hungry inmates got tiny bowls of thin oatmeal porridge."
           },
           {
-            "hint": "oakum",
-            "bullet": "oakum → Tar-soaked old ship rope unpicked strand by strand by inmates."
+            "hint": "Picking tough rope",
+            "bullet": "Breaking stones and picking oakum → Inmates unpicked tar-soaked ship rope until their fingers bled."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "After 1834, bleak Union Workhouses split husbands, wives, and children onto watery gruel and tarred oakum—exposed in Dickens’s 1838 Oliver Twist."
+            "hint": "Scratchy grey clothes",
+            "bullet": "Everyone inside had to give up their own clothes and wear rough grey uniforms."
           },
           {
-            "hint": "What followed next",
-            "bullet": "Public anger soon helped reformers win new child-protection laws in Parliament."
+            "hint": "Dickens’s famous book",
+            "bullet": "In 1838, Charles Dickens wrote Oliver Twist to make readers angry about workhouse cruelty."
           }
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "During 1834–1845, poor law guardians and charles dickens transformed Britain through ____________ and ____________."
+            "badge": "FAMILIES SEPARATED",
+            "stem": "Poor families dreaded the workhouse after 1834 because harsh guardians split ____________."
           },
           {
-            "badge": "HISTORICAL EVIDENCE",
-            "stem": "Combining 1834 Poor Law with gruel, Victorians ____________."
+            "badge": "FOOD AND WORK",
+            "stem": "Inside the bleak wards, inmates ate watery ____________ and had to ____________."
           },
           {
-            "badge": "CONSEQUENCE",
-            "stem": "Because of oakum, everyday Victorian life ____________."
+            "badge": "PUBLIC ANGER",
+            "stem": "Writer Charles Dickens exposed this cruelty to the public in 1838 by publishing ____________."
           }
         ],
-        "watch_out": "After 1834, bleak Union Workhouses split husbands, wives, and children onto watery gruel and tarred oakum—exposed in Dickens’s 1838 Oliver Twist. Public anger soon helped reformers win new child-protection laws in Parliament.",
+        "watch_out": "Give at least two reasons families feared the workhouse. Splitting up parents and children was often the saddest part of all.",
         "prose_hash": "3aef5df7c2",
         "prose_fp": "b789ccb9",
         "question_hash": "62447acecd"
@@ -325,88 +325,88 @@
         "stage": 2,
         "passage": [
           {
-            "hint": "Lord Shaftesbury",
-            "bullet": "Lord Shaftesbury → Compassionate MP known as the Poor Man’s Earl who fought for children."
+            "hint": "Kind earl’s campaign",
+            "bullet": "Lord Shaftesbury’s 1842 Mines Act → Shocked MPs banned women, girls, and boys under ten from pits."
           },
           {
-            "hint": "1842 Mines Act",
-            "bullet": "1842 Mines Act → Law banning all women, girls, and boys under ten from coal pits."
+            "hint": "Paid mill checkers",
+            "bullet": "1833 Factory Inspectors → Paid officials visited cotton mills to check child age and hour rules."
           },
           {
-            "hint": "Factory Inspectors",
-            "bullet": "Factory Inspectors → Paid officials checking textile mills obeyed child age and hour limits."
+            "hint": "Shorter work days",
+            "bullet": "The 1847 Ten Hours Act → Parliament limited factory shifts to a maximum of ten hours."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "Lord Shaftesbury’s 1842 Mines Act banned females and boys under ten underground, while paid Factory Inspectors and Titus Salt improved mill life."
+            "hint": "Shocking pit drawings",
+            "bullet": "Printed drawings of children underground shocked MPs into voting for Lord Shaftesbury’s new law."
           },
           {
-            "hint": "What followed next",
-            "bullet": "Laws banned pit toddlers, yet homeless city orphans still needed shelter and free lessons."
+            "hint": "Saltaire model village",
+            "bullet": "Kind mill owner Sir Titus Salt built clean cottages and green parks for his workers."
           }
         ],
         "stems": [
           {
-            "badge": "CAUSE AND SHIFT",
-            "stem": "Across 1833–1853, lord shaftesbury and titus salt drove change when ____________."
+            "badge": "THE 1842 LAW",
+            "stem": "Parliament protected pit children in 1842 by passing Lord Shaftesbury’s ____________."
           },
           {
-            "badge": "PRIMARY DETAIL",
-            "stem": "Evidence from Lord Shaftesbury and 1842 Mines Act shows that ____________."
+            "badge": "WHO WAS SAVED",
+            "stem": "This new law banned ____________ and ____________ from working underground."
           },
           {
-            "badge": "TURNING POINT",
-            "stem": "Through Factory Inspectors, families and children ____________."
+            "badge": "WIDER REFORMS",
+            "stem": "Parliament also improved factory life using ____________ and the ____________."
           }
         ],
-        "watch_out": "Lord Shaftesbury’s 1842 Mines Act banned females and boys under ten underground, while paid Factory Inspectors and Titus Salt improved mill life. Laws banned pit toddlers, yet homeless city orphans still needed shelter and free lessons.",
-        "prose_hash": "902707ca33",
-        "prose_fp": "91d6f749",
+        "watch_out": "Check the exact rule of the 1842 Mines Act. It banned all women, all girls, and boys under ten from working down mines.",
+        "prose_hash": "1d756c2ca5",
+        "prose_fp": "734524f2",
         "question_hash": "a2b3b803e1"
       },
       {
         "stage": 3,
         "passage": [
           {
-            "hint": "Ragged Schools",
-            "bullet": "Ragged Schools → Free charity schools teaching reading and trades to shoeless poor children."
+            "hint": "Free charity schools",
+            "bullet": "Volunteer Ragged Schools → Kind teachers gave shoeless street children reading lessons, trades, and soup."
           },
           {
-            "hint": "Jim Jarvis",
-            "bullet": "Jim Jarvis → Ten-year-old homeless boy who showed Barnardo children sleeping on icy roofs."
+            "hint": "Boy on icy roof",
+            "bullet": "Ten-year-old orphan Jim Jarvis → He led Thomas Barnardo to eleven barefoot boys shivering on a roof."
           },
           {
-            "hint": "Barnardo’s Homes",
-            "bullet": "Barnardo’s Homes → Warm East End shelters promising never to refuse a destitute child."
+            "hint": "Warm children’s homes",
+            "bullet": "Barnardo’s Homes from 1870 → Barnardo promised never to turn away a homeless or destitute child."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "Volunteer Ragged Schools taught shoeless children free, and after meeting orphan Jim Jarvis in 1870, Dr Thomas Barnardo opened Barnardo’s Homes."
+            "hint": "Homeless city orphans",
+            "bullet": "Even after mine laws, thousands of poor orphans slept cold under London bridges and carts."
           },
           {
-            "hint": "What followed next",
-            "bullet": "That same year, 1870, Parliament finally stepped in to build local schools nationwide!"
+            "hint": "Charity led to change",
+            "bullet": "Ragged Schools and Barnardo’s Homes showed Britain that every child deserved shelter and learning."
           }
         ],
         "stems": [
           {
-            "badge": "HISTORICAL IMPACT",
-            "stem": "By 1844–1880, jim jarvis and dr thomas barnardo reshaped society using ____________."
+            "badge": "THE TURNING POINT",
+            "stem": "In winter 1870, Thomas Barnardo was deeply moved when ten-year-old Jim Jarvis showed him ____________."
           },
           {
-            "badge": "KEY CONNECTION",
-            "stem": "Linking Ragged Schools directly to Jim Jarvis meant ____________."
+            "badge": "BARNARDO’S PROMISE",
+            "stem": "In response, Barnardo opened warm ____________ with the promise that ____________."
           },
           {
-            "badge": "LASTING LEGACY",
-            "stem": "Thanks to Barnardo’s Homes, Victorian Britain ____________."
+            "badge": "CHARITY HELP",
+            "stem": "Alongside Barnardo, volunteer ____________ helped street children by giving them ____________."
           }
         ],
-        "watch_out": "Volunteer Ragged Schools taught shoeless children free, and after meeting orphan Jim Jarvis in 1870, Dr Thomas Barnardo opened Barnardo’s Homes. That same year, 1870, Parliament finally stepped in to build local schools nationwide!",
+        "watch_out": "Make sure you mention Jim Jarvis by name. Seeing eleven barefoot boys shivering on a roof inspired Barnardo to open his homes.",
         "prose_hash": "9e3c8faf03",
         "prose_fp": "542f3b87",
         "question_hash": "2473fe405f"
@@ -417,88 +417,88 @@
         "stage": 1,
         "passage": [
           {
-            "hint": "William Forster",
-            "bullet": "William Forster → MP who steered the landmark 1870 Education Act through Parliament."
+            "hint": "Building Board Schools",
+            "bullet": "William Forster’s 1870 Education Act → Local boards built red-brick Board Schools for poor children."
           },
           {
-            "hint": "compulsory",
-            "bullet": "compulsory → Required by law from 1880 for every child aged five to ten."
+            "hint": "School by law",
+            "bullet": "The 1880 school law → Attending school became compulsory for every child aged five to ten."
           },
           {
-            "hint": "1891",
-            "bullet": "1891 → Year Parliament ended weekly penny fees so primary school became free."
+            "hint": "Free schools in 1891",
+            "bullet": "Ending weekly penny fees in 1891 → MPs scrapped school pence so primary school became free."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "Forster’s 1870 Act built red-brick Board Schools, 1880 made attendance compulsory for ages five to ten, and 1891 abolished weekly penny fees."
+            "hint": "Before 1870 schools",
+            "bullet": "Back in 1837, more than half of Britain’s poor children never went to school at all."
           },
           {
-            "hint": "What followed next",
-            "bullet": "Inside those tall red-brick classrooms, lessons followed a strict daily routine."
+            "hint": "High classroom windows",
+            "bullet": "Builders placed Board School windows high up so pupils could not daydream by looking outside."
           }
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "During 1870–1891, william forster and parliament transformed Britain through ____________ and ____________."
+            "badge": "STEP ONE: 1870",
+            "stem": "Schooling for all began in 1870 when William Forster’s Education Act built ____________."
           },
           {
-            "badge": "HISTORICAL EVIDENCE",
-            "stem": "Combining William Forster with compulsory, Victorians ____________."
+            "badge": "STEP TWO: 1880",
+            "stem": "Ten years later in 1880, Parliament made school ____________ for children aged ____________."
           },
           {
-            "badge": "CONSEQUENCE",
-            "stem": "Because of 1891, everyday Victorian life ____________."
+            "badge": "STEP THREE: 1891",
+            "stem": "Finally, in 1891, primary school became truly free because MPs ended ____________."
           }
         ],
-        "watch_out": "Forster’s 1870 Act built red-brick Board Schools, 1880 made attendance compulsory for ages five to ten, and 1891 abolished weekly penny fees. Inside those tall red-brick classrooms, lessons followed a strict daily routine.",
-        "prose_hash": "8d8826c3b7",
-        "prose_fp": "5112825d",
+        "watch_out": "Do not muddle the three dates. 1870 built Board Schools, 1880 made school compulsory, and 1891 ended weekly penny fees.",
+        "prose_hash": "02c6bea683",
+        "prose_fp": "318cd142",
         "question_hash": "742a3b78c0"
       },
       {
         "stage": 2,
         "passage": [
           {
-            "hint": "Three Rs",
-            "bullet": "Three Rs → Core Victorian timetable of Reading, Writing, and Arithmetic."
+            "hint": "Chanting the Three Rs",
+            "bullet": "Reading, Writing, and Arithmetic → Up to sixty pupils chanted times tables in straight bolted rows."
           },
           {
-            "hint": "inkwells",
-            "bullet": "inkwells → Small white porcelain pots set into wooden desks holding black ink."
+            "hint": "Reusable stone slates",
+            "bullet": "Grey Welsh slates → Clean paper cost too much, so young beginners scratched sums on slates."
           },
           {
-            "hint": "copperplate",
-            "bullet": "copperplate → Neat looping cursive handwriting written with a right-handed dip pen."
+            "hint": "Desk pots of ink",
+            "bullet": "White inkwells and copperplate → Older pupils dipped steel nibs to practise neat looping handwriting."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "Sixty pupils sat beneath high windows chanting the Three Rs—scratching sums on Welsh slates before dipping steel nibs into inkwells for copperplate script."
+            "hint": "Drawing real objects",
+            "bullet": "Classes also held Object Lessons where children carefully drew coal, wheat, or seashells."
           },
           {
-            "hint": "What followed next",
-            "bullet": "Strict silence and separate boys’ and girls’ rules shaped the whole school day."
+            "hint": "Right-hand only rule",
+            "bullet": "Strict teachers even forced left-handed children to write with their right hand."
           }
         ],
         "stems": [
           {
-            "badge": "CAUSE AND SHIFT",
-            "stem": "Across 1870–1901, sixty pupils and school inspectors drove change when ____________."
+            "badge": "SAVING MONEY",
+            "stem": "Young pupils practised on grey Welsh slates before using ink because ____________."
           },
           {
-            "badge": "PRIMARY DETAIL",
-            "stem": "Evidence from Three Rs and inkwells shows that ____________."
+            "badge": "OLDER CLASSES",
+            "stem": "Once children were older, they dipped steel nibs into ____________ to write neat ____________."
           },
           {
-            "badge": "TURNING POINT",
-            "stem": "Through copperplate, families and children ____________."
+            "badge": "DAILY TIMETABLE",
+            "stem": "Every morning, up to sixty pupils sat in bolted rows drilling the ____________."
           }
         ],
-        "watch_out": "Sixty pupils sat beneath high windows chanting the Three Rs—scratching sums on Welsh slates before dipping steel nibs into inkwells for copperplate script. Strict silence and separate boys’ and girls’ rules shaped the whole school day.",
+        "watch_out": "Remember why slates came first. Paper was expensive, whereas grey Welsh slates could be wiped clean and used again every day.",
         "prose_hash": "e4ff9d7581",
         "prose_fp": "0f72491d",
         "question_hash": "e6cf5b1105"
@@ -507,43 +507,43 @@
         "stage": 3,
         "passage": [
           {
-            "hint": "bamboo cane",
-            "bullet": "bamboo cane → Thin stick struck across hands when pupils talked or blotched ink."
+            "hint": "Strict school punishments",
+            "bullet": "Bamboo cane and Dunce’s Cap → Teachers hit talking pupils’ hands and shamed slow learners on stools."
           },
           {
-            "hint": "needlework",
-            "bullet": "needlework → Afternoon sewing lessons taught to girls while boys learned woodwork."
+            "hint": "Different afternoon lessons",
+            "bullet": "Woodwork for boys, sewing for girls → Boys and girls entered separate doors for different lessons."
           },
           {
-            "hint": "iron hoops",
-            "bullet": "iron hoops → Popular playground rings bowled fast across stone yards with a stick."
+            "hint": "Yard drill and games",
+            "bullet": "Military drill and iron hoops → At breaktime, children exercised and bowled iron hoops or skipped."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "Teachers punished mistakes with the bamboo cane and Dunce’s Cap, taught boys woodwork while girls sewed, and led drill alongside playground iron hoops."
+            "hint": "Total classroom silence",
+            "bullet": "Victorian headmasters kept huge classes of sixty quiet using strict rules and fear of punishment."
           },
           {
-            "hint": "What followed next",
-            "bullet": "Literate school leavers soon helped power dazzling Victorian inventions and science!"
+            "hint": "Classic yard toys",
+            "bullet": "Alongside iron hoops, Victorian pupils played with clay marbles, skipping ropes, and chalk hopscotch."
           }
         ],
         "stems": [
           {
-            "badge": "HISTORICAL IMPACT",
-            "stem": "By 1870–1901, strict schoolmasters and yard monitors reshaped society using ____________."
+            "badge": "STRICT PUNISHMENTS",
+            "stem": "Headmasters punished mistakes or talking with the ____________ and shamed slow learners with a ____________."
           },
           {
-            "badge": "KEY CONNECTION",
-            "stem": "Linking bamboo cane directly to needlework meant ____________."
+            "badge": "BOYS AND GIRLS",
+            "stem": "In the afternoon, boys and girls were split so boys learned ____________ while girls practised ____________."
           },
           {
-            "badge": "LASTING LEGACY",
-            "stem": "Thanks to iron hoops, Victorian Britain ____________."
+            "badge": "PLAYGROUND LIFE",
+            "stem": "Outside in the yard, pupils did military ____________ and played games like ____________."
           }
         ],
-        "watch_out": "Teachers punished mistakes with the bamboo cane and Dunce’s Cap, taught boys woodwork while girls sewed, and led drill alongside playground iron hoops. Literate school leavers soon helped power dazzling Victorian inventions and science!",
+        "watch_out": "Answer both parts of the question. Include the strict punishments like the cane AND the different lessons for boys and girls.",
         "prose_hash": "4c3047428b",
         "prose_fp": "eadf1292",
         "question_hash": "cb17294e59"
@@ -554,135 +554,135 @@
         "stage": 1,
         "passage": [
           {
-            "hint": "Joseph Paxton",
-            "bullet": "Joseph Paxton → Clever gardener-architect who designed the prefab iron-and-glass hall."
+            "hint": "Giant glass palace",
+            "bullet": "Sir Joseph Paxton’s Crystal Palace → He built it from iron girders and 300,000 panes of glass."
           },
           {
-            "hint": "100,000",
-            "bullet": "100,000 → Number of global inventions and treasures displayed inside the Exhibition."
+            "hint": "100,000 world exhibits",
+            "bullet": "The 1851 Great Exhibition → Six million visitors came to see 100,000 inventions and treasures."
           },
           {
-            "hint": "Science Museum",
-            "bullet": "Science Museum → Famous London museum built with profits from 1851 Exhibition tickets."
+            "hint": "New London museums",
+            "bullet": "Profits from cheap tickets → Money raised funded the Science, Natural History, and V and A museums."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "In May 1851, Joseph Paxton’s iron-and-glass Crystal Palace welcomed six million visitors to Hyde Park and funded London’s South Kensington museums."
+            "hint": "Workshop of the World",
+            "bullet": "Queen Victoria and Prince Albert opened the show in Hyde Park to celebrate British industry."
           },
           {
-            "hint": "What followed next",
-            "bullet": "Across the next thirty years, electricity and wires transformed communication and homes."
+            "hint": "Trees inside the roof",
+            "bullet": "Paxton’s tall glass roof covered full-grown Hyde Park elm trees without chopping them down."
           }
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "During 1851, prince albert and joseph paxton transformed Britain through ____________ and ____________."
+            "badge": "THE BIG SHOW",
+            "stem": "Six million people visited Hyde Park in 1851 to see the ____________ inside the ____________."
           },
           {
-            "badge": "HISTORICAL EVIDENCE",
-            "stem": "Combining Joseph Paxton with 100,000, Victorians ____________."
+            "badge": "WHAT THEY SAW",
+            "stem": "Arriving on cheap train tickets, crowds marvelled at ____________ exhibits and full-grown ____________."
           },
           {
-            "badge": "CONSEQUENCE",
-            "stem": "Because of Science Museum, everyday Victorian life ____________."
+            "badge": "LASTING GIFT",
+            "stem": "The profits from this exhibition helped Britain by funding London’s ____________."
           }
         ],
-        "watch_out": "In May 1851, Joseph Paxton’s iron-and-glass Crystal Palace welcomed six million visitors to Hyde Park and funded London’s South Kensington museums. Across the next thirty years, electricity and wires transformed communication and homes.",
-        "prose_hash": "4bd2b9d580",
-        "prose_fp": "4449237b",
+        "watch_out": "Mention both the amazing glass building and the 100,000 exhibits inside. Cheap railway tickets helped ordinary families travel to London.",
+        "prose_hash": "1e8a53f1e4",
+        "prose_fp": "4e56010d",
         "question_hash": "b11d6cb9b7"
       },
       {
         "stage": 2,
         "passage": [
           {
-            "hint": "1876",
-            "bullet": "1876 → Year Scottish-born Alexander Graham Bell patented the speaking telephone."
+            "hint": "Fast wire messages",
+            "bullet": "Electric telegraph and Bell’s 1876 telephone → People sent coded signals and spoken voices along wires."
           },
           {
-            "hint": "Joseph Swan",
-            "bullet": "Joseph Swan → Newcastle chemist who demonstrated a glowing lightbulb in 1878."
+            "hint": "First glowing lightbulb",
+            "bullet": "Joseph Swan’s 1878 lightbulb → The Newcastle chemist showed how electricity could light dark rooms."
           },
           {
-            "hint": "Cragside",
-            "bullet": "Cragside → Northumberland house first lit by hydro-electric Swan lightbulbs."
+            "hint": "Water-powered lit house",
+            "bullet": "Cragside in Northumberland → Flowing water made Cragside the first home lit by hydro-electricity."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "Electric telegraphs and Bell’s 1876 telephone carried messages along wires, while Joseph Swan’s 1878 lightbulb lit Cragside and flushing toilets cleaned homes."
+            "hint": "Coal powered industry",
+            "bullet": "Huge British coal supplies helped factories build iron ships, trains, wires, and new gadgets."
           },
           {
-            "hint": "What followed next",
-            "bullet": "Remarkable Victorian women also pioneered future computing and frontline nursing."
+            "hint": "Cleaner modern homes",
+            "bullet": "Box cameras and flushing indoor toilets also made everyday Victorian town life cleaner and brighter."
           }
         ],
         "stems": [
           {
-            "badge": "CAUSE AND SHIFT",
-            "stem": "Across 1837–1885, alexander graham bell and joseph swan drove change when ____________."
+            "badge": "TALKING BY WIRE",
+            "stem": "New wires changed communication through the electric telegraph and Alexander Graham Bell’s ____________."
           },
           {
-            "badge": "PRIMARY DETAIL",
-            "stem": "Evidence from 1876 and Joseph Swan shows that ____________."
+            "badge": "ELECTRIC LIGHT",
+            "stem": "In 1878, Sir Joseph Swan changed Victorian homes by showing his glowing ____________."
           },
           {
-            "badge": "TURNING POINT",
-            "stem": "Through Cragside, families and children ____________."
+            "badge": "FIRST LIT HOME",
+            "stem": "Soon, ____________ became the first house lit by hydro-electricity from ____________."
           }
         ],
-        "watch_out": "Electric telegraphs and Bell’s 1876 telephone carried messages along wires, while Joseph Swan’s 1878 lightbulb lit Cragside and flushing toilets cleaned homes. Remarkable Victorian women also pioneered future computing and frontline nursing.",
-        "prose_hash": "1b4c61aabc",
-        "prose_fp": "6edb2a4b",
+        "watch_out": "Include both wires and bulbs in your answer. Telegraphs and telephones carried messages, while Swan’s electric bulbs lit homes like Cragside.",
+        "prose_hash": "a96683f4f5",
+        "prose_fp": "8926973a",
         "question_hash": "7a0ae375b4"
       },
       {
         "stage": 3,
         "passage": [
           {
-            "hint": "Ada Lovelace",
-            "bullet": "Ada Lovelace → Brilliant mathematician who foresaw programmable computers in 1843."
+            "hint": "First computer steps",
+            "bullet": "Ada Lovelace’s 1843 algorithm → She wrote step-by-step instructions for Charles Babbage’s Analytical Engine."
           },
           {
-            "hint": "algorithm",
-            "bullet": "algorithm → Step-by-step mathematical instructions written for Babbage’s machine."
+            "hint": "More than sums",
+            "bullet": "Symbols and music → Lovelace saw future machines could handle symbols and music, not just numbers."
           },
           {
-            "hint": "Mary Seacole",
-            "bullet": "Mary Seacole → Jamaican-Scottish nurse who cared for soldiers at her 1855 British Hotel."
+            "hint": "Brave Crimean nurse",
+            "bullet": "Mary Seacole’s 1855 British Hotel → Born in Jamaica, she served hot food and remedies under fire."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "Ada Lovelace published the first computer algorithm in 1843 for Babbage’s Analytical Engine, while Mary Seacole nursed wounded soldiers in 1855."
+            "hint": "Pioneering Victorian women",
+            "bullet": "Both Ada Lovelace and Mary Seacole broke barriers in maths, science, and battlefield care."
           },
           {
-            "hint": "What followed next",
-            "bullet": "Next, explore how Victorian inventions, wages, and Bank Holidays reshaped family homes and seaside leisure!"
+            "hint": "Care in the Crimea",
+            "bullet": "Seacole funded her own British Hotel near Balaclava alongside Florence Nightingale’s clean hospital wards."
           }
         ],
         "stems": [
           {
-            "badge": "HISTORICAL IMPACT",
-            "stem": "By 1843–1881, ada lovelace and mary seacole reshaped society using ____________."
+            "badge": "ADA’S BREAKTHROUGH",
+            "stem": "Studying Charles Babbage’s 1843 Analytical Engine inspired Ada Lovelace to write the first ____________."
           },
           {
-            "badge": "KEY CONNECTION",
-            "stem": "Linking Ada Lovelace directly to algorithm meant ____________."
+            "badge": "FUTURE VISION",
+            "stem": "Lovelace imagined modern computing because she saw machines could ____________, not just calculate sums."
           },
           {
-            "badge": "LASTING LEGACY",
-            "stem": "Thanks to Mary Seacole, Victorian Britain ____________."
+            "badge": "ANOTHER PIONEER",
+            "stem": "In the same era, Jamaican-born healer Mary Seacole helped wounded soldiers by ____________."
           }
         ],
-        "watch_out": "Ada Lovelace published the first computer algorithm in 1843 for Babbage’s Analytical Engine, while Mary Seacole nursed wounded soldiers in 1855. Next, explore how Victorian inventions, wages, and Bank Holidays reshaped family homes and seaside leisure!",
-        "prose_hash": "9d057d7253",
-        "prose_fp": "57cb1c07",
+        "watch_out": "Keep your main focus on Babbage’s machine and Ada Lovelace’s 1843 algorithm. Explain that an algorithm is a step-by-step list of instructions.",
+        "prose_hash": "5473a7f744",
+        "prose_fp": "a7e645e5",
         "question_hash": "0218596f19"
       }
     ],
@@ -691,88 +691,88 @@
         "stage": 1,
         "passage": [
           {
-            "hint": "villas",
-            "bullet": "villas → Spacious brick homes of wealthy families with parlours and indoor baths."
+            "hint": "Large rich villas",
+            "bullet": "Wealthy brick villas → Rich families had indoor baths and wall bells to call servants below stairs."
           },
           {
-            "hint": "servants",
-            "bullet": "servants → Maids and cooks working downstairs from dawn answering wall bells."
+            "hint": "Cramped poor houses",
+            "bullet": "Back-to-back terraces → Poor families lived in tiny homes with no gardens and Friday tin baths."
           },
           {
-            "hint": "courtyard tap",
-            "bullet": "courtyard tap → Single outdoor cold water pipe shared by rows of back-to-back families."
+            "hint": "Shared outdoor tap",
+            "bullet": "Courtyard standpipe and privies → Poor neighbours queued outside for cold water and shared brick toilets."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "Wealthy families lived in plush villas with indoor baths and downstairs servants, while poor families shared courtyard taps in cramped back-to-back houses."
+            "hint": "Two separate worlds",
+            "bullet": "Even in the 1890s, money divided British towns into very rich and very poor homes."
           },
           {
-            "hint": "What followed next",
-            "bullet": "Yet shorter shifts and new laws gradually opened weekends and holidays to millions."
+            "hint": "Bath night by fire",
+            "bullet": "Without hot taps, poor mothers boiled kettles on a coal range to fill a tin tub."
           }
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "During 1850–1900, downstairs servants and terrace families transformed Britain through ____________ and ____________."
+            "badge": "RICH HOMES",
+            "stem": "Wealthy Victorians lived in spacious brick villas with ____________ and ____________."
           },
           {
-            "badge": "HISTORICAL EVIDENCE",
-            "stem": "Combining villas with servants, Victorians ____________."
+            "badge": "POOR TERRACES",
+            "stem": "In contrast, poor families in back-to-back terraces had no garden and washed in ____________."
           },
           {
-            "badge": "CONSEQUENCE",
-            "stem": "Because of courtyard tap, everyday Victorian life ____________."
+            "badge": "WATER AND TOILETS",
+            "stem": "Instead of indoor pipes, poor neighbours had to share ____________ outside in the courtyard."
           }
         ],
-        "watch_out": "Wealthy families lived in plush villas with indoor baths and downstairs servants, while poor families shared courtyard taps in cramped back-to-back houses. Yet shorter shifts and new laws gradually opened weekends and holidays to millions.",
-        "prose_hash": "5fde250be3",
-        "prose_fp": "acf9166e",
+        "watch_out": "Make a clear comparison using words like whereas or in contrast. Pair one rich villa feature against one back-to-back house feature.",
+        "prose_hash": "af6c6c355e",
+        "prose_fp": "b61a4ac6",
         "question_hash": "4d567d94b1"
       },
       {
         "stage": 2,
         "passage": [
           {
-            "hint": "Blackpool",
-            "bullet": "Blackpool → Bustling Lancashire seaside pier resort reached by mill excursion trains."
+            "hint": "Four paid days",
+            "bullet": "The 1871 Bank Holidays Act → Working families won four paid days off work every year."
           },
           {
-            "hint": "FA Cup",
-            "bullet": "FA Cup → Famous national football knockout competition launched in 1871."
+            "hint": "Seaside day trips",
+            "bullet": "Cheap excursion trains → Crowds rode to Blackpool, Brighton, and Margate for piers and donkey rides."
           },
           {
-            "hint": "safety bicycle",
-            "bullet": "safety bicycle → Equal-wheeled 1885 chain bike that replaced tall penny-farthings."
+            "hint": "Football and bikes",
+            "bullet": "1871 FA Cup and 1885 safety bicycle → Workers watched Saturday football and cycled safely on country lanes."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "The 1871 Bank Holidays Act, cheap seaside excursion trains, Saturday FA Cup football, and 1885 safety bicycles transformed everyday British leisure."
+            "hint": "Shorter factory hours",
+            "bullet": "Saturday afternoon half-holidays gave mill and pit workers free time to cheer noisy football matches."
           },
           {
-            "hint": "What followed next",
-            "bullet": "By the 1890s, millions celebrated six decades of dramatic national change."
+            "hint": "Safer cycling for all",
+            "bullet": "John Kemp Starley’s chain-driven safety bicycle replaced wobbly tall penny-farthings so women and men rode together."
           }
         ],
         "stems": [
           {
-            "badge": "CAUSE AND SHIFT",
-            "stem": "Across 1871–1895, day-trippers, footballers and cyclists drove change when ____________."
+            "badge": "NEW LAW",
+            "stem": "The 1871 Bank Holidays Act helped working families by giving them ____________."
           },
           {
-            "badge": "PRIMARY DETAIL",
-            "stem": "Evidence from Blackpool and FA Cup shows that ____________."
+            "badge": "SEASIDE FUN",
+            "stem": "Using cheap steam excursion trains, day-trippers visited seaside piers like ____________ to enjoy ____________."
           },
           {
-            "badge": "TURNING POINT",
-            "stem": "Through safety bicycle, families and children ____________."
+            "badge": "WEEKENDS CHANGED",
+            "stem": "Leisure time also grew through the ____________ football cup and the 1885 ____________."
           }
         ],
-        "watch_out": "The 1871 Bank Holidays Act, cheap seaside excursion trains, Saturday FA Cup football, and 1885 safety bicycles transformed everyday British leisure. By the 1890s, millions celebrated six decades of dramatic national change.",
+        "watch_out": "Link the 1871 Bank Holidays Act to cheap trains. Without both paid days off AND steam trains, seaside day trips were impossible.",
         "prose_hash": "44d63fde0b",
         "prose_fp": "925da439",
         "question_hash": "4c882f3323"
@@ -781,45 +781,45 @@
         "stage": 3,
         "passage": [
           {
-            "hint": "1897",
-            "bullet": "1897 → Year Queen Victoria celebrated sixty years at her Diamond Jubilee."
+            "hint": "Sixty years queen",
+            "bullet": "1897 Diamond Jubilee → Crowds at St Paul’s celebrated sixty years of Victoria and the British Empire."
           },
           {
-            "hint": "British Empire",
-            "bullet": "British Empire → Worldwide territories ruled by Britain across a quarter of Earth’s people."
+            "hint": "End of an era",
+            "bullet": "22 January 1901 at Osborne House → Victoria died on the Isle of Wight after sixty-three years."
           },
           {
-            "hint": "Osborne House",
-            "bullet": "Osborne House → Seaside royal home on the Isle of Wight where Victoria died in January 1901."
+            "hint": "A changed nation",
+            "bullet": "Doubled population and free schools → Most Britons had never known any other monarch in their lives."
           }
         ],
         "context": [
           {
-            "hint": "Historical cause",
-            "bullet": "After celebrating her sixty-year Diamond Jubilee in 1897 across Britain and the British Empire, Queen Victoria died in January 1901 leaving a modern industrial nation."
+            "hint": "Global British Empire",
+            "bullet": "By 1897, Victoria’s British Empire ruled around one quarter of all the people on Earth."
           },
           {
-            "hint": "What followed next",
-            "bullet": "Every train, lightbulb, football Saturday, and free school still echoes her era today!"
+            "hint": "Problems still left",
+            "bullet": "Despite fast trains and free schools, crowded slums and poverty without old-age pensions still remained."
           }
         ],
         "stems": [
           {
-            "badge": "HISTORICAL IMPACT",
-            "stem": "By 1897–1901, queen victoria at st paul’s and osborne reshaped society using ____________."
+            "badge": "LONG REIGN",
+            "stem": "Britain mourned deeply in January 1901 because Queen Victoria had ruled for ____________."
           },
           {
-            "badge": "KEY CONNECTION",
-            "stem": "Linking 1897 directly to British Empire meant ____________."
+            "badge": "HUGE CHANGES",
+            "stem": "Since 1837, Britain’s population had doubled and life had been transformed by ____________."
           },
           {
-            "badge": "LASTING LEGACY",
-            "stem": "Thanks to Osborne House, Victorian Britain ____________."
+            "badge": "UNFINISHED WORK",
+            "stem": "Even after her Diamond Jubilee, Victorian Britain still faced serious problems such as ____________."
           }
         ],
-        "watch_out": "After celebrating her sixty-year Diamond Jubilee in 1897 across Britain and the British Empire, Queen Victoria died in January 1901 leaving a modern industrial nation. Every train, lightbulb, football Saturday, and free school still echoes her era today!",
-        "prose_hash": "26a70a73fe",
-        "prose_fp": "618ff7a7",
+        "watch_out": "Show both pride and remaining problems. People mourned a queen who reigned for 63 years, yet poverty and crowded homes still existed.",
+        "prose_hash": "712440bc58",
+        "prose_fp": "7519c233",
         "question_hash": "825ca734d2"
       }
     ]

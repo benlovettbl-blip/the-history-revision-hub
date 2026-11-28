@@ -4,15 +4,15 @@
   "optionCode": "KS3",
   "paperType": "KS3",
   "paperLabel": "Key Stage 3 History",
-  "courseTitle": "The First British Empire, 1600–1783",
-  "examDateBoundary": "1600–1783",
+  "courseTitle": "The First British Empire (1600–1838)",
+  "examDateBoundary": "1600–1838",
   "disclaimer": "The History Revision Hub — Key Stage 3 Curriculum Knowledge & Revision Mind Map.",
   "root": {
     "id": "root",
     "tier": 0,
-    "label": "First British Empire",
+    "label": "The First British Empire",
     "subLabel": "KS3 History",
-    "dateChip": "1600–1783",
+    "dateChip": "1600–1838",
     "gloss": "How East India Company conquest, transatlantic slavery, Maroon resistance, and the American Revolution built and fractured empire.",
     "children": [
       {
@@ -481,7 +481,7 @@
                 "id": "kt2_2_s2",
                 "tier": 3,
                 "label": "Middle Passage & Zong Massacre",
-                "dateChip": "1713–1781",
+                "dateChip": "1713–1770",
                 "lessonIndex": 1,
                 "stageIndex": 2,
                 "searchTerm": "Zong",
@@ -587,7 +587,7 @@
                 "lessonIndex": 1,
                 "stageIndex": 4,
                 "searchTerm": "Olaudah Equiano",
-                "gloss": "The Brookes ship diagram and Olaudah Equiano’s bestselling autobiography mobilized public pressure behind the 1807 Abolition Act.",
+                "gloss": "The Brookes ship diagram and Olaudah Equiano’s bestselling autobiography mobilised public pressure behind the 1807 Abolition Act.",
                 "children": [
                   {
                     "id": "kt2_2_s3_c1",
@@ -907,7 +907,7 @@
                 "lessonIndex": 2,
                 "stageIndex": 4,
                 "searchTerm": "1739",
-                "gloss": "Governor Trelawny recognized Maroon freedom and 1,500 sovereign acres in 1739, in exchange for returning future runaways.",
+                "gloss": "Governor Trelawny recognised Maroon freedom and 1,500 sovereign acres in 1739, in exchange for returning future runaways.",
                 "children": [
                   {
                     "id": "kt2_3_s3_c1",
@@ -1210,16 +1210,16 @@
                     "lessonIndex": 3,
                     "stageIndex": 3,
                     "searchTerm": "monopoly",
-                    "gloss": "Feared unvoted tax precedent; Set stage for Griffin’s Wharf.",
+                    "gloss": "Feared unvoted tax rule; Set stage for Griffin’s Wharf.",
                     "children": [
                       {
                         "id": "kt3_4_s2_c3_t1",
                         "tier": 5,
-                        "label": "Feared unvoted tax precedent",
+                        "label": "Feared unvoted tax rule",
                         "lessonIndex": 3,
                         "stageIndex": 3,
                         "searchTerm": "monopoly",
-                        "gloss": "Feared unvoted tax precedent"
+                        "gloss": "Feared unvoted tax rule"
                       },
                       {
                         "id": "kt3_4_s2_c3_t2",
@@ -1242,7 +1242,7 @@
                 "lessonIndex": 3,
                 "stageIndex": 4,
                 "searchTerm": "Coercive Acts",
-                "gloss": "Sons of Liberty dumped 342 tea chests into Boston Harbor in December 1773, provoking the punitive 1774 Coercive Acts.",
+                "gloss": "Sons of Liberty dumped 342 tea chests into Boston Harbor in December 1773, provoking the harsh 1774 Coercive Acts.",
                 "children": [
                   {
                     "id": "kt3_4_s3_c1",
@@ -1312,16 +1312,16 @@
                     "lessonIndex": 3,
                     "stageIndex": 4,
                     "searchTerm": "thirteen colonies",
-                    "gloss": "United colonies against coercion; Ignited April 1775 Lexington.",
+                    "gloss": "United colonies against force; Ignited April 1775 Lexington.",
                     "children": [
                       {
                         "id": "kt3_4_s3_c3_t1",
                         "tier": 5,
-                        "label": "United colonies against coercion",
+                        "label": "United colonies against force",
                         "lessonIndex": 3,
                         "stageIndex": 4,
                         "searchTerm": "thirteen colonies",
-                        "gloss": "United colonies against coercion"
+                        "gloss": "United colonies against force"
                       },
                       {
                         "id": "kt3_4_s3_c3_t2",
@@ -1562,7 +1562,7 @@
                 "lessonIndex": 4,
                 "stageIndex": 4,
                 "searchTerm": "Black Loyalists",
-                "gloss": "The 1783 Treaty of Paris recognized US independence while Sir Guy Carleton evacuated 3,000 Black Loyalists to Nova Scotia.",
+                "gloss": "The 1783 Treaty of Paris recognised US independence while Sir Guy Carleton evacuated 3,000 Black Loyalists to Nova Scotia.",
                 "children": [
                   {
                     "id": "kt3_5_s3_c1",
@@ -1572,16 +1572,16 @@
                     "lessonIndex": 4,
                     "stageIndex": 4,
                     "searchTerm": "Paris",
-                    "gloss": "Recognized sovereign US republic; Ended First Atlantic Empire.",
+                    "gloss": "Recognised sovereign US republic; Ended First Atlantic Empire.",
                     "children": [
                       {
                         "id": "kt3_5_s3_c1_t1",
                         "tier": 5,
-                        "label": "Recognized sovereign US republic",
+                        "label": "Recognised sovereign US republic",
                         "lessonIndex": 4,
                         "stageIndex": 4,
                         "searchTerm": "Paris",
-                        "gloss": "Recognized sovereign US republic"
+                        "gloss": "Recognised sovereign US republic"
                       },
                       {
                         "id": "kt3_5_s3_c1_t2",
@@ -1651,6 +1651,337 @@
                         "stageIndex": 4,
                         "searchTerm": "India",
                         "gloss": "Left US slavery entrenched"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt4",
+        "keyTopicNumber": 4,
+        "tier": 1,
+        "side": "right",
+        "color": "#0d9488",
+        "label": "Part 4: Haiti, Abolition & Emancipation",
+        "dateChip": "1787–1838",
+        "lessonIndex": 5,
+        "stageIndex": 0,
+        "searchTerm": "Haitian Revolution",
+        "gloss": "How Caribbean slave revolutions, Black British writers, and grassroots women’s boycotts ended the slave trade in 1807 and forced emancipation by 1838.",
+        "children": [
+          {
+            "id": "kt4_1",
+            "code": "6",
+            "tier": 2,
+            "label": "6. Haiti & 1807 Abolition Act",
+            "dateChip": "1787–1807",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "searchTerm": "Toussaint Louverture",
+            "q2Chain": "Clarkson & 300k Sugar Boycott → Toussaint Louverture & Haiti 1804 → 1807 Slave Trade Ban",
+            "gloss": "Causal Chain: Clarkson & 300k Sugar Boycott → Toussaint Louverture & Haiti 1804 → 1807 Slave Trade Ban.",
+            "children": [
+              {
+                "id": "kt4_1_s1",
+                "tier": 3,
+                "label": "Grassroots Campaign & Boycotts",
+                "dateChip": "1787–1792",
+                "lessonIndex": 5,
+                "stageIndex": 1,
+                "searchTerm": "Sugar Boycott",
+                "gloss": "Clarkson’s forensic chest, Equiano’s 1789 memoir, and 300,000 sugar-boycotting homes built mass pressure.",
+                "children": [
+                  {
+                    "id": "kt4_1_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Clarkson’s Chest & Brookes Plan",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "Clarkson",
+                    "gloss": "Rode 35,000 dockside miles; 8,000 Brookes ship posters.",
+                    "children": [
+                      {
+                        "id": "kt4_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Rode 35,000 dockside miles",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "Clarkson",
+                        "gloss": "Rode 35,000 dockside miles"
+                      },
+                      {
+                        "id": "kt4_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "8,000 Brookes ship posters",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "Brookes",
+                        "gloss": "8,000 Brookes ship posters"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Equiano & 300k Sugar Boycott",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "searchTerm": "Equiano",
+                    "gloss": "Nine editions of 1789 memoir; 519 petitions signed in 1792.",
+                    "children": [
+                      {
+                        "id": "kt4_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Nine editions of 1789 memoir",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "Equiano",
+                        "gloss": "Nine editions of 1789 memoir"
+                      },
+                      {
+                        "id": "kt4_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "519 petitions signed in 1792",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "petitions",
+                        "gloss": "519 petitions signed in 1792"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt4_1_s2",
+                "tier": 3,
+                "label": "Haitian Revolution & 1807 Act",
+                "dateChip": "1791–1807",
+                "lessonIndex": 5,
+                "stageIndex": 3,
+                "searchTerm": "Haiti",
+                "gloss": "Toussaint Louverture and Dessalines defeated Britain and Napoleon to found Haiti, pushing Westminster to ban slave ships in 1807.",
+                "children": [
+                  {
+                    "id": "kt4_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Louverture & Free Haiti 1804",
+                    "lessonIndex": 5,
+                    "stageIndex": 3,
+                    "searchTerm": "Louverture",
+                    "gloss": "Inflicted 40,000 British casualties; First Black republic Jan 1804.",
+                    "children": [
+                      {
+                        "id": "kt4_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Inflicted 40,000 British casualties",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "searchTerm": "casualties",
+                        "gloss": "Inflicted 40,000 British casualties"
+                      },
+                      {
+                        "id": "kt4_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "First Black republic Jan 1804",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "searchTerm": "Haiti",
+                        "gloss": "First Black republic Jan 1804"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ March 1807 Slave Trade Ban",
+                    "lessonIndex": 5,
+                    "stageIndex": 4,
+                    "searchTerm": "Wilberforce",
+                    "gloss": "Outlawed British slave ships; 700,000 captives stayed enslaved.",
+                    "children": [
+                      {
+                        "id": "kt4_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Outlawed British slave ships",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "1807",
+                        "gloss": "Outlawed British slave ships"
+                      },
+                      {
+                        "id": "kt4_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "700,000 captives stayed enslaved",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "700,000",
+                        "gloss": "700,000 captives stayed enslaved"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt4_2",
+            "code": "7",
+            "tier": 2,
+            "label": "7. Baptist War, £20m & 1838 Freedom",
+            "dateChip": "1807–1838",
+            "lessonIndex": 6,
+            "stageIndex": 0,
+            "searchTerm": "Baptist War",
+            "q2Chain": "Demerara & Sam Sharpe’s Baptist War → 1833 Act & £20m Payout → 1 August 1838 Full Emancipation",
+            "gloss": "Causal Chain: Demerara & Sam Sharpe’s Baptist War → 1833 Act & £20m Payout → 1 August 1838 Full Emancipation.",
+            "children": [
+              {
+                "id": "kt4_2_s1",
+                "tier": 3,
+                "label": "Sam Sharpe & 1833 Abolition Act",
+                "dateChip": "1823–1833",
+                "lessonIndex": 6,
+                "stageIndex": 1,
+                "searchTerm": "Samuel Sharpe",
+                "gloss": "After 60,000 Jamaicans struck in the Baptist War and 1.3m Britons signed petitions, Buxton passed the 1833 Act.",
+                "children": [
+                  {
+                    "id": "kt4_2_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "1831 Jamaican Baptist War",
+                    "lessonIndex": 6,
+                    "stageIndex": 1,
+                    "searchTerm": "Samuel Sharpe",
+                    "gloss": "60,000 workers struck for wages; 344 executed including Sharpe.",
+                    "children": [
+                      {
+                        "id": "kt4_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "60,000 workers struck for wages",
+                        "lessonIndex": 6,
+                        "stageIndex": 1,
+                        "searchTerm": "sixty thousand",
+                        "gloss": "60,000 workers struck for wages"
+                      },
+                      {
+                        "id": "kt4_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "344 executed including Sharpe",
+                        "lessonIndex": 6,
+                        "stageIndex": 1,
+                        "searchTerm": "344",
+                        "gloss": "344 executed including Sharpe"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "1832 Reform & 1.3m Petitions",
+                    "lessonIndex": 6,
+                    "stageIndex": 2,
+                    "searchTerm": "Buxton",
+                    "gloss": "Cut 56 planter rotten boroughs; 187,000 women signed one scroll.",
+                    "children": [
+                      {
+                        "id": "kt4_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Cut 56 planter rotten boroughs",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "searchTerm": "rotten boroughs",
+                        "gloss": "Cut 56 planter rotten boroughs"
+                      },
+                      {
+                        "id": "kt4_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "187,000 women signed one scroll",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "searchTerm": "women",
+                        "gloss": "187,000 women signed one scroll"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt4_2_s2",
+                "tier": 3,
+                "label": "£20m Bailout & 1838 Freedom",
+                "dateChip": "1834–1838",
+                "lessonIndex": 6,
+                "stageIndex": 3,
+                "searchTerm": "Apprenticeship",
+                "gloss": "Slaveholders received £20m while freed adults faced unpaid Apprenticeship until 1 August 1838.",
+                "children": [
+                  {
+                    "id": "kt4_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ £20m Payout & Apprenticeship",
+                    "lessonIndex": 6,
+                    "stageIndex": 3,
+                    "searchTerm": "twenty million",
+                    "gloss": "46,000 slaveholders paid £20m; Penal treadmills exposed in 1837.",
+                    "children": [
+                      {
+                        "id": "kt4_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "46,000 slaveholders paid £20m",
+                        "lessonIndex": 6,
+                        "stageIndex": 3,
+                        "searchTerm": "forty-six thousand",
+                        "gloss": "46,000 slaveholders paid £20m"
+                      },
+                      {
+                        "id": "kt4_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Penal treadmills exposed in 1837",
+                        "lessonIndex": 6,
+                        "stageIndex": 3,
+                        "searchTerm": "James Williams",
+                        "gloss": "Penal treadmills exposed in 1837"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Significance",
+                    "label": "1 Aug 1838 Full Emancipation",
+                    "lessonIndex": 6,
+                    "stageIndex": 4,
+                    "searchTerm": "1 August 1838",
+                    "gloss": "800,000 freed at midnight; Zero land or pay awarded.",
+                    "children": [
+                      {
+                        "id": "kt4_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "800,000 freed at midnight",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "searchTerm": "eight hundred thousand",
+                        "gloss": "800,000 freed at midnight"
+                      },
+                      {
+                        "id": "kt4_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Zero land or pay awarded",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "searchTerm": "indentured",
+                        "gloss": "Zero land or pay awarded"
                       }
                     ]
                   }

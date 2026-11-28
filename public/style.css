@@ -4458,6 +4458,28 @@ body.sen-mode .narrative-chunk.reading-highlight {
   line-height: 1.2;
 }
 
+.stage-theme-badge {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #5eead4;
+  background: rgba(20, 184, 166, 0.2);
+  border: 1px solid rgba(45, 212, 191, 0.42);
+  padding: 2px 8px;
+  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  letter-spacing: 0.2px;
+  line-height: 1.2;
+}
+
+.narrative-chunk-header .stage-theme-badge {
+  color: #0f766e;
+  background: #f0fdfa;
+  border-color: #99f6e4;
+}
+
 .unified-stage-header-card {
   margin-bottom: 6px;
   background: #0f172a;
@@ -4854,7 +4876,9 @@ details.cme-source-drawer > summary .source-audio-bar .read-aloud-btn:hover {
   }
 
   .stage-header-date-row .stage-date-badge,
-  .stage-header-meta .stage-date-badge {
+  .stage-header-meta .stage-date-badge,
+  .stage-header-date-row .stage-theme-badge,
+  .stage-header-meta .stage-theme-badge {
     font-size: 0.68rem !important;
     padding: 1px 6px !important;
     margin-top: 0 !important;
