@@ -1,0 +1,951 @@
+{
+  "unitId": "anglo_saxon_norman",
+  "optionCode": "1HI0/B1",
+  "paperLabel": "Paper 2 · Booklet B (British Depth Study)",
+  "courseTitle": "Anglo-Saxon and Norman England, c1060–88",
+  "examDateBoundary": "c1060–1088",
+  "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0/B1). Independent educational resource — not endorsed by Pearson.",
+  "nonExaminedContextNote": "Events before c1060 (such as King Cnut’s reign) or after 1088 (such as William Rufus’s death in 1100) provide background context only.",
+  "rescueTop10": [
+    {
+      "year": "c1060–65",
+      "event": "Anglo-Saxon Society, Royal Government & Rising Against Earl Tostig",
+      "significance": "Shires, hundreds, tithings, writs, geld tax, and burhs made England rich yet overshadowed by Godwin wealth until Northumbria’s October 1065 rising exiled Tostig."
+    },
+    {
+      "year": "Jan 1066",
+      "event": "Death of Edward the Confessor & Four Rival Claimants to the Throne",
+      "significance": "Edward’s childless death on 5 January 1066 and Harold II’s Witan coronation on 6 January triggered rival claims from Edgar Aethling, Harald Hardrada, and Duke William."
+    },
+    {
+      "year": "20 & 25 Sept 1066",
+      "event": "Battles of Gate Fulford and Stamford Bridge in Yorkshire",
+      "significance": "Hardrada mauled Edwin and Morcar at Gate Fulford before Harold marched 185 miles to slay Hardrada and Tostig at Stamford Bridge—depleting housecarls as William landed."
+    },
+    {
+      "year": "14 Oct–Dec 1066",
+      "event": "Battle of Hastings, Scorched March on London & Berkhamsted Submission",
+      "significance": "Combined-arms tactics and feigned retreats broke Harold’s shield wall on Senlac Hill; burning a ring via Wallingford to Berkhamsted forced English leaders to submit before Christmas."
+    },
+    {
+      "year": "1067–68",
+      "event": "Welsh Marcher Earldoms & ~500 Motte-and-Bailey Castles",
+      "significance": "Compact tax-exempt Marcher earldoms at Chester, Shrewsbury, and Hereford guarded Wales while rapid earth-and-timber castles let mounted Norman garrisons dominate towns."
+    },
+    {
+      "year": "1068–71",
+      "event": "Anglo-Saxon Resistance: Exeter, Edwin & Morcar, York (1069) & Ely (1070–71)",
+      "significance": "Divided rebel aims and bribed Danish fleets allowed William to crush Gytha, Edwin and Morcar, Edgar Aethling’s 1069 York rising, and Hereward’s Fenland stand at Ely."
+    },
+    {
+      "year": "1069–86",
+      "event": "The Harrying of the North (1069–70) & Revolution in Landownership",
+      "significance": "Winter scorched earth left 60 per cent of Yorkshire waste in 1086 while forfeitures replaced over 4,000 Saxon thegns with ~190 conditional Norman tenants-in-chief."
+    },
+    {
+      "year": "1075–76",
+      "event": "The Revolt of the Earls (1075) & Execution of Earl Waltheof",
+      "significance": "Regent Lanfranc and loyal English fyrd under Bishop Wulfstan defeated Ralph de Gael and Roger de Breteuil before William returned; Saxon Waltheof was beheaded in May 1076."
+    },
+    {
+      "year": "1070–86",
+      "event": "Feudalism, Lanfranc’s Church Reforms, Forest Laws & Domesday Book",
+      "significance": "Homage, 5,000 knights, Norman baron-sheriffs, Romanesque cathedrals, Church courts, blinding Forest laws, and the 1086 Domesday Book + Salisbury Oath centralised royal rule."
+    },
+    {
+      "year": "1077–88",
+      "event": "Robert Curthose’s Revolt, 1087 Split Succession & Odo’s 1088 Defeat",
+      "significance": "After Robert unhorsed William at Gerberoy (1079), dying William split Normandy from England in September 1087; William Rufus rallied Lanfranc and the English fyrd to banish Odo in 1088."
+    }
+  ],
+  "keyTopics": [
+    {
+      "id": "kt1",
+      "number": 1,
+      "dateFence": "c1060–Dec 1066",
+      "outsideFenceWarning": "Keep strictly inside c1060 to late 1066: post-coronation rebellions (1068–75), the Harrying of the North, and Domesday Book belong to KT2 and KT3.",
+      "subTopics": [
+        {
+          "id": "kt1_1",
+          "code": "1.1",
+          "title": "1. Anglo-Saxon government, economy and society",
+          "dateFence": "c1060",
+          "outsideFenceTrap": "Keep strictly inside c1060 to late 1066: post-coronation rebellions (1068–75), the Harrying of the North, and Domesday Book belong to KT2 and KT3.",
+          "linkedLessonIndices": [
+            0
+          ],
+          "anchors": [
+            {
+              "id": "kt1_1_a1",
+              "title": "Ranks of Anglo-Saxon Society & Power of the English Monarchy",
+              "dateTag": "c1060",
+              "lessonIndex": 0,
+              "recallPrompt": "How was Anglo-Saxon society organised from earls down to slaves?",
+              "facts": [
+                "Around 1060, Anglo-Saxon society had clear ranks: powerful earls at the top, warrior thegns holding five hides of land, free ceorls and tied peasant farmers working the soil, and enslaved thralls at the bottom.",
+                "Edward the Confessor held strong central powers over law-making, silver coins, geld land taxes, and the fyrd army, advised by leading nobles and bishops in the Witan.",
+                "Specification focus: Monarchy & government; power of the English monarchy; Earldoms, local government & the legal system."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "Identify two clear features of ranks of anglo-saxon society supported by specific names, dates, and Anglo-Saxon/Norman terms."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Connect ranks of anglo-saxon society directly to power of the english monarchy using independent own knowledge beyond the two stimulus bullets."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Weigh ranks of anglo-saxon society against wider military, political, and economic factors across c1060."
+                  }
+                ]
+              },
+              "questionSearchTerm": "witan"
+            },
+            {
+              "id": "kt1_1_a2",
+              "title": "Earldoms & Local Shire Government, Blood Feud, Wergild & Ordeals & Economy, Burhs & Church Influence",
+              "dateTag": "c1060",
+              "lessonIndex": 0,
+              "recallPrompt": "How did tithings, wergild, and ordeals enforce the legal system?",
+              "facts": [
+                "Great earls ruled huge earldoms like Wessex, Mercia, and Northumbria, while the king’s shire reeves ran local government across shires and hundreds to collect taxes and muster troops.",
+                "With no police force, the legal system used ten-man tithings and the hue and cry to catch suspects, wergild compensation to prevent blood feuds, and church trials by ordeal when juries could not decide.",
+                "Farming villages and fortified burh towns made England’s economy rich through wool, grain, silver coins, and overseas trade, while bishops, monasteries, and local priests shaped daily beliefs. (Economy & social system; Towns & villages; influence of the Church)."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "State two distinct features of blood feud, wergild & ordeals and add one concrete supporting fact to each."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Explain how earldoms & local shire government and blood feud, wergild & ordeals combined to produce economy, burhs & church influence."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Build a sustained criteria-based judgement on How was Anglo-Saxon England governed, structured, and enriched around c1060?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "ceorls"
+            }
+          ]
+        },
+        {
+          "id": "kt1_2",
+          "code": "1.2",
+          "title": "2. The last years of Edward the Confessor and the succession crisis",
+          "dateFence": "1053–5 Jan 1066",
+          "outsideFenceTrap": "Keep strictly inside c1060 to late 1066: post-coronation rebellions (1068–75), the Harrying of the North, and Domesday Book belong to KT2 and KT3.",
+          "linkedLessonIndices": [
+            1
+          ],
+          "anchors": [
+            {
+              "id": "kt1_2_a1",
+              "title": "Power of the House of Godwin & Harold’s Embassy to Normandy",
+              "dateTag": "1053–1063",
+              "lessonIndex": 1,
+              "recallPrompt": "How did the House of Godwin grow stronger than King Edward by 1063?",
+              "facts": [
+                "After succeeding his father as Earl of Wessex in 1053, Harold Godwinson and his brothers Tostig, Gyrth, and Leofwine controlled lands worth more than King Edward’s own estates and defeated Welsh ruler Gruffudd ap Llywelyn.",
+                "During his 1064 embassy to Normandy, storms blew Harold ashore in Ponthieu where Count Guy imprisoned him until Duke William of Normandy intervened and brought Harold to his court.",
+                "Specification focus: Power & significance of house of Godwin; Harold Godwinson’s succession as Earl of Wessex."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "Identify two clear features of power of the house of godwin supported by specific names, dates, and Anglo-Saxon/Norman terms."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Connect power of the house of godwin directly to harold’s embassy to normandy using independent own knowledge beyond the two stimulus bullets."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Weigh power of the house of godwin against wider military, political, and economic factors across 1053–5 Jan 1066."
+                  }
+                ]
+              },
+              "questionSearchTerm": "house of godwin"
+            },
+            {
+              "id": "kt1_2_a2",
+              "title": "Breton Campaign & Sacred Oath, Rising Against Tostig & Exile & Death of Edward & Succession Crisis",
+              "dateTag": "OCT–NOV 1065",
+              "lessonIndex": 1,
+              "recallPrompt": "Why did the 1065 rising against Tostig end in his exile?",
+              "facts": [
+                "After campaigning beside William in Brittany and receiving Norman arms, Harold swore a solemn oath on holy relics at Bayeux to support William’s claim to England, which Normans later used to call Harold a perjurer.",
+                "Northumbrians rebelled against Tostig in October 1065 over heavy taxes, southern laws, Scottish raids, and murdered northern nobles; Harold refused to fight a civil war for him, forcing Tostig into angry exile.",
+                "When childless Edward the Confessor died on 5 January 1066, Anglo-Saxon succession rules had no automatic first-born rule, pitting Edward’s deathbed bequest to Harold against Edgar Aethling, William, and Hardrada. (Harold Godwinson’s embassy to Normandy; reasons for the rising against Tostig & his exile; death of Edward the Confessor)."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "State two distinct features of rising against tostig & exile and add one concrete supporting fact to each."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Explain how breton campaign & sacred oath and rising against tostig & exile combined to produce death of edward & succession crisis."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Build a sustained criteria-based judgement on Why did Godwin dominance and Tostig’s downfall plunge England into crisis by 5 January 1066?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "embassy"
+            }
+          ]
+        },
+        {
+          "id": "kt1_3",
+          "code": "1.3",
+          "title": "3. The rival claimants for the throne",
+          "dateFence": "Jan–25 Sept 1066",
+          "outsideFenceTrap": "Keep strictly inside c1060 to late 1066: post-coronation rebellions (1068–75), the Harrying of the North, and Domesday Book belong to KT2 and KT3.",
+          "linkedLessonIndices": [
+            2
+          ],
+          "anchors": [
+            {
+              "id": "kt1_3_a1",
+              "title": "Four Rival Claimants in 1066 & Coronation & Southern Watch",
+              "dateTag": "JAN 1066",
+              "lessonIndex": 2,
+              "recallPrompt": "How strong were the four rival claimants for the throne in 1066?",
+              "facts": [
+                "Four rival claimants competed in 1066: Harold Godwinson had Edward’s deathbed bequest and Witan backing, teenaged Edgar Aethling had royal blood, William of Normandy had 1051/1064 promises, and Harald Hardrada cited an old Viking pact.",
+                "Crowned on 6 January 1066, Harold won northern loyalty at York, married Ealdgyth, and stationed a huge fleet and fyrd along the south coast until supplies ran out on 8 September.",
+                "Specification focus: Motives & claims of William of Normandy, Harald Hardrada & Edgar the Aethling; The Witan & the coronation & reign of Harold Godwinson."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "Identify two clear features of four rival claimants in 1066 supported by specific names, dates, and Anglo-Saxon/Norman terms."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Connect four rival claimants in 1066 directly to coronation & southern watch using independent own knowledge beyond the two stimulus bullets."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Weigh four rival claimants in 1066 against wider military, political, and economic factors across Jan–25 Sept 1066."
+                  }
+                ]
+              },
+              "questionSearchTerm": "rival claimants"
+            },
+            {
+              "id": "kt1_3_a2",
+              "title": "Battle of Gate Fulford, Battle of Stamford Bridge & Significance of the Northern Battles",
+              "dateTag": "25 SEPT 1066",
+              "lessonIndex": 2,
+              "recallPrompt": "How did Harold crush Hardrada and Tostig at Stamford Bridge?",
+              "facts": [
+                "At Gate Fulford on 20 September 1066, young Earls Edwin and Morcar fought outside York’s walls with marshland and the River Ouse trapping their flanks, allowing Hardrada’s veteran Vikings to crush their army.",
+                "Marching 185 miles north in five days, Harold surprised Hardrada and Tostig at Stamford Bridge on 25 September 1066 while their mail shirts lay back on their ships, killing both leaders in a crushing victory.",
+                "Although Stamford Bridge destroyed the Viking threat, the northern battles weakened Edwin and Morcar’s levies, killed elite housecarls, left the south coast unguarded when William landed on 28 September, and bred fatal haste. (Causes & significance: outcome of the battles of Gate Fulford & Stamford Bridge)."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "State two distinct features of battle of stamford bridge and add one concrete supporting fact to each."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Explain how battle of gate fulford and battle of stamford bridge combined to produce significance of the northern battles."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Build a sustained criteria-based judgement on How did Harold survive two rival invasions in September 1066 yet leave southern England exposed?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "select fyrd"
+            }
+          ]
+        },
+        {
+          "id": "kt1_4",
+          "code": "1.4",
+          "title": "4. The Norman invasion",
+          "dateFence": "28 Sept–Dec 1066",
+          "outsideFenceTrap": "Keep strictly inside c1060 to late 1066: post-coronation rebellions (1068–75), the Harrying of the North, and Domesday Book belong to KT2 and KT3.",
+          "linkedLessonIndices": [
+            3
+          ],
+          "anchors": [
+            {
+              "id": "kt1_4_a1",
+              "title": "Pevensey Raids & Harold’s Rush & Norman and English Troops on Senlac",
+              "dateTag": "28 SEPT–13 OCT 1066",
+              "lessonIndex": 3,
+              "recallPrompt": "Why did William burn Sussex and why did Harold rush from London?",
+              "facts": [
+                "After building castles at Pevensey and Hastings, William burned Harold’s own Wessex lands to lure him into battle; ignoring Gyrth’s advice to wait in London, Harold rushed south and lost the element of surprise.",
+                "Around 7,000 English foot soldiers—elite axe-wielding housecarls and fyrd levies—locked a dense shield wall atop Senlac Hill, facing 7,000 Norman, Breton, and Flemish archers, foot soldiers, and heavy cavalry knights.",
+                "Specification focus: The Battle of Hastings."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "Identify two clear features of pevensey raids & harold’s rush supported by specific names, dates, and Anglo-Saxon/Norman terms."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Connect pevensey raids & harold’s rush directly to norman and english troops on senlac using independent own knowledge beyond the two stimulus bullets."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Weigh pevensey raids & harold’s rush against wider military, political, and economic factors across 28 Sept–Dec 1066."
+                  }
+                ]
+              },
+              "questionSearchTerm": "senlac hill"
+            },
+            {
+              "id": "kt1_4_a2",
+              "title": "Breton Panic & William Unmasked, Feigned Retreats & Harold’s Death & The March on London",
+              "dateTag": "14 OCT 1066 • DUSK",
+              "lessonIndex": 3,
+              "recallPrompt": "How did tactics and leadership skills give William victory by dusk?",
+              "facts": [
+                "When Breton troops fled downhill and rumours spread that William was dead, William galloped out lifting his helmet to rally his men and surrounded the English fyrd soldiers who had chased them off the hill.",
+                "William adapted with two deliberate feigned retreats that lured defenders off the ridge, combined high-arching arrow volleys with cavalry strikes, and broke the thinned shield wall at dusk when Harold, Gyrth, and Leofwine were all killed.",
+                "When the Witan chose Edgar Aethling instead of surrendering immediately after Hastings, William conducted a destructive March on London via Dover, Canterbury, Winchester, and Wallingford until English leaders submitted at Berkhamsted. (Causes of William’s victory the leadership skills of Harold & William, Norman & English troops & tactics)."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "State two distinct features of feigned retreats & harold’s death and add one concrete supporting fact to each."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Explain how breton panic & william unmasked and feigned retreats & harold’s death combined to produce the march on london."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Build a sustained criteria-based judgement on Why did Duke William win the Battle of Hastings on 14 October 1066 and force England’s surrender?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "couched lance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt2",
+      "number": 2,
+      "dateFence": "Dec 1066–1087",
+      "outsideFenceWarning": "Focus on establishing and securing royal power (Berkhamsted, Marcher earldoms, castles, 1068–71 risings, Harrying, land transfer, and 1075 revolt); 1088 belongs to KT3.4.",
+      "subTopics": [
+        {
+          "id": "kt2_1",
+          "code": "2.1",
+          "title": "1. Establishing control",
+          "dateFence": "Dec 1066–1068",
+          "outsideFenceTrap": "Focus on establishing and securing royal power (Berkhamsted, Marcher earldoms, castles, 1068–71 risings, Harrying, land transfer, and 1075 revolt); 1088 belongs to KT3.4.",
+          "linkedLessonIndices": [
+            4
+          ],
+          "anchors": [
+            {
+              "id": "kt2_1_a1",
+              "title": "Submission of the Earls & Coronation & Rewarding Followers & Normandy Tour",
+              "dateTag": "DEC 1066",
+              "lessonIndex": 4,
+              "recallPrompt": "Why did the submission of the earls happen in December 1066?",
+              "facts": [
+                "Isolated by William’s scorched-earth loop and lacking a mature leader or royal treasury, Edgar Aethling, Edwin, Morcar, and Archbishop Ealdred submitted at Berkhamsted before William’s turbulent Christmas Day coronation.",
+                "William claimed only estates of Harold and rebels killed at Hastings to reward followers and levied heavy geld tax to pay mercenaries, while letting Edwin, Morcar, and Waltheof keep titles as gilded hostages in Normandy.",
+                "Specification focus: Submission of the earls, 1066; Rewarding followers & establishing control on the borderlands through the use of earls; The Marcher earldoms."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "Identify two clear features of submission of the earls & coronation supported by specific names, dates, and Anglo-Saxon/Norman terms."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Connect submission of the earls & coronation directly to rewarding followers & normandy tour using independent own knowledge beyond the two stimulus bullets."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Weigh submission of the earls & coronation against wider military, political, and economic factors across Dec 1066–1068."
+                  }
+                ]
+              },
+              "questionSearchTerm": "berkhamsted"
+            },
+            {
+              "id": "kt2_1_a2",
+              "title": "Marcher Earldoms on the Borderlands, Key Features of Motte-and-Bailey Castles & Military & Psychological Importance",
+              "dateTag": "1066–1087",
+              "lessonIndex": 4,
+              "recallPrompt": "What were the key features of Norman motte-and-bailey castles?",
+              "facts": [
+                "To stop Welsh princes allying with English rebels like Eadric the Wild, William created three compact Marcher earldoms—Chester, Shrewsbury, and Hereford—giving trusted Norman friends sweeping powers to build castles and levy troops.",
+                "Built in just weeks using forced local labour, motte-and-bailey castles featured a steep earth mound (motte) topped by a wooden watchtower keep, an enclosed courtyard (bailey) for horses and barracks, timber palisades, and deep ditches.",
+                "Unlike public Anglo-Saxon burhs that sheltered whole towns, Norman castles were private fortresses that demolished English homes, sheltered mobile cavalry garrisons to strike rebels fast, and projected psychological dominance. (Causes of building of castles; their key features & importance)."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "State two distinct features of key features of motte-and-bailey castles and add one concrete supporting fact to each."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Explain how marcher earldoms on the borderlands and key features of motte-and-bailey castles combined to produce military & psychological importance."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Build a sustained criteria-based judgement on How did William secure initial control through oaths, Marcher earldoms, and castles between 1066 and 1068?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "marcher earldoms"
+            }
+          ]
+        },
+        {
+          "id": "kt2_2",
+          "code": "2.2",
+          "title": "2. Anglo-Saxon resistance, 1068–71",
+          "dateFence": "1068–1071",
+          "outsideFenceTrap": "Focus on establishing and securing royal power (Berkhamsted, Marcher earldoms, castles, 1068–71 risings, Harrying, land transfer, and 1075 revolt); 1088 belongs to KT3.4.",
+          "linkedLessonIndices": [
+            5
+          ],
+          "anchors": [
+            {
+              "id": "kt2_2_a1",
+              "title": "Gytha & the Siege of Exeter & Revolt of Earls Edwin and Morcar",
+              "dateTag": "EARLY 1068",
+              "lessonIndex": 5,
+              "recallPrompt": "How did William overcome Gytha’s resistance at Exeter in 1068?",
+              "facts": [
+                "When Harold’s mother Gytha rallied walled Exeter against heavy taxes and fealty in early 1068, William besieged the city for eighteen days using English fyrd troops, pardoned the citizens once Gytha escaped, and built Rougemont Castle.",
+                "Angry over lost lands, harsh taxes, and William breaking a promise to let Edwin marry his daughter, Edwin and Morcar rebelled in 1068, yet surrendered immediately when William built Warwick Castle and marched rapidly toward York.",
+                "Specification focus: Causes & outcomes of Anglo-Saxon resistance: the revolt of Earls Edwin & Morcar 1068; Edgar the Aethling & the rebellions in the North 1069; Hereward the Wake & rebellion at Ely 1070–71 ."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "Identify two clear features of gytha & the siege of exeter supported by specific names, dates, and Anglo-Saxon/Norman terms."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Connect gytha & the siege of exeter directly to revolt of earls edwin and morcar using independent own knowledge beyond the two stimulus bullets."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Weigh gytha & the siege of exeter against wider military, political, and economic factors across 1068–1071."
+                  }
+                ]
+              },
+              "questionSearchTerm": "rougemont castle"
+            },
+            {
+              "id": "kt2_2_a2",
+              "title": "Edgar Aethling & Northern Rebellions, Hereward the Wake & Rebellion at Ely & Why Anglo-Saxon Resistance Failed",
+              "dateTag": "1070–1071",
+              "lessonIndex": 5,
+              "recallPrompt": "How did William defeat Hereward the Wake’s rebellion at Ely?",
+              "facts": [
+                "After rebels slaughtered brutal Norman Earl Robert Cumin in Durham in January 1069, Edgar Aethling joined 240 Danish ships sent by King Sweyn in September to storm York’s castles alongside risings in Devon, Dorset, and Shropshire.",
+                "Returning from exile to find his Lincolnshire lands seized and Norman Abbot Turold appointed over Peterborough, Hereward the Wake held the marshy Isle of Ely (1070–71) with Morcar until Danes sailed away with loot and monks showed William a secret path.",
+                "Anglo-Saxon resistance failed because risings in Exeter, Mercia, York, and Ely never struck under one united leader, Danish fleets preferred silver bribes to conquest, and William combined rapid marches, castles, diplomacy, and terror. ()."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "State two distinct features of hereward the wake & rebellion at ely and add one concrete supporting fact to each."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Explain how edgar aethling & northern rebellions and hereward the wake & rebellion at ely combined to produce why anglo-saxon resistance failed."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Build a sustained criteria-based judgement on Why did fierce Anglo-Saxon rebellions erupt across 1068–71 yet fail to overthrow King William?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "sweyn estrithson"
+            }
+          ]
+        },
+        {
+          "id": "kt2_3",
+          "code": "2.3",
+          "title": "3. The legacy of resistance to 1087",
+          "dateFence": "1069–1087",
+          "outsideFenceTrap": "Focus on establishing and securing royal power (Berkhamsted, Marcher earldoms, castles, 1068–71 risings, Harrying, land transfer, and 1075 revolt); 1088 belongs to KT3.4.",
+          "linkedLessonIndices": [
+            6
+          ],
+          "anchors": [
+            {
+              "id": "kt2_3_a1",
+              "title": "Reasons & Features of the Harrying & Immediate & Long-Term Impact",
+              "dateTag": "WINTER 1069–70",
+              "lessonIndex": 6,
+              "recallPrompt": "Why and how did William carry out the Harrying of the North?",
+              "facts": [
+                "Outraged by the York massacre and determined to deny Danish fleets or Edgar Aethling any northern supply base, William sent mobile troops from Humber to Tees in winter 1069–70 to burn crops, seed, tools, and livestock.",
+                "Immediately, freezing famine killed tens of thousands—Orderic Vitalis estimated 100,000—and drove desperate survivors into slavery or refugee flight; sixteen years later in 1086, roughly 60% of Yorkshire manors remained uncultivated waste (wasta).",
+                "Specification focus: Reasons for & features of Harrying of the North 1069–70; Its immediate & long-term impact, 1069–87."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "Identify two clear features of reasons & features of the harrying supported by specific names, dates, and Anglo-Saxon/Norman terms."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Connect reasons & features of the harrying directly to immediate & long-term impact using independent own knowledge beyond the two stimulus bullets."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Weigh reasons & features of the harrying against wider military, political, and economic factors across 1069–1087."
+                  }
+                ]
+              },
+              "questionSearchTerm": "harrying of the north"
+            },
+            {
+              "id": "kt2_3_a2",
+              "title": "Changes in Landownership to Normans, How Land Tenure Tightened Control & How William Maintained Royal Power",
+              "dateTag": "1066–1087",
+              "lessonIndex": 6,
+              "recallPrompt": "How did new Norman land rules strengthen William’s grip on barons?",
+              "facts": [
+                "Between 1066 and 1087, over 4,000 Anglo-Saxon thegns lost their estates through forfeiture, harsh redemption fees, and sheriff land grabs; by 1086, King William, the Church, and ~190 mostly Norman tenants-in-chief controlled over 95% of England.",
+                "Under William, all land belonged ultimately to the King: heirs could no longer inherit automatically without paying royal relief, childless estates reverted to the Crown, and disloyal lords risked instant forfeiture.",
+                "Alongside military strength and castles, William maintained royal power through royal journeys, public crown-wearings three times a year at Winchester, Westminster, and Gloucester, uniform silver pennies, sealed writs, and collective oaths. (Changes in landownership from Anglo-Saxon to Norman, 1066–87)."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "State two distinct features of how land tenure tightened control and add one concrete supporting fact to each."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Explain how changes in landownership to normans and how land tenure tightened control combined to produce how william maintained royal power."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Build a sustained criteria-based judgement on How did the Harrying of the North and the revolution in landownership secure William’s power by 1087?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "tenants-in-chief"
+            }
+          ]
+        },
+        {
+          "id": "kt2_4",
+          "code": "2.4",
+          "title": "4. Revolt of the Earls, 1075",
+          "dateFence": "1075–1076",
+          "outsideFenceTrap": "Focus on establishing and securing royal power (Berkhamsted, Marcher earldoms, castles, 1068–71 risings, Harrying, land transfer, and 1075 revolt); 1088 belongs to KT3.4.",
+          "linkedLessonIndices": [
+            7
+          ],
+          "anchors": [
+            {
+              "id": "kt2_4_a1",
+              "title": "Conspirators & Causes of 1075 & Waltheof’s Confession & Lanfranc’s Action",
+              "dateTag": "SPRING 1075",
+              "lessonIndex": 7,
+              "recallPrompt": "Why did three earls plot the Revolt of the Earls in 1075?",
+              "facts": [
+                "At an unauthorised wedding feast at Exning in 1075, Earls Ralph de Gael of East Anglia and Roger de Breteuil of Hereford resented William shrinking the lands and powers their fathers had held, drawing in last Saxon Earl Waltheof.",
+                "After anxious Waltheof confessed the plot to Archbishop Lanfranc, Lanfranc excommunicated Roger and coordinated Anglo-Norman garrisons and loyal English fyrd under Bishop Wulfstan and Bishop Odo to block the Severn and besiege Norwich.",
+                "Specification focus: Causes of & features of the revolt."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "Identify two clear features of conspirators & causes of 1075 supported by specific names, dates, and Anglo-Saxon/Norman terms."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Connect conspirators & causes of 1075 directly to waltheof’s confession & lanfranc’s action using independent own knowledge beyond the two stimulus bullets."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Weigh conspirators & causes of 1075 against wider military, political, and economic factors across 1075–1076."
+                  }
+                ]
+              },
+              "questionSearchTerm": "revolt of the earls"
+            },
+            {
+              "id": "kt2_4_a2",
+              "title": "Defeat of the Revolt & Execution of Waltheof, Effects on Anglo-Norman Power & Key Topic 2 Synthesis: Securing the Kingdom",
+              "dateTag": "1076–1087",
+              "lessonIndex": 7,
+              "recallPrompt": "What did the defeat of the 1075 revolt prove about Norman England?",
+              "facts": [
+                "Countess Emma held Norwich Castle for three months before winning safe passage to Brittany as Prince Cnut’s 200 Danish ships arrived too late and looted York; William jailed Norman Roger for life yet beheaded Saxon Earl Waltheof at Winchester in May 1076.",
+                "The 1075 defeat proved Anglo-Saxon resistance was over—since English bishops and fyrd fought against the rebels—eliminated the last Saxon earl, ended actual Danish landings, and shifted William’s troubles onto continental rivals in Brittany and France.",
+                "Between 1076 and 1087 England saw zero internal revolts because 500 castles, northern devastation, 95% Norman landownership, Lanfranc’s regency, and Waltheof’s execution convinced both Saxons and Norman barons that rebellion could not succeed. (Defeat of the revolt & its effects)."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "State two distinct features of effects on anglo-norman power and add one concrete supporting fact to each."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Explain how defeat of the revolt & execution of waltheof and effects on anglo-norman power combined to produce key topic 2 synthesis: securing the kingdom."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Build a sustained criteria-based judgement on Why did two Norman earls and one Saxon earl rebel in 1075, and what did their defeat prove?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "roger de breteuil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt3",
+      "number": 3,
+      "dateFence": "1066–1088",
+      "outsideFenceWarning": "Focus on Norman feudalism, Lanfranc’s Church reforms, government, sheriffs, Forest laws, Domesday Book (1086), aristocratic culture, and the 1087–88 succession.",
+      "subTopics": [
+        {
+          "id": "kt3_1",
+          "code": "3.1",
+          "title": "1. The feudal system and the Church",
+          "dateFence": "1066–1087",
+          "outsideFenceTrap": "Focus on Norman feudalism, Lanfranc’s Church reforms, government, sheriffs, Forest laws, Domesday Book (1086), aristocratic culture, and the 1087–88 succession.",
+          "linkedLessonIndices": [
+            8
+          ],
+          "anchors": [
+            {
+              "id": "kt3_1_a1",
+              "title": "Feudal Hierarchy & Homage & Knight Service & Peasant Labour Service",
+              "dateTag": "1066–1087",
+              "lessonIndex": 8,
+              "recallPrompt": "How did homage and forfeiture bind the Norman feudal hierarchy?",
+              "facts": [
+                "Under the feudal system, King William owned all land and granted fiefs to ~190 baronial and church tenants-in-chief who knelt in homage and swore fealty, sub-letting manors to knights while forfeiture punished disloyalty.",
+                "Tenants-in-chief supplied roughly 5,000 knights owing forty days of unpaid knight service and castle guard a year, funded by unfree villeins and bordars performing two to three days of weekly labour service on their lord’s manor.",
+                "Specification focus: Feudal hierarchy; role & importance of tenants-in-chief & knights; nature of feudalism landholding, homage, knight service, labour service; forfeiture; The Church in England: its role in society & relationship to government Stigand & Lanfranc; The Normanisation & reform of the Church in the reign of William I."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "Identify two clear features of feudal hierarchy & homage supported by specific names, dates, and Anglo-Saxon/Norman terms."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Connect feudal hierarchy & homage directly to knight service & peasant labour service using independent own knowledge beyond the two stimulus bullets."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Weigh feudal hierarchy & homage against wider military, political, and economic factors across 1066–1087."
+                  }
+                ]
+              },
+              "questionSearchTerm": "feudal hierarchy"
+            },
+            {
+              "id": "kt3_1_a2",
+              "title": "Centralisation of Power & Royal Demesne, Transformed Office of Sheriff & Continuity vs Change in Government",
+              "dateTag": "1066–1087",
+              "lessonIndex": 8,
+              "recallPrompt": "How did the office of sheriff grow stronger after 1066?",
+              "facts": [
+                "William centralised power by keeping 20% of England as royal demesne across almost every shire, shrinking old earldoms, scattering barons’ estates, and relying on trusted regents like Bishop Odo, FitzOsbern, and Lanfranc during absences in Normandy.",
+                "Replacing English shire reeves by c1071 with powerful Norman barons who often commanded the royal castle too, the office of sheriff eclipsed earls, enforced feudal and Forest law, and kept surplus profits from ‘farming’ shire revenues.",
+                "Norman government kept Anglo-Saxon shires, hundreds, tithings, geld tax, writs, and silver mints, while centralising land under feudalism, shifting writs to Latin, and adding the murdrum fine and trial by combat. (Scale of change to Anglo-Saxon society & economy)."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "State two distinct features of transformed office of sheriff and add one concrete supporting fact to each."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Explain how centralisation of power & royal demesne and transformed office of sheriff combined to produce continuity vs change in government."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Build a sustained criteria-based judgement on How deeply did feudalism and centralisation transform English landholding and government?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "knight service"
+            }
+          ]
+        },
+        {
+          "id": "kt3_2",
+          "code": "3.2",
+          "title": "2. Norman government",
+          "dateFence": "1070–1087",
+          "outsideFenceTrap": "Focus on Norman feudalism, Lanfranc’s Church reforms, government, sheriffs, Forest laws, Domesday Book (1086), aristocratic culture, and the 1087–88 succession.",
+          "linkedLessonIndices": [
+            9
+          ],
+          "anchors": [
+            {
+              "id": "kt3_2_a1",
+              "title": "Lanfranc’s Reforms & Organisation & Building of Churches & Cathedrals",
+              "dateTag": "1070–1080",
+              "lessonIndex": 9,
+              "recallPrompt": "How did Lanfranc’s reforms reorganise the English Church after 1070?",
+              "facts": [
+                "Appointed Archbishop of Canterbury in 1070 after pluralist Stigand was deposed, Italian monk-scholar Lanfranc established primacy over York, held reform synods banning simony, pluralism, and clerical marriage, appointed archdeacons, and created separate Church courts.",
+                "Moving rural Anglo-Saxon bishoprics into strategic walled towns like Lincoln, Salisbury, Chichester, and Norwich, Normans tore down Saxon churches to raise giant Romanesque stone cathedrals alongside new Cluniac monasteries.",
+                "Specification focus: Changes to government after the Conquest; Centralised power & the limited use of earls under William I; regents during William’s absences; Office of sheriff & the demesne; Introduction & significance of the ‘forest’."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "Identify two clear features of lanfranc’s reforms & organisation supported by specific names, dates, and Anglo-Saxon/Norman terms."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Connect lanfranc’s reforms & organisation directly to building of churches & cathedrals using independent own knowledge beyond the two stimulus bullets."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Weigh lanfranc’s reforms & organisation against wider military, political, and economic factors across 1070–1087."
+                  }
+                ]
+              },
+              "questionSearchTerm": "pluralism"
+            },
+            {
+              "id": "kt3_2_a2",
+              "title": "Church-State Relations Under William I, Norman Aristocracy, Culture & Language & Rise & Fall of Bishop Odo of Bayeux",
+              "dateTag": "1066–1088",
+              "lessonIndex": 9,
+              "recallPrompt": "How did Norman aristocracy reshape elite culture and language?",
+              "facts": [
+                "Although devout and paying traditional Peter’s Pence, William strictly controlled Church-state relations: he appointed bishops and abbots himself, barred papal letters or excommunications without royal consent, and politely refused Pope Gregory VII’s 1080 demand for fealty.",
+                "The Norman aristocracy displayed power through stone halls, deer hunting, shaved-back hairstyles, primogeniture, penance churches, and chivalric knighthood, while French became the spoken court language and Latin replaced Old English in official writing.",
+                "William’s maternal half-brother Bishop Odo fought at Hastings, commissioned the Bayeux Tapestry, became Earl of Kent and second-richest landholder after the King, yet was arrested in 1082 as ‘Earl of Kent’ for tyranny and recruiting knights for Rome. (The Domesday survey & Domesday Book & their significance for Norman government & finance)."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "State two distinct features of norman aristocracy, culture & language and add one concrete supporting fact to each."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Explain how church-state relations under william i and norman aristocracy, culture & language combined to produce rise & fall of bishop odo of bayeux."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Build a sustained criteria-based judgement on How did Lanfranc Normanise the English Church while aristocratic culture reshaped elite life?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "celibacy"
+            }
+          ]
+        },
+        {
+          "id": "kt3_3",
+          "code": "3.3",
+          "title": "3. The Norman aristocracy",
+          "dateFence": "1079–Aug 1086",
+          "outsideFenceTrap": "Focus on Norman feudalism, Lanfranc’s Church reforms, government, sheriffs, Forest laws, Domesday Book (1086), aristocratic culture, and the 1087–88 succession.",
+          "linkedLessonIndices": [
+            10
+          ],
+          "anchors": [
+            {
+              "id": "kt3_3_a1",
+              "title": "The Royal Forest & Forest Laws & Significance of the Forest Laws",
+              "dateTag": "c1079–1087",
+              "lessonIndex": 10,
+              "recallPrompt": "How did the royal Forest and Forest laws restrict local communities?",
+              "facts": [
+                "Obsessed with hunting, William created vast legal zones like Hampshire’s New Forest (~1079) governed by special Forest laws protecting ‘venison’ (deer/boar) and ‘vert’ (greenery), evicting villages and banning hunting dogs or bows.",
+                "The Forest laws had threefold significance: politically they showed William’s absolute power over barons and peasants alike, financially Forest fines and sold hunting permits enriched the Crown, and socially blinding poachers caused bitter resentment.",
+                "Specification focus: Culture & language of the Norman aristocracy."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "Identify two clear features of the royal forest & forest laws supported by specific names, dates, and Anglo-Saxon/Norman terms."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Connect the royal forest & forest laws directly to significance of the forest laws using independent own knowledge beyond the two stimulus bullets."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Weigh the royal forest & forest laws against wider military, political, and economic factors across 1079–Aug 1086."
+                  }
+                ]
+              },
+              "questionSearchTerm": "royal forest"
+            },
+            {
+              "id": "kt3_3_a2",
+              "title": "Why & How Domesday Was Compiled, Financial & Legal Significance & Military Significance & Oath of Salisbury",
+              "dateTag": "AUG 1086",
+              "lessonIndex": 10,
+              "recallPrompt": "What was the financial and legal significance of Domesday Book?",
+              "facts": [
+                "After King Knut IV of Denmark and Count Robert of Flanders threatened invasion in 1085—forcing William to billet thousands of mercenaries across England—William met his council at Gloucester at Christmas 1085 and sent commissioners across seven circuits using mixed Anglo-French juries.",
+                "Financially, Domesday revealed hidden wealth, ended outdated geld exemptions, and fixed fair relief and rent levels; legally, English people nicknamed it ‘Domesday’ (Judgement Day) because its rulings on disputed Norman land grabs could never be appealed.",
+                "On 1 August 1086 at Salisbury (Old Sarum), as draft Domesday returns arrived, William summoned not only tenants-in-chief but every significant sub-tenant knight across England to swear direct fealty to him above their immediate lord. (Career & significance of Bishop Odo)."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "State two distinct features of financial & legal significance and add one concrete supporting fact to each."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Explain how why & how domesday was compiled and financial & legal significance combined to produce military significance & oath of salisbury."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Build a sustained criteria-based judgement on Why did William enforce harsh Forest laws and compile Domesday Book in 1086?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "new forest"
+            }
+          ]
+        },
+        {
+          "id": "kt3_4",
+          "code": "3.4",
+          "title": "4. William I and the succession",
+          "dateFence": "1077–Summer 1088",
+          "outsideFenceTrap": "Focus on Norman feudalism, Lanfranc’s Church reforms, government, sheriffs, Forest laws, Domesday Book (1086), aristocratic culture, and the 1087–88 succession.",
+          "linkedLessonIndices": [
+            11
+          ],
+          "anchors": [
+            {
+              "id": "kt3_4_a1",
+              "title": "William I’s Character & Personality & Robert Curthose & Revolt in Normandy",
+              "dateTag": "1028–1087",
+              "lessonIndex": 11,
+              "recallPrompt": "How did chroniclers judge William I’s character and personality?",
+              "facts": [
+                "Hardened by surviving childhood assassinations as illegitimate Duke of Normandy, William’s character and personality combined iron willpower, faithful devotion to Queen Matilda, and genuine Church piety with terrifying sternness, Forest cruelty, and love of gold.",
+                "Mocked by his father as ‘Curthose’ (Short-Boots) and denied real land or money despite being named heir to Normandy, Robert erupted after brothers William Rufus and Henry dumped foul water on him at L’Aigle in 1077, unhorsing his own father at Gerberoy (1079) before Matilda mediated peace in 1080.",
+                "Specification focus: Character & personality of William I & his relations with Robert Robert’s revolt in Normandy 1077–80."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "Identify two clear features of william i’s character & personality supported by specific names, dates, and Anglo-Saxon/Norman terms."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Connect william i’s character & personality directly to robert curthose & revolt in normandy using independent own knowledge beyond the two stimulus bullets."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Weigh william i’s character & personality against wider military, political, and economic factors across 1077–Summer 1088."
+                  }
+                ]
+              },
+              "questionSearchTerm": "robert curthose"
+            },
+            {
+              "id": "kt3_4_a2",
+              "title": "William’s Death & Disputed Succession, Bishop Odo’s 1088 Rebellion & William Rufus & Defeat of Robert and Odo",
+              "dateTag": "SPRING–SUMMER 1088",
+              "lessonIndex": 11,
+              "recallPrompt": "Why did Bishop Odo and leading barons rebel against Rufus in 1088?",
+              "facts": [
+                "Fatally injured on his saddle pommel burning Mantes, William died at Rouen on 9 September 1087 leaving ancestral Normandy to estranged eldest son Robert Curthose, conquered England (via letter to Lanfranc) to loyal second son William Rufus, and £5,000 silver to Henry—creating an instant disputed succession.",
+                "Restored to Kent on his release, Bishop Odo rallied six of England’s ten biggest barons—including Robert of Mortain, Roger de Montgomery, and Geoffrey of Coutances—in Easter 1088 because cross-Channel lords feared serving two warring brothers and preferred pliable Robert Curthose.",
+                "Backed by Lanfranc and nearly all English bishops, William Rufus won over Roger de Montgomery through diplomacy, rallied the English fyrd by promising lower taxes, fair laws, and milder Forest rules, starved Pevensey and diseased Rochester into surrender while Robert failed to sail, and exiled Odo forever. (William’s death & the disputed succession; William Rufus & the defeat of Robert & Odo)."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 British Depth",
+                "points": [
+                  {
+                    "label": "Q4(a) Two Features (4m)",
+                    "text": "State two distinct features of bishop odo’s 1088 rebellion and add one concrete supporting fact to each."
+                  },
+                  {
+                    "label": "Q4(b) Explain Why (12m)",
+                    "text": "Explain how william’s death & disputed succession and bishop odo’s 1088 rebellion combined to produce william rufus & defeat of robert and odo."
+                  },
+                  {
+                    "label": "Q4(c) Verdict (16m)",
+                    "text": "Build a sustained criteria-based judgement on Why did William I quarrel with Robert Curthose, and how did William Rufus defeat Odo’s 1088 rebellion?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "william rufus"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

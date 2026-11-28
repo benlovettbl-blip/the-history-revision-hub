@@ -1,0 +1,1027 @@
+{
+  "unitId": "anglo_saxon_norman",
+  "schemaVersion": "v1-curated-living-timeline",
+  "courseTitle": "Anglo-Saxon and Norman England, c1060–88",
+  "eyebrow": "EDEXCEL GCSE OPTION B1 (PAPER 2B) • CHRONOLOGICAL & 4-STRAND THEMATIC TIMELINE • 24 MILESTONES",
+  "beatLabels": {
+    "catalyst": "1. Trigger / Cause",
+    "turningPoint": "2. Key Action / Turning Point",
+    "impact": "3. Consequence & Significance (Q4b/Q4c)",
+    "bridgeBadge": "🔗 Chronological Bridge"
+  },
+  "streamFilters": [
+    {
+      "id": "succession_conquest",
+      "label": "Succession, Battles & Conquest"
+    },
+    {
+      "id": "resistance_control",
+      "label": "Rebellions, Castles & Deterrence"
+    },
+    {
+      "id": "feudal_government",
+      "label": "Feudalism, Sheriffs, Forest & Domesday"
+    },
+    {
+      "id": "church_culture",
+      "label": "Church Reform, Aristocracy & Culture"
+    }
+  ],
+  "eras": [
+    {
+      "id": "kt1",
+      "code": "KT 1",
+      "badge": "KEY TOPIC 1",
+      "pillLabel": "KT 1: Conquest (c1060–66)",
+      "title": "Key Topic 1: Anglo-Saxon England and the Norman Conquest, 1060–66",
+      "color": "#92400e",
+      "accent": "#d97706",
+      "softBg": "#fffbeb",
+      "softBorder": "#fde68a"
+    },
+    {
+      "id": "kt2",
+      "code": "KT 2",
+      "badge": "KEY TOPIC 2",
+      "pillLabel": "KT 2: Securing Power (1066–75)",
+      "title": "Key Topic 2: William I in Power — Securing the Kingdom, 1066–87",
+      "color": "#991b1b",
+      "accent": "#dc2626",
+      "softBg": "#fef2f2",
+      "softBorder": "#fecaca"
+    },
+    {
+      "id": "kt3",
+      "code": "KT 3",
+      "badge": "KEY TOPIC 3",
+      "pillLabel": "KT 3: Norman England (1066–88)",
+      "title": "Key Topic 3: Norman England, 1066–88",
+      "color": "#1e3a8a",
+      "accent": "#2563eb",
+      "softBg": "#eff6ff",
+      "softBorder": "#bfdbfe"
+    }
+  ],
+  "milestones": [
+    {
+      "num": 1,
+      "id": "anglo_saxon_norman_ms_1",
+      "era": "kt1",
+      "stream": "feudal_government",
+      "date": "c1060",
+      "shortDate": "c1060",
+      "shortTitle": "Saxon Hierarchy & Wergild",
+      "title": "Anglo-Saxon Social Hierarchy, Thegns & Wergild Law",
+      "specTag": "KT 1.1 • Society & Law",
+      "enquiryQuestion": "How was Anglo-Saxon society organised from earls down to slaves?",
+      "lessonIndex": 0,
+      "stageNum": 1,
+      "imageUrl": "/images/anglo_saxon_norman/l01_b1_saxon_ploughmen_ms.jpg",
+      "imageCaption": "Anglo-Saxon manuscript facsimile showing peasant farmers driving an ox-plough across open village strips (Public Domain).",
+      "mapUrl": "/images/anglo_saxon_norman/atlas/asn_atlas_era_1_1066_invasions_hastings.svg",
+      "mapCaption": "Reference Map: Anglo-Saxon Earldoms, Gate Fulford, Stamford Bridge & Hastings (1060–66).",
+      "catalyst": "Two million people farmed England in c1060 under a graded social order linking earls, 4,500 warrior thegns, free ceorls, tied geburs, and enslaved thralls.",
+      "turningPoint": "Status carried distinct legal blood-prices called wergild—1,200 shillings for a thegn and 200 for a ceorl—while promotions let rich merchants or thriving farmers climb in rank.",
+      "impact": "Collective tithings, the hue and cry, and wergild compensation maintained local peace across forty shires without needing a paid royal police force.",
+      "bridgeToNext": "Above shire and hundred courts stood King Edward’s sealed writs, uniform silver mints, and great regional earls.",
+      "keyAgents": [
+        "Edward the Confessor",
+        "Thegns",
+        "Ceorls"
+      ],
+      "keyTerms": [
+        {
+          "term": "Witan",
+          "definition": "The king’s advisory council of leading earls, archbishops, and bishops consulted on war, law-making, and choosing the next monarch."
+        },
+        {
+          "term": "Thegns",
+          "definition": "Local Anglo-Saxon warrior landholders owning at least five hides of land who owed armed military service to the king."
+        },
+        {
+          "term": "Ceorls",
+          "definition": "Free Anglo-Saxon peasant farmers who worked land for a lord yet remained legally free to seek another lord."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "id": "anglo_saxon_norman_ms_2",
+      "era": "kt1",
+      "stream": "feudal_government",
+      "date": "c1060",
+      "shortDate": "c1060",
+      "shortTitle": "Shires, Burhs & Silver Mints",
+      "title": "Royal Writs, Geld Tax, Fortified Burhs & Silver Coinage",
+      "specTag": "KT 1.1 • Monarchy & Economy",
+      "enquiryQuestion": "How did tithings, wergild, and ordeals enforce the legal system?",
+      "lessonIndex": 0,
+      "stageNum": 4,
+      "imageUrl": "/images/anglo_saxon_norman/l01_b4_wareham_burh_ramparts.jpg",
+      "imageCaption": "Surviving Anglo-Saxon earthwork ramparts enclosing the fortified burh at Wareham in Dorset, built to protect townsfolk, markets, and royal mints (CC BY-SA 2.0).",
+      "mapUrl": "/images/anglo_saxon_norman/atlas/asn_atlas_era_1_1066_invasions_hastings.svg",
+      "mapCaption": "Reference Map: Anglo-Saxon Earldoms, Gate Fulford, Stamford Bridge & Hastings (1060–66).",
+      "catalyst": "Viking threats across earlier generations had pushed Anglo-Saxon kings to build Europe’s most efficient tax, minting, and local court machinery.",
+      "turningPoint": "Every shire answered royal Old English writs through a shire reeve, collected hide-based geld tax, and traded inside fortified burhs where royal mints re-struck silver pennies.",
+      "impact": "England’s silver wealth and nationwide tax system made the kingdom an irresistible prize for rival foreign claimants—and later funded William’s rule.",
+      "bridgeToNext": "Yet inside this rich kingdom, the House of Godwin controlled more land wealth than King Edward himself.",
+      "keyAgents": [
+        "Edward the Confessor",
+        "Witan",
+        "Shire Reeves"
+      ],
+      "keyTerms": [
+        {
+          "term": "Shire reeve",
+          "definition": "The king’s royal official (sheriff) in each shire responsible for collecting geld taxes, enforcing royal writs, and mustering the fyrd."
+        },
+        {
+          "term": "Tithings",
+          "definition": "Self-policing neighbourhood groups of ten free men aged twelve and over held jointly responsible for bringing each other to court."
+        },
+        {
+          "term": "Hue and cry",
+          "definition": "The legal duty requiring every villager within earshot of an alarm shout to stop work and pursue a suspected criminal."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "id": "anglo_saxon_norman_ms_3",
+      "era": "kt1",
+      "stream": "succession_conquest",
+      "date": "1064",
+      "shortDate": "1064",
+      "shortTitle": "Harold’s Embassy to Normandy",
+      "title": "Harold Godwinson’s Embassy & Sacred Relic Oath in Normandy",
+      "specTag": "KT 1.2 • Godwin Power & Oath",
+      "enquiryQuestion": "Why did Harold’s 1064 oath in Normandy strengthen William’s claim?",
+      "lessonIndex": 1,
+      "stageNum": 3,
+      "imageUrl": "/images/anglo_saxon_norman/l02_b3_bayeux_dinan_campaign.jpg",
+      "imageCaption": "Bayeux Tapestry Scene 19 depicting Duke William’s campaign against Conan of Brittany at Dinan, during which Harold fought alongside Norman knights (Public Domain).",
+      "mapUrl": "/images/anglo_saxon_norman/atlas/asn_atlas_era_1_1066_invasions_hastings.svg",
+      "mapCaption": "Reference Map: Anglo-Saxon Earldoms, Gate Fulford, Stamford Bridge & Hastings (1060–66).",
+      "catalyst": "By the 1060s the Godwins held Wessex, Northumbria, and East Anglia; in 1064 Earl Harold sailed across the Channel and was seized by Count Guy of Ponthieu.",
+      "turningPoint": "Rescued by Duke William of Normandy, Harold fought beside him in Brittany and swore a solemn public oath over sacred relics to back William’s claim to England.",
+      "impact": "When Harold later accepted the English crown in 1066, William used this broken relic oath to brand Harold an oath-breaker and win Pope Alexander II’s blessing.",
+      "bridgeToNext": "Back home in October 1065, rebellion in Northumbria split Harold from his own brother Tostig.",
+      "keyAgents": [
+        "Harold Godwinson",
+        "Duke William",
+        "Guy of Ponthieu"
+      ],
+      "keyTerms": [
+        {
+          "term": "House of Godwin",
+          "definition": "The powerful Anglo-Saxon noble dynasty founded by Earl Godwin whose sons controlled Wessex, Northumbria, and East Anglia by 1060."
+        },
+        {
+          "term": "Relics",
+          "definition": "Sacred bones or possessions of Christian saints kept inside church altars upon which medieval oaths were sworn."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "id": "anglo_saxon_norman_ms_4",
+      "era": "kt1",
+      "stream": "succession_conquest",
+      "date": "Oct 1065–Jan 1066",
+      "shortDate": "1065–66",
+      "shortTitle": "Tostig’s Exile & 1066 Crown",
+      "title": "Rising Against Tostig, Edward’s Death & Harold’s Coronation",
+      "specTag": "KT 1.2 • Succession Crisis",
+      "enquiryQuestion": "Why did the death of Edward on 5 January 1066 cause a crisis?",
+      "lessonIndex": 1,
+      "stageNum": 5,
+      "imageUrl": "/images/anglo_saxon_norman/l02_banner_bayeux_harold_coronation.jpg",
+      "imageCaption": "Bayeux Tapestry Scenes 29–31 showing Harold Godwinson enthroned with orb and sceptre alongside Archbishop Stigand in January 1066 (Public Domain).",
+      "mapUrl": "/images/anglo_saxon_norman/atlas/asn_atlas_era_1_1066_invasions_hastings.svg",
+      "mapCaption": "Reference Map: Anglo-Saxon Earldoms, Gate Fulford, Stamford Bridge & Hastings (1060–66).",
+      "catalyst": "Northern rebels rose against Tostig’s harsh taxes in October 1065; fearing civil war, Harold backed Mercian Morcar as Earl of Northumbria and sent Tostig into exile.",
+      "turningPoint": "Childless King Edward died on 5 January 1066 after naming Harold protector, and the Witan crowned King Harold II at Westminster Abbey the very next day, 6 January.",
+      "impact": "Bitterly betrayed, exiled Tostig sought foreign vengeance while Duke William and Harald Hardrada prepared rival invasion fleets for autumn 1066.",
+      "bridgeToNext": "Four rival claimants now contested England’s throne as Harold garrisoned the southern Channel coast.",
+      "keyAgents": [
+        "Tostig Godwinson",
+        "Morcar",
+        "Harold II"
+      ],
+      "keyTerms": [
+        {
+          "term": "Perjury",
+          "definition": "The grave religious sin of breaking a solemn oath sworn before God upon holy relics."
+        },
+        {
+          "term": "Aethling",
+          "definition": "Old English title meaning a royal prince of the ruling bloodline eligible to be chosen as king, borne by young Edgar."
+        },
+        {
+          "term": "Novissima verba",
+          "definition": "Anglo-Saxon legal custom giving overriding authority to a dying ruler’s final witnessed deathbed bequest."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "id": "anglo_saxon_norman_ms_5",
+      "era": "kt1",
+      "stream": "succession_conquest",
+      "date": "20 Sept 1066",
+      "shortDate": "20 Sept 1066",
+      "shortTitle": "Battle of Gate Fulford",
+      "title": "Hardrada & Tostig Defeat Edwin and Morcar at Gate Fulford",
+      "specTag": "KT 1.3 • Northern Invasion",
+      "enquiryQuestion": "Why did Edwin and Morcar lose the Battle of Gate Fulford?",
+      "lessonIndex": 2,
+      "stageNum": 3,
+      "imageUrl": "/images/anglo_saxon_norman/l03_b2_gokstad_viking_longship.jpg",
+      "imageCaption": "Clinker-built Scandinavian oak longship (Gokstad ship, Oslo), illustrating the shallow-draught warships that carried Hardrada’s army up the Humber and Ouse to Riccall (CC BY-SA 3.0).",
+      "mapUrl": "/images/anglo_saxon_norman/atlas/asn_atlas_era_1_1066_invasions_hastings.svg",
+      "mapCaption": "Reference Map: Anglo-Saxon Earldoms, Gate Fulford, Stamford Bridge & Hastings (1060–66).",
+      "catalyst": "Twelve days after food shortages forced Harold to disband his southern fyrd on 8 September, Harald Hardrada and Tostig sailed 300 longships up the Humber and Ouse.",
+      "turningPoint": "At Gate Fulford outside York on 20 September 1066, Hardrada outflanked young Earls Edwin and Morcar, driving hundreds of English troops into deep marshland.",
+      "impact": "York agreed to hand over hostages, while heavy northern losses prevented Edwin and Morcar’s shattered levies from fighting alongside Harold three weeks later at Hastings.",
+      "bridgeToNext": "Marching 185 miles north in five days, King Harold raced up Roman Ermine Street to rescue Yorkshire.",
+      "keyAgents": [
+        "Harald Hardrada",
+        "Tostig Godwinson",
+        "Edwin and Morcar"
+      ],
+      "keyTerms": [
+        {
+          "term": "Rival claimants",
+          "definition": "The four contenders—Harold Godwinson, Edgar Aethling, William of Normandy, and Harald Hardrada—who disputed England’s crown in 1066."
+        },
+        {
+          "term": "Gate Fulford",
+          "definition": "Battle outside York on 20 September 1066 where Harald Hardrada and Tostig defeated young Earls Edwin and Morcar."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "id": "anglo_saxon_norman_ms_6",
+      "era": "kt1",
+      "stream": "succession_conquest",
+      "date": "25 Sept 1066",
+      "shortDate": "25 Sept 1066",
+      "shortTitle": "Victory at Stamford Bridge",
+      "title": "Harold’s Rapid March & Triumph at Stamford Bridge",
+      "specTag": "KT 1.3 • Stamford Bridge",
+      "enquiryQuestion": "How did Harold crush Hardrada and Tostig at Stamford Bridge?",
+      "lessonIndex": 2,
+      "stageNum": 4,
+      "imageUrl": "/images/anglo_saxon_norman/l03_b4_stamford_bridge_derwent.jpg",
+      "imageCaption": "The River Derwent crossing at Stamford Bridge east of York, where Harold’s rapid march surprised Hardrada and Tostig on 25 September 1066 (CC BY-SA 2.0).",
+      "mapUrl": "/images/anglo_saxon_norman/atlas/asn_atlas_era_1_1066_invasions_hastings.svg",
+      "mapCaption": "Reference Map: Anglo-Saxon Earldoms, Gate Fulford, Stamford Bridge & Hastings (1060–66).",
+      "catalyst": "Expecting peaceful hostage handovers on a warm morning at Stamford Bridge, Hardrada and Tostig left their heavy chainmail shirts back on their ships at Riccall.",
+      "turningPoint": "Surprising the Norwegians on 25 September 1066, Harold’s troops stormed across the Derwent and broke the Viking shield wall, killing both Hardrada and Tostig.",
+      "impact": "Only twenty-four of 300 ships sailed home, yet elite housecarls fell and Channel winds shifted on 27 September, landing William unopposed at Pevensey on 28 September.",
+      "bridgeToNext": "Overconfident in rapid surprise marches, Harold hurried 190 miles back south without waiting for full shire levies.",
+      "keyAgents": [
+        "Harold II",
+        "Harald Hardrada",
+        "Duke William"
+      ],
+      "keyTerms": [
+        {
+          "term": "Housecarls",
+          "definition": "Full-time professional Anglo-Saxon warrior bodyguards clad in chainmail who fought on foot with two-handed Danish battle-axes."
+        },
+        {
+          "term": "Stamford Bridge",
+          "definition": "Battle east of York on 25 September 1066 where Harold’s rapid forced march surprised and killed both Hardrada and Tostig."
+        },
+        {
+          "term": "Attrition",
+          "definition": "The steady wearing down of elite soldiers, supplies, and strength through repeated battles and exhausting marches."
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "id": "anglo_saxon_norman_ms_7",
+      "era": "kt1",
+      "stream": "succession_conquest",
+      "date": "14 Oct 1066",
+      "shortDate": "14 Oct 1066",
+      "shortTitle": "Battle of Hastings",
+      "title": "Shield Wall, Feigned Retreats & Harold’s Death at Hastings",
+      "specTag": "KT 1.4 • Battle of Hastings",
+      "enquiryQuestion": "How did tactics and leadership skills give William victory by dusk?",
+      "lessonIndex": 3,
+      "stageNum": 4,
+      "imageUrl": "/images/anglo_saxon_norman/l04_banner_bayeux_scene50_charge.jpg",
+      "imageCaption": "Bayeux Tapestry Scene 50 showing scouts reporting the approach of Duke William’s army to King Harold before the clash at Senlac Hill on 14 October 1066 (Public Domain).",
+      "mapUrl": "/images/anglo_saxon_norman/atlas/asn_atlas_era_1_1066_invasions_hastings.svg",
+      "mapCaption": "Reference Map: Anglo-Saxon Earldoms, Gate Fulford, Stamford Bridge & Hastings (1060–66).",
+      "catalyst": "Provoked by William burning Wessex villages around Pevensey and Hastings, Harold anchored 7,000 foot soldiers atop Senlac Hill against William’s archers, foot, and 2,000 knights.",
+      "turningPoint": "After raising his helmet at noon to halt Breton panic, William used two afternoon feigned retreats and high arrow volleys to thin the shield wall and slay Harold at dusk.",
+      "impact": "With Harold and his brothers Gyrth and Leofwine all killed on 14 October 1066, England lost its warrior king and core housecarl leadership in one day.",
+      "bridgeToNext": "When London’s Witan proclaimed teenager Edgar Aethling instead of surrendering, William marched round the capital.",
+      "keyAgents": [
+        "Duke William",
+        "Harold II",
+        "Bishop Odo"
+      ],
+      "keyTerms": [
+        {
+          "term": "Senlac Hill",
+          "definition": "The steep ridge six miles inland from Hastings where King Harold formed his defensive shield wall on 14 October 1066."
+        },
+        {
+          "term": "Feigned retreat",
+          "definition": "Deliberate Norman cavalry tactic of pretending to flee downhill to lure English defenders out of their tight shield wall."
+        },
+        {
+          "term": "March on London",
+          "definition": "William’s destructive loop through Dover, Canterbury, Winchester, and Wallingford to Berkhamsted that forced London’s surrender."
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "id": "anglo_saxon_norman_ms_8",
+      "era": "kt1",
+      "stream": "succession_conquest",
+      "date": "Oct–Nov 1066",
+      "shortDate": "Autumn 1066",
+      "shortTitle": "Scorched March on London",
+      "title": "Dover, Winchester’s Treasury & the Scorched Loop Around London",
+      "specTag": "KT 1.4 • March on London",
+      "enquiryQuestion": "How did the March on London force the Witan to submit?",
+      "lessonIndex": 3,
+      "stageNum": 5,
+      "imageUrl": "/images/anglo_saxon_norman/l04_banner_bayeux_scene50_charge.jpg",
+      "imageCaption": "Bayeux Tapestry Scene 50 showing scouts reporting the approach of Duke William’s army to King Harold before the clash at Senlac Hill on 14 October 1066 (Public Domain).",
+      "mapUrl": "/images/anglo_saxon_norman/atlas/asn_atlas_era_1_1066_invasions_hastings.svg",
+      "mapCaption": "Reference Map: Anglo-Saxon Earldoms, Gate Fulford, Stamford Bridge & Hastings (1060–66).",
+      "catalyst": "Dysentery struck Norman troops at Dover while surviving English earls and archbishops gathered behind London’s fortified Thames bridge.",
+      "turningPoint": "Avoiding a costly frontal assault on Southwark, William seized Canterbury and Winchester’s royal treasury, crossed at Wallingford, and burned a wide ring north to Berkhamsted.",
+      "impact": "Cut off from supplies and supplies from the shires, England’s surviving leaders abandoned armed defiance and rode out to submit before Christmas.",
+      "bridgeToNext": "Submission at Berkhamsted opened Key Topic 2 as William turned from battlefield victor into anointed King.",
+      "keyAgents": [
+        "Duke William",
+        "Edgar Aethling",
+        "Queen Edith"
+      ],
+      "keyTerms": [
+        {
+          "term": "Dysentery",
+          "definition": "Severe waterborne intestinal disease that struck Duke William and his army at Dover during autumn 1066."
+        },
+        {
+          "term": "Cinque Ports",
+          "definition": "Strategic south-east Channel harbours including Dover, Hastings, and Romney seized by William to guard his link to Normandy."
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "id": "anglo_saxon_norman_ms_9",
+      "era": "kt2",
+      "stream": "resistance_control",
+      "date": "Dec 1066–Mar 1067",
+      "shortDate": "Dec 1066",
+      "shortTitle": "Berkhamsted & Coronation",
+      "title": "Submission at Berkhamsted, Christmas Coronation & Hostage Tour",
+      "specTag": "KT 2.1 • Establishing Control",
+      "enquiryQuestion": "Why did the submission of the earls happen in December 1066?",
+      "lessonIndex": 4,
+      "stageNum": 1,
+      "imageUrl": "/images/anglo_saxon_norman/l05_b1_berkhamsted_castle_plan.jpg",
+      "imageCaption": "Ground plan of Berkhamsted motte-and-bailey castle in Hertfordshire, built on the site where English leaders submitted to William in December 1066 (Public Domain).",
+      "mapUrl": "/images/anglo_saxon_norman/atlas/asn_atlas_era_2_rebellions_harrying_marches_1066_75.svg",
+      "mapCaption": "Reference Map: Berkhamsted, Marcher Earldoms, Rebellions & Harrying of the North (1066–75).",
+      "catalyst": "Isolated by William’s scorched loop and lacking a mature royal general, Edgar Aethling, Edwin, Morcar, and Archbishop Ealdred rode to Berkhamsted in December 1066.",
+      "turningPoint": "After swearing loyalty, Ealdred crowned William at Westminster on 25 December 1066; William seized Godwin lands, taxed heavily, and carried key English leaders to Normandy in March 1067.",
+      "impact": "Sacred anointing made resistance treason, while parading English earls as hostages in Rouen kept England leaderless during William’s first absence.",
+      "bridgeToNext": "Along the turbulent Welsh frontier, however, Shropshire raids demanded tough new border earldoms and castles.",
+      "keyAgents": [
+        "William I",
+        "Archbishop Ealdred",
+        "Edgar Aethling"
+      ],
+      "keyTerms": [
+        {
+          "term": "Berkhamsted",
+          "definition": "Hertfordshire town where Edgar Aethling, Earls Edwin and Morcar, and Archbishop Ealdred formally submitted to William in December 1066."
+        },
+        {
+          "term": "Forfeiture",
+          "definition": "Legal confiscation of lands and titles by the Crown from anyone judged guilty of treason or rebellion."
+        },
+        {
+          "term": "Regents",
+          "definition": "Trusted deputies—such as Bishop Odo and William FitzOsbern in 1067—left to govern England whenever King William visited Normandy."
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "id": "anglo_saxon_norman_ms_10",
+      "era": "kt2",
+      "stream": "resistance_control",
+      "date": "1067–1068",
+      "shortDate": "1067–68",
+      "shortTitle": "Marcher Earldoms & Castles",
+      "title": "Three Welsh Marcher Earldoms & ~500 Motte-and-Bailey Castles",
+      "specTag": "KT 2.1 • Borders & Castles",
+      "enquiryQuestion": "Why did William create Marcher earldoms along the Welsh borderlands?",
+      "lessonIndex": 4,
+      "stageNum": 3,
+      "imageUrl": "/images/anglo_saxon_norman/l05_b3_chepstow_great_tower.jpg",
+      "imageCaption": "The stone Great Tower at Chepstow Castle on the southern Welsh borderland, begun from 1067 by Marcher Earl William FitzOsbern (CC BY-SA 2.0).",
+      "mapUrl": "/images/anglo_saxon_norman/atlas/asn_atlas_era_2_rebellions_harrying_marches_1066_75.svg",
+      "mapCaption": "Reference Map: Berkhamsted, Marcher Earldoms, Rebellions & Harrying of the North (1066–75).",
+      "catalyst": "Fewer than 10,000 Normans had to police two million angry English subjects while Welsh princes aided border rebel Eadric the Wild in 1067.",
+      "turningPoint": "William created three tax-exempt Marcher earldoms at Chester, Shrewsbury, and Hereford under trusted friends and raised ~500 earth-and-timber motte-and-bailey castles across England.",
+      "impact": "Unlike public Anglo-Saxon burhs, private castles sheltered mobile mounted garrisons and towered over demolished urban homes in Lincoln, Norwich, and York.",
+      "bridgeToNext": "Heavy geld taxes and regents Odo and FitzOsbern’s castle abuses soon provoked regional uprisings in 1068.",
+      "keyAgents": [
+        "William FitzOsbern",
+        "Roger de Montgomery",
+        "Hugh d’Avranches"
+      ],
+      "keyTerms": [
+        {
+          "term": "Marcher earldoms",
+          "definition": "Three compact, privileged frontier earldoms—Chester, Shrewsbury, and Hereford—created along the Welsh borderlands under trusted Normans."
+        },
+        {
+          "term": "Motte",
+          "definition": "Steep artificial mound of packed earth five to ten metres high topped by a timber palisade and wooden keep."
+        },
+        {
+          "term": "Bailey",
+          "definition": "Palisaded courtyard enclosure at the foot of a castle motte housing stables, barracks, wells, and workshops."
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "id": "anglo_saxon_norman_ms_11",
+      "era": "kt2",
+      "stream": "resistance_control",
+      "date": "1068",
+      "shortDate": "1068",
+      "shortTitle": "Exeter & Mercian Revolts",
+      "title": "Countess Gytha at Exeter & Revolt of Earls Edwin and Morcar",
+      "specTag": "KT 2.2 • 1068 Rebellions",
+      "enquiryQuestion": "Why did the 1068 revolt of Earls Edwin and Morcar collapse fast?",
+      "lessonIndex": 5,
+      "stageNum": 2,
+      "imageUrl": "/images/anglo_saxon_norman/l06_banner_ely_cathedral_fens.jpg",
+      "imageCaption": "Ely rising above the flat East Anglian Fens—the waterlogged marshland island where Hereward the Wake led the final Anglo-Saxon stand in 1070–71 (CC BY-SA 2.0).",
+      "mapUrl": "/images/anglo_saxon_norman/atlas/asn_atlas_era_2_rebellions_harrying_marches_1066_75.svg",
+      "mapCaption": "Reference Map: Berkhamsted, Marcher Earldoms, Rebellions & Harrying of the North (1066–75).",
+      "catalyst": "Resenting heavy geld taxes, shrinking Mercian lands, and William’s broken marriage promise to Edwin, Countess Gytha at Exeter and Earls Edwin and Morcar rebelled in 1068.",
+      "turningPoint": "Summoning loyal English fyrd levies, William besieged Exeter for eighteen days and built Rougemont Castle, then built Warwick Castle to force Edwin and Morcar’s surrender.",
+      "impact": "Edgar Aethling fled north to King Malcolm III in Scotland while William planted castles across Nottingham, York, Lincoln, and Cambridge.",
+      "bridgeToNext": "Far deadlier violence exploded in 1069 when northern rebels united with a massive Danish fleet.",
+      "keyAgents": [
+        "Countess Gytha",
+        "Edwin and Morcar",
+        "William I"
+      ],
+      "keyTerms": [
+        {
+          "term": "Rougemont Castle",
+          "definition": "Royal red-stone castle built inside Exeter’s highest wall angle immediately after Countess Gytha’s eighteen-day siege in 1068."
+        },
+        {
+          "term": "Hereward the Wake",
+          "definition": "Dispossessed Lincolnshire Anglo-Saxon thegn who returned from exile to lead guerrilla resistance on the Isle of Ely in 1070–71."
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "anglo_saxon_norman_ms_12",
+      "era": "kt2",
+      "stream": "resistance_control",
+      "date": "1069–1071",
+      "shortDate": "1069–71",
+      "shortTitle": "York Rising & Stand at Ely",
+      "title": "Northern Uprising With Sweyn’s Danes (1069) & Hereward at Ely (1070–71)",
+      "specTag": "KT 2.2 • York & Ely",
+      "enquiryQuestion": "How did William defeat Hereward the Wake’s rebellion at Ely?",
+      "lessonIndex": 5,
+      "stageNum": 4,
+      "imageUrl": "/images/anglo_saxon_norman/l06_b4_viking_sword_and_axe.jpg",
+      "imageCaption": "Silver-and-copper inlaid eleventh-century Scandinavian sword hilt, illustrating the elite Anglo-Danish warrior gear brought into eastern England during Sweyn’s 1069–70 expeditions (CC BY-SA 3.0).",
+      "mapUrl": "/images/anglo_saxon_norman/atlas/asn_atlas_era_2_rebellions_harrying_marches_1066_75.svg",
+      "mapCaption": "Reference Map: Berkhamsted, Marcher Earldoms, Rebellions & Harrying of the North (1066–75).",
+      "catalyst": "After Durham townsfolk burned looting Norman Earl Robert Cumin in January 1069, Edgar Aethling joined 240 Danish ships sent by King Sweyn to wipe out 3,000 Normans in York.",
+      "turningPoint": "William paid the Danes silver to leave Yorkshire, then crossed secret Fenland marsh paths shown by Ely monks in 1071 to crush Hereward the Wake and jail Earl Morcar.",
+      "impact": "Fragmented regional leadership and opportunist Danish allies doomed large-scale Anglo-Saxon resistance, convincing William to sweep English nobles from power.",
+      "bridgeToNext": "To ensure Yorkshire could never again feed a rebel or Danish army, William unleashed winter terror in 1069–70.",
+      "keyAgents": [
+        "Edgar Aethling",
+        "Hereward the Wake",
+        "Sweyn Estrithson"
+      ],
+      "keyTerms": [
+        {
+          "term": "Robert Cumin",
+          "definition": "Flemish-Norman noble appointed Earl of northern Northumbria whose looting soldiers provoked his killing in Durham in January 1069."
+        },
+        {
+          "term": "Hereward the Wake",
+          "definition": "Dispossessed Lincolnshire Anglo-Saxon thegn who returned from exile to lead guerrilla resistance on the Isle of Ely in 1070–71."
+        },
+        {
+          "term": "Isle of Ely",
+          "definition": "Fortified monastery island surrounded by treacherous Cambridgeshire Fenland marshes where Hereward and Morcar made their 1070–71 stand."
+        }
+      ]
+    },
+    {
+      "num": 13,
+      "id": "anglo_saxon_norman_ms_13",
+      "era": "kt2",
+      "stream": "resistance_control",
+      "date": "Winter 1069–70",
+      "shortDate": "1069–70",
+      "shortTitle": "Harrying of the North",
+      "title": "Systematic Winter Scorched Earth & Long-Term Yorkshire Waste",
+      "specTag": "KT 2.3 • Harrying of the North",
+      "enquiryQuestion": "What was the immediate and long-term impact of the Harrying?",
+      "lessonIndex": 6,
+      "stageNum": 2,
+      "imageUrl": "/images/anglo_saxon_norman/l07_src_b_yorkshire_circuit_map.jpg",
+      "imageCaption": "The Northern Domesday Circuit centred on Yorkshire (1086), where royal commissioners still recorded roughly sixty per cent of holdings as uncultivated waste sixteen years after 1070 (CC BY-SA 3.0).",
+      "mapUrl": "/images/anglo_saxon_norman/atlas/asn_atlas_era_2_rebellions_harrying_marches_1066_75.svg",
+      "mapCaption": "Reference Map: Berkhamsted, Marcher Earldoms, Rebellions & Harrying of the North (1066–75).",
+      "catalyst": "Outraged by the slaughter of 3,000 Normans at York and determined to deny Danes or northern guerrillas any food base, William marched north in winter 1069–70.",
+      "turningPoint": "Mobile detachments between the Humber and Tees burned barns, tools, and spring seed-corn while slaughtering livestock, triggering freezing famine and refugee flight to Evesham.",
+      "impact": "Orderic Vitalis estimated over 100,000 starved, and in 1086 roughly 60 per cent of Yorkshire holdings still lay recorded as uncultivated waste—ending northern revolts permanently.",
+      "bridgeToNext": "Across England as a whole, rebel forfeitures transferred ninety-five per cent of land to Norman lords.",
+      "keyAgents": [
+        "William I",
+        "Orderic Vitalis",
+        "Abbot Aethelwig"
+      ],
+      "keyTerms": [
+        {
+          "term": "Harrying of the North",
+          "definition": "William’s systematic winter 1069–70 scorched-earth campaign between the Humber and Tees that burned crops, seed, tools, and herds."
+        },
+        {
+          "term": "Wasta",
+          "definition": "Latin term meaning ‘waste’ recorded across roughly 60% of Yorkshire Domesday entries in 1086 for uncultivated, tax-less land."
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "id": "anglo_saxon_norman_ms_14",
+      "era": "kt2",
+      "stream": "feudal_government",
+      "date": "1066–1087",
+      "shortDate": "1066–87",
+      "shortTitle": "Norman Land Revolution",
+      "title": "Dispossession of 4,000 Saxon Thegns & Three Royal Crown-Wearings",
+      "specTag": "KT 2.3 • Land & Royal Power",
+      "enquiryQuestion": "How completely did landownership change from Saxon to Norman?",
+      "lessonIndex": 6,
+      "stageNum": 3,
+      "imageUrl": "/images/anglo_saxon_norman/ki_robert_de_mortain_bayeux.jpg",
+      "imageCaption": "Bayeux Tapestry Scene 44 detail of William’s half-brother Count Robert of Mortain (ROTBERT), who became England’s largest lay landowner with 793 manors across twenty shires (Public Domain).",
+      "mapUrl": "/images/anglo_saxon_norman/atlas/asn_atlas_era_2_rebellions_harrying_marches_1066_75.svg",
+      "mapCaption": "Reference Map: Berkhamsted, Marcher Earldoms, Rebellions & Harrying of the North (1066–75).",
+      "catalyst": "Repeated rebellions between 1068 and 1071 ended early conciliation and gave William legal pretexts to confiscate Anglo-Saxon estates by forfeiture.",
+      "turningPoint": "Over 4,000 English thegns lost independent bookland to ~190 conditional tenants-in-chief led by Robert of Mortain and Odo, while William staged three annual crown-wearings.",
+      "impact": "By 1086 under five per cent of land remained in English hands, binding barons via feudal reliefs while coins, writs, and sacred ceremony projected lawful kingship.",
+      "bridgeToNext": "By 1075, the next conspiracy came not from English peasants, but from discontented young Norman earls.",
+      "keyAgents": [
+        "Robert of Mortain",
+        "William I",
+        "Dispossessed Thegns"
+      ],
+      "keyTerms": [
+        {
+          "term": "Tenants-in-chief",
+          "definition": "Roughly 190 major barons, bishops, and abbots who held vast estates directly from King William in return for knight service."
+        },
+        {
+          "term": "Feudal relief",
+          "definition": "Cash inheritance payment set by the King that an heir had to pay on kneeling before the monarch to reclaim a deceased lord’s estates."
+        },
+        {
+          "term": "Crown-wearings",
+          "definition": "Grand sacred ceremonies held at Easter (Winchester), Whitsun (Westminster), and Christmas (Gloucester) to display William’s royal authority."
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "id": "anglo_saxon_norman_ms_15",
+      "era": "kt2",
+      "stream": "resistance_control",
+      "date": "Spring–Autumn 1075",
+      "shortDate": "1075",
+      "shortTitle": "Revolt of the Three Earls",
+      "title": "Exning Bridal Plot & Lanfranc’s Containment of the 1075 Revolt",
+      "specTag": "KT 2.4 • Revolt of the Earls",
+      "enquiryQuestion": "How did Lanfranc and loyal English forces crush the 1075 revolt?",
+      "lessonIndex": 7,
+      "stageNum": 2,
+      "imageUrl": "/images/anglo_saxon_norman/ki_bishop_odo_bayeux.jpg",
+      "imageCaption": "Bayeux Tapestry Scene 43 depicting William’s half-brother Bishop Odo of Bayeux, who led royal forces alongside Bishop Geoffrey of Coutances to crush Ralph de Gael’s East Anglian rebels in 1075 (Public Domain).",
+      "mapUrl": "/images/anglo_saxon_norman/atlas/asn_atlas_era_2_rebellions_harrying_marches_1066_75.svg",
+      "mapCaption": "Reference Map: Berkhamsted, Marcher Earldoms, Rebellions & Harrying of the North (1066–75).",
+      "catalyst": "Resenting shrunken second-generation earldoms and sheriff interference while William was in Normandy, Earls Ralph de Gael and Roger de Breteuil recruited Saxon Earl Waltheof at Exning.",
+      "turningPoint": "Waltheof confessed to Regent Lanfranc, who excommunicated Roger while English Bishop Wulfstan and fyrd troops blocked the Severn and Bishop Odo besieged Countess Emma in Norwich.",
+      "impact": "Crushing two earls before William even crossed the Channel—and before Prince Cnut’s 200 Danish ships arrived—proved Anglo-Saxon communities now backed royal peace.",
+      "bridgeToNext": "Returning in autumn 1075, William drew a sharp line between Norman and Anglo-Saxon rebels.",
+      "keyAgents": [
+        "Archbishop Lanfranc",
+        "Roger de Breteuil",
+        "Bishop Wulfstan"
+      ],
+      "keyTerms": [
+        {
+          "term": "Revolt of the Earls",
+          "definition": "The 1075 baronial conspiracy hatched at Exning by Earls Ralph de Gael, Roger de Breteuil, and Waltheof to overthrow William."
+        },
+        {
+          "term": "Ralph de Gael",
+          "definition": "Anglo-Breton Earl of East Anglia whose unauthorised 1075 marriage to Roger’s sister Emma sparked the Exning conspiracy."
+        },
+        {
+          "term": "Excommunication",
+          "definition": "Formal expulsion from the Christian Church and its sacraments, wielded by Archbishop Lanfranc against Roger de Breteuil in 1075."
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "id": "anglo_saxon_norman_ms_16",
+      "era": "kt2",
+      "stream": "resistance_control",
+      "date": "31 May 1076",
+      "shortDate": "May 1076",
+      "shortTitle": "Execution of Earl Waltheof",
+      "title": "Winchester Beheading of Waltheof & Eleven Years of Internal Peace",
+      "specTag": "KT 2.4 • Waltheof’s Execution",
+      "enquiryQuestion": "How did William punish the three rebels including Earl Waltheof?",
+      "lessonIndex": 7,
+      "stageNum": 3,
+      "imageUrl": "/images/anglo_saxon_norman/l08_b2_crowland_abbey_waltheof.jpg",
+      "imageCaption": "Crowland Abbey in Lincolnshire, where executed Anglo-Saxon Earl Waltheof was reburied with honour and revered by local English people as a miracle-working martyr (CC BY-SA 4.0).",
+      "mapUrl": "/images/anglo_saxon_norman/atlas/asn_atlas_era_2_rebellions_harrying_marches_1066_75.svg",
+      "mapCaption": "Reference Map: Berkhamsted, Marcher Earldoms, Rebellions & Harrying of the North (1066–75).",
+      "catalyst": "Although Norman rebel Roger de Breteuil fought openly, Norman custom spared barons from the axe, whereas Waltheof had been pardoned once before in 1069.",
+      "turningPoint": "Condemned under harsh English treason law despite confessing, England’s last Anglo-Saxon earl was beheaded at dawn outside Winchester on 31 May 1076.",
+      "impact": "Leaving Hereford and East Anglia vacant ended great regional earldoms; England saw zero internal rebellions across 1076–87 while Cnut’s 1075 raid ended Viking landings.",
+      "bridgeToNext": "Behind this military security stood a transformed feudal hierarchy and powerful Norman sheriffs.",
+      "keyAgents": [
+        "Earl Waltheof",
+        "William I",
+        "Prince Cnut"
+      ],
+      "keyTerms": [
+        {
+          "term": "Earl Waltheof",
+          "definition": "Earl of Northumbria and last surviving Anglo-Saxon earl, beheaded outside Winchester on 31 May 1076 despite confessing the plot."
+        },
+        {
+          "term": "Prince Cnut",
+          "definition": "Son of King Sweyn of Denmark who arrived too late off eastern England in autumn 1075 with 200 ships and looted York Minster."
+        },
+        {
+          "term": "Crowland Abbey",
+          "definition": "Lincolnshire Fenland monastery where executed Earl Waltheof was buried and venerated by English locals as a martyr."
+        }
+      ]
+    },
+    {
+      "num": 17,
+      "id": "anglo_saxon_norman_ms_17",
+      "era": "kt3",
+      "stream": "feudal_government",
+      "date": "1066–1087",
+      "shortDate": "1066–87",
+      "shortTitle": "Feudalism & 5,000 Knights",
+      "title": "Homage, 40-Day Knight Service & Tied Manorial Villeinage",
+      "specTag": "KT 3.1 • Feudal Hierarchy",
+      "enquiryQuestion": "What linked forty-day knight duty to peasant week-work?",
+      "lessonIndex": 8,
+      "stageNum": 2,
+      "imageUrl": "/images/anglo_saxon_norman/l09_b3_portchester_castle_keep.jpg",
+      "imageCaption": "Norman stone keep and inner bailey at Portchester Castle in Hampshire, garrisoned through rotational forty-day feudal castle-guard service owed by knights (CC BY-SA 2.0).",
+      "mapUrl": "/images/anglo_saxon_norman/atlas/asn_atlas_era_3_castles_cathedrals_domesday_1066_88.svg",
+      "mapCaption": "Reference Map: Castles, Reformed Cathedrals, New Forest & Domesday Circuits (1066–88).",
+      "catalyst": "Needing a permanent mounted army without draining royal cash, William made all landholding conditional upon sworn homage, fealty, and threat of forfeiture.",
+      "turningPoint": "Roughly 190 lay and church tenants-in-chief sub-let manors to ~5,000 knights owing forty days of unpaid service yearly, funded by tied villeins working lords’ land.",
+      "impact": "Crown military strength soared at zero wage cost while free ceorls dropped sharply into tied villeinage—though enslaved thralls fell by a quarter by 1086.",
+      "bridgeToNext": "Alongside feudalism, William centralised government through his royal demesne, regents, and baron-sheriffs.",
+      "keyAgents": [
+        "Tenants-in-Chief",
+        "Norman Knights",
+        "Villeins"
+      ],
+      "keyTerms": [
+        {
+          "term": "Feudal hierarchy",
+          "definition": "The pyramid of conditional landholding running from King William down through tenants-in-chief and knights to tied peasant villeins."
+        },
+        {
+          "term": "Homage",
+          "definition": "Public ceremony in which a vassal knelt bareheaded with hands clasped between his lord’s hands, promising loyalty in return for land."
+        },
+        {
+          "term": "Knight service",
+          "definition": "Feudal military duty requiring a knight to serve the Crown equipped with warhorse and armour unpaid for forty days a year."
+        }
+      ]
+    },
+    {
+      "num": 18,
+      "id": "anglo_saxon_norman_ms_18",
+      "era": "kt3",
+      "stream": "feudal_government",
+      "date": "c1070–1086",
+      "shortDate": "c1070–86",
+      "shortTitle": "Sheriffs, Demesne & Murdrum",
+      "title": "Centralised Royal Demesne, Baron-Sheriffs & PAXS Government",
+      "specTag": "KT 3.2 • Norman Government",
+      "enquiryQuestion": "How did the office of sheriff grow stronger after 1066?",
+      "lessonIndex": 8,
+      "stageNum": 4,
+      "imageUrl": "/images/anglo_saxon_norman/l09_banner_white_tower_thames.jpg",
+      "imageCaption": "William the Conqueror’s stone White Tower rising above the River Thames at the Tower of London, begun in the late 1070s under Bishop Gundulf of Rochester to embody centralised royal power (CC BY-SA 3.0).",
+      "mapUrl": "/images/anglo_saxon_norman/atlas/asn_atlas_era_3_castles_cathedrals_domesday_1066_88.svg",
+      "mapCaption": "Reference Map: Castles, Reformed Cathedrals, New Forest & Domesday Circuits (1066–88).",
+      "catalyst": "Long absences defending Normandy required reliable central machinery in England without allowing any baron to rival royal wealth.",
+      "turningPoint": "William kept 20 per cent of England as royal demesne, relied on regent Lanfranc, replaced English reeves with castle-holding Norman sheriffs, and added the 46-mark murdrum fine.",
+      "impact": "Keeping profitable Saxon geld taxes, tithings, and PAXS mints while shifting writs to Latin made Anglo-Norman England Europe’s most centralised monarchy.",
+      "bridgeToNext": "From 1070, Archbishop Lanfranc carried out an equally sweeping Normanisation of the English Church.",
+      "keyAgents": [
+        "Urse d’Abetot",
+        "Sheriff Picot",
+        "Archbishop Lanfranc"
+      ],
+      "keyTerms": [
+        {
+          "term": "Royal demesne",
+          "definition": "Roughly one-fifth of all English land retained directly by King William to provide personal income, castles, and royal hunting grounds."
+        },
+        {
+          "term": "Murdrum fine",
+          "definition": "Heavy collective fine of forty-six silver marks imposed on an entire hundred if a Norman was killed and the culprit went uncaught."
+        },
+        {
+          "term": "Primogeniture",
+          "definition": "Norman inheritance rule passing an entire barony or knight’s fief undivided to the eldest son so military quotas stayed intact."
+        }
+      ]
+    },
+    {
+      "num": 19,
+      "id": "anglo_saxon_norman_ms_19",
+      "era": "kt3",
+      "stream": "church_culture",
+      "date": "1070–1080",
+      "shortDate": "1070–80",
+      "shortTitle": "Lanfranc’s Church Reforms",
+      "title": "Deposition of Stigand, Synods, Church Courts & Romanesque Stone",
+      "specTag": "KT 3.1 • Lanfranc’s Reforms",
+      "enquiryQuestion": "How did Lanfranc’s reforms reorganise the English Church after 1070?",
+      "lessonIndex": 9,
+      "stageNum": 1,
+      "imageUrl": "/images/anglo_saxon_norman/l10_b1_canterbury_cathedral_towers.jpg",
+      "imageCaption": "Canterbury Cathedral, rebuilt completely from fire-damaged Saxon ruins inside seven years by Archbishop Lanfranc from 1070 to assert Canterbury’s primacy over all England (CC BY-SA 4.0).",
+      "mapUrl": "/images/anglo_saxon_norman/atlas/asn_atlas_era_3_castles_cathedrals_domesday_1066_88.svg",
+      "mapCaption": "Reference Map: Castles, Reformed Cathedrals, New Forest & Domesday Circuits (1066–88).",
+      "catalyst": "After the 1069–70 rebellions, William could no longer leave a quarter of England’s feudal land under native prelates like pluralist Archbishop Stigand.",
+      "turningPoint": "Consecrated in 1070, Lanfranc subordinated York, held synods banning simony and clerical marriage, moved sees to cities, created separate Church courts, and rebuilt cathedrals in Romanesque stone.",
+      "impact": "By 1080 only Wulfstan remained among English bishops, while William paid Peter’s Pence yet firmly refused Pope Gregory VII’s 1080 demand for fealty.",
+      "bridgeToNext": "Inside castles and cathedrals alike, French speech and chivalric culture set Norman lords apart.",
+      "keyAgents": [
+        "Archbishop Lanfranc",
+        "Archbishop Stigand",
+        "Pope Gregory VII"
+      ],
+      "keyTerms": [
+        {
+          "term": "Pluralism",
+          "definition": "Church abuse of one clergyman holding more than one bishopric or church post simultaneously to collect multiple incomes, like Stigand."
+        },
+        {
+          "term": "Synods",
+          "definition": "Formal national church councils convened by Archbishop Lanfranc between 1070 and 1076 to pass canon-law reforms."
+        },
+        {
+          "term": "Romanesque",
+          "definition": "Monumental continental Norman building style featuring thick stone walls, heavy cylindrical pillars, and rounded semicircular arches."
+        }
+      ]
+    },
+    {
+      "num": 20,
+      "id": "anglo_saxon_norman_ms_20",
+      "era": "kt3",
+      "stream": "church_culture",
+      "date": "1076–1082",
+      "shortDate": "1076–82",
+      "shortTitle": "French Culture & Odo Jailed",
+      "title": "Aristocratic Chivalry, French-Latin Shift & Odo’s 1082 Arrest",
+      "specTag": "KT 3.3 • Aristocracy & Odo",
+      "enquiryQuestion": "Why did Bishop Odo of Bayeux rise so high yet end in prison?",
+      "lessonIndex": 9,
+      "stageNum": 5,
+      "imageUrl": "/images/anglo_saxon_norman/l10_banner_durham_cathedral_nave.jpg",
+      "imageCaption": "Monumental incised Romanesque stone columns and round arches inside the nave of Durham Cathedral, showcasing the towering continental stone architecture brought to England by Norman bishops (CC0).",
+      "mapUrl": "/images/anglo_saxon_norman/atlas/asn_atlas_era_3_castles_cathedrals_domesday_1066_88.svg",
+      "mapCaption": "Reference Map: Castles, Reformed Cathedrals, New Forest & Domesday Circuits (1066–88).",
+      "catalyst": "England’s new ruling aristocracy spoke Anglo-Norman French, wrote laws in Latin, and flaunted wealth—none more extravagantly than William’s half-brother Bishop Odo of Bayeux.",
+      "turningPoint": "Forced by Lanfranc at Penenden Heath in 1076 to return stolen Canterbury manors, Odo went too far in 1082 by recruiting royal knights to march to Rome and buy the papacy.",
+      "impact": "William arrested Odo personally as secular Earl of Kent rather than bishop, keeping even his richest kinsman jailed in Rouen until September 1087.",
+      "bridgeToNext": "Across the countryside, royal deer reserves and the 1086 Domesday inquest pushed royal control deeper still.",
+      "keyAgents": [
+        "Bishop Odo",
+        "William I",
+        "Archbishop Lanfranc"
+      ],
+      "keyTerms": [
+        {
+          "term": "Chivalry",
+          "definition": "Aristocratic warrior code valuing courage, horsemanship, loyalty to one’s lord, Christian penance, and ransoming noble captives."
+        },
+        {
+          "term": "Penenden Heath",
+          "definition": "Major three-day Kent shire trial in 1076 where Archbishop Lanfranc legally forced Bishop Odo to return seized Canterbury estates."
+        }
+      ]
+    },
+    {
+      "num": 21,
+      "id": "anglo_saxon_norman_ms_21",
+      "era": "kt3",
+      "stream": "feudal_government",
+      "date": "c1079–1087",
+      "shortDate": "c1079",
+      "shortTitle": "New Forest & Forest Laws",
+      "title": "Creation of the New Forest & Harsh Venison and Vert Laws",
+      "specTag": "KT 3.2 • Royal Forest Laws",
+      "enquiryQuestion": "How did the royal Forest and Forest laws restrict local communities?",
+      "lessonIndex": 10,
+      "stageNum": 1,
+      "imageUrl": "/images/anglo_saxon_norman/l11_b1_new_forest_ancient_oak.jpg",
+      "imageCaption": "Ancient oak and holly pasture woodland in Hampshire’s New Forest, designated by King William around 1079 as his premier royal hunting reserve (CC BY-SA 2.0).",
+      "mapUrl": "/images/anglo_saxon_norman/atlas/asn_atlas_era_3_castles_cathedrals_domesday_1066_88.svg",
+      "mapCaption": "Reference Map: Castles, Reformed Cathedrals, New Forest & Domesday Circuits (1066–88).",
+      "catalyst": "Obsessed with hunting red deer and wild boar, William extended special royal Forest jurisdiction over roughly eighteen per cent of royal demesne plus private woods.",
+      "turningPoint": "Clearing roughly thirty Hampshire settlements around 1079 for the New Forest, William enforced Forest laws punishing stag poachers with blinding and fining felled trees or unclipped dogs.",
+      "impact": "Forest fines and paid hunting permits enriched Winchester’s treasury and subordinated barons, yet earned bitter moral condemnation from rich and poor alike.",
+      "bridgeToNext": "In 1085, a threatened Danish-Flemish invasion prompted Europe’s greatest medieval wealth survey.",
+      "keyAgents": [
+        "William I",
+        "Royal Foresters",
+        "Hampshire Villagers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Royal Forest",
+          "definition": "Special legal hunting zones—including woods, heaths, and farms—placed outside common law to protect deer and boar for the King."
+        },
+        {
+          "term": "Venison and vert",
+          "definition": "The two targets protected by Forest law: hunted quarry (‘venison’: deer and wild boar) and woodland trees/undergrowth (‘vert’) feeding them."
+        },
+        {
+          "term": "New Forest",
+          "definition": "Vast royal hunting reserve created in Hampshire around 1079 by clearing villages and placing parishes under strict Forest law."
+        }
+      ]
+    },
+    {
+      "num": 22,
+      "id": "anglo_saxon_norman_ms_22",
+      "era": "kt3",
+      "stream": "feudal_government",
+      "date": "Dec 1085–Aug 1086",
+      "shortDate": "1085–86",
+      "shortTitle": "Domesday & Salisbury Oath",
+      "title": "Compilation of Domesday Book & Direct Oath of Salisbury",
+      "specTag": "KT 3.2 • Domesday Book (1086)",
+      "enquiryQuestion": "How did the Oath of Salisbury complete Domesday’s military goal?",
+      "lessonIndex": 10,
+      "stageNum": 5,
+      "imageUrl": "/images/anglo_saxon_norman/l11_banner_great_domesday_book.jpg",
+      "imageCaption": "Record Type facsimile of Great Domesday Book (1086) recording Archbishop Lanfranc’s manor of Croydon in Surrey across 1066 (T.R.E.) and 1086 values, ploughs, villeins, and woodland (Public Domain).",
+      "mapUrl": "/images/anglo_saxon_norman/atlas/asn_atlas_era_3_castles_cathedrals_domesday_1066_88.svg",
+      "mapCaption": "Reference Map: Castles, Reformed Cathedrals, New Forest & Domesday Circuits (1066–88).",
+      "catalyst": "Alarmed after billeting thousands of mercenaries against King Knut IV of Denmark’s 1085 invasion threat, William ordered a nationwide survey at Gloucester at Christmas 1085.",
+      "turningPoint": "Outsider commissioners toured seven circuits questioning mixed half-English, half-French hundred juries across 13,418 settlements before knights swore direct fealty at Salisbury on 1 August 1086.",
+      "impact": "Nicknamed Domesday because its Latin title verdicts allowed zero appeal, the survey maximised geld taxes and reliefs while binding every sub-tenant warrior directly to William.",
+      "bridgeToNext": "Yet inside William’s own family, bitter conflict with eldest son Robert Curthose split his empire in 1087.",
+      "keyAgents": [
+        "William I",
+        "Knut IV of Denmark",
+        "Royal Commissioners"
+      ],
+      "keyTerms": [
+        {
+          "term": "Domesday Book",
+          "definition": "Comprehensive 1086 royal survey of landholders, ploughs, tenants, and values across 13,418 settlements south of the River Tees."
+        },
+        {
+          "term": "Seven circuits",
+          "definition": "Seven regional groups of shires visited in 1086 by teams of four outsider royal commissioners who owned no local land there."
+        },
+        {
+          "term": "Oath of Salisbury",
+          "definition": "Mass assembly at Old Sarum on 1 August 1086 where both tenants-in-chief and sub-tenant knights swore direct fealty to King William."
+        }
+      ]
+    },
+    {
+      "num": 23,
+      "id": "anglo_saxon_norman_ms_23",
+      "era": "kt3",
+      "stream": "succession_conquest",
+      "date": "1077–Sept 1087",
+      "shortDate": "1077–87",
+      "shortTitle": "Curthose Revolt & 1087 Split",
+      "title": "Gerberoy Humiliation (1079), Mantes Injury & Split Succession (1087)",
+      "specTag": "KT 3.4 • Robert & 1087 Death",
+      "enquiryQuestion": "Why did William’s death in September 1087 divide his barons?",
+      "lessonIndex": 11,
+      "stageNum": 3,
+      "imageUrl": "/images/anglo_saxon_norman/l12_b3_william_tomb_slab_caen.jpg",
+      "imageCaption": "Tomb slab of William the Conqueror inside the choir of Saint-Étienne (Abbaye-aux-Hommes) in Caen, where fire, a disputed grave plot, and a burst corpse marred his September 1087 funeral (CC BY-SA 4.0).",
+      "mapUrl": "/images/anglo_saxon_norman/atlas/asn_atlas_era_3_castles_cathedrals_domesday_1066_88.svg",
+      "mapCaption": "Reference Map: Castles, Reformed Cathedrals, New Forest & Domesday Circuits (1066–88).",
+      "catalyst": "Denied real castles or cash and mocked as Curthose, eldest son Robert rebelled after the 1077 L’Aigle brawl and unhorsed his own father at Gerberoy in January 1079.",
+      "turningPoint": "Fatally injured on his saddle pommel burning Mantes, William died at Rouen on 9 September 1087 leaving ancestral Normandy to Robert, £5,000 to Henry, and England via Lanfranc to loyal William Rufus.",
+      "impact": "Splitting Normandy from England created an acute feudal dilemma for cross-Channel barons who feared losing half their estates serving two rival brothers.",
+      "bridgeToNext": "Freed reluctantly on William’s deathbed, Bishop Odo immediately plotted an Easter 1088 rebellion.",
+      "keyAgents": [
+        "William I",
+        "Robert Curthose",
+        "William Rufus"
+      ],
+      "keyTerms": [
+        {
+          "term": "Robert Curthose",
+          "definition": "William I’s stocky eldest son (‘Short-Boots’) who rebelled in Normandy (1077–80) and inherited the Duchy of Normandy in 1087."
+        },
+        {
+          "term": "Gerberoy",
+          "definition": "Border castle in northern France where rebel Robert Curthose wounded and unhorsed his father King William in January 1079."
+        },
+        {
+          "term": "Mantes",
+          "definition": "French border town burned by William I in July 1087 where his stumbling horse caused his fatal internal saddle-pommel injury."
+        }
+      ]
+    },
+    {
+      "num": 24,
+      "id": "anglo_saxon_norman_ms_24",
+      "era": "kt3",
+      "stream": "succession_conquest",
+      "date": "Spring–Summer 1088",
+      "shortDate": "1088",
+      "shortTitle": "Rufus Defeats Odo in 1088",
+      "title": "English Fyrd Alliance, Siege of Rochester & Exile of Bishop Odo",
+      "specTag": "KT 3.4 • 1088 Rebellion Defeated",
+      "enquiryQuestion": "How did William Rufus secure the defeat of Robert and Odo in 1088?",
+      "lessonIndex": 11,
+      "stageNum": 5,
+      "imageUrl": "/images/anglo_saxon_norman/l12_banner_abbaye_aux_hommes_caen.jpg",
+      "imageCaption": "Wyke Bayliss, Interior of the Abbaye-aux-Hommes (Saint-Étienne) at Caen (1866), founded by William the Conqueror in penance and chosen as his burial church in September 1087 (Public Domain).",
+      "mapUrl": "/images/anglo_saxon_norman/atlas/asn_atlas_era_3_castles_cathedrals_domesday_1066_88.svg",
+      "mapCaption": "Reference Map: Castles, Reformed Cathedrals, New Forest & Domesday Circuits (1066–88).",
+      "catalyst": "Hoping to reunite England and Normandy under pliable Duke Robert, Bishop Odo rallied six of England’s ten richest barons at Easter 1088 and fortified Pevensey and Rochester.",
+      "turningPoint": "Backed by Lanfranc and Winchester’s gold, William Rufus detached Roger de Montgomery, summoned 30,000 English fyrd troops with tax and Forest promises, and starved Odo out while Robert never sailed.",
+      "impact": "Odo was stripped of Kent and banished forever amid jeering English horns, sealing a lasting royal alliance with Church and English subjects that secured Norman England.",
+      "bridgeToNext": "",
+      "keyAgents": [
+        "William Rufus",
+        "Bishop Odo",
+        "Archbishop Lanfranc"
+      ],
+      "keyTerms": [
+        {
+          "term": "William Rufus",
+          "definition": "William I’s loyal, red-faced second surviving son crowned King William II of England in September 1087."
+        },
+        {
+          "term": "Nithing",
+          "definition": "Shameful Old English word meaning ‘worthless coward’, used by William Rufus in 1088 to compel every Englishman to join the fyrd."
+        },
+        {
+          "term": "Rochester Castle",
+          "definition": "Strategic Kentish fortress guarding the River Medway where disease and starvation forced Bishop Odo to surrender to Rufus in 1088."
+        }
+      ]
+    }
+  ]
+}

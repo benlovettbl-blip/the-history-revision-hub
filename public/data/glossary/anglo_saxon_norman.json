@@ -1,0 +1,482 @@
+[
+  {
+    "term": "Witan",
+    "pronunciation": "Witan",
+    "definition": "The king’s advisory council of leading earls, archbishops, and bishops consulted on war, law-making, and choosing the next monarch."
+  },
+  {
+    "term": "Thegns",
+    "pronunciation": "Thegns",
+    "definition": "Local Anglo-Saxon warrior landholders owning at least five hides of land who owed armed military service to the king."
+  },
+  {
+    "term": "Ceorls",
+    "pronunciation": "Ceorls",
+    "definition": "Free Anglo-Saxon peasant farmers who worked land for a lord yet remained legally free to seek another lord."
+  },
+  {
+    "term": "Shire reeve",
+    "pronunciation": "Shire reeve",
+    "definition": "The king’s royal official (sheriff) in each shire responsible for collecting geld taxes, enforcing royal writs, and mustering the fyrd."
+  },
+  {
+    "term": "Tithings",
+    "pronunciation": "Tithings",
+    "definition": "Self-policing neighbourhood groups of ten free men aged twelve and over held jointly responsible for bringing each other to court."
+  },
+  {
+    "term": "Hue and cry",
+    "pronunciation": "Hue and cry",
+    "definition": "The legal duty requiring every villager within earshot of an alarm shout to stop work and pursue a suspected criminal."
+  },
+  {
+    "term": "Wergild",
+    "pronunciation": "Wergild",
+    "definition": "Fixed cash blood-price compensation paid by a killer to a victim’s family according to social rank to prevent blood feuds."
+  },
+  {
+    "term": "Burhs",
+    "pronunciation": "Burhs",
+    "definition": "Fortified Anglo-Saxon towns enclosed by earth ramparts and gates that protected royal mints and witnessed market trade."
+  },
+  {
+    "term": "House of Godwin",
+    "pronunciation": "House of Godwin",
+    "definition": "The powerful Anglo-Saxon noble dynasty founded by Earl Godwin whose sons controlled Wessex, Northumbria, and East Anglia by 1060."
+  },
+  {
+    "term": "Sub-regulus",
+    "pronunciation": "Sub-regulus",
+    "definition": "Latin title meaning ‘deputy king’ used by chroniclers to describe Harold Godwinson’s dominant military and political role under Edward."
+  },
+  {
+    "term": "Embassy",
+    "pronunciation": "Embassy",
+    "definition": "An official diplomatic mission sent to a foreign ruler, such as Harold Godwinson’s disputed 1064 journey to Normandy."
+  },
+  {
+    "term": "Relics",
+    "pronunciation": "Relics",
+    "definition": "Sacred bones or possessions of Christian saints kept inside church altars upon which medieval oaths were sworn."
+  },
+  {
+    "term": "Perjury",
+    "pronunciation": "Perjury",
+    "definition": "The grave religious sin of breaking a solemn oath sworn before God upon holy relics."
+  },
+  {
+    "term": "Exile",
+    "pronunciation": "Exile",
+    "definition": "Forced banishment from the kingdom, imposed on Tostig Godwinson in November 1065 after the Northumbrian rising."
+  },
+  {
+    "term": "Aethling",
+    "pronunciation": "Aethling",
+    "definition": "Old English title meaning a royal prince of the ruling bloodline eligible to be chosen as king, borne by young Edgar."
+  },
+  {
+    "term": "Novissima verba",
+    "pronunciation": "Novissima verba",
+    "definition": "Anglo-Saxon legal custom giving overriding authority to a dying ruler’s final witnessed deathbed bequest."
+  },
+  {
+    "term": "Rival claimants",
+    "pronunciation": "Rival claimants",
+    "definition": "The four contenders—Harold Godwinson, Edgar Aethling, William of Normandy, and Harald Hardrada—who disputed England’s crown in 1066."
+  },
+  {
+    "term": "Papal banner",
+    "pronunciation": "Papal banner",
+    "definition": "The sacred flag blessed by Pope Alexander II and sent to Duke William in 1066, turning the Norman invasion into a holy enterprise."
+  },
+  {
+    "term": "Select fyrd",
+    "pronunciation": "Select fyrd",
+    "definition": "Trained shire militia fighters summoned at one warrior per five hides of land for fixed forty-day royal campaigns."
+  },
+  {
+    "term": "Housecarls",
+    "pronunciation": "Housecarls",
+    "definition": "Full-time professional Anglo-Saxon warrior bodyguards clad in chainmail who fought on foot with two-handed Danish battle-axes."
+  },
+  {
+    "term": "Gate Fulford",
+    "pronunciation": "Gate Fulford",
+    "definition": "Battle outside York on 20 September 1066 where Harald Hardrada and Tostig defeated young Earls Edwin and Morcar."
+  },
+  {
+    "term": "Stamford Bridge",
+    "pronunciation": "Stamford Bridge",
+    "definition": "Battle east of York on 25 September 1066 where Harold’s rapid forced march surprised and killed both Hardrada and Tostig."
+  },
+  {
+    "term": "Shield wall",
+    "pronunciation": "Shield wall",
+    "definition": "Tight defensive infantry formation in which warriors overlapped round or kite shields shoulder-to-shoulder against enemy attacks."
+  },
+  {
+    "term": "Attrition",
+    "pronunciation": "Attrition",
+    "definition": "The steady wearing down of elite soldiers, supplies, and strength through repeated battles and exhausting marches."
+  },
+  {
+    "term": "Senlac Hill",
+    "pronunciation": "Senlac Hill",
+    "definition": "The steep ridge six miles inland from Hastings where King Harold formed his defensive shield wall on 14 October 1066."
+  },
+  {
+    "term": "Danish battle-axe",
+    "pronunciation": "Danish battle-axe",
+    "definition": "Long-shafted, two-handed iron war-axe wielded by Anglo-Saxon housecarls capable of cleaving shields and horses’ necks."
+  },
+  {
+    "term": "Couched lance",
+    "pronunciation": "Couched lance",
+    "definition": "Heavy ash spear tucked tightly beneath a mounted knight’s right arm to concentrate the full shock of a charging warhorse."
+  },
+  {
+    "term": "Feigned retreat",
+    "pronunciation": "Feigned retreat",
+    "definition": "Deliberate Norman cavalry tactic of pretending to flee downhill to lure English defenders out of their tight shield wall."
+  },
+  {
+    "term": "Combined arms",
+    "pronunciation": "Combined arms",
+    "definition": "Coordinated battlefield use of archers, armoured infantry, and mounted cavalry knights so each troop type exploited enemy weaknesses."
+  },
+  {
+    "term": "March on London",
+    "pronunciation": "March on London",
+    "definition": "William’s destructive loop through Dover, Canterbury, Winchester, and Wallingford to Berkhamsted that forced London’s surrender."
+  },
+  {
+    "term": "Dysentery",
+    "pronunciation": "Dysentery",
+    "definition": "Severe waterborne intestinal disease that struck Duke William and his army at Dover during autumn 1066."
+  },
+  {
+    "term": "Cinque Ports",
+    "pronunciation": "Cinque Ports",
+    "definition": "Strategic south-east Channel harbours including Dover, Hastings, and Romney seized by William to guard his link to Normandy."
+  },
+  {
+    "term": "Berkhamsted",
+    "pronunciation": "Berkhamsted",
+    "definition": "Hertfordshire town where Edgar Aethling, Earls Edwin and Morcar, and Archbishop Ealdred formally submitted to William in December 1066."
+  },
+  {
+    "term": "Forfeiture",
+    "pronunciation": "Forfeiture",
+    "definition": "Legal confiscation of lands and titles by the Crown from anyone judged guilty of treason or rebellion."
+  },
+  {
+    "term": "Marcher earldoms",
+    "pronunciation": "Marcher earldoms",
+    "definition": "Three compact, privileged frontier earldoms—Chester, Shrewsbury, and Hereford—created along the Welsh borderlands under trusted Normans."
+  },
+  {
+    "term": "Motte",
+    "pronunciation": "Motte",
+    "definition": "Steep artificial mound of packed earth five to ten metres high topped by a timber palisade and wooden keep."
+  },
+  {
+    "term": "Bailey",
+    "pronunciation": "Bailey",
+    "definition": "Palisaded courtyard enclosure at the foot of a castle motte housing stables, barracks, wells, and workshops."
+  },
+  {
+    "term": "Palisade",
+    "pronunciation": "Palisade",
+    "definition": "High defensive wall of sharpened vertical timber stakes crowning the top of a castle’s earth ramparts and motte."
+  },
+  {
+    "term": "Castellan",
+    "pronunciation": "Castellan",
+    "definition": "Trusted Norman lord or royal officer appointed to command, supply, and defend a castle garrison."
+  },
+  {
+    "term": "Regents",
+    "pronunciation": "Regents",
+    "definition": "Trusted deputies—such as Bishop Odo and William FitzOsbern in 1067—left to govern England whenever King William visited Normandy."
+  },
+  {
+    "term": "Rougemont Castle",
+    "pronunciation": "Rougemont Castle",
+    "definition": "Royal red-stone castle built inside Exeter’s highest wall angle immediately after Countess Gytha’s eighteen-day siege in 1068."
+  },
+  {
+    "term": "Robert Cumin",
+    "pronunciation": "Robert Cumin",
+    "definition": "Flemish-Norman noble appointed Earl of northern Northumbria whose looting soldiers provoked his killing in Durham in January 1069."
+  },
+  {
+    "term": "Sweyn Estrithson",
+    "pronunciation": "Sweyn Estrithson",
+    "definition": "King of Denmark (nephew of King Cnut) whose fleets aided northern rebels in 1069 and Fenland rebels in 1070 before accepting Norman payments."
+  },
+  {
+    "term": "Hereward the Wake",
+    "pronunciation": "Hereward the Wake",
+    "definition": "Dispossessed Lincolnshire Anglo-Saxon thegn who returned from exile to lead guerrilla resistance on the Isle of Ely in 1070–71."
+  },
+  {
+    "term": "Isle of Ely",
+    "pronunciation": "Isle of Ely",
+    "definition": "Fortified monastery island surrounded by treacherous Cambridgeshire Fenland marshes where Hereward and Morcar made their 1070–71 stand."
+  },
+  {
+    "term": "Guerrilla warfare",
+    "pronunciation": "Guerrilla warfare",
+    "definition": "Hit-and-run ambushes using local terrain—such as Fenland reeds and waterways—rather than open pitched battles."
+  },
+  {
+    "term": "Abbot Turold",
+    "pronunciation": "Abbot Turold",
+    "definition": "Stern Norman warrior-monk appointed by William to rule Peterborough Abbey with 160 knights in 1070."
+  },
+  {
+    "term": "Aldreth Causeway",
+    "pronunciation": "Aldreth Causeway",
+    "definition": "Two-mile timber, stone, and hide siege bridge built by William’s engineers across Fenland marshes to storm the Isle of Ely in 1071."
+  },
+  {
+    "term": "Harrying of the North",
+    "pronunciation": "Harrying of the North",
+    "definition": "William’s systematic winter 1069–70 scorched-earth campaign between the Humber and Tees that burned crops, seed, tools, and herds."
+  },
+  {
+    "term": "Wasta",
+    "pronunciation": "Wasta",
+    "definition": "Latin term meaning ‘waste’ recorded across roughly 60% of Yorkshire Domesday entries in 1086 for uncultivated, tax-less land."
+  },
+  {
+    "term": "Tenants-in-chief",
+    "pronunciation": "Tenants-in-chief",
+    "definition": "Roughly 190 major barons, bishops, and abbots who held vast estates directly from King William in return for knight service."
+  },
+  {
+    "term": "Bookland",
+    "pronunciation": "Bookland",
+    "definition": "Pre-Conquest Anglo-Saxon charter land owned permanently that holders could pass on or sell far more freely than Norman feudal fiefs."
+  },
+  {
+    "term": "Castlery",
+    "pronunciation": "Castlery",
+    "definition": "Compact block of surrounding manors grouped together after 1066 specifically to supply, fund, and garrison a strategic Norman castle."
+  },
+  {
+    "term": "Feudal relief",
+    "pronunciation": "Feudal relief",
+    "definition": "Cash inheritance payment set by the King that an heir had to pay on kneeling before the monarch to reclaim a deceased lord’s estates."
+  },
+  {
+    "term": "Crown-wearings",
+    "pronunciation": "Crown-wearings",
+    "definition": "Grand sacred ceremonies held at Easter (Winchester), Whitsun (Westminster), and Christmas (Gloucester) to display William’s royal authority."
+  },
+  {
+    "term": "Royal patronage",
+    "pronunciation": "Royal patronage",
+    "definition": "The King’s power to grant forfeited estates, offices, marriages, and titles to reward loyal followers and secure obedience."
+  },
+  {
+    "term": "Revolt of the Earls",
+    "pronunciation": "Revolt of the Earls",
+    "definition": "The 1075 baronial conspiracy hatched at Exning by Earls Ralph de Gael, Roger de Breteuil, and Waltheof to overthrow William."
+  },
+  {
+    "term": "Ralph de Gael",
+    "pronunciation": "Ralph de Gael",
+    "definition": "Anglo-Breton Earl of East Anglia whose unauthorised 1075 marriage to Roger’s sister Emma sparked the Exning conspiracy."
+  },
+  {
+    "term": "Roger de Breteuil",
+    "pronunciation": "Roger de Breteuil",
+    "definition": "Norman Earl of Hereford (son of FitzOsbern) who rebelled in 1075 over lost land and sheriff interference and was jailed for life."
+  },
+  {
+    "term": "Earl Waltheof",
+    "pronunciation": "Earl Waltheof",
+    "definition": "Earl of Northumbria and last surviving Anglo-Saxon earl, beheaded outside Winchester on 31 May 1076 despite confessing the plot."
+  },
+  {
+    "term": "Excommunication",
+    "pronunciation": "Excommunication",
+    "definition": "Formal expulsion from the Christian Church and its sacraments, wielded by Archbishop Lanfranc against Roger de Breteuil in 1075."
+  },
+  {
+    "term": "Bishop Wulfstan",
+    "pronunciation": "Bishop Wulfstan",
+    "definition": "Respected Anglo-Saxon Bishop of Worcester whose loyal English militia helped block Roger de Breteuil from crossing the River Severn."
+  },
+  {
+    "term": "Prince Cnut",
+    "pronunciation": "Prince Cnut",
+    "definition": "Son of King Sweyn of Denmark who arrived too late off eastern England in autumn 1075 with 200 ships and looted York Minster."
+  },
+  {
+    "term": "Crowland Abbey",
+    "pronunciation": "Crowland Abbey",
+    "definition": "Lincolnshire Fenland monastery where executed Earl Waltheof was buried and venerated by English locals as a martyr."
+  },
+  {
+    "term": "Feudal hierarchy",
+    "pronunciation": "Feudal hierarchy",
+    "definition": "The pyramid of conditional landholding running from King William down through tenants-in-chief and knights to tied peasant villeins."
+  },
+  {
+    "term": "Homage",
+    "pronunciation": "Homage",
+    "definition": "Public ceremony in which a vassal knelt bareheaded with hands clasped between his lord’s hands, promising loyalty in return for land."
+  },
+  {
+    "term": "Knight service",
+    "pronunciation": "Knight service",
+    "definition": "Feudal military duty requiring a knight to serve the Crown equipped with warhorse and armour unpaid for forty days a year."
+  },
+  {
+    "term": "Labour service",
+    "pronunciation": "Labour service",
+    "definition": "Unpaid agricultural week-work—typically two or three days a week—performed by tied villeins and bordars on their lord’s manor."
+  },
+  {
+    "term": "Subinfeudation",
+    "pronunciation": "Subinfeudation",
+    "definition": "Process by which major tenants-in-chief sub-granted portions of their estates to lesser knights to fulfil their royal military quotas."
+  },
+  {
+    "term": "Royal demesne",
+    "pronunciation": "Royal demesne",
+    "definition": "Roughly one-fifth of all English land retained directly by King William to provide personal income, castles, and royal hunting grounds."
+  },
+  {
+    "term": "Murdrum fine",
+    "pronunciation": "Murdrum fine",
+    "definition": "Heavy collective fine of forty-six silver marks imposed on an entire hundred if a Norman was killed and the culprit went uncaught."
+  },
+  {
+    "term": "Primogeniture",
+    "pronunciation": "Primogeniture",
+    "definition": "Norman inheritance rule passing an entire barony or knight’s fief undivided to the eldest son so military quotas stayed intact."
+  },
+  {
+    "term": "Pluralism",
+    "pronunciation": "Pluralism",
+    "definition": "Church abuse of one clergyman holding more than one bishopric or church post simultaneously to collect multiple incomes, like Stigand."
+  },
+  {
+    "term": "Simony",
+    "pronunciation": "Simony",
+    "definition": "Corrupt buying or selling of sacred church offices or spiritual promotions for money, outlawed by Lanfranc’s synods."
+  },
+  {
+    "term": "Celibacy",
+    "pronunciation": "Celibacy",
+    "definition": "Church rule forbidding priests and bishops to marry so clergy stayed devoted to God rather than passing church land to children."
+  },
+  {
+    "term": "Synods",
+    "pronunciation": "Synods",
+    "definition": "Formal national church councils convened by Archbishop Lanfranc between 1070 and 1076 to pass canon-law reforms."
+  },
+  {
+    "term": "Romanesque",
+    "pronunciation": "Romanesque",
+    "definition": "Monumental continental Norman building style featuring thick stone walls, heavy cylindrical pillars, and rounded semicircular arches."
+  },
+  {
+    "term": "Chivalry",
+    "pronunciation": "Chivalry",
+    "definition": "Aristocratic warrior code valuing courage, horsemanship, loyalty to one’s lord, Christian penance, and ransoming noble captives."
+  },
+  {
+    "term": "Peter’s Pence",
+    "pronunciation": "Peter’s Pence",
+    "definition": "Traditional annual penny tax per household sent from England to the Pope in Rome, continued by William without swearing fealty."
+  },
+  {
+    "term": "Penenden Heath",
+    "pronunciation": "Penenden Heath",
+    "definition": "Major three-day Kent shire trial in 1076 where Archbishop Lanfranc legally forced Bishop Odo to return seized Canterbury estates."
+  },
+  {
+    "term": "Royal Forest",
+    "pronunciation": "Royal Forest",
+    "definition": "Special legal hunting zones—including woods, heaths, and farms—placed outside common law to protect deer and boar for the King."
+  },
+  {
+    "term": "Venison and vert",
+    "pronunciation": "Venison and vert",
+    "definition": "The two targets protected by Forest law: hunted quarry (‘venison’: deer and wild boar) and woodland trees/undergrowth (‘vert’) feeding them."
+  },
+  {
+    "term": "New Forest",
+    "pronunciation": "New Forest",
+    "definition": "Vast royal hunting reserve created in Hampshire around 1079 by clearing villages and placing parishes under strict Forest law."
+  },
+  {
+    "term": "Domesday Book",
+    "pronunciation": "Domesday Book",
+    "definition": "Comprehensive 1086 royal survey of landholders, ploughs, tenants, and values across 13,418 settlements south of the River Tees."
+  },
+  {
+    "term": "Seven circuits",
+    "pronunciation": "Seven circuits",
+    "definition": "Seven regional groups of shires visited in 1086 by teams of four outsider royal commissioners who owned no local land there."
+  },
+  {
+    "term": "Clamores",
+    "pronunciation": "Clamores",
+    "definition": "Special legal appendices in Domesday Book recording and resolving disputed land grabs and boundary claims between lords."
+  },
+  {
+    "term": "Little Domesday",
+    "pronunciation": "Little Domesday",
+    "definition": "Detailed, unabridged second Domesday volume covering Essex, Norfolk, and Suffolk that still retains full livestock counts."
+  },
+  {
+    "term": "Oath of Salisbury",
+    "pronunciation": "Oath of Salisbury",
+    "definition": "Mass assembly at Old Sarum on 1 August 1086 where both tenants-in-chief and sub-tenant knights swore direct fealty to King William."
+  },
+  {
+    "term": "Robert Curthose",
+    "pronunciation": "Robert Curthose",
+    "definition": "William I’s stocky eldest son (‘Short-Boots’) who rebelled in Normandy (1077–80) and inherited the Duchy of Normandy in 1087."
+  },
+  {
+    "term": "Gerberoy",
+    "pronunciation": "Gerberoy",
+    "definition": "Border castle in northern France where rebel Robert Curthose wounded and unhorsed his father King William in January 1079."
+  },
+  {
+    "term": "William Rufus",
+    "pronunciation": "William Rufus",
+    "definition": "William I’s loyal, red-faced second surviving son crowned King William II of England in September 1087."
+  },
+  {
+    "term": "Mantes",
+    "pronunciation": "Mantes",
+    "definition": "French border town burned by William I in July 1087 where his stumbling horse caused his fatal internal saddle-pommel injury."
+  },
+  {
+    "term": "Patrimony",
+    "pronunciation": "Patrimony",
+    "definition": "Ancestral family land inherited from one’s forefathers—such as Normandy—expected by custom to pass to the eldest son."
+  },
+  {
+    "term": "Nithing",
+    "pronunciation": "Nithing",
+    "definition": "Shameful Old English word meaning ‘worthless coward’, used by William Rufus in 1088 to compel every Englishman to join the fyrd."
+  },
+  {
+    "term": "Rochester Castle",
+    "pronunciation": "Rochester Castle",
+    "definition": "Strategic Kentish fortress guarding the River Medway where disease and starvation forced Bishop Odo to surrender to Rufus in 1088."
+  },
+  {
+    "term": "Saint-Étienne",
+    "pronunciation": "Saint-Étienne",
+    "definition": "Penitential monastery church (Abbaye-aux-Hommes) founded by William at Caen in Normandy where his chaotic 1087 burial took place."
+  }
+]
