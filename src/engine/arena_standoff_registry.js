@@ -24,6 +24,7 @@ import { WEIMAR_NAZI_GERMANY_STANDOFFS } from './arena_standoffs/weimar_nazi_ger
 import { EEE_STANDOFFS } from './arena_standoffs/eee.js';
 import { USA_STANDOFFS } from './arena_standoffs/usa.js';
 import { EDEXCEL_MEDICINE_STANDOFFS } from './arena_standoffs/edexcel_medicine.js';
+import { CRIME_PUNISHMENT_STANDOFFS } from './arena_standoffs/crime_punishment.js';
 import { MEDIEVAL_ENGLAND_STANDOFFS } from './arena_standoffs/medieval_england.js';
 import { MONARCHY_RELIGION_POWER_STANDOFFS } from './arena_standoffs/monarchy_religion_power.js';
 import { INDUSTRIALISATION_AND_EMPIRE_STANDOFFS } from './arena_standoffs/industrialisation_and_empire.js';
@@ -62,6 +63,7 @@ export const ARENA_STANDOFF_REGISTRY = {
   eee: EEE_STANDOFFS,
   usa: USA_STANDOFFS,
   edexcel_medicine: EDEXCEL_MEDICINE_STANDOFFS,
+  crime_punishment: CRIME_PUNISHMENT_STANDOFFS,
   medieval_england: MEDIEVAL_ENGLAND_STANDOFFS,
   monarchy_religion_power: MONARCHY_RELIGION_POWER_STANDOFFS,
   industrialisation_and_empire: INDUSTRIALISATION_AND_EMPIRE_STANDOFFS,

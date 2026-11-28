@@ -30,6 +30,27 @@
 /usa-1954-1975*
   Cache-Control: no-store, no-cache, must-revalidate, max-age=0
 
+/gcse-crime-punishment-c1000-present*
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+
+/gcse-anglo-saxon-norman-england-1060-1088*
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+
+/gcse-american-west-1835-1895*
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+
+/ocr-persian-empire*
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+
+/ocr-alexander-the-great*
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+
+/ocr-foundations-of-rome*
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+
+/ocr-cleopatra*
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+
 /medieval-england*
   Cache-Control: no-store, no-cache, must-revalidate, max-age=0
 
@@ -88,6 +109,18 @@
   Cache-Control: no-store, no-cache, must-revalidate, max-age=0
 
 /ks2-ancient-maya-civilisation*
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+
+/ks2-crime-and-punishment*
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+
+/ks2-kingdom-of-benin*
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+
+/ks2-victorian-britain*
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+
+/ks2-local-history-detective*
   Cache-Control: no-store, no-cache, must-revalidate, max-age=0
 
 /chess*

@@ -2159,6 +2159,28 @@ export const WORKBOOK_PAGE_MAP = {
       "unitId": "weimar_nazi_germany",
       "lessonIndex": 15
     }
+  },
+  "crime_punishment": {
+    "lesson_1_1": { "page": 2, "endPage": 4, "spread": "pp. 2–4", "booklet": "Key Topic 1 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 0 },
+    "lesson_1_2": { "page": 5, "endPage": 7, "spread": "pp. 5–7", "booklet": "Key Topic 1 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 1 },
+    "lesson_1_3": { "page": 8, "endPage": 10, "spread": "pp. 8–10", "booklet": "Key Topic 1 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 2 },
+    "lesson_1_4": { "page": 11, "endPage": 13, "spread": "pp. 11–13", "booklet": "Key Topic 1 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 3 },
+    "lesson_2_1": { "page": 2, "endPage": 4, "spread": "pp. 2–4", "booklet": "Key Topic 2 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 4 },
+    "lesson_2_2": { "page": 5, "endPage": 7, "spread": "pp. 5–7", "booklet": "Key Topic 2 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 5 },
+    "lesson_2_3": { "page": 8, "endPage": 10, "spread": "pp. 8–10", "booklet": "Key Topic 2 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 6 },
+    "lesson_2_4": { "page": 11, "endPage": 13, "spread": "pp. 11–13", "booklet": "Key Topic 2 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 7 },
+    "lesson_3_1": { "page": 2, "endPage": 4, "spread": "pp. 2–4", "booklet": "Key Topic 3 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 8 },
+    "lesson_3_2": { "page": 5, "endPage": 7, "spread": "pp. 5–7", "booklet": "Key Topic 3 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 9 },
+    "lesson_3_3": { "page": 8, "endPage": 10, "spread": "pp. 8–10", "booklet": "Key Topic 3 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 10 },
+    "lesson_3_4": { "page": 11, "endPage": 13, "spread": "pp. 11–13", "booklet": "Key Topic 3 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 11 },
+    "lesson_4_1": { "page": 2, "endPage": 4, "spread": "pp. 2–4", "booklet": "Key Topic 4 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 12 },
+    "lesson_4_2": { "page": 5, "endPage": 7, "spread": "pp. 5–7", "booklet": "Key Topic 4 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 13 },
+    "lesson_4_3": { "page": 8, "endPage": 10, "spread": "pp. 8–10", "booklet": "Key Topic 4 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 14 },
+    "lesson_4_4": { "page": 11, "endPage": 13, "spread": "pp. 11–13", "booklet": "Key Topic 4 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 15 },
+    "lesson_5_1": { "page": 2, "endPage": 4, "spread": "pp. 2–4", "booklet": "Key Topic 5 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 16 },
+    "lesson_5_2": { "page": 5, "endPage": 7, "spread": "pp. 5–7", "booklet": "Key Topic 5 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 17 },
+    "lesson_5_3": { "page": 8, "endPage": 10, "spread": "pp. 8–10", "booklet": "Key Topic 5 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 18 },
+    "lesson_5_4": { "page": 11, "endPage": 13, "spread": "pp. 11–13", "booklet": "Key Topic 5 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 19 }
   }
 };
 
@@ -2185,7 +2207,10 @@ export function getWorkbookPageAnchor(unitId, lessonOrId, fallbackIdx = 0) {
   if (!entry) return null;
 
   const isMultiBooklet = [
+    'american_west',
+    'anglo_saxon_norman',
     'cme_new',
+    'crime_punishment',
     'edexcel_medicine',
     'eee',
     'gcse_cold_war',

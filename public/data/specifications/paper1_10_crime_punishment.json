@@ -29,9 +29,9 @@
     ]
   },
   "stats": {
-    "sectionsCount": 7,
-    "topicsCount": 16,
-    "pointsCount": 39
+    "sectionsCount": 5,
+    "topicsCount": 14,
+    "pointsCount": 33
   },
   "sections": [
     {
@@ -51,7 +51,7 @@
           "number": 2,
           "title": "2. The nature of law enforcement and punishment",
           "points": [
-            "Authorities & local communities in law enforcement in Anglo-Saxon, Norman & later medieval England (incl. tithings, the hue & cry & the parish constable)",
+            "Authorities & local communities in law enforcement in Anglo-Saxon, Norman & later medieval England (incl. tithings, the hue and cry & the parish constable)",
             "Emphasis on deterrence & retribution, the use of fines, corporal & capital punishment; use & end of the Saxon Wergild"
           ]
         },
@@ -98,7 +98,7 @@
     {
       "id": "thematic-era-3",
       "eraNumber": 3,
-      "title": "c1700–c1900: Crime and punishment in eighteenth- and nineteenth-",
+      "title": "c1700–c1900: Crime and punishment in eighteenth- and nineteenth-century Britain",
       "topics": [
         {
           "number": 1,
@@ -158,38 +158,9 @@
       ]
     },
     {
-      "id": "thematic-era-5",
-      "eraNumber": 5,
-      "title": "c1870–c1900: crime, policing and the inner city",
-      "topics": [
-        {
-          "number": 1,
-          "title": "1. Whitechapel,",
-          "points": []
-        }
-      ]
-    },
-    {
-      "id": "thematic-era-6",
-      "eraNumber": 6,
-      "title": "c1870–c1900:",
-      "topics": [
-        {
-          "number": 2,
-          "title": "2. Knowledge, selection and use of sources for historical enquiries",
-          "points": [
-            "National & regional context: the working of the Metropolitan Police, the quality of police recruits; development of CID, Home Secretary & of Sir Charles Warren, public attitudes towards the police",
-            "Local source types: housing & employment records, council records & census returns, Charles Booth’s survey, workhouse records, local police records, coroners’ reports, photographs & London newspapers",
-            "National source types: national newspapers, records of crimes & police investigations, Old Bailey records of trials & Punch cartoons",
-            "Evaluating source strengths & limitations for historical enquiries",
-            "Formulating targeted follow-up questions for historical enquiries",
-            "Selecting relevant archival sources for follow-up investigations"
-          ]
-        }
-      ]
-    },
-    {
       "id": "historic-environment",
+      "eraNumber": 5,
+      "keyTopicNumber": 5,
       "title": "Historic Environment: Whitechapel, c1870–c1900: crime, policing and the inner city",
       "topics": [
         {

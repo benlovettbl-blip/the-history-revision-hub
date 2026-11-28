@@ -385,6 +385,61 @@ const repoHomepages = [
     url: 'https://www.leventhalmap.org',
     domain: 'leventhalmap.org',
   },
+  {
+    match: /The History Revision Hub/i,
+    url: 'https://historyrevisionhub.co.uk',
+    domain: 'historyrevisionhub.co.uk',
+  },
+  {
+    match: /National Justice Museum/i,
+    url: 'https://www.nationaljusticemuseum.org.uk',
+    domain: 'nationaljusticemuseum.org.uk',
+  },
+  {
+    match: /Walters Art Museum/i,
+    url: 'https://art.thewalters.org',
+    domain: 'art.thewalters.org',
+  },
+  {
+    match: /Metropolitan Museum of Art/i,
+    url: 'https://www.metmuseum.org',
+    domain: 'metmuseum.org',
+  },
+  {
+    match: /Cleveland Museum of Art/i,
+    url: 'https://www.clevelandart.org',
+    domain: 'clevelandart.org',
+  },
+  {
+    match: /National Trust/i,
+    url: 'https://www.nationaltrust.org.uk',
+    domain: 'nationaltrust.org.uk',
+  },
+  {
+    match: /Bodleian/i,
+    url: 'https://www.bodleian.ox.ac.uk',
+    domain: 'bodleian.ox.ac.uk',
+  },
+  {
+    match: /Ashmolean/i,
+    url: 'https://www.ashmolean.org',
+    domain: 'ashmolean.org',
+  },
+  {
+    match: /London School of Economics|Charles Booth Archive/i,
+    url: 'https://booth.lse.ac.uk',
+    domain: 'booth.lse.ac.uk',
+  },
+  {
+    match: /University of Leicester/i,
+    url: 'https://le.ac.uk',
+    domain: 'le.ac.uk',
+  },
+  {
+    match: /Wikimedia Commons/i,
+    url: 'https://commons.wikimedia.org',
+    domain: 'commons.wikimedia.org',
+  },
 ];
 
 function resolveRepo(repoStr) {
@@ -1833,12 +1888,13 @@ async function renderRegister() {
     await kcpPage.close();
   }
 
-  // Render standalone KS2 Phase 3B, GCSE American West & OCR J198 Ancient History Unit Source Bibliographies
+  // Render standalone KS2 Phase 3B, GCSE American West, Crime & Punishment & OCR J198 Ancient History Unit Source Bibliographies
   for (const extraUnitId of [
     'ks2_kingdom_of_benin',
     'ks2_victorian_britain',
     'ks2_local_history_detective',
     'american_west',
+    'crime_punishment',
     'ocr_persian_empire',
     'ocr_alexander',
     'ocr_foundations_of_rome',

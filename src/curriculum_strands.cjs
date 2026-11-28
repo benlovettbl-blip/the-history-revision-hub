@@ -84,7 +84,8 @@ const CANONICAL_ALL_THROUGH_UNITS = [
   { unitId: 'cold_war', phase: 'KS3', cohort: 'Year 9', displayTitle: 'The Cold War (1945–1991)' },
   { unitId: 'post_war_britain', phase: 'KS3', cohort: 'Year 9', displayTitle: 'Rights, Protest & Post-War Britain (1945–1990s)' },
 
-  // Key Stage 4 / GCSE (7 Edexcel Courses)
+  // Key Stage 4 / GCSE (9 Edexcel Courses)
+  { unitId: 'crime_punishment', phase: 'GCSE', cohort: 'Paper 1 (Y10–11)', displayTitle: 'Crime & Punishment in Britain & Whitechapel (c1000–Present)' },
   { unitId: 'edexcel_medicine', phase: 'GCSE', cohort: 'Paper 1 (Y10–11)', displayTitle: 'Medicine in Britain & Western Front (c1250–Present)' },
   { unitId: 'eee', phase: 'GCSE', cohort: 'Paper 2B (Y10–11)', displayTitle: 'Early Elizabethan England (1558–1588)' },
   { unitId: 'anglo_saxon_norman', phase: 'GCSE', cohort: 'Paper 2B (Y10–11)', displayTitle: 'Anglo-Saxon & Norman England (c1060–88)' },
@@ -1094,6 +1095,37 @@ const UNIT_THEMATIC_STRANDS = {
       color: '#15803d',
       trajectory: 'Red Cloud’s War (1866–68) & Little Bighorn / Greasy Grass (1876) → Black cowboys, Chinese railway crews & 1879 Kansas Exodusters → Wounded Knee (1890) & Zitkála-Šá (L1, L5, L6, L8, L9, L11, L12)',
       lessonsCovered: [1, 5, 6, 8, 9, 11, 12],
+    },
+  ],
+
+  crime_punishment: [
+    {
+      id: 'sovereignty_state_power',
+      title: 'Monarchs, Parliament, Royal Courts & State Authority',
+      color: '#1e3a8a',
+      trajectory: 'Anglo-Saxon King’s Peace & Norman Forest Laws/Murdrum → Tudor Heresy/Treason, 1605 Gunpowder Plot & Bloody Code → Peel’s 1820s–29 reforms, Conscientious Objectors & 1965 Death Penalty Abolition (L1–L3, L5, L7, L10–L12, L15–L16)',
+      lessonsCovered: [1, 2, 3, 5, 7, 10, 11, 12, 15, 16],
+    },
+    {
+      id: 'trade_technology_empire',
+      title: 'Policing, Science, Technology & Urban Environments',
+      color: '#0369a1',
+      trajectory: 'Tithings, hue and cry & town watchmen → 1749 Bow Street Runners, 1829 Metropolitan Police & 1878 CID → Whitechapel H Division beats (c1870–1900) → 1901 fingerprints, 1984 DNA & cyber units (L1–L3, L6, L9, L11, L13–L14, L17–L20)',
+      lessonsCovered: [1, 2, 3, 6, 9, 11, 13, 14, 17, 18, 19, 20],
+    },
+    {
+      id: 'ideology_faith_causation',
+      title: 'Church, Print Media, Social Attitudes & Definitions of Crime',
+      color: '#b91c1c',
+      trajectory: 'Church Sanctuary, Benefit of Clergy & 1215 end of Ordeal → Tudor Reformation, vagabondage pamphlets & 1645–47 Hopkins witch-hunts → 1736 Witchcraft repeal, 1888 Whitechapel press & modern hate/drug laws (L4–L8, L10, L13, L18, L20)',
+      lessonsCovered: [4, 5, 6, 7, 8, 10, 13, 18, 20],
+    },
+    {
+      id: 'resistance_agency_rights',
+      title: 'Retribution, Deterrence, Reformers & Rehabilitation',
+      color: '#15803d',
+      trajectory: 'Saxon Wergild to Norman deterrence → North America & Australia transportation → Tolpuddle Martyrs, Howard, Fry & 1842 Pentonville Separate System → Borstals, open prisons & Derek Bentley (L1–L2, L6–L7, L10, L12, L15–L16)',
+      lessonsCovered: [1, 2, 6, 7, 10, 12, 15, 16],
     },
   ],
 };

@@ -159,6 +159,18 @@ export const unitSynopses = {
   },
 
   // === GCSE (KEY STAGE 4) CURRICULUM UNITS ===
+  crime_punishment: {
+    period: 'c1000 – Present',
+    synopsis:
+      'Across a thousand years of British justice, trace how communities, monarchs, churches, and parliaments defined crime, pursued suspects, and punished offenders. Follow the dramatic transformation from Anglo-Saxon tithings, trial by ordeal, and the Saxon Wergild through Norman Forest Laws, Tudor heresy stakes, the 1605 Gunpowder Plotters, and Matthew Hopkins’s witch-hunts to highwaymen, Tolpuddle trade unionists, Robert Peel’s 1829 Metropolitan Police, Pentonville’s Separate System, 1984 DNA profiling, and the abolition of the death penalty—alongside a street-by-street investigation into Victorian Whitechapel (c1870–c1900) and H Division’s hunt in 1888.',
+    tags: [
+      'Saxon Wergild, Forest Laws & 1215 End of Ordeal',
+      'Heresy, Vagabondage, 1605 Plot & Hopkins (1645–47)',
+      'Bow Street, Peel’s 1829 Met & Pentonville (1842)',
+      'WWI/WWII COs, Derek Bentley & 1984 DNA Profiling',
+      'Whitechapel H Division, Rookeries & 1888 Investigation',
+    ],
+  },
   edexcel_medicine: {
     period: 'c.1250 – Present',
     synopsis:

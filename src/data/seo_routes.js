@@ -28,6 +28,21 @@ export function isSchoolsPathname(pathname) {
 export const SEO_UNIT_ROUTES = [
   // Key Stage 4: Pearson Edexcel GCSE (9–1) History
   {
+    unitId: 'crime_punishment',
+    slug: 'gcse-crime-punishment-c1000-present',
+    aliases: [
+      'edexcel-crime-and-punishment',
+      'crime-and-punishment-c1000-present',
+      'whitechapel-c1870-c1900',
+    ],
+    keyStage: 'GCSE (9–1)',
+    examBoard: 'Pearson Edexcel GCSE History (Paper 1 • Option 10 • 1HI0/10)',
+    heading: 'Crime and Punishment in Britain, c1000–present & Whitechapel, c1870–c1900',
+    seoTitle: 'Edexcel GCSE Crime and Punishment (c1000–Present) & Whitechapel Revision | 1HI0/10',
+    metaDescription:
+      'Revise Pearson Edexcel GCSE History Paper 1 Option 10 (1HI0/10): Crime and punishment in Britain, c1000–present and Whitechapel, c1870–c1900 with 20 lessons, interactive Britain & Whitechapel Atlas, flashcards, quizzes, workbooks, and Grade 9 exam practice.',
+  },
+  {
     unitId: 'edexcel_medicine',
     slug: 'edexcel-medicine',
     aliases: ['medicine-through-time', 'gcse-medicine'],

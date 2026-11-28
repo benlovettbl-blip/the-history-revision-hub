@@ -35,6 +35,7 @@ const CANONICAL_UNITS = [
   'australia',
   'cme_new',
   'cold_war',
+  'crime_punishment',
   'edexcel_medicine',
   'eee',
   'first_british_empire',

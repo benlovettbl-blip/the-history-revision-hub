@@ -3,7 +3,7 @@
   "issue": "2026 Hub Checklist Edition",
   "extracted_at": "2026-10-21T09:09:16.069Z",
   "total_options": 17,
-  "total_specification_points": 630,
+  "total_specification_points": 624,
   "options": [
     {
       "id": "paper1_10_crime_punishment",
@@ -12,9 +12,9 @@
       "paperType": "Thematic Study & Historic Environment",
       "title": "Crime and punishment in Britain, c1000–present and Whitechapel, c1870–c1900: crime, policing and the inner city",
       "shortTitle": "Crime and Punishment",
-      "sectionsCount": 7,
-      "topicsCount": 16,
-      "pointsCount": 39,
+      "sectionsCount": 5,
+      "topicsCount": 14,
+      "pointsCount": 33,
       "file": "/data/specifications/paper1_10_crime_punishment.json"
     },
     {

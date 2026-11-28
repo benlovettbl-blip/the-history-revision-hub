@@ -119,6 +119,7 @@ export function renderHomepage() {
         monarchy_religion_power: 'center 12%',
         first_british_empire: 'center 35%',
         eee: 'center 10%',
+        crime_punishment: 'center 25%',
         edexcel_medicine: 'center 32%',
         cme_new: 'center 20%',
         great_war_part2: 'center 18%',
@@ -261,7 +262,7 @@ export function renderHomepage() {
         ${renderUnitSynopsis(appStore.state.activeUnitData, activeUnitId)}
         ${cmeRevisionGuideBannerHTML}
         ${medicineVisualGuideBannerHTML}
-        ${isTripUnit ? '' : ['edexcel_medicine', 'cme_new', 'american_west', 'anglo_saxon_norman', 'weimar_nazi_germany', 'eee', 'usa', 'gcse_cold_war'].includes(activeUnitId) || String(activeUnitId || '').startsWith('ocr_') ? `<h2 style="margin-top: 40px; text-align: left; color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 10px;">Key Topic Lessons</h2>` : ''}
+        ${isTripUnit ? '' : ['crime_punishment', 'edexcel_medicine', 'cme_new', 'american_west', 'anglo_saxon_norman', 'weimar_nazi_germany', 'eee', 'usa', 'gcse_cold_war'].includes(activeUnitId) || String(activeUnitId || '').startsWith('ocr_') ? `<h2 style="margin-top: 40px; text-align: left; color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 10px;">Key Topic Lessons</h2>` : ''}
         ${lessonsHTML}
       </div>
     `;
@@ -563,7 +564,7 @@ export function renderSidebar() {
 
   const activeSelId = String(appStore.state.selectedUnitId || window.currentUnitId || '');
   const isGcseActiveUnit =
-    ['edexcel_medicine', 'anglo_saxon_norman', 'eee', 'american_west', 'gcse_cold_war', 'cme_new', 'weimar_nazi_germany', 'usa'].includes(activeSelId) ||
+    ['crime_punishment', 'edexcel_medicine', 'anglo_saxon_norman', 'eee', 'american_west', 'gcse_cold_war', 'cme_new', 'weimar_nazi_germany', 'usa'].includes(activeSelId) ||
     activeSelId.startsWith('ocr_');
   if (!isGcseActiveUnit && appStore.state.activeUnitData.guided_reading) {
     const grLink = document.createElement('a');

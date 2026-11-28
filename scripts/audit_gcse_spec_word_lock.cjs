@@ -49,6 +49,7 @@ const CANONICAL_SPEC_SYNONYM_TRAPS = [
   { unit: 'cme_new', synonym: 'operation litani', canonical: 'israeli reprisals', kt: 3 },
   { unit: 'cme_new', synonym: 'arab summit in cairo', canonical: 'cairo conference', kt: 2 },
   { unit: 'cme_new', synonym: "dawson's field", canonical: 'airplane hijacks', kt: 2 },
+  { unit: 'crime_punishment', synonym: 'vagrancy', canonical: 'vagabondage', kt: 2 },
 ];
 
 // Generic syllabus scaffolding / meta-framing words (NOT exam-stem historical content nouns/concepts).

@@ -52,6 +52,8 @@ const CALIBRATED_STAGE_UNITS = new Set([
   'weimar_nazi_germany',
   'usa',
   'edexcel_medicine',
+  'american_west',
+  'crime_punishment',
 ]);
 
 const UNIT_COHORT_CONFIG = {
@@ -80,6 +82,7 @@ const UNIT_COHORT_CONFIG = {
   cold_war: { label: 'Year 9', maxWords: 15, maxHardCommonWords: 4, hasPrintedStageBanners: true },
   post_war_britain: { label: 'Year 9', maxWords: 15, maxHardCommonWords: 4, hasPrintedStageBanners: true },
   edexcel_medicine: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: true },
+  crime_punishment: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: true },
   eee: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: true },
   gcse_cold_war: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: true },
   american_west: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: true },

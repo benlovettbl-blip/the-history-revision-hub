@@ -5203,5 +5203,447 @@ export const WORKBOOK_TIMELINE_DATA = {
       ],
       "fullMissionText": "Turn to Pages 2–3 (Milestone 6). Sketch Oswald Robertson’s iced blood chest and Harold Gillies’ tubed pedicle."
     }
+  ],
+  "crime_punishment": [
+    {
+      "lessonIndex": 0,
+      "lessonId": "lesson_1_1",
+      "milestoneBadge": "KT 1.1 (c1000–1066)",
+      "date": "c1000–1066",
+      "title": "KT 1.1: Anglo-Saxon Crime, Tithings & the Saxon Wergild",
+      "pageRef": "KT1 Workbook Synoptic Timeline & Factor Matrix • pp. 14–15",
+      "desc": "Anglo-Saxon kings maintain rural peace without a paid police force through ten-man tithings, village hue-and-cry pursuits supervised by the shire reeve, religious trials by ordeal, and graded Saxon Wergild blood-prices paid to victims’ kin.",
+      "sketchPrompt": "Map Anglo-Saxon ten-man tithings, the hue and cry, and graded Saxon Wergild compensation onto your Synoptic Timeline & Factor Matrix (pp. 14–15).",
+      "sketchIdeas": [
+        "📌 Ten-man tithing mutual fine",
+        "📌 Village hue and cry pursuit",
+        "📌 Saxon Wergild vs blood feuds"
+      ],
+      "conceptTitle": "Anglo-Saxon Community Justice",
+      "branches": [
+        { "label": "Catalyst", "value": "Rural village kinship & written royal law codes" },
+        { "label": "Turning Point", "value": "Ten-man tithings, hue and cry & trials by ordeal" },
+        { "label": "Consequence", "value": "Saxon Wergild compensation prevents lethal feuds" }
+      ],
+      "fullMissionText": "Turn to Pages 14–15 of your Key Topic 1 Pupil Workbook. Add KT 1.1 (c1000–1066) to your Synoptic Timeline & Factor Matrix: link Community, Church, and Royal Lawmakers across tithings, the hue and cry, and the Saxon Wergild."
+    },
+    {
+      "lessonIndex": 1,
+      "lessonId": "lesson_1_2",
+      "milestoneBadge": "KT 1.2 (1066–c1100)",
+      "date": "1066–c1100",
+      "title": "KT 1.2: The Norman Conquest — Forest Laws, Murdrum & Ending Wergild",
+      "pageRef": "KT1 Workbook Synoptic Timeline & Factor Matrix • pp. 14–15",
+      "desc": "After 1066, King William I keeps tithings and the hue and cry for everyday order while abolishing the Saxon Wergild to enrich the Crown treasury, imposing collective Murdrum fines, adding trial by combat, and criminalising peasant foraging under brutal Forest Laws.",
+      "sketchPrompt": "Contrast Norman change (Forest Laws, Murdrum fine, ending Wergild) against Saxon continuity (tithings & hue and cry) on pp. 14–15.",
+      "sketchIdeas": [
+        "📌 William I’s Royal Forest Laws (poaching)",
+        "📌 Collective Murdrum fine on the hundred",
+        "📌 Fines diverted from victims to the King"
+      ],
+      "conceptTitle": "Norman Royal Deterrence",
+      "branches": [
+        { "label": "Catalyst", "value": "1066 Conquest & 1068–70 Anglo-Saxon rebellions" },
+        { "label": "Turning Point", "value": "Forest Laws, Murdrum fine & ending Wergild" },
+        { "label": "Consequence", "value": "Poaching becomes a ‘social’ crime; royal terror rises" }
+      ],
+      "fullMissionText": "Turn to Pages 14–15 of your Key Topic 1 Pupil Workbook. Plot 1066–c1100 on your Synoptic Timeline & Factor Matrix, separating Norman royal changes from surviving Anglo-Saxon community policing."
+    },
+    {
+      "lessonIndex": 2,
+      "lessonId": "lesson_1_3",
+      "milestoneBadge": "KT 1.3 (1154–1500)",
+      "date": "1154–1500",
+      "title": "KT 1.3: Later Medieval Justice — Henry II, Parish Constables & JPs",
+      "pageRef": "KT1 Workbook Synoptic Timeline & Factor Matrix • pp. 14–15",
+      "desc": "Henry II establishes uniform Common Law and circuit judges (1166 Assize of Clarendon), followed by coroners (1194), unpaid parish constables and night watches (1285), the 1351 Statute of Labourers, and Crown-appointed Justices of the Peace (1361).",
+      "sketchPrompt": "Trace the rise of royal centralisation from Henry II’s 1166 circuit judges to 1285 parish constables and 1361 Justices of the Peace on pp. 14–15.",
+      "sketchIdeas": [
+        "📌 1166 Assize of Clarendon & Common Law",
+        "📌 1285 unpaid parish constables & watches",
+        "📌 1361 Justices of the Peace Act"
+      ],
+      "conceptTitle": "Royal Centralisation (1154–1500)",
+      "branches": [
+        { "label": "Catalyst", "value": "Growing towns & 1348 Black Death labour upheaval" },
+        { "label": "Turning Point", "value": "1166 Common Law judges & 1361 Justices of the Peace" },
+        { "label": "Consequence", "value": "Crown magistrates overtake local manor/hundred courts" }
+      ],
+      "fullMissionText": "Turn to Pages 14–15 of your Key Topic 1 Pupil Workbook. Map 1166, 1285, 1351, and 1361 onto your Synoptic Timeline & Factor Matrix under Government & Lawmakers."
+    },
+    {
+      "lessonIndex": 3,
+      "lessonId": "lesson_1_4",
+      "milestoneBadge": "KT 1.4 (1215 Case Study)",
+      "date": "c1200–1250",
+      "title": "KT 1.4: Case Study — The Church: Sanctuary, Benefit of Clergy & Ending Ordeal",
+      "pageRef": "KT1 Workbook Synoptic Timeline & Factor Matrix • pp. 14–15",
+      "desc": "The thirteenth-century Catholic Church operates parallel courts offering 40-day Sanctuary and Benefit of Clergy via the Psalm 51 ‘neck verse’ (excluding women), while Pope Innocent III’s 1215 ban on trial by ordeal accelerates twelve-man trial juries.",
+      "sketchPrompt": "Record Sanctuary (40 days -> abjuration), Benefit of Clergy, and Pope Innocent III’s 1215 ordeal ban under Church & Religion on pp. 14–15.",
+      "sketchIdeas": [
+        "📌 40-day Sanctuary & abjuring the realm",
+        "📌 Benefit of Clergy (Psalm 51 neck verse)",
+        "📌 1215 Fourth Lateran Council -> trial juries"
+      ],
+      "conceptTitle": "Medieval Church Influence",
+      "branches": [
+        { "label": "Catalyst", "value": "Christian belief in moral reform & papal authority" },
+        { "label": "Turning Point", "value": "Sanctuary, Benefit of Clergy & Nov 1215 Ordeal Ban" },
+        { "label": "Consequence", "value": "Two-tier clerical loopholes alongside 1219 trial juries" }
+      ],
+      "fullMissionText": "Turn to Pages 14–15 of your Key Topic 1 Pupil Workbook. Complete your KT1 Synoptic Timeline & Factor Matrix by evaluating how the Church both shielded criminals and modernised English trials in 1215."
+    },
+    {
+      "lessonIndex": 4,
+      "lessonId": "lesson_2_1",
+      "milestoneBadge": "KT 2.1 (c1500–1623)",
+      "date": "c1500–1623",
+      "title": "KT 2.1: Heresy, Treason & the Tudor Religious Rollercoaster",
+      "pageRef": "KT2 Workbook Synoptic Timeline & Factor Matrix • pp. 14–15",
+      "desc": "Henry VIII’s 1534 Royal Supremacy and rapid religious swings across Edward VI, Mary I, Elizabeth I, and James I fuse spiritual heresy (burned at the stake) with political treason, while monarchs curtail Benefit of Clergy and abolish Sanctuary in 1623.",
+      "sketchPrompt": "Chart the Tudor religious rollercoaster (1534–1623) and distinguish heresy burnings from treason executions on pp. 14–15.",
+      "sketchIdeas": [
+        "📌 1534 Royal Supremacy fuses Church & Crown",
+        "📌 Marian heresy burnings vs Elizabethan treason",
+        "📌 1623 James I abolishes Church Sanctuary"
+      ],
+      "conceptTitle": "Tudor Heresy & Treason",
+      "branches": [
+        { "label": "Catalyst", "value": "1534 Break with Rome & dynastic religious swings" },
+        { "label": "Turning Point", "value": "Marian burnings, 1570 Papal Bull & 1576/1623 limits" },
+        { "label": "Consequence", "value": "Conscience criminalised; secular Crown eclipses Church" }
+      ],
+      "fullMissionText": "Turn to Pages 14–15 of your Key Topic 2 Pupil Workbook. Add KT 2.1 (c1500–1623) to your Synoptic Timeline & Factor Matrix, linking Church/Religion and Government."
+    },
+    {
+      "lessonIndex": 5,
+      "lessonId": "lesson_2_2",
+      "milestoneBadge": "KT 2.2 (1495–1601)",
+      "date": "1495–1601",
+      "title": "KT 2.2: Vagabondage, Tudor Poor Laws, Town Watchmen & Bridewells",
+      "pageRef": "KT2 Workbook Synoptic Timeline & Factor Matrix • pp. 14–15",
+      "desc": "Population growth, sheep enclosures, the 1536 Dissolution of the Monasteries, and sensational printed pamphlets turn wandering poverty into the feared crime of vagabondage—policed by unpaid town watchmen and classified by the 1601 Poor Law.",
+      "sketchPrompt": "Connect economic distress and print-pamphlet panic to the 1547 Vagrancy Act, Bridewells, and 1601 Poor Law on pp. 14–15.",
+      "sketchIdeas": [
+        "📌 Enclosures + 1536 closed monasteries",
+        "📌 1567 print pamphlets vs ‘sturdy beggars’",
+        "📌 1601 Poor Law & town night watchmen"
+      ],
+      "conceptTitle": "Vagabondage & Town Watches",
+      "branches": [
+        { "label": "Catalyst", "value": "Population surge, enclosures & closed monasteries" },
+        { "label": "Turning Point", "value": "1547 branding -> 1601 Deserving vs Undeserving Poor" },
+        { "label": "Consequence", "value": "Bridewell Houses of Correction & bell-ringing watchmen" }
+      ],
+      "fullMissionText": "Turn to Pages 14–15 of your Key Topic 2 Pupil Workbook. Map vagabondage (1495–1601) and town watchmen onto your Synoptic Timeline & Factor Matrix under Poverty/Economy and Media."
+    },
+    {
+      "lessonIndex": 6,
+      "lessonId": "lesson_2_3",
+      "milestoneBadge": "KT 2.3 (1605–1688)",
+      "date": "1605–1688",
+      "title": "KT 2.3: Case Study — Gunpowder Plotters (1605), Transportation & Bloody Code",
+      "pageRef": "KT2 Workbook Synoptic Timeline & Factor Matrix • pp. 14–15",
+      "desc": "Following the foiled November 1605 Catholic Gunpowder Plot, James I uses Tower rack torture and public hanging, drawing, and quartering (Jan 1606) for maximum treason deterrence—while pioneering North American transportation (c1615) alongside the early Bloody Code (50 capital crimes by 1688).",
+      "sketchPrompt": "Plot the 1605–06 Gunpowder treason executions alongside c1615 Virginia transportation and the 1688 Bloody Code on pp. 14–15.",
+      "sketchIdeas": [
+        "📌 Nov 1605 Monteagle letter & 36 barrels",
+        "📌 Jan 1606 hanged, drawn & quartered",
+        "📌 c1615 Virginia transportation & 1688 Bloody Code"
+      ],
+      "conceptTitle": "Treason Terror & Transportation",
+      "branches": [
+        { "label": "Catalyst", "value": "Catholic recusancy fines & Catesby/Fawkes 1605 plot" },
+        { "label": "Turning Point", "value": "1606 quartering spectacle + c1615 Virginia convict ships" },
+        { "label": "Consequence", "value": "1606 Popish Recusants Act & 50 capital crimes by 1688" }
+      ],
+      "fullMissionText": "Turn to Pages 14–15 of your Key Topic 2 Pupil Workbook. Add the 1605 Gunpowder Plotters, c1615 North American transportation, and 1688 Bloody Code to your Synoptic Timeline & Factor Matrix."
+    },
+    {
+      "lessonIndex": 7,
+      "lessonId": "lesson_2_4",
+      "milestoneBadge": "KT 2.4 (1645–1647)",
+      "date": "1645–1647",
+      "title": "KT 2.4: Case Study — Matthew Hopkins & the East Anglian Witch-Hunts",
+      "pageRef": "KT2 Workbook Synoptic Timeline & Factor Matrix • pp. 14–15",
+      "desc": "Exploiting English Civil War disruption of royal assizes, Puritan anxiety, harvest hardship, and James I’s 1604 Witchcraft Act, ‘Witchfinder General’ Matthew Hopkins uses sleep deprivation and pricking across East Anglia—leading to 112+ hangings.",
+      "sketchPrompt": "Link Civil War chaos, Puritanism, and Matthew Hopkins’s sleep-deprivation methods to the 1645–47 East Anglian hangings on pp. 14–15.",
+      "sketchIdeas": [
+        "📌 1597 Daemonologie & 1604 Witchcraft Act",
+        "📌 Civil War assize gap & Puritan panic",
+        "📌 Hopkins’s sleep deprivation & 112+ hangings"
+      ],
+      "conceptTitle": "1645–47 East Anglian Witch-Hunts",
+      "branches": [
+        { "label": "Catalyst", "value": "1604 Witchcraft Act, Civil War chaos & widow poverty" },
+        { "label": "Turning Point", "value": "Hopkins’s paid pricking, swimming & sleep deprivation" },
+        { "label": "Consequence", "value": "112+ hanged before 1647 assizes & 1660 Royal Society" }
+      ],
+      "fullMissionText": "Turn to Pages 14–15 of your Key Topic 2 Pupil Workbook. Complete your KT2 Synoptic Timeline & Factor Matrix by mapping all five causal factors behind the 1645–47 witch-hunts."
+    },
+    {
+      "lessonIndex": 8,
+      "lessonId": "lesson_3_1",
+      "milestoneBadge": "KT 3.1 (c1700–1850)",
+      "date": "c1700–1850",
+      "title": "KT 3.1: Highway Robbery, Poaching & Smuggling in 18th-Century Britain",
+      "pageRef": "KT3 Workbook Synoptic Timeline & Factor Matrix • pp. 14–15",
+      "desc": "Unlit turnpikes, high import tariffs, and the 1723 Waltham Black Act fuel highwaymen (Dick Turpin), armed smugglers (Hawkhurst Gang), and poaching gangs—until 1805 Bow Street Horse Patrols, banks, railways, and 1840s tariff cuts curb them.",
+      "sketchPrompt": "Compare the 18th-century boom and 19th-century decline of highway robbery, poaching, and smuggling on pp. 14–15.",
+      "sketchIdeas": [
+        "📌 1723 Waltham Black Act & poaching gangs",
+        "📌 Turnpikes vs 1805 Horse Patrols & railways",
+        "📌 Hawkhurst Gang vs 1840s import tax cuts"
+      ],
+      "conceptTitle": "Highwaymen, Poachers & Smugglers",
+      "branches": [
+        { "label": "Catalyst", "value": "Turnpike cash coaches, enclosures & steep import taxes" },
+        { "label": "Turning Point", "value": "1723 Black Act & 1772 Highway Act fail as deterrence" },
+        { "label": "Consequence", "value": "Horse Patrols, banks, railways & 1840s free trade end boom" }
+      ],
+      "fullMissionText": "Turn to Pages 14–15 of your Key Topic 3 Pupil Workbook. Add KT 3.1 (c1700–1850) to your Synoptic Timeline & Factor Matrix, separating rise factors from decline factors."
+    },
+    {
+      "lessonIndex": 9,
+      "lessonId": "lesson_3_2",
+      "milestoneBadge": "KT 3.2 (1736 & 1834–36)",
+      "date": "1736–1836",
+      "title": "KT 3.2: Ending Witchcraft Prosecutions (1736) & The Tolpuddle Martyrs (1834–36)",
+      "pageRef": "KT3 Workbook Synoptic Timeline & Factor Matrix • pp. 14–15",
+      "desc": "Enlightenment rationalism leads Parliament to repeal capital witchcraft laws in 1736, while in 1834 fearful authorities twist a 1797 secret-oaths law to transport six Tolpuddle farm unionists—until mass marches and petitions win full pardons in 1836.",
+      "sketchPrompt": "Map the 1736 Witchcraft Act and the 1834–36 Tolpuddle Martyrs campaign onto Attitudes in Society and Government on pp. 14–15.",
+      "sketchIdeas": [
+        "📌 1736 Witchcraft Act downgrades magic to fraud",
+        "📌 1834 Tolpuddle secret oath & 7 yrs Australia",
+        "📌 Copenhagen Fields march -> 1836 full pardon"
+      ],
+      "conceptTitle": "Redefining Crime (1736 & 1834)",
+      "branches": [
+        { "label": "Catalyst", "value": "Enlightenment science (1736) vs landowner union fear (1834)" },
+        { "label": "Turning Point", "value": "Tolpuddle six convicted under 1797 Unlawful Oaths Act" },
+        { "label": "Consequence", "value": "100,000 protesters & 800k signatures win 1836 pardon" }
+      ],
+      "fullMissionText": "Turn to Pages 14–15 of your Key Topic 3 Pupil Workbook. Plot 1736 and 1834–36 on your Synoptic Timeline & Factor Matrix to show how elite and working-class attitudes reshaped the law."
+    },
+    {
+      "lessonIndex": 10,
+      "lessonId": "lesson_3_3",
+      "milestoneBadge": "KT 3.3 (1749–1878)",
+      "date": "1749–1878",
+      "title": "KT 3.3: Case Study — Fielding Brothers, Robert Peel’s Met (1829) & Rise of CID",
+      "pageRef": "KT3 Workbook Synoptic Timeline & Factor Matrix • pp. 14–15",
+      "desc": "Building on Henry and John Fielding’s Bow Street Runners (1749) and Hue and Cry gazette, Home Secretary Sir Robert Peel creates London’s uniformed, preventative Metropolitan Police (1829)—made compulsory nationwide in 1856 and joined by CID in 1878.",
+      "sketchPrompt": "Sequence the five-step policing ladder (1749 Bow Street -> 1829 Met -> 1835/39 Acts -> 1856 Compulsory Act -> 1878 CID) on pp. 14–15.",
+      "sketchIdeas": [
+        "📌 1749 Fielding brothers’ Bow Street Runners",
+        "📌 1829 Peel’s unarmed blue-coat Met Police",
+        "📌 1856 compulsory national police & 1878 CID"
+      ],
+      "conceptTitle": "Birth of Modern Policing",
+      "branches": [
+        { "label": "Catalyst", "value": "Rapid industrial urbanisation & 1749 Bow Street prototype" },
+        { "label": "Turning Point", "value": "Peel’s 1829 Metropolitan Police (‘policing by consent’)" },
+        { "label": "Consequence", "value": "1856 compulsory inspected forces & 1878 plain-clothes CID" }
+      ],
+      "fullMissionText": "Turn to Pages 14–15 of your Key Topic 3 Pupil Workbook. Add 1749, 1829, 1842, 1856, and 1878 to your Synoptic Timeline & Factor Matrix under Individuals and Government."
+    },
+    {
+      "lessonIndex": 11,
+      "lessonId": "lesson_3_4",
+      "milestoneBadge": "KT 3.4 (1774–1868)",
+      "date": "1774–1868",
+      "title": "KT 3.4: Case Study — Ending Bloody Code & Transportation, Howard, Fry & Pentonville",
+      "pageRef": "KT3 Workbook Synoptic Timeline & Factor Matrix • pp. 14–15",
+      "desc": "As Peel slashes the 222-offence Bloody Code and both public hangings and Australian transportation end by 1868, reformers John Howard and Elizabeth Fry inspire regulated prisons—leading to Pentonville’s Separate System (1842) and the harsher 1865 Silent System.",
+      "sketchPrompt": "Chart the transition from Tyburn/Australia to Howard & Fry, Peel’s 1823 Gaols Act, 1842 Pentonville, and 1865 Silent System on pp. 14–15.",
+      "sketchIdeas": [
+        "📌 Howard (1777), Fry (1813) & 1823 Gaols Act",
+        "📌 1842 Pentonville radial Separate System",
+        "📌 1865 Silent System & 1868 end of public hangings"
+      ],
+      "conceptTitle": "Victorian Penal Transformation",
+      "branches": [
+        { "label": "Catalyst", "value": "Bloody Code failure, Howard/Fry & Australia ending (1868)" },
+        { "label": "Turning Point", "value": "1842 Pentonville Model Prison Separate System cells" },
+        { "label": "Consequence", "value": "Solitude psychosis triggers 1865 Silent hard-labour regime" }
+      ],
+      "fullMissionText": "Turn to Pages 14–15 of your Key Topic 3 Pupil Workbook. Complete your KT3 Synoptic Timeline & Factor Matrix across 1777, 1823, 1842, 1865, and 1868."
+    },
+    {
+      "lessonIndex": 12,
+      "lessonId": "lesson_4_1",
+      "milestoneBadge": "KT 4.1 (c1900–present)",
+      "date": "c1900–present",
+      "title": "KT 4.1: Crime in Modern Britain — Cybercrime, Smuggling, Driving, Race & Drug Crimes",
+      "pageRef": "KT4 Workbook Synoptic Timeline & Factor Matrix • pp. 14–15",
+      "desc": "Modern technology updates ancient crimes into global cyber-fraud, people-trafficking, and 7/7 terrorism while creating motoring offences (1934/1967), alongside social-attitude shifts behind Race/Hate laws (1968–2006), the 1971 Drugs Act, and 1967 decriminalisations.",
+      "sketchPrompt": "Sort ‘Old Crimes, New Means’ (cybercrime, smuggling, terrorism) from ‘New Definitions’ (driving, hate crimes, 1971 drugs, 1967 reforms) on pp. 14–15.",
+      "sketchIdeas": [
+        "📌 Cyber-phishing, hacking & people-trafficking",
+        "📌 1934/1967 driving & breathalyser laws",
+        "📌 1968–2006 Race/Hate Acts & 1971 Drugs Act"
+      ],
+      "conceptTitle": "Modern Crime Redefinitions",
+      "branches": [
+        { "label": "Catalyst", "value": "Internet/cars technology & multicultural social attitudes" },
+        { "label": "Turning Point", "value": "1967–71 liberal/drug laws & 1968–2006 hate-crime statutes" },
+        { "label": "Consequence", "value": "Global digital fraud alongside tougher hate-crime tariffs" }
+      ],
+      "fullMissionText": "Turn to Pages 14–15 of your Key Topic 4 Pupil Workbook. Add KT 4.1 milestones (1934, 1967, 1968, 1971, 2005–06) to your Synoptic Timeline & Factor Matrix."
+    },
+    {
+      "lessonIndex": 13,
+      "lessonId": "lesson_4_2",
+      "milestoneBadge": "KT 4.2 (1901–present)",
+      "date": "1901–present",
+      "title": "KT 4.2: Modern Law Enforcement — Forensics, DNA, Specialisation & Prevention",
+      "pageRef": "KT4 Workbook Synoptic Timeline & Factor Matrix • pp. 14–15",
+      "desc": "Policing transforms through 1901 fingerprints, 1937 ‘999’ radio cars, 1974 PNC, CCTV, ANPR, and Sir Alec Jeffreys’s 1984 DNA profiling—paired with specialist squads (women officers, NCA, Counter-Terrorism) and 1982 Neighbourhood Watch / 2002 PCSOs.",
+      "sketchPrompt": "Connect Science/Tech (1901 fingerprints, 1984 DNA, CCTV/ANPR), Specialisation (NCA), and Prevention (1982 Neighbourhood Watch, PCSOs) on pp. 14–15.",
+      "sketchIdeas": [
+        "📌 1901 Fingerprints & 1984 Alec Jeffreys DNA",
+        "📌 999 cars, 1974 PNC, CCTV & NCA cyber squads",
+        "📌 1982 Neighbourhood Watch & 2002 PCSOs"
+      ],
+      "conceptTitle": "DNA, Tech & Prevention",
+      "branches": [
+        { "label": "Catalyst", "value": "Forensic science breakthroughs & complex global crime" },
+        { "label": "Turning Point", "value": "1984 DNA profiling (1995 Database) & specialist NCA units" },
+        { "label": "Consequence", "value": "Microscopic proof balanced with Neighbourhood Watch/PCSOs" }
+      ],
+      "fullMissionText": "Turn to Pages 14–15 of your Key Topic 4 Pupil Workbook. Plot 1901, 1937, 1974, 1982, 1984/95, and 2002 on your Synoptic Timeline & Factor Matrix."
+    },
+    {
+      "lessonIndex": 14,
+      "lessonId": "lesson_4_3",
+      "milestoneBadge": "KT 4.3 (1902–present)",
+      "date": "1902–present",
+      "title": "KT 4.3: Case Study 1 — Conscientious Objectors (WWI & WWII), Modern Prisons & Alternatives",
+      "pageRef": "KT4 Workbook Synoptic Timeline & Factor Matrix • pp. 14–15",
+      "desc": "Harsh WWI military tribunals and Dartmoor hard labour for absolutist COs (1916) give way to fairer WWII civilian tribunals (1939), mirroring wider shifts toward youth Borstals/YOIs, 1933 open prisons, 1948 abolition of hard labour, probation, community service, and electronic tagging.",
+      "sketchPrompt": "Contrast WWI (1916) vs WWII (1939) Conscientious Objectors alongside Borstals, open prisons, and community tagging on pp. 14–15.",
+      "sketchIdeas": [
+        "📌 1916 WWI absolutists vs 1939 WWII civilian tribunals",
+        "📌 1902 Borstals -> YOIs & 1933 open prisons",
+        "📌 Probation (1907), Community Service (1972) & tags"
+      ],
+      "conceptTitle": "COs, Youth & Non-Custodial Reform",
+      "branches": [
+        { "label": "Catalyst", "value": "Total war conscription (1916/1939) & rehabilitation ethos" },
+        { "label": "Turning Point", "value": "WWII civilian tribunals, 1933 open prisons & 1948 Act" },
+        { "label": "Consequence", "value": "Youth separation & non-custodial payback alongside custody" }
+      ],
+      "fullMissionText": "Turn to Pages 14–15 of your Key Topic 4 Pupil Workbook. Map 1902, 1907, 1916, 1933, 1939, 1948, and 1972 onto your Synoptic Timeline & Factor Matrix."
+    },
+    {
+      "lessonIndex": 15,
+      "lessonId": "lesson_4_4",
+      "milestoneBadge": "KT 4.4 (1950–1998)",
+      "date": "1950–1998",
+      "title": "KT 4.4: Case Study 2 — The Derek Bentley Case (1953) & Abolition of the Death Penalty",
+      "pageRef": "KT4 Workbook Synoptic Timeline & Factor Matrix • pp. 14–15",
+      "desc": "Controversial hangings of Timothy Evans (1950), learning-disabled 19-year-old Derek Bentley under joint enterprise (1953), and abused Ruth Ellis (1955) discredit the gallows—driving the 1957 Homicide Act, Sydney Silverman’s 1965 Abolition Act, and full 1998 abolition and pardon.",
+      "sketchPrompt": "Trace the path from Evans (1950), Bentley (1953), and Ellis (1955) to the 1957 Homicide Act, 1965 Silverman Act, and 1998 pardon on pp. 14–15.",
+      "sketchIdeas": [
+        "📌 Jan 1953 Derek Bentley (‘Let him have it, Chris’)",
+        "📌 Evans (1950 innocence) & Ruth Ellis (1955)",
+        "📌 1957 Homicide Act -> 1965/1998 Abolition Acts"
+      ],
+      "conceptTitle": "Ending the Gallows (1950–98)",
+      "branches": [
+        { "label": "Catalyst", "value": "1950–55 shock executions (Evans, Bentley & Ellis)" },
+        { "label": "Turning Point", "value": "1957 Homicide Act anomalies & Silverman’s 1965 free vote" },
+        { "label": "Consequence", "value": "Permanent murder abolition (1969) & total 1998 abolition" }
+      ],
+      "fullMissionText": "Turn to Pages 14–15 of your Key Topic 4 Pupil Workbook. Complete your KT4 Synoptic Timeline & Factor Matrix across 1950, 1953, 1955, 1957, 1965, and 1998."
+    },
+    {
+      "lessonIndex": 16,
+      "lessonId": "lesson_5_1",
+      "milestoneBadge": "KT 5.1 (Whitechapel Context)",
+      "date": "c1870–c1900",
+      "title": "KT 5.1: Whitechapel’s Inner-City Context — Rookeries, Lodging Houses, Peabody & Workhouses",
+      "pageRef": "KT5 Workbook Street Map & Source Matrix • pp. 14–15",
+      "desc": "Overcrowded Flower and Dean Street rookeries, 4d common lodging houses (~8,500 transient beds), punitive Whitechapel workhouse casual wards, sweated trades, and priced-out 1881 Peabody Estate rents create acute inner-city poverty (35.7% in Booth’s 1889 survey) linked directly to survival crime.",
+      "sketchPrompt": "Locate Flower & Dean Street rookeries, Dorset Street doss-houses, the 1881 Peabody Estate, and Whitechapel Workhouse on your KT5 Synthesis Spread (pp. 14–15).",
+      "sketchIdeas": [
+        "📌 Flower & Dean St / Dorset St rookery mazes",
+        "📌 4d common lodging beds & 2d hangover ropes",
+        "📌 1881 Peabody rents (3s–6s) vs workhouse oakum"
+      ],
+      "conceptTitle": "Whitechapel Housing & Poverty",
+      "branches": [
+        { "label": "Catalyst", "value": "Rookery overcrowding, soot & sweated low-pay trades" },
+        { "label": "Turning Point", "value": "1875 slum clearance & 1881 Peabody Estate price out poor" },
+        { "label": "Consequence", "value": "Fear of punitive workhouse drives theft & prostitution" }
+      ],
+      "fullMissionText": "Turn to Pages 14–15 of your Key Topic 5 (Whitechapel) Pupil Workbook. Log housing, common lodging houses, the 1881 Peabody Estate, and workhouses alongside Charles Booth’s 1889 survey and census returns."
+    },
+    {
+      "lessonIndex": 17,
+      "lessonId": "lesson_5_2",
+      "milestoneBadge": "KT 5.2 (Migration & Tensions)",
+      "date": "1880s",
+      "title": "KT 5.2: Migration, Poverty & Tensions — Irish Dockers, Jewish Refugees & Radicals",
+      "pageRef": "KT5 Workbook Street Map & Source Matrix • pp. 14–15",
+      "desc": "Irregular London Dock call-ons, transient doss-houses without community ties, Irish settlement, and post-1881 Russian pogrom refugees (>30,000 Eastern European Jews in Spitalfields/Whitechapel) collide with sweatshop competition, Fenian/anarchist fears, and antisemitic street attacks.",
+      "sketchPrompt": "Map London Docks casual labour, post-1881 Jewish tailoring streets, and Fenian/socialist surveillance onto your KT5 Synthesis Spread (pp. 14–15).",
+      "sketchIdeas": [
+        "📌 Casual dock call-ons & transient dossers",
+        "📌 Post-1881 pogrom refugees & sweatshop rows",
+        "📌 Fenian/anarchist fears & antisemitic attacks"
+      ],
+      "conceptTitle": "Whitechapel Migrant Tensions",
+      "branches": [
+        { "label": "Catalyst", "value": "Casual unemployment & 1881 Russian pogrom refugee influx" },
+        { "label": "Turning Point", "value": "Sweatshop competition, language gaps & radical clubs" },
+        { "label": "Consequence", "value": "‘Leather Apron’ scapegoating & attacks on Jewish people" }
+      ],
+      "fullMissionText": "Turn to Pages 14–15 of your Key Topic 5 (Whitechapel) Pupil Workbook. Connect migration patterns and fluctuating population to local employment, Board of Guardians, and Special Branch sources."
+    },
+    {
+      "lessonIndex": 18,
+      "lessonId": "lesson_5_3",
+      "milestoneBadge": "KT 5.3 (H Division Beats)",
+      "date": "1878–1888",
+      "title": "KT 5.3: Policing Whitechapel — Met Context, Sir Charles Warren & H Division Beats",
+      "pageRef": "KT5 Workbook Street Map & Source Matrix • pp. 14–15",
+      "desc": "Under Home Office control and ex-general Commissioner Sir Charles Warren—whose 13 November 1887 ‘Bloody Sunday’ crackdown alienated workers—H Division’s ~575 constables at Leman Street struggle with timed lantern beats, dark alleys, gin violence, ~1,200 vulnerable prostitutes, and Bessarabian Tigers rackets.",
+      "sketchPrompt": "Link national Met context (1878 CID, Warren & 1887 Bloody Sunday) to H Division’s Leman Street beat obstacles on pp. 14–15.",
+      "sketchIdeas": [
+        "📌 Warren’s Nov 1887 Bloody Sunday clash",
+        "📌 Leman St H Division timed lantern beats",
+        "📌 Rookery alleys, gin pubs & Bessarabian Tigers"
+      ],
+      "conceptTitle": "Policing Whitechapel (H Division)",
+      "branches": [
+        { "label": "Catalyst", "value": "Home Office Met control, recruit turnover & 1887 riots" },
+        { "label": "Turning Point", "value": "575 H Division constables walk rigid routes in dark mazes" },
+        { "label": "Consequence", "value": "Witness silence, gang rackets & street danger hinder beats" }
+      ],
+      "fullMissionText": "Turn to Pages 14–15 of your Key Topic 5 (Whitechapel) Pupil Workbook. Add H Division beat logs, MEPO personnel registers, and Thames Police Court records to your Archival Source Matrix."
+    },
+    {
+      "lessonIndex": 19,
+      "lessonId": "lesson_5_4",
+      "milestoneBadge": "KT 5.4 (1888 Investigation & Sources)",
+      "date": "Autumn 1888",
+      "title": "KT 5.4: Investigative Policing in 1888 — Jack the Ripper, Rival Forces, Media & Sources",
+      "pageRef": "KT5 Workbook Street Map & Source Matrix • pp. 14–15",
+      "desc": "Inspector Abberline’s CID team deploys crime-scene sketches, photographs, post-mortems, and 80,000 handbills in autumn 1888, but lacks fingerprints/blood-typing while battling Met vs City of London Police rivalry (Mitre Square & Goulston Street), 300+ media hoax letters (‘Dear Boss’), and George Lusk’s Vigilance Committee.",
+      "sketchPrompt": "Complete your Local vs National Whitechapel Source Matrix (Booth, Census, Workhouse, H Division, Coroners, Old Bailey, Punch & Press) on pp. 14–15.",
+      "sketchIdeas": [
+        "📌 Sketches, photos & 80k handbills vs zero DNA",
+        "📌 Mitre Square City border & Goulston St chalk",
+        "📌 ‘Dear Boss’ media hoaxes & Vigilance Committee"
+      ],
+      "conceptTitle": "1888 Investigation & Sources",
+      "branches": [
+        { "label": "Catalyst", "value": "Autumn 1888 murders test pre-forensic CID detection" },
+        { "label": "Turning Point", "value": "Met/City Goulston St clash + press hoaxes & Vigilantes" },
+        { "label": "Consequence", "value": "Killer uncaught; post-1888 Bertillon & telephone reforms" }
+      ],
+      "fullMissionText": "Turn to Pages 14–15 of your Key Topic 5 (Whitechapel) Pupil Workbook. Complete your Local vs National Source Matrix so you can pair any Q2(b) follow-up question with an exact contemporary archive."
+    }
   ]
 };

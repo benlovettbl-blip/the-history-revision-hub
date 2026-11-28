@@ -556,7 +556,13 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
                 <i class="fa-solid fa-map-location-dot" style="color: #fbbf24;"></i>
                 <span>Frontier Era Atlas</span>
               </button>`
-                : ''
+                : unitId === 'crime_punishment'
+                  ? `
+              <button type="button" onclick="window.openCpBritainAtlasModal && window.openCpBritainAtlasModal({ lessonIndex: 0 })" style="background: #312e81; color: #fef3c7; border: 1px solid #f59e0b; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="Open Interactive 5-Era Britain &amp; Whitechapel Atlas (M)">
+                <i class="fa-solid fa-map-location-dot" style="color: #fbbf24;"></i>
+                <span>Britain &amp; Whitechapel Atlas</span>
+              </button>`
+                  : ''
             }
             ${
               hasExamHub

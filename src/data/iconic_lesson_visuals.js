@@ -1366,6 +1366,108 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "1878 National Archives photograph of Rath & Wright’s buffalo hide yard in Dodge City, Kansas stacked high with 40,000 dried buffalo hides",
     },
   },
+  crime_punishment: {
+    lesson_1_1: {
+      cardImage: '/units/ks2_crime_and_punishment/assets/west_stow_anglo_saxon_village.jpg',
+      heroCameo: '/images/crime_punishment/kt1_bayeux_william_normans.jpg',
+      cameoAlt: 'Eleventh-century Bayeux Tapestry embroidery showing Duke William seated beneath an arch flanked by Bishop Odo and Robert',
+    },
+    lesson_1_2: {
+      cardImage: '/images/crime_punishment/kt1_bayeux_william_normans.jpg',
+      heroCameo: '/images/crime_punishment/kt1_domesday_book_page.jpg',
+      cameoAlt: '1086 Great Domesday Book parchment folio recording Devonshire landholdings in red and black Latin script',
+    },
+    lesson_1_3: {
+      cardImage: '/units/ks2_crime_and_punishment/assets/whaddon_folio_kings_bench_court.jpg',
+      heroCameo: '/units/ks2_crime_and_punishment/assets/whaddon_folio_kings_bench_court.jpg',
+      cameoAlt: 'Mid-fifteenth-century Whaddon Folio illuminated miniature of the Court of King’s Bench at Westminster with five scarlet-robed royal judges and fettered prisoners',
+    },
+    lesson_1_4: {
+      cardImage: '/units/ks2_crime_and_punishment/assets/durham_cathedral_sanctuary_knocker.jpg',
+      heroCameo: '/images/crime_punishment/kt1_innocent_iii_lateran_1215.jpg',
+      cameoAlt: 'Thirteenth-century Subiaco monastery fresco portrait of Pope Innocent III wearing the papal tiara and pallium',
+    },
+    lesson_2_1: {
+      cardImage: '/images/crime_punishment/kt2_smithfield_burning_foxes_martyrs.jpg',
+      heroCameo: '/images/crime_punishment/kt2_daemonologie_james_i.jpg',
+      cameoAlt: '1603 London printed title page of King James I’s witchcraft treatise Daemonologie, in Forme of a Dialogue',
+    },
+    lesson_2_2: {
+      cardImage: '/images/crime_punishment/kt2_bridewell_house_of_correction.jpg',
+      heroCameo: '/units/ks2_crime_and_punishment/assets/tudor_vagrant_whipped_woodcut.jpg',
+      cameoAlt: '1567 woodcut title page of Thomas Harman’s A Caveat or Warening for Commen Cursetors Vulgarely Called Vagabones',
+    },
+    lesson_2_3: {
+      cardImage: '/images/crime_punishment/kt2_gunpowder_plot_execution_1606.jpg',
+      heroCameo: '/images/crime_punishment/kt2_gunpowder_plot_execution_1606.jpg',
+      cameoAlt: 'Claes Jansz Visscher engraving of the January 1606 public execution of the Gunpowder Plotters in London',
+    },
+    lesson_2_4: {
+      cardImage: '/units/ks2_crime_and_punishment/assets/matthew_hopkins_witches_1647_woodcut.jpg',
+      heroCameo: '/units/ks2_crime_and_punishment/assets/matthew_hopkins_witches_1647_woodcut.jpg',
+      cameoAlt: '1647 woodcut frontispiece showing Matthew Hopkins Witch Finder Generall standing above two seated accused women naming imp familiars',
+    },
+    lesson_3_1: {
+      cardImage: '/units/ks2_crime_and_punishment/assets/eighteenth_century_mail_stagecoach.jpg',
+      heroCameo: '/images/crime_punishment/kt3_smugglers_brandy_casks_18c.jpg',
+      cameoAlt: 'George Morland oil painting Smugglers on a Beach showing men rolling contraband brandy casks ashore beside a horse and cart',
+    },
+    lesson_3_2: {
+      cardImage: '/images/crime_punishment/kt3_tolpuddle_martyrs_plaque.jpg',
+      heroCameo: '/images/crime_punishment/kt3_tolpuddle_martyrs_memorial_portrait.jpg',
+      cameoAlt: 'Carved stone memorial headstone of Tolpuddle trade unionist George Loveless and Elizabeth Loveless',
+    },
+    lesson_3_3: {
+      cardImage: '/images/crime_punishment/kt3_bow_street_public_office.jpg',
+      heroCameo: '/units/ks2_crime_and_punishment/assets/ki_robert_peel.jpg',
+      cameoAlt: 'Engraved portrait of Home Secretary Sir Robert Peel after Sir Thomas Lawrence',
+    },
+    lesson_3_4: {
+      cardImage: '/images/crime_punishment/kt3_elizabeth_fry_reading_newgate.jpg',
+      heroCameo: '/images/crime_punishment/kt3_pentonville_chapel_1862.jpg',
+      cameoAlt: '1844 Joshua Jebb isometric plan of Pentonville Prison showing radiating cell wings and circular exercise yards',
+    },
+    lesson_4_1: {
+      cardImage: '/images/crime_punishment/kt4_british_police_patrol_car_modern.jpg',
+      heroCameo: '/images/crime_punishment/kt4_british_police_patrol_car_modern.jpg',
+      cameoAlt: 'Row of silver Metropolitan Police patrol vehicles parked in London',
+    },
+    lesson_4_2: {
+      cardImage: '/images/crime_punishment/kt4_galton_fingerprints.jpg',
+      heroCameo: '/images/crime_punishment/kt4_galton_fingerprints.jpg',
+      cameoAlt: '1892 plate from Sir Francis Galton’s Finger Prints illustrating eight rolled fingerprint ridge patterns',
+    },
+    lesson_4_3: {
+      cardImage: '/images/crime_punishment/kt4_ww1_conscientious_objectors_dyce_dartmoor.jpg',
+      heroCameo: '/images/crime_punishment/kt4_white_feather_recruitment_ww1.jpg',
+      cameoAlt: '1916 British government Military Service Act poster announcing Local Tribunal deadlines for certificates of exemption',
+    },
+    lesson_4_4: {
+      cardImage: '/images/crime_punishment/kt5_old_bailey_courtroom_19c.jpg',
+      heroCameo: '/images/crime_punishment/kt5_old_bailey_courtroom_19c.jpg',
+      cameoAlt: 'Historical aquatint interior of the Old Bailey Central Criminal Court in London',
+    },
+    lesson_5_1: {
+      cardImage: '/images/crime_punishment/kt5_peabody_buildings_whitechapel.jpg',
+      heroCameo: '/images/crime_punishment/kt5_booth_poverty_map_whitechapel_1889.jpg',
+      cameoAlt: '1889 Charles Booth colour-coded street poverty map of Whitechapel showing black-shaded rookeries off Commercial Street',
+    },
+    lesson_5_2: {
+      cardImage: '/images/crime_punishment/kt5_wentworth_street_whitechapel_dore.jpg',
+      heroCameo: '/images/crime_punishment/kt5_dorset_street_spitalfields_1900.jpg',
+      cameoAlt: '1902 archival street photograph of Dorset Street in Spitalfields published in Jack London’s The People of the Abyss',
+    },
+    lesson_5_3: {
+      cardImage: '/images/crime_punishment/kt5_punch_blind_mans_buff_1888.jpg',
+      heroCameo: '/images/crime_punishment/kt5_sir_charles_warren_portrait.jpg',
+      cameoAlt: '1887 engraved portrait of Metropolitan Police Commissioner General Sir Charles Warren in uniform',
+    },
+    lesson_5_4: {
+      cardImage: '/images/crime_punishment/kt5_whitechapel_police_notice_handbill_1888.jpg',
+      heroCameo: '/images/crime_punishment/kt5_frederick_abberline_portrait.jpg',
+      cameoAlt: 'January 1888 engraved portrait of Detective Inspector Frederick Abberline wearing a bowler hat',
+    },
+  },
 };
 
 export function getIconicLessonVisuals(unitId, lesson) {

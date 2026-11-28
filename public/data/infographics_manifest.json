@@ -6041,5 +6041,407 @@
         "Stage 6: KT 3.4 Exam Link"
       ]
     }
+  ],
+  "crime_punishment": [
+    {
+      "unit": "crime_punishment",
+      "lessonId": "lesson_1_1",
+      "slug": "cp_l01_visual_story_sheet",
+      "title": "How Did Anglo-Saxon Communities & Kings Keep the Peace Before 1066? (c1000 – 1066)",
+      "topic": "Key Topic 1.1: Anglo-Saxon Crime, Tithings & the Saxon Wergild",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/units/ks2_crime_and_punishment/assets/anglo_saxon_law_code_manuscript.jpg",
+      "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_01_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (c1000 • Rural Villages): Three Crime Categories — 90% Lived in Small Villages",
+        "Stage 2 (Males Aged 12+): Tithings & Hue and Cry — 10 Free Men Per Tithing",
+        "Stage 3 (Hundred Courts & Church): Oaths & Trial by Ordeal — 3-Day Bandage Inspection",
+        "Stage 4 (Ending Blood Feuds): The Saxon Wergild — 1,200s Thane vs 200s Ceorl",
+        "Stage 5 (Deterrence & Retribution): Stocks, Mutilation & Gallows — Zero Long-Term Prisons",
+        "Stage 6 (Paper 1 • Section B): Exam Link: Continuity Ahead — Baseline for 1066 Change"
+      ]
+    },
+    {
+      "unit": "crime_punishment",
+      "lessonId": "lesson_1_2",
+      "slug": "cp_l02_visual_story_sheet",
+      "title": "How Far Did the Norman Conquest Transform Crime & Punishment? (1066 – c1150)",
+      "topic": "Key Topic 1.2: The Norman Conquest — Forest Laws, Murdrum & Ending Wergild",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/crime_punishment/kt1_bayeux_william_normans.jpg",
+      "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_02_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1066–1071 Rebellions): Castles & Murdrum Fines — 46-Mark Collective Fine",
+        "Stage 2 (c1079 • Social Crime): William I’s Forest Laws — Nearly 30% of England",
+        "Stage 3 (Continuity + Duel): Frankpledge & Combat — Tithings + Hue & Cry Stay",
+        "Stage 4 (c1070–1086): End of the Saxon Wergild — All Fines Go to the King",
+        "Stage 5 (1069–1100 Deterrence): Mutilation & Outlaws — Blinding, Hanging & Outlawry",
+        "Stage 6 (Top-Down vs Village): Q5 Exam Verdict — Elite Change • Parish Continuity"
+      ]
+    },
+    {
+      "unit": "crime_punishment",
+      "lessonId": "lesson_1_3",
+      "slug": "cp_l03_visual_story_sheet",
+      "title": "How Did Royal Government Centralise Justice in Later Medieval England? (1154 – 1500)",
+      "topic": "Key Topic 1.3: Later Medieval Justice — Henry II, Parish Constables & JPs",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/units/ks2_crime_and_punishment/assets/whaddon_folio_kings_bench_court.jpg",
+      "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_03_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1166 • Common Law): Henry II & 1166 Assize — Royal Circuit Judges",
+        "Stage 2 (1194 & 1285 Winchester): Coroners & Parish Constable — 1-Year Unpaid Duty",
+        "Stage 3 (1361 JPs Act): Justices of the Peace — 4x Yearly Quarter Sessions",
+        "Stage 4 (1351 & 1401 Laws): Wage & Heresy Statutes — Post-Plague Social Control",
+        "Stage 5 (Ultimate Deterrence): 1351 High Treason Act — Hanged, Drawn & Quartered",
+        "Stage 6 (Paper 1 • Q4 Synthesis): Exam Link: Central + Local — Crown Rules • Unpaid Hands"
+      ]
+    },
+    {
+      "unit": "crime_punishment",
+      "lessonId": "lesson_1_4",
+      "slug": "cp_l04_visual_story_sheet",
+      "title": "How Did the Early 13th-Century Church Reshape Crime & Punishment? (1170 – 1219)",
+      "topic": "Key Topic 1.4: Case Study — The Medieval Church, Sanctuary, Clergy & Ending Ordeal",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/units/ks2_crime_and_punishment/assets/durham_cathedral_sanctuary_knocker.jpg",
+      "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_04_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1170 Becket Aftermath): Separate Church Courts — Zero Death Sentences",
+        "Stage 2 (Early 13th Century): 40 Days of Sanctuary — Trial or Abjure the Realm",
+        "Stage 3 (Psalm 51 \"Neck Verse\"): Benefit of Clergy — Women Excluded Completely",
+        "Stage 4 (Fourth Lateran Council): 1215 End of Ordeal — Pope Innocent III Ban",
+        "Stage 5 (Secular Replacement): 1219 Petty Trial Juries — 12 Local Freemen Judge",
+        "Stage 6 (Paper 1 • Q4 & Q5/6): Institutional Factor Link — Mercy vs Royal Gallows"
+      ]
+    },
+    {
+      "unit": "crime_punishment",
+      "lessonId": "lesson_2_1",
+      "slug": "cp_l05_visual_story_sheet",
+      "title": "Why Did Heresy & Treason Surge in Early Modern England? (c1500 – 1671)",
+      "topic": "Key Topic 2.1: Heresy, Treason & the Tudor Religious Rollercoaster",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/crime_punishment/kt2_smithfield_burning_foxes_martyrs.jpg",
+      "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_05_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Heresy Fuses w/ Treason): 1534 Break with Rome — Anne Askew Burned (1546)",
+        "Stage 2 (1547–1558 Swings): Tudor Rollercoaster — Mary I Burns 283 Heretics",
+        "Stage 3 (1559–1603 Treason Shift): Elizabethan Recusants — £20 Fines & 1585 Priest Act",
+        "Stage 4 (Closing Church Loopholes): Sanctuary Ended (1623) — Thumb Branding (M / T)",
+        "Stage 5 (1671 Game Act & Duties): Poaching & Smuggling — £100 Landed Hunting Bar",
+        "Stage 6 (Paper 1 • Q3 & Q4): Exam Link: Authority Peak — Crown Controls Both Altars & Courts"
+      ]
+    },
+    {
+      "unit": "crime_punishment",
+      "lessonId": "lesson_2_2",
+      "slug": "cp_l06_visual_story_sheet",
+      "title": "Why Was Vagabondage Criminalised & How Were Towns Policed? (1495 – 1700)",
+      "topic": "Key Topic 2.2: New Definitions of Crime, Corporal Punishment, Poor Laws & Law Enforcement",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/units/ks2_crime_and_punishment/assets/tudor_vagrant_whipped_woodcut.jpg",
+      "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_06_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (2.4m → 4.1m Population): Why Vagabondage Rose — Enclosures + Abbeys Shut",
+        "Stage 2 (1495, 1547 & 1572 Acts): Pamphlets & Whipping Laws — 1567 Harman Print Panic",
+        "Stage 3 (Relief vs Hard Labour): 1601 Poor Law & Bridewell — Deserving vs Sturdy Poor",
+        "Stage 4 (Bell, Lantern & Staff): Town Watchmen & Constables — Unpaid Civic Duty",
+        "Stage 5 (London Passes 500,000): Urban Strain & Thief-Takers — £40 Rewards & Jonathan Wild",
+        "Stage 6 (Paper 1 • Q3 & Q4): Exam Link: Bridewell Legacy — Custodial Hard Labour Begins"
+      ]
+    },
+    {
+      "unit": "crime_punishment",
+      "lessonId": "lesson_2_3",
+      "slug": "cp_l07_visual_story_sheet",
+      "title": "How Did 1605 Treason, Transportation & the Bloody Code Shape Punishment? (1605 – 1700)",
+      "topic": "Key Topic 2.3: Gunpowder Plotters (1605), Transportation & Start of Bloody Code",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/crime_punishment/kt2_gunpowder_plot_execution_1606.jpg",
+      "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_07_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1604–1605 Conspiracy): Catesby & 36 Barrels — Target: 5 November 1605",
+        "Stage 2 (26 Oct – 9 Nov 1605): Monteagle & Tower Rack — Royal Torture Warrant",
+        "Stage 3 (30–31 January 1606): 1606 Spectacle & Laws — 1606 Popish Recusants Act",
+        "Stage 4 (Introduced c1615): Virginia Transportation — 50k–80k Sent to N. America",
+        "Stage 5 (1688 • ~50 Capital Crimes): Start of the Bloody Code — 5-Shilling Shoplifting = Death",
+        "Stage 6 (Paper 1 • Q3 & Q4): Exam Link: Deterrence + Exile — North America ≠ Australia!"
+      ]
+    },
+    {
+      "unit": "crime_punishment",
+      "lessonId": "lesson_2_4",
+      "slug": "cp_l08_visual_story_sheet",
+      "title": "Why Were the 1645–47 Witch-Hunts So Intense & How Were Convicts Punished? (1542 – 1700)",
+      "topic": "Case Study: Matthew Hopkins & the East Anglian Witch-Hunts (1645–47)",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/units/ks2_crime_and_punishment/assets/matthew_hopkins_witches_1647_woodcut.jpg",
+      "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_08_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1563, 1597 & 1604): Daemonologie & 1604 Act — Capital Crime for Evil Spirits",
+        "Stage 2 (1642–47 East Anglia): Reasons for Intensity — 80%+ Suspects Poor Women",
+        "Stage 3 (1645–47 • Up to £23 Fees): Hopkins’s Methods — 300+ Suspects Investigated",
+        "Stage 4 (Aug 1645 Bury St Edmunds): Punishment: Hanging! — 112–200 Hanged (NOT Burned)",
+        "Stage 5 (1646–1685 Decline): Gaule & 1660 Royal Society — Last English Hanging: 1685",
+        "Stage 6 (Spark vs Preconditions): Q6 Exam Verdict — Heresy = Burned • Witch = Hanged"
+      ]
+    },
+    {
+      "unit": "crime_punishment",
+      "lessonId": "lesson_3_1",
+      "slug": "cp_l09_visual_story_sheet",
+      "title": "Why Did Highwaymen, Smugglers & Poachers Boom — and Decline? (c1700 – 1840)",
+      "topic": "Key Topic 3.1: Crimes Against the Person, Property & Authority — Highwaymen, Poaching & Smuggling",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/units/ks2_crime_and_punishment/assets/eighteenth_century_mail_stagecoach.jpg",
+      "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_09_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1739 Turpin • 1772 Act): Highway Robbery Boom — Turnpikes + Cash + Pistols",
+        "Stage 2 (1805 Patrol • Last Case 1831): Why Highwaymen Vanished — Banks, Fences & Steam Trains",
+        "Stage 3 (1784 Pitt Cuts Tea Tax): Smuggling & Hawkhurst — Tea Tax Cut: 119% → 12.5%",
+        "Stage 4 (50+ New Capital Crimes): 1723 Waltham Black Act — Blackened Face = Hanging",
+        "Stage 5 (\"Pious Perjury\" by Juries): Bloody Code Flaws — Juries Undervalue Stolen Goods",
+        "Stage 6 (Paper 1 • Q3 & Q4): Exam Link: Prevention Wins — Patrols & Tax Cuts Beat Noose"
+      ]
+    },
+    {
+      "unit": "crime_punishment",
+      "lessonId": "lesson_3_2",
+      "slug": "cp_l10_visual_story_sheet",
+      "title": "How Did Changing Attitudes Reshape Crime in 1736 & 1834–36? (1736 – 1839)",
+      "topic": "Changing Definitions of Crime Exemplified in Ending Witchcraft & Treatment of the Tolpuddle Martyrs",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/crime_punishment/kt3_tolpuddle_martyrs_plaque.jpg",
+      "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_10_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Enlightenment & Science): 1736 Witchcraft Repeal — Max Penalty: 1 Yr for Fraud",
+        "Stage 2 (1833–34 • 7s Weekly Wage): Tolpuddle Friendly Society — Trade Unions Legal Since 1824",
+        "Stage 3 (March 1834 Conviction): 1797 Secret Oath Trap — 7 Years’ Transportation",
+        "Stage 4 (1834–36 Mass Campaign): Copenhagen Fields & Press — 100k Marchers • 800k Signatures",
+        "Stage 5 (1837–39 Homecoming): Australia Return & Legacy — 5 Settled in Ontario, Canada",
+        "Stage 6 (Paper 1 • Q3 & Q4): Exam Link: Shifting Crime — Science + Class + Democracy"
+      ]
+    },
+    {
+      "unit": "crime_punishment",
+      "lessonId": "lesson_3_3",
+      "slug": "cp_l11_visual_story_sheet",
+      "title": "How Did Britain Build Professional Police Forces & the CID? (1749 – 1885)",
+      "topic": "Authorities & Local Communities in Law Enforcement: Fieldings, Peel’s Met & Rise of CID",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/crime_punishment/kt3_bow_street_public_office.jpg",
+      "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_11_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1749 Runners • 1772 Paper): The Fielding Brothers — 1805 Mounted Horse Patrol",
+        "Stage 2 (Home Secretary (1822–27)): Peel’s Penal Reforms — 100+ Capital Laws Repealed",
+        "Stage 3 (1,000 Unarmed \"Peelers\"): 1829 Metropolitan Police — Blue Coats • Prevention First",
+        "Stage 4 (After 1835/39 Optional Laws): 1856 Compulsory Act — HM Inspectors + 25% Grant",
+        "Stage 5 (Howard Vincent • Plain-Clothes): 1878 Rise of CID — 250 → 800 CID Detectives",
+        "Stage 6 (Blueprint vs Institution): Q5 Exam Verdict — 1829 Excludes City Square Mile!"
+      ]
+    },
+    {
+      "unit": "crime_punishment",
+      "lessonId": "lesson_3_4",
+      "slug": "cp_l12_visual_story_sheet",
+      "title": "Why Did Prisons Triumph & How Did Pentonville’s Separate System Work? (1777 – 1877)",
+      "topic": "Changing Views on the Purpose of Punishment & the Separate System in Operation at Pentonville",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/crime_punishment/kt3_pentonville_chapel_1862.jpg",
+      "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_12_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (222 Crimes → 4 Crimes): Bloody Code & 1868 Act — Public Execution Ends 1868",
+        "Stage 2 (160,000+ Convicts Shipped): Australia Ends (1787–1868) — Settlers + 1851 Gold Rush",
+        "Stage 3 (1777 Survey • 1813 Newgate): Howard & Elizabeth Fry — Inspired 1823 Gaols Act",
+        "Stage 4 (520-Cell Separate System): Pentonville (1842) Case Study — Clean Plumbing vs Insanity",
+        "Stage 5 (Hard Labour, Fare & Board): 1865 Silent System — Treadwheel, Crank & Oakum",
+        "Stage 6 (Reformers vs Necessity): Q6 Exam Verdict — 1868 = Double Turning Point"
+      ]
+    },
+    {
+      "unit": "crime_punishment",
+      "lessonId": "lesson_4_1",
+      "slug": "cp_l13_visual_story_sheet",
+      "title": "How Did Technology & Social Attitudes Redefine Crime in Modern Britain? (c1900 – Present)",
+      "topic": "Key Topic 4.1: Modern Theft, Smuggling, Terrorism and Changing Definitions of Crime",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/crime_punishment/kt4_7_july_2005_hyde_park_memorial.jpg",
+      "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_13_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Cars, Cards & Cybercrime): New Forms of Theft — Phishing, Hacking & Fraud",
+        "Stage 2 (Tobacco, Drugs & Trafficking): New Forms of Smuggling — Social Crime vs Exploitation",
+        "Stage 3 (IRA & 7 July 2005): Modern Terrorism — 52 Killed on 7 July 2005",
+        "Stage 4 (1934 Test • 1967 Breathalyser): Driving Offences — Speed, Insurance & Alcohol",
+        "Stage 5 (1967–2006 Legal Shifts): Race, Drugs & 1967 Laws — Hate Laws vs 1967 Reforms",
+        "Stage 6 (Continuity vs Change): KT 4.1 Big Takeaway — Old Motives + New Boundaries"
+      ]
+    },
+    {
+      "unit": "crime_punishment",
+      "lessonId": "lesson_4_2",
+      "slug": "cp_l14_visual_story_sheet",
+      "title": "How Did Science, Specialisation & Prevention Transform Modern Policing? (1901 – Present)",
+      "topic": "Key Topic 4.2: Modern Policing — Neighbourhood Watch, Specialisation, Science & DNA",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/crime_punishment/kt4_police_box_london.jpg",
+      "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_14_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Mollington • 2002 PCSOs): Neighbourhood Watch (1982) — Volunteers + Foot Patrols",
+        "Stage 2 (1919 Women • NCA & Cyber): Increasing Specialisation — Fraud, Armed, Dogs & Terror",
+        "Stage 3 (1937 999 • 1974 PNC): Cars, 999, PNC & ANPR — Instant National Tracking",
+        "Stage 4 (Sir Alec Jeffreys • 1988): 1901 Prints & 1984 DNA — Colin Pitchfork Convicted",
+        "Stage 5 (Security, E-Safety & Prevent): Move Towards Prevention — Stopping Crime Upfront",
+        "Stage 6 (Tech + Human Expertise): Q5 Evaluation Link — Interlocking Engine"
+      ]
+    },
+    {
+      "unit": "crime_punishment",
+      "lessonId": "lesson_4_3",
+      "slug": "cp_l15_visual_story_sheet",
+      "title": "How Did Wartime Conscience & Rehabilitation Reshape Modern Punishment? (1902 – Present)",
+      "topic": "Key Topic 4.3: Conscientious Objectors, Open Prisons, Young Offenders & Non-Custodial",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/crime_punishment/kt4_ww1_conscientious_objectors_dyce_dartmoor.jpg",
+      "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_15_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (~16,000 • Military Tribunals): WWI COs (1916–18) — Absolutists vs Alternativists",
+        "Stage 2 (59,000+ • Civilian Tribunals): WWII COs (1939–45) — Farms & Blitz Civil Defence",
+        "Stage 3 (Paterson • 1948 Act): Open Prisons (1933) — Hard Labour Ends 1948",
+        "Stage 4 (1902 Borstal → 1982 YOIs): Young Offenders — Responsibility Age = 10",
+        "Stage 5 (1907 Probation • 1990s Tags): Non-Custodial Sentences — CSOs (1972), ASBOs & RJ",
+        "Stage 6 (State vs Public Opinion): Case Study Verdict — Rehabilitation Leads Policy"
+      ]
+    },
+    {
+      "unit": "crime_punishment",
+      "lessonId": "lesson_4_4",
+      "slug": "cp_l16_visual_story_sheet",
+      "title": "How Significant Was the Derek Bentley Case for Ending the Death Penalty? (1908 – 1998)",
+      "topic": "Key Topic 4.4: The Derek Bentley Case & Abolition of the Death Penalty",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/crime_punishment/kt4_wandsworth_prison_london.jpg",
+      "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_16_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1908/1933 • Christie 1953): Early Curbs & Evans (1950) — Innocent Man Hanged",
+        "Stage 2 (Nov–Dec 1952 • Croydon): The Derek Bentley Case — Mental Age ~10 • Unarmed",
+        "Stage 3 (Jan 1953 • July 1955): Wandsworth & Ruth Ellis — 200 MPs Protest Lottery",
+        "Stage 4 (Sydney Silverman MP): 1957 & 1965–69 Abolition — Last UK Hanging: Aug 1964",
+        "Stage 5 (Iris Bentley • Royal Courts): 1998 Final Victory — Conviction Quashed 1998",
+        "Stage 6 (Catalyst + Liberal MPs): Q6 Exam Verdict — 12-Year Gap (1953 → 1965)"
+      ]
+    },
+    {
+      "unit": "crime_punishment",
+      "lessonId": "lesson_5_1",
+      "slug": "cp_l17_visual_story_sheet",
+      "title": "How Did Housing, Workhouses & Poverty Shape Crime in Whitechapel? (c1870 – c1900)",
+      "topic": "Local context of Whitechapel: problems of housing, overcrowding, the Peabody Estate, workhouses & links between environment and crime",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/crime_punishment/kt5_dorset_street_spitalfields_1900.jpg",
+      "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_17_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Flower & Dean St • Dorset St): Rookeries & Overcrowding — 8–9 People Per Damp Room",
+        "Stage 2 (1875 Act • 286 Flats): 1881 Peabody Estate — 3s–6s Rent Priced Out Poorest",
+        "Stage 3 (Baker’s Row • Barnardo 1870): Whitechapel Workhouses — Oakum-Picking vs Barnardo’s",
+        "Stage 4 (Sweated Trades • 35.7% Poor): Booth’s 1889 Poverty Survey — 35.7% East London Poverty",
+        "Stage 5 (4d Bed Money • ~1,200 Women): Environment & Crime Links — Theft, Prostitution & Alleys",
+        "Stage 6 (Q1 (4m) • Q2a (8m) • Q2b (4m)): Paper 1 Section A Focus — Booth Map + Census Follow-Up"
+      ]
+    },
+    {
+      "unit": "crime_punishment",
+      "lessonId": "lesson_5_2",
+      "slug": "cp_l18_visual_story_sheet",
+      "title": "Why Did Casual Work, Lodging Houses & Migration Spark Tensions? (c1870 – c1900)",
+      "topic": "Inhabitants of Whitechapel: lack of employment opportunities, lodging houses, pubs & Irish and 1880s Jewish migration",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/crime_punishment/kt5_wentworth_street_whitechapel_dore.jpg",
+      "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_18_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Dawn Call-On • Bell Foundry): Casual Docks & Sweatshops — Irregular Daily Pennies",
+        "Stage 2 (4d Single • 8d Double • 2d Rope): 200+ Lodging Houses & Pubs — ~8,500 Transient Beds",
+        "Stage 3 (1840s+ • Special Branch 1883): Irish Migrants & Fenians — Dockers, Navvies & Surveillance",
+        "Stage 4 (1881 Pogroms • >30,000 Arrivals): 1880s Jewish Refugees — Up to 95% in Spitalfields Streets",
+        "Stage 5 (Berner St • Arbeter Fraint): Radicalism & Antisemitism — Sweatshop Rivalry & 1888 Riots",
+        "Stage 6 (Hoare 1888 + H Division Logs): Paper 1 Section A Focus — Follow-Up Local Police Records"
+      ]
+    },
+    {
+      "unit": "crime_punishment",
+      "lessonId": "lesson_5_3",
+      "slug": "cp_l19_visual_story_sheet",
+      "title": "Why Was Whitechapel So Difficult for H Division to Police? (1877 – 1890)",
+      "topic": "National context of the Metropolitan Police, CID, Home Secretary & Sir Charles Warren; H Division beat constables, rookeries & policing problems",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/crime_punishment/kt5_sir_charles_warren_portrait.jpg",
+      "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_19_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (13,319 Met Officers • 1878 CID): Met Recruits & 1878 CID — 1877 Scandal -> Vincent’s CID",
+        "Stage 2 (13 November 1887 Clash): Warren & Bloody Sunday — 4,000 Police & Cavalry Deployed",
+        "Stage 3 (Leman St HQ • ~575 Officers): H Division Beat Constables — Truncheon, Whistle & Lantern",
+        "Stage 4 (Unlit Courts & Pea-Soup Fog): Policing Rookery Alleys — Lookouts & Double Patrols",
+        "Stage 5 (Bessarabian Tigers • ~1,200 Women): Gangs, Rackets & Disorder — Witness Fear & Yiddish Barrier",
+        "Stage 6 (Punch + Leman St Logs): Paper 1 Section A Focus — Satire vs Operational Records"
+      ]
+    },
+    {
+      "unit": "crime_punishment",
+      "lessonId": "lesson_5_4",
+      "slug": "cp_l20_visual_story_sheet",
+      "title": "Why Did 1888 Policing Fail — and How Do Historians Use Whitechapel Sources? (1888 – 1900)",
+      "topic": "Investigative policing in Whitechapel, Met vs City cooperation, Ripper media, Vigilance Committee & local and national archival sources",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/crime_punishment/kt5_frederick_abberline_portrait.jpg",
+      "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_20_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Abberline • 80,000 Handbills): CID Detective Techniques — Sketches, Photos & Interviews",
+        "Stage 2 (30 Sept 1888 Double Event): Met, City & Yard Rivalry — Mitre Sq & Goulston St Chalk",
+        "Stage 3 (300+ Letters • 10 Sept 1888): Media Hoaxes & Lusk — \"Dear Boss\" & Vigilance Patrols",
+        "Stage 4 (Census • Booth • Coroner): 8 Local Source Types — Evaluating Strengths & Limits",
+        "Stage 5 (MEPO 3 • Old Bailey • Punch): 4 National Source Types — Targeted Q2(b) Follow-Up",
+        "Stage 6 (Paper 1 • Q2(a) & Q2(b)): Hoax Utility Exam Gold — Fake Confession = Real Disruption!"
+      ]
+    }
   ]
 }

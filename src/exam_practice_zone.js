@@ -93,34 +93,38 @@ export function getStructureStrip(questionObj, marks, unitId = '') {
 </ul>`;
   }
 
-  // 1. Feature Question (2 Marks in Paper 1 Western Front Q1a/Q1b & Paper 2 Early Elizabethan England Q1a/Q1b)
+  // 1. Feature Question (2 Marks in Paper 1 Western Front / Whitechapel Q1a/Q1b & Paper 2 Early Elizabethan England Q1a/Q1b)
   if (
     marks === 2 ||
     qType.includes('feature') ||
     /describe (?:one|two) feature/i.test(qText) ||
     ((qNum.startsWith('Q1(A)') || qNum.startsWith('Q1(B)')) &&
-      (unitId === 'edexcel_medicine' || unitId === 'eee'))
+      (unitId === 'edexcel_medicine' || unitId === 'crime_punishment' || unitId === 'eee'))
   ) {
     return `<strong>2-Mark Feature Structure Strip:</strong>
-<div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 1 Section A (Western Front) &amp; Paper 2 (Early Elizabethan England) specification format: 2 marks per feature question.</div>
+<div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 1 Section A (Historic Environment) &amp; Paper 2 (Early Elizabethan England) specification format: 2 marks per feature.</div>
 <ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
   <li><strong>Feature Identification [1 Mark]:</strong> State one valid historical characteristic or feature clearly and accurately.</li>
-  <li><strong>Supporting Detail [1 Mark]:</strong> Add specific factual evidence or contextual knowledge to develop the feature (e.g. measurements, medical procedures, equipment names, locations, dates, legislation).</li>
+  <li><strong>Supporting Detail [1 Mark]:</strong> Add specific factual evidence or contextual knowledge to develop the feature (e.g. locations, street names, policing routines, procedures, dates, legislation).</li>
 </ul>`;
   }
 
-  // 2. Follow-Up Enquiry Question (4 Marks in Paper 1 Section A Western Front Q2b)
+  // 2. Follow-Up Enquiry Question (4 Marks in Paper 1 Section A Historic Environment Q2b)
   if (
     qType.includes('follow') ||
     /follow up|how could you follow up/i.test(qText) ||
-    (qNum.includes('2(B)') && unitId === 'edexcel_medicine')
+    (qNum.includes('2(B)') && (unitId === 'edexcel_medicine' || unitId === 'crime_punishment'))
   ) {
+    const recordExamples =
+      unitId === 'crime_punishment'
+        ? 'H Division occurrence book at Leman Street, 1891 Whitechapel Census return, Coroner Wynne Baxter inquest transcript, Old Bailey session paper, Common Lodging Houses Inspector register'
+        : 'RAMC war diary, casualty clearing station admission register, medical officer report, trench logbook';
     return `<strong>4-Mark Follow-Up Enquiry Structure Strip (Edexcel Paper 1 Section A Q2b):</strong>
-<div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 1 (Western Front) Historic Environment 4-step enquiry method.</div>
+<div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 1 Historic Environment 4-step archival enquiry method.</div>
 <ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
   <li><strong>Detail in Source to Follow Up [1 Mark]:</strong> Select and quote or describe one specific historical detail from the source directly linked to the enquiry.</li>
   <li><strong>Question to Ask [1 Mark]:</strong> Pose a focused, precise historical question directly arising from that detail (not a vague or unrelated question).</li>
-  <li><strong>Type of Source to Search [1 Mark]:</strong> Name a realistic, authentic contemporary primary record (e.g. RAMC war diary, casualty clearing station admission register, medical officer report, trench logbook). <em>Avoid general answers like 'the internet' or 'a history book'.</em></li>
+  <li><strong>Type of Source to Search [1 Mark]:</strong> Name a realistic, authentic contemporary primary record (e.g. ${recordExamples}). <em>Avoid general answers like 'the internet' or 'a history book'.</em></li>
   <li><strong>How this Source Would Help [1 Mark]:</strong> Explain specifically how the information in that named source would answer your question and deepen understanding of the enquiry.</li>
 </ul>`;
   }
@@ -203,7 +207,7 @@ export function getStructureStrip(questionObj, marks, unitId = '') {
   if (
     qType.includes('similarity') ||
     (marks === 4 && (qType.includes('difference') || /similar|difference/i.test(qText))) ||
-    (qNum === 'Q3' && unitId === 'edexcel_medicine')
+    (qNum === 'Q3' && (unitId === 'edexcel_medicine' || unitId === 'crime_punishment'))
   ) {
     return `<strong>4-Mark Similarity / Difference Structure Strip (Edexcel Paper 1 Section B Q3):</strong>
 <div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 1 Section B thematic comparison across time periods.</div>

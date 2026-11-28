@@ -1,0 +1,472 @@
+[
+  {
+    "term": "Crimes against the person",
+    "pronunciation": "Crimes against the person",
+    "definition": "Offences causing direct physical harm to another individual, such as assault, rape, or murder."
+  },
+  {
+    "term": "Crimes against property",
+    "pronunciation": "Crimes against property",
+    "definition": "Offences taking or damaging another person’s belongings or land, including petty theft, poaching, smuggling, and arson."
+  },
+  {
+    "term": "Crimes against authority",
+    "pronunciation": "Crimes against authority",
+    "definition": "Serious offences challenging the monarch, Church, or state—such as treason, rebellion, heresy, or breaking royal laws."
+  },
+  {
+    "term": "Social crime",
+    "pronunciation": "Social crime",
+    "definition": "An illegal act—such as medieval poaching or eighteenth-century smuggling—viewed by many ordinary people as acceptable rather than shameful."
+  },
+  {
+    "term": "Poaching",
+    "pronunciation": "POH-ching",
+    "definition": "Illegally hunting deer, rabbits, or wild game on royal or private land without the landowner’s permission."
+  },
+  {
+    "term": "Burhs",
+    "pronunciation": "BURZ",
+    "definition": "Fortified Anglo-Saxon market towns enclosed by earth ramparts and gates where trade had to be witnessed publicly."
+  },
+  {
+    "term": "Hundred",
+    "pronunciation": "Hundred",
+    "definition": "Administrative subdivision of an Anglo-Saxon shire containing ten tithings and holding a monthly hundred court for minor crimes."
+  },
+  {
+    "term": "Tithing",
+    "pronunciation": "TY-thing",
+    "definition": "Self-policing Anglo-Saxon neighbourhood group of ten free men aged twelve and over held jointly responsible for bringing each other to court."
+  },
+  {
+    "term": "Hue and cry",
+    "pronunciation": "HYOO and KRY",
+    "definition": "Medieval legal duty requiring every villager within earshot of a crime shout or horn to stop work and chase the suspect."
+  },
+  {
+    "term": "Shire reeve (Sheriff)",
+    "pronunciation": "SHY-er REEV",
+    "definition": "Royal county official responsible for enforcing the king’s law, supervising hundred tithings, and tracking fugitives with a posse."
+  },
+  {
+    "term": "Oath helpers (Compurgation)",
+    "pronunciation": "Oath helpers",
+    "definition": "Local witnesses who swore before God in Anglo-Saxon courts that an accused neighbour was honest and innocent."
+  },
+  {
+    "term": "Wergild",
+    "pronunciation": "WAIR-gild",
+    "definition": "Anglo-Saxon blood-price compensation paid directly to a victim or bereaved family according to social rank to prevent blood feuds."
+  },
+  {
+    "term": "Deterrence",
+    "pronunciation": "dih-TER-ens",
+    "definition": "Punishing offenders harshly or publicly to frighten them and the wider community away from committing crime."
+  },
+  {
+    "term": "Retribution",
+    "pronunciation": "ret-rih-BYOO-shun",
+    "definition": "Making a convicted offender suffer in proportion to the wrong committed so society and victims feel justice has been paid."
+  },
+  {
+    "term": "Corporal punishment",
+    "pronunciation": "KOR-puh-rul punishment",
+    "definition": "Punishment inflicting physical pain or bodily injury—such as whipping, branding, or maiming—without killing the offender."
+  },
+  {
+    "term": "Capital punishment",
+    "pronunciation": "KAP-ih-tul punishment",
+    "definition": "Execution by the state (usually hanging or beheading for nobles), reserved for the gravest offences."
+  },
+  {
+    "term": "Stocks and pillory",
+    "pronunciation": "Stocks and PIL-uh-ree",
+    "definition": "Wooden street frames locking an offender’s ankles (stocks) or head and wrists (pillory) for public humiliation."
+  },
+  {
+    "term": "William I’s Forest Laws",
+    "pronunciation": "Forest Laws",
+    "definition": "Norman royal laws placing roughly thirty percent of England under special hunting protection, banning peasant hunting, grazing, or wood-cutting."
+  },
+  {
+    "term": "Foresters",
+    "pronunciation": "FOR-ist-erz",
+    "definition": "Royal officers appointed after 1066 to patrol Norman Royal Forests and enforce harsh penalties like blinding against poachers."
+  },
+  {
+    "term": "Murdrum fine",
+    "pronunciation": "MUR-drum fine",
+    "definition": "Heavy collective fine imposed by William I on an entire Anglo-Saxon hundred whenever a Norman was killed and the culprit escaped."
+  },
+  {
+    "term": "Trial by combat",
+    "pronunciation": "Trial by combat",
+    "definition": "Norman judicial duel in which accuser and accused fought to death or surrender, believing God granted victory to the innocent."
+  },
+  {
+    "term": "Assize of Clarendon (1166)",
+    "pronunciation": "uh-SYZ of Clarendon",
+    "definition": "King Henry II’s royal decree reorganising county gaols and sending travelling royal circuit judges across England to apply uniform Common Law."
+  },
+  {
+    "term": "Parish constable",
+    "pronunciation": "Parish constable",
+    "definition": "Unpaid local villager nominated for one year from the late thirteenth century to lead the hue and cry and arrest suspects."
+  },
+  {
+    "term": "Coroner",
+    "pronunciation": "KOR-uh-ner",
+    "definition": "Royal official created by Richard I in 1194 to hold inquests into all sudden, violent, or suspicious deaths."
+  },
+  {
+    "term": "Justices of the Peace (JPs)",
+    "pronunciation": "Justices of the Peace",
+    "definition": "Monarch-appointed local lords and gentry empowered by the 1361 Justices of the Peace Act to judge minor crimes four times a year."
+  },
+  {
+    "term": "Trial by ordeal",
+    "pronunciation": "Trial by or-DEEL",
+    "definition": "Church-administered test using hot iron, boiling water, cold water, or consecrated bread so God could reveal guilt or innocence."
+  },
+  {
+    "term": "Fourth Lateran Council (1215)",
+    "pronunciation": "Fourth LAT-er-un Council",
+    "definition": "Church council led by Pope Innocent III in 1215 that banned priests from officiating at trials by ordeal, accelerating English trial by jury."
+  },
+  {
+    "term": "Sanctuary",
+    "pronunciation": "SANK-choo-uh-ree",
+    "definition": "Medieval Church refuge protecting fugitives from royal arrest inside designated churches for forty days before trial or permanent exile."
+  },
+  {
+    "term": "Benefit of Clergy",
+    "pronunciation": "Benefit of Clergy",
+    "definition": "Right of clergymen—proved by reading Psalm 51:1 in Latin—to be tried in lenient Church courts that never imposed death sentences."
+  },
+  {
+    "term": "Neck-verse",
+    "pronunciation": "Neck-verse",
+    "definition": "Nickname for Latin Psalm 51:1 memorised by literate laymen to claim Benefit of Clergy and save their necks from royal gallows."
+  },
+  {
+    "term": "Heresy",
+    "pronunciation": "HER-uh-see",
+    "definition": "Holding religious beliefs contrary to the monarch’s official Church doctrine, punished in Tudor England by burning at the stake."
+  },
+  {
+    "term": "Treason",
+    "pronunciation": "TREE-zun",
+    "definition": "Plotting to overthrow or harm the monarch or challenge royal supremacy over Church and state."
+  },
+  {
+    "term": "Vagabondage",
+    "pronunciation": "VAG-uh-bon-dij",
+    "definition": "Official sixteenth-century legal term for able-bodied unemployed homelessness (\"vagrancy\"), criminalised due to Tudor poverty and fear of disorder."
+  },
+  {
+    "term": "Enclosure",
+    "pronunciation": "en-KLOH-zher",
+    "definition": "Fencing off open village common land for private sheep pastures, evicting peasant families and fuelling Tudor vagabondage."
+  },
+  {
+    "term": "Vagrancy Act (1547)",
+    "pronunciation": "VAY-grun-see Act",
+    "definition": "Short-lived Edward VI vagabondage statute ordering able-bodied vagrants branded with a hot \"V\" and enslaved for two years."
+  },
+  {
+    "term": "Elizabethan Poor Laws (1597 & 1601)",
+    "pronunciation": "Elizabethan Poor Laws",
+    "definition": "Statutes giving parish poor-rate relief to the \"deserving\" elderly or disabled poor while whipping or jailing \"undeserving\" vagabonds."
+  },
+  {
+    "term": "House of Correction (Bridewell)",
+    "pronunciation": "BRYD-wel",
+    "definition": "Early modern lock-up institution—modelled on London’s Bridewell Palace (1553)—forcing vagabonds to perform hard manual labour."
+  },
+  {
+    "term": "Town watchmen",
+    "pronunciation": "Town watchmen",
+    "definition": "Unpaid male householders patrolling early modern town streets from 10pm till dawn carrying a lantern and bell under the town constable."
+  },
+  {
+    "term": "Bloody Code",
+    "pronunciation": "Bloody Code",
+    "definition": "Harsh legal code expanding crimes punishable by death from 50 in 1688 to 222 by 1810 to protect landowners’ property through terror."
+  },
+  {
+    "term": "Transportation",
+    "pronunciation": "trans-por-TAY-shun",
+    "definition": "Shipping convicts overseas for seven or fourteen years of forced colonial labour—first to North America (c1615–1776) and then Australia (1787–1868)."
+  },
+  {
+    "term": "Gunpowder Plot (1605)",
+    "pronunciation": "Gunpowder Plot",
+    "definition": "Failed Catholic treason conspiracy led by Robert Catesby and Guy Fawkes to blow up King James I and Parliament with 36 barrels of gunpowder."
+  },
+  {
+    "term": "Monteagle letter",
+    "pronunciation": "mon-TEE-gul letter",
+    "definition": "Anonymous October 1605 warning letter handed to spymaster Robert Cecil that prompted the search discovering Guy Fawkes."
+  },
+  {
+    "term": "Hanged, drawn and quartered",
+    "pronunciation": "Hanged, drawn and quartered",
+    "definition": "Public execution for high treason—dragging on a hurdle, hanging nearly dead, disembowelling, beheading, and displaying body quarters—inflicted in January 1606."
+  },
+  {
+    "term": "Daemonologie (1597)",
+    "pronunciation": "dee-muh-NOL-uh-jee",
+    "definition": "Book written by King James VI of Scotland (James I of England) promoting belief in satanic witches, familiars, and water swimming tests."
+  },
+  {
+    "term": "1604 Witchcraft Act",
+    "pronunciation": "1604 Witchcraft Act",
+    "definition": "King James I’s harsh statute making summoning or feeding evil spirits a capital crime punishable by hanging on the first offence."
+  },
+  {
+    "term": "Matthew Hopkins",
+    "pronunciation": "Matthew Hopkins",
+    "definition": "Self-styled \"Witchfinder General\" paid by East Anglian towns during the English Civil War (1645–47), whose interrogations led to over 112 hangings."
+  },
+  {
+    "term": "Familiars",
+    "pronunciation": "fuh-MIL-yerz",
+    "definition": "Small animals such as cats, dogs, or toads claimed by witch-hunters to be demonic imps fed from a \"Devil’s mark\" on a witch’s body."
+  },
+  {
+    "term": "Swimming test",
+    "pronunciation": "Swimming test",
+    "definition": "Informal witch-hunting ordeal dunking a bound suspect in river water on the superstition that pure water rejected witches by making them float."
+  },
+  {
+    "term": "Highway robbery",
+    "pronunciation": "Highway robbery",
+    "definition": "Mounted armed hold-up of stagecoaches and travellers along isolated eighteenth-century turnpike roads, exemplified by Dick Turpin."
+  },
+  {
+    "term": "Turnpike trusts",
+    "pronunciation": "TURN-pyk trusts",
+    "definition": "Private toll-road companies from the early 1700s that improved coach travel between towns while creating lonely stretches targeted by highwaymen."
+  },
+  {
+    "term": "Waltham Black Act (1723)",
+    "pronunciation": "WAWL-thum Black Act",
+    "definition": "Notorious Bloody Code statute making poaching deer with a blackened face—or even carrying snares in royal forests—punishable by hanging."
+  },
+  {
+    "term": "Smuggling",
+    "pronunciation": "SMUG-ling",
+    "definition": "Secretly landing imported goods like tea, brandy, and silk to evade heavy customs duties, backed by coastal communities and gangs like the Hawkhurst Gang."
+  },
+  {
+    "term": "1736 Witchcraft Act",
+    "pronunciation": "1736 Witchcraft Act",
+    "definition": "Enlightenment statute ending witchcraft prosecutions in Britain and reclassifying claims of magical powers as minor fraud."
+  },
+  {
+    "term": "Royal Society (1660)",
+    "pronunciation": "Royal Society",
+    "definition": "Scientific academy chartered by Charles II whose experimental explanations helped erode elite superstition and end witch trials."
+  },
+  {
+    "term": "Tolpuddle Martyrs (1834)",
+    "pronunciation": "TOL-pud-ul Martyrs",
+    "definition": "Six Dorset farmworkers led by George Loveless transported for seven years in 1834 for swearing a union oath before public petitions won 1836 pardons."
+  },
+  {
+    "term": "Fielding brothers",
+    "pronunciation": "FEEL-ding brothers",
+    "definition": "Bow Street Chief Magistrates Henry Fielding (1749) and Sir John Fielding (1754) who pioneered London’s first paid detectives and crime intelligence."
+  },
+  {
+    "term": "Bow Street Runners",
+    "pronunciation": "Bow Street Runners",
+    "definition": "Team of six honest thief-takers established at Bow Street Magistrate’s Court in 1749—Britain’s first salaried modern detectives."
+  },
+  {
+    "term": "The Hue and Cry gazette (1772)",
+    "pronunciation": "The Hue and Cry",
+    "definition": "Weekly Bow Street police newspaper circulating descriptions of wanted criminals and stolen property to magistrates across Britain."
+  },
+  {
+    "term": "Rehabilitation",
+    "pronunciation": "ree-huh-bil-ih-TAY-shun",
+    "definition": "Using punishment to reform an offender’s character through education, religion, or trade skills so they do not reoffend."
+  },
+  {
+    "term": "John Howard",
+    "pronunciation": "John Howard",
+    "definition": "Bedfordshire High Sheriff whose 1777 prison survey exposed typhus and gaoler discharge fees, inspiring the 1774 Gaol Act."
+  },
+  {
+    "term": "Elizabeth Fry",
+    "pronunciation": "Elizabeth Fry",
+    "definition": "Quaker reformer who visited Newgate in 1813 and introduced female matrons, clean clothes, Bible classes, and sewing schools for women prisoners."
+  },
+  {
+    "term": "Convict hulks",
+    "pronunciation": "Convict hulks",
+    "definition": "Decommissioned, disease-ridden naval warships moored in rivers from 1776 to hold prisoners awaiting transportation overseas."
+  },
+  {
+    "term": "1823 Gaols Act",
+    "pronunciation": "1823 JAYLZ Act",
+    "definition": "Home Secretary Robert Peel’s Act ordering salaried warders, female matrons for women, chaplains, and no chains—though lacking paid inspectors until 1835."
+  },
+  {
+    "term": "Metropolitan Police Force (1829)",
+    "pronunciation": "Metropolitan Police Force",
+    "definition": "London’s first full-time, uniformed, unarmed preventative police force (\"Peelers\") created by Sir Robert Peel’s 1829 Act and based at Scotland Yard."
+  },
+  {
+    "term": "1856 Police Act",
+    "pronunciation": "1856 Police Act",
+    "definition": "Compulsory Victorian law forcing every county and borough in Britain to set up a professional, Treasury-funded, inspected police force."
+  },
+  {
+    "term": "Criminal Investigation Department (CID)",
+    "pronunciation": "see-eye-DEE",
+    "definition": "Plain-clothes detective branch formed at Scotland Yard in 1878 under Howard Vincent to investigate serious crimes separately from beat patrols."
+  },
+  {
+    "term": "Pentonville Prison (1842)",
+    "pronunciation": "PEN-tun-vil Prison",
+    "definition": "Model London prison built in 1842 with five radiating wings of 520 individual sanitary cells designed to enforce the separate system."
+  },
+  {
+    "term": "Separate system",
+    "pronunciation": "Separate system",
+    "definition": "Mid-Victorian prison regime keeping inmates isolated in single cells, partitioned chapels, and masked yards for religious reflection—causing high mental breakdown rates."
+  },
+  {
+    "term": "Silent system (1865 Prisons Act)",
+    "pronunciation": "Silent system",
+    "definition": "Harsh late-Victorian deterrent regime (\"hard bed, hard fare, hard labour\") enforcing total silence during pointless treadwheel and crank labour."
+  },
+  {
+    "term": "Cybercrime",
+    "pronunciation": "SY-ber-krym",
+    "definition": "Modern offences committed via the internet—such as phishing fraud, computer hacking, and online extortion—targeting victims globally."
+  },
+  {
+    "term": "People-trafficking",
+    "pronunciation": "People-trafficking",
+    "definition": "Modern organised smuggling and exploitation of human beings across borders for forced labour or sexual exploitation."
+  },
+  {
+    "term": "Driving offences",
+    "pronunciation": "Driving offences",
+    "definition": "Twentieth-century transport crimes including speeding, driving without insurance or licence (1934), breathalyser drink-driving (1967), and mobile-phone use."
+  },
+  {
+    "term": "Race and hate crimes",
+    "pronunciation": "Race and hate crimes",
+    "definition": "Offences outlawed under the 1968 Race Relations Act, 2005 Criminal Justice Act, and 2006 Racial and Religious Hatred Act targeting protected groups."
+  },
+  {
+    "term": "Misuse of Drugs Act (1971)",
+    "pronunciation": "Misuse of Drugs Act",
+    "definition": "Modern UK statute classifying controlled substances into Classes A, B, and C and criminalising unlawful possession and supply."
+  },
+  {
+    "term": "Neighbourhood Watch (1982)",
+    "pronunciation": "Neighbourhood Watch",
+    "definition": "Voluntary local community crime-prevention scheme—first launched in Cheshire in 1982—encouraging neighbours to watch properties and report suspicious activity."
+  },
+  {
+    "term": "Police Community Support Officers (PCSOs)",
+    "pronunciation": "pee-see-ess-OHZ",
+    "definition": "Uniformed community officers introduced in 2002 to patrol local streets visibly, tackle antisocial behaviour, and prevent crime."
+  },
+  {
+    "term": "DNA profiling (1984)",
+    "pronunciation": "dee-en-AY profiling",
+    "definition": "Forensic genetic identification pioneered by Sir Alec Jeffreys in 1984—first convicting Colin Pitchfork (1987–88) and powering the 1995 National DNA Database."
+  },
+  {
+    "term": "Borstals (1902)",
+    "pronunciation": "BOR-stulz",
+    "definition": "Dedicated youth custody centres established from 1902 in Kent to separate young offenders from adult prisoners through schooling and work training."
+  },
+  {
+    "term": "Open prisons (1933)",
+    "pronunciation": "Open prisons",
+    "definition": "Minimum-security prisons—first opened at New Hall Camp in 1933—without locked bars where low-risk inmates prepare for resettlement and work."
+  },
+  {
+    "term": "Non-custodial alternatives",
+    "pronunciation": "Non-custodial alternatives",
+    "definition": "Community sentences keeping offenders out of jail, including probation (1907), parole (1967), Community Service Orders (1972), and electronic tagging (1990s)."
+  },
+  {
+    "term": "Conscientious Objectors (COs)",
+    "pronunciation": "kon-shee-EN-shus Objectors",
+    "definition": "Citizens refusing WWI (1916) or WWII (1939) military conscription on moral, religious, or political grounds—divided into alternativists and imprisoned absolutists."
+  },
+  {
+    "term": "Derek Bentley case (1953)",
+    "pronunciation": "Derek Bentley case",
+    "definition": "Controversial January 1953 hanging of a learning-disabled 19-year-old under joint enterprise after 16-year-old Christopher Craig shot PC Sidney Miles, fuelling abolition."
+  },
+  {
+    "term": "Abolition of the death penalty (1965 & 1998)",
+    "pronunciation": "Abolition of the death penalty",
+    "definition": "Parliamentary ending of hanging for murder under Sydney Silverman’s 1965 Act (made permanent 1969) and for all remaining offences in 1998."
+  },
+  {
+    "term": "Rookeries",
+    "pronunciation": "ROOK-uh-reez",
+    "definition": "Maze-like Whitechapel slum quarters—such as Flower and Dean Street—packed with subdividing tenements, dark courts, and poor sanitation."
+  },
+  {
+    "term": "Common lodging houses (doss-houses)",
+    "pronunciation": "Common lodging houses",
+    "definition": "Overcrowded Whitechapel hostels charging 4d a night for a bed (or 2d to lean on a rope), housing a transient population without community ties."
+  },
+  {
+    "term": "Peabody Estate (1881)",
+    "pronunciation": "PEE-bod-ee Estate",
+    "definition": "Eleven sanitary blocks of 286 brick flats opened on Royal Mint Street in 1881 through George Peabody’s charity after slum clearance."
+  },
+  {
+    "term": "Whitechapel workhouses",
+    "pronunciation": "Whitechapel workhouses",
+    "definition": "Deterrent Poor Law institutions splitting families and requiring hard labour like oakum-picking or stone-breaking in casual wards."
+  },
+  {
+    "term": "Sweated trades",
+    "pronunciation": "Sweated trades",
+    "definition": "Cramped, poorly paid East End workshop industries—such as tailoring, bootmaking, and matchbox making—with long irregular hours."
+  },
+  {
+    "term": "H Division",
+    "pronunciation": "aitch Division",
+    "definition": "Metropolitan Police division based at Leman Street Station responsible for patrolling Whitechapel’s 176,000 inhabitants with roughly 575 officers."
+  },
+  {
+    "term": "Beat constable",
+    "pronunciation": "Beat constable",
+    "definition": "Uniformed H Division officer marching a fixed, timed Whitechapel street route with truncheon, whistle, and lantern to deter disorder."
+  },
+  {
+    "term": "Sir Charles Warren",
+    "pronunciation": "Sir Charles Warren",
+    "definition": "Former army general serving as Metropolitan Police Commissioner (1886–88), criticised over the 1887 Bloody Sunday riot and erasing the 1888 Goulston Street chalk writing."
+  },
+  {
+    "term": "Whitechapel Vigilance Committee (1888)",
+    "pronunciation": "Whitechapel Vigilance Committee",
+    "definition": "Committee of East End businessmen formed by George Lusk in September 1888 to demand a reward, hire private detectives, and patrol streets with torches."
+  },
+  {
+    "term": "Charles Booth’s survey (1889)",
+    "pronunciation": "Charles Booth’s survey",
+    "definition": "Landmark social investigation colour-coding every Whitechapel street from wealthy yellow down to black (\"Lowest class. Vicious, semi-criminal\")."
+  },
+  {
+    "term": "Census returns & Coroners’ reports",
+    "pronunciation": "Census returns and Coroners’ reports",
+    "definition": "Key local Section A sources: ten-yearly household schedules (1871–91) and sworn post-mortem inquest records into unnatural Whitechapel deaths."
+  }
+]

@@ -423,6 +423,7 @@ export function bindEvents() {
       'post_war_britain',
     ]);
     const gcseUnits = getOrderedUnits([
+      'crime_punishment',
       'edexcel_medicine',
       'anglo_saxon_norman',
       'eee',

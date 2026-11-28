@@ -163,6 +163,20 @@ const COMPANIONS_CATALOG = [
     sheets: 2,
   },
   {
+    tier: 'GCSE',
+    name: 'Crime & Punishment in Britain (Thematic)',
+    file: 'crime_punishment_retrieval_companion.pdf',
+    expectedPages: 16,
+    sheets: 4,
+  },
+  {
+    tier: 'GCSE',
+    name: 'Crime & Punishment: Whitechapel Environment',
+    file: 'crime_punishment_whitechapel_retrieval_companion.pdf',
+    expectedPages: 8,
+    sheets: 2,
+  },
+  {
     tier: 'KS3',
     name: 'Superpower Relations & Cold War (KS3)',
     file: 'cold_war_retrieval_companion.pdf',

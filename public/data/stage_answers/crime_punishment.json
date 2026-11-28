@@ -1,0 +1,4120 @@
+{
+  "unit_id": "crime_punishment",
+  "lessons": {
+    "lesson_1_1": [
+      {
+        "stage": 1,
+        "prose_hash": "72f48f9ca0",
+        "question_hash": "c691cf45eb",
+        "passage": [
+          {
+            "hint": "King’s Peace",
+            "bullet": "King’s Peace → royal promise of lawful order across the realm protected by Anglo-Saxon law codes"
+          },
+          {
+            "hint": "Property",
+            "bullet": "Property → category covering livestock theft and grain stealing, forming most village crimes"
+          },
+          {
+            "hint": "Arson",
+            "bullet": "Arson → deliberately burning buildings or crops, treated almost as seriously as treason"
+          }
+        ],
+        "context": [],
+        "stems": [
+          {
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+          },
+          {
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Without a paid police force, kings needed every village male to enforce those laws directly...",
+        "prose_fp": "70c0104b"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "2d2a4b10bc",
+        "question_hash": "e487f5b51e",
+        "passage": [
+          {
+            "hint": "Tithings",
+            "bullet": "Tithings → self-policing groups of ten males aged twelve and over responsible for each other’s conduct"
+          },
+          {
+            "hint": "The hue and cry",
+            "bullet": "The hue and cry → compulsory village alarm obliging everyone nearby to drop tools and chase a suspect"
+          },
+          {
+            "hint": "Shire reeve",
+            "bullet": "Shire reeve → royal county official—forerunner of the sheriff—who led pursuits and oversaw shire courts"
+          }
+        ],
+        "context": [],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Once neighbours captured an accused villager, local courts weighed character oaths and divine signs...",
+        "prose_fp": "7f290c3c"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "3d71cfa53c",
+        "question_hash": "1c49049431",
+        "passage": [
+          {
+            "hint": "Oath-helpers",
+            "bullet": "Oath-helpers → neighbours who swore solemn oaths of character to clear a trusted villager"
+          },
+          {
+            "hint": "Trial by ordeal",
+            "bullet": "Trial by ordeal → religious test asking God to expose guilt or innocence when human evidence failed"
+          },
+          {
+            "hint": "Hot iron",
+            "bullet": "Hot iron → glowing three-pound iron bar carried three paces before priests bandaged the hand for three days"
+          }
+        ],
+        "context": [],
+        "stems": [
+          {
+            "badge": "CORE PROBLEM",
+            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+          },
+          {
+            "badge": "CHAIN OF CONSEQUENCE",
+            "stem": "Allowing ____________ to continue threatened to spark ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Once guilt was settled, Saxon kings tried to stop families slaughtering one another in revenge...",
+        "prose_fp": "52ea7e3d"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "419f91059b",
+        "question_hash": "55476e978a",
+        "passage": [
+          {
+            "hint": "Blood feud",
+            "bullet": "Blood feud → cycle of family revenge killings that Saxon kings sought to curb"
+          },
+          {
+            "hint": "Saxon Wergild",
+            "bullet": "Saxon Wergild → fixed \"man-price\" compensation paid directly to a victim or their relatives"
+          },
+          {
+            "hint": "1,200 shillings",
+            "bullet": "1,200 shillings → high Wergild value placed on a noble thane compared with 200 shillings for a ceorl"
+          }
+        ],
+        "context": [],
+        "stems": [
+          {
+            "badge": "COMPETING PRESSURES",
+            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+          },
+          {
+            "badge": "DECISIVE FACTOR",
+            "stem": "The crucial reason was ____________, which meant that ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Alongside wider pressures such as ____________, this forced..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Yet compensation had sharp limits whenever offenders betrayed the crown or stole repeatedly...",
+        "prose_fp": "58576722"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "5702bb9cfb",
+        "question_hash": "e683e9d3e9",
+        "passage": [
+          {
+            "hint": "Deterrence",
+            "bullet": "Deterrence → using visible public punishment to frighten onlookers out of committing crime"
+          },
+          {
+            "hint": "Capital punishment",
+            "bullet": "Capital punishment → execution—usually public hanging—reserved for treason, arson, and serious theft"
+          },
+          {
+            "hint": "Corporal punishment",
+            "bullet": "Corporal punishment → physical pain or mutilation such as whipping, stocks, or cutting off a repeat thief’s hand"
+          }
+        ],
+        "context": [],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of deterrence & retribution: corporal and capital punishment was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: In October 1066, Duke William of Normandy conquered England and turned royal punishment harsher still...",
+        "prose_fp": "8c7dab8f"
+      }
+    ],
+    "lesson_1_2": [
+      {
+        "stage": 1,
+        "prose_hash": "8ca82761c9",
+        "question_hash": "b1a2c2d32f",
+        "passage": [
+          {
+            "hint": "Norman",
+            "bullet": "Norman → conquering French-speaking elite of roughly ten thousand settlers ruling two million English people"
+          },
+          {
+            "hint": "Motte-and-bailey castles",
+            "bullet": "Motte-and-bailey castles → fortified strongholds built across English shires to enforce royal authority"
+          },
+          {
+            "hint": "Murdrum fine",
+            "bullet": "Murdrum fine → heavy collective penalty paid by an entire hundred whenever a Norman’s killer went uncaptured"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Village Life & Three Categories of",
+            "bullet": "Village Life & Three Categories of Anglo-Saxon Crime → Without a paid police force, kings needed every village male to enforce those laws directly"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "REGIONAL OR SOCIAL DIVIDE",
+            "stem": "While ____________ favoured ____________, rival groups demanded..."
+          },
+          {
+            "badge": "AVOIDING CRISIS",
+            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Combined with earlier challenges over ____________, this meant..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: William next extended his personal royal control over England’s woodlands and commons...",
+        "prose_fp": "bec4b08a"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "b7c539125b",
+        "question_hash": "51351eaa7a",
+        "passage": [
+          {
+            "hint": "William I’s Forest Laws",
+            "bullet": "William I’s Forest Laws → royal statutes reserving 30% of England for the king’s hunting and banning peasant wood-gathering or deer-taking"
+          },
+          {
+            "hint": "Poaching",
+            "bullet": "Poaching → illegally hunting wild game on protected royal or lordly land, punished by blinding or hanging"
+          },
+          {
+            "hint": "Social",
+            "bullet": "Social → term for a crime like poaching that local communities accepted and refused to report"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Village Life & Three Categories of",
+            "bullet": "Village Life & Three Categories of Anglo-Saxon Crime → Without a paid police force, kings needed every village male to enforce those laws directly"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE PROBLEM",
+            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+          },
+          {
+            "badge": "CHAIN OF CONSEQUENCE",
+            "stem": "Allowing ____________ to continue threatened to spark ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: While inventing unpopular Forest offences, the Normans kept effective Saxon village policing...",
+        "prose_fp": "e3e3ef9b"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "9f921ffb97",
+        "question_hash": "3cf27f3147",
+        "passage": [
+          {
+            "hint": "Frankpledge",
+            "bullet": "Frankpledge → norman administrative name for the continuing Anglo-Saxon system of ten-man tithings"
+          },
+          {
+            "hint": "Sheriffs",
+            "bullet": "Sheriffs → powerful Norman county officials who replaced Anglo-Saxon shire reeves"
+          },
+          {
+            "hint": "Trial by combat",
+            "bullet": "Trial by combat → new Norman judicial duel to the death or surrender, trusting God to strengthen the innocent fighter"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Village Life & Three Categories of",
+            "bullet": "Village Life & Three Categories of Anglo-Saxon Crime → Without a paid police force, kings needed every village male to enforce those laws directly"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of continuity & change in enforcement: tithings & trial by combat was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Inside royal courts, however, William scrapped one of Anglo-Saxon England’s oldest customs...",
+        "prose_fp": "84793a1f"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "4143720759",
+        "question_hash": "ac91efa1e4",
+        "passage": [
+          {
+            "hint": "End of the Saxon Wergild",
+            "bullet": "End of the Saxon Wergild → norman abolition of silver compensation formerly paid to victims’ families"
+          },
+          {
+            "hint": "Royal treasury",
+            "bullet": "Royal treasury → destination of all felony fines, Murdrum payments, and forfeited goods after 1066"
+          },
+          {
+            "hint": "Domesday Book",
+            "bullet": "Domesday Book → 1086 royal survey recording land, court dues, and revenues across conquered England"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Village Life & Three Categories of",
+            "bullet": "Village Life & Three Categories of Anglo-Saxon Crime → Without a paid police force, kings needed every village male to enforce those laws directly"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Alongside royal fines, Norman rulers escalated capital and corporal terror across England...",
+        "prose_fp": "095147fa"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "26872ba8be",
+        "question_hash": "41323451f6",
+        "passage": [
+          {
+            "hint": "Harrying of the North",
+            "bullet": "Harrying of the North → william I’s devastating 1069–70 scorched-earth punishment of northern rebels"
+          },
+          {
+            "hint": "Outlaws",
+            "bullet": "Outlaws → fugitives placed outside royal legal protection who could be killed on sight"
+          },
+          {
+            "hint": "Blinding",
+            "bullet": "Blinding → ferocious corporal mutilation used under Norman law against poachers and rebels"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Village Life & Three Categories of",
+            "bullet": "Village Life & Three Categories of Anglo-Saxon Crime → Without a paid police force, kings needed every village male to enforce those laws directly"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Over the next two centuries, later medieval kings built permanent royal circuit courts and JPs...",
+        "prose_fp": "8e489353"
+      }
+    ],
+    "lesson_1_3": [
+      {
+        "stage": 1,
+        "prose_hash": "034a43e852",
+        "question_hash": "caa868dc2d",
+        "passage": [
+          {
+            "hint": "Assize of Clarendon",
+            "bullet": "Assize of Clarendon → henry II’s landmark 1166 royal decree reorganising English felony trials and county gaols"
+          },
+          {
+            "hint": "Common Law",
+            "bullet": "Common Law → single national system of royal court precedents applying across all of England"
+          },
+          {
+            "hint": "Justices in eyre",
+            "bullet": "Justices in eyre → travelling royal circuit judges sent out from Westminster to try serious county crimes"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Conquest, Rebellions & the Collective Murdrum",
+            "bullet": "Conquest, Rebellions & the Collective Murdrum Fine → William next extended his personal royal control over England’s woodlands and commons"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________, control over ____________ transformed daily life by..."
+          },
+          {
+            "badge": "LIMITS & REACH",
+            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Linking this to earlier developments in ____________ shows how..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Expanding royal courts soon required new county officers and unpaid village constables...",
+        "prose_fp": "050eb8d3"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "c081d5226b",
+        "question_hash": "5618246cf6",
+        "passage": [
+          {
+            "hint": "Coroners",
+            "bullet": "Coroners → royal county officials created in 1194 to hold inquests into suspicious or violent deaths"
+          },
+          {
+            "hint": "Statute of Winchester",
+            "bullet": "Statute of Winchester → edward I’s 1285 law organising town gate watches and formalising village constables"
+          },
+          {
+            "hint": "The parish constable",
+            "bullet": "The parish constable → unpaid local householder appointed for one year to lead the hue and cry and keep peace"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Conquest, Rebellions & the Collective Murdrum",
+            "bullet": "Conquest, Rebellions & the Collective Murdrum Fine → William next extended his personal royal control over England’s woodlands and commons"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of coroners, night watchmen & the parish constable was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: In the fourteenth century, monarchs went further by appointing gentry magistrates in every county...",
+        "prose_fp": "12d3547d"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "ade016dc80",
+        "question_hash": "6b51967e54",
+        "passage": [
+          {
+            "hint": "Justices of the Peace Act",
+            "bullet": "Justices of the Peace Act → landmark 1361 royal law granting county magistrates power to arrest and try offenders"
+          },
+          {
+            "hint": "Quarter Sessions",
+            "bullet": "Quarter Sessions → county courts held four times a year by JPs to judge local crimes"
+          },
+          {
+            "hint": "Manor courts",
+            "bullet": "Manor courts → traditional feudal lordly courts whose power declined as royal JPs took over"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Conquest, Rebellions & the Collective Murdrum",
+            "bullet": "Conquest, Rebellions & the Collective Murdrum Fine → William next extended his personal royal control over England’s woodlands and commons"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Immediately, those gentry JPs enforced new laws protecting wealthy landowners’ wages and beliefs...",
+        "prose_fp": "35495e08"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "741fe8cc05",
+        "question_hash": "783d0c6b4f",
+        "passage": [
+          {
+            "hint": "Statute of Labourers",
+            "bullet": "Statute of Labourers → 1351 parliamentary law making it a crime for post-plague workers to demand higher wages"
+          },
+          {
+            "hint": "Lollards",
+            "bullet": "Lollards → followers of John Wycliffe who questioned Catholic wealth and promoted English Bibles"
+          },
+          {
+            "hint": "1401 Heresy Act",
+            "bullet": "1401 Heresy Act → law introducing execution by burning at the stake for unrepentant religious heretics"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Conquest, Rebellions & the Collective Murdrum",
+            "bullet": "Conquest, Rebellions & the Collective Murdrum Fine → William next extended his personal royal control over England’s woodlands and commons"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: At the pinnacle of royal law, Parliament also codified high treason and its terrifying execution...",
+        "prose_fp": "60077d2a"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "e45aa59e16",
+        "question_hash": "a64b1b53ca",
+        "passage": [
+          {
+            "hint": "Treason Act",
+            "bullet": "Treason Act → 1351 statute formally defining high treason against the Crown and petty treason within households"
+          },
+          {
+            "hint": "High treason",
+            "bullet": "High treason → plotting the monarch’s death, aiding enemies, or forging royal coins and seals"
+          },
+          {
+            "hint": "Hanged, drawn, and quartered",
+            "bullet": "Hanged, drawn, and quartered → gruesome four-stage public execution designed to deter rebellion against royal authority"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Conquest, Rebellions & the Collective Murdrum",
+            "bullet": "Conquest, Rebellions & the Collective Murdrum Fine → William next extended his personal royal control over England’s woodlands and commons"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE PROBLEM",
+            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+          },
+          {
+            "badge": "CHAIN OF CONSEQUENCE",
+            "stem": "Allowing ____________ to continue threatened to spark ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Yet one rival institution—the medieval Catholic Church—still ran parallel courts and shielded offenders from the king’s noose...",
+        "prose_fp": "9eea0365"
+      }
+    ],
+    "lesson_1_4": [
+      {
+        "stage": 1,
+        "prose_hash": "90d31ce9ea",
+        "question_hash": "c3c06cd0c6",
+        "passage": [
+          {
+            "hint": "Church courts",
+            "bullet": "Church courts → separate ecclesiastical courts trying moral offences and accused clergy without using the death penalty"
+          },
+          {
+            "hint": "Rehabilitation",
+            "bullet": "Rehabilitation → church goal of reforming a sinner’s soul through penance rather than executing them"
+          },
+          {
+            "hint": "Thomas Becket",
+            "bullet": "Thomas Becket → archbishop of Canterbury whose 1170 murder stopped Henry II abolishing clerical court privileges"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Henry II, the Assize of Clarendon",
+            "bullet": "Henry II, the Assize of Clarendon & Royal Circuit Judges → Expanding royal courts soon required new county officers and unpaid village constables"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMPETING PRESSURES",
+            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+          },
+          {
+            "badge": "DECISIVE FACTOR",
+            "stem": "The crucial reason was ____________, which meant that ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Alongside wider pressures such as ____________, this forced..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Beyond protecting priests, consecrated churches also offered physical refuge to desperate fugitives...",
+        "prose_fp": "1f2be9cf"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "b5e0791b3c",
+        "question_hash": "2d953bcb25",
+        "passage": [
+          {
+            "hint": "Sanctuary",
+            "bullet": "Sanctuary → forty days of Church protection from arrest inside consecrated precincts"
+          },
+          {
+            "hint": "Forty days",
+            "bullet": "Forty days → fixed time limit within which a sanctuary seeker had to choose royal trial or exile"
+          },
+          {
+            "hint": "Abjure the realm",
+            "bullet": "Abjure the realm → solemn oath before the coroner to leave England permanently via a designated sea port"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Henry II, the Assize of Clarendon",
+            "bullet": "Henry II, the Assize of Clarendon & Royal Circuit Judges → Expanding royal courts soon required new county officers and unpaid village constables"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of claiming sanctuary & oath to abjure the realm was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Inside royal courtrooms themselves, another Church loophole saved literate men—while excluding women...",
+        "prose_fp": "e3360c01"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "fb14e15ad2",
+        "question_hash": "f5e4f70c2b",
+        "passage": [
+          {
+            "hint": "Benefit of Clergy",
+            "bullet": "Benefit of Clergy → right of clerics—and literate men—to transfer from royal hanging courts to lenient Church courts"
+          },
+          {
+            "hint": "Neck verse",
+            "bullet": "Neck verse → nickname for Latin Psalm 51, read aloud or memorised to save a suspect’s neck from the noose"
+          },
+          {
+            "hint": "Women",
+            "bullet": "Women → group completely excluded from claiming Benefit of Clergy in the thirteenth century because they could not be priests"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Henry II, the Assize of Clarendon",
+            "bullet": "Henry II, the Assize of Clarendon & Royal Circuit Judges → Expanding royal courts soon required new county officers and unpaid village constables"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Even more dramatically, in November 1215 Rome suddenly abolished a thousand-year-old trial method...",
+        "prose_fp": "57e1d80c"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "8f2fadf82b",
+        "question_hash": "be1f17c319",
+        "passage": [
+          {
+            "hint": "Pope Innocent III",
+            "bullet": "Pope Innocent III → head of the Catholic Church who banned clerical participation in ordeals in 1215"
+          },
+          {
+            "hint": "Fourth Lateran Council",
+            "bullet": "Fourth Lateran Council → november 1215 Church council in Rome whose decree ended trial by ordeal across Europe"
+          },
+          {
+            "hint": "Consecrated bread",
+            "bullet": "Consecrated bread → special ordeal reserved exclusively for accused priests, praying a guilty liar would choke"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Henry II, the Assize of Clarendon",
+            "bullet": "Henry II, the Assize of Clarendon & Royal Circuit Judges → Expanding royal courts soon required new county officers and unpaid village constables"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE PROBLEM",
+            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+          },
+          {
+            "badge": "CHAIN OF CONSEQUENCE",
+            "stem": "Allowing ____________ to continue threatened to spark ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Deprived of supernatural verdicts overnight, King Henry III’s judges had to invent a human replacement...",
+        "prose_fp": "0ea836d9"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "c02ad31ac0",
+        "question_hash": "5e86d6732b",
+        "passage": [
+          {
+            "hint": "1219",
+            "bullet": "1219 → year Henry III’s government formally ordered English circuit judges to adopt trial juries"
+          },
+          {
+            "hint": "Trial by jury",
+            "bullet": "Trial by jury → court verdict decided by twelve local men weighing human evidence rather than supernatural signs"
+          },
+          {
+            "hint": "Petty juries",
+            "bullet": "Petty juries → twelve-man trial panels who knew the local parish and replaced trial by ordeal"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Henry II, the Assize of Clarendon",
+            "bullet": "Henry II, the Assize of Clarendon & Royal Circuit Judges → Expanding royal courts soon required new county officers and unpaid village constables"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+          },
+          {
+            "badge": "CHANGE & CONTINUITY",
+            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: After 1500, Tudor monarchs finally broke with Rome and stripped away medieval Church sanctuary...",
+        "prose_fp": "bbd6181a"
+      }
+    ],
+    "lesson_2_1": [
+      {
+        "stage": 1,
+        "prose_hash": "24d2849fc6",
+        "question_hash": "4b4b2031cc",
+        "passage": [
+          {
+            "hint": "1534",
+            "bullet": "1534 → year Henry VIII’s Act of Supremacy made the English monarch head of the Church"
+          },
+          {
+            "hint": "Heresy",
+            "bullet": "Heresy → holding religious beliefs contrary to the monarch’s established Church, punished by burning"
+          },
+          {
+            "hint": "Treason",
+            "bullet": "Treason → betraying or challenging the monarch’s political and religious authority"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Church Courts, Moral Offences & Henry",
+            "bullet": "Church Courts, Moral Offences & Henry II vs Becket → Beyond protecting priests, consecrated churches also offered physical refuge to desperate fugitives"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Across the next three reigns, sudden swings in royal faith trapped ordinary believers...",
+        "prose_fp": "b69d5042"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "306a17d440",
+        "question_hash": "fcdb2a2aff",
+        "passage": [
+          {
+            "hint": "Edward VI",
+            "bullet": "Edward VI → protestant Tudor boy-king who enforced English prayer books"
+          },
+          {
+            "hint": "Queen Mary I",
+            "bullet": "Queen Mary I → catholic Tudor queen whose bishops burned 283 Protestant heretics"
+          },
+          {
+            "hint": "Book of Martyrs",
+            "bullet": "Book of Martyrs → john Foxe’s 1563 illustrated Protestant account of Tudor heresy burnings"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Church Courts, Moral Offences & Henry",
+            "bullet": "Church Courts, Moral Offences & Henry II vs Becket → Beyond protecting priests, consecrated churches also offered physical refuge to desperate fugitives"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Crowned in 1558, Queen Elizabeth I sought a calmer Protestant middle way—until papal plots hardened her laws...",
+        "prose_fp": "32bfb9b9"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "07a7c4c4ae",
+        "question_hash": "7cf3e2c5c1",
+        "passage": [
+          {
+            "hint": "Religious Settlement",
+            "bullet": "Religious Settlement → elizabeth I’s 1559 compromise establishing a Protestant Church of England"
+          },
+          {
+            "hint": "Recusants",
+            "bullet": "Recusants → catholics who refused to attend compulsory Anglican church services and paid fines"
+          },
+          {
+            "hint": "Margaret Clitherow",
+            "bullet": "Margaret Clitherow → york Catholic woman executed in 1586 for secretly sheltering missionary priests"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Church Courts, Moral Offences & Henry",
+            "bullet": "Church Courts, Moral Offences & Henry II vs Becket → Beyond protecting priests, consecrated churches also offered physical refuge to desperate fugitives"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE PROBLEM",
+            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+          },
+          {
+            "badge": "CHAIN OF CONSEQUENCE",
+            "stem": "Allowing ____________ to continue threatened to spark ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Meanwhile, Tudor and Stuart monarchs finished stripping away the medieval Church’s old legal shelters...",
+        "prose_fp": "db6b83cf"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "6816092572",
+        "question_hash": "b418e9f891",
+        "passage": [
+          {
+            "hint": "1536 and 1540",
+            "bullet": "1536 and 1540 → years Henry VIII dissolved England’s monasteries, shutting major abbey sanctuaries"
+          },
+          {
+            "hint": "1623",
+            "bullet": "1623 → year King James I and Parliament abolished Church Sanctuary completely"
+          },
+          {
+            "hint": "Thumb",
+            "bullet": "Thumb → body part branded with M or T so laymen could claim Benefit of Clergy only once"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Church Courts, Moral Offences & Henry",
+            "bullet": "Church Courts, Moral Offences & Henry II vs Becket → Beyond protecting priests, consecrated churches also offered physical refuge to desperate fugitives"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+          },
+          {
+            "badge": "CHANGE & CONTINUITY",
+            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Outside religion, rural enclosures and import taxes kept older ‘social’ crimes thriving...",
+        "prose_fp": "67e1ab0a"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "23a2201cc1",
+        "question_hash": "1a6be23707",
+        "passage": [
+          {
+            "hint": "Enclosure",
+            "bullet": "Enclosure → fencing off shared village common land into private gentry sheep runs and deer parks"
+          },
+          {
+            "hint": "1671 Game Act",
+            "bullet": "1671 Game Act → law restricting legal hunting to wealthy landowners earning at least £100 a year"
+          },
+          {
+            "hint": "Import duties",
+            "bullet": "Import duties → government taxes on foreign goods like brandy and tea that sparked coastal smuggling"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Church Courts, Moral Offences & Henry",
+            "bullet": "Church Courts, Moral Offences & Henry II vs Becket → Beyond protecting priests, consecrated churches also offered physical refuge to desperate fugitives"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Even greater elite panic erupted over homeless wanderers filling Tudor country lanes...",
+        "prose_fp": "ad82978a"
+      }
+    ],
+    "lesson_2_2": [
+      {
+        "stage": 1,
+        "prose_hash": "0c1388ca4d",
+        "question_hash": "229c759cd1",
+        "passage": [
+          {
+            "hint": "Vagabondage",
+            "bullet": "Vagabondage → sixteenth-century crime of wandering without a master, settled home, or regular employment"
+          },
+          {
+            "hint": "4.1 million",
+            "bullet": "4.1 million → size of England’s rapidly growing population by 1600, driving inflation and joblessness"
+          },
+          {
+            "hint": "Dissolution of the Monasteries",
+            "bullet": "Dissolution of the Monasteries → henry VIII’s 1536–40 closure of abbeys that removed traditional church charity for the poor"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Royal Supremacy",
+            "bullet": "Royal Supremacy: Fusing Heresy and Treason → Across the next three reigns, sudden swings in royal faith trapped ordinary believers"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "REGIONAL OR SOCIAL DIVIDE",
+            "stem": "While ____________ favoured ____________, rival groups demanded..."
+          },
+          {
+            "badge": "AVOIDING CRISIS",
+            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Combined with earlier challenges over ____________, this meant..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: New printing presses amplified gentry fear with lurid tales of professional beggar gangs...",
+        "prose_fp": "60889cc9"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "aa1a889a32",
+        "question_hash": "2ade21f15d",
+        "passage": [
+          {
+            "hint": "Thomas Harman",
+            "bullet": "Thomas Harman → kent magistrate whose 1567 printed book stereotyped beggars as deceitful tricksters"
+          },
+          {
+            "hint": "1547 Act",
+            "bullet": "1547 Act → extreme two-year enslavement and V-branding law quickly repealed in 1550"
+          },
+          {
+            "hint": "1572 Vagabonds Act",
+            "bullet": "1572 Vagabonds Act → elizabethan law whipping vagrants, boring through their right ear, and hanging repeat offenders"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Royal Supremacy",
+            "bullet": "Royal Supremacy: Fusing Heresy and Treason → Across the next three reigns, sudden swings in royal faith trapped ordinary believers"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________, control over ____________ transformed daily life by..."
+          },
+          {
+            "badge": "LIMITS & REACH",
+            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Linking this to earlier developments in ____________ shows how..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: By the late 1590s, Elizabeth I’s ministers realised whipping alone could not cure mass unemployment...",
+        "prose_fp": "302ad5ce"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "8564217c23",
+        "question_hash": "7b53d96998",
+        "passage": [
+          {
+            "hint": "1601 Poor Laws",
+            "bullet": "1601 Poor Laws → elizabethan system taxing parishes to help the deserving poor while punishing sturdy beggars"
+          },
+          {
+            "hint": "Deserving",
+            "bullet": "Deserving → category for sick, elderly, or orphaned poor granted parish Poor Rate relief"
+          },
+          {
+            "hint": "Houses of Correction",
+            "bullet": "Houses of Correction → institutions where sturdy beggars performed compulsory hard labour to reform idleness"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Royal Supremacy",
+            "bullet": "Royal Supremacy: Fusing Heresy and Treason → Across the next three reigns, sudden swings in royal faith trapped ordinary believers"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+          },
+          {
+            "badge": "CHANGE & CONTINUITY",
+            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Policing crowded towns and roads still rested on unpaid local constables and night watchmen...",
+        "prose_fp": "bf4f59d4"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "cf6f556514",
+        "question_hash": "ba92602ff7",
+        "passage": [
+          {
+            "hint": "Town watchmen",
+            "bullet": "Town watchmen → night patrollers carrying a bell and lantern to question strangers and guard urban streets"
+          },
+          {
+            "hint": "Parish constables",
+            "bullet": "Parish constables → unpaid local tradesmen serving one year to whip vagrants and bring suspects before JPs"
+          },
+          {
+            "hint": "Substitutes",
+            "bullet": "Substitutes → low-paid deputies hired by wealthy townsmen to avoid doing cold night-watch duty themselves"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Royal Supremacy",
+            "bullet": "Royal Supremacy: Fusing Heresy and Treason → Across the next three reigns, sudden swings in royal faith trapped ordinary believers"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+          },
+          {
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: When ordinary watchmen failed, victims hired private thief-takers—often criminals themselves...",
+        "prose_fp": "9889d546"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "df9356f745",
+        "question_hash": "1f3127af3a",
+        "passage": [
+          {
+            "hint": "Anonymity",
+            "bullet": "Anonymity → condition in crowded London streets where strangers did not know each other, weakening tithings"
+          },
+          {
+            "hint": "Thief-takers",
+            "bullet": "Thief-takers → private bounty hunters paid rewards to recover stolen property or secure capital convictions"
+          },
+          {
+            "hint": "Jonathan Wild",
+            "bullet": "Jonathan Wild → corrupt London \"Thief-Taker General\" who secretly ran criminal gangs while claiming £40 court rewards"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Royal Supremacy",
+            "bullet": "Royal Supremacy: Fusing Heresy and Treason → Across the next three reigns, sudden swings in royal faith trapped ordinary believers"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "REGIONAL OR SOCIAL DIVIDE",
+            "stem": "While ____________ favoured ____________, rival groups demanded..."
+          },
+          {
+            "badge": "AVOIDING CRISIS",
+            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Combined with earlier challenges over ____________, this meant..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: When conspirators plotted in secret cellars beneath Westminster in 1605, the state turned to spies and extreme terror...",
+        "prose_fp": "17a420a2"
+      }
+    ],
+    "lesson_2_3": [
+      {
+        "stage": 1,
+        "prose_hash": "cf4aaff036",
+        "question_hash": "f86d9360dd",
+        "passage": [
+          {
+            "hint": "Gunpowder Plotters",
+            "bullet": "Gunpowder Plotters → thirteen Catholic conspirators led by Robert Catesby who planned to blow up Parliament in 1605"
+          },
+          {
+            "hint": "Robert Catesby",
+            "bullet": "Robert Catesby → charismatic Catholic gentleman who masterminded the 1605 plot after James I renewed fines"
+          },
+          {
+            "hint": "Thirty-six barrels of gunpowder",
+            "bullet": "Thirty-six barrels of gunpowder → explosive cache guarded by Guy Fawkes in the rented cellar beneath the House of Lords"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Causes of Rising Vagabondage in the",
+            "bullet": "Causes of Rising Vagabondage in the Sixteenth Century → New printing presses amplified gentry fear with lurid tales of professional beggar gangs"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE PROBLEM",
+            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+          },
+          {
+            "badge": "CHAIN OF CONSEQUENCE",
+            "stem": "Allowing ____________ to continue threatened to spark ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Ten days before Parliament met, an anonymous warning letter reached a Catholic peer...",
+        "prose_fp": "b11f714e"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "da5e63479e",
+        "question_hash": "3d2359b05a",
+        "passage": [
+          {
+            "hint": "Lord Monteagle",
+            "bullet": "Lord Monteagle → catholic peer who handed the anonymous October 1605 warning letter to Robert Cecil"
+          },
+          {
+            "hint": "Robert Cecil",
+            "bullet": "Robert Cecil → king James I’s chief minister who directed the Westminster search and treason investigation"
+          },
+          {
+            "hint": "Tower of London rack",
+            "bullet": "Tower of London rack → stretching torture frame authorised personally by James I on 6 November 1605 against Guy Fawkes"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Causes of Rising Vagabondage in the",
+            "bullet": "Causes of Rising Vagabondage in the Sixteenth Century → New printing presses amplified gentry fear with lurid tales of professional beggar gangs"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+          },
+          {
+            "badge": "CHANGE & CONTINUITY",
+            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: In January 1606, Westminster staged a terrifying spectacle of royal retribution...",
+        "prose_fp": "179aef59"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "e43e12e6ee",
+        "question_hash": "363f6b33cc",
+        "passage": [
+          {
+            "hint": "January 1606",
+            "bullet": "January 1606 → month the eight surviving Gunpowder Plotters were publicly hanged, drawn, and quartered"
+          },
+          {
+            "hint": "Thanksgiving Act",
+            "bullet": "Thanksgiving Act → statute ordering annual 5 November church commemorations to reinforce treason deterrence"
+          },
+          {
+            "hint": "1606 Popish Recusants Act",
+            "bullet": "1606 Popish Recusants Act → harsh post-Plot law imposing an Oath of Allegiance and barring Catholics from public professions"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Causes of Rising Vagabondage in the",
+            "bullet": "Causes of Rising Vagabondage in the Sixteenth Century → New printing presses amplified gentry fear with lurid tales of professional beggar gangs"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: For non-treasonous felons, however, James I pioneered a brand-new overseas alternative to the gallows...",
+        "prose_fp": "6f52bab6"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "8491ebb941",
+        "question_hash": "c9a1da4f07",
+        "passage": [
+          {
+            "hint": "Transportation",
+            "bullet": "Transportation → punishment introduced from c1615 shipping convicts overseas for seven or fourteen years’ forced labour"
+          },
+          {
+            "hint": "North America",
+            "bullet": "North America → destination—chiefly Virginia and Maryland—for 50,000–80,000 transported British convicts before 1776"
+          },
+          {
+            "hint": "Fourteen years",
+            "bullet": "Fourteen years → standard transportation sentence given to felons spared execution from the gallows"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Causes of Rising Vagabondage in the",
+            "bullet": "Causes of Rising Vagabondage in the Sixteenth Century → New printing presses amplified gentry fear with lurid tales of professional beggar gangs"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "REGIONAL OR SOCIAL DIVIDE",
+            "stem": "While ____________ favoured ____________, rival groups demanded..."
+          },
+          {
+            "badge": "AVOIDING CRISIS",
+            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Combined with earlier challenges over ____________, this meant..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Even as transportation grew, late-Stuart MPs began multiplying death-penalty statutes on paper...",
+        "prose_fp": "86411102"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "bfd1c58d4c",
+        "question_hash": "e973609418",
+        "passage": [
+          {
+            "hint": "Start of the Bloody Code",
+            "bullet": "Start of the Bloody Code → surge in death-penalty laws beginning around 1688"
+          },
+          {
+            "hint": "Fifty crimes",
+            "bullet": "Fifty crimes → approximate number of capital offences on English statute books in 1688 before multiplying past 200"
+          },
+          {
+            "hint": "Five shillings",
+            "bullet": "Five shillings → shoplifting threshold made punishable by death in 1699 to protect wealthy merchants’ property"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Causes of Rising Vagabondage in the",
+            "bullet": "Causes of Rising Vagabondage in the Sixteenth Century → New printing presses amplified gentry fear with lurid tales of professional beggar gangs"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE PROBLEM",
+            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+          },
+          {
+            "badge": "CHAIN OF CONSEQUENCE",
+            "stem": "Allowing ____________ to continue threatened to spark ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Before leaving early modern England, one terrifying supernatural crime peaked in 1645–47...",
+        "prose_fp": "794c2720"
+      }
+    ],
+    "lesson_2_4": [
+      {
+        "stage": 1,
+        "prose_hash": "e99a8948a6",
+        "question_hash": "e220143b0f",
+        "passage": [
+          {
+            "hint": "1563 Witchcraft Act",
+            "bullet": "1563 Witchcraft Act → elizabethan statute transferring witchcraft to secular royal courts with hanging for fatal magic"
+          },
+          {
+            "hint": "Daemonologie",
+            "bullet": "Daemonologie → 1597 royal treatise by King James arguing witches served Satan and advocating swimming tests"
+          },
+          {
+            "hint": "1604 Witchcraft Act",
+            "bullet": "1604 Witchcraft Act → harsher Stuart statute imposing death merely for summoning evil spirits or familiars"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Catholic Disillusionment & Robert Catesby’s Conspiracy",
+            "bullet": "Catholic Disillusionment & Robert Catesby’s Conspiracy → Ten days before Parliament met, an anonymous warning letter reached a Catholic peer"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+          },
+          {
+            "badge": "CHANGE & CONTINUITY",
+            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: In the 1640s, bitter civil war tore away normal judicial restraints across eastern England...",
+        "prose_fp": "4088c2c9"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "3a15f0e6a6",
+        "question_hash": "16681c42c2",
+        "passage": [
+          {
+            "hint": "English Civil War",
+            "bullet": "English Civil War → 1642–49 conflict that disrupted royal assize courts and fuelled apocalyptic fear"
+          },
+          {
+            "hint": "Puritan",
+            "bullet": "Puritan → strict Protestant faith dominant across East Anglia that feared active Satanic plots"
+          },
+          {
+            "hint": "Widows",
+            "bullet": "Widows → elderly, poor unmarried women who formed the vast majority of witchcraft suspects"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Catholic Disillusionment & Robert Catesby’s Conspiracy",
+            "bullet": "Catholic Disillusionment & Robert Catesby’s Conspiracy → Ten days before Parliament met, an anonymous warning letter reached a Catholic peer"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Into that frightened legal vacuum stepped a failed Manningtree lawyer seeking big fees...",
+        "prose_fp": "067c9d13"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "dd53c22c1f",
+        "question_hash": "423060294a",
+        "passage": [
+          {
+            "hint": "Matthew Hopkins",
+            "bullet": "Matthew Hopkins → self-styled \"Witchfinder General\" who hunted over 300 suspects across East Anglia in 1645–47"
+          },
+          {
+            "hint": "Sleep deprivation",
+            "bullet": "Sleep deprivation → keeping suspects awake for days to extract delirious confessions without legal rack torture"
+          },
+          {
+            "hint": "Devil’s marks",
+            "bullet": "Devil’s marks → moles, warts, or scars pricked with needles as supposed spots where animal familiars sucked blood"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Catholic Disillusionment & Robert Catesby’s Conspiracy",
+            "bullet": "Catholic Disillusionment & Robert Catesby’s Conspiracy → Ten days before Parliament met, an anonymous warning letter reached a Catholic peer"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Once delirious suspects confessed to animal imps, county gallows delivered swift execution...",
+        "prose_fp": "296dca23"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "2e56f2e4fa",
+        "question_hash": "ebf47cf009",
+        "passage": [
+          {
+            "hint": "Hanging",
+            "bullet": "Hanging → standard capital punishment inflicted on convicted English witches as secular felons"
+          },
+          {
+            "hint": "112 to 200",
+            "bullet": "112 to 200 → estimated number of people executed across East Anglia during Hopkins’s 1645–47 campaign"
+          },
+          {
+            "hint": "Bury St Edmunds",
+            "bullet": "Bury St Edmunds → suffolk assize town where eighteen convicted witches were hanged in a single day in August 1645"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Catholic Disillusionment & Robert Catesby’s Conspiracy",
+            "bullet": "Catholic Disillusionment & Robert Catesby’s Conspiracy → Ten days before Parliament met, an anonymous warning letter reached a Catholic peer"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________, control over ____________ transformed daily life by..."
+          },
+          {
+            "badge": "LIMITS & REACH",
+            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Linking this to earlier developments in ____________ shows how..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Within months, however, courageous clergymen and returning judges exposed Hopkins’s greed...",
+        "prose_fp": "19c66a3b"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "6089053b99",
+        "question_hash": "9b19bdc546",
+        "passage": [
+          {
+            "hint": "John Gaule",
+            "bullet": "John Gaule → courageous Huntingdonshire vicar whose 1646 sermons and book exposed Hopkins’s abuses"
+          },
+          {
+            "hint": "Royal Society",
+            "bullet": "Royal Society → scientific institution chartered by Charles II in 1660 promoting rational, empirical proof"
+          },
+          {
+            "hint": "1685",
+            "bullet": "1685 → date of England’s last recorded witchcraft hanging as sceptical judges threw out accusations"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Catholic Disillusionment & Robert Catesby’s Conspiracy",
+            "bullet": "Catholic Disillusionment & Robert Catesby’s Conspiracy → Ten days before Parliament met, an anonymous warning letter reached a Catholic peer"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMPETING PRESSURES",
+            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+          },
+          {
+            "badge": "DECISIVE FACTOR",
+            "stem": "The crucial reason was ____________, which meant that ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Alongside wider pressures such as ____________, this forced..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: By 1736, Parliament officially downgraded witchcraft from demonic felony to harmless con-trickery...",
+        "prose_fp": "f879404e"
+      }
+    ],
+    "lesson_3_1": [
+      {
+        "stage": 1,
+        "prose_hash": "cf73628329",
+        "question_hash": "6be683b0e1",
+        "passage": [
+          {
+            "hint": "Highway robbery",
+            "bullet": "Highway robbery → mounted armed hold-up of stagecoaches or travellers on open roads, peaking in the 1700s"
+          },
+          {
+            "hint": "Turnpike",
+            "bullet": "Turnpike → improved toll road carrying growing stagecoach traffic between eighteenth-century towns"
+          },
+          {
+            "hint": "Dick Turpin",
+            "bullet": "Dick Turpin → violent Essex poacher and highwayman hanged at York in 1739, later romanticised in fiction"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Secular Witchcraft Statutes & James I’s",
+            "bullet": "Secular Witchcraft Statutes & James I’s Daemonologie → In the 1640s, bitter civil war tore away normal judicial restraints across eastern England"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: After 1800, however, policing, banking, and railways wiped highwaymen off the roads...",
+        "prose_fp": "69104f11"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "bd7412a847",
+        "question_hash": "647693d6c6",
+        "passage": [
+          {
+            "hint": "Banks",
+            "bullet": "Banks → financial institutions whose spread let travellers use numbered banknotes instead of gold coin"
+          },
+          {
+            "hint": "Horse Patrol",
+            "bullet": "Horse Patrol → armed mounted Bow Street force stationed on London’s main roads from 1805"
+          },
+          {
+            "hint": "1831",
+            "bullet": "1831 → year of Britain’s final recorded mounted highway robbery as railways took over"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Secular Witchcraft Statutes & James I’s",
+            "bullet": "Secular Witchcraft Statutes & James I’s Daemonologie → In the 1640s, bitter civil war tore away normal judicial restraints across eastern England"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of why highway robbery collapsed after 1800 was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Along southern beaches, high wartime import taxes sparked an even larger eighteenth-century ‘social’ crime...",
+        "prose_fp": "1134d0c2"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "27cc496580",
+        "question_hash": "5de07475f0",
+        "passage": [
+          {
+            "hint": "Hawkhurst Gang",
+            "bullet": "Hawkhurst Gang → violent Kent and Sussex smuggling gang whose leaders were hanged in 1749 after murdering informers"
+          },
+          {
+            "hint": "Customs and Excise",
+            "bullet": "Customs and Excise → small, under-resourced government revenue force tasked with catching coastal smugglers"
+          },
+          {
+            "hint": "William Pitt",
+            "bullet": "William Pitt → prime Minister whose 1784 Commutation Act cut tea tax to 12"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Secular Witchcraft Statutes & James I’s",
+            "bullet": "Secular Witchcraft Statutes & James I’s Daemonologie → In the 1640s, bitter civil war tore away normal judicial restraints across eastern England"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________, control over ____________ transformed daily life by..."
+          },
+          {
+            "badge": "LIMITS & REACH",
+            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Linking this to earlier developments in ____________ shows how..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Inland inside gentry estates, landowners demanded an even fiercer law against masked deer-poachers...",
+        "prose_fp": "dc1ea704"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "810ff9cc35",
+        "question_hash": "95e66e145e",
+        "passage": [
+          {
+            "hint": "Waltham Blacks",
+            "bullet": "Waltham Blacks → 1720s Hampshire/Berkshire poachers who blackened their faces with soot to raid deer parks"
+          },
+          {
+            "hint": "1723 Waltham Black Act",
+            "bullet": "1723 Waltham Black Act → fierce Bloody Code law creating over fifty capital offences for armed or disguised poaching"
+          },
+          {
+            "hint": "Fifty capital offences",
+            "bullet": "Fifty capital offences → approximate number of death-penalty crimes added overnight by the 1723 Black Act alone"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Secular Witchcraft Statutes & James I’s",
+            "bullet": "Secular Witchcraft Statutes & James I’s Daemonologie → In the 1640s, bitter civil war tore away normal judicial restraints across eastern England"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMPETING PRESSURES",
+            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+          },
+          {
+            "badge": "DECISIVE FACTOR",
+            "stem": "The crucial reason was ____________, which meant that ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Alongside wider pressures such as ____________, this forced..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Across highway robbery, smuggling, and poaching alike, the Bloody Code’s death threats proved increasingly ineffective...",
+        "prose_fp": "6baf210f"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "09fa045743",
+        "question_hash": "db37730ac4",
+        "passage": [
+          {
+            "hint": "Juries",
+            "bullet": "Juries → twelve-man courtroom panels who increasingly acquitted or undervalued goods to avoid hanging petty offenders"
+          },
+          {
+            "hint": "Disproportionate",
+            "bullet": "Disproportionate → reason ordinary people rejected hanging someone for snaring a rabbit or dodging tea tax"
+          },
+          {
+            "hint": "Detection",
+            "bullet": "Detection → practical policing certainty that reformers realised deterred crime far better than paper death threats"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Secular Witchcraft Statutes & James I’s",
+            "bullet": "Secular Witchcraft Statutes & James I’s Daemonologie → In the 1640s, bitter civil war tore away normal judicial restraints across eastern England"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Meanwhile, changing attitudes ended witchcraft trials in 1736—yet transported six Dorset unionists in 1834...",
+        "prose_fp": "1f7a83ea"
+      }
+    ],
+    "lesson_3_2": [
+      {
+        "stage": 1,
+        "prose_hash": "b4aa46679c",
+        "question_hash": "59d3d1ddc2",
+        "passage": [
+          {
+            "hint": "1736 Witchcraft Act",
+            "bullet": "1736 Witchcraft Act → law repealing the 1604 capital statute and ending prosecutions for real witchcraft"
+          },
+          {
+            "hint": "Age of Enlightenment",
+            "bullet": "Age of Enlightenment → eighteenth-century intellectual movement promoting reason and science over superstition"
+          },
+          {
+            "hint": "Petty fraud",
+            "bullet": "Petty fraud → new 1736 legal definition treating fortune-tellers and fake magicians as harmless con-artists"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Rise of Highway Robbery",
+            "bullet": "Rise of Highway Robbery: Turnpikes, Pistols & Dick Turpin → After 1800, however, policing, banking, and railways wiped highwaymen off the roads"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "REGIONAL OR SOCIAL DIVIDE",
+            "stem": "While ____________ favoured ____________, rival groups demanded..."
+          },
+          {
+            "badge": "AVOIDING CRISIS",
+            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Combined with earlier challenges over ____________, this meant..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: A century later, anxious landowners used an old law to invent a political crime against starving farmworkers...",
+        "prose_fp": "34a8fc3d"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "a28b3bf89a",
+        "question_hash": "537b4476be",
+        "passage": [
+          {
+            "hint": "Trade unions",
+            "bullet": "Trade unions → workers’ organisations legalised in 1824–25 to bargain collectively over wages"
+          },
+          {
+            "hint": "Seven shillings a week",
+            "bullet": "Seven shillings a week → starvation Dorset farm wage that prompted Tolpuddle workers to organise peacefully"
+          },
+          {
+            "hint": "George Loveless",
+            "bullet": "George Loveless → methodist lay preacher and spokesman of the six Tolpuddle farm labourers"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Rise of Highway Robbery",
+            "bullet": "Rise of Highway Robbery: Turnpikes, Pistols & Dick Turpin → After 1800, however, policing, banking, and railways wiped highwaymen off the roads"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE PROBLEM",
+            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+          },
+          {
+            "badge": "CHAIN OF CONSEQUENCE",
+            "stem": "Allowing ____________ to continue threatened to spark ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Terrified of revolution and rural unrest, local squire James Frampton laid a legal trap...",
+        "prose_fp": "00ac67e3"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "051197609b",
+        "question_hash": "3024498df8",
+        "passage": [
+          {
+            "hint": "James Frampton",
+            "bullet": "James Frampton → wealthy Dorset landowner and magistrate who sought Home Office backing to crush the Tolpuddle union"
+          },
+          {
+            "hint": "1797 Unlawful Oaths Act",
+            "bullet": "1797 Unlawful Oaths Act → obscure naval mutiny law misused in 1834 to convict the six Tolpuddle labourers"
+          },
+          {
+            "hint": "Seven years’ transportation",
+            "bullet": "Seven years’ transportation → maximum deterrent sentence sending the Tolpuddle Martyrs in chains to Australia"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Rise of Highway Robbery",
+            "bullet": "Rise of Highway Robbery: Turnpikes, Pistols & Dick Turpin → After 1800, however, policing, banking, and railways wiped highwaymen off the roads"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+          },
+          {
+            "badge": "CHANGE & CONTINUITY",
+            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Instead of frightening workers into silence, the harsh sentence sparked unprecedented national outrage...",
+        "prose_fp": "bcab8e4f"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "f854d35d25",
+        "question_hash": "5087f5d42a",
+        "passage": [
+          {
+            "hint": "Tolpuddle Martyrs",
+            "bullet": "Tolpuddle Martyrs → popular press title given to George Loveless and his five transported Dorset comrades"
+          },
+          {
+            "hint": "Copenhagen Fields",
+            "bullet": "Copenhagen Fields → london site where around 100,000 peaceful demonstrators rallied for the Martyrs in April 1834"
+          },
+          {
+            "hint": "March 1836",
+            "bullet": "March 1836 → date Home Secretary Lord John Russell granted full free pardons after 800,000 petition signatures"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Rise of Highway Robbery",
+            "bullet": "Rise of Highway Robbery: Turnpikes, Pistols & Dick Turpin → After 1800, however, policing, banking, and railways wiped highwaymen off the roads"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Comparing 1736 and 1834–36 reveals how shifting elite and public attitudes continually remake the law...",
+        "prose_fp": "7749cd07"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "ad92a82800",
+        "question_hash": "b21852420a",
+        "passage": [
+          {
+            "hint": "Van Diemen’s Land",
+            "bullet": "Van Diemen’s Land → colonial name for Tasmania, Australia, where George Loveless served hard convict labour"
+          },
+          {
+            "hint": "Canada",
+            "bullet": "Canada → country where George Loveless and four fellow pardoned Martyrs eventually settled as farmers"
+          },
+          {
+            "hint": "Public opinion",
+            "bullet": "Public opinion → growing democratic force of newspapers, rallies, and petitions that overturned the 1834 sentence"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Rise of Highway Robbery",
+            "bullet": "Rise of Highway Robbery: Turnpikes, Pistols & Dick Turpin → After 1800, however, policing, banking, and railways wiped highwaymen off the roads"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of aftermath: convict life in australia & long-term union rights was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: While definitions of crime shifted, industrialising cities demanded a revolution in policing...",
+        "prose_fp": "c34e9a42"
+      }
+    ],
+    "lesson_3_3": [
+      {
+        "stage": 1,
+        "prose_hash": "0b40f2c1c0",
+        "question_hash": "217aeec234",
+        "passage": [
+          {
+            "hint": "Fielding brothers",
+            "bullet": "Fielding brothers → magistrates Henry and Sir John Fielding who pioneered professional policing at Bow Street from 1749"
+          },
+          {
+            "hint": "Bow Street Runners",
+            "bullet": "Bow Street Runners → london’s first paid crime-investigating team founded with six honest constables in 1749"
+          },
+          {
+            "hint": "The Hue and Cry",
+            "bullet": "The Hue and Cry → weekly national crime newspaper launched by John Fielding in 1772 to share fugitive descriptions"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Enlightenment Science & Ending Witchcraft Prosecutions",
+            "bullet": "Enlightenment Science & Ending Witchcraft Prosecutions → A century later, anxious landowners used an old law to invent a political crime against starving farmworkers"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________, control over ____________ transformed daily life by..."
+          },
+          {
+            "badge": "LIMITS & REACH",
+            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Linking this to earlier developments in ____________ shows how..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Yet outside Bow Street, Britons still feared a uniformed national police force as French-style military tyranny...",
+        "prose_fp": "bd837ebf"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "96a3fefa10",
+        "question_hash": "a7839070c3",
+        "passage": [
+          {
+            "hint": "Sir Robert Peel",
+            "bullet": "Sir Robert Peel → home Secretary who reformed penal laws and founded the Metropolitan Police"
+          },
+          {
+            "hint": "Over 100",
+            "bullet": "Over 100 → number of capital Bloody Code offences repealed by Peel during the 1820s"
+          },
+          {
+            "hint": "1823 Gaols Act",
+            "bullet": "1823 Gaols Act → peel’s prison reform law introducing salaried warders, sanitation, and female matrons in major towns"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Enlightenment Science & Ending Witchcraft Prosecutions",
+            "bullet": "Enlightenment Science & Ending Witchcraft Prosecutions → A century later, anxious landowners used an old law to invent a political crime against starving farmworkers"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+          },
+          {
+            "badge": "CHANGE & CONTINUITY",
+            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: In 1829, Peel crowned his Home Office reforms by persuading Parliament to establish London’s first police force...",
+        "prose_fp": "1c6c1b04"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "6904b38468",
+        "question_hash": "9660fbc93c",
+        "passage": [
+          {
+            "hint": "Metropolitan Police Act",
+            "bullet": "Metropolitan Police Act → landmark 1829 statute creating London’s 1,000-strong paid, uniformed police force"
+          },
+          {
+            "hint": "Scotland Yard",
+            "bullet": "Scotland Yard → headquarters at 4 Whitehall Place overseeing the seventeen Metropolitan Police divisions"
+          },
+          {
+            "hint": "Crime prevention",
+            "bullet": "Crime prevention → primary mission set for 1829 beat constables—deterring offences visibly before they happened"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Enlightenment Science & Ending Witchcraft Prosecutions",
+            "bullet": "Enlightenment Science & Ending Witchcraft Prosecutions → A century later, anxious landowners used an old law to invent a political crime against starving farmworkers"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+          },
+          {
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Outside London, however, provincial counties dragged their feet for another twenty-seven years...",
+        "prose_fp": "f374109b"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "c13271e37b",
+        "question_hash": "d0bbb12fcc",
+        "passage": [
+          {
+            "hint": "Voluntary",
+            "bullet": "Voluntary → weakness of the 1835 Borough and 1839 Rural Acts that left half the country unpoliced"
+          },
+          {
+            "hint": "1856 County and Borough Police Act",
+            "bullet": "1856 County and Borough Police Act → landmark law making professional uniformed police forces compulsory nationwide"
+          },
+          {
+            "hint": "25% central Treasury grant",
+            "bullet": "25% central Treasury grant → government financial incentive awarded after inspection under the 1856 Act"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Enlightenment Science & Ending Witchcraft Prosecutions",
+            "bullet": "Enlightenment Science & Ending Witchcraft Prosecutions → A century later, anxious landowners used an old law to invent a political crime against starving farmworkers"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "REGIONAL OR SOCIAL DIVIDE",
+            "stem": "While ____________ favoured ____________, rival groups demanded..."
+          },
+          {
+            "badge": "AVOIDING CRISIS",
+            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Combined with earlier challenges over ____________, this meant..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Walking visible uniformed beats deterred street brawls—but solving complex mysteries required plain-clothes detectives...",
+        "prose_fp": "e2ec3117"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "c1ecf9926c",
+        "question_hash": "37fc2020c6",
+        "passage": [
+          {
+            "hint": "1842",
+            "bullet": "1842 → year Scotland Yard first created a small eight-man plain-clothes Detective Branch"
+          },
+          {
+            "hint": "Criminal Investigation Department",
+            "bullet": "Criminal Investigation Department → plain-clothes detective division founded under Howard Vincent in 1878 after the Turf Fraud scandal"
+          },
+          {
+            "hint": "Electric telegraph",
+            "bullet": "Electric telegraph → victorian communication technology linking police stations rapidly from 1867 onwards"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Enlightenment Science & Ending Witchcraft Prosecutions",
+            "bullet": "Enlightenment Science & Ending Witchcraft Prosecutions → A century later, anxious landowners used an old law to invent a political crime against starving farmworkers"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE PROBLEM",
+            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+          },
+          {
+            "badge": "CHAIN OF CONSEQUENCE",
+            "stem": "Allowing ____________ to continue threatened to spark ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Parallel to professionalising police, nineteenth-century reformers transformed Britain’s filthy gaols into silent radial prisons...",
+        "prose_fp": "9c88a1d9"
+      }
+    ],
+    "lesson_3_4": [
+      {
+        "stage": 1,
+        "prose_hash": "6b07477405",
+        "question_hash": "903f89b0d5",
+        "passage": [
+          {
+            "hint": "222 capital offences",
+            "bullet": "222 capital offences → peak number of death-penalty crimes under the Bloody Code by 1810"
+          },
+          {
+            "hint": "Tyburn",
+            "bullet": "Tyburn → notorious London public gallows site where rowdy carnival crowds undermined deterrence"
+          },
+          {
+            "hint": "1868 Capital Punishment Amendment Act",
+            "bullet": "1868 Capital Punishment Amendment Act → law abolishing public executions and moving hangings inside prison walls"
+          }
+        ],
+        "context": [
+          {
+            "hint": "The Fielding Brothers & the Bow",
+            "bullet": "The Fielding Brothers & the Bow Street Runners → Yet outside Bow Street, Britons still feared a uniformed national police force as French-style military tyranny"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMPETING PRESSURES",
+            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+          },
+          {
+            "badge": "DECISIVE FACTOR",
+            "stem": "The crucial reason was ____________, which meant that ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Alongside wider pressures such as ____________, this forced..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: With hangings slashed, Britain initially shipped 160,000 convicts to Australia—until that too collapsed by 1868...",
+        "prose_fp": "87bd672c"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "1703096ba8",
+        "question_hash": "d8ef7686bf",
+        "passage": [
+          {
+            "hint": "1787",
+            "bullet": "1787 → year the First Fleet sailed for Australia after 1776 US independence closed North America"
+          },
+          {
+            "hint": "160,000 convicts",
+            "bullet": "160,000 convicts → total number of men and women transported to Australia before 1868"
+          },
+          {
+            "hint": "1851 Australian gold rushes",
+            "bullet": "1851 Australian gold rushes → event that made MPs fear transportation rewarded criminals rather than deterring crime"
+          }
+        ],
+        "context": [
+          {
+            "hint": "The Fielding Brothers & the Bow",
+            "bullet": "The Fielding Brothers & the Bow Street Runners → Yet outside Bow Street, Britons still feared a uniformed national police force as French-style military tyranny"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Before prisons could replace Australia, humanitarian pioneers had to rescue British gaols from squalor...",
+        "prose_fp": "fda52f9b"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "057f4763d9",
+        "question_hash": "1c84eecc88",
+        "passage": [
+          {
+            "hint": "John Howard",
+            "bullet": "John Howard → bedfordshire Sheriff whose 1777 survey The State of the Prisons exposed gaol fees and typhus"
+          },
+          {
+            "hint": "Elizabeth Fry",
+            "bullet": "Elizabeth Fry → quaker reformer who introduced schooling, sewing work, and female matrons at Newgate from 1813–17"
+          },
+          {
+            "hint": "Newgate Prison",
+            "bullet": "Newgate Prison → overcrowded London prison whose women’s wards Elizabeth Fry transformed"
+          }
+        ],
+        "context": [
+          {
+            "hint": "The Fielding Brothers & the Bow",
+            "bullet": "The Fielding Brothers & the Bow Street Runners → Yet outside Bow Street, Britons still feared a uniformed national police force as French-style military tyranny"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: In 1842, the government opened a giant radial \"Model Prison\" in north London to test solitary reform...",
+        "prose_fp": "ea7499d3"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "cb59af9619",
+        "question_hash": "a2bbb96bd2",
+        "passage": [
+          {
+            "hint": "Pentonville Prison",
+            "bullet": "Pentonville Prison → 520-cell radial \"Model Prison\" opened in London in 1842 to pioneer the Separate System"
+          },
+          {
+            "hint": "Separate System",
+            "bullet": "Separate System → mid-Victorian regime isolating prisoners in single cells, masks, and chapel stalls for religious reform and deterrence"
+          },
+          {
+            "hint": "Mental breakdown",
+            "bullet": "Mental breakdown → major weakness of Pentonville’s extreme solitary confinement, causing insanity and suicides"
+          }
+        ],
+        "context": [
+          {
+            "hint": "The Fielding Brothers & the Bow",
+            "bullet": "The Fielding Brothers & the Bow Street Runners → Yet outside Bow Street, Britons still feared a uniformed national police force as French-style military tyranny"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of case study: pentonville prison & the separate system was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Disillusioned with solitary reform by the 1860s, Parliament swung prisons harshly back toward grim deterrence...",
+        "prose_fp": "ac0cee05"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "c36b1c2828",
+        "question_hash": "d21843278c",
+        "passage": [
+          {
+            "hint": "1865 Prisons Act",
+            "bullet": "1865 Prisons Act → law shifting Victorian prisons toward harsh deterrence via \"hard labour, hard fare, and a hard board\""
+          },
+          {
+            "hint": "Silent System",
+            "bullet": "Silent System → harsh late-Victorian regime enforcing total silence alongside pointless physical labour"
+          },
+          {
+            "hint": "Treadwheel",
+            "bullet": "Treadwheel → exhausting wooden step-wheel climbed for hours alongside the crank and oakum-picking"
+          }
+        ],
+        "context": [
+          {
+            "hint": "The Fielding Brothers & the Bow",
+            "bullet": "The Fielding Brothers & the Bow Street Runners → Yet outside Bow Street, Britons still feared a uniformed national police force as French-style military tyranny"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMPETING PRESSURES",
+            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+          },
+          {
+            "badge": "DECISIVE FACTOR",
+            "stem": "The crucial reason was ____________, which meant that ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Alongside wider pressures such as ____________, this forced..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: After 1900, twentieth-century reformers dismantled silent hard labour in favour of Borstals, open prisons, and abolishing the gallows...",
+        "prose_fp": "8b2fbc09"
+      }
+    ],
+    "lesson_4_1": [
+      {
+        "stage": 1,
+        "prose_hash": "098aca5a15",
+        "question_hash": "1a68fdb32f",
+        "passage": [
+          {
+            "hint": "New forms of theft",
+            "bullet": "New forms of theft → modern property crimes including car theft, supermarket shoplifting, card fraud, and cybercrime"
+          },
+          {
+            "hint": "Cybercrime",
+            "bullet": "Cybercrime → offences committed over computer networks and the internet, often from overseas"
+          },
+          {
+            "hint": "Phishing",
+            "bullet": "Phishing → deceptive emails or messages tricking victims into handing over passwords and bank details"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Ending the Bloody Code & Public",
+            "bullet": "Ending the Bloody Code & Public Execution → With hangings slashed, Britain initially shipped 160,000 convicts to Australia—until that too collapsed by 1868"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+          },
+          {
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Global air travel and container shipping reshaped coastal smuggling just as dramatically...",
+        "prose_fp": "67ed1600"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "89d6e3e5cc",
+        "question_hash": "b44e5c02a1",
+        "passage": [
+          {
+            "hint": "New forms of smuggling",
+            "bullet": "New forms of smuggling → modern cross-border importation of untaxed tobacco/alcohol, illegal drugs, and trafficked people"
+          },
+          {
+            "hint": "People-trafficking",
+            "bullet": "People-trafficking → illegally smuggling human beings across borders for fees, forced labour, or exploitation"
+          },
+          {
+            "hint": "Social crime",
+            "bullet": "Social crime → label explaining why some people still buy smuggled untaxed cigarettes without moral guilt"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Ending the Bloody Code & Public",
+            "bullet": "Ending the Bloody Code & Public Execution → With hangings slashed, Britain initially shipped 160,000 convicts to Australia—until that too collapsed by 1868"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "REGIONAL OR SOCIAL DIVIDE",
+            "stem": "While ____________ favoured ____________, rival groups demanded..."
+          },
+          {
+            "badge": "AVOIDING CRISIS",
+            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Combined with earlier challenges over ____________, this meant..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Modern transport and explosives also heightened the deadliness of political attacks against authority...",
+        "prose_fp": "00ccd68c"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "576e84c9e5",
+        "question_hash": "5e659c318f",
+        "passage": [
+          {
+            "hint": "Terrorism",
+            "bullet": "Terrorism → use of politically or ideologically motivated violence to intimidate governments and the public"
+          },
+          {
+            "hint": "IRA",
+            "bullet": "IRA → paramilitary group that carried out mainland bombings across Britain from the 1970s to the 1990s"
+          },
+          {
+            "hint": "7 July 2005",
+            "bullet": "7 July 2005 → date four suicide bombers attacked three London Underground trains and a bus, killing fifty-two people"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Ending the Bloody Code & Public",
+            "bullet": "Ending the Bloody Code & Public Execution → With hangings slashed, Britain initially shipped 160,000 convicts to Australia—until that too collapsed by 1868"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________, control over ____________ transformed daily life by..."
+          },
+          {
+            "badge": "LIMITS & REACH",
+            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Linking this to earlier developments in ____________ shows how..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Beyond old crimes in new guises, mass motoring forced Parliament to invent entirely new road laws...",
+        "prose_fp": "17a3882a"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "112d566a47",
+        "question_hash": "f24e5f33ee",
+        "passage": [
+          {
+            "hint": "Driving offences",
+            "bullet": "Driving offences → modern motoring crimes including speeding, uninsured driving, drink-driving, and using a phone at the wheel"
+          },
+          {
+            "hint": "1934",
+            "bullet": "1934 → year the Road Traffic Act introduced compulsory driving tests and a 30 mph urban speed limit"
+          },
+          {
+            "hint": "Breathalysers",
+            "bullet": "Breathalysers → roadside devices introduced under the 1967 Road Safety Act to measure motorists’ alcohol levels"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Ending the Bloody Code & Public",
+            "bullet": "Ending the Bloody Code & Public Execution → With hangings slashed, Britain initially shipped 160,000 convicts to Australia—until that too collapsed by 1868"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMPETING PRESSURES",
+            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+          },
+          {
+            "badge": "DECISIVE FACTOR",
+            "stem": "The crucial reason was ____________, which meant that ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Alongside wider pressures such as ____________, this forced..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Post-war social attitudes toward equality, drugs, and private morality shifted crime boundaries even further...",
+        "prose_fp": "d99d237a"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "62bc928043",
+        "question_hash": "524dfb446b",
+        "passage": [
+          {
+            "hint": "Race crimes",
+            "bullet": "Race crimes → offences of racial discrimination or hatred outlawed under the 1965/1968, 2005, and 2006 Acts"
+          },
+          {
+            "hint": "Drug crimes",
+            "bullet": "Drug crimes → possessing or supplying Class A, B, or C controlled substances under the 1971 Misuse of Drugs Act"
+          },
+          {
+            "hint": "Decriminalised",
+            "bullet": "Decriminalised → removed from criminal law, as happened in 1967 for male homosexuality and medical abortion"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Ending the Bloody Code & Public",
+            "bullet": "Ending the Bloody Code & Public Execution → With hangings slashed, Britain initially shipped 160,000 convicts to Australia—until that too collapsed by 1868"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of race crimes, hate laws, drug crimes and 1967 decriminalisations was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Catching modern drug traffickers and hate crimes demanded new forensic science and police specialisation...",
+        "prose_fp": "2b2a0dbb"
+      }
+    ],
+    "lesson_4_2": [
+      {
+        "stage": 1,
+        "prose_hash": "fead484f73",
+        "question_hash": "cf13b51b14",
+        "passage": [
+          {
+            "hint": "Neighbourhood Watch",
+            "bullet": "Neighbourhood Watch → volunteer community crime-prevention network first launched in Britain at Mollington, Cheshire, in 1982"
+          },
+          {
+            "hint": "Mollington",
+            "bullet": "Mollington → cheshire village where the UK’s earliest Neighbourhood Watch scheme began in 1982"
+          },
+          {
+            "hint": "PCSOs",
+            "bullet": "PCSOs → salaried Police Community Support Officers introduced in 2002 to patrol local beats and deter anti-social behaviour"
+          }
+        ],
+        "context": [
+          {
+            "hint": "New Forms of Theft",
+            "bullet": "New Forms of Theft: Car Crime, Shoplifting, Fraud and Cybercrime → Global air travel and container shipping reshaped coastal smuggling just as dramatically"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Inside professional police headquarters, complex modern crimes demanded specialist squads...",
+        "prose_fp": "c4a0a7c7"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "7540a352c2",
+        "question_hash": "2debaf2292",
+        "passage": [
+          {
+            "hint": "Increasing specialisation",
+            "bullet": "Increasing specialisation → creation of dedicated police units trained for specific crimes like fraud, terror, firearms, or cybercrime"
+          },
+          {
+            "hint": "1919",
+            "bullet": "1919 → year women first joined regular Metropolitan Police street patrols"
+          },
+          {
+            "hint": "National Crime Agency",
+            "bullet": "National Crime Agency → national agency tackling serious organised crime, drug cartels, and people-trafficking"
+          }
+        ],
+        "context": [
+          {
+            "hint": "New Forms of Theft",
+            "bullet": "New Forms of Theft: Car Crime, Shoplifting, Fraud and Cybercrime → Global air travel and container shipping reshaped coastal smuggling just as dramatically"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE PROBLEM",
+            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+          },
+          {
+            "badge": "CHAIN OF CONSEQUENCE",
+            "stem": "Allowing ____________ to continue threatened to spark ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Faster vehicles, radios, and national computer databases transformed everyday patrol work too...",
+        "prose_fp": "7f2cc333"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "4f735a1c5f",
+        "question_hash": "b11567a3ca",
+        "passage": [
+          {
+            "hint": "999 system",
+            "bullet": "999 system → world’s first emergency telephone number, launched in London in 1937 for rapid police dispatch"
+          },
+          {
+            "hint": "Police National Computer",
+            "bullet": "Police National Computer → centralised digital database opened in 1974 holding national criminal, fingerprint, and vehicle records"
+          },
+          {
+            "hint": "ANPR",
+            "bullet": "ANPR → automatic Number Plate Recognition cameras tracking suspect and uninsured vehicles across road networks"
+          }
+        ],
+        "context": [
+          {
+            "hint": "New Forms of Theft",
+            "bullet": "New Forms of Theft: Car Crime, Shoplifting, Fraud and Cybercrime → Global air travel and container shipping reshaped coastal smuggling just as dramatically"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of patrol cars, two-way radios, 999 calls, the pnc and surveillance was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Inside forensic laboratories, fingerprints and genetic science delivered an even greater investigative breakthrough...",
+        "prose_fp": "97a5fc8f"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "4ac071a660",
+        "question_hash": "894d2ae805",
+        "passage": [
+          {
+            "hint": "Fingerprint Branch",
+            "bullet": "Fingerprint Branch → forensic department established at Scotland Yard in 1901 to match unique crime-scene skin ridges"
+          },
+          {
+            "hint": "Sir Alec Jeffreys",
+            "bullet": "Sir Alec Jeffreys → leicester University geneticist who discovered DNA fingerprinting/profiling in September 1984"
+          },
+          {
+            "hint": "Colin Pitchfork",
+            "bullet": "Colin Pitchfork → leicestershire murderer convicted in 1987–88 in the world’s first criminal case solved by mass DNA profiling"
+          }
+        ],
+        "context": [
+          {
+            "hint": "New Forms of Theft",
+            "bullet": "New Forms of Theft: Car Crime, Shoplifting, Fraud and Cybercrime → Global air travel and container shipping reshaped coastal smuggling just as dramatically"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+          },
+          {
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Alongside high-tech detection, modern police shifted decisively toward stopping crime before it happens...",
+        "prose_fp": "1626ca8b"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "76a69b88c5",
+        "question_hash": "e3a720c9a7",
+        "passage": [
+          {
+            "hint": "Move towards prevention",
+            "bullet": "Move towards prevention → modern policing priority of stopping offences upfront via security advice, PCSOs, CCTV, and education"
+          },
+          {
+            "hint": "Prevent",
+            "bullet": "Prevent → government multi-agency programme in which police and schools challenge extremism and radicalisation"
+          },
+          {
+            "hint": "Immobilisers",
+            "bullet": "Immobilisers → electronic vehicle security devices that helped slash car theft from the 1990s onward"
+          }
+        ],
+        "context": [
+          {
+            "hint": "New Forms of Theft",
+            "bullet": "New Forms of Theft: Car Crime, Shoplifting, Fraud and Cybercrime → Global air travel and container shipping reshaped coastal smuggling just as dramatically"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of the move towards prevention: target hardening, education and prevent was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Just as policing shifted from reaction to prevention, twentieth-century punishments shifted from retribution to rehabilitation...",
+        "prose_fp": "da6301a8"
+      }
+    ],
+    "lesson_4_3": [
+      {
+        "stage": 1,
+        "prose_hash": "3e3d7c238c",
+        "question_hash": "47f31db5b0",
+        "passage": [
+          {
+            "hint": "Military Service Act",
+            "bullet": "Military Service Act → march 1916 conscription statute requiring unmarried British men to enlist in the armed forces"
+          },
+          {
+            "hint": "Alternativists",
+            "bullet": "Alternativists → conscientious Objectors willing to undertake non-fighting wartime service such as stretcher-bearing or farming"
+          },
+          {
+            "hint": "Absolutists",
+            "bullet": "Absolutists → conscientious Objectors who refused all war-related orders and suffered harsh prison or hard-labour sentences"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Authorities and Local Communities",
+            "bullet": "Authorities and Local Communities: Mollington Neighbourhood Watch → Inside professional police headquarters, complex modern crimes demanded specialist squads"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE PROBLEM",
+            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+          },
+          {
+            "badge": "CHAIN OF CONSEQUENCE",
+            "stem": "Allowing ____________ to continue threatened to spark ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Shocked by seventy-three prisoner deaths, the government handled conscription very differently in 1939...",
+        "prose_fp": "591ba52a"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "160c3c1c14",
+        "question_hash": "4454f9fca5",
+        "passage": [
+          {
+            "hint": "Civilian tribunals",
+            "bullet": "Civilian tribunals → judge-led Second World War panels that assessed over 59,000 COs much more fairly"
+          },
+          {
+            "hint": "Peace Pledge Union",
+            "bullet": "Peace Pledge Union → pacifist movement founded in 1934 whose members campaigned against war and supported WWII objectors"
+          },
+          {
+            "hint": "59,000",
+            "bullet": "59,000 → approximate number of men and women who registered as Conscientious Objectors during the Second World War"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Authorities and Local Communities",
+            "bullet": "Authorities and Local Communities: Mollington Neighbourhood Watch → Inside professional police headquarters, complex modern crimes demanded specialist squads"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMPETING PRESSURES",
+            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+          },
+          {
+            "badge": "DECISIVE FACTOR",
+            "stem": "The crucial reason was ____________, which meant that ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Alongside wider pressures such as ____________, this forced..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Inside peacetime prisons too, twentieth-century officials abandoned Victorian silent brutality for rehabilitation...",
+        "prose_fp": "5c042b47"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "649e91b52a",
+        "question_hash": "8b2f6ab435",
+        "passage": [
+          {
+            "hint": "Alexander Paterson",
+            "bullet": "Alexander Paterson → reform-minded Prison Commissioner from 1922 who ended silent-system humiliations and championed rehabilitation"
+          },
+          {
+            "hint": "Open prisons",
+            "bullet": "Open prisons → low-security prisons without locked cells preparing trusted inmates for work"
+          },
+          {
+            "hint": "1948 Criminal Justice Act",
+            "bullet": "1948 Criminal Justice Act → post-war statute that formally abolished prison hard labour and corporal whipping"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Authorities and Local Communities",
+            "bullet": "Authorities and Local Communities: Mollington Neighbourhood Watch → Inside professional police headquarters, complex modern crimes demanded specialist squads"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+          },
+          {
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Even earlier, in 1902, reformers had built separate institutions to rescue teenagers from adult jails...",
+        "prose_fp": "d58f38a8"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "ec487b29d6",
+        "question_hash": "eaa3f1a308",
+        "passage": [
+          {
+            "hint": "Borstals",
+            "bullet": "Borstals → specialist educational and work-training institutions for youths aged 16–21, pioneered at Borstal, Kent in 1902"
+          },
+          {
+            "hint": "Age of criminal responsibility",
+            "bullet": "Age of criminal responsibility → minimum legal age at which a child can be charged with a crime, raised to eight in 1933 and ten in 1963"
+          },
+          {
+            "hint": "Young Offender Institutions",
+            "bullet": "Young Offender Institutions → custodial centres for 15-to-21-year-olds that replaced Borstals following 1982 legislation"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Authorities and Local Communities",
+            "bullet": "Authorities and Local Communities: Mollington Neighbourhood Watch → Inside professional police headquarters, complex modern crimes demanded specialist squads"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of specialised treatment of young offenders: 1902 borstal to yois was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: For adult and youth minor offences alike, soaring prison costs spurred non-custodial sentences outside jail walls...",
+        "prose_fp": "9fd2f194"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "ad8aec3990",
+        "question_hash": "1d6ccebc4d",
+        "passage": [
+          {
+            "hint": "Probation",
+            "bullet": "Probation → supervised community monitoring of offenders introduced under the 1907 Probation of Offenders Act"
+          },
+          {
+            "hint": "Community Service Orders",
+            "bullet": "Community Service Orders → non-custodial penalty introduced in 1972 requiring unpaid work to pay back the local community"
+          },
+          {
+            "hint": "Electronic tagging",
+            "bullet": "Electronic tagging → ankle-bracelet monitoring introduced in the 1990s to enforce strict home curfews outside prison"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Authorities and Local Communities",
+            "bullet": "Authorities and Local Communities: Mollington Neighbourhood Watch → Inside professional police headquarters, complex modern crimes demanded specialist squads"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE PROBLEM",
+            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+          },
+          {
+            "badge": "CHAIN OF CONSEQUENCE",
+            "stem": "Allowing ____________ to continue threatened to spark ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: One ultimate Victorian punishment, however, could never rehabilitate or correct a mistake: the hangman’s noose...",
+        "prose_fp": "91a2d240"
+      }
+    ],
+    "lesson_4_4": [
+      {
+        "stage": 1,
+        "prose_hash": "91768946c0",
+        "question_hash": "9a945011a1",
+        "passage": [
+          {
+            "hint": "1933 Act",
+            "bullet": "1933 Act → law raising the minimum age for capital execution in Britain to eighteen"
+          },
+          {
+            "hint": "Timothy Evans",
+            "bullet": "Timothy Evans → innocent man hanged in 1950 for Rillington Place murders actually committed by neighbour John Christie"
+          },
+          {
+            "hint": "John Christie",
+            "bullet": "John Christie → serial killer and prosecution witness whose 1953 arrest proved Timothy Evans had been wrongfully hanged"
+          }
+        ],
+        "context": [
+          {
+            "hint": "First World War Conscientious Objectors",
+            "bullet": "First World War Conscientious Objectors: 1916 Tribunals and Hard Labour → Shocked by seventy-three prisoner deaths, the government handled conscription very differently in 1939"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMPETING PRESSURES",
+            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+          },
+          {
+            "badge": "DECISIVE FACTOR",
+            "stem": "The crucial reason was ____________, which meant that ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Alongside wider pressures such as ____________, this forced..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: In the very same winter of 1952–53, a Croydon warehouse burglary exposed an equally troubling injustice...",
+        "prose_fp": "fad8d8c7"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "196d1c68e1",
+        "question_hash": "c5c159933b",
+        "passage": [
+          {
+            "hint": "Derek Bentley",
+            "bullet": "Derek Bentley → vulnerable 19-year-old hanged in January 1953 under joint enterprise for PC Sidney Miles’s murder"
+          },
+          {
+            "hint": "Christopher Craig",
+            "bullet": "Christopher Craig → sixteen-year-old armed accomplice who fatally shot PC Miles on the Croydon roof but escaped hanging due to his age"
+          },
+          {
+            "hint": "Joint enterprise",
+            "bullet": "Joint enterprise → legal doctrine under which an accomplice in a crime could be convicted of murder even without firing the weapon"
+          }
+        ],
+        "context": [
+          {
+            "hint": "First World War Conscientious Objectors",
+            "bullet": "First World War Conscientious Objectors: 1916 Tribunals and Hard Labour → Shocked by seventy-three prisoner deaths, the government handled conscription very differently in 1939"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Inside Parliament and outside Wandsworth Prison, the sentence sparked unprecedented public uproar...",
+        "prose_fp": "a9589424"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "e0b0e8cc12",
+        "question_hash": "021631daf7",
+        "passage": [
+          {
+            "hint": "200 MPs",
+            "bullet": "200 MPs → number of Parliamentarians who backed an urgent motion to reprieve Derek Bentley in January 1953"
+          },
+          {
+            "hint": "Wandsworth",
+            "bullet": "Wandsworth → south-west London prison where Derek Bentley was executed on 28 January 1953"
+          },
+          {
+            "hint": "Ruth Ellis",
+            "bullet": "Ruth Ellis → twenty-eight-year-old abuse victim hanged in July 1955—the final woman executed in British history"
+          }
+        ],
+        "context": [
+          {
+            "hint": "First World War Conscientious Objectors",
+            "bullet": "First World War Conscientious Objectors: 1916 Tribunals and Hard Labour → Shocked by seventy-three prisoner deaths, the government handled conscription very differently in 1939"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Under mounting parliamentary pressure, the government attempted a half-way compromise in 1957...",
+        "prose_fp": "f28e1675"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "b91ebae79f",
+        "question_hash": "b1d83c2e92",
+        "passage": [
+          {
+            "hint": "1957 Homicide Act",
+            "bullet": "1957 Homicide Act → compromise statute introducing diminished responsibility and limiting hanging to five categories of capital murder"
+          },
+          {
+            "hint": "Sydney Silverman",
+            "bullet": "Sydney Silverman → labour MP whose tireless campaigning and 1965 Private Member’s Bill ended hanging for murder"
+          },
+          {
+            "hint": "1965 Abolition Act",
+            "bullet": "1965 Abolition Act → statute suspending the death penalty for murder, made permanent in 1969"
+          }
+        ],
+        "context": [
+          {
+            "hint": "First World War Conscientious Objectors",
+            "bullet": "First World War Conscientious Objectors: 1916 Tribunals and Hard Labour → Shocked by seventy-three prisoner deaths, the government handled conscription very differently in 1939"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________, control over ____________ transformed daily life by..."
+          },
+          {
+            "badge": "LIMITS & REACH",
+            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Linking this to earlier developments in ____________ shows how..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Even after 1969, two final legal loose ends—treason laws and Bentley’s own name—awaited 1998...",
+        "prose_fp": "f19a213a"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "def54d2a23",
+        "question_hash": "4acf3702ba",
+        "passage": [
+          {
+            "hint": "1998",
+            "bullet": "1998 → year Britain both abolished the death penalty for treason/piracy AND overturned Derek Bentley’s conviction"
+          },
+          {
+            "hint": "Iris Bentley",
+            "bullet": "Iris Bentley → derek Bentley’s sister whose 45-year justice campaign won his 1993 pardon and 1998 posthumous acquittal"
+          },
+          {
+            "hint": "Human Rights Act",
+            "bullet": "Human Rights Act → 1998 statute locking complete abolition of the death penalty into UK law"
+          }
+        ],
+        "context": [
+          {
+            "hint": "First World War Conscientious Objectors",
+            "bullet": "First World War Conscientious Objectors: 1916 Tribunals and Hard Labour → Shocked by seventy-three prisoner deaths, the government handled conscription very differently in 1939"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of mps ahead of polls, 1998 complete abolition and iris bentley’s victory was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Next in Key Topic 5, we zoom back into Victorian Whitechapel to investigate H Division in action...",
+        "prose_fp": "ea62e065"
+      }
+    ],
+    "lesson_5_1": [
+      {
+        "stage": 1,
+        "prose_hash": "1e1a867c88",
+        "question_hash": "2386dea351",
+        "passage": [
+          {
+            "hint": "Rookeries",
+            "bullet": "Rookeries → dense, overcrowded Whitechapel slum districts of narrow alleys and subdivided tenements"
+          },
+          {
+            "hint": "Flower and Dean Street",
+            "bullet": "Flower and Dean Street → notorious Whitechapel rookery street alongside Dorset Street shaded black on Booth’s poverty map"
+          },
+          {
+            "hint": "Overflowing privies",
+            "bullet": "Overflowing privies → shared outdoor cesspit toilets whose leaking waste contaminated Whitechapel cellars and water"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Early Limits on Hanging and the",
+            "bullet": "Early Limits on Hanging and the Timothy Evans Miscarriage → In the very same winter of 1952–53, a Croydon warehouse burglary exposed an equally troubling injustice"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Shocked by slum epidemics, Parliament and philanthropists attempted model housing clearances...",
+        "prose_fp": "bca1f393"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "b712bf5786",
+        "question_hash": "aecc8d6886",
+        "passage": [
+          {
+            "hint": "1875 Artisans’ Dwellings Act",
+            "bullet": "1875 Artisans’ Dwellings Act → law empowering local authorities to demolish insanitary slums for model working-class housing"
+          },
+          {
+            "hint": "Peabody Estate",
+            "bullet": "Peabody Estate → 11-block, 286-flat sanitary housing complex opened off Royal Mint Street in 1881"
+          },
+          {
+            "hint": "Three to six shillings",
+            "bullet": "Three to six shillings → typical weekly rent at the 1881 Peabody Estate—too expensive for poorest casual workers"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Early Limits on Hanging and the",
+            "bullet": "Early Limits on Hanging and the Timothy Evans Miscarriage → In the very same winter of 1952–53, a Croydon warehouse burglary exposed an equally troubling injustice"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: For East Enders unable to pay rent at all, only the dreaded workhouse or charity remained...",
+        "prose_fp": "e178c337"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "f42fcb5fa2",
+        "question_hash": "4317cf3292",
+        "passage": [
+          {
+            "hint": "Baker’s Row",
+            "bullet": "Baker’s Row → site of Whitechapel’s strict workhouse casual wards alongside the South Grove infirmary"
+          },
+          {
+            "hint": "Oakum-picking",
+            "bullet": "Oakum-picking → painful workhouse labour unpicking tarred old ship ropes to caulk wooden hulls"
+          },
+          {
+            "hint": "Thomas Barnardo",
+            "bullet": "Thomas Barnardo → doctor who opened Stepney Causeway ragged school and children’s homes from 1870"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Early Limits on Hanging and the",
+            "bullet": "Early Limits on Hanging and the Timothy Evans Miscarriage → In the very same winter of 1952–53, a Croydon warehouse burglary exposed an equally troubling injustice"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of whitechapel workhouses, casual wards & barnardo’s homes was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Outside the workhouse gates, sweated workshops trapped thousands in working poverty...",
+        "prose_fp": "9a5da3a5"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "7b065ead49",
+        "question_hash": "1704e40a7c",
+        "passage": [
+          {
+            "hint": "Sweated trades",
+            "bullet": "Sweated trades → low-paid tailoring, bootmaking, and matchbox piecework done for long hours in cramped rooms"
+          },
+          {
+            "hint": "Charles Booth’s survey",
+            "bullet": "Charles Booth’s survey → 1886–89 social investigation proving 35"
+          },
+          {
+            "hint": "35.7%",
+            "bullet": "35.7% → proportion of East London’s population found living in poverty by Charles Booth in 1889"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Early Limits on Hanging and the",
+            "bullet": "Early Limits on Hanging and the Timothy Evans Miscarriage → In the very same winter of 1952–53, a Croydon warehouse burglary exposed an equally troubling injustice"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of sweated trades, booth’s 1889 survey & inner-city discontent was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Booth’s black-shaded streets highlighted the direct link between slum misery and survival crime...",
+        "prose_fp": "e3ffc897"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "bff54f9be8",
+        "question_hash": "878964dc7c",
+        "passage": [
+          {
+            "hint": "Fourpence",
+            "bullet": "Fourpence → nightly price of a single lodging-house bed that drove penniless residents to petty theft"
+          },
+          {
+            "hint": "Prostitution",
+            "bullet": "Prostitution → survival trade of ~1,200 destitute Whitechapel women excluded from regular living-wage work"
+          },
+          {
+            "hint": "Alleys",
+            "bullet": "Alleys → dark, narrow rookery passages that shielded muggers and pickpockets from police pursuit"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Early Limits on Hanging and the",
+            "bullet": "Early Limits on Hanging and the Timothy Evans Miscarriage → In the very same winter of 1952–53, a Croydon warehouse burglary exposed an equally troubling injustice"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of links between the environment and crime in whitechapel was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Compounding slum poverty, casual dock work and rapid 1880s migration created a restless, transient community...",
+        "prose_fp": "62cd06f5"
+      }
+    ],
+    "lesson_5_2": [
+      {
+        "stage": 1,
+        "prose_hash": "decc39fd1e",
+        "question_hash": "957b1b8465",
+        "passage": [
+          {
+            "hint": "London Docks",
+            "bullet": "London Docks → thames-side port south of Whitechapel where casual labourers competed daily for irregular unloading shifts"
+          },
+          {
+            "hint": "Call-on",
+            "bullet": "Call-on → dawn dock-gate scramble where foremen picked casual workers for just a few hours’ pay"
+          },
+          {
+            "hint": "Bell Foundry",
+            "bullet": "Bell Foundry → long-established Whitechapel Road metalworks—one of few steady industrial employers in the district"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Rookeries, Overcrowding & Unsanitary Slums",
+            "bullet": "Rookeries, Overcrowding & Unsanitary Slums → Shocked by slum epidemics, Parliament and philanthropists attempted model housing clearances"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "REGIONAL OR SOCIAL DIVIDE",
+            "stem": "While ____________ favoured ____________, rival groups demanded..."
+          },
+          {
+            "badge": "AVOIDING CRISIS",
+            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Combined with earlier challenges over ____________, this meant..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Unable to rent permanent rooms, thousands of casual workers slept nightly in common lodging houses...",
+        "prose_fp": "ceedb56e"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "22b43d8328",
+        "question_hash": "25e204b35b",
+        "passage": [
+          {
+            "hint": "Common lodging houses",
+            "bullet": "Common lodging houses → private nightly \"doss-houses\" renting ~8,500 transient beds for 4d or 8d"
+          },
+          {
+            "hint": "Two-penny hangover",
+            "bullet": "Two-penny hangover → 2d lodging arrangement where destitute sleepers leaned over a stretched rope cut loose at dawn"
+          },
+          {
+            "hint": "Fluctuating population",
+            "bullet": "Fluctuating population → constantly shifting body of temporary inhabitants lacking stable community ties or fixed addresses"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Rookeries, Overcrowding & Unsanitary Slums",
+            "bullet": "Rookeries, Overcrowding & Unsanitary Slums → Shocked by slum epidemics, Parliament and philanthropists attempted model housing clearances"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________, control over ____________ transformed daily life by..."
+          },
+          {
+            "badge": "LIMITS & REACH",
+            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Linking this to earlier developments in ____________ shows how..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Across the nineteenth century, successive waves of migration transformed Whitechapel’s streets even further...",
+        "prose_fp": "e7d8bdbf"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "81fa6e7373",
+        "question_hash": "3f3e16ab0d",
+        "passage": [
+          {
+            "hint": "Navvies",
+            "bullet": "Navvies → heavy manual labourers—often Irish migrants—who dug Victorian railways, roads, and docks"
+          },
+          {
+            "hint": "Fenians",
+            "bullet": "Fenians → armed Irish nationalist republicans whose 1880s London bombings fuelled anti-Irish suspicion"
+          },
+          {
+            "hint": "Special Branch",
+            "bullet": "Special Branch → specialist Scotland Yard counter-terrorist unit founded in 1883 to watch Fenians and political radicals"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Rookeries, Overcrowding & Unsanitary Slums",
+            "bullet": "Rookeries, Overcrowding & Unsanitary Slums → Shocked by slum epidemics, Parliament and philanthropists attempted model housing clearances"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of irish migrants, dock navvies & fenian fears was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: After 1881, an even larger wave of refugees arrived in Whitechapel fleeing tsarist terror in Eastern Europe...",
+        "prose_fp": "b9032861"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "115a95219d",
+        "question_hash": "0af9859376",
+        "passage": [
+          {
+            "hint": "Pogroms",
+            "bullet": "Pogroms → violent, organised anti-Jewish mob attacks across the Russian Empire after Tsar Alexander II’s 1881 assassination"
+          },
+          {
+            "hint": "Yiddish",
+            "bullet": "Yiddish → everyday Eastern European Jewish language spoken by 1880s Russian and Polish arrivals in Spitalfields"
+          },
+          {
+            "hint": "Jewish Board of Guardians",
+            "bullet": "Jewish Board of Guardians → self-help charity providing kosher food, loans, and shelter so Jewish refugees avoided Whitechapel workhouses"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Rookeries, Overcrowding & Unsanitary Slums",
+            "bullet": "Rookeries, Overcrowding & Unsanitary Slums → Shocked by slum epidemics, Parliament and philanthropists attempted model housing clearances"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of 1880s russian pogroms & eastern european jewish refugees was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Rapid overcrowding, sweatshop competition, and radical politics soon ignited ugly anti-immigrant resentment...",
+        "prose_fp": "625a1934"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "46ecbde920",
+        "question_hash": "f2b4d4f330",
+        "passage": [
+          {
+            "hint": "Sabbath",
+            "bullet": "Sabbath → jewish holy day of rest on Saturday, after which observant tailors worked on Christian Sundays"
+          },
+          {
+            "hint": "Arbeter Fraint",
+            "bullet": "Arbeter Fraint → yiddish socialist/anarchist newspaper linked to Whitechapel’s Berner Street radical club"
+          },
+          {
+            "hint": "Attacks on Jewish people",
+            "bullet": "Attacks on Jewish people → antisemitic street assaults fuelled by job competition and xenophobic 1888 press rumours"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Rookeries, Overcrowding & Unsanitary Slums",
+            "bullet": "Rookeries, Overcrowding & Unsanitary Slums → Shocked by slum epidemics, Parliament and philanthropists attempted model housing clearances"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of sweatshop rivalry, radical clubs & anti-jewish attacks was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Managing all these social, ethnic, and political flashpoints fell onto the stretched shoulders of H Division...",
+        "prose_fp": "794baea2"
+      }
+    ],
+    "lesson_5_3": [
+      {
+        "stage": 1,
+        "prose_hash": "9a22604694",
+        "question_hash": "58256cc7ba",
+        "passage": [
+          {
+            "hint": "Police recruits",
+            "bullet": "Police recruits → mostly rural farm labourers and former soldiers drawn to the Met by steady 24s weekly pay, despite high turnover"
+          },
+          {
+            "hint": "Trial of the Detectives",
+            "bullet": "Trial of the Detectives → 1877 corruption scandal at Scotland Yard that led directly to the creation of CID in 1878"
+          },
+          {
+            "hint": "CID",
+            "bullet": "CID → plain-clothes Criminal Investigation Department founded by Howard Vincent in 1878 to detect serious crime"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Casual Dock Labour, Sweatshops & Unemployment",
+            "bullet": "Casual Dock Labour, Sweatshops & Unemployment → Unable to rent permanent rooms, thousands of casual workers slept nightly in common lodging houses"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of the metropolitan police, rural recruits & the 1878 cid was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Political control from Whitehall and a military Commissioner soon worsened relations with working-class Londoners...",
+        "prose_fp": "a2206b3b"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "47b3ce20f6",
+        "question_hash": "4637ea653f",
+        "passage": [
+          {
+            "hint": "Home Secretary",
+            "bullet": "Home Secretary → cabinet minister exercising direct government control over the Metropolitan Police"
+          },
+          {
+            "hint": "Sir Charles Warren",
+            "bullet": "Sir Charles Warren → former army general appointed Met Commissioner whose military style alienated workers and CID alike"
+          },
+          {
+            "hint": "Bloody Sunday",
+            "bullet": "Bloody Sunday → 13 November 1887 Trafalgar Square clash where Warren’s 4,000 police and soldiers violently dispersed unemployed marchers"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Casual Dock Labour, Sweatshops & Unemployment",
+            "bullet": "Casual Dock Labour, Sweatshops & Unemployment → Unable to rent permanent rooms, thousands of casual workers slept nightly in common lodging houses"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMPETING PRESSURES",
+            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+          },
+          {
+            "badge": "DECISIVE FACTOR",
+            "stem": "The crucial reason was ____________, which meant that ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Alongside wider pressures such as ____________, this forced..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Inside Whitechapel itself, everyday street order rested on H Division at Leman Street station...",
+        "prose_fp": "1115ab9f"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "48f691271d",
+        "question_hash": "7e6e3140c5",
+        "passage": [
+          {
+            "hint": "H Division",
+            "bullet": "H Division → metropolitan Police division headquartered at Leman Street responsible for Whitechapel"
+          },
+          {
+            "hint": "Beat constable",
+            "bullet": "Beat constable → uniformed foot officer patrolling a fixed street route to deter crime and question suspects"
+          },
+          {
+            "hint": "Bullseye lantern",
+            "bullet": "Bullseye lantern → belt-worn police oil lamp with a convex glass lens and sliding shutter used in unlit alleys"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Casual Dock Labour, Sweatshops & Unemployment",
+            "bullet": "Casual Dock Labour, Sweatshops & Unemployment → Unable to rent permanent rooms, thousands of casual workers slept nightly in common lodging houses"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+          },
+          {
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Stepping off main roads into dark rookery courts made the beat constable’s job perilous...",
+        "prose_fp": "fbd4838e"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "eed3265313",
+        "question_hash": "a06b26278d",
+        "passage": [
+          {
+            "hint": "Courts",
+            "bullet": "Courts → enclosed, unlit brick courtyards reached through narrow tunnel archways off main Whitechapel streets"
+          },
+          {
+            "hint": "Pea-soup fogs",
+            "bullet": "Pea-soup fogs → thick, coal-smoke East End fogs that reduced visibility to a single yard on autumn and winter nights"
+          },
+          {
+            "hint": "Leman Street",
+            "bullet": "Leman Street → main police station headquarters of Metropolitan Police H Division in Whitechapel"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Casual Dock Labour, Sweatshops & Unemployment",
+            "bullet": "Casual Dock Labour, Sweatshops & Unemployment → Unable to rent permanent rooms, thousands of casual workers slept nightly in common lodging houses"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of policing dark rookeries, alleys, courts & hostile crowds was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Inside those dark courts, six entrenched patterns of crime and antisocial behaviour stretched H Division daily...",
+        "prose_fp": "581ab1c6"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "1b59de7c3d",
+        "question_hash": "0db67174e4",
+        "passage": [
+          {
+            "hint": "Protection rackets",
+            "bullet": "Protection rackets → extortion schemes where gangs demanded regular cash from shopkeepers under threat of violence and smashed property"
+          },
+          {
+            "hint": "Bessarabian Tigers",
+            "bullet": "Bessarabian Tigers → notorious Whitechapel extortion gang alongside the Odessians who terrorised East End businesses"
+          },
+          {
+            "hint": "Antisocial behaviour",
+            "bullet": "Antisocial behaviour → street drunkenness, rowdy pub fights, and public disorder that consumed H Division’s nightly patrols"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Casual Dock Labour, Sweatshops & Unemployment",
+            "bullet": "Casual Dock Labour, Sweatshops & Unemployment → Unable to rent permanent rooms, thousands of casual workers slept nightly in common lodging houses"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of alcohol, prostitution, gangs, rackets & street violence was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: In autumn 1888, five brutal murders exposed every detective and jurisdictional weakness at once...",
+        "prose_fp": "840a7717"
+      }
+    ],
+    "lesson_5_4": [
+      {
+        "stage": 1,
+        "prose_hash": "60635a7246",
+        "question_hash": "7e7786517f",
+        "passage": [
+          {
+            "hint": "Frederick Abberline",
+            "bullet": "Frederick Abberline → experienced Scotland Yard CID Inspector assigned to lead street-level detective inquiries in Whitechapel in 1888"
+          },
+          {
+            "hint": "Wynne Baxter",
+            "bullet": "Wynne Baxter → east Middlesex Coroner whose detailed public inquests and surgical sketches examined victims’ injuries"
+          },
+          {
+            "hint": "Bertillon",
+            "bullet": "Bertillon → french criminologist whose system of body measurements and mugshots the Met adopted after 1888 before 1901 fingerprinting"
+          }
+        ],
+        "context": [
+          {
+            "hint": "The Metropolitan Police, Rural Recruits &",
+            "bullet": "The Metropolitan Police, Rural Recruits & the 1878 CID → Political control from Whitehall and a military Commissioner soon worsened relations with working-class Londoners"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+          },
+          {
+            "badge": "CHANGE & CONTINUITY",
+            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Forensic limits were worsened on 30 September 1888 when the killer crossed a rival police boundary...",
+        "prose_fp": "ecfff7db"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "4556a83f7c",
+        "question_hash": "fe5e7c2a77",
+        "passage": [
+          {
+            "hint": "City of London Police",
+            "bullet": "City of London Police → independent police force under Major Henry Smith guarding London’s Square Mile, including Mitre Square"
+          },
+          {
+            "hint": "Mitre Square",
+            "bullet": "Mitre Square → aldgate courtyard inside City of London Police territory where Catherine Eddowes was murdered on 30 September 1888"
+          },
+          {
+            "hint": "Goulston Street",
+            "bullet": "Goulston Street → whitechapel street where Sir Charles Warren ordered a chalk graffito erased before City detectives photographed it"
+          }
+        ],
+        "context": [
+          {
+            "hint": "The Metropolitan Police, Rural Recruits &",
+            "bullet": "The Metropolitan Police, Rural Recruits & the 1878 CID → Political control from Whitehall and a military Commissioner soon worsened relations with working-class Londoners"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Meanwhile, lurid penny newspapers, hoax letters, and angry businessmen swamped detectives with false trails...",
+        "prose_fp": "1dac6107"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "f2bfca12b9",
+        "question_hash": "e0c6e335c9",
+        "passage": [
+          {
+            "hint": "Dear Boss letter",
+            "bullet": "Dear Boss letter → 25 September 1888 red-ink letter to the Central News Agency—widely deemed a journalist hoax—that invented the name \"Jack the Ripper\""
+          },
+          {
+            "hint": "Illustrated Police News",
+            "bullet": "Illustrated Police News → sensationalist penny weekly whose dramatic crime woodcuts inflamed public panic and criticism of police"
+          },
+          {
+            "hint": "Whitechapel Vigilance Committee",
+            "bullet": "Whitechapel Vigilance Committee → businessmen’s group chaired by George Lusk that hired private patrols and demanded a reward"
+          }
+        ],
+        "context": [
+          {
+            "hint": "The Metropolitan Police, Rural Recruits &",
+            "bullet": "The Metropolitan Police, Rural Recruits & the 1878 CID → Political control from Whitehall and a military Commissioner soon worsened relations with working-class Londoners"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of sensationalist press, hoax letters & the vigilance committee was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: To investigate Whitechapel accurately today, historians weigh eight local source types carefully...",
+        "prose_fp": "cbfcaf6f"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "15003ef15c",
+        "question_hash": "8864fc2016",
+        "passage": [
+          {
+            "hint": "Census returns",
+            "bullet": "Census returns → decennial household schedules listing rooms, birthplaces, and jobs—though missing transient dossers"
+          },
+          {
+            "hint": "Coroners’ reports",
+            "bullet": "Coroners’ reports → sworn inquest transcripts and post-mortem surgeon evidence"
+          },
+          {
+            "hint": "Local police records",
+            "bullet": "Local police records → h Division Leman Street Occurrence Books, beat diaries, and Thames Police Court charge sheets"
+          }
+        ],
+        "context": [
+          {
+            "hint": "The Metropolitan Police, Rural Recruits &",
+            "bullet": "The Metropolitan Police, Rural Recruits & the 1878 CID → Political control from Whitehall and a military Commissioner soon worsened relations with working-class Londoners"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of local whitechapel sources: census, booth, workhouse & coroners’ files was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Alongside local East End records, historians interrogate four key national source types for Q2 and Q2...",
+        "prose_fp": "2dc6ee67"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "03af4c549c",
+        "question_hash": "8a3ecd9354",
+        "passage": [
+          {
+            "hint": "MEPO 3",
+            "bullet": "MEPO 3 → national Archives Scotland Yard CID investigation files preserving Inspector Abberline’s 1888 witness and suspect reports"
+          },
+          {
+            "hint": "Old Bailey records of trials",
+            "bullet": "Old Bailey records of trials → verbatim transcripts of serious felony trials at London’s Central Criminal Court"
+          },
+          {
+            "hint": "Punch cartoons",
+            "bullet": "Punch cartoons → national satirical illustrations revealing educated attitudes toward policing and slums"
+          }
+        ],
+        "context": [
+          {
+            "hint": "The Metropolitan Police, Rural Recruits &",
+            "bullet": "The Metropolitan Police, Rural Recruits & the 1878 CID → Political control from Whitehall and a military Commissioner soon worsened relations with working-class Londoners"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of national sources, old bailey trials, punch & follow-up enquiries was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Together across KT1 to KT5, Whitechapel crystallises how environment, policing, media, and forensics interact in British justice.",
+        "prose_fp": "eb4997b8"
+      }
+    ]
+  }
+}

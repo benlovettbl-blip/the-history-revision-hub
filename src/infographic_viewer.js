@@ -1958,6 +1958,82 @@ function extractTopicExamQuestions(lesson, unitId, item) {
         model: q3.model || q3.model_tiers?.tier_16m?.text || q3.model_tiers?.tier_8m?.text || null,
       });
     }
+  } else if (unitId === 'crime_punishment') {
+    const q1 = rawQuestions.find(
+      (q) =>
+        q.type === 'similarity_difference_4m' ||
+        q.type === 'two_features_4m' ||
+        q.type === 'features' ||
+        (q.tariff && q.tariff.toLowerCase().includes('4 mark'))
+    );
+    if (q1) {
+      const isFeatures = /feature/i.test(`${q1.type || ''} ${q1.question || ''}`);
+      results.push({
+        id: 'q1',
+        pillLabel: isFeatures ? 'Q1: Two Features [4m]' : 'Q3: Similarity/Diff [4m]',
+        badge: isFeatures ? 'Edexcel Paper 1 (Sec A: Whitechapel) • Q1' : 'Edexcel Paper 1 (Sec B) • Q3 Comparison',
+        tariff: '4 Marks • 5 Mins',
+        prompt: q1.question,
+        stimulus: q1.prompt || null,
+        formulaTitle: isFeatures ? 'Two Supported Features Formula' : 'Cross-Era Comparison Formula',
+        formula: isFeatures
+          ? 'State Feature 1 [1m] + specific Whitechapel c1870–c1900 detail [1m]; repeat for Feature 2 [2m].'
+          : 'State one clear point of similarity or difference, backed by specific evidence from both named eras.',
+        tip: q1.examiner_tip || 'Keep both eras or features distinct and anchor every claim with precise dates, laws, or places.',
+        model: q1.model || q1.model_tiers?.tier_4m?.text || null,
+      });
+    }
+
+    const q2 = rawQuestions.find(
+      (q) =>
+        q.type === 'causal_explanation_12m' ||
+        q.type === 'explain_why_12' ||
+        q.type === 'causation' ||
+        (q.tariff && q.tariff.includes('12 mark'))
+    );
+    if (q2) {
+      results.push({
+        id: 'q2',
+        pillLabel: 'Q4: Explain Why [12m]',
+        badge: 'Edexcel Paper 1 (Sec B) • Q4 Explain Why',
+        tariff: '12 Marks • 18 Mins',
+        prompt: q2.question,
+        stimulus: q2.prompt || null,
+        formulaTitle: 'Three PEEL Factors Formula',
+        formula:
+          '2 stimulus points + 1 independent own-knowledge factor. Explain how each factor directly drove continuity or change.',
+        tip:
+          q2.examiner_tip ||
+          'Categorise factors clearly (Church, Monarchs/Government, Social Attitudes, Science & Technology, Reformers).',
+        model: q2.model || q2.model_tiers?.tier_12m?.text || null,
+      });
+    }
+
+    const q3 = rawQuestions.find(
+      (q) =>
+        q.type === 'judgement_essay_16m' ||
+        q.type === 'source_utility_8m' ||
+        q.type === 'utility' ||
+        q.type === 'verdict' ||
+        (q.tariff && (q.tariff.includes('16 mark') || q.tariff.includes('8 mark')))
+    );
+    if (q3) {
+      const isEssay = /16|essay|verdict/i.test(`${q3.type || ''} ${q3.tariff || ''}`);
+      results.push({
+        id: 'q3',
+        pillLabel: isEssay ? 'Q5/Q6: Essay [16+4m]' : 'Q2(a): Utility [8m]',
+        badge: isEssay ? 'Edexcel Paper 1 (Sec B) • Q5/Q6 Judgement Essay' : 'Edexcel Paper 1 (Sec A: Whitechapel) • Q2(a) Utility',
+        tariff: isEssay ? '16 Marks + 4 SPaG • 25 Mins' : '8 Marks • 14 Mins',
+        prompt: q3.question,
+        stimulus: q3.prompt || null,
+        formulaTitle: isEssay ? 'Balanced Criteria Judgement Formula' : 'Content, Provenance & Context Formula',
+        formula: isEssay
+          ? 'Weigh the named factor against two rival factors across the specified timeframe, concluding with a criteria-led verdict.'
+          : 'Evaluate utility of both Sources A and B using Content, Provenance (NOP), and Whitechapel c1870–c1900 own knowledge.',
+        tip: q3.examiner_tip || 'Reach a sustained judgement explaining why one factor was most decisive.',
+        model: q3.model || q3.model_tiers?.tier_16m?.text || q3.model_tiers?.tier_8m?.text || null,
+      });
+    }
   } else if (unitId === 'edexcel_medicine') {
     // 1. Q3 Similarity/Difference [4m] or Western Front Inference [4m]
     const q1 = rawQuestions.find(

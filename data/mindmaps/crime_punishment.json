@@ -1,0 +1,2686 @@
+{
+  "unitId": "crime_punishment",
+  "schemaVersion": "v9-5ring-twigs",
+  "optionCode": "1HI0/10",
+  "paperType": "Paper 1",
+  "paperLabel": "Paper 1 · Thematic Study & Historic Environment",
+  "courseTitle": "Crime and Punishment in Britain & Whitechapel",
+  "examDateBoundary": "c1000–present & c1870–c1900",
+  "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0). Independent educational resource — not endorsed by Pearson.",
+  "root": {
+    "id": "root",
+    "tier": 0,
+    "label": "Crime & Punishment, c1000–Now",
+    "subLabel": "Edexcel Option 10",
+    "dateChip": "c1000–Present",
+    "gloss": "Pearson Edexcel Option 10 (1HI0/10) tracing crime definitions, law enforcement, and punishment in Britain (c1000–present) plus Whitechapel (c1870–c1900).",
+    "children": [
+      {
+        "id": "kt1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#991b1b",
+        "label": "KT1: Medieval England",
+        "dateChip": "c1000–c1500",
+        "lessonIndex": 0,
+        "lessonId": "lesson_1_1",
+        "stageIndex": 0,
+        "searchTerm": "Forest Laws",
+        "gloss": "c1000–c1500: Crimes against the person, property and authority including poaching as a social crime; shifting crime definitions after the Norman Conquest including William I’s Forest Laws; authorities and local communities in law enforcement in Anglo-Saxon, Norman and later medieval England including tithings, the hue and cry and the parish constable; emphasis on deterrence and retribution, use of fines, corporal and capital punishment, use and end of the Saxon Wergild; influence of the Church in the early thirteenth century including Sanctuary, Benefit of Clergy, use of trial by ordeal and why it ended.",
+        "children": [
+          {
+            "id": "kt1_1",
+            "code": "1.1",
+            "tier": 2,
+            "label": "1.1 Medieval Crime & Forest Laws",
+            "dateChip": "c1000–c1500",
+            "lessonIndex": 0,
+            "lessonId": "lesson_1_1",
+            "stageIndex": 0,
+            "searchTerm": "Forest Laws",
+            "q2Chain": "Anglo-Saxon person/property/authority codes → 1066 Norman Conquest & Murdrum fine → William I’s Forest Laws & poaching as social crime",
+            "gloss": "Crimes against the person, property and authority (including poaching as social crime); shifting crime definitions after the Norman Conquest (including William I’s Forest Laws).",
+            "children": [
+              {
+                "id": "kt1_1_s1",
+                "tier": 3,
+                "label": "Person, Property, Authority & Poaching",
+                "dateChip": "c1000–1500",
+                "lessonIndex": 0,
+                "lessonId": "lesson_1_1",
+                "stageIndex": 0,
+                "searchTerm": "poaching",
+                "gloss": "Crimes against the person (murder, assault), property (theft, arson) and authority (treason, rebellion), including poaching as a social crime.",
+                "children": [
+                  {
+                    "id": "kt1_1_s1_c1",
+                    "tier": 4,
+                    "tag": "Continuity",
+                    "label": "Theft, Murder & Royal Law Codes",
+                    "lessonIndex": 0,
+                    "lessonId": "lesson_1_1",
+                    "stageIndex": 0,
+                    "searchTerm": "authority",
+                    "gloss": "Petty theft, assault & murder stayed crimes; Henry II standardised royal Common Law 1154.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Petty theft, assault & murder stayed crimes",
+                        "lessonIndex": 0,
+                        "lessonId": "lesson_1_1",
+                        "stageIndex": 0,
+                        "searchTerm": "authority",
+                        "gloss": "Petty theft, assault & murder stayed crimes"
+                      },
+                      {
+                        "id": "kt1_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Henry II standardised royal Common Law 1154",
+                        "lessonIndex": 0,
+                        "lessonId": "lesson_1_1",
+                        "stageIndex": 0,
+                        "searchTerm": "authority",
+                        "gloss": "Henry II standardised royal Common Law 1154"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s1_q1",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ Poaching Viewed as a Social Crime",
+                    "lessonIndex": 1,
+                    "lessonId": "lesson_1_2",
+                    "stageIndex": 1,
+                    "searchTerm": "poaching",
+                    "gloss": "Peasants hunted rabbits & deer for survival; Neighbours sheltered poachers from foresters.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s1_q1_t1",
+                        "tier": 5,
+                        "label": "Peasants hunted rabbits & deer for survival",
+                        "lessonIndex": 1,
+                        "lessonId": "lesson_1_2",
+                        "stageIndex": 1,
+                        "searchTerm": "poaching",
+                        "gloss": "Peasants hunted rabbits & deer for survival"
+                      },
+                      {
+                        "id": "kt1_1_s1_q1_t2",
+                        "tier": 5,
+                        "label": "Neighbours sheltered poachers from foresters",
+                        "lessonIndex": 1,
+                        "lessonId": "lesson_1_2",
+                        "stageIndex": 1,
+                        "searchTerm": "poaching",
+                        "gloss": "Neighbours sheltered poachers from foresters"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_1_s2",
+                "tier": 3,
+                "label": "Norman Conquest & William I’s Forest Laws",
+                "dateChip": "1066–1087",
+                "lessonIndex": 1,
+                "lessonId": "lesson_1_2",
+                "stageIndex": 1,
+                "searchTerm": "Forest Laws",
+                "gloss": "Shifting crime definitions after the Norman Conquest (1066) including rebellions, the Murdrum fine, and William I’s Forest Laws.",
+                "children": [
+                  {
+                    "id": "kt1_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "1066 Rebellions & Murdrum Fine",
+                    "lessonIndex": 1,
+                    "lessonId": "lesson_1_2",
+                    "stageIndex": 0,
+                    "searchTerm": "Murdrum",
+                    "gloss": "Harrying of the North crushed 1069–70 rebels; Murdrum fine taxed hundred if Norman slain.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Harrying of the North crushed 1069–70 rebels",
+                        "lessonIndex": 1,
+                        "lessonId": "lesson_1_2",
+                        "stageIndex": 0,
+                        "searchTerm": "Murdrum",
+                        "gloss": "Harrying of the North crushed 1069–70 rebels"
+                      },
+                      {
+                        "id": "kt1_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Murdrum fine taxed hundred if Norman slain",
+                        "lessonIndex": 1,
+                        "lessonId": "lesson_1_2",
+                        "stageIndex": 0,
+                        "searchTerm": "Murdrum",
+                        "gloss": "Murdrum fine taxed hundred if Norman slain"
+                      }
+                    ],
+                    "forTheme": "Government"
+                  },
+                  {
+                    "id": "kt1_1_s2_q1",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ William I’s Forest Laws Enclosed 30%",
+                    "lessonIndex": 1,
+                    "lessonId": "lesson_1_2",
+                    "stageIndex": 1,
+                    "searchTerm": "Forest Laws",
+                    "gloss": "Evicted villages to create Royal Forests; Banned unlicensed hunting, dogs & wood-cutting.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_q1_t1",
+                        "tier": 5,
+                        "label": "Evicted villages to create Royal Forests",
+                        "lessonIndex": 1,
+                        "lessonId": "lesson_1_2",
+                        "stageIndex": 1,
+                        "searchTerm": "Forest Laws",
+                        "gloss": "Evicted villages to create Royal Forests"
+                      },
+                      {
+                        "id": "kt1_1_s2_q1_t2",
+                        "tier": 5,
+                        "label": "Banned unlicensed hunting, dogs & wood-cutting",
+                        "lessonIndex": 1,
+                        "lessonId": "lesson_1_2",
+                        "stageIndex": 1,
+                        "searchTerm": "Forest Laws",
+                        "gloss": "Banned unlicensed hunting, dogs & wood-cutting"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_2",
+            "code": "1.2",
+            "tier": 2,
+            "label": "1.2 Tithings, Constables & Wergild",
+            "dateChip": "c1000–c1500",
+            "lessonIndex": 0,
+            "lessonId": "lesson_1_1",
+            "stageIndex": 1,
+            "searchTerm": "Wergild",
+            "q2Chain": "Anglo-Saxon tithings & hue and cry → Norman combat & 1285 parish constables / 1361 JPs → Wergild replaced by royal deterrence",
+            "gloss": "Authorities and local communities in law enforcement in Anglo-Saxon, Norman and later medieval England (tithings, hue and cry, parish constable); emphasis on deterrence and retribution, fines, corporal and capital punishment; use and end of the Saxon Wergild.",
+            "children": [
+              {
+                "id": "kt1_2_s1",
+                "tier": 3,
+                "label": "Tithings, Hue & Cry & Parish Constable",
+                "dateChip": "c1000–1500",
+                "lessonIndex": 0,
+                "lessonId": "lesson_1_1",
+                "stageIndex": 1,
+                "searchTerm": "hue and cry",
+                "gloss": "Authorities and local communities in Anglo-Saxon, Norman and later medieval England: tithings, the hue and cry, trial by combat, parish constable, and 1361 JPs.",
+                "children": [
+                  {
+                    "id": "kt1_2_s1_c1",
+                    "tier": 4,
+                    "tag": "Continuity",
+                    "label": "Ten-Man Tithings & Village Hue and Cry",
+                    "lessonIndex": 0,
+                    "lessonId": "lesson_1_1",
+                    "stageIndex": 1,
+                    "searchTerm": "tithings",
+                    "gloss": "Men aged 12+ bound in ten-man tithings; Villagers chased suspects on hue and cry shout.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Men aged 12+ bound in ten-man tithings",
+                        "lessonIndex": 0,
+                        "lessonId": "lesson_1_1",
+                        "stageIndex": 1,
+                        "searchTerm": "tithings",
+                        "gloss": "Men aged 12+ bound in ten-man tithings"
+                      },
+                      {
+                        "id": "kt1_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Villagers chased suspects on hue and cry shout",
+                        "lessonIndex": 0,
+                        "lessonId": "lesson_1_1",
+                        "stageIndex": 1,
+                        "searchTerm": "tithings",
+                        "gloss": "Villagers chased suspects on hue and cry shout"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s1_q1",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ Parish Constables (1285) & JPs (1361)",
+                    "lessonIndex": 2,
+                    "lessonId": "lesson_1_3",
+                    "stageIndex": 2,
+                    "searchTerm": "parish constable",
+                    "gloss": "Unpaid parish constables led local arrests; 1361 Act let royal JPs judge Quarter Sessions.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s1_q1_t1",
+                        "tier": 5,
+                        "label": "Unpaid parish constables led local arrests",
+                        "lessonIndex": 2,
+                        "lessonId": "lesson_1_3",
+                        "stageIndex": 2,
+                        "searchTerm": "parish constable",
+                        "gloss": "Unpaid parish constables led local arrests"
+                      },
+                      {
+                        "id": "kt1_2_s1_q1_t2",
+                        "tier": 5,
+                        "label": "1361 Act let royal JPs judge Quarter Sessions",
+                        "lessonIndex": 2,
+                        "lessonId": "lesson_1_3",
+                        "stageIndex": 2,
+                        "searchTerm": "parish constable",
+                        "gloss": "1361 Act let royal JPs judge Quarter Sessions"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_2_s2",
+                "tier": 3,
+                "label": "Deterrence, Retribution & Saxon Wergild",
+                "dateChip": "c1000–1500",
+                "lessonIndex": 0,
+                "lessonId": "lesson_1_1",
+                "stageIndex": 3,
+                "searchTerm": "Wergild",
+                "gloss": "Emphasis on deterrence and retribution using fines, stocks, corporal and capital punishment, plus the use and Norman end of the Saxon Wergild.",
+                "children": [
+                  {
+                    "id": "kt1_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Saxon Wergild Paid Victims by Status",
+                    "lessonIndex": 0,
+                    "lessonId": "lesson_1_1",
+                    "stageIndex": 3,
+                    "searchTerm": "Wergild",
+                    "gloss": "Ranked blood-price prevented family feuds; Noble Wergild far exceeded serf compensation.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Ranked blood-price prevented family feuds",
+                        "lessonIndex": 0,
+                        "lessonId": "lesson_1_1",
+                        "stageIndex": 3,
+                        "searchTerm": "Wergild",
+                        "gloss": "Ranked blood-price prevented family feuds"
+                      },
+                      {
+                        "id": "kt1_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Noble Wergild far exceeded serf compensation",
+                        "lessonIndex": 0,
+                        "lessonId": "lesson_1_1",
+                        "stageIndex": 3,
+                        "searchTerm": "Wergild",
+                        "gloss": "Noble Wergild far exceeded serf compensation"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s2_q1",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ Normans Ended Wergild for Deterrence",
+                    "lessonIndex": 1,
+                    "lessonId": "lesson_1_2",
+                    "stageIndex": 3,
+                    "searchTerm": "deterrence",
+                    "gloss": "Fines went to the King instead of victims; Blinding, whipping & public hanging deterred.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_q1_t1",
+                        "tier": 5,
+                        "label": "Fines went to the King instead of victims",
+                        "lessonIndex": 1,
+                        "lessonId": "lesson_1_2",
+                        "stageIndex": 3,
+                        "searchTerm": "deterrence",
+                        "gloss": "Fines went to the King instead of victims"
+                      },
+                      {
+                        "id": "kt1_2_s2_q1_t2",
+                        "tier": 5,
+                        "label": "Blinding, whipping & public hanging deterred",
+                        "lessonIndex": 1,
+                        "lessonId": "lesson_1_2",
+                        "stageIndex": 3,
+                        "searchTerm": "deterrence",
+                        "gloss": "Blinding, whipping & public hanging deterred"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_3",
+            "code": "1.3",
+            "tier": 2,
+            "label": "1.3 Case Study: 13th-Century Church",
+            "dateChip": "c1200–1250",
+            "lessonIndex": 3,
+            "lessonId": "lesson_1_4",
+            "stageIndex": 0,
+            "searchTerm": "Sanctuary",
+            "q2Chain": "Separate Church courts & Benefit of Clergy → 40-day Sanctuary & exile → Pope Innocent III bans priestly ordeals (1215) → royal juries",
+            "gloss": "Influence of the Church on crime and punishment in the early thirteenth century: Sanctuary and Benefit of Clergy; the use of trial by ordeal and why it ended.",
+            "children": [
+              {
+                "id": "kt1_3_s1",
+                "tier": 3,
+                "label": "Sanctuary & Benefit of Clergy",
+                "dateChip": "c1200–1250",
+                "lessonIndex": 3,
+                "lessonId": "lesson_1_4",
+                "stageIndex": 1,
+                "searchTerm": "Benefit of Clergy",
+                "gloss": "Early thirteenth-century Church courts offered reform-minded Benefit of Clergy (neck-verse) and forty-day Sanctuary outside royal hanging.",
+                "children": [
+                  {
+                    "id": "kt1_3_s1_c1",
+                    "tier": 4,
+                    "tag": "Factor",
+                    "label": "Psalm 51 Neck-Verse & Church Courts",
+                    "lessonIndex": 3,
+                    "lessonId": "lesson_1_4",
+                    "stageIndex": 1,
+                    "searchTerm": "Benefit of Clergy",
+                    "gloss": "Literate men read Psalm 51 to escape gallows; Women excluded as women could not be priests.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Literate men read Psalm 51 to escape gallows",
+                        "lessonIndex": 3,
+                        "lessonId": "lesson_1_4",
+                        "stageIndex": 1,
+                        "searchTerm": "Benefit of Clergy",
+                        "gloss": "Literate men read Psalm 51 to escape gallows"
+                      },
+                      {
+                        "id": "kt1_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Women excluded as women could not be priests",
+                        "lessonIndex": 3,
+                        "lessonId": "lesson_1_4",
+                        "stageIndex": 1,
+                        "searchTerm": "Benefit of Clergy",
+                        "gloss": "Women excluded as women could not be priests"
+                      }
+                    ],
+                    "forTheme": "Church"
+                  },
+                  {
+                    "id": "kt1_3_s1_i1",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "→ 40-Day Church Sanctuary & Abjuration",
+                    "lessonIndex": 3,
+                    "lessonId": "lesson_1_4",
+                    "stageIndex": 2,
+                    "searchTerm": "Sanctuary",
+                    "gloss": "Cathedral knockers blocked arrest for 40 days; Fugitives stood trial or swore exile abroad.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s1_i1_t1",
+                        "tier": 5,
+                        "label": "Cathedral knockers blocked arrest for 40 days",
+                        "lessonIndex": 3,
+                        "lessonId": "lesson_1_4",
+                        "stageIndex": 2,
+                        "searchTerm": "Sanctuary",
+                        "gloss": "Cathedral knockers blocked arrest for 40 days"
+                      },
+                      {
+                        "id": "kt1_3_s1_i1_t2",
+                        "tier": 5,
+                        "label": "Fugitives stood trial or swore exile abroad",
+                        "lessonIndex": 3,
+                        "lessonId": "lesson_1_4",
+                        "stageIndex": 2,
+                        "searchTerm": "Sanctuary",
+                        "gloss": "Fugitives stood trial or swore exile abroad"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_3_s2",
+                "tier": 3,
+                "label": "Trial by Ordeal & Why It Ended (1215)",
+                "dateChip": "1215–1219",
+                "lessonIndex": 3,
+                "lessonId": "lesson_1_4",
+                "stageIndex": 3,
+                "searchTerm": "ordeal",
+                "gloss": "Use of trial by ordeal (hot iron, boiling water, cold water, consecrated bread) as God’s judgement and why it ended in 1215.",
+                "children": [
+                  {
+                    "id": "kt1_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Hot Iron, Water & Innocent III’s 1215 Ban",
+                    "lessonIndex": 3,
+                    "lessonId": "lesson_1_4",
+                    "stageIndex": 3,
+                    "searchTerm": "ordeal",
+                    "gloss": "Deadlocked courts tested guilt via God’s sign; Pope Innocent III banned priests in Nov 1215.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Deadlocked courts tested guilt via God’s sign",
+                        "lessonIndex": 3,
+                        "lessonId": "lesson_1_4",
+                        "stageIndex": 3,
+                        "searchTerm": "ordeal",
+                        "gloss": "Deadlocked courts tested guilt via God’s sign"
+                      },
+                      {
+                        "id": "kt1_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Pope Innocent III banned priests in Nov 1215",
+                        "lessonIndex": 3,
+                        "lessonId": "lesson_1_4",
+                        "stageIndex": 3,
+                        "searchTerm": "ordeal",
+                        "gloss": "Pope Innocent III banned priests in Nov 1215"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s2_q1",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ 1219 Shift to Twelve-Man Trial Juries",
+                    "lessonIndex": 3,
+                    "lessonId": "lesson_1_4",
+                    "stageIndex": 4,
+                    "searchTerm": "jury",
+                    "gloss": "Ordeals ended immediately across England; Henry III ordered secular jury verdicts 1219.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_q1_t1",
+                        "tier": 5,
+                        "label": "Ordeals ended immediately across England",
+                        "lessonIndex": 3,
+                        "lessonId": "lesson_1_4",
+                        "stageIndex": 4,
+                        "searchTerm": "jury",
+                        "gloss": "Ordeals ended immediately across England"
+                      },
+                      {
+                        "id": "kt1_3_s2_q1_t2",
+                        "tier": 5,
+                        "label": "Henry III ordered secular jury verdicts 1219",
+                        "lessonIndex": 3,
+                        "lessonId": "lesson_1_4",
+                        "stageIndex": 4,
+                        "searchTerm": "jury",
+                        "gloss": "Henry III ordered secular jury verdicts 1219"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "right",
+        "color": "#b45309",
+        "label": "KT2: Early Modern",
+        "dateChip": "c1500–c1700",
+        "lessonIndex": 4,
+        "lessonId": "lesson_2_1",
+        "stageIndex": 0,
+        "searchTerm": "vagabondage",
+        "gloss": "c1500–c1700: Continuity and change in crimes against the person, property and authority including heresy and treason; new definitions of crime in the sixteenth century including vagabondage and witchcraft; authorities and local communities in law enforcement including town watchmen; continued corporal and capital punishment, introducing transportation and start of the Bloody Code; case studies on the Gunpowder Plotters (1605) crimes and punishment, and Matthew Hopkins and the witch-hunts of 1645–47, reasons for their intensity and the punishment of those convicted.",
+        "children": [
+          {
+            "id": "kt2_1",
+            "code": "2.1",
+            "tier": 2,
+            "label": "2.1 Heresy, Vagabondage & Witchcraft",
+            "dateChip": "c1500–c1700",
+            "lessonIndex": 4,
+            "lessonId": "lesson_2_1",
+            "stageIndex": 0,
+            "searchTerm": "vagabondage",
+            "q2Chain": "Reformation swings link heresy & treason → enclosures & 1536 monastery closures fuel vagabondage → 1542–1604 capital witchcraft Acts",
+            "gloss": "Crimes against the person, property and authority (heresy and treason); new definitions of crime in the sixteenth century: vagabondage and witchcraft.",
+            "children": [
+              {
+                "id": "kt2_1_s1",
+                "tier": 3,
+                "label": "Heresy, Treason & Property Crimes",
+                "dateChip": "1534–1688",
+                "lessonIndex": 4,
+                "lessonId": "lesson_2_1",
+                "stageIndex": 0,
+                "searchTerm": "heresy",
+                "gloss": "Continuity and change in crimes against the person, property (enclosure poaching, 17thc smuggling) and authority (Tudor/Stuart heresy and treason).",
+                "children": [
+                  {
+                    "id": "kt2_1_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Reformation Swings Fused Heresy & Treason",
+                    "lessonIndex": 4,
+                    "lessonId": "lesson_2_1",
+                    "stageIndex": 0,
+                    "searchTerm": "heresy",
+                    "gloss": "Monarchs headed Church; Mary I burned 283; Elizabeth I & James I tried Catholic treason.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Monarchs headed Church; Mary I burned 283",
+                        "lessonIndex": 4,
+                        "lessonId": "lesson_2_1",
+                        "stageIndex": 0,
+                        "searchTerm": "heresy",
+                        "gloss": "Monarchs headed Church; Mary I burned 283"
+                      },
+                      {
+                        "id": "kt2_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Elizabeth I & James I tried Catholic treason",
+                        "lessonIndex": 4,
+                        "lessonId": "lesson_2_1",
+                        "stageIndex": 0,
+                        "searchTerm": "heresy",
+                        "gloss": "Elizabeth I & James I tried Catholic treason"
+                      }
+                    ],
+                    "forTheme": "Religion"
+                  },
+                  {
+                    "id": "kt2_1_s1_q1",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ Enclosure Poaching & 17thc Smuggling",
+                    "lessonIndex": 4,
+                    "lessonId": "lesson_2_1",
+                    "stageIndex": 1,
+                    "searchTerm": "smuggling",
+                    "gloss": "Fenced estates sparked poaching resentments; Import duties on tea & brandy grew smuggling.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s1_q1_t1",
+                        "tier": 5,
+                        "label": "Fenced estates sparked poaching resentments",
+                        "lessonIndex": 4,
+                        "lessonId": "lesson_2_1",
+                        "stageIndex": 1,
+                        "searchTerm": "smuggling",
+                        "gloss": "Fenced estates sparked poaching resentments"
+                      },
+                      {
+                        "id": "kt2_1_s1_q1_t2",
+                        "tier": 5,
+                        "label": "Import duties on tea & brandy grew smuggling",
+                        "lessonIndex": 4,
+                        "lessonId": "lesson_2_1",
+                        "stageIndex": 1,
+                        "searchTerm": "smuggling",
+                        "gloss": "Import duties on tea & brandy grew smuggling"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_1_s2",
+                "tier": 3,
+                "label": "16th-Century Vagabondage & Witchcraft",
+                "dateChip": "1495–1604",
+                "lessonIndex": 5,
+                "lessonId": "lesson_2_2",
+                "stageIndex": 2,
+                "searchTerm": "vagabondage",
+                "gloss": "New definitions of crime in the sixteenth century: vagabondage (1495, 1547, 1597, 1601 Poor Laws) and witchcraft (1542, 1563, 1604 Acts).",
+                "children": [
+                  {
+                    "id": "kt2_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Inflation & 1536 Dissolution → Vagabondage",
+                    "lessonIndex": 5,
+                    "lessonId": "lesson_2_2",
+                    "stageIndex": 2,
+                    "searchTerm": "vagabondage",
+                    "gloss": "1547 Act branded V; 1601 split deserving poor; Sturdy beggars whipped or sent to Bridewells.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "1547 Act branded V; 1601 split deserving poor",
+                        "lessonIndex": 5,
+                        "lessonId": "lesson_2_2",
+                        "stageIndex": 2,
+                        "searchTerm": "vagabondage",
+                        "gloss": "1547 Act branded V; 1601 split deserving poor"
+                      },
+                      {
+                        "id": "kt2_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Sturdy beggars whipped or sent to Bridewells",
+                        "lessonIndex": 5,
+                        "lessonId": "lesson_2_2",
+                        "stageIndex": 2,
+                        "searchTerm": "vagabondage",
+                        "gloss": "Sturdy beggars whipped or sent to Bridewells"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s2_q1",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ 1563 & 1604 Capital Witchcraft Statutes",
+                    "lessonIndex": 7,
+                    "lessonId": "lesson_2_4",
+                    "stageIndex": 0,
+                    "searchTerm": "witchcraft",
+                    "gloss": "1563 moved witch trials into secular courts; James I’s 1604 Act hanged spirit summoners.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s2_q1_t1",
+                        "tier": 5,
+                        "label": "1563 moved witch trials into secular courts",
+                        "lessonIndex": 7,
+                        "lessonId": "lesson_2_4",
+                        "stageIndex": 0,
+                        "searchTerm": "witchcraft",
+                        "gloss": "1563 moved witch trials into secular courts"
+                      },
+                      {
+                        "id": "kt2_1_s2_q1_t2",
+                        "tier": 5,
+                        "label": "James I’s 1604 Act hanged spirit summoners",
+                        "lessonIndex": 7,
+                        "lessonId": "lesson_2_4",
+                        "stageIndex": 0,
+                        "searchTerm": "witchcraft",
+                        "gloss": "James I’s 1604 Act hanged spirit summoners"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_2",
+            "code": "2.2",
+            "tier": 2,
+            "label": "2.2 Watchmen, America & Bloody Code",
+            "dateChip": "c1500–1688",
+            "lessonIndex": 5,
+            "lessonId": "lesson_2_2",
+            "stageIndex": 3,
+            "searchTerm": "Bloody Code",
+            "q2Chain": "Town constables & unpaid night watchmen → 1623 abolition of Sanctuary → North American transportation (c1615) & 1688 Bloody Code",
+            "gloss": "Authorities and local communities in law enforcement (including town watchmen); continued use of corporal and capital punishment; introducing transportation and start of the Bloody Code.",
+            "children": [
+              {
+                "id": "kt2_2_s1",
+                "tier": 3,
+                "label": "Town Watchmen & Secularised Courts",
+                "dateChip": "c1500–1623",
+                "lessonIndex": 5,
+                "lessonId": "lesson_2_2",
+                "stageIndex": 3,
+                "searchTerm": "town watchmen",
+                "gloss": "Urban law enforcement relied on town constables, unpaid town watchmen, and the hue and cry while Church Sanctuary ended in 1623.",
+                "children": [
+                  {
+                    "id": "kt2_2_s1_c1",
+                    "tier": 4,
+                    "tag": "Continuity",
+                    "label": "Lamp-Carrying Unpaid Town Watchmen",
+                    "lessonIndex": 5,
+                    "lessonId": "lesson_2_2",
+                    "stageIndex": 3,
+                    "searchTerm": "watchmen",
+                    "gloss": "Male householders patrolled 10pm until dawn; Reported arrests to respected town constables.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Male householders patrolled 10pm until dawn",
+                        "lessonIndex": 5,
+                        "lessonId": "lesson_2_2",
+                        "stageIndex": 3,
+                        "searchTerm": "watchmen",
+                        "gloss": "Male householders patrolled 10pm until dawn"
+                      },
+                      {
+                        "id": "kt2_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Reported arrests to respected town constables",
+                        "lessonIndex": 5,
+                        "lessonId": "lesson_2_2",
+                        "stageIndex": 3,
+                        "searchTerm": "watchmen",
+                        "gloss": "Reported arrests to respected town constables"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s1_q1",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ 1576 Secular Courts & 1623 Sanctuary Ban",
+                    "lessonIndex": 4,
+                    "lessonId": "lesson_2_1",
+                    "stageIndex": 3,
+                    "searchTerm": "Sanctuary",
+                    "gloss": "Non-clergy branded to claim neck-verse once; James I abolished Church Sanctuary in 1623.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s1_q1_t1",
+                        "tier": 5,
+                        "label": "Non-clergy branded to claim neck-verse once",
+                        "lessonIndex": 4,
+                        "lessonId": "lesson_2_1",
+                        "stageIndex": 3,
+                        "searchTerm": "Sanctuary",
+                        "gloss": "Non-clergy branded to claim neck-verse once"
+                      },
+                      {
+                        "id": "kt2_2_s1_q1_t2",
+                        "tier": 5,
+                        "label": "James I abolished Church Sanctuary in 1623",
+                        "lessonIndex": 4,
+                        "lessonId": "lesson_2_1",
+                        "stageIndex": 3,
+                        "searchTerm": "Sanctuary",
+                        "gloss": "James I abolished Church Sanctuary in 1623"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_2_s2",
+                "tier": 3,
+                "label": "Introducing Transportation & Bloody Code",
+                "dateChip": "c1615–1688",
+                "lessonIndex": 6,
+                "lessonId": "lesson_2_3",
+                "stageIndex": 3,
+                "searchTerm": "transportation",
+                "gloss": "Continued corporal and capital punishment alongside introducing transportation to North America and the 1688 start of the Bloody Code.",
+                "children": [
+                  {
+                    "id": "kt2_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Change",
+                    "label": "c1615 North American Convict Labour",
+                    "lessonIndex": 6,
+                    "lessonId": "lesson_2_3",
+                    "stageIndex": 3,
+                    "searchTerm": "transportation",
+                    "gloss": "50,000–80,000 shipped for 7 or 14 years’ work; Built colonies while removing petty thieves.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "50,000–80,000 shipped for 7 or 14 years’ work",
+                        "lessonIndex": 6,
+                        "lessonId": "lesson_2_3",
+                        "stageIndex": 3,
+                        "searchTerm": "transportation",
+                        "gloss": "50,000–80,000 shipped for 7 or 14 years’ work"
+                      },
+                      {
+                        "id": "kt2_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Built colonies while removing petty thieves",
+                        "lessonIndex": 6,
+                        "lessonId": "lesson_2_3",
+                        "stageIndex": 3,
+                        "searchTerm": "transportation",
+                        "gloss": "Built colonies while removing petty thieves"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s2_q1",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ 50 Capital Offences by 1688 Bloody Code",
+                    "lessonIndex": 6,
+                    "lessonId": "lesson_2_3",
+                    "stageIndex": 4,
+                    "searchTerm": "Bloody Code",
+                    "gloss": "Hanged minor thefts like stealing rabbits; Aimed to deter crime without a police force.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s2_q1_t1",
+                        "tier": 5,
+                        "label": "Hanged minor thefts like stealing rabbits",
+                        "lessonIndex": 6,
+                        "lessonId": "lesson_2_3",
+                        "stageIndex": 4,
+                        "searchTerm": "Bloody Code",
+                        "gloss": "Hanged minor thefts like stealing rabbits"
+                      },
+                      {
+                        "id": "kt2_2_s2_q1_t2",
+                        "tier": 5,
+                        "label": "Aimed to deter crime without a police force",
+                        "lessonIndex": 6,
+                        "lessonId": "lesson_2_3",
+                        "stageIndex": 4,
+                        "searchTerm": "Bloody Code",
+                        "gloss": "Aimed to deter crime without a police force"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_3",
+            "code": "2.3",
+            "tier": 2,
+            "label": "2.3 Case Studies: 1605 Plot & Hopkins",
+            "dateChip": "1605 & 1645–47",
+            "lessonIndex": 6,
+            "lessonId": "lesson_2_3",
+            "stageIndex": 0,
+            "searchTerm": "Matthew Hopkins",
+            "q2Chain": "1605 Catholic Gunpowder Plot & 1606 treason execution → 1642–47 Civil War chaos & Daemonologie → Hopkins hangs 112+ in East Anglia",
+            "gloss": "Case studies: The Gunpowder Plotters, 1605 (their crimes and punishment); Matthew Hopkins and the witch-hunts of 1645–47 (reasons for their intensity; the punishment of those convicted).",
+            "children": [
+              {
+                "id": "kt2_3_s1",
+                "tier": 3,
+                "label": "The Gunpowder Plotters, 1605",
+                "dateChip": "1605–1606",
+                "lessonIndex": 6,
+                "lessonId": "lesson_2_3",
+                "stageIndex": 1,
+                "searchTerm": "Gunpowder Plotters",
+                "gloss": "The Gunpowder Plotters, 1605: Robert Catesby and Guy Fawkes’s Catholic treason plot and public deterrent punishment in January 1606.",
+                "children": [
+                  {
+                    "id": "kt2_3_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Recusancy Fines, 36 Barrels & Monteagle",
+                    "lessonIndex": 6,
+                    "lessonId": "lesson_2_3",
+                    "stageIndex": 1,
+                    "searchTerm": "Fawkes",
+                    "gloss": "Catesby & Fawkes hid gunpowder under Lords; Monteagle letter & Cecil search foiled plot.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Catesby & Fawkes hid gunpowder under Lords",
+                        "lessonIndex": 6,
+                        "lessonId": "lesson_2_3",
+                        "stageIndex": 1,
+                        "searchTerm": "Fawkes",
+                        "gloss": "Catesby & Fawkes hid gunpowder under Lords"
+                      },
+                      {
+                        "id": "kt2_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Monteagle letter & Cecil search foiled plot",
+                        "lessonIndex": 6,
+                        "lessonId": "lesson_2_3",
+                        "stageIndex": 1,
+                        "searchTerm": "Fawkes",
+                        "gloss": "Monteagle letter & Cecil search foiled plot"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s1_q1",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ Tower Rack & Hanged, Drawn, Quartered",
+                    "lessonIndex": 6,
+                    "lessonId": "lesson_2_3",
+                    "stageIndex": 3,
+                    "searchTerm": "treason",
+                    "gloss": "Executed Jan 1606 for maximum public terror; 1606 Popish Recusants Act curbed Catholics.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s1_q1_t1",
+                        "tier": 5,
+                        "label": "Executed Jan 1606 for maximum public terror",
+                        "lessonIndex": 6,
+                        "lessonId": "lesson_2_3",
+                        "stageIndex": 3,
+                        "searchTerm": "treason",
+                        "gloss": "Executed Jan 1606 for maximum public terror"
+                      },
+                      {
+                        "id": "kt2_3_s1_q1_t2",
+                        "tier": 5,
+                        "label": "1606 Popish Recusants Act curbed Catholics",
+                        "lessonIndex": 6,
+                        "lessonId": "lesson_2_3",
+                        "stageIndex": 3,
+                        "searchTerm": "treason",
+                        "gloss": "1606 Popish Recusants Act curbed Catholics"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_3_s2",
+                "tier": 3,
+                "label": "Matthew Hopkins & 1645–47 Witch-Hunts",
+                "dateChip": "1645–1647",
+                "lessonIndex": 7,
+                "lessonId": "lesson_2_4",
+                "stageIndex": 2,
+                "searchTerm": "Matthew Hopkins",
+                "gloss": "Case study: Matthew Hopkins and the witch-hunts of 1645–47, reasons for their intensity, and hanging as the punishment of those convicted.",
+                "children": [
+                  {
+                    "id": "kt2_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Civil War Breakdown, Poverty & Puritanism",
+                    "lessonIndex": 7,
+                    "lessonId": "lesson_2_4",
+                    "stageIndex": 1,
+                    "searchTerm": "intensity",
+                    "gloss": "Collapsed assizes, bad harvests & Daemonologie; Widowed poor women scapegoated by neighbours.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Collapsed assizes, bad harvests & Daemonologie",
+                        "lessonIndex": 7,
+                        "lessonId": "lesson_2_4",
+                        "stageIndex": 1,
+                        "searchTerm": "intensity",
+                        "gloss": "Collapsed assizes, bad harvests & Daemonologie"
+                      },
+                      {
+                        "id": "kt2_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Widowed poor women scapegoated by neighbours",
+                        "lessonIndex": 7,
+                        "lessonId": "lesson_2_4",
+                        "stageIndex": 1,
+                        "searchTerm": "intensity",
+                        "gloss": "Widowed poor women scapegoated by neighbours"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s2_q1",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ Hopkins’s Fees & Over 112 Convicts Hanged",
+                    "lessonIndex": 7,
+                    "lessonId": "lesson_2_4",
+                    "stageIndex": 3,
+                    "searchTerm": "convicted",
+                    "gloss": "Sleep deprivation, pricking & swimming tests; ~300 investigated; convicted witches hanged.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s2_q1_t1",
+                        "tier": 5,
+                        "label": "Sleep deprivation, pricking & swimming tests",
+                        "lessonIndex": 7,
+                        "lessonId": "lesson_2_4",
+                        "stageIndex": 3,
+                        "searchTerm": "convicted",
+                        "gloss": "Sleep deprivation, pricking & swimming tests"
+                      },
+                      {
+                        "id": "kt2_3_s2_q1_t2",
+                        "tier": 5,
+                        "label": "~300 investigated; convicted witches hanged",
+                        "lessonIndex": 7,
+                        "lessonId": "lesson_2_4",
+                        "stageIndex": 3,
+                        "searchTerm": "convicted",
+                        "gloss": "~300 investigated; convicted witches hanged"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "left",
+        "color": "#0f766e",
+        "label": "KT3: Industrial Britain",
+        "dateChip": "c1700–c1900",
+        "lessonIndex": 8,
+        "lessonId": "lesson_3_1",
+        "stageIndex": 0,
+        "searchTerm": "Metropolitan Police",
+        "gloss": "c1700–c1900: Continuity and change in crimes against the person, property and authority including highway robbery, poaching and smuggling; changing definitions of crime exemplified in the ending of witchcraft prosecutions and treatment of the Tolpuddle Martyrs; authorities and local communities in law enforcement including Fielding brothers, development of police forces and rise of CID; changing views on the purpose of punishment, use and end of transportation, public execution and the Bloody Code, prison reform including John Howard and Elizabeth Fry; case studies on Pentonville prison in the mid nineteenth century (why it was built, strengths and weaknesses of the separate system in operation) and Robert Peel’s contribution to penal reform and the Metropolitan Police Force.",
+        "children": [
+          {
+            "id": "kt3_1",
+            "code": "3.1",
+            "tier": 2,
+            "label": "3.1 Highwaymen, Smuggling & Tolpuddle",
+            "dateChip": "c1700–c1900",
+            "lessonIndex": 8,
+            "lessonId": "lesson_3_1",
+            "stageIndex": 0,
+            "searchTerm": "Tolpuddle Martyrs",
+            "q2Chain": "Turnpike highwaymen, 1723 Black Act poaching & smuggling → 1736 Witchcraft repeal → 1834 Tolpuddle Martyrs transported then pardoned",
+            "gloss": "Highway robbery, poaching and smuggling; changing definitions of crime exemplified in the ending of witchcraft prosecutions (1736) and treatment of the Tolpuddle Martyrs (1834–36).",
+            "children": [
+              {
+                "id": "kt3_1_s1",
+                "tier": 3,
+                "label": "Highway Robbery, Poaching & Smuggling",
+                "dateChip": "1723–1840s",
+                "lessonIndex": 8,
+                "lessonId": "lesson_3_1",
+                "stageIndex": 1,
+                "searchTerm": "highway robbery",
+                "gloss": "Eighteenth-century surges in highway robbery (Turpin), poaching (1723 Waltham Black Act), and coastal smuggling (Hawkhurst Gang).",
+                "children": [
+                  {
+                    "id": "kt3_1_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Turnpikes, 1723 Black Act & Import Taxes",
+                    "lessonIndex": 8,
+                    "lessonId": "lesson_3_1",
+                    "stageIndex": 1,
+                    "searchTerm": "smuggling",
+                    "gloss": "Isolated roads & high tea/brandy duties; 1723 Black Act made armed poaching capital.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Isolated roads & high tea/brandy duties",
+                        "lessonIndex": 8,
+                        "lessonId": "lesson_3_1",
+                        "stageIndex": 1,
+                        "searchTerm": "smuggling",
+                        "gloss": "Isolated roads & high tea/brandy duties"
+                      },
+                      {
+                        "id": "kt3_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "1723 Black Act made armed poaching capital",
+                        "lessonIndex": 8,
+                        "lessonId": "lesson_3_1",
+                        "stageIndex": 1,
+                        "searchTerm": "smuggling",
+                        "gloss": "1723 Black Act made armed poaching capital"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s1_q1",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ Horse Patrols, Railways & 1840s Tax Cuts",
+                    "lessonIndex": 8,
+                    "lessonId": "lesson_3_1",
+                    "stageIndex": 2,
+                    "searchTerm": "highway robbery",
+                    "gloss": "Mounted patrols & railways ended highwaymen; 1840s tariff cuts undercut coastal smugglers.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s1_q1_t1",
+                        "tier": 5,
+                        "label": "Mounted patrols & railways ended highwaymen",
+                        "lessonIndex": 8,
+                        "lessonId": "lesson_3_1",
+                        "stageIndex": 2,
+                        "searchTerm": "highway robbery",
+                        "gloss": "Mounted patrols & railways ended highwaymen"
+                      },
+                      {
+                        "id": "kt3_1_s1_q1_t2",
+                        "tier": 5,
+                        "label": "1840s tariff cuts undercut coastal smugglers",
+                        "lessonIndex": 8,
+                        "lessonId": "lesson_3_1",
+                        "stageIndex": 2,
+                        "searchTerm": "highway robbery",
+                        "gloss": "1840s tariff cuts undercut coastal smugglers"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_1_s2",
+                "tier": 3,
+                "label": "1736 Witchcraft End & Tolpuddle Martyrs",
+                "dateChip": "1736 & 1834",
+                "lessonIndex": 9,
+                "lessonId": "lesson_3_2",
+                "stageIndex": 2,
+                "searchTerm": "Tolpuddle Martyrs",
+                "gloss": "Changing definitions of crime exemplified in the 1736 ending of witchcraft prosecutions and 1834–36 treatment of the Tolpuddle Martyrs.",
+                "children": [
+                  {
+                    "id": "kt3_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Change",
+                    "label": "1736 Act Ended Witchcraft Prosecutions",
+                    "lessonIndex": 9,
+                    "lessonId": "lesson_3_2",
+                    "stageIndex": 0,
+                    "searchTerm": "prosecutions",
+                    "gloss": "Royal Society science ended superstition; 1736 Act fined fake fortune-tellers instead.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Royal Society science ended superstition",
+                        "lessonIndex": 9,
+                        "lessonId": "lesson_3_2",
+                        "stageIndex": 0,
+                        "searchTerm": "prosecutions",
+                        "gloss": "Royal Society science ended superstition"
+                      },
+                      {
+                        "id": "kt3_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "1736 Act fined fake fortune-tellers instead",
+                        "lessonIndex": 9,
+                        "lessonId": "lesson_3_2",
+                        "stageIndex": 0,
+                        "searchTerm": "prosecutions",
+                        "gloss": "1736 Act fined fake fortune-tellers instead"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s2_q1",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ Tolpuddle 1834 Transported, 1836 Pardoned",
+                    "lessonIndex": 9,
+                    "lessonId": "lesson_3_2",
+                    "stageIndex": 2,
+                    "searchTerm": "Tolpuddle Martyrs",
+                    "gloss": "Loveless & 5 jailed under 1797 secret-oath law; 200,000+ petition signatures won 1836 pardon.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s2_q1_t1",
+                        "tier": 5,
+                        "label": "Loveless & 5 jailed under 1797 secret-oath law",
+                        "lessonIndex": 9,
+                        "lessonId": "lesson_3_2",
+                        "stageIndex": 2,
+                        "searchTerm": "Tolpuddle Martyrs",
+                        "gloss": "Loveless & 5 jailed under 1797 secret-oath law"
+                      },
+                      {
+                        "id": "kt3_1_s2_q1_t2",
+                        "tier": 5,
+                        "label": "200,000+ petition signatures won 1836 pardon",
+                        "lessonIndex": 9,
+                        "lessonId": "lesson_3_2",
+                        "stageIndex": 2,
+                        "searchTerm": "Tolpuddle Martyrs",
+                        "gloss": "200,000+ petition signatures won 1836 pardon"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_2",
+            "code": "3.2",
+            "tier": 2,
+            "label": "3.2 Policing, CID & Reform of Punishment",
+            "dateChip": "1749–1878",
+            "lessonIndex": 10,
+            "lessonId": "lesson_3_3",
+            "stageIndex": 0,
+            "searchTerm": "Fielding brothers",
+            "q2Chain": "1749 Fielding Bow Street Runners → 1829–56 compulsory police & 1878 CID → ending Bloody Code, Australia transportation & public hangings",
+            "gloss": "Fielding brothers, development of police forces and rise of CID; changing views on the purpose of punishment; use and end of transportation, public execution and the Bloody Code; prison reform (John Howard and Elizabeth Fry).",
+            "children": [
+              {
+                "id": "kt3_2_s1",
+                "tier": 3,
+                "label": "Fielding Brothers, 1856 Police Act & CID",
+                "dateChip": "1749–1878",
+                "lessonIndex": 10,
+                "lessonId": "lesson_3_3",
+                "stageIndex": 0,
+                "searchTerm": "Fielding brothers",
+                "gloss": "Authorities and local communities: Henry and John Fielding’s Bow Street Runners (1749), national police forces (1856), and rise of CID (1878).",
+                "children": [
+                  {
+                    "id": "kt3_2_s1_c1",
+                    "tier": 4,
+                    "tag": "Factor",
+                    "label": "1749 Bow Street Runners & Hue and Cry Paper",
+                    "lessonIndex": 10,
+                    "lessonId": "lesson_3_3",
+                    "stageIndex": 0,
+                    "searchTerm": "Fielding brothers",
+                    "gloss": "Henry & John Fielding hired paid detectives; 1772 gazette & 1805 Horse Patrol shared leads.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Henry & John Fielding hired paid detectives",
+                        "lessonIndex": 10,
+                        "lessonId": "lesson_3_3",
+                        "stageIndex": 0,
+                        "searchTerm": "Fielding brothers",
+                        "gloss": "Henry & John Fielding hired paid detectives"
+                      },
+                      {
+                        "id": "kt3_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "1772 gazette & 1805 Horse Patrol shared leads",
+                        "lessonIndex": 10,
+                        "lessonId": "lesson_3_3",
+                        "stageIndex": 0,
+                        "searchTerm": "Fielding brothers",
+                        "gloss": "1772 gazette & 1805 Horse Patrol shared leads"
+                      }
+                    ],
+                    "forTheme": "Individuals"
+                  },
+                  {
+                    "id": "kt3_2_s1_q1",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ 1856 Compulsory Police Act & 1878 CID",
+                    "lessonIndex": 10,
+                    "lessonId": "lesson_3_3",
+                    "stageIndex": 4,
+                    "searchTerm": "CID",
+                    "gloss": "1856 Act mandated inspected county/town forces; 1878 CID created plain-clothes Met detectives.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s1_q1_t1",
+                        "tier": 5,
+                        "label": "1856 Act mandated inspected county/town forces",
+                        "lessonIndex": 10,
+                        "lessonId": "lesson_3_3",
+                        "stageIndex": 4,
+                        "searchTerm": "CID",
+                        "gloss": "1856 Act mandated inspected county/town forces"
+                      },
+                      {
+                        "id": "kt3_2_s1_q1_t2",
+                        "tier": 5,
+                        "label": "1878 CID created plain-clothes Met detectives",
+                        "lessonIndex": 10,
+                        "lessonId": "lesson_3_3",
+                        "stageIndex": 4,
+                        "searchTerm": "CID",
+                        "gloss": "1878 CID created plain-clothes Met detectives"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_2_s2",
+                "tier": 3,
+                "label": "Howard, Fry & Ending Bloody Code / Tyburn",
+                "dateChip": "1774–1868",
+                "lessonIndex": 11,
+                "lessonId": "lesson_3_4",
+                "stageIndex": 2,
+                "searchTerm": "Elizabeth Fry",
+                "gloss": "Changing views on the purpose of punishment: ending the Bloody Code, Australian transportation (1787–1868), and public execution (1868); prison reform by John Howard and Elizabeth Fry.",
+                "children": [
+                  {
+                    "id": "kt3_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Howard (1774) & Fry (1813) Humane Reform",
+                    "lessonIndex": 11,
+                    "lessonId": "lesson_3_4",
+                    "stageIndex": 2,
+                    "searchTerm": "John Howard",
+                    "gloss": "Howard fought gaoler fees & typhus squalor; Elizabeth Fry taught Newgate women skills.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Howard fought gaoler fees & typhus squalor",
+                        "lessonIndex": 11,
+                        "lessonId": "lesson_3_4",
+                        "stageIndex": 2,
+                        "searchTerm": "John Howard",
+                        "gloss": "Howard fought gaoler fees & typhus squalor"
+                      },
+                      {
+                        "id": "kt3_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Elizabeth Fry taught Newgate women skills",
+                        "lessonIndex": 11,
+                        "lessonId": "lesson_3_4",
+                        "stageIndex": 2,
+                        "searchTerm": "John Howard",
+                        "gloss": "Elizabeth Fry taught Newgate women skills"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s2_q1",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ 1868 Ended Australia & Public Execution",
+                    "lessonIndex": 11,
+                    "lessonId": "lesson_3_4",
+                    "stageIndex": 1,
+                    "searchTerm": "transportation",
+                    "gloss": "162,000 shipped 1787–1868; cost ended it; Bloody Code cut 1820s; hangings moved inside.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s2_q1_t1",
+                        "tier": 5,
+                        "label": "162,000 shipped 1787–1868; cost ended it",
+                        "lessonIndex": 11,
+                        "lessonId": "lesson_3_4",
+                        "stageIndex": 1,
+                        "searchTerm": "transportation",
+                        "gloss": "162,000 shipped 1787–1868; cost ended it"
+                      },
+                      {
+                        "id": "kt3_2_s2_q1_t2",
+                        "tier": 5,
+                        "label": "Bloody Code cut 1820s; hangings moved inside",
+                        "lessonIndex": 11,
+                        "lessonId": "lesson_3_4",
+                        "stageIndex": 1,
+                        "searchTerm": "transportation",
+                        "gloss": "Bloody Code cut 1820s; hangings moved inside"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_3",
+            "code": "3.3",
+            "tier": 2,
+            "label": "3.3 Case Studies: Pentonville & Peel",
+            "dateChip": "1823–1865",
+            "lessonIndex": 11,
+            "lessonId": "lesson_3_4",
+            "stageIndex": 3,
+            "searchTerm": "Pentonville",
+            "q2Chain": "Peel’s 1823 Gaols Act & 1820s penal cuts → 1829 Metropolitan Police Force → 1842 Pentonville Separate System → 1865 Silent System",
+            "gloss": "Case studies: Pentonville prison in the mid nineteenth century (why it was built; strengths and weaknesses of the separate system in operation) and Robert Peel (contribution to penal reform and Metropolitan Police Force).",
+            "children": [
+              {
+                "id": "kt3_3_s1",
+                "tier": 3,
+                "label": "Pentonville (1842) & Separate System",
+                "dateChip": "1842–1865",
+                "lessonIndex": 11,
+                "lessonId": "lesson_3_4",
+                "stageIndex": 3,
+                "searchTerm": "Pentonville",
+                "gloss": "Pentonville prison in the mid nineteenth century: why it was built in 1842 and the strengths and weaknesses of the separate system in operation.",
+                "children": [
+                  {
+                    "id": "kt3_3_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "5 Radiating Wings & 23-Hour Cell Solitude",
+                    "lessonIndex": 11,
+                    "lessonId": "lesson_3_4",
+                    "stageIndex": 3,
+                    "searchTerm": "separate system",
+                    "gloss": "520 clean 4m×2m cells with basins & toilets; Chapel cubicles & masks stopped corruption.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "520 clean 4m×2m cells with basins & toilets",
+                        "lessonIndex": 11,
+                        "lessonId": "lesson_3_4",
+                        "stageIndex": 3,
+                        "searchTerm": "separate system",
+                        "gloss": "520 clean 4m×2m cells with basins & toilets"
+                      },
+                      {
+                        "id": "kt3_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Chapel cubicles & masks stopped corruption",
+                        "lessonIndex": 11,
+                        "lessonId": "lesson_3_4",
+                        "stageIndex": 3,
+                        "searchTerm": "separate system",
+                        "gloss": "Chapel cubicles & masks stopped corruption"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s1_l1",
+                    "tier": 4,
+                    "tag": "Limit",
+                    "label": "→ Mental Breakdown & 1865 Silent System",
+                    "lessonIndex": 11,
+                    "lessonId": "lesson_3_4",
+                    "stageIndex": 4,
+                    "searchTerm": "Pentonville",
+                    "gloss": "Clean wards cut disease but drove suicides; 1865 Act enforced treadwheel & crank labour.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s1_l1_t1",
+                        "tier": 5,
+                        "label": "Clean wards cut disease but drove suicides",
+                        "lessonIndex": 11,
+                        "lessonId": "lesson_3_4",
+                        "stageIndex": 4,
+                        "searchTerm": "Pentonville",
+                        "gloss": "Clean wards cut disease but drove suicides"
+                      },
+                      {
+                        "id": "kt3_3_s1_l1_t2",
+                        "tier": 5,
+                        "label": "1865 Act enforced treadwheel & crank labour",
+                        "lessonIndex": 11,
+                        "lessonId": "lesson_3_4",
+                        "stageIndex": 4,
+                        "searchTerm": "Pentonville",
+                        "gloss": "1865 Act enforced treadwheel & crank labour"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_3_s2",
+                "tier": 3,
+                "label": "Robert Peel: Penal Reform & 1829 Met Police",
+                "dateChip": "1823–1829",
+                "lessonIndex": 10,
+                "lessonId": "lesson_3_3",
+                "stageIndex": 2,
+                "searchTerm": "Robert Peel",
+                "gloss": "Case study: Robert Peel’s contribution to penal reform (1823 Gaols Act, cutting 100+ capital laws) and development of the 1829 Metropolitan Police Force.",
+                "children": [
+                  {
+                    "id": "kt3_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Factor",
+                    "label": "1823 Gaols Act & 100+ Bloody Code Repeals",
+                    "lessonIndex": 10,
+                    "lessonId": "lesson_3_3",
+                    "stageIndex": 1,
+                    "searchTerm": "penal reform",
+                    "gloss": "Paid gaolers, chaplains & unchained inmates; Cut 100 capital crimes in 1825 for fairness.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Paid gaolers, chaplains & unchained inmates",
+                        "lessonIndex": 10,
+                        "lessonId": "lesson_3_3",
+                        "stageIndex": 1,
+                        "searchTerm": "penal reform",
+                        "gloss": "Paid gaolers, chaplains & unchained inmates"
+                      },
+                      {
+                        "id": "kt3_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Cut 100 capital crimes in 1825 for fairness",
+                        "lessonIndex": 10,
+                        "lessonId": "lesson_3_3",
+                        "stageIndex": 1,
+                        "searchTerm": "penal reform",
+                        "gloss": "Cut 100 capital crimes in 1825 for fairness"
+                      }
+                    ],
+                    "forTheme": "Government"
+                  },
+                  {
+                    "id": "kt3_3_s2_i1",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "→ 1829 Met Police Blue Preventive Beats",
+                    "lessonIndex": 10,
+                    "lessonId": "lesson_3_3",
+                    "stageIndex": 2,
+                    "searchTerm": "Metropolitan Police",
+                    "gloss": "1,000 full-time unarmed civilian Peelers; Blue coats & minimal force won London trust.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s2_i1_t1",
+                        "tier": 5,
+                        "label": "1,000 full-time unarmed civilian Peelers",
+                        "lessonIndex": 10,
+                        "lessonId": "lesson_3_3",
+                        "stageIndex": 2,
+                        "searchTerm": "Metropolitan Police",
+                        "gloss": "1,000 full-time unarmed civilian Peelers"
+                      },
+                      {
+                        "id": "kt3_3_s2_i1_t2",
+                        "tier": 5,
+                        "label": "Blue coats & minimal force won London trust",
+                        "lessonIndex": 10,
+                        "lessonId": "lesson_3_3",
+                        "stageIndex": 2,
+                        "searchTerm": "Metropolitan Police",
+                        "gloss": "Blue coats & minimal force won London trust"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt4",
+        "keyTopicNumber": 4,
+        "tier": 1,
+        "side": "right",
+        "color": "#1d4ed8",
+        "label": "KT4: Modern Britain",
+        "dateChip": "c1900–present",
+        "lessonIndex": 12,
+        "lessonId": "lesson_4_1",
+        "stageIndex": 0,
+        "searchTerm": "DNA",
+        "gloss": "c1900–present: Continuity and change in crimes against the person, property and authority including new forms of theft and smuggling; changing definitions of crime including driving offences, race crimes and drug crimes; authorities and local communities in law enforcement including Neighbourhood Watch, changes within the police force including increasing specialisation, use of science and technology and the move towards prevention; abolition of the death penalty, changes to prisons including open prisons and specialised treatment of young offenders, development of non-custodial alternatives to prison; case studies on treatment of Conscientious Objectors in the First and Second World Wars and the Derek Bentley case significance for abolition of the death penalty.",
+        "children": [
+          {
+            "id": "kt4_1",
+            "code": "4.1",
+            "tier": 2,
+            "label": "4.1 Cyber, Driving, Race & Drug Crimes",
+            "dateChip": "c1900–present",
+            "lessonIndex": 12,
+            "lessonId": "lesson_4_1",
+            "stageIndex": 0,
+            "searchTerm": "race crimes",
+            "q2Chain": "Internet & global travel reshape theft/smuggling/terrorism → motoring & 1971 drug laws → 1967 decriminalisations & 1968–2006 hate-crime laws",
+            "gloss": "New forms of theft and smuggling (cybercrime, people-trafficking, terrorism); changing definitions of crime (driving offences, race crimes, drug crimes, 1967 decriminalisations).",
+            "children": [
+              {
+                "id": "kt4_1_s1",
+                "tier": 3,
+                "label": "Cybercrime, Trafficking & 2005 Terrorism",
+                "dateChip": "c1900–present",
+                "lessonIndex": 12,
+                "lessonId": "lesson_4_1",
+                "stageIndex": 0,
+                "searchTerm": "smuggling",
+                "gloss": "Continuity and change in crimes against the person, property and authority, including new forms of theft (cybercrime, fraud) and smuggling.",
+                "children": [
+                  {
+                    "id": "kt4_1_s1_c1",
+                    "tier": 4,
+                    "tag": "Change",
+                    "label": "Online Cyber Fraud, Hacking & Extortion",
+                    "lessonIndex": 12,
+                    "lessonId": "lesson_4_1",
+                    "stageIndex": 1,
+                    "searchTerm": "theft",
+                    "gloss": "Overseas hackers target thousands at once; Phishing, card fraud & digital piracy grew.",
+                    "children": [
+                      {
+                        "id": "kt4_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Overseas hackers target thousands at once",
+                        "lessonIndex": 12,
+                        "lessonId": "lesson_4_1",
+                        "stageIndex": 1,
+                        "searchTerm": "theft",
+                        "gloss": "Overseas hackers target thousands at once"
+                      },
+                      {
+                        "id": "kt4_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Phishing, card fraud & digital piracy grew",
+                        "lessonIndex": 12,
+                        "lessonId": "lesson_4_1",
+                        "stageIndex": 1,
+                        "searchTerm": "theft",
+                        "gloss": "Phishing, card fraud & digital piracy grew"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_1_s1_q1",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ People-Trafficking & 7/7 London Bombings",
+                    "lessonIndex": 12,
+                    "lessonId": "lesson_4_1",
+                    "stageIndex": 2,
+                    "searchTerm": "smuggling",
+                    "gloss": "Smuggled tobacco, drugs & trafficked people; 7 July 2005 Tube/bus bombs killed 52 people.",
+                    "children": [
+                      {
+                        "id": "kt4_1_s1_q1_t1",
+                        "tier": 5,
+                        "label": "Smuggled tobacco, drugs & trafficked people",
+                        "lessonIndex": 12,
+                        "lessonId": "lesson_4_1",
+                        "stageIndex": 2,
+                        "searchTerm": "smuggling",
+                        "gloss": "Smuggled tobacco, drugs & trafficked people"
+                      },
+                      {
+                        "id": "kt4_1_s1_q1_t2",
+                        "tier": 5,
+                        "label": "7 July 2005 Tube/bus bombs killed 52 people",
+                        "lessonIndex": 12,
+                        "lessonId": "lesson_4_1",
+                        "stageIndex": 2,
+                        "searchTerm": "smuggling",
+                        "gloss": "7 July 2005 Tube/bus bombs killed 52 people"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt4_1_s2",
+                "tier": 3,
+                "label": "Driving, Drug & Race/Hate Crime Laws",
+                "dateChip": "1934–2006",
+                "lessonIndex": 12,
+                "lessonId": "lesson_4_1",
+                "stageIndex": 3,
+                "searchTerm": "race crimes",
+                "gloss": "Changing definitions of crime: driving offences, race crimes (1968, 2005, 2006), drug crimes (1971 Act), and 1967 decriminalisations.",
+                "children": [
+                  {
+                    "id": "kt4_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Change",
+                    "label": "1934–67 Driving & 1971 Misuse of Drugs Act",
+                    "lessonIndex": 12,
+                    "lessonId": "lesson_4_1",
+                    "stageIndex": 3,
+                    "searchTerm": "driving offences",
+                    "gloss": "Speeding, 1967 breathalyser & phone bans; 1971 Act classified Class A, B & C drugs.",
+                    "children": [
+                      {
+                        "id": "kt4_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Speeding, 1967 breathalyser & phone bans",
+                        "lessonIndex": 12,
+                        "lessonId": "lesson_4_1",
+                        "stageIndex": 3,
+                        "searchTerm": "driving offences",
+                        "gloss": "Speeding, 1967 breathalyser & phone bans"
+                      },
+                      {
+                        "id": "kt4_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "1971 Act classified Class A, B & C drugs",
+                        "lessonIndex": 12,
+                        "lessonId": "lesson_4_1",
+                        "stageIndex": 3,
+                        "searchTerm": "driving offences",
+                        "gloss": "1971 Act classified Class A, B & C drugs"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_1_s2_q1",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ 1968–2006 Hate Laws & 1967 Reforms",
+                    "lessonIndex": 12,
+                    "lessonId": "lesson_4_1",
+                    "stageIndex": 4,
+                    "searchTerm": "race crimes",
+                    "gloss": "1968 Race Relations & 2005/06 hate tariffs; 1967 decriminalised abortion & gay men 21+.",
+                    "children": [
+                      {
+                        "id": "kt4_1_s2_q1_t1",
+                        "tier": 5,
+                        "label": "1968 Race Relations & 2005/06 hate tariffs",
+                        "lessonIndex": 12,
+                        "lessonId": "lesson_4_1",
+                        "stageIndex": 4,
+                        "searchTerm": "race crimes",
+                        "gloss": "1968 Race Relations & 2005/06 hate tariffs"
+                      },
+                      {
+                        "id": "kt4_1_s2_q1_t2",
+                        "tier": 5,
+                        "label": "1967 decriminalised abortion & gay men 21+",
+                        "lessonIndex": 12,
+                        "lessonId": "lesson_4_1",
+                        "stageIndex": 4,
+                        "searchTerm": "race crimes",
+                        "gloss": "1967 decriminalised abortion & gay men 21+"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt4_2",
+            "code": "4.2",
+            "tier": 2,
+            "label": "4.2 Forensics, Prevention & Modern Prisons",
+            "dateChip": "1901–present",
+            "lessonIndex": 13,
+            "lessonId": "lesson_4_2",
+            "stageIndex": 0,
+            "searchTerm": "Neighbourhood Watch",
+            "q2Chain": "1901 fingerprints, radios & 1984 DNA → 1982 Neighbourhood Watch, PCSOs & NCA specialisation → Borstals, open prisons & tagging",
+            "gloss": "Neighbourhood Watch, police specialisation, science and technology, move towards prevention; abolition of the death penalty, open prisons, young offenders, and non-custodial alternatives to prison.",
+            "children": [
+              {
+                "id": "kt4_2_s1",
+                "tier": 3,
+                "label": "DNA, Specialisation & Neighbourhood Watch",
+                "dateChip": "1901–present",
+                "lessonIndex": 13,
+                "lessonId": "lesson_4_2",
+                "stageIndex": 2,
+                "searchTerm": "Neighbourhood Watch",
+                "gloss": "Neighbourhood Watch (1982), PCSOs (2002), increasing specialisation (NCA, Special Branch, e-crime), science and technology (1901 fingerprints, CCTV, 1984 DNA), and move towards prevention.",
+                "children": [
+                  {
+                    "id": "kt4_2_s1_c1",
+                    "tier": 4,
+                    "tag": "Factor",
+                    "label": "1901 Fingerprints, CCTV & 1984 Jeffreys DNA",
+                    "lessonIndex": 13,
+                    "lessonId": "lesson_4_2",
+                    "stageIndex": 3,
+                    "searchTerm": "DNA",
+                    "gloss": "Cars, radios, 999, PNC computers & ANPR; 1984 DNA solved Pitchfork & 1995 database.",
+                    "children": [
+                      {
+                        "id": "kt4_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Cars, radios, 999, PNC computers & ANPR",
+                        "lessonIndex": 13,
+                        "lessonId": "lesson_4_2",
+                        "stageIndex": 3,
+                        "searchTerm": "DNA",
+                        "gloss": "Cars, radios, 999, PNC computers & ANPR"
+                      },
+                      {
+                        "id": "kt4_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "1984 DNA solved Pitchfork & 1995 database",
+                        "lessonIndex": 13,
+                        "lessonId": "lesson_4_2",
+                        "stageIndex": 3,
+                        "searchTerm": "DNA",
+                        "gloss": "1984 DNA solved Pitchfork & 1995 database"
+                      }
+                    ],
+                    "forTheme": "Science"
+                  },
+                  {
+                    "id": "kt4_2_s1_i1",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "→ 1982 Neighbourhood Watch, PCSOs & NCA",
+                    "lessonIndex": 13,
+                    "lessonId": "lesson_4_2",
+                    "stageIndex": 1,
+                    "searchTerm": "Neighbourhood Watch",
+                    "gloss": "Volunteers, 2002 PCSOs & Prevent education; NCA, Fraud, Armed & Cyber specialist squads.",
+                    "children": [
+                      {
+                        "id": "kt4_2_s1_i1_t1",
+                        "tier": 5,
+                        "label": "Volunteers, 2002 PCSOs & Prevent education",
+                        "lessonIndex": 13,
+                        "lessonId": "lesson_4_2",
+                        "stageIndex": 1,
+                        "searchTerm": "Neighbourhood Watch",
+                        "gloss": "Volunteers, 2002 PCSOs & Prevent education"
+                      },
+                      {
+                        "id": "kt4_2_s1_i1_t2",
+                        "tier": 5,
+                        "label": "NCA, Fraud, Armed & Cyber specialist squads",
+                        "lessonIndex": 13,
+                        "lessonId": "lesson_4_2",
+                        "stageIndex": 1,
+                        "searchTerm": "Neighbourhood Watch",
+                        "gloss": "NCA, Fraud, Armed & Cyber specialist squads"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt4_2_s2",
+                "tier": 3,
+                "label": "Open Prisons, Youth & Non-Custodial Options",
+                "dateChip": "1902–present",
+                "lessonIndex": 14,
+                "lessonId": "lesson_4_3",
+                "stageIndex": 3,
+                "searchTerm": "open prisons",
+                "gloss": "Abolition of the death penalty; changes to prisons (open prisons, specialised treatment of young offenders); development of non-custodial alternatives to prison.",
+                "children": [
+                  {
+                    "id": "kt4_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Change",
+                    "label": "1902 Borstals, 1933 Open Prisons & 1948 Act",
+                    "lessonIndex": 14,
+                    "lessonId": "lesson_4_3",
+                    "stageIndex": 3,
+                    "searchTerm": "young offenders",
+                    "gloss": "Borstals & YOIs separated young offenders; 1933 open prisons; 1948 ended hard labour.",
+                    "children": [
+                      {
+                        "id": "kt4_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Borstals & YOIs separated young offenders",
+                        "lessonIndex": 14,
+                        "lessonId": "lesson_4_3",
+                        "stageIndex": 3,
+                        "searchTerm": "young offenders",
+                        "gloss": "Borstals & YOIs separated young offenders"
+                      },
+                      {
+                        "id": "kt4_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "1933 open prisons; 1948 ended hard labour",
+                        "lessonIndex": 14,
+                        "lessonId": "lesson_4_3",
+                        "stageIndex": 3,
+                        "searchTerm": "young offenders",
+                        "gloss": "1933 open prisons; 1948 ended hard labour"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_2_s2_q1",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ Probation, Community Service & Tagging",
+                    "lessonIndex": 14,
+                    "lessonId": "lesson_4_3",
+                    "stageIndex": 4,
+                    "searchTerm": "non-custodial",
+                    "gloss": "1907 Probation, 1967 Parole & 1972 service; Electronic tagging & ASBOs avoided prison.",
+                    "children": [
+                      {
+                        "id": "kt4_2_s2_q1_t1",
+                        "tier": 5,
+                        "label": "1907 Probation, 1967 Parole & 1972 service",
+                        "lessonIndex": 14,
+                        "lessonId": "lesson_4_3",
+                        "stageIndex": 4,
+                        "searchTerm": "non-custodial",
+                        "gloss": "1907 Probation, 1967 Parole & 1972 service"
+                      },
+                      {
+                        "id": "kt4_2_s2_q1_t2",
+                        "tier": 5,
+                        "label": "Electronic tagging & ASBOs avoided prison",
+                        "lessonIndex": 14,
+                        "lessonId": "lesson_4_3",
+                        "stageIndex": 4,
+                        "searchTerm": "non-custodial",
+                        "gloss": "Electronic tagging & ASBOs avoided prison"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt4_3",
+            "code": "4.3",
+            "tier": 2,
+            "label": "4.3 Case Studies: COs & Derek Bentley",
+            "dateChip": "1916–1998",
+            "lessonIndex": 14,
+            "lessonId": "lesson_4_3",
+            "stageIndex": 0,
+            "searchTerm": "Derek Bentley",
+            "q2Chain": "1916 harsh WWI military tribunals vs 1939 civilian WWII tribunals → 1950–55 Evans, Bentley & Ellis hangings → 1965 & 1998 abolition",
+            "gloss": "Case studies: Treatment of Conscientious Objectors in the First and Second World Wars; the Derek Bentley case and its significance for the abolition of the death penalty.",
+            "children": [
+              {
+                "id": "kt4_3_s1",
+                "tier": 3,
+                "label": "WWI vs WWII Conscientious Objectors",
+                "dateChip": "1916–1945",
+                "lessonIndex": 14,
+                "lessonId": "lesson_4_3",
+                "stageIndex": 1,
+                "searchTerm": "Conscientious Objectors",
+                "gloss": "Treatment of Conscientious Objectors in the First (1916–18) and Second (1939–45) World Wars by tribunals, prisons, and the public.",
+                "children": [
+                  {
+                    "id": "kt4_3_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "1916 WWI Military Tribunals & Absolutists",
+                    "lessonIndex": 14,
+                    "lessonId": "lesson_4_3",
+                    "stageIndex": 1,
+                    "searchTerm": "Conscientious Objectors",
+                    "gloss": "16,000 WWI COs; white feathers & harsh press; Absolutists jailed in Dartmoor/Dyce (73 died).",
+                    "children": [
+                      {
+                        "id": "kt4_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "16,000 WWI COs; white feathers & harsh press",
+                        "lessonIndex": 14,
+                        "lessonId": "lesson_4_3",
+                        "stageIndex": 1,
+                        "searchTerm": "Conscientious Objectors",
+                        "gloss": "16,000 WWI COs; white feathers & harsh press"
+                      },
+                      {
+                        "id": "kt4_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Absolutists jailed in Dartmoor/Dyce (73 died)",
+                        "lessonIndex": 14,
+                        "lessonId": "lesson_4_3",
+                        "stageIndex": 1,
+                        "searchTerm": "Conscientious Objectors",
+                        "gloss": "Absolutists jailed in Dartmoor/Dyce (73 died)"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_3_s1_q1",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ 1939 WWII Civilian Tribunals & Farm/Blitz",
+                    "lessonIndex": 14,
+                    "lessonId": "lesson_4_3",
+                    "stageIndex": 2,
+                    "searchTerm": "Second World",
+                    "gloss": "59,000+ WWII COs; prison only as last resort; Alternativists served in Blitz & hospitals.",
+                    "children": [
+                      {
+                        "id": "kt4_3_s1_q1_t1",
+                        "tier": 5,
+                        "label": "59,000+ WWII COs; prison only as last resort",
+                        "lessonIndex": 14,
+                        "lessonId": "lesson_4_3",
+                        "stageIndex": 2,
+                        "searchTerm": "Second World",
+                        "gloss": "59,000+ WWII COs; prison only as last resort"
+                      },
+                      {
+                        "id": "kt4_3_s1_q1_t2",
+                        "tier": 5,
+                        "label": "Alternativists served in Blitz & hospitals",
+                        "lessonIndex": 14,
+                        "lessonId": "lesson_4_3",
+                        "stageIndex": 2,
+                        "searchTerm": "Second World",
+                        "gloss": "Alternativists served in Blitz & hospitals"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt4_3_s2",
+                "tier": 3,
+                "label": "Derek Bentley (1953) & Ending Hanging",
+                "dateChip": "1950–1998",
+                "lessonIndex": 15,
+                "lessonId": "lesson_4_4",
+                "stageIndex": 2,
+                "searchTerm": "Derek Bentley",
+                "gloss": "The Derek Bentley case (1953) alongside Timothy Evans (1950) and Ruth Ellis (1955): significance for the 1965 and 1998 abolition of the death penalty.",
+                "children": [
+                  {
+                    "id": "kt4_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "1952 Rooftop Shooting & Joint Enterprise",
+                    "lessonIndex": 15,
+                    "lessonId": "lesson_4_4",
+                    "stageIndex": 1,
+                    "searchTerm": "Derek Bentley",
+                    "gloss": "Bentley (19, mental age 10) held by police; Craig (16) shot PC Miles; Bentley hanged 1953.",
+                    "children": [
+                      {
+                        "id": "kt4_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Bentley (19, mental age 10) held by police",
+                        "lessonIndex": 15,
+                        "lessonId": "lesson_4_4",
+                        "stageIndex": 1,
+                        "searchTerm": "Derek Bentley",
+                        "gloss": "Bentley (19, mental age 10) held by police"
+                      },
+                      {
+                        "id": "kt4_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Craig (16) shot PC Miles; Bentley hanged 1953",
+                        "lessonIndex": 15,
+                        "lessonId": "lesson_4_4",
+                        "stageIndex": 1,
+                        "searchTerm": "Derek Bentley",
+                        "gloss": "Craig (16) shot PC Miles; Bentley hanged 1953"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_3_s2_q1",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ 1957 Homicide Act & 1965/1998 Abolition",
+                    "lessonIndex": 15,
+                    "lessonId": "lesson_4_4",
+                    "stageIndex": 3,
+                    "searchTerm": "abolition",
+                    "gloss": "Evans, Bentley & Ellis eroded MP gallows faith; Silverman’s 1965 Act; 1998 pardon & full ban.",
+                    "children": [
+                      {
+                        "id": "kt4_3_s2_q1_t1",
+                        "tier": 5,
+                        "label": "Evans, Bentley & Ellis eroded MP gallows faith",
+                        "lessonIndex": 15,
+                        "lessonId": "lesson_4_4",
+                        "stageIndex": 3,
+                        "searchTerm": "abolition",
+                        "gloss": "Evans, Bentley & Ellis eroded MP gallows faith"
+                      },
+                      {
+                        "id": "kt4_3_s2_q1_t2",
+                        "tier": 5,
+                        "label": "Silverman’s 1965 Act; 1998 pardon & full ban",
+                        "lessonIndex": 15,
+                        "lessonId": "lesson_4_4",
+                        "stageIndex": 3,
+                        "searchTerm": "abolition",
+                        "gloss": "Silverman’s 1965 Act; 1998 pardon & full ban"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt5",
+        "keyTopicNumber": 5,
+        "tier": 1,
+        "side": "left",
+        "color": "#334155",
+        "label": "KT5: Whitechapel",
+        "dateChip": "c1870–c1900",
+        "lessonIndex": 16,
+        "lessonId": "lesson_5_1",
+        "stageIndex": 0,
+        "searchTerm": "Whitechapel",
+        "gloss": "Whitechapel, c1870–c1900: Local context of Whitechapel, housing and overcrowding, Peabody Estate, Whitechapel workhouses, links between environment and crime, inner city poverty and discontent; inhabitants, lack of employment opportunities, prevalence of lodging houses and pubs creating a fluctuating population without ties to the community, settlement of migrants from Ireland and Eastern Europe and increase in Jewish migration during the 1880s; organisation of policing, beat constable, work of H division, rookeries, alleys and courts, alcohol, prostitution, protection rackets, gangs, violent demonstrations and attacks on Jewish people; investigative policing techniques (sketches, photographs, interviews), cooperation problems between Metropolitan Police, City of London Police and Scotland Yard, Jack the Ripper, media reporting and Whitechapel Vigilance Committee; national context of Metropolitan Police, quality of police recruits, CID, Home Secretary, Sir Charles Warren and public attitudes; local source types (housing and employment records, council records, census returns, Charles Booth’s survey, workhouse records, local police records, coroners’ reports, photographs, London newspapers) and national source types (national newspapers, records of crimes and police investigations, Old Bailey records of trials, Punch cartoons), evaluating source strengths and limitations, formulating targeted follow-up questions, and selecting relevant archival sources for follow-up investigations.",
+        "children": [
+          {
+            "id": "kt5_1",
+            "code": "5.1",
+            "tier": 2,
+            "label": "5.1 Housing, Migration & H Division",
+            "dateChip": "c1870–c1900",
+            "lessonIndex": 16,
+            "lessonId": "lesson_5_1",
+            "stageIndex": 0,
+            "searchTerm": "Peabody Estate",
+            "q2Chain": "Rookeries, Peabody Estate (1881) & workhouses → doss-houses & Irish/1880s Jewish migration → Warren, H Division beats & 1888 Ripper obstacles",
+            "gloss": "Local context of Whitechapel: housing, overcrowding, Peabody Estate, workhouses, inhabitants, lodging houses, pubs, fluctuating population, migration from Ireland and Eastern Europe (1880s Jewish increase), H division beat constables, Warren, CID, 1888 Ripper investigation, media, and Vigilance Committee.",
+            "children": [
+              {
+                "id": "kt5_1_s1",
+                "tier": 3,
+                "label": "Rookeries, Peabody Estate & Workhouses",
+                "dateChip": "c1870–1889",
+                "lessonIndex": 16,
+                "lessonId": "lesson_5_1",
+                "stageIndex": 1,
+                "searchTerm": "Peabody Estate",
+                "gloss": "Problems of housing and overcrowding, attempts to improve housing via the 1881 Peabody Estate, provision for the poor in the Whitechapel workhouses, life in Whitechapel as an inner city area of poverty and discontent, and links between environment and crime.",
+                "children": [
+                  {
+                    "id": "kt5_1_s1_p1",
+                    "tier": 4,
+                    "tag": "Problem",
+                    "label": "Flower & Dean Rookeries & Casual Wards",
+                    "lessonIndex": 16,
+                    "lessonId": "lesson_5_1",
+                    "stageIndex": 1,
+                    "searchTerm": "workhouses",
+                    "gloss": "Soot, open sewers & split-room slum alleys; Workhouses split families; Barnardo’s helped.",
+                    "children": [
+                      {
+                        "id": "kt5_1_s1_p1_t1",
+                        "tier": 5,
+                        "label": "Soot, open sewers & split-room slum alleys",
+                        "lessonIndex": 16,
+                        "lessonId": "lesson_5_1",
+                        "stageIndex": 1,
+                        "searchTerm": "workhouses",
+                        "gloss": "Soot, open sewers & split-room slum alleys"
+                      },
+                      {
+                        "id": "kt5_1_s1_p1_t2",
+                        "tier": 5,
+                        "label": "Workhouses split families; Barnardo’s helped",
+                        "lessonIndex": 16,
+                        "lessonId": "lesson_5_1",
+                        "stageIndex": 1,
+                        "searchTerm": "workhouses",
+                        "gloss": "Workhouses split families; Barnardo’s helped"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt5_1_s1_s1",
+                    "tier": 4,
+                    "tag": "Solution",
+                    "label": "→ 1881 Peabody Estate Priced Out Poorest",
+                    "lessonIndex": 16,
+                    "lessonId": "lesson_5_1",
+                    "stageIndex": 2,
+                    "searchTerm": "Peabody Estate",
+                    "gloss": "11 brick blocks (286 flats) at 3s–6s a week; Displaced poor turned to theft & prostitution.",
+                    "children": [
+                      {
+                        "id": "kt5_1_s1_s1_t1",
+                        "tier": 5,
+                        "label": "11 brick blocks (286 flats) at 3s–6s a week",
+                        "lessonIndex": 16,
+                        "lessonId": "lesson_5_1",
+                        "stageIndex": 2,
+                        "searchTerm": "Peabody Estate",
+                        "gloss": "11 brick blocks (286 flats) at 3s–6s a week"
+                      },
+                      {
+                        "id": "kt5_1_s1_s1_t2",
+                        "tier": 5,
+                        "label": "Displaced poor turned to theft & prostitution",
+                        "lessonIndex": 16,
+                        "lessonId": "lesson_5_1",
+                        "stageIndex": 2,
+                        "searchTerm": "Peabody Estate",
+                        "gloss": "Displaced poor turned to theft & prostitution"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt5_1_s2",
+                "tier": 3,
+                "label": "Lodging Houses & Irish / Jewish Migration",
+                "dateChip": "1880s",
+                "lessonIndex": 17,
+                "lessonId": "lesson_5_2",
+                "stageIndex": 2,
+                "searchTerm": "lodging houses",
+                "gloss": "Lack of employment opportunities and level of poverty, prevalence of lodging houses and pubs creating a fluctuating population without ties to the community, and changing patterns of migration from Ireland and Eastern Europe (1880s Jewish increase).",
+                "children": [
+                  {
+                    "id": "kt5_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "4d Doss-Houses, Docks & Sweated Workshops",
+                    "lessonIndex": 17,
+                    "lessonId": "lesson_5_2",
+                    "stageIndex": 1,
+                    "searchTerm": "lodging houses",
+                    "gloss": "~8,500 transient beds; zero community ties; Irregular dock work & cheap gin fuelled brawls.",
+                    "children": [
+                      {
+                        "id": "kt5_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "~8,500 transient beds; zero community ties",
+                        "lessonIndex": 17,
+                        "lessonId": "lesson_5_2",
+                        "stageIndex": 1,
+                        "searchTerm": "lodging houses",
+                        "gloss": "~8,500 transient beds; zero community ties"
+                      },
+                      {
+                        "id": "kt5_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Irregular dock work & cheap gin fuelled brawls",
+                        "lessonIndex": 17,
+                        "lessonId": "lesson_5_2",
+                        "stageIndex": 1,
+                        "searchTerm": "lodging houses",
+                        "gloss": "Irregular dock work & cheap gin fuelled brawls"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt5_1_s2_q1",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ Irish, 1880s Jewish & Radical Tensions",
+                    "lessonIndex": 17,
+                    "lessonId": "lesson_5_2",
+                    "stageIndex": 3,
+                    "searchTerm": "Jewish",
+                    "gloss": "Fenian & socialist fears; post-1881 pogroms; Job rivalry & language sparked Jewish attacks.",
+                    "children": [
+                      {
+                        "id": "kt5_1_s2_q1_t1",
+                        "tier": 5,
+                        "label": "Fenian & socialist fears; post-1881 pogroms",
+                        "lessonIndex": 17,
+                        "lessonId": "lesson_5_2",
+                        "stageIndex": 3,
+                        "searchTerm": "Jewish",
+                        "gloss": "Fenian & socialist fears; post-1881 pogroms"
+                      },
+                      {
+                        "id": "kt5_1_s2_q1_t2",
+                        "tier": 5,
+                        "label": "Job rivalry & language sparked Jewish attacks",
+                        "lessonIndex": 17,
+                        "lessonId": "lesson_5_2",
+                        "stageIndex": 3,
+                        "searchTerm": "Jewish",
+                        "gloss": "Job rivalry & language sparked Jewish attacks"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt5_1_s3",
+                "tier": 3,
+                "label": "Sir Charles Warren & H Division Beats",
+                "dateChip": "1878–1888",
+                "lessonIndex": 18,
+                "lessonId": "lesson_5_3",
+                "stageIndex": 2,
+                "searchTerm": "H division",
+                "gloss": "Regional and national context: working of the Metropolitan Police, recruits, 1878 CID, Home Secretary, Sir Charles Warren, public attitudes, beat constable work of H division, difficulties of policing the slum area of Whitechapel, and problems caused by alcohol, prostitution, protection rackets, gangs, violent demonstrations, attacks on Jews, and antisocial behaviour.",
+                "children": [
+                  {
+                    "id": "kt5_1_s3_p1",
+                    "tier": 4,
+                    "tag": "Problem",
+                    "label": "1887 Bloody Sunday & Recruit Turnover",
+                    "lessonIndex": 18,
+                    "lessonId": "lesson_5_3",
+                    "stageIndex": 1,
+                    "searchTerm": "Charles Warren",
+                    "gloss": "Home Secretary & Warren crushed 1887 protest; 575 H Division men faced hostile East Enders.",
+                    "children": [
+                      {
+                        "id": "kt5_1_s3_p1_t1",
+                        "tier": 5,
+                        "label": "Home Secretary & Warren crushed 1887 protest",
+                        "lessonIndex": 18,
+                        "lessonId": "lesson_5_3",
+                        "stageIndex": 1,
+                        "searchTerm": "Charles Warren",
+                        "gloss": "Home Secretary & Warren crushed 1887 protest"
+                      },
+                      {
+                        "id": "kt5_1_s3_p1_t2",
+                        "tier": 5,
+                        "label": "575 H Division men faced hostile East Enders",
+                        "lessonIndex": 18,
+                        "lessonId": "lesson_5_3",
+                        "stageIndex": 1,
+                        "searchTerm": "Charles Warren",
+                        "gloss": "575 H Division men faced hostile East Enders"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt5_1_s3_c1",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ Timed Beats vs Gangs & Protection Rackets",
+                    "lessonIndex": 18,
+                    "lessonId": "lesson_5_3",
+                    "stageIndex": 3,
+                    "searchTerm": "protection rackets",
+                    "gloss": "Dark courts hid ~1,200 prostitutes & thieves; Bessarabian Tigers extorted silent shopkeepers.",
+                    "children": [
+                      {
+                        "id": "kt5_1_s3_c1_t1",
+                        "tier": 5,
+                        "label": "Dark courts hid ~1,200 prostitutes & thieves",
+                        "lessonIndex": 18,
+                        "lessonId": "lesson_5_3",
+                        "stageIndex": 3,
+                        "searchTerm": "protection rackets",
+                        "gloss": "Dark courts hid ~1,200 prostitutes & thieves"
+                      },
+                      {
+                        "id": "kt5_1_s3_c1_t2",
+                        "tier": 5,
+                        "label": "Bessarabian Tigers extorted silent shopkeepers",
+                        "lessonIndex": 18,
+                        "lessonId": "lesson_5_3",
+                        "stageIndex": 3,
+                        "searchTerm": "protection rackets",
+                        "gloss": "Bessarabian Tigers extorted silent shopkeepers"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt5_1_s4",
+                "tier": 3,
+                "label": "1888 Ripper Investigation, Forces & Media",
+                "dateChip": "1888–1900",
+                "lessonIndex": 19,
+                "lessonId": "lesson_5_4",
+                "stageIndex": 2,
+                "searchTerm": "Vigilance Committee",
+                "gloss": "Detective techniques (sketches, photographs, interviews), problems caused by the need for cooperation between the Metropolitan Police, City of London Police and Scotland Yard, dealing with the crimes of Jack the Ripper, added problems caused by media reporting of the Ripper murders, and the Whitechapel Vigilance Committee.",
+                "children": [
+                  {
+                    "id": "kt5_1_s4_p1",
+                    "tier": 4,
+                    "tag": "Problem",
+                    "label": "Sketches, 80k Leaflets vs Met–City Rivalry",
+                    "lessonIndex": 19,
+                    "lessonId": "lesson_5_4",
+                    "stageIndex": 1,
+                    "searchTerm": "City of London Police",
+                    "gloss": "Abberline used mortuary photos & interviews; Mitre Square & Goulston chalk exposed rivalry.",
+                    "children": [
+                      {
+                        "id": "kt5_1_s4_p1_t1",
+                        "tier": 5,
+                        "label": "Abberline used mortuary photos & interviews",
+                        "lessonIndex": 19,
+                        "lessonId": "lesson_5_4",
+                        "stageIndex": 1,
+                        "searchTerm": "City of London Police",
+                        "gloss": "Abberline used mortuary photos & interviews"
+                      },
+                      {
+                        "id": "kt5_1_s4_p1_t2",
+                        "tier": 5,
+                        "label": "Mitre Square & Goulston chalk exposed rivalry",
+                        "lessonIndex": 19,
+                        "lessonId": "lesson_5_4",
+                        "stageIndex": 1,
+                        "searchTerm": "City of London Police",
+                        "gloss": "Mitre Square & Goulston chalk exposed rivalry"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt5_1_s4_c1",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ 300+ Media Hoaxes & Vigilance Committee",
+                    "lessonIndex": 19,
+                    "lessonId": "lesson_5_4",
+                    "stageIndex": 3,
+                    "searchTerm": "Vigilance Committee",
+                    "gloss": "Dear Boss letter & penny press stirred panic; Lusk’s torchlit vigilantes hampered detectives.",
+                    "children": [
+                      {
+                        "id": "kt5_1_s4_c1_t1",
+                        "tier": 5,
+                        "label": "Dear Boss letter & penny press stirred panic",
+                        "lessonIndex": 19,
+                        "lessonId": "lesson_5_4",
+                        "stageIndex": 3,
+                        "searchTerm": "Vigilance Committee",
+                        "gloss": "Dear Boss letter & penny press stirred panic"
+                      },
+                      {
+                        "id": "kt5_1_s4_c1_t2",
+                        "tier": 5,
+                        "label": "Lusk’s torchlit vigilantes hampered detectives",
+                        "lessonIndex": 19,
+                        "lessonId": "lesson_5_4",
+                        "stageIndex": 3,
+                        "searchTerm": "Vigilance Committee",
+                        "gloss": "Lusk’s torchlit vigilantes hampered detectives"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt5_2",
+            "code": "5.2",
+            "tier": 2,
+            "label": "5.2 Section A Local & National Sources",
+            "dateChip": "c1870–c1900",
+            "lessonIndex": 19,
+            "lessonId": "lesson_5_4",
+            "stageIndex": 4,
+            "searchTerm": "Charles Booth",
+            "q2Chain": "Local Whitechapel records (Booth, census, workhouse, H Division, coroners) + National archives (MEPO, Old Bailey, Punch) → Q2a utility & Q2b follow-up",
+            "gloss": "Knowledge, selection and use of local and national sources for historical enquiries: evaluating source strengths and limitations, formulating targeted follow-up questions, and selecting relevant archival sources for follow-up investigations.",
+            "children": [
+              {
+                "id": "kt5_2_s1",
+                "tier": 3,
+                "label": "Local Whitechapel Records & Booth Survey",
+                "dateChip": "1871–1891",
+                "lessonIndex": 19,
+                "lessonId": "lesson_5_4",
+                "stageIndex": 4,
+                "searchTerm": "Charles Booth",
+                "gloss": "Local source types: housing and employment records, council records and census returns, Charles Booth’s survey, workhouse records, local police records, coroners’ reports, photographs, and London newspapers.",
+                "children": [
+                  {
+                    "id": "kt5_2_s1_f1",
+                    "tier": 4,
+                    "tag": "Source Check",
+                    "label": "Booth’s 1889 Map, Census & Workhouse Logs",
+                    "lessonIndex": 19,
+                    "lessonId": "lesson_5_4",
+                    "stageIndex": 4,
+                    "searchTerm": "census returns",
+                    "gloss": "Booth shaded Flower & Dean St black for crime; Census missed transient doss-house lodgers.",
+                    "children": [
+                      {
+                        "id": "kt5_2_s1_f1_t1",
+                        "tier": 5,
+                        "label": "Booth shaded Flower & Dean St black for crime",
+                        "lessonIndex": 19,
+                        "lessonId": "lesson_5_4",
+                        "stageIndex": 4,
+                        "searchTerm": "census returns",
+                        "gloss": "Booth shaded Flower & Dean St black for crime"
+                      },
+                      {
+                        "id": "kt5_2_s1_f1_t2",
+                        "tier": 5,
+                        "label": "Census missed transient doss-house lodgers",
+                        "lessonIndex": 19,
+                        "lessonId": "lesson_5_4",
+                        "stageIndex": 4,
+                        "searchTerm": "census returns",
+                        "gloss": "Census missed transient doss-house lodgers"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt5_2_s1_f2",
+                    "tier": 4,
+                    "tag": "Follow-Up",
+                    "label": "→ H Division Occurrence & Coroners’ Reports",
+                    "lessonIndex": 19,
+                    "lessonId": "lesson_5_4",
+                    "stageIndex": 4,
+                    "searchTerm": "coroners",
+                    "gloss": "Leman St diaries logged nightly beat arrests; Wynne Baxter inquests recorded post-mortems.",
+                    "children": [
+                      {
+                        "id": "kt5_2_s1_f2_t1",
+                        "tier": 5,
+                        "label": "Leman St diaries logged nightly beat arrests",
+                        "lessonIndex": 19,
+                        "lessonId": "lesson_5_4",
+                        "stageIndex": 4,
+                        "searchTerm": "coroners",
+                        "gloss": "Leman St diaries logged nightly beat arrests"
+                      },
+                      {
+                        "id": "kt5_2_s1_f2_t2",
+                        "tier": 5,
+                        "label": "Wynne Baxter inquests recorded post-mortems",
+                        "lessonIndex": 19,
+                        "lessonId": "lesson_5_4",
+                        "stageIndex": 4,
+                        "searchTerm": "coroners",
+                        "gloss": "Wynne Baxter inquests recorded post-mortems"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt5_2_s2",
+                "tier": 3,
+                "label": "National Sources & Q2a/Q2b Enquiry Method",
+                "dateChip": "c1870–c1900",
+                "lessonIndex": 19,
+                "lessonId": "lesson_5_4",
+                "stageIndex": 4,
+                "searchTerm": "Old Bailey",
+                "gloss": "National source types (national newspapers, records of crimes and police investigations, Old Bailey records of trials, Punch cartoons); evaluating source strengths and limitations, formulating targeted follow-up questions, and selecting relevant archival sources.",
+                "children": [
+                  {
+                    "id": "kt5_2_s2_f1",
+                    "tier": 4,
+                    "tag": "Source Check",
+                    "label": "MEPO Files, Old Bailey Trials & Punch",
+                    "lessonIndex": 19,
+                    "lessonId": "lesson_5_4",
+                    "stageIndex": 4,
+                    "searchTerm": "Punch cartoons",
+                    "gloss": "Old Bailey transcripts kept sworn testimonies; Punch satirised Met blindfolds & slum neglect.",
+                    "children": [
+                      {
+                        "id": "kt5_2_s2_f1_t1",
+                        "tier": 5,
+                        "label": "Old Bailey transcripts kept sworn testimonies",
+                        "lessonIndex": 19,
+                        "lessonId": "lesson_5_4",
+                        "stageIndex": 4,
+                        "searchTerm": "Punch cartoons",
+                        "gloss": "Old Bailey transcripts kept sworn testimonies"
+                      },
+                      {
+                        "id": "kt5_2_s2_f1_t2",
+                        "tier": 5,
+                        "label": "Punch satirised Met blindfolds & slum neglect",
+                        "lessonIndex": 19,
+                        "lessonId": "lesson_5_4",
+                        "stageIndex": 4,
+                        "searchTerm": "Punch cartoons",
+                        "gloss": "Punch satirised Met blindfolds & slum neglect"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt5_2_s2_f2",
+                    "tier": 4,
+                    "tag": "Follow-Up",
+                    "label": "→ Q2a NOP Utility & Q2b Targeted Archive",
+                    "lessonIndex": 19,
+                    "lessonId": "lesson_5_4",
+                    "stageIndex": 4,
+                    "searchTerm": "follow-up",
+                    "gloss": "Test Content + Provenance + Whitechapel facts; Quote detail → ask question → name archive.",
+                    "children": [
+                      {
+                        "id": "kt5_2_s2_f2_t1",
+                        "tier": 5,
+                        "label": "Test Content + Provenance + Whitechapel facts",
+                        "lessonIndex": 19,
+                        "lessonId": "lesson_5_4",
+                        "stageIndex": 4,
+                        "searchTerm": "follow-up",
+                        "gloss": "Test Content + Provenance + Whitechapel facts"
+                      },
+                      {
+                        "id": "kt5_2_s2_f2_t2",
+                        "tier": 5,
+                        "label": "Quote detail → ask question → name archive",
+                        "lessonIndex": 19,
+                        "lessonId": "lesson_5_4",
+                        "stageIndex": 4,
+                        "searchTerm": "follow-up",
+                        "gloss": "Quote detail → ask question → name archive"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

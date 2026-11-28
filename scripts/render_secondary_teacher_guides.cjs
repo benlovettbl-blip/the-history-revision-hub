@@ -64,6 +64,7 @@ const ALL_SECONDARY_UNITS = [
   'eee',
   'gcse_cold_war',
   'edexcel_medicine',
+  'crime_punishment',
   'usa',
   'weimar_nazi_germany',
 ];
@@ -334,6 +335,22 @@ const UNIT_META = {
       'Paper 1 Tariffs: Section A Q1 Two Features (4m), Q2(a) Source Utility (8m), Q2(b) Archival Follow-Up (4m); Section B Q3 Similarity/Difference (4m), Q4 Explain Why (12m), Q5/Q6 Judgment Essay (16m + 4m SPaG).',
     summaryFallback:
       'Provides walk-in lesson cribs across all 26 enquiries spanning Medieval (c1250–c1500), Medical Renaissance (c1500–c1700), Industrial Britain (c1700–c1900), Modern Britain (c1900–present), and the 1914–18 Western Front surgical and evacuation chain.',
+  },
+  crime_punishment: {
+    stage: 'GCSE',
+    cohortBadge: 'Pearson Edexcel GCSE (9–1) • Paper 1 Thematic & Whitechapel Option 10 (1HI0/10)',
+    accent: '#991b1b',
+    accentDark: '#450a0a',
+    accentSoft: '#fef2f2',
+    accentBorder: '#fca5a5',
+    curriculumFocus:
+      'Pearson Edexcel GCSE (9–1) History Paper 1 Option 10 (1HI0/10): Crime and punishment in Britain, c1000–present (Section B Thematic Study across KT1–KT4) & Whitechapel, c1870–c1900: crime, policing and the inner city (Section A Historic Environment, KT5).',
+    disciplinaryThreads:
+      'Paper 1 Tariffs (52m, 1 hr 20m): Section A Whitechapel Q1 Two Features (4m), Q2(a) Source Utility (8m), Q2(b) Archival Follow-Up (4m); Section B Thematic Q3 Similarity/Difference (4m), Q4 Explain Why (12m), Q5/Q6 Judgement Essay (16m + 4m SPaG).',
+    summaryFallback:
+      'Equips specialist and non-specialist staff to deliver all 20 canonical enquiries (40 × 50-minute lessons in the 2-Lesson Sequence) across Medieval England (c1000–c1500), Early Modern England (c1500–c1700), 18th- & 19th-Century Britain (c1700–c1900), Modern Britain (c1900–present), and Leman Street H Division’s inner-city policing in Whitechapel (c1870–c1900).',
+    safeguardingDefault:
+      'Pastoral, Dignity & Statutory Impartiality Note: Frame medieval/early-modern corporal and capital punishments clinically around deterrence and state power without graphic sensationalism; treat East Anglian witchcraft victims, 1950s capital cases (Evans, Bentley, Ellis), East End migrant communities, and the five murdered women of autumn 1888 with strict historical dignity.',
   },
   usa: {
     stage: 'GCSE',
@@ -941,7 +958,7 @@ function renderOverviewPages(enriched, totalPages) {
   const unitTitle = cleanText(cat.unitTitle || unitData.title || unitId);
   const sowRows = lessons.map((l, i) => extractSowRowSummary(enriched, l, i));
   const pillarItems = buildReprographicsMapItems(enriched);
-  const isTwoPageMatrix = unitId === 'edexcel_medicine'; // 26 lessons cleanly span Pages 1–2
+  const isTwoPageMatrix = unitId === 'edexcel_medicine' || unitId === 'crime_punishment';
   const firstPageRows = isTwoPageMatrix ? sowRows.slice(0, 10) : sowRows;
   const secondPageRows = isTwoPageMatrix ? sowRows.slice(10) : [];
   const isDensePage1 = firstPageRows.length >= 12;
@@ -1016,8 +1033,40 @@ function renderOverviewPages(enriched, totalPages) {
     </div>
   </section>`);
 
-  // PAGE 2 (For 26-lesson edexcel_medicine)
+  // PAGE 2 (For 20+ lesson Paper 1 units: edexcel_medicine & crime_punishment)
   if (isTwoPageMatrix && secondPageRows.length > 0) {
+    const p2NoteHtml =
+      unitId === 'crime_punishment'
+        ? `<div class="two-col-grid" style="grid-template-columns: 1.25fr 1fr;">
+             <div class="crib-card" style="background:var(--accent-soft); padding:1.6mm 2.6mm;">
+               <div class="card-heading">Paper 1 Option 10 (1HI0/10) Exam Technique &amp; Timing (52m &bull; 80 mins)</div>
+               <div class="body-copy">
+                 <strong>Section A Whitechapel (16m, ~25m):</strong> Q1 Two Features (2&times;2m), Q2(a) Sources A &amp; B Utility for the named enquiry (8m: Content + Own Knowledge + NOP), Q2(b) Contemporary Primary Archive Follow-Up (4m).<br>
+                 <strong>Section B Thematic (36m, ~55m):</strong> Q3 One Similarity/Difference across two periods (4m), Q4 Three-Cause PEEL "Explain why" beyond stimulus (12m), Q5 OR Q6 Sustained Judgement Essay (16m + 4m SPaG).
+               </div>
+             </div>
+             <div class="crib-card" style="padding:1.6mm 2.6mm;">
+               <div class="card-heading">Archival Source Bibliography &amp; Reprographics Cross-Reference</div>
+               <div class="body-copy">
+                 <strong>Unit Source Bibliography PDF:</strong> <code>/pdfs/crime_punishment/crime_punishment_source_bibliography.pdf</code> (synchronised with <code>/master_rights_register.html</code>; 100% Public Domain / CC BY-SA / Hub GIS IP).<br>
+                 <strong>Summative Mock Suite:</strong> Mocks A, B, C &amp; Radar (<code>16p</code> Question Booklets + <code>4p</code> Loose Whitechapel Sources Booklets + Grade 9 WAGOLL Mark Schemes).
+               </div>
+             </div>
+           </div>`
+        : `<div class="crib-card" style="background:var(--accent-soft); padding:1.6mm 2.8mm;">
+             <div class="body-copy">
+               <strong style="color:var(--accent-dark);">Paper 1 Structure Note (Enquiries 11–26):</strong>
+               Enquiries 11–20 complete Section B Thematic Medicine (Industrial c1700–c1900 &amp; Modern c1900–present: Q3 4m, Q4 12m, Q5/Q6 16m + 4m SPaG). Enquiries 21–26 cover Section A Historic Environment (The British Sector of the Western Front, 1914–18: Q1 4m Two Features, Q2a 8m Utility, Q2b 4m Follow-Up).
+             </div>
+           </div>`;
+
+    const p2MatrixBarLeft =
+      unitId === 'crime_punishment'
+        ? 'SCHEME OF WORK OVERVIEW MATRIX (ENQUIRIES 11–20: 18TH–19TH C., MODERN BRITAIN &amp; WHITECHAPEL)'
+        : 'SCHEME OF WORK OVERVIEW MATRIX (ENQUIRIES 11–26: INDUSTRIAL, MODERN &amp; WESTERN FRONT)';
+    const p2MatrixBarRight =
+      unitId === 'crime_punishment' ? 'PAGES 13–22 CRIB SHEETS' : 'PAGES 13–28 CRIB SHEETS';
+
     pages.push(`
   <section class="page sow-page" data-page="2" data-page-kind="overview">
     <div class="page-inner">
@@ -1026,19 +1075,14 @@ function renderOverviewPages(enriched, totalPages) {
         <span class="school-brand-target" data-department-name="The History Department">The History Department</span>
       </div>
 
-      <div class="crib-card" style="background:var(--accent-soft); padding:1.6mm 2.8mm;">
-        <div class="body-copy">
-          <strong style="color:var(--accent-dark);">Paper 1 Structure Note (Enquiries 11–26):</strong>
-          Enquiries 11–20 complete Section B Thematic Medicine (Industrial c1700–c1900 &amp; Modern c1900–present: Q3 4m, Q4 12m, Q5/Q6 16m + 4m SPaG). Enquiries 21–26 cover Section A Historic Environment (The British Sector of the Western Front, 1914–18: Q1 4m Two Features, Q2a 8m Utility, Q2b 4m Follow-Up).
-        </div>
-      </div>
+      ${p2NoteHtml}
 
       <div style="flex:1; display:flex; flex-direction:column; justify-content:flex-start;">
         <div class="matrix-bar">
-          <span>SCHEME OF WORK OVERVIEW MATRIX (ENQUIRIES 11–26: INDUSTRIAL, MODERN &amp; WESTERN FRONT)</span>
-          <span>PAGES 13–28 CRIB SHEETS</span>
+          <span>${p2MatrixBarLeft}</span>
+          <span>${p2MatrixBarRight}</span>
         </div>
-        ${renderSowTableHtml(secondPageRows, true)}
+        ${renderSowTableHtml(secondPageRows, unitId === 'edexcel_medicine')}
       </div>
     </div>
 
@@ -1172,7 +1216,7 @@ function renderEnquiryCribPage(enriched, lesson, idx, pageNum, totalPages) {
         </div>
         <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
           <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
-            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Hinge Question</div>
+            <div class="card-heading" style="color:#92400e;">${unitId === 'crime_punishment' ? 'Targeted Diagnostic Class Discussion / Quick Check' : 'Targeted Diagnostic Hinge Question'}</div>
             <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;${escapeHtml(hm.hingeQuestion)}&rdquo;</div>
             <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> ${escapeHtml(hm.hingeGuidance)}</div>
           </div>
@@ -1567,7 +1611,7 @@ function buildClientScript() {
 function buildUnitGuideHtml(unitId) {
   const enriched = loadEnrichedUnit(unitId);
   const { meta, cat, unitData, lessons, sidecarLoaded } = enriched;
-  const overviewPagesCount = unitId === 'edexcel_medicine' ? 2 : 1;
+  const overviewPagesCount = unitId === 'edexcel_medicine' || unitId === 'crime_punishment' ? 2 : 1;
   const expectedPages = overviewPagesCount + lessons.length;
   const unitTitle = cleanText(cat.unitTitle || unitData.title || unitId);
 

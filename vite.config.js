@@ -955,6 +955,16 @@ export default defineConfig({
               priority: 85,
             },
             {
+              name: 'exam-bank-crime-punishment',
+              test: /src[\\/]engine[\\/]mock_exam_bank_crime_punishment\.js/,
+              priority: 84,
+            },
+            {
+              name: 'exam-bank-p2-period',
+              test: /src[\\/]engine[\\/](mock_exam_bank_american_west|mock_exam_bank_anglo_saxon_norman)\.js/,
+              priority: 82,
+            },
+            {
               name: 'exam-bank-p3',
               test: /src[\\/]engine[\\/](mock_exam_bank_p3|mock_exam_bank_cold_war|mock_exam_bank_data)\.js/,
               priority: 80,
@@ -978,6 +988,11 @@ export default defineConfig({
               name: 'arena-corners-ocr',
               test: /src[\\/]engine[\\/]arena_corners[\\/]ocr_/,
               priority: 71,
+            },
+            {
+              name: 'arena-corners-p1',
+              test: /src[\\/]engine[\\/]arena_corners[\\/](crime_punishment|edexcel_medicine)\.js/,
+              priority: 70.5,
             },
             {
               name: 'arena-corners',
@@ -1013,6 +1028,11 @@ export default defineConfig({
               name: 'chess-core',
               test: /src[\\/]chess_zone\.js/,
               priority: 50,
+            },
+            {
+              name: 'era-atlases-labs',
+              test: /src[\\/](cp_britain_whitechapel_atlas|live_thinking_lab)\.js/,
+              priority: 46,
             },
             {
               name: 'classroom-reader-tools',

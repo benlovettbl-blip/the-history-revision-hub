@@ -26,6 +26,14 @@ export const GCSE_EXAM_COURSES = [
     optionCode: 'Option P5 (1HI0/P5)',
   },
   {
+    id: 'crime_punishment',
+    pillLabel: 'Crime & Punishment',
+    shortTitle: 'Crime & Punishment in Britain',
+    fullTitle: 'Crime and Punishment in Britain, c1000–present & Whitechapel, c1870–c1900',
+    paperLabel: 'Paper 1 · Thematic & Historic Environment',
+    optionCode: 'Option 10 (1HI0/10)',
+  },
+  {
     id: 'edexcel_medicine',
     pillLabel: 'Medicine',
     shortTitle: 'Medicine Through Time',
@@ -139,6 +147,9 @@ const GCSE_UNIT_ALIASES = {
   middle_east: 'cme_new',
   medicine: 'edexcel_medicine',
   medicine_through_time: 'edexcel_medicine',
+  gcse_crime_punishment: 'crime_punishment',
+  crime_and_punishment: 'crime_punishment',
+  whitechapel: 'crime_punishment',
   weimar: 'weimar_nazi_germany',
   germany: 'weimar_nazi_germany',
   gcse_elizabethan_england: 'eee',
@@ -153,6 +164,13 @@ const CANONICAL_KT_TITLES = {
     KT1: 'The Birth of Israel, 1945–57',
     KT2: 'Escalating Conflict, 1957–73',
     KT3: 'Attempts at Peace, 1973–95',
+  },
+  crime_punishment: {
+    KT1: 'Crime & Punishment in Medieval England, c1000–c1500',
+    KT2: 'Crime & Punishment in Early Modern England, c1500–c1700',
+    KT3: 'Crime & Punishment in 18th & 19th-Century Britain, c1700–c1900',
+    KT4: 'Crime & Punishment in Modern Britain, c1900–Present',
+    KT5: 'Whitechapel, c1870–c1900: Crime, Policing & the Inner City',
   },
   edexcel_medicine: {
     KT1: 'Medicine in Medieval England, c.1250–c.1500',
@@ -674,7 +692,8 @@ function parseLessonKeyTopicMeta(unitId, lesson, lessonIndex, groupings = []) {
 
   const ktId = `KT${ktNum}`;
   const isWesternFront = unitId === 'edexcel_medicine' && ktNum === 5;
-  const ktBadge = isWesternFront ? 'Western Front' : `KT ${ktNum}`;
+  const isWhitechapel = unitId === 'crime_punishment' && ktNum === 5;
+  const ktBadge = isWesternFront ? 'Western Front' : isWhitechapel ? 'Whitechapel' : `KT ${ktNum}`;
 
   const groupingMatch = Array.isArray(groupings)
     ? groupings.find((g) => String(g?.prefix || '').toUpperCase() === ktId)
@@ -689,7 +708,9 @@ function parseLessonKeyTopicMeta(unitId, lesson, lessonIndex, groupings = []) {
 
   const ktLabel = isWesternFront
     ? `Western Front: ${canonicalTitle}`
-    : `KT ${ktNum}: ${canonicalTitle}`;
+    : isWhitechapel
+      ? `Whitechapel: ${canonicalTitle}`
+      : `KT ${ktNum}: ${canonicalTitle}`;
 
   return {
     ktNum,

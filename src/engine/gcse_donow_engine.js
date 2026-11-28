@@ -30,6 +30,7 @@ export const GCSE_RETRIEVAL_UNITS = [
   { id: 'gcse_cold_war', label: 'Cold War P4', title: 'Superpower Relations & the Cold War, 1941–1991', bg: '#eff6ff', border: '#bfdbfe', text: '#1d4ed8' },
   { id: 'usa', label: 'USA 1954–75', title: 'The USA, 1954–1975', bg: '#f5f3ff', border: '#ddd6fe', text: '#6d28d9' },
   { id: 'weimar_nazi_germany', label: 'Weimar Germany', title: 'Weimar & Nazi Germany, 1918–1939', bg: '#fef2f2', border: '#fecaca', text: '#b91c1c' },
+  { id: 'crime_punishment', label: 'Crime & Punishment', title: 'Crime and Punishment in Britain, c1000–present', bg: '#eef2ff', border: '#c7d2fe', text: '#3730a3' },
   { id: 'edexcel_medicine', label: 'Medicine', title: 'Medicine in Britain, c1250–present', bg: '#ecfdf5', border: '#a7f3d0', text: '#047857' },
   { id: 'eee', label: 'Elizabeth', title: 'Early Elizabethan England, 1558–1588', bg: '#fffbeb', border: '#fde68a', text: '#b45309' },
 ];
@@ -92,7 +93,7 @@ export function isKs3Unit(unit, unitId = '') {
   if (isKs2Unit(unit, unitId)) return false;
   const uid = unitId || unit?.id || (typeof window !== 'undefined' ? window.currentUnitId : '');
   if (unit?.key_stage === 'KS3' || unit?.category === 'KS3') return true;
-  if (['cme_new', 'usa', 'weimar_nazi_germany', 'edexcel_medicine', 'eee', 'american_west', 'anglo_saxon_norman'].includes(uid)) return false;
+  if (['cme_new', 'usa', 'weimar_nazi_germany', 'crime_punishment', 'edexcel_medicine', 'eee', 'american_west', 'anglo_saxon_norman'].includes(uid)) return false;
   if (String(uid).startsWith('gcse_') || unit?.category === 'GCSE' || unit?.key_stage === 'KS4' || unit?.isGCSE) return false;
   return true;
 }

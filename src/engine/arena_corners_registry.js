@@ -23,6 +23,7 @@ import { WEIMAR_NAZI_GERMANY_CORNERS } from './arena_corners/weimar_nazi_germany
 import { EEE_CORNERS } from './arena_corners/eee.js';
 import { USA_CORNERS } from './arena_corners/usa.js';
 import { EDEXCEL_MEDICINE_CORNERS } from './arena_corners/edexcel_medicine.js';
+import { CRIME_PUNISHMENT_CORNERS } from './arena_corners/crime_punishment.js';
 import { MEDIEVAL_ENGLAND_CORNERS } from './arena_corners/medieval_england.js';
 import { MONARCHY_RELIGION_POWER_CORNERS } from './arena_corners/monarchy_religion_power.js';
 import { INDUSTRIALISATION_AND_EMPIRE_CORNERS } from './arena_corners/industrialisation_and_empire.js';
@@ -61,6 +62,7 @@ export const ARENA_CORNERS_REGISTRY = {
   eee: EEE_CORNERS,
   usa: USA_CORNERS,
   edexcel_medicine: EDEXCEL_MEDICINE_CORNERS,
+  crime_punishment: CRIME_PUNISHMENT_CORNERS,
   medieval_england: MEDIEVAL_ENGLAND_CORNERS,
   monarchy_religion_power: MONARCHY_RELIGION_POWER_CORNERS,
   industrialisation_and_empire: INDUSTRIALISATION_AND_EMPIRE_CORNERS,

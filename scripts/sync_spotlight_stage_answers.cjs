@@ -38,6 +38,7 @@ const CANONICAL_UNITS = [
   'australia',
   'cme_new',
   'cold_war',
+  'crime_punishment',
   'edexcel_medicine',
   'eee',
   'first_british_empire',
@@ -248,8 +249,9 @@ function autoDeriveStageEntry({ unitId, lesson, prevLesson, block, wbStage, spin
     const prevConn = prevStage && stripParens(stripHtmlNormalized(prevStage.connective || prevStage.consequence || ''));
     const prevTitle = prevStage && stripParens(prevStage.title || '');
     if (prevTitle && prevConn) {
+      const shortHint = prevTitle.split(':')[0].trim().split(/\s+/).slice(0, 6).join(' ');
       context.push({
-        hint: prevTitle,
+        hint: shortHint,
         bullet: `${prevTitle} → ${prevConn.replace(/[.]+$/, '')}`,
       });
     }

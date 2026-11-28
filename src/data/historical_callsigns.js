@@ -226,6 +226,12 @@ export const ERA_PRIORITY_CALLSIGNS = {
     'The Oregon Trail Scout',
     'The Transcontinental Surveyor',
   ],
+  crime_punishment: [
+    'The Bow Street Runner',
+    'The Shire Reeve',
+    'The Newgate Reformer',
+    'The H Division Detective',
+  ],
 };
 
 /**

@@ -357,6 +357,7 @@ async function runSync(preferDataJs = false) {
     'american_west',
     'anglo_saxon_norman',
     'cme_new',
+    'crime_punishment',
     'edexcel_medicine',
     'eee',
     'usa',
@@ -494,6 +495,17 @@ async function runSync(preferDataJs = false) {
           cwd: ROOT_DIR,
         });
         execSync(`node scripts/render_american_west_workbook_markschemes.cjs`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
+      }
+      if (unitId === 'crime_punishment') {
+        console.log(`\n📚 Compiling 16-page Golden double-page workbooks, 80p Master & Mark Schemes for [crime_punishment]...`);
+        execSync(`node scripts/render_crime_punishment_workbooks.cjs`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
+        execSync(`node scripts/render_crime_punishment_workbook_markschemes.cjs`, {
           stdio: 'inherit',
           cwd: ROOT_DIR,
         });

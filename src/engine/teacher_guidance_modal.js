@@ -23,6 +23,7 @@ const GCSE_UNIT_IDS = new Set([
   'anglo_saxon_norman',
   'american_west',
   'gcse_cold_war',
+  'crime_punishment',
   'edexcel_medicine',
   'usa',
   'weimar_nazi_germany',

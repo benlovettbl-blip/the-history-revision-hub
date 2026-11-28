@@ -18,6 +18,7 @@ const LIVE_HUB_ORIGIN = 'https://historyrevisionhub.co.uk';
 
 export const CANONICAL_COURSES = [
   // GCSE (Edexcel 9–1 — Papers 1–3)
+  { id: 'crime_punishment', title: 'Crime & Punishment in Britain (c1000–Present)', group: 'gcse', badge: 'GCSE Paper 1' },
   { id: 'edexcel_medicine', title: 'Medicine Through Time (c.1250–Present)', group: 'gcse', badge: 'GCSE Paper 1' },
   { id: 'anglo_saxon_norman', title: 'Anglo-Saxon & Norman England (c1060–88)', group: 'gcse', badge: 'GCSE Paper 2' },
   { id: 'eee', title: 'Early Elizabethan England (1558–1588)', group: 'gcse', badge: 'GCSE Paper 2' },
@@ -72,6 +73,8 @@ const UNIT_ID_ALIASES = {
   elizabethan_england: 'eee',
   great_war_v2: 'great_war',
   medicine: 'edexcel_medicine',
+  gcse_crime_punishment: 'crime_punishment',
+  whitechapel: 'crime_punishment',
   weimar: 'weimar_nazi_germany',
 };
 

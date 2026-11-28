@@ -26,6 +26,7 @@ import {
 import { initCmeMapHotkeys, renderFloatingCmeMapButton } from './cme_theater_map.js';
 import { initFbeEmpireAtlasHotkeys } from './fbe_empire_atlas.js';
 import { initAwFrontierAtlasHotkeys } from './aw_frontier_atlas.js';
+import { initCpBritainAtlasHotkeys } from './cp_britain_whitechapel_atlas.js';
 import { isStaffModeActive } from './data/unit_resources_catalog.js';
 import {
   resolveUnitIdFromPathname,
@@ -491,6 +492,7 @@ const bootHistoryHubApp = async () => {
   initCmeMapHotkeys();
   initFbeEmpireAtlasHotkeys();
   initAwFrontierAtlasHotkeys();
+  initCpBritainAtlasHotkeys();
   renderFloatingCmeMapButton();
 
   bindEvents();

@@ -147,6 +147,7 @@ export function renderDashboard() {
 
   // GCSE Grouping (In official Edexcel Paper Order: Paper 1, Paper 2, Paper 3)
   const gcseMeta = {
+    crime_punishment: { paper: '1', paperNumber: 1, stage: 'gcse', paperBadge: 'Paper 1', stageLabel: 'Edexcel Paper 1' },
     edexcel_medicine: { paper: '1', paperNumber: 1, stage: 'gcse', paperBadge: 'Paper 1', stageLabel: 'Edexcel Paper 1' },
     anglo_saxon_norman: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2', stageLabel: 'Edexcel Paper 2' },
     eee: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2', stageLabel: 'Edexcel Paper 2' },
@@ -192,6 +193,7 @@ export function renderDashboard() {
     post_war_britain: 'Rights, Protest & Post-War Britain',
     cme_new: 'Conflict in the Middle East (1945–1995)',
     weimar_nazi_germany: 'Weimar & Nazi Germany (1918–1939)',
+    crime_punishment: 'Crime & Punishment in Britain (c1000–Present)',
     edexcel_medicine: 'Medicine Through Time (c.1250–Present)',
     eee: 'Early Elizabethan England (1558–1588)',
     usa: 'USA: Conflict at Home & Abroad (1954–1975)',
@@ -256,6 +258,7 @@ export function renderDashboard() {
       monarchy_religion_power: 'center 12%',
       first_british_empire: 'center 35%',
       eee: 'center 10%',
+      crime_punishment: 'center 25%',
       edexcel_medicine: 'center 32%',
       cme_new: 'center 20%',
       great_war_part2: 'center 18%',
@@ -2145,6 +2148,7 @@ export async function renderLessonsView() {
       monarchy_religion_power: 'center 12%',
       first_british_empire: 'center 35%',
       eee: 'center 10%',
+      crime_punishment: 'center 25%',
       edexcel_medicine: 'center 32%',
       cme_new: 'center 20%',
       great_war_part2: 'center 18%',
@@ -2564,6 +2568,70 @@ function getHubTimingStrategyRows(unitId) {
         actionLabel: '16-Mark Essay (30m)',
       },
     ];
+  } else if (unitId === 'crime_punishment') {
+    rows = [
+      {
+        tariff: '4 Marks (2 × 2m)',
+        type: 'Describe two features of... (Sec A: Whitechapel - Q1)',
+        totalTime: '5 mins total',
+        planSplit: '<strong>30s</strong> recall 2 distinct Whitechapel features',
+        writeSplit:
+          '<strong>4.5 mins</strong> 2 × 2-sentence features (feature + specific street/policing detail)',
+        actionMins: 5,
+        actionLabel: '4-Mark Two Features (5m)',
+      },
+      {
+        tariff: '8 Marks',
+        type: 'How useful are Sources A and B for an enquiry into... (Sec A: Q2a)',
+        totalTime: '14 mins',
+        planSplit: '<strong>2 mins</strong> annotate provenance (NOP) + Whitechapel context',
+        writeSplit:
+          '<strong>12 mins</strong> 2 balanced paragraphs evaluating utility on content, NOP, and own knowledge',
+        actionMins: 14,
+        actionLabel: '8-Mark Utility (14m)',
+      },
+      {
+        tariff: '4 Marks',
+        type: 'How could you follow up Source A/B... (Sec A: Q2b Table)',
+        totalTime: '6 mins',
+        planSplit: '<strong>1 min</strong> pick specific detail from Source A/B to investigate',
+        writeSplit:
+          '<strong>5 mins</strong> 4-step table: detail, question, contemporary Whitechapel record, how it helps',
+        actionMins: 6,
+        actionLabel: '4-Mark Follow-up (6m)',
+      },
+      {
+        tariff: '4 Marks',
+        type: 'Explain one similarity or difference between two eras (Sec B: Q3)',
+        totalTime: '6 mins',
+        planSplit:
+          '<strong>1 min</strong> identify precise historical criteria across both periods',
+        writeSplit:
+          '<strong>5 mins</strong> single sustained comparative paragraph with cross-era evidence',
+        actionMins: 6,
+        actionLabel: '4-Mark Comparison (6m)',
+      },
+      {
+        tariff: '12 Marks',
+        type: 'Explain why... (Causation / Analytical Account - Sec B: Q4)',
+        totalTime: '18 mins',
+        planSplit: '<strong>3 mins</strong> select 3 distinct factors (2 stimulus + 1 own point)',
+        writeSplit:
+          '<strong>15 mins</strong> 3 PEEL paragraphs with causal links and impact analysis',
+        actionMins: 18,
+        actionLabel: '12-Mark Causation (18m)',
+      },
+      {
+        tariff: '16+4 Marks',
+        type: 'Statement Evaluation Essay ("How far do you agree?" - Sec B: Q5 or Q6)',
+        totalTime: '31 mins',
+        planSplit: '<strong>5 mins</strong> define criteria + balance both sides + plan judgement',
+        writeSplit:
+          '<strong>26 mins</strong> Intro + Agree + Counter + Justified Judgement + SPaG check',
+        actionMins: 31,
+        actionLabel: '16+4 Mark Essay (31m)',
+      },
+    ];
   } else if (unitId === 'edexcel_medicine') {
     rows = [
       {
@@ -2713,6 +2781,11 @@ function getHubTimingStrategyRows(unitId) {
 }
 
 const PEARSON_PORTAL_UNITS = {
+  crime_punishment: {
+    paperCode: '1HI0/10',
+    paperName: 'Paper 1: Crime and punishment in Britain, c1000–present & Whitechapel, c1870–c1900',
+    searchHint: 'Select Paper 1 Option 10 (1HI0/10) for Question Papers, Sources Booklets, Mark Schemes, and Examiner Reports.',
+  },
   edexcel_medicine: {
     paperCode: '1HI0/11',
     paperName: 'Paper 1: Medicine in Britain, c1250–present & Western Front, 1914–18',
@@ -2909,6 +2982,12 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
     defaultMarks = '32 Marks';
     pacingSummary =
       'Single Booklet Duration: 55 mins &bull; Q1 Features (6m total) &bull; Q2 Causation (19m) &bull; Q3/4 Essay (30m)';
+  } else if (unitId === 'crime_punishment') {
+    specTitle = 'Paper 1: Crime and Punishment in Britain, c1000–present & Whitechapel, c1870–c1900';
+    specPaperRef = '1HI0/10';
+    defaultTime = '1 Hour 20 Mins';
+    defaultMarks = '52 Marks + 4 SPaG';
+    pacingSummary = 'Section A (Whitechapel): 25 mins &bull; Section B (Thematic Study): 55 mins';
   } else if (unitId === 'edexcel_medicine') {
     specTitle = 'Paper 1: Medicine in Britain, c1250–present and Western Front';
     specPaperRef = '1HI0/11';
@@ -3168,6 +3247,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
       unitId === 'american_west' ||
       unitId === 'gcse_cold_war' ||
       unitId === 'cold_war' ||
+      unitId === 'crime_punishment' ||
       (unitId === 'edexcel_medicine' && mock.id !== 'mock_2025_clone'),
     );
     const msFileName =
@@ -3175,7 +3255,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
     const fullMsUrl = msFileName.startsWith('/') ? msFileName : `/units/${unitId}/${msFileName}`;
 
     const hasSeparateBooklets =
-      unitId === 'weimar_nazi_germany' || unitId === 'usa' || unitId === 'edexcel_medicine';
+      unitId === 'weimar_nazi_germany' || unitId === 'usa' || unitId === 'edexcel_medicine' || unitId === 'crime_punishment';
     const isRadarMock =
       mock.title.includes('Radar') ||
       mock.title.includes('Heat Map') ||
@@ -3406,7 +3486,7 @@ export async function renderReadingView(options = {}) {
   const unitId = state.selectedUnitId || window.currentUnitId || 'great_war_part2';
   const unitData = state.activeUnitData || {};
 
-  if (['edexcel_medicine', 'anglo_saxon_norman', 'eee', 'american_west', 'gcse_cold_war', 'cme_new', 'weimar_nazi_germany', 'usa'].includes(unitId)) {
+  if (['crime_punishment', 'edexcel_medicine', 'anglo_saxon_norman', 'eee', 'american_west', 'gcse_cold_war', 'cme_new', 'weimar_nazi_germany', 'usa'].includes(unitId)) {
     if (container) {
       container.innerHTML = `
         <div style="max-width: 780px; margin: 40px auto; padding: 28px; background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 12px; text-align: center; font-family: 'Inter', sans-serif; box-shadow: 0 4px 16px rgba(15,23,42,0.06);">

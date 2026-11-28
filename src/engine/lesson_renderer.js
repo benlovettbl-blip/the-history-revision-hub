@@ -50,6 +50,7 @@ import { openUnifiedTeacherGuidance } from './teacher_guidance_modal.js';
 import { isOcrAncientUnit, renderAncientLesson } from './ancient_lesson_renderer.js';
 import { initLaptopModeForLesson } from './laptop_mode.js';
 import { translateKs2SourceBadge } from '../utils/ks2_mode.js';
+import { openCpBritainAtlasModal } from '../cp_britain_whitechapel_atlas.js';
 
 function escSpineHtml(v) {
   return String(v ?? '')
@@ -651,6 +652,12 @@ export function renderLesson(lesson) {
       if (ktMatch[1].startsWith('1')) heroImage = '/assets/cme_new_kt1_cover.png';
       else if (ktMatch[1].startsWith('2')) heroImage = '/assets/cme_new_kt2_cover.png';
       else if (ktMatch[1].startsWith('3')) heroImage = '/assets/cme_new_kt3_cover.png';
+    } else if (window.currentUnitId === 'crime_punishment' && ktMatch) {
+      if (ktMatch[1].startsWith('1')) heroImage = '/images/crime_punishment/atlas/cp_hook_kt1_medieval_1000_1500.svg';
+      else if (ktMatch[1].startsWith('2')) heroImage = '/images/crime_punishment/atlas/cp_hook_kt2_early_modern_1500_1700.svg';
+      else if (ktMatch[1].startsWith('3')) heroImage = '/images/crime_punishment/atlas/cp_hook_kt3_industrial_1700_1900.svg';
+      else if (ktMatch[1].startsWith('4')) heroImage = '/images/crime_punishment/atlas/cp_hook_kt4_modern_1900_present.svg';
+      else if (ktMatch[1].startsWith('5')) heroImage = '/images/crime_punishment/atlas/cp_hook_kt5_whitechapel_1870_1900.svg';
     } else if (window.currentUnitId === 'edexcel_medicine' && ktMatch) {
       if (ktMatch[1].startsWith('1')) heroImage = '/images/banner_medicine_medieval.jpg';
       else if (ktMatch[1].startsWith('2')) heroImage = '/images/banner_medicine_renaissance.jpg';
@@ -832,7 +839,9 @@ export function renderLesson(lesson) {
         ? `<button type="button" class="btn btn-empire-atlas-launcher no-print" onclick="window.openFbeEmpireAtlasModal && window.openFbeEmpireAtlasModal({ lessonIndex: ${currentIndex} })" style="padding: 6px 12px; font-size: 0.86rem; background: #eff6ff; color: #1e3a8a; border: 1.5px solid #93c5fd; font-weight: 800; border-radius: 6px; box-shadow: 0 1px 3px rgba(30, 58, 138, 0.1); display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;" title="Open 7-Era First British Empire Historical Atlas &amp; Living Timeline (Shortcut: M)"><i class="fa-solid fa-earth-americas" style="color: #0284c7;"></i> <span>Empire Atlas</span></button>`
         : unitId === 'american_west' || (typeof window !== 'undefined' && window.currentUnitId === 'american_west')
           ? `<button type="button" class="btn btn-frontier-atlas-launcher no-print" onclick="window.openAwFrontierAtlasModal && window.openAwFrontierAtlasModal({ lessonIndex: ${currentIndex} })" style="padding: 6px 12px; font-size: 0.86rem; background: #fffbeb; color: #92400e; border: 1.5px solid #fcd34d; font-weight: 800; border-radius: 6px; box-shadow: 0 1px 3px rgba(146, 64, 14, 0.12); display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;" title="Open 3-Era Chronological American West Atlas &amp; Dual-Naming Guide (Shortcut: M)"><i class="fa-solid fa-compass" style="color: #b45309;"></i> <span>Frontier Era Atlas</span></button>`
-          : ''
+          : unitId === 'crime_punishment' || (typeof window !== 'undefined' && window.currentUnitId === 'crime_punishment')
+            ? `<button type="button" class="btn btn-cp-atlas-launcher no-print" onclick="window.openCpBritainAtlasModal && window.openCpBritainAtlasModal({ lessonIndex: ${currentIndex} })" style="padding: 6px 12px; font-size: 0.86rem; background: #eef2ff; color: #312e81; border: 1.5px solid #a5b4fc; font-weight: 800; border-radius: 6px; box-shadow: 0 1px 3px rgba(49, 46, 129, 0.12); display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;" title="Open 5-Era Britain &amp; Whitechapel Interactive Atlas (Shortcut: M)"><i class="fa-solid fa-map-location-dot" style="color: #4338ca;"></i> <span>Britain &amp; Whitechapel Atlas</span></button>`
+            : ''
       }
               ${lesson.workbook_recto
         ? `<button type="button" class="btn btn-thinking-lab-launcher no-print" onclick="${isStaffModeActive() ? `window.openLiveThinkingLabHost && window.openLiveThinkingLabHost('${unitId}', ${currentIndex}, ${currentIndex < 4 ? 3 + currentIndex * 2 : 5 + currentIndex * 2})` : 'window.openLiveThinkingLabPupil && window.openLiveThinkingLabPupil()'}" style="padding: 6px 12px; font-size: 0.86rem; background: #fef3c7; color: #92400e; border: 1.5px solid #f59e0b; font-weight: 800; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;" title="Launch or Join Live Collaborative Workbook Thinking Lab"><i class="fa-solid fa-tower-broadcast" style="color: #d97706;"></i> <span>${isStaffModeActive() ? 'Live Thinking Lab' : 'Join Thinking Lab'}</span></button>`
@@ -1496,7 +1505,8 @@ export function renderLesson(lesson) {
   }
 
   const isMedicineUnit =
-    (typeof window !== 'undefined' && window.currentUnitId === 'edexcel_medicine') ||
+    (typeof window !== 'undefined' &&
+      (window.currentUnitId === 'edexcel_medicine' || window.currentUnitId === 'crime_punishment')) ||
     (lesson.id && /^lesson_[1-5]_\d+$/.test(lesson.id));
   if (
     !isMedicineUnit &&
@@ -2066,7 +2076,17 @@ export function renderLesson(lesson) {
                 <i class="fa-solid fa-clock-rotate-left" style="color: #2563eb;"></i> Living Timeline &rarr;
               </button>
               `
-              : ''
+              : unitId === 'crime_punishment' ||
+                  (typeof window !== 'undefined' && window.currentUnitId === 'crime_punishment')
+                ? `
+              <button type="button" class="btn btn-atlas-spine-jump no-print" onclick="event.stopPropagation(); if(window.openCpBritainAtlasModal){window.openCpBritainAtlasModal({ lessonIndex: ${lIdx} });}" style="font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 800; color: #312e81; background: #eef2ff; border: 1.2px solid #a5b4fc; padding: 3px 12px; border-radius: 12px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 1px 2px rgba(0,0,0,0.04); transition: all 0.15s ease;" title="Open 5-Era Britain &amp; Whitechapel Atlas synced to this Key Topic (Shortcut: M)">
+                <i class="fa-solid fa-map-location-dot" style="color: #4338ca;"></i> Era Map &amp; Atlas
+              </button>
+              <button type="button" class="btn btn-timeline-jump no-print" onclick="event.stopPropagation(); if(typeof window.saveUnitReturnOrigin==='function'){window.saveUnitReturnOrigin();} if(typeof window.switchView==='function'){window.switchView('timeline', 'crime_punishment');}else if(typeof window.navigateTo==='function'){window.navigateTo('timeline');}" style="font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 700; color: #1e3a8a; background: #eff6ff; border: 1.2px solid #bfdbfe; padding: 3px 12px; border-radius: 12px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 1px 2px rgba(0,0,0,0.04); transition: all 0.15s ease;" title="Jump to Chronological &amp; Factor Living Timeline (c1000–present)">
+                <i class="fa-solid fa-clock-rotate-left" style="color: #2563eb;"></i> Living Timeline &rarr;
+              </button>
+              `
+                : ''
         }
               <span style="font-size: 0.74rem; font-weight: 700; color: #475569; background: #e2e8f0; padding: 2px 8px; border-radius: 12px;">${spineItems.length} ${isThematicSpine ? 'Themes' : 'Milestones'}</span>
             </div>
@@ -4620,7 +4640,10 @@ export function renderLesson(lesson) {
           }
 
           const isMedPaper1ProvClue =
-            (unitId === 'edexcel_medicine' || window.currentUnitId === 'edexcel_medicine') &&
+            (unitId === 'edexcel_medicine' ||
+              window.currentUnitId === 'edexcel_medicine' ||
+              unitId === 'crime_punishment' ||
+              window.currentUnitId === 'crime_punishment') &&
             Boolean(rawSource.provenance_clue);
 
           sourceBodyHtml = `
@@ -4887,6 +4910,7 @@ export function renderLesson(lesson) {
         'weimar_nazi_germany',
         'eee',
         'cold_war',
+        'crime_punishment',
         'edexcel_medicine',
       ].includes(window.currentUnitId || unitId);
 
@@ -8549,7 +8573,7 @@ export function renderLesson(lesson) {
         }
         const cleanMarks = marks === 20 ? 16 : marks;
         const hasSpag =
-          ['edexcel_medicine', 'weimar_nazi_germany', 'usa'].includes(unitId) &&
+          ['crime_punishment', 'edexcel_medicine', 'weimar_nazi_germany', 'usa'].includes(unitId) &&
           (/16\s*(?:\+|\(\+)\s*4|verdict_16m/i.test(combined) || marks === 16 || marks === 20);
         const marksDisplay = hasSpag ? '16+4m' : `${cleanMarks}m`;
         const projectorMarksLabel = hasSpag ? '16 Marks + 4 SPaG' : `${cleanMarks} Marks`;
@@ -8602,7 +8626,7 @@ export function renderLesson(lesson) {
             } else if (!q._isExtraMock) {
               qCode = `${qIdx + 1}`;
             }
-          } else if (unitId === 'edexcel_medicine') {
+          } else if (unitId === 'edexcel_medicine' || unitId === 'crime_punishment') {
             if (/describe\s+(?:two|one)\s+features?/i.test(qRaw) || /features/i.test(qType)) {
               qCode = '1';
             } else if (/how\s+useful/i.test(qRaw) || /utility/i.test(qType)) {
@@ -8664,6 +8688,7 @@ export function renderLesson(lesson) {
         const qType = (q.type || '').toLowerCase();
         const isGcseCleanExam = [
           'eee',
+          'crime_punishment',
           'edexcel_medicine',
           'cme_new',
           'gcse_cold_war',
@@ -9052,7 +9077,7 @@ export function renderLesson(lesson) {
             </div>
           `;
         } else if (isCausation12) {
-          const causationPaperLabel = unitId === 'edexcel_medicine' ? 'Paper 1 Q5/Q6' : unitId === 'eee' ? 'Paper 2 Q2' : 'Paper 3 Q2';
+          const causationPaperLabel = unitId === 'crime_punishment' ? 'Paper 1 Q4' : unitId === 'edexcel_medicine' ? 'Paper 1 Q5/Q6' : unitId === 'eee' ? 'Paper 2 Q2' : 'Paper 3 Q2';
           const p1Copy =
             unitId === 'eee'
               ? `<strong>Paragraph 1 — First Analytical Reason [PEEL]:</strong> State a clear historical reason (you may use Stimulus 1), support with precise names and dates, and explain <em>how</em> it caused the outcome in the question.`
@@ -9098,18 +9123,22 @@ export function renderLesson(lesson) {
             </div>
           `;
         } else if (isVerdict16) {
-          const isThematicEssay = unitId === 'edexcel_medicine' || unitId === 'eee';
+          const isThematicEssay = unitId === 'edexcel_medicine' || unitId === 'crime_punishment' || unitId === 'eee';
           if (isThematicEssay) {
-            const verdictPaperLabel = unitId === 'edexcel_medicine' ? 'Paper 1 Q7/Q8' : 'Paper 2 Q3/Q4';
+            const verdictPaperLabel = unitId === 'crime_punishment' ? 'Paper 1 Q5/Q6' : unitId === 'edexcel_medicine' ? 'Paper 1 Q7/Q8' : 'Paper 2 Q3/Q4';
             const marksLabel = unitId === 'eee' ? '16 marks • Zero SPaG • 25 mins' : '16+4 SPaG &bull; 25 mins';
             const criteriaExample =
               unitId === 'eee'
                 ? `(e.g. underlying root cause vs short-term trigger; scale of domestic vs foreign threat; breadth of impact across social ranks)`
-                : `(e.g. immediate acute clinical treatment vs long-term population-wide prevention; scale vs durability of impact)`;
+                : unitId === 'crime_punishment'
+                  ? `(e.g. role of central authorities vs local communities; deterrence & retribution vs reform & rehabilitation; breadth vs durability of change across eras)`
+                  : `(e.g. immediate acute clinical treatment vs long-term population-wide prevention; scale vs durability of impact)`;
             const examinerTipHtml =
-              unitId === 'edexcel_medicine'
-                ? `You <strong>CANNOT</strong> reach Level 4 without bringing in substantial historical evidence from beyond the stimulus points! Zero marks are awarded for pure narrative storytelling; your conclusion must weigh the factors against clear criteria rather than simply stating "both were equally important". Deploy precise medical terminology (e.g. <em>laparotomy, computed tomography, epidemiology, non-invasive, carcinogens</em>) to secure the full 4/4 SPaG.`
-                : `Answers confined strictly to the two stimulus bullets are <strong>capped at Level 2 (max 8/16)</strong>. Level 4 requires weighing both sides, integrating independent own knowledge beyond the stimulus, and reaching a criteria-led judgement (note: Paper 2 Option B4 carries <strong>zero SPaG marks</strong>).`;
+              unitId === 'crime_punishment'
+                ? `You <strong>CANNOT</strong> reach Level 4 without bringing in substantial historical evidence from beyond the two stimulus points! Answer EITHER Q5 OR Q6 (never both), weigh the named factor against at least two rival factors across the whole timeframe, and reach a criteria-led verdict. Deploy precise legal and historical terminology (e.g. <em>murdrum, vagabondage, transportation, retribution, recidivism, conscientious objectors</em>) to secure the full 4/4 SPaG.`
+                : unitId === 'edexcel_medicine'
+                  ? `You <strong>CANNOT</strong> reach Level 4 without bringing in substantial historical evidence from beyond the stimulus points! Zero marks are awarded for pure narrative storytelling; your conclusion must weigh the factors against clear criteria rather than simply stating "both were equally important". Deploy precise medical terminology (e.g. <em>laparotomy, computed tomography, epidemiology, non-invasive, carcinogens</em>) to secure the full 4/4 SPaG.`
+                  : `Answers confined strictly to the two stimulus bullets are <strong>capped at Level 2 (max 8/16)</strong>. Level 4 requires weighing both sides, integrating independent own knowledge beyond the stimulus, and reaching a criteria-led judgement (note: Paper 2 Option B4 carries <strong>zero SPaG marks</strong>).`;
 
             stampHtml = `
               <div class="edexcel-peel-stamp" style="margin: 10px 0 16px 0; border: 2px solid #7c3aed; border-radius: 8px; background: #faf5ff; padding: 12px 16px;">

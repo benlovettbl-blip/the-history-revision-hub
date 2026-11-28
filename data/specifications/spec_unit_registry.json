@@ -44,8 +44,7 @@
       "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
       "code": "10",
       "specFile": "paper1_10_crime_punishment.json",
-      "skipLesson0": false,
-      "futureOption": true
+      "skipLesson0": false
     },
     "warfare_british_society": {
       "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",

@@ -1,0 +1,1250 @@
+{
+  "unitId": "crime_punishment",
+  "optionCode": "1HI0/10",
+  "paperLabel": "Paper 1 · Option 10 (Thematic Study & Historic Environment)",
+  "courseTitle": "Crime and Punishment in Britain, c1000–present & Whitechapel, c1870–c1900",
+  "examDateBoundary": "c1000–present (Whitechapel: c1870–c1900)",
+  "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0). Independent educational resource — not endorsed by Pearson.",
+  "nonExaminedContextNote": "Roman Britain predates c1000 and sits outside Edexcel Option 10; Section B examines c1000–present across four thematic eras, while Section A examines Whitechapel strictly between c1870 and c1900.",
+  "rescueTop10": [
+    {
+      "year": "1066–c1087",
+      "event": "The Norman Conquest: Forest Laws, Poaching and the Murdrum Fine",
+      "significance": "William I shifted crime definitions to secure royal control, outlawing peasant hunting under Forest Laws (turning poaching into a social crime) and ending the Saxon Wergild in favour of royal fines."
+    },
+    {
+      "year": "1215 & c1200–50",
+      "event": "Church Sanctuary, Benefit of Clergy and Ending Trial by Ordeal",
+      "significance": "Church courts sheltered literate men via the Psalm 51 neck-verse and fugitives for 40 days in Sanctuary, while Pope Innocent III’s 1215 ban on priestly ordeals propelled royal trial by jury."
+    },
+    {
+      "year": "1534–1604",
+      "event": "Tudor Heresy & Treason, Vagabondage Poor Laws and Witchcraft Acts",
+      "significance": "Reformation swings fused heresy stakes with royal treason, enclosures and monastery closures criminalised vagabondage (1547–1601), and James I’s 1604 Act made summoning evil spirits a capital crime."
+    },
+    {
+      "year": "1605 & 1645–47",
+      "event": "The Gunpowder Plotters and Matthew Hopkins’s Witch-Hunts",
+      "significance": "Guy Fawkes and Catholic plotters were hanged, drawn, and quartered in 1606 for high treason, while Civil War chaos let Matthew Hopkins send over 112 East Anglian suspects to the gallows."
+    },
+    {
+      "year": "c1615–1787",
+      "event": "Convict Transportation and the Rise of the Bloody Code",
+      "significance": "Judges shipped convicts first to North America (c1615–1776) and then Australia (1787–1868) while MPs expanded the Bloody Code from 50 capital crimes (1688) to 222 (1810), including the 1723 Waltham Black Act."
+    },
+    {
+      "year": "1749–1836",
+      "event": "Bow Street Runners, Howard, Fry and the Tolpuddle Martyrs",
+      "significance": "The Fielding brothers pioneered paid detectives (1749), John Howard and Elizabeth Fry championed humane prisons, and mass petitions won 1836 pardons for the six transported Tolpuddle unionists."
+    },
+    {
+      "year": "1823–1878",
+      "event": "Sir Robert Peel’s Penal Reforms, 1829 Met Police, Pentonville & CID",
+      "significance": "Peel slashed 100+ Bloody Code hangings, passed the 1823 Gaols Act, and founded the 1829 Metropolitan Police; Pentonville (1842) trialled the separate system, followed by the 1856 Police Act and 1878 CID."
+    },
+    {
+      "year": "c1870–c1900",
+      "event": "Whitechapel Rookeries, Migrant Tensions, H Division and 1888 Murders",
+      "significance": "Overcrowded doss-houses, casual poverty, Irish/Jewish migrant tensions, penny-press hoaxes, and Met vs City Police rivalry hindered H Division and Inspector Abberline during the 1888 Ripper investigation."
+    },
+    {
+      "year": "1916–45 & 1953–65",
+      "event": "Conscientious Objectors, Derek Bentley and Ending the Death Penalty",
+      "significance": "Civilian WWII tribunals treated COs more leniently than harsh WWI camps, while miscarriages like Timothy Evans (1950) and Derek Bentley (1953) drove Sydney Silverman’s 1965 Abolition Act (completed 1998)."
+    },
+    {
+      "year": "1982–Present",
+      "event": "Neighbourhood Watch, Alec Jeffreys’s DNA Profiling and Cybercrime",
+      "significance": "Modern policing pairs Neighbourhood Watch (1982) and PCSOs (2002) with Sir Alec Jeffreys’s 1984 DNA profiling, CCTV, ANPR, and specialist NCA cybercrime and hate-crime units."
+    }
+  ],
+  "keyTopics": [
+    {
+      "id": "kt1",
+      "number": 1,
+      "title": "Key Topic 1: c1000–c1500: Crime and punishment in medieval England",
+      "dateFence": "c1000–c1500",
+      "outsideFenceWarning": "Keep strictly inside c1000–c1500: Roman Britain predates c1000, while Tudor vagabondage laws, heresy burnings under Mary I, and transportation belong to KT2 (c1500–c1700).",
+      "subTopics": [
+        {
+          "id": "kt1_1",
+          "code": "1.1",
+          "title": "1. Nature and changing definitions of criminal activity (c1000–c1500)",
+          "dateFence": "c1000–c1500",
+          "outsideFenceTrap": "Outside KT1.1: 1723 Waltham Black Act poaching and 16th-century witchcraft statutes sit outside c1000–c1500.",
+          "linkedLessonIndices": [
+            0,
+            1
+          ],
+          "linkedLessonIds": [
+            "lesson_1_1",
+            "lesson_1_2"
+          ],
+          "verbatimSpecPoints": [
+            "Crimes against the person, property & authority (incl. poaching as ‘social’ crime)",
+            "Shifting crime definitions after Norman Conquest (incl. William I’s Forest Laws)"
+          ],
+          "anchors": [
+            {
+              "id": "kt1_1_a1",
+              "title": "Crimes Against the Person, Property & Authority and Poaching as a ‘Social’ Crime",
+              "dateTag": "c1000–c1500",
+              "lessonId": "lesson_1_1",
+              "lessonIndex": 0,
+              "recallPrompt": "How were medieval crimes categorised across person, property, and authority, and why did villagers view poaching as a social crime?",
+              "facts": [
+                "Medieval law grouped offences into crimes against the person (assault, murder), crimes against property (petty theft, arson, counterfeiting coins), and crimes against authority (treason and rebellion).",
+                "Anglo-Saxon kings issued written law codes by c1000, and from 1154 King Henry II standardised royal Common Law across England.",
+                "Hunting deer or gathering firewood on enclosed royal hunting land turned poaching into a ‘social’ crime because hungry villagers saw common-land hunting as morally acceptable and sheltered poachers."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Thematic Study",
+                "points": [
+                  {
+                    "label": "Q3 Comparison (4m)",
+                    "text": "Compare medieval poaching under Forest Laws with eighteenth-century smuggling or Black Act poaching as community-supported social crimes."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Explain why Norman royal power and loss of peasant common land caused poaching to rise sharply after 1066."
+                  },
+                  {
+                    "label": "Q5/Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh continuity in everyday petty theft against dramatic post-1066 shifts in crimes against royal authority."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Forest Laws"
+            },
+            {
+              "id": "kt1_1_a2",
+              "title": "Shifting Crime Definitions After the Norman Conquest: Forest Laws & Murdrum Fine",
+              "dateTag": "1066–c1154",
+              "lessonId": "lesson_1_2",
+              "lessonIndex": 1,
+              "recallPrompt": "How did William I shift crime definitions after the Norman Conquest to protect his minority ruling elite?",
+              "facts": [
+                "Shifting crime definitions after the Norman Conquest protected Norman control: William I crushed rebellions in York and East Anglia (Harrying of the North, 1069–70) with collective starvation and execution.",
+                "William I’s Forest Laws converted roughly 30 percent of England into Royal Forest, evicting villages and outlawing unlicensed hunting, grazing, or wood-cutting.",
+                "The Norman Murdrum fine forced an entire Anglo-Saxon hundred to pay a heavy silver penalty whenever a Norman was slain and the killer went uncaught."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Thematic Study",
+                "points": [
+                  {
+                    "label": "Q3 Comparison (4m)",
+                    "text": "Contrast Anglo-Saxon custom-based laws with William I’s Forest Laws and Murdrum fine designed to subjugate a conquered population."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Show how rebellion fears, royal hunting prestige, and Norman minority rule drove harsh new crime definitions after 1066."
+                  },
+                  {
+                    "label": "Q5/Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Evaluate how far the Norman Conquest transformed criminal law versus preserving underlying Anglo-Saxon categories of theft and murder."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Norman Conquest"
+            }
+          ]
+        },
+        {
+          "id": "kt1_2",
+          "code": "1.2",
+          "title": "2. The nature of law enforcement and punishment (c1000–c1500)",
+          "dateFence": "c1000–c1500",
+          "outsideFenceTrap": "Outside KT1.2: Paid Bow Street Runners (1749) and Peel’s uniformed police (1829) sit outside medieval England.",
+          "linkedLessonIndices": [
+            0,
+            1,
+            2
+          ],
+          "linkedLessonIds": [
+            "lesson_1_1",
+            "lesson_1_2",
+            "lesson_1_3"
+          ],
+          "verbatimSpecPoints": [
+            "Authorities & local communities in law enforcement in Anglo-Saxon, Norman & later medieval England (incl. tithings, the hue and cry & the parish constable)",
+            "Emphasis on deterrence & retribution, the use of fines, corporal & capital punishment; use & end of the Saxon Wergild"
+          ],
+          "anchors": [
+            {
+              "id": "kt1_2_a1",
+              "title": "Authorities & Local Communities: Tithings, Hue and Cry, Parish Constable & JPs",
+              "dateTag": "c1000–c1500",
+              "lessonId": "lesson_1_3",
+              "lessonIndex": 2,
+              "recallPrompt": "How did law enforcement evolve from Anglo-Saxon tithings and the hue and cry to later medieval parish constables and Justices of the Peace?",
+              "facts": [
+                "Authorities and local communities shared law enforcement in Anglo-Saxon, Norman, and later medieval England: free men aged 12+ belonged to ten-man tithings and villagers raised the hue and cry to chase suspects.",
+                "Normans kept tithings and the hue and cry while adding royal foresters and trial by combat; from 1285 unpaid parish constables led chases alongside town night watches and county sheriffs’ posses.",
+                "Royal authority expanded via Richard I’s coroners (1194) and the 1361 Justices of the Peace Act empowering monarch-appointed local lords to judge minor crimes four times a year."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Thematic Study",
+                "points": [
+                  {
+                    "label": "Q3 Comparison (4m)",
+                    "text": "Highlight strong continuity in tithings and the hue and cry across Anglo-Saxon and Norman England alongside new 1361 Justices of the Peace."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Link growing 13th- and 14th-century towns and royal centralisation to the appointment of parish constables, coroners, and JPs."
+                  },
+                  {
+                    "label": "Q5/Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Judge whether local communities or royal authorities played the bigger role in enforcing medieval law by c1500."
+                  }
+                ]
+              },
+              "questionSearchTerm": "hue and cry"
+            },
+            {
+              "id": "kt1_2_a2",
+              "title": "Deterrence & Retribution: Fines, Corporal & Capital Punishment and End of the Saxon Wergild",
+              "dateTag": "c1000–c1500",
+              "lessonId": "lesson_1_1",
+              "lessonIndex": 0,
+              "recallPrompt": "Why did the Normans end the Saxon Wergild, and how did medieval punishments combine deterrence, retribution, and class hierarchy?",
+              "facts": [
+                "Medieval punishment placed heavy emphasis on deterrence and retribution through fines, public stocks, corporal punishment (whipping, blinding, maiming), and capital punishment (hanging for commoners, beheading for nobles).",
+                "Anglo-Saxon courts relied on the use of the Saxon Wergild—ranked cash compensation paid to victims’ families to prevent blood feuds—scaled steeply from serfs up to nobles.",
+                "After 1066 William I brought the end of the Saxon Wergild, redirecting fines into the King’s treasury and expanding public hangings and mutilations to deter rebellion and Forest Law breaches."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Thematic Study",
+                "points": [
+                  {
+                    "label": "Q3 Comparison (4m)",
+                    "text": "Contrast Anglo-Saxon Wergild compensation paid to victims’ families with Norman royal fines and harsh physical Forest Law punishments."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Explain why lack of prisons or police forces made medieval rulers rely on public corporal humiliation and gallows deterrence."
+                  },
+                  {
+                    "label": "Q5/Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Assess how far social status and royal power shaped medieval punishments between c1000 and c1500."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Wergild"
+            }
+          ]
+        },
+        {
+          "id": "kt1_3",
+          "code": "1.3",
+          "title": "3. Case study: Influence of the Church in the early thirteenth century",
+          "dateFence": "c1200–c1250",
+          "outsideFenceTrap": "Outside KT1.3: James I’s 1623 abolition of Sanctuary belongs to KT2 (early modern England).",
+          "linkedLessonIndices": [
+            3
+          ],
+          "linkedLessonIds": [
+            "lesson_1_4"
+          ],
+          "verbatimSpecPoints": [
+            "Influence of the Church on crime & punishment in the early thirteenth century: Sanctuary & Benefit of Clergy; the use of trial by ordeal & why it ended"
+          ],
+          "anchors": [
+            {
+              "id": "kt1_3_a1",
+              "title": "Case Study: Sanctuary, Benefit of Clergy & Why Trial by Ordeal Ended (1215)",
+              "dateTag": "c1200–1219",
+              "lessonId": "lesson_1_4",
+              "lessonIndex": 3,
+              "recallPrompt": "How did Sanctuary, Benefit of Clergy, and the 1215 end of trial by ordeal show the Church’s influence on early thirteenth-century justice?",
+              "facts": [
+                "Demonstrating the influence of the Church on crime and punishment in the early thirteenth century, Church courts tried moral offences and sheltered men claiming Benefit of Clergy via Psalm 51:1 (excluding women).",
+                "Fugitives claiming Sanctuary at designated churches won forty days’ immunity from arrest before choosing trial or swearing an oath to leave England permanently.",
+                "Courts used trial by ordeal (hot iron, hot water, cold water, and consecrated bread for priests) as God’s judgement until Pope Innocent III banned priestly involvement in 1215, explaining why it ended and trial by jury grew."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Thematic Study",
+                "points": [
+                  {
+                    "label": "Q3 Comparison (4m)",
+                    "text": "Compare Church-protected Sanctuary in the early thirteenth century with secularised justice after James I abolished Sanctuary in 1623."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Explain why Church theology on Christian reform, literate clergy privilege, and Innocent III’s 1215 decree reshaped medieval justice."
+                  },
+                  {
+                    "label": "Q5/Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Use Sanctuary, Benefit of Clergy, and 1215 to judge whether the Church hindered royal justice or humanised medieval punishment."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Benefit of Clergy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt2",
+      "number": 2,
+      "title": "Key Topic 2: c1500–c1700: Crime and punishment in early modern England",
+      "dateFence": "c1500–c1700",
+      "outsideFenceWarning": "Keep strictly inside c1500–c1700: Australian convict transportation (1787), the 1736 repeal of witchcraft laws, and Bow Street Runners (1749) belong to KT3.",
+      "subTopics": [
+        {
+          "id": "kt2_1",
+          "code": "2.1",
+          "title": "1. Nature and changing definitions of criminal activity (c1500–c1700)",
+          "dateFence": "c1500–c1700",
+          "outsideFenceTrap": "Always write the canonical Edexcel phrase \"vagabondage\" alongside \"vagrancy\" in KT2 answers!",
+          "linkedLessonIndices": [
+            4,
+            5,
+            7
+          ],
+          "linkedLessonIds": [
+            "lesson_2_1",
+            "lesson_2_2",
+            "lesson_2_4"
+          ],
+          "verbatimSpecPoints": [
+            "Continuity & change: the nature of crimes against the person, property & authority (incl. heresy & treason)",
+            "New definitions of crime in the sixteenth century: vagabondage & witchcraft"
+          ],
+          "anchors": [
+            {
+              "id": "kt2_1_a1",
+              "title": "Crimes Against Person, Property & Authority: Tudor/Stuart Heresy & Treason",
+              "dateTag": "c1500–c1700",
+              "lessonId": "lesson_2_1",
+              "lessonIndex": 4,
+              "recallPrompt": "Why did religious change under the Tudors and Stuarts cause a sharp rise in heresy and treason charges?",
+              "facts": [
+                "Showing continuity and change in the nature of crimes against the person, property, and authority, street theft, enclosure poaching, and seventeenth-century tax-evading smuggling grew alongside fierce religious prosecutions.",
+                "Because Tudor monarchs (except Queen Mary I) headed the Church after 1534, challenging official religious belief (heresy, burned at the stake) intertwined directly with plotting against the ruler (treason).",
+                "Henry VIII executed both Catholics and Protestants, Queen Mary I burned 283 Protestants for heresy, and Elizabeth I and James I prosecuted Catholic rebels and plotters mainly for treason."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Thematic Study",
+                "points": [
+                  {
+                    "label": "Q3 Comparison (4m)",
+                    "text": "Compare medieval rebellion against William I with sixteenth-century Tudor treason and heresy linked to the Reformation."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Explain how Reformation religious swings, succession disputes, and royal supremacy drove heresy and treason charges c1500–c1700."
+                  },
+                  {
+                    "label": "Q5/Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Assess whether religious upheaval or economic hardship did more to redefine crime in early modern England."
+                  }
+                ]
+              },
+              "questionSearchTerm": "heresy"
+            },
+            {
+              "id": "kt2_1_a2",
+              "title": "New Definitions of Crime in the Sixteenth Century: Vagabondage & Witchcraft",
+              "dateTag": "1495–1604",
+              "lessonId": "lesson_2_2",
+              "lessonIndex": 5,
+              "recallPrompt": "Why did vagabondage and witchcraft become major criminal offences in the sixteenth and early seventeenth centuries?",
+              "facts": [
+                "New definitions of crime in the sixteenth century targeted vagabondage and witchcraft as population growth, enclosures, inflation, and the 1536 closure of monasteries multiplied homeless vagrants.",
+                "Parliament passed harsh vagabondage laws—1495 stocks, 1547 Vagrancy Act branding/slavery, and the 1597/1601 Poor Laws splitting deserving poor from undeserving sturdy beggars sent to Houses of Correction.",
+                "Witchcraft shifted from minor Church courts to secular hanging under Henry VIII (1542), Elizabeth I (1563), and James I’s 1604 Act punishing anyone summoning evil spirits."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Thematic Study",
+                "points": [
+                  {
+                    "label": "Q3 Comparison (4m)",
+                    "text": "Compare sixteenth-century criminalisation of vagabondage with twentieth-century creation of driving, drug, and hate crimes."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Link enclosures, rising prices, monastery closures, and cheap print pamphlets to harsh Tudor vagabondage laws."
+                  },
+                  {
+                    "label": "Q5/Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Evaluate the role of government legislation versus popular superstition in criminalising witchcraft between 1542 and 1604."
+                  }
+                ]
+              },
+              "questionSearchTerm": "vagabondage"
+            }
+          ]
+        },
+        {
+          "id": "kt2_2",
+          "code": "2.2",
+          "title": "2. The nature of law enforcement and punishment (c1500–c1700)",
+          "dateFence": "c1500–c1700",
+          "outsideFenceTrap": "Outside KT2.2: Transportation in KT2 went to NORTH AMERICA (c1615), NOT Australia (which began in 1787 in KT3)!",
+          "linkedLessonIndices": [
+            4,
+            5,
+            6
+          ],
+          "linkedLessonIds": [
+            "lesson_2_1",
+            "lesson_2_2",
+            "lesson_2_3"
+          ],
+          "verbatimSpecPoints": [
+            "Authorities & local communities in law enforcement (incl. town watchmen)",
+            "Continued use of corporal & capital punishment; introducing transportation & start of the Bloody Code"
+          ],
+          "anchors": [
+            {
+              "id": "kt2_2_a1",
+              "title": "Town Watchmen, Declining Church Privilege, North American Transportation & Start of the Bloody Code",
+              "dateTag": "c1500–1688",
+              "lessonId": "lesson_2_3",
+              "lessonIndex": 6,
+              "recallPrompt": "How did town watchmen, North American transportation, and the early Bloody Code shape early modern justice?",
+              "facts": [
+                "Authorities and local communities shared law enforcement: citizens still raised the hue and cry while unpaid town watchmen patrolled from 10pm to dawn with lamps and bells under town constables.",
+                "Justice grew more secular as Benefit of Clergy was restricted to one branded claim, secular courts took criminal trials (1576), and James I abolished Sanctuary altogether in 1623.",
+                "Alongside continued use of corporal and capital punishment, James I began introducing transportation (50,000–80,000 convicts sent to North America for 7 or 14 years) while 50 capital crimes by 1688 marked the start of the Bloody Code."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Thematic Study",
+                "points": [
+                  {
+                    "label": "Q3 Comparison (4m)",
+                    "text": "Compare unpaid early modern town watchmen and constables with medieval parish constables or Peel’s 1829 paid Metropolitan Police."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Explain why colonial labour demand, lack of prisons, and desire for an alternative to hanging petty thieves drove transportation to North America."
+                  },
+                  {
+                    "label": "Q5/Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Judge how far punishment aims changed between c1500 and c1700 with Houses of Correction and transportation alongside the early Bloody Code."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Bloody Code"
+            }
+          ]
+        },
+        {
+          "id": "kt2_3",
+          "code": "2.3",
+          "title": "3. Case studies: The Gunpowder Plotters (1605) & Witch-Hunts (1645–47)",
+          "dateFence": "1605 & 1645–1647",
+          "outsideFenceTrap": "Remember: English witches convicted in 1645–47 were HANGED on the gallows, NOT burned at the stake (burning punished heresy)!",
+          "linkedLessonIndices": [
+            6,
+            7
+          ],
+          "linkedLessonIds": [
+            "lesson_2_3",
+            "lesson_2_4"
+          ],
+          "verbatimSpecPoints": [
+            "The Gunpowder Plotters, 1605: their crimes & punishment",
+            "Case study — Matthew Hopkins & the witch-hunts of 1645–47; reasons for their intensity; the punishment of those convicted"
+          ],
+          "anchors": [
+            {
+              "id": "kt2_3_a1",
+              "title": "Case Study 1: The Gunpowder Plotters, 1605 — Crimes & Punishment",
+              "dateTag": "1605–1606",
+              "lessonId": "lesson_2_3",
+              "lessonIndex": 6,
+              "recallPrompt": "Why did the Gunpowder Plotters attempt to blow up Parliament in 1605, and why was their public punishment so extreme?",
+              "facts": [
+                "Angered when James I continued anti-Catholic recusancy fines, Robert Catesby, Guy Fawkes, and Catholic conspirators hid 36 barrels of gunpowder beneath the House of Lords for 5 November 1605.",
+                "Lord Monteagle handed an anonymous warning letter to spymaster Robert Cecil, leading to Fawkes’s midnight arrest and royal-warrant rack torture in the Tower of London.",
+                "Convicted of high treason, the Gunpowder Plotters suffered the ultimate deterrent punishment on 30–31 January 1606—publicly hanged, drawn, and quartered—followed by harsh anti-Catholic laws."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Thematic Study",
+                "points": [
+                  {
+                    "label": "Q3 Comparison (4m)",
+                    "text": "Compare state deterrence in the 1606 execution of the Gunpowder Plotters with William I’s punishment of Norman-era rebels."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Explain why lack of a police force, dynastic instability, and Protestant fear of Catholic plots produced brutal public treason executions in 1606."
+                  },
+                  {
+                    "label": "Q5/Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Use the 1605 Gunpowder Plot to assess the role of religion and government authority in early modern crime and punishment."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Gunpowder Plotters"
+            },
+            {
+              "id": "kt2_3_a2",
+              "title": "Case Study 2: Matthew Hopkins & the Witch-Hunts of 1645–47",
+              "dateTag": "1645–1647",
+              "lessonId": "lesson_2_4",
+              "lessonIndex": 7,
+              "recallPrompt": "What combined factors explain the extreme intensity of the 1645–47 East Anglian witch-hunts and the punishment of those convicted?",
+              "facts": [
+                "In the case study of Matthew Hopkins and the witch-hunts of 1645–47, around 300 suspects in Essex and East Anglia were investigated, with the punishment of those convicted (over 112 mainly poor women) being hanging.",
+                "Reasons for their intensity included English Civil War breakdown of local assize authority, poor harvests, widowed women scapegoated by strained villages, Puritan religious zeal, and legacy of James I’s Daemonologie.",
+                "Self-styled Witchfinder General Matthew Hopkins charged towns fees, used sleep deprivation, needle pricking for Devil’s marks, swimming tests, and printed pamphlets to multiply confessions."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Thematic Study",
+                "points": [
+                  {
+                    "label": "Q3 Comparison (4m)",
+                    "text": "Contrast the 1645–47 witch-hunt panic under Matthew Hopkins with Enlightenment scepticism and the 1736 Witchcraft Act."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Combine Civil War breakdown, economic hardship, Puritanism, and Matthew Hopkins’s fee-driven interrogations to explain 1645–47 intensity."
+                  },
+                  {
+                    "label": "Q5/Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh Matthew Hopkins’s individual role against Civil War chaos and religious fear in causing the 1645–47 witch-hunts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Matthew Hopkins"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt3",
+      "number": 3,
+      "title": "Key Topic 3: c1700–c1900: Crime and punishment in eighteenth- and nineteenth-century Britain",
+      "dateFence": "c1700–c1900",
+      "outsideFenceWarning": "Keep strictly inside c1700–c1900: Scotland Yard fingerprinting (1901), Borstals (1902), open prisons (1933), and full abolition of hanging (1965/1998) belong to KT4.",
+      "subTopics": [
+        {
+          "id": "kt3_1",
+          "code": "3.1",
+          "title": "1. Nature and changing definitions of criminal activity (c1700–c1900)",
+          "dateFence": "c1700–c1900",
+          "outsideFenceTrap": "Remember: Trade unions were legal after 1824–25; the Tolpuddle Martyrs (1834) were convicted specifically for swearing secret oaths!",
+          "linkedLessonIndices": [
+            8,
+            9
+          ],
+          "linkedLessonIds": [
+            "lesson_3_1",
+            "lesson_3_2"
+          ],
+          "verbatimSpecPoints": [
+            "Continuity & change: the nature of crimes against the person, property & authority (incl. highway robbery, poaching & smuggling)",
+            "Changing definitions of crime exemplified in the ending of witchcraft prosecutions & treatment of the Tolpuddle Martyrs"
+          ],
+          "anchors": [
+            {
+              "id": "kt3_1_a1",
+              "title": "Highway Robbery, Poaching (1723 Black Act) & Armed Coastal Smuggling",
+              "dateTag": "1700–c1850",
+              "lessonId": "lesson_3_1",
+              "lessonIndex": 8,
+              "recallPrompt": "Why did highway robbery, poaching, and smuggling surge in the eighteenth century and decline in the nineteenth?",
+              "facts": [
+                "Demonstrating continuity and change in the nature of crimes against the person, property, and authority, urban growth drove street theft while highway robbery, poaching, and smuggling boomed.",
+                "Highway robbery rose along unlit turnpikes (capital offence when armed/disguised in 1772; Dick Turpin) before mounted patrols and railways ended it by the 1830s; poaching gangs prompted the capital 1723 Waltham Black Act (repealed 1823).",
+                "High import taxes fuelled armed smuggling gangs like the Hawkhurst Gang—backed by coastal communities as a social crime—until 1840s government tariff cuts made contraband unprofitable."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Thematic Study",
+                "points": [
+                  {
+                    "label": "Q3 Comparison (4m)",
+                    "text": "Compare eighteenth-century coastal brandy/tea smuggling with modern tobacco, alcohol, drug, and people-trafficking smuggling."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Explain why turnpikes, stagecoach cash, and lack of rural police caused highway robbery to rise and why horse patrols and railways ended it."
+                  },
+                  {
+                    "label": "Q5/Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Judge whether government tax cuts or improved policing did more to reduce social crimes between 1700 and 1850."
+                  }
+                ]
+              },
+              "questionSearchTerm": "highway robbery"
+            },
+            {
+              "id": "kt3_1_a2",
+              "title": "Ending of Witchcraft Prosecutions (1736) & Treatment of the Tolpuddle Martyrs (1834–36)",
+              "dateTag": "1736 & 1834–36",
+              "lessonId": "lesson_3_2",
+              "lessonIndex": 9,
+              "recallPrompt": "How were changing definitions of crime exemplified in the 1736 Witchcraft Act and the Tolpuddle Martyrs case?",
+              "facts": [
+                "Changing definitions of crime were exemplified in the ending of witchcraft prosecutions under the 1736 Witchcraft Act, as Royal Society science and post-Civil War stability replaced superstition with minor fraud fines.",
+                "In the treatment of the Tolpuddle Martyrs (1834), six Dorset farm labourers led by George Loveless formed a friendly society over wage cuts and were convicted under a 1797 naval mutiny law against secret oaths.",
+                "Sentenced to seven years’ transportation to Australia to deter trade unions, the six men won full royal pardons in 1836 after press campaigns, mass marches, and over 200,000–800,000 petition signatures."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Thematic Study",
+                "points": [
+                  {
+                    "label": "Q3 Comparison (4m)",
+                    "text": "Contrast the 1604 Stuart capital Witchcraft Act with the 1736 repeal ending witchcraft prosecutions."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Explain why landowners and the Home Secretary punished the Tolpuddle Martyrs harshly in 1834 and why public protest forced their 1836 pardon."
+                  },
+                  {
+                    "label": "Q5/Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Evaluate how far elite economic interests versus changing public attitudes shaped definitions of crime in c1700–c1900."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Tolpuddle Martyrs"
+            }
+          ]
+        },
+        {
+          "id": "kt3_2",
+          "code": "3.2",
+          "title": "2. The nature of law enforcement and punishment (c1700–c1900)",
+          "dateFence": "1749–1900",
+          "outsideFenceTrap": "Remember: Public executions ended in 1868 (moved inside prisons), NOT capital punishment itself (abolished 1965/1998 in KT4)!",
+          "linkedLessonIndices": [
+            10,
+            11
+          ],
+          "linkedLessonIds": [
+            "lesson_3_3",
+            "lesson_3_4"
+          ],
+          "verbatimSpecPoints": [
+            "Authorities & local communities in law enforcement (incl. Fielding brothers); development of police forces & rise of CID",
+            "Changing views on the purpose of punishment; use & end of transportation, public execution & the Bloody Code; Prison reform (incl. John Howard & Elizabeth Fry)"
+          ],
+          "anchors": [
+            {
+              "id": "kt3_2_a1",
+              "title": "Fielding Brothers, Development of Police Forces (1829–56) & Rise of CID (1878)",
+              "dateTag": "1749–1878",
+              "lessonId": "lesson_3_3",
+              "lessonIndex": 10,
+              "recallPrompt": "How did policing progress from the Fielding brothers’ Bow Street Runners to compulsory national police forces and the CID?",
+              "facts": [
+                "Authorities and local communities transitioned from watchmen to paid pioneers under the Fielding brothers—Henry (1749 Bow Street Runners) and Sir John (1754 patrols, 1772 Hue and Cry gazette, 1805 Horse Patrol).",
+                "The development of police forces accelerated from Peel’s 1829 Metropolitan Police Act through optional 1835 Borough and 1839 Rural Acts to the compulsory, Treasury-funded 1856 Police Act.",
+                "Detective work expanded from Scotland Yard’s 1842 detective branch to the 1878 rise of CID (Criminal Investigation Department) separating plain-clothes detection from uniformed prevention."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Thematic Study",
+                "points": [
+                  {
+                    "label": "Q3 Comparison (4m)",
+                    "text": "Compare the Fielding brothers’ small Bow Street Runners (1749) with nationwide compulsory uniformed forces after the 1856 Police Act."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Link rapid industrialisation, urban anonymity, crime waves, and Peel’s non-military blueprint to the growth of professional police forces."
+                  },
+                  {
+                    "label": "Q5/Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh the Fielding brothers, Sir Robert Peel, and the 1856 Police Act in transforming British law enforcement c1700–c1900."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Fielding brothers"
+            },
+            {
+              "id": "kt3_2_a2",
+              "title": "End of Bloody Code, Australian Transportation & Public Execution; Howard & Fry’s Prison Reform",
+              "dateTag": "1774–1868",
+              "lessonId": "lesson_3_4",
+              "lessonIndex": 11,
+              "recallPrompt": "Why did views on punishment shift from the Bloody Code and Australian transportation toward reformed prisons?",
+              "facts": [
+                "Changing views on the purpose of punishment favoured proportionate sentences and rehabilitation, driving the use and end of transportation (162,000 sent to Australia 1787–1868), public execution (ended 1868), and the Bloody Code (peaking at 222 capital crimes in 1810 before 1820s repeals).",
+                "Australian gold rushes, settler opposition, high shipping costs, and 90 newly built British prisons ended transportation in 1868 alongside rowdy public Tyburn/Newgate hangings.",
+                "Prison reform was championed by John Howard (1777 survey, 1774 Gaol Act against discharge fees and typhus) and Quaker Elizabeth Fry (1813 Newgate women’s schooling, Bible classes, and female matrons), influencing Peel’s 1823 Gaols Act."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Thematic Study",
+                "points": [
+                  {
+                    "label": "Q3 Comparison (4m)",
+                    "text": "Compare North American transportation (c1615–1776) with Australian transportation (1787–1868) and explain why transportation ended."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Explain why reluctant juries, rowdy crowds, humanitarian reformers (Howard and Fry), and Peel’s reforms ended the Bloody Code."
+                  },
+                  {
+                    "label": "Q5/Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Assess whether humanitarian individuals or practical government pressures did more to transform punishments between 1770 and 1868."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Elizabeth Fry"
+            }
+          ]
+        },
+        {
+          "id": "kt3_3",
+          "code": "3.3",
+          "title": "3. Case studies: Pentonville Prison (1842) & Sir Robert Peel",
+          "dateFence": "1822–1865",
+          "outsideFenceTrap": "Distinguish the 1842 Separate System (solitude for reflection) cleanly from the harsher post-1865 Silent System (hard bed, hard fare, hard labour)!",
+          "linkedLessonIndices": [
+            10,
+            11
+          ],
+          "linkedLessonIds": [
+            "lesson_3_3",
+            "lesson_3_4"
+          ],
+          "verbatimSpecPoints": [
+            "Pentonville prison in the mid nineteenth century: why it was built; the strengths & weaknesses of the separate system in operation",
+            "Case study — Robert Peel – his contribution to penal reform & to the development of the Metropolitan Police Force"
+          ],
+          "anchors": [
+            {
+              "id": "kt3_3_a1",
+              "title": "Case Study 1: Pentonville Prison (1842) & the Separate System in Operation",
+              "dateTag": "1842–1865",
+              "lessonId": "lesson_3_4",
+              "lessonIndex": 11,
+              "recallPrompt": "Why was Pentonville Prison built in 1842, and what were the strengths and weaknesses of the separate system in operation?",
+              "facts": [
+                "Examining Pentonville prison in the mid nineteenth century explains why it was built in 1842: as a model prison for 520 inmates replacing declining transportation with deterrence, retribution, and religious reform.",
+                "Five radiating thick-walled wings held 4m × 2m cells with washbasins and toilets, partitioned chapel cubicles, and masked exercise yards to enforce the separate system in operation.",
+                "Strengths and weaknesses of the separate system: clean piped sanitation cut typhus and prevented criminal corruption, yet 23-hour solitary isolation caused severe mental illness, high suicide rates, and zero practical job skills."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Thematic Study",
+                "points": [
+                  {
+                    "label": "Q3 Comparison (4m)",
+                    "text": "Contrast Pentonville’s clean, solitary 1842 separate-system cells with overcrowded eighteenth-century gaols or twentieth-century open prisons."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Explain why Pentonville was built on a radiating separate-system blueprint in 1842 and why prisons shifted to the silent system by 1865."
+                  },
+                  {
+                    "label": "Q5/Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Use Pentonville to evaluate whether nineteenth-century prison reform prioritised humane rehabilitation or harsh deterrence."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Pentonville"
+            },
+            {
+              "id": "kt3_3_a2",
+              "title": "Case Study 2: Sir Robert Peel — Penal Reform & the Metropolitan Police Force (1829)",
+              "dateTag": "1822–1829",
+              "lessonId": "lesson_3_3",
+              "lessonIndex": 10,
+              "recallPrompt": "How did Home Secretary Robert Peel transform both penal reform and London policing during the 1820s?",
+              "facts": [
+                "In the case study of Robert Peel, his contribution to penal reform included slashing over 100 capital Bloody Code offences in 1825 so petty thieves faced proportionate reform rather than erratic hangings.",
+                "Peel persuaded Parliament to pass the 1823 Gaols Act requiring paid gaolers, regular chaplain visits, female matrons, and unchained prisoners—though lack of inspectors limited initial impact.",
+                "Driving the development of the Metropolitan Police Force via the 1829 Act after an 1826 economic crime wave, Peel created 1,000 full-time, impartial, unarmed constables in blue uniforms focused on preventing street crime."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Thematic Study",
+                "points": [
+                  {
+                    "label": "Q3 Comparison (4m)",
+                    "text": "Compare Peel’s 1823 Gaols Act (uninspected) with later compulsory Victorian prison and police acts."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Show how Peel’s political skill, post-1826 crime panics, and civilian uniform design overcame British hostility to state policing in 1829."
+                  },
+                  {
+                    "label": "Q5/Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Judge whether Sir Robert Peel contributed more to British justice than any other nineteenth-century individual."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Robert Peel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt4",
+      "number": 4,
+      "title": "Key Topic 4: c1900–present: Crime and punishment in modern Britain",
+      "dateFence": "c1900–present",
+      "outsideFenceWarning": "Keep strictly inside c1900–present: remember public executions ended in 1868 (KT3), whereas the death penalty itself was abolished in 1965/1998 (KT4).",
+      "subTopics": [
+        {
+          "id": "kt4_1",
+          "code": "4.1",
+          "title": "1. Nature and changing definitions of criminal activity (c1900–present)",
+          "dateFence": "c1900–present",
+          "outsideFenceTrap": "Always distinguish \"old crimes using new technology\" (cyber fraud, modern smuggling) from \"genuinely new crimes\" (race/hate crimes, driving/drug offences)!",
+          "linkedLessonIndices": [
+            12
+          ],
+          "linkedLessonIds": [
+            "lesson_4_1"
+          ],
+          "verbatimSpecPoints": [
+            "Continuity & change: the nature of crimes against the person, property & authority (incl. new forms of theft & smuggling)",
+            "Changing definitions of crime (incl. driving offences, race crimes & drug crimes)"
+          ],
+          "anchors": [
+            {
+              "id": "kt4_1_a1",
+              "title": "New Forms of Theft & Smuggling, Cybercrime and Modern Terrorism",
+              "dateTag": "c1900–present",
+              "lessonId": "lesson_4_1",
+              "lessonIndex": 12,
+              "recallPrompt": "How have technology and global transport created new forms of theft, smuggling, and crimes against authority since 1900?",
+              "facts": [
+                "Showing continuity and change in the nature of crimes against the person, property, and authority, traditional offences evolved into new forms of theft and smuggling via cars, aviation, and the internet.",
+                "Cybercrime—online phishing fraud, computer hacking, extortion, and copyright theft—allows overseas perpetrators to target thousands of victims simultaneously.",
+                "Modern gangs smuggle untaxed cigarettes, alcohol, illegal drugs, and vulnerable migrants via people-trafficking, while modern terrorism was exemplified by IRA attacks and the 7 July 2005 London bombings."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Thematic Study",
+                "points": [
+                  {
+                    "label": "Q3 Comparison (4m)",
+                    "text": "Compare eighteenth-century coastal smuggling or 1605 treason with modern people-trafficking, tax smuggling, or 2005 terrorism."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Explain how internet connectivity, global travel, and modern weapons transformed the scale and reach of theft and smuggling after 1900."
+                  },
+                  {
+                    "label": "Q5/Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Evaluate the view that twentieth-century crimes were merely old crimes committed with modern technology."
+                  }
+                ]
+              },
+              "questionSearchTerm": "smuggling"
+            },
+            {
+              "id": "kt4_1_a2",
+              "title": "Changing Definitions of Crime: Driving Offences, Race Crimes, Drug Crimes & 1967 Reforms",
+              "dateTag": "1934–2006",
+              "lessonId": "lesson_4_1",
+              "lessonIndex": 12,
+              "recallPrompt": "Why did Parliament criminalise driving, race, and drug offences while decriminalising homosexuality and abortion in 1967?",
+              "facts": [
+                "Changing definitions of crime created new driving offences (speeding, uninsured/unlicensed driving from 1934, 1967 breathalyser drink-driving, drug-driving, and handheld mobile use).",
+                "Multicultural social equality prompted race crimes legislation—the 1968 Race Relations Act, 2005 Criminal Justice Act tougher hate-crime tariffs, and 2006 Racial and Religious Hatred Act.",
+                "The 1971 Misuse of Drugs Act criminalised Class A, B, and C drug crimes, while liberalising social attitudes decriminalised abortion and male homosexuality over 21 in the 1967 Acts."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Thematic Study",
+                "points": [
+                  {
+                    "label": "Q3 Comparison (4m)",
+                    "text": "Compare the 1736 decriminalisation of witchcraft with the 1967 Sexual Offences and Abortion Acts."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Show how mass car ownership, multicultural immigration, and shifting public attitudes drove new driving, race, and drug laws."
+                  },
+                  {
+                    "label": "Q5/Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Judge whether changing social attitudes or new technology caused bigger shifts in definitions of crime since 1900."
+                  }
+                ]
+              },
+              "questionSearchTerm": "race crimes"
+            }
+          ]
+        },
+        {
+          "id": "kt4_2",
+          "code": "4.2",
+          "title": "2. The nature of law enforcement and punishment (c1900–present)",
+          "dateFence": "c1900–present",
+          "outsideFenceTrap": "Remember Both Halves of 1986–87 Pitchfork DNA: DNA cleared an innocent teenager FIRST before convicting Colin Pitchfork!",
+          "linkedLessonIndices": [
+            13,
+            14,
+            15
+          ],
+          "linkedLessonIds": [
+            "lesson_4_2",
+            "lesson_4_3",
+            "lesson_4_4"
+          ],
+          "verbatimSpecPoints": [
+            "Authorities & local communities in law enforcement (incl. Neighbourhood Watch); Changes within the police force: increasing specialisation, use of science & technology & the move towards prevention",
+            "Abolition of the death penalty; changes to prisons (incl. open prisons & specialised treatment of young offenders); the development of non-custodial alternatives to prison"
+          ],
+          "anchors": [
+            {
+              "id": "kt4_2_a1",
+              "title": "Neighbourhood Watch, Increasing Specialisation, Science & Technology and Crime Prevention",
+              "dateTag": "1901–present",
+              "lessonId": "lesson_4_2",
+              "lessonIndex": 13,
+              "recallPrompt": "How have Neighbourhood Watch, specialist squads, and forensic technology reshaped modern British policing?",
+              "facts": [
+                "Authorities and local communities cooperate through Neighbourhood Watch (from 1982), PCSOs (2002), school education, and Prevent—reflecting the move towards prevention.",
+                "Changes within the police force include diverse female and ethnic-minority officers and increasing specialisation: National Crime Agency (NCA), Economic/Fraud units, Police Central e-crime Unit, Armed Response, and Special Branch.",
+                "The use of science and technology transformed detection via fingerprinting (1901), patrol cars, radios, 999 calls, computers (1974 PNC), CCTV, ANPR, and Sir Alec Jeffreys’s 1984 DNA evidence (1995 National DNA Database)."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Thematic Study",
+                "points": [
+                  {
+                    "label": "Q3 Comparison (4m)",
+                    "text": "Compare medieval tithings with 1982 Neighbourhood Watch, or 1888 Whitechapel beat policing with modern DNA and CCTV detection."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Explain why forensic science (DNA, fingerprints), faster communications, and complex global crimes drove police specialisation."
+                  },
+                  {
+                    "label": "Q5/Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Assess whether science and technology were more important than community prevention in changing modern law enforcement."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Neighbourhood Watch"
+            },
+            {
+              "id": "kt4_2_a2",
+              "title": "Abolition of Death Penalty, Open Prisons, Young Offenders & Non-Custodial Alternatives",
+              "dateTag": "1902–1998",
+              "lessonId": "lesson_4_3",
+              "lessonIndex": 14,
+              "recallPrompt": "How did modern Britain abolish the death penalty and reform prisons, youth custody, and community sentences?",
+              "facts": [
+                "Following controversial 1950s executions (Evans, Bentley, Ellis) and the 1957 Homicide Act, Parliament passed the abolition of the death penalty for murder in 1965 (permanent 1969; full abolition 1998).",
+                "Major changes to prisons ended hard labour and corporal punishment (1948), introduced open prisons (New Hall Camp, 1933) alongside high-security wings, and created specialised treatment of young offenders (1902 Borstals to Young Offender Institutions).",
+                "Rehabilitation and prison-cost pressures drove the development of non-custodial alternatives to prison: probation (1907), parole (1967), Community Service Orders (1972), ASBOs, and electronic tagging."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Thematic Study",
+                "points": [
+                  {
+                    "label": "Q3 Comparison (4m)",
+                    "text": "Contrast nineteenth-century Pentonville solitary cells with twentieth-century open prisons, Borstals, and electronic tagging."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Explain why rising belief in rehabilitation, youth welfare, and prison overcrowding drove open prisons and non-custodial sentences."
+                  },
+                  {
+                    "label": "Q5/Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Evaluate how successfully twentieth-century prison reforms and non-custodial sentences achieved rehabilitation."
+                  }
+                ]
+              },
+              "questionSearchTerm": "open prisons"
+            }
+          ]
+        },
+        {
+          "id": "kt4_3",
+          "code": "4.3",
+          "title": "3. Case studies: Conscientious Objectors (WWI/WWII) & The Derek Bentley Case (1953)",
+          "dateFence": "1916–1998",
+          "outsideFenceTrap": "Note: Public opinion polls in 1965 still backed hanging—abolition passed via cross-party MP conscience votes!",
+          "linkedLessonIndices": [
+            14,
+            15
+          ],
+          "linkedLessonIds": [
+            "lesson_4_3",
+            "lesson_4_4"
+          ],
+          "verbatimSpecPoints": [
+            "Treatment of Conscientious Objectors in the First & Second World Wars",
+            "The Derek Bentley case: its significance for the abolition of the death penalty"
+          ],
+          "anchors": [
+            {
+              "id": "kt4_3_a1",
+              "title": "Case Study 1: Treatment of Conscientious Objectors in the First & Second World Wars",
+              "dateTag": "1916–18 & 1939–45",
+              "lessonId": "lesson_4_3",
+              "lessonIndex": 14,
+              "recallPrompt": "How and why did authorities and the public treat Conscientious Objectors differently across the First and Second World Wars?",
+              "facts": [
+                "Comparing the treatment of Conscientious Objectors in the First and Second World Wars shows 16,000 WWI refusers after 1916 conscription facing harsh military tribunals, white feathers, and prison hard labour for absolutists (73 died).",
+                "In the Second World War (from April 1939), over 59,000 men and women appeared before fairer civilian tribunals excluding military officers, with prison used only as a last resort.",
+                "While alternativists performed non-combatant stretcher, farm, or Blitz rescue roles in both wars, public hostility and job dismissals persisted even as Whitehall championed anti-Nazi freedom of conscience."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Thematic Study",
+                "points": [
+                  {
+                    "label": "Q3 Comparison (4m)",
+                    "text": "Contrast harsh WWI military tribunals and Dartmoor/Dyce camps (1916–18) with fairer WWII civilian tribunals (1939–45)."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Explain why government attitudes toward Conscientious Objectors softened between 1916 and 1939 while public hostility endured."
+                  },
+                  {
+                    "label": "Q5/Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Use WWI and WWII Conscientious Objectors to judge how wartime emergencies reshape crime and state punishment."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Conscientious Objectors"
+            },
+            {
+              "id": "kt4_3_a2",
+              "title": "Case Study 2: The Derek Bentley Case (1953) & Significance for Abolition",
+              "dateTag": "1952–1998",
+              "lessonId": "lesson_4_4",
+              "lessonIndex": 15,
+              "recallPrompt": "Why was the 1953 execution of Derek Bentley so controversial, and how did it accelerate abolition of the death penalty?",
+              "facts": [
+                "In the Derek Bentley case, 19-year-old Bentley (mental age ~10, severe learning difficulties) was already held by DC Fairfax on a Croydon rooftop in November 1952 when 16-year-old Christopher Craig shot dead PC Sidney Miles.",
+                "Convicted under joint enterprise over the disputed shout \"Let him have it, Chris\", Bentley was hanged on 28 January 1953 despite a jury mercy plea and 200 MPs’ motion while under-18 shooter Craig was jailed.",
+                "Its significance for the abolition of the death penalty—alongside Timothy Evans (1950) and Ruth Ellis (1955)—exposed the arbitrary Home Secretary reprieve \"lottery\", driving the 1957 Homicide Act, 1965 Abolition Act, and Bentley’s 1998 pardon."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Thematic Study",
+                "points": [
+                  {
+                    "label": "Q3 Comparison (4m)",
+                    "text": "Compare public and press outcry over the Tolpuddle Martyrs (1834) with the campaign over Derek Bentley (1953–98)."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Connect Evans (1950), Bentley (1953), Ellis (1955), and MPs like Sydney Silverman to the 1957 and 1965 abolition reforms."
+                  },
+                  {
+                    "label": "Q5/Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh controversial 1950s miscarriages of justice against long-term parliamentary attitudes in abolishing the death penalty."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Derek Bentley"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt5",
+      "number": 5,
+      "title": "Key Topic 5: Historic Environment: Whitechapel, c1870–c1900: crime, policing and the inner city",
+      "dateFence": "c1870–c1900",
+      "outsideFenceWarning": "Keep strictly inside c1870–c1900 for Section A: Scotland Yard’s Fingerprint Branch opened in 1901 (AFTER 1888), so H Division had ZERO fingerprint or DNA forensics in 1888!",
+      "subTopics": [
+        {
+          "id": "kt5_1",
+          "code": "5.1",
+          "title": "1. Whitechapel, c1870–c1900: Housing, Migration, H Division & 1888 Murders",
+          "dateFence": "c1870–c1900",
+          "outsideFenceTrap": "Outside c1870–c1900: No Fingerprint Branch (1901) or blood-group typing existed during the 1888 Whitechapel investigation!",
+          "linkedLessonIndices": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "linkedLessonIds": [
+            "lesson_5_1",
+            "lesson_5_2",
+            "lesson_5_3",
+            "lesson_5_4"
+          ],
+          "verbatimSpecPoints": [
+            "Local context of Whitechapel; problems of housing & overcrowding; Attempts to improve housing: the Peabody Estate; Provision for the poor in the Whitechapel workhouses; Links between the environment & crime; Life in Whitechapel as an inner city area of poverty & discontent",
+            "Inhabitants of Whitechapel; lack of employment opportunities & level of poverty; prevalence of lodging houses & pubs creating a fluctuating population without ties to the community; impact of changing patterns of migration: the settlement of migrants from Ireland & Eastern Europe & the increase in Jewish migration during the 1880s",
+            "Organisation of policing in Whitechapel; ‘beat constable’; work of H division & the difficulties of policing the slum area of Whitechapel, the rookeries, alleys & courts; Problems of policing caused by crime & antisocial behaviour: alcohol, prostitution, protection rackets, gangs, violent demonstrations & attacks on Jewish people",
+            "Investigative policing in Whitechapel: developments in techniques of detective investigation (incl. sketches, photographs & interviews); problems caused by the need for cooperation between the Metropolitan Police, the City of London Police & Scotland Yard; Dealing with the crimes of Jack the Ripper & the added problems caused by the media reporting of the ‘Ripper’ murders; The Whitechapel Vigilance Committee",
+            "National & regional context: the working of the Metropolitan Police, the quality of police recruits; development of CID, Home Secretary & of Sir Charles Warren, public attitudes towards the police"
+          ],
+          "anchors": [
+            {
+              "id": "kt5_1_a1",
+              "title": "Local Context: Housing, Overcrowding, Peabody Estate (1881) & Whitechapel Workhouses",
+              "dateTag": "c1870–c1900",
+              "lessonId": "lesson_5_1",
+              "lessonIndex": 16,
+              "recallPrompt": "How did Whitechapel’s rookeries, Peabody Estate rents, and deterrent workhouses link environment directly to crime?",
+              "facts": [
+                "Exploring the local context of Whitechapel reveals severe problems of housing and overcrowding in rookeries (Flower and Dean Street, Dorset Street) alongside life in Whitechapel as an inner city area of poverty and discontent.",
+                "Attempts to improve housing created the 1881 Peabody Estate (11 sanitary blocks), yet 3s–6s rents priced out the poorest; provision for the poor in the Whitechapel workhouses enforced family separation and casual-ward hard labour (contrasted with Barnardo’s orphan homes).",
+                "Clear links between the environment and crime emerged as desperate poverty, dark alleys, sweated trades, and fear of the workhouse drove survival theft, alcoholism, and prostitution."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Historic Environment",
+                "points": [
+                  {
+                    "label": "Q1 Features (4m)",
+                    "text": "Describe two features of the Peabody Estate (1881 Royal Mint Street blocks, affordable sanitary flats) or Whitechapel workhouses."
+                  },
+                  {
+                    "label": "Q2a Source Utility (8m)",
+                    "text": "Evaluate Doré illustrations, Hoare lodging-house accounts, or workhouse inspection reports against 1880s slum overcrowding."
+                  },
+                  {
+                    "label": "Q2b Follow-Up Archive (4m)",
+                    "text": "Use Whitechapel Union Workhouse Admission Registers or Peabody Trust tenant ledgers to test rent affordability and pauper turnover."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Peabody Estate"
+            },
+            {
+              "id": "kt5_1_a2",
+              "title": "Inhabitants, Casual Poverty, Lodging Houses & Irish and Eastern European Jewish Migration",
+              "dateTag": "c1870–c1900",
+              "lessonId": "lesson_5_2",
+              "lessonIndex": 17,
+              "recallPrompt": "Why did lodging houses, casual work, and 1880s migration patterns create social and policing tensions across Whitechapel?",
+              "facts": [
+                "Inhabitants of Whitechapel faced a severe lack of employment opportunities and level of poverty in London Docks casual call-ons and cramped tailoring/bootmaking sweatshops.",
+                "The prevalence of lodging houses (4d doss-house beds housing a quarter of locals) and pubs created a fluctuating population without ties to the community.",
+                "The impact of changing patterns of migration—the settlement of migrants from Ireland and Eastern Europe and the increase in Jewish migration during the 1880s fleeing Russian pogroms—fuelled job/housing competition, Fenian/socialist/anarchist fears, and antisemitic attacks on Jewish people."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Historic Environment",
+                "points": [
+                  {
+                    "label": "Q1 Features (4m)",
+                    "text": "Describe two features of Whitechapel common lodging houses (4d nightly beds, shared kitchen, transient anonymous shifts) or Jewish settlement."
+                  },
+                  {
+                    "label": "Q2a Source Utility (8m)",
+                    "text": "Judge East London Observer articles or Jewish Board of Guardians reports on sweatshop rivalry and language barriers."
+                  },
+                  {
+                    "label": "Q2b Follow-Up Archive (4m)",
+                    "text": "Consult 1881 and 1891 Whitechapel Census Returns to measure birthplace shifts along Wentworth Street and Brick Lane."
+                  }
+                ]
+              },
+              "questionSearchTerm": "lodging houses"
+            },
+            {
+              "id": "kt5_1_a3",
+              "title": "Met Context, Sir Charles Warren, H Division Beat Constables & Antisocial Crime",
+              "dateTag": "1878–1888",
+              "lessonId": "lesson_5_3",
+              "lessonIndex": 18,
+              "recallPrompt": "How did national Metropolitan Police leadership and local slum obstacles affect H Division’s beat constables?",
+              "facts": [
+                "In the national and regional context, the working of the Metropolitan Police under the Home Secretary and Commissioner Sir Charles Warren (1886–88, 1887 Bloody Sunday clash), rural quality of police recruits, 1878 development of CID, and hostile working-class public attitudes towards the police shaped East End patrols.",
+                "Organisation of policing in Whitechapel centred on Leman Street’s work of H division (~575 men) and the timed ‘beat constable’ facing the difficulties of policing the slum area of Whitechapel, the rookeries, alleys, and courts.",
+                "Problems of policing caused by crime and antisocial behaviour included cheap alcohol, ~1,200 women in prostitution, Bessarabian Tigers protection rackets, professional gangs, violent demonstrations, and attacks on Jewish people."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Historic Environment",
+                "points": [
+                  {
+                    "label": "Q1 Features (4m)",
+                    "text": "Describe two features of the work of H Division beat constables (timed Leman Street routes, lantern/whistle/truncheon, sergeant diary checks)."
+                  },
+                  {
+                    "label": "Q2a Source Utility (8m)",
+                    "text": "Evaluate constable memoirs, H Division occurrence books, and Trafalgar Square press coverage for working-class distrust of police."
+                  },
+                  {
+                    "label": "Q2b Follow-Up Archive (4m)",
+                    "text": "Select H Division Leman Street Charge and Occurrence Books to check arrest rates for drunkenness, assaults on police, and gang extortion."
+                  }
+                ]
+              },
+              "questionSearchTerm": "H division"
+            },
+            {
+              "id": "kt5_1_a4",
+              "title": "Investigative Policing in 1888: Detective Techniques, Rival Forces, Media & Vigilance Committee",
+              "dateTag": "1888–1900",
+              "lessonId": "lesson_5_4",
+              "lessonIndex": 19,
+              "recallPrompt": "Why did H Division and Scotland Yard fail to catch Jack the Ripper in 1888 despite extensive detective work?",
+              "facts": [
+                "Investigative policing in Whitechapel used developments in techniques of detective investigation including crime-scene sketches, mortuary photographs, post-mortems, soup-kitchen checks, 80,000 leaflets, and witness interviews under Inspector Abberline (followed in the 1890s by Bertillon measurements and telephones).",
+                "Serious problems were caused by the need for cooperation between the Metropolitan Police, the City of London Police, and Scotland Yard—highlighted on 30 Sept 1888 at Mitre Square and when Warren erased the Goulston Street chalk writing.",
+                "Dealing with the crimes of Jack the Ripper suffered added problems caused by the media reporting of the ‘Ripper’ murders (>300 hoax letters including \"Dear Boss\", anti-immigrant hysteria) and George Lusk’s noisy Whitechapel Vigilance Committee."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Historic Environment",
+                "points": [
+                  {
+                    "label": "Q1 Features (4m)",
+                    "text": "Describe two features of the Whitechapel Vigilance Committee (formed Sept 1888 by businessmen, reward appeals and torchlit night patrols)."
+                  },
+                  {
+                    "label": "Q2a Source Utility (8m)",
+                    "text": "Test Punch cartoons (\"Blind-Man’s Buff\"), Illustrated Police News covers, and Abberline CID reports on 1888 investigative obstacles."
+                  },
+                  {
+                    "label": "Q2b Follow-Up Archive (4m)",
+                    "text": "Inspect Home Office / Scotland Yard MEPO 3/140 Ripper investigation files or City of London Police Mitre Square logs."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Vigilance Committee"
+            }
+          ]
+        },
+        {
+          "id": "kt5_2",
+          "code": "5.2",
+          "title": "2. Knowledge, selection and use of sources for historical enquiries (c1870–c1900)",
+          "dateFence": "c1870–c1900",
+          "outsideFenceTrap": "In Q2(b) NEVER write vague \"newspapers\" or \"internet\"—always name a SPECIFIC Victorian archive record (e.g. H Division occurrence books, 1891 census returns, coroners’ reports)!",
+          "linkedLessonIndices": [
+            19
+          ],
+          "linkedLessonIds": [
+            "lesson_5_4"
+          ],
+          "verbatimSpecPoints": [
+            "Local source types: housing & employment records, council records & census returns, Charles Booth’s survey, workhouse records, local police records, coroners’ reports, photographs & London newspapers",
+            "National source types: national newspapers, records of crimes & police investigations, Old Bailey records of trials & Punch cartoons",
+            "Evaluating source strengths & limitations for historical enquiries",
+            "Formulating targeted follow-up questions for historical enquiries",
+            "Selecting relevant archival sources for follow-up investigations"
+          ],
+          "anchors": [
+            {
+              "id": "kt5_2_a1",
+              "title": "Local & National Whitechapel Source Types and Q2a/Q2b Historical Enquiry Skills",
+              "dateTag": "c1870–c1900",
+              "lessonId": "lesson_5_4",
+              "lessonIndex": 19,
+              "recallPrompt": "How do historians combine local and national Whitechapel source types to answer Q2(a) utility and Q2(b) follow-up questions?",
+              "facts": [
+                "Local source types include housing and employment records, council records and census returns, Charles Booth’s survey (1889), workhouse records, local police records (H Division), coroners’ reports, photographs, and London newspapers.",
+                "National source types include national newspapers, records of crimes and police investigations (Home Office / MEPO), Old Bailey records of trials, and satirical Punch cartoons.",
+                "Mastery requires evaluating source strengths and limitations for historical enquiries (Q2a content, provenance, context), formulating targeted follow-up questions for historical enquiries, and selecting relevant archival sources for follow-up investigations (Q2b)."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Historic Environment",
+                "points": [
+                  {
+                    "label": "Q1 Features (4m)",
+                    "text": "Describe two features of Charles Booth’s 1889 poverty survey (colour-coded streets, School Board and beat-constable interviews)."
+                  },
+                  {
+                    "label": "Q2a Source Utility (8m)",
+                    "text": "Assess BOTH Sources A and B using Content + Provenance (Nature, Origin, Purpose) + Contextual Whitechapel knowledge."
+                  },
+                  {
+                    "label": "Q2b Follow-Up Archive (4m)",
+                    "text": "Complete all 4 linked steps: quote a specific source detail, ask a focused enquiry question, name an exact local/national archive, and explain how it answers."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Charles Booth"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

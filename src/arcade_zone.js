@@ -27,6 +27,7 @@ import { isKs2ActiveContext } from './utils/ks2_mode.js';
 import { stopAllEscapeCinemaVoices } from './interactive_labs/escape_room_brand.js';
 
 const ARCADE_COURSE_DIRECTORY = [
+  { id: 'crime_punishment', title: 'Crime & Punishment in Britain (c1000–Present)', group: 'GCSE' },
   { id: 'edexcel_medicine', title: 'Medicine Through Time (c.1250–Present)', group: 'GCSE' },
   { id: 'anglo_saxon_norman', title: 'Anglo-Saxon & Norman England (c1060–88)', group: 'GCSE' },
   { id: 'eee', title: 'Early Elizabethan England (1558–1588)', group: 'GCSE' },
@@ -267,6 +268,19 @@ const VISUAL_SHOWCASES = [
     desc: 'Play as Mary, Queen of Scots through a Tudor cinematic opening and 5 chambers—Lochleven Castle, Northern Earls, Ridolfi, Throckmorton, and the real 1586 Babington beer-barrel cipher—before Walsingham springs the final trap at Fotheringhay.',
     mount: lazyShowcaseMount(() =>
       import('./interactive_labs/elizabeth_mary_escape.js').then((m) => m.mountElizabethMaryEscape),
+    ),
+  },
+  {
+    id: 'american_west_gold_rush',
+    emoji: '⛏️',
+    title: 'The Frontier Chronicle (1849–1890): Gold, Sod & the Plains',
+    subtitle: 'Official Cinematic History Escape Room • Gold Rush Trail, Homestead Ledger, Pahá Sápa Dispatch & the Closing Frontier',
+    accent: '#d97706',
+    featuredUnits: ['american_west'],
+    badge: 'CINEMATIC HISTORY ESCAPE ROOM',
+    desc: 'Report for The Frontier Chronicle across four voiced acts: outfit a forty-niner wagon and dodge the Donner trap, survive a Plains homestead, rebuild the Pahá Sápa / Black Hills causal chain from Lakota ledger art, and explain how the frontier closed by 1890.',
+    mount: lazyShowcaseMount(() =>
+      import('./interactive_labs/american_west_gold_rush.js').then((m) => m.mountAmericanWestGoldRush),
     ),
   },
   {

@@ -40,6 +40,7 @@ const THRESHOLDS = {
 const GCSE_IDS = new Set([
   'american_west',
   'cme_new',
+  'crime_punishment',
   'eee',
   'edexcel_medicine',
   'gcse_cold_war',

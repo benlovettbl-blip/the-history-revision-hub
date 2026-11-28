@@ -158,6 +158,38 @@ const GCSE_WORKBOOKS = [
     html: 'public/units/cold_war/pupil_workbook.html',
     pdf: 'public/pdfs/cold_war_pupil_workbook.pdf',
   },
+
+  // Crime and Punishment in Britain, c1000–present & Whitechapel (Option 10 / 1HI0/10)
+  {
+    unit: 'crime_punishment',
+    name: 'KT1 Medieval England (c1000–c1500)',
+    html: 'public/units/crime_punishment/pupil_workbook_KT1.html',
+    pdf: 'public/pdfs/crime_punishment_pupil_workbook_KT1.pdf',
+  },
+  {
+    unit: 'crime_punishment',
+    name: 'KT2 Early Modern England (c1500–c1700)',
+    html: 'public/units/crime_punishment/pupil_workbook_KT2.html',
+    pdf: 'public/pdfs/crime_punishment_pupil_workbook_KT2.pdf',
+  },
+  {
+    unit: 'crime_punishment',
+    name: 'KT3 18th & 19th C. Britain (c1700–c1900)',
+    html: 'public/units/crime_punishment/pupil_workbook_KT3.html',
+    pdf: 'public/pdfs/crime_punishment_pupil_workbook_KT3.pdf',
+  },
+  {
+    unit: 'crime_punishment',
+    name: 'KT4 Modern Britain (c1900–present)',
+    html: 'public/units/crime_punishment/pupil_workbook_KT4.html',
+    pdf: 'public/pdfs/crime_punishment_pupil_workbook_KT4.pdf',
+  },
+  {
+    unit: 'crime_punishment',
+    name: 'KT5 Whitechapel Historic Environment (c1870–c1900)',
+    html: 'public/units/crime_punishment/pupil_workbook_KT5.html',
+    pdf: 'public/pdfs/crime_punishment_pupil_workbook_KT5.pdf',
+  },
 ];
 
 async function auditGcseWorkbook(item, browser) {

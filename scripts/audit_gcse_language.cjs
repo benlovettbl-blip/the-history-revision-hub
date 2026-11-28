@@ -43,6 +43,7 @@ const BANNED_CORPORATE_JARGON = [
 // Official Pearson Edexcel GCSE (9–1) Issue 6 Specification Files per Unit
 const GCSE_SPEC_FILE_MAP = {
   american_west: 'paper2_p3_american_west.json',
+  crime_punishment: 'paper1_10_crime_punishment.json',
   edexcel_medicine: 'paper1_11_medicine_britain.json',
   eee: 'paper2_b4_early_elizabethan_england.json',
   gcse_cold_war: 'paper2_p4_superpower_cold_war.json',
@@ -97,6 +98,7 @@ const GCSE_SPEC_SUMMARY_GUARDRAILS = {
 const TARGET_GCSE_UNITS = [
   'american_west',
   'cme_new',
+  'crime_punishment',
   'gcse_cold_war',
   'edexcel_medicine',
   'eee',

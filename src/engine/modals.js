@@ -3493,6 +3493,11 @@ window.openEmergencyCoverModal = async function (initialUnitId, initialUnitData)
   const ALL_UNITS = [
     // GCSE History
     {
+      id: 'crime_punishment',
+      title: 'Paper 1: Crime & Punishment in Britain & Whitechapel (c1000–present)',
+      group: 'GCSE History',
+    },
+    {
       id: 'edexcel_medicine',
       title: 'Paper 1: Medicine Through Time (1250–present)',
       group: 'GCSE History',

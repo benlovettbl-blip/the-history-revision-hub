@@ -225,6 +225,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
     `;
 
   if (
+    currentUnitId === 'crime_punishment' ||
     currentUnitId === 'edexcel_medicine' ||
     currentUnitId === 'cme_new' ||
     currentUnitId === 'weimar_nazi_germany' ||
@@ -235,7 +236,60 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
     currentUnitId === 'gcse_cold_war'
   ) {
     let periods = [];
-    if (currentUnitId === 'edexcel_medicine') {
+    if (currentUnitId === 'crime_punishment') {
+      periods = [
+        {
+          id: 'KT1',
+          title: 'Key Topic 1: Medieval England (c1000–c1500)',
+          prefix: 'lesson_1_',
+          gradient: 'linear-gradient(135deg, #7f1d1d, #b91c1c)',
+          border: '#dc2626',
+          image: '/images/crime_punishment/kt1_bayeux_william_normans.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How far did the Norman Conquest, royal courts, and the Medieval Church reshape Anglo-Saxon justice?',
+        },
+        {
+          id: 'KT2',
+          title: 'Key Topic 2: Early Modern England (c1500–c1700)',
+          prefix: 'lesson_2_',
+          gradient: 'linear-gradient(135deg, #78350f, #d97706)',
+          border: '#d97706',
+          image: '/images/crime_punishment/kt2_gunpowder_plot_execution_1606.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'Why did religious upheaval, vagabondage, the 1605 Gunpowder Plot, and witch-hunts transform authority crimes?',
+        },
+        {
+          id: 'KT3',
+          title: 'Key Topic 3: 18th & 19th Century Britain (c1700–c1900)',
+          prefix: 'lesson_3_',
+          gradient: 'linear-gradient(135deg, #1e3a8a, #0284c7)',
+          border: '#0284c7',
+          image: '/images/crime_punishment/kt3_bow_street_public_office.jpg',
+          bgPos: 'center 38%',
+          enquiry: 'How did industrialisation end the Bloody Code and forge Peel’s 1829 Metropolitan Police and Pentonville Prison?',
+        },
+        {
+          id: 'KT4',
+          title: 'Key Topic 4: Modern Britain (c1900–present)',
+          prefix: 'lesson_4_',
+          gradient: 'linear-gradient(135deg, #064e3b, #0d9488)',
+          border: '#0d9488',
+          image: '/images/crime_punishment/kt4_galton_fingerprints.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did forensics, DNA, changing social attitudes, and Derek Bentley’s case revolutionise modern justice?',
+        },
+        {
+          id: 'KT5',
+          title: 'Section A: Whitechapel, c1870–c1900 (Historic Environment)',
+          prefix: 'lesson_5_',
+          gradient: 'linear-gradient(135deg, #1e1b4b, #4338ca)',
+          border: '#4f46e5',
+          image: '/images/crime_punishment/kt5_peabody_buildings_whitechapel.jpg',
+          bgPos: 'center 38%',
+          enquiry: 'Why did rookeries, transient poverty, and policing limits hinder H Division in Whitechapel (c1870–c1900)?',
+        },
+      ];
+    } else if (currentUnitId === 'edexcel_medicine') {
       periods = [
         {
           id: 'medieval',

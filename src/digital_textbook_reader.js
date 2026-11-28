@@ -483,8 +483,107 @@ export const TEXTBOOK_CATALOG = {
   ),
 
   // =========================================================================
-  // GCSE / KEY STAGE 4 (6 COURSES • 22 BOOKLETS)
+  // GCSE / KEY STAGE 4 (COURSES & BOOKLETS)
   // =========================================================================
+  crime_punishment: {
+    unitTitle: 'Crime and Punishment in Britain, c1000–present & Whitechapel, c1870–c1900',
+    shortTitle: 'Crime & Punishment in Britain',
+    unitCode: 'Option 10 (Paper 1 • 1HI0/10)',
+    badgeColor: '#4338ca',
+    lessonPageType: 'gcse_kt_4',
+    keyTopics: {
+      KT1: makeGcseFourEnquiryKtEdition(
+        'crime_punishment',
+        'KT1',
+        'KT1: Medieval England (c1000–c1500)',
+        'Key Topic 1: Crime and Punishment in Medieval England (c1000–c1500)',
+        'c1000–c1500',
+        [
+          'Anglo-Saxon Crime, Tithings & the Saxon Wergild',
+          'The Norman Conquest: Forest Laws, Murdrum & Deterrence',
+          'Later Medieval Justice: Henry II, Constables & JPs',
+          'Case Study: The Medieval Church — Sanctuary, Clergy & 1215',
+        ],
+      ),
+      KT2: makeGcseFourEnquiryKtEdition(
+        'crime_punishment',
+        'KT2',
+        'KT2: Early Modern England (c1500–c1700)',
+        'Key Topic 2: Crime and Punishment in Early Modern England (c1500–c1700)',
+        'c1500–c1700',
+        [
+          'Heresy, Treason & the Tudor Religious Rollercoaster',
+          'Vagabondage, Poor Laws, Town Watchmen & Bridewells',
+          'Case Study 1: Gunpowder Plotters (1605) & Bloody Code',
+          'Case Study 2: Matthew Hopkins & Witch-Hunts (1645–47)',
+        ],
+      ),
+      KT3: makeGcseFourEnquiryKtEdition(
+        'crime_punishment',
+        'KT3',
+        'KT3: 18th & 19th C. Britain (c1700–c1900)',
+        'Key Topic 3: Crime and Punishment in 18th- & 19th-Century Britain (c1700–c1900)',
+        'c1700–c1900',
+        [
+          'Highway Robbery, Poaching & 18th-Century Smuggling',
+          'Ending Witchcraft Laws (1736) & Tolpuddle Martyrs (1834)',
+          'Case Study 1: Fielding Brothers, Peel’s 1829 Met & CID',
+          'Case Study 2: Howard, Fry & Pentonville Prison (1842)',
+        ],
+      ),
+      KT4: makeGcseFourEnquiryKtEdition(
+        'crime_punishment',
+        'KT4',
+        'KT4: Modern Britain (c1900–present)',
+        'Key Topic 4: Crime and Punishment in Modern Britain (c1900–present)',
+        'c1900–present',
+        [
+          'Modern Crimes: Cybercrime, Smuggling, Driving, Race & Drugs',
+          'Modern Enforcement: Forensics, 1984 DNA & Specialisation',
+          'Modern Prisons, Non-Custodial & WWI/WWII COs',
+          'Case Study 2: Derek Bentley (1953) & Ending the Gallows',
+        ],
+      ),
+      KT5: makeGcseFourEnquiryKtEdition(
+        'crime_punishment',
+        'KT5',
+        'Sec A: Whitechapel (c1870–c1900)',
+        'Historic Environment: Whitechapel, c1870–c1900 — Crime, Policing & the Inner City',
+        'c1870–c1900',
+        [
+          'Rookeries, 4d Lodging Houses, Workhouses & Peabody Estate',
+          'Migration, Poverty & Tensions: Irish & Jewish Communities',
+          'Policing Whitechapel: Sir Charles Warren & H Division Beats',
+          'Investigative Policing in 1888: Rival Forces, Media & Sources',
+        ],
+      ),
+      UNIFIED: {
+        id: 'UNIFIED',
+        title: 'Complete Course Master Textbook (28 Pages • c1000–Present & Whitechapel)',
+        shortTitle: 'Master Textbook (28p)',
+        period: 'c1000–Present',
+        htmlUrl: '/units/crime_punishment/textbook_UNIFIED.html',
+        pdfUrl: '/pdfs/crime_punishment_textbook.pdf',
+        spreads: [
+          { index: 0, pages: [1], label: 'Front Cover', subtitle: 'Master Course Overview & TOC', isCover: true },
+          { index: 1, pages: [2, 3], label: 'Spec & Spine', subtitle: '1HI0/10 Syllabus Directory & Turning Points' },
+          { index: 2, pages: [4, 5], label: 'Spread 01', subtitle: 'Anglo-Saxon Crime, Tithings & Wergild' },
+          { index: 3, pages: [6, 7], label: 'Spread 02', subtitle: 'Norman Forest Laws, Henry II & JPs' },
+          { index: 4, pages: [8, 9], label: 'Spread 03', subtitle: 'Medieval Church: Sanctuary, Clergy & 1215' },
+          { index: 5, pages: [10, 11], label: 'Spread 04', subtitle: 'Tudor Heresy, Treason & Vagabondage' },
+          { index: 6, pages: [12, 13], label: 'Spread 05', subtitle: '1605 Gunpowder Plot & Bloody Code' },
+          { index: 7, pages: [14, 15], label: 'Spread 06', subtitle: 'Matthew Hopkins Witch-Hunts (1645–47)' },
+          { index: 8, pages: [16, 17], label: 'Spread 07', subtitle: 'Highwaymen, Smugglers & Tolpuddle (1834)' },
+          { index: 9, pages: [18, 19], label: 'Spread 08', subtitle: 'Bow Street, Peel’s 1829 Met & CID' },
+          { index: 10, pages: [20, 21], label: 'Spread 09', subtitle: 'Howard, Fry & Pentonville Prison (1842)' },
+          { index: 11, pages: [22, 23], label: 'Spread 10', subtitle: 'Modern Crime, 1984 DNA & Specialisation' },
+          { index: 12, pages: [24, 25], label: 'Spread 11', subtitle: 'WWI/WWII COs, Bentley & Abolition (1965)' },
+          { index: 13, pages: [26, 27], label: 'Spread 12', subtitle: 'Whitechapel Inner City & 1888 Policing' },
+          { index: 14, pages: [28], label: 'Back Cover', subtitle: '60-Question Master Retrieval Quiz', isBackCover: true },
+        ],
+      },
+    },
+  },
   edexcel_medicine: {
     unitTitle: 'Medicine in Britain, c1250–present & The Western Front, 1914–18',
     shortTitle: 'Medicine in Britain',

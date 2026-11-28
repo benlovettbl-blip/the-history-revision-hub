@@ -282,6 +282,7 @@ function detectIsGcseUnit(unitId, unitData, catalogEntry) {
       'eee',
       'usa',
       'cme_new',
+      'crime_punishment',
       'edexcel_medicine',
       'ocr_persian_empire',
       'ocr_alexander',

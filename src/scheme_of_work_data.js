@@ -3516,5 +3516,269 @@ export const SCHEMES_OF_WORK_DATA = {
         "vocabulary": ["Northern & Southern herds", "Hide tanning (1871)", "Indian Agency rations", "Indian Police", "Off-reservation boarding schools", "Dawes Act (1887)", "Allotment"]
       }
     ]
+  },
+  "crime_punishment": {
+    "unitId": "crime_punishment",
+    "yearGroup": "GCSE (9–1)",
+    "keyStage": "GCSE",
+    "title": "Edexcel Paper 1 (Option 10): Crime and Punishment in Britain, c1000–present & Whitechapel, c1870–c1900",
+    "subtitle": "Changing Definitions of Crime, Law Enforcement, Punishment Aims & Inner-City Whitechapel Policing (1HI0/10)",
+    "overarchingEnquiry": "How and why did definitions of crime, methods of law enforcement, and the purpose of punishment transform across Britain from c1000 to the present day—and why did policing Whitechapel c1870–c1900 prove so challenging?",
+    "textbookPdf": "/pdfs/crime_punishment_textbook.pdf",
+    "workbookPdf": "/pdfs/crime_punishment_pupil_workbook_MASTER.pdf",
+    "sequenceLength": "20 Canonical Enquiries • 40 × 50-Minute Lessons (2-Lesson Delivery Sequence)",
+    "examTimingBreakdown": {
+      "paperCode": "1HI0/10",
+      "durationMinutes": 80,
+      "totalMarks": 52,
+      "spagMarks": 4,
+      "weighting": "30% of GCSE",
+      "sectionA": "Section A: Whitechapel, c1870–c1900 (16 marks • 25 mins) — Q1 Describe two features (4m, 5 mins), Q2(a) Source Utility on Sources A & B (8m, 14 mins), Q2(b) Archival Follow-Up on Source A/B (4m, 6 mins)",
+      "sectionB": "Section B: Crime and Punishment, c1000–present (36 marks incl. 4 SPaG • 55 mins) — Q3 Cross-Period Similarity/Difference (4m, 6 mins), Q4 Causation 'Explain why' (12m, 18 mins), Q5 OR Q6 Evaluative Essay 'How far do you agree?' (16m + 4 SPaG, 31 mins)"
+    },
+    "curriculumLinks": {
+      "priorLearning": "Builds on KS2 Crime & Punishment Through Time and KS3 Medieval England (1066 Conquest, Henry II & Becket, 1215 Magna Carta, 1351 Statute of Labourers), Crown, Church & Parliament (Reformation heresy/treason, 1605 Plot, Civil War), Water & Sanitation / Industrialisation (Victorian slums, laissez-faire, Booth’s poverty maps), The Great War (1916 conscription), and Post-War Britain (Race Relations Acts & 1960s social reforms).",
+      "futureLinks": "Reinforces GCSE Paper 2 Option B1 (Anglo-Saxon & Norman England: tithings, shire reeves, Forest Laws, Murdrum fines) and Paper 3 source provenance evaluation, feeding directly into A-Level History, Law, Politics, Sociology, and Criminology."
+    },
+    "sendAndInclusionSummary": "Every enquiry pairs a 6-card Visual Story Sheet, Studio Audio / en-GB read-aloud, Single-Card Concept Widget Steppers, 5-Era Interactive Britain & Whitechapel Street Atlas, Classroom Spotlight zero-spoiler hints, and uniform 8.5mm monochrome Workbook Verso 5-Stage Chronological Spines (with worked Cornell shorthand on KT1 Enquiry 1 Page 2).",
+    "deliveryRoutes": {
+      "routeA": {
+        "label": "Route A: Chronological Era Spine + Historic Environment (KT1 → KT2 → KT3 → KT4 → KT5 • 40 × 50-min Lessons)",
+        "sequence": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+        "rationale": "Recommended default securing strict Paper 1 chronological era boundaries (c1000–c1500, c1500–c1700, c1700–c1900, c1900–present) before applying KT3 Peel/CID policing directly into KT5 Whitechapel (c1870–c1900)."
+      },
+      "routeB": {
+        "label": "Route B: 4-Strand Thematic Delivery + Whitechapel Depth",
+        "strands": [
+          { "strand": "Strand 1: Changing Definitions of Crime (Authority, Property, Morality & Tech)", "lessons": [1, 2, 5, 6, 9, 10, 13] },
+          { "strand": "Strand 2: Law Enforcement, Courts & Forensic Detection", "lessons": [1, 3, 4, 6, 11, 14] },
+          { "strand": "Strand 3: Punishments — Retribution, Deterrence, Removal & Rehabilitation", "lessons": [2, 7, 8, 12, 15, 16] },
+          { "strand": "Strand 4: Whitechapel Historic Environment, c1870–c1900 (Section A)", "lessons": [17, 18, 19, 20] }
+        ],
+        "rationale": "Ideal for synoptic revision or thematic teaching emphasising Q3 cross-period comparisons across crime, policing, and punishment strands."
+      }
+    },
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: Anglo-Saxon Crime, Tithings & the Saxon Wergild, c1000–1066",
+        "enquiryQuestion": "How did Anglo-Saxon kings rely on local communities, religion, and the Saxon Wergild to keep the peace?",
+        "disciplinaryFocus": "Paper 1 Section B: Q3 Cross-Period Similarity/Difference (4m) & Q4 Causation (12m)",
+        "sources": "Textus Roffensis Law Folio; King Alfred’s Wergild Schedule (c890); Laws of King Cnut on Tithings (c1020); Anglo-Saxon Silver Penny; Ælfric’s Colloquy Ploughman (c1005)",
+        "keyFigure": "King Cnut & Anglo-Saxon Shire Reeves",
+        "figureRole": "Anglo-Saxon Lawmaker & County Royal Officials",
+        "thematicStrand": "KT1: Medieval England (c1000–c1500)",
+        "vocabulary": ["Tithing", "Hue and cry", "Shire reeve", "Saxon Wergild", "Blood feud", "Oath-helpers", "Trial by ordeal"]
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: The Norman Conquest — Forest Laws, Murdrum & Ending Wergild",
+        "enquiryQuestion": "How far did the Norman Conquest transform crime, law enforcement, and punishment after 1066?",
+        "disciplinaryFocus": "Paper 1 Section B: Q3 Difference (4m) & Q5/Q6 Change vs Continuity Essay (16m + 4 SPaG)",
+        "sources": "New Forest Royal Deer Reserve; Peterborough Chronicle on Forest Laws (1087); Laws of William I on Murdrum (c1075); Traitors’ Gate Deterrence; Orderic Vitalis on Harrying of the North (1069–70)",
+        "keyFigure": "King William I (William the Conqueror)",
+        "figureRole": "Norman Monarch & Enforcer of Royal Forest Laws",
+        "thematicStrand": "KT1: Medieval England (c1000–c1500)",
+        "vocabulary": ["Forest Laws", "Social crime", "Murdrum fine", "Trial by combat", "Frankpledge", "Outlaw", "Poaching"]
+      },
+      {
+        "num": 3,
+        "title": "KT 1.3: Later Medieval Justice — Henry II, Parish Constables & JPs, 1154–1500",
+        "enquiryQuestion": "How did royal government centralise courts and policing across later medieval England between 1154 and 1500?",
+        "disciplinaryFocus": "Paper 1 Section B: Q3 Similarity (4m) & Q4 Royal Centralisation Causation (12m)",
+        "sources": "Magna Carta Clause 39 (1215); Statute of Winchester on Watches & Hue and Cry (1285); Statute of Labourers (1351); Leominster Ducking Stool; John Ball’s Speech (1381)",
+        "keyFigure": "King Henry II",
+        "figureRole": "Founder of the English Common Law & Circuit Assizes",
+        "thematicStrand": "KT1: Medieval England (c1000–c1500)",
+        "vocabulary": ["Assize of Clarendon", "Common Law", "Parish constable", "Coroner", "Justices of the Peace", "Statute of Labourers", "High treason"]
+      },
+      {
+        "num": 4,
+        "title": "KT 1.4: Case Study — The Church: Sanctuary, Benefit of Clergy & Ending Ordeal (1215)",
+        "enquiryQuestion": "Why did the Catholic Church wield such powerful—and controversial—influence over medieval justice in the early thirteenth century?",
+        "disciplinaryFocus": "Paper 1 Section B: Q3 Similarity (4m), Q4 Causation (12m) & Q5/Q6 Institutional Essay (16m + 4 SPaG)",
+        "sources": "Medieval Sanctuary Cathedrals Reference Map; Canon 18 Fourth Lateran Council (1215); Durham Cathedral Sanctuary Register (1477); Pillory Engraving; Bedfordshire Assize Roll on Benefit of Clergy",
+        "keyFigure": "Pope Innocent III",
+        "figureRole": "Head of the Catholic Church Who Ended Trial by Ordeal (1215)",
+        "thematicStrand": "KT1: Medieval England (c1000–c1500)",
+        "vocabulary": ["Church courts", "Sanctuary", "Abjure the realm", "Benefit of Clergy", "Neck verse", "Fourth Lateran Council", "Petty jury"]
+      },
+      {
+        "num": 5,
+        "title": "KT 2.1: Heresy, Treason & the Tudor Religious Rollercoaster, c1500–1623",
+        "enquiryQuestion": "Why did Tudor and early Stuart religious changes turn personal faith into the capital crimes of heresy and treason?",
+        "disciplinaryFocus": "Paper 1 Section B: Q3 Difference (4m) & Q4 Causation on Crimes Against Authority (12m)",
+        "sources": "Anne Askew’s Tower Interrogation Account (1546); Act Against Jesuits & Seminary Priests (1585); Venetian Report on Marian Burnings (1555); Early Modern Heresy & Enclosures Map; Game Act (1671)",
+        "keyFigure": "Anne Askew & Tudor Monarchs",
+        "figureRole": "Protestant Reformer & Tudor Supreme Heads/Governors",
+        "thematicStrand": "KT2: Early Modern England (c1500–c1700)",
+        "vocabulary": ["Heresy", "Treason", "Royal Supremacy", "Recusancy", "Book of Martyrs", "Enclosure", "Smuggling"]
+      },
+      {
+        "num": 6,
+        "title": "KT 2.2: Vagabondage, Tudor Poor Laws, Town Watchmen & Bridewells",
+        "enquiryQuestion": "Why did sixteenth-century England fear wandering poor families as criminals—and how did towns police them?",
+        "disciplinaryFocus": "Paper 1 Section B: Q3 Similarity (4m) & Q4 Socio-Economic / Print Causation (12m)",
+        "sources": "Thomas Harman on the 'Counterfeit Crank' (1567); Norwich Census of the Poor (1570); Dekker’s Bellman of London on Watchmen (1608); Bridewell Courtyard; Elizabethan Poor Law (1601)",
+        "keyFigure": "Displaced Tudor Vagrants & Parish Magistrates",
+        "figureRole": "Landless Rural Labourers & Enforcers of the 1601 Poor Law",
+        "thematicStrand": "KT2: Early Modern England (c1500–c1700)",
+        "vocabulary": ["Vagabondage", "Sturdy beggars", "Deserving poor", "Houses of Correction", "1601 Poor Law", "Town watchmen", "Thief-takers"]
+      },
+      {
+        "num": 7,
+        "title": "KT 2.3: Case Study — The Gunpowder Plotters (1605), Transportation & Start of the Bloody Code",
+        "enquiryQuestion": "Why did early modern rulers combine gruesome treason spectacles, North American transportation, and the start of the Bloody Code?",
+        "disciplinaryFocus": "Paper 1 Section B: Q3 Similarity (4m), Q4 Causation (12m) & Q5/Q6 Punishment Aims Essay (16m + 4 SPaG)",
+        "sources": "Monteagle Warning Letter (Oct 1605); James I’s Torture Warrant Against Fawkes (Nov 1605); Guy Fawkes’s Lantern; Virginia Transportation Commission (1615); Indentured Convict Letter (1623)",
+        "keyFigure": "Robert Catesby, Guy Fawkes & King James I",
+        "figureRole": "Catholic Gunpowder Conspirators & Stuart Monarch",
+        "thematicStrand": "KT2: Early Modern England (c1500–c1700)",
+        "vocabulary": ["Gunpowder Plotters", "Monteagle letter", "Popish Recusants Act", "Transportation", "Bloody Code", "Hanged, drawn, and quartered", "Indentured labour"]
+      },
+      {
+        "num": 8,
+        "title": "KT 2.4: Case Study — Matthew Hopkins & the East Anglian Witch-Hunts, 1645–47",
+        "enquiryQuestion": "Why did witchcraft accusations reach such deadly intensity under Matthew Hopkins between 1645 and 1647—and how were those convicted punished?",
+        "disciplinaryFocus": "Paper 1 Section B: Q3 Similarity (4m) & Q5/Q6 Multi-Factor Intensity Essay (16m + 4 SPaG)",
+        "sources": "James I’s Daemonologie (1597); Matthew Hopkins’s Discovery of Witches (1647); Vicar John Gaule’s Critique (1646); East Anglian Tour Map (1645–47); Suffolk Assize Hanging Record (1645)",
+        "keyFigure": "Matthew Hopkins & Elizabeth Clarke",
+        "figureRole": "Self-Styled 'Witchfinder General' & Accused Manningtree Widow",
+        "thematicStrand": "KT2: Early Modern England (c1500–c1700)",
+        "vocabulary": ["Daemonologie", "1604 Witchcraft Act", "Matthew Hopkins", "Familiars", "Sleep deprivation", "Devil’s mark", "Royal Society"]
+      },
+      {
+        "num": 9,
+        "title": "KT 3.1: Highway Robbery, Poaching & Smuggling in 18th-Century Britain",
+        "enquiryQuestion": "Why did highway robbery, poaching, and smuggling boom in the eighteenth century—and why did highway robbery disappear after 1800?",
+        "disciplinaryFocus": "Paper 1 Section B: Q3 Similarity/Difference (4m) & Q4 Rise-and-Decline Causation (12m)",
+        "sources": "Polperro Smugglers’ Cove; Parson Woodforde’s Diary on Contraband Gin (1777); Waltham Black Act (1723); Dick Turpin Epping Forest Engraving; Horace Walpole on Hyde Park Robbery (1750)",
+        "keyFigure": "Richard 'Dick' Turpin & The Hawkhurst Gang",
+        "figureRole": "Turnpike Highwayman & Armed Coastal Smuggling Syndicate",
+        "thematicStrand": "KT3: 18th & 19th Century Britain (c1700–c1900)",
+        "vocabulary": ["Highway robbery", "Turnpikes", "Dick Turpin", "Bow Street Horse Patrol", "Hawkhurst Gang", "Waltham Black Act", "Import duties"]
+      },
+      {
+        "num": 10,
+        "title": "KT 3.2: Ending Witchcraft Prosecutions (1736) & The Tolpuddle Martyrs (1834–36)",
+        "enquiryQuestion": "What do the 1736 Witchcraft Act and the 1834 Tolpuddle Martyrs reveal about how authorities redefined crime?",
+        "disciplinaryFocus": "Paper 1 Section B: Q3 Similarity/Difference (4m) & Q4 Changing Definitions Causation (12m)",
+        "sources": "Witchcraft Act (1736); Squire Frampton’s Tolpuddle Warning Poster (Feb 1834); George Loveless’s Court Statement (March 1834); Thames Prison Hulks; The Times on Copenhagen Fields (April 1834)",
+        "keyFigure": "George Loveless & The Tolpuddle Martyrs",
+        "figureRole": "Dorset Agricultural Trade Unionists Transported in 1834",
+        "thematicStrand": "KT3: 18th & 19th Century Britain (c1700–c1900)",
+        "vocabulary": ["1736 Witchcraft Act", "Enlightenment", "Tolpuddle Martyrs", "George Loveless", "1797 Unlawful Oaths Act", "Copenhagen Fields", "Prison hulks"]
+      },
+      {
+        "num": 11,
+        "title": "KT 3.3: Case Study — The Fielding Brothers, Robert Peel’s Met (1829) & Rise of CID",
+        "enquiryQuestion": "How did Britain move from unpaid parish constables to Bow Street Runners, Peel’s Metropolitan Police, and plain-clothes CID detectives?",
+        "disciplinaryFocus": "Paper 1 Section B: Q3 Difference (4m), Q4 Causation (12m) & Q5/Q6 Policing Essay (16m + 4 SPaG)",
+        "sources": "Henry Fielding Portrait; Metropolitan Police General Instructions (Sept 1829); Mounted Victorian Met Officer (1898); Royal Commission Rural Police Report (1839); Dickens on Detectives (1850)",
+        "keyFigure": "Henry & Sir John Fielding and Sir Robert Peel",
+        "figureRole": "Bow Street Magistrates (1749) & Home Secretary (1829)",
+        "thematicStrand": "KT3: 18th & 19th Century Britain (c1700–c1900)",
+        "vocabulary": ["Bow Street Runners", "The Hue and Cry", "1823 Gaols Act", "Metropolitan Police Act", "Policing by consent", "1856 Police Act", "CID"]
+      },
+      {
+        "num": 12,
+        "title": "KT 3.4: Case Study — Ending the Bloody Code & Transportation, Howard, Fry & Pentonville (1842)",
+        "enquiryQuestion": "Why did prisons replace transportation and public hangings—and how did Pentonville’s Separate System work in practice?",
+        "disciplinaryFocus": "Paper 1 Section B: Q3 Difference (4m), Q4 Pentonville Causation (12m) & Q5/Q6 Penal Reform Essay (16m + 4 SPaG)",
+        "sources": "Pentonville Radial Plan (1842); John Howard’s State of the Prisons (1777); Brixton Tread-Mill Broadside; Mayhew on Masked Pentonville Prisoners (1862); Dickens Against Public Hangings (1849)",
+        "keyFigure": "John Howard & Elizabeth Fry",
+        "figureRole": "Pioneering Sanitary & Humanitarian Prison Reformers",
+        "thematicStrand": "KT3: 18th & 19th Century Britain (c1700–c1900)",
+        "vocabulary": ["Bloody Code", "John Howard", "Elizabeth Fry", "Pentonville Prison", "Separate System", "Silent System", "1868 Capital Punishment Act"]
+      },
+      {
+        "num": 13,
+        "title": "KT 4.1: Crime in Modern Britain — Cybercrime, Smuggling, Driving, Race & Drug Crimes",
+        "enquiryQuestion": "How have technology and changing social attitudes transformed definitions of crime in modern Britain since c1900?",
+        "disciplinaryFocus": "Paper 1 Section B: Q3 Similarity/Difference (4m) & Q4 Modern Definitions Causation (12m)",
+        "sources": "7 July 2005 Hyde Park Memorial; Race Relations Act (1968) Extract; Road Safety / Breathalyser Notice (1967); Misuse of Drugs Act (1971) Schedule; National Cyber Security Advisory",
+        "keyFigure": "Post-War Parliamentarians & Civil Rights Campaigners",
+        "figureRole": "Architects of Race Relations, Hate-Crime & Equality Statutes",
+        "thematicStrand": "KT4: Modern Britain (c1900–present)",
+        "vocabulary": ["Cybercrime", "People-trafficking", "Driving offences", "1967 Breathalyser", "Race Relations Act (1968)", "Hate crime (2005–06)", "1971 Misuse of Drugs Act"]
+      },
+      {
+        "num": 14,
+        "title": "KT 4.2: Modern Law Enforcement — Forensics, DNA, Specialisation & Prevention",
+        "enquiryQuestion": "How far have forensic science, DNA profiling, specialist units, and community prevention transformed modern policing?",
+        "disciplinaryFocus": "Paper 1 Section B: Q3 Difference (4m) & Q5/Q6 Science/Tech vs Prevention Essay (16m + 4 SPaG)",
+        "sources": "Galton/Henry Fingerprint Classification Card (1901); London Police Call Box; Modern Battenburg Patrol Car; Neighbourhood Watch & CCTV Street Sign; Sir Alec Jeffreys DNA Lab Record (1984)",
+        "keyFigure": "Professor Sir Alec Jeffreys",
+        "figureRole": "Geneticist Who Discovered Forensic DNA Profiling (1984)",
+        "thematicStrand": "KT4: Modern Britain (c1900–present)",
+        "vocabulary": ["Fingerprint Branch (1901)", "DNA profiling (1984)", "National DNA Database", "CCTV & ANPR", "National Crime Agency", "Neighbourhood Watch (1982)", "PCSOs (2002)"]
+      },
+      {
+        "num": 15,
+        "title": "KT 4.3: Case Study 1 — Conscientious Objectors (WWI & WWII), Modern Prisons & Non-Custodial Sentences",
+        "enquiryQuestion": "Why did treatment of Conscientious Objectors shift between the World Wars—and how have modern prisons and non-custodial sentences evolved?",
+        "disciplinaryFocus": "Paper 1 Section B: Q3 WWI vs WWII Difference (4m) & Q4 Penal Evolution Causation (12m)",
+        "sources": "March 1916 Military Service Act Tribunal Poster; WWI Conscientious Objectors at Dyce/Dartmoor Camp; Absolutist Prison Testimony; WWII Civilian Tribunal Record (1940); Alexander Paterson Open-Prison Report",
+        "keyFigure": "WWI & WWII Conscientious Objectors & Alexander Paterson",
+        "figureRole": "Pacifist Dissenters & Reformist Prison Commissioner",
+        "thematicStrand": "KT4: Modern Britain (c1900–present)",
+        "vocabulary": ["Conscientious Objectors", "1916 Military Service Act", "Absolutists", "Alternativists", "Open prisons (1933)", "Borstals & YOIs", "Electronic tagging & Community Service"]
+      },
+      {
+        "num": 16,
+        "title": "KT 4.4: Case Study 2 — The Derek Bentley Case (1953) & Abolition of the Death Penalty",
+        "enquiryQuestion": "How significant were controversial 1950s executions like Derek Bentley in ending capital punishment in Britain?",
+        "disciplinaryFocus": "Paper 1 Section B: Q4 Causation (12m) & Q5/Q6 Abolition of Death Penalty Essay (16m + 4 SPaG)",
+        "sources": "HM Prison Wandsworth Gatehouse; Derek Bentley Trial Statement & Iris Bentley Appeal; Parliamentary Reprieve Motion (Jan 1953); Sydney Silverman’s 1965 Abolition Debate; Royal Courts of Justice 1998 Quashing Ruling",
+        "keyFigure": "Derek Bentley, Iris Bentley & Sydney Silverman MP",
+        "figureRole": "1953 Miscarriage-of-Justice Subject, Campaigner & Parliamentary Abolitionist",
+        "thematicStrand": "KT4: Modern Britain (c1900–present)",
+        "vocabulary": ["Derek Bentley (1953)", "Joint enterprise", "Timothy Evans (1950)", "Ruth Ellis (1955)", "1957 Homicide Act", "Sydney Silverman", "1965 Abolition of Death Penalty Act"]
+      },
+      {
+        "num": 17,
+        "title": "KT 5.1: Whitechapel’s Inner-City Context — Rookeries, Lodging Houses, Peabody & Workhouses",
+        "enquiryQuestion": "How did rookeries, common lodging houses, workhouses, and sweated poverty fuel crime and discontent in Whitechapel c1870–c1900?",
+        "disciplinaryFocus": "Paper 1 Section A (Whitechapel): Q1 Two Features (4m), Q2(a) Source Utility (8m) & Q2(b) Follow-Up (4m)",
+        "sources": "Charles Booth’s 1889 Poverty Map of Whitechapel; Dorset Street Photograph (c1900); Peabody Dwellings Plate; Workhouse Casual Ward Engraving; Medical Officer Sanitary Report",
+        "keyFigure": "Charles Booth, George Peabody & Dr Thomas Barnardo",
+        "figureRole": "Social Investigator & East End Housing / Child Philanthropists",
+        "thematicStrand": "KT5: Whitechapel Historic Environment (c1870–c1900)",
+        "vocabulary": ["Rookeries", "Flower and Dean Street", "Common lodging houses", "Peabody Estate (1881)", "Whitechapel workhouse", "Casual wards & oakum", "Sweated trades"]
+      },
+      {
+        "num": 18,
+        "title": "KT 5.2: Migration, Poverty & Tensions — Irish Dockers, Jewish Refugees & Radicals",
+        "enquiryQuestion": "Why did casual work, transient lodging houses, and Irish and Eastern European Jewish migration create acute tensions in Whitechapel?",
+        "disciplinaryFocus": "Paper 1 Section A (Whitechapel): Q1 Two Features (4m), Q2(a) Source Utility (8m) & Q2(b) Follow-Up (4m)",
+        "sources": "Gustave Doré’s Wentworth Street Engraving (1872); London Docks Call-On Testimony; 1888 Lords Sweating System Report; Jewish Board of Guardians Report; Special Branch Fenian/Anarchist Log",
+        "keyFigure": "Irish Dockers & Eastern European Jewish Refugees",
+        "figureRole": "Whitechapel Migrant Working Communities (c1870–c1900)",
+        "thematicStrand": "KT5: Whitechapel Historic Environment (c1870–c1900)",
+        "vocabulary": ["Fluctuating population", "Navvies & dockers", "Fenians", "1881 Russian pogroms", "Jewish Board of Guardians", "Socialists & anarchists", "Antisemitism"]
+      },
+      {
+        "num": 19,
+        "title": "KT 5.3: Policing Whitechapel — Met Context, Sir Charles Warren & H Division Beats",
+        "enquiryQuestion": "Why did H Division beat constables and Commissioner Sir Charles Warren struggle so severely to police Whitechapel’s streets and rookeries?",
+        "disciplinaryFocus": "Paper 1 Section A (Whitechapel): Q1 Two Features (4m), Q2(a) Source Utility (8m) & Q2(b) Follow-Up (4m)",
+        "sources": "Sir Charles Warren Portrait; 1887 Bloody Sunday Riot Bludgeon; H Division Leman Street Beat Report; Punch 'Blind-Man’s Buff' (22 Sept 1888); Report on Bessarabian Tigers Protection Rackets",
+        "keyFigure": "Sir Charles Warren & H Division Beat Constables",
+        "figureRole": "Metropolitan Police Commissioner (1886–88) & Leman Street Officers",
+        "thematicStrand": "KT5: Whitechapel Historic Environment (c1870–c1900)",
+        "vocabulary": ["H Division (Leman Street)", "Beat constable", "Sir Charles Warren", "Bloody Sunday (1887)", "CID (1878)", "Protection rackets", "Bessarabian Tigers"]
+      },
+      {
+        "num": 20,
+        "title": "KT 5.4: Investigative Policing in 1888 — Jack the Ripper, Rival Forces, Media & Sources",
+        "enquiryQuestion": "Why did CID detectives fail to catch Jack the Ripper in 1888—and how do historians interrogate local and national Whitechapel sources?",
+        "disciplinaryFocus": "Paper 1 Section A (Whitechapel): Q1 Two Features (4m), Q2(a) Source Utility (8m) & Q2(b) Archival Follow-Up Mastery (4m)",
+        "sources": "Inspector Frederick Abberline Portrait; Met 'Notice to the Occupiers' Handbill (1888); 'Dear Boss' Letter (Sept 1888); Illustrated Police News Front Page; Punch 'The Nemesis of Neglect' & Old Bailey Interior",
+        "keyFigure": "Inspector Frederick Abberline & Coroner Wynne Baxter",
+        "figureRole": "Scotland Yard / H Division Lead Detective & Whitechapel Coroner",
+        "thematicStrand": "KT5: Whitechapel Historic Environment (c1870–c1900)",
+        "vocabulary": ["Inspector Abberline", "City of London Police", "Goulston Street graffito", "Whitechapel Vigilance Committee", "Bertillon system", "Charles Booth’s survey", "Coroners’ reports & Census returns"]
+      }
+    ]
   }
 };
