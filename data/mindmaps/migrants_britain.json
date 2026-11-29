@@ -1,0 +1,2980 @@
+{
+  "unitId": "migrants_britain",
+  "schemaVersion": "v9-5ring-twigs",
+  "optionCode": "1HI0/13",
+  "paperType": "Paper 1",
+  "paperLabel": "Paper 1 · Option 13 (Thematic Study & Historic Environment)",
+  "courseTitle": "Migrants in Britain, c800–present and Notting Hill, c1948–c1970",
+  "examDateBoundary": "c800–present & Notting Hill c1948–c1970",
+  "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0/13). Independent educational resource — not endorsed by Pearson.",
+  "contextBoundaryNote": "Section A examines ONLY Notting Hill, c1948–c1970 (Q1, Q2a, Q2b); Section B examines thematic change and continuity across c800–present (Q3, Q4, Q5/Q6).",
+  "root": {
+    "id": "root",
+    "tier": 0,
+    "label": "Migrants in Britain, c800–present",
+    "subLabel": "Edexcel Option 13 + Notting Hill",
+    "dateChip": "c800–present",
+    "gloss": "Twelve centuries of British migration across Medieval, Early Modern, Industrial/Imperial, and Modern eras alongside the Notting Hill Historic Environment (c1948–c1970).",
+    "children": [
+      {
+        "id": "kt1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#92400e",
+        "label": "KT1: Medieval (c800–1500)",
+        "dateChip": "c800–1500",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "Danelaw",
+        "gloss": "undefined — 1. The context for migration: Causes of migration & patterns of settlement Vikings, Normans, Jews & other European traders & craftsmen; Context of English society: landownership & the growth of towns; wool industry; opportunities for migrants; the role of the monarchy the need for royal finance; England as a part of Christendom | 2. The experience and impact of migrants: Experience of migrants in England: their relations with the authorities & the existing population the legal status of ‘alien’ & the impact of the Black Death; Impact of migrants in England the Danelaw, culture, trade & the built environment | 3. Case study: City of York under the Vikings",
+        "children": [
+          {
+            "id": "kt1_1",
+            "code": "1.1",
+            "tier": 2,
+            "label": "1.1 1. The context for migration",
+            "dateChip": "c800–c1100",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "searchTerm": "Great Heathen Army",
+            "q2Chain": "Fertile Soil, Silver → Patterns of Settlement → Duke William’s Invasio",
+            "gloss": "1. The context for migration: Causes of migration & patterns of settlement Vikings, Normans, Jews & other European traders & craftsmen; Context of English society: landownership & the growth of towns; wool industry; opportunities for migrants; the role of the monarchy the need for royal finance; England as a part of Christendom",
+            "children": [
+              {
+                "id": "kt1_1_l1",
+                "tier": 3,
+                "label": "Vikings & Normans — Conquest",
+                "dateChip": "c793–865",
+                "lessonIndex": 0,
+                "stageIndex": 0,
+                "searchTerm": "Great Heathen Army",
+                "gloss": "Overcrowded fjords in Norway and Denmark pushed young Scandinavians overseas, while England’s rich farmland, unguarded monasteries, and silver coins drew the Great Heathen Army to invade and settle from 865. When Edward the Confessor died childless in January 1066, Duke William of Normandy claimed the English crown with papal support, defeated Harold II at Hastings, and brought thousands of northern French nobles and knights to rule England. Vikings settled broadly across one regional zone—the northern and eastern Danelaw—as farmers and townsfolk who blended quickly, whereas Normans formed a tiny nationwide ruling class controlling castles, cathedrals, and feudal land.",
+                "children": [
+                  {
+                    "id": "kt1_1_l1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Fertile Soil, Silver & the Great Heathen",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "causes of migration",
+                    "gloss": "Scandinavian Land Hunger & English Silver, turning summer raids into conquest. Turned seasonal coastal raiding into permanent family farming across eastern and northern England.",
+                    "children": [
+                      {
+                        "id": "kt1_1_l1_c1_t1",
+                        "tier": 5,
+                        "label": "Vikings: Scandinavian Land Hunger & English",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "causes of migration",
+                        "gloss": "Vikings: Scandinavian Land Hunger & English"
+                      },
+                      {
+                        "id": "kt1_1_l1_c1_t2",
+                        "tier": 5,
+                        "label": "causes of migration: Turned seasonal",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "Vikings",
+                        "gloss": "causes of migration: Turned seasonal"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_l1_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Duke William’s Invasion & Elite Conquest",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "searchTerm": "role of the monarchy",
+                    "gloss": "5 January 1066 Succession Crisis, bringing 7,000 French invaders to Hastings. Replaced Anglo-Saxon kingship at the top with a French-speaking military elite backed by Rome.",
+                    "children": [
+                      {
+                        "id": "kt1_1_l1_c2_t1",
+                        "tier": 5,
+                        "label": "Normans: 5 January 1066 Succession Crisis",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "role of the monarchy",
+                        "gloss": "Normans: 5 January 1066 Succession Crisis"
+                      },
+                      {
+                        "id": "kt1_1_l1_c2_t2",
+                        "tier": 5,
+                        "label": "role of the monarchy: Replaced Anglo-Saxon",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "Christendom",
+                        "gloss": "role of the monarchy: Replaced Anglo-Saxon"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_l1_c3",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Two Contrasting Blueprints of Medieval",
+                    "lessonIndex": 0,
+                    "stageIndex": 4,
+                    "searchTerm": "Normans",
+                    "gloss": "Cross-Channel Trade & Intermarriage, gradually blending conquered and migrant cultures. Linked England tightly to both Scandinavia and continental Europe, creating new demand for skilled urban migrants.",
+                    "children": [
+                      {
+                        "id": "kt1_1_l1_c3_t1",
+                        "tier": 5,
+                        "label": "assimilation: Cross-Channel Trade &",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "Normans",
+                        "gloss": "assimilation: Cross-Channel Trade &"
+                      },
+                      {
+                        "id": "kt1_1_l1_c3_t2",
+                        "tier": 5,
+                        "label": "French elite: Linked England tightly to",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "Normans",
+                        "gloss": "French elite: Linked England tightly to"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_1_l2",
+                "tier": 3,
+                "label": "Royal Finance, Jewish Communities &",
+                "dateChip": "c1070–1250",
+                "lessonIndex": 1,
+                "stageIndex": 0,
+                "searchTerm": "Usury",
+                "gloss": "Because Church law forbade Christians from lending money at interest, William I invited Jewish financiers from Rouen around 1070 to meet the monarchy’s urgent need for royal finance to build stone castles and cathedrals. Wealthy Christian banking families from Lucca and Florence settled along London’s Lombard Street, avoiding usury bans through currency fees and lending vast sums to Edward I and Edward III in exchange for English wool customs. Because England belonged to Catholic Christendom, Latin-speaking Italian, French, and Flemish bishops, Cistercian monks, Oxford scholars, and Roman Cosmati mosaic craftsmen moved smoothly to enrich churches, universities, and sheep estates.",
+                "children": [
+                  {
+                    "id": "kt1_1_l2_c1",
+                    "tier": 4,
+                    "tag": "Experience",
+                    "label": "Usury Bans & the Need for Royal Finance",
+                    "lessonIndex": 1,
+                    "stageIndex": 0,
+                    "searchTerm": "usury",
+                    "gloss": "1070 Royal Invitation from Rouen, supplying cash loans for stone castles and cathedrals. Funded royal castles, cathedrals, and wars while placing Jewish families under direct Crown ownership.",
+                    "children": [
+                      {
+                        "id": "kt1_1_l2_c1_t1",
+                        "tier": 5,
+                        "label": "Jews: 1070 Royal Invitation from Rouen",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "usury",
+                        "gloss": "Jews: 1070 Royal Invitation from Rouen"
+                      },
+                      {
+                        "id": "kt1_1_l2_c1_t2",
+                        "tier": 5,
+                        "label": "need for royal finance: Funded royal castles",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "need for royal finance",
+                        "gloss": "need for royal finance: Funded royal castles"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_l2_c2",
+                    "tier": 4,
+                    "tag": "Compare",
+                    "label": "Lombard Merchant-Bankers & Royal Credit",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "searchTerm": "Edward I",
+                    "gloss": "Papal Tax Transfers & Wool Customs Pledges, drawing Italian banking houses to London. Gave English kings deep international credit lines backed by wool taxes—making Jewish lenders expendable in royal eyes.",
+                    "children": [
+                      {
+                        "id": "kt1_1_l2_c2_t1",
+                        "tier": 5,
+                        "label": "Lombard bankers: Papal Tax Transfers & Wool",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "Edward I",
+                        "gloss": "Lombard bankers: Papal Tax Transfers & Wool"
+                      },
+                      {
+                        "id": "kt1_1_l2_c2_t2",
+                        "tier": 5,
+                        "label": "Edward I: Gave English kings deep",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "Lombards",
+                        "gloss": "Edward I: Gave English kings deep"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_l2_c3",
+                    "tier": 4,
+                    "tag": "Experience",
+                    "label": "England Inside Catholic Christendom",
+                    "lessonIndex": 1,
+                    "stageIndex": 4,
+                    "searchTerm": "Christendom",
+                    "gloss": "Shared Latin Faith & Monastic Orders, circulating clerics and master builders across borders. Wove medieval England into a shared continental web of Latin scholarship, gothic architecture, and trade.",
+                    "children": [
+                      {
+                        "id": "kt1_1_l2_c3_t1",
+                        "tier": 5,
+                        "label": "England as a part of Christendom: Shared",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "Christendom",
+                        "gloss": "England as a part of Christendom: Shared"
+                      },
+                      {
+                        "id": "kt1_1_l2_c3_t2",
+                        "tier": 5,
+                        "label": "monasteries: Wove medieval England into a",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "Cosmati",
+                        "gloss": "monasteries: Wove medieval England into a"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_2",
+            "code": "1.2",
+            "tier": 2,
+            "label": "1.2 2. The experience and impact of",
+            "dateChip": "c1190–c1500",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "searchTerm": "Blood libel",
+            "q2Chain": "Blood Libels, Tallages → Impact of the Black → Legal Status of ‘Alien",
+            "gloss": "2. The experience and impact of migrants: Experience of migrants in England: their relations with the authorities & the existing population the legal status of ‘alien’ & the impact of the Black Death; Impact of migrants in England the Danelaw, culture, trade & the built environment",
+            "children": [
+              {
+                "id": "kt1_2_l3a",
+                "tier": 3,
+                "label": "Blood Libels, Tallages & the 1290",
+                "dateChip": "1144–1290",
+                "lessonIndex": 2,
+                "stageIndex": 0,
+                "searchTerm": "Blood libel",
+                "gloss": "Worsening blood-libel lies, crusade massacres like York in 1190, crippling royal tallages, and the 1275 ban on lending left Jewish families impoverished; once Edward I had Lombard bankers and wanted Parliament’s tax grant, he expelled all Jews in 1290. By killing over a third of England’s people in 1348–50, the Black Death created severe labour shortages that pulled Flemish, Irish, and German workers into towns and farms, though jealous London weavers murdered dozens of Flemings during the 1381 Peasants’ Revolt.",
+                "children": [
+                  {
+                    "id": "kt1_2_l3a_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Blood Libels, Tallages & the 1290 Edict of",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "experience of migrants",
+                    "gloss": "1275 Statute of Jewry & 1290 Edict of Expulsion, banishing England’s entire Jewish population. Ended open Jewish life in England for over 365 years once Italian bankers met Crown borrowing needs.",
+                    "children": [
+                      {
+                        "id": "kt1_2_l3a_c1_t1",
+                        "tier": 5,
+                        "label": "experience of migrants: 1275 Statute of",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "experience of migrants",
+                        "gloss": "experience of migrants: 1275 Statute of"
+                      },
+                      {
+                        "id": "kt1_2_l3a_c1_t2",
+                        "tier": 5,
+                        "label": "relations with the authorities: Ended open",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "relations with the authorities",
+                        "gloss": "relations with the authorities: Ended open"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_l3a_c2",
+                    "tier": 4,
+                    "tag": "Experience",
+                    "label": "Impact of the Black Death & Urban Guild",
+                    "lessonIndex": 2,
+                    "stageIndex": 1,
+                    "searchTerm": "impact of the Black Death",
+                    "gloss": "1348–50 Plague Mortality, creating rural labour shortages alongside fierce urban guild jealousy. Opened jobs for foreign workers in underpopulated towns yet sparked deadly guild violence in London in 1381.",
+                    "children": [
+                      {
+                        "id": "kt1_2_l3a_c2_t1",
+                        "tier": 5,
+                        "label": "impact of the Black Death: 1348–50 Plague",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "searchTerm": "impact of the Black Death",
+                        "gloss": "impact of the Black Death: 1348–50 Plague"
+                      },
+                      {
+                        "id": "kt1_2_l3a_c2_t2",
+                        "tier": 5,
+                        "label": "existing population: Opened jobs for",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "searchTerm": "existing population",
+                        "gloss": "existing population: Opened jobs for"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_2_l3b",
+                "tier": 3,
+                "label": "Legal Status of ‘Alien’, Denization &",
+                "dateChip": "c1350–1500",
+                "lessonIndex": 2,
+                "stageIndex": 2,
+                "searchTerm": "Blood libel",
+                "gloss": "Foreign-born residents held the legal status of ‘alien’, limiting land inheritance and guild rights and taxing them via the 1440 Alien Subsidy, unless wealthy individuals bought royal Letters of Denization to gain English subjects’ rights. Beyond London riots, the 1440 Alien Subsidy rolls show thousands of ordinary male and female migrants—such as Dutch beer-brewers, Flemish cordwainers, French farmhands, and Scottish spinners—working peacefully across every English county. Between c800 and c1500, migrants transformed England’s language with Old Norse and French words, established jury and common-law traditions, shifted trade to finished cloth and Lombard banking, and reshaped the built environment with castles, cathedrals, and brick.",
+                "children": [
+                  {
+                    "id": "kt1_2_l3b_c1",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Legal Status of ‘Alien’, Denization & the",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "searchTerm": "legal status of ‘alien’",
+                    "gloss": "1440 Alien Subsidy Tax Rolls, recording over 64,000 foreign-born residents across England. Defined clear legal boundaries between foreign-born ‘aliens’ and natural-born subjects while recording everyday working lives.",
+                    "children": [
+                      {
+                        "id": "kt1_2_l3b_c1_t1",
+                        "tier": 5,
+                        "label": "legal status of ‘alien’: 1440 Alien Subsidy",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "legal status of ‘alien’",
+                        "gloss": "legal status of ‘alien’: 1440 Alien Subsidy"
+                      },
+                      {
+                        "id": "kt1_2_l3b_c1_t2",
+                        "tier": 5,
+                        "label": "denization: Defined clear legal boundaries",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "Letters of Denization",
+                        "gloss": "denization: Defined clear legal boundaries"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_l3b_c2",
+                    "tier": 4,
+                    "tag": "Compare",
+                    "label": "Everyday Integration Recorded in the Alien",
+                    "lessonIndex": 2,
+                    "stageIndex": 3,
+                    "searchTerm": "ordinary craftworkers",
+                    "gloss": "Parish Guilds & Mixed Marriages, embedding thousands of working migrants peacefully across shires. Proves most medieval migrants lived quietly alongside English neighbours rather than only in besieged London compounds.",
+                    "children": [
+                      {
+                        "id": "kt1_2_l3b_c2_t1",
+                        "tier": 5,
+                        "label": "ordinary craftworkers: Parish Guilds &",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "searchTerm": "Everyday Integration Recorded in the Alien Rolls",
+                        "gloss": "ordinary craftworkers: Parish Guilds &"
+                      },
+                      {
+                        "id": "kt1_2_l3b_c2_t2",
+                        "tier": 5,
+                        "label": "women migrants: Proves most medieval",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "searchTerm": "Everyday Integration Recorded in the Alien Rolls",
+                        "gloss": "women migrants: Proves most medieval"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_l3b_c3",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Impact on Culture, Language, Trade & Stone",
+                    "lessonIndex": 2,
+                    "stageIndex": 4,
+                    "searchTerm": "impact of migrants",
+                    "gloss": "Seven Centuries of Settlement, embedding migrant words, laws, markets, and stone monuments. Left medieval England speaking a hybrid language, trading finished cloth across Europe, and skyline-crowned with castles and cathedrals.",
+                    "children": [
+                      {
+                        "id": "kt1_2_l3b_c3_t1",
+                        "tier": 5,
+                        "label": "impact of migrants: Seven Centuries of",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "searchTerm": "impact of migrants",
+                        "gloss": "impact of migrants: Seven Centuries of"
+                      },
+                      {
+                        "id": "kt1_2_l3b_c3_t2",
+                        "tier": 5,
+                        "label": "culture: Left medieval England speaking a",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "searchTerm": "Danelaw",
+                        "gloss": "culture: Left medieval England speaking a"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_3",
+            "code": "1.3",
+            "tier": 2,
+            "label": "1.3 3. Case study",
+            "dateChip": "c866–1066",
+            "lessonIndex": 3,
+            "stageIndex": 0,
+            "searchTerm": "Eoforwic",
+            "q2Chain": "Capture of Eoforwic & → Population Surge & → Global Trade Links",
+            "gloss": "3. Case study: City of York under the Vikings",
+            "children": [
+              {
+                "id": "kt1_3_l4a",
+                "tier": 3,
+                "label": "Capture of Eoforwic & Strategic River",
+                "dateChip": "1 Nov 866",
+                "lessonIndex": 3,
+                "stageIndex": 0,
+                "searchTerm": "Eoforwic",
+                "gloss": "Divided by a Northumbrian civil war on All Saints’ Day 866, Anglian Eoforwic offered Viking leaders crumbling Roman stone walls, rich Vale of York farmland, and tidal rivers (Ouse and Foss) sailing straight to the North Sea. Population surged to 10,000–15,000 as Viking rulers repaired ramparts and laid out regular fenced timber tenement plots along ‘-gate’ streets like Coppergate, where turners, blacksmiths, comb-makers, and cobblers lived and worked.",
+                "children": [
+                  {
+                    "id": "kt1_3_l4a_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Capture of Eoforwic & Strategic River",
+                    "lessonIndex": 3,
+                    "stageIndex": 0,
+                    "searchTerm": "Eoforwic",
+                    "gloss": "Northumbrian Civil War, letting the Great Heathen Army seize Eoforwic on 1 November 866. Gave Scandinavian leaders a walled Roman fortress linking fertile Yorkshire vales directly to the North Sea.",
+                    "children": [
+                      {
+                        "id": "kt1_3_l4a_c1_t1",
+                        "tier": 5,
+                        "label": "City of York under the Vikings",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "searchTerm": "Eoforwic",
+                        "gloss": "City of York under the Vikings"
+                      },
+                      {
+                        "id": "kt1_3_l4a_c1_t2",
+                        "tier": 5,
+                        "label": "Eoforwic: Gave Scandinavian leaders a",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "searchTerm": "Ouse and Foss",
+                        "gloss": "Eoforwic: Gave Scandinavian leaders a"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_l4a_c2",
+                    "tier": 4,
+                    "tag": "Experience",
+                    "label": "Population Surge & Coppergate’s Planned",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "searchTerm": "Coppergate",
+                    "gloss": "c900 Urban Replanning, laying out narrow fenced tenement plots for specialist artisans. Expanded Jorvik into England’s second largest city after London, packed with bustling timber workshops.",
+                    "children": [
+                      {
+                        "id": "kt1_3_l4a_c2_t1",
+                        "tier": 5,
+                        "label": "Jorvik: c900 Urban Replanning",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "Coppergate",
+                        "gloss": "Jorvik: c900 Urban Replanning"
+                      },
+                      {
+                        "id": "kt1_3_l4a_c2_t2",
+                        "tier": 5,
+                        "label": "Coppergate: Expanded Jorvik into England’s",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "Coppergate",
+                        "gloss": "Coppergate: Expanded Jorvik into England’s"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_3_l4b",
+                "tier": 3,
+                "label": "Global Trade Links from Dublin to",
+                "dateChip": "c880–1000",
+                "lessonIndex": 3,
+                "stageIndex": 2,
+                "searchTerm": "Eoforwic",
+                "gloss": "Excavations at Coppergate uncovered Norwegian honestones, Rhineland wine jars, Baltic amber, a silk cap made from Asian silk, a Red Sea cowrie shell, and an Islamic silver coin minted in Samarkand. Rather than destroying the Church, Viking kings from Guthfrith onwards cooperated with the Archbishop of York, accepted Christian burial in York Minster, struck silver pennies combining St Peter’s name with Thor’s hammer, and carved Anglo-Scandinavian stone crosses. Even after York’s citizens expelled last Viking King Eric Bloodaxe in 954 to join united England, West Saxon kings let Anglo-Danish earls, Scandinavian law, Old Norse speech, and thriving North Sea trade flourish right down to 1066.",
+                "children": [
+                  {
+                    "id": "kt1_3_l4b_c1",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Global Trade Links from Dublin to Samarkand",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "searchTerm": "Whitby jet",
+                    "gloss": "North Sea & Russian River Routes, linking Jorvik’s wharves to Europe and Central Asia. Connected northern England to trade networks stretching from Ireland and Norway to Byzantium and the Silk Road.",
+                    "children": [
+                      {
+                        "id": "kt1_3_l4b_c1_t1",
+                        "tier": 5,
+                        "label": "Baltic amber: North Sea & Russian River",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "searchTerm": "Whitby jet",
+                        "gloss": "Baltic amber: North Sea & Russian River"
+                      },
+                      {
+                        "id": "kt1_3_l4b_c1_t2",
+                        "tier": 5,
+                        "label": "Rhineland wine: Connected northern England",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "searchTerm": "Baltic amber",
+                        "gloss": "Rhineland wine: Connected northern England"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_l4b_c2",
+                    "tier": 4,
+                    "tag": "Compare",
+                    "label": "Christian Conversion, Coinage & Hybrid",
+                    "lessonIndex": 3,
+                    "stageIndex": 3,
+                    "searchTerm": "Archbishop of York",
+                    "gloss": "Partnership with York’s Archbishops, blending Norse myth with Christian churches and royal mints. Prevented religious war and forged a shared Anglo-Scandinavian identity across parishes and markets.",
+                    "children": [
+                      {
+                        "id": "kt1_3_l4b_c2_t1",
+                        "tier": 5,
+                        "label": "King Guthfrith: Partnership with York’s",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "searchTerm": "Archbishop of York",
+                        "gloss": "King Guthfrith: Partnership with York’s"
+                      },
+                      {
+                        "id": "kt1_3_l4b_c2_t2",
+                        "tier": 5,
+                        "label": "York Minster: Prevented religious war and",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "searchTerm": "King Guthfrith",
+                        "gloss": "York Minster: Prevented religious war and"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_l4b_c3",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Eric Bloodaxe’s Fall & Jorvik’s Enduring",
+                    "lessonIndex": 3,
+                    "stageIndex": 4,
+                    "searchTerm": "Eric Bloodaxe",
+                    "gloss": "954 Expulsion of Eric Bloodaxe, uniting Yorkshire into one English kingdom while preserving local custom. Left York a wealthy Anglo-Scandinavian powerhouse right down to 1066—until Norman castles and the 1069–70 Harrying struck.",
+                    "children": [
+                      {
+                        "id": "kt1_3_l4b_c3_t1",
+                        "tier": 5,
+                        "label": "Eric Bloodaxe 954: 954 Expulsion of Eric",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "Eric Bloodaxe",
+                        "gloss": "Eric Bloodaxe 954: 954 Expulsion of Eric"
+                      },
+                      {
+                        "id": "kt1_3_l4b_c3_t2",
+                        "tier": 5,
+                        "label": "30,000 by c1000: Left York a wealthy",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "Eric Bloodaxe",
+                        "gloss": "30,000 by c1000: Left York a wealthy"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "right",
+        "color": "#6d28d9",
+        "label": "KT2: Early Modern (1500–1700)",
+        "dateChip": "c1500–1700",
+        "lessonIndex": 4,
+        "stageIndex": 0,
+        "searchTerm": "Huguenots",
+        "gloss": "undefined — 1. The context for migration: Change & continuity in reasons for migration & patterns of settlement migrants from Europe & Africa; Changing context of English society: changing social structures; economic growth the cloth industry & global trading companies; privateering & trade; the emergence of England as a predominantly Protestant nation | 2. The experience and impact of migrants: Experience of migrants in England: their relations with the authorities & the existing population; Impact of migrants in England culture, trade, industry & agriculture | 3. Case studies: Sandwich & Canterbury in the sixteenth century: the experiences of Flemish & Walloon migrants & their role in the local economy; Experience of Huguenots in seventeenth century England",
+        "children": [
+          {
+            "id": "kt2_1",
+            "code": "2.1",
+            "tier": 2,
+            "label": "2.1 1. The context for migration",
+            "dateChip": "c1500–c1700",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "searchTerm": "Protestant Reformation",
+            "q2Chain": "Protestant England & → Changing Social Struct → Privateering, Global",
+            "gloss": "1. The context for migration: Change & continuity in reasons for migration & patterns of settlement migrants from Europe & Africa; Changing context of English society: changing social structures; economic growth the cloth industry & global trading companies; privateering & trade; the emergence of England as a predominantly Protestant nation",
+            "children": [
+              {
+                "id": "kt2_1_l5a",
+                "tier": 3,
+                "label": "Protestant England & Continental",
+                "dateChip": "1534–1685",
+                "lessonIndex": 4,
+                "stageIndex": 0,
+                "searchTerm": "Protestant Reformation",
+                "gloss": "Once Henry VIII broke with Rome and Elizabeth I secured the 1559 Settlement, the emergence of England as a predominantly Protestant nation drew tens of thousands of Flemish, Walloon, and French Huguenot refugees fleeing Catholic persecution. More than 300 documented Africans lived freely in Tudor England before plantation slavery took hold—including royal trumpeter John Blanke, salvage diver Jacques Francis, silk-weaver Reasonable Blackman, and baptised parishioner Mary Fillis.",
+                "children": [
+                  {
+                    "id": "kt2_1_l5a_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Protestant England & Continental Religious",
+                    "lessonIndex": 4,
+                    "stageIndex": 0,
+                    "searchTerm": "change and continuity",
+                    "gloss": "1559 Elizabethan Religious Settlement, turning England into a haven for persecuted European Protestants. Made religious sanctuary alongside skilled cloth work the leading driver of European migration to England.",
+                    "children": [
+                      {
+                        "id": "kt2_1_l5a_c1_t1",
+                        "tier": 5,
+                        "label": "emergence of England as a predominantly",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "change and continuity",
+                        "gloss": "emergence of England as a predominantly"
+                      },
+                      {
+                        "id": "kt2_1_l5a_c1_t2",
+                        "tier": 5,
+                        "label": "change and continuity: Made religious",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "reasons for migration",
+                        "gloss": "change and continuity: Made religious"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_l5a_c2",
+                    "tier": 4,
+                    "tag": "Experience",
+                    "label": "Changing Social Structures & Free Black",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "migrants from Europe and Africa",
+                    "gloss": "Royal Court Patronage & Tudor Legal Custom, enabling free African residents to earn wages and testify. Proves Africans in Tudor England lived as free wage-earners, artisans, and parish members rather than chattel slaves.",
+                    "children": [
+                      {
+                        "id": "kt2_1_l5a_c2_t1",
+                        "tier": 5,
+                        "label": "migrants from Europe and Africa: Royal",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "migrants from Europe and Africa",
+                        "gloss": "migrants from Europe and Africa: Royal"
+                      },
+                      {
+                        "id": "kt2_1_l5a_c2_t2",
+                        "tier": 5,
+                        "label": "changing social structures: Proves Africans",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "changing context of English society",
+                        "gloss": "changing social structures: Proves Africans"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_1_l5b",
+                "tier": 3,
+                "label": "Privateering, Global Trading",
+                "dateChip": "1560s–1690s",
+                "lessonIndex": 4,
+                "stageIndex": 2,
+                "searchTerm": "Protestant Reformation",
+                "gloss": "Elizabethan privateering against Spanish ships freed enslaved Africans like Diego who sailed to Plymouth with Francis Drake, while the East India Company (1600) brought Indian ayahs and lascar sailors and the Royal African Company (1672) deepened links to transatlantic slavery. Tudor governments feared mobile, masterless Romani Gypsies and passed harsh Egyptians Acts in 1530 and 1554, whereas in 1655–56 Oliver Cromwell welcomed Rabbi Menasseh ben Israel’s petition to let Dutch and Iberian Jewish merchants trade and worship in London. European Protestant refugees settled heavily in south-eastern textile towns invited by royal charter—such as Norwich, Colchester, Sandwich, Canterbury, and Spitalfields—while African, Asian, and readmitted Jewish migrants clustered in London and western ports like Plymouth and Bristol.",
+                "children": [
+                  {
+                    "id": "kt2_1_l5b_c1",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Privateering, Global Trading Companies &",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "searchTerm": "economic growth",
+                    "gloss": "1600 East India Company & 1660/72 Royal African Company Charters, tying ports to Asia and Africa. Brought West African freed people, Indian ayahs, and lascar seamen into English port towns while entangling Stuart Britain in transatlantic slavery.",
+                    "children": [
+                      {
+                        "id": "kt2_1_l5b_c1_t1",
+                        "tier": 5,
+                        "label": "economic growth: 1600 East India Company &",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "searchTerm": "economic growth",
+                        "gloss": "economic growth: 1600 East India Company &"
+                      },
+                      {
+                        "id": "kt2_1_l5b_c1_t2",
+                        "tier": 5,
+                        "label": "cloth industry: Brought West African freed",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "searchTerm": "cloth industry",
+                        "gloss": "cloth industry: Brought West African freed"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_l5b_c2",
+                    "tier": 4,
+                    "tag": "Compare",
+                    "label": "Romani Gypsies & Cromwell’s 1656",
+                    "lessonIndex": 4,
+                    "stageIndex": 3,
+                    "searchTerm": "Romani Gypsies",
+                    "gloss": "1655 Whitehall Conference, ending the 366-year exclusion of Jewish communities from England. Showed how early modern authorities harshly policed nomadic Romani travellers while pragmatically welcoming commercial Jewish merchants.",
+                    "children": [
+                      {
+                        "id": "kt2_1_l5b_c2_t1",
+                        "tier": 5,
+                        "label": "Romani Gypsies: 1655 Whitehall Conference",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "searchTerm": "Romani Gypsies",
+                        "gloss": "Romani Gypsies: 1655 Whitehall Conference"
+                      },
+                      {
+                        "id": "kt2_1_l5b_c2_t2",
+                        "tier": 5,
+                        "label": "Egyptians Acts 1530/1554: Showed how early",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "searchTerm": "Egyptians Act",
+                        "gloss": "Egyptians Acts 1530/1554: Showed how early"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_l5b_c3",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Settlement Patterns Across Ports & Textile",
+                    "lessonIndex": 4,
+                    "stageIndex": 4,
+                    "searchTerm": "patterns of settlement",
+                    "gloss": "Letters Patent & Port Growth, clustering European and global newcomers in south-eastern towns. Turned London, East Anglia, and Kent into vibrant centres of Protestant craftwork and global maritime diversity.",
+                    "children": [
+                      {
+                        "id": "kt2_1_l5b_c3_t1",
+                        "tier": 5,
+                        "label": "patterns of settlement: Letters Patent &",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "patterns of settlement",
+                        "gloss": "patterns of settlement: Letters Patent &"
+                      },
+                      {
+                        "id": "kt2_1_l5b_c3_t2",
+                        "tier": 5,
+                        "label": "London suburbs: Turned London",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "Norwich",
+                        "gloss": "London suburbs: Turned London"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_2",
+            "code": "2.2",
+            "tier": 2,
+            "label": "2.2 2. The experience and impact of",
+            "dateChip": "c1500–c1700",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "searchTerm": "Evil May Day (1517)",
+            "q2Chain": "Evil May Day, Guild → Stranger Churches & → Cornelius Vermuyden &",
+            "gloss": "2. The experience and impact of migrants: Experience of migrants in England: their relations with the authorities & the existing population; Impact of migrants in England culture, trade, industry & agriculture",
+            "children": [
+              {
+                "id": "kt2_2_l6a",
+                "tier": 3,
+                "label": "Evil May Day, Guild Jealousy &",
+                "dateChip": "1517–1598",
+                "lessonIndex": 5,
+                "stageIndex": 0,
+                "searchTerm": "Evil May Day (1517)",
+                "gloss": "Inflamed by preacher Dr Bell’s xenophobic sermon blaming foreign artisans and bankers for taking English jobs, around 1,000 London apprentices looted Flemish, French, and Italian homes on Evil May Day (1517), though zero migrants were killed and Henry VIII executed thirteen ringleaders. Granted royal charters from 1550 at Austin Friars and Threadneedle Street, self-governing Dutch and French Stranger Churches ran their own welfare funds, disciplined unruly members, and reassured town councils that refugees would never burden parish poor rates.",
+                "children": [
+                  {
+                    "id": "kt2_2_l6a_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Evil May Day, Guild Jealousy & Closing the",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "experience of migrants in England",
+                    "gloss": "1 May 1517 Evil May Day Riot, exposing urban apprentice anger toward foreign workshops. Showed that economic slumps still sparked anti-foreigner riots, even when royal troops restored order.",
+                    "children": [
+                      {
+                        "id": "kt2_2_l6a_c1_t1",
+                        "tier": 5,
+                        "label": "experience of migrants in England: 1 May",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "experience of migrants in England",
+                        "gloss": "experience of migrants in England: 1 May"
+                      },
+                      {
+                        "id": "kt2_2_l6a_c1_t2",
+                        "tier": 5,
+                        "label": "existing population: Showed that economic",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "existing population",
+                        "gloss": "existing population: Showed that economic"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_l6a_c2",
+                    "tier": 4,
+                    "tag": "Experience",
+                    "label": "Stranger Churches & Protective Authorities",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "searchTerm": "relations with the authorities",
+                    "gloss": "1550 Royal Charter for Stranger Churches, granting self-governing Dutch and French worship. Enabled Protestant newcomers to worship in their own languages, support their own poor, and win local respect.",
+                    "children": [
+                      {
+                        "id": "kt2_2_l6a_c2_t1",
+                        "tier": 5,
+                        "label": "relations with the authorities: 1550 Royal",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "relations with the authorities",
+                        "gloss": "relations with the authorities: 1550 Royal"
+                      },
+                      {
+                        "id": "kt2_2_l6a_c2_t2",
+                        "tier": 5,
+                        "label": "Stranger Churches: Enabled Protestant",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "Stranger Churches",
+                        "gloss": "Stranger Churches: Enabled Protestant"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_2_l6b",
+                "tier": 3,
+                "label": "Cornelius Vermuyden & Fenland",
+                "dateChip": "1626–1650s",
+                "lessonIndex": 5,
+                "stageIndex": 2,
+                "searchTerm": "Evil May Day (1517)",
+                "gloss": "Hired by Charles I and the Earl of Bedford from 1626, Dutch engineer Cornelius Vermuyden and Flemish, Walloon, and French workers cut straight drainage channels and embankments across Hatfield Chase and the East Anglian Fens, creating tens of thousands of fertile arable acres. Flemish and Walloon weavers launched lighter ‘new draperies’ (bays and says), German miners dug copper at Keswick for Elizabeth I’s cannon, French ironworkers built Wealden blast furnaces, and Huguenots pioneered fine glass, watches, and paper-making. Alsatian printer Wynkyn de Worde popularised English books on Fleet Street, artists Hans Holbein, Anthony van Dyck, and Wenceslaus Hollar defined royal portraiture and engraving, and Huguenot and Sephardic investors helped launch the Bank of England in 1694.",
+                "children": [
+                  {
+                    "id": "kt2_2_l6b_c1",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Cornelius Vermuyden & Fenland Agriculture",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "searchTerm": "impact of migrants in England",
+                    "gloss": "1626 Hatfield Chase & 1630s Great Fen Contracts, reclaiming 40,000+ acres of marshland. Turned flooded eastern marshes into Britain’s richest arable farmland despite fierce protests from traditional Fen commoners.",
+                    "children": [
+                      {
+                        "id": "kt2_2_l6b_c1_t1",
+                        "tier": 5,
+                        "label": "impact of migrants in England: 1626",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "impact of migrants in England",
+                        "gloss": "impact of migrants in England: 1626"
+                      },
+                      {
+                        "id": "kt2_2_l6b_c1_t2",
+                        "tier": 5,
+                        "label": "agriculture: Turned flooded eastern marshes",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "agriculture",
+                        "gloss": "agriculture: Turned flooded eastern marshes"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_l6b_c2",
+                    "tier": 4,
+                    "tag": "Compare",
+                    "label": "New Draperies, German Miners, Iron & Glass",
+                    "lessonIndex": 5,
+                    "stageIndex": 3,
+                    "searchTerm": "industry",
+                    "gloss": "1564 Society of Mines Royal & ‘New Draperies’, modernising English manufacturing. Freed England from expensive continental imports of light cloth, brass, ordnance, window glass, and fine paper.",
+                    "children": [
+                      {
+                        "id": "kt2_2_l6b_c2_t1",
+                        "tier": 5,
+                        "label": "industry: 1564 Society of Mines Royal &",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "searchTerm": "industry",
+                        "gloss": "industry: 1564 Society of Mines Royal &"
+                      },
+                      {
+                        "id": "kt2_2_l6b_c2_t2",
+                        "tier": 5,
+                        "label": "new draperies: Freed England from expensive",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "searchTerm": "‘new draperies’",
+                        "gloss": "new draperies: Freed England from expensive"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_l6b_c3",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Printing, Court Art, Science & the Bank of",
+                    "lessonIndex": 5,
+                    "stageIndex": 4,
+                    "searchTerm": "culture",
+                    "gloss": "Fleet Street Presses & 1694 Bank of England Subscriptions, reshaping English culture and finance. Embedded continental print, portraiture, architecture, and joint-stock finance at the heart of British public life.",
+                    "children": [
+                      {
+                        "id": "kt2_2_l6b_c3_t1",
+                        "tier": 5,
+                        "label": "culture: Fleet Street Presses & 1694 Bank",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "culture",
+                        "gloss": "culture: Fleet Street Presses & 1694 Bank"
+                      },
+                      {
+                        "id": "kt2_2_l6b_c3_t2",
+                        "tier": 5,
+                        "label": "trade: Embedded continental print",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "Wynkyn de Worde",
+                        "gloss": "trade: Embedded continental print"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_3",
+            "code": "2.3",
+            "tier": 2,
+            "label": "2.3 3. Case studies",
+            "dateChip": "1561–c1600",
+            "lessonIndex": 6,
+            "stageIndex": 0,
+            "searchTerm": "Strangers",
+            "q2Chain": "Silted Harbour & the → Bays, Says, Market → Local Guild Friction",
+            "gloss": "3. Case studies: Sandwich & Canterbury in the sixteenth century: the experiences of Flemish & Walloon migrants & their role in the local economy; Experience of Huguenots in seventeenth century England",
+            "children": [
+              {
+                "id": "kt2_3_l7",
+                "tier": 3,
+                "label": "KT 2.3 Case Study: Flemish & Walloon",
+                "dateChip": "July 1561",
+                "lessonIndex": 6,
+                "stageIndex": 0,
+                "searchTerm": "Strangers",
+                "gloss": "Because silting of the River Stour was choking Sandwich’s medieval harbour, town leaders and William Cecil persuaded Elizabeth I on 6 July 1561 to license twenty-five skilled Flemish and Walloon Protestant households to weave cloth and fish. Although Sandwich’s council praised Flemish cloth exports, angry English tailors, shoemakers, bakers, and shopkeepers pushed magistrates between 1569 and 1582 to ban Strangers from retail trades outside bays, says, and fishing. By 1600 Canterbury’s Walloons and Sandwich’s Flemings employed hundreds of poor English women and children as wool-spinners, funded their own poor relief, mustered armed companies against the 1588 Spanish Armada, and gradually intermarried with Kentish neighbours.",
+                "children": [
+                  {
+                    "id": "kt2_3_l7_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Silted Harbour & the 1561 Sandwich",
+                    "lessonIndex": 6,
+                    "stageIndex": 0,
+                    "searchTerm": "Sandwich",
+                    "gloss": "6 July 1561 Royal Letters Patent, licensing twenty-five Stranger households to revive Sandwich. Turned a decaying Kentish Cinque Port with a silting river into England’s pioneer hub for Protestant cloth refugees.",
+                    "children": [
+                      {
+                        "id": "kt2_3_l7_c1_t1",
+                        "tier": 5,
+                        "label": "Sandwich and Canterbury in the sixteenth",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
+                        "searchTerm": "Sandwich",
+                        "gloss": "Sandwich and Canterbury in the sixteenth"
+                      },
+                      {
+                        "id": "kt2_3_l7_c1_t2",
+                        "tier": 5,
+                        "label": "experiences of Flemish and Walloon",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
+                        "searchTerm": "Letters Patent",
+                        "gloss": "experiences of Flemish and Walloon"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_l7_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Local Guild Friction & Retail Bans in",
+                    "lessonIndex": 6,
+                    "stageIndex": 2,
+                    "searchTerm": "Privy Council",
+                    "gloss": "1569 & 1581–82 Civic Decrees, restricting Strangers strictly to wholesale cloth, bays, and fishing. Demonstrated that townfolk welcomed new export crafts eagerly yet barred migrants from competing in everyday high-street trades.",
+                    "children": [
+                      {
+                        "id": "kt2_3_l7_c2_t1",
+                        "tier": 5,
+                        "label": "tailors & cobblers: 1569 & 1581–82 Civic",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "searchTerm": "Privy Council",
+                        "gloss": "tailors & cobblers: 1569 & 1581–82 Civic"
+                      },
+                      {
+                        "id": "kt2_3_l7_c2_t2",
+                        "tier": 5,
+                        "label": "1581 retail ban: Demonstrated that townfolk",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "searchTerm": "Canterbury",
+                        "gloss": "1581 retail ban: Demonstrated that townfolk"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_l7_c3",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Mutual Benefit, Patriotism & Gradual",
+                    "lessonIndex": 6,
+                    "stageIndex": 4,
+                    "searchTerm": "English women spinners",
+                    "gloss": "1588 Armada Muster & Apprentice Training, proving Stranger loyalty and shared prosperity. Turned initial suspicion into lasting respect as Kentish towns prospered and grandchildren spoke English.",
+                    "children": [
+                      {
+                        "id": "kt2_3_l7_c3_t1",
+                        "tier": 5,
+                        "label": "English women spinners: 1588 Armada Muster",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "searchTerm": "Mutual Benefit, Patriotism & Gradual Integration",
+                        "gloss": "English women spinners: 1588 Armada Muster"
+                      },
+                      {
+                        "id": "kt2_3_l7_c3_t2",
+                        "tier": 5,
+                        "label": "1588 Armada defence: Turned initial",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "searchTerm": "Mutual Benefit, Patriotism & Gradual Integration",
+                        "gloss": "1588 Armada defence: Turned initial"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_3_l8",
+                "tier": 3,
+                "label": "KT 2.3 Case Study: The Experience of",
+                "dateChip": "1681–Oct 1685",
+                "lessonIndex": 7,
+                "stageIndex": 0,
+                "searchTerm": "Huguenots",
+                "gloss": "After billeting brutal dragoons in Protestant homes from 1681 (‘dragonnades’), Catholic King Louis XIV revoked the Edict of Nantes in October 1685, demolishing Protestant churches and driving 40,000–50,000 Huguenots to escape to England. Roughly half settled in London—weaving silk in Spitalfields and crafting silver, guns, watches, and books in Soho, served by over thirty French churches—while others boosted Canterbury, Norwich, Bristol, Plymouth, Exeter, and Wandsworth. Shared Protestant faith, fierce loyalty in Britain’s wars against Catholic Louis XIV, high-value skills, and self-help charities kept hostility minimal, leading Huguenots to anglicise names like Blanc to White and intermarry within two to three generations.",
+                "children": [
+                  {
+                    "id": "kt2_3_l8_c1",
+                    "tier": 4,
+                    "tag": "Experience",
+                    "label": "Dragonnades & Revocation of the Edict of",
+                    "lessonIndex": 7,
+                    "stageIndex": 0,
+                    "searchTerm": "Huguenots",
+                    "gloss": "October 1685 Revocation of the Edict of Nantes, outlawing Protestant worship across France. Drove 200,000 French Protestants into illegal exile—bringing 40,000–50,000 skilled ‘réfugiés’ across the Channel.",
+                    "children": [
+                      {
+                        "id": "kt2_3_l8_c1_t1",
+                        "tier": 5,
+                        "label": "experience of Huguenots in seventeenth",
+                        "lessonIndex": 7,
+                        "stageIndex": 0,
+                        "searchTerm": "Huguenots",
+                        "gloss": "experience of Huguenots in seventeenth"
+                      },
+                      {
+                        "id": "kt2_3_l8_c1_t2",
+                        "tier": 5,
+                        "label": "dragonnades: Drove 200",
+                        "lessonIndex": 7,
+                        "stageIndex": 0,
+                        "searchTerm": "dragonnades",
+                        "gloss": "dragonnades: Drove 200"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_l8_c2",
+                    "tier": 4,
+                    "tag": "Compare",
+                    "label": "Spitalfields Silk, Soho Luxury & Provincial",
+                    "lessonIndex": 7,
+                    "stageIndex": 2,
+                    "searchTerm": "Spitalfields",
+                    "gloss": "30+ London French Churches, anchoring silk weaving in Spitalfields and luxury crafts in Soho. Built thriving French-speaking urban neighbourhoods outside City guild limits alongside dynamic port settlements.",
+                    "children": [
+                      {
+                        "id": "kt2_3_l8_c2_t1",
+                        "tier": 5,
+                        "label": "Spitalfields silk: 30+ London French",
+                        "lessonIndex": 7,
+                        "stageIndex": 2,
+                        "searchTerm": "Spitalfields",
+                        "gloss": "Spitalfields silk: 30+ London French"
+                      },
+                      {
+                        "id": "kt2_3_l8_c2_t2",
+                        "tier": 5,
+                        "label": "Soho silversmiths & watches: Built thriving",
+                        "lessonIndex": 7,
+                        "stageIndex": 2,
+                        "searchTerm": "Soho",
+                        "gloss": "Soho silversmiths & watches: Built thriving"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_l8_c3",
+                    "tier": 4,
+                    "tag": "Experience",
+                    "label": "Mild Friction & Rapid Protestant",
+                    "lessonIndex": 7,
+                    "stageIndex": 4,
+                    "searchTerm": "low hostility",
+                    "gloss": "Guild Admissions & Shared Anti-French Patriotism, absorbing Huguenots smoothly within three generations. Closed the early modern era with Britain’s most celebrated refugee integration—leaving buildings in Spitalfields that would shelter future migrants.",
+                    "children": [
+                      {
+                        "id": "kt2_3_l8_c3_t1",
+                        "tier": 5,
+                        "label": "low hostility: Guild Admissions & Shared",
+                        "lessonIndex": 7,
+                        "stageIndex": 4,
+                        "searchTerm": "Mild Friction & Rapid Protestant Assimilation",
+                        "gloss": "low hostility: Guild Admissions & Shared"
+                      },
+                      {
+                        "id": "kt2_3_l8_c3_t2",
+                        "tier": 5,
+                        "label": "1712 Act repeal: Closed the early modern",
+                        "lessonIndex": 7,
+                        "stageIndex": 4,
+                        "searchTerm": "Mild Friction & Rapid Protestant Assimilation",
+                        "gloss": "1712 Act repeal: Closed the early modern"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "left",
+        "color": "#0f766e",
+        "label": "KT3: Industrial (1700–1900)",
+        "dateChip": "c1700–1900",
+        "lessonIndex": 8,
+        "stageIndex": 0,
+        "searchTerm": "Liverpool",
+        "gloss": "undefined — 1. The context for migration: Change & continuity in reasons for migration & patterns of settlement migrants from Ireland, Europe & the Empire; Changing context of British society: changing social structures; the Industrial Revolution; urbanisation; transatlantic slavery; the growth of the British Empire; civil liberties | 2. The experience and impact of migrants: Experience of migrants in Britain: their relations with the authorities & the existing population; media; Impact of migrants in Britain culture, trade & industry, politics & the urban environment | 3. Case studies: Liverpool in the nineteenth century: its role in migration & the experiences of migrants Irish migrants; Experience of Jewish migrants in the East End of London in the late nineteenth century",
+        "children": [
+          {
+            "id": "kt3_1",
+            "code": "3.1",
+            "tier": 2,
+            "label": "3.1 1. The context for migration",
+            "dateChip": "c1700–c1900",
+            "lessonIndex": 8,
+            "stageIndex": 0,
+            "searchTerm": "Industrial Revolution",
+            "q2Chain": "The Industrial Revolut → Transatlantic Slavery → Growth of the British",
+            "gloss": "1. The context for migration: Change & continuity in reasons for migration & patterns of settlement migrants from Ireland, Europe & the Empire; Changing context of British society: changing social structures; the Industrial Revolution; urbanisation; transatlantic slavery; the growth of the British Empire; civil liberties",
+            "children": [
+              {
+                "id": "kt3_1_l9a",
+                "tier": 3,
+                "label": "The Industrial Revolution",
+                "dateChip": "c1750–1860",
+                "lessonIndex": 8,
+                "stageIndex": 0,
+                "searchTerm": "Industrial Revolution",
+                "gloss": "Between c1750 and 1900, the Industrial Revolution and rapid urbanisation created insatiable demand for canal, railway, coal, and cotton-mill workers, drawing hundreds of thousands of migrants from Ireland, Europe, and the Empire. Profits from transatlantic slavery brought around 10,000–15,000 African people to Georgian Britain as forced servants, runaway seamen, and 1783 Black Loyalists, while Lord Mansfield’s 1772 Somerset ruling ended forced removal back to colonial plantations.",
+                "children": [
+                  {
+                    "id": "kt3_1_l9a_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "The Industrial Revolution, Urbanisation &",
+                    "lessonIndex": 8,
+                    "stageIndex": 0,
+                    "searchTerm": "change and continuity",
+                    "gloss": "Steam-Powered Factories & Cheap Steamer Crossings, transforming migration scale. Swelled migration from tens of thousands of skilled artisans into hundreds of thousands of industrial workers.",
+                    "children": [
+                      {
+                        "id": "kt3_1_l9a_c1_t1",
+                        "tier": 5,
+                        "label": "Industrial Revolution: Steam-Powered",
+                        "lessonIndex": 8,
+                        "stageIndex": 0,
+                        "searchTerm": "change and continuity",
+                        "gloss": "Industrial Revolution: Steam-Powered"
+                      },
+                      {
+                        "id": "kt3_1_l9a_c1_t2",
+                        "tier": 5,
+                        "label": "urbanisation: Swelled migration from tens",
+                        "lessonIndex": 8,
+                        "stageIndex": 0,
+                        "searchTerm": "reasons for migration",
+                        "gloss": "urbanisation: Swelled migration from tens"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_l9a_c2",
+                    "tier": 4,
+                    "tag": "Experience",
+                    "label": "Transatlantic Slavery, Somerset & Black",
+                    "lessonIndex": 8,
+                    "stageIndex": 1,
+                    "searchTerm": "transatlantic slavery",
+                    "gloss": "22 June 1772 Somerset Ruling, barring forced deportation of enslaved people from England. Turned Britain’s slave-trading wealth into a legal and literary battleground led by Black abolitionists in London.",
+                    "children": [
+                      {
+                        "id": "kt3_1_l9a_c2_t1",
+                        "tier": 5,
+                        "label": "transatlantic slavery: 22 June 1772",
+                        "lessonIndex": 8,
+                        "stageIndex": 1,
+                        "searchTerm": "transatlantic slavery",
+                        "gloss": "transatlantic slavery: 22 June 1772"
+                      },
+                      {
+                        "id": "kt3_1_l9a_c2_t2",
+                        "tier": 5,
+                        "label": "Somerset Case 1772: Turned Britain’s",
+                        "lessonIndex": 8,
+                        "stageIndex": 1,
+                        "searchTerm": "Black Loyalists",
+                        "gloss": "Somerset Case 1772: Turned Britain’s"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_1_l9b",
+                "tier": 3,
+                "label": "Growth of the British Empire",
+                "dateChip": "c1757–1900",
+                "lessonIndex": 8,
+                "stageIndex": 2,
+                "searchTerm": "Industrial Revolution",
+                "gloss": "As the growth of the British Empire brought India and global shipping lanes under British rule—especially after the 1869 Suez Canal opened—steamships hired tens of thousands of Indian lascar sailors while returning colonial families brought South Asian ayahs. Expanding civil liberties—including Catholic Emancipation (1829), Jewish MPs (1858), an uncensored press, and zero peacetime border restrictions between 1826 and 1905—made Britain a haven for European political exiles like Karl Marx and Giuseppe Mazzini. Patterns of settlement followed jobs and transport: Irish families clustered in Liverpool, Glasgow, Manchester, and London; lascars, Kru, and Chinese sailors lived in docklands like Cardiff and Limehouse; while Germans, Italians, and Jews settled in Bradford, Clerkenwell, and Whitechapel.",
+                "children": [
+                  {
+                    "id": "kt3_1_l9b_c1",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Growth of the British Empire — Lascars",
+                    "lessonIndex": 8,
+                    "stageIndex": 2,
+                    "searchTerm": "growth of the British Empire",
+                    "gloss": "East India Expansion & 1869 Suez Canal, multiplying Asian steamship crews and travellers. Connected Indian, Yemeni, Chinese, and West African seafarers and students directly to British ports and universities.",
+                    "children": [
+                      {
+                        "id": "kt3_1_l9b_c1_t1",
+                        "tier": 5,
+                        "label": "growth of the British Empire: East India",
+                        "lessonIndex": 8,
+                        "stageIndex": 2,
+                        "searchTerm": "growth of the British Empire",
+                        "gloss": "growth of the British Empire: East India"
+                      },
+                      {
+                        "id": "kt3_1_l9b_c1_t2",
+                        "tier": 5,
+                        "label": "lascars: Connected Indian",
+                        "lessonIndex": 8,
+                        "stageIndex": 2,
+                        "searchTerm": "Suez Canal",
+                        "gloss": "lascars: Connected Indian"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_l9b_c2",
+                    "tier": 4,
+                    "tag": "Compare",
+                    "label": "Expanding Civil Liberties & European",
+                    "lessonIndex": 8,
+                    "stageIndex": 3,
+                    "searchTerm": "civil liberties",
+                    "gloss": "Zero Peace-Time Border Bans, making Victorian Britain Europe’s safest refuge. Allowed persecuted European thinkers, trade unionists, and religious minorities to publish, worship, and enter Parliament.",
+                    "children": [
+                      {
+                        "id": "kt3_1_l9b_c2_t1",
+                        "tier": 5,
+                        "label": "civil liberties: Zero Peace-Time Border Bans",
+                        "lessonIndex": 8,
+                        "stageIndex": 3,
+                        "searchTerm": "civil liberties",
+                        "gloss": "civil liberties: Zero Peace-Time Border Bans"
+                      },
+                      {
+                        "id": "kt3_1_l9b_c2_t2",
+                        "tier": 5,
+                        "label": "1829 & 1858 Emancipation: Allowed",
+                        "lessonIndex": 8,
+                        "stageIndex": 3,
+                        "searchTerm": "Catholic Relief Act",
+                        "gloss": "1829 & 1858 Emancipation: Allowed"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_l9b_c3",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Patterns of Settlement Across Ports, Mills",
+                    "lessonIndex": 8,
+                    "stageIndex": 4,
+                    "searchTerm": "patterns of settlement",
+                    "gloss": "Chain Migration Along Rail & Steam Routes, clustering newcomers near kin and work. Mapped modern Britain’s multicultural geography across northern mill cities, Welsh coal ports, and London’s quarters.",
+                    "children": [
+                      {
+                        "id": "kt3_1_l9b_c3_t1",
+                        "tier": 5,
+                        "label": "patterns of settlement: Chain Migration",
+                        "lessonIndex": 8,
+                        "stageIndex": 4,
+                        "searchTerm": "patterns of settlement",
+                        "gloss": "patterns of settlement: Chain Migration"
+                      },
+                      {
+                        "id": "kt3_1_l9b_c3_t2",
+                        "tier": 5,
+                        "label": "docklands: Mapped modern Britain’s",
+                        "lessonIndex": 8,
+                        "stageIndex": 4,
+                        "searchTerm": "Kru",
+                        "gloss": "docklands: Mapped modern Britain’s"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_2",
+            "code": "3.2",
+            "tier": 2,
+            "label": "3.2 2. The experience and impact of",
+            "dateChip": "c1700–c1900",
+            "lessonIndex": 9,
+            "stageIndex": 0,
+            "searchTerm": "Orientalism",
+            "q2Chain": "Hostile Press, Anti-Ir → Political Impact → Trade and Industry",
+            "gloss": "2. The experience and impact of migrants: Experience of migrants in Britain: their relations with the authorities & the existing population; media; Impact of migrants in Britain culture, trade & industry, politics & the urban environment",
+            "children": [
+              {
+                "id": "kt3_2_l10a",
+                "tier": 3,
+                "label": "Hostile Press, Anti-Irish Riots &",
+                "dateChip": "c1820–1890",
+                "lessonIndex": 9,
+                "stageIndex": 0,
+                "searchTerm": "Orientalism",
+                "gloss": "Although Victorian authorities kept borders open until 1905, cheap print media fuelled anti-Irish riots like Stockport (1852) and promoted what historian Edward Said called Orientalism—portraying Asian and African peoples as exotic outsiders unfit for equal pay. Migrants transformed British politics: Black tailor William Cuffay and Irish orator Feargus O’Connor led Chartism in 1848, Karl Marx wrote socialist theory in Soho, and Indian Liberal Dadabhai Naoroji won election as Britain’s first Asian MP in 1892.",
+                "children": [
+                  {
+                    "id": "kt3_2_l10a_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Hostile Press, Anti-Irish Riots & Imperial",
+                    "lessonIndex": 9,
+                    "stageIndex": 0,
+                    "searchTerm": "experience of migrants in Britain",
+                    "gloss": "Cheap Mass Newspapers & High-Imperial Stereotyping, hardening attitudes toward newcomers. Pitted open-border state laws against street-level job rivalry, anti-Catholic riots, and colonial racial stereotyping.",
+                    "children": [
+                      {
+                        "id": "kt3_2_l10a_c1_t1",
+                        "tier": 5,
+                        "label": "experience of migrants: Cheap Mass",
+                        "lessonIndex": 9,
+                        "stageIndex": 0,
+                        "searchTerm": "experience of migrants in Britain",
+                        "gloss": "experience of migrants: Cheap Mass"
+                      },
+                      {
+                        "id": "kt3_2_l10a_c1_t2",
+                        "tier": 5,
+                        "label": "authorities: Pitted open-border state laws",
+                        "lessonIndex": 9,
+                        "stageIndex": 0,
+                        "searchTerm": "relations with the authorities",
+                        "gloss": "authorities: Pitted open-border state laws"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_l10a_c2",
+                    "tier": 4,
+                    "tag": "Experience",
+                    "label": "Political Impact — Cuffay, O’Connor, Marx &",
+                    "lessonIndex": 9,
+                    "stageIndex": 1,
+                    "searchTerm": "impact of migrants in Britain",
+                    "gloss": "Working-Class Democracy & Anti-Colonial Campaigns, placing migrants at the heart of British politics. Energised British working-class democracy, socialist thought, and the earliest anti-colonial voices inside Westminster.",
+                    "children": [
+                      {
+                        "id": "kt3_2_l10a_c2_t1",
+                        "tier": 5,
+                        "label": "impact of migrants: Working-Class Democracy",
+                        "lessonIndex": 9,
+                        "stageIndex": 1,
+                        "searchTerm": "impact of migrants in Britain",
+                        "gloss": "impact of migrants: Working-Class Democracy"
+                      },
+                      {
+                        "id": "kt3_2_l10a_c2_t2",
+                        "tier": 5,
+                        "label": "politics: Energised British working-class",
+                        "lessonIndex": 9,
+                        "stageIndex": 1,
+                        "searchTerm": "politics",
+                        "gloss": "politics: Energised British working-class"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_2_l10b",
+                "tier": 3,
+                "label": "Trade and Industry — Navvies",
+                "dateChip": "c1790–1900",
+                "lessonIndex": 9,
+                "stageIndex": 2,
+                "searchTerm": "Orientalism",
+                "gloss": "Irish navvies dug Britain’s canals, docks, and 20,000 miles of railways by hand, while European migrants founded global British firms including N.M. Rothschild bank, Reuters news agency, Brunner Mond chemicals, and Marks & Spencer. Migrants transformed British culture: Sake Dean Mahomed opened London’s first Indian curry restaurant (1810), Jewish and Huguenot traditions fused into fish and chips (c1860), Charles Hallé founded Manchester’s orchestra (1858), and Mary Seacole became a celebrated Crimean War nurse and author. Migrants visibly transformed the urban environment: building hundreds of Catholic churches and schools in northern cities, Italian baroque St Peter’s and the Italian Hospital in Clerkenwell, neoclassical warehouses in Bradford’s Little Germany, and synagogues and Yiddish signs in Whitechapel.",
+                "children": [
+                  {
+                    "id": "kt3_2_l10b_c1",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Trade and Industry — Navvies, Chemists",
+                    "lessonIndex": 9,
+                    "stageIndex": 2,
+                    "searchTerm": "trade and industry",
+                    "gloss": "Railway Mania, Global Telegraphy & High-Street Retail, powered by migrant labour and enterprise. Built Britain’s physical transport network while launching iconic banking, chemical, news, and retail firms.",
+                    "children": [
+                      {
+                        "id": "kt3_2_l10b_c1_t1",
+                        "tier": 5,
+                        "label": "trade and industry: Railway Mania",
+                        "lessonIndex": 9,
+                        "stageIndex": 2,
+                        "searchTerm": "trade and industry",
+                        "gloss": "trade and industry: Railway Mania"
+                      },
+                      {
+                        "id": "kt3_2_l10b_c1_t2",
+                        "tier": 5,
+                        "label": "Irish navvies: Built Britain’s physical",
+                        "lessonIndex": 9,
+                        "stageIndex": 2,
+                        "searchTerm": "Irish navvies",
+                        "gloss": "Irish navvies: Built Britain’s physical"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_l10b_c2",
+                    "tier": 4,
+                    "tag": "Compare",
+                    "label": "Cultural Impact — Food, Nursing, Music &",
+                    "lessonIndex": 9,
+                    "stageIndex": 3,
+                    "searchTerm": "culture",
+                    "gloss": "Cross-Cultural Exchange in Ports & Cities, transforming British dining, music, and healthcare. Gave Victorian Britain its most famous street food, curry houses, symphony orchestras, and nursing memoirs.",
+                    "children": [
+                      {
+                        "id": "kt3_2_l10b_c2_t1",
+                        "tier": 5,
+                        "label": "culture: Cross-Cultural Exchange in Ports &",
+                        "lessonIndex": 9,
+                        "stageIndex": 3,
+                        "searchTerm": "culture",
+                        "gloss": "culture: Cross-Cultural Exchange in Ports &"
+                      },
+                      {
+                        "id": "kt3_2_l10b_c2_t2",
+                        "tier": 5,
+                        "label": "Sake Dean Mahomed: Gave Victorian Britain",
+                        "lessonIndex": 9,
+                        "stageIndex": 3,
+                        "searchTerm": "Sake Dean Mahomed",
+                        "gloss": "Sake Dean Mahomed: Gave Victorian Britain"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_l10b_c3",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Reshaping the Urban Environment Across",
+                    "lessonIndex": 9,
+                    "stageIndex": 4,
+                    "searchTerm": "urban environment",
+                    "gloss": "Permanent Community Building, stamping churches, schools, and shopfronts onto British streets. Replaced temporary lodgings with enduring churches, synagogues, hospitals, and commercial quarters across Britain.",
+                    "children": [
+                      {
+                        "id": "kt3_2_l10b_c3_t1",
+                        "tier": 5,
+                        "label": "urban environment: Permanent Community",
+                        "lessonIndex": 9,
+                        "stageIndex": 4,
+                        "searchTerm": "urban environment",
+                        "gloss": "urban environment: Permanent Community"
+                      },
+                      {
+                        "id": "kt3_2_l10b_c3_t2",
+                        "tier": 5,
+                        "label": "Little Italy: Replaced temporary lodgings",
+                        "lessonIndex": 9,
+                        "stageIndex": 4,
+                        "searchTerm": "St Peter’s Italian Church",
+                        "gloss": "Little Italy: Replaced temporary lodgings"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_3",
+            "code": "3.3",
+            "tier": 2,
+            "label": "3.3 3. Case studies",
+            "dateChip": "c1800–1900",
+            "lessonIndex": 10,
+            "stageIndex": 0,
+            "searchTerm": "An Gorta Mór",
+            "q2Chain": "Liverpool’s Global → An Gorta Mór & 300,000 → Cellar Slums, Typhus",
+            "gloss": "3. Case studies: Liverpool in the nineteenth century: its role in migration & the experiences of migrants Irish migrants; Experience of Jewish migrants in the East End of London in the late nineteenth century",
+            "children": [
+              {
+                "id": "kt3_3_l11",
+                "tier": 3,
+                "label": "KT 3.3 Case Study: Liverpool in the",
+                "dateChip": "c1800–1900",
+                "lessonIndex": 10,
+                "stageIndex": 0,
+                "searchTerm": "An Gorta Mór",
+                "gloss": "Nineteenth-century Liverpool played a dual role in migration: acting as Europe’s largest transshipment port—carrying nine million emigrants onward to North America and Australasia—while attracting hundreds of thousands of Irish, Welsh, Scottish, African, and Asian workers to settle by the Mersey. Irish migrants endured damp Vauxhall cellars, a deadly 1847 typhus epidemic, 15,000 Poor Law removals, casual half-day dock hiring, and Orange–Green sectarian riots, yet built strong Catholic parishes and elected Irish Nationalist MP T.P. O’Connor in 1885. By 1900 migration had forged Liverpool’s entire modern identity: pioneering British public health (Dr Duncan, Kitty Wilkinson’s wash-houses, and 1869 council flats), blending Irish, Welsh, and Scandinavian speech into ‘Scouse’, and anchoring Europe’s oldest Chinatown and Black communities.",
+                "children": [
+                  {
+                    "id": "kt3_3_l11_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Liverpool’s Global Docks & Dual Role in",
+                    "lessonIndex": 10,
+                    "stageIndex": 0,
+                    "searchTerm": "Liverpool in the nineteenth century",
+                    "gloss": "7 Miles of Enclosed Granite Docks, handling 40% of world maritime trade. Made Liverpool simultaneously Europe’s biggest departure port for America and Britain’s main western gateway for migrants.",
+                    "children": [
+                      {
+                        "id": "kt3_3_l11_c1_t1",
+                        "tier": 5,
+                        "label": "Liverpool in the nineteenth century: 7",
+                        "lessonIndex": 10,
+                        "stageIndex": 0,
+                        "searchTerm": "Liverpool in the nineteenth century",
+                        "gloss": "Liverpool in the nineteenth century: 7"
+                      },
+                      {
+                        "id": "kt3_3_l11_c1_t2",
+                        "tier": 5,
+                        "label": "role in migration: Made Liverpool",
+                        "lessonIndex": 10,
+                        "stageIndex": 0,
+                        "searchTerm": "role in migration",
+                        "gloss": "role in migration: Made Liverpool"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_l11_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Cellar Slums, Typhus, Casual Dock Stands &",
+                    "lessonIndex": 10,
+                    "stageIndex": 2,
+                    "searchTerm": "experiences of migrants",
+                    "gloss": "1847 Typhus Crisis, Poor Law Deportations & Orange–Green Political Rivalry. Exposed Irish families to deadly cellar housing, casual ‘stand’ poverty, and sectarian riots—yet forged Britain’s strongest Irish parliamentary base.",
+                    "children": [
+                      {
+                        "id": "kt3_3_l11_c2_t1",
+                        "tier": 5,
+                        "label": "experiences of migrants: 1847 Typhus Crisis",
+                        "lessonIndex": 10,
+                        "stageIndex": 2,
+                        "searchTerm": "experiences of migrants",
+                        "gloss": "experiences of migrants: 1847 Typhus Crisis"
+                      },
+                      {
+                        "id": "kt3_3_l11_c2_t2",
+                        "tier": 5,
+                        "label": "Vauxhall cellars: Exposed Irish families to",
+                        "lessonIndex": 10,
+                        "stageIndex": 2,
+                        "searchTerm": "Dr William Henry Duncan",
+                        "gloss": "Vauxhall cellars: Exposed Irish families to"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_l11_c3",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Evaluating Liverpool’s Transformation by",
+                    "lessonIndex": 10,
+                    "stageIndex": 4,
+                    "searchTerm": "Kitty Wilkinson",
+                    "gloss": "Public Health Pioneering & Cultural Fusion, forging a distinctive Atlantic port identity. Turned harsh port poverty into Britain’s pioneer city of public health, council housing, and unmistakable Scouse speech.",
+                    "children": [
+                      {
+                        "id": "kt3_3_l11_c3_t1",
+                        "tier": 5,
+                        "label": "Dr Duncan: Public Health Pioneering &",
+                        "lessonIndex": 10,
+                        "stageIndex": 4,
+                        "searchTerm": "Kitty Wilkinson",
+                        "gloss": "Dr Duncan: Public Health Pioneering &"
+                      },
+                      {
+                        "id": "kt3_3_l11_c3_t2",
+                        "tier": 5,
+                        "label": "Scouse lobscouse: Turned harsh port poverty",
+                        "lessonIndex": 10,
+                        "stageIndex": 4,
+                        "searchTerm": "St Martin’s Cottages",
+                        "gloss": "Scouse lobscouse: Turned harsh port poverty"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_3_l12",
+                "tier": 3,
+                "label": "KT 3.3 Case Study: Jewish Migrants in",
+                "dateChip": "1881–1900",
+                "lessonIndex": 11,
+                "stageIndex": 0,
+                "searchTerm": "pogroms",
+                "gloss": "After Tsar Alexander II was assassinated in 1881, violent anti-Jewish pogroms and the restrictive 1882 May Laws across the Russian Empire’s Pale of Settlement drove 120,000–150,000 Ashkenazi Jews to Britain, clustering in Whitechapel and Spitalfields. Small tenement ‘sweating’ workshops in tailoring, cap-making, bootmaking, and cabinetry hired newcomers who spoke only Yiddish, required little capital, and closed for the Saturday Jewish Sabbath—though fourteen-hour days sparked the 10,000-strong 1889 Tailors’ Strike. Severe housing shortages, ‘key-money’ rent hikes, and misunderstandings over Sunday trading sparked anti-alien agitation led by Stepney Tory MP Major William Evans-Gordon and the British Brothers’ League (1901), prompting the 1902–03 Royal Commission on Alien Immigration.",
+                "children": [
+                  {
+                    "id": "kt3_3_l12_c1",
+                    "tier": 4,
+                    "tag": "Experience",
+                    "label": "Tsarist Pogroms, the May Laws & Whitechapel",
+                    "lessonIndex": 11,
+                    "stageIndex": 0,
+                    "searchTerm": "pogroms",
+                    "gloss": "March 1881 Assassination of Tsar Alexander II & 1882 May Laws, unleashing violent pogroms. Brought 120,000 to 150,000 Yiddish-speaking refugees into two square miles beside London’s docks.",
+                    "children": [
+                      {
+                        "id": "kt3_3_l12_c1_t1",
+                        "tier": 5,
+                        "label": "Jewish migrants in the East End: March 1881",
+                        "lessonIndex": 11,
+                        "stageIndex": 0,
+                        "searchTerm": "pogroms",
+                        "gloss": "Jewish migrants in the East End: March 1881"
+                      },
+                      {
+                        "id": "kt3_3_l12_c1_t2",
+                        "tier": 5,
+                        "label": "pogroms: Brought 120",
+                        "lessonIndex": 11,
+                        "stageIndex": 0,
+                        "searchTerm": "Pale of Settlement",
+                        "gloss": "pogroms: Brought 120"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_l12_c2",
+                    "tier": 4,
+                    "tag": "Compare",
+                    "label": "Garret ‘Sweating’ Workshops — Tailoring",
+                    "lessonIndex": 11,
+                    "stageIndex": 2,
+                    "searchTerm": "sweater",
+                    "gloss": "Subdivided Coat-Making Division of Labour, allowing Yiddish speakers to work while observing Saturday Sabbath. Revolutionised affordable ready-to-wear British clothes while sparking long hours, union strikes, and parliamentary inquiries.",
+                    "children": [
+                      {
+                        "id": "kt3_3_l12_c2_t1",
+                        "tier": 5,
+                        "label": "sweating system: Subdivided Coat-Making",
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
+                        "searchTerm": "sweater",
+                        "gloss": "sweating system: Subdivided Coat-Making"
+                      },
+                      {
+                        "id": "kt3_3_l12_c2_t2",
+                        "tier": 5,
+                        "label": "tailoring: Revolutionised affordable",
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
+                        "searchTerm": "Sabbath",
+                        "gloss": "tailoring: Revolutionised affordable"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_l12_c3",
+                    "tier": 4,
+                    "tag": "Experience",
+                    "label": "Rent Tensions, the British Brothers’ League",
+                    "lessonIndex": 11,
+                    "stageIndex": 4,
+                    "searchTerm": "key-money",
+                    "gloss": "Housing Demolitions & Boer War Nationalism, fuelling organised agitation for border controls. Built the direct political pressure in Stepney that ended Britain’s eighty-year open-border era with the Aliens Act of 1905.",
+                    "children": [
+                      {
+                        "id": "kt3_3_l12_c3_t1",
+                        "tier": 5,
+                        "label": "key-money: Housing Demolitions & Boer War",
+                        "lessonIndex": 11,
+                        "stageIndex": 4,
+                        "searchTerm": "key-money",
+                        "gloss": "key-money: Housing Demolitions & Boer War"
+                      },
+                      {
+                        "id": "kt3_3_l12_c3_t2",
+                        "tier": 5,
+                        "label": "Major Evans-Gordon: Built the direct",
+                        "lessonIndex": 11,
+                        "stageIndex": 4,
+                        "searchTerm": "Major William Evans-Gordon",
+                        "gloss": "Major Evans-Gordon: Built the direct"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt4",
+        "keyTopicNumber": 4,
+        "tier": 1,
+        "side": "right",
+        "color": "#1d4ed8",
+        "label": "KT4: Modern (1900–present)",
+        "dateChip": "c1900–present",
+        "lessonIndex": 12,
+        "stageIndex": 0,
+        "searchTerm": "Windrush",
+        "gloss": "undefined — 1. The context for migration: Change & continuity in reasons for migration & patterns of settlement migrants from Ireland, Europe, the British Empire & the Commonwealth; refugees & asylum seekers; Changing context of British society: the World Wars; the end of the British Empire, decolonisation & the development of the Commonwealth; EU membership; legislation on immigration & nationality the Aliens Act 1905 & British Nationality Acts | 2. The experience and impact of migrants: Experience of migrants in Britain: their relations with the authorities & the existing population anti-immigration & equal rights movements; The Race Relations Act 1965; media; Impact of migrants in Britain culture, politics, the urban environment, public services & the economy | 3. Case studies: Bristol in the mid-twentieth century: the experiences of migrants & their impact on society; Experience of Asian migrants in Leicester from 1945",
+        "children": [
+          {
+            "id": "kt4_1",
+            "code": "4.1",
+            "tier": 2,
+            "label": "4.1 1. The context for migration",
+            "dateChip": "c1900–present",
+            "lessonIndex": 12,
+            "stageIndex": 0,
+            "searchTerm": "Aliens Act (1905)",
+            "q2Chain": "Ending the Open Door → Two World Wars — Belgi → From Open CUKC Citizen",
+            "gloss": "1. The context for migration: Change & continuity in reasons for migration & patterns of settlement migrants from Ireland, Europe, the British Empire & the Commonwealth; refugees & asylum seekers; Changing context of British society: the World Wars; the end of the British Empire, decolonisation & the development of the Commonwealth; EU membership; legislation on immigration & nationality the Aliens Act 1905 & British Nationality Acts",
+            "children": [
+              {
+                "id": "kt4_1_l13a",
+                "tier": 3,
+                "label": "Ending the Open Door — The Aliens Act",
+                "dateChip": "1905–1919",
+                "lessonIndex": 12,
+                "stageIndex": 0,
+                "searchTerm": "Aliens Act (1905)",
+                "gloss": "Passed by Arthur Balfour’s Conservative government after East End agitation, the Aliens Act (1905) ended Britain’s open-door era by letting port officers bar ‘undesirable’ steerage passengers without £5 or a job, while preserving an asylum exception for persecution. Both World Wars reshaped migration: 250,000 Belgian refugees and millions of Empire troops served in 1914–18; 10,000 Jewish children arrived on the 1938–39 Kindertransport; and the 1947 Polish Resettlement Act enabled 160,000 Polish servicemen and families to settle.",
+                "children": [
+                  {
+                    "id": "kt4_1_l13a_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Ending the Open Door — The Aliens Act",
+                    "lessonIndex": 12,
+                    "stageIndex": 0,
+                    "searchTerm": "change and continuity",
+                    "gloss": "11 August 1905 Aliens Act, introducing Britain’s first modern peacetime border checks. Ended eighty years of open borders and established the state framework for all twentieth-century immigration laws.",
+                    "children": [
+                      {
+                        "id": "kt4_1_l13a_c1_t1",
+                        "tier": 5,
+                        "label": "Aliens Act: 11 August 1905 Aliens Act",
+                        "lessonIndex": 12,
+                        "stageIndex": 0,
+                        "searchTerm": "change and continuity",
+                        "gloss": "Aliens Act: 11 August 1905 Aliens Act"
+                      },
+                      {
+                        "id": "kt4_1_l13a_c1_t2",
+                        "tier": 5,
+                        "label": "undesirable immigrants: Ended eighty years",
+                        "lessonIndex": 12,
+                        "stageIndex": 0,
+                        "searchTerm": "reasons for migration",
+                        "gloss": "undesirable immigrants: Ended eighty years"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_1_l13a_c2",
+                    "tier": 4,
+                    "tag": "Experience",
+                    "label": "Two World Wars — Belgians, Kindertransport",
+                    "lessonIndex": 12,
+                    "stageIndex": 1,
+                    "searchTerm": "World Wars",
+                    "gloss": "1914 Invasion of Belgium, 1938 Kristallnacht & 1945 Soviet Takeover of Poland. Brought hundreds of thousands of allied soldiers, empire seamen, and Nazi-era refugees to fight and rebuild in Britain.",
+                    "children": [
+                      {
+                        "id": "kt4_1_l13a_c2_t1",
+                        "tier": 5,
+                        "label": "World Wars: 1914 Invasion of Belgium",
+                        "lessonIndex": 12,
+                        "stageIndex": 1,
+                        "searchTerm": "World Wars",
+                        "gloss": "World Wars: 1914 Invasion of Belgium"
+                      },
+                      {
+                        "id": "kt4_1_l13a_c2_t2",
+                        "tier": 5,
+                        "label": "250,000 Belgians: Brought hundreds of",
+                        "lessonIndex": 12,
+                        "stageIndex": 1,
+                        "searchTerm": "Belgian refugees",
+                        "gloss": "250,000 Belgians: Brought hundreds of"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt4_1_l13b",
+                "tier": 3,
+                "label": "From Open CUKC Citizenship to",
+                "dateChip": "1948–1981",
+                "lessonIndex": 12,
+                "stageIndex": 2,
+                "searchTerm": "Aliens Act (1905)",
+                "gloss": "Whereas the British Nationality Act (1948) confirmed the right of 800 million Empire and Commonwealth citizens to live and work in Britain, the 1962 and 1968 Commonwealth Immigrants Acts, 1971 Immigration Act, and 1981 British Nationality Act restricted non-white entry through vouchers and ancestry rules. Post-war reconstruction created a shortage of over one million workers just as the end of the British Empire, decolonisation, and the 1947 Partition of India displaced millions—drawing Irish builders, the Caribbean Windrush generation (from June 1948), and South Asian textile and foundry workers. Joining the EEC/EU (1973) and opening labour markets to eight Eastern European states in 2004 brought over a million Polish, Lithuanian, and Romanian workers—often to rural farming towns like Boston—before Brexit ended EU free movement in 2020 alongside ongoing arrivals of global refugees and asylum seekers.",
+                "children": [
+                  {
+                    "id": "kt4_1_l13b_c1",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "From Open CUKC Citizenship to Restrictive",
+                    "lessonIndex": 12,
+                    "stageIndex": 2,
+                    "searchTerm": "British Nationality Acts",
+                    "gloss": "1948 British Nationality Act Followed by 1962, 1968, 1971 & 1981 Restrictions. Reversed 1948 Commonwealth free entry step by step until citizenship depended on British parentage rather than birthplace.",
+                    "children": [
+                      {
+                        "id": "kt4_1_l13b_c1_t1",
+                        "tier": 5,
+                        "label": "British Nationality Acts: 1948 British",
+                        "lessonIndex": 12,
+                        "stageIndex": 2,
+                        "searchTerm": "British Nationality Acts",
+                        "gloss": "British Nationality Acts: 1948 British"
+                      },
+                      {
+                        "id": "kt4_1_l13b_c1_t2",
+                        "tier": 5,
+                        "label": "1962 & 1968 Commonwealth Acts: Reversed",
+                        "lessonIndex": 12,
+                        "stageIndex": 2,
+                        "searchTerm": "British Nationality Act",
+                        "gloss": "1962 & 1968 Commonwealth Acts: Reversed"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_1_l13b_c2",
+                    "tier": 4,
+                    "tag": "Compare",
+                    "label": "Decolonisation, the Commonwealth & Post-War",
+                    "lessonIndex": 12,
+                    "stageIndex": 3,
+                    "searchTerm": "decolonisation",
+                    "gloss": "1.3m Post-War Labour Shortage, 1947 Indian Partition & Caribbean Hurricane/Sugar Slump. Brought Caribbean, Irish, Indian, Pakistani, and Bangladeshi families to rebuild bombed cities, mills, and hospitals.",
+                    "children": [
+                      {
+                        "id": "kt4_1_l13b_c2_t1",
+                        "tier": 5,
+                        "label": "end of the British Empire: 1.3m Post-War",
+                        "lessonIndex": 12,
+                        "stageIndex": 3,
+                        "searchTerm": "decolonisation",
+                        "gloss": "end of the British Empire: 1.3m Post-War"
+                      },
+                      {
+                        "id": "kt4_1_l13b_c2_t2",
+                        "tier": 5,
+                        "label": "decolonisation: Brought Caribbean",
+                        "lessonIndex": 12,
+                        "stageIndex": 3,
+                        "searchTerm": "Commonwealth",
+                        "gloss": "decolonisation: Brought Caribbean"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_1_l13b_c3",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "EU Membership, Brexit & Global Refugees and",
+                    "lessonIndex": 12,
+                    "stageIndex": 4,
+                    "searchTerm": "EU membership",
+                    "gloss": "1973 EEC Entry, 2004 EU Enlargement, 2016 Brexit Vote & Global Humanitarian Crises. Shifted migration toward European free movement across rural market towns before Brexit introduced a global points system.",
+                    "children": [
+                      {
+                        "id": "kt4_1_l13b_c3_t1",
+                        "tier": 5,
+                        "label": "EU membership: 1973 EEC Entry",
+                        "lessonIndex": 12,
+                        "stageIndex": 4,
+                        "searchTerm": "EU membership",
+                        "gloss": "EU membership: 1973 EEC Entry"
+                      },
+                      {
+                        "id": "kt4_1_l13b_c3_t2",
+                        "tier": 5,
+                        "label": "2004 Polish/A8 wave: Shifted migration",
+                        "lessonIndex": 12,
+                        "stageIndex": 4,
+                        "searchTerm": "patterns of settlement",
+                        "gloss": "2004 Polish/A8 wave: Shifted migration"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt4_2",
+            "code": "4.2",
+            "tier": 2,
+            "label": "4.2 2. The experience and impact of",
+            "dateChip": "c1900–present",
+            "lessonIndex": 13,
+            "stageIndex": 0,
+            "searchTerm": "Race Relations Act (1965)",
+            "q2Chain": "Building the NHS → Anti-Immigration Hosti → Equal Rights Movements",
+            "gloss": "2. The experience and impact of migrants: Experience of migrants in Britain: their relations with the authorities & the existing population anti-immigration & equal rights movements; The Race Relations Act 1965; media; Impact of migrants in Britain culture, politics, the urban environment, public services & the economy",
+            "children": [
+              {
+                "id": "kt4_2_l14a",
+                "tier": 3,
+                "label": "Building the NHS, Public Services &",
+                "dateChip": "1948–present",
+                "lessonIndex": 13,
+                "stageIndex": 0,
+                "searchTerm": "Race Relations Act (1965)",
+                "gloss": "Launched two weeks after Windrush in July 1948, the NHS relied heavily on Irish, Caribbean, and Filipino nurses alongside South Asian doctors (over 30 per cent of hospital doctors by the 1970s), while Barbados recruits ran London Transport and Asian workers revived northern textile mills. Migrants faced the deadly 1919 port race riots, informal ‘colour bars’, Enoch Powell’s 1968 ‘Rivers of Blood’ speech, 1970s National Front marches, tabloid asylum panics, police ‘sus’ stops exposed by the 1981 Scarman and 1999 Macpherson reports, and the 2018 Windrush Scandal.",
+                "children": [
+                  {
+                    "id": "kt4_2_l14a_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Building the NHS, Public Services & the",
+                    "lessonIndex": 13,
+                    "stageIndex": 0,
+                    "searchTerm": "impact of migrants in Britain",
+                    "gloss": "5 July 1948 NHS Founding & 1956 Barbados Transport Scheme, staffing vital public services. Made overseas-born nurses, doctors, bus crews, and factory workers indispensable to everyday British life.",
+                    "children": [
+                      {
+                        "id": "kt4_2_l14a_c1_t1",
+                        "tier": 5,
+                        "label": "public services: 5 July 1948 NHS Founding &",
+                        "lessonIndex": 13,
+                        "stageIndex": 0,
+                        "searchTerm": "impact of migrants in Britain",
+                        "gloss": "public services: 5 July 1948 NHS Founding &"
+                      },
+                      {
+                        "id": "kt4_2_l14a_c1_t2",
+                        "tier": 5,
+                        "label": "economy: Made overseas-born nurses",
+                        "lessonIndex": 13,
+                        "stageIndex": 0,
+                        "searchTerm": "public services",
+                        "gloss": "economy: Made overseas-born nurses"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_2_l14a_c2",
+                    "tier": 4,
+                    "tag": "Experience",
+                    "label": "Anti-Immigration Hostility, Media, Policing",
+                    "lessonIndex": 13,
+                    "stageIndex": 1,
+                    "searchTerm": "experience of migrants in Britain",
+                    "gloss": "Post-WWI Job Slumps, 1968 ‘Rivers of Blood’ Speech, Sus Laws & 2018 Windrush Scandal. Exposed Black, Asian, and Eastern European Britons to colour bars, hostile tabloids, far-right marches, and state failures.",
+                    "children": [
+                      {
+                        "id": "kt4_2_l14a_c2_t1",
+                        "tier": 5,
+                        "label": "experience of migrants: Post-WWI Job Slumps",
+                        "lessonIndex": 13,
+                        "stageIndex": 1,
+                        "searchTerm": "experience of migrants in Britain",
+                        "gloss": "experience of migrants: Post-WWI Job Slumps"
+                      },
+                      {
+                        "id": "kt4_2_l14a_c2_t2",
+                        "tier": 5,
+                        "label": "anti-immigration: Exposed Black",
+                        "lessonIndex": 13,
+                        "stageIndex": 1,
+                        "searchTerm": "anti-immigration",
+                        "gloss": "anti-immigration: Exposed Black"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt4_2_l14b",
+                "tier": 3,
+                "label": "Equal Rights Movements & the Race",
+                "dateChip": "1965–1978",
+                "lessonIndex": 13,
+                "stageIndex": 2,
+                "searchTerm": "Race Relations Act (1965)",
+                "gloss": "Inspired by the 1963 Bristol Bus Boycott and Campaign Against Racial Discrimination (CARD), Parliament passed the Race Relations Act (1965) banning public-place colour bars, extended it to housing and jobs in 1968, and banned indirect discrimination in 1976 alongside Rock Against Racism. East African Asian worker Jayaben Desai’s two-year Grunwick Strike (1976–78) won mass postal-worker and miners’ solidarity for migrant women’s rights, while the 1987 election of four Black and Asian MPs launched diverse representation up to twenty-first-century Cabinets and Prime Ministers. Modern migrants transformed British culture and the urban environment: turning Brick Lane (‘Banglatown’), Southall, Brixton, and Rusholme into vibrant commercial hubs, making curry and Caribbean dishes national favourites, pioneering ska, Two-Tone, bhangra, and grime, and excelling in literature and Olympic sport.",
+                "children": [
+                  {
+                    "id": "kt4_2_l14b_c1",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Equal Rights Movements & the Race Relations",
+                    "lessonIndex": 13,
+                    "stageIndex": 2,
+                    "searchTerm": "equal rights movements",
+                    "gloss": "1963 Bristol Boycott & Civil Rights Lobbying, winning statutory anti-discrimination laws. Outlawed racial discrimination step by step across public venues, housing, jobs, and indirect institutional rules.",
+                    "children": [
+                      {
+                        "id": "kt4_2_l14b_c1_t1",
+                        "tier": 5,
+                        "label": "equal rights movements: 1963 Bristol",
+                        "lessonIndex": 13,
+                        "stageIndex": 2,
+                        "searchTerm": "equal rights movements",
+                        "gloss": "equal rights movements: 1963 Bristol"
+                      },
+                      {
+                        "id": "kt4_2_l14b_c1_t2",
+                        "tier": 5,
+                        "label": "Race Relations Act: Outlawed racial",
+                        "lessonIndex": 13,
+                        "stageIndex": 2,
+                        "searchTerm": "Race Relations Act",
+                        "gloss": "Race Relations Act: Outlawed racial"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_2_l14b_c2",
+                    "tier": 4,
+                    "tag": "Compare",
+                    "label": "Political Impact — Jayaben Desai, Grunwick",
+                    "lessonIndex": 13,
+                    "stageIndex": 3,
+                    "searchTerm": "politics",
+                    "gloss": "August 1976 Grunwick Walkout, uniting British trade unions behind migrant women workers. Turned trade unions from lukewarm bystanders into allies and opened Westminster and City Halls to diverse leaders.",
+                    "children": [
+                      {
+                        "id": "kt4_2_l14b_c2_t1",
+                        "tier": 5,
+                        "label": "politics: August 1976 Grunwick Walkout",
+                        "lessonIndex": 13,
+                        "stageIndex": 3,
+                        "searchTerm": "politics",
+                        "gloss": "politics: August 1976 Grunwick Walkout"
+                      },
+                      {
+                        "id": "kt4_2_l14b_c2_t2",
+                        "tier": 5,
+                        "label": "Jayaben Desai: Turned trade unions from",
+                        "lessonIndex": 13,
+                        "stageIndex": 3,
+                        "searchTerm": "Jayaben Desai",
+                        "gloss": "Jayaben Desai: Turned trade unions from"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_2_l14b_c3",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Reshaping Culture & the Urban Environment",
+                    "lessonIndex": 13,
+                    "stageIndex": 4,
+                    "searchTerm": "culture",
+                    "gloss": "Generational Cultural Synthesis, weaving global heritage into mainstream British identity. Redefined what British food, music, literature, high streets, and national sporting teams look and sound like.",
+                    "children": [
+                      {
+                        "id": "kt4_2_l14b_c3_t1",
+                        "tier": 5,
+                        "label": "culture: Generational Cultural Synthesis",
+                        "lessonIndex": 13,
+                        "stageIndex": 4,
+                        "searchTerm": "culture",
+                        "gloss": "culture: Generational Cultural Synthesis"
+                      },
+                      {
+                        "id": "kt4_2_l14b_c3_t2",
+                        "tier": 5,
+                        "label": "urban environment: Redefined what British",
+                        "lessonIndex": 13,
+                        "stageIndex": 4,
+                        "searchTerm": "Sir Ludwig Guttmann",
+                        "gloss": "urban environment: Redefined what British"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt4_3",
+            "code": "4.3",
+            "tier": 2,
+            "label": "4.3 3. Case studies",
+            "dateChip": "c1948–1970",
+            "lessonIndex": 14,
+            "stageIndex": 0,
+            "searchTerm": "St Paul’s (Bristol)",
+            "q2Chain": "Post-War Recruitment → The Bristol Omnibus → WIDC, Paul Stephenson",
+            "gloss": "3. Case studies: Bristol in the mid-twentieth century: the experiences of migrants & their impact on society; Experience of Asian migrants in Leicester from 1945",
+            "children": [
+              {
+                "id": "kt4_3_l15",
+                "tier": 3,
+                "label": "KT 4.3 Case Study: Bristol in the",
+                "dateChip": "c1948–1962",
+                "lessonIndex": 14,
+                "stageIndex": 0,
+                "searchTerm": "St Paul’s (Bristol)",
+                "gloss": "Recruited after 1948 to staff Bristol’s NHS hospitals, railways, Avonmouth docks, and factories, around 3,000 Caribbean migrants—mostly from Jamaica—faced council residency rules and private ‘No Coloureds’ housing bars that concentrated families in war-damaged St Paul’s. Working with the West Indian Development Council (Roy Hackett, Owen Henry, Audley Evans, and Prince Brown), youth worker Paul Stephenson booked an interview for qualified eighteen-year-old Guy Bailey without mentioning race; when managers cancelled on seeing Bailey was Black, WIDC launched the Bristol Bus Boycott. Bristol’s 1963 Bus Boycott directly propelled Harold Wilson’s Race Relations Acts of 1965 and 1968, while St Paul’s migrants enriched society through the annual St Paul’s Festival/Carnival (from 1968), the Bamboo Club, sound-system music, and civic leadership.",
+                "children": [
+                  {
+                    "id": "kt4_3_l15_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Post-War Recruitment, Housing Bars & St",
+                    "lessonIndex": 14,
+                    "stageIndex": 0,
+                    "searchTerm": "Bristol in the mid-twentieth century",
+                    "gloss": "Post-Blitz Labour Shortages & Private Landlord Colour Bars, clustering 3,000 residents in St Paul’s. Built a close-knit Caribbean neighbourhood of churches, clubs, and pardner savings inside inner-city Bristol.",
+                    "children": [
+                      {
+                        "id": "kt4_3_l15_c1_t1",
+                        "tier": 5,
+                        "label": "Bristol in the mid-twentieth century",
+                        "lessonIndex": 14,
+                        "stageIndex": 0,
+                        "searchTerm": "Bristol in the mid-twentieth century",
+                        "gloss": "Bristol in the mid-twentieth century"
+                      },
+                      {
+                        "id": "kt4_3_l15_c1_t2",
+                        "tier": 5,
+                        "label": "experiences of migrants: Built a close-knit",
+                        "lessonIndex": 14,
+                        "stageIndex": 0,
+                        "searchTerm": "experiences of migrants",
+                        "gloss": "experiences of migrants: Built a close-knit"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_3_l15_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "WIDC, Paul Stephenson & Guy Bailey’s Test",
+                    "lessonIndex": 14,
+                    "stageIndex": 2,
+                    "searchTerm": "Roy Hackett",
+                    "gloss": "April 1963 Cancelled Interview for Guy Bailey, launching the Bristol Bus Boycott on 30 April. Proved beyond doubt that rejection was purely racial and rallied Caribbean residents, students, and national allies.",
+                    "children": [
+                      {
+                        "id": "kt4_3_l15_c2_t1",
+                        "tier": 5,
+                        "label": "West Indian Development Council: April 1963",
+                        "lessonIndex": 14,
+                        "stageIndex": 2,
+                        "searchTerm": "Roy Hackett",
+                        "gloss": "West Indian Development Council: April 1963"
+                      },
+                      {
+                        "id": "kt4_3_l15_c2_t2",
+                        "tier": 5,
+                        "label": "Paul Stephenson: Proved beyond doubt that",
+                        "lessonIndex": 14,
+                        "stageIndex": 2,
+                        "searchTerm": "Paul Stephenson",
+                        "gloss": "Paul Stephenson: Proved beyond doubt that"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_3_l15_c3",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Impact on Society — The 1965 Act, St Paul’s",
+                    "lessonIndex": 14,
+                    "stageIndex": 4,
+                    "searchTerm": "impact on society",
+                    "gloss": "1964 Labour Election Victory & 1968 St Paul’s Festival, turning local struggle into national reform. Directly inspired Britain’s first Race Relations Laws and forged St Paul’s proud cultural and civic legacy.",
+                    "children": [
+                      {
+                        "id": "kt4_3_l15_c3_t1",
+                        "tier": 5,
+                        "label": "impact on society: 1964 Labour Election",
+                        "lessonIndex": 14,
+                        "stageIndex": 4,
+                        "searchTerm": "impact on society",
+                        "gloss": "impact on society: 1964 Labour Election"
+                      },
+                      {
+                        "id": "kt4_3_l15_c3_t2",
+                        "tier": 5,
+                        "label": "Race Relations Act 1965: Directly inspired",
+                        "lessonIndex": 14,
+                        "stageIndex": 4,
+                        "searchTerm": "Race Relations Act",
+                        "gloss": "Race Relations Act 1965: Directly inspired"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt4_3_l16",
+                "tier": 3,
+                "label": "KT 4.3 Case Study: Experience of",
+                "dateChip": "1945–1967",
+                "lessonIndex": 15,
+                "stageIndex": 0,
+                "searchTerm": "Highfields",
+                "gloss": "Between 1945 and 1967, steady employment in Leicester’s booming hosiery, knitwear, boot-and-shoe, and engineering factories drew Punjabi Sikh, Gujarati Hindu, and Muslim men (joined by families around the 1962 Act) to affordable Victorian terraces in Highfields and Spinney Hills. In May–July 1974, 500 mostly East African Asian women and men struck for twelve weeks at Imperial Typewriters against unequal targets and local TGWU hostility, while cross-community anti-racist mobilisation defeated National Front marches and 1976 council bids (where the NF won 18.5% of votes but zero seats). By the twenty-first century, Leicester hosted the largest Diwali celebrations outside India (35,000+ visitors), elected Asian councillors, Lord Mayors, and MP Keith Vaz (1987), housed Britain’s first Jain Centre alongside major mandirs, gurdwaras, and mosques, and became one of Britain’s first plural ‘majority-minority’ cities.",
+                "children": [
+                  {
+                    "id": "kt4_3_l16_c1",
+                    "tier": 4,
+                    "tag": "Experience",
+                    "label": "Post-War Hosiery & Foundry Labour in",
+                    "lessonIndex": 15,
+                    "stageIndex": 0,
+                    "searchTerm": "Highfields",
+                    "gloss": "Post-1945 Labour Shortages & 1947 Partition, drawing South Asian workers to Highfields. Established Leicester’s earliest gurdwaras, mosques, temples, and South Asian neighbourhoods before 1968.",
+                    "children": [
+                      {
+                        "id": "kt4_3_l16_c1_t1",
+                        "tier": 5,
+                        "label": "Asian migrants in Leicester from 1945",
+                        "lessonIndex": 15,
+                        "stageIndex": 0,
+                        "searchTerm": "Highfields",
+                        "gloss": "Asian migrants in Leicester from 1945"
+                      },
+                      {
+                        "id": "kt4_3_l16_c1_t2",
+                        "tier": 5,
+                        "label": "Highfields: Established Leicester’s",
+                        "lessonIndex": 15,
+                        "stageIndex": 0,
+                        "searchTerm": "Highfields",
+                        "gloss": "Highfields: Established Leicester’s"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_3_l16_c2",
+                    "tier": 4,
+                    "tag": "Compare",
+                    "label": "Imperial Typewriters Strike & Defeating the",
+                    "lessonIndex": 15,
+                    "stageIndex": 2,
+                    "searchTerm": "Imperial Typewriters",
+                    "gloss": "May 1974 Walkout Over Unequal Bonuses & 1976/1979 National Front Marches. Challenged workplace and trade-union racism while halting the National Front’s bid to make Leicester its stronghold.",
+                    "children": [
+                      {
+                        "id": "kt4_3_l16_c2_t1",
+                        "tier": 5,
+                        "label": "Imperial Typewriters Strike 1974: May 1974",
+                        "lessonIndex": 15,
+                        "stageIndex": 2,
+                        "searchTerm": "Imperial Typewriters",
+                        "gloss": "Imperial Typewriters Strike 1974: May 1974"
+                      },
+                      {
+                        "id": "kt4_3_l16_c2_t2",
+                        "tier": 5,
+                        "label": "TGWU friction: Challenged workplace and",
+                        "lessonIndex": 15,
+                        "stageIndex": 2,
+                        "searchTerm": "National Front",
+                        "gloss": "TGWU friction: Challenged workplace and"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_3_l16_c3",
+                    "tier": 4,
+                    "tag": "Experience",
+                    "label": "Diwali, Keith Vaz MP & Britain’s Plural City",
+                    "lessonIndex": 15,
+                    "stageIndex": 4,
+                    "searchTerm": "Diwali",
+                    "gloss": "1983 Official Diwali Switch-On, 1987 Election & 2011–21 Plural Milestone. Turned the city that had printed the 1972 Uganda Argus warning into Europe’s showcase of civic diversity.",
+                    "children": [
+                      {
+                        "id": "kt4_3_l16_c3_t1",
+                        "tier": 5,
+                        "label": "Diwali celebrations: 1983 Official Diwali",
+                        "lessonIndex": 15,
+                        "stageIndex": 4,
+                        "searchTerm": "Diwali",
+                        "gloss": "Diwali celebrations: 1983 Official Diwali"
+                      },
+                      {
+                        "id": "kt4_3_l16_c3_t2",
+                        "tier": 5,
+                        "label": "Keith Vaz MP: Turned the city that had",
+                        "lessonIndex": 15,
+                        "stageIndex": 4,
+                        "searchTerm": "Jain Centre",
+                        "gloss": "Keith Vaz MP: Turned the city that had"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt5",
+        "keyTopicNumber": 5,
+        "tier": 1,
+        "side": "left",
+        "color": "#b91c1c",
+        "label": "KT5: Notting Hill (1948–70)",
+        "dateChip": "c1948–1970",
+        "lessonIndex": 16,
+        "stageIndex": 0,
+        "searchTerm": "Mangrove Nine",
+        "gloss": "undefined — 1. Notting Hill, c1948–c1970: Local context of Notting Hill; reasons for Caribbean migration to the area; problems of housing: houses of multiple occupation HMOs, overcrowding & slum landlords, e.g. Peter Rachman; Bruce Kenrick & the Notting Hill Housing Trust; development of Portobello Road market; Influence of Caribbean cultures on the area, in particular the development of shops, markets, cafes & restaurants, shebeens, nightclubs & entertainment which featured Caribbean food & music; development of All Saints Road; Mutual self-help organisations, e.g. ‘pardner’ schemes; Racism & policing; The Notting Hill Riots 1958; murder of Kelso Cochrane & the reaction of the local community; impact of anti-immigrant groups Oswald Mosley’s Union Movement & his 1959 election campaign; Black activism in the Notting Hill area; Claudia Jones & the West Indian Gazette; The 1959 Caribbean Carnival & the later development of the Notting Hill Carnival; Frank Crichlow & the Mangrove Restaurant; The British Black Panthers; The ‘Mangrove Nine’; National & regional context: Britain after the Second World War, reconstruction & demand for labour; the connection to the British Empire & Commonwealth; The ‘Swinging Sixties’; Poverty in London; Policing in London | 2. Knowledge, selection and use of sources for historical enquiries: Local source types: local newspapers, publications written for the Caribbean community, local council & police records, housing & employment records, oral & written memoirs of local residents, photographs; National source types: national newspapers, photographs, government records, census data, opinion polls, television reports, memoirs; Evaluating source strengths & limitations for historical enquiries; Formulating targeted follow-up questions for historical enquiries; Selecting relevant archival sources for follow-up investigations",
+        "children": [
+          {
+            "id": "kt5_1",
+            "code": "5.1",
+            "tier": 2,
+            "label": "5.1 1. Notting Hill, c1948–c1970",
+            "dateChip": "c1948–c1970",
+            "lessonIndex": 16,
+            "stageIndex": 0,
+            "searchTerm": "Houses in Multiple Occupation (HMOs)",
+            "q2Chain": "Post-War Reconstructio → Houses of Multiple → The 1957 Rent Act &",
+            "gloss": "1. Notting Hill, c1948–c1970: Local context of Notting Hill; reasons for Caribbean migration to the area; problems of housing: houses of multiple occupation HMOs, overcrowding & slum landlords, e.g. Peter Rachman; Bruce Kenrick & the Notting Hill Housing Trust; development of Portobello Road market; Influence of Caribbean cultures on the area, in particular the development of shops, markets, cafes & restaurants, shebeens, nightclubs & entertainment which featured Caribbean food & music; development of All Saints Road; Mutual self-help organisations, e.g. ‘pardner’ schemes; Racism & policing; The Notting Hill Riots 1958; murder of Kelso Cochrane & the reaction of the local community; impact of anti-immigrant groups Oswald Mosley’s Union Movement & his 1959 election campaign; Black activism in the Notting Hill area; Claudia Jones & the West Indian Gazette; The 1959 Caribbean Carnival & the later development of the Notting Hill Carnival; Frank Crichlow & the Mangrove Restaurant; The British Black Panthers; The ‘Mangrove Nine’; National & regional context: Britain after the Second World War, reconstruction & demand for labour; the connection to the British Empire & Commonwealth; The ‘Swinging Sixties’; Poverty in London; Policing in London",
+            "children": [
+              {
+                "id": "kt5_1_l17",
+                "tier": 3,
+                "label": "Post-War Notting Hill — Caribbean",
+                "dateChip": "1948–1958",
+                "lessonIndex": 16,
+                "stageIndex": 0,
+                "searchTerm": "Houses in Multiple Occupation (HMOs)",
+                "gloss": "Britain’s post-war reconstruction and demand for labour at Paddington Station, St Mary’s Hospital, and Westbourne Park bus garage combined with Empire and Commonwealth ties to draw migrants, while Notting Hill’s cheap subdivided rooms accepted Black tenants barred elsewhere. Conservative legislation in the 1957 Rent Act lifted rent caps whenever controlled sitting tenants vacated; slum landlord Peter Rachman bought over eighty W11 houses, used thugs, guard dogs, and cut utilities to force out protected white tenants, then charged desperate Caribbean tenants £4–£6 per room without Rent Tribunal rights. Running a mile through Notting Hill, the development of Portobello Road market saw traditional fruit-and-veg stalls around Colville and Golborne stock yams, green bananas, sweet potatoes, dasheen, and saltfish for Caribbean cooks, while its southern end drew ‘Swinging Sixties’ antique hunters and boutiques.",
+                "children": [
+                  {
+                    "id": "kt5_1_l17_c1",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Post-War Reconstruction, Commonwealth Links",
+                    "lessonIndex": 16,
+                    "stageIndex": 0,
+                    "searchTerm": "reasons for Caribbean migration",
+                    "gloss": "Post-WWII Labour Demand + W11 Rooming Houses Near Paddington & Transport Depots. Made North Kensington’s decaying Victorian terraces West London’s main entry hub for Caribbean British citizens.",
+                    "children": [
+                      {
+                        "id": "kt5_1_l17_c1_t1",
+                        "tier": 5,
+                        "label": "local context of Notting Hill: Post-WWII",
+                        "lessonIndex": 16,
+                        "stageIndex": 0,
+                        "searchTerm": "reasons for Caribbean migration",
+                        "gloss": "local context of Notting Hill: Post-WWII"
+                      },
+                      {
+                        "id": "kt5_1_l17_c1_t2",
+                        "tier": 5,
+                        "label": "reasons for Caribbean migration: Made North",
+                        "lessonIndex": 16,
+                        "stageIndex": 0,
+                        "searchTerm": "reconstruction",
+                        "gloss": "reasons for Caribbean migration: Made North"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt5_1_l17_c2",
+                    "tier": 4,
+                    "tag": "Follow-Up",
+                    "label": "The 1957 Rent Act & Slum Landlord Peter",
+                    "lessonIndex": 16,
+                    "stageIndex": 2,
+                    "searchTerm": "slum landlords",
+                    "gloss": "1957 Rent Act Decontrol, rewarding landlords who drove out protected tenants. Turned Rachman’s name into the dictionary word ‘Rachmanism’ for ruthless extortion and tenant intimidation.",
+                    "children": [
+                      {
+                        "id": "kt5_1_l17_c2_t1",
+                        "tier": 5,
+                        "label": "slum landlords: 1957 Rent Act Decontrol",
+                        "lessonIndex": 16,
+                        "stageIndex": 2,
+                        "searchTerm": "slum landlords",
+                        "gloss": "slum landlords: 1957 Rent Act Decontrol"
+                      },
+                      {
+                        "id": "kt5_1_l17_c2_t2",
+                        "tier": 5,
+                        "label": "Peter Rachman: Turned Rachman’s name into",
+                        "lessonIndex": 16,
+                        "stageIndex": 2,
+                        "searchTerm": "1957 Rent Act",
+                        "gloss": "Peter Rachman: Turned Rachman’s name into"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt5_1_l17_c3",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Development of Portobello Road Market &",
+                    "lessonIndex": 16,
+                    "stageIndex": 4,
+                    "searchTerm": "development of Portobello Road market",
+                    "gloss": "Caribbean Culinary Demand + 1950s–60s Antiques Boom Along Portobello Road. Turned a traditional Victorian street market into a world-famous cross-cultural spine linking Golborne slums to fashionable Westbourne Grove.",
+                    "children": [
+                      {
+                        "id": "kt5_1_l17_c3_t1",
+                        "tier": 5,
+                        "label": "development of Portobello Road market",
+                        "lessonIndex": 16,
+                        "stageIndex": 4,
+                        "searchTerm": "development of Portobello Road market",
+                        "gloss": "development of Portobello Road market"
+                      },
+                      {
+                        "id": "kt5_1_l17_c3_t2",
+                        "tier": 5,
+                        "label": "yams & saltfish: Turned a traditional",
+                        "lessonIndex": 16,
+                        "stageIndex": 4,
+                        "searchTerm": "Swinging Sixties",
+                        "gloss": "yams & saltfish: Turned a traditional"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt5_1_l18",
+                "tier": 3,
+                "label": "Caribbean Culture in Notting Hill",
+                "dateChip": "1950s–1960s",
+                "lessonIndex": 17,
+                "stageIndex": 0,
+                "searchTerm": "All Saints Road",
+                "gloss": "Because overcrowded HMOs lacked proper kitchens and many white pubs operated colour bars, Caribbean entrepreneurs opened specialist grocers, barbershops, and welcoming cafes and restaurants serving curried goat, rice and peas, roti, and saltfish across Westbourne Park Road and Portobello. Excluded by West End nightclub colour bars and strict 11 p.m. pub closing laws, Caribbean hosts ran unlicensed basement ‘shebeens’ and blues parties with custom sound systems alongside clubs like Count Suckle’s Cue Club, drawing ‘Swinging Sixties’ youth but facing hostile police raids. Because British high-street banks and building societies routinely refused loans and mortgages to Black workers, Caribbean residents organised mutual self-help ‘pardner’ (partner/sou-sou) schemes: ten to twenty trusted earners paid fixed weekly ‘hands’ to an honest ‘banker’, taking turns to receive the lump-sum ‘draw’ for house deposits.",
+                "children": [
+                  {
+                    "id": "kt5_1_l18_c1",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "Caribbean Food, Shops, Markets & Early Cafes",
+                    "lessonIndex": 17,
+                    "stageIndex": 0,
+                    "searchTerm": "influence of Caribbean cultures",
+                    "gloss": "Cold HMO Kitchens + Pub Colour Bars, inspiring warm Caribbean cafes and grocers. Gave W11 workers affordable hot island meals, haircuts, newspapers, and safe social warmth away from damp single rooms.",
+                    "children": [
+                      {
+                        "id": "kt5_1_l18_c1_t1",
+                        "tier": 5,
+                        "label": "influence of Caribbean cultures: Cold HMO",
+                        "lessonIndex": 17,
+                        "stageIndex": 0,
+                        "searchTerm": "influence of Caribbean cultures",
+                        "gloss": "influence of Caribbean cultures: Cold HMO"
+                      },
+                      {
+                        "id": "kt5_1_l18_c1_t2",
+                        "tier": 5,
+                        "label": "shops, markets, cafes and restaurants: Gave",
+                        "lessonIndex": 17,
+                        "stageIndex": 0,
+                        "searchTerm": "Caribbean food",
+                        "gloss": "shops, markets, cafes and restaurants: Gave"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt5_1_l18_c2",
+                    "tier": 4,
+                    "tag": "Context",
+                    "label": "Basement Shebeens, Blues Parties",
+                    "lessonIndex": 17,
+                    "stageIndex": 2,
+                    "searchTerm": "shebeens, nightclubs and entertainment",
+                    "gloss": "West End Nightclub Colour Bars, sparking vibrant W11 basement blues parties and clubs. Created legendary underground nightlife for Britain’s ‘Swinging Sixties’—while triggering frequent police licensing raids.",
+                    "children": [
+                      {
+                        "id": "kt5_1_l18_c2_t1",
+                        "tier": 5,
+                        "label": "shebeens, nightclubs and entertainment",
+                        "lessonIndex": 17,
+                        "stageIndex": 2,
+                        "searchTerm": "shebeens, nightclubs and entertainment",
+                        "gloss": "shebeens, nightclubs and entertainment"
+                      },
+                      {
+                        "id": "kt5_1_l18_c2_t2",
+                        "tier": 5,
+                        "label": "blues parties: Created legendary",
+                        "lessonIndex": 17,
+                        "stageIndex": 2,
+                        "searchTerm": "Duke Vin",
+                        "gloss": "blues parties: Created legendary"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt5_1_l18_c3",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "Mutual Self-Help Organisations & ‘Pardner’",
+                    "lessonIndex": 17,
+                    "stageIndex": 4,
+                    "searchTerm": "mutual self-help organisations",
+                    "gloss": "High-Street Bank Mortgage Refusals, answered by rotating West African-Caribbean credit pools. Enabled excluded bus conductors and nurses to escape Rachman’s slums and become proud Notting Hill homeowners.",
+                    "children": [
+                      {
+                        "id": "kt5_1_l18_c3_t1",
+                        "tier": 5,
+                        "label": "mutual self-help organisations: High-Street",
+                        "lessonIndex": 17,
+                        "stageIndex": 4,
+                        "searchTerm": "mutual self-help organisations",
+                        "gloss": "mutual self-help organisations: High-Street"
+                      },
+                      {
+                        "id": "kt5_1_l18_c3_t2",
+                        "tier": 5,
+                        "label": "pardner schemes: Enabled excluded bus",
+                        "lessonIndex": 17,
+                        "stageIndex": 4,
+                        "searchTerm": "pardner schemes",
+                        "gloss": "pardner schemes: Enabled excluded bus"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt5_1_l19",
+                "tier": 3,
+                "label": "Racism, Policing, the 1958 Notting",
+                "dateChip": "1950s",
+                "lessonIndex": 18,
+                "stageIndex": 0,
+                "searchTerm": "‘sus’ law (1824 Vagrancy Act)",
+                "gloss": "Before 1958, policing in London relied heavily on the 1824 Vagrancy Act (‘sus’ law) to stop Black men on suspicion while dismissing racist assaults as ordinary brawls; meanwhile, anti-immigrant groups like Colin Jordan’s White Defence League and Oswald Mosley’s Union Movement egged on ‘Teddy Boy’ gangs. At the Old Bailey on 15 September 1958, Judge Cyril Salmon handed exemplary four-year prison sentences to nine white youths who had gone ‘hunting’ with iron bars—deterring further riots—yet London police reports still downplayed racism and MPs began arguing for immigration controls. Convinced the 1958 riots and Kelso Cochrane’s murder would let him ride anti-immigrant anger back into Parliament, fascist leader Sir Oswald Mosley stood for his Union Movement in North Kensington in the October 1959 General Election on compulsory repatriation—finishing bottom with just 2,821 votes (8.1%) and losing his election deposit.",
+                "children": [
+                  {
+                    "id": "kt5_1_l19_c1",
+                    "tier": 4,
+                    "tag": "Follow-Up",
+                    "label": "Racism, ‘Sus’ Policing & Far-Right",
+                    "lessonIndex": 18,
+                    "stageIndex": 0,
+                    "searchTerm": "racism and policing",
+                    "gloss": "1824 ‘Sus’ Stops + Fascist Street Meetings Stirring ‘Keep Britain White’ Attacks. Left Black residents feeling doubly targeted—harassed on the streets by Teddy Boys and doubted at Notting Hill Police Station.",
+                    "children": [
+                      {
+                        "id": "kt5_1_l19_c1_t1",
+                        "tier": 5,
+                        "label": "racism and policing: 1824 ‘Sus’ Stops +",
+                        "lessonIndex": 18,
+                        "stageIndex": 0,
+                        "searchTerm": "racism and policing",
+                        "gloss": "racism and policing: 1824 ‘Sus’ Stops +"
+                      },
+                      {
+                        "id": "kt5_1_l19_c1_t2",
+                        "tier": 5,
+                        "label": "policing in London: Left Black residents",
+                        "lessonIndex": 18,
+                        "stageIndex": 0,
+                        "searchTerm": "policing in London",
+                        "gloss": "policing in London: Left Black residents"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt5_1_l19_c2",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Justice Salmon’s Sentences & Official",
+                    "lessonIndex": 18,
+                    "stageIndex": 2,
+                    "searchTerm": "Norman Manley",
+                    "gloss": "15 September 1958 Old Bailey Trial of Nine White Teenagers for ‘N*****-Hunting’. Deterred mass Teddy Boy rampages through four-year sentences, yet perversely fuelled Whitehall talk of curbing Black immigration.",
+                    "children": [
+                      {
+                        "id": "kt5_1_l19_c2_t1",
+                        "tier": 5,
+                        "label": "Justice Salmon: 15 September 1958 Old",
+                        "lessonIndex": 18,
+                        "stageIndex": 2,
+                        "searchTerm": "Norman Manley",
+                        "gloss": "Justice Salmon: 15 September 1958 Old"
+                      },
+                      {
+                        "id": "kt5_1_l19_c2_t2",
+                        "tier": 5,
+                        "label": "4-year sentences: Deterred mass Teddy Boy",
+                        "lessonIndex": 18,
+                        "stageIndex": 2,
+                        "searchTerm": "Mr Justice Cyril Salmon",
+                        "gloss": "4-year sentences: Deterred mass Teddy Boy"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt5_1_l19_c3",
+                    "tier": 4,
+                    "tag": "Follow-Up",
+                    "label": "Oswald Mosley’s Union Movement & the 1959",
+                    "lessonIndex": 18,
+                    "stageIndex": 4,
+                    "searchTerm": "Oswald Mosley’s Union Movement",
+                    "gloss": "8 October 1959 General Election in North Kensington, testing fascist support at the ballot box. Humiliated Britain’s pre-war fascist leader with bottom place and a lost deposit, driving him into permanent exile.",
+                    "children": [
+                      {
+                        "id": "kt5_1_l19_c3_t1",
+                        "tier": 5,
+                        "label": "Oswald Mosley’s Union Movement: 8 October",
+                        "lessonIndex": 18,
+                        "stageIndex": 4,
+                        "searchTerm": "Oswald Mosley’s Union Movement",
+                        "gloss": "Oswald Mosley’s Union Movement: 8 October"
+                      },
+                      {
+                        "id": "kt5_1_l19_c3_t2",
+                        "tier": 5,
+                        "label": "1959 election campaign: Humiliated",
+                        "lessonIndex": 18,
+                        "stageIndex": 4,
+                        "searchTerm": "1959 election campaign",
+                        "gloss": "1959 election campaign: Humiliated"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt5_2",
+            "code": "5.2",
+            "tier": 2,
+            "label": "5.2 2. Knowledge, selection and use",
+            "dateChip": "1958–1971",
+            "lessonIndex": 19,
+            "stageIndex": 0,
+            "searchTerm": "Claudia Jones",
+            "q2Chain": "Claudia Jones, the → From the 1959 Caribbea → The British Black",
+            "gloss": "2. Knowledge, selection and use of sources for historical enquiries: Local source types: local newspapers, publications written for the Caribbean community, local council & police records, housing & employment records, oral & written memoirs of local residents, photographs; National source types: national newspapers, photographs, government records, census data, opinion polls, television reports, memoirs; Evaluating source strengths & limitations for historical enquiries; Formulating targeted follow-up questions for historical enquiries; Selecting relevant archival sources for follow-up investigations",
+            "children": [
+              {
+                "id": "kt5_2_l20a",
+                "tier": 3,
+                "label": "Claudia Jones, the West Indian",
+                "dateChip": "1958–1964",
+                "lessonIndex": 19,
+                "stageIndex": 0,
+                "searchTerm": "Claudia Jones",
+                "gloss": "Trinidad-born journalist Claudia Jones (deported from McCarthy-era America in 1955) founded Britain’s first major commercial Black newspaper, the West Indian Gazette, in March 1958—driving Black activism in the Notting Hill area after the 1958 riots, exposing police bias over Kelso Cochrane, and lobbying against the 1962 Immigration Act. To heal morale after the 1958 riots and showcase Caribbean pride on BBC TV, Claudia Jones staged the indoor 1959 Caribbean Carnival at St Pancras Town Hall (30 January 1959); in September 1966 Rhaune Laslett’s multi-ethnic Notting Hill Fayre and Russ Henderson’s steelband brought celebration outdoors onto W11 streets as the Notting Hill Carnival.",
+                "children": [
+                  {
+                    "id": "kt5_2_l20a_c1",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Claudia Jones, the West Indian Gazette & ‘A",
+                    "lessonIndex": 19,
+                    "stageIndex": 0,
+                    "searchTerm": "Claudia Jones",
+                    "gloss": "March 1958 Launch of the West Indian Gazette & Aug–Sept 1958 Riot Aftermath. Gave Britain’s scattered island communities a fearless national newspaper and anti-racist campaigning voice.",
+                    "children": [
+                      {
+                        "id": "kt5_2_l20a_c1_t1",
+                        "tier": 5,
+                        "label": "Black activism in the Notting Hill area",
+                        "lessonIndex": 19,
+                        "stageIndex": 0,
+                        "searchTerm": "Claudia Jones",
+                        "gloss": "Black activism in the Notting Hill area"
+                      },
+                      {
+                        "id": "kt5_2_l20a_c1_t2",
+                        "tier": 5,
+                        "label": "Claudia Jones: Gave Britain’s scattered",
+                        "lessonIndex": 19,
+                        "stageIndex": 0,
+                        "searchTerm": "West Indian Gazette",
+                        "gloss": "Claudia Jones: Gave Britain’s scattered"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt5_2_l20a_c2",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "From the 1959 Caribbean Carnival to the",
+                    "lessonIndex": 19,
+                    "stageIndex": 1,
+                    "searchTerm": "1959 Caribbean Carnival",
+                    "gloss": "30 Jan 1959 Televised St Pancras Carnival + Sept 1966 Portobello Street Fayre. Turned defiant cultural healing after racist violence into Europe’s largest annual street celebration.",
+                    "children": [
+                      {
+                        "id": "kt5_2_l20a_c2_t1",
+                        "tier": 5,
+                        "label": "1959 Caribbean Carnival: 30 Jan 1959",
+                        "lessonIndex": 19,
+                        "stageIndex": 1,
+                        "searchTerm": "1959 Caribbean Carnival",
+                        "gloss": "1959 Caribbean Carnival: 30 Jan 1959"
+                      },
+                      {
+                        "id": "kt5_2_l20a_c2_t2",
+                        "tier": 5,
+                        "label": "Notting Hill Carnival: Turned defiant",
+                        "lessonIndex": 19,
+                        "stageIndex": 1,
+                        "searchTerm": "Rhaune Laslett",
+                        "gloss": "Notting Hill Carnival: Turned defiant"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt5_2_l20b",
+                "tier": 3,
+                "label": "The British Black Panthers & Police",
+                "dateChip": "1968–1970",
+                "lessonIndex": 19,
+                "stageIndex": 2,
+                "searchTerm": "Claudia Jones",
+                "gloss": "Founded in 1968 and led from 1969 by Trinidadian PhD biochemist Altheia Jones-LeCointe with Darcus Howe and Barbara Beese, the British Black Panthers ran Saturday schools and legal defence; after PC Frank Pulley’s Notting Hill police raided Frank Crichlow’s Mangrove Restaurant twelve times in eighteen months without finding drugs, 150 protesters marched on 9 August 1970. Charged with incitement to riot after a magistrate threw out the charge only for the Director of Public Prosecutions to reinstate it, the ‘Mangrove Nine’—with Darcus Howe and Altheia Jones-LeCointe defending themselves and demanding Black jurors under Magna Carta—exposed police fabrication across 55 days at the Old Bailey, winning acquittal on riot for all nine and forcing Judge Edward Clarke’s historic admission of ‘racial hatred on both sides’. Historians investigate Notting Hill by cross-checking local source types (local newspapers, Caribbean community publications, council/police/housing records, resident memoirs, and photographs) against national source types (national newspapers, government records, census data, opinion polls, and television reports), evaluating strengths and limitations and selecting targeted archives for follow-up.",
+                "children": [
+                  {
+                    "id": "kt5_2_l20b_c1",
+                    "tier": 4,
+                    "tag": "Follow-Up",
+                    "label": "The British Black Panthers & Police Raids",
+                    "lessonIndex": 19,
+                    "stageIndex": 2,
+                    "searchTerm": "British Black Panthers",
+                    "gloss": "12 No-Evidence Police Raids on 8 All Saints Road Between Jan 1969 and July 1970. United an All Saints Road restaurateur and disciplined Black Power activists to march openly on local police stations.",
+                    "children": [
+                      {
+                        "id": "kt5_2_l20b_c1_t1",
+                        "tier": 5,
+                        "label": "Frank Crichlow: 12 No-Evidence Police Raids",
+                        "lessonIndex": 19,
+                        "stageIndex": 2,
+                        "searchTerm": "British Black Panthers",
+                        "gloss": "Frank Crichlow: 12 No-Evidence Police Raids"
+                      },
+                      {
+                        "id": "kt5_2_l20b_c1_t2",
+                        "tier": 5,
+                        "label": "Mangrove Restaurant: United an All Saints",
+                        "lessonIndex": 19,
+                        "stageIndex": 2,
+                        "searchTerm": "Altheia Jones-LeCointe",
+                        "gloss": "Mangrove Restaurant: United an All Saints"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt5_2_l20b_c2",
+                    "tier": 4,
+                    "tag": "Context",
+                    "label": "The Trial of the ‘Mangrove Nine’ at the Old",
+                    "lessonIndex": 19,
+                    "stageIndex": 3,
+                    "searchTerm": "Mangrove Nine",
+                    "gloss": "55-Day Old Bailey Riot Trial, turning prosecution into a trial of police racism. Won acquittal for all nine on incitement to riot and forced the first judicial acknowledgement of racial hatred inside London policing.",
+                    "children": [
+                      {
+                        "id": "kt5_2_l20b_c2_t1",
+                        "tier": 5,
+                        "label": "Mangrove Nine: 55-Day Old Bailey Riot Trial",
+                        "lessonIndex": 19,
+                        "stageIndex": 3,
+                        "searchTerm": "Mangrove Nine",
+                        "gloss": "Mangrove Nine: 55-Day Old Bailey Riot Trial"
+                      },
+                      {
+                        "id": "kt5_2_l20b_c2_t2",
+                        "tier": 5,
+                        "label": "self-representation: Won acquittal for all",
+                        "lessonIndex": 19,
+                        "stageIndex": 3,
+                        "searchTerm": "Darcus Howe",
+                        "gloss": "self-representation: Won acquittal for all"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt5_2_l20b_c3",
+                    "tier": 4,
+                    "tag": "Feature",
+                    "label": "Investigating Notting Hill Using Local &",
+                    "lessonIndex": 19,
+                    "stageIndex": 4,
+                    "searchTerm": "local source types",
+                    "gloss": "Evaluating Source Strengths, Limitations & Targeted Follow-Up Investigations. Equips historians to weigh police and press bias against Caribbean memoirs, council registers, and census data.",
+                    "children": [
+                      {
+                        "id": "kt5_2_l20b_c3_t1",
+                        "tier": 5,
+                        "label": "local source types: Evaluating Source",
+                        "lessonIndex": 19,
+                        "stageIndex": 4,
+                        "searchTerm": "local source types",
+                        "gloss": "local source types: Evaluating Source"
+                      },
+                      {
+                        "id": "kt5_2_l20b_c3_t2",
+                        "tier": 5,
+                        "label": "national source types: Equips historians to",
+                        "lessonIndex": 19,
+                        "stageIndex": 4,
+                        "searchTerm": "local newspapers",
+                        "gloss": "national source types: Equips historians to"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

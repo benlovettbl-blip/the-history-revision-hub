@@ -1,0 +1,877 @@
+{
+  "unitId": "migrants_britain",
+  "optionCode": "1HI0/13",
+  "paperLabel": "Paper 1 · Option 13 (Thematic Study & Historic Environment)",
+  "courseTitle": "Migrants in Britain, c800–present and Notting Hill, c1948–c1970",
+  "examDateBoundary": "c800–present & Notting Hill c1948–c1970",
+  "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0/13). Independent educational resource — not endorsed by Pearson.",
+  "nonExaminedContextNote": "Roman and early Anglo-Saxon migration before c800 provide background context only; Edexcel Option 13 begins at c800.",
+  "rescueTop10": [
+    {
+      "year": "865–1086",
+      "event": "Viking Danelaw & Jorvik vs Norman Elite Conquest",
+      "significance": "Contrasts regional Scandinavian peasant farming and Coppergate craft trade in Jorvik with nationwide Norman elite rule (95% land transfer & 500 castles)."
+    },
+    {
+      "year": "c1070–1337",
+      "event": "Royal Finance, 1290 Expulsion, Lombard Bankers & Flemish Weavers",
+      "significance": "Shows royal self-interest: inviting Rouen Jews (1070) then expelling them (1290) once Lombards lent cash, while Edward III invited Flemish cloth masters (1331–37)."
+    },
+    {
+      "year": "1507–1656",
+      "event": "Black Tudors, Stranger Churches (1550), Kentish Towns & 1656 Readmission",
+      "significance": "Free Black Tudors (John Blanke), Dutch/Walloon bays-and-says revival in Sandwich (1561) and Canterbury (1575), Vermuyden’s Fens, and Cromwell’s 1656 Jewish readmission."
+    },
+    {
+      "year": "1685–1724",
+      "event": "50,000 French Huguenots, Royal Bounty, Spitalfields Silk & 1694 Bank",
+      "significance": "Louis XIV’s 1685 Revocation inspired £64,000+ Royal Bounty charity; Huguenots multiplied silk exports 20× and backed the 1694 Bank of England under Sir John Houblon."
+    },
+    {
+      "year": "1772–1892",
+      "event": "Somerset Ruling (1772), Abolitionists, Lascars/Ayahs, Chartism & Naoroji",
+      "significance": "Mansfield’s 1772 ruling, Equiano & Sancho, 1869 Suez lascar/ayah routes, 1848 Chartist leader William Cuffay, Mary Seacole (1857), and first Asian MP Dadabhai Naoroji (1892)."
+    },
+    {
+      "year": "1845–1905",
+      "event": "Irish Liverpool (1847), Jewish East End (1881+) & the Aliens Act (1905)",
+      "significance": "300,000 Irish Famine arrivals in 1847 Liverpool (Dr Duncan & T.P. O’Connor) and 120,000+ Russian Jews in Whitechapel (JFS & sweating) led via the 1901 BBL to the 1905 Aliens Act."
+    },
+    {
+      "year": "1938–1948",
+      "event": "Kindertransport, 1947 Polish Resettlement, Empire Windrush & NHS (1948)",
+      "significance": "10,000 Kindertransport children, 160,000 Poles (1947), 1948 Nationality Act CUKC rights, HMT Empire Windrush (22 June 1948), and NHS/London Transport recruitment."
+    },
+    {
+      "year": "1962–1981",
+      "event": "Bristol Bus Boycott (1963), Race Relations Acts (1965–76) & Immigration Curbs",
+      "significance": "Stephenson, Hackett, and Bailey’s 1963 Bristol win spurred the 1965/1968/1976 Race Relations Acts even as 1962/1968/1971/1981 Acts restricted Commonwealth entry."
+    },
+    {
+      "year": "1972–2021",
+      "event": "Ugandan Asians in Leicester (1972), Grunwick (1976–78), EU A8 (2004) & Brexit",
+      "significance": "Leicester’s backfiring 1972 Uganda Argus advert, Belgrave’s Golden Mile & Diwali, Jayaben Desai at Grunwick, 1999 Macpherson Report, and 2004 Polish rural-town settlement."
+    },
+    {
+      "year": "1948–1970 (Sec A)",
+      "event": "Notting Hill: Rachman/NHHT, All Saints Rd/Pardner, 1958–59, Carnival & Mangrove Nine",
+      "significance": "Colville HMOs, Rachman vs Kenrick’s 1963 NHHT, pardner pools, 1958 Riots & Kelso Cochrane (1959), Mosley’s 8.1% defeat, Claudia Jones & Carnival, and 1970 Mangrove Nine victory."
+    }
+  ],
+  "keyTopics": [
+    {
+      "id": "kt1",
+      "number": 1,
+      "dateFence": "c800–c1500 (Medieval)",
+      "outsideFenceWarning": "Keep inside c800–c1500: Flemish bays/says in Sandwich (1561) and Huguenots (1685) belong to Early Modern (c1500–c1700), not Medieval.",
+      "subTopics": [
+        {
+          "id": "kt1_1",
+          "code": "1.1",
+          "title": "1. The context for migration",
+          "dateFence": "c800–c1100",
+          "outsideFenceTrap": "Keep inside c800–c1500: Flemish bays/says in Sandwich (1561) and Huguenots (1685) belong to Early Modern (c1500–c1700), not Medieval.",
+          "linkedLessonIndices": [
+            0,
+            1
+          ],
+          "anchors": [
+            {
+              "id": "kt1_1_a1",
+              "title": "Vikings & Normans — Conquest, Landownership & Settlement, c800–c1100",
+              "dateTag": "c800–c1100",
+              "lessonIndex": 0,
+              "recallPrompt": "Why did Vikings and Normans migrate to medieval England, and how did their patterns of settlement differ?",
+              "facts": [
+                "Overcrowded fjords in Norway and Denmark pushed young Scandinavians overseas, while England’s rich farmland, unguarded monasteries, and silver coins drew the Great Heathen Army to invade and settle from 865.",
+                "When Edward the Confessor died childless in January 1066, Duke William of Normandy claimed the English crown with papal support, defeated Harold II at Hastings, and brought thousands of northern French nobles and knights to rule England.",
+                "Vikings settled broadly across one regional zone—the northern and eastern Danelaw—as farmers and townsfolk who blended quickly, whereas Normans formed a tiny nationwide ruling class controlling castles, cathedrals, and feudal land. Specification focus: Causes of migration & patterns of settlement Vikings, Normans, Jews & other European traders & craftsmen; Context of English society: landownership & the growth of towns; wool industry; opportunities for migrants; the role of the monarchy the need for royal finance; England as a part of Christendom."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare c800–c1100 directly against another era using specific evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting fertile soil, silver & the great heathen army and feudal landownership, castles & urban french quarters plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh economic, religious, government, and cultural factors across centuries to reach a sustained judgement on: Why did Vikings and Normans migrate to medieval England, and how did their patterns of settlement differ?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "great heathen army"
+            },
+            {
+              "id": "kt1_1_a2",
+              "title": "Royal Finance, Jewish Communities & European Wool Traders, c1070–c1500",
+              "dateTag": "c1070–c1500",
+              "lessonIndex": 1,
+              "recallPrompt": "Why did medieval kings invite Jewish financiers, Flemish weavers, Lombard bankers, and Hanseatic merchants to England?",
+              "facts": [
+                "Because Church law forbade Christians from lending money at interest, William I invited Jewish financiers from Rouen around 1070 to meet the monarchy’s urgent need for royal finance to build stone castles and cathedrals.",
+                "Wealthy Christian banking families from Lucca and Florence settled along London’s Lombard Street, avoiding usury bans through currency fees and lending vast sums to Edward I and Edward III in exchange for English wool customs.",
+                "Because England belonged to Catholic Christendom, Latin-speaking Italian, French, and Flemish bishops, Cistercian monks, Oxford scholars, and Roman Cosmati mosaic craftsmen moved smoothly to enrich churches, universities, and sheep estates. Specification focus: Causes of migration & patterns of settlement Vikings, Normans, Jews & other European traders & craftsmen; Context of English society: landownership & the growth of towns; wool industry; opportunities for migrants; the role of the monarchy the need for royal finance; England as a part of Christendom."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare c1070–c1500 directly against another era using specific evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting usury bans & the need for royal finance and german hanseatic merchants at the steelyard plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh economic, religious, government, and cultural factors across centuries to reach a sustained judgement on: Why did medieval kings invite Jewish financiers, Flemish weavers, Lombard bankers, and Hanseatic merchants to England?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "usury"
+            }
+          ]
+        },
+        {
+          "id": "kt1_2",
+          "code": "1.2",
+          "title": "2. The experience and impact of migrants",
+          "dateFence": "c1190–c1500",
+          "outsideFenceTrap": "Keep inside c800–c1500: Flemish bays/says in Sandwich (1561) and Huguenots (1685) belong to Early Modern (c1500–c1700), not Medieval.",
+          "linkedLessonIndices": [
+            2
+          ],
+          "anchors": [
+            {
+              "id": "kt1_2_a1",
+              "title": "‘Alien’ Status, the 1290 Expulsion, the Black Death & Medieval Impact, c1190–c1500",
+              "dateTag": "c1190–c1500",
+              "lessonIndex": 2,
+              "recallPrompt": "How welcoming was medieval England to migrants, and how deeply did migrants reshape the kingdom?",
+              "facts": [
+                "Worsening blood-libel lies, crusade massacres like York in 1190, crippling royal tallages, and the 1275 ban on lending left Jewish families impoverished; once Edward I had Lombard bankers and wanted Parliament’s tax grant, he expelled all Jews in 1290.",
+                "Foreign-born residents held the legal status of ‘alien’, limiting land inheritance and guild rights and taxing them via the 1440 Alien Subsidy, unless wealthy individuals bought royal Letters of Denization to gain English subjects’ rights.",
+                "Between c800 and c1500, migrants transformed England’s language with Old Norse and French words, established jury and common-law traditions, shifted trade to finished cloth and Lombard banking, and reshaped the built environment with castles, cathedrals, and brick. Specification focus: Experience of migrants in England: their relations with the authorities & the existing population the legal status of ‘alien’ & the impact of the Black Death; Impact of migrants in England the Danelaw, culture, trade & the built environment."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare c1190–c1500 directly against another era using specific evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting blood libels, tallages & the 1290 edict of expulsion and everyday integration recorded in the alien rolls plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh economic, religious, government, and cultural factors across centuries to reach a sustained judgement on: How welcoming was medieval England to migrants, and how deeply did migrants reshape the kingdom?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "blood libel"
+            }
+          ]
+        },
+        {
+          "id": "kt1_3",
+          "code": "1.3",
+          "title": "3. Case study",
+          "dateFence": "c866–1066",
+          "outsideFenceTrap": "Keep inside c800–c1500: Flemish bays/says in Sandwich (1561) and Huguenots (1685) belong to Early Modern (c1500–c1700), not Medieval.",
+          "linkedLessonIndices": [
+            3
+          ],
+          "anchors": [
+            {
+              "id": "kt1_3_a1",
+              "title": "KT 1.3 Case Study: The City of York Under the Vikings (Jorvik), c866–1066",
+              "dateTag": "c866–1066",
+              "lessonIndex": 3,
+              "recallPrompt": "How did Viking migration transform York from an Anglian church centre into cosmopolitan Jorvik?",
+              "facts": [
+                "Divided by a Northumbrian civil war on All Saints’ Day 866, Anglian Eoforwic offered Viking leaders crumbling Roman stone walls, rich Vale of York farmland, and tidal rivers (Ouse and Foss) sailing straight to the North Sea.",
+                "Excavations at Coppergate uncovered Norwegian honestones, Rhineland wine jars, Baltic amber, a silk cap made from Asian silk, a Red Sea cowrie shell, and an Islamic silver coin minted in Samarkand.",
+                "Even after York’s citizens expelled last Viking King Eric Bloodaxe in 954 to join united England, West Saxon kings let Anglo-Danish earls, Scandinavian law, Old Norse speech, and thriving North Sea trade flourish right down to 1066. Specification focus: City of York under the Vikings."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare c866–1066 directly against another era using specific evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting capture of eoforwic & strategic river crossroads and christian conversion, coinage & hybrid culture plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh economic, religious, government, and cultural factors across centuries to reach a sustained judgement on: How did Viking migration transform York from an Anglian church centre into cosmopolitan Jorvik?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "eoforwic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt2",
+      "number": 2,
+      "dateFence": "c1500–c1700 (Early Modern)",
+      "outsideFenceWarning": "Keep inside c1500–c1700: Edward III’s 1331 Flemish weavers and 1290 Expulsion belong to Medieval; 1881 East End pogroms belong to KT3.",
+      "subTopics": [
+        {
+          "id": "kt2_1",
+          "code": "2.1",
+          "title": "1. The context for migration",
+          "dateFence": "c1500–c1700",
+          "outsideFenceTrap": "Keep inside c1500–c1700: Edward III’s 1331 Flemish weavers and 1290 Expulsion belong to Medieval; 1881 East End pogroms belong to KT3.",
+          "linkedLessonIndices": [
+            4
+          ],
+          "anchors": [
+            {
+              "id": "kt2_1_a1",
+              "title": "Protestant England, Global Trading Companies & Migrants from Europe and Africa, c1500–c1700",
+              "dateTag": "c1500–c1700",
+              "lessonIndex": 4,
+              "recallPrompt": "Why did religious upheaval and global maritime expansion bring new migrants from Europe, Africa, and Asia to early modern England?",
+              "facts": [
+                "Once Henry VIII broke with Rome and Elizabeth I secured the 1559 Settlement, the emergence of England as a predominantly Protestant nation drew tens of thousands of Flemish, Walloon, and French Huguenot refugees fleeing Catholic persecution.",
+                "Elizabethan privateering against Spanish ships freed enslaved Africans like Diego who sailed to Plymouth with Francis Drake, while the East India Company (1600) brought Indian ayahs and lascar sailors and the Royal African Company (1672) deepened links to transatlantic slavery.",
+                "European Protestant refugees settled heavily in south-eastern textile towns invited by royal charter—such as Norwich, Colchester, Sandwich, Canterbury, and Spitalfields—while African, Asian, and readmitted Jewish migrants clustered in London and western ports like Plymouth and Bristol. Specification focus: Change & continuity in reasons for migration & patterns of settlement migrants from Europe & Africa; Changing context of English society: changing social structures; economic growth the cloth industry & global trading companies; privateering & trade; the emergence of England as a predominantly Protestant nation."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare c1500–c1700 directly against another era using specific evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting protestant england & continental religious refugees and romani gypsies & cromwell’s 1656 readmission of jews plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh economic, religious, government, and cultural factors across centuries to reach a sustained judgement on: Why did religious upheaval and global maritime expansion bring new migrants from Europe, Africa, and Asia to early modern England?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "protestant reformation"
+            }
+          ]
+        },
+        {
+          "id": "kt2_2",
+          "code": "2.2",
+          "title": "2. The experience and impact of migrants",
+          "dateFence": "c1500–c1700",
+          "outsideFenceTrap": "Keep inside c1500–c1700: Edward III’s 1331 Flemish weavers and 1290 Expulsion belong to Medieval; 1881 East End pogroms belong to KT3.",
+          "linkedLessonIndices": [
+            5
+          ],
+          "anchors": [
+            {
+              "id": "kt2_2_a1",
+              "title": "Authorities, Hostility & Migrant Impact on Culture, Industry & Agriculture, c1500–c1700",
+              "dateTag": "c1500–c1700",
+              "lessonIndex": 5,
+              "recallPrompt": "How did early modern migrants experience English authorities and neighbours, and how did they transform industry and agriculture?",
+              "facts": [
+                "Inflamed by preacher Dr Bell’s xenophobic sermon blaming foreign artisans and bankers for taking English jobs, around 1,000 London apprentices looted Flemish, French, and Italian homes on Evil May Day (1517), though zero migrants were killed and Henry VIII executed thirteen ringleaders.",
+                "Hired by Charles I and the Earl of Bedford from 1626, Dutch engineer Cornelius Vermuyden and Flemish, Walloon, and French workers cut straight drainage channels and embankments across Hatfield Chase and the East Anglian Fens, creating tens of thousands of fertile arable acres.",
+                "Alsatian printer Wynkyn de Worde popularised English books on Fleet Street, artists Hans Holbein, Anthony van Dyck, and Wenceslaus Hollar defined royal portraiture and engraving, and Huguenot and Sephardic investors helped launch the Bank of England in 1694. Specification focus: Experience of migrants in England: their relations with the authorities & the existing population; Impact of migrants in England culture, trade, industry & agriculture."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare c1500–c1700 directly against another era using specific evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting evil may day, guild jealousy & closing the steelyard and new draperies, german miners, iron & glass plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh economic, religious, government, and cultural factors across centuries to reach a sustained judgement on: How did early modern migrants experience English authorities and neighbours, and how did they transform industry and agriculture?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "evil may day (1517)"
+            }
+          ]
+        },
+        {
+          "id": "kt2_3",
+          "code": "2.3",
+          "title": "3. Case studies",
+          "dateFence": "1561–c1600",
+          "outsideFenceTrap": "Keep inside c1500–c1700: Edward III’s 1331 Flemish weavers and 1290 Expulsion belong to Medieval; 1881 East End pogroms belong to KT3.",
+          "linkedLessonIndices": [
+            6,
+            7
+          ],
+          "anchors": [
+            {
+              "id": "kt2_3_a1",
+              "title": "KT 2.3 Case Study: Flemish & Walloon Migrants in 16th-Century Sandwich & Canterbury",
+              "dateTag": "1561–c1600",
+              "lessonIndex": 6,
+              "recallPrompt": "How did Flemish and Walloon ‘Strangers’ revive Sandwich and Canterbury in the sixteenth century, and how did local attitudes shift?",
+              "facts": [
+                "Because silting of the River Stour was choking Sandwich’s medieval harbour, town leaders and William Cecil persuaded Elizabeth I on 6 July 1561 to license twenty-five skilled Flemish and Walloon Protestant households to weave cloth and fish.",
+                "Although Sandwich’s council praised Flemish cloth exports, angry English tailors, shoemakers, bakers, and shopkeepers pushed magistrates between 1569 and 1582 to ban Strangers from retail trades outside bays, says, and fishing.",
+                "By 1600 Canterbury’s Walloons and Sandwich’s Flemings employed hundreds of poor English women and children as wool-spinners, funded their own poor relief, mustered armed companies against the 1588 Spanish Armada, and gradually intermarried with Kentish neighbours. Specification focus: Sandwich & Canterbury in the sixteenth century: the experiences of Flemish & Walloon migrants & their role in the local economy; Experience of Huguenots in seventeenth century England."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare 1561–c1600 directly against another era using specific evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting silted harbour & the 1561 sandwich invitation and walloon silk weavers & canterbury cathedral’s crypt plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh economic, religious, government, and cultural factors across centuries to reach a sustained judgement on: How did Flemish and Walloon ‘Strangers’ revive Sandwich and Canterbury in the sixteenth century, and how did local attitudes shift?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "strangers"
+            },
+            {
+              "id": "kt2_3_a2",
+              "title": "KT 2.3 Case Study: The Experience of Huguenots in Seventeenth-Century England",
+              "dateTag": "c1670–1709",
+              "lessonIndex": 7,
+              "recallPrompt": "Why did 40,000–50,000 French Huguenots flee to seventeenth-century England, and why was their reception so positive?",
+              "facts": [
+                "After billeting brutal dragoons in Protestant homes from 1681 (‘dragonnades’), Catholic King Louis XIV revoked the Edict of Nantes in October 1685, demolishing Protestant churches and driving 40,000–50,000 Huguenots to escape to England.",
+                "Roughly half settled in London—weaving silk in Spitalfields and crafting silver, guns, watches, and books in Soho, served by over thirty French churches—while others boosted Canterbury, Norwich, Bristol, Plymouth, Exeter, and Wandsworth.",
+                "Shared Protestant faith, fierce loyalty in Britain’s wars against Catholic Louis XIV, high-value skills, and self-help charities kept hostility minimal, leading Huguenots to anglicise names like Blanc to White and intermarry within two to three generations. Specification focus: Sandwich & Canterbury in the sixteenth century: the experiences of Flemish & Walloon migrants & their role in the local economy; Experience of Huguenots in seventeenth century England."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare c1670–1709 directly against another era using specific evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting dragonnades & revocation of the edict of nantes and transforming silk, silver, science & finance plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh economic, religious, government, and cultural factors across centuries to reach a sustained judgement on: Why did 40,000–50,000 French Huguenots flee to seventeenth-century England, and why was their reception so positive?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "huguenots"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt3",
+      "number": 3,
+      "dateFence": "c1700–c1900 (Industrial & Imperial)",
+      "outsideFenceWarning": "Keep inside c1700–c1900: the Aliens Act (1905), 1919 port riots, and 1948 Windrush belong to Modern Britain (c1900–present).",
+      "subTopics": [
+        {
+          "id": "kt3_1",
+          "code": "3.1",
+          "title": "1. The context for migration",
+          "dateFence": "c1700–c1900",
+          "outsideFenceTrap": "Keep inside c1700–c1900: the Aliens Act (1905), 1919 port riots, and 1948 Windrush belong to Modern Britain (c1900–present).",
+          "linkedLessonIndices": [
+            8
+          ],
+          "anchors": [
+            {
+              "id": "kt3_1_a1",
+              "title": "Industrialisation, Empire, Transatlantic Slavery & Reasons for Migration, c1700–c1900",
+              "dateTag": "c1700–c1900",
+              "lessonIndex": 8,
+              "recallPrompt": "Why did industrialisation, transatlantic slavery, Empire, and expanding civil liberties transform migration to Britain between c1700 and c1900?",
+              "facts": [
+                "Between c1750 and 1900, the Industrial Revolution and rapid urbanisation created insatiable demand for canal, railway, coal, and cotton-mill workers, drawing hundreds of thousands of migrants from Ireland, Europe, and the Empire.",
+                "As the growth of the British Empire brought India and global shipping lanes under British rule—especially after the 1869 Suez Canal opened—steamships hired tens of thousands of Indian lascar sailors while returning colonial families brought South Asian ayahs.",
+                "Patterns of settlement followed jobs and transport: Irish families clustered in Liverpool, Glasgow, Manchester, and London; lascars, Kru, and Chinese sailors lived in docklands like Cardiff and Limehouse; while Germans, Italians, and Jews settled in Bradford, Clerkenwell, and Whitechapel. Specification focus: Change & continuity in reasons for migration & patterns of settlement migrants from Ireland, Europe & the Empire; Changing context of British society: changing social structures; the Industrial Revolution; urbanisation; transatlantic slavery; the growth of the British Empire; civil liberties."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare c1700–c1900 directly against another era using specific evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting the industrial revolution, urbanisation & mass labour and expanding civil liberties & european political asylum plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh economic, religious, government, and cultural factors across centuries to reach a sustained judgement on: Why did industrialisation, transatlantic slavery, Empire, and expanding civil liberties transform migration to Britain between c1700 and c1900?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "industrial revolution"
+            }
+          ]
+        },
+        {
+          "id": "kt3_2",
+          "code": "3.2",
+          "title": "2. The experience and impact of migrants",
+          "dateFence": "c1700–c1900",
+          "outsideFenceTrap": "Keep inside c1700–c1900: the Aliens Act (1905), 1919 port riots, and 1948 Windrush belong to Modern Britain (c1900–present).",
+          "linkedLessonIndices": [
+            9
+          ],
+          "anchors": [
+            {
+              "id": "kt3_2_a1",
+              "title": "Migrant Experience & Impact — Hostility, Orientalism, Industry & Politics, c1700–c1900",
+              "dateTag": "c1700–c1900",
+              "lessonIndex": 9,
+              "recallPrompt": "How did relations with the existing population, the press, and the state shape migrant life—and how did migrants reshape Victorian Britain?",
+              "facts": [
+                "Although Victorian authorities kept borders open until 1905, cheap print media fuelled anti-Irish riots like Stockport (1852) and promoted what historian Edward Said called Orientalism—portraying Asian and African peoples as exotic outsiders unfit for equal pay.",
+                "Irish navvies dug Britain’s canals, docks, and 20,000 miles of railways by hand, while European migrants founded global British firms including N.M. Rothschild bank, Reuters news agency, Brunner Mond chemicals, and Marks & Spencer.",
+                "Migrants visibly transformed the urban environment: building hundreds of Catholic churches and schools in northern cities, Italian baroque St Peter’s and the Italian Hospital in Clerkenwell, neoclassical warehouses in Bradford’s Little Germany, and synagogues and Yiddish signs in Whitechapel. Specification focus: Experience of migrants in Britain: their relations with the authorities & the existing population; media; Impact of migrants in Britain culture, trade & industry, politics & the urban environment."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare c1700–c1900 directly against another era using specific evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting hostile press, anti-irish riots & imperial orientalism and cultural impact — food, nursing, music & literature plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh economic, religious, government, and cultural factors across centuries to reach a sustained judgement on: How did relations with the existing population, the press, and the state shape migrant life—and how did migrants reshape Victorian Britain?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "orientalism"
+            }
+          ]
+        },
+        {
+          "id": "kt3_3",
+          "code": "3.3",
+          "title": "3. Case studies",
+          "dateFence": "c1800–1900",
+          "outsideFenceTrap": "Keep inside c1700–c1900: the Aliens Act (1905), 1919 port riots, and 1948 Windrush belong to Modern Britain (c1900–present).",
+          "linkedLessonIndices": [
+            10,
+            11
+          ],
+          "anchors": [
+            {
+              "id": "kt3_3_a1",
+              "title": "KT 3.3 Case Study: Liverpool in the Nineteenth Century — Port of Empire & Irish Migration",
+              "dateTag": "c1800–1900",
+              "lessonIndex": 10,
+              "recallPrompt": "How did Liverpool’s Atlantic dock system shape the experiences of Irish, West African, Chinese, and Welsh migrants in the nineteenth century?",
+              "facts": [
+                "Nineteenth-century Liverpool played a dual role in migration: acting as Europe’s largest transshipment port—carrying nine million emigrants onward to North America and Australasia—while attracting hundreds of thousands of Irish, Welsh, Scottish, African, and Asian workers to settle by the Mersey.",
+                "Irish migrants endured damp Vauxhall cellars, a deadly 1847 typhus epidemic, 15,000 Poor Law removals, casual half-day dock hiring, and Orange–Green sectarian riots, yet built strong Catholic parishes and elected Irish Nationalist MP T.P. O’Connor in 1885.",
+                "By 1900 migration had forged Liverpool’s entire modern identity: pioneering British public health (Dr Duncan, Kitty Wilkinson’s wash-houses, and 1869 council flats), blending Irish, Welsh, and Scandinavian speech into ‘Scouse’, and anchoring Europe’s oldest Chinatown and Black communities. Specification focus: Liverpool in the nineteenth century: its role in migration & the experiences of migrants Irish migrants; Experience of Jewish migrants in the East End of London in the late nineteenth century."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare c1800–1900 directly against another era using specific evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting liverpool’s global docks & dual role in migration and kru seamen, pitt street chinatown, lascars & the welsh plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh economic, religious, government, and cultural factors across centuries to reach a sustained judgement on: How did Liverpool’s Atlantic dock system shape the experiences of Irish, West African, Chinese, and Welsh migrants in the nineteenth century?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "an gorta mór"
+            },
+            {
+              "id": "kt3_3_a2",
+              "title": "KT 3.3 Case Study: Jewish Migrants in the East End of London, c1881–1900",
+              "dateTag": "c1881–1900",
+              "lessonIndex": 11,
+              "recallPrompt": "What shaped the experience of Eastern European Jewish migrants in London’s East End between 1881 and 1900?",
+              "facts": [
+                "After Tsar Alexander II was assassinated in 1881, violent anti-Jewish pogroms and the restrictive 1882 May Laws across the Russian Empire’s Pale of Settlement drove 120,000–150,000 Ashkenazi Jews to Britain, clustering in Whitechapel and Spitalfields.",
+                "Small tenement ‘sweating’ workshops in tailoring, cap-making, bootmaking, and cabinetry hired newcomers who spoke only Yiddish, required little capital, and closed for the Saturday Jewish Sabbath—though fourteen-hour days sparked the 10,000-strong 1889 Tailors’ Strike.",
+                "Severe housing shortages, ‘key-money’ rent hikes, and misunderstandings over Sunday trading sparked anti-alien agitation led by Stepney Tory MP Major William Evans-Gordon and the British Brothers’ League (1901), prompting the 1902–03 Royal Commission on Alien Immigration. Specification focus: Liverpool in the nineteenth century: its role in migration & the experiences of migrants Irish migrants; Experience of Jewish migrants in the East End of London in the late nineteenth century."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare c1881–1900 directly against another era using specific evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting tsarist pogroms, the may laws & whitechapel arrival and yiddish theatre, brick lane shtiebels & israel zangwill plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh economic, religious, government, and cultural factors across centuries to reach a sustained judgement on: What shaped the experience of Eastern European Jewish migrants in London’s East End between 1881 and 1900?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "pogroms"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt4",
+      "number": 4,
+      "dateFence": "c1900–present (Modern Britain)",
+      "outsideFenceWarning": "Keep inside c1900–present for Section B essays; reserve detailed street-level W11 source analysis for Section A unless deployed as a modern example.",
+      "subTopics": [
+        {
+          "id": "kt4_1",
+          "code": "4.1",
+          "title": "1. The context for migration",
+          "dateFence": "c1900–present",
+          "outsideFenceTrap": "Keep inside c1900–present for Section B essays; reserve detailed street-level W11 source analysis for Section A unless deployed as a modern example.",
+          "linkedLessonIndices": [
+            12
+          ],
+          "anchors": [
+            {
+              "id": "kt4_1_a1",
+              "title": "World Wars, Decolonisation, EU Membership & Immigration Laws, c1900–present",
+              "dateTag": "c1900–present",
+              "lessonIndex": 12,
+              "recallPrompt": "Why did two World Wars, decolonisation, EU membership, and parliamentary laws transform migration to Britain after 1900?",
+              "facts": [
+                "Passed by Arthur Balfour’s Conservative government after East End agitation, the Aliens Act (1905) ended Britain’s open-door era by letting port officers bar ‘undesirable’ steerage passengers without £5 or a job, while preserving an asylum exception for persecution.",
+                "Whereas the British Nationality Act (1948) confirmed the right of 800 million Empire and Commonwealth citizens to live and work in Britain, the 1962 and 1968 Commonwealth Immigrants Acts, 1971 Immigration Act, and 1981 British Nationality Act restricted non-white entry through vouchers and ancestry rules.",
+                "Joining the EEC/EU (1973) and opening labour markets to eight Eastern European states in 2004 brought over a million Polish, Lithuanian, and Romanian workers—often to rural farming towns like Boston—before Brexit ended EU free movement in 2020 alongside ongoing arrivals of global refugees and asylum seekers. Specification focus: Change & continuity in reasons for migration & patterns of settlement migrants from Ireland, Europe, the British Empire & the Commonwealth; refugees & asylum seekers; Changing context of British society: the World Wars; the end of the British Empire, decolonisation & the development of the Commonwealth; EU membership; legislation on immigration & nationality the Aliens Act 1905 & British Nationality Acts."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare c1900–present directly against another era using specific evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting ending the open door — the aliens act (1905) and decolonisation, the commonwealth & post-war labour shortages plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh economic, religious, government, and cultural factors across centuries to reach a sustained judgement on: Why did two World Wars, decolonisation, EU membership, and parliamentary laws transform migration to Britain after 1900?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "aliens act (1905)"
+            }
+          ]
+        },
+        {
+          "id": "kt4_2",
+          "code": "4.2",
+          "title": "2. The experience and impact of migrants",
+          "dateFence": "c1900–present",
+          "outsideFenceTrap": "Keep inside c1900–present for Section B essays; reserve detailed street-level W11 source analysis for Section A unless deployed as a modern example.",
+          "linkedLessonIndices": [
+            13
+          ],
+          "anchors": [
+            {
+              "id": "kt4_2_a1",
+              "title": "Experience & Impact — Public Services, Anti-Racism & Race Relations Acts, c1900–present",
+              "dateTag": "c1900–present",
+              "lessonIndex": 13,
+              "recallPrompt": "How did migrants confront twentieth-century racism to win equal rights laws while transforming Britain’s NHS, politics, and culture?",
+              "facts": [
+                "Launched two weeks after Windrush in July 1948, the NHS relied heavily on Irish, Caribbean, and Filipino nurses alongside South Asian doctors (over 30 per cent of hospital doctors by the 1970s), while Barbados recruits ran London Transport and Asian workers revived northern textile mills.",
+                "Inspired by the 1963 Bristol Bus Boycott and Campaign Against Racial Discrimination (CARD), Parliament passed the Race Relations Act (1965) banning public-place colour bars, extended it to housing and jobs in 1968, and banned indirect discrimination in 1976 alongside Rock Against Racism.",
+                "Modern migrants transformed British culture and the urban environment: turning Brick Lane (‘Banglatown’), Southall, Brixton, and Rusholme into vibrant commercial hubs, making curry and Caribbean dishes national favourites, pioneering ska, Two-Tone, bhangra, and grime, and excelling in literature and Olympic sport. Specification focus: Experience of migrants in Britain: their relations with the authorities & the existing population anti-immigration & equal rights movements; The Race Relations Act 1965; media; Impact of migrants in Britain culture, politics, the urban environment, public services & the economy."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare c1900–present directly against another era using specific evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting building the nhs, public services & the post-war economy and political impact — jayaben desai, grunwick & modern representation plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh economic, religious, government, and cultural factors across centuries to reach a sustained judgement on: How did migrants confront twentieth-century racism to win equal rights laws while transforming Britain’s NHS, politics, and culture?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "race relations act (1965)"
+            }
+          ]
+        },
+        {
+          "id": "kt4_3",
+          "code": "4.3",
+          "title": "3. Case studies",
+          "dateFence": "c1948–1970",
+          "outsideFenceTrap": "Keep inside c1900–present for Section B essays; reserve detailed street-level W11 source analysis for Section A unless deployed as a modern example.",
+          "linkedLessonIndices": [
+            14,
+            15
+          ],
+          "anchors": [
+            {
+              "id": "kt4_3_a1",
+              "title": "KT 4.3 Case Study: Bristol in the Mid-Twentieth Century — St Paul’s & the 1963 Bus Boycott",
+              "dateTag": "c1948–1970",
+              "lessonIndex": 14,
+              "recallPrompt": "How did Bristol’s Caribbean community overcome housing discrimination and defeat the 1963 Bristol Omnibus colour bar?",
+              "facts": [
+                "Recruited after 1948 to staff Bristol’s NHS hospitals, railways, Avonmouth docks, and factories, around 3,000 Caribbean migrants—mostly from Jamaica—faced council residency rules and private ‘No Coloureds’ housing bars that concentrated families in war-damaged St Paul’s.",
+                "Working with the West Indian Development Council (Roy Hackett, Owen Henry, Audley Evans, and Prince Brown), youth worker Paul Stephenson booked an interview for qualified eighteen-year-old Guy Bailey without mentioning race; when managers cancelled on seeing Bailey was Black, WIDC launched the Bristol Bus Boycott.",
+                "Bristol’s 1963 Bus Boycott directly propelled Harold Wilson’s Race Relations Acts of 1965 and 1968, while St Paul’s migrants enriched society through the annual St Paul’s Festival/Carnival (from 1968), the Bamboo Club, sound-system music, and civic leadership. Specification focus: Bristol in the mid-twentieth century: the experiences of migrants & their impact on society; Experience of Asian migrants in Leicester from 1945."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare c1948–1970 directly against another era using specific evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting post-war recruitment, housing bars & st paul’s community and victory on 28 august 1963 & conductor raghbir singh plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh economic, religious, government, and cultural factors across centuries to reach a sustained judgement on: How did Bristol’s Caribbean community overcome housing discrimination and defeat the 1963 Bristol Omnibus colour bar?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "st paul’s (bristol)"
+            },
+            {
+              "id": "kt4_3_a2",
+              "title": "KT 4.3 Case Study: Experience of Asian Migrants in Leicester from 1945",
+              "dateTag": "1945–present",
+              "lessonIndex": 15,
+              "recallPrompt": "How did South Asian and Ugandan Asian migrants overcome council hostility and industrial exclusion to transform post-1945 Leicester?",
+              "facts": [
+                "Between 1945 and 1967, steady employment in Leicester’s booming hosiery, knitwear, boot-and-shoe, and engineering factories drew Punjabi Sikh, Gujarati Hindu, and Muslim men (joined by families around the 1962 Act) to affordable Victorian terraces in Highfields and Spinney Hills.",
+                "In May–July 1974, 500 mostly East African Asian women and men struck for twelve weeks at Imperial Typewriters against unequal targets and local TGWU hostility, while cross-community anti-racist mobilisation defeated National Front marches and 1976 council bids (where the NF won 18.5% of votes but zero seats).",
+                "By the twenty-first century, Leicester hosted the largest Diwali celebrations outside India (35,000+ visitors), elected Asian councillors, Lord Mayors, and MP Keith Vaz (1987), housed Britain’s first Jain Centre alongside major mandirs, gurdwaras, and mosques, and became one of Britain’s first plural ‘majority-minority’ cities. Specification focus: Bristol in the mid-twentieth century: the experiences of migrants & their impact on society; Experience of Asian migrants in Leicester from 1945."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section B (Thematic Study)",
+                "points": [
+                  {
+                    "label": "Q3 Similarity / Difference (4m)",
+                    "text": "Compare 1945–present directly against another era using specific evidence from BOTH periods."
+                  },
+                  {
+                    "label": "Q4 Explain Why (12m)",
+                    "text": "Write 3 causal PEEL paragraphs connecting post-war hosiery & foundry labour in highfields and entrepreneurial revival — belgrave road’s ‘golden mile’ plus own knowledge beyond the stimulus."
+                  },
+                  {
+                    "label": "Q5 / Q6 Verdict (16m + 4 SPaG)",
+                    "text": "Weigh economic, religious, government, and cultural factors across centuries to reach a sustained judgement on: How did South Asian and Ugandan Asian migrants overcome council hostility and industrial exclusion to transform post-1945 Leicester?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "highfields"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt5",
+      "number": 5,
+      "dateFence": "c1948–c1970 (Section A: Notting Hill)",
+      "outsideFenceWarning": "Section A strictly examines Notting Hill c1948–c1970 (Q1 Two Features, Q2a Source Utility, Q2b Follow-Up Archive)—never drift into Bristol or Leicester here.",
+      "subTopics": [
+        {
+          "id": "kt5_1",
+          "code": "5.1",
+          "title": "1. Notting Hill, c1948–c1970",
+          "dateFence": "c1948–c1970",
+          "outsideFenceTrap": "Section A strictly examines Notting Hill c1948–c1970 (Q1 Two Features, Q2a Source Utility, Q2b Follow-Up Archive)—never drift into Bristol or Leicester here.",
+          "linkedLessonIndices": [
+            16,
+            17,
+            18
+          ],
+          "anchors": [
+            {
+              "id": "kt5_1_a1",
+              "title": "Post-War Notting Hill — Caribbean Arrival, HMOs, Peter Rachman, Bruce Kenrick & Portobello Road",
+              "dateTag": "c1948–c1970",
+              "lessonIndex": 16,
+              "recallPrompt": "Why did Caribbean migrants settle in post-war Notting Hill, and how did slum HMOs, Peter Rachman, Bruce Kenrick, and Portobello Road shape W11?",
+              "facts": [
+                "Britain’s post-war reconstruction and demand for labour at Paddington Station, St Mary’s Hospital, and Westbourne Park bus garage combined with Empire and Commonwealth ties to draw migrants, while Notting Hill’s cheap subdivided rooms accepted Black tenants barred elsewhere.",
+                "Conservative legislation in the 1957 Rent Act lifted rent caps whenever controlled sitting tenants vacated; slum landlord Peter Rachman bought over eighty W11 houses, used thugs, guard dogs, and cut utilities to force out protected white tenants, then charged desperate Caribbean tenants £4–£6 per room without Rent Tribunal rights.",
+                "Running a mile through Notting Hill, the development of Portobello Road market saw traditional fruit-and-veg stalls around Colville and Golborne stock yams, green bananas, sweet potatoes, dasheen, and saltfish for Caribbean cooks, while its southern end drew ‘Swinging Sixties’ antique hunters and boutiques. Specification focus: Local context of Notting Hill; reasons for Caribbean migration to the area; problems of housing: houses of multiple occupation HMOs, overcrowding & slum landlords, e.g. Peter Rachman; Bruce Kenrick & the Notting Hill Housing Trust; development of Portobello Road market; Influence of Caribbean cultures on the area, in particular the development of shops, markets, cafes & restaurants, shebeens, nightclubs & entertainment which featured Caribbean food & music; development of All Saints Road; Mutual self-help organisations, e.g. ‘pardner’ schemes; Racism & policing; The Notting Hill Riots 1958; murder of Kelso Cochrane & the reaction of the local community; impact of anti-immigrant groups Oswald Mosley’s Union Movement & his 1959 election campaign; Black activism in the Notting Hill area; Claudia Jones & the West Indian Gazette; The 1959 Caribbean Carnival & the later development of the Notting Hill Carnival; Frank Crichlow & the Mangrove Restaurant; The British Black Panthers; The ‘Mangrove Nine’; National & regional context: Britain after the Second World War, reconstruction & demand for labour; the connection to the British Empire & Commonwealth; The ‘Swinging Sixties’; Poverty in London; Policing in London."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section A (Historic Environment)",
+                "points": [
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "State two specific features from post-war reconstruction, commonwealth links & notting hill context or the 1957 rent act & slum landlord peter rachman, adding named W11 streets and dates."
+                  },
+                  {
+                    "label": "Q2(a) Source Utility (8m)",
+                    "text": "Evaluate Content + Notting Hill Context + Provenance (Nature, Origin, Purpose) across BOTH Sources A and B."
+                  },
+                  {
+                    "label": "Q2(b) Follow-Up (4m)",
+                    "text": "Link 1 quoted detail → 1 enquiry question → 1 specific KT 5.2 archive (RBKC Sanitary Register, MEPO 2, 1961 Census, West Indian Gazette) → exact evidence gained."
+                  }
+                ]
+              },
+              "questionSearchTerm": "houses in multiple occupation (hmos)"
+            },
+            {
+              "id": "kt5_1_a2",
+              "title": "Caribbean Culture in Notting Hill — All Saints Road, Shebeens, Music & ‘Pardner’ Schemes",
+              "dateTag": "c1948–c1970",
+              "lessonIndex": 17,
+              "recallPrompt": "How did Caribbean food shops, cafes, basement shebeens, calypso and ska music, and ‘pardner’ savings transform Notting Hill?",
+              "facts": [
+                "Because overcrowded HMOs lacked proper kitchens and many white pubs operated colour bars, Caribbean entrepreneurs opened specialist grocers, barbershops, and welcoming cafes and restaurants serving curried goat, rice and peas, roti, and saltfish across Westbourne Park Road and Portobello.",
+                "Excluded by West End nightclub colour bars and strict 11 p.m. pub closing laws, Caribbean hosts ran unlicensed basement ‘shebeens’ and blues parties with custom sound systems alongside clubs like Count Suckle’s Cue Club, drawing ‘Swinging Sixties’ youth but facing hostile police raids.",
+                "Because British high-street banks and building societies routinely refused loans and mortgages to Black workers, Caribbean residents organised mutual self-help ‘pardner’ (partner/sou-sou) schemes: ten to twenty trusted earners paid fixed weekly ‘hands’ to an honest ‘banker’, taking turns to receive the lump-sum ‘draw’ for house deposits. Specification focus: Local context of Notting Hill; reasons for Caribbean migration to the area; problems of housing: houses of multiple occupation HMOs, overcrowding & slum landlords, e.g. Peter Rachman; Bruce Kenrick & the Notting Hill Housing Trust; development of Portobello Road market; Influence of Caribbean cultures on the area, in particular the development of shops, markets, cafes & restaurants, shebeens, nightclubs & entertainment which featured Caribbean food & music; development of All Saints Road; Mutual self-help organisations, e.g. ‘pardner’ schemes; Racism & policing; The Notting Hill Riots 1958; murder of Kelso Cochrane & the reaction of the local community; impact of anti-immigrant groups Oswald Mosley’s Union Movement & his 1959 election campaign; Black activism in the Notting Hill area; Claudia Jones & the West Indian Gazette; The 1959 Caribbean Carnival & the later development of the Notting Hill Carnival; Frank Crichlow & the Mangrove Restaurant; The British Black Panthers; The ‘Mangrove Nine’; National & regional context: Britain after the Second World War, reconstruction & demand for labour; the connection to the British Empire & Commonwealth; The ‘Swinging Sixties’; Poverty in London; Policing in London."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section A (Historic Environment)",
+                "points": [
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "State two specific features from caribbean food, shops, markets & early cafes or basement shebeens, blues parties, nightclubs & police friction, adding named W11 streets and dates."
+                  },
+                  {
+                    "label": "Q2(a) Source Utility (8m)",
+                    "text": "Evaluate Content + Notting Hill Context + Provenance (Nature, Origin, Purpose) across BOTH Sources A and B."
+                  },
+                  {
+                    "label": "Q2(b) Follow-Up (4m)",
+                    "text": "Link 1 quoted detail → 1 enquiry question → 1 specific KT 5.2 archive (RBKC Sanitary Register, MEPO 2, 1961 Census, West Indian Gazette) → exact evidence gained."
+                  }
+                ]
+              },
+              "questionSearchTerm": "all saints road"
+            },
+            {
+              "id": "kt5_1_a3",
+              "title": "Racism, Policing, the 1958 Notting Hill Riots, Kelso Cochrane & Mosley’s 1959 Campaign",
+              "dateTag": "1958–1959",
+              "lessonIndex": 18,
+              "recallPrompt": "Why did racist violence hit Notting Hill in 1958–59, and how did residents answer Kelso Cochrane’s murder and Mosley?",
+              "facts": [
+                "Before 1958, policing in London relied heavily on the 1824 Vagrancy Act (‘sus’ law) to stop Black men on suspicion while dismissing racist assaults as ordinary brawls; meanwhile, anti-immigrant groups like Colin Jordan’s White Defence League and Oswald Mosley’s Union Movement egged on ‘Teddy Boy’ gangs.",
+                "At the Old Bailey on 15 September 1958, Judge Cyril Salmon handed exemplary four-year prison sentences to nine white youths who had gone ‘hunting’ with iron bars—deterring further riots—yet London police reports still downplayed racism and MPs began arguing for immigration controls.",
+                "Convinced the 1958 riots and Kelso Cochrane’s murder would let him ride anti-immigrant anger back into Parliament, fascist leader Sir Oswald Mosley stood for his Union Movement in North Kensington in the October 1959 General Election on compulsory repatriation—finishing bottom with just 2,821 votes (8.1%) and losing his election deposit. Specification focus: Local context of Notting Hill; reasons for Caribbean migration to the area; problems of housing: houses of multiple occupation HMOs, overcrowding & slum landlords, e.g. Peter Rachman; Bruce Kenrick & the Notting Hill Housing Trust; development of Portobello Road market; Influence of Caribbean cultures on the area, in particular the development of shops, markets, cafes & restaurants, shebeens, nightclubs & entertainment which featured Caribbean food & music; development of All Saints Road; Mutual self-help organisations, e.g. ‘pardner’ schemes; Racism & policing; The Notting Hill Riots 1958; murder of Kelso Cochrane & the reaction of the local community; impact of anti-immigrant groups Oswald Mosley’s Union Movement & his 1959 election campaign; Black activism in the Notting Hill area; Claudia Jones & the West Indian Gazette; The 1959 Caribbean Carnival & the later development of the Notting Hill Carnival; Frank Crichlow & the Mangrove Restaurant; The British Black Panthers; The ‘Mangrove Nine’; National & regional context: Britain after the Second World War, reconstruction & demand for labour; the connection to the British Empire & Commonwealth; The ‘Swinging Sixties’; Poverty in London; Policing in London."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section A (Historic Environment)",
+                "points": [
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "State two specific features from racism, ‘sus’ policing & far-right agitation in w11 or justice salmon’s sentences & official denial vs reality, adding named W11 streets and dates."
+                  },
+                  {
+                    "label": "Q2(a) Source Utility (8m)",
+                    "text": "Evaluate Content + Notting Hill Context + Provenance (Nature, Origin, Purpose) across BOTH Sources A and B."
+                  },
+                  {
+                    "label": "Q2(b) Follow-Up (4m)",
+                    "text": "Link 1 quoted detail → 1 enquiry question → 1 specific KT 5.2 archive (RBKC Sanitary Register, MEPO 2, 1961 Census, West Indian Gazette) → exact evidence gained."
+                  }
+                ]
+              },
+              "questionSearchTerm": "‘sus’ law (1824 vagrancy act)"
+            }
+          ]
+        },
+        {
+          "id": "kt5_2",
+          "code": "5.2",
+          "title": "2. Knowledge, selection and use of sources for historical enquiries",
+          "dateFence": "1958–1971",
+          "outsideFenceTrap": "Section A strictly examines Notting Hill c1948–c1970 (Q1 Two Features, Q2a Source Utility, Q2b Follow-Up Archive)—never drift into Bristol or Leicester here.",
+          "linkedLessonIndices": [
+            19
+          ],
+          "anchors": [
+            {
+              "id": "kt5_2_a1",
+              "title": "KT 5.1–5.2: Black Activism & Enquiries — Claudia Jones, Carnival, Panthers, Mangrove Nine & Sources",
+              "dateTag": "1958–1971",
+              "lessonIndex": 19,
+              "recallPrompt": "How did Claudia Jones, Carnival, the British Black Panthers, and the Mangrove Nine transform Britain—and how do historians investigate Notting Hill using archival sources?",
+              "facts": [
+                "Trinidad-born journalist Claudia Jones (deported from McCarthy-era America in 1955) founded Britain’s first major commercial Black newspaper, the West Indian Gazette, in March 1958—driving Black activism in the Notting Hill area after the 1958 riots, exposing police bias over Kelso Cochrane, and lobbying against the 1962 Immigration Act.",
+                "Founded in 1968 and led from 1969 by Trinidadian PhD biochemist Altheia Jones-LeCointe with Darcus Howe and Barbara Beese, the British Black Panthers ran Saturday schools and legal defence; after PC Frank Pulley’s Notting Hill police raided Frank Crichlow’s Mangrove Restaurant twelve times in eighteen months without finding drugs, 150 protesters marched on 9 August 1970.",
+                "Historians investigate Notting Hill by cross-checking local source types (local newspapers, Caribbean community publications, council/police/housing records, resident memoirs, and photographs) against national source types (national newspapers, government records, census data, opinion polls, and television reports), evaluating strengths and limitations and selecting targeted archives for follow-up. Specification focus: Local source types: local newspapers, publications written for the Caribbean community, local council & police records, housing & employment records, oral & written memoirs of local residents, photographs; National source types: national newspapers, photographs, government records, census data, opinion polls, television reports, memoirs; Evaluating source strengths & limitations for historical enquiries; Formulating targeted follow-up questions for historical enquiries; Selecting relevant archival sources for follow-up investigations."
+              ],
+              "examLens": {
+                "lensType": "Paper 1 Section A (Historic Environment)",
+                "points": [
+                  {
+                    "label": "Q1 Two Features (4m)",
+                    "text": "State two specific features from claudia jones, the west indian gazette & ‘a people’s art’ or the british black panthers & police raids on the mangrove, adding named W11 streets and dates."
+                  },
+                  {
+                    "label": "Q2(a) Source Utility (8m)",
+                    "text": "Evaluate Content + Notting Hill Context + Provenance (Nature, Origin, Purpose) across BOTH Sources A and B."
+                  },
+                  {
+                    "label": "Q2(b) Follow-Up (4m)",
+                    "text": "Link 1 quoted detail → 1 enquiry question → 1 specific KT 5.2 archive (RBKC Sanitary Register, MEPO 2, 1961 Census, West Indian Gazette) → exact evidence gained."
+                  }
+                ]
+              },
+              "questionSearchTerm": "claudia jones"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
