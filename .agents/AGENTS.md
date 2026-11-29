@@ -11,6 +11,7 @@ STRICT RULE: NEVER use the user's school name ("Meoncross", "Meoncross School") 
 3. **Zero School Identifiers:** Never include `@meoncross.co.uk`, school phone numbers, seals, teacher surname nameplates (use `<span class="line"></span>`), family links, or the retired legacy Netlify domain.
 4. **Cover Customizer:** Wrap `<span class="school-brand-target">The History Department</span>` inside `data-department-name="The History Department"` (`?school=School+Name` / `SCHOOL_NAME`).
 5. **Sanitization Gate:** Run `node scripts/verify_sanitization.cjs` before finishing or committing.
+6. **Production Hosting (Cloudflare Only):** The History Revision Hub runs on **Cloudflare** (Pages/Workers), NOT Netlify—never propose Netlify Functions or Netlify deployments.
 
 ---
 
@@ -89,6 +90,7 @@ Read the matching `SKILL.md` in `.agents/skills/` before running specialized wor
 3. **Automated Layout, Mandatory Visual Screenshot Gate & Page-Budget Engine:**
    - Every PDF compiler must run `scripts/auto_calibrate_engine.cjs` in Puppeteer before `scripts/audit_page_budget.cjs` / `scripts/check_overflows.cjs` (`0px` overflow, `>= 95%` optimal space utilization) rather than manually hacking prose strings.
    - **Mandatory Post-Render Visual Inspection (Workbooks & SVGs):** Before reporting a new/redesigned workbook complete, render PNGs of Cover, Verso, and every bespoke Recto page and inspect via `read_file` to verify zero SVG label collisions, `d3-geo` Natural Earth coastlines (zero stick polygons), SEND `Inter` legibility, multi-perspective cover balance (never a lone imperial general), Stage 1 worked Cornell shorthand on Enquiry 1 Page 2 only, content-neutral print connectives, and uniform `8.5mm` line pitch across Verso and Recto. Pair geopolitical units with a top-pill `d3-geo` Era Atlas, and lock primary-database stages directly onto their archive while keeping core facts in prose.
+   - **Topic-Led Recto + Selective Thinking Lab:** Never lock workbooks to repeating archetypes—fix the print shell (header, Cornell bridge, neutral connectives, `8.5mm` pitch) and pick the top graphic from the lesson's concept. Keep `live_thinking_lab.js` to ~6 reusable engines on 2–3 peak debate lessons/unit (`0` on `the_shoah`), and keep `live_war_room.js` separate.
 4. **Digital Screen Ergonomics, Mobile Measure & Parallel `/swarm` Hygiene:**
    - **Above-the-Fold Discipline:** Never stack duplicate back buttons or multi-card *"How This Works"* intros above active learning workspaces; use 1-line `<details>` disclosures and dock interactive toolbars/audio (`position: sticky`) directly to the content they control.
    - **Mobile (`390px`) Line Measure & Safe Areas:** Flatten nested card padding on `<= 768px` so body prose maintains `7–10` words/line (`hyphens: none`), clear fixed bottom nav bars (`padding-bottom >= 96px`), use FA6 Free icons only, and never render unparsed `*...*` markdown in HTML views.

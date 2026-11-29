@@ -498,10 +498,12 @@ function renderBespokeRectoBody(r) {
             <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 600; margin-bottom: 2px;">${esc(r.paradoxBox.leftPrompt)}</div>
             <div class="wb-ruled-line ruled-line"></div>
             <div class="wb-ruled-line ruled-line"></div>
+            <div class="wb-ruled-line ruled-line"></div>
           </div>
           <div style="border: 1.1px solid #000000; border-radius: 3px; padding: 4px 6px;">
             <div style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900;">${esc(r.paradoxBox.rightLabel)}</div>
             <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 600; margin-bottom: 2px;">${esc(r.paradoxBox.rightPrompt)}</div>
+            <div class="wb-ruled-line ruled-line"></div>
             <div class="wb-ruled-line ruled-line"></div>
             <div class="wb-ruled-line ruled-line"></div>
           </div>

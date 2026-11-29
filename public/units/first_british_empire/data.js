@@ -6080,7 +6080,7 @@ export default {
           "author": "Historian Hilary Beckles, Caribbean Freedom (2004)",
           "extract": "“Enslaved Africans waged an unrelenting war of resistance through daily tool-breaking, cultural survival, and brilliant guerrilla warfare. In the Blue Mountains, Queen Nanny humbled seasoned British regiments and forced an empire to sign sovereign land treaties on African terms.”"
         },
-        "spectrumPrompt": "Mark an [X] on the Judgement Bar below: Was the 1739 Maroon Peace Treaty a total African triumph or a forced colonial compromise?",
+        "spectrumPrompt": "Plot [R] for Ragatz, [B] for Beckles, and [X] for your own judgement: Was the 1739 Maroon Peace Treaty a forced colonial compromise or a decisive African victory?",
         "leftPole": "Forced Compromise Protecting Planters",
         "rightPole": "Decisive Sovereign Maroon Victory",
         "question": "Underline one key phrase in each historian’s extract. Explain how Ragatz and Beckles differ about enslaved resistance in Jamaica, and justify where you placed your [X] on the 1739 Treaty bar.",
