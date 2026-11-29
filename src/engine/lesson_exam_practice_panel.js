@@ -883,7 +883,7 @@ export function initLessonExamPractice(unitId, lesson) {
 
       <!-- Footer Note -->
       <div style="text-align: center; color: #94a3b8; font-size: 0.8rem; padding-top: 12px; margin-top: 14px; border-top: 1px solid #e2e8f0;">
-        ${q.projectorFooter || `Pearson Edexcel GCSE History &bull; ${paperCode} &bull; The History Revision Hub`}
+        ${q.projectorFooter || `${String(unitId || '').startsWith('aqa_') ? 'AQA GCSE (9–1) History' : String(unitId || '').startsWith('ocr_') ? 'OCR GCSE (9–1) Ancient History' : 'Pearson Edexcel GCSE History'} &bull; ${paperCode} &bull; The History Revision Hub`}
       </div>
     `;
 

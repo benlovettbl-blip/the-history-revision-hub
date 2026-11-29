@@ -123,6 +123,42 @@ export function getStructureStrip(questionObj, marks, unitId = '') {
   <li><strong>Cause → Turning Point → Consequence [8 Marks]:</strong> Sequence events chronologically while explicitly explaining <em>how and why</em> each step caused wider tension, change, or crisis.</li>
 </ul>`;
     }
+    if (qType.includes('aqa_describe_4') || (marks === 4 && /describe two/i.test(qText))) {
+      return `<strong>4-Mark AQA ‘Describe Two Problems / Features’ Strip (8145 Paper 1A Q4):</strong>
+<ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
+  <li><strong>Point 1 [2 Marks]:</strong> Identify one valid problem, feature, or consequence [1m] + specific factual detail [1m].</li>
+  <li><strong>Point 2 [2 Marks]:</strong> Identify a second distinct point [1m] + specific factual detail [1m].</li>
+</ul>`;
+    }
+    if (qType.includes('aqa_in_what_ways_8') || (marks === 8 && /in what ways/i.test(qText))) {
+      return `<strong>8-Mark AQA ‘In What Ways Were Lives Affected?’ Strip (8145 Paper 1A Q5):</strong>
+<ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
+  <li><strong>Two Developed Impacts [6 Marks]:</strong> Explain two distinct changes or contrasting social groups backed by precise evidence.</li>
+  <li><strong>Complexity Link [2 Marks]:</strong> Show how impact changed over time or affected groups differently for Level 4 (7–8m).</li>
+</ul>`;
+    }
+    if (qType.includes('aqa_two_bullets_12') || (marks === 12 && !/how useful/i.test(qText))) {
+      return `<strong>12-Mark AQA Two-Bullet Essay Strip (8145 Paper 1A Q6 · 0 SPaG):</strong>
+<ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
+  <li><strong>Bullet 1 [4 Marks]:</strong> Explain how the first printed bullet caused the outcome using precise evidence.</li>
+  <li><strong>Bullet 2 [4 Marks]:</strong> Analyse the second printed bullet in equal depth (stick strictly to the two printed bullets).</li>
+  <li><strong>Interaction &amp; Verdict [4 Marks]:</strong> Explain how both bullets interacted and conclude which was more important.</li>
+</ul>`;
+    }
+    if (qType.includes('aqa_utility_8') || (marks === 8 && /how useful/i.test(qText))) {
+      return `<strong>8-Mark AQA Source Utility Strip (8145 Paper 2A Q1):</strong>
+<ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
+  <li><strong>Content + Own Knowledge [4 Marks]:</strong> Judge what Source A reveals and verify against contextual knowledge.</li>
+  <li><strong>Provenance [4 Marks]:</strong> Evaluate author, date, audience, and purpose + brief overall verdict.</li>
+</ul>`;
+    }
+    if (qType.includes('aqa_significance_8') || qType.includes('aqa_importance_8') || qType.includes('aqa_compare_8') || marks === 8) {
+      return `<strong>8-Mark AQA Developed Explanation Strip (8145 Paper 2A Q2/Q3 · Paper 2B Q2):</strong>
+<ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
+  <li><strong>Developed Point 1 [4 Marks]:</strong> Explain your first major point/comparison (or short-term significance) with concrete named evidence.</li>
+  <li><strong>Developed Point 2 [4 Marks]:</strong> Develop a second distinct point/comparison (or long-term impact across time) for Level 4.</li>
+</ul>`;
+    }
     if (qType.includes('aqa_historic_env_16') || (marks === 16 && (String(unitId).includes('elizabethan') || String(unitId).includes('norman')))) {
       return `<strong>16-Mark AQA Historic Environment Essay Strip (8145 Paper 2B Q4 · 0 SPaG):</strong>
 <ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
@@ -132,6 +168,12 @@ export function getStructureStrip(questionObj, marks, unitId = '') {
   <li><strong>Conclusion (Level 4 Verdict):</strong> Make a sustained judgement weighing how far the site supports the statement.</li>
 </ul>`;
     }
+    return `<strong>16-Mark (+4 SPaG) AQA Extended Essay Strip (8145 Paper 1B Q4 / Paper 2A Q4):</strong>
+<ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
+  <li><strong>Named Factor [5 Marks]:</strong> Evaluate the named factor in the statement with rich contextual proof.</li>
+  <li><strong>Two Other Factors [7 Marks]:</strong> Analyse two alternative factors (across 3+ eras on Health &amp; the People) and explain links.</li>
+  <li><strong>Sustained Verdict (+4 SPaG) [4 Marks]:</strong> Deliver a decisive judgement with accurate spelling, punctuation, and terminology.</li>
+</ul>`;
   }
 
   // 1a. Paper 2 Booklet B1/B3 Two Features Question (4 Marks: 2 × 2m in Anglo-Saxon & Norman / Henry VIII Q4a)
