@@ -1,0 +1,2969 @@
+{
+  "unit_id": "aqa_germany",
+  "lessons": {
+    "lesson_1": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Kaiser Wilhelm II",
+            "bullet": "Kaiser Wilhelm II → Personal Rule, allowing the Kaiser to appoint chancellors without parliament"
+          },
+          {
+            "hint": "character",
+            "bullet": "character → When twenty-nine-year-old Kaiser Wilhelm II became German Emperor in 1888, he brought a restless, impulsive character to the"
+          },
+          {
+            "hint": "personal rule",
+            "bullet": "personal rule → Born with a withered left arm, he overcompensated by wearing glittering military uniforms and delivering boastful speeches"
+          },
+          {
+            "hint": "imperial constitution",
+            "bullet": "imperial constitution → Concentrated executive and military authority in the monarch even though adult men voted for the Reichstag"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Rapid Industrialisation & Social Tensions → How did rapid industrialisation transform German society between 1890 and 1914?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 1.1",
+            "bullet": "Anchor specific names and dates from 1888–1890 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, German leaders acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, political control"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ reshaped everyday life by"
+          }
+        ],
+        "watch_out": "Stay inside 1888–1890 and link Kaiser Wilhelm II directly to the question with precise facts",
+        "prose_hash": "10c60c037e",
+        "prose_fp": "fe8a5b04",
+        "question_hash": "5a1d775561"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "rapid industrialisation",
+            "bullet": "rapid industrialisation → Ruhr Steel & Coal Boom, overtaking Britain in steel output by 1914"
+          },
+          {
+            "hint": "social reform",
+            "bullet": "social reform → Between 1890 and 1914, Germany underwent rapid industrialisation on a breathtaking scale"
+          },
+          {
+            "hint": "steel and chemicals",
+            "bullet": "steel and chemicals → Huge firms such as Krupp in Essen and Siemens in Berlin led Europe in steel, electrical engineering, and"
+          },
+          {
+            "hint": "urban overcrowding",
+            "bullet": "urban overcrowding → Turned Germany into Europe’s industrial powerhouse while packing millions of poorly paid workers into crowded city tenements"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Growth of Parliamentary Government & the → Why did the growth of the SPD alarm Kaiser Wilhelm II by 1912?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Kaiser Wilhelm II & the Imperial → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay inside 1890–1914 and link rapid industrialisation directly to the question with precise facts",
+        "prose_hash": "e8a5415927",
+        "prose_fp": "b8052bff",
+        "question_hash": "338e7af40d"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Social Democratic Party",
+            "bullet": "Social Democratic Party → 1912 Election Victory, making the SPD the largest party in the Reichstag"
+          },
+          {
+            "hint": "SPD",
+            "bullet": "SPD → Industrial growth swelled the ranks of the Social Democratic Party, known as the SPD"
+          },
+          {
+            "hint": "parliamentary government",
+            "bullet": "parliamentary government → Led by former woodturner August Bebel, the SPD campaigned for higher wages, shorter working hours, and genuine parliamentary"
+          },
+          {
+            "hint": "trade unions",
+            "bullet": "trade unions → Forced the Kaiser and his Chancellors to negotiate with an increasingly assertive parliament rather than rule unchallenged"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Prussian Militarism & Weltpolitik → Why did Wilhelm II embrace Prussian militarism and Weltpolitik?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Rapid Industrialisation & Social Tensions → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ordinary Germans confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, authorities secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ transformed Germany by"
+          }
+        ],
+        "watch_out": "Stay inside 1890–1912 and link Social Democratic Party directly to the question with precise facts",
+        "prose_hash": "2f38a18deb",
+        "prose_fp": "d0fd0290",
+        "question_hash": "be3f85b813"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Prussian militarism",
+            "bullet": "Prussian militarism → Weltpolitik, demanding a German \"place in the sun\""
+          },
+          {
+            "hint": "Weltpolitik",
+            "bullet": "Weltpolitik → To counter socialist demands, Wilhelm leaned heavily on Prussian militarism"
+          },
+          {
+            "hint": "colonial empire",
+            "bullet": "colonial empire → Across Germany, army officers outranked civilian politicians at court, schoolchildren paraded in patriotic festivals, and military spending consumed"
+          },
+          {
+            "hint": "nationalist distraction",
+            "bullet": "nationalist distraction → Used patriotic empire-building abroad to rally conservative voters and distract workers away from socialism at home"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Tirpitz & the Navy Laws → What were the domestic and foreign consequences of the Navy Laws?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Growth of Parliamentary Government & the → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, the state enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary families, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 1890–1911 and link Prussian militarism directly to the question with precise facts",
+        "prose_hash": "edc9a094a2",
+        "prose_fp": "60ad80f7",
+        "question_hash": "801e37cecb"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Navy Laws",
+            "bullet": "Navy Laws → Five Navy Laws, funding a huge High Seas Fleet and debts"
+          },
+          {
+            "hint": "Admiral Tirpitz",
+            "bullet": "Admiral Tirpitz → The centrepiece of Weltpolitik was naval expansion driven by Grand Admiral Alfred von Tirpitz"
+          },
+          {
+            "hint": "High Seas Fleet",
+            "bullet": "High Seas Fleet → Between 1898 and 1912, Tirpitz persuaded the Reichstag to pass five Navy Laws authorising dozens of battleships, cruisers"
+          },
+          {
+            "hint": "tax crisis",
+            "bullet": "tax crisis → Sparked an expensive Dreadnought race with Britain and plunged Imperial Germany into deep debt by 1914"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 1.2",
+            "bullet": "KT 1.2 → How did the First World War destroy the Kaiser’s empire and give birth to the Weimar"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Prussian Militarism & Weltpolitik → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1898–1912 and link Navy Laws directly to the question with precise facts",
+        "prose_hash": "a914f1d86a",
+        "prose_fp": "d2e4f89e",
+        "question_hash": "a5086bbfda"
+      }
+    ],
+    "lesson_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "First World War",
+            "bullet": "First World War → Turnip Winter, starving civilians under the British naval blockade"
+          },
+          {
+            "hint": "war weariness",
+            "bullet": "war weariness → Patriotic cheers in August 1914 soon faded as the First World War bogged down into bloody trench slaughter"
+          },
+          {
+            "hint": "economic problems",
+            "bullet": "economic problems → Over two million German soldiers were killed and four million wounded"
+          },
+          {
+            "hint": "British naval blockade",
+            "bullet": "British naval blockade → Exhausted German industry, bankrupted state finances, and turned patriotic 1914 enthusiasm into desperate hunger"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "The 1918 Kiel Mutiny & German → How did the October 1918 Kiel Mutiny spark a nationwide revolution?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 1.2",
+            "bullet": "Anchor specific names and dates from 1914–1918 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ordinary Germans confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, authorities secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ transformed Germany by"
+          }
+        ],
+        "watch_out": "Stay inside 1914–1918 and link First World War directly to the question with precise facts",
+        "prose_hash": "b1e2e32a48",
+        "prose_fp": "7307daf2",
+        "question_hash": "bb7131f0f2"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "1918 Kiel Mutiny",
+            "bullet": "1918 Kiel Mutiny → Kiel Mutiny, refusing a suicidal naval attack on Britain"
+          },
+          {
+            "hint": "revolution",
+            "bullet": "revolution → By autumn 1918, Allied tanks and fresh American armies were pushing German troops steadily backward on the Western"
+          },
+          {
+            "hint": "workers and soldiers councils",
+            "bullet": "workers and soldiers councils → General Erich Ludendorff admitted defeat privately, urging the Kaiser to appoint civilian politicians to seek peace"
+          },
+          {
+            "hint": "Bavaria",
+            "bullet": "Bavaria → Spread mutiny and socialist councils from naval ports to Munich and Berlin within ten days"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Abdication of Kaiser Wilhelm II & → Why was Kaiser Wilhelm II forced to abdicate on 9 November 1918?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to War Weariness, Blockade & Economic Collapse → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, the state enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary families, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside October–November 1918 and link 1918 Kiel Mutiny directly to the question with precise facts",
+        "prose_hash": "6494c750e8",
+        "prose_fp": "2bc82b1a",
+        "question_hash": "b12ca2206b"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "abdication of Kaiser Wilhelm",
+            "bullet": "abdication of Kaiser Wilhelm → Abdication Announcement, ending Hohenzollern monarchy"
+          },
+          {
+            "hint": "end of the monarchy",
+            "bullet": "end of the monarchy → On 9 November 1918, hundreds of thousands of striking workers poured into central Berlin, joined by mutinous army"
+          },
+          {
+            "hint": "Philipp Scheidemann",
+            "bullet": "Philipp Scheidemann → At army headquarters in Spa, generals warned Wilhelm bluntly that soldiers would no longer march on Berlin to"
+          },
+          {
+            "hint": "Friedrich Ebert",
+            "bullet": "Friedrich Ebert → Left SPD leader Friedrich Ebert heading an emergency republic before communists could seize Berlin"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "The Armistice & the \"Stab in → Why did the November 1918 armistice fuel the \"stab in the back\" myth?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to The 1918 Kiel Mutiny & German → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 9 November 1918 and link abdication of Kaiser Wilhelm directly to the question with precise facts",
+        "prose_hash": "85a9aec276",
+        "prose_fp": "7df63db1",
+        "question_hash": "62b2b77395"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "November 1918 armistice",
+            "bullet": "November 1918 armistice → November 1918 Armistice, twisted by generals into the Dolchstoss myth"
+          },
+          {
+            "hint": "stab in the back",
+            "bullet": "stab in the back → Two days after the Kaiser fled, civilian politician Matthias Erzberger signed the November 1918 armistice in a French"
+          },
+          {
+            "hint": "Dolchstoss",
+            "bullet": "Dolchstoss → Germany had no military choice: its allies Austria-Hungary and Turkey had surrendered, and starving regiments could no longer"
+          },
+          {
+            "hint": "November Criminals",
+            "bullet": "November Criminals → Poisoned democracy from day one by blaming civilian politicians instead of the defeated generals"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Creation of the Weimar Republic → How was the Weimar Republic created amidst the chaos of early 1919?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Abdication of Kaiser Wilhelm II & → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, German leaders acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, political control"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ reshaped everyday life by"
+          }
+        ],
+        "watch_out": "Stay inside 11 November 1918 and link November 1918 armistice directly to the question with precise facts",
+        "prose_hash": "0fcc85050e",
+        "prose_fp": "ad03a12f",
+        "question_hash": "0a366a3d41"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Weimar Republic",
+            "bullet": "Weimar Republic → January 1919 Elections, giving democratic parties a 76% majority"
+          },
+          {
+            "hint": "creation of the Weimar",
+            "bullet": "creation of the Weimar → Faced with street riots and food shortages, interim leader Friedrich Ebert made urgent deals to keep Germany running"
+          },
+          {
+            "hint": "Ebert-Groener Pact",
+            "bullet": "Ebert-Groener Pact → In the secret Ebert-Groener Pact, army general Wilhelm Groener promised military support against radical communists in return for"
+          },
+          {
+            "hint": "womens vote",
+            "bullet": "womens vote → Launched Europe’s most democratic constitution yet depended from birth on conservative army generals for survival"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 1.3",
+            "bullet": "KT 1.3 → Why did the Weimar Republic almost collapse during the crisis years of 1919 to 1923?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to The Armistice & the \"Stab in → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay inside January–February 1919 and link Weimar Republic directly to the question with precise facts",
+        "prose_hash": "4a8116f207",
+        "prose_fp": "c3e23463",
+        "question_hash": "effa31864d"
+      }
+    ],
+    "lesson_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Weimar Constitution",
+            "bullet": "Weimar Constitution → Proportional Representation & Article 48, splitting parliament and allowing decree rule"
+          },
+          {
+            "hint": "President",
+            "bullet": "President → Signed in August 1919, the Weimar Constitution was among the most democratic charters in the world"
+          },
+          {
+            "hint": "Chancellor",
+            "bullet": "Chancellor → All men and women aged twenty and over could vote, enjoying free speech, religious freedom, and equal legal"
+          },
+          {
+            "hint": "proportional representation",
+            "bullet": "proportional representation → Guaranteed modern rights and free elections yet created fragile coalitions and emergency presidential loopholes"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Impact of the Treaty of Versailles → Why did the terms of the Treaty of Versailles outrage Germans in 1919?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 1.3",
+            "bullet": "Anchor specific names and dates from August 1919 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside August 1919 and link Weimar Constitution directly to the question with precise facts",
+        "prose_hash": "9d35fdc9c3",
+        "prose_fp": "a53806ea",
+        "question_hash": "912a6a716d"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Treaty of Versailles",
+            "bullet": "Treaty of Versailles → Article 231 War Guilt & £6.6 Billion Reparations, sparking furious German outrage"
+          },
+          {
+            "hint": "territorial",
+            "bullet": "territorial → On 28 June 1919, German ministers signed the Treaty of Versailles without negotiation, calling it a \"Diktat\" or"
+          },
+          {
+            "hint": "military",
+            "bullet": "military → Its territorial terms stripped thirteen per cent of German land and all overseas colonies"
+          },
+          {
+            "hint": "war guilt",
+            "bullet": "war guilt → Branded Weimar democrats as traitors who accepted a dictated peace that stripped German land, arms, and pride"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Spartacist Uprising & Kapp Putsch → How did the Spartacist Uprising and Kapp Putsch threaten the republic?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Weimar Constitution: Strengths & Weaknesses → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, German leaders acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, political control"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ reshaped everyday life by"
+          }
+        ],
+        "watch_out": "Stay inside June 1919 and link Treaty of Versailles directly to the question with precise facts",
+        "prose_hash": "6e5bad4946",
+        "prose_fp": "350b1c78",
+        "question_hash": "11ddcf3968"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "political uprisings",
+            "bullet": "political uprisings → Violent Political Uprisings, testing Weimar from both communists and right-wing rebels"
+          },
+          {
+            "hint": "Spartacist Uprising",
+            "bullet": "Spartacist Uprising → Bitter political uprisings immediately battered the young republic from both extremes"
+          },
+          {
+            "hint": "Kapp Putsch",
+            "bullet": "Kapp Putsch → In January 1919, revolutionary communists led by Rosa Luxemburg and Karl Liebknecht launched the Spartacist Uprising, seizing Berlin’s"
+          },
+          {
+            "hint": "Freikorps",
+            "bullet": "Freikorps → Exposed how the army crushed left-wing workers brutally yet refused to fire on right-wing rebels"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Occupation of the Ruhr & Hyperinflation → How did the 1923 Occupation of the Ruhr cause the hyperinflation crisis?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Impact of the Treaty of Versailles → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay inside 1919–1920 and link political uprisings directly to the question with precise facts",
+        "prose_hash": "a5b7a6e235",
+        "prose_fp": "a9f499fc",
+        "question_hash": "e1e1997e4f"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Occupation of the Ruhr",
+            "bullet": "Occupation of the Ruhr → Passive Resistance & Banknote Printing, driving bread to 200 billion marks"
+          },
+          {
+            "hint": "hyperinflation crisis",
+            "bullet": "hyperinflation crisis → In January 1923, Germany fell behind on timber and coal reparations"
+          },
+          {
+            "hint": "passive resistance",
+            "bullet": "passive resistance → Sixty thousand French and Belgian troops marched into Germany’s industrial heartland in the Occupation of the Ruhr"
+          },
+          {
+            "hint": "middle-class ruin",
+            "bullet": "middle-class ruin → Wiped out life savings overnight and alienated loyal middle-class citizens from the Weimar Republic"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Adolf Hitler & the Munich Putsch → Why did the 1923 Munich Putsch fail, yet still benefit Adolf Hitler?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Spartacist Uprising & Kapp Putsch → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ordinary Germans confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, authorities secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ transformed Germany by"
+          }
+        ],
+        "watch_out": "Stay inside January–November 1923 and link Occupation of the Ruhr directly to the question with precise facts",
+        "prose_hash": "81cd3a9f9f",
+        "prose_fp": "8f122047",
+        "question_hash": "bdc7eaea33"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Munich Putsch",
+            "bullet": "Munich Putsch → Beer Hall Coup Attempt, failing in Munich yet giving Hitler national publicity"
+          },
+          {
+            "hint": "Adolf Hitler",
+            "bullet": "Adolf Hitler → Sensing Weimar’s collapse during peak hyperinflation, Adolf Hitler and his small Nazi Party struck on 8 November 1923"
+          },
+          {
+            "hint": "Landsberg Prison",
+            "bullet": "Landsberg Prison → Hitler stormed a Munich beer hall with armed SA followers and war hero General Ludendorff"
+          },
+          {
+            "hint": "Mein Kampf",
+            "bullet": "Mein Kampf → Convinced Hitler to abandon violent coups and instead win power legally through elections"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 1.4",
+            "bullet": "KT 1.4 → How far were the years 1924 to 1929 a genuine \"Golden Age\" for the Weimar Republic?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Occupation of the Ruhr & Hyperinflation → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, the state enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary families, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 8–9 November 1923 and link Munich Putsch directly to the question with precise facts",
+        "prose_hash": "889e1699f1",
+        "prose_fp": "3d4d0604",
+        "question_hash": "fde3cd6351"
+      }
+    ],
+    "lesson_4": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Gustav Stresemann",
+            "bullet": "Gustav Stresemann → Rentenmark Launch, halting hyperinflation and restoring price stability"
+          },
+          {
+            "hint": "economic recovery",
+            "bullet": "economic recovery → In August 1923, pragmatic politician Gustav Stresemann became Chancellor during Germany’s darkest economic hour"
+          },
+          {
+            "hint": "Rentenmark",
+            "bullet": "Rentenmark → He held the Chancellorship for just one hundred days, then served as Foreign Minister until his death in"
+          },
+          {
+            "hint": "ending passive resistance",
+            "bullet": "ending passive resistance → Stopped runaway inflation overnight and created the stability needed to renegotiate reparations abroad"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "The Dawes Plan & Young Plan → Why were the Dawes and Young Plans both a triumph and a risk?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 1.4",
+            "bullet": "Anchor specific names and dates from Autumn 1923 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay inside Autumn 1923 and link Gustav Stresemann directly to the question with precise facts",
+        "prose_hash": "7db806980f",
+        "prose_fp": "ef0f6a6f",
+        "question_hash": "ddc26fbe02"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Dawes Plan",
+            "bullet": "Dawes Plan → 800 Million Gold Marks in US Loans, reviving factories yet creating deep dependence"
+          },
+          {
+            "hint": "Young Plan",
+            "bullet": "Young Plan → To restart German industry, Stresemann negotiated the Dawes Plan in 1924 with American banker Charles Dawes"
+          },
+          {
+            "hint": "US loans",
+            "bullet": "US loans → Annual reparations payments were lowered to affordable levels, French troops agreed to leave the Ruhr, and US banks"
+          },
+          {
+            "hint": "dancing on a volcano",
+            "bullet": "dancing on a volcano → Powered industrial output past 1913 levels while leaving German prosperity dangerously hooked on short-term Wall Street credit"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "International Rehabilitation: Locarno, League & Kellogg-Briand → How did Stresemann achieve international rehabilitation from 1925 to 1928?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Gustav Stresemann & the Rentenmark → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ordinary Germans confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, authorities secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ transformed Germany by"
+          }
+        ],
+        "watch_out": "Stay inside 1924 & 1929 and link Dawes Plan directly to the question with precise facts",
+        "prose_hash": "2e8faf5a5b",
+        "prose_fp": "aae690ea",
+        "question_hash": "740ae888f0"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "international rehabilitation",
+            "bullet": "international rehabilitation → Locarno Pact & League Entry, restoring Germany as a great power"
+          },
+          {
+            "hint": "Locarno Pact",
+            "bullet": "Locarno Pact → Alongside economic stabilisation, Stresemann achieved Germany’s international rehabilitation through patient diplomacy rather than defiance"
+          },
+          {
+            "hint": "League of Nations",
+            "bullet": "League of Nations → In the Locarno Pact of 1925, Germany voluntarily accepted its western Versailles borders with France and Belgium, promising"
+          },
+          {
+            "hint": "Kellogg-Briand Pact",
+            "bullet": "Kellogg-Briand Pact → Ended Germany’s postwar isolation and secured early Allied troop withdrawal from the Rhineland"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Weimar Culture: Bauhaus, Cinema & Cabaret → How did Weimar culture transform architecture, cinema, and nightlife?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to The Dawes Plan & Young Plan → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, the state enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary families, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 1925–1928 and link international rehabilitation directly to the question with precise facts",
+        "prose_hash": "2090939526",
+        "prose_fp": "7fe9b95f",
+        "question_hash": "64f77f55fc"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Weimar culture",
+            "bullet": "Weimar culture → Ending Imperial Censorship, unleashing world-famous modernist arts in Berlin"
+          },
+          {
+            "hint": "Bauhaus architecture",
+            "bullet": "Bauhaus architecture → Freed from the Kaiser’s strict censorship, Weimar culture exploded into a burst of bold experimentation"
+          },
+          {
+            "hint": "cinema",
+            "bullet": "cinema → Architect Walter Gropius founded the Bauhaus architecture movement in Weimar and Dessau"
+          },
+          {
+            "hint": "cabaret",
+            "bullet": "cabaret → Made Berlin Europe’s boldest creative capital while widening cultural divides between modern cities and conservative villages"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Traditionalist Opposition & Hidden Cracks → Why did traditionalist opposition and economic cracks threaten Weimar by 1929?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to International Rehabilitation: Locarno, League & Kellogg-Briand → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1924–1929 and link Weimar culture directly to the question with precise facts",
+        "prose_hash": "a87346ca26",
+        "prose_fp": "514a84d4",
+        "question_hash": "0e98602a17"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "traditionalist opposition",
+            "bullet": "traditionalist opposition → Traditionalist Opposition & Farm Slump, exposing fragile foundations by 1929"
+          },
+          {
+            "hint": "cultural backlash",
+            "bullet": "cultural backlash → Beneath the glitter of Berlin’s \"Golden Twenties\", fierce traditionalist opposition simmered across small towns and rural villages"
+          },
+          {
+            "hint": "farming slump",
+            "bullet": "farming slump → Conservative churches, nationalist veterans, and right-wing parties such as the DNVP condemned cabaret, jazz, and Bauhaus buildings as"
+          },
+          {
+            "hint": "Hindenburg elected",
+            "bullet": "Hindenburg elected → Showed that millions of conservative, rural, and nationalist Germans still rejected Weimar values even during prosperity"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 2.1",
+            "bullet": "KT 2.1 → How did the Wall Street Crash and Great Depression destroy faith in Weimar democracy?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Weimar Culture: Bauhaus, Cinema & Cabaret → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, German leaders acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, political control"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ reshaped everyday life by"
+          }
+        ],
+        "watch_out": "Stay inside 1925–1929 and link traditionalist opposition directly to the question with precise facts",
+        "prose_hash": "4816cbb7ab",
+        "prose_fp": "7f522825",
+        "question_hash": "cf0bed21c2"
+      }
+    ],
+    "lesson_5": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Wall Street Crash",
+            "bullet": "Wall Street Crash → US Loan Recalls, pulling billions out of German factories"
+          },
+          {
+            "hint": "Great Depression",
+            "bullet": "Great Depression → Three weeks after Gustav Stresemann died, his warning about \"dancing on a volcano\" came brutally true"
+          },
+          {
+            "hint": "US loan recalls",
+            "bullet": "US loan recalls → In October 1929, share prices collapsed in New York during the Wall Street Crash, launching the worldwide Great"
+          },
+          {
+            "hint": "export collapse",
+            "bullet": "export collapse → Triggered an immediate domino collapse across Germany’s loan-dependent economy"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Bank Failures, 6 Million Unemployed & → How did bank failures and mass unemployment affect German families by 1932?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 2.1",
+            "bullet": "Anchor specific names and dates from October 1929 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, the state enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary families, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside October 1929 and link Wall Street Crash directly to the question with precise facts",
+        "prose_hash": "2d1cb8f426",
+        "prose_fp": "cd7a2dd2",
+        "question_hash": "505f9b7dd7"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "bank failures",
+            "bullet": "bank failures → 6 Million Unemployed, leaving one in three German workers jobless"
+          },
+          {
+            "hint": "mass unemployment reaching 6",
+            "bullet": "mass unemployment reaching 6 → Economic panic escalated into major bank failures in July 1931 when the giant Danat Bank collapsed"
+          },
+          {
+            "hint": "homelessness",
+            "bullet": "homelessness → Terrified savers queued down Berlin streets to pull out their money, forcing thousands of small workshops and shops"
+          },
+          {
+            "hint": "soup kitchens",
+            "bullet": "soup kitchens → Turned respectable working and middle-class families into desperate voters searching for radical promises"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Collapse of Müller & Brüning’s \"Hunger\" → Why did the governments of Müller and Brüning fail to solve the Depression?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to The Wall Street Crash & US → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1930–1932 and link bank failures directly to the question with precise facts",
+        "prose_hash": "f61532f43d",
+        "prose_fp": "839e0ba0",
+        "question_hash": "51c5dccbb9"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Weimar governments",
+            "bullet": "Weimar governments → Grand Coalition Split, ending working parliamentary majorities"
+          },
+          {
+            "hint": "Müller",
+            "bullet": "Müller → Germany’s Weimar governments proved tragically unable to deal with the Depression"
+          },
+          {
+            "hint": "Brüning",
+            "bullet": "Brüning → In March 1930, SPD Chancellor Hermann Müller led the last cabinet backed by a Reichstag majority"
+          },
+          {
+            "hint": "benefit cuts",
+            "bullet": "benefit cuts → Left Germany without a functioning parliamentary majority and taught voters that democracy could not feed them"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Growing Reliance on Article 48 Decrees → How did reliance on Article 48 weaken democracy from 1930 to 1932?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Bank Failures, 6 Million Unemployed & → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, German leaders acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, political control"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ reshaped everyday life by"
+          }
+        ],
+        "watch_out": "Stay inside March 1930–May 1932 and link Weimar governments directly to the question with precise facts",
+        "prose_hash": "4bba4e0d83",
+        "prose_fp": "4140c6b2",
+        "question_hash": "4e07e42329"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "reliance on Article 48",
+            "bullet": "reliance on Article 48 → Presidential Decree Rule, turning Weimar into an authoritarian system by 1932"
+          },
+          {
+            "hint": "Papen",
+            "bullet": "Papen → When the Reichstag rejected Brüning’s harsh budget in July 1930, he turned directly to President Hindenburg’s emergency powers"
+          },
+          {
+            "hint": "Schleicher",
+            "bullet": "Schleicher → Between 1930 and 1932, Germany slipped from democracy into presidential rule through heavy reliance on Article 48"
+          },
+          {
+            "hint": "Reichstag bypassed",
+            "bullet": "Reichstag bypassed → Habituated Germans to unelected rule from above even before Adolf Hitler reached office"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Political Polarisation & Rise of Extremists → Why did the failure of Weimar governments push voters toward extreme parties?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Collapse of Müller & Brüning’s \"Hunger\" → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay inside 1930–1932 and link reliance on Article 48 directly to the question with precise facts",
+        "prose_hash": "a75a97f6fc",
+        "prose_fp": "c58a7517",
+        "question_hash": "346253814b"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "political polarisation",
+            "bullet": "political polarisation → Collapse of Moderate Parties, sending millions toward Nazis and Communists"
+          },
+          {
+            "hint": "collapse of moderate parties",
+            "bullet": "collapse of moderate parties → As four successive Weimar cabinets failed to reopen factories or restore lost savings, public trust in moderate democratic"
+          },
+          {
+            "hint": "street battles",
+            "bullet": "street battles → Middle-class shopkeepers, indebted farmers, and starving city workers concluded that parliamentary debating clubs cared nothing for ordinary suffering"
+          },
+          {
+            "hint": "extremist surge",
+            "bullet": "extremist surge → Prepared the ground for Hitler’s mass electoral breakthroughs and street violence"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 2.2",
+            "bullet": "KT 2.2 → Why did millions of Germans from different social groups vote for Adolf Hitler by 1932?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Growing Reliance on Article 48 Decrees → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ordinary Germans confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, authorities secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ transformed Germany by"
+          }
+        ],
+        "watch_out": "Stay inside 1930–1932 and link political polarisation directly to the question with precise facts",
+        "prose_hash": "730e2e8420",
+        "prose_fp": "8fefb602",
+        "question_hash": "03d367c2e2"
+      }
+    ],
+    "lesson_6": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "appeal of Adolf Hitler",
+            "bullet": "appeal of Adolf Hitler → Charismatic Oratory & Flexible Promises, tailoring Hitler’s message to every crisis"
+          },
+          {
+            "hint": "Nazi Party",
+            "bullet": "Nazi Party → Amidst the misery of the Great Depression, the personal appeal of Adolf Hitler became the Nazi Party ’s"
+          },
+          {
+            "hint": "25-Point Programme",
+            "bullet": "25-Point Programme → Unlike stiff Berlin ministers, Hitler spoke with fierce emotion as an ordinary First World War veteran"
+          },
+          {
+            "hint": "Work and Bread",
+            "bullet": "Work and Bread → Presented Hitler as a strong, decisive saviour standing above squabbling Weimar politicians"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Modern Propaganda Under Joseph Goebbels → How did Joseph Goebbels modernise Nazi propaganda after 1929?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 2.2",
+            "bullet": "Anchor specific names and dates from 1920–1932 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, German leaders acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, political control"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ reshaped everyday life by"
+          }
+        ],
+        "watch_out": "Stay inside 1920–1932 and link appeal of Adolf Hitler directly to the question with precise facts",
+        "prose_hash": "d1fca31368",
+        "prose_fp": "f6d1bff4",
+        "question_hash": "30450e4478"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "propaganda under Goebbels",
+            "bullet": "propaganda under Goebbels → \"Hitler Over Germany\" Aeroplane Tour, reaching millions via posters, film, and radio"
+          },
+          {
+            "hint": "posters and rallies",
+            "bullet": "posters and rallies → Turning Hitler’s message into millions of ballots was the work of propaganda under Goebbels"
+          },
+          {
+            "hint": "Hitler Over Germany",
+            "bullet": "Hitler Over Germany → Appointed Nazi propaganda chief in 1929, Joseph Goebbels knew desperate voters ignored dense manifestos and followed bold symbols"
+          },
+          {
+            "hint": "targeted slogans",
+            "bullet": "targeted slogans → Tailored contrasting messages to different audiences while projecting modern energy and inevitability"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "The Role of the SA → How did the SA help the Nazis win support and silence rivals?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Appeal of Adolf Hitler & the → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay inside 1929–1932 and link propaganda under Goebbels directly to the question with precise facts",
+        "prose_hash": "bc593c3262",
+        "prose_fp": "3e4425db",
+        "question_hash": "f7583e1b20"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "role of the SA",
+            "bullet": "role of the SA → 400,000 Uniformed SA Men, projecting disciplined order while beating up rivals"
+          },
+          {
+            "hint": "Ernst Röhm",
+            "bullet": "Ernst Röhm → Equally vital to the Nazi surge was the double-edged role of the SA, or Stormtroopers, led by Ernst"
+          },
+          {
+            "hint": "intimidating opponents",
+            "bullet": "intimidating opponents → By 1932, four hundred thousand brownshirts filled its ranks"
+          },
+          {
+            "hint": "projecting order",
+            "bullet": "projecting order → Frightened political opponents off the streets while impressing anxious middle-class voters seeking order"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Why Different Social Groups Backed the → Why did different social groups back the Nazis by 1932?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Modern Propaganda Under Joseph Goebbels → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ordinary Germans confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, authorities secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ transformed Germany by"
+          }
+        ],
+        "watch_out": "Stay inside 1930–1932 and link role of the SA directly to the question with precise facts",
+        "prose_hash": "11fa455561",
+        "prose_fp": "bc6ce4bd",
+        "question_hash": "b32140d8eb"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "social groups",
+            "bullet": "social groups → Broad Catch-All Appeal, drawing votes across regions, ages, and classes"
+          },
+          {
+            "hint": "backed",
+            "bullet": "backed → Unlike rivals tied to one class or church, different social groups backed the Nazis by 1932"
+          },
+          {
+            "hint": "middle classes",
+            "bullet": "middle classes → Their core support came from Protestant middle classes —shopkeepers, teachers, and clerks fearing poverty and hating Berlin cabaret"
+          },
+          {
+            "hint": "farmers",
+            "bullet": "farmers → Drew support across middle classes, farmers, industrialists, and unemployed workers to build a broad Nazi coalition"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Growth of the KPD & Fear → How did the growth of the KPD and fear of Communism help the Nazis?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to The Role of the SA → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, the state enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary families, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 1930–1932 and link social groups directly to the question with precise facts",
+        "prose_hash": "b5da48a4c4",
+        "prose_fp": "e320fd66",
+        "question_hash": "38397ff220"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "German Communist Party",
+            "bullet": "German Communist Party → 5.9 Million KPD Votes, terrifying conservative elites into backing Hitler"
+          },
+          {
+            "hint": "KPD",
+            "bullet": "KPD → The Nazis were not the only extremist party growing during the Depression"
+          },
+          {
+            "hint": "fear of Communism",
+            "bullet": "fear of Communism → Led by Ernst Thälmann, the German Communist Party drew millions of bitter jobless factory workers and miners"
+          },
+          {
+            "hint": "SPD–KPD split",
+            "bullet": "SPD–KPD split → Split left-wing opposition in half while driving fearful middle-class and wealthy Germans straight toward Hitler"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 2.3",
+            "bullet": "KT 2.3 → Why was Adolf Hitler appointed Chancellor in January 1933 when Nazi votes were actually falling?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Why Different Social Groups Backed the → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1929–1932 and link German Communist Party directly to the question with precise facts",
+        "prose_hash": "007b36e9d0",
+        "prose_fp": "1e3ade71",
+        "question_hash": "4828a50835"
+      }
+    ],
+    "lesson_7": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "electoral breakthroughs",
+            "bullet": "electoral breakthroughs → 230 Nazi Seats, making Hitler leader of Germany’s largest party"
+          },
+          {
+            "hint": "President Hindenburg",
+            "bullet": "President Hindenburg → Germany’s political earthquake began with dramatic electoral breakthroughs in 1930 and 1932"
+          },
+          {
+            "hint": "Reichstag",
+            "bullet": "Reichstag → Nazi seats leapt from twelve in 1928 to one hundred and seven in September 1930"
+          },
+          {
+            "hint": "electoral breakthroughs of 1930",
+            "bullet": "electoral breakthroughs of 1930 → Made it impossible for conservative elites to ignore Hitler any longer, even though he still lacked an overall"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Political Deadlock in the Reichstag & → Why did political deadlock grip the Reichstag despite November 1932 losses?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 2.3",
+            "bullet": "Anchor specific names and dates from 1930–July 1932 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ordinary Germans confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, authorities secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ transformed Germany by"
+          }
+        ],
+        "watch_out": "Stay inside 1930–July 1932 and link electoral breakthroughs directly to the question with precise facts",
+        "prose_hash": "1574046c27",
+        "prose_fp": "2ebdf2f8",
+        "question_hash": "2ae30dd3fa"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Franz von Papen",
+            "bullet": "Franz von Papen → 512–42 No-Confidence Vote, proving Papen could not govern parliament"
+          },
+          {
+            "hint": "political deadlock",
+            "bullet": "political deadlock → Keeping Franz von Papen in office deepened total political deadlock in the Reichstag"
+          },
+          {
+            "hint": "political deadlock in the",
+            "bullet": "political deadlock in the → Papen’s aristocratic \"Cabinet of Barons\" held almost zero parliamentary backing"
+          },
+          {
+            "hint": "November 1932 Nazi drop",
+            "bullet": "November 1932 Nazi drop → Showed both that conservative elites could not govern without Hitler AND that Nazi election momentum was fading"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Kurt von Schleicher’s Failed Chancellorship → Why did Kurt von Schleicher’s government collapse in January 1933?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Electoral Breakthroughs of 1930 & 1932 → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, the state enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary families, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside July–November 1932 and link Franz von Papen directly to the question with precise facts",
+        "prose_hash": "509c09cb41",
+        "prose_fp": "a734cb67",
+        "question_hash": "9594458e07"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Kurt von Schleicher",
+            "bullet": "Kurt von Schleicher → 57-Day Failure, leaving Hindenburg searching urgently for a new Chancellor"
+          },
+          {
+            "hint": "President Hindenburg",
+            "bullet": "President Hindenburg → In late November 1932, army general Kurt von Schleicher issued a stark warning to President Hindenburg"
+          },
+          {
+            "hint": "failed Nazi split",
+            "bullet": "failed Nazi split → Keeping unpopular Papen risked civil war between the SA and Communists—and the small army could not fight both"
+          },
+          {
+            "hint": "Hindenburgs refusal",
+            "bullet": "Hindenburgs refusal → Enraged ousted rival Franz von Papen into plotting secretly with Hitler to topple Schleicher"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Backstairs Intrigue: Papen’s Fatal Deal to → Why did Franz von Papen and conservative elites agree to make Hitler Chancellor?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Political Deadlock in the Reichstag & → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside December 1932–January 1933 and link Kurt von Schleicher directly to the question with precise facts",
+        "prose_hash": "11d1c20e22",
+        "prose_fp": "16d8e35a",
+        "question_hash": "d499d7878f"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "backstairs intrigue",
+            "bullet": "backstairs intrigue → Cologne Secret Meeting, uniting Papen and Hitler against Schleicher"
+          },
+          {
+            "hint": "Franz von Papen",
+            "bullet": "Franz von Papen → What handed Hitler power was not an election landslide, but ruthless backstairs intrigue among conservative insiders"
+          },
+          {
+            "hint": "Oskar von Hindenburg",
+            "bullet": "Oskar von Hindenburg → Humiliated by Schleicher’s betrayal, Franz von Papen met Hitler secretly at banker Kurt von Schröder’s house in Cologne"
+          },
+          {
+            "hint": "box Hitler in",
+            "bullet": "box Hitler in → Rescued a cash-strapped Nazi Party from decline and handed Hitler the keys to the German state"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Hitler Appointed Chancellor → Why did the terms of Hitler’s January 1933 appointment fail to contain him?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Kurt von Schleicher’s Failed Chancellorship → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, German leaders acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, political control"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ reshaped everyday life by"
+          }
+        ],
+        "watch_out": "Stay inside 4–29 January 1933 and link backstairs intrigue directly to the question with precise facts",
+        "prose_hash": "bce4f3420b",
+        "prose_fp": "1af61402",
+        "question_hash": "49caf72cdd"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "January 1933",
+            "bullet": "January 1933 → Legal Appointment, giving Nazis control of police and interior posts"
+          },
+          {
+            "hint": "Chancellor",
+            "bullet": "Chancellor → Shortly before midday on 30 January 1933, Hindenburg swore Adolf Hitler in as Chancellor strictly under the Weimar"
+          },
+          {
+            "hint": "Chancellor in January 1933",
+            "bullet": "Chancellor in January 1933 → That evening, tens of thousands of triumphant SA and SS men marched beneath blazing torches through Berlin’s Brandenburg"
+          },
+          {
+            "hint": "key police ministries",
+            "bullet": "key police ministries → Placed the police of Prussia and the authority of the Reich Chancellorship directly in Nazi hands"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 2.4",
+            "bullet": "KT 2.4 → How did Adolf Hitler transform a fragile coalition into an absolute dictatorship in just eighteen months?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Backstairs Intrigue: Papen’s Fatal Deal to → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay inside 30 January 1933 and link January 1933 directly to the question with precise facts",
+        "prose_hash": "bd2eed4be1",
+        "prose_fp": "963ca0b3",
+        "question_hash": "a47953f93f"
+      }
+    ],
+    "lesson_8": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "the Reichstag Fire",
+            "bullet": "the Reichstag Fire → Reichstag Fire Decree, suspending all Weimar civil freedoms"
+          },
+          {
+            "hint": "Reichstag Fire Decree",
+            "bullet": "Reichstag Fire Decree → Six days before the crucial March 1933 elections, flames engulfed Germany’s parliament building in the Reichstag Fire on"
+          },
+          {
+            "hint": "Reichstag Fire",
+            "bullet": "Reichstag Fire → Police arrested a lone Dutch council communist, Marinus van der Lubbe, inside the ruins"
+          },
+          {
+            "hint": "KPD arrests",
+            "bullet": "KPD arrests → Gave the Nazis legal emergency powers to jail thousands of Communists and rig the March 1933 election"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "The Enabling Act → How did Hitler secure the passing of the Enabling Act in March 1933?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 2.4",
+            "bullet": "Anchor specific names and dates from 27–28 February 1933 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 27–28 February 1933 and link the Reichstag Fire directly to the question with precise facts",
+        "prose_hash": "a6684ba880",
+        "prose_fp": "1eb8d9f1",
+        "question_hash": "346251ec36"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "the Enabling Act",
+            "bullet": "the Enabling Act → Enabling Act, allowing Hitler to pass laws without the Reichstag"
+          },
+          {
+            "hint": "elimination of democracy",
+            "bullet": "elimination of democracy → Determined to govern without Hindenburg’s decrees or Reichstag votes, Hitler introduced the Enabling Act on 23 March 1933"
+          },
+          {
+            "hint": "Enabling Act",
+            "bullet": "Enabling Act → Because changing the constitution required a two-thirds majority, Hitler first barred all eighty-one elected Communist deputies from entering"
+          },
+          {
+            "hint": "Kroll Opera House",
+            "bullet": "Kroll Opera House → Handed Hitler four years of total law-making power, formally ending Weimar parliamentary democracy"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Gleichschaltung: Banning Trade Unions & Political → How did Gleichschaltung turn Germany into a one-party state by July 1933?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to The Reichstag Fire & Reichstag Fire → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, German leaders acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, political control"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ reshaped everyday life by"
+          }
+        ],
+        "watch_out": "Stay inside 23 March 1933 and link the Enabling Act directly to the question with precise facts",
+        "prose_hash": "6e4d5a13e8",
+        "prose_fp": "e1b3cb47",
+        "question_hash": "f276268e3f"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Gleichschaltung",
+            "bullet": "Gleichschaltung → One-Party State, outlawing every political party except the Nazis"
+          },
+          {
+            "hint": "trade unions",
+            "bullet": "trade unions → Armed with the Enabling Act, Hitler launched Gleichschaltung —\"bringing into line\" every German institution"
+          },
+          {
+            "hint": "political parties",
+            "bullet": "political parties → In spring 1933, Nazi Reich Governors took over regional state parliaments and purged Jewish and democratic civil servants"
+          },
+          {
+            "hint": "banning of trade unions",
+            "bullet": "banning of trade unions → Brought German local governments, courts, workplaces, and politics under total Nazi coordination"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "The Night of the Long Knives → Why did Hitler order the Night of the Long Knives in June 1934?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to The Enabling Act → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay inside April–July 1933 and link Gleichschaltung directly to the question with precise facts",
+        "prose_hash": "847e6b9f0c",
+        "prose_fp": "6d625206",
+        "question_hash": "911c9767d0"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Night of the Long",
+            "bullet": "Night of the Long → Purge of Ernst Röhm & SA Leaders, winning total German Army loyalty"
+          },
+          {
+            "hint": "Ernst Röhm",
+            "bullet": "Ernst Röhm → By spring 1934, Hitler faced one remaining obstacle: his own stormtroopers"
+          },
+          {
+            "hint": "SS supremacy",
+            "bullet": "SS supremacy → SA chief Ernst Röhm commanded over three million impatient men demanding a \"second revolution\" to absorb the regular"
+          },
+          {
+            "hint": "German Army backing",
+            "bullet": "German Army backing → Eliminated Hitler’s last internal party rival and secured the gratitude of German Army generals"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Death of Hindenburg & the Army → How did the death of Hindenburg complete Hitler’s dictatorship in August 1934?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Gleichschaltung: Banning Trade Unions & Political → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ordinary Germans confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, authorities secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ transformed Germany by"
+          }
+        ],
+        "watch_out": "Stay inside 30 June 1934 and link Night of the Long directly to the question with precise facts",
+        "prose_hash": "d0a2514fcb",
+        "prose_fp": "8cb2236c",
+        "question_hash": "78a84b2e5f"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "death of Hindenburg",
+            "bullet": "death of Hindenburg → Personal Army Oath, sealing Hitler’s absolute dictatorship"
+          },
+          {
+            "hint": "Führer",
+            "bullet": "Führer → One month after the Night of the Long Knives, the final constitutional barrier fell with the death of"
+          },
+          {
+            "hint": "Army Oath",
+            "bullet": "Army Oath → Within hours, Hitler merged President and Chancellor into one supreme title: Führer and Reich Chancellor"
+          },
+          {
+            "hint": "dictatorship",
+            "bullet": "dictatorship → Removed the final constitutional check on Hitler and bound every German soldier personally to obey him"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 3.1",
+            "bullet": "KT 3.1 → Did Nazi economic policies genuinely improve German living standards between 1933 and 1945?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to The Night of the Long Knives → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, the state enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary families, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 2 August 1934 and link death of Hindenburg directly to the question with precise facts",
+        "prose_hash": "0ab03ebc2a",
+        "prose_fp": "4658de5f",
+        "question_hash": "973f6bffb6"
+      }
+    ],
+    "lesson_9": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Nazi economic policies",
+            "bullet": "Nazi economic policies → Autobahns & Compulsory RAD, cutting jobless figures rapidly by 1936"
+          },
+          {
+            "hint": "public works",
+            "bullet": "public works → Promising \"Work and Bread\" to six million jobless Germans, early Nazi economic policies funded huge public works"
+          },
+          {
+            "hint": "autobahns",
+            "bullet": "autobahns → Workers built schools, stadiums, and seven thousand kilometres of modern autobahns"
+          },
+          {
+            "hint": "Reich Labour Service",
+            "bullet": "Reich Labour Service → Put millions of unemployed men back to work while masking hidden unemployment by removing women and Jews from"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Rearmament & Göring’s Four-Year Plan → Why did Göring’s Four-Year Plan focus on rearmament and \"autarky\"?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 3.1",
+            "bullet": "Anchor specific names and dates from 1933–1936 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay inside 1933–1936 and link Nazi economic policies directly to the question with precise facts",
+        "prose_hash": "c10d2e6c51",
+        "prose_fp": "504fa3ae",
+        "question_hash": "347e29a783"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "rearmament",
+            "bullet": "rearmament → Four-Year Plan, ordering Germany to prepare for war within four years"
+          },
+          {
+            "hint": "Görings Four-Year Plan",
+            "bullet": "Görings Four-Year Plan → The biggest engine cutting German unemployment was massive rearmament"
+          },
+          {
+            "hint": "self-sufficiency",
+            "bullet": "self-sufficiency → Defying the Treaty of Versailles in 1935, Hitler reintroduced military conscription"
+          },
+          {
+            "hint": "guns before butter",
+            "bullet": "guns before butter → Eliminated unemployment completely through military conscription and arms factories while squeezing civilian consumer goods"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Workers Under the DAF, Strength Through → How did the DAF, Strength Through Joy, and Beauty of Labour change workers’ lives?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Public Works, RAD & Schacht’s New → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ordinary Germans confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, authorities secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ transformed Germany by"
+          }
+        ],
+        "watch_out": "Stay inside 1935–1939 and link rearmament directly to the question with precise facts",
+        "prose_hash": "b72f4d7d96",
+        "prose_fp": "ffb6eb31",
+        "question_hash": "45b764a1ff"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "German Labour Front",
+            "bullet": "German Labour Front → Lost Trade Unions vs KdF Perks, trading freedom for cheap leisure and steady jobs"
+          },
+          {
+            "hint": "DAF",
+            "bullet": "DAF → With independent trade unions outlawed in 1933, German workers belonged to the German Labour Front, or DAF, run"
+          },
+          {
+            "hint": "Strength Through Joy",
+            "bullet": "Strength Through Joy → Strikes were illegal, wages stayed tightly frozen near Depression levels, and workers needed a state workbook to change"
+          },
+          {
+            "hint": "KdF",
+            "bullet": "KdF → Kept workers quiet through subsidised holidays and brighter canteens even as hours lengthened and strikes vanished"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Impact of the Second World War → How did the Second World War bring rationing and total war to Germany?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Rearmament & Göring’s Four-Year Plan → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, the state enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary families, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 1933–1939 and link German Labour Front directly to the question with precise facts",
+        "prose_hash": "ba6e551a74",
+        "prose_fp": "48dc51e5",
+        "question_hash": "8883e6fb8a"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Second World War",
+            "bullet": "Second World War → Stalingrad Defeat, plunging Germany into harsh Total War mobilisation"
+          },
+          {
+            "hint": "rationing",
+            "bullet": "rationing → When Germany invaded Poland in September 1939, launching the Second World War, civilians felt the shock immediately through"
+          },
+          {
+            "hint": "labour shortages",
+            "bullet": "labour shortages → Families needed paper coupons for meat, butter, bread, soap, and clothes, while hot water was restricted to two"
+          },
+          {
+            "hint": "total war",
+            "bullet": "total war → Shattered pre-war illusions of easy conquest as consumer goods vanished and factories ran day and night"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Allied Bombing, Refugees & Total Collapse → How did Allied bombing and refugee crises shatter life in Germany by 1945?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Workers Under the DAF, Strength Through → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1939–1943 and link Second World War directly to the question with precise facts",
+        "prose_hash": "bccf38b81f",
+        "prose_fp": "925f0e73",
+        "question_hash": "a253cc6262"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Allied bombing",
+            "bullet": "Allied bombing → Allied Bombing Raids & Red Army Advance, shattering German cities by 1945"
+          },
+          {
+            "hint": "refugees",
+            "bullet": "refugees → From 1942 onward, relentless Allied bombing brought the full horror of war directly into German towns"
+          },
+          {
+            "hint": "Hamburg and Dresden",
+            "bullet": "Hamburg and Dresden → British RAF night raids and American daytime fleets targeted factories, railways, and urban centres to break German morale"
+          },
+          {
+            "hint": "Volkssturm collapse",
+            "bullet": "Volkssturm collapse → Left Germany’s cities in smoking ruins, killed half a million civilians, and ended the Nazi regime in May"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 3.2",
+            "bullet": "KT 3.2 → How successfully did the Nazis reshape family life, young minds, and Christian churches?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Impact of the Second World War → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, German leaders acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, political control"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ reshaped everyday life by"
+          }
+        ],
+        "watch_out": "Stay inside 1943–May 1945 and link Allied bombing directly to the question with precise facts",
+        "prose_hash": "3651cc42b5",
+        "prose_fp": "26a4563b",
+        "question_hash": "c4f0cc19cb"
+      }
+    ],
+    "lesson_10": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "family",
+            "bullet": "family → Marriage Loans & Mother’s Cross, rewarding large \"Aryan\" families"
+          },
+          {
+            "hint": "Kinder, Küche, Kirche",
+            "bullet": "Kinder, Küche, Kirche → Rejecting Weimar’s independent \"New Woman\", Nazi leaders insisted a woman’s supreme family duty lay in Kinder, Küche, Kirche"
+          },
+          {
+            "hint": "marriage loans",
+            "bullet": "marriage loans → Female doctors, judges, and senior civil servants were dismissed from 1933, while female university places dropped to ten"
+          },
+          {
+            "hint": "Mothers Cross",
+            "bullet": "Mothers Cross → Pushed women out of top professions to raise healthy future soldiers and housewives"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Limits & Wartime Reversal of Policies → Why did Nazi policies toward women undergo a major wartime reversal?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 3.2",
+            "bullet": "Anchor specific names and dates from 1933–1939 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, the state enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary families, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 1933–1939 and link family directly to the question with precise facts",
+        "prose_hash": "63737cb385",
+        "prose_fp": "03d9c06f",
+        "question_hash": "2aa8bc256e"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "women",
+            "bullet": "women → Wartime Labour Shortages, forcing the Nazis to reverse their own ideals"
+          },
+          {
+            "hint": "wartime reversal",
+            "bullet": "wartime reversal → Although German births rose from 970,000 in 1933 to 1.41 million by 1939, Nazi policies on women faced"
+          },
+          {
+            "hint": "1937 Duty Year",
+            "bullet": "1937 Duty Year → Ironically, the shift started even before war began"
+          },
+          {
+            "hint": "munitions factories",
+            "bullet": "munitions factories → Proved economic and military necessity overrode Nazi gender ideology once war drained German manpower"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Education: Teachers & the Nazi Curriculum → How did the Nazis control teachers and rewrite the school curriculum?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Women & the Family: Kinder, Küche → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1937–1945 and link women directly to the question with precise facts",
+        "prose_hash": "c370732619",
+        "prose_fp": "746d8d26",
+        "question_hash": "95bbb03984"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "youth",
+            "bullet": "youth → Rewritten Textbooks & Race Studies, turning classrooms into propaganda centres"
+          },
+          {
+            "hint": "teachers",
+            "bullet": "teachers → Hitler boasted that whoever controlled German youth owned the future"
+          },
+          {
+            "hint": "Nazi curriculum",
+            "bullet": "Nazi curriculum → Education Minister Bernhard Rust swiftly purged Jewish and politically unreliable teachers, sending remaining staff on training camps"
+          },
+          {
+            "hint": "education",
+            "bullet": "education → Indoctrinated a whole generation from age six so children obeyed Hitler even above their own parents"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Hitler Youth & the League of → How did the Hitler Youth and League of German Maidens prepare boys and girls?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Limits & Wartime Reversal of Policies → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, German leaders acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, political control"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ reshaped everyday life by"
+          }
+        ],
+        "watch_out": "Stay inside 1933–1945 and link youth directly to the question with precise facts",
+        "prose_hash": "31aa3222f0",
+        "prose_fp": "fe1d27c0",
+        "question_hash": "5a5d8c2e49"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Hitler Youth",
+            "bullet": "Hitler Youth → Compulsory Membership, enrolling 8 million young Germans"
+          },
+          {
+            "hint": "League of German Maidens",
+            "bullet": "League of German Maidens → Outside school, the Nazis banned rival Scout, church, and sports clubs, funnelling children into Baldur von Schirach’s youth"
+          },
+          {
+            "hint": "BDM",
+            "bullet": "BDM → Membership reached eight million after laws in 1936 and 1939 made joining compulsory"
+          },
+          {
+            "hint": "military drill",
+            "bullet": "military drill → Filled children’s evenings and weekends with camping, drill, and loyalty to Hitler—though compulsion bred growing boredom and teenage"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Control of Religion: Concordat, Reich Church → How did the Nazis try to control Catholic and Protestant churches?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Education: Teachers & the Nazi Curriculum → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay inside 1933–1945 and link Hitler Youth directly to the question with precise facts",
+        "prose_hash": "25944d4a93",
+        "prose_fp": "33589215",
+        "question_hash": "6427a1a0e0"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "control of religion",
+            "bullet": "control of religion → Concordat vs Confessional Church, exposing limits of Nazi control"
+          },
+          {
+            "hint": "Concordat",
+            "bullet": "Concordat → Because over ninety per cent of Germans were Christian, Nazi control of religion began cautiously"
+          },
+          {
+            "hint": "Catholic Church",
+            "bullet": "Catholic Church → In July 1933, Hitler signed the Concordat with the Catholic Church"
+          },
+          {
+            "hint": "Reich Church",
+            "bullet": "Reich Church → Forced Hitler to tread carefully around deeply held Christian beliefs even as Nazi police jailed brave dissenting pastors"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 3.3",
+            "bullet": "KT 3.3 → How did Nazi racial persecution escalate from discrimination in 1933 to mass murder in the Final"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Hitler Youth & the League of → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ordinary Germans confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, authorities secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ transformed Germany by"
+          }
+        ],
+        "watch_out": "Stay inside 1933–1945 and link control of religion directly to the question with precise facts",
+        "prose_hash": "6e0592294a",
+        "prose_fp": "9726927c",
+        "question_hash": "52216b32e2"
+      }
+    ],
+    "lesson_11": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Nazi racial ideology",
+            "bullet": "Nazi racial ideology → Sterilisation Law & T4 Programme, murdering disabled patients"
+          },
+          {
+            "hint": "Aryan master race",
+            "bullet": "Aryan master race → At the heart of Nazi racial ideology lay the false myth that Germanic people formed a superior \"Aryan\""
+          },
+          {
+            "hint": "eugenics",
+            "bullet": "eugenics → Embracing brutal eugenics, the regime targeted disabled people first"
+          },
+          {
+            "hint": "T4 programme",
+            "bullet": "T4 programme → Turned false racial science into state-run sterilisation, camps, and the first gas-chamber murders"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Escalating Persecution of Jews: 1933 Boycotts → How did the 1933 boycotts and Nuremberg Laws strip German Jews of rights?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 3.3",
+            "bullet": "Anchor specific names and dates from 1933–1941 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, German leaders acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, political control"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ reshaped everyday life by"
+          }
+        ],
+        "watch_out": "Stay inside 1933–1941 and link Nazi racial ideology directly to the question with precise facts",
+        "prose_hash": "1f98fa2a28",
+        "prose_fp": "817b2c43",
+        "question_hash": "f262907350"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Jews",
+            "bullet": "Jews → Nuremberg Laws, stripping German Jews of citizenship overnight"
+          },
+          {
+            "hint": "1933 boycotts",
+            "bullet": "1933 boycotts → Around five hundred thousand German Jews made up less than one per cent of Germany’s population"
+          },
+          {
+            "hint": "Nuremberg Laws",
+            "bullet": "Nuremberg Laws → Thousands had fought bravely for Germany in the First World War, yet Hitler placed antisemitism at the core"
+          },
+          {
+            "hint": "persecution of Jews",
+            "bullet": "persecution of Jews → Systematically isolated half a million German Jews from jobs, schools, public benches, and legal citizenship"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Kristallnacht → Why was Kristallnacht in November 1938 a devastating turning point?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Nazi Racial Ideology, Eugenics & Persecuted → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay inside 1933–1935 and link Jews directly to the question with precise facts",
+        "prose_hash": "dfdc104f57",
+        "prose_fp": "b1011c59",
+        "question_hash": "2442bd1bfc"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Kristallnacht",
+            "bullet": "Kristallnacht → Nationwide Violent Pogrom, shattering synagogues and jailing 30,000 Jewish men"
+          },
+          {
+            "hint": "November 1938",
+            "bullet": "November 1938 → Persecution exploded into open terror during Kristallnacht on 9–10 November 1938"
+          },
+          {
+            "hint": "synagogues burned",
+            "bullet": "synagogues burned → Using a Jewish refugee’s shooting of a German diplomat in Paris as a pretext, Joseph Goebbels unleashed SA"
+          },
+          {
+            "hint": "30,000 arrested",
+            "bullet": "30,000 arrested → Unleashed burning synagogues, smashed shops, 30,000 camp arrests, and a one-billion-mark fine on Jewish families"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Wartime Escalation: Ghettos & Einsatzgruppen → How did war escalate Nazi persecution in 1939–1941?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Escalating Persecution of Jews: 1933 Boycotts → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ordinary Germans confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, authorities secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ transformed Germany by"
+          }
+        ],
+        "watch_out": "Stay inside 9–10 November 1938 and link Kristallnacht directly to the question with precise facts",
+        "prose_hash": "e1744a4355",
+        "prose_fp": "d823baad",
+        "question_hash": "bf147d2ef3"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "wartime escalation",
+            "bullet": "wartime escalation → Invasion of Poland & USSR, unleashing mass starvation and shootings"
+          },
+          {
+            "hint": "ghettos",
+            "bullet": "ghettos → War in September 1939 triggered catastrophic wartime escalation"
+          },
+          {
+            "hint": "Einsatzgruppen",
+            "bullet": "Einsatzgruppen → Conquering western Poland placed three million Polish Jews under Nazi control while emigration routes closed"
+          },
+          {
+            "hint": "Warsaw Ghetto",
+            "bullet": "Warsaw Ghetto → Transformed persecution into systematic mass murder across Nazi-occupied Eastern Europe"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "The Wannsee Conference & the \"Final → What was coordinated at the January 1942 Wannsee Conference?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Kristallnacht → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, the state enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary families, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 1939–1941 and link wartime escalation directly to the question with precise facts",
+        "prose_hash": "b1ed965a1c",
+        "prose_fp": "1c0aed95",
+        "question_hash": "9fbc4cf51b"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Wannsee Conference",
+            "bullet": "Wannsee Conference → Wannsee Conference, coordinating continental extermination camps"
+          },
+          {
+            "hint": "Final Solution",
+            "bullet": "Final Solution → Seeking a faster, more secretive method of murder than shootings, Nazi leaders turned to industrial poison gas"
+          },
+          {
+            "hint": "Auschwitz-Birkenau",
+            "bullet": "Auschwitz-Birkenau → On 20 January 1942, SS deputy Reinhard Heydrich gathered fifteen senior officials at a Berlin lakeside villa for"
+          },
+          {
+            "hint": "six million murdered",
+            "bullet": "six million murdered → Resulted in the industrial genocide of six million European Jews—the Holocaust—before Allied liberation in 1945"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 3.4",
+            "bullet": "KT 3.4 → How did the Nazis keep control of Germany—and why was organised opposition so difficult?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Wartime Escalation: Ghettos & Einsatzgruppen → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside January 1942–1945 and link Wannsee Conference directly to the question with precise facts",
+        "prose_hash": "7562aadc2f",
+        "prose_fp": "c621e83b",
+        "question_hash": "d3bedc7d72"
+      }
+    ],
+    "lesson_12": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "police state",
+            "bullet": "police state → SS, Gestapo & People’s Courts, ruling through fear and informers"
+          },
+          {
+            "hint": "Himmler",
+            "bullet": "Himmler → Maintaining dictatorship depended first on a ruthless police state led by Heinrich Himmler"
+          },
+          {
+            "hint": "SS",
+            "bullet": "SS → At its core stood the black-uniformed SS, growing from Hitler’s bodyguard to over two hundred and forty thousand"
+          },
+          {
+            "hint": "concentration camps",
+            "bullet": "concentration camps → Made open protest feel suicidal by pairing ruthless camps with neighbours spying on neighbours"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Propaganda & Censorship: Goebbels, Rallies, Radio → How did Goebbels use rallies, radio, press, and cinema to control public opinion?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 3.4",
+            "bullet": "Anchor specific names and dates from 1933–1945 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ordinary Germans confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, authorities secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ transformed Germany by"
+          }
+        ],
+        "watch_out": "Stay inside 1933–1945 and link police state directly to the question with precise facts",
+        "prose_hash": "f5c23a31f0",
+        "prose_fp": "d4d00ea1",
+        "question_hash": "ae6a13e613"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "propaganda and censorship",
+            "bullet": "propaganda and censorship → People’s Receiver Radio & Nuremberg Rallies, flooding daily life with Nazi messages"
+          },
+          {
+            "hint": "Goebbels",
+            "bullet": "Goebbels → Terror alone could not run a modern nation, so propaganda and censorship under Goebbels sought genuine consent"
+          },
+          {
+            "hint": "press",
+            "bullet": "press → Every morning, Goebbels told Germany’s press what stories to print, shutting over sixteen hundred opposition papers by 1935"
+          },
+          {
+            "hint": "radio",
+            "bullet": "radio → Combined total censorship of critics with dazzling spectacles that persuaded millions to admire the Führer"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "1936 Berlin Olympics & Nazi Culture → How did the 1936 Berlin Olympics and Nazi cultural policies serve the regime?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to The Police State: SS, Gestapo, Camps → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT",
+            "stem": "Backed by ____________, the state enforced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For ordinary families, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 1933–1945 and link propaganda and censorship directly to the question with precise facts",
+        "prose_hash": "dc3bc61b6d",
+        "prose_fp": "ec0076c2",
+        "question_hash": "17c5b2f6b4"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "1936 Berlin Olympics",
+            "bullet": "1936 Berlin Olympics → 1936 Berlin Olympics & Book Burnings, projecting global prestige while crushing modernism"
+          },
+          {
+            "hint": "Nazi culture",
+            "bullet": "Nazi culture → Goebbels’s greatest international showcase was the 1936 Berlin Olympics"
+          },
+          {
+            "hint": "Jesse Owens",
+            "bullet": "Jesse Owens → To impress foreign visitors and hide persecution, Nazis temporarily removed anti-Jewish signs, built a 110,000-seat stadium, and used"
+          },
+          {
+            "hint": "book burnings",
+            "bullet": "book burnings → Dazzled foreign visitors in 1936 while driving Germany’s finest modernist writers, musicians, and architects into exile"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Youth & Church Opposition: Edelweiss Pirates → How did Edelweiss Pirates, Swing Youth, and Bonhoeffer show resistance?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Propaganda & Censorship: Goebbels, Rallies, Radio → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1933–1939 and link 1936 Berlin Olympics directly to the question with precise facts",
+        "prose_hash": "35f372f40b",
+        "prose_fp": "286e4d7c",
+        "question_hash": "c36a6676b2"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "opposition and resistance",
+            "bullet": "opposition and resistance → Cultural Defiance & Moral Courage, proving terror never won total obedience"
+          },
+          {
+            "hint": "Edelweiss Pirates",
+            "bullet": "Edelweiss Pirates → Despite terror and propaganda, brave opposition and resistance never vanished completely"
+          },
+          {
+            "hint": "Swing Youth",
+            "bullet": "Swing Youth → Working-class Edelweiss Pirates in Cologne wore checked shirts, hiked freely, sang mocking songs, and fought Hitler Youth patrols"
+          },
+          {
+            "hint": "Dietrich Bonhoeffer",
+            "bullet": "Dietrich Bonhoeffer → Showed Cologne Edelweiss Pirates, Hamburg Swing Youth, and Dietrich Bonhoeffer defying Nazi terror and Gestapo arrests"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "The White Rose Group & the → Why did the White Rose and July Bomb Plot fail to stop Hitler?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to 1936 Berlin Olympics & Nazi Culture → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, German leaders acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, political control"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ reshaped everyday life by"
+          }
+        ],
+        "watch_out": "Stay inside 1936–1945 and link opposition and resistance directly to the question with precise facts",
+        "prose_hash": "333105b9bf",
+        "prose_fp": "0d1b96db",
+        "question_hash": "8916bf76b8"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Sophie and Hans Scholl",
+            "bullet": "Sophie and Hans Scholl → Munich Leaflets & Wolf’s Lair Bomb, risking death to stop Hitler"
+          },
+          {
+            "hint": "White Rose group",
+            "bullet": "White Rose group → As wartime horrors mounted, two famous resistance groups risked everything to awaken Germany"
+          },
+          {
+            "hint": "July Bomb Plot",
+            "bullet": "July Bomb Plot → In Munich in 1942–43, students Sophie and Hans Scholl led the White Rose group"
+          },
+          {
+            "hint": "1944",
+            "bullet": "1944 → Proved German resistance existed right inside universities and the army, yet swift brutal reprisals kept Hitler in power"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Course Synthesis",
+            "bullet": "Completes the arc from Kaiser Wilhelm II in 1890 to Weimar democracy, dictatorship, and surrender in May 1945"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Youth & Church Opposition: Edelweiss Pirates → trace how one turning point caused the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING FORCE",
+            "stem": "Whereas ____________ relied on ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, ____________ rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by ensuring"
+          }
+        ],
+        "watch_out": "Stay inside 1942–1944 and link Sophie and Hans Scholl directly to the question with precise facts",
+        "prose_hash": "47b62973a6",
+        "prose_fp": "0f41701e",
+        "question_hash": "b8c5b17753"
+      }
+    ]
+  }
+}

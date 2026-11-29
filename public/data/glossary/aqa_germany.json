@@ -1,0 +1,477 @@
+[
+  {
+    "term": "Kaiser",
+    "pronunciation": "KY-zer",
+    "definition": "The hereditary German Emperor who commanded the army, guided foreign policy, and appointed the Chancellor."
+  },
+  {
+    "term": "Reichstag",
+    "pronunciation": "RYKH-stahg",
+    "definition": "The lower house of the German parliament, elected by all men aged twenty-five and over, which voted on national budgets."
+  },
+  {
+    "term": "Bundesrat",
+    "pronunciation": "BOON-des-raht",
+    "definition": "The upper house of regional state representatives dominated by conservative Prussia, holding veto power over new laws."
+  },
+  {
+    "term": "Industrialisation",
+    "pronunciation": "Industrialisation",
+    "definition": "The rapid expansion of coal mining, steelworks, chemical plants, and factories that turned Germany into an economic giant by 1914."
+  },
+  {
+    "term": "Social Democratic Party",
+    "pronunciation": "Social Democratic Party",
+    "definition": "Germany’s main socialist party (SPD), backed by trade unions, campaigning for workers’ rights and parliamentary democracy."
+  },
+  {
+    "term": "Prussian militarism",
+    "pronunciation": "Prussian militarism",
+    "definition": "The cultural and political dominance of aristocratic Prussian army officers who prized obedience, discipline, and military prestige."
+  },
+  {
+    "term": "Weltpolitik",
+    "pronunciation": "VELT-pol-ih-teek",
+    "definition": "Kaiser Wilhelm II’s ambitious \"world policy\" aiming to win overseas colonies and turn Germany into a leading global power."
+  },
+  {
+    "term": "Navy Laws",
+    "pronunciation": "Navy Laws",
+    "definition": "Five laws passed between 1898 and 1912 that funded a massive German High Seas Fleet to challenge British naval supremacy."
+  },
+  {
+    "term": "British naval blockade",
+    "pronunciation": "British naval blockade",
+    "definition": "The Royal Navy’s wartime sea barrier that cut off Germany’s food and supply imports, causing severe famine by 1917–18."
+  },
+  {
+    "term": "War weariness",
+    "pronunciation": "War weariness",
+    "definition": "Deep physical and emotional exhaustion among German soldiers and civilians after four years of casualties and shortages."
+  },
+  {
+    "term": "Kiel Mutiny",
+    "pronunciation": "Kiel Mutiny",
+    "definition": "The late October 1918 revolt of German sailors who refused suicidal orders to attack Britain, sparking the German Revolution."
+  },
+  {
+    "term": "Abdication",
+    "pronunciation": "Abdication",
+    "definition": "The formal surrender of a monarch’s throne, forced upon Kaiser Wilhelm II on 9 November 1918."
+  },
+  {
+    "term": "Armistice",
+    "pronunciation": "Armistice",
+    "definition": "The ceasefire agreement signed on 11 November 1918 that halted fighting in the First World War."
+  },
+  {
+    "term": "Dolchstoss",
+    "pronunciation": "DOLKH-shtohss",
+    "definition": "The false \"stab in the back\" myth claiming civilians—not the defeated army—betrayed Germany in November 1918."
+  },
+  {
+    "term": "November Criminals",
+    "pronunciation": "November Criminals",
+    "definition": "The bitter nationalist insult aimed at Weimar politicians who signed the November 1918 armistice."
+  },
+  {
+    "term": "Weimar Republic",
+    "pronunciation": "Weimar Republic",
+    "definition": "Germany’s democratic republic founded in 1919 after the collapse of the Kaiser’s empire, named after the town of Weimar."
+  },
+  {
+    "term": "Proportional representation",
+    "pronunciation": "Proportional representation",
+    "definition": "A voting system awarding Reichstag seats strictly matching each party’s percentage of votes, creating fragile multi-party coalitions."
+  },
+  {
+    "term": "Article 48",
+    "pronunciation": "Article 48",
+    "definition": "The emergency clause in the Weimar Constitution allowing the President to suspend rights and pass laws by decree."
+  },
+  {
+    "term": "Treaty of Versailles",
+    "pronunciation": "Treaty of Versailles",
+    "definition": "The harsh 1919 peace treaty imposing territorial losses, military limits, war guilt, and reparations on Germany."
+  },
+  {
+    "term": "Reparations",
+    "pronunciation": "Reparations",
+    "definition": "Compensation payments fixed at £6.6 billion in 1921 that Germany was forced to pay the Allies for First World War damage."
+  },
+  {
+    "term": "Spartacist Uprising",
+    "pronunciation": "Spartacist Uprising",
+    "definition": "The failed January 1919 communist revolt in Berlin led by Rosa Luxemburg and Karl Liebknecht."
+  },
+  {
+    "term": "Freikorps",
+    "pronunciation": "FRY-kor",
+    "definition": "Heavily armed right-wing volunteer units of former soldiers who crushed left-wing revolts and later backed the Kapp Putsch."
+  },
+  {
+    "term": "Occupation of the Ruhr",
+    "pronunciation": "Occupation of the Ruhr",
+    "definition": "The January 1923 invasion of Germany’s industrial Ruhr region by French and Belgian troops over unpaid reparations."
+  },
+  {
+    "term": "Hyperinflation",
+    "pronunciation": "Hyperinflation",
+    "definition": "Extreme, runaway price rises in 1923 that made the German mark worthless and wiped out middle-class life savings."
+  },
+  {
+    "term": "Rentenmark",
+    "pronunciation": "REN-ten-mark",
+    "definition": "The strictly limited new currency introduced in November 1923 backed by German land and industry to end hyperinflation."
+  },
+  {
+    "term": "Dawes Plan",
+    "pronunciation": "Dawes Plan",
+    "definition": "The 1924 agreement lowering annual reparations, ending the Ruhr occupation, and lending Germany 800 million gold marks from the USA."
+  },
+  {
+    "term": "Young Plan",
+    "pronunciation": "Young Plan",
+    "definition": "The 1929 agreement reducing total German reparations from £6.6 billion to £2 billion with payments spread to 1988."
+  },
+  {
+    "term": "Locarno Pact",
+    "pronunciation": "Locarno Pact",
+    "definition": "The 1925 treaty in which Germany freely accepted its western borders with France and Belgium, improving European relations."
+  },
+  {
+    "term": "League of Nations",
+    "pronunciation": "League of Nations",
+    "definition": "The international peacekeeping organisation which Germany joined with a permanent Council seat in September 1926."
+  },
+  {
+    "term": "Kellogg-Briand Pact",
+    "pronunciation": "Kellogg-Briand Pact",
+    "definition": "The 1928 international agreement signed by Germany and sixty-one other nations promising not to use war to settle disputes."
+  },
+  {
+    "term": "Bauhaus",
+    "pronunciation": "BOW-howss",
+    "definition": "The pioneering modernist German school of architecture and design founded by Walter Gropius using clean glass, steel, and concrete."
+  },
+  {
+    "term": "Cabaret",
+    "pronunciation": "Cabaret",
+    "definition": "Lively Weimar nightclubs blending live music, jazz, and sharp political satire that thrilled Berliners yet outraged traditionalists."
+  },
+  {
+    "term": "Wall Street Crash",
+    "pronunciation": "Wall Street Crash",
+    "definition": "The October 1929 collapse of the New York stock market that triggered US loan recalls and the global Great Depression."
+  },
+  {
+    "term": "Great Depression",
+    "pronunciation": "Great Depression",
+    "definition": "The severe worldwide economic slump of 1929–33 that devastated German trade, factories, and living standards."
+  },
+  {
+    "term": "US loan recalls",
+    "pronunciation": "US loan recalls",
+    "definition": "Demands by panicked American banks after October 1929 for German businesses and cities to repay Dawes loans immediately."
+  },
+  {
+    "term": "Bank failures",
+    "pronunciation": "Bank failures",
+    "definition": "The collapse of major German financial institutions such as the Danat Bank in July 1931, wiping out deposits and credit."
+  },
+  {
+    "term": "Mass unemployment",
+    "pronunciation": "Mass unemployment",
+    "definition": "Joblessness soaring to six million Germans by early 1932—roughly one in three workers—accompanied by severe poverty."
+  },
+  {
+    "term": "Hunger Chancellor",
+    "pronunciation": "Hunger Chancellor",
+    "definition": "The bitter public nickname for Chancellor Heinrich Brüning (1930–32) after he raised taxes and cut unemployment benefits."
+  },
+  {
+    "term": "Presidential decree",
+    "pronunciation": "Presidential decree",
+    "definition": "Emergency laws issued by President Hindenburg under Article 48 without requiring a majority vote in the Reichstag."
+  },
+  {
+    "term": "Political polarisation",
+    "pronunciation": "Political polarisation",
+    "definition": "The rapid shift of desperate voters away from moderate centre parties toward anti-democratic extremes (Nazis and Communists)."
+  },
+  {
+    "term": "25-Point Programme",
+    "pronunciation": "25-Point Programme",
+    "definition": "The Nazi Party’s 1920 manifesto combining extreme nationalism, scrapping Versailles, antisemitism, and promises of welfare and jobs."
+  },
+  {
+    "term": "Joseph Goebbels",
+    "pronunciation": "Joseph Goebbels",
+    "definition": "The Nazi propaganda chief from 1929 who pioneered modern poster, film, radio, and aeroplane campaigns."
+  },
+  {
+    "term": "SA (Sturmabteilung)",
+    "pronunciation": "SA (Sturmabteilung)",
+    "definition": "The Nazi Party’s brown-shirted paramilitary force, reaching 400,000 men by 1932, which staged rallies and attacked opponents."
+  },
+  {
+    "term": "Mittelstand",
+    "pronunciation": "MIT-tel-shtahnt",
+    "definition": "Germany’s traditional lower-middle class of small shopkeepers, artisans, and clerks who formed the core of Nazi voters."
+  },
+  {
+    "term": "Industrialists",
+    "pronunciation": "Industrialists",
+    "definition": "Wealthy factory, steel, and coal owners such as Fritz Thyssen who funded the Nazis to block Communism and crush unions."
+  },
+  {
+    "term": "German Communist Party",
+    "pronunciation": "German Communist Party",
+    "definition": "The revolutionary Marxist KPD led by Ernst Thälmann, rising to 100 Reichstag seats by November 1932."
+  },
+  {
+    "term": "Fear of Communism",
+    "pronunciation": "Fear of Communism",
+    "definition": "Deep middle-class, rural, and business terror of a Russian-style revolution seizing private property and churches."
+  },
+  {
+    "term": "Hitler Over Germany",
+    "pronunciation": "Hitler Over Germany",
+    "definition": "Goebbels’s pioneering 1932 election tour flying Adolf Hitler by aeroplane to fifty cities in fifteen days."
+  },
+  {
+    "term": "Electoral breakthrough",
+    "pronunciation": "Electoral breakthrough",
+    "definition": "The sudden leap in Nazi Reichstag seats from 12 in 1928 to 107 in 1930 and 230 in July 1932."
+  },
+  {
+    "term": "Political deadlock",
+    "pronunciation": "Political deadlock",
+    "definition": "The paralysis of the Reichstag in 1932 when anti-democratic Nazis and Communists blocked any working government majority."
+  },
+  {
+    "term": "Backstairs intrigue",
+    "pronunciation": "Backstairs intrigue",
+    "definition": "Secret, behind-the-scenes political scheming by conservative insiders—Papen, Schleicher, and Hindenburg’s circle—that handed Hitler power."
+  },
+  {
+    "term": "Franz von Papen",
+    "pronunciation": "Franz von Papen",
+    "definition": "Conservative aristocrat, 1932 Chancellor, and Vice-Chancellor in 1933 who struck the secret deal convincing Hindenburg to appoint Hitler."
+  },
+  {
+    "term": "Kurt von Schleicher",
+    "pronunciation": "Kurt von Schleicher",
+    "definition": "Scheming army general and Germany’s final Weimar Chancellor (Dec 1932–Jan 1933) whose failed bid to split the Nazis triggered Papen’s plot."
+  },
+  {
+    "term": "Paul von Hindenburg",
+    "pronunciation": "Paul von Hindenburg",
+    "definition": "Elderly Imperial war hero and Reich President (1925–34) who held Article 48 powers and reluctantly appointed Hitler Chancellor."
+  },
+  {
+    "term": "November 1932 setback",
+    "pronunciation": "November 1932 setback",
+    "definition": "The election in which the Nazis lost two million votes (falling from 230 to 196 seats), leaving the party broke before Papen rescued them."
+  },
+  {
+    "term": "Prussian police",
+    "pronunciation": "Prussian police",
+    "definition": "The huge regional police force covering two-thirds of Germany placed directly under Nazi minister Hermann Göring on 30 January 1933."
+  },
+  {
+    "term": "Reichstag Fire Decree",
+    "pronunciation": "Reichstag Fire Decree",
+    "definition": "The 28 February 1933 emergency order suspending free speech, press, and assembly and allowing arrest without trial."
+  },
+  {
+    "term": "Enabling Act",
+    "pronunciation": "Enabling Act",
+    "definition": "The March 1933 law passed 444–94 letting Hitler make laws for four years without consulting the Reichstag."
+  },
+  {
+    "term": "Gleichschaltung",
+    "pronunciation": "GLYKH-shahl-toong",
+    "definition": "The Nazi policy of \"coordination\" bringing state parliaments, courts, unions, and parties under total Nazi control."
+  },
+  {
+    "term": "German Labour Front",
+    "pronunciation": "German Labour Front",
+    "definition": "The Nazi state workers’ organisation (DAF) led by Robert Ley that replaced banned trade unions in May 1933."
+  },
+  {
+    "term": "One-party state",
+    "pronunciation": "One-party state",
+    "definition": "The political dictatorship created on 14 July 1933 when all political parties except the Nazi Party were outlawed."
+  },
+  {
+    "term": "Night of the Long Knives",
+    "pronunciation": "Night of the Long Knives",
+    "definition": "The bloody 30 June 1934 SS purge in which Hitler executed SA leader Ernst Röhm and political rivals to win army loyalty."
+  },
+  {
+    "term": "Führer",
+    "pronunciation": "FYOO-rer",
+    "definition": "The supreme title meaning \"Leader\" assumed by Hitler on 2 August 1934 by merging the offices of President and Chancellor."
+  },
+  {
+    "term": "Army Oath",
+    "pronunciation": "Army Oath",
+    "definition": "The sacred vow of unconditional personal obedience to Adolf Hitler sworn by every German soldier from 2 August 1934."
+  },
+  {
+    "term": "Reich Labour Service",
+    "pronunciation": "Reich Labour Service",
+    "definition": "Compulsory six-month work corps (RAD) from 1935 putting young German men to manual labour on roads, forests, and marshes."
+  },
+  {
+    "term": "New Plan",
+    "pronunciation": "New Plan",
+    "definition": "Economics Minister Hjalmar Schacht’s 1934 policy controlling imports, signing trade deals, and using Mefo bills to fund recovery."
+  },
+  {
+    "term": "Four-Year Plan",
+    "pronunciation": "Four-Year Plan",
+    "definition": "Hermann Göring’s 1936 economic drive ordering Germany to rearm rapidly and achieve self-sufficiency ready for war by 1940."
+  },
+  {
+    "term": "Autarky",
+    "pronunciation": "AW-tar-kee",
+    "definition": "Economic self-sufficiency—producing synthetic oil, rubber, and food at home so enemy blockades could never starve Germany."
+  },
+  {
+    "term": "Strength Through Joy",
+    "pronunciation": "Strength Through Joy",
+    "definition": "The DAF leisure scheme (KdF) providing cheap theatre tickets, hikes, cruises, and the unfulfilled Volkswagen savings plan."
+  },
+  {
+    "term": "Beauty of Labour",
+    "pronunciation": "Beauty of Labour",
+    "definition": "The DAF workplace scheme improving factory canteens, washrooms, and lighting to boost worker morale and output."
+  },
+  {
+    "term": "Total war",
+    "pronunciation": "Total war",
+    "definition": "Full wartime mobilisation proclaimed by Goebbels in February 1943 shutting non-essential shops and using women and forced labour."
+  },
+  {
+    "term": "Kinder, Küche, Kirche",
+    "pronunciation": "Kinder, Küche, Kirche",
+    "definition": "The Nazi slogan (\"Children, Kitchen, Church\") defining women’s ideal role strictly as mothers and homemakers."
+  },
+  {
+    "term": "Marriage loans",
+    "pronunciation": "Marriage loans",
+    "definition": "State loans of 1,000 Reichsmarks offered from 1933 to newlywed couples if the wife left work, cancelling 25% per baby born."
+  },
+  {
+    "term": "Mother’s Cross",
+    "pronunciation": "Mother’s Cross",
+    "definition": "Bronze, silver, and gold medals awarded from 1938 to German mothers bearing four, six, or eight or more children."
+  },
+  {
+    "term": "Nazi curriculum",
+    "pronunciation": "Nazi curriculum",
+    "definition": "Rewritten school lessons centring on Race Studies, military Physical Education, German nationalism, and obedience to Hitler."
+  },
+  {
+    "term": "Hitler Youth",
+    "pronunciation": "Hitler Youth",
+    "definition": "The compulsory Nazi youth movement training boys aged 14–18 in camping, marching, shooting, and loyalty to Hitler."
+  },
+  {
+    "term": "League of German Maidens",
+    "pronunciation": "League of German Maidens",
+    "definition": "The compulsory Nazi youth organisation (BDM) training teenage girls in physical fitness, cooking, childcare, and motherhood."
+  },
+  {
+    "term": "Concordat",
+    "pronunciation": "Concordat",
+    "definition": "The July 1933 agreement between Hitler and the Catholic Church promising religious freedom in return for staying out of politics—soon broken."
+  },
+  {
+    "term": "Confessional Church",
+    "pronunciation": "Confessional Church",
+    "definition": "The independent Protestant church founded in 1934 by Pastor Martin Niemöller to oppose the pro-Nazi Reich Church."
+  },
+  {
+    "term": "Aryan",
+    "pronunciation": "Aryan",
+    "definition": "The false Nazi racial myth claiming Germanic peoples formed a superior \"master race\" destined to rule Europe."
+  },
+  {
+    "term": "Eugenics",
+    "pronunciation": "Eugenics",
+    "definition": "Cruel pseudo-scientific policies of forced sterilisation and murder aiming to \"purify\" the German population."
+  },
+  {
+    "term": "T4 programme",
+    "pronunciation": "T4 programme",
+    "definition": "The secret Nazi programme from 1939 that murdered over 70,000 disabled adults and 5,000 children using injections and gas."
+  },
+  {
+    "term": "Nuremberg Laws",
+    "pronunciation": "Nuremberg Laws",
+    "definition": "The September 1935 statutes stripping German Jews of citizenship and outlawing marriage between Jews and non-Jews."
+  },
+  {
+    "term": "Kristallnacht",
+    "pronunciation": "KRISS-tahl-nahkht",
+    "definition": "The state-directed 9–10 November 1938 pogrom burning synagogues, wrecking 7,500 Jewish shops, and jailing 30,000 men."
+  },
+  {
+    "term": "Ghettos",
+    "pronunciation": "Ghettos",
+    "definition": "Walled, overcrowded urban zones in Nazi-occupied Poland (such as Warsaw) where Jews faced starvation and disease from 1939."
+  },
+  {
+    "term": "Einsatzgruppen",
+    "pronunciation": "EYEN-zahts-groop-en",
+    "definition": "Mobile SS killing squads following German armies into the USSR in 1941 who shot over one million Jewish civilians and others."
+  },
+  {
+    "term": "Wannsee Conference",
+    "pronunciation": "Wannsee Conference",
+    "definition": "The 20 January 1942 Berlin meeting chaired by Reinhard Heydrich to coordinate the Europe-wide \"Final Solution\"."
+  },
+  {
+    "term": "Police state",
+    "pronunciation": "Police state",
+    "definition": "A dictatorship controlled by secret police, camps, informers, and biased courts rather than independent law."
+  },
+  {
+    "term": "SS (Schutzstaffel)",
+    "pronunciation": "SS (Schutzstaffel)",
+    "definition": "Heinrich Himmler’s elite black-uniformed Nazi security force running concentration camps, racial terror, and policing."
+  },
+  {
+    "term": "Gestapo",
+    "pronunciation": "geh-STAH-poh",
+    "definition": "The feared Nazi secret state police able to arrest suspects without warrants using networks of citizen informers."
+  },
+  {
+    "term": "Volksempfänger",
+    "pronunciation": "FOLKS-emp-feng-er",
+    "definition": "The cheap, short-range \"People’s Receiver\" radio placed in 70% of German homes to broadcast Nazi speeches and block foreign stations."
+  },
+  {
+    "term": "1936 Berlin Olympics",
+    "pronunciation": "1936 Berlin Olympics",
+    "definition": "The international sporting showcase used by Goebbels to project Nazi prestige despite African-American Jesse Owens winning four golds."
+  },
+  {
+    "term": "Edelweiss Pirates",
+    "pronunciation": "Edelweiss Pirates",
+    "definition": "Working-class youth gangs in Rhineland cities who mocked and fought Hitler Youth patrols and aided wartime deserters."
+  },
+  {
+    "term": "White Rose group",
+    "pronunciation": "White Rose group",
+    "definition": "The Munich student resistance circle led by Sophie and Hans Scholl who printed anti-Nazi leaflets before execution in February 1943."
+  },
+  {
+    "term": "July Bomb Plot",
+    "pronunciation": "July Bomb Plot",
+    "definition": "The 20 July 1944 military assassination attempt led by Colonel Claus von Stauffenberg at Hitler’s Wolf’s Lair."
+  }
+]
