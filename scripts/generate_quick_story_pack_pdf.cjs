@@ -144,12 +144,36 @@ function buildBookletHtml(unitId, unitTitle, dateRange, lessons) {
     })
     .join('');
 
-  // Split Answer Key across 2 clean pages (Lessons 1–8 and Lessons 9–16)
-  const mid = Math.ceil(allAnswers.length / 2);
-  const ansPages = [allAnswers.slice(0, mid), allAnswers.slice(mid)];
-  const answerKeyPagesHtml = ansPages
+  // Dynamically build 2–4 Key Topic / Specification Checklist cards for the Front Cover
+  const groups = [];
+  const chunkSize = lessons.length <= 8 ? Math.ceil(lessons.length / 2) : Math.ceil(lessons.length / 4);
+  for (let i = 0; i < lessons.length; i += chunkSize) {
+    const slice = lessons.slice(i, i + chunkSize);
+    const startPg = i + 2;
+    const endPg = i + slice.length + 1;
+    const firstKt = String(slice[0]?.visual_story_sheet?.ktBadge || `Part ${groups.length + 1}`).split('•')[0].trim();
+    groups.push({
+      tag: `Part ${groups.length + 1}`,
+      pagesLabel: startPg === endPg ? `Page ${startPg}` : `Pages ${startPg}–${endPg}`,
+      heading: slice[0]?.key_topic_title || firstKt,
+      items: slice.map((l, j) => `${i + j + 1}. ${String(l.title || l.visual_story_sheet?.title || '').replace(/^Enquiry\s+\d+:\s*/i, '')}`),
+    });
+  }
+
+  // Saddle-stitch multiple-of-4 page budget:
+  // 1 Cover + N Lessons + (1 or 2 Answer Key pages) + (optional 0–2 Revision Notes pages) + 1 Back Cover
+  const ansPageCount = lessons.length <= 8 ? 1 : 2;
+  const basePages = 1 + lessons.length + ansPageCount + 1;
+  const padNotesCount = (4 - (basePages % 4)) % 4;
+  const totalPages = basePages + padNotesCount;
+  const ansStartPg = lessons.length + 2;
+  const ansEndPg = ansStartPg + ansPageCount - 1;
+  const backCoverPageNum = totalPages;
+
+  const ansGroups = ansPageCount === 1 ? [allAnswers] : [allAnswers.slice(0, Math.ceil(allAnswers.length / 2)), allAnswers.slice(Math.ceil(allAnswers.length / 2))];
+  const answerKeyPagesHtml = ansGroups
     .map((group, gIdx) => {
-      const pageNum = lessons.length + 2 + gIdx;
+      const pageNum = ansStartPg + gIdx;
       const startL = group[0]?.num || 1;
       const endL = group[group.length - 1]?.num || lessons.length;
       return `
@@ -184,7 +208,39 @@ function buildBookletHtml(unitId, unitTitle, dateRange, lessons) {
     })
     .join('');
 
-  const backCoverPageNum = lessons.length + 4;
+  const padNotesHtml = Array.from({ length: padNotesCount }, (_, pIdx) => {
+    const pageNum = ansEndPg + 1 + pIdx;
+    return `
+      <section class="a4-page notes-page">
+        <header class="p-header">
+          <div class="p-header-left">
+            <div class="p-eyebrow">EXTRA REVISION NOTES • ${escHtml(unitTitle.toUpperCase())}</div>
+            <h2 class="p-title">My Extra Revision Notes &amp; Key Dates</h2>
+          </div>
+          <div class="p-audio-tag">✏️ Notes</div>
+        </header>
+        <div style="flex:1; display:flex; flex-direction:column; justify-content:space-between; padding:6px 0;">
+          ${Array.from({ length: 24 }, () => `<div style="border-bottom:1px solid #94a3b8; height:9.5mm;"></div>`).join('')}
+        </div>
+        <div class="page-folio">
+          <span>The History Revision Hub • ${escHtml(unitTitle)}</span>
+          <span>Page ${pageNum}</span>
+        </div>
+      </section>`;
+  }).join('');
+
+  const coverCardsHtml = groups
+    .map(
+      (g) => `
+          <div class="kt-card">
+            <div class="kt-card-top"><span>${escHtml(g.tag)}</span><span>${escHtml(g.pagesLabel)}</span></div>
+            <div class="kt-card-name">${escHtml(g.heading)}</div>
+            <ul class="kt-spec-list">
+              ${g.items.map((it) => `<li><span class="kt-spec-box">☐</span><span>${escHtml(it)}</span></li>`).join('')}
+            </ul>
+          </div>`,
+    )
+    .join('');
 
   return `<!DOCTYPE html>
 <html lang="en">
@@ -409,51 +465,12 @@ function buildBookletHtml(unitId, unitTitle, dateRange, lessons) {
       </div>
 
       <div class="kt-directory">
-        <div class="kt-dir-title">Exam Specification Checklist — Tick Off Each Topic As You Revise</div>
+        <div class="kt-dir-title">Exam &amp; Topic Checklist — Tick Off Each Lesson As You Revise</div>
         <div class="kt-cards-grid">
-          <div class="kt-card">
-            <div class="kt-card-top"><span>Key Topic 1</span><span>Pages 2–5</span></div>
-            <div class="kt-card-name">The Weimar Republic (1918–29)</div>
-            <ul class="kt-spec-list">
-              <li><span class="kt-spec-box">☐</span><span>1.1 Origins of the Republic, 1918–19</span></li>
-              <li><span class="kt-spec-box">☐</span><span>1.2 Early challenges to the Republic, 1919–23</span></li>
-              <li><span class="kt-spec-box">☐</span><span>1.3 Recovery of the Republic, 1924–29</span></li>
-              <li><span class="kt-spec-box">☐</span><span>1.4 Changes in society, 1924–29</span></li>
-            </ul>
-          </div>
-          <div class="kt-card">
-            <div class="kt-card-top"><span>Key Topic 2</span><span>Pages 6–9</span></div>
-            <div class="kt-card-name">Hitler’s Rise to Power (1919–33)</div>
-            <ul class="kt-spec-list">
-              <li><span class="kt-spec-box">☐</span><span>2.1 Early development of the Nazi Party, 1920–22</span></li>
-              <li><span class="kt-spec-box">☐</span><span>2.2 Munich Putsch &amp; the Lean Years, 1923–29</span></li>
-              <li><span class="kt-spec-box">☐</span><span>2.3 Growth in support for the Nazis, 1929–32</span></li>
-              <li><span class="kt-spec-box">☐</span><span>2.4 How Hitler became Chancellor, 1932–33</span></li>
-            </ul>
-          </div>
-          <div class="kt-card">
-            <div class="kt-card-top"><span>Key Topic 3</span><span>Pages 10–13</span></div>
-            <div class="kt-card-name">Nazi Control &amp; Dictatorship (1933–39)</div>
-            <ul class="kt-spec-list">
-              <li><span class="kt-spec-box">☐</span><span>3.1 Creation of a dictatorship, 1933–34</span></li>
-              <li><span class="kt-spec-box">☐</span><span>3.2 The police state</span></li>
-              <li><span class="kt-spec-box">☐</span><span>3.3 Controlling &amp; influencing attitudes</span></li>
-              <li><span class="kt-spec-box">☐</span><span>3.4 Opposition, resistance &amp; conformity</span></li>
-            </ul>
-          </div>
-          <div class="kt-card">
-            <div class="kt-card-top"><span>Key Topic 4</span><span>Pages 14–17</span></div>
-            <div class="kt-card-name">Life in Nazi Germany (1933–39)</div>
-            <ul class="kt-spec-list">
-              <li><span class="kt-spec-box">☐</span><span>4.1 Nazi policies towards women</span></li>
-              <li><span class="kt-spec-box">☐</span><span>4.2 Nazi policies towards the young</span></li>
-              <li><span class="kt-spec-box">☐</span><span>4.3 Employment &amp; living standards</span></li>
-              <li><span class="kt-spec-box">☐</span><span>4.4 The persecution of minorities</span></li>
-            </ul>
-          </div>
+          ${coverCardsHtml}
         </div>
         <div class="kt-extra-row">
-          <span>✓ Self-Marking Answer Key: pp. ${lessons.length + 2}–${lessons.length + 3}</span>
+          <span>✓ Self-Marking Answer Key: ${ansStartPg === ansEndPg ? `p. ${ansStartPg}` : `pp. ${ansStartPg}–${ansEndPg}`}</span>
           <span>✓ 3-Step Mastery Checklist: p. ${backCoverPageNum}</span>
         </div>
       </div>
@@ -467,8 +484,9 @@ function buildBookletHtml(unitId, unitTitle, dateRange, lessons) {
   <!-- PAGES 2..17: GUIDED QUICK STORIES -->
   ${lessonPagesHtml}
 
-  <!-- PAGES 18..19: SELF-MARKING ANSWER KEY -->
+  <!-- SELF-MARKING ANSWER KEY & OPTIONAL SADDLE-STITCH NOTES -->
   ${answerKeyPagesHtml}
+  ${padNotesHtml}
 
   <!-- PAGE 20: BACK COVER MASTERY TRACKER (ACTION-BASED, ZERO RAG STIGMA) -->
   <section class="a4-page back-cover">
@@ -530,11 +548,10 @@ async function main() {
   const lessons = (unitData.lessons || []).filter((l) => l.visual_story_sheet && Array.isArray(l.visual_story_sheet.cards));
   const unitTitle = unitData.title || unitId;
   const dateRange = unitData.dateRange || '1918–1939';
-  const expectedPages = lessons.length + 4; // 1 cover + N lessons + 2 answer key + 1 back cover
-
-  if (expectedPages % 4 !== 0) {
-    throw new Error(`Expected page count ${expectedPages} is not a multiple of 4 for saddle-stitch!`);
-  }
+  const ansPageCount = lessons.length <= 8 ? 1 : 2;
+  const basePages = 1 + lessons.length + ansPageCount + 1;
+  const padNotesCount = (4 - (basePages % 4)) % 4;
+  const expectedPages = basePages + padNotesCount;
 
   const html = buildBookletHtml(unitId, unitTitle, dateRange, lessons);
   const outDir = path.join(ROOT, 'public', 'pdfs', unitId);
