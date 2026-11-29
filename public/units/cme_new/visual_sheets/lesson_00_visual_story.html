@@ -153,6 +153,128 @@
       flex-shrink: 0; display: flex; align-items: center; justify-content: center;
     }
     .card-visual.light-matte { background: #f8fafc; padding: 3px; }
+    .card-visual.caviglioli-visual { background: #f8fafc; padding: 0; height: 122px; border-bottom: 1px solid #e2e8f0; }
+    .caviglioli-svg { width: 100%; height: 100%; display: block; }
+    .caviglioli-svg g { opacity: 1 !important; }
+    .action-btn.focus-mode-btn {
+      background: #4f46e5; border-color: #818cf8; color: #eef2ff;
+    }
+    .action-btn.focus-mode-btn.is-active {
+      background: #f59e0b; border-color: #fde68a; color: #0f172a;
+    }
+    #focus-nav-bar {
+      display: none; align-items: center; justify-content: space-between; gap: 14px;
+      background: #0f172a; color: #f8fafc; border-radius: 10px; padding: 10px 16px;
+      margin-top: auto; flex-shrink: 0; border: 1.5px solid #334155;
+    }
+    .focus-nav-btn {
+      background: #1e293b; color: #f8fafc; border: 1px solid #475569; border-radius: 7px;
+      padding: 7px 14px; font-size: 12.5px; font-weight: 800; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 6px; transition: all 0.15s ease;
+    }
+    .focus-nav-btn:hover:not(:disabled) { background: #334155; border-color: #94a3b8; }
+    .focus-nav-btn.primary { background: #0284c7; border-color: #38bdf8; color: #ffffff; }
+    .focus-nav-btn.primary:hover:not(:disabled) { background: #0369a1; }
+    .focus-nav-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+    .focus-dots { display: flex; align-items: center; gap: 8px; }
+    .focus-dot {
+      height: 26px; min-width: 26px; padding: 0 8px; border-radius: 999px;
+      border: 1.5px solid #475569; background: #1e293b; color: #cbd5e1;
+      font-size: 11px; font-weight: 800; cursor: pointer; transition: all 0.15s ease;
+    }
+    .focus-dot.is-current {
+      background: #f59e0b; border-color: #fde68a; color: #0f172a; transform: scale(1.06);
+    }
+    .focus-bridge-banner {
+      display: none; align-items: center; justify-content: center; gap: 8px;
+      background: #fef3c7; border: 1.5px solid #f59e0b; color: #92400e;
+      border-radius: 999px; padding: 4px 14px; font-size: 12px; font-weight: 900;
+      text-transform: uppercase; letter-spacing: 0.05em; margin: 0 auto 8px; width: fit-content;
+    }
+    body.qs-focus-mode .story-rows {
+      display: flex; flex-direction: column; justify-content: center; align-items: center;
+      flex: 1; gap: 6px;
+    }
+    body.qs-focus-mode .story-row {
+      display: contents;
+    }
+    body.qs-focus-mode .arrow-col,
+    body.qs-focus-mode .row-turn-connector,
+    body.qs-focus-mode .bottom-strip,
+    body.qs-focus-mode .story-card:not(.focus-current) {
+      display: none !important;
+    }
+    body.qs-focus-mode .story-card.focus-current {
+      width: 760px; max-width: 100%; border-width: 2.5px; border-top-width: 7px;
+      border-radius: 14px; box-shadow: 0 14px 36px rgba(15, 23, 42, 0.14);
+      cursor: default;
+    }
+    body.qs-focus-mode .story-card.focus-current .card-top { padding: 12px 18px 10px; gap: 6px; }
+    body.qs-focus-mode .story-card.focus-current .step-badge { height: 24px; padding: 0 10px; font-size: 11.5px; }
+    body.qs-focus-mode .story-card.focus-current .step-date { font-size: 12px; padding: 3px 11px; }
+    body.qs-focus-mode .story-card.focus-current .card-speak-btn { width: 28px; height: 28px; font-size: 14px; }
+    body.qs-focus-mode .story-card.focus-current .step-heading { font-size: 21px; }
+    body.qs-focus-mode .story-card.focus-current .card-visual { height: 248px; }
+    body.qs-focus-mode .story-card.focus-current .card-visual.caviglioli-visual { height: 262px; }
+    body.qs-focus-mode .story-card.focus-current .stat-strip { font-size: 13px; padding: 6px 18px; }
+    body.qs-focus-mode .story-card.focus-current .card-body { padding: 16px 20px 18px; }
+    body.qs-focus-mode .story-card.focus-current .story-text { font-size: 17.5px; line-height: 1.5; }
+    body.qs-focus-mode #focus-nav-bar { display: flex; }
+    body.qs-focus-mode .focus-bridge-banner.is-visible { display: inline-flex; }
+    @media print {
+      #focus-nav-bar, .focus-bridge-banner { display: none !important; }
+      body.qs-focus-mode .story-rows { display: flex !important; flex-direction: column !important; align-items: stretch !important; }
+      body.qs-focus-mode .story-row { display: grid !important; }
+      body.qs-focus-mode .arrow-col,
+      body.qs-focus-mode .row-turn-connector,
+      body.qs-focus-mode .bottom-strip,
+      body.qs-focus-mode .story-card { display: flex !important; }
+      body.qs-test-me-active .qs-blank:not(.qs-revealed) {
+        background: #ffffff !important;
+        border: none !important;
+        border-bottom: 1.5px solid #0f172a !important;
+        border-radius: 0 !important;
+        color: #475569 !important;
+        padding: 0 7px !important;
+      }
+      body.qs-test-me-active .caviglioli-svg .svg-recall:not(.qs-revealed) {
+        filter: none !important;
+        opacity: 0.12 !important;
+      }
+    }
+    .action-btn.test-me-btn {
+      background: #065f46; border-color: #10b981; color: #ecfdf5;
+    }
+    .action-btn.test-me-btn.is-active {
+      background: #10b981; border-color: #6ee7b7; color: #052e16;
+    }
+    body.qs-test-me-active .qs-blank {
+      color: #92400e !important;
+      background: #fef3c7 !important;
+      border: 1.5px dashed #d97706 !important;
+      border-radius: 4px;
+      padding: 0 5px !important;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      cursor: pointer !important;
+      user-select: none;
+      transition: all 0.16s ease;
+    }
+    body.qs-test-me-active .qs-blank.qs-revealed {
+      color: #065f46 !important;
+      background: #d1fae5 !important;
+      border: 1.5px solid #10b981 !important;
+      letter-spacing: normal;
+    }
+    body.qs-test-me-active .caviglioli-svg .svg-recall {
+      filter: blur(4.2px);
+      cursor: pointer;
+      transition: filter 0.18s ease;
+    }
+    body.qs-test-me-active .caviglioli-svg .svg-recall.qs-revealed {
+      filter: none;
+      fill: #065f46 !important;
+    }
     .card-visual .bg-blur {
       position: absolute; inset: -12px; width: calc(100% + 24px); height: calc(100% + 24px);
       object-fit: cover; filter: blur(10px) brightness(0.42); pointer-events: none;
@@ -244,24 +366,31 @@
         <div class="eyebrow-row">
           <span class="pill-kt">Key Topic 1.0 • Origins</span>
           <span class="pill-dates">1915 – 1939</span>
-          <span class="eyebrow-brand">1-Page Visual Story Sheet • Tap Any Stage to Listen</span>
+          <span class="eyebrow-brand">1-Page Quick Story • Tap Any Stage to Listen</span>
         </div>
         <h1 class="sheet-title" style="font-size:19.5px;">Why Did Broken British Promises Spark Conflict in Palestine?</h1>
       </div>
-      <div class="header-actions no-print">
-        <button type="button" class="action-btn primary-listen" id="btn-read-aloud" onclick="toggleFullStoryAudio()">
-          <span id="read-icon">🎙️</span> <span id="read-label">Listen to Story</span>
+      <div class="header-actions no-print" style="flex-shrink:0; gap:6px;">
+        <button type="button" class="action-btn focus-mode-btn" id="btn-focus-mode" onclick="toggleFocusMode()" style="padding:5px 10px; font-size:11px; white-space:nowrap;" title="Zoom into one stage at a time — calm focus view for pupils or whiteboard">
+          <span id="focus-mode-icon">🎬</span> <span id="focus-mode-label">Step-by-Step</span>
+        </button>
+        <button type="button" class="action-btn test-me-btn" id="btn-test-me" onclick="toggleQuickStoryTestMe()" style="padding:5px 10px; font-size:11px; white-space:nowrap;" title="Hide 2 key terms per card with first-letter cues — tap to check your memory">
+          <span id="test-me-icon">🧠</span> <span id="test-me-label">Test Me</span>
+        </button>
+        <button type="button" class="action-btn primary-listen" id="btn-read-aloud" onclick="toggleFullStoryAudio()" style="padding:5px 10px; font-size:11px; white-space:nowrap;">
+          <span id="read-icon">🎙️</span> <span id="read-label">Listen</span>
         </button>
         <button type="button" class="action-btn stop-btn" id="btn-stop-aloud" onclick="stopAllAudio()" title="Stop Narration">
           ⏹️
         </button>
-        <button type="button" class="action-btn" onclick="window.print()">
-          🖨️ Print 1-Page A4
+        <button type="button" class="action-btn" onclick="window.print()" style="padding:5px 10px; font-size:11px; white-space:nowrap;">
+          🖨️ Print A4
         </button>
       </div>
     </header>
 
     <section class="story-rows" aria-label="Five lesson stages and final outcome">
+      <div class="focus-bridge-banner no-print" id="focus-bridge-banner"></div>
       <div class="story-row">
         <article class="story-card card-c1" id="card-0" onclick="jumpToStage(0)">
           <div class="card-top">
@@ -275,7 +404,8 @@
             <h2 class="step-heading">McMahon Promise to Arabs</h2>
           </div>
           <div class="card-visual">
-            <img class="archival-landscape" src="/images/cme_arab_revolt_fighters_hejaz_1916.jpg" style="object-position: center 35%;" alt="McMahon Promise to Arabs" />
+            <img class="bg-blur" src="/images/cme_arab_revolt_fighters_hejaz_1916.jpg" alt="" aria-hidden="true" />
+            <img class="archival-contain" src="/images/cme_arab_revolt_fighters_hejaz_1916.jpg" alt="McMahon Promise to Arabs" />
           </div>
           <div class="stat-strip">
             <span class="stat-dot"></span>
@@ -386,7 +516,8 @@
             <h2 class="step-heading">Arab Revolt &amp; White Paper</h2>
           </div>
           <div class="card-visual">
-            <img class="archival-landscape" src="/images/cme_plate_arab_revolt_rebels_1938.jpg" style="object-position: center 35%;" alt="Arab Revolt &amp; White Paper" />
+            <img class="bg-blur" src="/images/cme_plate_arab_revolt_rebels_1938.jpg" alt="" aria-hidden="true" />
+            <img class="archival-contain" src="/images/cme_plate_arab_revolt_rebels_1938.jpg" alt="Arab Revolt &amp; White Paper" />
           </div>
           <div class="stat-strip">
             <span class="stat-dot"></span>
@@ -425,6 +556,14 @@
         </article>
       </div>
     </section>
+
+    <nav id="focus-nav-bar" class="no-print" aria-label="Step-by-Step stage navigation">
+      <button type="button" class="focus-nav-btn" id="focus-btn-prev" onclick="stepFocusStage(-1)">← Previous</button>
+      <div class="focus-dots" id="focus-dots">
+        <button type="button" class="focus-dot is-current" data-focus-idx="0" onclick="setFocusStage(0)">1</button><button type="button" class="focus-dot" data-focus-idx="1" onclick="setFocusStage(1)">2</button><button type="button" class="focus-dot" data-focus-idx="2" onclick="setFocusStage(2)">3</button><button type="button" class="focus-dot" data-focus-idx="3" onclick="setFocusStage(3)">4</button><button type="button" class="focus-dot" data-focus-idx="4" onclick="setFocusStage(4)">5</button><button type="button" class="focus-dot" data-focus-idx="5" onclick="setFocusStage(5)">⚡</button>
+      </div>
+      <button type="button" class="focus-nav-btn primary" id="focus-btn-next" onclick="stepFocusStage(1)">Next Stage →</button>
+    </nav>
 
     <section class="bottom-strip">
       <div class="takeaway-box" id="takeaway-box" onclick="jumpToStage(6)">
@@ -523,6 +662,9 @@
       clearVisualHighlights();
       const step = AUDIO_STEPS[idx];
       if (!step) return;
+      if (qsFocusMode && idx < FOCUS_COUNT) {
+        setFocusStage(idx);
+      }
       const cardEl = document.getElementById(step.cardId);
       const cardBtns = document.querySelectorAll('.card-speak-btn');
       if (idx < cardBtns.length) cardBtns[idx].classList.add('playing');
@@ -634,6 +776,20 @@
     }
 
     window.addEventListener('keydown', (e) => {
+      if (qsFocusMode) {
+        if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          stepFocusStage(1);
+          return;
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          stepFocusStage(-1);
+          return;
+        } else if (e.key === 'Escape') {
+          toggleFocusMode(false);
+          return;
+        }
+      }
       if (mode === 'idle') return;
       if (e.key === ' ') {
         e.preventDefault();
@@ -646,6 +802,144 @@
         playStepAt(Math.max(0, currentStepIdx - 1), true);
       }
     });
+
+    const FOCUS_BRIDGES = ["Secret Deal","3rd Promise","British Rule","Arab Revolt","Both Betrayed"];
+    const FOCUS_COUNT = 6;
+    let qsFocusMode = false;
+    let qsFocusIdx = 0;
+
+    function setFocusStage(idx) {
+      qsFocusIdx = Math.max(0, Math.min(FOCUS_COUNT - 1, idx));
+      document.querySelectorAll('.story-card').forEach((card, i) => {
+        card.classList.toggle('focus-current', i === qsFocusIdx);
+      });
+      document.querySelectorAll('.focus-dot').forEach((dot, i) => {
+        dot.classList.toggle('is-current', i === qsFocusIdx);
+      });
+      const prevBtn = document.getElementById('focus-btn-prev');
+      const nextBtn = document.getElementById('focus-btn-next');
+      if (prevBtn) prevBtn.disabled = qsFocusIdx === 0;
+      if (nextBtn) {
+        nextBtn.disabled = qsFocusIdx >= FOCUS_COUNT - 1;
+        nextBtn.textContent = qsFocusIdx >= FOCUS_COUNT - 1 ? 'Story Complete ✓' : 'Next Stage →';
+      }
+      const banner = document.getElementById('focus-bridge-banner');
+      if (banner) {
+        if (qsFocusIdx > 0 && FOCUS_BRIDGES[qsFocusIdx - 1]) {
+          banner.textContent = '↳ Because of previous stage: ' + FOCUS_BRIDGES[qsFocusIdx - 1];
+          banner.classList.add('is-visible');
+        } else {
+          banner.classList.remove('is-visible');
+        }
+      }
+    }
+
+    function stepFocusStage(delta) {
+      const next = Math.max(0, Math.min(FOCUS_COUNT - 1, qsFocusIdx + delta));
+      setFocusStage(next);
+      if (mode === 'playing') {
+        playStepAt(next, true);
+      }
+    }
+
+    function toggleFocusMode(forceState) {
+      qsFocusMode = typeof forceState === 'boolean' ? forceState : !qsFocusMode;
+      document.body.classList.toggle('qs-focus-mode', qsFocusMode);
+      const btn = document.getElementById('btn-focus-mode');
+      const lbl = document.getElementById('focus-mode-label');
+      if (btn) btn.classList.toggle('is-active', qsFocusMode);
+      if (lbl) lbl.textContent = qsFocusMode ? 'Show All 6' : 'Step-by-Step';
+      if (qsFocusMode) {
+        setFocusStage(Math.min(currentStepIdx, FOCUS_COUNT - 1));
+      }
+    }
+    window.toggleFocusMode = toggleFocusMode;
+    window.setFocusStage = setFocusStage;
+    window.stepFocusStage = stepFocusStage;
+
+    let qsTestMeActive = false;
+    function makeFirstLetterCue(str) {
+      const KEEP = new Set(['of', 'in', 'to', 'on', 'at', 'by', 'as', 'the', 'and', 'for', 'or']);
+      const words = String(str || '').trim().split(/\s+/).filter(Boolean);
+      return words
+        .map((w) => {
+          const m = w.match(/^([^A-Za-z0-9]*)([A-Za-z0-9][A-Za-z0-9'’.,%+-]*?)([^A-Za-z0-9%]*)$/);
+          if (!m) return w;
+          const [, pre, core, post] = m;
+          if (KEEP.has(core.toLowerCase()) || core.length <= 2 && !/^\d+$/.test(core)) return w;
+          if (/^\d/.test(core)) {
+            const pct = core.endsWith('%') ? '%' : '';
+            if (core.length === 1) return pre + '?' + post;
+            return pre + core[0] + '••' + pct + post;
+          }
+          return pre + core[0] + '•••' + post;
+        })
+        .join(' ');
+    }
+    function setQuickStoryTestMe(enabled) {
+      qsTestMeActive = Boolean(enabled);
+      document.body.classList.toggle('qs-test-me-active', qsTestMeActive);
+      const btn = document.getElementById('btn-test-me');
+      const lbl = document.getElementById('test-me-label');
+      const ico = document.getElementById('test-me-icon');
+      if (btn) btn.classList.toggle('is-active', qsTestMeActive);
+      if (lbl) lbl.textContent = qsTestMeActive ? 'Show All' : 'Test Me';
+      if (ico) ico.textContent = qsTestMeActive ? '👁️' : '🧠';
+
+      document.querySelectorAll('.story-card').forEach((card) => {
+        const terms = Array.from(card.querySelectorAll('.story-text strong, .story-text b'));
+        const maskedAnswers = [];
+        terms.forEach((el, idx) => {
+          if (!el.dataset.qsOrig) el.dataset.qsOrig = el.textContent;
+          if (qsTestMeActive && idx < 2) {
+            el.classList.add('qs-blank');
+            el.classList.remove('qs-revealed');
+            el.textContent = makeFirstLetterCue(el.dataset.qsOrig);
+            const cleanAns = el.dataset.qsOrig.replace(/[^A-Za-z0-9\s]/g, '').trim().toLowerCase();
+            if (cleanAns.length >= 4) maskedAnswers.push(cleanAns);
+          } else {
+            el.classList.remove('qs-blank', 'qs-revealed');
+            el.textContent = el.dataset.qsOrig;
+          }
+        });
+        // Auto-prevent SVG giveaways: if any visible SVG text repeats a masked prose answer, blur it too
+        card.querySelectorAll('.caviglioli-svg text').forEach((tEl) => {
+          if (qsTestMeActive && maskedAnswers.length > 0 && !tEl.classList.contains('svg-recall')) {
+            const txt = String(tEl.textContent || '').replace(/[^A-Za-z0-9\s]/g, '').toLowerCase();
+            if (maskedAnswers.some((ans) => txt.includes(ans))) {
+              tEl.classList.add('svg-recall', 'svg-auto-recall');
+            }
+          } else if (!qsTestMeActive && tEl.classList.contains('svg-auto-recall')) {
+            tEl.classList.remove('svg-recall', 'svg-auto-recall', 'qs-revealed');
+          }
+        });
+      });
+      if (!qsTestMeActive) {
+        document.querySelectorAll('.svg-recall.qs-revealed').forEach((el) => el.classList.remove('qs-revealed'));
+      }
+    }
+    function toggleQuickStoryTestMe() {
+      setQuickStoryTestMe(!qsTestMeActive);
+    }
+    window.setQuickStoryTestMe = setQuickStoryTestMe;
+
+    document.addEventListener('click', (ev) => {
+      if (!qsTestMeActive) return;
+      const blank = ev.target.closest('.qs-blank');
+      if (blank) {
+        ev.stopPropagation();
+        ev.preventDefault();
+        const nowRevealed = blank.classList.toggle('qs-revealed');
+        blank.textContent = nowRevealed ? blank.dataset.qsOrig : makeFirstLetterCue(blank.dataset.qsOrig);
+        return;
+      }
+      const svgRec = ev.target.closest('.svg-recall');
+      if (svgRec) {
+        ev.stopPropagation();
+        ev.preventDefault();
+        svgRec.classList.toggle('qs-revealed');
+      }
+    }, true);
 
     window.addEventListener('beforeunload', stopAllAudio);
   </script>

@@ -359,6 +359,16 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
         )
       : '',
     renderBookletCard(unitId, 'retrieval', cfg.retrieval, '#7c3aed', 'background:#f5f3ff;color:#6d28d9;border:1px solid #ddd6fe;', staffActive),
+    cfg.quickStoryPack
+      ? renderBookletCard(
+          unitId,
+          'quickStoryPack',
+          cfg.quickStoryPack,
+          '#059669',
+          'background:#ecfdf5;color:#065f46;border:1px solid #a7f3d0;',
+          staffActive,
+        )
+      : '',
     isKs2OrKs3
       ? renderBookletCard(
           unitId,
@@ -488,7 +498,7 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
           hasInfographics
             ? `<button type="button" class="hh-mus-pill" onclick="if(window.openLessonInfographicModal){window.openLessonInfographicModal('${mobileFirstStoryLessonId}', '${unitId}');}else if(window.openInfographicModal && window.__INFOGRAPHICS_MANIFEST__?.['${unitId}']?.[0]){window.openInfographicModal(window.__INFOGRAPHICS_MANIFEST__['${unitId}'][0].slug);}">
                 <i class="fa-solid fa-wand-magic-sparkles" style="color:#f472b6;"></i>
-                <span>Story Cards</span>
+                <span>Quick Stories</span>
               </button>`
             : ''
         }
@@ -530,7 +540,7 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
                 ? `
               <button type="button" id="unit-bar-btn-infographics" onclick="window.toggleUnitResourceDrawer('infographics')" style="background: #1e293b; color: #f8fafc; border: 1px solid #475569; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
                 <i class="fa-solid fa-image" style="color: #38bdf8;"></i>
-                <span>Infographics (${rawManifestItems.length || courseInfos.length})</span>
+                <span>Quick Stories (${rawManifestItems.length || courseInfos.length})</span>
                 <i class="fa-solid fa-chevron-down" style="font-size: 0.65rem; opacity: 0.75;"></i>
               </button>`
                 : ''
@@ -597,12 +607,12 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
         <div id="unit-drawer-panel-infographics" style="display: none;">
           <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
             <span style="font-size: 0.78rem; font-weight: 800; color: #0f172a; text-transform: uppercase; letter-spacing: 0.04em;">
-              <i class="fa-solid fa-image" style="color: #0284c7; margin-right: 6px;"></i>Course Infographics &amp; Roadmaps (Single-Sheet Visual Overviews)
+              <i class="fa-solid fa-image" style="color: #0284c7; margin-right: 6px;"></i>Quick Stories &amp; Visual Overviews (1-Page Pit-Stop Revision)
             </span>
             <div style="display: flex; align-items: center; gap: 10px;">
               ${
                 rawManifestItems.length > courseInfos.length
-                  ? `<button type="button" onclick="if(window.openInfographicModal){window.openInfographicModal({ unitId: '${unitId}', items: window.__INFOGRAPHICS_MANIFEST__['${unitId}'], startIndex: 0 });}" style="background: #0284c7; color: #ffffff; border: none; border-radius: 6px; padding: 5px 11px; font-size: 0.75rem; font-weight: 700; cursor: pointer;"><i class="fa-solid fa-images" style="margin-right: 5px;"></i>Browse All ${rawManifestItems.length} Unit Infographics</button>`
+                  ? `<button type="button" onclick="if(window.openInfographicModal){window.openInfographicModal({ unitId: '${unitId}', items: window.__INFOGRAPHICS_MANIFEST__['${unitId}'], startIndex: 0 });}" style="background: #0284c7; color: #ffffff; border: none; border-radius: 6px; padding: 5px 11px; font-size: 0.75rem; font-weight: 700; cursor: pointer;"><i class="fa-solid fa-images" style="margin-right: 5px;"></i>Browse All ${rawManifestItems.length} Quick Stories</button>`
                   : ''
               }
               <button type="button" onclick="window.toggleUnitResourceDrawer('')" style="background: transparent; border: none; color: #64748b; font-size: 0.78rem; font-weight: 700; cursor: pointer;"><i class="fa-solid fa-xmark"></i> Close</button>

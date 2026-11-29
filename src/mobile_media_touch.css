@@ -220,6 +220,38 @@
   color: #ffffff;
 }
 
+.msc-audio-btn.msc-test-me-btn {
+  flex: 0 0 auto;
+  background: rgba(16, 185, 129, 0.14);
+  border-color: rgba(52, 211, 153, 0.45);
+  color: #a7f3d0;
+  padding: 8px 11px;
+}
+
+.msc-audio-btn.msc-test-me-btn.is-active {
+  background: #059669;
+  border-color: #6ee7b7;
+  color: #ffffff;
+  box-shadow: 0 0 12px rgba(16, 185, 129, 0.45);
+}
+
+.msc-card.qs-test-me-active .qs-blank {
+  color: #fde68a !important;
+  background: rgba(245, 158, 11, 0.22) !important;
+  border: 1px dashed rgba(251, 191, 36, 0.85) !important;
+  border-radius: 5px;
+  padding: 0 5px;
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.18s ease;
+}
+
+.msc-card.qs-test-me-active .qs-blank.qs-revealed {
+  color: #a7f3d0 !important;
+  background: rgba(16, 185, 129, 0.22) !important;
+  border: 1px solid rgba(52, 211, 153, 0.65) !important;
+}
+
 .msc-card-scroll {
   flex: 1 1 auto;
   min-height: 0;

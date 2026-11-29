@@ -40,7 +40,122 @@ const mobileCarouselState = {
   audio: null,
   playAllActive: false,
   isPlaying: false,
+  testMeMode: false,
 };
+
+let desktopTestMeMode = false;
+
+function makeQuickStoryCue(str) {
+  const KEEP = new Set(['of', 'in', 'to', 'on', 'at', 'by', 'as', 'the', 'and', 'for', 'or']);
+  const words = String(str || '').trim().split(/\s+/).filter(Boolean);
+  return words
+    .map((w) => {
+      const m = w.match(/^([^A-Za-z0-9]*)([A-Za-z0-9][A-Za-z0-9'’.,%+-]*?)([^A-Za-z0-9%]*)$/);
+      if (!m) return w;
+      const [, pre, core, post] = m;
+      if (KEEP.has(core.toLowerCase()) || (core.length <= 2 && !/^\d+$/.test(core))) return w;
+      if (/^\d/.test(core)) {
+        const pct = core.endsWith('%') ? '%' : '';
+        if (core.length === 1) return pre + '?' + post;
+        return pre + core[0] + '••' + pct + post;
+      }
+      return pre + core[0] + '•••' + post;
+    })
+    .join(' ');
+}
+
+function syncIframeTestMeMode(iframeEl, enabled) {
+  if (!iframeEl) return;
+  try {
+    const doc = iframeEl.contentDocument || iframeEl.contentWindow?.document;
+    if (!doc || !doc.body) return;
+    // If the sheet has its own native setQuickStoryTestMe function, use it directly
+    if (typeof iframeEl.contentWindow?.setQuickStoryTestMe === 'function') {
+      iframeEl.contentWindow.setQuickStoryTestMe(Boolean(enabled));
+      return;
+    }
+    let styleEl = doc.getElementById('qs-test-me-injected-style');
+    if (!styleEl) {
+      styleEl = doc.createElement('style');
+      styleEl.id = 'qs-test-me-injected-style';
+      styleEl.textContent = `
+        body.qs-test-me-active .qs-blank {
+          color: #92400e !important;
+          background: #fef3c7 !important;
+          border: 1.5px dashed #d97706 !important;
+          border-radius: 4px;
+          padding: 0 5px !important;
+          font-weight: 800;
+          letter-spacing: 0.02em;
+          cursor: pointer !important;
+          user-select: none;
+          transition: all 0.16s ease;
+        }
+        body.qs-test-me-active .qs-blank.qs-revealed {
+          color: #065f46 !important;
+          background: #d1fae5 !important;
+          border: 1.5px solid #10b981 !important;
+          letter-spacing: normal;
+        }
+        body.qs-test-me-active .caviglioli-svg .svg-recall {
+          filter: blur(4.2px);
+          cursor: pointer;
+          transition: filter 0.18s ease;
+        }
+        body.qs-test-me-active .caviglioli-svg .svg-recall.qs-revealed {
+          filter: none;
+          fill: #065f46 !important;
+        }
+      `;
+      doc.head.appendChild(styleEl);
+    }
+    if (!doc.body.dataset.qsTestMeBound) {
+      doc.body.dataset.qsTestMeBound = '1';
+      doc.body.addEventListener(
+        'click',
+        (ev) => {
+          if (!doc.body.classList.contains('qs-test-me-active')) return;
+          const blank = ev.target.closest('.qs-blank');
+          if (blank) {
+            ev.stopPropagation();
+            ev.preventDefault();
+            const nowRevealed = blank.classList.toggle('qs-revealed');
+            blank.textContent = nowRevealed ? blank.dataset.qsOrig : makeQuickStoryCue(blank.dataset.qsOrig);
+            return;
+          }
+          const svgRec = ev.target.closest('.svg-recall');
+          if (svgRec) {
+            ev.stopPropagation();
+            ev.preventDefault();
+            svgRec.classList.toggle('qs-revealed');
+          }
+        },
+        true,
+      );
+    }
+    const isOn = Boolean(enabled);
+    doc.body.classList.toggle('qs-test-me-active', isOn);
+    doc.querySelectorAll('.story-card').forEach((card) => {
+      const terms = Array.from(card.querySelectorAll('.story-text strong, .story-text b'));
+      terms.forEach((el, idx) => {
+        if (!el.dataset.qsOrig) el.dataset.qsOrig = el.textContent;
+        if (isOn && idx < 2) {
+          el.classList.add('qs-blank');
+          el.classList.remove('qs-revealed');
+          el.textContent = makeQuickStoryCue(el.dataset.qsOrig);
+        } else {
+          el.classList.remove('qs-blank', 'qs-revealed');
+          el.textContent = el.dataset.qsOrig;
+        }
+      });
+    });
+    if (!isOn) {
+      doc.querySelectorAll('.svg-recall.qs-revealed').forEach((el) => el.classList.remove('qs-revealed'));
+    }
+  } catch {
+    // Ignore cross-origin frame access errors
+  }
+}
 
 function escapeCarouselAttr(str) {
   return String(str || '')
@@ -432,15 +547,18 @@ function renderMobileStoryCarouselSlide() {
 
       <div class="msc-audio-bar">
         <button type="button" id="msc-btn-listen-card" class="msc-audio-btn msc-audio-single">
-          <i class="fa-solid fa-volume-high"></i> <span>${slide.kind === 'takeaway' ? 'Listen to Takeaway' : 'Listen to Card'}</span>
+          <i class="fa-solid fa-volume-high"></i> <span>${slide.kind === 'takeaway' ? 'Listen' : 'Listen'}</span>
         </button>
         <button type="button" id="msc-btn-play-all" class="msc-audio-btn msc-audio-all">
-          <i class="fa-solid fa-play"></i> <span>Play All ${stageCount} Cards</span>
+          <i class="fa-solid fa-play"></i> <span>Play All ${stageCount}</span>
+        </button>
+        <button type="button" id="msc-btn-test-me" class="msc-audio-btn msc-test-me-btn${mobileCarouselState.testMeMode ? ' is-active' : ''}" title="Hide key words, dates &amp; stats — tap blanks to test your memory">
+          <i class="fa-solid fa-brain"></i> <span>${mobileCarouselState.testMeMode ? 'Show All' : 'Test Me'}</span>
         </button>
       </div>
 
       <div class="msc-card-scroll">
-        <article class="msc-card${slide.kind === 'takeaway' ? ' msc-card-takeaway' : ''}">
+        <article class="msc-card${slide.kind === 'takeaway' ? ' msc-card-takeaway' : ''}${mobileCarouselState.testMeMode ? ' qs-test-me-active' : ''}">
           <div class="msc-card-meta">
             <span class="msc-badge">${slide.kind === 'takeaway' ? '<i class="fa-solid fa-bolt"></i> ' : ''}${slide.badge}</span>
             ${slide.date ? `<span class="msc-date"><i class="fa-regular fa-clock"></i> ${slide.date}</span>` : ''}
@@ -542,6 +660,29 @@ function renderMobileStoryCarouselSlide() {
         renderMobileStoryCarouselSlide();
       }
       playMobileCarouselCurrentSlide(true);
+    }
+  });
+  if (mobileCarouselState.testMeMode) {
+    const proseTerms = Array.from(host.querySelectorAll('.msc-prose strong, .msc-prose b'));
+    proseTerms.slice(0, 2).forEach((el) => {
+      el.dataset.qsOrig = el.textContent;
+      el.classList.add('qs-blank');
+      el.textContent = makeQuickStoryCue(el.dataset.qsOrig);
+    });
+  }
+  host.querySelector('#msc-btn-test-me')?.addEventListener('click', (e) => {
+    e.stopPropagation();
+    mobileCarouselState.testMeMode = !mobileCarouselState.testMeMode;
+    renderMobileStoryCarouselSlide();
+  });
+  host.querySelector('.msc-card')?.addEventListener('click', (e) => {
+    if (!mobileCarouselState.testMeMode) return;
+    const blank = e.target.closest('.qs-blank');
+    if (blank) {
+      e.stopPropagation();
+      e.preventDefault();
+      const nowRevealed = blank.classList.toggle('qs-revealed');
+      blank.textContent = nowRevealed ? blank.dataset.qsOrig : makeQuickStoryCue(blank.dataset.qsOrig);
     }
   });
   host.querySelector('#msc-btn-full-sheet')?.addEventListener('click', (e) => {
@@ -694,11 +835,11 @@ function ensureModalElement() {
         <div style="min-width: 0; flex: 1; overflow: hidden;">
           <div style="display: flex; align-items: center; gap: 6px; flex-wrap: nowrap; white-space: nowrap; margin-bottom: 2px; overflow: hidden;">
             <span id="infographic-badge-topic" style="font-size: 0.68rem; font-weight: 800; color: #38bdf8; background: rgba(2, 132, 199, 0.2); border: 1px solid rgba(56, 189, 248, 0.35); padding: 1.5px 6px; border-radius: 4px; text-transform: uppercase; letter-spacing: 0.5px; white-space: nowrap; flex-shrink: 0;">Topic</span>
-            <span id="infographic-badge-type" style="font-size: 0.66rem; font-weight: 600; color: #94a3b8; background: #1e293b; padding: 1.5px 6px; border-radius: 4px; white-space: nowrap; flex-shrink: 0; border: 1px solid #334155;">Visual Revision Mat</span>
+            <span id="infographic-badge-type" style="font-size: 0.66rem; font-weight: 600; color: #94a3b8; background: #1e293b; padding: 1.5px 6px; border-radius: 4px; white-space: nowrap; flex-shrink: 0; border: 1px solid #334155;">Quick Story</span>
             <span id="infographic-counter" style="font-size: 0.68rem; color: #cbd5e1; font-weight: 700; white-space: nowrap; flex-shrink: 0;">1/1</span>
           </div>
           <h3 id="infographic-title" style="margin: 0; font-size: 0.90rem; font-weight: 700; color: #ffffff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-family: 'Lora', serif; line-height: 1.25;" title="">
-            Infographic Title
+            Quick Story
           </h3>
         </div>
       </div>
@@ -711,6 +852,11 @@ function ensureModalElement() {
 
       <!-- Action Toolbar -->
       <div style="display: flex; align-items: center; gap: 5px; flex-shrink: 0;">
+        <!-- 1-Tap Active Recall Test Me Toggle (Quick Story interactive sheets) -->
+        <button type="button" id="infographic-btn-test-me" style="display: none; align-items: center; gap: 5px; padding: 4px 10px; background: rgba(16, 185, 129, 0.16); color: #a7f3d0; border: 1px solid rgba(52, 211, 153, 0.5); border-radius: 6px; font-size: 0.74rem; font-weight: 800; cursor: pointer; white-space: nowrap; transition: all 0.15s ease;" title="Hide key dates, terms &amp; causal links — tap any blank to test your memory">
+          <i class="fa-solid fa-brain" style="color: #34d399;"></i> <span>Test Me</span>
+        </button>
+
         <!-- Mobile Portrait Story-Card Carousel <-> Full Sheet Toggle -->
         <button type="button" id="infographic-btn-mobile-story-toggle" style="display: none; align-items: center; gap: 5px; padding: 4px 9px; background: #0284c7; color: #ffffff; border: 1px solid #38bdf8; border-radius: 6px; font-size: 0.72rem; font-weight: 700; cursor: pointer; white-space: nowrap;" title="Toggle Mobile Story-Card View vs Full Sheet View">
           <i class="fa-solid fa-table-cells-large"></i> <span>Full Sheet View</span>
@@ -1555,6 +1701,42 @@ function renderCurrentItem() {
   const drawer = modal.querySelector('#infographic-drawer');
   const btnToggleDrawer = modal.querySelector('#infographic-btn-toggle-drawer');
   const btnWhiteboardFit = modal.querySelector('#infographic-btn-whiteboard-fit');
+  const btnTestMe = modal.querySelector('#infographic-btn-test-me');
+
+  function updateDesktopTestMeBtnUI() {
+    if (!btnTestMe) return;
+    if (desktopTestMeMode) {
+      btnTestMe.style.background = '#059669';
+      btnTestMe.style.color = '#ffffff';
+      btnTestMe.style.borderColor = '#6ee7b7';
+      btnTestMe.innerHTML = '<i class="fa-solid fa-eye" style="color: #ffffff;"></i> <span>Show All</span>';
+    } else {
+      btnTestMe.style.background = 'rgba(16, 185, 129, 0.16)';
+      btnTestMe.style.color = '#a7f3d0';
+      btnTestMe.style.borderColor = 'rgba(52, 211, 153, 0.5)';
+      btnTestMe.innerHTML = '<i class="fa-solid fa-brain" style="color: #34d399;"></i> <span>Test Me</span>';
+    }
+  }
+
+  if (btnTestMe && !btnTestMe.dataset.qsBound) {
+    btnTestMe.dataset.qsBound = '1';
+    btnTestMe.addEventListener('click', (e) => {
+      e.stopPropagation();
+      desktopTestMeMode = !desktopTestMeMode;
+      updateDesktopTestMeBtnUI();
+      syncIframeTestMeMode(modal.querySelector('#infographic-frame'), desktopTestMeMode);
+    });
+  }
+  if (iframe && !iframe.dataset.qsLoadBound) {
+    iframe.dataset.qsLoadBound = '1';
+    iframe.addEventListener('load', () => {
+      if (desktopTestMeMode) {
+        syncIframeTestMeMode(iframe, true);
+      }
+    });
+  }
+  desktopTestMeMode = false;
+  updateDesktopTestMeBtnUI();
 
   function setViewMode(mode) {
     if (mode === 'interactive' && currentItem.interactiveUrl) {
@@ -1565,6 +1747,10 @@ function renderCurrentItem() {
           iframe.src = currentItem.interactiveUrl;
           iframe.setAttribute('data-loaded-src', currentItem.interactiveUrl);
         }
+      }
+      if (btnTestMe) {
+        btnTestMe.style.display =
+          currentItem.type === 'visual_story_sheet' ? 'inline-flex' : 'none';
       }
       if (zoomControls) zoomControls.style.display = 'none';
       if (downloadBtn) downloadBtn.style.display = 'none';
@@ -1598,6 +1784,7 @@ function renderCurrentItem() {
       }, 100);
     } else {
       if (iframe) iframe.style.display = 'none';
+      if (btnTestMe) btnTestMe.style.display = 'none';
       img.style.display = 'block';
       if (zoomControls) zoomControls.style.display = 'flex';
       if (downloadBtn) downloadBtn.style.display = 'inline-flex';
@@ -1668,6 +1855,7 @@ function renderCurrentItem() {
 
     img.style.display = 'none';
     if (iframe) iframe.style.display = 'none';
+    if (btnTestMe) btnTestMe.style.display = 'none';
     if (zoomControls) zoomControls.style.display = 'none';
     if (downloadBtn) downloadBtn.style.display = 'none';
     if (btnWhiteboardFit) btnWhiteboardFit.style.display = 'none';

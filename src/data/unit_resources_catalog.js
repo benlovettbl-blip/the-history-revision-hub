@@ -2987,6 +2987,16 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'GCSE_Weimar_Germany_Retrieval_Companion.pdf',
       printSpec: PRINT_SPEC_A3,
     },
+    quickStoryPack: {
+      title: 'Weimar & Nazi Germany Guided Quick Story Pack (20p)',
+      label: 'Guided Quick Story Pack',
+      pages: '20 Pages',
+      desc: 'Saddle-stitch Listen & Fill-In revision pack across all 16 lessons with bare-bones word diagrams, first-letter blanks, Answer Key & 3-Step Checklist.',
+      htmlUrl: '/pdfs/weimar_nazi_germany/Weimar_Nazi_Germany_Guided_Quick_Story_Pack.pdf',
+      pdfUrl: '/pdfs/weimar_nazi_germany/Weimar_Nazi_Germany_Guided_Quick_Story_Pack.pdf',
+      downloadName: 'GCSE_Weimar_Germany_Guided_Quick_Story_Pack.pdf',
+      printSpec: PRINT_SPEC_A3,
+    },
     masteryExamPack: {
       title: 'Weimar & Nazi Germany Mastery Exam Packs (KT1–KT4)',
       label: 'Mastery Exam Pack',

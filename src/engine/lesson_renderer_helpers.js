@@ -3338,7 +3338,7 @@ export function renderLaunchpadInfographicPanelHTML(lesson, unitId, infographics
       // If this mat has an interactive HTML or 1-Page Visual Story Sheet version, embed it directly!
       if (mat.interactiveUrl) {
         const isStorySheet = mat.type === 'visual_story_sheet';
-        const badgeLabel = isStorySheet ? '1-Page Visual Story Sheet' : 'Native Interactive Mat';
+        const badgeLabel = isStorySheet ? '1-Page Quick Story' : 'Quick Story';
         const frameHeightStyle = isStorySheet
           ? 'width: 100%; aspect-ratio: 1123 / 794; max-height: 760px;'
           : 'width: 100%; height: 860px;';
@@ -3978,8 +3978,8 @@ export function renderLessonLaunchpad({
     const hasInteractive = lessonInfographics && lessonInfographics.some((m) => m.interactiveUrl);
     tabs.push({
       key: 'infographic',
-      label: 'Infographic',
-      mobileLabel: 'Story Cards',
+      label: 'Quick Story',
+      mobileLabel: 'Quick Story',
       icon: hasInteractive
         ? 'fa-solid fa-wand-magic-sparkles icon-infographic'
         : 'fa-solid fa-image icon-infographic',

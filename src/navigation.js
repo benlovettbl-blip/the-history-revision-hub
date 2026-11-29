@@ -2526,7 +2526,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     navUnitInfographics.style.display = hasCatalogInfographics ? 'flex' : 'none';
     delete navUnitInfographics.dataset.action;
     navUnitInfographics.innerHTML =
-      '<i class="fa-solid fa-image" style="color: #34d399;"></i><span>Infographics</span>';
+      '<i class="fa-solid fa-image" style="color: #34d399;"></i><span>Quick Stories</span>';
     navUnitInfographics.onclick = async (e) => {
       if (e) e.stopPropagation();
       const curView = appStore.state.currentView || state.currentView;

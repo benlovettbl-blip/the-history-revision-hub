@@ -639,8 +639,8 @@ export function buildKeywordSearchIndex(db) {
           resourceKind: 'infographic',
           infographicId: info.slug,
           term: `${info.label} (${unitTitle})`,
-          subtitle: '1-Sheet Infographic',
-          definition: `${info.desc || ''} ${unitTitle} infographic visual overview`.trim(),
+          subtitle: '1-Page Quick Story',
+          definition: `${info.desc || ''} ${unitTitle} quick story infographic visual overview`.trim(),
           image: info.thumbUrl || '',
           unitId,
           unitTitle,
@@ -672,8 +672,8 @@ export function buildKeywordSearchIndex(db) {
           resourceKind: 'infographic',
           infographicId: mInf.slug,
           term: `${mInf.title} (${unitTitle})`,
-          subtitle: mInf.type === 'visual_story_sheet' ? '1-Page Visual Story Sheet' : 'Lesson Infographic',
-          definition: `${mInf.topic || ''} ${unitTitle} visual story sheet infographic`.trim(),
+          subtitle: mInf.type === 'visual_story_sheet' ? '1-Page Quick Story' : 'Quick Story',
+          definition: `${mInf.topic || ''} ${unitTitle} quick story visual story sheet infographic`.trim(),
           image: mInf.thumbUrl || mInf.image || '',
           unitId,
           unitTitle,
@@ -958,7 +958,7 @@ function ensureModalDOM() {
             <i class="fa-solid fa-bullseye"></i> Exam Qs <span class="search-filter-count" id="count-exam"></span>
           </button>
           <button type="button" class="search-filter-chip lp-lbl-desktop" data-filter="resource">
-            <i class="fa-solid fa-file-pdf"></i> PDFs &amp; Infographics <span class="search-filter-count" id="count-resource"></span>
+            <i class="fa-solid fa-file-pdf"></i> PDFs &amp; Quick Stories <span class="search-filter-count" id="count-resource"></span>
           </button>
           <button type="button" class="search-filter-chip" data-filter="lesson">
             <i class="fa-solid fa-book-open"></i> Enquiry Lessons <span class="search-filter-count" id="count-lesson"></span>
@@ -1266,7 +1266,7 @@ function renderSearchResults(query = '') {
       html += `
         <div class="search-results-group">
           <div class="search-group-header">
-            <span><i class="fa-solid fa-file-pdf"></i> PDFs, Booklets &amp; Infographics</span>
+            <span><i class="fa-solid fa-file-pdf"></i> PDFs, Booklets &amp; Quick Stories</span>
             <span class="search-group-count">${resourceItems.length} match${resourceItems.length > 1 ? 'es' : ''}</span>
           </div>
           <div class="search-group-list">
@@ -1460,7 +1460,7 @@ function renderResultItemHTML(item, globalIndex, query) {
     ? 'Practise Exam Q'
     : isResource
       ? item.resourceKind === 'infographic'
-        ? 'Open Infographic'
+        ? 'Open Quick Story'
         : 'Open PDF / Booklet'
       : isFigure
         ? 'View Historical Figure'

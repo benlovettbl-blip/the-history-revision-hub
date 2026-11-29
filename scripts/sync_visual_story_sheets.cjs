@@ -40,7 +40,180 @@ function escHtml(s) {
     .replace(/"/g, '&quot;');
 }
 
+function renderCaviglioliIcon(name, cx, cy, color = '#0f172a') {
+  const k = String(name || 'dot').toLowerCase();
+  if (k === 'crown-x') {
+    return `<g transform="translate(${cx - 11},${cy - 9})">
+      <path d="M2 15 L4 5 L8 10 L11 3 L14 10 L18 5 L20 15 Z" fill="#fef3c7" stroke="${color}" stroke-width="1.8" stroke-linejoin="round"/>
+      <line x1="2" y1="2" x2="20" y2="17" stroke="#dc2626" stroke-width="2.4" stroke-linecap="round"/>
+    </g>`;
+  }
+  if (k === 'arrow-exit') {
+    return `<g transform="translate(${cx - 11},${cy - 9})">
+      <rect x="2" y="2" width="10" height="14" rx="2" fill="#e2e8f0" stroke="${color}" stroke-width="1.6"/>
+      <path d="M10 9 H20 M16 5 L20 9 L16 13" fill="none" stroke="#d97706" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>`;
+  }
+  if (k === 'flag' || k === 'republic') {
+    return `<g transform="translate(${cx - 10},${cy - 9})">
+      <line x1="3" y1="2" x2="3" y2="17" stroke="${color}" stroke-width="2" stroke-linecap="round"/>
+      <rect x="4" y="3" width="14" height="3.2" fill="#0f172a"/>
+      <rect x="4" y="6.2" width="14" height="3.2" fill="#dc2626"/>
+      <rect x="4" y="9.4" width="14" height="3.2" fill="#eab308"/>
+      <rect x="4" y="3" width="14" height="9.6" fill="none" stroke="${color}" stroke-width="1.1"/>
+    </g>`;
+  }
+  if (k === 'gov' || k === 'building') {
+    return `<g transform="translate(${cx - 10},${cy - 9})">
+      <polygon points="10,2 2,7 18,7" fill="#dbeafe" stroke="${color}" stroke-width="1.6" stroke-linejoin="round"/>
+      <line x1="5" y1="7" x2="5" y2="15" stroke="${color}" stroke-width="1.8"/>
+      <line x1="10" y1="7" x2="10" y2="15" stroke="${color}" stroke-width="1.8"/>
+      <line x1="15" y1="7" x2="15" y2="15" stroke="${color}" stroke-width="1.8"/>
+      <line x1="2" y1="15.5" x2="18" y2="15.5" stroke="${color}" stroke-width="2" stroke-linecap="round"/>
+    </g>`;
+  }
+  if (k === 'shield' || k === 'army') {
+    return `<g transform="translate(${cx - 9},${cy - 9})">
+      <path d="M9 1.5 L16.5 4.5 V9.5 C16.5 13.5 13 16 9 17.5 C5 16 1.5 13.5 1.5 9.5 V4.5 Z" fill="#fee2e2" stroke="${color}" stroke-width="1.7" stroke-linejoin="round"/>
+      <path d="M9 5 V13 M5.5 9 H12.5" stroke="#b91c1c" stroke-width="1.8" stroke-linecap="round"/>
+    </g>`;
+  }
+  return `<circle cx="${cx}" cy="${cy}" r="7" fill="#e0f2fe" stroke="${color}" stroke-width="1.8"/>`;
+}
+
+function renderCaviglioliSvg(cfg) {
+  const t = String(cfg?.type || 'flow').toLowerCase();
+  if (t === 'flow') {
+    const steps = Array.isArray(cfg.steps) ? cfg.steps.slice(0, 3) : [];
+    const xs = [10, 118, 226];
+    const w = 84;
+    return `<svg class="caviglioli-svg" viewBox="0 0 320 112" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${escHtml(cfg.ariaLabel || 'Cause and effect diagram')}">
+      <rect width="320" height="112" fill="#f8fafc"/>
+      <rect x="8" y="6" width="304" height="16" rx="4" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
+      <text x="160" y="17.2" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.6" font-weight="900" fill="#92400e" letter-spacing="0.6">${escHtml(cfg.kicker || 'CAUSE → EFFECT CHAIN')}</text>
+      ${steps
+        .map((st, i) => {
+          const x = xs[i];
+          const fill = st.fill || (i === 2 ? '#eff6ff' : '#ffffff');
+          const stroke = st.stroke || (i === 2 ? '#1d4ed8' : '#94a3b8');
+          const badgeBg = i === 2 ? '#1e3a8a' : i === 1 ? '#334155' : '#0f172a';
+          const arrow =
+            i < steps.length - 1
+              ? `<path d="M ${x + w + 3} 64 H ${x + w + 19} M ${x + w + 14} 59 L ${x + w + 20} 64 L ${x + w + 14} 69" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>`
+              : '';
+          return `<g>
+            <rect x="${x}" y="28" width="${w}" height="74" rx="7" fill="${fill}" stroke="${stroke}" stroke-width="1.8"/>
+            <circle cx="${x + w / 2}" cy="44" r="9.5" fill="${badgeBg}"/>
+            <text x="${x + w / 2}" y="47.4" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="900" fill="#ffffff">${i + 1}</text>
+            <text class="${i === 2 ? 'svg-recall' : ''}" x="${x + w / 2}" y="68" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.8" font-weight="900" fill="#0f172a">${escHtml(st.label)}</text>
+            <text class="${i === 1 ? 'svg-recall' : ''}" x="${x + w / 2}" y="82" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">${escHtml(st.sub1 || '')}</text>
+            <text x="${x + w / 2}" y="94" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">${escHtml(st.sub2 || '')}</text>
+          </g>${arrow}`;
+        })
+        .join('')}
+    </svg>`;
+  }
+
+  if (t === 'pact') {
+    return `<svg class="caviglioli-svg" viewBox="0 0 320 112" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${escHtml(cfg.ariaLabel || 'Agreement diagram')}">
+      <rect width="320" height="112" fill="#f8fafc"/>
+      <rect x="8" y="7" width="124" height="68" rx="7" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+      <text class="svg-recall" x="18" y="23" font-family="Inter,sans-serif" font-size="10" font-weight="900" fill="#1e3a8a">${escHtml(cfg.leftTitle || 'Left')}</text>
+      <text x="18" y="35" font-family="Inter,sans-serif" font-size="8.1" font-weight="800" fill="#2563eb">${escHtml(cfg.leftRole || '')}</text>
+      <line x1="18" y1="41" x2="122" y2="41" stroke="#bfdbfe" stroke-width="1"/>
+      <text x="18" y="54" font-family="Inter,sans-serif" font-size="8.4" font-weight="700" fill="#0f172a">• ${escHtml(cfg.leftNeed || '')}</text>
+      <text x="18" y="67" font-family="Inter,sans-serif" font-size="8.4" font-weight="700" fill="#0f172a">• ${escHtml(cfg.leftGive || '')}</text>
+
+      <rect x="188" y="7" width="124" height="68" rx="7" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8"/>
+      <text class="svg-recall" x="198" y="23" font-family="Inter,sans-serif" font-size="10" font-weight="900" fill="#991b1b">${escHtml(cfg.rightTitle || 'Right')}</text>
+      <text x="198" y="35" font-family="Inter,sans-serif" font-size="8.1" font-weight="800" fill="#dc2626">${escHtml(cfg.rightRole || '')}</text>
+      <line x1="198" y1="41" x2="302" y2="41" stroke="#fecaca" stroke-width="1"/>
+      <text x="198" y="54" font-family="Inter,sans-serif" font-size="8.4" font-weight="700" fill="#0f172a">• ${escHtml(cfg.rightNeed || '')}</text>
+      <text x="198" y="67" font-family="Inter,sans-serif" font-size="8.4" font-weight="700" fill="#0f172a">• ${escHtml(cfg.rightGive || '')}</text>
+
+      <rect x="137" y="27" width="46" height="26" rx="13" fill="#0f172a"/>
+      <text x="160" y="39" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="900" fill="#fde68a">${escHtml(cfg.centerLabel || 'PACT')}</text>
+      <text x="160" y="49" text-anchor="middle" font-family="Inter,sans-serif" font-size="9" font-weight="900" fill="#ffffff">⇄</text>
+
+      <rect x="8" y="82" width="304" height="22" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="1.4"/>
+      <text x="160" y="96.2" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.1" font-weight="900" fill="#92400e">${escHtml(cfg.bottomNote || '')}</text>
+    </svg>`;
+  }
+
+  if (t === 'gauge') {
+    const pct = Math.max(5, Math.min(100, Number(cfg.percent || 83)));
+    const bigText = cfg.statText ? String(cfg.statText) : `${pct}%`;
+    const bigFont = bigText.length >= 5 ? 13.5 : bigText.length === 4 ? 15.5 : 18;
+    const r = 34;
+    const circ = 2 * Math.PI * r;
+    const dash = ((pct / 100) * circ).toFixed(1);
+    return `<svg class="caviglioli-svg" viewBox="0 0 320 112" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${escHtml(cfg.ariaLabel || 'Stat gauge diagram')}">
+      <rect width="320" height="112" fill="#f8fafc"/>
+      <g transform="translate(60, 56)">
+        <circle r="${r}" fill="#ffffff" stroke="#e2e8f0" stroke-width="10"/>
+        <circle r="${r}" fill="none" stroke="${cfg.ringColor || '#7c3aed'}" stroke-width="10" stroke-dasharray="${dash} ${circ.toFixed(1)}" stroke-linecap="round" transform="rotate(-90)"/>
+        <text class="svg-recall" x="0" y="2" text-anchor="middle" font-family="Inter,sans-serif" font-size="${bigFont}" font-weight="900" fill="#0f172a">${escHtml(bigText)}</text>
+        <text x="0" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="7.4" font-weight="800" fill="${cfg.ringColor || '#6d28d9'}">${escHtml(cfg.gaugeLabel || 'TURNOUT')}</text>
+      </g>
+      <rect x="116" y="10" width="194" height="39" rx="6" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+      <text x="125" y="24" font-family="Inter,sans-serif" font-size="8.4" font-weight="900" fill="#b91c1c">${escHtml(cfg.fromTitle || 'FROM')}</text>
+      <text x="125" y="38" font-family="Inter,sans-serif" font-size="8.6" font-weight="700" fill="#334155">${escHtml(cfg.fromSub || '')}</text>
+
+      <path d="M 213 51 V 61 M 208 57 L 213 62 L 218 57" fill="none" stroke="#6d28d9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <rect x="116" y="64" width="194" height="39" rx="6" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+      <text x="125" y="78" font-family="Inter,sans-serif" font-size="8.4" font-weight="900" fill="#15803d">${escHtml(cfg.toTitle || 'TO')}</text>
+      <text x="125" y="92" font-family="Inter,sans-serif" font-size="8.6" font-weight="700" fill="#0f172a">${escHtml(cfg.toSub || '')}</text>
+    </svg>`;
+  }
+
+  // Default: 'balance' (Two-column comparison; uses green ✓ ONLY when leftHeader starts with ✓)
+  const leftItems = Array.isArray(cfg.leftItems) ? cfg.leftItems.slice(0, 2) : [];
+  const rightItems = Array.isArray(cfg.rightItems) ? cfg.rightItems.slice(0, 2) : [];
+  const lh = String(cfg.leftHeader || '✓ STRENGTHS');
+  const rh = String(cfg.rightHeader || '✗ FATAL FLAWS');
+  const isLeftPos = lh.startsWith('✓');
+  const isLeftNeg = lh.startsWith('✗');
+  const leftStroke = isLeftPos ? '#10b981' : isLeftNeg ? '#ef4444' : '#3b82f6';
+  const leftHdrBg = isLeftPos ? '#059669' : isLeftNeg ? '#dc2626' : '#1e40af';
+  const leftTitleCol = isLeftPos ? '#065f46' : isLeftNeg ? '#991b1b' : '#1e3a8a';
+  const leftGlyph = isLeftPos ? '✓' : isLeftNeg ? '✗' : '•';
+  const isRightNeg = rh.startsWith('✗');
+  const rightGlyph = isRightNeg ? '✗' : '•';
+  return `<svg class="caviglioli-svg" viewBox="0 0 320 112" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${escHtml(cfg.ariaLabel || 'Comparison diagram')}">
+    <rect width="320" height="112" fill="#f8fafc"/>
+    <rect x="8" y="8" width="148" height="96" rx="7" fill="#ffffff" stroke="${leftStroke}" stroke-width="1.8"/>
+    <rect x="8" y="8" width="148" height="22" rx="6" fill="${leftHdrBg}"/>
+    <text x="82" y="22.5" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.6" font-weight="900" fill="#ffffff">${escHtml(lh)}</text>
+    ${leftItems
+      .map(
+        (it, i) => `
+      <text class="${i === 0 ? 'svg-recall' : ''}" x="16" y="${46 + i * 30}" font-family="Inter,sans-serif" font-size="9.2" font-weight="900" fill="${leftTitleCol}">${leftGlyph} ${escHtml(it.title)}</text>
+      <text x="27" y="${58 + i * 30}" font-family="Inter,sans-serif" font-size="8.2" font-weight="600" fill="#334155">${escHtml(it.sub || '')}</text>`,
+      )
+      .join('')}
+
+    <rect x="164" y="8" width="148" height="96" rx="7" fill="#ffffff" stroke="#ef4444" stroke-width="1.8"/>
+    <rect x="164" y="8" width="148" height="22" rx="6" fill="#dc2626"/>
+    <text x="238" y="22.5" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.6" font-weight="900" fill="#ffffff">${escHtml(rh)}</text>
+    ${rightItems
+      .map(
+        (it, i) => `
+      <text class="${i === 1 ? 'svg-recall' : ''}" x="172" y="${46 + i * 30}" font-family="Inter,sans-serif" font-size="9.2" font-weight="900" fill="#991b1b">${rightGlyph} ${escHtml(it.title)}</text>
+      <text x="183" y="${58 + i * 30}" font-family="Inter,sans-serif" font-size="8.2" font-weight="600" fill="#334155">${escHtml(it.sub || '')}</text>`,
+      )
+      .join('')}
+  </svg>`;
+}
+
 function renderCardVisual(card) {
+  if (card.mode === 'caviglioli_svg' && card.svgConfig) {
+    return `
+          <div class="card-visual caviglioli-visual">
+            ${renderCaviglioliSvg(card.svgConfig)}
+          </div>`;
+  }
+
   if (card.mode === 'split-bar' && card.splitConfig) {
     const sc = card.splitConfig;
     return `
@@ -74,16 +247,24 @@ function renderCardVisual(card) {
           </div>`;
   }
 
-  const extraBg = card.mode === 'landscape-light' ? ' style="background:#f8fafc;"' : '';
-  const posStyle = card.pos ? ` style="object-position: ${card.pos};"` : '';
+  // Universal Zero-Crop Standard: every archival photo renders 100% uncropped via object-fit: contain
+  // over a soft blurred backdrop (zero sliced heads/faces across all 319 Quick Stories).
+  if (card.mode === 'landscape-light') {
+    return `
+          <div class="card-visual light-matte">
+            <img class="archival-contain" src="${card.img}" alt="${escHtml(card.heading)}" />
+          </div>`;
+  }
   return `
-          <div class="card-visual"${extraBg}>
-            <img class="archival-landscape" src="${card.img}"${posStyle} alt="${escHtml(card.heading)}" />
+          <div class="card-visual">
+            <img class="bg-blur" src="${card.img}" alt="" aria-hidden="true" />
+            <img class="archival-contain" src="${card.img}" alt="${escHtml(card.heading)}" />
           </div>`;
 }
 
 function renderCard(card, idx, colorClass) {
   const badgeCls = card.isOutcome || colorClass === 'card-outcome' ? 'step-badge outcome-badge' : 'step-badge';
+  const showStatStrip = card.mode !== 'caviglioli_svg' && card.stat;
   return `
         <article class="story-card ${colorClass}" id="card-${idx}" onclick="jumpToStage(${idx})">
           <div class="card-top">
@@ -95,11 +276,15 @@ function renderCard(card, idx, colorClass) {
               </div>
             </div>
             <h2 class="step-heading">${escHtml(card.heading)}</h2>
-          </div>${renderCardVisual(card)}
+          </div>${renderCardVisual(card)}${
+            showStatStrip
+              ? `
           <div class="stat-strip">
             <span class="stat-dot"></span>
             <span>${escHtml(card.stat)}</span>
-          </div>
+          </div>`
+              : ''
+          }
           <div class="card-body">
             <p class="story-text">${card.html}</p>
           </div>
@@ -301,6 +486,128 @@ function renderVisualStorySheetHtml(unitId, courseFooterTitle, sheet) {
       flex-shrink: 0; display: flex; align-items: center; justify-content: center;
     }
     .card-visual.light-matte { background: #f8fafc; padding: 3px; }
+    .card-visual.caviglioli-visual { background: #f8fafc; padding: 0; height: 122px; border-bottom: 1px solid #e2e8f0; }
+    .caviglioli-svg { width: 100%; height: 100%; display: block; }
+    .caviglioli-svg g { opacity: 1 !important; }
+    .action-btn.focus-mode-btn {
+      background: #4f46e5; border-color: #818cf8; color: #eef2ff;
+    }
+    .action-btn.focus-mode-btn.is-active {
+      background: #f59e0b; border-color: #fde68a; color: #0f172a;
+    }
+    #focus-nav-bar {
+      display: none; align-items: center; justify-content: space-between; gap: 14px;
+      background: #0f172a; color: #f8fafc; border-radius: 10px; padding: 10px 16px;
+      margin-top: auto; flex-shrink: 0; border: 1.5px solid #334155;
+    }
+    .focus-nav-btn {
+      background: #1e293b; color: #f8fafc; border: 1px solid #475569; border-radius: 7px;
+      padding: 7px 14px; font-size: 12.5px; font-weight: 800; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 6px; transition: all 0.15s ease;
+    }
+    .focus-nav-btn:hover:not(:disabled) { background: #334155; border-color: #94a3b8; }
+    .focus-nav-btn.primary { background: #0284c7; border-color: #38bdf8; color: #ffffff; }
+    .focus-nav-btn.primary:hover:not(:disabled) { background: #0369a1; }
+    .focus-nav-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+    .focus-dots { display: flex; align-items: center; gap: 8px; }
+    .focus-dot {
+      height: 26px; min-width: 26px; padding: 0 8px; border-radius: 999px;
+      border: 1.5px solid #475569; background: #1e293b; color: #cbd5e1;
+      font-size: 11px; font-weight: 800; cursor: pointer; transition: all 0.15s ease;
+    }
+    .focus-dot.is-current {
+      background: #f59e0b; border-color: #fde68a; color: #0f172a; transform: scale(1.06);
+    }
+    .focus-bridge-banner {
+      display: none; align-items: center; justify-content: center; gap: 8px;
+      background: #fef3c7; border: 1.5px solid #f59e0b; color: #92400e;
+      border-radius: 999px; padding: 4px 14px; font-size: 12px; font-weight: 900;
+      text-transform: uppercase; letter-spacing: 0.05em; margin: 0 auto 8px; width: fit-content;
+    }
+    body.qs-focus-mode .story-rows {
+      display: flex; flex-direction: column; justify-content: center; align-items: center;
+      flex: 1; gap: 6px;
+    }
+    body.qs-focus-mode .story-row {
+      display: contents;
+    }
+    body.qs-focus-mode .arrow-col,
+    body.qs-focus-mode .row-turn-connector,
+    body.qs-focus-mode .bottom-strip,
+    body.qs-focus-mode .story-card:not(.focus-current) {
+      display: none !important;
+    }
+    body.qs-focus-mode .story-card.focus-current {
+      width: 760px; max-width: 100%; border-width: 2.5px; border-top-width: 7px;
+      border-radius: 14px; box-shadow: 0 14px 36px rgba(15, 23, 42, 0.14);
+      cursor: default;
+    }
+    body.qs-focus-mode .story-card.focus-current .card-top { padding: 12px 18px 10px; gap: 6px; }
+    body.qs-focus-mode .story-card.focus-current .step-badge { height: 24px; padding: 0 10px; font-size: 11.5px; }
+    body.qs-focus-mode .story-card.focus-current .step-date { font-size: 12px; padding: 3px 11px; }
+    body.qs-focus-mode .story-card.focus-current .card-speak-btn { width: 28px; height: 28px; font-size: 14px; }
+    body.qs-focus-mode .story-card.focus-current .step-heading { font-size: 21px; }
+    body.qs-focus-mode .story-card.focus-current .card-visual { height: 248px; }
+    body.qs-focus-mode .story-card.focus-current .card-visual.caviglioli-visual { height: 262px; }
+    body.qs-focus-mode .story-card.focus-current .stat-strip { font-size: 13px; padding: 6px 18px; }
+    body.qs-focus-mode .story-card.focus-current .card-body { padding: 16px 20px 18px; }
+    body.qs-focus-mode .story-card.focus-current .story-text { font-size: 17.5px; line-height: 1.5; }
+    body.qs-focus-mode #focus-nav-bar { display: flex; }
+    body.qs-focus-mode .focus-bridge-banner.is-visible { display: inline-flex; }
+    @media print {
+      #focus-nav-bar, .focus-bridge-banner { display: none !important; }
+      body.qs-focus-mode .story-rows { display: flex !important; flex-direction: column !important; align-items: stretch !important; }
+      body.qs-focus-mode .story-row { display: grid !important; }
+      body.qs-focus-mode .arrow-col,
+      body.qs-focus-mode .row-turn-connector,
+      body.qs-focus-mode .bottom-strip,
+      body.qs-focus-mode .story-card { display: flex !important; }
+      body.qs-test-me-active .qs-blank:not(.qs-revealed) {
+        background: #ffffff !important;
+        border: none !important;
+        border-bottom: 1.5px solid #0f172a !important;
+        border-radius: 0 !important;
+        color: #475569 !important;
+        padding: 0 7px !important;
+      }
+      body.qs-test-me-active .caviglioli-svg .svg-recall:not(.qs-revealed) {
+        filter: none !important;
+        opacity: 0.12 !important;
+      }
+    }
+    .action-btn.test-me-btn {
+      background: #065f46; border-color: #10b981; color: #ecfdf5;
+    }
+    .action-btn.test-me-btn.is-active {
+      background: #10b981; border-color: #6ee7b7; color: #052e16;
+    }
+    body.qs-test-me-active .qs-blank {
+      color: #92400e !important;
+      background: #fef3c7 !important;
+      border: 1.5px dashed #d97706 !important;
+      border-radius: 4px;
+      padding: 0 5px !important;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      cursor: pointer !important;
+      user-select: none;
+      transition: all 0.16s ease;
+    }
+    body.qs-test-me-active .qs-blank.qs-revealed {
+      color: #065f46 !important;
+      background: #d1fae5 !important;
+      border: 1.5px solid #10b981 !important;
+      letter-spacing: normal;
+    }
+    body.qs-test-me-active .caviglioli-svg .svg-recall {
+      filter: blur(4.2px);
+      cursor: pointer;
+      transition: filter 0.18s ease;
+    }
+    body.qs-test-me-active .caviglioli-svg .svg-recall.qs-revealed {
+      filter: none;
+      fill: #065f46 !important;
+    }
     .card-visual .bg-blur {
       position: absolute; inset: -12px; width: calc(100% + 24px); height: calc(100% + 24px);
       object-fit: cover; filter: blur(10px) brightness(0.42); pointer-events: none;
@@ -392,7 +699,7 @@ function renderVisualStorySheetHtml(unitId, courseFooterTitle, sheet) {
         <div class="eyebrow-row">
           <span class="pill-kt">${escHtml(sheet.ktBadge)}</span>
           <span class="pill-dates">${escHtml(sheet.datesBadge)}</span>
-          <span class="eyebrow-brand">1-Page Visual Story Sheet • Tap Any Stage to Listen</span>
+          <span class="eyebrow-brand">1-Page Quick Story • Tap Any Stage to Listen</span>
         </div>
         <h1 class="sheet-title" style="font-size:${
           String(sheet.title || '').length <= 62
@@ -404,20 +711,27 @@ function renderVisualStorySheetHtml(unitId, courseFooterTitle, sheet) {
                 : '14.1px'
         };">${escHtml(sheet.title)}</h1>
       </div>
-      <div class="header-actions no-print">
-        <button type="button" class="action-btn primary-listen" id="btn-read-aloud" onclick="toggleFullStoryAudio()">
-          <span id="read-icon">🎙️</span> <span id="read-label">Listen to Story</span>
+      <div class="header-actions no-print" style="flex-shrink:0; gap:6px;">
+        <button type="button" class="action-btn focus-mode-btn" id="btn-focus-mode" onclick="toggleFocusMode()" style="padding:5px 10px; font-size:11px; white-space:nowrap;" title="Zoom into one stage at a time — calm focus view for pupils or whiteboard">
+          <span id="focus-mode-icon">🎬</span> <span id="focus-mode-label">Step-by-Step</span>
+        </button>
+        <button type="button" class="action-btn test-me-btn" id="btn-test-me" onclick="toggleQuickStoryTestMe()" style="padding:5px 10px; font-size:11px; white-space:nowrap;" title="Hide 2 key terms per card with first-letter cues — tap to check your memory">
+          <span id="test-me-icon">🧠</span> <span id="test-me-label">Test Me</span>
+        </button>
+        <button type="button" class="action-btn primary-listen" id="btn-read-aloud" onclick="toggleFullStoryAudio()" style="padding:5px 10px; font-size:11px; white-space:nowrap;">
+          <span id="read-icon">🎙️</span> <span id="read-label">Listen</span>
         </button>
         <button type="button" class="action-btn stop-btn" id="btn-stop-aloud" onclick="stopAllAudio()" title="Stop Narration">
           ⏹️
         </button>
-        <button type="button" class="action-btn" onclick="window.print()">
-          🖨️ Print 1-Page A4
+        <button type="button" class="action-btn" onclick="window.print()" style="padding:5px 10px; font-size:11px; white-space:nowrap;">
+          🖨️ Print A4
         </button>
       </div>
     </header>
 
-    <section class="story-rows" aria-label="${isFourCard ? 'Three lesson stages and final outcome' : 'Five lesson stages and final outcome'}">${
+    <section class="story-rows" aria-label="${isFourCard ? 'Three lesson stages and final outcome' : 'Five lesson stages and final outcome'}">
+      <div class="focus-bridge-banner no-print" id="focus-bridge-banner"></div>${
       isFourCard
         ? `
       <style>
@@ -480,6 +794,14 @@ function renderVisualStorySheetHtml(unitId, courseFooterTitle, sheet) {
       </div>`
     }
     </section>
+
+    <nav id="focus-nav-bar" class="no-print" aria-label="Step-by-Step stage navigation">
+      <button type="button" class="focus-nav-btn" id="focus-btn-prev" onclick="stepFocusStage(-1)">← Previous</button>
+      <div class="focus-dots" id="focus-dots">
+        ${c.map((card, i) => `<button type="button" class="focus-dot${i === 0 ? ' is-current' : ''}" data-focus-idx="${i}" onclick="setFocusStage(${i})">${card.isOutcome ? '⚡' : i + 1}</button>`).join('')}
+      </div>
+      <button type="button" class="focus-nav-btn primary" id="focus-btn-next" onclick="stepFocusStage(1)">Next Stage →</button>
+    </nav>
 
     <section class="bottom-strip">
       <div class="takeaway-box" id="takeaway-box" onclick="jumpToStage(${c.length})">
@@ -584,6 +906,9 @@ ${
       clearVisualHighlights();
       const step = AUDIO_STEPS[idx];
       if (!step) return;
+      if (qsFocusMode && idx < FOCUS_COUNT) {
+        setFocusStage(idx);
+      }
       const cardEl = document.getElementById(step.cardId);
       const cardBtns = document.querySelectorAll('.card-speak-btn');
       if (idx < cardBtns.length) cardBtns[idx].classList.add('playing');
@@ -695,6 +1020,20 @@ ${
     }
 
     window.addEventListener('keydown', (e) => {
+      if (qsFocusMode) {
+        if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          stepFocusStage(1);
+          return;
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          stepFocusStage(-1);
+          return;
+        } else if (e.key === 'Escape') {
+          toggleFocusMode(false);
+          return;
+        }
+      }
       if (mode === 'idle') return;
       if (e.key === ' ') {
         e.preventDefault();
@@ -707,6 +1046,144 @@ ${
         playStepAt(Math.max(0, currentStepIdx - 1), true);
       }
     });
+
+    const FOCUS_BRIDGES = ${JSON.stringify(b || [])};
+    const FOCUS_COUNT = ${c.length};
+    let qsFocusMode = false;
+    let qsFocusIdx = 0;
+
+    function setFocusStage(idx) {
+      qsFocusIdx = Math.max(0, Math.min(FOCUS_COUNT - 1, idx));
+      document.querySelectorAll('.story-card').forEach((card, i) => {
+        card.classList.toggle('focus-current', i === qsFocusIdx);
+      });
+      document.querySelectorAll('.focus-dot').forEach((dot, i) => {
+        dot.classList.toggle('is-current', i === qsFocusIdx);
+      });
+      const prevBtn = document.getElementById('focus-btn-prev');
+      const nextBtn = document.getElementById('focus-btn-next');
+      if (prevBtn) prevBtn.disabled = qsFocusIdx === 0;
+      if (nextBtn) {
+        nextBtn.disabled = qsFocusIdx >= FOCUS_COUNT - 1;
+        nextBtn.textContent = qsFocusIdx >= FOCUS_COUNT - 1 ? 'Story Complete ✓' : 'Next Stage →';
+      }
+      const banner = document.getElementById('focus-bridge-banner');
+      if (banner) {
+        if (qsFocusIdx > 0 && FOCUS_BRIDGES[qsFocusIdx - 1]) {
+          banner.textContent = '↳ Because of previous stage: ' + FOCUS_BRIDGES[qsFocusIdx - 1];
+          banner.classList.add('is-visible');
+        } else {
+          banner.classList.remove('is-visible');
+        }
+      }
+    }
+
+    function stepFocusStage(delta) {
+      const next = Math.max(0, Math.min(FOCUS_COUNT - 1, qsFocusIdx + delta));
+      setFocusStage(next);
+      if (mode === 'playing') {
+        playStepAt(next, true);
+      }
+    }
+
+    function toggleFocusMode(forceState) {
+      qsFocusMode = typeof forceState === 'boolean' ? forceState : !qsFocusMode;
+      document.body.classList.toggle('qs-focus-mode', qsFocusMode);
+      const btn = document.getElementById('btn-focus-mode');
+      const lbl = document.getElementById('focus-mode-label');
+      if (btn) btn.classList.toggle('is-active', qsFocusMode);
+      if (lbl) lbl.textContent = qsFocusMode ? 'Show All 6' : 'Step-by-Step';
+      if (qsFocusMode) {
+        setFocusStage(Math.min(currentStepIdx, FOCUS_COUNT - 1));
+      }
+    }
+    window.toggleFocusMode = toggleFocusMode;
+    window.setFocusStage = setFocusStage;
+    window.stepFocusStage = stepFocusStage;
+
+    let qsTestMeActive = false;
+    function makeFirstLetterCue(str) {
+      const KEEP = new Set(['of', 'in', 'to', 'on', 'at', 'by', 'as', 'the', 'and', 'for', 'or']);
+      const words = String(str || '').trim().split(/\\s+/).filter(Boolean);
+      return words
+        .map((w) => {
+          const m = w.match(/^([^A-Za-z0-9]*)([A-Za-z0-9][A-Za-z0-9'’.,%+-]*?)([^A-Za-z0-9%]*)$/);
+          if (!m) return w;
+          const [, pre, core, post] = m;
+          if (KEEP.has(core.toLowerCase()) || core.length <= 2 && !/^\\d+$/.test(core)) return w;
+          if (/^\\d/.test(core)) {
+            const pct = core.endsWith('%') ? '%' : '';
+            if (core.length === 1) return pre + '?' + post;
+            return pre + core[0] + '••' + pct + post;
+          }
+          return pre + core[0] + '•••' + post;
+        })
+        .join(' ');
+    }
+    function setQuickStoryTestMe(enabled) {
+      qsTestMeActive = Boolean(enabled);
+      document.body.classList.toggle('qs-test-me-active', qsTestMeActive);
+      const btn = document.getElementById('btn-test-me');
+      const lbl = document.getElementById('test-me-label');
+      const ico = document.getElementById('test-me-icon');
+      if (btn) btn.classList.toggle('is-active', qsTestMeActive);
+      if (lbl) lbl.textContent = qsTestMeActive ? 'Show All' : 'Test Me';
+      if (ico) ico.textContent = qsTestMeActive ? '👁️' : '🧠';
+
+      document.querySelectorAll('.story-card').forEach((card) => {
+        const terms = Array.from(card.querySelectorAll('.story-text strong, .story-text b'));
+        const maskedAnswers = [];
+        terms.forEach((el, idx) => {
+          if (!el.dataset.qsOrig) el.dataset.qsOrig = el.textContent;
+          if (qsTestMeActive && idx < 2) {
+            el.classList.add('qs-blank');
+            el.classList.remove('qs-revealed');
+            el.textContent = makeFirstLetterCue(el.dataset.qsOrig);
+            const cleanAns = el.dataset.qsOrig.replace(/[^A-Za-z0-9\\s]/g, '').trim().toLowerCase();
+            if (cleanAns.length >= 4) maskedAnswers.push(cleanAns);
+          } else {
+            el.classList.remove('qs-blank', 'qs-revealed');
+            el.textContent = el.dataset.qsOrig;
+          }
+        });
+        // Auto-prevent SVG giveaways: if any visible SVG text repeats a masked prose answer, blur it too
+        card.querySelectorAll('.caviglioli-svg text').forEach((tEl) => {
+          if (qsTestMeActive && maskedAnswers.length > 0 && !tEl.classList.contains('svg-recall')) {
+            const txt = String(tEl.textContent || '').replace(/[^A-Za-z0-9\\s]/g, '').toLowerCase();
+            if (maskedAnswers.some((ans) => txt.includes(ans))) {
+              tEl.classList.add('svg-recall', 'svg-auto-recall');
+            }
+          } else if (!qsTestMeActive && tEl.classList.contains('svg-auto-recall')) {
+            tEl.classList.remove('svg-recall', 'svg-auto-recall', 'qs-revealed');
+          }
+        });
+      });
+      if (!qsTestMeActive) {
+        document.querySelectorAll('.svg-recall.qs-revealed').forEach((el) => el.classList.remove('qs-revealed'));
+      }
+    }
+    function toggleQuickStoryTestMe() {
+      setQuickStoryTestMe(!qsTestMeActive);
+    }
+    window.setQuickStoryTestMe = setQuickStoryTestMe;
+
+    document.addEventListener('click', (ev) => {
+      if (!qsTestMeActive) return;
+      const blank = ev.target.closest('.qs-blank');
+      if (blank) {
+        ev.stopPropagation();
+        ev.preventDefault();
+        const nowRevealed = blank.classList.toggle('qs-revealed');
+        blank.textContent = nowRevealed ? blank.dataset.qsOrig : makeFirstLetterCue(blank.dataset.qsOrig);
+        return;
+      }
+      const svgRec = ev.target.closest('.svg-recall');
+      if (svgRec) {
+        ev.stopPropagation();
+        ev.preventDefault();
+        svgRec.classList.toggle('qs-revealed');
+      }
+    }, true);
 
     window.addEventListener('beforeunload', stopAllAudio);
   </script>
@@ -959,4 +1436,8 @@ function main() {
   );
 }
 
-main();
+if (require.main === module) {
+  main();
+}
+
+module.exports = { renderVisualStorySheetHtml, renderCaviglioliSvg };
