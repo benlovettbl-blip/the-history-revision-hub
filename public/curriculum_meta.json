@@ -261,9 +261,7 @@
           "uid": "medieval_england",
           "terms": [
             "Spring 1",
-            "Spring 2",
-            "Summer 1",
-            "Summer 2"
+            "Spring 2"
           ],
           "shortTitle": "Medieval England (1066–1485)",
           "summary": "Pupils explore the power struggles that defined England from the Norman Conquest to the Wars of the Roses, examining how monarchs, the Church, and ordinary people competed for authority and power across the High and Late Middle Ages.",
@@ -277,17 +275,12 @@
           "assessment": "Formative PEEL paragraphs throughout. Mid-unit assessment: Magna Carta baronial enquiry. Final assessment: 12-mark extended essay — \"Explain why the peasants revolted in 1381.\"",
           "smsc": "<strong>Spiritual:</strong> Power and influence of the medieval Church. <strong>Social:</strong> Feudal hierarchy and peasant resistance. <strong>Moral:</strong> Is rebellion ever justified?",
           "careers": "Archivist, Heritage Site Manager, Historian, Lawyer"
-        }
-      ]
-    },
-    {
-      "year": "Year 8",
-      "ks": "Key Stage 3",
-      "units": [
+        },
         {
           "uid": "monarchy_religion_power",
           "terms": [
-            "Autumn 1"
+            "Summer 1",
+            "Summer 2"
           ],
           "shortTitle": "Crown, Church, or Parliament (1517–1689)",
           "summary": "Pupils investigate 170 years of religious conflict and constitutional struggle, from Henry VIII's Break with Rome and Elizabeth's Middle Way to the English Civil War, the trial and execution of Charles I, and the 1689 Bill of Rights.",
@@ -302,10 +295,17 @@
           "assessment": "Formative analytical responses and source investigations. Synoptic assessment: 'The World Turned Upside Down? To what extent did life and power in Britain truly change between 1517 and 1689?' (extended evaluative essay)",
           "smsc": "<strong>Spiritual:</strong> The Reformation and conscience vs state religion. <strong>Moral:</strong> Is rebellion or regicide against a king ever justified? <strong>Social:</strong> How power shifted to Parliament while leaving the poorest 90% behind.",
           "careers": "Constitutional Lawyer, Civil Servant, Parliamentary Researcher, Museum Educator"
-        },
+        }
+      ]
+    },
+    {
+      "year": "Year 8",
+      "ks": "Key Stage 3",
+      "units": [
         {
           "uid": "first_british_empire",
           "terms": [
+            "Autumn 1",
             "Autumn 2"
           ],
           "shortTitle": "The First British Empire (1600–1838)",
