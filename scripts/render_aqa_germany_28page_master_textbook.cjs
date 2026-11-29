@@ -175,7 +175,10 @@ function extractTemplateParts() {
     .front-cover { background: linear-gradient(160deg, #0f172a 0%, #1e293b 55%, #1e3a5f 100%) !important; }
     .cover-spec-pill { background: #b45309 !important; color: #fff !important; }
     .inside-kt-header, .spine-header-strip, .quiz-top-masthead { border-color: #1e3a5f !important; }
-    .ikt-badge, .isr-code, .block-ref, .eq-badge, .anchor-badge { background: #1e3a5f !important; }
+    .ikt-badge, .isr-code, .block-ref, .eq-badge, .anchor-badge { background: #1e3a5f !important; color: #ffffff !important; border-radius: 3px; }
+    .isr-code { padding: 1.5px 6px !important; font-weight: 800 !important; }
+    .ikt-badge { padding: 2px 7px !important; font-weight: 800 !important; }
+    .block-header, .block-header *, .sec-head, .sec-head *, .block-title { text-align: left !important; }
     </style>`,
   );
   return { styleBlock: themedStyle, scriptBlock: scriptMatch[0] };
@@ -191,12 +194,12 @@ function buildAqaGermanyTextbookHtml() {
   const coverTocHtml = ENQUIRY_EDITORIAL.map((ed, idx) => {
     const pStart = idx * 2 + 4;
     return `
-      <div class="aw-cov-enq-card" style="background: rgba(255,255,255,0.96); color: #0f172a; border-radius: 3px; border-left: 3px solid #b45309; padding: 3.5px 6px;">
-        <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 4px;">
-          <span class="aw-cov-enq-title" style="font-family: var(--font-sans); font-size: 6.4pt; font-weight: 800; color: #0f172a;">${ed.ktCode}: ${esc(ed.shortTitle)}</span>
-          <span style="font-family: var(--font-sans); font-size: 5.5pt; font-weight: 700; color: #1e3a5f; white-space: nowrap;">pp. ${pStart}–${pStart + 1}</span>
+      <div class="aw-cov-enq-card" style="background: rgba(255,255,255,0.97); color: #0f172a; border-radius: 4px; border-left: 3.5px solid #b45309; padding: 6px 8px; display: flex; flex-direction: column; justify-content: center;">
+        <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 6px;">
+          <span class="aw-cov-enq-title" style="font-family: var(--font-sans); font-size: 7.4pt; font-weight: 800; color: #0f172a;">${ed.ktCode}: ${esc(ed.shortTitle)}</span>
+          <span style="font-family: var(--font-sans); font-size: 6.3pt; font-weight: 800; color: #1e3a5f; white-space: nowrap;">pp. ${pStart}–${pStart + 1}</span>
         </div>
-        <div class="aw-cov-enq-q" style="font-family: var(--font-body); font-style: italic; font-size: 5.8pt; color: #334155; line-height: 1.18; margin-top: 1px;">${esc(ed.enquiryQuestion)}</div>
+        <div class="aw-cov-enq-q" style="font-family: var(--font-body); font-style: italic; font-size: 6.5pt; color: #334155; line-height: 1.24; margin-top: 2px;">${esc(ed.enquiryQuestion)}</div>
       </div>`;
   }).join('');
 
@@ -328,12 +331,12 @@ function buildAqaGermanyTextbookHtml() {
       <h1>Germany, 1890–1945</h1>
       <p>Democracy and Dictatorship &bull; Kaiser Wilhelm II &bull; Weimar Republic &bull; Great Depression &bull; Nazi Rule, War &amp; Resistance</p>
     </div>
-    <div style="display: grid; grid-template-columns: 82mm 1fr; gap: 10px; align-items: stretch; margin-bottom: 2.5mm;">
-      <div class="cover-hero-artwork-frame" style="margin-bottom: 0;">
-        <div class="cover-hero-img-box" style="height: 76mm; background: #0c0a09;">
-          <img src="${coverImgData}" alt="Ordinary German citizens demonstrating in Berlin in December 1918 beneath a banner supporting the new Ebert-Scheidemann republic against political terror" style="object-fit: contain; width: 100%; height: 100%;">
+    <div style="display: grid; grid-template-columns: 82mm 1fr; gap: 10px; align-items: stretch; margin-bottom: 3.5mm;">
+      <div class="cover-hero-artwork-frame" style="margin-bottom: 0; display: flex; flex-direction: column;">
+        <div class="cover-hero-img-box" style="height: 58mm; background: #0f172a; overflow: hidden;">
+          <img src="${coverImgData}" alt="Ordinary German citizens demonstrating in Berlin in December 1918 beneath a banner supporting the new Ebert-Scheidemann republic against political terror" style="object-fit: cover; object-position: center 38%; width: 100%; height: 100%;">
         </div>
-        <div class="cover-hero-caption">
+        <div class="cover-hero-caption" style="flex: 1; display: flex; align-items: center;">
           Plate I: Berlin citizens rally in December 1918 beneath a banner reading “For the Ebert-Scheidemann Government, Against Terror!” (Public Domain) — ordinary Germans navigating fifty-five years between democracy and dictatorship.
         </div>
       </div>
@@ -352,7 +355,7 @@ function buildAqaGermanyTextbookHtml() {
         </div>
       </div>
     </div>
-    <div id="cover-enquiries-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 4px 6px; flex: 1; min-height: 0; align-content: space-between; margin-bottom: 2mm;">
+    <div id="cover-enquiries-grid" style="display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: 1fr; gap: 6px 8px; flex: 1; min-height: 0; align-content: stretch; margin-bottom: 2.5mm;">
       ${coverTocHtml}
     </div>
     <footer class="cover-footer-meta">

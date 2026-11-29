@@ -338,21 +338,46 @@ function renderFrontCover() {
   const coverB64 = 'data:image/jpeg;base64,' + fs.readFileSync(coverPath).toString('base64');
   const hubQr = generateQrSvg(`${HUB_BASE}/?view=lessons&unit=aqa_germany`);
 
-  const plcRowsHtml = PART_SPEC_SUMMARY.map(
-    (p) => `
-      <tr style="border-bottom: 1px solid #cbd5e1; background: #ffffff;">
-        <td style="padding: 3px 6px; font-family: 'Inter', sans-serif; font-size: 6.35pt; line-height: 1.18; color: #0f172a; border-right: 1px solid #cbd5e1;">
-          <strong style="display: block; color: #1e3a5f; font-size: 6.6pt; margin-bottom: 1px;">${esc(p.part)}</strong>
-          <span>${esc(p.bullets)}</span>
+  const enquiryPlcItems = [
+    { partHeader: 'Part 1: Germany and the Growth of Democracy, 1890–1929' },
+    { code: '1.1', title: 'Kaiser Wilhelm II, Rapid Industrialisation, Socialism & the Navy Laws (1890–1914)', pp: 'pp. 2–3' },
+    { code: '1.2', title: 'Impact of the First World War, Kiel Mutiny, Abdication & Birth of Weimar (1914–1919)', pp: 'pp. 4–5' },
+    { code: '1.3', title: 'Weimar Constitution, Treaty of Versailles, Uprisings, Ruhr & Hyperinflation (1919–1923)', pp: 'pp. 6–7' },
+    { code: '1.4', title: 'Stresemann’s Recovery: Rentenmark, Dawes & Young Plans, Diplomacy & Culture (1924–1929)', pp: 'pp. 8–9' },
+    { partHeader: 'Part 2: Germany and the Depression, 1929–1934' },
+    { code: '2.1', title: 'Wall Street Crash, 6 Million Unemployed & Failure of Weimar Governments (1929–1932)', pp: 'pp. 10–11' },
+    { code: '2.2', title: 'Appeal of Hitler, 25-Point Programme, Goebbels, SA Violence & Fear of Communism', pp: 'pp. 12–13' },
+    { code: '2.3', title: '1932 Deadlock, Backstairs Intrigue (Papen & Hindenburg) & Hitler Appointed Chancellor', pp: 'pp. 14–15' },
+    { code: '2.4', title: 'Reichstag Fire, Enabling Act, Gleichschaltung, Night of the Long Knives & Führer (1933–34)', pp: 'pp. 16–17' },
+    { partHeader: 'Part 3: The Experiences of Germans under the Nazis, 1933–1945' },
+    { code: '3.1', title: 'Economic Changes (Autobahns, RAD, Schacht, Four-Year Plan, DAF) & Impact of WWII (1933–45)', pp: 'pp. 18–19' },
+    { code: '3.2', title: 'Social Policy: Women (Kinder, Küche, Kirche), Youth (HJ & BDM), Education & Churches', pp: 'pp. 20–21' },
+    { code: '3.3', title: 'Racial Policy & Persecution: Eugenics, T4, Nuremberg Laws, Kristallnacht & Final Solution', pp: 'pp. 22–23' },
+    { code: '3.4', title: 'Control, Propaganda & Opposition: SS, Gestapo, Camps, Pirates, White Rose & July Bomb Plot', pp: 'pp. 24–25' },
+  ];
+
+  const plcRowsHtml = enquiryPlcItems.map((row) => {
+    if (row.partHeader) {
+      return `
+      <tr style="background: #eef2ff; border-bottom: 1px solid #94a3b8;">
+        <td colspan="3" style="padding: 2px 6px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 900; color: #1e3a5f; text-transform: uppercase; letter-spacing: 0.3px;">
+          ${esc(row.partHeader)}
+        </td>
+      </tr>`;
+    }
+    return `
+      <tr style="border-bottom: 0.8px solid #cbd5e1; background: #ffffff;">
+        <td style="padding: 2.2px 6px; font-family: 'Inter', sans-serif; font-size: 6.1pt; line-height: 1.15; color: #0f172a; border-right: 1px solid #cbd5e1;">
+          <strong style="color: #1e3a5f;">Part ${row.code}</strong> &bull; ${esc(row.title)} <span style="color: #64748b; font-weight: 600;">(${row.pp})</span>
         </td>
         <td style="width: 13mm; text-align: center; vertical-align: middle; border-right: 1px solid #cbd5e1;">
-          <span style="display: inline-block; width: 10px; height: 10px; border: 1.3px solid #0f172a; border-radius: 1.5px; background: #ffffff;"></span>
+          <span style="display: inline-block; width: 9px; height: 9px; border: 1.2px solid #0f172a; border-radius: 1.5px; background: #ffffff;"></span>
         </td>
         <td style="width: 13mm; text-align: center; vertical-align: middle;">
-          <span style="display: inline-block; width: 10px; height: 10px; border: 1.3px solid #0f172a; border-radius: 1.5px; background: #ffffff;"></span>
+          <span style="display: inline-block; width: 9px; height: 9px; border: 1.2px solid #0f172a; border-radius: 1.5px; background: #ffffff;"></span>
         </td>
-      </tr>`,
-  ).join('');
+      </tr>`;
+  }).join('');
 
   const qStrip = [
     ['Q1 &bull; How Differ', '4m', '#0369a1', '#e0f2fe', 'Content comparison ONLY using Interp A &amp; B (zero provenance).'],

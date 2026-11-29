@@ -1036,7 +1036,7 @@ function buildTeacherGuidanceSidecar() {
       disciplinary_threads:
         'Strict AQA Paper 1A Tariffs (40 marks, 0 SPaG, 60 mins): Q1 Interp Difference (4m content only), Q2 Why Interps Differ (4m provenance only), Q3 More Convincing Interp (8m own knowledge), Q4 Describe Two (4m), Q5 In What Ways Affected (8m), Q6 Two-Bullet Evaluation Essay (12m).',
       non_specialist_summary:
-        'Unlike Edexcel’s 1918–39 course, AQA Option 1A/B spans a full fifty-five years (1890–1945): teaching Kaiser Wilhelm II, rapid industrialisation, the SPD, and five Navy Laws before 1914 (Part 1), the Depression and rise of dictatorship (Part 2), AND full Second World War experiences 1939–45 including rationing, Total War, Allied bombing, refugees, wartime reversal for women, the Final Solution, White Rose, and the 1944 July Bomb Plot (Part 3).',
+        'AQA Option 1A/B spans a full fifty-five years (1890–1945): teaching Kaiser Wilhelm II, rapid industrialisation, the SPD, and five Navy Laws before 1914 (Part 1), the Depression and rise of dictatorship (Part 2), AND full Second World War experiences 1939–45 including rationing, Total War, Allied bombing, refugees, wartime reversal for women, the Final Solution, White Rose, and the 1944 July Bomb Plot (Part 3).',
     },
     lessons: lessonsObj,
   };
