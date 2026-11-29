@@ -172,11 +172,45 @@ export const TUDOR_CHARACTER_VOICES = {
   },
 };
 
+export const AMERICAN_WEST_CHARACTER_VOICES = {
+  aw_frontier_editor: {
+    key: 'aw_frontier_editor',
+    display_name: 'HRH 1849 Missouri Frontier Editor (US Heartland)',
+    label: 'Frontier Newspaper Editor (19th-Century Midwestern US)',
+    gender: 'male',
+    language_code: 'en-US',
+    prompt:
+      'A weathered 19th-century American frontier newspaper editor in his late 40s from Missouri, warm Heartland Midwestern American baritone with crisp storytelling diction, grounded historical authority, and natural period grit without cartoonish cowboy exaggeration.',
+    style: 'warm, weathered 19th-century Missouri frontier newspaper editor telling true history',
+  },
+  aw_homestead_woman: {
+    key: 'aw_homestead_woman',
+    display_name: 'HRH 1869 Nebraska Plains Homesteader (US Midwest)',
+    label: 'Plains Homesteader (19th-Century Prairie US)',
+    gender: 'female',
+    language_code: 'en-US',
+    prompt:
+      'A resilient, warm-hearted 19th-century American homesteading woman in her mid-30s on the Nebraska plains, clear authentic Midwestern prairie American accent, practical, observant, and quietly determined.',
+    style: 'warm, grounded 19th-century Midwestern American homesteading woman',
+  },
+  aw_lakota_narrator: {
+    key: 'aw_lakota_narrator',
+    display_name: 'HRH Northern Plains Lakota Documentary Narrator',
+    label: 'Northern Plains Documentary Voice (Dignified US)',
+    gender: 'male',
+    language_code: 'en-US',
+    prompt:
+      'A deeply dignified, unhurried Northern Plains Native American documentary narrator in his 50s speaking clear, resonant English with a calm, authentic Dakotas Plains cadence, solemn warmth, and historical gravity—completely natural and respectful.',
+    style: 'solemn, deeply dignified Northern Plains documentary historian with calm warmth',
+  },
+};
+
 export const ALL_STUDIO_VOICES = {
   ...HOUSE_VOICES,
   ...WW1_CHARACTER_VOICES,
   ...DOMESDAY_CHARACTER_VOICES,
   ...TUDOR_CHARACTER_VOICES,
+  ...AMERICAN_WEST_CHARACTER_VOICES,
 };
 
 /**
@@ -192,6 +226,12 @@ export const UNIT_VOICE_ASSIGNMENTS = {
   cold_war: 'male_historian',
   gcse_cold_war: 'male_historian',
   usa: 'female_historian',
+  crime_punishment: 'male_historian',
+  migrants_britain: 'female_historian',
+  american_west: 'male_historian',
+  anglo_saxon_norman: 'female_historian',
+  henry_viii_ministers: 'male_historian',
+  aqa_germany: 'female_historian',
   ocr_persian_empire: 'male_historian',
   ocr_alexander: 'female_historian',
   ocr_foundations_of_rome: 'male_historian',

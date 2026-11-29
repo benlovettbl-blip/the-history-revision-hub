@@ -277,11 +277,11 @@ const VISUAL_SHOWCASES = [
     id: 'american_west_gold_rush',
     emoji: '⛏️',
     title: 'The Frontier Chronicle (1849–1890): Gold, Sod & the Plains',
-    subtitle: 'Official Cinematic History Escape Room • Gold Rush Trail, Homestead Ledger, Pahá Sápa Dispatch & the Closing Frontier',
+    subtitle: 'Official History Escape Room • 6-Scene Period Soundtrack & American West Cast',
     accent: '#d97706',
     featuredUnits: ['american_west'],
     badge: 'CINEMATIC HISTORY ESCAPE ROOM',
-    desc: 'Report for The Frontier Chronicle across four voiced acts: outfit a forty-niner wagon and dodge the Donner trap, survive a Plains homestead, rebuild the Pahá Sápa / Black Hills causal chain from Lakota ledger art, and explain how the frontier closed by 1890.',
+    desc: 'Travel across the American West as a newspaper reporter: guide a covered wagon across three trail legs, build a 160-acre Plains homestead, tip the Black Hills (Pahá Sápa) dominoes, and stamp the 1890 front page as the frontier closes.',
     mount: lazyShowcaseMount(() =>
       import('./interactive_labs/american_west_gold_rush.js').then((m) => m.mountAmericanWestGoldRush),
     ),

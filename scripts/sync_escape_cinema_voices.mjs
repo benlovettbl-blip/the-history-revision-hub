@@ -6,6 +6,7 @@
  *  - WW2 Home Front Escape (4 Opening + 3 VE Day Ending = 7 MP3s)
  *  - KS2 Must Farm, Vindolanda & Tutankhamun (2 Opening + 2 Ending each = 12 MP3s)
  *  - Weimar Crisis Desk & Quacks & Cures (2 Opening + 2 Ending each = 8 MP3s)
+ *  - American West: The Frontier Chronicle (4 Opening + 4 Act Briefings + 4 Debriefs + 3 Finale = 15 MP3s)
  */
 
 import fs from 'node:fs';
@@ -238,6 +239,91 @@ const CLIPS = [
     style: 'authoritative British GCSE Paper 1 historian concluding with modern medicine',
     text: "In the twentieth century, government funding, wartime urgency, Florey and Chain's penicillin, Crick and Watson's D.N.A., and Bevan's N.H.S. turned medicine into a modern life-saving system!",
   },
+  // === AMERICAN WEST • THE FRONTIER CHRONICLE (3 OPENING + 4 ACT BRIEFINGS + 4 DEBRIEFS + 3 FINALE = 14 MP3s) ===
+  {
+    id: 'aw_pro_1',
+    voiceKey: 'aw_frontier_editor',
+    style: 'vivid, weathered 1849 Missouri frontier newspaper editor narrating the outbreak of the California Gold Rush',
+    text: "January eighteen forty-eight. A carpenter spots flakes of gold in a sawmill stream in California. Within a year, around ninety thousand people—the forty-niners—set off west. Most walk two thousand miles beside ox-drawn wagons across the Great Plains and snowy mountains.",
+  },
+  {
+    id: 'aw_pro_2',
+    voiceKey: 'aw_lakota_narrator',
+    style: 'solemn, deeply dignified Northern Plains documentary narrator contrasting Manifest Destiny with Lakota life on the Plains',
+    text: "Many white Americans believed it was their God-given Manifest Destiny to settle the whole continent. Yet the Great Plains were already home to the Lakota, Cheyenne, and other nations, whose lives depended on the buffalo and whose sacred Black Hills—Pahá Sápa—lay in the west.",
+  },
+  {
+    id: 'aw_pro_3',
+    voiceKey: 'aw_frontier_editor',
+    style: 'urgent, welcoming 1849 Missouri newspaper editor briefing a young reporter on the riverbank',
+    text: "You are a reporter for The Frontier Chronicle covering forty turbulent years from eighteen forty-nine to eighteen ninety. Crack four historical challenges using real photographs, maps, patents, and Lakota artwork—starting on the riverbank at Independence, Missouri.",
+  },
+  {
+    id: 'aw_act_1',
+    voiceKey: 'aw_frontier_editor',
+    style: 'crisp, urgent 1849 trail-town editor warning about spring grass, wagon weight, and Donner Pass snow',
+    text: "Act One. Independence, Missouri, April eighteen forty-nine. Pack your covered wagon carefully—overload it and the wooden axle snaps on the prairie. Pick the right departure month, settle the dilemma at Fort Laramie, and cross Donner Pass before early snow traps you like the Donner Party of eighteen forty-six.",
+  },
+  {
+    id: 'aw_act_2',
+    voiceKey: 'aw_homestead_woman',
+    style: 'warm, practical 1869 Nebraska prairie homesteader welcoming a visitor to her dry claim',
+    text: "Act Two. Nebraska, eighteen sixty-nine. The Homestead Act offered families free land on the Great Plains, yet farming here is brutal. Use your pocket glass on Homestead Certificate Number One and Glidden’s wire patent to spin open the brass safe—then build the three inventions that keep our prairie farm alive.",
+  },
+  {
+    id: 'aw_act_3',
+    voiceKey: 'aw_lakota_narrator',
+    style: 'measured, grave Northern Plains documentary voice introducing the 1868 treaty breach and Greasy Grass',
+    text: "Act Three. Pahá Sápa—the Black Hills, eighteen seventy-six. Eight years after promising these sacred hills to the Lakota for ever, gold brought thousands of miners onto treaty land. Stand four dominoes in true cause-and-effect order, then examine Red Horse’s eighteen eighty-one drawing to spot two eyewitness clues.",
+  },
+  {
+    id: 'aw_act_4',
+    voiceKey: 'aw_frontier_editor',
+    style: 'focused, serious 1890 newspaper editor standing beside a rumbling printing press',
+    text: "Act Four. The Frontier Chronicle Press Room, eighteen ninety. Four photographs sit on your desk, and the front page must go to print. Inspect each photograph closely with your pocket glass—zero hints beforehand—then slam the matching wooden stamp to record how the frontier closed.",
+  },
+  {
+    id: 'aw_deb_1',
+    voiceKey: 'aw_frontier_editor',
+    style: 'relieved, authoritative 1849 frontier editor summing up the California trail crossing',
+    text: "Sutter’s Mill reached! Migrants who left in late April or May with strong oxen and kept to the main trail usually survived; shortcuts led to disaster. And because wagons crossed Plains hunting grounds, the eighteen fifty-one Fort Laramie Treaty promised Plains nations annual payments for safe passage.",
+  },
+  {
+    id: 'aw_deb_2',
+    voiceKey: 'aw_homestead_woman',
+    style: 'proud, warm 1874 Nebraska prairie homesteader celebrating a thriving green farm',
+    text: "Look at that green wheat! Under the eighteen sixty-two Homestead Act we claimed one hundred and sixty acres, built warm sod walls from prairie turf, pumped deep water with a spinning wind pump, and kept roaming Texas longhorns off our crops with Glidden’s eighteen seventy-four barbed wire.",
+  },
+  {
+    id: 'aw_deb_3',
+    voiceKey: 'aw_lakota_narrator',
+    style: 'calm, powerful Northern Plains documentary voice honouring Red Horse and the true history of Greasy Grass',
+    text: "Both eyewitness clues verified. Gold in eighteen seventy-four shattered the eighteen sixty-eight Fort Laramie Treaty. When the Lakota refused to sell Pahá Sápa, warriors led by Sitting Bull and Crazy Horse defeated Custer’s Seventh Cavalry at the Greasy Grass in June eighteen seventy-six—an event Red Horse recorded with his own hand.",
+  },
+  {
+    id: 'aw_deb_4',
+    voiceKey: 'aw_frontier_editor',
+    style: 'solemn, weighty 1890 newspaper editor rolling the final special edition off the press',
+    text: "The eighteen ninety Special Edition is printed. The frontier did not close by chance: hunters and railways wiped out the buffalo, barbed wire and the Big Die-Up closed the open range, Carlisle School and the eighteen eighty-seven Dawes Act attacked Native culture, and the army used force at Wounded Knee.",
+  },
+  {
+    id: 'aw_end_1',
+    voiceKey: 'aw_homestead_woman',
+    style: 'reflective, bittersweet 1890 American prairie narrator describing the closing of the census frontier line',
+    text: "In eighteen ninety the United States Census announced that the frontier line had disappeared. Railways, barbed-wire farms, and towns now stretched right across the continent. For white settlers and the government, it looked like a story of triumph.",
+  },
+  {
+    id: 'aw_end_2',
+    voiceKey: 'aw_lakota_narrator',
+    style: 'hushed, solemn, deeply respectful Northern Plains narrator recounting Wounded Knee on 29 December 1890',
+    text: "On twenty-ninth December eighteen ninety at Wounded Knee Creek, Seventh Cavalry soldiers surrounded Spotted Elk’s band of Lakota in the snow. Around two hundred and fifty to three hundred men, women, and children were killed and buried in a mass grave—ending armed resistance on the Plains.",
+  },
+  {
+    id: 'aw_end_3',
+    voiceKey: 'aw_lakota_narrator',
+    style: 'quietly resolute, moving Northern Plains documentary narrator closing the story with dignity',
+    text: "For homesteaders, the West meant farms and hard-won new lives. For Plains nations, it meant lost buffalo, shrinking reservations, and a fight to protect their languages and identity. Even after the Supreme Court ruled in nineteen eighty that the Black Hills were taken illegally, the Lakota refused money: Pahá Sápa was never for sale.",
+  },
 ];
 
 function sha256(s) {
@@ -312,8 +398,12 @@ async function main() {
     } catch (_) {}
   }
 
+  const prefixArg = process.argv.find((a) => a.startsWith('--prefix='));
+  const prefix = prefixArg ? prefixArg.slice('--prefix='.length) : '';
+  const targetClips = prefix ? CLIPS.filter((c) => c.id.startsWith(prefix)) : CLIPS;
+
   const pending = [];
-  for (const clip of CLIPS) {
+  for (const clip of targetClips) {
     const voiceId = await ensureHouseVoiceId(apiKey, clip.voiceKey);
     const digest = sha256(`${voiceId}|${clip.style}|${clip.text}`);
     const mp3Path = path.join(OUT_DIR, `${clip.id}.mp3`);

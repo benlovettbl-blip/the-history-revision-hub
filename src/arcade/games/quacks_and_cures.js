@@ -18,10 +18,10 @@
  */
 
 import { arcadeAudio, getArcadePersonalBest, saveArcadePersonalBest } from '../arcade_audio.js';
+import { PeriodChamberMusic } from './period_chamber_music.js';
 import { generateQuestionId, recordQuestionResult } from '../../storage.js';
 import {
   renderEscapeBrandBarHTML,
-  renderEscapeCoverSealHTML,
   renderTaskDirectiveBannerHTML,
   renderHistoricalCaseFileHTML,
   renderAtmosphericCinemaHTML,
@@ -840,6 +840,23 @@ function ensureQuacksStyles() {
       border-color: #10b981;
       color: #6ee7b7;
     }
+    .qac-shell .hh-er-loupe-lens {
+      width: 106px !important;
+      height: 106px !important;
+    }
+    .qac-music-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(6, 78, 59, 0.45);
+      border: 1px solid rgba(52, 211, 153, 0.48);
+      color: #d1fae5;
+      font-size: 0.7rem;
+      font-weight: 800;
+      white-space: nowrap;
+    }
     .qac-util-btn {
       appearance: none;
       border: 1px solid rgba(251, 191, 36, 0.45);
@@ -1067,15 +1084,8 @@ function bindQuacksLoupeControls(rootEl, onClueUnlocked) {
     lens.style.backgroundRepeat = 'no-repeat';
     lens.style.backgroundColor = '#050811';
     lens.style.backgroundSize = `${rw * zoom}px ${rh * zoom}px`;
-    lens.style.backgroundPosition = `${-(clampedX / 100) * rw * zoom + 79}px ${-(clampedY / 100) * rh * zoom + 79}px`;
+    lens.style.backgroundPosition = `${-(clampedX / 100) * rw * zoom + 53}px ${-(clampedY / 100) * rh * zoom + 53}px`;
     stage.classList.add('is-zooming');
-
-    const targetX = Number(wrap.getAttribute('data-clue-x')) || 50;
-    const targetY = Number(wrap.getAttribute('data-clue-y')) || 50;
-    const dist = Math.hypot(clampedX - targetX, clampedY - targetY);
-    if (dist <= 18 && typeof onClueUnlocked === 'function') {
-      onClueUnlocked(wrap.getAttribute('data-loupe-wrap'), wrap);
-    }
   };
 
   rootEl.addEventListener('pointermove', (e) => {
@@ -1131,7 +1141,7 @@ function renderQuacksClueCalloutHTML(curCase, clueFound) {
   if (!clueFound) {
     return `
       <div class="qac-clue-prompt">
-        🔍 <strong>Step 1 — Inspect at 2.4×:</strong> Click <em>“${curCase.clueBtnLabel}”</em> (or hover the magnifying lens over the glowing pin on the medical plate) to uncover the visual clue for this patient.
+        🔍 <strong>Step 1 — Inspect at 2.4×:</strong> Move your pocket magnifying glass over the medical plate, then click the glowing pin (or <em>“${curCase.clueBtnLabel}”</em>) to log the visual clue.
       </div>
     `;
   }
@@ -1228,12 +1238,34 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
   let pb = getArcadePersonalBest(unitId, 'quacks', 'all');
 
   const cinemaVoice = createEscapeCinemaVoicePlayer();
+  let shellEl = null;
+  let destroyed = false;
+  const periodMusic = new PeriodChamberMusic('med_medieval', () => !destroyed && Boolean(shellEl?.isConnected));
+
+  function quacksMusicMode() {
+    if (mode === 'epilogue' || mode === 'report') return 'med_nhs';
+    if (mode === 'clinic') {
+      const id = SHIFTS[shiftIdx]?.id;
+      if (id === 'renaissance') return 'med_renaissance';
+      if (id === 'industrial') return 'med_industrial';
+      if (id === 'ramc') return 'med_ww1';
+      if (id === 'modern') return 'med_nhs';
+    }
+    return 'med_medieval';
+  }
 
   function wakeQuacksAudio() {
     if (audioMuted) return null;
+    periodMusic.wake(quacksMusicMode());
     const aCtx = arcadeAudio.ensureContext();
     if (aCtx) window.__hhRegisterAudioCtx?.(aCtx);
     return aCtx;
+  }
+
+  function playQuacksClip(clipId) {
+    if (audioMuted) return;
+    periodMusic.setDucked(true);
+    cinemaVoice.play(clipId, () => periodMusic.setDucked(false));
   }
 
   function playSfx(fn) {
@@ -1269,7 +1301,7 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
     cinemaIdx = 0;
     const prefix = targetMode === 'epilogue' ? 'quacks_end' : 'quacks_pro';
     render();
-    cinemaVoice.play(`${prefix}_1`);
+    playQuacksClip(`${prefix}_1`);
   }
 
   function restartCareer() {
@@ -1350,6 +1382,7 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
 
   function advanceNext() {
     cinemaVoice.stop();
+    periodMusic.setDucked(false);
     wakeQuacksAudio();
     const shift = SHIFTS[shiftIdx];
     answeredOutcome = null;
@@ -1387,6 +1420,7 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
   function renderTopChromeHTML() {
     const totalSavedSoFar = savedByShift.reduce((a, b) => a + b, 0);
     const extraBadge = `
+      <span class="qac-music-pill" title="Period medical soundtrack shifts across all 5 eras">🎵 ${periodMusic.getTrackLabel()}</span>
       <span style="display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:rgba(15,23,42,0.9);border:1px solid #34d399;font-size:0.72rem;font-weight:800;color:#6ee7b7;">
         💚 SAVED: ${totalSavedSoFar}/15 ${guildSuspicion > 0 ? `• ⚠️ ANACHRONISM ALERT: ${guildSuspicion}%` : ''}
       </span>
@@ -1433,22 +1467,17 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
           </div>
         </div>
         <div>
-          ${renderEscapeCoverSealHTML('THE HISTORY REVISION HUB • OFFICIAL MEDICAL ESCAPE CLINIC')}
           <div style="font-size:0.72rem;font-weight:900;letter-spacing:0.12em;color:#34d399;text-transform:uppercase;margin-bottom:4px;">
-            FIVE-ERA HOSPITAL SHIFT • EDEXCEL PAPER 1 (c.1250–PRESENT)
+            🎵 5-ERA PERIOD SOUNDTRACK • GCSE MEDICINE IN BRITAIN (c.1250–PRESENT)
           </div>
           <h2 style="font-family:'Playfair Display',Georgia,serif;font-size:clamp(1.5rem,2.5vw,2.05rem);margin:0 0 8px 0;color:#fef3c7;line-height:1.12;">
             Quacks &amp; Cures: 800 Years on Call
           </h2>
-          <p style="color:#cbd5e1;font-size:0.87rem;line-height:1.5;margin:0 0 11px 0;">
-            Step onto the ward across five historical eras—from <strong>1348 plague apothecaries</strong> and <strong>Vesalius’s Padua anatomy</strong> to <strong>Lister’s carbolic steam spray</strong>, <strong>1917 Western Front triage</strong>, and <strong>Aneurin Bevan’s 1948 NHS</strong>. Magnify authentic medical plates under your <strong>2.4× Brass Loupe</strong> to uncover visual diagnostic clues and unlock your Historical Verdict Phrase!
+          <p style="color:#cbd5e1;font-size:0.9rem;line-height:1.58;margin:0 0 14px 0;">
+            Step onto the ward across five historical eras — from <strong>1348 plague apothecaries</strong> and <strong>1665 London</strong> to
+            <strong>Lister’s 1865 carbolic spray</strong>, <strong>1917 Western Front triage</strong>, and the <strong>first day of the NHS in 1948</strong>.
+            Inspect real historical medical plates with your <strong>pocket magnifying glass</strong> and see how science transformed survival.
           </p>
-          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px;">
-            <span class="hh-er-era-pill">🔍 2.4× Medical Clue Loupe</span>
-            <span class="hh-er-era-pill">🚑 1917 RAMC Evacuation Bar</span>
-            <span class="hh-er-era-pill">💚 Live Era Survival Graph</span>
-            <span class="hh-er-era-pill">🎙️ Voiced 1348 &amp; 1948 Cinema</span>
-          </div>
           <button type="button" class="qac-cover-cta-primary" data-qac-cinema="prologue">
             🎬 WATCH VOICED 800-YEAR CINEMATIC OPENING →
           </button>
@@ -1699,8 +1728,8 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
   }
 
   stageEl.innerHTML = `<div class="qac-shell" id="qac-root-shell"></div>`;
-  const shellEl = stageEl.querySelector('#qac-root-shell');
-  let destroyed = false;
+  shellEl = stageEl.querySelector('#qac-root-shell');
+  cinemaVoice.bindHost(shellEl);
 
   bindQuacksLoupeControls(shellEl, (loupeId, wrap) => {
     const shift = SHIFTS[shiftIdx];
@@ -1733,6 +1762,7 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
   function render() {
     if (destroyed || !shellEl) return;
     shellEl.classList.toggle('qac-is-fullscreen', isFullscreen);
+    periodMusic.setMode(quacksMusicMode());
 
     let bodyHTML = '';
     if (mode === 'cover') bodyHTML = renderCoverBodyHTML();
@@ -1751,6 +1781,8 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
     shellEl.querySelector('#qac-audio-btn')?.addEventListener('click', () => {
       audioMuted = !audioMuted;
       cinemaVoice.setMuted(audioMuted);
+      periodMusic.setMuted(audioMuted);
+      if (audioMuted) periodMusic.setDucked(false);
       render();
     });
 
@@ -1759,7 +1791,9 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
     shellEl.querySelectorAll('[data-qac-mode]').forEach((btn) => {
       btn.addEventListener('click', () => {
         cinemaVoice.stop();
+        periodMusic.setDucked(false);
         mode = btn.getAttribute('data-qac-mode') || 'clinic';
+        wakeQuacksAudio();
         render();
       });
     });
@@ -1773,12 +1807,14 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
     shellEl.querySelectorAll('[data-qac-shift]').forEach((btn) => {
       btn.addEventListener('click', () => {
         cinemaVoice.stop();
+        periodMusic.setDucked(false);
         const nextShift = parseInt(btn.getAttribute('data-qac-shift'), 10);
         if (!Number.isNaN(nextShift)) {
           shiftIdx = nextShift;
           caseIdx = 0;
           answeredOutcome = null;
           mode = 'clinic';
+          wakeQuacksAudio();
           render();
         }
       });
@@ -1789,7 +1825,7 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
       const arr = isEnd ? QUACKS_EPILOGUE : QUACKS_PROLOGUE;
       cinemaIdx = Math.min(arr.length - 1, cinemaIdx + 1);
       render();
-      cinemaVoice.play(`${isEnd ? 'quacks_end' : 'quacks_pro'}_${cinemaIdx + 1}`);
+      playQuacksClip(`${isEnd ? 'quacks_end' : 'quacks_pro'}_${cinemaIdx + 1}`);
     });
 
     shellEl.querySelectorAll('[data-qac-cdot]').forEach((dot) => {
@@ -1797,16 +1833,18 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
         cinemaIdx = parseInt(dot.getAttribute('data-qac-cdot'), 10) || 0;
         const isEnd = mode === 'epilogue';
         render();
-        cinemaVoice.play(`${isEnd ? 'quacks_end' : 'quacks_pro'}_${cinemaIdx + 1}`);
+        playQuacksClip(`${isEnd ? 'quacks_end' : 'quacks_pro'}_${cinemaIdx + 1}`);
       });
     });
 
     shellEl.querySelector('#qac-cinema-replay-btn')?.addEventListener('click', () => {
-      cinemaVoice.replay();
+      const isEnd = mode === 'epilogue';
+      playQuacksClip(`${isEnd ? 'quacks_end' : 'quacks_pro'}_${cinemaIdx + 1}`);
     });
 
     shellEl.querySelector('#qac-open-report-btn')?.addEventListener('click', () => {
       cinemaVoice.stop();
+      periodMusic.setDucked(false);
       mode = 'report';
       render();
     });
@@ -1828,6 +1866,7 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
       disconnectObserver = null;
     }
     cinemaVoice.destroy();
+    periodMusic.destroy();
     if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
       try {
         window.speechSynthesis.cancel();

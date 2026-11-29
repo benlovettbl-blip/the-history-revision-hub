@@ -588,6 +588,179 @@
   transform: translate(-50%, -50%) scale(1);
 }
 
+.awf-discovery-ring {
+  position: absolute;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  border: 3px solid #34d399;
+  background: rgba(16, 185, 129, 0.22);
+  box-shadow: 0 0 0 5px rgba(52, 211, 153, 0.28), 0 4px 14px rgba(0, 0, 0, 0.7);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 6;
+  animation: awfRingPop 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.awf-discovery-ring-tag {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(6, 78, 59, 0.94);
+  border: 1px solid #34d399;
+  color: #ecfdf5;
+  font-size: 0.66rem;
+  font-weight: 900;
+}
+
+@keyframes awfRingPop {
+  0% { transform: translate(-50%, -50%) scale(1.6); opacity: 0; }
+  100% { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+}
+
+.awf-clue-checklist {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-top: 8px;
+}
+
+.awf-clue-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 9px;
+  border: 1px dashed rgba(251, 191, 36, 0.45);
+  background: rgba(15, 23, 42, 0.65);
+  font-size: 0.81rem;
+  color: #fef3c7;
+}
+
+.awf-clue-check.is-found {
+  border-style: solid;
+  border-color: #34d399;
+  background: rgba(6, 78, 59, 0.42);
+  color: #ecfdf5;
+}
+
+.awf-puzzle-card.is-shaking {
+  animation: awfShake 0.44s ease-in-out;
+}
+
+@keyframes awfShake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-7px); }
+  40% { transform: translateX(7px); }
+  60% { transform: translateX(-5px); }
+  80% { transform: translateX(4px); }
+}
+
+.awf-snow-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(2.5px 2.5px at 14% 18%, rgba(255, 255, 255, 0.9), transparent),
+    radial-gradient(2px 2px at 34% 42%, rgba(224, 242, 254, 0.85), transparent),
+    radial-gradient(3px 3px at 58% 24%, rgba(255, 255, 255, 0.9), transparent),
+    radial-gradient(2px 2px at 76% 52%, rgba(224, 242, 254, 0.85), transparent),
+    radial-gradient(2.5px 2.5px at 88% 16%, rgba(255, 255, 255, 0.9), transparent),
+    radial-gradient(2px 2px at 24% 72%, rgba(224, 242, 254, 0.8), transparent),
+    radial-gradient(2.5px 2.5px at 68% 78%, rgba(255, 255, 255, 0.85), transparent);
+  background-size: 220px 100px;
+  animation: awfSnowFall 2.2s linear infinite;
+  z-index: 2;
+}
+
+@keyframes awfSnowFall {
+  0% { background-position: 0 0; }
+  100% { background-position: -35px 100px; }
+}
+
+.awf-dilemma-card {
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1.5px solid rgba(251, 191, 36, 0.55);
+  background: rgba(120, 53, 15, 0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.awf-wagon-sprite.is-rolling {
+  animation: awfWagonBounce 0.26s ease-in-out infinite alternate;
+}
+
+@keyframes awfWagonBounce {
+  from { margin-top: 0; }
+  to { margin-top: -3px; }
+}
+
+/* ---------------------------------------------------------------- ACT 2: INTERACTIVE SVG HOMESTEAD */
+.awf-svg-farm-wrap {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1.5px solid rgba(245, 158, 11, 0.48);
+  background: #0b1220;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
+}
+
+.awf-svg-farm {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.awf-svg-farm g {
+  opacity: 1 !important;
+}
+
+.awf-svg-zone {
+  cursor: pointer;
+}
+
+.awf-svg-zone:hover rect[stroke-dasharray] {
+  stroke: #fef08a;
+  fill: rgba(245, 158, 11, 0.22);
+}
+
+.awf-windmill-blades {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: awfWindSpin 4.5s linear infinite;
+}
+
+@keyframes awfWindSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.awf-cattle-roam {
+  animation: awfCattleBob 1.4s ease-in-out infinite alternate;
+}
+
+@keyframes awfCattleBob {
+  from { transform: translate(448px, 160px); }
+  to { transform: translate(432px, 158px); }
+}
+
+/* ---------------------------------------------------------------- ACT 4: PRESS THUD */
+.awf-newspaper-sheet.is-thudding {
+  animation: awfPressThud 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes awfPressThud {
+  0% { transform: scale(1); }
+  35% { transform: scale(0.97) translateY(3px); }
+  70% { transform: scale(1.01) translateY(-1px); }
+  100% { transform: scale(1); }
+}
+
 .awf-spot-badge {
   position: absolute;
   bottom: 10px;
@@ -809,11 +982,33 @@
 
 .awf-wagon-sprite {
   position: absolute;
-  top: -4px;
-  font-size: 1.35rem;
+  top: -8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
   transition: left 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.25s ease;
-  filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.7));
+  filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.72));
   z-index: 3;
+}
+
+.awf-wagon-svg {
+  width: 46px;
+  height: 28px;
+  display: block;
+}
+
+.awf-wagon-flag {
+  font-size: 0.95rem;
+}
+
+.awf-wagon-sprite.is-rolling .awf-wood-wheel {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: awfWindSpin 0.9s linear infinite;
+}
+
+.awf-landmark.is-reached small {
+  color: #fde68a;
 }
 
 .awf-sim-controls {

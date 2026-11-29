@@ -13,10 +13,10 @@
  */
 
 import { arcadeAudio, getArcadePersonalBest, saveArcadePersonalBest } from '../arcade_audio.js';
+import { PeriodChamberMusic } from './period_chamber_music.js';
 import { generateQuestionId, recordQuestionResult } from '../../storage.js';
 import {
   renderEscapeBrandBarHTML,
-  renderEscapeCoverSealHTML,
   renderTaskDirectiveBannerHTML,
   renderHistoricalCaseFileHTML,
   renderAtmosphericCinemaHTML,
@@ -415,6 +415,23 @@ function ensureWeimarStyles() {
       overflow-y: auto !important;
       overflow-x: hidden !important;
     }
+    .wcd-shell .hh-er-loupe-lens {
+      width: 106px !important;
+      height: 106px !important;
+    }
+    .wcd-music-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(120, 53, 15, 0.38);
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      color: #fef3c7;
+      font-size: 0.7rem;
+      font-weight: 800;
+      white-space: nowrap;
+    }
     .wcd-topbar {
       display: flex;
       align-items: center;
@@ -689,15 +706,8 @@ function bindWeimarLoupeControls(rootEl, onClueUnlocked) {
     lens.style.backgroundRepeat = 'no-repeat';
     lens.style.backgroundColor = '#050811';
     lens.style.backgroundSize = `${rw * zoom}px ${rh * zoom}px`;
-    lens.style.backgroundPosition = `${-(clampedX / 100) * rw * zoom + 79}px ${-(clampedY / 100) * rh * zoom + 79}px`;
+    lens.style.backgroundPosition = `${-(clampedX / 100) * rw * zoom + 53}px ${-(clampedY / 100) * rh * zoom + 53}px`;
     stage.classList.add('is-zooming');
-
-    const targetX = Number(wrap.getAttribute('data-clue-x')) || 50;
-    const targetY = Number(wrap.getAttribute('data-clue-y')) || 50;
-    const dist = Math.hypot(clampedX - targetX, clampedY - targetY);
-    if (dist <= 18 && typeof onClueUnlocked === 'function') {
-      onClueUnlocked(wrap.getAttribute('data-loupe-wrap'), wrap);
-    }
   };
 
   rootEl.addEventListener('pointermove', (e) => {
@@ -770,12 +780,32 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
   let pb = getArcadePersonalBest(unitId, 'weimar_desk', 'all');
 
   const cinemaVoice = createEscapeCinemaVoicePlayer();
+  let shellEl = null;
+  let destroyed = false;
+  const periodMusic = new PeriodChamberMusic('weimar_1918', () => !destroyed && Boolean(shellEl?.isConnected));
+
+  function weimarMusicMode() {
+    if (mode === 'epilogue' || mode === 'summary') return 'weimar_1933';
+    if (mode === 'desk') {
+      if (idx === 1 || idx === 2) return 'weimar_1923';
+      if (idx === 3) return 'weimar_golden';
+      if (idx === 4) return 'weimar_1933';
+    }
+    return 'weimar_1918';
+  }
 
   function wakeWeimarAudio() {
     if (audioMuted) return null;
+    periodMusic.wake(weimarMusicMode());
     const aCtx = arcadeAudio.ensureContext();
     if (aCtx) window.__hhRegisterAudioCtx?.(aCtx);
     return aCtx;
+  }
+
+  function playWeimarClip(clipId) {
+    if (audioMuted) return;
+    periodMusic.setDucked(true);
+    cinemaVoice.play(clipId, () => periodMusic.setDucked(false));
   }
 
   function playSfx(fn) {
@@ -811,7 +841,7 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
     cinemaIdx = 0;
     const clipPrefix = targetMode === 'epilogue' ? 'weimar_end' : 'weimar_pro';
     render();
-    cinemaVoice.play(`${clipPrefix}_1`);
+    playWeimarClip(`${clipPrefix}_1`);
   }
 
   function restart() {
@@ -913,6 +943,7 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
   function renderTopChromeHTML() {
     const stabColor = stability >= 55 ? '#34d399' : stability >= 35 ? '#fbbf24' : '#f87171';
     const extraBadge = `
+      <span class="wcd-music-pill" title="Period Weimar score shifts automatically with each crisis">🎵 ${periodMusic.getTrackLabel()}</span>
       <span style="display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:rgba(15,23,42,0.9);border:1px solid ${stabColor};font-size:0.72rem;font-weight:800;color:${stabColor};">
         🏛️ DEMOCRACY: ${stability}% ${article48Uses > 0 ? `• 📜 Art.48: ${article48Uses}` : ''}
       </span>
@@ -959,22 +990,17 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
           </div>
         </div>
         <div>
-          ${renderEscapeCoverSealHTML('THE HISTORY REVISION HUB • OFFICIAL CRISIS ESCAPE DESK')}
           <div style="font-size:0.74rem;font-weight:900;letter-spacing:0.12em;color:#fbbf24;text-transform:uppercase;margin-bottom:6px;">
-            REICH CHANCELLERY SIMULATION • EDEXCEL PAPER 3 (1918–1933)
+            🎵 4-ERA PERIOD SOUNDTRACK • GCSE WEIMAR GERMANY (1918–1933)
           </div>
           <h2 style="font-family:'Playfair Display',Georgia,serif;font-size:clamp(1.65rem,2.8vw,2.25rem);margin:0 0 10px 0;color:#fef3c7;line-height:1.12;">
             Chancellor on the Brink: Weimar Crisis Desk
           </h2>
-          <p style="color:#cbd5e1;font-size:0.92rem;line-height:1.58;margin:0 0 14px 0;">
-            Step behind the Reich Chancellor’s oak desk across five defining crises—from the <strong>1920 Kapp Putsch</strong> and <strong>200-billion-Mark bread in 1923</strong> to <strong>Stresemann’s Wall Street volcano</strong> and <strong>January 1933 backstairs intrigue</strong>. Inspect authentic Weimar photographs under a <strong>2.4× Brass Magnifying Loupe</strong>, resist over-stamping emergency <strong>Article 48</strong>, and unlock your Workbook Verification Code!
+          <p style="color:#cbd5e1;font-size:0.94rem;line-height:1.6;margin:0 0 16px 0;">
+            Step behind the German Chancellor’s desk from 1918 to 1933. Face the <strong>1920 Kapp Putsch</strong>,
+            <strong>1923 hyperinflation</strong>, Stresemann’s fragile recovery, and the <strong>1933 backstairs deal</strong> that brought Hitler to power.
+            Inspect real Weimar photographs with your <strong>pocket magnifying glass</strong> and try to keep democracy alive without overusing Article 48.
           </p>
-          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px;">
-            <span class="hh-er-era-pill">🔍 2.4× Archival Source Loupe</span>
-            <span class="hh-er-era-pill">🍞 Live Bread Hyperinflation Ticker</span>
-            <span class="hh-er-era-pill">📜 Article 48 Legitimacy Trap</span>
-            <span class="hh-er-era-pill">🎙️ Voiced 1918 &amp; 1933 Cinema</span>
-          </div>
           <button type="button" class="wcd-cover-cta-primary" data-wcd-cinema="prologue">
             🎬 WATCH VOICED 1918–1929 CINEMATIC OPENING →
           </button>
@@ -1035,7 +1061,7 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
     if (!clueFound) {
       return `
         <div class="wcd-clue-prompt">
-          🔍 <strong>Step 1 — Inspect at 2.4×:</strong> Click <em>“${d.clueBtnLabel}”</em> (or hover the magnifying lens over the glowing pin on the photograph) to uncover the visual clue for this crisis.
+          🔍 <strong>Step 1 — Inspect at 2.4×:</strong> Move your pocket magnifying glass over the photograph, then click the glowing pin (or <em>“${d.clueBtnLabel}”</em>) to log the visual clue.
         </div>
       `;
     }
@@ -1236,8 +1262,8 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
 
   // Mount persistent outer shell once so loupe controls & disconnection observer work smoothly
   stageEl.innerHTML = `<div class="wcd-shell" id="wcd-root-shell"></div>`;
-  const shellEl = stageEl.querySelector('#wcd-root-shell');
-  let destroyed = false;
+  shellEl = stageEl.querySelector('#wcd-root-shell');
+  cinemaVoice.bindHost(shellEl);
 
   bindWeimarLoupeControls(shellEl, (loupeId, wrap) => {
     const d = CRISIS_DOSSIERS[idx];
@@ -1269,6 +1295,7 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
   function render() {
     if (destroyed || !shellEl) return;
     shellEl.classList.toggle('wcd-is-fullscreen', isFullscreen);
+    periodMusic.setMode(weimarMusicMode());
 
     let bodyHTML = '';
     if (mode === 'cover') bodyHTML = renderCoverBodyHTML();
@@ -1287,6 +1314,8 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
     shellEl.querySelector('#wcd-audio-btn')?.addEventListener('click', () => {
       audioMuted = !audioMuted;
       cinemaVoice.setMuted(audioMuted);
+      periodMusic.setMuted(audioMuted);
+      if (audioMuted) periodMusic.setDucked(false);
       render();
     });
 
@@ -1295,7 +1324,9 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
     shellEl.querySelectorAll('[data-wcd-mode]').forEach((btn) => {
       btn.addEventListener('click', () => {
         cinemaVoice.stop();
+        periodMusic.setDucked(false);
         mode = btn.getAttribute('data-wcd-mode') || 'desk';
+        wakeWeimarAudio();
         render();
       });
     });
@@ -1309,12 +1340,14 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
     shellEl.querySelectorAll('[data-wcd-dossier]').forEach((btn) => {
       btn.addEventListener('click', () => {
         cinemaVoice.stop();
+        periodMusic.setDucked(false);
         const nextIdx = parseInt(btn.getAttribute('data-wcd-dossier'), 10);
         if (!Number.isNaN(nextIdx)) {
           idx = nextIdx;
           answered = null;
           stampBanner = '';
           mode = 'desk';
+          wakeWeimarAudio();
           render();
         }
       });
@@ -1325,7 +1358,7 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
       const arr = isEnd ? WEIMAR_EPILOGUE : WEIMAR_PROLOGUE;
       cinemaIdx = Math.min(arr.length - 1, cinemaIdx + 1);
       render();
-      cinemaVoice.play(`${isEnd ? 'weimar_end' : 'weimar_pro'}_${cinemaIdx + 1}`);
+      playWeimarClip(`${isEnd ? 'weimar_end' : 'weimar_pro'}_${cinemaIdx + 1}`);
     });
 
     shellEl.querySelectorAll('[data-wcd-cdot]').forEach((dot) => {
@@ -1333,16 +1366,18 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
         cinemaIdx = parseInt(dot.getAttribute('data-wcd-cdot'), 10) || 0;
         const isEnd = mode === 'epilogue';
         render();
-        cinemaVoice.play(`${isEnd ? 'weimar_end' : 'weimar_pro'}_${cinemaIdx + 1}`);
+        playWeimarClip(`${isEnd ? 'weimar_end' : 'weimar_pro'}_${cinemaIdx + 1}`);
       });
     });
 
     shellEl.querySelector('#wcd-cinema-replay-btn')?.addEventListener('click', () => {
-      cinemaVoice.replay();
+      const isEnd = mode === 'epilogue';
+      playWeimarClip(`${isEnd ? 'weimar_end' : 'weimar_pro'}_${cinemaIdx + 1}`);
     });
 
     shellEl.querySelector('#wcd-open-summary-btn')?.addEventListener('click', () => {
       cinemaVoice.stop();
+      periodMusic.setDucked(false);
       mode = 'summary';
       render();
     });
@@ -1353,6 +1388,7 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
     });
     shellEl.querySelector('#wcd-next-btn')?.addEventListener('click', () => {
       cinemaVoice.stop();
+      periodMusic.setDucked(false);
       wakeWeimarAudio();
       if (idx + 1 < CRISIS_DOSSIERS.length) {
         idx++;
@@ -1375,6 +1411,7 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
       disconnectObserver = null;
     }
     cinemaVoice.destroy();
+    periodMusic.destroy();
     if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
       try {
         window.speechSynthesis.cancel();

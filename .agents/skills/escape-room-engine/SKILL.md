@@ -18,7 +18,7 @@ Every Escape Room & Showcase Simulation MUST import and render:
 ---
 
 ## 2. Full-Bleed Voiced Archive Cinema on BOTH Openings AND Endings
-1. **Zero Cluttered Legacy Voice Buttons on Covers:** Covers must NEVER display grids of legacy voiceover buttons or unrelated artwork. Every Cover displays ONE museum-grade archival hero plate (`object-fit: contain`), the Official Hub Seal, title/hook, feature pills, two crisp CTAs (`🎬 WATCH VOICED CINEMATIC OPENING` + `⚡ Skip Opening Credits → Room 1`), and a bottom Escape Trail Strip (`0px` dead space).
+1. **Museum-Grade Cover Discipline (Zero Clutter, Zero Clipping):** Covers must NEVER display grids of legacy voiceover buttons, duplicate Hub seals beneath the top brand bar, or rows of generic feature-marketing chips (`Voiced Briefings`, `4-Record Case File`, etc.). Every Cover MUST fit cleanly inside one `100vh` viewport (including the bottom Escape Trail Strip, with zero cut-off cards or below-the-fold CTAs) and display: ONE museum-grade archival hero plate (`object-fit: contain`), a crisp title + 2-sentence plain-English hook, two strong CTAs (`🎬 WATCH VOICED CINEMATIC OPENING` + `⚡ Skip Opening Credits → Act 1`), and the bottom Escape Trail Strip.
 2. **Reusable Full-Bleed Cinema Stage (`renderAtmosphericCinemaHTML` + `createEscapeCinemaVoicePlayer`):**
    - **Opening Prologue (2–4 Scenes):** Letterboxed widescreen documentary opening with blurred atmospheric backdrop drift (`hh-er-cinema-bg-blur`), candlelight/crimson/emerald vignette, floating embers, Ken Burns camera choreography (`cam-0..3`) over verified archival plates (`object-fit: contain`), and Studio British TTS MP3 narration (`scripts/sync_escape_cinema_voices.mjs`).
    - **Cinematic Finale Ending (2–3 Scenes):** The ending is just as important as the opening! Before revealing the Final Mastery / Certificate screen, launch a multi-beat voiced atmospheric Finale dramatising the historical resolution, human aftermath, and unit-wide significance.
@@ -43,3 +43,16 @@ Every Escape Room & Showcase Simulation MUST import and render:
 ## 5. Digital Victory Verification Phrase (Clean Commercial Print Policy)
 1. **In-Game Unlock (`renderWorkbookCodeCardHTML`):** Every Escape Room Finale reveals an official **Historical Verdict / Verification Phrase** (`slotLabel`, `phrase`, `instruction`) so pupils receive a memorable summative takeaway and teachers can optionally verify digital homework via planners, Teams, or Google Classroom.
 2. **Timeless Commercial Workbook Back Covers (Less Is More):** Keep printed Pupil Workbook outside back covers strictly focused on academic progress tracking, attainment descriptors, teacher feedback, and clean Hub QR links—do **not** print Escape Room code ledgers on core commercial workbook covers.
+
+---
+
+## 6. Mandatory Plain-English Readability Law (Locked to Curriculum Narrative Standard)
+Every Escape Room cover hook, task banner, voiceover script, magnifying-glass clue note, error hint, and debrief MUST obey the same age-calibrated readability standard as our curriculum narratives (`AGENTS.md` §4.3):
+1. **Sentence Ceilings:**
+   - **KS2 (Ages 7–11):** Avg `11–15` words/sentence (hard cap `<= 22w`).
+   - **KS3 (Ages 11–14):** Avg `14–18` words/sentence (hard cap `<= 25w`).
+   - **GCSE (Ages 14–16):** Avg `16–20` words/sentence (hard cap `<= 28w`; zero dense multi-clause run-on sentences).
+2. **Plain-English UI & First-Mention Context (Zero Cold Jargon):**
+   - Never pack unexplained adult or specialist words (*correspondent, outfit, dispatches, patents, ledger art, brass loupe, assimilation, ultimatum*) into cover hooks or instructions.
+   - Use plain everyday English for game roles and tools (*newspaper reporter*, *pack a wagon*, *magnifying glass*, *reports*, *drawings*).
+   - Introduce every historical Tier-3 term (*forty-niner*, *homestead*, *Pahá Sápa / Black Hills*, *Dawes Act*) in plain English on first mention so a pupil playing cold can immediately understand what is happening and what to do.
